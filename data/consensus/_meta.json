@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:47:16.053Z",
+  "generatedAt": "2026-11-29T22:02:23.235Z",
   "providers": [
     "Yahoo Finance",
     "Nasdaq"
@@ -1699,7 +1699,7 @@
     {
       "ticker": "ONON",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 44.158344,
+      "targetMean": 44.174206,
       "analysts": 31,
       "estimates": 4,
       "history": 5
@@ -2987,7 +2987,7 @@
     {
       "ticker": "GFL",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 51.213165,
+      "targetMean": 51.227543,
       "analysts": 13,
       "estimates": 4,
       "history": 4
@@ -3275,7 +3275,7 @@
     {
       "ticker": "CCJ",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 113.75937,
+      "targetMean": 113.79131,
       "analysts": 9,
       "estimates": 4,
       "history": 4
@@ -3307,7 +3307,7 @@
     {
       "ticker": "DNN",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 4.251085,
+      "targetMean": 4.2522783,
       "analysts": 3,
       "estimates": 4,
       "history": 4
@@ -4371,7 +4371,7 @@
     {
       "ticker": "PAYP",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 23.372948,
+      "targetMean": 23.382036,
       "analysts": 13,
       "estimates": 4,
       "history": 3
@@ -4387,7 +4387,7 @@
     {
       "ticker": "TBBB",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 66.84663,
+      "targetMean": 66.78709,
       "analysts": 14,
       "estimates": 4,
       "history": 4
@@ -5843,7 +5843,7 @@
     {
       "ticker": "ALM",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 20.589085,
+      "targetMean": 20.594866,
       "analysts": 13,
       "estimates": 4,
       "history": 4
@@ -5891,7 +5891,7 @@
     {
       "ticker": "KARO",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 70.82957,
+      "targetMean": 70.97178,
       "analysts": 5,
       "estimates": 4,
       "history": 4
@@ -6883,7 +6883,7 @@
     {
       "ticker": "HEPS",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 3.3692584,
+      "targetMean": 3.3744185,
       "analysts": 2,
       "estimates": 2,
       "history": 1
@@ -6971,7 +6971,7 @@
     {
       "ticker": "UROY",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 4.756757,
+      "targetMean": 4.758093,
       "analysts": 4,
       "estimates": 4,
       "history": 4
@@ -7531,7 +7531,7 @@
     {
       "ticker": "BWMX",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 27.62047,
+      "targetMean": 27.595865,
       "analysts": 3,
       "estimates": 4,
       "history": 4
@@ -7907,7 +7907,7 @@
     {
       "ticker": "OCS",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 36.01029,
+      "targetMean": 36.023224,
       "analysts": 10,
       "estimates": 4,
       "history": 4
@@ -9267,7 +9267,7 @@
     {
       "ticker": "ENRD",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 4.4792337,
+      "targetMean": 4.4890766,
       "analysts": 1,
       "estimates": 2,
       "history": 0
@@ -10147,7 +10147,7 @@
     {
       "ticker": "CNCK",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 2.1469548,
+      "targetMean": 2.1477897,
       "analysts": 2,
       "estimates": 4,
       "history": 4
@@ -12891,7 +12891,7 @@
     {
       "ticker": "ABUS",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 5.35767,
+      "targetMean": 5.359174,
       "analysts": 1,
       "estimates": 2,
       "history": 4
@@ -19227,7 +19227,7 @@
     {
       "ticker": "SMMT",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 28.827894,
+      "targetMean": 28.846788,
       "analysts": 13,
       "estimates": 4,
       "history": 4
@@ -23411,7 +23411,7 @@
     {
       "ticker": "ACIU",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 8.4441185,
+      "targetMean": 8.447556,
       "analysts": 4,
       "estimates": 4,
       "history": 4
@@ -23747,7 +23747,7 @@
     {
       "ticker": "NG",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 13.139347,
+      "targetMean": 13.150055,
       "analysts": 3,
       "estimates": 4,
       "history": 4
@@ -25443,7 +25443,7 @@
     {
       "ticker": "SNDL",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 3.2046335,
+      "targetMean": 3.2072675,
       "analysts": 2,
       "estimates": 4,
       "history": 4
@@ -26347,7 +26347,7 @@
     {
       "ticker": "TRVG",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 5.248031,
+      "targetMean": 5.2491794,
       "analysts": 4,
       "estimates": 4,
       "history": 4
@@ -27011,7 +27011,7 @@
     {
       "ticker": "MANU",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 22.867191,
+      "targetMean": 22.887878,
       "analysts": 2,
       "estimates": 4,
       "history": 4
@@ -28195,7 +28195,7 @@
     {
       "ticker": "RCEL",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 13.96648,
+      "targetMean": 13.977635,
       "analysts": 3,
       "estimates": 4,
       "history": 4
@@ -28243,7 +28243,7 @@
     {
       "ticker": "IFRX",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 8.25011,
+      "targetMean": 8.251915,
       "analysts": 8,
       "estimates": 4,
       "history": 4
@@ -28987,7 +28987,7 @@
     {
       "ticker": "NOMD",
       "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-      "targetMean": 13.705535,
+      "targetMean": 13.716037,
       "analysts": 5,
       "estimates": 4,
       "history": 4

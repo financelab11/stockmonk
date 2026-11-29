@@ -1,7 +1,7 @@
 {
   "ticker": "DE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/DE/analysis",
   "targetMean": 699.18176,
   "targetHigh": 830,
@@ -39,18 +39,18 @@
       "endDate": "2027-10-31",
       "revenueAvg": 44081984290,
       "revenueGrowth": 0.067600004,
-      "epsAvg": 19.53696,
-      "epsGrowth": 0.0884,
-      "analystCount": 16
+      "epsAvg": 19.53772,
+      "epsGrowth": 0.0885,
+      "analystCount": 17
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-10-31",
       "revenueAvg": 48193837820,
       "revenueGrowth": 0.0933,
-      "epsAvg": 26.88826,
-      "epsGrowth": 0.3763,
-      "analystCount": 18
+      "epsAvg": 26.85993,
+      "epsGrowth": 0.3748,
+      "analystCount": 19
     }
   ],
   "history": [
@@ -96,10 +96,10 @@
     "analystCount": 14
   },
   "revisions": {
-    "eps7d": -0.14691314844579972,
-    "eps30d": -0.14645584253198674,
-    "eps60d": -0.14415331589248814,
-    "eps90d": -0.12964242517390923,
+    "eps7d": -0.14687996283211258,
+    "eps30d": -0.1464226391288127,
+    "eps60d": -0.14412002291958337,
+    "eps90d": -0.12960856771825258,
     "revenue30d": null
   }
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "S",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/S/analysis",
   "targetMean": 25.28333,
   "targetHigh": 31,
@@ -99,7 +99,7 @@
     "eps7d": 0,
     "eps30d": 0,
     "eps60d": 0,
-    "eps90d": -0.08187201747829587,
+    "eps90d": -0.009797234451540904,
     "revenue30d": null
   }
 }

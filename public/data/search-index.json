@@ -197,7 +197,7 @@
   },
   {
     "ticker": "ACCO",
-    "name": "ACCO Brands Corporation",
+    "name": "Acco Brands Corporation",
     "sector": "Industrials",
     "industry": "Business Equipment & Supplies",
     "research": false
@@ -330,7 +330,7 @@
   },
   {
     "ticker": "ACOG",
-    "name": "Alpha Cognition Inc.",
+    "name": "Alpha Cognition Inc. Common Stock",
     "sector": "Healthcare",
     "industry": "Biotechnology",
     "research": false
@@ -435,7 +435,7 @@
   },
   {
     "ticker": "ADIG",
-    "name": "ADI Global Distribution Inc.",
+    "name": "ADI Global Distribution Inc",
     "sector": "Technology",
     "industry": "Computer Hardware",
     "research": false
@@ -2066,7 +2066,7 @@
   },
   {
     "ticker": "ASIC",
-    "name": "Ategrity Specialty Insurance Company Holdings",
+    "name": "Ategrity Specialty Insurance Co",
     "sector": "Financial Services",
     "industry": "Insurance - Property & Casualty",
     "research": false
@@ -4537,7 +4537,7 @@
   },
   {
     "ticker": "CCZ",
-    "name": "Comcast Holdings Corp.",
+    "name": "Comcast Holdings ZONES",
     "sector": "US equities",
     "industry": "US equities",
     "research": false
@@ -5153,7 +5153,7 @@
   },
   {
     "ticker": "CLYM",
-    "name": "Climb Bio Inc",
+    "name": "Climb Bio, Inc.",
     "sector": "Healthcare",
     "industry": "Biotechnology",
     "research": false
@@ -9696,7 +9696,7 @@
   },
   {
     "ticker": "GAIN",
-    "name": "Gladstone Investment Corporation",
+    "name": "Gladstone Investment Corporatio",
     "sector": "Financial Services",
     "industry": "Asset Management",
     "research": false
@@ -12559,7 +12559,7 @@
   },
   {
     "ticker": "JFBC",
-    "name": "Jeffersonville Bancorp",
+    "name": "Jeff Bank, National Association",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
     "research": false
@@ -14316,7 +14316,7 @@
   },
   {
     "ticker": "MANU",
-    "name": "Manchester United plc",
+    "name": "Manchester",
     "sector": "Communication Services",
     "industry": "Entertainment",
     "research": false
@@ -21988,7 +21988,7 @@
   },
   {
     "ticker": "STLN",
-    "name": "Starling Oncology, Inc.",
+    "name": "The Oncology Institute, Inc.",
     "sector": "Healthcare",
     "industry": "Medical Care Facilities",
     "research": false
@@ -24417,7 +24417,7 @@
   },
   {
     "ticker": "VMRK",
-    "name": "Vivmark Residential",
+    "name": "AvalonBay Communities, Inc.",
     "sector": "Real Estate",
     "industry": "REIT - Residential",
     "research": false
@@ -25614,7 +25614,7 @@
   },
   {
     "ticker": "YARW",
-    "name": "Yarrow Bioscience, Inc.",
+    "name": "Yarrow Bioscience Inc",
     "sector": "Healthcare",
     "industry": "Biotechnology",
     "research": false

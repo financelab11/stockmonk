@@ -1,7 +1,7 @@
 {
   "ticker": "TSLA",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/TSLA/analysis",
   "targetMean": 419.05,
   "targetHigh": 600,
@@ -9,9 +9,9 @@
   "recommendationKey": "buy",
   "analystCount": 41,
   "distribution": {
-    "strongBuy": 6,
+    "strongBuy": 5,
     "buy": 16,
-    "hold": 22,
+    "hold": 23,
     "sell": 1,
     "strongSell": 0
   },
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0.0025634482438641193,
-    "eps30d": -0.01888270249101831,
-    "eps60d": -0.01862091673952282,
+    "eps30d": 0.0025634482438641193,
+    "eps60d": -0.010565959979852546,
     "eps90d": -0.02319589085217344,
     "revenue30d": null
   }

@@ -1,7 +1,7 @@
 {
   "ticker": "MELI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/MELI/analysis",
   "targetMean": 2152.7593,
   "targetHigh": 2700,

@@ -1,7 +1,7 @@
 {
   "ticker": "LYV",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/LYV/analysis",
   "targetMean": 203.95833,
   "targetHigh": 221,
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 28514120880,
       "revenueGrowth": 0.1314,
-      "epsAvg": -0.43374,
-      "epsGrowth": -0.80730003,
+      "epsAvg": -0.43561,
+      "epsGrowth": -0.815,
       "analystCount": 16
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 31066543610,
       "revenueGrowth": 0.089499995,
-      "epsAvg": 1.86836,
-      "epsGrowth": 5.3076,
+      "epsAvg": 1.89211,
+      "epsGrowth": 5.3436,
       "analystCount": 16
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 12
   },
   "revisions": {
-    "eps7d": -0.04927447284204989,
-    "eps30d": -0.04651571774016272,
-    "eps60d": -0.019375551084081177,
-    "eps90d": -0.019375551084081177,
+    "eps7d": -0.04934311029636418,
+    "eps30d": -0.042404924159155866,
+    "eps60d": -0.015147747055232696,
+    "eps90d": -0.015147747055232696,
     "revenue30d": null
   }
 }

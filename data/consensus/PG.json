@@ -1,7 +1,7 @@
 {
   "ticker": "PG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/PG/analysis",
   "targetMean": 176.69565,
   "targetHigh": 197,

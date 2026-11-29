@@ -1,16 +1,16 @@
 {
   "ticker": "MDGL",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/MDGL/analysis",
-  "targetMean": 688.7778,
+  "targetMean": 689.8823,
   "targetHigh": 962,
   "targetLow": 479,
   "recommendationKey": "strong_buy",
-  "analystCount": 18,
+  "analystCount": 17,
   "distribution": {
     "strongBuy": 3,
-    "buy": 15,
+    "buy": 14,
     "hold": 1,
     "sell": 0,
     "strongSell": 0
@@ -19,26 +19,26 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 477724390,
-      "revenueGrowth": 0.48790002,
-      "epsAvg": 1.57333,
-      "epsGrowth": 1.6122,
-      "analystCount": 3
+      "revenueAvg": 477769660,
+      "revenueGrowth": 0.488,
+      "epsAvg": 1.035,
+      "epsGrowth": 1.4027001,
+      "analystCount": 2
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 459006320,
-      "revenueGrowth": 0.4743,
-      "epsAvg": 0.79,
-      "epsGrowth": 1.5725,
-      "analystCount": 2
+      "revenueAvg": 458066950,
+      "revenueGrowth": 0.4713,
+      "epsAvg": -0.39,
+      "epsGrowth": 0.71739995,
+      "analystCount": 1
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 1584473890,
-      "revenueGrowth": 0.6532,
+      "revenueAvg": 1584513530,
+      "revenueGrowth": 0.65330005,
       "epsAvg": -2.18,
       "epsGrowth": 0.8287,
       "analystCount": 2
@@ -46,11 +46,11 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 2185427210,
-      "revenueGrowth": 0.3793,
-      "epsAvg": 10.38,
-      "epsGrowth": 5.7615004,
-      "analystCount": 3
+      "revenueAvg": 2181317040,
+      "revenueGrowth": 0.3766,
+      "epsAvg": 7.99,
+      "epsGrowth": 4.6651,
+      "analystCount": 2
     }
   ],
   "history": [
@@ -89,11 +89,11 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 477724390,
-    "revenueGrowth": 0.48790002,
-    "epsAvg": 1.57333,
-    "epsGrowth": 1.6122,
-    "analystCount": 3
+    "revenueAvg": 477769660,
+    "revenueGrowth": 0.488,
+    "epsAvg": 1.035,
+    "epsGrowth": 1.4027001,
+    "analystCount": 2
   },
   "revisions": {
     "eps7d": -0.6550632911392404,

@@ -1,7 +1,7 @@
 {
   "ticker": "LLY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/LLY/analysis",
   "targetMean": 1479.3713,
   "targetHigh": 1700,

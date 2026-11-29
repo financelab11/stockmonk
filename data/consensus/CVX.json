@@ -1,7 +1,7 @@
 {
   "ticker": "CVX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/CVX/analysis",
   "targetMean": 241.625,
   "targetHigh": 272,
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 66182996610,
       "revenueGrowth": 0.412,
-      "epsAvg": 5.65396,
-      "epsGrowth": 2.7197,
+      "epsAvg": 5.59385,
+      "epsGrowth": 2.6801999,
       "analystCount": 20
     },
     {
@@ -30,8 +30,8 @@
       "endDate": "2027-03-31",
       "revenueAvg": 57054682590,
       "revenueGrowth": 0.17379999,
-      "epsAvg": 4.69763,
-      "epsGrowth": 2.3317,
+      "epsAvg": 4.68687,
+      "epsGrowth": 2.324,
       "analystCount": 17
     },
     {
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 250240324590,
       "revenueGrowth": 0.3238,
-      "epsAvg": 18.31622,
-      "epsGrowth": 1.5125,
+      "epsAvg": 18.28326,
+      "epsGrowth": 1.508,
       "analystCount": 24
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 239326889300,
       "revenueGrowth": -0.0436,
-      "epsAvg": 16.50086,
-      "epsGrowth": -0.0991,
+      "epsAvg": 16.47361,
+      "epsGrowth": -0.099,
       "analystCount": 26
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 66182996610,
     "revenueGrowth": 0.412,
-    "epsAvg": 5.65396,
-    "epsGrowth": 2.7197,
+    "epsAvg": 5.59385,
+    "epsGrowth": 2.6801999,
     "analystCount": 20
   },
   "revisions": {
-    "eps7d": 0.001960571935594402,
-    "eps30d": 0.04493461535389631,
-    "eps60d": 0.12451682457355329,
-    "eps90d": 0.14932513412606285,
+    "eps7d": -0.0028882725010935806,
+    "eps30d": 0.04305425767517934,
+    "eps60d": 0.09872191186792678,
+    "eps90d": 0.1472569259247638,
     "revenue30d": null
   }
 }

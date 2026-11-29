@@ -1,7 +1,7 @@
 {
   "ticker": "GOOGL",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/GOOGL/analysis",
   "targetMean": 395.1078,
   "targetHigh": 500,

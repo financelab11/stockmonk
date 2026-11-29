@@ -1,7 +1,7 @@
 {
   "ticker": "CPRT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/CPRT/analysis",
   "targetMean": 38.72727,
   "targetHigh": 55,

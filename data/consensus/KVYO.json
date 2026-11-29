@@ -1,7 +1,7 @@
 {
   "ticker": "KVYO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/KVYO/analysis",
   "targetMean": 27.16667,
   "targetHigh": 38,
@@ -82,7 +82,7 @@
       "quarter": "2026-09-30",
       "endDate": "2026-09-30",
       "epsActual": 0.22,
-      "epsEstimate": 0.17619,
+      "epsEstimate": 0.17247,
       "revenueActual": null,
       "revenueEstimate": null
     }

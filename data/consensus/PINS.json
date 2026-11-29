@@ -1,7 +1,7 @@
 {
   "ticker": "PINS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/PINS/analysis",
   "targetMean": 25.02778,
   "targetHigh": 41,
@@ -99,7 +99,7 @@
     "eps7d": 0,
     "eps30d": -0.03471707071006813,
     "eps60d": -0.03443533666094478,
-    "eps90d": -0.035627998438712005,
+    "eps90d": -0.03662280485276859,
     "revenue30d": null
   }
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "FMC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/FMC/analysis",
   "targetMean": 7.55,
   "targetHigh": 18,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 1046733590,
-      "revenueGrowth": -0.033800002,
+      "revenueAvg": 1040217150,
+      "revenueGrowth": -0.0398,
       "epsAvg": 0.57201,
       "epsGrowth": -0.5233,
       "analystCount": 15
@@ -28,11 +28,11 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 765606760,
-      "revenueGrowth": 0.0092,
-      "epsAvg": -0.11725,
-      "epsGrowth": 0.4902,
-      "analystCount": 8
+      "revenueAvg": 755998680,
+      "revenueGrowth": -0.0034,
+      "epsAvg": -0.13114,
+      "epsGrowth": 0.4298,
+      "analystCount": 7
     },
     {
       "period": "Current fiscal year",
@@ -46,11 +46,11 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 3458630950,
-      "revenueGrowth": 0.2495,
-      "epsAvg": 0.93922,
-      "epsGrowth": 1.2584,
-      "analystCount": 16
+      "revenueAvg": 3437570880,
+      "revenueGrowth": 0.24190001,
+      "epsAvg": 0.8645,
+      "epsGrowth": 1.2379,
+      "analystCount": 15
     }
   ],
   "history": [
@@ -89,14 +89,14 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 1046733590,
-    "revenueGrowth": -0.033800002,
+    "revenueAvg": 1040217150,
+    "revenueGrowth": -0.0398,
     "epsAvg": 0.57201,
     "epsGrowth": -0.5233,
     "analystCount": 15
   },
   "revisions": {
-    "eps7d": -0.00007978496576133143,
+    "eps7d": -0.002193566453532858,
     "eps30d": -6.49455001738552,
     "eps60d": -3.813500541879548,
     "eps90d": -3.814786130838516,

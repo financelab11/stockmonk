@@ -1,7 +1,7 @@
 {
   "ticker": "MKTX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/MKTX/analysis",
   "targetMean": 162.22221,
   "targetHigh": 167,
@@ -96,10 +96,10 @@
     "analystCount": 8
   },
   "revisions": {
-    "eps7d": 0.0015288139313487381,
-    "eps30d": -0.01631059442860283,
-    "eps60d": -0.016337718885951813,
-    "eps90d": -0.016082443207461994,
+    "eps7d": 0,
+    "eps30d": 0.0015288139313487381,
+    "eps60d": -0.01631059442860283,
+    "eps90d": -0.016337718885951813,
     "revenue30d": null
   }
 }

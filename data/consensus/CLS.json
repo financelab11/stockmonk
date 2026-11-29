@@ -1,7 +1,7 @@
 {
   "ticker": "CLS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/CLS/analysis",
   "targetMean": 453.1612,
   "targetHigh": 535,

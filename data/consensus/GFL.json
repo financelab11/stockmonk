@@ -1,11 +1,11 @@
 {
   "ticker": "GFL",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/GFL/analysis",
-  "targetMean": 51.202374,
-  "targetHigh": 65.33689,
-  "targetLow": 39.915775,
+  "targetMean": 51.213165,
+  "targetHigh": 65.350655,
+  "targetLow": 39.924187,
   "recommendationKey": "buy",
   "analystCount": 13,
   "distribution": {

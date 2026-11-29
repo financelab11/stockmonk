@@ -1,7 +1,7 @@
 {
   "ticker": "BDX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/BDX/analysis",
   "targetMean": 226.14285,
   "targetHigh": 242,

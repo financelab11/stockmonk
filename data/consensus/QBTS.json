@@ -1,12 +1,12 @@
 {
   "ticker": "QBTS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/QBTS/analysis",
   "targetMean": 23.72,
   "targetHigh": 35,
   "targetLow": 10.88,
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "none",
   "analystCount": 17,
   "distribution": {
     "strongBuy": 1,

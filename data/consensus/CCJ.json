@@ -1,11 +1,11 @@
 {
   "ticker": "CCJ",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/CCJ/analysis",
-  "targetMean": 113.735405,
-  "targetHigh": 169.11777,
-  "targetLow": 82.259964,
+  "targetMean": 113.75937,
+  "targetHigh": 169.1534,
+  "targetLow": 82.2773,
   "recommendationKey": "buy",
   "analystCount": 9,
   "distribution": {
@@ -21,9 +21,9 @@
       "endDate": "2026-12-31",
       "revenueAvg": 1112989680,
       "revenueGrowth": -0.0733,
-      "epsAvg": 0.383,
-      "epsGrowth": -0.234,
-      "analystCount": 10
+      "epsAvg": 0.41,
+      "epsGrowth": -0.18,
+      "analystCount": 11
     },
     {
       "period": "Following quarter",
@@ -39,9 +39,9 @@
       "endDate": "2026-12-31",
       "revenueAvg": 3429708840,
       "revenueGrowth": -0.015,
-      "epsAvg": 1.08688,
-      "epsGrowth": -0.24520001,
-      "analystCount": 16
+      "epsAvg": 1.16556,
+      "epsGrowth": -0.1906,
+      "analystCount": 18
     },
     {
       "period": "Next fiscal year",
@@ -49,7 +49,7 @@
       "revenueAvg": 3964619040,
       "revenueGrowth": 0.156,
       "epsAvg": 2.35033,
-      "epsGrowth": 1.1625,
+      "epsGrowth": 1.0165,
       "analystCount": 18
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 1112989680,
     "revenueGrowth": -0.0733,
-    "epsAvg": 0.383,
-    "epsGrowth": -0.234,
-    "analystCount": 10
+    "epsAvg": 0.41,
+    "epsGrowth": -0.18,
+    "analystCount": 11
   },
   "revisions": {
-    "eps7d": 0.0026568265682656023,
-    "eps30d": -0.2487281574872815,
-    "eps60d": -0.2497963804028216,
-    "eps90d": -0.26635031421493516,
+    "eps7d": 0.07523985239852382,
+    "eps30d": -0.19434306569343074,
+    "eps60d": -0.19579391856926998,
+    "eps90d": -0.21324090261699535,
     "revenue30d": null
   }
 }

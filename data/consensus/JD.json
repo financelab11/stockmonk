@@ -1,11 +1,11 @@
 {
   "ticker": "JD",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/JD/analysis",
-  "targetMean": 36.847084,
-  "targetHigh": 49.088387,
-  "targetLow": 23.055262,
+  "targetMean": 36.898098,
+  "targetHigh": 49.15635,
+  "targetLow": 23.087181,
   "recommendationKey": "strong_buy",
   "analystCount": 35,
   "distribution": {
@@ -39,9 +39,9 @@
       "endDate": "2026-12-31",
       "revenueAvg": 1361460527860,
       "revenueGrowth": 0.04,
-      "epsAvg": 20.5894,
-      "epsGrowth": 0.1554,
-      "analystCount": 24
+      "epsAvg": 20.54677,
+      "epsGrowth": 0.153,
+      "analystCount": 23
     },
     {
       "period": "Next fiscal year",
@@ -49,7 +49,7 @@
       "revenueAvg": 1563182446930,
       "revenueGrowth": 0.14819999,
       "epsAvg": 28.27646,
-      "epsGrowth": 0.3734,
+      "epsGrowth": 0.3762,
       "analystCount": 23
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 15
   },
   "revisions": {
-    "eps7d": -0.0011836730733780776,
-    "eps30d": -0.04679453911705311,
-    "eps60d": -0.08122042829138165,
-    "eps90d": -0.08568764154713782,
+    "eps7d": -0.0032517051683824683,
+    "eps30d": -0.04876813469523622,
+    "eps60d": -0.08312274565575073,
+    "eps90d": -0.08758070962298503,
     "revenue30d": null
   }
 }

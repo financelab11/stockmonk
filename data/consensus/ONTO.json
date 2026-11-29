@@ -1,7 +1,7 @@
 {
   "ticker": "ONTO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/ONTO/analysis",
   "targetMean": 329,
   "targetHigh": 450,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 393832280,
-      "revenueGrowth": 0.805,
+      "revenueAvg": 392041370,
+      "revenueGrowth": 0.7968,
       "epsAvg": 2.65,
       "epsGrowth": null,
       "analystCount": 5
@@ -81,8 +81,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 393832280,
-    "revenueGrowth": 0.805,
+    "revenueAvg": 392041370,
+    "revenueGrowth": 0.7968,
     "epsAvg": 2.65,
     "epsGrowth": null,
     "analystCount": 5

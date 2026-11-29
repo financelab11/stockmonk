@@ -1,7 +1,7 @@
 {
   "ticker": "ARM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/ARM/analysis",
   "targetMean": 268.1512,
   "targetHigh": 500,

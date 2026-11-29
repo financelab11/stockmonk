@@ -1,7 +1,7 @@
 {
   "ticker": "SPOT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/SPOT/analysis",
   "targetMean": 634.5616,
   "targetHigh": 743.2378,

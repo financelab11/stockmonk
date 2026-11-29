@@ -1,7 +1,7 @@
 {
   "ticker": "GWRE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/GWRE/analysis",
   "targetMean": 211.06667,
   "targetHigh": 258,
@@ -97,9 +97,9 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": -0.00310863757153812,
+    "eps30d": -0.0010431445544744067,
     "eps60d": -0.00310863757153812,
-    "eps90d": 0.02054129891207368,
+    "eps90d": 0.02085319876186409,
     "revenue30d": null
   }
 }

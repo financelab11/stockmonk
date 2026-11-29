@@ -1,7 +1,7 @@
 {
   "ticker": "KHC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/KHC/analysis",
   "targetMean": 25.17647,
   "targetHigh": 41,

@@ -1,7 +1,7 @@
 {
   "ticker": "LIN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/LIN/analysis",
   "targetMean": 555.8889,
   "targetHigh": 601,
@@ -9,9 +9,9 @@
   "recommendationKey": "buy",
   "analystCount": 27,
   "distribution": {
-    "strongBuy": 6,
+    "strongBuy": 5,
     "buy": 18,
-    "hold": 4,
+    "hold": 5,
     "sell": 1,
     "strongSell": 0
   },
@@ -96,9 +96,9 @@
     "analystCount": 19
   },
   "revisions": {
-    "eps7d": 0.0005413298950411871,
+    "eps7d": 0,
     "eps30d": 0.0019008652349201682,
-    "eps60d": 0.001907030447595437,
+    "eps60d": 0.0017204262585368557,
     "eps90d": 0.0018683590046231213,
     "revenue30d": null
   }

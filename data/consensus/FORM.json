@@ -1,12 +1,12 @@
 {
   "ticker": "FORM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/FORM/analysis",
   "targetMean": 144.7,
   "targetHigh": 200,
   "targetLow": 102,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 10,
   "distribution": {
     "strongBuy": 0,

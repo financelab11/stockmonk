@@ -1,12 +1,12 @@
 {
   "ticker": "UNH",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/UNH/analysis",
   "targetMean": 473.69345,
   "targetHigh": 531,
   "targetLow": 354.03,
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "buy",
   "analystCount": 26,
   "distribution": {
     "strongBuy": 7,

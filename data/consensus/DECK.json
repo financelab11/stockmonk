@@ -1,12 +1,12 @@
 {
   "ticker": "DECK",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/DECK/analysis",
   "targetMean": 96.98261,
   "targetHigh": 137,
   "targetLow": 70,
-  "recommendationKey": "hold",
+  "recommendationKey": "none",
   "analystCount": 23,
   "distribution": {
     "strongBuy": 5,

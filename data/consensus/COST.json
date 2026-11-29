@@ -1,7 +1,7 @@
 {
   "ticker": "COST",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/COST/analysis",
   "targetMean": 1083.6945,
   "targetHigh": 1315,

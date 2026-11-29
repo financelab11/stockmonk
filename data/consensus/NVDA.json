@@ -1,7 +1,7 @@
 {
   "ticker": "NVDA",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "sourceUrl": "https://finance.yahoo.com/quote/NVDA/analysis",
   "targetMean": 242.4278,
   "targetHigh": 425,
@@ -28,8 +28,8 @@
     {
       "period": "Following quarter",
       "endDate": "2027-04-30",
-      "revenueAvg": 147591999890,
-      "revenueGrowth": 0.8084,
+      "revenueAvg": 147708657780,
+      "revenueGrowth": 0.8098,
       "epsAvg": 3.32477,
       "epsGrowth": 0.77800006,
       "analystCount": 38
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2027-01-31",
-      "revenueAvg": 423798321620,
+      "revenueAvg": 423796051400,
       "revenueGrowth": 0.9626,
       "epsAvg": 9.67246,
       "epsGrowth": 1.0278,
@@ -96,10 +96,10 @@
     "analystCount": 41
   },
   "revisions": {
-    "eps7d": -0.0009770789264940127,
+    "eps7d": 0.00033198024665814785,
     "eps30d": 0.038662345555720234,
     "eps60d": 0.0392527019607547,
-    "eps90d": 0.04015795195842986,
+    "eps90d": 0.04134162175430567,
     "revenue30d": null
   }
 }

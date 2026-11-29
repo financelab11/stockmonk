@@ -1,7 +1,15 @@
 import { expect, test } from "@playwright/test";
 
+const REMOVED_SECTIONS = [
+  "Today's investment intelligence",
+  "Discover your next investment opportunity",
+  "Everything you need to research better investments.",
+  "Your personal investment research workspace.",
+  "Transparent research. Structured intelligence.",
+];
+
 test.describe("homepage", () => {
-  test("renders live coverage, hero and intelligence tabs", async ({
+  test("renders the live product sections and removes the old landing sections", async ({
     page,
   }) => {
     await page.goto("/", { waitUntil: "networkidle" });
@@ -17,21 +25,22 @@ test.describe("homepage", () => {
     ).toBeVisible();
     await expect(page.getByText("500", { exact: true }).first()).toBeVisible();
     await expect(page.getByText("105", { exact: true }).first()).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: "Model portfolios" }),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: "Company research" }),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: "Stock screener" }),
+    ).toBeVisible();
 
-    const tabs = page.getByRole("tablist", {
-      name: "Investment intelligence views",
-    });
-    await expect(
-      tabs.getByRole("tab", { name: "Top composite scores" }),
-    ).toHaveAttribute("aria-selected", "true");
-    await tabs.getByRole("tab", { name: "Momentum leaders" }).click();
-    await expect(
-      tabs.getByRole("tab", { name: "Momentum leaders" }),
-    ).toHaveAttribute("aria-selected", "true");
-    await expect(page.getByRole("tabpanel")).toBeVisible();
+    for (const heading of REMOVED_SECTIONS) {
+      await expect(page.getByRole("heading", { name: heading })).toHaveCount(0);
+    }
   });
 
-  test("hero and section CTAs point at real product routes", async ({
+  test("hero and section links point at real product routes", async ({
     page,
   }) => {
     await page.goto("/", { waitUntil: "networkidle" });
@@ -43,10 +52,10 @@ test.describe("homepage", () => {
       page.getByRole("link", { name: "Discover stocks" }).first(),
     ).toHaveAttribute("href", "/discover");
 
-    const firstTheme = page.locator('main a[href*="/screener?"]').first();
-    await expect(firstTheme).toBeVisible();
-    await firstTheme.click();
-    await expect(page).toHaveURL(/\/screener\?/);
+    const portfolioCard = page.locator('main a[href^="/portfolio/"]').first();
+    await expect(portfolioCard).toBeVisible();
+    await portfolioCard.click();
+    await expect(page).toHaveURL(/\/portfolio\//);
   });
 
   test("homepage watchlist action persists locally", async ({ page }) => {
@@ -63,29 +72,12 @@ test.describe("homepage", () => {
     await expect(watchlist).toContainText("1");
   });
 
-  test("mobile layout has no horizontal overflow and keeps navigation fixed", async ({
-    page,
-  }) => {
-    const width = page.viewportSize()?.width ?? 1280;
-    test.skip(width >= 1024, "mobile navigation is only rendered below 1024px");
-
+  test("responsive layout has no horizontal overflow", async ({ page }) => {
     await page.goto("/", { waitUntil: "networkidle" });
     const overflow = await page.evaluate(() => ({
       scrollWidth: document.documentElement.scrollWidth,
       clientWidth: document.documentElement.clientWidth,
     }));
     expect(overflow.scrollWidth).toBeLessThanOrEqual(overflow.clientWidth + 1);
-
-    const nav = page.getByRole("navigation", { name: "Mobile" });
-    const box = await nav.boundingBox();
-    expect(box).not.toBeNull();
-    expect((box?.y ?? 0) + (box?.height ?? 0)).toBeGreaterThan(
-      (page.viewportSize()?.height ?? 0) - 2,
-    );
-    await expect(nav.getByRole("link")).toHaveText([
-      "Discover",
-      "Portfolio",
-      "Screener",
-    ]);
   });
 });

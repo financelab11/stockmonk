@@ -22,18 +22,18 @@ const SCORE_KEYS = [
 
 function scoreTone(value: number | null): string {
   if (value == null) return "text-steel";
-  if (value >= 75) return "text-accent";
-  if (value >= 55) return "text-[#3f6f96]";
-  if (value >= 35) return "text-[#9a6a2f]";
-  return "text-[#a34b4b]";
+  if (value >= 75) return "text-positive";
+  if (value >= 55) return "text-chart-1";
+  if (value >= 35) return "text-warning";
+  return "text-danger";
 }
 
 function scoreBar(value: number | null): string {
   if (value == null) return "bg-hairline";
-  if (value >= 75) return "bg-accent";
-  if (value >= 55) return "bg-[#3f6f96]";
-  if (value >= 35) return "bg-[#b58445]";
-  return "bg-[#b25a5a]";
+  if (value >= 75) return "bg-positive";
+  if (value >= 55) return "bg-chart-1";
+  if (value >= 35) return "bg-warning";
+  return "bg-danger";
 }
 
 export function HeroPreview({ companies }: { companies: HomeHeroCompany[] }) {
@@ -69,7 +69,7 @@ export function HeroPreview({ companies }: { companies: HomeHeroCompany[] }) {
           ))}
         </div>
         <span className="text-[10px] text-steel">
-          Live product data / {company.asOf ?? "latest"}
+          Data / {company.asOf ?? "latest"}
         </span>
       </div>
 
@@ -78,9 +78,9 @@ export function HeroPreview({ companies }: { companies: HomeHeroCompany[] }) {
           <StockLogo ticker={company.ticker} size={42} />
           <div className="min-w-0 flex-1">
             <div className="flex items-center gap-2">
-              <h2 className="truncate text-[14px] font-semibold leading-tight text-graphite sm:text-[17px]">
+              <h3 className="truncate text-[14px] font-semibold leading-tight text-graphite sm:text-[17px]">
                 {company.name}
-              </h2>
+              </h3>
               <WatchlistToggle ticker={company.ticker} />
             </div>
             <p className="mt-0.5 truncate text-[11px] text-steel">
@@ -93,7 +93,7 @@ export function HeroPreview({ companies }: { companies: HomeHeroCompany[] }) {
             </p>
             <p
               className={`tabular mt-1 text-[10.5px] font-semibold ${
-                (company.return1d ?? 0) >= 0 ? "text-accent" : "text-[#a34b4b]"
+                (company.return1d ?? 0) >= 0 ? "text-positive" : "text-danger"
               }`}
             >
               {formatSignedPercent(company.return1d)} today
@@ -124,8 +124,8 @@ export function HeroPreview({ companies }: { companies: HomeHeroCompany[] }) {
                     stroke="currentColor"
                     className={
                       (company.sparkLast ?? 0) >= (company.sparkFirst ?? 0)
-                        ? "text-accent"
-                        : "text-[#a34b4b]"
+                        ? "text-positive"
+                        : "text-danger"
                     }
                     strokeWidth="1.6"
                     strokeLinecap="round"
@@ -196,7 +196,7 @@ export function HeroPreview({ companies }: { companies: HomeHeroCompany[] }) {
               surface: "hero_preview",
             })
           }
-          className="mt-4 inline-flex items-center gap-1 text-[11.5px] font-semibold text-accent hover:underline"
+          className="mt-4 inline-flex items-center gap-1 text-[11.5px] font-medium text-steel hover:text-graphite"
         >
           Open company intelligence
           <ArrowUpRight aria-hidden="true" className="size-3.5" />

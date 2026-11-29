@@ -2,12 +2,12 @@ import type { MixSlice } from "@/lib/schemas";
 import { formatCompactCurrency, formatPercent } from "@/lib/format";
 
 const COLORS = [
-  "#2f6bff",
-  "#8b3dff",
-  "#ff7a45",
-  "#12805c",
-  "#f5b544",
-  "#0e7490",
+  "#355c7d",
+  "#7b6daa",
+  "#d47b54",
+  "#16856b",
+  "#b99b65",
+  "#60758c",
 ];
 
 export function SegmentBars({

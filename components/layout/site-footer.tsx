@@ -23,7 +23,7 @@ export function SiteFooter() {
                 loading="lazy"
                 className="size-9 rounded-[10px] ring-1 ring-white/15"
               />
-              <span className="font-serif text-2xl tracking-[-0.03em]">
+              <span className="text-2xl font-semibold tracking-[-0.03em]">
                 Stockmonk
               </span>
             </a>

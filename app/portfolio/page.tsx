@@ -49,14 +49,6 @@ export default function PortfolioPage() {
       />
 
       <header className="relative overflow-hidden border-b border-line bg-brand-deep text-white">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -right-24 -top-28 size-80 rounded-full bg-brand/40 blur-3xl"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -bottom-32 left-1/3 size-72 rounded-full bg-coral/20 blur-3xl"
-        />
         <div className="container-page relative py-7 sm:py-9">
           <div className="grid gap-6 lg:grid-cols-[1.45fr_0.85fr] lg:items-center">
             <div>
@@ -99,10 +91,22 @@ export default function PortfolioPage() {
               </div>
               <dl className="mt-3 space-y-2.5">
                 {[
-                  ["Coverage universe", index.universeSize.toLocaleString("en-US")],
-                  ["Full research reports", index.researchUniverseSize.toLocaleString("en-US")],
-                  ["Model strategies", index.portfolios.length.toLocaleString("en-US")],
-                  ["Factor scores used", "Growth / Quality / Valuation / Technical"],
+                  [
+                    "Coverage universe",
+                    index.universeSize.toLocaleString("en-US"),
+                  ],
+                  [
+                    "Full research reports",
+                    index.researchUniverseSize.toLocaleString("en-US"),
+                  ],
+                  [
+                    "Model strategies",
+                    index.portfolios.length.toLocaleString("en-US"),
+                  ],
+                  [
+                    "Factor scores used",
+                    "Growth / Quality / Valuation / Technical",
+                  ],
                 ].map(([label, value]) => (
                   <div
                     key={label}
@@ -170,7 +174,10 @@ export default function PortfolioPage() {
           <p className="mr-auto text-[11px] text-muted">
             Save portfolios to your local-first watchlist. No account required.
           </p>
-          <Link href="/watchlist" className="text-[11px] font-semibold text-brand hover:text-brand-deep">
+          <Link
+            href="/watchlist"
+            className="text-[11px] font-semibold text-brand hover:text-brand-deep"
+          >
             Open saved portfolios
           </Link>
         </div>

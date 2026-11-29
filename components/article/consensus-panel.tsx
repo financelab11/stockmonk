@@ -108,7 +108,7 @@ export function ConsensusPanel({
               style={{ width: `${total ? (buys / total) * 100 : 0}%` }}
             />
             <span
-              className="bg-[#f5b544]"
+              className="bg-warning"
               style={{ width: `${total ? (holds / total) * 100 : 0}%` }}
             />
             <span
@@ -123,7 +123,7 @@ export function ConsensusPanel({
               {total ? `(${formatPercent(buys / total, 0)})` : ""}
             </span>
             <span>
-              <span className="mr-1 inline-block size-2 rounded-full bg-[#f5b544]" />
+              <span className="mr-1 inline-block size-2 rounded-full bg-warning" />
               Hold: {holds}{" "}
               {total ? `(${formatPercent(holds / total, 0)})` : ""}
             </span>

@@ -15,12 +15,15 @@ export function Sparkline({
   className?: string;
 }) {
   const path = sparklinePoints(points, width, height);
-  if (!path) return <div className={className} style={{ width, height }} aria-hidden="true" />;
+  if (!path)
+    return (
+      <div className={className} style={{ width, height }} aria-hidden="true" />
+    );
 
   const first = points[0]?.c;
   const last = points[points.length - 1]?.c;
   const up = positive ?? (first != null && last != null ? last >= first : true);
-  const color = up ? "#12805c" : "#c62f3e";
+  const color = up ? "#16856b" : "#d65353";
 
   return (
     <svg
@@ -31,7 +34,13 @@ export function Sparkline({
       role="img"
       aria-label={`Price trend from ${first?.toFixed(2) ?? "n/a"} to ${last?.toFixed(2) ?? "n/a"}`}
     >
-      <path d={path} fill="none" stroke={color} strokeWidth="1.8" strokeLinecap="round" />
+      <path
+        d={path}
+        fill="none"
+        stroke={color}
+        strokeWidth="1.8"
+        strokeLinecap="round"
+      />
     </svg>
   );
 }

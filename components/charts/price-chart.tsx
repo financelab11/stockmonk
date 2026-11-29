@@ -27,7 +27,8 @@ function toSeries(points: RangePricePoint[]) {
       close: point.c,
       value: point.c,
       volume: point.v,
-      color: point.c >= point.o ? "rgba(47,191,143,0.45)" : "rgba(239,107,122,0.45)",
+      color:
+        point.c >= point.o ? "rgba(47,191,143,0.45)" : "rgba(239,107,122,0.45)",
     }));
 }
 
@@ -94,46 +95,48 @@ export default function PriceChart({
       height,
       layout: {
         background: { type: ColorType.Solid, color: "transparent" },
-        textColor: "#8f95b2",
+        textColor: "#8fa0b3",
         fontFamily: "Inter, system-ui, sans-serif",
         fontSize: 10,
       },
       grid: {
-        vertLines: { color: "#1d2138" },
-        horzLines: { color: "#1d2138" },
+        vertLines: { color: "#22354e" },
+        horzLines: { color: "#22354e" },
       },
-      rightPriceScale: { borderColor: "#2c3152" },
+      rightPriceScale: { borderColor: "#2b4159" },
       timeScale: {
-        borderColor: "#2c3152",
+        borderColor: "#2b4159",
         rightOffset: 2,
         barSpacing: 5,
         fixLeftEdge: true,
       },
       crosshair: {
         mode: CrosshairMode.Normal,
-        vertLine: { color: "#5b8cff", labelBackgroundColor: "#2f6bff" },
-        horzLine: { color: "#5b8cff", labelBackgroundColor: "#2f6bff" },
+        vertLine: { color: "#355c7d", labelBackgroundColor: "#355c7d" },
+        horzLine: { color: "#355c7d", labelBackgroundColor: "#355c7d" },
       },
     });
     const seriesData = toSeries(data);
 
     if (mode === "area") {
       const series = chart.addSeries(AreaSeries, {
-        lineColor: "#2fbf8f",
+        lineColor: "#16856b",
         topColor: "rgba(47,191,143,0.34)",
         bottomColor: "rgba(47,191,143,0.02)",
         lineWidth: 2,
         priceLineVisible: true,
-        priceLineColor: "#2fbf8f",
+        priceLineColor: "#16856b",
       });
-      series.setData(seriesData.map((point) => ({ time: point.time, value: point.value })));
+      series.setData(
+        seriesData.map((point) => ({ time: point.time, value: point.value })),
+      );
     } else {
       const series = chart.addSeries(CandlestickSeries, {
-        upColor: "#2fbf8f",
-        downColor: "#ef6b7a",
+        upColor: "#16856b",
+        downColor: "#d65353",
         borderVisible: false,
-        wickUpColor: "#2fbf8f",
-        wickDownColor: "#ef6b7a",
+        wickUpColor: "#16856b",
+        wickDownColor: "#d65353",
       });
       series.setData(
         seriesData.map((point) => ({
@@ -178,76 +181,83 @@ export default function PriceChart({
 
   return (
     <div className="relative flex h-full flex-col">
-        <div className="flex flex-wrap items-center justify-between gap-2 px-4 pt-3">
-          <div className="flex items-center gap-2">
-            <div className="flex rounded-full border border-white/15 bg-white/5 p-0.5">
-              {PRICE_RANGES.map((item) => (
-                <button
-                  key={item}
-                  type="button"
-                  onClick={() => {
-                    setRange(item);
-                    const url = new URL(window.location.href);
-                    url.searchParams.set("range", item);
-                    window.history.replaceState(null, "", url.toString());
-                  }}
-                  aria-pressed={range === item}
-                  className={`rounded-full px-2.5 py-1 text-[10px] font-semibold transition-colors ${
-                    range === item
-                      ? "bg-white text-[#12122b]"
-                      : "text-white/55 hover:text-white"
-                  }`}
-                >
-                  {item}
-                </button>
-              ))}
-            </div>
-            <div className="flex rounded-full border border-white/15 bg-white/5 p-0.5">
+      <div className="flex flex-wrap items-center justify-between gap-2 px-4 pt-3">
+        <div className="flex items-center gap-2">
+          <div className="flex rounded-full border border-white/15 bg-white/5 p-0.5">
+            {PRICE_RANGES.map((item) => (
               <button
+                key={item}
                 type="button"
-                onClick={() => setMode("area")}
-                aria-pressed={mode === "area"}
-                className={`rounded-full px-2.5 py-1 text-[10px] font-semibold ${
-                  mode === "area" ? "bg-white text-[#12122b]" : "text-white/55"
+                onClick={() => {
+                  setRange(item);
+                  const url = new URL(window.location.href);
+                  url.searchParams.set("range", item);
+                  window.history.replaceState(null, "", url.toString());
+                }}
+                aria-pressed={range === item}
+                className={`rounded-full px-2.5 py-1 text-[10px] font-semibold transition-colors ${
+                  range === item
+                    ? "bg-white text-[#17263c]"
+                    : "text-white/55 hover:text-white"
                 }`}
               >
-                Area
+                {item}
               </button>
-              <button
-                type="button"
-                onClick={() => setMode("candles")}
-                aria-pressed={mode === "candles"}
-                className={`rounded-full px-2.5 py-1 text-[10px] font-semibold ${
-                  mode === "candles" ? "bg-white text-[#12122b]" : "text-white/55"
-                }`}
-              >
-                Candles
-              </button>
-            </div>
+            ))}
           </div>
-          {summary && (
-            <div className="flex items-baseline gap-2 text-[11px]">
-              <span className="tabular font-semibold text-white">
-                {formatCurrency(summary.last, 2, currency)}
-              </span>
-              <span
-                className={`tabular font-semibold ${
-                  summary.change >= 0 ? "text-[#2fbf8f]" : "text-[#ef6b7a]"
-                }`}
-              >
-                {formatSignedPercent(summary.change)} over {range}
-              </span>
-            </div>
-          )}
+          <div className="flex rounded-full border border-white/15 bg-white/5 p-0.5">
+            <button
+              type="button"
+              onClick={() => setMode("area")}
+              aria-pressed={mode === "area"}
+              className={`rounded-full px-2.5 py-1 text-[10px] font-semibold ${
+                mode === "area" ? "bg-white text-[#17263c]" : "text-white/55"
+              }`}
+            >
+              Area
+            </button>
+            <button
+              type="button"
+              onClick={() => setMode("candles")}
+              aria-pressed={mode === "candles"}
+              className={`rounded-full px-2.5 py-1 text-[10px] font-semibold ${
+                mode === "candles" ? "bg-white text-[#17263c]" : "text-white/55"
+              }`}
+            >
+              Candles
+            </button>
+          </div>
         </div>
-
-        <div className="relative min-h-0 flex-1 px-1" ref={containerRef} role="img" aria-label={`${ticker} price chart for ${range}`} />
-
-        {(loading || failed) && (
-          <p className="pointer-events-none absolute inset-x-0 top-1/2 text-center text-[11px] text-white/60">
-            {failed ? "Price data unavailable for this range." : "Loading price history…"}
-          </p>
+        {summary && (
+          <div className="flex items-baseline gap-2 text-[11px]">
+            <span className="tabular font-semibold text-white">
+              {formatCurrency(summary.last, 2, currency)}
+            </span>
+            <span
+              className={`tabular font-semibold ${
+                summary.change >= 0 ? "text-[#16856b]" : "text-[#d65353]"
+              }`}
+            >
+              {formatSignedPercent(summary.change)} over {range}
+            </span>
+          </div>
         )}
+      </div>
+
+      <div
+        className="relative min-h-0 flex-1 px-1"
+        ref={containerRef}
+        role="img"
+        aria-label={`${ticker} price chart for ${range}`}
+      />
+
+      {(loading || failed) && (
+        <p className="pointer-events-none absolute inset-x-0 top-1/2 text-center text-[11px] text-white/60">
+          {failed
+            ? "Price data unavailable for this range."
+            : "Loading price history…"}
+        </p>
+      )}
     </div>
   );
 }

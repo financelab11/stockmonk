@@ -25,9 +25,13 @@ const PriceChart = dynamic(() => import("./price-chart"), { ssr: false });
 const GrowthChart = dynamic(() => import("./growth-chart"), { ssr: false });
 const MarginChart = dynamic(() => import("./margin-chart"), { ssr: false });
 const CashFlowChart = dynamic(() => import("./cashflow-chart"), { ssr: false });
-const ValuationChart = dynamic(() => import("./valuation-chart"), { ssr: false });
+const ValuationChart = dynamic(() => import("./valuation-chart"), {
+  ssr: false,
+});
 const SurpriseChart = dynamic(() => import("./surprise-chart"), { ssr: false });
-const ScorecardChart = dynamic(() => import("./scorecard-chart"), { ssr: false });
+const ScorecardChart = dynamic(() => import("./scorecard-chart"), {
+  ssr: false,
+});
 const DrawdownChart = dynamic(() => import("./drawdown-chart"), { ssr: false });
 const MixDonut = dynamic(() => import("./mix-donut"), { ssr: false });
 const PeerBarChart = dynamic(() => import("./peer-bar-chart"), { ssr: false });
@@ -87,6 +91,7 @@ export function LazyGrowthChart({
   secondaryLabel,
   height = 300,
   currency = "USD",
+  eager = false,
 }: {
   points: GrowthPoint[];
   title?: string;
@@ -95,12 +100,14 @@ export function LazyGrowthChart({
   secondaryLabel?: string;
   height?: number;
   currency?: string;
+  eager?: boolean;
 }) {
   return (
     <ChartFrame
       height={height}
       title={title}
       description={description}
+      eager={eager}
       table={
         <MiniTable
           columns={["Period", "Revenue", "YoY"]}
@@ -243,8 +250,12 @@ export function LazySurpriseChart({
           columns={["Quarter", "EPS actual", "EPS estimate"]}
           rows={points.map((point) => [
             point.label,
-            point.actual != null ? formatCurrency(point.actual, 2, currency) : "n/a",
-            point.estimate != null ? formatCurrency(point.estimate, 2, currency) : "n/a",
+            point.actual != null
+              ? formatCurrency(point.actual, 2, currency)
+              : "n/a",
+            point.estimate != null
+              ? formatCurrency(point.estimate, 2, currency)
+              : "n/a",
           ])}
         />
       }
@@ -306,7 +317,9 @@ export function LazyDrawdownChart({
       table={
         <MiniTable
           columns={["Date", "Drawdown"]}
-          rows={points.filter((_, index) => index % 12 === 0).map((point) => [point.label, formatPercent(point.value)])}
+          rows={points
+            .filter((_, index) => index % 12 === 0)
+            .map((point) => [point.label, formatPercent(point.value)])}
         />
       }
     >

@@ -45,7 +45,7 @@ export default function ScorecardChart({
           <PolarRadiusAxis
             angle={90}
             domain={[0, 100]}
-            tick={{ fill: "#666d8c", fontSize: 9 }}
+            tick={{ fill: "#8fa0b3", fontSize: 9 }}
             axisLine={false}
             tickCount={4}
           />

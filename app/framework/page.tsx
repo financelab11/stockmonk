@@ -418,10 +418,10 @@ export default function FrameworkPage() {
                           style={{
                             backgroundColor:
                               index % 7 === 0
-                                ? "#ff7a45"
+                                ? "#b99b65"
                                 : index % 3 === 0
-                                  ? "#8b3dff"
-                                  : "#2f6bff",
+                                  ? "#7b6daa"
+                                  : "#355c7d",
                             opacity: 0.35 + (index % 5) * 0.12,
                           }}
                         />

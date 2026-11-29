@@ -3,28 +3,20 @@ import { ArrowRight, Search } from "lucide-react";
 import { FeaturedResearch } from "@/components/home/featured-research";
 import { FinalCta } from "@/components/home/final-cta";
 import { HeroPreview } from "@/components/home/hero-preview";
-import { IntelligenceTable } from "@/components/home/intelligence-table";
-import { Methodology } from "@/components/home/methodology";
 import { PageViewTracker } from "@/components/home/page-view-tracker";
 import { PortfolioShowcase } from "@/components/home/portfolio-showcase";
 import { QuickScreens } from "@/components/home/quick-screens";
 import { HomeSectionHeading } from "@/components/home/section-heading";
-import { ThemeGrid } from "@/components/home/theme-grid";
 import { TrackedLink } from "@/components/home/tracked-link";
-import { WhyStockmonk } from "@/components/home/why-stockmonk";
-import { WorkspacePanel } from "@/components/home/workspace-panel";
 import { JsonLd } from "@/components/seo/json-ld";
 import { SITE } from "@/lib/constants";
 import { formatDate } from "@/lib/format";
 import {
   getFeaturedPortfolios,
   getFeaturedResearch,
-  getFeaturedThemes,
   getHeroCompanies,
   getHomepageStatistics,
-  getIntelligenceTabs,
   getQuickScreens,
-  getWorkspaceSuggestions,
 } from "@/lib/homepage-data";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 
@@ -73,12 +65,9 @@ export const metadata: Metadata = {
 export default function HomePage() {
   const stats = getHomepageStatistics();
   const heroCompanies = getHeroCompanies();
-  const intelligenceTabs = getIntelligenceTabs();
-  const themes = getFeaturedThemes();
   const portfolios = getFeaturedPortfolios();
   const research = getFeaturedResearch();
   const screens = getQuickScreens();
-  const suggestions = getWorkspaceSuggestions();
 
   return (
     <>
@@ -94,38 +83,23 @@ export default function HomePage() {
             description:
               "Company research, four-factor scores, a US stock screener and systematic model portfolios.",
             url: SITE.url,
-            hasPart: [
-              ...portfolios.slice(0, 5).map((portfolio) => ({
-                "@type": "WebPage",
-                name: portfolio.name,
-                url: `${SITE.url}/portfolio/${portfolio.slug}`,
-              })),
-              ...intelligenceTabs[0].rows.slice(0, 5).map((company) => ({
-                "@type": "WebPage",
-                name: `${company.name} (${company.ticker})`,
-                url: `${SITE.url}${company.href}`,
-              })),
-            ],
+            hasPart: portfolios.slice(0, 6).map((portfolio) => ({
+              "@type": "WebPage",
+              name: portfolio.name,
+              url: `${SITE.url}/portfolio/${portfolio.slug}`,
+            })),
           },
         ]}
       />
 
       <section className="border-b border-hairline bg-canvas">
-        <div className="container-page grid gap-8 py-8 sm:py-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-10 lg:py-12">
+        <div className="container-page grid gap-8 py-9 sm:py-11 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-12 lg:py-12">
           <div>
-            <p className="home-eyebrow">
-              US equity research and portfolio intelligence
-            </p>
-            <h1 className="mt-2 max-w-[620px] font-serif text-[40px] leading-[1.01] tracking-[-0.035em] text-graphite sm:text-[52px] lg:text-[58px]">
+            <h1 className="max-w-[620px] text-[34px] font-semibold leading-[1.05] tracking-[-0.035em] text-graphite sm:text-[40px] lg:text-[44px]">
               Your next investment idea starts here.
             </h1>
-            <p className="mt-3 max-w-[560px] text-[13.5px] leading-relaxed text-steel sm:text-[14.5px]">
-              Discover exceptional businesses. Analyse stocks with
-              institutional-grade research. Explore systematic investment
-              strategies.
-            </p>
 
-            <div className="mt-5 flex flex-wrap items-center gap-2">
+            <div className="mt-6 flex flex-wrap items-center gap-2">
               <TrackedLink
                 href="/portfolio"
                 event="hero_primary_cta_clicked"
@@ -143,14 +117,14 @@ export default function HomePage() {
               </TrackedLink>
             </div>
 
-            <dl className="mt-7 grid max-w-[560px] grid-cols-3 divide-x divide-hairline border-y border-hairline">
+            <dl className="mt-8 grid max-w-[560px] grid-cols-3 divide-x divide-hairline border-y border-hairline">
               {[
                 ["US companies", stats.companies.toLocaleString("en-US")],
                 ["Research reports", stats.reports.toLocaleString("en-US")],
                 ["Model strategies", stats.portfolios.toLocaleString("en-US")],
               ].map(([label, value]) => (
-                <div key={label} className="px-3 py-2.5 first:pl-0 last:pr-0">
-                  <dd className="tabular text-[21px] font-semibold leading-none tracking-[-0.025em] text-graphite">
+                <div key={label} className="px-3 py-3 first:pl-0 last:pr-0">
+                  <dd className="tabular text-[22px] font-semibold leading-none tracking-[-0.025em] text-graphite">
                     {value}
                   </dd>
                   <dt className="mt-1 text-[10px] text-steel">{label}</dt>
@@ -162,84 +136,44 @@ export default function HomePage() {
               Market data{" "}
               {stats.asOf ? formatDate(stats.asOf) : "refreshed daily"}
               {stats.scoreAsOf
-                ? ` · four-factor scores ${formatDate(stats.scoreAsOf)}`
+                ? ` / scores ${formatDate(stats.scoreAsOf)}`
                 : ""}
-              . Public research is open; saving a watchlist needs no account.
             </p>
           </div>
 
           <div className="min-w-0">
             <HeroPreview companies={heroCompanies} />
             <p className="mt-2 text-[9.5px] leading-relaxed text-steel">
-              Actual company records and score evidence from the Stockmonk
-              dataset. Scores are descriptive, not recommendations.
+              Scores are descriptive, not recommendations.
             </p>
           </div>
         </div>
       </section>
 
       <section
-        aria-labelledby="intelligence-title"
-        className="container-page border-b border-hairline py-8 sm:py-10"
-      >
-        <HomeSectionHeading
-          id="intelligence-title"
-          eyebrow="Daily intelligence"
-          title="Today's investment intelligence"
-          description="Explore companies showing strong fundamental, valuation and technical characteristics across the live coverage universe."
-          href="/screener"
-          linkLabel="Open the screener"
-        />
-        <div className="mt-4">
-          <IntelligenceTable tabs={intelligenceTabs} asOf={stats.asOf} />
-        </div>
-      </section>
-
-      <section
-        aria-labelledby="themes-title"
-        className="container-page border-b border-hairline py-8 sm:py-10"
-      >
-        <HomeSectionHeading
-          id="themes-title"
-          eyebrow="Discover"
-          title="Discover your next investment opportunity"
-          description="Research collections built from the same coverage universe, factor scores and thematic portfolios already in Stockmonk."
-          href="/screener"
-          linkLabel="Explore all themes"
-        />
-        <div className="mt-4">
-          <ThemeGrid themes={themes} />
-        </div>
-      </section>
-
-      <section
         aria-labelledby="portfolios-title"
-        className="container-page border-b border-hairline py-8 sm:py-10"
+        className="container-page border-b border-hairline py-9 sm:py-11"
       >
         <HomeSectionHeading
           id="portfolios-title"
-          eyebrow="Model portfolios"
-          title="Explore systematic investment strategies"
-          description="Research-driven model portfolios built around different investment styles, with transparent construction rules and benchmark comparisons."
+          title="Model portfolios"
           href="/portfolio"
-          linkLabel={`Explore all ${stats.portfolios} portfolios`}
+          linkLabel="All portfolios"
         />
         <div className="mt-4">
-          <PortfolioShowcase portfolios={portfolios} />
+          <PortfolioShowcase portfolios={portfolios} stats={stats} />
         </div>
       </section>
 
       <section
         aria-labelledby="research-title"
-        className="container-page border-b border-hairline py-8 sm:py-10"
+        className="container-page border-b border-hairline py-9 sm:py-11"
       >
         <HomeSectionHeading
           id="research-title"
-          eyebrow="Company research"
-          title="Understand the business. Then the stock."
-          description="A full report connects the business model, financial statements, segment mix, valuation and risk evidence in one place."
+          title="Company research"
           href="/discover"
-          linkLabel="Browse research"
+          linkLabel="All research"
         />
         <div className="mt-4">
           {research ? (
@@ -255,22 +189,20 @@ export default function HomePage() {
 
       <section
         aria-labelledby="screener-title"
-        className="container-page border-b border-hairline py-8 sm:py-10"
+        className="container-page border-b border-hairline py-9 sm:py-11"
       >
         <HomeSectionHeading
           id="screener-title"
-          eyebrow="Stock screener"
-          title="Screen thousands of companies. Find what matters."
-          description="Filter US-listed companies using financial fundamentals, factor scores and technical characteristics."
+          title="Stock screener"
           href="/screener"
-          linkLabel="Open the full screener"
+          linkLabel="Open screener"
         />
 
         <form
           action="/screener"
           method="get"
           role="search"
-          className="mt-4 flex max-w-2xl items-center gap-2 rounded-lg border border-hairline bg-warm p-1.5"
+          className="mt-4 flex max-w-2xl items-center gap-2 rounded-lg border border-hairline bg-surface p-1.5"
         >
           <Search
             aria-hidden="true"
@@ -298,60 +230,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section
-        aria-labelledby="why-title"
-        className="container-page border-b border-hairline py-8 sm:py-10"
-      >
-        <HomeSectionHeading
-          id="why-title"
-          eyebrow="Why Stockmonk"
-          title="Everything you need to research better investments."
-          description="One data model for company research, quantitative screening and systematic portfolio construction."
-        />
-        <div className="mt-4">
-          <WhyStockmonk />
-        </div>
-      </section>
-
-      <section
-        aria-labelledby="workspace-title"
-        className="border-b border-hairline bg-canvas py-8 sm:py-10"
-      >
-        <div className="container-page">
-          <HomeSectionHeading
-            id="workspace-title"
-            eyebrow="Workspace"
-            title="Your personal investment research workspace."
-            description="Save companies, revisit research and keep model portfolios close. The workspace is local-first and works without an account."
-          />
-          <div className="mt-4">
-            <WorkspacePanel
-              suggestions={suggestions}
-              dataAsOf={stats.asOf}
-              reports={stats.reports}
-            />
-          </div>
-        </div>
-      </section>
-
-      <section
-        aria-labelledby="methodology-title"
-        className="container-page border-b border-hairline py-8 sm:py-10"
-      >
-        <HomeSectionHeading
-          id="methodology-title"
-          eyebrow="Methodology"
-          title="Transparent research. Structured intelligence."
-          description="Every score has a formula, a coverage rule and an evidence trail. The composite is a fixed weighted sum, not an editorial verdict."
-          href="/framework/scores"
-          linkLabel="Read the framework"
-        />
-        <div className="mt-4">
-          <Methodology stats={stats} />
-        </div>
-      </section>
-
-      <section className="container-page py-8 sm:py-10">
+      <section className="container-page py-9 sm:py-11">
         <FinalCta />
       </section>
     </>

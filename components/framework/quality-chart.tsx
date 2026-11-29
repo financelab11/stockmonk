@@ -16,13 +16,18 @@ export function QualityChart({ points }: { points: QualityPoint[] }) {
   const padding = 30;
 
   const coords = points.map((point, index) => {
-    const x = padding + (index / Math.max(1, points.length - 1)) * (width - padding * 2);
+    const x =
+      padding +
+      (index / Math.max(1, points.length - 1)) * (width - padding * 2);
     const value = point.operatingMargin ?? min;
-    const y = height - padding - ((value - min) / (max - min)) * (height - padding * 2);
+    const y =
+      height - padding - ((value - min) / (max - min)) * (height - padding * 2);
     return { x, y, ...point };
   });
 
-  const path = coords.map((point, index) => `${index === 0 ? "M" : "L"}${point.x},${point.y}`).join(" ");
+  const path = coords
+    .map((point, index) => `${index === 0 ? "M" : "L"}${point.x},${point.y}`)
+    .join(" ");
 
   return (
     <div className="card overflow-hidden">
@@ -35,7 +40,12 @@ export function QualityChart({ points }: { points: QualityPoint[] }) {
         </p>
       </div>
       <div className="p-3">
-        <svg viewBox={`0 0 ${width} ${height}`} className="w-full" role="img" aria-label="Median operating margin by fiscal year">
+        <svg
+          viewBox={`0 0 ${width} ${height}`}
+          className="w-full"
+          role="img"
+          aria-label="Median operating margin by fiscal year"
+        >
           {[0, 0.25, 0.5, 0.75, 1].map((tick) => {
             const y = padding + tick * (height - padding * 2);
             return (
@@ -45,20 +55,47 @@ export function QualityChart({ points }: { points: QualityPoint[] }) {
                 x2={width - padding}
                 y1={y}
                 y2={y}
-                stroke="#e7e8f0"
+                stroke="#e9eef3"
                 strokeDasharray="3 5"
               />
             );
           })}
-          <path d={path} fill="none" stroke="#2f6bff" strokeWidth="2.5" strokeLinecap="round" />
+          <path
+            d={path}
+            fill="none"
+            stroke="#355c7d"
+            strokeWidth="2.5"
+            strokeLinecap="round"
+          />
           {coords.map((point) => (
             <g key={point.year}>
-              <circle cx={point.x} cy={point.y} r="3.5" fill="#fff" stroke="#2f6bff" strokeWidth="2" />
-              <text x={point.x} y={height - 8} textAnchor="middle" fontSize="9" fill="#8c91a6">
+              <circle
+                cx={point.x}
+                cy={point.y}
+                r="3.5"
+                fill="#fff"
+                stroke="#355c7d"
+                strokeWidth="2"
+              />
+              <text
+                x={point.x}
+                y={height - 8}
+                textAnchor="middle"
+                fontSize="9"
+                fill="#718096"
+              >
                 FY{String(point.year).slice(-2)}
               </text>
-              <text x={point.x} y={point.y - 10} textAnchor="middle" fontSize="8.5" fill="#5b6178">
-                {point.operatingMargin != null ? `${(point.operatingMargin * 100).toFixed(1)}%` : "n/a"}
+              <text
+                x={point.x}
+                y={point.y - 10}
+                textAnchor="middle"
+                fontSize="8.5"
+                fill="#60758c"
+              >
+                {point.operatingMargin != null
+                  ? `${(point.operatingMargin * 100).toFixed(1)}%`
+                  : "n/a"}
               </text>
             </g>
           ))}

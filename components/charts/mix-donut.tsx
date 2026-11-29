@@ -1,12 +1,6 @@
 "use client";
 
-import {
-  Cell,
-  Pie,
-  PieChart,
-  ResponsiveContainer,
-  Tooltip,
-} from "recharts";
+import { Cell, Pie, PieChart, ResponsiveContainer, Tooltip } from "recharts";
 import { formatCompactCurrency, formatPercent } from "@/lib/format";
 import { CHART, tooltipStyle } from "./chart-theme";
 
@@ -16,8 +10,8 @@ const COLORS = [
   CHART.violet,
   CHART.coral,
   CHART.amber,
-  "#6fd3ff",
-  "#d7a1ff",
+  "#6b8fab",
+  "#a99bc9",
 ];
 
 export type MixDatum = { name: string; revenue: number; share: number };
@@ -30,7 +24,9 @@ export default function MixDonut({
   currency?: string;
 }) {
   if (!data.length) {
-    return <p className="p-4 text-[12px] text-white/50">No segment mix available.</p>;
+    return (
+      <p className="p-4 text-[12px] text-white/50">No segment mix available.</p>
+    );
   }
 
   return (
@@ -65,7 +61,10 @@ export default function MixDonut({
       </div>
       <ul className="grid w-full grid-cols-2 gap-x-3 gap-y-1.5 sm:w-1/2 sm:grid-cols-1">
         {data.map((item, index) => (
-          <li key={item.name} className="flex items-center gap-1.5 text-[10.5px] text-white/70">
+          <li
+            key={item.name}
+            className="flex items-center gap-1.5 text-[10.5px] text-white/70"
+          >
             <span
               className="size-2 shrink-0 rounded-full"
               style={{ backgroundColor: COLORS[index % COLORS.length] }}

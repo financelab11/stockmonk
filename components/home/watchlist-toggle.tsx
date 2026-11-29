@@ -35,7 +35,7 @@ export function WatchlistToggle({
       }}
       className={`inline-flex size-7 shrink-0 items-center justify-center rounded-md border transition-colors ${
         active
-          ? "border-accent/25 bg-accent-soft text-accent"
+          ? "border-accent/25 bg-accent-soft text-brand-deep"
           : "border-hairline bg-warm text-steel hover:border-steel/40 hover:text-graphite"
       } ${className}`}
     >

@@ -8,11 +8,17 @@ const COLORS = [
   CHART.coral,
   CHART.amber,
   CHART.red,
-  "#6fd3ff",
-  "#b7c4e8",
+  "#6b8fab",
+  "#c9d4df",
 ];
 
-const CAP_ORDER = ["Mega Cap", "Large Cap", "Mid Cap", "Small Cap", "Unclassified"];
+const CAP_ORDER = [
+  "Mega Cap",
+  "Large Cap",
+  "Mid Cap",
+  "Small Cap",
+  "Unclassified",
+];
 
 function compact(allocations: PortfolioAllocation[], limit = 7) {
   if (allocations.length <= limit) return allocations;
@@ -138,7 +144,10 @@ export function MarketCapBars({
       </div>
       <ul className="mt-3 grid grid-cols-2 gap-x-4 gap-y-1.5 sm:grid-cols-4">
         {data.map((item, index) => (
-          <li key={item.label} className="flex items-center gap-2 text-[11.5px]">
+          <li
+            key={item.label}
+            className="flex items-center gap-2 text-[11.5px]"
+          >
             <span
               className="size-2 shrink-0 rounded-full"
               style={{ backgroundColor: COLORS[index % COLORS.length] }}

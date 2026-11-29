@@ -25,7 +25,7 @@ export function ProCTA({
       className="hero-indigo relative overflow-hidden rounded-2xl px-5 py-8 text-white sm:px-8 sm:py-10"
     >
       <div className="pointer-events-none absolute -right-10 -top-16 size-64 rounded-full bg-white/10 blur-2xl" />
-      <div className="pointer-events-none absolute -bottom-20 left-1/3 size-56 rounded-full bg-[#8b3dff]/30 blur-2xl" />
+      <div className="pointer-events-none absolute -bottom-20 left-1/3 size-56 rounded-full bg-accent/20 blur-2xl" />
       <div className="relative">
         <p className="text-[10px] font-bold text-white/55">Stockmonk Pro</p>
         <h2
@@ -45,7 +45,7 @@ export function ProCTA({
             const Icon = benefit.icon;
             return (
               <li key={benefit.label} className="flex items-center gap-2">
-                <Icon aria-hidden="true" className="size-4 text-[#ffb28f]" />
+                <Icon aria-hidden="true" className="size-4 text-accent" />
                 {benefit.label}
               </li>
             );

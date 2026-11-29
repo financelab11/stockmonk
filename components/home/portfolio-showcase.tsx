@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { ArrowRight } from "lucide-react";
-import { PortfolioCard } from "@/components/portfolios/portfolio-card";
+import { HomePortfolioCard } from "./home-portfolio-card";
 import { trackEvent } from "@/lib/events";
 import {
   HOME_PORTFOLIO_FILTERS,
@@ -10,11 +10,14 @@ import {
   type HomePortfolioFilter,
 } from "@/lib/home-portfolio-filters";
 import type { PortfolioSummary } from "@/lib/portfolios/types";
+import type { HomeStats } from "@/lib/homepage-types";
 
 export function PortfolioShowcase({
   portfolios,
+  stats,
 }: {
   portfolios: PortfolioSummary[];
+  stats: HomeStats;
 }) {
   const [filter, setFilter] = useState<HomePortfolioFilter>("All");
 
@@ -61,7 +64,7 @@ export function PortfolioShowcase({
               })
             }
           >
-            <PortfolioCard portfolio={portfolio} />
+            <HomePortfolioCard portfolio={portfolio} />
           </div>
         ))}
       </div>
@@ -79,9 +82,9 @@ export function PortfolioShowcase({
         </p>
         <a
           href="/portfolio"
-          className="inline-flex shrink-0 items-center gap-1 text-[11.5px] font-semibold text-accent hover:underline"
+          className="inline-flex shrink-0 items-center gap-1 text-[11.5px] font-medium text-brand-deep hover:underline"
         >
-          Explore all portfolios
+          All {stats.portfolios} portfolios
           <ArrowRight aria-hidden="true" className="size-3.5" />
         </a>
       </div>

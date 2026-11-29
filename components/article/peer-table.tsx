@@ -38,8 +38,10 @@ const COLUMNS: Array<{ key: SortKey; label: string; numeric: boolean }> = [
 ];
 
 function formatMetric(key: SortKey, row: PeerRow, currency: string): string {
-  if (key === "marketCap") return formatCompactCurrency(row.marketCap, currency);
-  if (key === "revenueGrowth" || key === "fcfYield") return formatPercent(row[key]);
+  if (key === "marketCap")
+    return formatCompactCurrency(row.marketCap, currency);
+  if (key === "revenueGrowth" || key === "fcfYield")
+    return formatPercent(row[key]);
   if (key === "grossMargin" || key === "operatingMargin" || key === "roic") {
     return formatPercent(row[key]);
   }
@@ -72,7 +74,9 @@ export function PeerTable({
       if (av == null && bv == null) return 0;
       if (av == null) return 1;
       if (bv == null) return -1;
-      return direction === "asc" ? Number(av) - Number(bv) : Number(bv) - Number(av);
+      return direction === "asc"
+        ? Number(av) - Number(bv)
+        : Number(bv) - Number(av);
     });
   }, [direction, rows, sort]);
 
@@ -137,7 +141,7 @@ export function PeerTable({
               <th
                 scope="row"
                 className={`sticky left-0 z-10 text-left font-normal ${
-                  row.isSubject ? "bg-[#e8eeff]" : "bg-surface"
+                  row.isSubject ? "bg-accent-soft" : "bg-surface"
                 }`}
               >
                 <span className="flex items-center gap-2">

@@ -1,14 +1,14 @@
 export const CHART = {
-  blue: "#5b8cff",
-  violet: "#a06bff",
-  coral: "#ff8a5c",
-  green: "#2fbf8f",
-  amber: "#f5b544",
-  red: "#ef6b7a",
-  grid: "#242842",
-  axis: "#8f95b2",
-  text: "#e6e8f2",
-  surface: "#111427",
+  blue: "#355c7d",
+  violet: "#7b6daa",
+  coral: "#d47b54",
+  green: "#16856b",
+  amber: "#b99b65",
+  red: "#d65353",
+  grid: "#22354e",
+  axis: "#8fa0b3",
+  text: "#e9eef3",
+  surface: "#101e30",
 } as const;
 
 export const axisProps = {
@@ -19,9 +19,9 @@ export const axisProps = {
 } as const;
 
 export const tooltipStyle = {
-  backgroundColor: "#171b32",
-  border: "1px solid #2c3152",
-  borderRadius: 10,
+  backgroundColor: "#152539",
+  border: "1px solid #2b4159",
+  borderRadius: 8,
   color: CHART.text,
   fontSize: 11,
   padding: "8px 10px",

@@ -28,27 +28,24 @@ type PortfolioSummary = {
   tags: string[];
 };
 
-const ICONS = Lucide as unknown as Record<
-  string,
-  ComponentType<IconProps>
->;
+const ICONS = Lucide as unknown as Record<string, ComponentType<IconProps>>;
 
 const ROOT = process.cwd();
 const OUT = path.join(ROOT, "public", "portfolio-logos");
 
 const PALETTES: Array<[string, string]> = [
-  ["#2456d8", "#12122b"],
-  ["#0d6b4d", "#0e7490"],
-  ["#ff7a45", "#b21f4a"],
-  ["#8b3dff", "#2456d8"],
-  ["#0e7490", "#1b1464"],
-  ["#b45309", "#7c2d12"],
-  ["#1b1464", "#0d6b4d"],
-  ["#343a52", "#12122b"],
-  ["#c62f3e", "#6b1020"],
-  ["#0b6b53", "#1b1464"],
-  ["#7c3aed", "#0e7490"],
-  ["#e85d2a", "#7c2d12"],
+  ["#17263c", "#0f1b2d"],
+  ["#355c7d", "#17263c"],
+  ["#b99b65", "#a38550"],
+  ["#60758c", "#355c7d"],
+  ["#7b6daa", "#355c7d"],
+  ["#16856b", "#0f1b2d"],
+  ["#d47b54", "#a38550"],
+  ["#22354e", "#17263c"],
+  ["#0f1b2d", "#17263c"],
+  ["#60758c", "#22354e"],
+  ["#a38550", "#7b6daa"],
+  ["#355c7d", "#22354e"],
 ];
 
 function hash(value: string): number {
@@ -84,7 +81,8 @@ const CATEGORY_PALETTE: Record<string, number[]> = {
 
 function iconFor(portfolio: PortfolioSummary): string {
   const name = portfolio.name.toLowerCase();
-  const context = `${portfolio.strategyType} ${portfolio.tags.join(" ")}`.toLowerCase();
+  const context =
+    `${portfolio.strategyType} ${portfolio.tags.join(" ")}`.toLowerCase();
 
   if (/cyber/.test(name)) return "ShieldCheck";
   if (/data cent|data-cent/.test(name)) return "Server";
@@ -122,7 +120,11 @@ function iconFor(portfolio: PortfolioSummary): string {
     return "Gauge";
   if (/rotation/.test(name)) return "RefreshCw";
   if (/small|mid cap|smid/.test(name)) return "Sprout";
-  if (/quant|systematic|alpha|efficiency|adaptive|multi-variable|statistical|balanced factor|network/.test(name))
+  if (
+    /quant|systematic|alpha|efficiency|adaptive|multi-variable|statistical|balanced factor|network/.test(
+      name,
+    )
+  )
     return "Sigma";
   if (/technology|tech/.test(name)) return "Cpu";
   if (/financial/.test(name)) return "Landmark";
@@ -184,43 +186,24 @@ function logo(portfolio: PortfolioSummary): string {
   const palette = PALETTES[categoryPalettes[seed % categoryPalettes.length]];
   const iconName = iconFor(portfolio);
   const Icon = ICONS[iconName] ?? ICONS.Layers;
+  const ink = palette[0] === "#b99b65" ? "#17263c" : "#ffffff";
   const iconMarkup = renderToStaticMarkup(
     createElement(Icon, {
       size: 60,
       strokeWidth: 1.55,
-      color: "#ffffff",
+      color: ink,
     }),
   );
   const code = escapeXml(monogram(portfolio.name));
   const title = escapeXml(portfolio.name);
-  const id = portfolio.slug.replace(/[^a-z0-9]/g, "");
-  const x1 = 12 + (seed % 24);
-  const y1 = 10 + ((seed >> 3) % 22);
-  const x2 = 84 + ((seed >> 5) % 20);
-  const y2 = 78 + ((seed >> 7) % 26);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img">
   <title>${title}</title>
-  <defs>
-    <linearGradient id="bg-${id}" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="${palette[0]}"/>
-      <stop offset="100%" stop-color="${palette[1]}"/>
-    </linearGradient>
-    <linearGradient id="sheen-${id}" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <rect width="128" height="128" rx="28" fill="url(#bg-${id})"/>
-  <circle cx="${x1}" cy="${y1}" r="34" fill="#ffffff" opacity="0.06"/>
-  <circle cx="${x2}" cy="${y2}" r="46" fill="#ffffff" opacity="0.05"/>
-  <circle cx="${x2 - 6}" cy="${y1 + 24}" r="2.2" fill="#ffffff" opacity="0.55"/>
-  <circle cx="${x1 + 10}" cy="${y2 - 8}" r="1.7" fill="#ffffff" opacity="0.4"/>
-  <rect x="0" y="0" width="128" height="128" rx="28" fill="url(#sheen-${id})"/>
+  <rect width="128" height="128" rx="28" fill="${palette[0]}"/>
   <g transform="translate(34 25)">
     ${iconMarkup}
   </g>
-  <text x="64" y="108" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.2" fill="#ffffff" fill-opacity="0.9">${code}</text>
+  <text x="64" y="108" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.2" fill="${ink}" fill-opacity="0.9">${code}</text>
 </svg>
 `;
 }

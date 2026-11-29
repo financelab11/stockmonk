@@ -45,28 +45,6 @@ export type HomeHeroCompany = HomeCompany & {
   sparkLast: number | null;
 };
 
-export type HomeIntelligenceTab = {
-  id: "composite" | "momentum" | "quality" | "valuation";
-  label: string;
-  description: string;
-  defaultSort: "composite" | "growth" | "quality" | "valuation" | "technical";
-  rows: HomeCompany[];
-  exploreHref: string;
-};
-
-export type HomeTheme = {
-  id: string;
-  title: string;
-  thesis: string;
-  count: number;
-  medianComposite: number | null;
-  medianReturn1y: number | null;
-  href: string;
-  featured: HomeCompany[];
-  linkLabel: string;
-  basis: string;
-};
-
 export type HomeQuickScreen = {
   id: string;
   title: string;
@@ -98,11 +76,4 @@ export type HomeFeaturedResearch = {
     value: number | null;
     kind: "percent" | "multiple" | "currency";
   }>;
-};
-
-export type HomeCompanyIndexEntry = {
-  ticker: string;
-  name: string;
-  sector: string;
-  href: string;
 };

@@ -21,7 +21,7 @@ export function SiteHeader() {
             decoding="async"
             className="size-8 rounded-[9px] ring-1 ring-graphite/10"
           />
-          <span className="font-serif text-[23px] leading-none tracking-[-0.03em] text-graphite">
+          <span className="text-[21px] font-semibold leading-none tracking-[-0.03em] text-graphite">
             Stockmonk
           </span>
         </a>

@@ -115,9 +115,9 @@ export function ProFeatures() {
               >
                 <div className="overflow-hidden rounded-lg border border-line bg-white">
                   <div className="flex items-center gap-1 border-b border-line bg-paper-deep px-2 py-1.5">
-                    <span className="size-1.5 rounded-full bg-[#ff7a45]" />
-                    <span className="size-1.5 rounded-full bg-[#f5b544]" />
-                    <span className="size-1.5 rounded-full bg-[#2fbf8f]" />
+                    <span className="size-1.5 rounded-full bg-accent" />
+                    <span className="size-1.5 rounded-full bg-steel" />
+                    <span className="size-1.5 rounded-full bg-positive" />
                     <span className="ml-2 text-[8px] text-muted">
                       stockmonk.app
                     </span>

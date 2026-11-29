@@ -7,7 +7,7 @@ function tone(score: number | null): string {
   if (score == null) return "border-line bg-paper-deep text-muted";
   if (score >= 75) return "border-emerald-200 bg-emerald-50 text-emerald-900";
   if (score >= 55) return "border-sky-200 bg-sky-50 text-sky-900";
-  if (score >= 35) return "border-amber-200 bg-amber-50 text-amber-900";
+  if (score >= 35) return "border-warning/25 bg-amber-soft text-[#7a5415]";
   return "border-rose-200 bg-rose-50 text-rose-900";
 }
 
@@ -15,7 +15,7 @@ function barTone(score: number | null): string {
   if (score == null) return "bg-line-strong";
   if (score >= 75) return "bg-emerald-500";
   if (score >= 55) return "bg-sky-500";
-  if (score >= 35) return "bg-amber-500";
+  if (score >= 35) return "bg-warning";
   return "bg-rose-500";
 }
 
@@ -119,7 +119,7 @@ export function V2Scorecard({
         </div>
       </div>
       {composite.status === "incomplete" && (
-        <p className="mt-2 text-[10.5px] leading-relaxed text-amber-800">
+        <p className="mt-2 text-[10.5px] leading-relaxed text-[#7a5415]">
           One or more components have too little data for a reliable composite,
           so the composite is intentionally shown as Incomplete. The available
           component scores are still displayed.

@@ -74,7 +74,7 @@ function PointsBlock({ item, large = false }: { item: ScoreEvidence; large?: boo
 function Reason({ item }: { item: ScoreEvidence }) {
   if (item.available || !item.reason) return null;
   return (
-    <p className="mt-1.5 text-[11px] leading-relaxed text-amber-800">
+    <p className="mt-1.5 text-[11px] leading-relaxed text-[#7a5415]">
       {item.reason}
     </p>
   );

@@ -398,8 +398,8 @@ export function ResearchArticle({
                       ))}
                     </ul>
                   </div>
-                  <div className="rounded-xl border border-amber-200 bg-amber-50/60 p-3.5">
-                    <p className="display text-[13px] font-medium text-amber-900">
+                  <div className="rounded-xl border border-warning/25 bg-amber-soft p-3.5">
+                    <p className="display text-[13px] font-medium text-[#7a5415]">
                       Key concerns
                     </p>
                     <ul className="mt-2 space-y-1.5 text-[12px] text-ink-soft">

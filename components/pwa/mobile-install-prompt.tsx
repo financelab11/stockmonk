@@ -15,6 +15,10 @@ declare global {
     beforeinstallprompt: Event;
     appinstalled: Event;
   }
+
+  interface Window {
+    __stockmonkInstallPrompt?: Event;
+  }
 }
 
 type Platform = "ios" | "android" | "other";
@@ -328,6 +332,8 @@ export function MobileInstallPrompt() {
       setDeferredPrompt(event as InstallEvent);
     };
     const onInstalled = () => install();
+    const earlyPrompt = window.__stockmonkInstallPrompt;
+    if (earlyPrompt) setDeferredPrompt(earlyPrompt as InstallEvent);
     window.addEventListener("beforeinstallprompt", onPrompt);
     window.addEventListener("appinstalled", onInstalled);
     return () => {

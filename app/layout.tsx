@@ -107,6 +107,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <SiteFooter />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__stockmonkInstallPrompt=e;});",
+          }}
+        />
         <MobileInstallPrompt />
         <script
           dangerouslySetInnerHTML={{

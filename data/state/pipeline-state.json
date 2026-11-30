@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T09:43:32.791Z",
+  "updatedAt": "2026-11-30T16:57:15.045Z",
   "tickers": {
     "NVDA": {
       "latestQuarter": "Q2 FY27",
@@ -9,7 +9,7 @@
       "latest10Q": "0001045810-26-000075",
       "earningsAccession": "0001045810-26-000073",
       "earningsFiled": "2026-08-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 242.4278,
       "consensusEps": {
         "Next quarter": 2.87956,
@@ -28,7 +28,7 @@
       "latest10Q": "0001193125-26-436133",
       "earningsAccession": "0001193125-26-436122",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 637.3617,
       "consensusEps": {
         "Next quarter": 4.85492,
@@ -47,7 +47,7 @@
       "latest10Q": "0000320193-26-000020",
       "earningsAccession": "0000320193-26-000024",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 345.6313,
       "consensusEps": {
         "Next quarter": 2.91173,
@@ -66,7 +66,7 @@
       "latest10Q": "0001652044-26-000084",
       "earningsAccession": "0001652044-26-000080",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 395.1078,
       "consensusEps": {
         "Next quarter": 3.19133,
@@ -85,7 +85,7 @@
       "latest10Q": "0001018724-26-000040",
       "earningsAccession": "0001018724-26-000038",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 326.34033,
       "consensusEps": {
         "Next quarter": 2.39514,
@@ -104,7 +104,7 @@
       "latest10Q": "0001628280-26-066773",
       "earningsAccession": "0001628280-26-066700",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 842.53656,
       "consensusEps": {
         "Next quarter": 8.32906,
@@ -123,7 +123,7 @@
       "latest10Q": "0001730168-26-000080",
       "earningsAccession": "0001730168-26-000076",
       "earningsFiled": "2026-09-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 523.28064,
       "consensusEps": {
         "Next quarter": 3.83018,
@@ -142,7 +142,7 @@
       "latest10Q": "0001628280-26-066775",
       "earningsAccession": "0001628280-26-066738",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 419.05,
       "consensusEps": {
         "Next quarter": 0.50473,
@@ -161,7 +161,7 @@
       "latest10Q": "0000059478-26-000108",
       "earningsAccession": "0000059478-26-000104",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 1479.3713,
       "consensusEps": {
         "Next quarter": 11.26245,
@@ -180,7 +180,7 @@
       "latest10Q": "0001628280-26-069523",
       "earningsAccession": "0001628280-26-065582",
       "earningsFiled": "2026-10-13",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 373.65216,
       "consensusEps": {
         "Next quarter": 5.85966,
@@ -199,7 +199,7 @@
       "latest10Q": "0001193125-26-389274",
       "earningsAccession": "0001193125-26-387905",
       "earningsFiled": "2026-09-10",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 236.184,
       "consensusEps": {
         "Next quarter": 1.89,
@@ -218,7 +218,7 @@
       "latest10Q": "0000002488-26-000191",
       "earningsAccession": "0000002488-26-000188",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 649.8857,
       "consensusEps": {
         "Next quarter": 2.93078,
@@ -237,7 +237,7 @@
       "latest10Q": "0000723125-26-000015",
       "earningsAccession": "0000723125-26-000018",
       "earningsFiled": "2026-09-30",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 1529.6888,
       "consensusEps": {
         "Next quarter": 38.24639,
@@ -256,7 +256,7 @@
       "latest10Q": "0001628280-26-058235",
       "earningsAccession": "0001628280-26-056699",
       "earningsFiled": "2026-08-13",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 557.37146,
       "consensusEps": {
         "Next quarter": 4.37039,
@@ -275,7 +275,7 @@
       "latest10Q": "0000707549-26-000054",
       "earningsAccession": "0000707549-26-000052",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 360.43332,
       "consensusEps": {
         "Next quarter": 2.34941,
@@ -294,7 +294,7 @@
       "latest10Q": "0000319201-26-000034",
       "earningsAccession": "0000319201-26-000032",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 218.26923,
       "consensusEps": {
         "Next quarter": 1.4492,
@@ -313,7 +313,7 @@
       "latest10Q": "0001596532-26-000254",
       "earningsAccession": "0001596532-26-000252",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 248.61214,
       "consensusEps": {
         "Next quarter": 1.28747,
@@ -332,7 +332,7 @@
       "latest10Q": "0000813672-26-000121",
       "earningsAccession": "0000813672-26-000116",
       "earningsFiled": "2026-10-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 411.89,
       "consensusEps": {
         "Next quarter": 2.22907,
@@ -351,7 +351,7 @@
       "latest10Q": "0000883241-26-000025",
       "earningsAccession": "0001193125-26-368620",
       "earningsFiled": "2026-08-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 591.4865,
       "consensusEps": {
         "Next quarter": 4.12933,
@@ -370,7 +370,7 @@
       "latest10Q": "0001373715-26-000096",
       "earningsAccession": "0001373715-26-000092",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 154.88391,
       "consensusEps": {
         "Next quarter": 1.07213,
@@ -389,7 +389,7 @@
       "latest10Q": "0001327567-26-000015",
       "earningsAccession": "0001327567-26-000019",
       "earningsFiled": "2026-09-01",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 412.11707,
       "consensusEps": {
         "Next quarter": 1.00535,
@@ -408,7 +408,7 @@
       "latest10Q": "0001535527-26-000031",
       "earningsAccession": "0001535527-26-000029",
       "earningsFiled": "2026-08-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 249.42021,
       "consensusEps": {
         "Next quarter": 0.36071,
@@ -427,7 +427,7 @@
       "latest10Q": "0000896878-26-000025",
       "earningsAccession": "0000896878-26-000029",
       "earningsFiled": "2026-08-25",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 356.83344,
       "consensusEps": {
         "Next quarter": 3.19923,
@@ -446,7 +446,7 @@
       "latest10Q": "0001104659-26-120646",
       "earningsAccession": "0001104659-26-119421",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 105.78947,
       "consensusEps": {
         "Next quarter": 0.82927,
@@ -465,7 +465,7 @@
       "latest10Q": "0001321655-26-000048",
       "earningsAccession": "0001321655-26-000045",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 221.92654,
       "consensusEps": {
         "Next quarter": 0.52023,
@@ -484,7 +484,7 @@
       "latest10Q": "0000006281-26-000073",
       "earningsAccession": "0000006281-26-000072",
       "earningsFiled": "2026-08-19",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 441.34375,
       "consensusEps": {
         "Next quarter": 3.82368,
@@ -503,7 +503,7 @@
       "latest10Q": "0000814547-26-000030",
       "earningsAccession": "0000814547-26-000037",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 814.3142,
       "consensusEps": {
         "Next quarter": 9.58986,
@@ -522,7 +522,7 @@
       "latest10Q": "0000796343-26-000156",
       "earningsAccession": "0000796343-26-000147",
       "earningsFiled": "2026-09-10",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 266.9097,
       "consensusEps": {
         "Next quarter": 6.32884,
@@ -541,7 +541,7 @@
       "latest10Q": "0001108524-26-000190",
       "earningsAccession": "0001108524-26-000187",
       "earningsFiled": "2026-08-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 282.3666,
       "consensusEps": {
         "Next quarter": 3.44637,
@@ -560,7 +560,7 @@
       "latest10Q": "0000858877-26-000078",
       "earningsAccession": "0000858877-26-000106",
       "earningsFiled": "2026-08-12",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 129.04167,
       "consensusEps": {
         "Next quarter": 1.34579,
@@ -579,7 +579,7 @@
       "latest10Q": "0001571996-26-000046",
       "earningsAccession": "0001571996-26-000039",
       "earningsFiled": "2026-09-01",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 493.96,
       "consensusEps": {
         "Next quarter": 8.58238,
@@ -598,7 +598,7 @@
       "latest10Q": "0000047217-26-000051",
       "earningsAccession": "0000047217-26-000048",
       "earningsFiled": "2026-08-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 27.55294,
       "consensusEps": {
         "Next quarter": 0.70439,
@@ -617,7 +617,7 @@
       "latest10Q": "0000051143-26-000095",
       "earningsAccession": "0000051143-26-000093",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 260.52042,
       "consensusEps": {
         "Next quarter": 4.62568,
@@ -636,7 +636,7 @@
       "latest10Q": "0000050863-26-000191",
       "earningsAccession": "0000050863-26-000188",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 89.90698,
       "consensusEps": {
         "Next quarter": 0.24892,
@@ -655,7 +655,7 @@
       "latest10Q": "0000804328-26-000086",
       "earningsAccession": "0000804328-26-000127",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 185.25,
       "consensusEps": {
         "Next quarter": 2.25456,
@@ -674,7 +674,7 @@
       "latest10Q": "0000097476-26-000169",
       "earningsAccession": "0000097476-26-000165",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 339.65518,
       "consensusEps": {
         "Next quarter": 2.62037,
@@ -693,7 +693,7 @@
       "latest10Q": "0001628280-26-070292",
       "earningsAccession": "0001628280-26-069792",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 268.23645,
       "consensusEps": {
         "Next quarter": 0.69403,
@@ -712,7 +712,7 @@
       "latest10Q": "0001640147-26-000037",
       "earningsAccession": "0001640147-26-000033",
       "earningsFiled": "2026-09-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 428.5534,
       "consensusEps": {
         "Next quarter": 0.59759,
@@ -731,7 +731,7 @@
       "latest10Q": "0001065280-26-000291",
       "earningsAccession": "0001065280-26-000290",
       "earningsFiled": "2026-10-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 84.54884,
       "consensusEps": {
         "Next quarter": 0.67603,
@@ -750,7 +750,7 @@
       "latest10Q": "0001283699-26-000129",
       "earningsAccession": "0001283699-26-000128",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 226.24,
       "consensusEps": {
         "Next quarter": 2.75591,
@@ -769,7 +769,7 @@
       "latest10Q": "0001744489-26-000057",
       "earningsAccession": "0001744489-26-000056",
       "earningsFiled": "2026-08-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 131.34355,
       "consensusEps": {
         "Next quarter": 2.05957,
@@ -788,7 +788,7 @@
       "latest10Q": "0001628280-26-066863",
       "earningsAccession": "0001628280-26-066783",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 27.97727,
       "consensusEps": {
         "Next quarter": 0.60596,
@@ -807,7 +807,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 634.5616,
       "consensusEps": {
         "Next quarter": 3.27759,
@@ -826,7 +826,7 @@
       "latest10Q": "0001506293-26-000153",
       "earningsAccession": "0001506293-26-000151",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 25.02778,
       "consensusEps": {
         "Next quarter": 0.7789,
@@ -845,7 +845,7 @@
       "latest10Q": "0001628280-26-058715",
       "earningsAccession": "0000354950-26-000145",
       "earningsFiled": "2026-08-18",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 375.40625,
       "consensusEps": {
         "Next quarter": 2.77019,
@@ -864,7 +864,7 @@
       "latest10Q": "0000060667-26-000117",
       "earningsAccession": "0000060667-26-000113",
       "earningsFiled": "2026-08-19",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 249.90909,
       "consensusEps": {
         "Next quarter": 1.75458,
@@ -883,7 +883,7 @@
       "latest10Q": "0000063908-26-000083",
       "earningsAccession": "0000063908-26-000080",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 299,
       "consensusEps": {
         "Next quarter": 3.17385,
@@ -902,7 +902,7 @@
       "latest10Q": "0001075531-26-000045",
       "earningsAccession": "0001075531-26-000044",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 215.05882,
       "consensusEps": {
         "Next quarter": 2.12241,
@@ -921,7 +921,7 @@
       "latest10Q": "0000109198-26-000048",
       "earningsAccession": "0000109198-26-000045",
       "earningsFiled": "2026-08-19",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 165.4,
       "consensusEps": {
         "Next quarter": 1.46713,
@@ -940,7 +940,7 @@
       "latest10Q": "0000898173-26-000053",
       "earningsAccession": "0000898173-26-000050",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 106.40741,
       "consensusEps": {
         "Next quarter": 0.77948,
@@ -959,7 +959,7 @@
       "latest10Q": "0000884887-26-000044",
       "earningsAccession": "0000884887-26-000042",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 357.7037,
       "consensusEps": {
         "Next quarter": 3.55647,
@@ -978,7 +978,7 @@
       "latest10Q": "0001058090-26-000104",
       "earningsAccession": "0001058090-26-000103",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 40.64516,
       "consensusEps": {
         "Next quarter": 0.24502,
@@ -997,7 +997,7 @@
       "latest10Q": "0000882184-26-000096",
       "earningsAccession": "0000882184-26-000119",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 146.5,
       "consensusEps": {
         "Next quarter": 1.28036,
@@ -1016,7 +1016,7 @@
       "latest10Q": "0001559720-26-000032",
       "earningsAccession": "0001193125-26-449727",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 205.8764,
       "consensusEps": {
         "Next quarter": 0.80801,
@@ -1035,7 +1035,7 @@
       "latest10Q": "0001543151-26-000041",
       "earningsAccession": "0001543151-26-000039",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 98.16174,
       "consensusEps": {
         "Next quarter": 1.00823,
@@ -1054,7 +1054,7 @@
       "latest10Q": "0001594805-26-000068",
       "earningsAccession": "0001594805-26-000067",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 177.18408,
       "consensusEps": {
         "Next quarter": 0.61895,
@@ -1073,7 +1073,7 @@
       "latest10Q": "0000909832-26-000051",
       "earningsAccession": "0000909832-26-000084",
       "earningsFiled": "2026-09-24",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 1083.6945,
       "consensusEps": {
         "Next quarter": 4.91733,
@@ -1092,7 +1092,7 @@
       "latest10Q": "0000104169-26-000154",
       "earningsAccession": "0000104169-26-000145",
       "earningsFiled": "2026-08-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 136.80489,
       "consensusEps": {
         "Next quarter": 0.77534,
@@ -1111,7 +1111,7 @@
       "latest10Q": "0000080424-26-000256",
       "earningsAccession": "0000080424-26-000250",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 176.69565,
       "consensusEps": {
         "Next quarter": 1.81108,
@@ -1130,7 +1130,7 @@
       "latest10Q": "0001628280-26-067844",
       "earningsAccession": "0001628280-26-067403",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 99.84,
       "consensusEps": {
         "Next quarter": 0.60807,
@@ -1149,7 +1149,7 @@
       "latest10Q": "0001628280-26-066976",
       "earningsAccession": "0001628280-26-066596",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 212.6875,
       "consensusEps": {
         "Next quarter": 1.8081,
@@ -1168,7 +1168,7 @@
       "latest10Q": "0000021665-26-000048",
       "earningsAccession": "0000021665-26-000047",
       "earningsFiled": "2026-10-30",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 101.9,
       "consensusEps": {
         "Next quarter": 0.97964,
@@ -1187,7 +1187,7 @@
       "latest10Q": "0000077476-26-000048",
       "earningsAccession": "0000077476-26-000050",
       "earningsFiled": "2026-10-08",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 141.27274,
       "consensusEps": {
         "Next quarter": 2.24085,
@@ -1206,7 +1206,7 @@
       "latest10Q": "0000200406-26-000197",
       "earningsAccession": "0000200406-26-000189",
       "earningsFiled": "2026-10-13",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 279.84726,
       "consensusEps": {
         "Next quarter": 2.91563,
@@ -1225,7 +1225,7 @@
       "latest10Q": "0001551152-26-000037",
       "earningsAccession": "0001551152-26-000033",
       "earningsFiled": "2026-10-30",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 317.14816,
       "consensusEps": {
         "Next quarter": 3.88175,
@@ -1244,7 +1244,7 @@
       "latest10Q": "0001035267-26-000071",
       "earningsAccession": "0001035267-26-000067",
       "earningsFiled": "2026-10-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 487.71805,
       "consensusEps": {
         "Next quarter": 2.95062,
@@ -1263,7 +1263,7 @@
       "latest10Q": "0000097745-26-000179",
       "earningsAccession": "0000097745-26-000173",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 755.1223,
       "consensusEps": {
         "Next quarter": 7.12193,
@@ -1282,7 +1282,7 @@
       "latest10Q": "0000875320-26-000291",
       "earningsAccession": "0000875320-26-000287",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 595.3571,
       "consensusEps": {
         "Next quarter": 4.10138,
@@ -1301,7 +1301,7 @@
       "latest10Q": "0001628280-26-070154",
       "earningsAccession": "0001628280-26-066601",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 119.24654,
       "consensusEps": {
         "Next quarter": 1.63822,
@@ -1320,7 +1320,7 @@
       "latest10Q": "0000885725-26-000070",
       "earningsAccession": "0000885725-26-000066",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 49.59857,
       "consensusEps": {
         "Next quarter": 0.77536,
@@ -1339,7 +1339,7 @@
       "latest10Q": "0000310764-26-000061",
       "earningsAccession": "0000310764-26-000059",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 341.48407,
       "consensusEps": {
         "Next quarter": 5.02351,
@@ -1358,7 +1358,7 @@
       "latest10Q": "0000310158-26-000248",
       "earningsAccession": "0001104659-26-119825",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 161.525,
       "consensusEps": {
         "Next quarter": 1.7452,
@@ -1377,7 +1377,7 @@
       "latest10Q": "0000872589-26-000034",
       "earningsAccession": "0000872589-26-000032",
       "earningsFiled": "2026-10-30",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 993.7407,
       "consensusEps": {
         "Next quarter": 25.8177,
@@ -1396,7 +1396,7 @@
       "latest10Q": "0001555280-26-000050",
       "earningsAccession": "0001555280-26-000048",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 89.69231,
       "consensusEps": {
         "Next quarter": 1.19184,
@@ -1415,7 +1415,7 @@
       "latest10Q": "0000874716-26-000135",
       "earningsAccession": "0001104659-26-120892",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 717.1667,
       "consensusEps": {
         "Next quarter": 3.30982,
@@ -1434,7 +1434,7 @@
       "latest10Q": "0000078003-26-000127",
       "earningsAccession": "0000078003-26-000125",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 30.22115,
       "consensusEps": {
         "Next quarter": 0.68499,
@@ -1453,7 +1453,7 @@
       "latest10Q": "0000731766-26-000266",
       "earningsAccession": "0000731766-26-000255",
       "earningsFiled": "2026-10-13",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 473.69345,
       "consensusEps": {
         "Next quarter": 2.27622,
@@ -1472,7 +1472,7 @@
       "latest10Q": "0000070858-26-000548",
       "earningsAccession": "0000070858-26-000481",
       "earningsFiled": "2026-10-14",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 62.47727,
       "consensusEps": {
         "Next quarter": 1.10278,
@@ -1491,7 +1491,7 @@
       "latest10Q": "0000886982-26-000532",
       "earningsAccession": "0000886982-26-000529",
       "earningsFiled": "2026-10-13",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 1030.7142,
       "consensusEps": {
         "Next quarter": 15.81467,
@@ -1510,7 +1510,7 @@
       "latest10Q": "0000895421-26-000293",
       "earningsAccession": "0000895421-26-000288",
       "earningsFiled": "2026-10-14",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 211.5,
       "consensusEps": {
         "Next quarter": 2.93695,
@@ -1529,7 +1529,7 @@
       "latest10Q": "0001403161-26-000104",
       "earningsAccession": "0001403161-26-000126",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 454.10422,
       "consensusEps": {
         "Next quarter": 3.62965,
@@ -1548,7 +1548,7 @@
       "latest10Q": "0001141391-26-000124",
       "earningsAccession": "0001141391-26-000122",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 722.72845,
       "consensusEps": {
         "Next quarter": 5.1193,
@@ -1567,7 +1567,7 @@
       "latest10Q": "0001193125-26-341032",
       "earningsAccession": "0001193125-26-344495",
       "earningsFiled": "2026-08-11",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 582.5,
       "consensusEps": {},
       "segmentsAsOf": "2025-12-31",
@@ -1580,7 +1580,7 @@
       "latest10Q": "0000064040-26-000058",
       "earningsAccession": "0000064040-26-000053",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 529.35,
       "consensusEps": {
         "Next quarter": 3.99122,
@@ -1599,7 +1599,7 @@
       "latest10Q": "0001193125-26-447043",
       "earningsAccession": "0001193125-26-420979",
       "earningsFiled": "2026-10-14",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 1366,
       "consensusEps": {
         "Next quarter": 15.51583,
@@ -1618,7 +1618,7 @@
       "latest10Q": "0000004962-26-000409",
       "earningsAccession": "0000004962-26-000405",
       "earningsFiled": "2026-10-23",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 363.915,
       "consensusEps": {
         "Next quarter": 4.28993,
@@ -1637,7 +1637,7 @@
       "latest10Q": "0000316709-26-000038",
       "earningsAccession": "0000316709-26-000035",
       "earningsFiled": "2026-10-15",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 116.54545,
       "consensusEps": {
         "Next quarter": 1.7151,
@@ -1656,7 +1656,7 @@
       "latest10Q": "0000896159-26-000021",
       "earningsAccession": "0001193125-26-426866",
       "earningsFiled": "2026-10-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 375.6087,
       "consensusEps": {
         "Next quarter": 7.33382,
@@ -1675,7 +1675,7 @@
       "latest10Q": "0000080661-26-000379",
       "earningsAccession": "0000080661-26-000367",
       "earningsFiled": "2026-10-14",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 234.2381,
       "consensusEps": {
         "Next quarter": 4.07382,
@@ -1694,7 +1694,7 @@
       "latest10Q": "0001571949-26-000015",
       "earningsAccession": "0001104659-26-119880",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 193.53333,
       "consensusEps": {
         "Next quarter": 1.94437,
@@ -1713,7 +1713,7 @@
       "latest10Q": "0001156375-26-000068",
       "earningsAccession": "0001156375-26-000065",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 318.125,
       "consensusEps": {
         "Next quarter": 3.03367,
@@ -1732,7 +1732,7 @@
       "latest10Q": "0000005272-26-000104",
       "earningsAccession": "0000005272-26-000101",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 88.95,
       "consensusEps": {
         "Next quarter": 2.07926,
@@ -1751,7 +1751,7 @@
       "latest10Q": "0000831001-26-000056",
       "earningsAccession": "0001104659-26-115323",
       "earningsFiled": "2026-10-13",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 150.59525,
       "consensusEps": {
         "Next quarter": 2.30066,
@@ -1770,7 +1770,7 @@
       "latest10Q": "0000072971-26-000327",
       "earningsAccession": "0000072971-26-000318",
       "earningsFiled": "2026-10-13",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 97.375,
       "consensusEps": {
         "Next quarter": 1.86388,
@@ -1789,7 +1789,7 @@
       "latest10Q": "0000040545-26-000064",
       "earningsAccession": "0000040545-26-000063",
       "earningsFiled": "2026-10-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 378.42856,
       "consensusEps": {
         "Next quarter": 2.332,
@@ -1808,7 +1808,7 @@
       "latest10Q": "0001996810-26-000163",
       "earningsAccession": "0001996810-26-000162",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 1148.464,
       "consensusEps": {
         "Next quarter": 6.95299,
@@ -1827,7 +1827,7 @@
       "latest10Q": "0000018230-26-000057",
       "earningsAccession": "0000018230-26-000052",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 807.2604,
       "consensusEps": {
         "Next quarter": 6.45799,
@@ -1846,7 +1846,7 @@
       "latest10Q": "0000101829-26-000031",
       "earningsAccession": "0000101829-26-000030",
       "earningsFiled": "2026-10-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 227.875,
       "consensusEps": {
         "Next quarter": 1.8317,
@@ -1865,7 +1865,7 @@
       "latest10Q": "0001551182-26-000040",
       "earningsAccession": "0001551182-26-000037",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 465.66666,
       "consensusEps": {
         "Next quarter": 4.15155,
@@ -1884,7 +1884,7 @@
       "latest10Q": "0001628280-26-067893",
       "earningsAccession": "0001628280-26-067707",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 326.886,
       "consensusEps": {
         "Next quarter": 2.28763,
@@ -1903,7 +1903,7 @@
       "latest10Q": "0000076334-26-000172",
       "earningsAccession": "0000076334-26-000170",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 1141.7621,
       "consensusEps": {
         "Next quarter": 8.87073,
@@ -1922,7 +1922,7 @@
       "latest10Q": "0001067701-26-000034",
       "earningsAccession": "0001067701-26-000036",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 1298.0476,
       "consensusEps": {
         "Next quarter": 14.37265,
@@ -1941,7 +1941,7 @@
       "latest10Q": "0000100885-26-000321",
       "earningsAccession": "0000100885-26-000319",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 329.95834,
       "consensusEps": {
         "Next quarter": 3.31056,
@@ -1960,7 +1960,7 @@
       "latest10Q": "0001628280-26-067830",
       "earningsAccession": "0001104659-26-119188",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 256.84,
       "consensusEps": {
         "Next quarter": 2.07842,
@@ -1979,7 +1979,7 @@
       "latest10Q": "0001628280-26-068122",
       "earningsAccession": "0001466258-26-000001",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 516.5139,
       "consensusEps": {
         "Next quarter": 3.48673,
@@ -1998,7 +1998,7 @@
       "latest10Q": "0000004281-26-000036",
       "earningsAccession": "0001104659-26-119857",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 296.2857,
       "consensusEps": {
         "Next quarter": 1.50473,
@@ -2017,7 +2017,7 @@
       "latest10Q": "0001628280-26-071242",
       "earningsAccession": "0001628280-26-071086",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 541.3158,
       "consensusEps": {
         "Next quarter": 1.94849,
@@ -2036,7 +2036,7 @@
       "latest10Q": "0001628280-26-067508",
       "earningsAccession": "0001628280-26-067411",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 233.03703,
       "consensusEps": {
         "Next quarter": -0.75132,
@@ -2055,13 +2055,13 @@
       "latest10Q": "0001104659-26-102213",
       "earningsAccession": "0001104659-26-098904",
       "earningsFiled": "2026-08-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 699.18176,
       "consensusEps": {
         "Next quarter": 2.95593,
         "Following quarter": 6.08011,
-        "Current fiscal year": 19.53696,
-        "Next fiscal year": 26.88826,
+        "Current fiscal year": 19.53772,
+        "Next fiscal year": 26.85993,
         "currentQuarter": 2.95593
       },
       "segmentsAsOf": "2025-11-02",
@@ -2074,7 +2074,7 @@
       "latest10Q": "0000773840-26-000143",
       "earningsAccession": "0000773840-26-000141",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 253.86957,
       "consensusEps": {
         "Next quarter": 2.45048,
@@ -2093,7 +2093,7 @@
       "latest10Q": "0001628280-26-066928",
       "earningsAccession": "0001628280-26-066780",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 660.86365,
       "consensusEps": {
         "Next quarter": 8.21355,
@@ -2112,7 +2112,7 @@
       "latest10Q": "0002115436-26-000020",
       "earningsAccession": "0002115436-26-000018",
       "earningsFiled": "2026-10-30",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 184.18182,
       "consensusEps": {
         "Next quarter": 4.09346,
@@ -2131,14 +2131,14 @@
       "latest10Q": "0000093410-26-000200",
       "earningsAccession": "0000093410-26-000196",
       "earningsFiled": "2026-10-30",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 241.625,
       "consensusEps": {
-        "Next quarter": 5.65396,
-        "Following quarter": 4.69763,
-        "Current fiscal year": 18.31622,
-        "Next fiscal year": 16.50086,
-        "currentQuarter": 5.65396
+        "Next quarter": 5.59385,
+        "Following quarter": 4.68687,
+        "Current fiscal year": 18.28326,
+        "Next fiscal year": 16.47361,
+        "currentQuarter": 5.59385
       },
       "segmentsAsOf": "2025-12-31",
       "segmentsHash": "8aa2898420dc0cda"
@@ -2150,7 +2150,7 @@
       "latest10Q": "0001163165-26-000045",
       "earningsAccession": "0001163165-26-000043",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 152.7037,
       "consensusEps": {
         "Next quarter": 3.62268,
@@ -2169,7 +2169,7 @@
       "latest10Q": "0000821189-26-000227",
       "earningsAccession": "0000821189-26-000226",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 167.58621,
       "consensusEps": {
         "Next quarter": 5.46553,
@@ -2188,7 +2188,7 @@
       "latest10Q": "0000107263-26-000036",
       "earningsAccession": "0000107263-26-000035",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 85.41667,
       "consensusEps": {
         "Next quarter": 0.60376,
@@ -2207,7 +2207,7 @@
       "latest10Q": "0000753308-26-000081",
       "earningsAccession": "0000753308-26-000077",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 94.31053,
       "consensusEps": {
         "Next quarter": 0.5726,
@@ -2226,7 +2226,7 @@
       "latest10Q": "0001868275-26-000104",
       "earningsAccession": "0001868275-26-000097",
       "earningsFiled": "2026-08-06",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 339.68,
       "consensusEps": {
         "Next quarter": 2.77,
@@ -2245,7 +2245,7 @@
       "latest10Q": "0001692819-26-000019",
       "earningsAccession": "0001692819-26-000023",
       "earningsFiled": "2026-11-06",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 197.05217,
       "consensusEps": {
         "Next quarter": 3.21,
@@ -2264,7 +2264,7 @@
       "latest10Q": "0000092122-26-000069",
       "earningsAccession": "0000092122-26-000071",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 97.225,
       "consensusEps": {
         "Next quarter": 0.37334,
@@ -2283,7 +2283,7 @@
       "latest10Q": "0001326160-26-000051",
       "earningsAccession": "0001326160-26-000048",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 134.65788,
       "consensusEps": {
         "Next quarter": 1.42977,
@@ -2302,7 +2302,7 @@
       "latest10Q": "0001628280-26-068079",
       "earningsAccession": "0001654954-26-009199",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 555.8889,
       "consensusEps": {
         "Next quarter": 4.49247,
@@ -2321,7 +2321,7 @@
       "latest10Q": "0000089800-26-000056",
       "earningsAccession": "0000089800-26-000054",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 373.83334,
       "consensusEps": {
         "Next quarter": 2.34464,
@@ -2340,7 +2340,7 @@
       "latest10Q": "0000831259-26-000051",
       "earningsAccession": "0000831259-26-000045",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 78.22273,
       "consensusEps": {
         "Next quarter": 1.04545,
@@ -2359,7 +2359,7 @@
       "latest10Q": "0001628280-26-068208",
       "earningsAccession": "0001628280-26-067418",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 342.9524,
       "consensusEps": {
         "Next quarter": 2.19233,
@@ -2378,7 +2378,7 @@
       "latest10Q": "0001193125-26-436160",
       "earningsAccession": "0001193125-26-422375",
       "earningsFiled": "2026-10-15",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 152.07143,
       "consensusEps": {
         "Next quarter": 0.75667,
@@ -2397,7 +2397,7 @@
       "latest10Q": "0001101239-26-000180",
       "earningsAccession": "0001101239-26-000178",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 1234.875,
       "consensusEps": {
         "Next quarter": 4.29,
@@ -2416,7 +2416,7 @@
       "latest10Q": "0000766704-26-000046",
       "earningsAccession": "0000766704-26-000043",
       "earningsFiled": "2026-10-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 265.45456,
       "consensusEps": {
         "Next quarter": 0.71603,
@@ -2435,7 +2435,7 @@
       "latest10Q": "0001628280-26-060111",
       "earningsAccession": "0001628280-26-059795",
       "earningsFiled": "2026-09-01",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 269.04538,
       "consensusEps": {
         "Next quarter": 1.2835,
@@ -2454,7 +2454,7 @@
       "latest10Q": "0001736297-26-000045",
       "earningsAccession": "0001736297-26-000044",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 338.86795,
       "consensusEps": {
         "Next quarter": 1.64548,
@@ -2473,7 +2473,7 @@
       "latest10Q": "0001030894-26-000050",
       "earningsAccession": "0001030894-26-000049",
       "earningsFiled": "2026-10-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 453.1612,
       "consensusEps": {
         "Next quarter": 3.4514,
@@ -2492,7 +2492,7 @@
       "latest10Q": "0001628280-26-060361",
       "earningsAccession": "0001628280-26-060245",
       "earningsFiled": "2026-09-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 489.74072,
       "consensusEps": {
         "Next quarter": 1.61699,
@@ -2511,7 +2511,7 @@
       "latest10Q": "0001628280-26-069615",
       "earningsAccession": "0001628280-26-068655",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 1022.37885,
       "consensusEps": {
         "Next quarter": 5.97699,
@@ -2530,7 +2530,7 @@
       "latest10Q": "0000820318-26-000023",
       "earningsAccession": "0001193125-26-447200",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 367.1185,
       "consensusEps": {
         "Next quarter": 2.40301,
@@ -2549,7 +2549,7 @@
       "latest10Q": "0000080420-26-000107",
       "earningsAccession": "0000080420-26-000103",
       "earningsFiled": "2026-08-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 228.75,
       "consensusEps": {
         "Next quarter": 1.375,
@@ -2568,7 +2568,7 @@
       "latest10Q": "0001628280-26-068596",
       "earningsAccession": "0001628280-26-068391",
       "earningsFiled": "2026-10-30",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 192.94444,
       "consensusEps": {
         "Next quarter": 1.33921,
@@ -2587,7 +2587,7 @@
       "latest10Q": "0001104659-26-118159",
       "earningsAccession": "0001104659-26-118156",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 1772.2727,
       "consensusEps": {
         "Next quarter": 14.01917,
@@ -2606,7 +2606,7 @@
       "latest10Q": "0000874238-26-000125",
       "earningsAccession": "0000874238-26-000122",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 679.875,
       "consensusEps": {
         "Next quarter": 4.85342,
@@ -2625,7 +2625,7 @@
       "latest10Q": "0001628280-26-066931",
       "earningsAccession": "0001628280-26-066890",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 279.30768,
       "consensusEps": {
         "Next quarter": 1.1176,
@@ -2644,7 +2644,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 231.6,
       "consensusEps": {
         "Next quarter": -1.434,
@@ -2663,7 +2663,7 @@
       "latest10Q": "0001878848-26-000066",
       "earningsAccession": "0001878848-26-000065",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 52.74,
       "consensusEps": {
         "Next quarter": -0.71,
@@ -2682,7 +2682,7 @@
       "latest10Q": "0001144879-26-000059",
       "earningsAccession": "0001144879-26-000057",
       "earningsFiled": "2026-10-07",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 54.3125,
       "consensusEps": {
         "Next quarter": -0.24637,
@@ -2701,7 +2701,7 @@
       "latest10Q": "0001769628-26-000366",
       "earningsAccession": "0001769628-26-000362",
       "earningsFiled": "2026-08-11",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 114.44737,
       "consensusEps": {
         "Next quarter": -0.94,
@@ -2720,7 +2720,7 @@
       "latest10Q": "0001437749-26-034936",
       "earningsAccession": "0001437749-26-034935",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 50.75,
       "consensusEps": {
         "Next quarter": 0.1825,
@@ -2739,7 +2739,7 @@
       "latest10Q": "0001474432-26-000088",
       "earningsAccession": "0001474432-26-000110",
       "earningsFiled": "2026-11-18",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": null,
       "consensusEps": {},
       "segmentsAsOf": "2026-02-01",
@@ -2752,7 +2752,7 @@
       "latest10Q": "0001193125-26-338401",
       "earningsAccession": "0001193125-26-337990",
       "earningsFiled": "2026-08-06",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 329,
       "consensusEps": {
         "Next quarter": 2.65,
@@ -2771,7 +2771,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 150.72726,
       "consensusEps": {
         "Next quarter": 1.14475,
@@ -2790,7 +2790,7 @@
       "latest10Q": "0001039399-26-000043",
       "earningsAccession": "0001039399-26-000040",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 144.7,
       "consensusEps": {
         "Next quarter": 0.95,
@@ -2809,7 +2809,7 @@
       "latest10Q": "0001193125-26-431941",
       "earningsAccession": "0001193125-26-431918",
       "earningsFiled": "2026-10-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 140.57143,
       "consensusEps": {
         "Next quarter": 0.87429,
@@ -2828,7 +2828,7 @@
       "latest10Q": "0001451809-26-000077",
       "earningsAccession": "0001451809-26-000076",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 699.1667,
       "consensusEps": {
         "Next quarter": 4.7725,
@@ -2847,7 +2847,7 @@
       "latest10Q": "0001193125-26-445613",
       "earningsAccession": "0001437749-26-034452",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 156.18768,
       "consensusEps": {
         "Next quarter": 0.84276,
@@ -2866,7 +2866,7 @@
       "latest10Q": "0001493594-26-000038",
       "earningsAccession": "0001493594-26-000041",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 322.625,
       "consensusEps": {
         "Next quarter": 2.25087,
@@ -2885,7 +2885,7 @@
       "latest10Q": "0000927003-26-000039",
       "earningsAccession": "0000927003-26-000037",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 383.58334,
       "consensusEps": {
         "Next quarter": 3.94364,
@@ -2904,7 +2904,7 @@
       "latest10Q": "0000833640-26-000156",
       "earningsAccession": "0000833640-26-000152",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 58.5,
       "consensusEps": {
         "Next quarter": 0.424,
@@ -2923,7 +2923,7 @@
       "latest10Q": "0001047127-26-000052",
       "earningsAccession": "0001047127-26-000049",
       "earningsFiled": "2026-10-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 65.7,
       "consensusEps": {
         "Next quarter": 0.7202,
@@ -2942,7 +2942,7 @@
       "latest10Q": "0001583708-26-000055",
       "earningsAccession": "0001583708-26-000052",
       "earningsFiled": "2026-08-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 25.28333,
       "consensusEps": {
         "Next quarter": 0.09135,
@@ -2961,7 +2961,7 @@
       "latest10Q": "0001943896-26-000060",
       "earningsAccession": "0001943896-26-000055",
       "earningsFiled": "2026-08-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 125.57143,
       "consensusEps": {
         "Next quarter": 0.08227,
@@ -2980,7 +2980,7 @@
       "latest10Q": "0001660280-26-000054",
       "earningsAccession": "0001660280-26-000050",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 48.35,
       "consensusEps": {
         "Next quarter": 0.57398,
@@ -2999,7 +2999,7 @@
       "latest10Q": "0001628280-26-059943",
       "earningsAccession": "0001628280-26-059820",
       "earningsFiled": "2026-09-01",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 56.13043,
       "consensusEps": {
         "Next quarter": 0.20013,
@@ -3018,7 +3018,7 @@
       "latest10Q": "0001628280-26-060909",
       "earningsAccession": "0001628280-26-060438",
       "earningsFiled": "2026-09-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 51.775,
       "consensusEps": {
         "Next quarter": 0.18847,
@@ -3037,7 +3037,7 @@
       "latest10Q": "0001013857-26-000058",
       "earningsAccession": "0001013857-26-000057",
       "earningsFiled": "2026-10-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 41,
       "consensusEps": {
         "Next quarter": 0.9117,
@@ -3056,7 +3056,7 @@
       "latest10Q": "0001707753-26-000054",
       "earningsAccession": "0001707753-26-000035",
       "earningsFiled": "2026-08-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 103.18519,
       "consensusEps": {
         "Next quarter": 0.91105,
@@ -3075,7 +3075,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 100.29087,
       "consensusEps": {
         "Next quarter": 0.86,
@@ -3094,7 +3094,7 @@
       "latest10Q": "0001193125-26-449829",
       "earningsAccession": "0001193125-26-449779",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 54.275,
       "consensusEps": {
         "Next quarter": -0.81535,
@@ -3113,7 +3113,7 @@
       "latest10Q": "0001104659-26-091993",
       "earningsAccession": "0001104659-26-091979",
       "earningsFiled": "2026-08-06",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 18.99077,
       "consensusEps": {
         "Next quarter": -0.09,
@@ -3132,7 +3132,7 @@
       "latest10Q": "0001907982-26-000129",
       "earningsAccession": "0001907982-26-000127",
       "earningsFiled": "2026-08-06",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 23.72,
       "consensusEps": {
         "Next quarter": -0.09,
@@ -3151,7 +3151,7 @@
       "latest10Q": "0001818874-26-000070",
       "earningsAccession": "0001818874-26-000065",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 20.55909,
       "consensusEps": {
         "Next quarter": 0.19673,
@@ -3170,7 +3170,7 @@
       "latest10Q": "0001628280-26-071153",
       "earningsAccession": "0001628280-26-071005",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 95.89818,
       "consensusEps": {
         "Next quarter": 1.00845,
@@ -3189,7 +3189,7 @@
       "latest10Q": "0001647639-26-000084",
       "earningsAccession": "0001647639-26-000083",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 30.93333,
       "consensusEps": {
         "Next quarter": 0.37667,
@@ -3208,7 +3208,7 @@
       "latest10Q": "0001650164-26-000216",
       "earningsAccession": "0001650164-26-000214",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 38.86207,
       "consensusEps": {
         "Next quarter": 0.35501,
@@ -3227,7 +3227,7 @@
       "latest10Q": "0001794669-26-000051",
       "earningsAccession": "0001794669-26-000049",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 49.18182,
       "consensusEps": {
         "Next quarter": 1.32678,
@@ -3246,7 +3246,7 @@
       "latest10Q": "0001783879-26-000167",
       "earningsAccession": "0001783879-26-000164",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 123.55065,
       "consensusEps": {
         "Next quarter": 0.57921,
@@ -3265,7 +3265,7 @@
       "latest10Q": "0001876042-26-000311",
       "earningsAccession": "0001876042-26-000309",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 99.9928,
       "consensusEps": {
         "Next quarter": 0.09783,
@@ -3284,7 +3284,7 @@
       "latest10Q": "0001633917-26-000088",
       "earningsAccession": "0001633917-26-000086",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 57.45147,
       "consensusEps": {
         "Next quarter": 1.43416,
@@ -3303,7 +3303,7 @@
       "latest10Q": "0001145197-26-000192",
       "earningsAccession": "0001145197-26-000190",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 174.56522,
       "consensusEps": {
         "Next quarter": 1.75308,
@@ -3322,7 +3322,7 @@
       "latest10Q": "0001193125-26-449827",
       "earningsAccession": "0001193125-26-449729",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 105.45455,
       "consensusEps": {
         "Next quarter": 0.4507,
@@ -3341,7 +3341,7 @@
       "latest10Q": "0001609550-26-000053",
       "earningsAccession": "0001609550-26-000051",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 69.375,
       "consensusEps": {
         "Next quarter": 0.91623,
@@ -3360,7 +3360,7 @@
       "latest10Q": "0001321732-26-000043",
       "earningsAccession": "0001321732-26-000042",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 362.53845,
       "consensusEps": {
         "Next quarter": 1.43625,
@@ -3379,7 +3379,7 @@
       "latest10Q": "0001628280-26-071165",
       "earningsAccession": "0001628280-26-071042",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 93.42857,
       "consensusEps": {
         "Next quarter": 1.28856,
@@ -3398,7 +3398,7 @@
       "latest10Q": "0001193125-26-442624",
       "earningsAccession": "0001193125-26-442619",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 89.55556,
       "consensusEps": {
         "Next quarter": 0.03095,
@@ -3417,7 +3417,7 @@
       "latest10Q": "0001773751-26-000163",
       "earningsAccession": "0001773751-26-000161",
       "earningsFiled": "2026-08-10",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 26.15385,
       "consensusEps": {
         "Next quarter": 0,
@@ -3436,7 +3436,7 @@
       "latest10Q": "0001193125-26-436432",
       "earningsAccession": "0001193125-26-436145",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 95.88889,
       "consensusEps": {
         "Next quarter": -1.35291,
@@ -3455,7 +3455,7 @@
       "latest10Q": "0001628280-26-069485",
       "earningsAccession": "0001628280-26-069106",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 139.76471,
       "consensusEps": {
         "Next quarter": -3.20057,
@@ -3474,7 +3474,7 @@
       "latest10Q": "0001104506-26-000047",
       "earningsAccession": "0001140361-26-041097",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 178.11111,
       "consensusEps": {
         "Next quarter": -0.32814,
@@ -3493,14 +3493,14 @@
       "latest10Q": "0001628280-26-069145",
       "earningsAccession": "0001628280-26-069093",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
-      "consensusTargetMean": 688.7778,
+      "consensusAsOf": "2026-11-29",
+      "consensusTargetMean": 689.8823,
       "consensusEps": {
-        "Next quarter": 1.57333,
-        "Following quarter": 0.79,
+        "Next quarter": 1.035,
+        "Following quarter": -0.39,
         "Current fiscal year": -2.18,
-        "Next fiscal year": 10.38,
-        "currentQuarter": 1.57333
+        "Next fiscal year": 7.99,
+        "currentQuarter": 1.035
       },
       "segmentsAsOf": "2025-12-31",
       "segmentsHash": "818302a29b617a3e"
@@ -3512,7 +3512,7 @@
       "latest10Q": "0001711279-26-000071",
       "earningsAccession": "0001711279-26-000072",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 389.33334,
       "consensusEps": {
         "Next quarter": 2.22077,
@@ -3531,7 +3531,7 @@
       "latest10Q": "0001743881-26-000034",
       "earningsAccession": "0001743881-26-000033",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 109.25,
       "consensusEps": {
         "Next quarter": -0.504,
@@ -3550,7 +3550,7 @@
       "latest10Q": "0001819994-26-000062",
       "earningsAccession": "0001819994-26-000061",
       "earningsFiled": "2026-08-10",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 90.31818,
       "consensusEps": {
         "Next quarter": -0.04,
@@ -3569,7 +3569,7 @@
       "latest10Q": "0001193125-26-342550",
       "earningsAccession": "0001193125-26-342540",
       "earningsFiled": "2026-08-10",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 58.18333,
       "consensusEps": {
         "Next quarter": -0.36,
@@ -3588,7 +3588,7 @@
       "latest10Q": "0001628280-26-056821",
       "earningsAccession": "0001628280-26-056476",
       "earningsFiled": "2026-08-13",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 24.27273,
       "consensusEps": {
         "Next quarter": -0.06333,
@@ -3607,7 +3607,7 @@
       "latest10Q": "0001069258-26-000088",
       "earningsAccession": "0001069258-26-000085",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 73.69231,
       "consensusEps": {
         "Next quarter": 0.22618,
@@ -3626,7 +3626,7 @@
       "latest10Q": "0001104659-26-106423",
       "earningsAccession": "0001104659-26-106304",
       "earningsFiled": "2026-09-09",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 210.85709,
       "consensusEps": {
         "Next quarter": 0.42107,
@@ -3645,7 +3645,7 @@
       "latest10Q": "0001193125-26-382016",
       "earningsAccession": "0001193125-26-381874",
       "earningsFiled": "2026-09-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 29.22917,
       "consensusEps": {
         "Next quarter": -0.025,
@@ -3664,7 +3664,7 @@
       "latest10Q": "0001819848-26-000533",
       "earningsAccession": "0001819848-26-000531",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 8.84222,
       "consensusEps": {
         "Next quarter": -0.26204,
@@ -3683,7 +3683,7 @@
       "latest10Q": "0001824502-26-000059",
       "earningsAccession": "0001824502-26-000056",
       "earningsFiled": "2026-08-10",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 9.98333,
       "consensusEps": {
         "Next quarter": -0.33,
@@ -3702,7 +3702,7 @@
       "latest10Q": "0001837240-26-000043",
       "earningsAccession": "0001837240-26-000042",
       "earningsFiled": "2026-08-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 56.59125,
       "consensusEps": {
         "Next quarter": 0.17025,
@@ -3721,7 +3721,7 @@
       "latest10Q": "0001819810-26-000142",
       "earningsAccession": "0001819810-26-000139",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 11.6,
       "consensusEps": {
         "Next quarter": -0.07,
@@ -3740,7 +3740,7 @@
       "latest10Q": "0001628280-26-071319",
       "earningsAccession": "0001104659-25-027276",
       "earningsFiled": "2025-03-24",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 55.42857,
       "consensusEps": {
         "Next quarter": -0.27059,
@@ -3759,7 +3759,7 @@
       "latest10Q": "0001822966-26-000091",
       "earningsAccession": "0001822966-26-000089",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 8.59375,
       "consensusEps": {
         "Next quarter": -0.17143,
@@ -3778,7 +3778,7 @@
       "latest10Q": "0001437749-26-019889",
       "earningsAccession": "0001437749-26-031416",
       "earningsFiled": "2026-09-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 15.66364,
       "consensusEps": {
         "Next quarter": 0,
@@ -3797,7 +3797,7 @@
       "latest10Q": "0001628280-26-070557",
       "earningsAccession": "0001628280-26-070229",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 177.9,
       "consensusEps": {
         "Next quarter": 1.43451,
@@ -3816,7 +3816,7 @@
       "latest10Q": "0001868941-26-000029",
       "earningsAccession": "0001868941-26-000028",
       "earningsFiled": "2026-08-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 6.4625,
       "consensusEps": {
         "Next quarter": -0.26,
@@ -3835,7 +3835,7 @@
       "latest10Q": "0001801368-26-000057",
       "earningsAccession": "0001801368-26-000056",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 64.5,
       "consensusEps": {
         "Next quarter": -0.05888,
@@ -3854,7 +3854,7 @@
       "latest10Q": "0001970622-26-000057",
       "earningsAccession": "0001970622-26-000056",
       "earningsFiled": "2026-08-10",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 26.75,
       "consensusEps": {
         "Next quarter": -0.57,
@@ -3873,7 +3873,7 @@
       "latest10Q": "0001628280-26-068145",
       "earningsAccession": "0001018963-26-000004",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 251.7,
       "consensusEps": {
         "Next quarter": 1.55751,
@@ -3892,7 +3892,7 @@
       "latest10Q": "0000215466-26-000053",
       "earningsAccession": "0000215466-26-000054",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 21.31818,
       "consensusEps": {
         "Next quarter": 0.28289,
@@ -3911,7 +3911,7 @@
       "latest10Q": "0001654954-26-007547",
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 40,
       "consensusEps": {
         "Next quarter": 0.31,
@@ -3930,7 +3930,7 @@
       "latest10Q": "0001811074-26-000077",
       "earningsAccession": "0001811074-26-000075",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 319,
       "consensusEps": {
         "Next quarter": 2.64058,
@@ -3949,7 +3949,7 @@
       "latest10Q": "0001628280-26-070344",
       "earningsAccession": "0001628280-26-070159",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 75.41667,
       "consensusEps": {
         "Next quarter": 0.01775,
@@ -3968,7 +3968,7 @@
       "latest10Q": "0001866581-26-000180",
       "earningsAccession": "0001866581-26-000178",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 54.5,
       "consensusEps": {
         "Next quarter": 0.18291,
@@ -3987,7 +3987,7 @@
       "latest10Q": "0001600033-26-000050",
       "earningsAccession": "0001600033-26-000048",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 131,
       "consensusEps": {
         "Next quarter": 0.77179,
@@ -4006,8 +4006,8 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
-      "consensusTargetMean": 44.158344,
+      "consensusAsOf": "2026-11-29",
+      "consensusTargetMean": 44.174206,
       "consensusEps": {
         "Next quarter": 0.29,
         "Following quarter": 0.42,
@@ -4025,7 +4025,7 @@
       "latest10Q": "0001341766-26-000062",
       "earningsAccession": "0001341766-26-000059",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 41.59091,
       "consensusEps": {
         "Next quarter": 0.26665,
@@ -4044,7 +4044,7 @@
       "latest10Q": "0001628280-26-069692",
       "earningsAccession": "0001628280-26-069474",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 155.03833,
       "consensusEps": {
         "Next quarter": 1.703,
@@ -4063,7 +4063,7 @@
       "latest10Q": "0001713445-26-000116",
       "earningsAccession": "0001713445-26-000114",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 147.08276,
       "consensusEps": {
         "Next quarter": 1.82982,
@@ -4082,7 +4082,7 @@
       "latest10Q": "0001628280-26-067883",
       "earningsAccession": "0001628280-26-067723",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 184.92,
       "consensusEps": {
         "Next quarter": 0.70091,
@@ -4101,7 +4101,7 @@
       "latest10Q": "0000824142-26-000055",
       "earningsAccession": "0000824142-26-000052",
       "earningsFiled": "2026-08-10",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 117.5,
       "consensusEps": {
         "Next quarter": 0.75,
@@ -4120,7 +4120,7 @@
       "latest10Q": "0000089439-26-000041",
       "earningsAccession": "0000089439-26-000038",
       "earningsFiled": "2026-10-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 78,
       "consensusEps": {
         "Next quarter": 0.94,
@@ -4139,7 +4139,7 @@
       "latest10Q": "0001628280-26-054661",
       "earningsAccession": "0001628280-26-070670",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 103.71429,
       "consensusEps": {
         "Next quarter": 0.32,
@@ -4158,7 +4158,7 @@
       "latest10Q": "0001104659-26-123118",
       "earningsAccession": "0001104659-26-122745",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 393,
       "consensusEps": {
         "Next quarter": 3.12038,
@@ -4177,7 +4177,7 @@
       "latest10Q": "0000067215-26-000043",
       "earningsAccession": "0000067215-26-000039",
       "earningsFiled": "2026-08-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 325.27274,
       "consensusEps": {
         "Next quarter": 2.67173,
@@ -4196,7 +4196,7 @@
       "latest10Q": "0001486957-26-000051",
       "earningsAccession": "0001486957-26-000053",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 199.19438,
       "consensusEps": {
         "Next quarter": 1.31002,
@@ -4215,7 +4215,7 @@
       "latest10Q": "0001628280-26-069576",
       "earningsAccession": "0001628280-26-069132",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 69.8,
       "consensusEps": {
         "Next quarter": 0.36,
@@ -4234,7 +4234,7 @@
       "latest10Q": "0001669162-26-000050",
       "earningsAccession": "0001669162-26-000049",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 354.55557,
       "consensusEps": {
         "Next quarter": 5.73704,
@@ -4253,7 +4253,7 @@
       "latest10Q": "0001849253-26-000047",
       "earningsAccession": "0001849253-26-000045",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 49.96875,
       "consensusEps": {
         "Next quarter": 0.46186,
@@ -4272,7 +4272,7 @@
       "latest10Q": "0001193125-26-450504",
       "earningsAccession": "0001193125-26-447298",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 172,
       "consensusEps": {
         "Next quarter": 2.73186,
@@ -4291,7 +4291,7 @@
       "latest10Q": "0001628280-26-070100",
       "earningsAccession": "0001628280-26-067716",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 351.5,
       "consensusEps": {
         "Next quarter": 5.18068,
@@ -4310,7 +4310,7 @@
       "latest10Q": "0001628280-26-071196",
       "earningsAccession": "0001628280-26-070994",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 63.90385,
       "consensusEps": {
         "Next quarter": 0.97855,
@@ -4329,7 +4329,7 @@
       "latest10Q": "0001193125-26-368289",
       "earningsAccession": "0001193125-26-365121",
       "earningsFiled": "2026-08-25",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 48,
       "consensusEps": {
         "Next quarter": 0.39064,
@@ -4348,7 +4348,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 153.41933,
       "consensusEps": {
         "Next quarter": 2.76837,
@@ -4367,7 +4367,7 @@
       "latest10Q": "0001352010-26-000052",
       "earningsAccession": "0001352010-26-000048",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 174.11765,
       "consensusEps": {
         "Next quarter": 3.54189,
@@ -4386,7 +4386,7 @@
       "latest10Q": "0001743725-26-000031",
       "earningsAccession": "0001743725-26-000029",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 13.33333,
       "consensusEps": {
         "Next quarter": 0.16319,
@@ -4405,7 +4405,7 @@
       "latest10Q": "0001835830-26-000046",
       "earningsAccession": "0001835830-26-000045",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 27.16667,
       "consensusEps": {
         "Next quarter": 0.26231,
@@ -4424,7 +4424,7 @@
       "latest10Q": "0001193125-26-380428",
       "earningsAccession": "0001193125-26-380188",
       "earningsFiled": "2026-09-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 24.47368,
       "consensusEps": {
         "Next quarter": -0.03432,
@@ -4443,7 +4443,7 @@
       "latest10Q": "0001713683-26-000096",
       "earningsAccession": "0001193125-26-470942",
       "earningsFiled": "2026-11-23",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 256.4585,
       "consensusEps": {
         "Next quarter": 1.19753,
@@ -4462,7 +4462,7 @@
       "latest10Q": "0001433195-26-000064",
       "earningsAccession": "0001433195-26-000062",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 245.91125,
       "consensusEps": {
         "Next quarter": 1.7161,
@@ -4481,7 +4481,7 @@
       "latest10Q": "0001651562-26-000072",
       "earningsAccession": "0001651562-26-000068",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 5.5625,
       "consensusEps": {
         "Next quarter": 0.15245,
@@ -4500,7 +4500,7 @@
       "latest10Q": "0001467623-26-000061",
       "earningsAccession": "0001467623-26-000058",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 35,
       "consensusEps": {
         "Next quarter": 0.77067,
@@ -4519,7 +4519,7 @@
       "latest10Q": "0001628280-26-069141",
       "earningsAccession": "0001628280-26-069125",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 159.93333,
       "consensusEps": {
         "Next quarter": 0.31849,
@@ -4538,7 +4538,7 @@
       "latest10Q": "0001261333-26-000099",
       "earningsAccession": "0001261333-26-000088",
       "earningsFiled": "2026-09-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 73.93333,
       "consensusEps": {
         "Next quarter": 1.17892,
@@ -4557,7 +4557,7 @@
       "latest10Q": "0001773383-26-000070",
       "earningsAccession": "0001773383-26-000069",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 61.37143,
       "consensusEps": {
         "Next quarter": 0.44288,
@@ -4576,7 +4576,7 @@
       "latest10Q": "0001288847-26-000145",
       "earningsAccession": "0001288847-26-000143",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 35.5,
       "consensusEps": {
         "Next quarter": 0.89945,
@@ -4595,7 +4595,7 @@
       "latest10Q": "0001628280-26-069661",
       "earningsAccession": "0001628280-26-069439",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 23.39286,
       "consensusEps": {
         "Next quarter": 0.21287,
@@ -4614,7 +4614,7 @@
       "latest10Q": "0001544522-26-000172",
       "earningsAccession": "0001544522-26-000170",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 16.69231,
       "consensusEps": {
         "Next quarter": 0.20995,
@@ -4633,7 +4633,7 @@
       "latest10Q": "0001609711-26-000120",
       "earningsAccession": "0001609711-26-000117",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 118.9375,
       "consensusEps": {
         "Next quarter": 2.08432,
@@ -4652,7 +4652,7 @@
       "latest10Q": "0001528396-26-000027",
       "earningsAccession": "0001528396-26-000026",
       "earningsFiled": "2026-06-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 211.06667,
       "consensusEps": {
         "Next quarter": 0.722,
@@ -4671,7 +4671,7 @@
       "latest10Q": "0001193125-26-447363",
       "earningsAccession": "0001193125-26-447249",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 225.52667,
       "consensusEps": {
         "Next quarter": 3.86473,
@@ -4690,7 +4690,7 @@
       "latest10Q": "0001193125-26-441094",
       "earningsAccession": "0001193125-26-320952",
       "earningsFiled": "2026-07-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 284.36365,
       "consensusEps": {
         "Next quarter": 1.39143,
@@ -4709,7 +4709,7 @@
       "latest10Q": "0001628280-26-059830",
       "earningsAccession": "0001628280-26-059794",
       "earningsFiled": "2026-09-01",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 449.13422,
       "consensusEps": {
         "Next quarter": 1.60904,
@@ -4728,7 +4728,7 @@
       "latest10Q": "0001660134-26-000069",
       "earningsAccession": "0001660134-26-000068",
       "earningsFiled": "2026-08-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 217.73357,
       "consensusEps": {
         "Next quarter": 0.93474,
@@ -4747,7 +4747,7 @@
       "latest10Q": "0000769397-26-000061",
       "earningsAccession": "0000769397-26-000069",
       "earningsFiled": "2026-11-24",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 307.68854,
       "consensusEps": {
         "Next quarter": 3.23649,
@@ -4766,7 +4766,7 @@
       "latest10Q": "0001048695-26-000067",
       "earningsAccession": "0001048695-26-000074",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 436.33334,
       "consensusEps": {
         "Next quarter": 4.32303,
@@ -4785,7 +4785,7 @@
       "latest10Q": "0000849399-26-000083",
       "earningsAccession": "0000849399-26-000081",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 32.275,
       "consensusEps": {
         "Next quarter": 0.74141,
@@ -4804,7 +4804,7 @@
       "latest10Q": "0001477333-26-000061",
       "earningsAccession": "0001477333-26-000060",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 343.25,
       "consensusEps": {
         "Next quarter": 0.43198,
@@ -4823,7 +4823,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 127.53846,
       "consensusEps": {
         "Next quarter": 3.04648,
@@ -4842,7 +4842,7 @@
       "latest10Q": "0000935036-26-000035",
       "earningsAccession": "0000935036-26-000033",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 69.75,
       "consensusEps": {
         "Next quarter": 1.78,
@@ -4861,7 +4861,7 @@
       "latest10Q": "0001104659-26-123333",
       "earningsAccession": "0001104659-26-123080",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 132,
       "consensusEps": {
         "Next quarter": 1.504,
@@ -4880,7 +4880,7 @@
       "latest10Q": "0001193125-26-439990",
       "earningsAccession": "0001193125-26-436963",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 47.64286,
       "consensusEps": {
         "Next quarter": 0.27221,
@@ -4899,7 +4899,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 268.1512,
       "consensusEps": {
         "Next quarter": 0.56353,
@@ -4918,7 +4918,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 2128.931,
       "consensusEps": {
         "Next quarter": 15.38838,
@@ -4937,7 +4937,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 54.9375,
       "consensusEps": {
         "Next quarter": 0.38506,
@@ -4956,7 +4956,7 @@
       "latest10Q": "0000772406-26-000054",
       "earningsAccession": "0000772406-26-000053",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 136.66667,
       "consensusEps": {
         "Next quarter": 2.1948,
@@ -4975,7 +4975,7 @@
       "latest10Q": "0001101302-26-000162",
       "earningsAccession": "0001101302-26-000159",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 188.35715,
       "consensusEps": {
         "Next quarter": 1.36747,
@@ -4994,7 +4994,7 @@
       "latest10Q": "0001193125-26-449631",
       "earningsAccession": "0001193125-26-447410",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 332.7143,
       "consensusEps": {
         "Next quarter": 5.06234,
@@ -5013,7 +5013,7 @@
       "latest10Q": "0001628280-26-069440",
       "earningsAccession": "0001628280-26-068202",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 1831.3572,
       "consensusEps": {
         "Next quarter": 9.41935,
@@ -5032,7 +5032,7 @@
       "latest10Q": "0001413447-26-000059",
       "earningsAccession": "0001413447-26-000057",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 302.2069,
       "consensusEps": {
         "Next quarter": 4.37013,
@@ -5051,7 +5051,7 @@
       "latest10Q": "0001097864-26-000021",
       "earningsAccession": "0001140361-26-041580",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 95.36,
       "consensusEps": {
         "Next quarter": 1.01404,
@@ -5070,7 +5070,7 @@
       "latest10Q": "0001193125-26-450082",
       "earningsAccession": "0001193125-26-458676",
       "earningsFiled": "2026-11-12",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 121.4,
       "consensusEps": {
         "Next quarter": 1.352,
@@ -5089,8 +5089,8 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
-      "consensusTargetMean": 157.8301,
+      "consensusAsOf": "2026-11-29",
+      "consensusTargetMean": 158.0486,
       "consensusEps": {
         "Next quarter": 15.18461,
         "Following quarter": 11.5624,
@@ -5108,8 +5108,8 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
-      "consensusTargetMean": 118.23768,
+      "consensusAsOf": "2026-11-29",
+      "consensusTargetMean": 118.40138,
       "consensusEps": {
         "Next quarter": 5.32649,
         "Following quarter": 6.32405,
@@ -5127,7 +5127,7 @@
       "latest10Q": "0001579091-26-000055",
       "earningsAccession": "0001193125-26-437014",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 62.28571,
       "consensusEps": {
         "Next quarter": 0.67278,
@@ -5146,7 +5146,7 @@
       "latest10Q": "0001628280-26-061018",
       "earningsAccession": "0001628280-26-061011",
       "earningsFiled": "2026-09-09",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 28.34783,
       "consensusEps": {
         "Next quarter": 0.3828,
@@ -5165,7 +5165,7 @@
       "latest10Q": "0001834584-26-000086",
       "earningsAccession": "0001834584-26-000084",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 22.53333,
       "consensusEps": {
         "Next quarter": -0.0435,
@@ -5184,7 +5184,7 @@
       "latest10Q": "0001792789-26-000070",
       "earningsAccession": "0001792789-26-000062",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 250.39105,
       "consensusEps": {
         "Next quarter": 0.83253,
@@ -5203,7 +5203,7 @@
       "latest10Q": "0001065088-26-000212",
       "earningsAccession": "0001065088-26-000209",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 127.11111,
       "consensusEps": {
         "Next quarter": 1.51273,
@@ -5222,7 +5222,7 @@
       "latest10Q": "0001370637-26-000092",
       "earningsAccession": "0001370637-26-000090",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 98.48148,
       "consensusEps": {
         "Next quarter": 1.51282,
@@ -5241,7 +5241,7 @@
       "latest10Q": "0001324424-26-000062",
       "earningsAccession": "0001324424-26-000059",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 332.0303,
       "consensusEps": {
         "Next quarter": 4.30336,
@@ -5260,12 +5260,12 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
-      "consensusTargetMean": 36.847084,
+      "consensusAsOf": "2026-11-29",
+      "consensusTargetMean": 36.898098,
       "consensusEps": {
         "Next quarter": 3.0205,
         "Following quarter": 6.97652,
-        "Current fiscal year": 20.5894,
+        "Current fiscal year": 20.54677,
         "Next fiscal year": 28.27646,
         "currentQuarter": 3.0205
       },
@@ -5279,13 +5279,13 @@
       "latest10Q": "0001335258-26-000053",
       "earningsAccession": "0001335258-26-000052",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 203.95833,
       "consensusEps": {
         "Next quarter": -1.40474,
         "Following quarter": -0.09,
-        "Current fiscal year": -0.43374,
-        "Next fiscal year": 1.86836,
+        "Current fiscal year": -0.43561,
+        "Next fiscal year": 1.89211,
         "currentQuarter": -1.40474
       },
       "segmentsAsOf": "2025-12-31",
@@ -5298,7 +5298,7 @@
       "latest10Q": "0001099590-26-000029",
       "earningsAccession": "0001099590-26-000027",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 2152.7593,
       "consensusEps": {
         "Next quarter": 10.13711,
@@ -5317,7 +5317,7 @@
       "latest10Q": "0000891103-26-000163",
       "earningsAccession": "0000891103-26-000161",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 45,
       "consensusEps": {
         "Next quarter": 0.96873,
@@ -5336,8 +5336,8 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
-      "consensusTargetMean": 153.5656,
+      "consensusAsOf": "2026-11-29",
+      "consensusTargetMean": 153.77821,
       "consensusEps": {
         "Next quarter": 13.90469,
         "Following quarter": 16.56526,
@@ -5355,7 +5355,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 17.27826,
       "consensusEps": {
         "Next quarter": 0.23903,
@@ -5374,7 +5374,7 @@
       "latest10Q": "0001628280-26-068882",
       "earningsAccession": "0001628280-26-068875",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 50.8,
       "consensusEps": {
         "Next quarter": 0.76704,
@@ -5393,7 +5393,7 @@
       "latest10Q": "0001086222-26-000100",
       "earningsAccession": "0001086222-26-000097",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 128.60045,
       "consensusEps": {
         "Next quarter": 1.6163,
@@ -5412,7 +5412,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 10.2381,
       "consensusEps": {
         "Next quarter": 0.28,
@@ -5431,7 +5431,7 @@
       "latest10Q": "0001418819-26-000052",
       "earningsAccession": "0001418819-26-000053",
       "earningsFiled": "2026-10-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 48,
       "consensusEps": {
         "Next quarter": 0.22,
@@ -5450,7 +5450,7 @@
       "latest10Q": "0000008670-26-000044",
       "earningsAccession": "0000008670-26-000033",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 304.9412,
       "consensusEps": {
         "Next quarter": 2.91679,
@@ -5469,7 +5469,7 @@
       "latest10Q": "0001628280-26-069260",
       "earningsAccession": "0001383312-26-000030",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 208.44444,
       "consensusEps": {
         "Next quarter": 1.55538,
@@ -5488,7 +5488,7 @@
       "latest10Q": "0001628280-26-046549",
       "earningsAccession": "0001628280-26-063888",
       "earningsFiled": "2026-09-30",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 306.1875,
       "consensusEps": {
         "Next quarter": 5.00489,
@@ -5507,7 +5507,7 @@
       "latest10Q": "0000798354-26-000042",
       "earningsAccession": "0000798354-26-000039",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 66.00286,
       "consensusEps": {
         "Next quarter": 1.90174,
@@ -5526,7 +5526,7 @@
       "latest10Q": "0001136893-26-000063",
       "earningsAccession": "0001136893-26-000061",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 34.69565,
       "consensusEps": {
         "Next quarter": 1.41286,
@@ -5545,7 +5545,7 @@
       "latest10Q": "0001123360-26-000093",
       "earningsAccession": "0001123360-26-000091",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 109.30303,
       "consensusEps": {
         "Next quarter": 3.67107,
@@ -5564,7 +5564,7 @@
       "latest10Q": "0000779152-26-000098",
       "earningsAccession": "0000779152-26-000095",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 200,
       "consensusEps": {
         "Next quarter": 1.74417,
@@ -5583,7 +5583,7 @@
       "latest10Q": "0001628280-26-066731",
       "earningsAccession": "0001628280-26-066594",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 553.6667,
       "consensusEps": {
         "Next quarter": 3.58026,
@@ -5602,7 +5602,7 @@
       "latest10Q": "0001408198-26-000056",
       "earningsAccession": "0001408198-26-000054",
       "earningsFiled": "2026-10-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 689.94116,
       "consensusEps": {
         "Next quarter": 5.09463,
@@ -5621,7 +5621,7 @@
       "latest10Q": "0001289419-26-000054",
       "earningsAccession": "0001289419-26-000056",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 254.33333,
       "consensusEps": {
         "Next quarter": 3.3627,
@@ -5640,7 +5640,7 @@
       "latest10Q": "0000875045-26-000096",
       "earningsAccession": "0000875045-26-000094",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 269.1978,
       "consensusEps": {
         "Next quarter": 2.75734,
@@ -5659,7 +5659,7 @@
       "latest10Q": "0001710340-26-000009",
       "earningsAccession": "0001710340-26-000006",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 80.75,
       "consensusEps": {
         "Next quarter": 0.68,
@@ -5678,7 +5678,7 @@
       "latest10Q": "0000882095-26-000039",
       "earningsAccession": "0000882095-26-000037",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 175.92308,
       "consensusEps": {
         "Next quarter": 1.09332,
@@ -5697,7 +5697,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 66.14545,
       "consensusEps": {
         "Next quarter": 0.19943,
@@ -5716,13 +5716,13 @@
       "latest10Q": "0001104659-26-119186",
       "earningsAccession": "0001730430-26-000037",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 111.57143,
       "consensusEps": {
         "Next quarter": 0.255,
-        "Following quarter": 0.39,
-        "Current fiscal year": 1.4725,
-        "Next fiscal year": 2.045,
+        "Following quarter": 0.39667,
+        "Current fiscal year": 1.47,
+        "Next fiscal year": 2.01,
         "currentQuarter": 0.255
       },
       "segmentsAsOf": "2025-12-31",
@@ -5735,7 +5735,7 @@
       "latest10Q": "0001193125-26-458399",
       "earningsAccession": "0001193125-26-458248",
       "earningsFiled": "2026-11-12",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 130.16667,
       "consensusEps": {
         "Next quarter": -0.97722,
@@ -5754,7 +5754,7 @@
       "latest10Q": "0001193125-26-436975",
       "earningsAccession": "0001193125-26-436965",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 188.04546,
       "consensusEps": {
         "Next quarter": -1.26712,
@@ -5773,7 +5773,7 @@
       "latest10Q": "0001178670-26-000076",
       "earningsAccession": "0001178670-26-000074",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 285,
       "consensusEps": {
         "Next quarter": 2.44123,
@@ -5792,7 +5792,7 @@
       "latest10Q": "0000318154-26-000155",
       "earningsAccession": "0000318154-26-000153",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 440.779,
       "consensusEps": {
         "Next quarter": 5.60526,
@@ -5811,7 +5811,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 1149.7391,
       "consensusEps": {
         "Next quarter": 7.32,
@@ -5830,7 +5830,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 313.9815,
       "consensusEps": {
         "Next quarter": 1.9,
@@ -5849,7 +5849,7 @@
       "latest10Q": "0000805928-26-000108",
       "earningsAccession": "0000805928-26-000106",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 60.09091,
       "consensusEps": {
         "Next quarter": 0.14567,
@@ -5868,7 +5868,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 208.99167,
       "consensusEps": {
         "Next quarter": 1.735,
@@ -5887,7 +5887,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 111.90078,
       "consensusEps": {
         "Next quarter": -1.7706,
@@ -5906,7 +5906,7 @@
       "latest10Q": "0000014272-26-000024",
       "earningsAccession": "0000014272-26-000022",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 65.29167,
       "consensusEps": {
         "Next quarter": 1.50032,
@@ -5925,7 +5925,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 59.12444,
       "consensusEps": {
         "Next quarter": 0.73676,
@@ -5944,7 +5944,7 @@
       "latest10Q": "0001159036-26-000145",
       "earningsAccession": "0001159036-26-000143",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 120.11111,
       "consensusEps": {
         "Next quarter": 2.63112,
@@ -5963,7 +5963,7 @@
       "latest10Q": "0000879169-26-000066",
       "earningsAccession": "0000879169-26-000063",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 132.625,
       "consensusEps": {
         "Next quarter": 1.95878,
@@ -5982,7 +5982,7 @@
       "latest10Q": "0001232524-26-000057",
       "earningsAccession": "0001232524-26-000056",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 297.5,
       "consensusEps": {
         "Next quarter": 6.64487,
@@ -6001,7 +6001,7 @@
       "latest10Q": "0001682852-26-000197",
       "earningsAccession": "0001682852-26-000194",
       "earningsFiled": "2026-11-06",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 163.73685,
       "consensusEps": {
         "Next quarter": -2.13479,
@@ -6020,7 +6020,7 @@
       "latest10Q": "0000914475-26-000054",
       "earningsAccession": "0000914475-26-000053",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 209.19286,
       "consensusEps": {
         "Next quarter": 2.77496,
@@ -6039,7 +6039,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 157.1,
       "consensusEps": {
         "Next quarter": 2.25135,
@@ -6058,7 +6058,7 @@
       "latest10Q": "0000939767-26-000116",
       "earningsAccession": "0000939767-26-000114",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 61.35714,
       "consensusEps": {
         "Next quarter": 1.02625,
@@ -6077,7 +6077,7 @@
       "latest10Q": "0000920148-26-000222",
       "earningsAccession": "0000920148-26-000213",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 391,
       "consensusEps": {
         "Next quarter": 4.5104,
@@ -6096,7 +6096,7 @@
       "latest10Q": "0001193125-26-447412",
       "earningsAccession": "0001437749-26-034941",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 39.07143,
       "consensusEps": {
         "Next quarter": 0.39196,
@@ -6115,7 +6115,7 @@
       "latest10Q": "0001739940-26-000071",
       "earningsAccession": "0001140361-26-042030",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 344.4016,
       "consensusEps": {
         "Next quarter": 7.14048,
@@ -6134,7 +6134,7 @@
       "latest10Q": "0001071739-26-000192",
       "earningsAccession": "0001071739-26-000194",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 76.11111,
       "consensusEps": {
         "Next quarter": -1.14755,
@@ -6153,7 +6153,7 @@
       "latest10Q": "0001022079-26-000108",
       "earningsAccession": "0001022079-26-000097",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 257.53333,
       "consensusEps": {
         "Next quarter": 2.68293,
@@ -6172,7 +6172,7 @@
       "latest10Q": "0000313616-26-000199",
       "earningsAccession": "0000313616-26-000201",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 259.85715,
       "consensusEps": {
         "Next quarter": 2.47646,
@@ -6191,7 +6191,7 @@
       "latest10Q": "0001516513-26-000050",
       "earningsAccession": "0001516513-26-000049",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 31.77778,
       "consensusEps": {
         "Next quarter": 0.44476,
@@ -6210,7 +6210,7 @@
       "latest10Q": "0000927066-26-000134",
       "earningsAccession": "0000927066-26-000132",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 222.2857,
       "consensusEps": {
         "Next quarter": 4.1334,
@@ -6229,7 +6229,7 @@
       "latest10Q": "0001093557-26-000195",
       "earningsAccession": "0001093557-26-000193",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 98.57692,
       "consensusEps": {
         "Next quarter": 0.717,
@@ -6248,7 +6248,7 @@
       "latest10Q": "0000785161-26-000239",
       "earningsAccession": "0000785161-26-000236",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 156.08333,
       "consensusEps": {
         "Next quarter": 1.61434,
@@ -6267,7 +6267,7 @@
       "latest10Q": "0001156039-26-000071",
       "earningsAccession": "0001156039-26-000068",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 482.38095,
       "consensusEps": {
         "Next quarter": 2.06694,
@@ -6286,7 +6286,7 @@
       "latest10Q": "0001099800-26-000054",
       "earningsAccession": "0001099800-26-000053",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 114.01519,
       "consensusEps": {
         "Next quarter": 0.66026,
@@ -6305,7 +6305,7 @@
       "latest10Q": "0001193125-26-437871",
       "earningsAccession": "0001193125-26-432665",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 485.68182,
       "consensusEps": {
         "Next quarter": 8.20787,
@@ -6324,7 +6324,7 @@
       "latest10Q": "0001110803-26-000207",
       "earningsAccession": "0001110803-26-000202",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 257.45,
       "consensusEps": {
         "Next quarter": 1.52928,
@@ -6343,7 +6343,7 @@
       "latest10Q": "0001179929-26-000045",
       "earningsAccession": "0001179929-26-000042",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 219.5294,
       "consensusEps": {
         "Next quarter": 0.50944,
@@ -6362,7 +6362,7 @@
       "latest10Q": "0001568651-26-000086",
       "earningsAccession": "0001568651-26-000082",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 37,
       "consensusEps": {
         "Next quarter": -1.05192,
@@ -6381,7 +6381,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 49.77455,
       "consensusEps": {
         "Next quarter": 0.6559,
@@ -6400,7 +6400,7 @@
       "latest10Q": "0001193125-26-436400",
       "earningsAccession": "0001193125-26-436147",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 248.07692,
       "consensusEps": {
         "Next quarter": 0.4698,
@@ -6419,7 +6419,7 @@
       "latest10Q": "0001628280-26-068278",
       "earningsAccession": "0000010456-26-000004",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 27.25,
       "consensusEps": {
         "Next quarter": 0.59679,
@@ -6438,7 +6438,7 @@
       "latest10Q": "0000010795-26-000035",
       "earningsAccession": "0001628280-26-070511",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 226.14285,
       "consensusEps": {
         "Next quarter": 2.35004,
@@ -6457,7 +6457,7 @@
       "latest10Q": "0000109563-26-000054",
       "earningsAccession": "0000109563-26-000051",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 380,
       "consensusEps": {
         "Next quarter": 2.78875,
@@ -6476,7 +6476,7 @@
       "latest10Q": "0001037868-26-000196",
       "earningsAccession": "0001037868-26-000194",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 288.83334,
       "consensusEps": {
         "Next quarter": 2.30376,
@@ -6495,7 +6495,7 @@
       "latest10Q": "0001193125-26-437728",
       "earningsAccession": "0001193125-26-436795",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 67.5,
       "consensusEps": {
         "Next quarter": 0.60321,
@@ -6514,7 +6514,7 @@
       "latest10Q": "0001783180-26-000037",
       "earningsAccession": "0001783180-26-000035",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 68.70087,
       "consensusEps": {
         "Next quarter": 0.56357,
@@ -6533,7 +6533,7 @@
       "latest10Q": "0001193125-26-245578",
       "earningsAccession": "0001193125-26-387902",
       "earningsFiled": "2026-09-10",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 38.72727,
       "consensusEps": {
         "Next quarter": 0.39245,
@@ -6552,7 +6552,7 @@
       "latest10Q": "0001628280-26-068180",
       "earningsAccession": "0001628280-26-067607",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 241.4,
       "consensusEps": {
         "Next quarter": 1.85218,
@@ -6571,7 +6571,7 @@
       "latest10Q": "0000723254-26-000047",
       "earningsAccession": "0000723254-26-000044",
       "earningsFiled": "2026-09-23",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 218.4375,
       "consensusEps": {
         "Next quarter": 1.36287,
@@ -6590,7 +6590,7 @@
       "latest10Q": "0000029644-26-000052",
       "earningsAccession": "0000029644-26-000071",
       "earningsFiled": "2026-08-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 100.4,
       "consensusEps": {
         "Next quarter": 0.96667,
@@ -6609,7 +6609,7 @@
       "latest10Q": "0000029905-26-000033",
       "earningsAccession": "0000029905-26-000032",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 238,
       "consensusEps": {
         "Next quarter": 2.79786,
@@ -6628,7 +6628,7 @@
       "latest10Q": "0000032604-26-000043",
       "earningsAccession": "0000032604-26-000049",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 183.1068,
       "consensusEps": {
         "Next quarter": 1.62119,
@@ -6647,7 +6647,7 @@
       "latest10Q": "0000815556-26-000049",
       "earningsAccession": "0000815556-26-000046",
       "earningsFiled": "2026-10-14",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 50.76154,
       "consensusEps": {
         "Next quarter": 0.30368,
@@ -6666,7 +6666,7 @@
       "latest10Q": "0000866374-26-000042",
       "earningsAccession": "0000866374-26-000039",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 144.81818,
       "consensusEps": {
         "Next quarter": 1.24856,
@@ -6685,7 +6685,7 @@
       "latest10Q": "0000030625-26-000026",
       "earningsAccession": "0001193125-26-436189",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 91.2,
       "consensusEps": {
         "Next quarter": 1.28553,
@@ -6704,7 +6704,7 @@
       "latest10Q": "0001408710-26-000041",
       "earningsAccession": "0001408710-26-000034",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 531.1111,
       "consensusEps": {
         "Next quarter": 4.85567,
@@ -6723,7 +6723,7 @@
       "latest10Q": "0000042888-26-000145",
       "earningsAccession": "0000042888-26-000019",
       "earningsFiled": "2026-01-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 83.28571,
       "consensusEps": {
         "Next quarter": 0.81875,
@@ -6742,7 +6742,7 @@
       "latest10Q": "0000024741-26-000279",
       "earningsAccession": "0000024741-26-000273",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 171.88889,
       "consensusEps": {
         "Next quarter": 0.97293,
@@ -6761,7 +6761,7 @@
       "latest10Q": "0000277135-26-000090",
       "earningsAccession": "0000277135-26-000088",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 1452,
       "consensusEps": {
         "Next quarter": 11.49178,
@@ -6780,7 +6780,7 @@
       "latest10Q": "0001628280-26-067729",
       "earningsAccession": "0001628280-26-067421",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 533.61536,
       "consensusEps": {
         "Next quarter": 5.2272,
@@ -6799,7 +6799,7 @@
       "latest10Q": "0000832101-26-000029",
       "earningsAccession": "0000832101-26-000026",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 262.92856,
       "consensusEps": {
         "Next quarter": 2.29803,
@@ -6818,7 +6818,7 @@
       "latest10Q": "0001628280-26-068577",
       "earningsAccession": "0001628280-26-068260",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 95.84923,
       "consensusEps": {
         "Next quarter": 1.01275,
@@ -6837,7 +6837,7 @@
       "latest10Q": "0000049826-26-000060",
       "earningsAccession": "0000049826-26-000057",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 294.47787,
       "consensusEps": {
         "Next quarter": 2.99114,
@@ -6856,7 +6856,7 @@
       "latest10Q": "0001628280-26-052573",
       "earningsAccession": "0001628280-26-075492",
       "earningsFiled": "2026-11-23",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 172.53333,
       "consensusEps": {
         "Next quarter": 1.80535,
@@ -6875,7 +6875,7 @@
       "latest10Q": "0001628280-26-046138",
       "earningsAccession": "0001628280-26-063890",
       "earningsFiled": "2026-09-30",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 406.1111,
       "consensusEps": {
         "Next quarter": 4.05397,
@@ -6894,7 +6894,7 @@
       "latest10Q": "0000833444-26-000087",
       "earningsAccession": "0000833444-26-000101",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 174.90475,
       "consensusEps": {
         "Next quarter": 1.21276,
@@ -6913,7 +6913,7 @@
       "latest10Q": "0000066570-26-000033",
       "earningsAccession": "0000066570-26-000031",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 207.6,
       "consensusEps": {
         "Next quarter": 2.64859,
@@ -6932,7 +6932,7 @@
       "latest10Q": "0000072331-26-000054",
       "earningsAccession": "0000072331-26-000052",
       "earningsFiled": "2026-08-19",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 349.7143,
       "consensusEps": {
         "Next quarter": 3.455,
@@ -6951,7 +6951,7 @@
       "latest10Q": "0001781335-26-000127",
       "earningsAccession": "0001781335-26-000124",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 86.30769,
       "consensusEps": {
         "Next quarter": 1.07514,
@@ -6970,7 +6970,7 @@
       "latest10Q": "0000882835-26-000047",
       "earningsAccession": "0000882835-26-000042",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 469.17786,
       "consensusEps": {
         "Next quarter": 5.9721,
@@ -6989,7 +6989,7 @@
       "latest10Q": "0001967680-26-000048",
       "earningsAccession": "0001967680-26-000047",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 124.8125,
       "consensusEps": {
         "Next quarter": 1.14584,
@@ -7008,7 +7008,7 @@
       "latest10Q": "0001628280-26-070951",
       "earningsAccession": "0001628280-26-070580",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 616.25,
       "consensusEps": {
         "Next quarter": 4.40625,
@@ -7027,7 +7027,7 @@
       "latest10Q": "0000868857-26-000021",
       "earningsAccession": "0001104659-26-128300",
       "earningsFiled": "2026-11-16",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 96.70833,
       "consensusEps": {
         "Next quarter": 1.38687,
@@ -7046,7 +7046,7 @@
       "latest10Q": "0001193125-26-451881",
       "earningsAccession": "0001193125-26-448438",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 40.9375,
       "consensusEps": {
         "Next quarter": 0.38,
@@ -7065,8 +7065,8 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
-      "consensusTargetMean": 51.202374,
+      "consensusAsOf": "2026-11-29",
+      "consensusTargetMean": 51.227543,
       "consensusEps": {
         "Next quarter": 0.27542,
         "Following quarter": 0.19667,
@@ -7084,7 +7084,7 @@
       "latest10Q": "0001833756-26-000044",
       "earningsAccession": "0001833756-26-000042",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 52.16667,
       "consensusEps": {
         "Next quarter": 0.44796,
@@ -7103,7 +7103,7 @@
       "latest10Q": "0000040533-26-000038",
       "earningsAccession": "0000040533-26-000036",
       "earningsFiled": "2026-10-30",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 417.96274,
       "consensusEps": {
         "Next quarter": 4.55429,
@@ -7122,7 +7122,7 @@
       "latest10Q": "0000046619-26-000020",
       "earningsAccession": "0000046619-26-000018",
       "earningsFiled": "2026-08-25",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 390.7,
       "consensusEps": {
         "Next quarter": 1.64003,
@@ -7141,7 +7141,7 @@
       "latest10Q": "0001501585-26-000056",
       "earningsAccession": "0001501585-26-000054",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 357.66666,
       "consensusEps": {
         "Next quarter": 5.25157,
@@ -7160,7 +7160,7 @@
       "latest10Q": "0000202058-26-000087",
       "earningsAccession": "0000202058-26-000084",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 332.86365,
       "consensusEps": {
         "Next quarter": 3.17974,
@@ -7179,7 +7179,7 @@
       "latest10Q": "0001133421-26-000038",
       "earningsAccession": "0001133421-26-000037",
       "earningsFiled": "2026-10-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 638.24,
       "consensusEps": {
         "Next quarter": 7.94501,
@@ -7198,7 +7198,7 @@
       "latest10Q": "0000766421-26-000049",
       "earningsAccession": "0000766421-26-000046",
       "earningsFiled": "2026-10-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 52.125,
       "consensusEps": {
         "Next quarter": -2.14365,
@@ -7217,7 +7217,7 @@
       "latest10Q": "0001828108-26-000094",
       "earningsAccession": "0001828108-26-000092",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 11.54917,
       "consensusEps": {
         "Next quarter": -0.125,
@@ -7236,7 +7236,7 @@
       "latest10Q": "0000027904-26-000038",
       "earningsAccession": "0000027904-26-000035",
       "earningsFiled": "2026-10-09",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 101.65,
       "consensusEps": {
         "Next quarter": 1.43406,
@@ -7255,7 +7255,7 @@
       "latest10Q": "0000092380-26-000107",
       "earningsAccession": "0000092380-26-000104",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 50.22083,
       "consensusEps": {
         "Next quarter": 0.71638,
@@ -7274,7 +7274,7 @@
       "latest10Q": "0001104659-26-120226",
       "earningsAccession": "0001104659-26-119830",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 9.23958,
       "consensusEps": {
         "Next quarter": 0.08406,
@@ -7293,7 +7293,7 @@
       "latest10Q": "0001395942-26-000037",
       "earningsAccession": "0001395942-26-000036",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 45.11111,
       "consensusEps": {
         "Next quarter": 0.30739,
@@ -7312,7 +7312,7 @@
       "latest10Q": "0001701605-26-000035",
       "earningsAccession": "0001701605-26-000033",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 69.29167,
       "consensusEps": {
         "Next quarter": 0.65715,
@@ -7331,7 +7331,7 @@
       "latest10Q": "0001193125-26-451216",
       "earningsAccession": "0001193125-26-449884",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 59.81481,
       "consensusEps": {
         "Next quarter": 1.53717,
@@ -7350,7 +7350,7 @@
       "latest10Q": "0000033213-26-000058",
       "earningsAccession": "0000033213-26-000054",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 66.5,
       "consensusEps": {
         "Next quarter": 0.61076,
@@ -7369,7 +7369,7 @@
       "latest10Q": "0001539838-26-000183",
       "earningsAccession": "0001539838-26-000180",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 237.3793,
       "consensusEps": {
         "Next quarter": 6.74601,
@@ -7388,7 +7388,7 @@
       "latest10Q": "0000045012-26-000074",
       "earningsAccession": "0000045012-26-000070",
       "earningsFiled": "2026-10-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 43.56,
       "consensusEps": {
         "Next quarter": 0.63667,
@@ -7407,7 +7407,7 @@
       "latest10Q": "0001506307-26-000132",
       "earningsAccession": "0001506307-26-000130",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 37.36364,
       "consensusEps": {
         "Next quarter": 0.38182,
@@ -7426,7 +7426,7 @@
       "latest10Q": "0000003570-26-000038",
       "earningsAccession": "0000003570-26-000040",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 340.8,
       "consensusEps": {
         "Next quarter": 8.49274,
@@ -7445,7 +7445,7 @@
       "latest10Q": "0001510295-26-000071",
       "earningsAccession": "0001510295-26-000069",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 447.17648,
       "consensusEps": {
         "Next quarter": 22.00944,
@@ -7464,7 +7464,7 @@
       "latest10Q": "0001039684-26-000039",
       "earningsAccession": "0001039684-26-000036",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 102.42857,
       "consensusEps": {
         "Next quarter": 1.48285,
@@ -7483,7 +7483,7 @@
       "latest10Q": "0001628280-26-072198",
       "earningsAccession": "0001628280-26-072193",
       "earningsFiled": "2026-11-09",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 70.62963,
       "consensusEps": {
         "Next quarter": 1.4806,
@@ -7502,7 +7502,7 @@
       "latest10Q": "0000004904-26-000072",
       "earningsAccession": "0000004904-26-000069",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 142.02274,
       "consensusEps": {
         "Next quarter": 1.31506,
@@ -7521,7 +7521,7 @@
       "latest10Q": "0000874761-26-000156",
       "earningsAccession": "0000874761-25-000086",
       "earningsFiled": "2025-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 15,
       "consensusEps": {
         "Next quarter": 0.588,
@@ -7540,7 +7540,7 @@
       "latest10Q": "0001628280-26-072048",
       "earningsAccession": "0001193125-26-446212",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 6.79474,
       "consensusEps": {
         "Next quarter": 0.27143,
@@ -7559,7 +7559,7 @@
       "latest10Q": "0001463101-26-000102",
       "earningsAccession": "0001463101-26-000101",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 38.4588,
       "consensusEps": {
         "Next quarter": 0.27066,
@@ -7578,7 +7578,7 @@
       "latest10Q": "0001274494-26-000212",
       "earningsAccession": "0001274494-26-000211",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 250.67133,
       "consensusEps": {
         "Next quarter": 5.2313,
@@ -7597,7 +7597,7 @@
       "latest10Q": "0001437749-26-034665",
       "earningsAccession": "0001437749-26-033685",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 289.05557,
       "consensusEps": {
         "Next quarter": 2.63484,
@@ -7616,7 +7616,7 @@
       "latest10Q": "0001013871-26-000025",
       "earningsAccession": "0001013871-26-000022",
       "earningsFiled": "2026-11-09",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 156.625,
       "consensusEps": {
         "Next quarter": 1.65,
@@ -7635,7 +7635,7 @@
       "latest10Q": "0001852131-26-000058",
       "earningsAccession": "0001852131-26-000055",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 126.31034,
       "consensusEps": {
         "Next quarter": 0.95539,
@@ -7654,7 +7654,7 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 207.86858,
       "consensusEps": {
         "Next quarter": 2.48074,
@@ -7673,7 +7673,7 @@
       "latest10Q": "0000915913-26-000129",
       "earningsAccession": "0000915913-26-000128",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 140.55144,
       "consensusEps": {
         "Next quarter": 1.27493,
@@ -7692,7 +7692,7 @@
       "latest10Q": "0000002969-26-000036",
       "earningsAccession": "0000002969-26-000043",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 346.9524,
       "consensusEps": {
         "Next quarter": 3.42577,
@@ -7711,7 +7711,7 @@
       "latest10Q": "0000008818-26-000166",
       "earningsAccession": "0000008818-26-000162",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 203.3,
       "consensusEps": {
         "Next quarter": 2.40645,
@@ -7730,7 +7730,7 @@
       "latest10Q": "0001104659-26-121838",
       "earningsAccession": "0001104659-26-121661",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 72.61538,
       "consensusEps": {
         "Next quarter": 0.92383,
@@ -7749,14 +7749,14 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
-      "consensusTargetMean": 113.735405,
+      "consensusAsOf": "2026-11-29",
+      "consensusTargetMean": 113.79131,
       "consensusEps": {
-        "Next quarter": 0.383,
+        "Next quarter": 0.41,
         "Following quarter": 0.50557,
-        "Current fiscal year": 1.08688,
+        "Current fiscal year": 1.16556,
         "Next fiscal year": 2.35033,
-        "currentQuarter": 0.383
+        "currentQuarter": 0.41
       },
       "segmentsAsOf": null,
       "segmentsHash": null
@@ -7768,7 +7768,7 @@
       "latest10Q": "0001628280-26-067841",
       "earningsAccession": "0001628280-26-066281",
       "earningsFiled": "2026-10-19",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 136.15385,
       "consensusEps": {
         "Next quarter": 1.6781,
@@ -7787,7 +7787,7 @@
       "latest10Q": "0001324404-26-000025",
       "earningsAccession": "0001104659-26-122757",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 130.086,
       "consensusEps": {
         "Next quarter": 3.68913,
@@ -7806,7 +7806,7 @@
       "latest10Q": "0001755672-26-000035",
       "earningsAccession": "0001755672-26-000031",
       "earningsFiled": "2026-11-12",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 12.91176,
       "consensusEps": {
         "Next quarter": 0.03,
@@ -7825,8 +7825,8 @@
       "latest10Q": null,
       "earningsAccession": null,
       "earningsFiled": null,
-      "consensusAsOf": "2026-11-28",
-      "consensusTargetMean": 4.2501893,
+      "consensusAsOf": "2026-11-29",
+      "consensusTargetMean": 4.2522783,
       "consensusEps": {
         "Next quarter": -0.01154,
         "Following quarter": -0.01542,
@@ -7844,7 +7844,7 @@
       "latest10Q": "0000915389-26-000172",
       "earningsAccession": "0000915389-26-000167",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 74.9375,
       "consensusEps": {
         "Next quarter": 1.18801,
@@ -7863,7 +7863,7 @@
       "latest10Q": "0001193125-26-447386",
       "earningsAccession": "0001193125-26-446156",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 194.1,
       "consensusEps": {
         "Next quarter": 2.68942,
@@ -7882,13 +7882,13 @@
       "latest10Q": "0000037785-26-000171",
       "earningsAccession": "0000037785-26-000168",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 7.55,
       "consensusEps": {
         "Next quarter": 0.57201,
-        "Following quarter": -0.11725,
+        "Following quarter": -0.13114,
         "Current fiscal year": -3.63448,
-        "Next fiscal year": 0.93922,
+        "Next fiscal year": 0.8645,
         "currentQuarter": 0.57201
       },
       "segmentsAsOf": "2025-12-31",
@@ -7901,7 +7901,7 @@
       "latest10Q": "0001193125-26-449473",
       "earningsAccession": "0001193125-26-449344",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 60.8,
       "consensusEps": {
         "Next quarter": 0.7,
@@ -7920,7 +7920,7 @@
       "latest10Q": "0001193125-26-447418",
       "earningsAccession": "0001193125-26-446178",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 626,
       "consensusEps": {
         "Next quarter": 3.05889,
@@ -7939,7 +7939,7 @@
       "latest10Q": "0001285785-26-000147",
       "earningsAccession": "0001285785-26-000139",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 25.16667,
       "consensusEps": {
         "Next quarter": -0.18205,
@@ -7958,7 +7958,7 @@
       "latest10Q": "0001164727-26-000043",
       "earningsAccession": "0001164727-26-000041",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 133.8,
       "consensusEps": {
         "Next quarter": 1.86767,
@@ -7977,7 +7977,7 @@
       "latest10Q": "0001193125-26-454565",
       "earningsAccession": "0001193125-26-432117",
       "earningsFiled": "2026-10-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 304.5625,
       "consensusEps": {
         "Next quarter": 6.05525,
@@ -7996,7 +7996,7 @@
       "latest10Q": "0000079879-26-000318",
       "earningsAccession": "0000079879-26-000315",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 130.13635,
       "consensusEps": {
         "Next quarter": 1.68426,
@@ -8015,7 +8015,7 @@
       "latest10Q": "0000085535-26-000051",
       "earningsAccession": "0000085535-26-000049",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 313.5,
       "consensusEps": {
         "Next quarter": 2.67612,
@@ -8034,7 +8034,7 @@
       "latest10Q": "0001193125-26-415321",
       "earningsAccession": "0001193125-26-414916",
       "earningsFiled": "2026-10-06",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 124.5625,
       "consensusEps": {
         "Next quarter": 1.27339,
@@ -8053,7 +8053,7 @@
       "latest10Q": "0001018840-26-000047",
       "earningsAccession": "0001018840-26-000052",
       "earningsFiled": "2026-11-24",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 188.72726,
       "consensusEps": {
         "Next quarter": 4.62714,
@@ -8072,7 +8072,7 @@
       "latest10Q": "0001628280-26-071243",
       "earningsAccession": "0001628280-26-071064",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 12.175,
       "consensusEps": {
         "Next quarter": -0.22341,
@@ -8091,7 +8091,7 @@
       "latest10Q": "0001957132-26-000056",
       "earningsAccession": "0001957132-26-000055",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 249.58214,
       "consensusEps": {
         "Next quarter": 2.08417,
@@ -8110,7 +8110,7 @@
       "latest10Q": "0000027419-26-000042",
       "earningsAccession": "0000027419-26-000051",
       "earningsFiled": "2026-11-18",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 172.54286,
       "consensusEps": {
         "Next quarter": 2.68043,
@@ -8129,7 +8129,7 @@
       "latest10Q": "0001193125-26-449732",
       "earningsAccession": "0001193125-26-448441",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 48.47619,
       "consensusEps": {
         "Next quarter": 0.31338,
@@ -8148,7 +8148,7 @@
       "latest10Q": "0001104659-26-073525",
       "earningsAccession": "0001171843-26-006159",
       "earningsFiled": "2026-09-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 3655.5833,
       "consensusEps": {
         "Next quarter": 35.41654,
@@ -8167,7 +8167,7 @@
       "latest10Q": "0001531152-26-000086",
       "earningsAccession": "0001531152-26-000083",
       "earningsFiled": "2026-11-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 110.80952,
       "consensusEps": {
         "Next quarter": 1.03124,
@@ -8186,7 +8186,7 @@
       "latest10Q": "0001193125-26-475713",
       "earningsAccession": "0001193125-26-473122",
       "earningsFiled": "2026-11-24",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 329.58823,
       "consensusEps": {
         "Next quarter": 4.91198,
@@ -8205,7 +8205,7 @@
       "latest10Q": "0000726958-26-000085",
       "earningsAccession": "0000726958-26-000084",
       "earningsFiled": "2026-09-08",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 790.35,
       "consensusEps": {
         "Next quarter": 5.80551,
@@ -8224,7 +8224,7 @@
       "latest10Q": "0000815097-26-000107",
       "earningsAccession": "0000815097-26-000104",
       "earningsFiled": "2026-09-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 33.56296,
       "consensusEps": {
         "Next quarter": 0.22384,
@@ -8243,7 +8243,7 @@
       "latest10Q": "0001024305-26-000074",
       "earningsAccession": "0001024305-26-000070",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 3.41,
       "consensusEps": {
         "Next quarter": 0.16519,
@@ -8262,7 +8262,7 @@
       "latest10Q": "0001334036-26-000060",
       "earningsAccession": "0001334036-26-000058",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 164.66667,
       "consensusEps": {
         "Next quarter": 3.39596,
@@ -8281,7 +8281,7 @@
       "latest10Q": "0001628280-26-068116",
       "earningsAccession": "0000910521-26-000028",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 96.98261,
       "consensusEps": {
         "Next quarter": 3.60389,
@@ -8300,7 +8300,7 @@
       "latest10Q": "0001089063-26-000036",
       "earningsAccession": "0001089063-26-000039",
       "earningsFiled": "2026-11-24",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 167.90417,
       "consensusEps": {
         "Next quarter": 3.5452,
@@ -8319,7 +8319,7 @@
       "latest10Q": "0001286681-26-000040",
       "earningsAccession": "0001286681-26-000039",
       "earningsFiled": "2026-10-13",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 357.07144,
       "consensusEps": {
         "Next quarter": 6.35552,
@@ -8338,7 +8338,7 @@
       "latest10Q": "0001177609-26-000027",
       "earningsAccession": "0001177609-26-000023",
       "earningsFiled": "2026-09-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 301,
       "consensusEps": {
         "Next quarter": 1.21615,
@@ -8357,7 +8357,7 @@
       "latest10Q": "0001628280-26-068259",
       "earningsAccession": "0001628280-26-068242",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 50,
       "consensusEps": {
         "Next quarter": 0.3526,
@@ -8376,7 +8376,7 @@
       "latest10Q": "0000040987-26-000041",
       "earningsAccession": "0000040987-26-000037",
       "earningsFiled": "2026-10-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 139,
       "consensusEps": {
         "Next quarter": 1.59993,
@@ -8395,7 +8395,7 @@
       "latest10Q": "0001585689-26-000054",
       "earningsAccession": "0001585689-26-000049",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 375.48148,
       "consensusEps": {
         "Next quarter": 2.38594,
@@ -8414,7 +8414,7 @@
       "latest10Q": "0001397187-26-000127",
       "earningsAccession": "0001397187-26-000126",
       "earningsFiled": "2026-09-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 104.4,
       "consensusEps": {
         "Next quarter": 1.04175,
@@ -8433,7 +8433,7 @@
       "latest10Q": "0001300514-26-000103",
       "earningsAccession": "0001300514-26-000099",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 49.14737,
       "consensusEps": {
         "Next quarter": 0.7271,
@@ -8452,7 +8452,7 @@
       "latest10Q": "0001048286-26-000043",
       "earningsAccession": "0001048286-26-000040",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 422.80768,
       "consensusEps": {
         "Next quarter": 3.20669,
@@ -8471,7 +8471,7 @@
       "latest10Q": "0000789570-26-000107",
       "earningsAccession": "0000789570-26-000106",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 37.84211,
       "consensusEps": {
         "Next quarter": 0.43275,
@@ -8490,7 +8490,7 @@
       "latest10Q": "0001001250-26-000060",
       "earningsAccession": "0001001250-26-000057",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 116.49286,
       "consensusEps": {
         "Next quarter": 1.2176,
@@ -8509,7 +8509,7 @@
       "latest10Q": "0001104659-26-112354",
       "earningsAccession": "0000023217-26-000052",
       "earningsFiled": "2026-09-30",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 13.74,
       "consensusEps": {
         "Next quarter": 0.34382,
@@ -8528,7 +8528,7 @@
       "latest10Q": "0001193125-26-441040",
       "earningsAccession": "0001193125-26-439864",
       "earningsFiled": "2026-10-30",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 111.83333,
       "consensusEps": {
         "Next quarter": 1.01705,
@@ -8547,7 +8547,7 @@
       "latest10Q": "0000021076-26-000046",
       "earningsAccession": "0000021076-26-000044",
       "earningsFiled": "2026-11-02",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 97.6875,
       "consensusEps": {
         "Next quarter": 0.98432,
@@ -8566,7 +8566,7 @@
       "latest10Q": "0000048465-26-000055",
       "earningsAccession": "0000048465-26-000053",
       "earningsFiled": "2026-08-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 25.0625,
       "consensusEps": {
         "Next quarter": 0.37239,
@@ -8585,7 +8585,7 @@
       "latest10Q": "0001637459-26-000081",
       "earningsAccession": "0001637459-26-000078",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 25.17647,
       "consensusEps": {
         "Next quarter": 0.43543,
@@ -8604,7 +8604,7 @@
       "latest10Q": "0001679273-26-000052",
       "earningsAccession": "0001679273-26-000051",
       "earningsFiled": "2026-10-06",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 55.69231,
       "consensusEps": {
         "Next quarter": 0.86618,
@@ -8623,7 +8623,7 @@
       "latest10Q": "0001628280-26-068256",
       "earningsAccession": "0001628280-26-068233",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 70.63636,
       "consensusEps": {
         "Next quarter": 0.94442,
@@ -8642,7 +8642,7 @@
       "latest10Q": "0000947484-26-000152",
       "earningsAccession": "0000947484-26-000128",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 114.26316,
       "consensusEps": {
         "Next quarter": 2.5494,
@@ -8661,7 +8661,7 @@
       "latest10Q": "0001628280-26-070776",
       "earningsAccession": "0001628280-26-070181",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 120.6,
       "consensusEps": {
         "Next quarter": 1.77579,
@@ -8680,7 +8680,7 @@
       "latest10Q": "0001267238-26-000046",
       "earningsAccession": "0001267238-26-000043",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 355.16666,
       "consensusEps": {
         "Next quarter": 5.81098,
@@ -8699,7 +8699,7 @@
       "latest10Q": "0001628280-26-070650",
       "earningsAccession": "0001628280-26-068263",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 301.5,
       "consensusEps": {
         "Next quarter": 2.76345,
@@ -8718,7 +8718,7 @@
       "latest10Q": "0000040729-26-000023",
       "earningsAccession": "0001193125-26-425698",
       "earningsFiled": "2026-10-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 47.33889,
       "consensusEps": {
         "Next quarter": 1.35605,
@@ -8737,7 +8737,7 @@
       "latest10Q": "0001628280-26-067879",
       "earningsAccession": "0001628280-26-067714",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 367.3684,
       "consensusEps": {
         "Next quarter": 4.78331,
@@ -8756,7 +8756,7 @@
       "latest10Q": "0001193125-26-432146",
       "earningsAccession": "0001193125-26-432142",
       "earningsFiled": "2026-10-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 76,
       "consensusEps": {
         "Next quarter": 0.88729,
@@ -8775,7 +8775,7 @@
       "latest10Q": "0000020286-26-000060",
       "earningsAccession": "0000020286-26-000059",
       "earningsFiled": "2026-10-26",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 192.83333,
       "consensusEps": {
         "Next quarter": 3.08286,
@@ -8794,7 +8794,7 @@
       "latest10Q": "0001095073-26-000043",
       "earningsAccession": "0001095073-26-000041",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 440.3125,
       "consensusEps": {
         "Next quarter": 13.94255,
@@ -8813,7 +8813,7 @@
       "latest10Q": "0001628280-26-068274",
       "earningsAccession": "0001628280-26-068265",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": null,
       "consensusEps": {
         "Next quarter": 2.95,
@@ -8832,7 +8832,7 @@
       "latest10Q": "0000035527-26-000243",
       "earningsAccession": "0000035527-26-000229",
       "earningsFiled": "2026-10-19",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 61.53571,
       "consensusEps": {
         "Next quarter": 1.10542,
@@ -8851,7 +8851,7 @@
       "latest10Q": "0001331875-26-000101",
       "earningsAccession": "0001331875-26-000093",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 54.75,
       "consensusEps": {
         "Next quarter": 1.2515,
@@ -8870,7 +8870,7 @@
       "latest10Q": "0000320335-26-000231",
       "earningsAccession": "0000320335-26-000224",
       "earningsFiled": "2026-10-21",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 184.81818,
       "consensusEps": {
         "Next quarter": 3.60526,
@@ -8889,7 +8889,7 @@
       "latest10Q": "0000049196-26-000090",
       "earningsAccession": "0000049196-26-000084",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 18.81579,
       "consensusEps": {
         "Next quarter": 0.39709,
@@ -8908,7 +8908,7 @@
       "latest10Q": "0000091576-26-000023",
       "earningsAccession": "0000091576-26-000020",
       "earningsFiled": "2026-10-20",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 25.145,
       "consensusEps": {
         "Next quarter": 0.5008,
@@ -8927,7 +8927,7 @@
       "latest10Q": "0001099219-26-000062",
       "earningsAccession": "0001099219-26-000058",
       "earningsFiled": "2026-11-04",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 111.70588,
       "consensusEps": {
         "Next quarter": 2.63643,
@@ -8946,7 +8946,7 @@
       "latest10Q": "0000062709-26-000258",
       "earningsAccession": "0000062709-26-000256",
       "earningsFiled": "2026-10-15",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 210.4762,
       "consensusEps": {
         "Next quarter": 2.21771,
@@ -8965,7 +8965,7 @@
       "latest10Q": "0000759944-26-000213",
       "earningsAccession": "0000759944-26-000206",
       "earningsFiled": "2026-10-16",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 76.5,
       "consensusEps": {
         "Next quarter": 1.47699,
@@ -8984,7 +8984,7 @@
       "latest10Q": "0000820027-26-000054",
       "earningsAccession": "0000820027-26-000050",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 545.1818,
       "consensusEps": {
         "Next quarter": 12.305,
@@ -9003,7 +9003,7 @@
       "latest10Q": "0001858681-26-000067",
       "earningsAccession": "0001858681-26-000063",
       "earningsFiled": "2026-11-03",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 146.7619,
       "consensusEps": {
         "Next quarter": 2.40015,
@@ -9022,7 +9022,7 @@
       "latest10Q": "0001628280-26-071628",
       "earningsAccession": "0001628280-26-067994",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 147.85715,
       "consensusEps": {
         "Next quarter": 1.82011,
@@ -9041,7 +9041,7 @@
       "latest10Q": "0001193125-26-451802",
       "earningsAccession": "0001193125-26-428297",
       "earningsFiled": "2026-10-22",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 139.04349,
       "consensusEps": {
         "Next quarter": 1.72348,
@@ -9060,7 +9060,7 @@
       "latest10Q": "0001628280-26-068447",
       "earningsAccession": "0001628280-26-068432",
       "earningsFiled": "2026-10-30",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 360.26666,
       "consensusEps": {
         "Next quarter": 3.60726,
@@ -9079,7 +9079,7 @@
       "latest10Q": "0001527166-26-000053",
       "earningsAccession": "0001527166-26-000049",
       "earningsFiled": "2026-11-05",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 49.31579,
       "consensusEps": {
         "Next quarter": 0.548,
@@ -9098,7 +9098,7 @@
       "latest10Q": "0001409970-26-000201",
       "earningsAccession": "0001409970-26-000198",
       "earningsFiled": "2026-10-28",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 23.71429,
       "consensusEps": {
         "Next quarter": 0.456,
@@ -9117,7 +9117,7 @@
       "latest10Q": "0001381197-26-000163",
       "earningsAccession": "0001381197-26-000154",
       "earningsFiled": "2026-10-15",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 104.1,
       "consensusEps": {
         "Next quarter": 0.73901,
@@ -9136,7 +9136,7 @@
       "latest10Q": "0001404912-26-000034",
       "earningsAccession": "0001404912-26-000030",
       "earningsFiled": "2026-11-09",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 122.53818,
       "consensusEps": {
         "Next quarter": 3.31,
@@ -9155,7 +9155,7 @@
       "latest10Q": "0001628280-26-068226",
       "earningsAccession": "0001628280-26-067590",
       "earningsFiled": "2026-10-27",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 399.6875,
       "consensusEps": {
         "Next quarter": 5.9819,
@@ -9174,7 +9174,7 @@
       "latest10Q": "0001193125-26-450679",
       "earningsAccession": "0001193125-26-429420",
       "earningsFiled": "2026-10-23",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 162.22221,
       "consensusEps": {
         "Next quarter": 1.81615,
@@ -9193,7 +9193,7 @@
       "latest10Q": "0001679788-26-000122",
       "earningsAccession": "0001679788-26-000121",
       "earningsFiled": "2026-10-29",
-      "consensusAsOf": "2026-11-28",
+      "consensusAsOf": "2026-11-29",
       "consensusTargetMean": 188.37944,
       "consensusEps": {
         "Next quarter": -0.09163,

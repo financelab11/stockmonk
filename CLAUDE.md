@@ -139,6 +139,20 @@ pnpm build:screener`.
   numbers use tabular figures; chart series use the restrained five-colour
   palette in `components/charts/chart-theme.ts`.
 
+## Mobile PWA install prompt
+
+- `components/pwa/mobile-install-prompt.tsx` is mounted once in the root layout.
+  It only renders on phone user agents (iPhone/iPod or Android at 820px or less)
+  and never inside standalone mode or after installation.
+- On Chromium Android it uses the captured `beforeinstallprompt` event. On iOS
+  and other browsers it shows browser-specific, numbered install instructions.
+  In-app browsers prompt the user to reopen the page in Safari or Chrome and
+  offer a copy-link fallback.
+- The prompt appears 1.5 seconds after load and every 60 seconds until the user
+  installs or chooses “Don’t show again”. “Not now” dismisses it for the current
+  cycle only. State is stored under `stockmonk:pwa-install-dismissed:v2` and
+  `stockmonk:pwa-installed:v1`.
+
 ## Homepage
 
 - `app/page.tsx` is a server-rendered product surface. It reads the existing

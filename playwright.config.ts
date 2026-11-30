@@ -14,6 +14,19 @@ export default defineConfig({
     trace: "on-first-retry",
     screenshot: "only-on-failure",
     video: "off",
+    // The install prompt is exercised explicitly in pwa-prompt.spec.ts. Keep it
+    // out of the way for the functional suites so it cannot intercept clicks.
+    storageState: {
+      cookies: [],
+      origins: [
+        {
+          origin: "http://127.0.0.1:3000",
+          localStorage: [
+            { name: "stockmonk:pwa-install-dismissed:v2", value: "1" },
+          ],
+        },
+      ],
+    },
   },
   webServer: {
     command: "pnpm build && pnpm start",

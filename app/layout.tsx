@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { inter, newsreader } from "./fonts";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
+import { MobileInstallPrompt } from "@/components/pwa/mobile-install-prompt";
 import { SITE } from "@/lib/constants";
 import "./globals.css";
 
@@ -106,6 +107,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <SiteFooter />
+        <MobileInstallPrompt />
         <script
           dangerouslySetInnerHTML={{
             __html:

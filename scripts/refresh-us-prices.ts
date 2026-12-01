@@ -268,6 +268,19 @@ async function main() {
   console.log(
     `[prices] updated ${updated}, unchanged ${unchanged}, skipped ${skipped}, failed ${failed}, newest close ${newest}`,
   );
+
+  const succeeded = updated + unchanged;
+  if (DAILY && succeeded === 0) {
+    console.error(
+      "[prices] no successful Yahoo responses; failing the refresh",
+    );
+    process.exitCode = 1;
+  } else if (DAILY && failed > Math.max(10, Math.round(succeeded * 0.05))) {
+    console.error(
+      `[prices] ${failed} failures exceed the 5% tolerance; failing the refresh`,
+    );
+    process.exitCode = 1;
+  }
 }
 
 main().catch((error) => {

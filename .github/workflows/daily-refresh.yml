@@ -2,16 +2,13 @@ name: Daily market data refresh
 
 on:
   schedule:
-    # GitHub cron is UTC and can be delayed, so try a short window around
-    # 03:00 America/New_York. The guard runs the first attempt after 03:00
-    # local time when today's refresh has not completed, then later attempts
-    # act as retries. This also covers EDT/EST without a fixed UTC offset.
+    # GitHub cron is UTC and can be delayed by hours, so keep a wide window of
+    # attempts through the US evening. The guard starts a run only when the
+    # completed-refresh marker is not from today in America/New_York, so later
+    # attempts act as retries after a failed or skipped run. This also covers
+    # EDT/EST without a fixed UTC offset.
     - cron: "0 7 * * *"
-    - cron: "0 8 * * *"
-    - cron: "0 9 * * *"
-    - cron: "0 10 * * *"
-    - cron: "0 11 * * *"
-    - cron: "0 12 * * *"
+    - cron: "0 8-23/2 * * *"
   workflow_dispatch:
     inputs:
       force_all:
@@ -34,6 +31,8 @@ concurrency:
 env:
   FORCE_ALL: ${{ inputs.force_all }}
   TICKERS: ${{ inputs.tickers }}
+  CONSENSUS_CONCURRENCY: 3
+  CONSENSUS_DELAY_MS: 300
 
 jobs:
   guard:
@@ -48,9 +47,11 @@ jobs:
           hour=$(TZ=America/New_York date +%H)
           today=$(TZ=America/New_York date +%F)
           yesterday=$(TZ=America/New_York date -d 'yesterday' +%F)
-          last=$(node -e "try{const f=require('./data/story-freshness.json'); process.stdout.write((f.generatedAt||'').slice(0,10))}catch{process.stdout.write('')}")
+          last=$(node -e "try{const f=require('./data/state/daily-refresh.json'); process.stdout.write((f.completedAt||'').slice(0,10))}catch{process.stdout.write('')}")
+          latest=$(node -e "try{const f=require('./data/state/daily-refresh.json'); process.stdout.write(f.latestPrice||'')}catch{process.stdout.write('')}")
           echo "America/New_York date: $today, hour: $hour"
-          echo "last freshness manifest date: ${last:-missing}"
+          echo "last completed refresh date: ${last:-missing}"
+          echo "latest completed price date: ${latest:-missing}"
           if [ "$last" = "$today" ]; then
             echo "run=false" >> "$GITHUB_OUTPUT"
             echo "Today's refresh already completed; skipping."
@@ -98,8 +99,10 @@ jobs:
             return 1
           }
           # SEC statements are versioned and refreshed by the weekly bulk job.
-          # The daily run rebuilds prices, consensus and scores from them.
-          retry pnpm ingest:fundamentals
+          # The daily run merges the latest closes, consensus and scores.
+          # The incremental price pass fetches five sessions per name and
+          # skips unchanged files; the weekly job rebuilds full histories.
+          retry pnpm refresh:prices --daily
           # Enrichment failures keep the previous dated snapshot; the strict
           # freshness audit in the finalize job decides whether they are too old.
           retry pnpm ingest:consensus || echo "::warning::consensus refresh failed; keeping the previous snapshot"
@@ -187,10 +190,67 @@ jobs:
           pnpm audit:research
           pnpm audit:numbers
 
-      - name: Validate content and types
+      - name: Validate content
         run: |
           pnpm validate:content
           pnpm validate:portfolios
+
+      - name: Commit freshness manifest and narratives
+        run: |
+          node - <<'NODE'
+          const fs = require("node:fs");
+          const manifest = JSON.parse(
+            fs.readFileSync("data/story-freshness.json", "utf8"),
+          );
+          let consensusAsOf = null;
+          try {
+            consensusAsOf =
+              JSON.parse(
+                fs.readFileSync("data/consensus/_meta.json", "utf8"),
+              ).generatedAt ?? null;
+          } catch {}
+          const latestPrice =
+            Object.values(manifest.tickers)
+              .map((row) => row.priceAsOf)
+              .filter(Boolean)
+              .sort()
+              .at(-1) ?? null;
+          if (!latestPrice) {
+            console.error("[refresh] no price dates in the manifest");
+            process.exit(1);
+          }
+          fs.mkdirSync("data/state", { recursive: true });
+          fs.writeFileSync(
+            "data/state/daily-refresh.json",
+            JSON.stringify(
+              {
+                completedAt: new Date().toISOString(),
+                latestPrice,
+                consensusAsOf,
+                manifestGeneratedAt: manifest.generatedAt,
+              },
+              null,
+              2,
+            ) + "\n",
+          );
+          console.log(`[refresh] completed marker latest price ${latestPrice}`);
+          NODE
+          git config user.name "stockmonk-data-bot"
+          git config user.email "data-bot@stockmonk.app"
+          git add content data
+          if git diff --cached --quiet; then
+            echo "No narrative or manifest changes to commit."
+          else
+            git commit -m "chore: refresh research narratives"
+            for attempt in 1 2 3; do
+              git push && break
+              sleep $((attempt * 10))
+              git pull --rebase --autostash origin main
+            done
+          fi
+
+      - name: Validate types and build
+        run: |
           pnpm typecheck
           pnpm test
           pnpm build
@@ -234,13 +294,13 @@ jobs:
           SUPABASE_DB_HOST: ${{ secrets.SUPABASE_DB_HOST }}
           SUPABASE_DB_USER: ${{ secrets.SUPABASE_DB_USER }}
 
-      - name: Commit refreshed narratives
+      - name: Commit generated artifacts
         run: |
           git add content data public/data public/logos public/portfolio-logos
           if git diff --cached --quiet; then
-            echo "No narrative changes to commit."
+            echo "No generated changes to commit."
           else
-            git commit -m "chore: refresh research narratives"
+            git commit -m "chore: refresh generated data"
             for attempt in 1 2 3; do
               git push && break
               sleep $((attempt * 10))
@@ -251,7 +311,7 @@ jobs:
       - name: Verify production data health
         run: |
           curl --fail --silent --show-error \
-            --retry 12 --retry-delay 30 --retry-all-errors \
+            --retry 40 --retry-delay 30 --retry-all-errors \
             https://stockmonk.vercel.app/api/health/data
 
   report:

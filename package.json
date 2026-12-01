@@ -22,7 +22,7 @@
     "lhci:mobile": "lhci autorun",
     "lhci:desktop": "lhci autorun --config=lighthouserc.desktop.json",
     "build:universe": "tsx scripts/build-score-universe.ts",
-    "fetch:companyfacts": "curl -L --fail --retry 3 --retry-delay 10 -A \"Stockmonk research contact@stockmonk.app\" -o data/raw/companyfacts.zip https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip && python3 scripts/extract-companyfacts.py",
+    "fetch:companyfacts": "node -e \"require('node:fs').mkdirSync('data/raw/sec',{recursive:true})\" && curl -L --fail --retry 3 --retry-delay 10 -A \"Stockmonk research contact@stockmonk.app\" -o data/raw/sec/company_tickers.json https://www.sec.gov/files/company_tickers.json && curl -L --fail --retry 3 --retry-delay 10 -A \"Stockmonk research contact@stockmonk.app\" -o data/raw/companyfacts.zip https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip && python3 scripts/extract-companyfacts.py && node -e \"require('node:fs').rmSync('data/raw/companyfacts.zip',{force:true})\"",
     "extract:companyfacts": "python3 scripts/extract-companyfacts.py",
     "ingest:edgar": "tsx scripts/ingest-edgar.ts",
     "ingest:logos": "tsx scripts/download-logos.ts",

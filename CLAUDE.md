@@ -175,20 +175,29 @@ pnpm build:screener`.
 
 ```bash
 FORCE_REFRESH=1 pnpm refresh      # EDGAR, Yahoo fundamentals, consensus, segments, benchmark
-pnpm refresh:prices               # Yahoo closes for all 500 US names
+pnpm refresh:prices               # full Yahoo history for all scored names
+pnpm refresh:prices --daily       # fast incremental last-five-session price refresh
 pnpm build:data && pnpm build:scores && pnpm build:screener && pnpm build:portfolios
 pnpm validate:portfolios
 pnpm audit:freshness              # fails if the US price snapshot is older than 5 days
 ```
 
 GitHub Actions cron is UTC and starts scheduled runs late under load, so the
-daily workflow tries 07:00–12:00 UTC and runs the first attempt after 03:00
-America/New_York when `data/story-freshness.json` is not from today. If the
-refresh fails after the guard, the remaining attempts retry it. The weekly SEC
-workflow uses the same date-guard pattern over 16:00–19:00 UTC on Saturday and
-records `data/weekly-sec-refresh.json` only after the rebuild succeeds. Isolated
-Yahoo/OTC ticker failures are recorded in the metadata and tolerated; only a
-systemic failure (no records or more than 5% failures) fails the daily job.
+daily workflow tries 07:00–22:00 UTC and starts the first attempt after 03:00
+America/New_York when `data/state/daily-refresh.json` is not from today. The
+marker is written only after the manifest and narratives are validated and
+committed, so a stale manifest or a failed build cannot suppress the next
+attempt. The weekly SEC workflow uses the same date-guard pattern over
+16:00–19:00 UTC on Saturday and records `data/weekly-sec-refresh.json` only
+after the rebuild succeeds. Isolated Yahoo/OTC ticker failures are recorded in
+the metadata and tolerated; only a systemic failure (no records or more than 5%
+failures) fails the daily job.
+
+The daily price pass fetches five sessions per name with bounded concurrency and
+skips unchanged files; the weekly job rebuilds full histories. Consensus uses
+three workers with a 300 ms delay so the 3,700-name refresh finishes inside the
+maintenance window. `/api/health/data` fails when the completion marker is more
+than 36 hours old, which catches a missed daily run before prices age out.
 
 `SKIP_PRICES=1` skips the price upsert when syncing Supabase. Known source gaps:
 PSTG and ACLX have no current Yahoo history (delisted) and CRNX last traded
@@ -309,10 +318,12 @@ periods.
   short paragraphs and missing sections. Stories marked `auto-curated` are
   exempt from the cross-company sentence-reuse check because their data sections
   are machine-refreshed; they still face every other editorial check.
-- The daily workflow runs ingest, `detect:events`, `stories:rewrite`, a second
-  `detect:events`, strict freshness/story audits, Supabase sync and commits
-  `data`, `public/data` and `content`. The rewrite provider is optional; the
-  deterministic fallback keeps data sections current without an LLM key.
+- The daily workflow runs the incremental price pass, `detect:events`,
+  `stories:rewrite`, a second `detect:events`, strict freshness/story audits,
+  content validation and an early commit of the manifest and narratives. It then
+  syncs Supabase and commits generated artifacts. The rewrite provider is
+  optional; the deterministic fallback keeps data sections current without an
+  LLM key.
 - Curated reports are refreshed with `pnpm research:packs` and
   `pnpm research:apply` when a material new filing changes the analysis. The
   pack builder is `scripts/build-research-packs.ts` and now includes the latest
@@ -349,12 +360,19 @@ periods.
   share count and profile, then writes `data.json` and `prices.json` to the
   research or score-only directory. Public price ranges are written only for
   the 500 chart pages; the score/screener artifacts are rebuilt separately.
-- Score-only `data.json` and `prices.json` are gitignored and rebuilt daily.
-  `sec.json` is versioned because it only changes when a filing lands.
+- `pnpm refresh:prices --daily` merges the last five Yahoo sessions into each
+  processed file, recomputes price-dependent metrics and rewrites public range
+  files. It ignores today's partial bar until the 16:00 America/New_York close,
+  so an intraday quote is never stored as a daily close.
+- Score-only `data.json` and `prices.json` are rebuilt daily and tracked so the
+  screener and score history stay reproducible. `sec.json` is versioned because
+  it only changes when a filing lands.
 - The daily workflow opens at 03:00 America/New_York and refreshes prices,
   consensus, scores and screener data. It is split into a data job and a
   narrative/sync job so neither exceeds GitHub's 6-hour runner limit. A separate
-  Saturday job refreshes the SEC statements from the bulk archive.
+  Saturday job refreshes the SEC statements from the bulk archive; its download
+  step creates `data/raw`, fetches the CIK map and removes the archive after
+  extraction.
 - No India, GCC, forward-ranker or SimFin pipelines remain. The `data/india`,
   `data/gcc`, `data/growth-ranker`, `public/data/india`, `public/data/gcc`,
   `public/logos/india`, `content/india-stocks` and `content/gcc-stories`

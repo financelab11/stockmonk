@@ -131,9 +131,11 @@ Required environment variables are the Supabase values above plus
 `NEXT_PUBLIC_SITE_URL`; refresh jobs need no vendor key.
 
 The daily data workflow is `.github/workflows/daily-refresh.yml`. It opens at
-03:00 America/New_York, refreshes the US file datasets, syncs Supabase, and
-commits updated data. GitHub cron can start late, so the workflow retries
-across 07:00–12:00 UTC and uses a date guard instead of an exact-hour guard.
+03:00 America/New_York, refreshes prices, consensus, scores and screener data,
+syncs Supabase, and commits updated data. GitHub cron can start late, so the
+workflow retries across 07:00–22:00 UTC and uses the
+`data/state/daily-refresh.json` completion marker instead of the manifest date.
+`/api/health/data` fails when that marker is more than 36 hours old.
 Configure `NEXT_PUBLIC_SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` (or
 `SUPABASE_DB_PASSWORD`) as GitHub Actions secrets.
 

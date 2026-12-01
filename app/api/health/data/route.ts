@@ -32,6 +32,26 @@ function readConsensusMeta(): { generatedAt?: string } | null {
   }
 }
 
+type RefreshMarker = {
+  completedAt?: string;
+  latestPrice?: string | null;
+  consensusAsOf?: string | null;
+  manifestGeneratedAt?: string | null;
+};
+
+function readRefreshMarker(): RefreshMarker | null {
+  try {
+    return JSON.parse(
+      fs.readFileSync(
+        path.join(process.cwd(), "data", "state", "daily-refresh.json"),
+        "utf8",
+      ),
+    ) as RefreshMarker;
+  } catch {
+    return null;
+  }
+}
+
 function daysBetween(a: string, b: string): number {
   return Math.round(
     (new Date(`${b.slice(0, 10)}T00:00:00Z`).getTime() -
@@ -45,6 +65,7 @@ export async function GET() {
   const today = new Date().toISOString().slice(0, 10);
   const manifest = readManifest();
   const consensusMeta = readConsensusMeta();
+  const refresh = readRefreshMarker();
 
   const priceDates = manifest
     ? Object.values(manifest.tickers)
@@ -58,9 +79,22 @@ export async function GET() {
   const consensusAge = consensusDate ? daysBetween(consensusDate, today) : null;
   const manifestDate = manifest?.generatedAt?.slice(0, 10) ?? null;
   const manifestAge = manifestDate ? daysBetween(manifestDate, today) : null;
+  const refreshDate = refresh?.completedAt ?? null;
+  const refreshAgeHours = refreshDate
+    ? (Date.now() - Date.parse(refreshDate)) / 3_600_000
+    : null;
 
   const problems: string[] = [];
   if (!manifest) problems.push("story freshness manifest is missing");
+  if (!refresh) {
+    problems.push("the daily refresh completion marker is missing");
+  } else if (refreshAgeHours == null || !Number.isFinite(refreshAgeHours)) {
+    problems.push("the daily refresh completion marker is invalid");
+  } else if (refreshAgeHours > 36) {
+    problems.push(
+      `the daily refresh last completed ${Math.round(refreshAgeHours)} hours ago`,
+    );
+  }
   if (manifest && manifestAge != null && manifestAge > 1) {
     problems.push(`the daily refresh manifest is ${manifestAge} days old`);
   }
@@ -115,6 +149,13 @@ export async function GET() {
         fetchedAt: consensusDate,
         ageDays: consensusAge,
       },
+      refresh: refresh
+        ? {
+            completedAt: refresh.completedAt ?? null,
+            latestPrice: refresh.latestPrice ?? null,
+            ageHours: refreshAgeHours,
+          }
+        : null,
       stories: manifest
         ? {
             total: manifest.total,

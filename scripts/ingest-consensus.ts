@@ -11,15 +11,15 @@
 import { setTimeout as sleep } from "node:timers/promises";
 import fs from "node:fs/promises";
 import path from "node:path";
-import {
-  ACTIVE_SCORE_TICKERS,
-  isResearchTicker,
-} from "../config/universe";
+import { ACTIVE_SCORE_TICKERS, isResearchTicker } from "../config/universe";
 import { fetchConsensus } from "../lib/consensus";
 import { consensusSchema, type Consensus } from "../lib/schemas";
 import { tickerDir } from "./lib/data-paths";
 
 const OUT = path.join(process.cwd(), "data", "consensus");
+const summary: Array<Record<string, unknown>> = [];
+const DELAY_MS = Number(process.env.CONSENSUS_DELAY_MS ?? 1200);
+const CONCURRENCY = Math.max(1, Number(process.env.CONSENSUS_CONCURRENCY ?? 1));
 
 type SecQuarter = { end: string; revenue: number | null };
 
@@ -55,9 +55,35 @@ function attachRevenueActual(
   };
 }
 
+async function refreshTicker(ticker: string): Promise<void> {
+  try {
+    const consensus = await fetchConsensus(ticker);
+    const enriched = attachRevenueActual(consensus, await secQuarters(ticker));
+    const parsed = consensusSchema.parse(enriched);
+    const file = isResearchTicker(ticker)
+      ? path.join(OUT, `${ticker}.json`)
+      : tickerDir(ticker, "consensus.json");
+    await fs.mkdir(path.dirname(file), { recursive: true });
+    await fs.writeFile(file, JSON.stringify(parsed, null, 2), "utf8");
+    summary.push({
+      ticker,
+      provider: parsed.provider,
+      targetMean: parsed.targetMean,
+      analysts: parsed.analystCount,
+      estimates: parsed.estimates.length,
+      history: parsed.history.length,
+    });
+    console.log(
+      `[consensus] ${ticker}: target ${parsed.targetMean ?? "n/a"}, ${parsed.analystCount ?? "?"} analysts, ${parsed.estimates.length} estimates`,
+    );
+  } catch (error) {
+    console.error(`[consensus] ${ticker} failed: ${(error as Error).message}`);
+    summary.push({ ticker, error: (error as Error).message });
+  }
+}
+
 async function main() {
   await fs.mkdir(OUT, { recursive: true });
-  const summary: Array<Record<string, unknown>> = [];
   const requested = [
     ...(process.env.CONSENSUS_TICKERS ?? "").split(","),
     ...process.argv.slice(2),
@@ -72,37 +98,27 @@ async function main() {
         ? ACTIVE_SCORE_TICKERS.filter((ticker) => !isResearchTicker(ticker))
         : [...ACTIVE_SCORE_TICKERS];
 
-  for (const ticker of tickers) {
-    try {
-      const consensus = await fetchConsensus(ticker);
-      const enriched = attachRevenueActual(
-        consensus,
-        await secQuarters(ticker),
-      );
-      const parsed = consensusSchema.parse(enriched);
-      const file = isResearchTicker(ticker)
-        ? path.join(OUT, `${ticker}.json`)
-        : tickerDir(ticker, "consensus.json");
-      await fs.mkdir(path.dirname(file), { recursive: true });
-      await fs.writeFile(file, JSON.stringify(parsed, null, 2), "utf8");
-      summary.push({
-        ticker,
-        provider: parsed.provider,
-        targetMean: parsed.targetMean,
-        analysts: parsed.analystCount,
-        estimates: parsed.estimates.length,
-        history: parsed.history.length,
-      });
-      console.log(
-        `[consensus] ${ticker}: target ${parsed.targetMean ?? "n/a"}, ${parsed.analystCount ?? "?"} analysts, ${parsed.estimates.length} estimates`,
-      );
-    } catch (error) {
-      console.error(
-        `[consensus] ${ticker} failed: ${(error as Error).message}`,
-      );
-      summary.push({ ticker, error: (error as Error).message });
+  let cursor = 0;
+  async function worker() {
+    while (true) {
+      const index = cursor;
+      cursor += 1;
+      if (index >= tickers.length) return;
+      await refreshTicker(tickers[index]);
+      await sleep(DELAY_MS);
     }
-    await sleep(1200);
+  }
+
+  const workers = Math.max(1, Math.min(CONCURRENCY, tickers.length));
+  await Promise.all(Array.from({ length: workers }, () => worker()));
+
+  summary.sort((a, b) => String(a.ticker).localeCompare(String(b.ticker)));
+
+  if (requested.length > 0) {
+    console.log(
+      "[consensus] filtered run; keeping the existing full metadata snapshot",
+    );
+    return;
   }
 
   await fs.writeFile(

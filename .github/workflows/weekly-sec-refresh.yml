@@ -114,6 +114,9 @@ jobs:
     needs: sec
     runs-on: ubuntu-latest
     timeout-minutes: 360
+    env:
+      CONSENSUS_CONCURRENCY: 3
+      CONSENSUS_DELAY_MS: 300
     steps:
       - uses: actions/checkout@v4
         with:

@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: write
   issues: write
 
 jobs:
@@ -19,6 +20,12 @@ jobs:
           cat /tmp/stockmonk-health.json || true
           echo "status=$status" >> "$GITHUB_OUTPUT"
           test "$status" = "200"
+
+      - name: Queue a recovery refresh
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run daily-refresh.yml --ref main
 
       - name: Open or update the health issue
         if: failure()

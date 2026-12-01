@@ -1,12 +1,12 @@
 {
   "ticker": "ORLY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/ORLY/analysis",
   "targetMean": 106.40741,
   "targetHigh": 122,
   "targetLow": 91,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 27,
   "distribution": {
     "strongBuy": 5,

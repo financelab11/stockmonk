@@ -1,12 +1,12 @@
 {
   "ticker": "EL",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/EL/analysis",
   "targetMean": 116.49286,
   "targetHigh": 132,
   "targetLow": 70,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 28,
   "distribution": {
     "strongBuy": 5,

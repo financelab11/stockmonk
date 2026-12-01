@@ -1,7 +1,7 @@
 {
   "ticker": "AMZN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/AMZN/analysis",
   "targetMean": 326.34033,
   "targetHigh": 405,
@@ -97,9 +97,9 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": -0.010637607083389455,
-    "eps60d": -0.008021968567834548,
-    "eps90d": -0.0020304711020452393,
+    "eps30d": -0.0017712740069634192,
+    "eps60d": -0.008224903930425409,
+    "eps90d": -0.008876963107517843,
     "revenue30d": null
   }
 }

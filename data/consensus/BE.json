@@ -1,7 +1,7 @@
 {
   "ticker": "BE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/BE/analysis",
   "targetMean": 279.30768,
   "targetHigh": 380,
@@ -96,10 +96,10 @@
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": -0.0013473918343777092,
-    "eps30d": 0.0013295591010464847,
-    "eps60d": 0.21470167419216968,
-    "eps90d": 0.20558424313956936,
+    "eps7d": 0,
+    "eps30d": 0.014696203946306552,
+    "eps60d": 0.2232343343013683,
+    "eps90d": 0.22355028655493947,
     "revenue30d": null
   }
 }

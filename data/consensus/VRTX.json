@@ -1,7 +1,7 @@
 {
   "ticker": "VRTX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/VRTX/analysis",
   "targetMean": 595.3571,
   "targetHigh": 725,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 3498664290,
-      "revenueGrowth": 0.0968,
+      "revenueAvg": 3499178280,
+      "revenueGrowth": 0.09689999,
       "epsAvg": 4.10138,
       "epsGrowth": -0.1846,
       "analystCount": 22
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 13255161230,
+      "revenueAvg": 13255762570,
       "revenueGrowth": 0.104499996,
       "epsAvg": 18.135,
       "epsGrowth": -0.014400001,
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 14678190070,
-      "revenueGrowth": 0.1074,
+      "revenueAvg": 14667890440,
+      "revenueGrowth": 0.1065,
       "epsAvg": 19.91756,
       "epsGrowth": 0.0983,
       "analystCount": 25
@@ -89,15 +89,15 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 3498664290,
-    "revenueGrowth": 0.0968,
+    "revenueAvg": 3499178280,
+    "revenueGrowth": 0.09689999,
     "epsAvg": 4.10138,
     "epsGrowth": -0.1846,
     "analystCount": 22
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": -0.03200805352218827,
+    "eps30d": -0.0336158858947353,
     "eps60d": 0.06653696887076466,
     "eps90d": -0.04739542623736148,
     "revenue30d": null

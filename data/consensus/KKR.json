@@ -1,9 +1,9 @@
 {
   "ticker": "KKR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/KKR/analysis",
-  "targetMean": 122.53818,
+  "targetMean": 121.99273,
   "targetHigh": 156,
   "targetLow": 103,
   "recommendationKey": "buy",
@@ -96,10 +96,10 @@
     "analystCount": 6
   },
   "revisions": {
-    "eps7d": 0.005371752251966955,
-    "eps30d": 0.09239744829421181,
-    "eps60d": 0.2616457904866978,
-    "eps90d": 0.33305985396835447,
+    "eps7d": 0,
+    "eps30d": 0.04868026275131321,
+    "eps60d": 0.2464110226845282,
+    "eps90d": 0.28410141553333457,
     "revenue30d": null
   }
 }

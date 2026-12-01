@@ -1,7 +1,7 @@
 {
   "ticker": "GWW",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/GWW/analysis",
   "targetMean": 1452,
   "targetHigh": 1645,
@@ -37,18 +37,18 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 19905267740,
+      "revenueAvg": 19905280900,
       "revenueGrowth": 0.1094,
-      "epsAvg": 47.70769,
+      "epsAvg": 47.70735,
       "epsGrowth": 0.2084,
       "analystCount": 19
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 21414400300,
+      "revenueAvg": 21414419550,
       "revenueGrowth": 0.0758,
-      "epsAvg": 52.13846,
+      "epsAvg": 52.13969,
       "epsGrowth": 0.0929,
       "analystCount": 19
     }
@@ -96,10 +96,10 @@
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": -0.0001877751267115313,
-    "eps30d": 0.02658910605172493,
-    "eps60d": 0.026954391416647905,
-    "eps90d": 0.027654972100541464,
+    "eps7d": -0.0000071267336565483674,
+    "eps30d": 0.02658178982459125,
+    "eps60d": 0.027255102001266795,
+    "eps90d": 0.026947072586222864,
     "revenue30d": null
   }
 }

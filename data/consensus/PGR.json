@@ -1,9 +1,9 @@
 {
   "ticker": "PGR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/PGR/analysis",
-  "targetMean": 234.2381,
+  "targetMean": 233.2381,
   "targetHigh": 265,
   "targetLow": 194,
   "recommendationKey": "hold",
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 19998340000,
       "revenueGrowth": 0.0251,
-      "epsAvg": 4.07382,
-      "epsGrowth": -0.1274,
+      "epsAvg": 4.07632,
+      "epsGrowth": -0.1268,
       "analystCount": 20
     },
     {
@@ -30,8 +30,8 @@
       "endDate": "2027-03-31",
       "revenueAvg": 24518780000,
       "revenueGrowth": 0.037100002,
-      "epsAvg": 4.36461,
-      "epsGrowth": -0.12060001,
+      "epsAvg": 4.35935,
+      "epsGrowth": -0.1216,
       "analystCount": 19
     },
     {
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 86965533330,
       "revenueGrowth": 0.0456,
-      "epsAvg": 18.45232,
-      "epsGrowth": 0.0114,
+      "epsAvg": 18.4545,
+      "epsGrowth": 0.0115,
       "analystCount": 23
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 90478500000,
       "revenueGrowth": 0.0404,
-      "epsAvg": 16.05188,
-      "epsGrowth": -0.1301,
+      "epsAvg": 16.02646,
+      "epsGrowth": -0.13159999,
       "analystCount": 24
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 19998340000,
     "revenueGrowth": 0.0251,
-    "epsAvg": 4.07382,
-    "epsGrowth": -0.1274,
+    "epsAvg": 4.07632,
+    "epsGrowth": -0.1268,
     "analystCount": 20
   },
   "revisions": {
-    "eps7d": 0.0013898303061155026,
-    "eps30d": -0.0002828112522037518,
-    "eps60d": 0.024763389946474756,
-    "eps90d": 0.031328318000424904,
+    "eps7d": 0.0012978430412933228,
+    "eps30d": -0.00016470233844823046,
+    "eps60d": 0.024149608143250623,
+    "eps90d": 0.03145016152650926,
     "revenue30d": null
   }
 }

@@ -1,12 +1,12 @@
 {
   "ticker": "STRL",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/STRL/analysis",
   "targetMean": 679.875,
   "targetHigh": 834,
   "targetLow": 565,
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "none",
   "analystCount": 8,
   "distribution": {
     "strongBuy": 1,

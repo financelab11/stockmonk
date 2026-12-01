@@ -1,7 +1,7 @@
 {
   "ticker": "RPM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/RPM/analysis",
   "targetMean": 124.5625,
   "targetHigh": 147,
@@ -30,14 +30,14 @@
       "endDate": "2027-02-28",
       "revenueAvg": 1686089030,
       "revenueGrowth": 0.048600003,
-      "epsAvg": 0.59712,
-      "epsGrowth": 0.0476,
+      "epsAvg": 0.59837,
+      "epsGrowth": 0.0498,
       "analystCount": 16
     },
     {
       "period": "Current fiscal year",
       "endDate": "2027-05-31",
-      "revenueAvg": 8250812230,
+      "revenueAvg": 8251187529,
       "revenueGrowth": 0.0493,
       "epsAvg": 5.91331,
       "epsGrowth": 0.069299996,
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2028-05-31",
-      "revenueAvg": 8601457850,
-      "revenueGrowth": 0.0425,
-      "epsAvg": 6.61294,
-      "epsGrowth": 0.1183,
+      "revenueAvg": 8600026980,
+      "revenueGrowth": 0.0423,
+      "epsAvg": 6.62894,
+      "epsGrowth": 0.12100001,
       "analystCount": 15
     }
   ],
@@ -98,8 +98,8 @@
   "revisions": {
     "eps7d": 0,
     "eps30d": 0.0004229538760340823,
-    "eps60d": -0.013150626407058663,
-    "eps90d": -0.015781948792719214,
+    "eps60d": -0.011170363086966617,
+    "eps90d": -0.015288620377277962,
     "revenue30d": null
   }
 }

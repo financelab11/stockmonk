@@ -1,7 +1,7 @@
 {
   "ticker": "RKLB",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/RKLB/analysis",
   "targetMean": 90.31818,
   "targetHigh": 127,

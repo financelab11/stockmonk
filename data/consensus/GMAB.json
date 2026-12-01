@@ -1,7 +1,7 @@
 {
   "ticker": "GMAB",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/GMAB/analysis",
   "targetMean": 66.14545,
   "targetHigh": 80,
@@ -19,10 +19,10 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 8416490150,
-      "revenueGrowth": 0.2594,
-      "epsAvg": 0.19943,
-      "epsGrowth": 3.2432,
+      "revenueAvg": 8428023060,
+      "revenueGrowth": 0.2611,
+      "epsAvg": 0.20347,
+      "epsGrowth": 3.3291001,
       "analystCount": 5
     },
     {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 30103137220,
-      "revenueGrowth": 0.2811,
-      "epsAvg": 1.25515,
-      "epsGrowth": -0.1834,
+      "revenueAvg": 30120261270,
+      "revenueGrowth": 0.28190002,
+      "epsAvg": 1.25914,
+      "epsGrowth": -0.1808,
       "analystCount": 5
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 36548256040,
-      "revenueGrowth": 0.2141,
-      "epsAvg": 1.71335,
-      "epsGrowth": 0.3651,
+      "revenueAvg": 36593986340,
+      "revenueGrowth": 0.2149,
+      "epsAvg": 1.68784,
+      "epsGrowth": 0.3405,
       "analystCount": 5
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 8416490150,
-    "revenueGrowth": 0.2594,
-    "epsAvg": 0.19943,
-    "epsGrowth": 3.2432,
+    "revenueAvg": 8428023060,
+    "revenueGrowth": 0.2611,
+    "epsAvg": 0.20347,
+    "epsGrowth": 3.3291001,
     "analystCount": 5
   },
   "revisions": {
-    "eps7d": -0.00011152801344715968,
-    "eps30d": 0.13376872075587598,
-    "eps60d": 0.08774590519109116,
-    "eps90d": 0.08934135270480215,
+    "eps7d": 0.003178902919969584,
+    "eps30d": 0.11424374358429801,
+    "eps60d": 0.08337348568281944,
+    "eps90d": 0.09280426311175916,
     "revenue30d": null
   }
 }

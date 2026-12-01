@@ -1,12 +1,12 @@
 {
   "ticker": "FORM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/FORM/analysis",
-  "targetMean": 144.7,
-  "targetHigh": 200,
+  "targetMean": 137.7,
+  "targetHigh": 175,
   "targetLow": 102,
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "analystCount": 10,
   "distribution": {
     "strongBuy": 0,
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 1050644350,
+      "revenueAvg": 1050652890,
       "revenueGrowth": 0.3384,
-      "epsAvg": 3.38631,
+      "epsAvg": 3.38635,
       "epsGrowth": 1.6049,
       "analystCount": 9
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 1309767110,
-      "revenueGrowth": 0.2466,
-      "epsAvg": 4.29449,
-      "epsGrowth": 0.2682,
+      "revenueAvg": 1307849760,
+      "revenueGrowth": 0.2448,
+      "epsAvg": 4.28439,
+      "epsGrowth": 0.26520002,
       "analystCount": 9
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 8
   },
   "revisions": {
-    "eps7d": -0.0013388973266290627,
-    "eps30d": 0.10786459509063961,
-    "eps60d": 0.1076725305350752,
-    "eps90d": 0.1076725305350752,
+    "eps7d": 0.000011812267630695317,
+    "eps30d": 0.009840905363293517,
+    "eps60d": 0.10802993269397532,
+    "eps90d": 0.10768561465945292,
     "revenue30d": null
   }
 }

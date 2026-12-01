@@ -1,17 +1,17 @@
 {
   "ticker": "TSLA",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/TSLA/analysis",
-  "targetMean": 419.05,
+  "targetMean": 421.97684,
   "targetHigh": 600,
   "targetLow": 128.11,
   "recommendationKey": "buy",
   "analystCount": 41,
   "distribution": {
-    "strongBuy": 5,
+    "strongBuy": 6,
     "buy": 16,
-    "hold": 23,
+    "hold": 22,
     "sell": 1,
     "strongSell": 0
   },
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 29284898640,
-      "revenueGrowth": 0.1761,
+      "revenueAvg": 29096946060,
+      "revenueGrowth": 0.1685,
       "epsAvg": 0.50473,
       "epsGrowth": 0.0095,
       "analystCount": 28
@@ -28,8 +28,8 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 26407840390,
-      "revenueGrowth": 0.17959999,
+      "revenueAvg": 26226466790,
+      "revenueGrowth": 0.1715,
       "epsAvg": 0.45643,
       "epsGrowth": 0.113199994,
       "analystCount": 14
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 107830119250,
-      "revenueGrowth": 0.1371,
+      "revenueAvg": 107157760660,
+      "revenueGrowth": 0.13,
       "epsAvg": 1.72866,
       "epsGrowth": 0.0414,
       "analystCount": 33
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 122315408100,
-      "revenueGrowth": 0.13430001,
+      "revenueAvg": 122306271740,
+      "revenueGrowth": 0.14140001,
       "epsAvg": 2.16378,
       "epsGrowth": 0.2517,
       "analystCount": 33
@@ -89,8 +89,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 29284898640,
-    "revenueGrowth": 0.1761,
+    "revenueAvg": 29096946060,
+    "revenueGrowth": 0.1685,
     "epsAvg": 0.50473,
     "epsGrowth": 0.0095,
     "analystCount": 28

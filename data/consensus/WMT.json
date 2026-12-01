@@ -1,7 +1,7 @@
 {
   "ticker": "WMT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/WMT/analysis",
   "targetMean": 136.80489,
   "targetHigh": 155,
@@ -96,10 +96,10 @@
     "analystCount": 35
   },
   "revisions": {
-    "eps7d": 0.00046764745617111636,
+    "eps7d": 0.0005057713359291061,
     "eps30d": 0.0011126786438491187,
-    "eps60d": 0.0005300334995028688,
-    "eps90d": 0.0017793902900093972,
+    "eps60d": 0.0008178031589378687,
+    "eps90d": 0.0010953282171799472,
     "revenue30d": null
   }
 }

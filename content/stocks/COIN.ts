@@ -10,17 +10,17 @@ export const COIN: StockStory = {
     "Revenue: $5.6B, -26.6% year over year.",
     "Profitability: 3.6% operating margin and -12.5% net margin.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: no meaningful earnings multiple and 56.2x EV/EBITDA."
+    "Valuation: no meaningful earnings multiple and 45.3x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-28",
+  "narrativeUpdatedAt": "2026-12-01",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm",
   "irUrl": "https://www.coinbase.com",
   "bigPicture": {
     "paragraphs": [
       "Coinbase Global's revenue fell 26.6% to $5.6B at a 3.6% operating margin. The latest quarter (Q3 FY26) fell 35.0%. The margin and the multiple are the two numbers that matter from here.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 83.7% of revenue. What could lift the return is institutional adoption and regulatory clarity. The thing to watch is crypto volumes and regulation.",
-      "At $107.04, the equity is worth $28.3B, or no meaningful earnings multiple and 56.2x EV/EBITDA. The stock is 6% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $103.91, the equity is worth $23.2B, or no meaningful earnings multiple and 45.3x EV/EBITDA. The stock is 5% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Coinbase is a crypto exchange and custodian, so trading volume, take rate and regulatory clarity drive earnings."
   },
@@ -85,14 +85,14 @@ export const COIN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At $107.04, the shares trade at no meaningful earnings multiple and 56.2x EV/EBITDA. A multiple only means something relative to growth, returns and the cost of capital.",
+      "At $103.91, the shares trade at no meaningful earnings multiple and 45.3x EV/EBITDA. A multiple only means something relative to growth, returns and the cost of capital.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "36 analysts in the third-party consensus carry a mean target of $188.38, 76.0% above the latest close. The range runs from $110.00 to $280.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $5.2B of revenue and -$0.26 of EPS. EPS estimates are down 84.3% over 30 days and down 86.8% over 90 days. That implies an 8.4% decline from the trailing base."
+      "36 analysts in the third-party consensus carry a mean target of $187.74, 80.7% above the latest close. The range runs from $110.00 to $280.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $5.2B of revenue and -$0.26 of EPS. EPS estimates are down 28.9% over 30 days and down 87.2% over 90 days. That implies an 8.4% decline from the trailing base."
     ]
   },
   "risks": {

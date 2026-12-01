@@ -1,7 +1,7 @@
 {
   "ticker": "TEM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/TEM/analysis",
   "targetMean": 89.55556,
   "targetHigh": 120,
@@ -10,8 +10,8 @@
   "analystCount": 18,
   "distribution": {
     "strongBuy": 2,
-    "buy": 9,
-    "hold": 10,
+    "buy": 10,
+    "hold": 9,
     "sell": 0,
     "strongSell": 0
   },
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 459194030,
-      "revenueGrowth": 0.2505,
+      "revenueAvg": 458899300,
+      "revenueGrowth": 0.2497,
       "epsAvg": 0.03095,
       "epsGrowth": 1.7738,
       "analystCount": 13
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 1601363300,
-      "revenueGrowth": 0.2591,
+      "revenueAvg": 1601083300,
+      "revenueGrowth": 0.2589,
       "epsAvg": -0.10279,
       "epsGrowth": 0.8315,
       "analystCount": 13
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 1987534700,
-      "revenueGrowth": 0.24120001,
-      "epsAvg": -0.03955,
-      "epsGrowth": 0.6152,
+      "revenueAvg": 1987592600,
+      "revenueGrowth": 0.24139999,
+      "epsAvg": -0.04169,
+      "epsGrowth": 0.5944,
       "analystCount": 14
     }
   ],
@@ -89,15 +89,15 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 459194030,
-    "revenueGrowth": 0.2505,
+    "revenueAvg": 458899300,
+    "revenueGrowth": 0.2497,
     "epsAvg": 0.03095,
     "epsGrowth": 1.7738,
     "analystCount": 13
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": -0.6050791455355771,
+    "eps30d": -0.5989152489464649,
     "eps60d": -0.6053369168746401,
     "eps90d": -0.5995090781578742,
     "revenue30d": null

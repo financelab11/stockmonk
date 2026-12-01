@@ -1,17 +1,17 @@
 {
   "ticker": "ESTC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/ESTC/analysis",
-  "targetMean": 103.18519,
+  "targetMean": 102.53846,
   "targetHigh": 132,
   "targetLow": 70,
   "recommendationKey": "buy",
-  "analystCount": 27,
+  "analystCount": 26,
   "distribution": {
     "strongBuy": 4,
-    "buy": 15,
-    "hold": 11,
+    "buy": 14,
+    "hold": 12,
     "sell": 0,
     "strongSell": 0
   },
@@ -21,9 +21,9 @@
       "endDate": "2027-01-31",
       "revenueAvg": 508267120,
       "revenueGrowth": 0.12979999,
-      "epsAvg": 0.91105,
-      "epsGrowth": 0.248,
-      "analystCount": 27
+      "epsAvg": 0.91351,
+      "epsGrowth": 0.2514,
+      "analystCount": 28
     },
     {
       "period": "Following quarter",
@@ -39,17 +39,17 @@
       "endDate": "2027-04-30",
       "revenueAvg": 2004697960,
       "revenueGrowth": 0.1526,
-      "epsAvg": 3.37991,
-      "epsGrowth": 0.3151,
-      "analystCount": 27
+      "epsAvg": 3.38706,
+      "epsGrowth": 0.3179,
+      "analystCount": 28
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-04-30",
       "revenueAvg": 2298230310,
       "revenueGrowth": 0.1464,
-      "epsAvg": 3.98138,
-      "epsGrowth": 0.17799999,
+      "epsAvg": 3.98209,
+      "epsGrowth": 0.1757,
       "analystCount": 28
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2027-01-31",
     "revenueAvg": 508267120,
     "revenueGrowth": 0.12979999,
-    "epsAvg": 0.91105,
-    "epsGrowth": 0.248,
-    "analystCount": 27
+    "epsAvg": 0.91351,
+    "epsGrowth": 0.2514,
+    "analystCount": 28
   },
   "revisions": {
-    "eps7d": 0.005835788471267422,
-    "eps30d": 0.006114241658406128,
-    "eps60d": 0.006114241658406128,
-    "eps90d": 0.04195683470980116,
+    "eps7d": 0.002115440943693647,
+    "eps30d": 0.008242616919243773,
+    "eps60d": 0.008242616919243773,
+    "eps90d": 0.006241737347929988,
     "revenue30d": null
   }
 }

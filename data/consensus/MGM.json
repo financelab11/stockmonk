@@ -1,7 +1,7 @@
 {
   "ticker": "MGM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/MGM/analysis",
   "targetMean": 37.84211,
   "targetHigh": 57,
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": -0.11511115381381887,
-    "eps60d": -0.18796358546504577,
+    "eps30d": -0.01797352952936937,
+    "eps60d": -0.18241739950620017,
     "eps90d": -0.18852702762236218,
     "revenue30d": null
   }

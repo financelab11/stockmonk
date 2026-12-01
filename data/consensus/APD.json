@@ -1,7 +1,7 @@
 {
   "ticker": "APD",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/APD/analysis",
   "targetMean": 346.9524,
   "targetHigh": 375,
@@ -96,7 +96,7 @@
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": 0.00005496829929474423,
+    "eps7d": -0.0000034788029578125546,
     "eps30d": -0.0049163234956092206,
     "eps60d": -0.004443487018645276,
     "eps90d": -0.004335209060573164,

@@ -1,7 +1,7 @@
 {
   "ticker": "TT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/TT/analysis",
   "targetMean": 516.5139,
   "targetHigh": 599,
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": -0.0009287864903784193,
-    "eps60d": -0.0003746022307169472,
+    "eps30d": 0.00001572371339086942,
+    "eps60d": 0.00018019718158490683,
     "eps90d": 0.0008169768577863668,
     "revenue30d": null
   }

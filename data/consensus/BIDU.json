@@ -1,11 +1,11 @@
 {
   "ticker": "BIDU",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/BIDU/analysis",
-  "targetMean": 118.40138,
-  "targetHigh": 208.65897,
-  "targetLow": 70.26547,
+  "targetMean": 117.30972,
+  "targetHigh": 208.07654,
+  "targetLow": 70.069336,
   "recommendationKey": "buy",
   "analystCount": 31,
   "distribution": {
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 32339386740,
-      "revenueGrowth": -0.012200001,
+      "revenueAvg": 32328960960,
+      "revenueGrowth": -0.0126,
       "epsAvg": 5.32649,
       "epsGrowth": -0.4984,
       "analystCount": 15
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 126822841570,
-      "revenueGrowth": -0.0175,
-      "epsAvg": 32.92508,
-      "epsGrowth": -0.38349998,
+      "revenueAvg": 126807916000,
+      "revenueGrowth": -0.0176,
+      "epsAvg": 32.96079,
+      "epsGrowth": -0.3829,
       "analystCount": 21
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 134446031259,
-      "revenueGrowth": 0.060100004,
-      "epsAvg": 39.57789,
-      "epsGrowth": 0.2021,
+      "revenueAvg": 133918999010,
+      "revenueGrowth": 0.0561,
+      "epsAvg": 38.39335,
+      "epsGrowth": 0.16479999,
       "analystCount": 22
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 32339386740,
-    "revenueGrowth": -0.012200001,
+    "revenueAvg": 32328960960,
+    "revenueGrowth": -0.0126,
     "epsAvg": 5.32649,
     "epsGrowth": -0.4984,
     "analystCount": 15
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": -0.10364749924385319,
-    "eps60d": -0.17020037375546115,
-    "eps90d": -0.1788005603846372,
+    "eps7d": 0.0010845835454311725,
+    "eps30d": -0.09701858902673755,
+    "eps60d": -0.1693003867348314,
+    "eps90d": -0.174894617593098,
     "revenue30d": null
   }
 }

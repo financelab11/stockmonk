@@ -1,9 +1,9 @@
 {
   "ticker": "DXCM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/DXCM/analysis",
-  "targetMean": 98.57692,
+  "targetMean": 99.15385,
   "targetHigh": 120,
   "targetLow": 79,
   "recommendationKey": "strong_buy",
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.013262997550003597,
-    "eps60d": 0.013510166400216184,
+    "eps30d": 0.0003222472858999126,
+    "eps60d": 0.01303494866668431,
     "eps90d": 0.013510166400216184,
     "revenue30d": null
   }

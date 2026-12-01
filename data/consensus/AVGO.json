@@ -1,9 +1,9 @@
 {
   "ticker": "AVGO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/AVGO/analysis",
-  "targetMean": 523.28064,
+  "targetMean": 522.2168,
   "targetHigh": 660,
   "targetLow": 398.4699,
   "recommendationKey": "strong_buy",
@@ -28,8 +28,8 @@
     {
       "period": "Following quarter",
       "endDate": "2027-01-31",
-      "revenueAvg": 37001150910,
-      "revenueGrowth": 0.9161,
+      "revenueAvg": 36990307000,
+      "revenueGrowth": 0.91550004,
       "epsAvg": 4.09606,
       "epsGrowth": 0.9981,
       "analystCount": 36
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-10-31",
-      "revenueAvg": 174745185180,
-      "revenueGrowth": 0.6489,
-      "epsAvg": 19.32652,
-      "epsGrowth": 0.65839994,
+      "revenueAvg": 174533940280,
+      "revenueGrowth": 0.6469,
+      "epsAvg": 19.30612,
+      "epsGrowth": 0.65660006,
       "analystCount": 50
     }
   ],

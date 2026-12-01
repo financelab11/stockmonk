@@ -1,7 +1,7 @@
 {
   "ticker": "KO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/KO/analysis",
   "targetMean": 99.84,
   "targetHigh": 112,

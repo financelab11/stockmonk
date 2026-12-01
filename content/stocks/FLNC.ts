@@ -18,7 +18,7 @@ export const FLNC: StockStory = {
     "paragraphs": [
       "Fluence Energy's revenue rose 7.5% to $2.6B at a -3.6% operating margin, burning $115.3M of cash. The latest quarter (Q3 FY26) grew 7.9%. The margin and the multiple are the two numbers that matter from here.",
       "Revenue is reported as one consolidated line. Americas is the largest geography at 57.7% of revenue. The risk is permitting. Without a segment split, the consolidated margin is the cleanest unit of analysis.",
-      "At $5.19, the equity is worth $1B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 6% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $5.27, the equity is worth $755.2M, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 6% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Fluence Energy's revenue rose 7.5% to $2.6B, and the investment case depends on whether the current margin and growth are repeatable."
   },
@@ -83,14 +83,14 @@ export const FLNC: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At $5.19, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with an -11.4% free-cash-flow yield. A multiple only means something relative to growth, returns and the cost of capital.",
+      "At $5.27, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -15.3% free-cash-flow yield. A multiple only means something relative to growth, returns and the cost of capital.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the third-party consensus carry a mean target of $6.46, 24.5% above the latest close. The range runs from $4.00 to $11.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $3B of revenue and -$0.65 of EPS. EPS estimates are up 42.8% over 30 days and down 367.1% over 90 days. That implies 13.6% growth from the trailing base."
+      "20 analysts in the third-party consensus carry a mean target of $6.46, 22.6% above the latest close. The range runs from $4.00 to $11.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $3B of revenue and -$0.65 of EPS. EPS estimates are up 22.0% over 30 days and down 368.0% over 90 days. That implies 13.3% growth from the trailing base."
     ]
   },
   "risks": {
@@ -156,5 +156,5 @@ export const FLNC: StockStory = {
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-28"
+  "narrativeUpdatedAt": "2026-12-01"
 };

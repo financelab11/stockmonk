@@ -1,9 +1,9 @@
 {
   "ticker": "ALB",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/ALB/analysis",
-  "targetMean": 140.55144,
+  "targetMean": 139.78952,
   "targetHigh": 211,
   "targetLow": 86,
   "recommendationKey": "buy",
@@ -19,10 +19,10 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 1363681680,
-      "revenueGrowth": -0.045100003,
-      "epsAvg": 1.27493,
-      "epsGrowth": 3.4055,
+      "revenueAvg": 1354391970,
+      "revenueGrowth": -0.051599998,
+      "epsAvg": 1.23878,
+      "epsGrowth": 3.3373,
       "analystCount": 13
     },
     {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 6030223380,
-      "revenueGrowth": 0.1726,
-      "epsAvg": 10.45239,
-      "epsGrowth": 14.2309,
+      "revenueAvg": 6024030240,
+      "revenueGrowth": 0.1714,
+      "epsAvg": 10.42628,
+      "epsGrowth": 14.197801,
       "analystCount": 18
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 5853206410,
-      "revenueGrowth": -0.0294,
-      "epsAvg": 7.66276,
-      "epsGrowth": -0.2669,
+      "revenueAvg": 5815151200,
+      "revenueGrowth": -0.0347,
+      "epsAvg": 7.53476,
+      "epsGrowth": -0.2773,
       "analystCount": 20
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 1363681680,
-    "revenueGrowth": -0.045100003,
-    "epsAvg": 1.27493,
-    "epsGrowth": 3.4055,
+    "revenueAvg": 1354391970,
+    "revenueGrowth": -0.051599998,
+    "epsAvg": 1.23878,
+    "epsGrowth": 3.3373,
     "analystCount": 13
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": -0.07458715661310844,
-    "eps60d": -0.09620336567810761,
-    "eps90d": -0.09620336567810761,
+    "eps7d": -0.002497993281919131,
+    "eps30d": -0.07476983010688754,
+    "eps60d": -0.0978104362513671,
+    "eps90d": -0.09846104359886487,
     "revenue30d": null
   }
 }

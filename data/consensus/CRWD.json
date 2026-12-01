@@ -1,17 +1,17 @@
 {
   "ticker": "CRWD",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/CRWD/analysis",
-  "targetMean": 249.42021,
+  "targetMean": 248.5875,
   "targetHigh": 320,
   "targetLow": 174,
   "recommendationKey": "buy",
   "analystCount": 48,
   "distribution": {
     "strongBuy": 8,
-    "buy": 30,
-    "hold": 11,
+    "buy": 31,
+    "hold": 10,
     "sell": 0,
     "strongSell": 0
   },
@@ -19,7 +19,7 @@
     {
       "period": "Next quarter",
       "endDate": "2027-01-31",
-      "revenueAvg": 1643505250,
+      "revenueAvg": 1643444150,
       "revenueGrowth": 0.259,
       "epsAvg": 0.36071,
       "epsGrowth": 0.2882,
@@ -28,8 +28,8 @@
     {
       "period": "Following quarter",
       "endDate": "2027-04-30",
-      "revenueAvg": 1726399430,
-      "revenueGrowth": 0.2459,
+      "revenueAvg": 1726517080,
+      "revenueGrowth": 0.246,
       "epsAvg": 0.36307,
       "epsGrowth": 0.32029998,
       "analystCount": 36
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2027-01-31",
-      "revenueAvg": 6083247730,
+      "revenueAvg": 6083179790,
       "revenueGrowth": 0.2642,
-      "epsAvg": 1.28323,
-      "epsGrowth": 0.3761,
-      "analystCount": 48
+      "epsAvg": 1.28336,
+      "epsGrowth": 0.3763,
+      "analystCount": 49
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-01-31",
-      "revenueAvg": 7524768640,
-      "revenueGrowth": 0.237,
-      "epsAvg": 1.65407,
-      "epsGrowth": 0.289,
+      "revenueAvg": 7529337240,
+      "revenueGrowth": 0.2377,
+      "epsAvg": 1.65484,
+      "epsGrowth": 0.2895,
       "analystCount": 52
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2027-01-31",
-    "revenueAvg": 1643505250,
+    "revenueAvg": 1643444150,
     "revenueGrowth": 0.259,
     "epsAvg": 0.36071,
     "epsGrowth": 0.2882,
     "analystCount": 43
   },
   "revisions": {
-    "eps7d": 0.021127096794729017,
-    "eps30d": 0.02103772308818508,
-    "eps60d": 0.021606732001687945,
-    "eps90d": -0.022174300671324976,
+    "eps7d": 0.020345532172018732,
+    "eps30d": 0.0211411612122947,
+    "eps60d": 0.02171022777030318,
+    "eps90d": 0.021498786166275208,
     "revenue30d": null
   }
 }

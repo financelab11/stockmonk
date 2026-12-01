@@ -1,7 +1,7 @@
 {
   "ticker": "HII",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/HII/analysis",
   "targetMean": 357.66666,
   "targetHigh": 407,
@@ -96,10 +96,10 @@
     "analystCount": 10
   },
   "revisions": {
-    "eps7d": 0.0023148430542507814,
-    "eps30d": 0.06578335042204708,
+    "eps7d": 0,
+    "eps30d": 0.0170963933289765,
     "eps60d": 0.06514201385756624,
-    "eps90d": 0.06374801814112296,
+    "eps90d": 0.06514201385756624,
     "revenue30d": null
   }
 }

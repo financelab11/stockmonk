@@ -1,9 +1,9 @@
 {
   "ticker": "KLAC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/KLAC/analysis",
-  "targetMean": 218.26923,
+  "targetMean": 216.15385,
   "targetHigh": 275,
   "targetLow": 145,
   "recommendationKey": "buy",
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2027-06-30",
-      "revenueAvg": 18878302630,
-      "revenueGrowth": 0.39020002,
-      "epsAvg": 5.76922,
-      "epsGrowth": 0.5344,
-      "analystCount": 25
+      "revenueAvg": 18881991720,
+      "revenueGrowth": 0.39049998,
+      "epsAvg": 5.76963,
+      "epsGrowth": 0.5345,
+      "analystCount": 26
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-06-30",
-      "revenueAvg": 22545210410,
-      "revenueGrowth": 0.1942,
-      "epsAvg": 7.08928,
-      "epsGrowth": 0.2288,
+      "revenueAvg": 22618200410,
+      "revenueGrowth": 0.19790001,
+      "epsAvg": 7.11276,
+      "epsGrowth": 0.2328,
       "analystCount": 23
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 22
   },
   "revisions": {
-    "eps7d": 0.00025486541545660657,
-    "eps30d": 0.05578481770151833,
-    "eps60d": 0.05764097675441815,
-    "eps90d": 0.05870845796707824,
+    "eps7d": 0.000048532330331862994,
+    "eps30d": 0.005538659951026981,
+    "eps60d": 0.05771613991347091,
+    "eps90d": 0.05878369698860397,
     "revenue30d": null
   }
 }

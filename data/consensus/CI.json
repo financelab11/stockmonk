@@ -1,7 +1,7 @@
 {
   "ticker": "CI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/CI/analysis",
   "targetMean": 344.4016,
   "targetHigh": 400,
@@ -96,10 +96,10 @@
     "analystCount": 21
   },
   "revisions": {
-    "eps7d": 0.00024105864868850801,
+    "eps7d": 0,
     "eps30d": 0.005064354105565272,
-    "eps60d": 0.005078190298568597,
-    "eps90d": 0.005130244151239749,
+    "eps60d": 0.005050518293502337,
+    "eps90d": 0.005186257483047463,
     "revenue30d": null
   }
 }

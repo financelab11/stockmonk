@@ -1,9 +1,9 @@
 {
   "ticker": "KTOS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/KTOS/analysis",
-  "targetMean": 73.69231,
+  "targetMean": 72.34615,
   "targetHigh": 120,
   "targetLow": 46,
   "recommendationKey": "strong_buy",
@@ -19,10 +19,10 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 497655650,
-      "revenueGrowth": 0.4421,
-      "epsAvg": 0.22618,
-      "epsGrowth": 0.2566,
+      "revenueAvg": 497755650,
+      "revenueGrowth": 0.4424,
+      "epsAvg": 0.22506,
+      "epsGrowth": 0.25030002,
       "analystCount": 20
     },
     {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 1798354500,
+      "revenueAvg": 1798326550,
       "revenueGrowth": 0.3353,
-      "epsAvg": 0.84264,
-      "epsGrowth": 0.53209996,
+      "epsAvg": 0.84446,
+      "epsGrowth": 0.53540003,
       "analystCount": 24
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 2202608360,
-      "revenueGrowth": 0.22479999,
-      "epsAvg": 1.11584,
-      "epsGrowth": 0.32419997,
+      "revenueAvg": 2198660030,
+      "revenueGrowth": 0.2226,
+      "epsAvg": 1.11358,
+      "epsGrowth": 0.31870002,
       "analystCount": 24
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 497655650,
-    "revenueGrowth": 0.4421,
-    "epsAvg": 0.22618,
-    "epsGrowth": 0.2566,
+    "revenueAvg": 497755650,
+    "revenueGrowth": 0.4424,
+    "epsAvg": 0.22506,
+    "epsGrowth": 0.25030002,
     "analystCount": 20
   },
   "revisions": {
-    "eps7d": -0.0001423892923252401,
-    "eps30d": 0.010069044879171374,
-    "eps60d": 0.01866537717601524,
-    "eps90d": 0.010711158556332423,
+    "eps7d": 0.0020171816412739574,
+    "eps30d": 0.027523605567993714,
+    "eps60d": 0.020865570599613026,
+    "eps90d": 0.012894171834330947,
     "revenue30d": null
   }
 }

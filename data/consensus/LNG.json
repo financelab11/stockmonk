@@ -1,7 +1,7 @@
 {
   "ticker": "LNG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/LNG/analysis",
   "targetMean": 340.8,
   "targetHigh": 377,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 6665862250,
-      "revenueGrowth": 0.22309999,
+      "revenueAvg": 6672254470,
+      "revenueGrowth": 0.2243,
       "epsAvg": 8.49274,
       "epsGrowth": 2.2739,
       "analystCount": 2
@@ -28,17 +28,17 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 6483059000,
-      "revenueGrowth": 0.10479999,
-      "epsAvg": 6.35122,
-      "epsGrowth": -0.3073,
-      "analystCount": 3
+      "revenueAvg": 6550059000,
+      "revenueGrowth": 0.1162,
+      "epsAvg": 7.05683,
+      "epsGrowth": -0.23030001,
+      "analystCount": 2
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 23750471410,
-      "revenueGrowth": 0.189,
+      "revenueAvg": 23938653230,
+      "revenueGrowth": 0.1984,
       "epsAvg": 22.57355,
       "epsGrowth": 1.1032,
       "analystCount": 4
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 23784097060,
-      "revenueGrowth": 0.0014,
+      "revenueAvg": 23890824330,
+      "revenueGrowth": -0.002,
       "epsAvg": 23.00554,
       "epsGrowth": 0.0191,
       "analystCount": 6
@@ -89,8 +89,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 6665862250,
-    "revenueGrowth": 0.22309999,
+    "revenueAvg": 6672254470,
+    "revenueGrowth": 0.2243,
     "epsAvg": 8.49274,
     "epsGrowth": 2.2739,
     "analystCount": 2

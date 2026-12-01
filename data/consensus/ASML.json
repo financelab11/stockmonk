@@ -1,11 +1,11 @@
 {
   "ticker": "ASML",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/ASML/analysis",
-  "targetMean": 2128.931,
-  "targetHigh": 2856.1245,
-  "targetLow": 846.2481,
+  "targetMean": 2078.0647,
+  "targetHigh": 2863.0466,
+  "targetLow": 842.37805,
   "recommendationKey": "strong_buy",
   "analystCount": 16,
   "distribution": {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 44493551230,
-      "revenueGrowth": 0.36200002,
-      "epsAvg": 41.38058,
-      "epsGrowth": 0.6746,
+      "revenueAvg": 44488136940,
+      "revenueGrowth": 0.36189997,
+      "epsAvg": 41.37124,
+      "epsGrowth": 0.6743,
       "analystCount": 25
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 57632607740,
-      "revenueGrowth": 0.2953,
-      "epsAvg": 56.94492,
-      "epsGrowth": 0.3761,
+      "revenueAvg": 57653574920,
+      "revenueGrowth": 0.2959,
+      "epsAvg": 56.9816,
+      "epsGrowth": 0.3773,
       "analystCount": 27
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 7
   },
   "revisions": {
-    "eps7d": 0.0047727249549704975,
-    "eps30d": 0.07918155475596045,
-    "eps60d": 0.08355625615350792,
-    "eps90d": 0.08752509511769047,
+    "eps7d": -0.00022570974113944597,
+    "eps30d": 0.004545937963316815,
+    "eps60d": 0.078937972966594,
+    "eps90d": 0.08331168695142144,
     "revenue30d": null
   }
 }

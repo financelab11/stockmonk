@@ -1,7 +1,7 @@
 {
   "ticker": "LMT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/LMT/analysis",
   "targetMean": 660.86365,
   "targetHigh": 835,
@@ -96,8 +96,8 @@
     "analystCount": 20
   },
   "revisions": {
-    "eps7d": -0.00014270580659159204,
-    "eps30d": -0.00018188562822718524,
+    "eps7d": -0.000054213410764947234,
+    "eps30d": -0.00007446028539837002,
     "eps60d": 0.004512388728148631,
     "eps90d": 0.005037980159916744,
     "revenue30d": null

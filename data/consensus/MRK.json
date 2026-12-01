@@ -1,9 +1,9 @@
 {
   "ticker": "MRK",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/MRK/analysis",
-  "targetMean": 161.525,
+  "targetMean": 161.56346,
   "targetHigh": 186,
   "targetLow": 105,
   "recommendationKey": "buy",
@@ -19,7 +19,7 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 16283233280,
+      "revenueAvg": 16283245050,
       "revenueGrowth": -0.0070999996,
       "epsAvg": 1.7452,
       "epsGrowth": -0.1445,
@@ -89,7 +89,7 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 16283233280,
+    "revenueAvg": 16283245050,
     "revenueGrowth": -0.0070999996,
     "epsAvg": 1.7452,
     "epsGrowth": -0.1445,
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0.00003228606891991781,
-    "eps30d": 0.0510189077610419,
-    "eps60d": 0.017119401623643116,
+    "eps30d": 0.010493997216100226,
+    "eps60d": 0.019500064000585127,
     "eps90d": 0.014657494358302436,
     "revenue30d": null
   }

@@ -1,9 +1,9 @@
 {
   "ticker": "MDB",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/MDB/analysis",
-  "targetMean": 449.13422,
+  "targetMean": 445.45,
   "targetHigh": 560,
   "targetLow": 335,
   "recommendationKey": "buy",
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": -0.000016781774382801373,
-    "eps30d": 0.0016917422500020152,
-    "eps60d": 0.002781330510186031,
+    "eps30d": 0.0023718824121325977,
+    "eps60d": 0.0018433151549239746,
     "eps90d": 0.06981716572600005,
     "revenue30d": null
   }

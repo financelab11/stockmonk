@@ -1,7 +1,7 @@
 {
   "ticker": "EXPE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/EXPE/analysis",
   "targetMean": 332.0303,
   "targetHigh": 430,
@@ -97,9 +97,9 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.023029697411572236,
-    "eps60d": 0.02469275008228844,
-    "eps90d": 0.030926884511986552,
+    "eps30d": 0.021596785381138073,
+    "eps60d": 0.023237038588011405,
+    "eps90d": 0.026135845470143915,
     "revenue30d": null
   }
 }

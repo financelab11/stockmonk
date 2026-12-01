@@ -1,9 +1,9 @@
 {
   "ticker": "SO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/SO/analysis",
-  "targetMean": 97.225,
+  "targetMean": 97.275,
   "targetHigh": 115,
   "targetLow": 74,
   "recommendationKey": "hold",
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 6958759350,
       "revenueGrowth": -0.0032,
-      "epsAvg": 0.37334,
-      "epsGrowth": -0.32119998,
+      "epsAvg": 0.38125,
+      "epsGrowth": -0.3068,
       "analystCount": 12
     },
     {
@@ -30,8 +30,8 @@
       "endDate": "2027-03-31",
       "revenueAvg": 8730709100,
       "revenueGrowth": 0.0397,
-      "epsAvg": 1.32983,
-      "epsGrowth": 0.0074,
+      "epsAvg": 1.33295,
+      "epsGrowth": 0.0098,
       "analystCount": 8
     },
     {
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 31141466980,
       "revenueGrowth": 0.0537,
-      "epsAvg": 4.66322,
-      "epsGrowth": 0.0845,
+      "epsAvg": 4.6689,
+      "epsGrowth": 0.0858,
       "analystCount": 22
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 33003974490,
       "revenueGrowth": 0.0598,
-      "epsAvg": 4.9451,
-      "epsGrowth": 0.060399998,
+      "epsAvg": 4.94733,
+      "epsGrowth": 0.0596,
       "analystCount": 22
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 6958759350,
     "revenueGrowth": -0.0032,
-    "epsAvg": 0.37334,
-    "epsGrowth": -0.32119998,
+    "epsAvg": 0.38125,
+    "epsGrowth": -0.3068,
     "analystCount": 12
   },
   "revisions": {
-    "eps7d": 0.00530113417108069,
-    "eps30d": 0.015127140689592089,
-    "eps60d": 0.0161513150726722,
-    "eps90d": 0.016465838942559152,
+    "eps7d": 0.0030851598654217938,
+    "eps30d": 0.016463180994844562,
+    "eps60d": 0.01738903052886176,
+    "eps90d": 0.0175797255592558,
     "revenue30d": null
   }
 }

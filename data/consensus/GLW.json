@@ -1,7 +1,7 @@
 {
   "ticker": "GLW",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/GLW/analysis",
   "targetMean": 171.88889,
   "targetHigh": 220,
@@ -19,10 +19,10 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 5273419750,
-      "revenueGrowth": 0.19520001,
-      "epsAvg": 0.97293,
-      "epsGrowth": 0.3513,
+      "revenueAvg": 5259299750,
+      "revenueGrowth": 0.192,
+      "epsAvg": 0.9796,
+      "epsGrowth": 0.36060002,
       "analystCount": 12
     },
     {
@@ -89,16 +89,16 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 5273419750,
-    "revenueGrowth": 0.19520001,
-    "epsAvg": 0.97293,
-    "epsGrowth": 0.3513,
+    "revenueAvg": 5259299750,
+    "revenueGrowth": 0.192,
+    "epsAvg": 0.9796,
+    "epsGrowth": 0.36060002,
     "analystCount": 12
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.024130076763730912,
-    "eps60d": 0.0272862792820201,
+    "eps30d": 0.000723123657109026,
+    "eps60d": 0.028685190995969556,
     "eps90d": 0.030977977119164057,
     "revenue30d": null
   }

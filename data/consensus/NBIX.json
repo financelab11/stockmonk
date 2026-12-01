@@ -1,7 +1,7 @@
 {
   "ticker": "NBIX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/NBIX/analysis",
   "targetMean": 209.19286,
   "targetHigh": 253,
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.03136751129520632,
-    "eps60d": 0.038530677731565266,
+    "eps30d": 0.03415241045392681,
+    "eps60d": 0.034910402952168074,
     "eps90d": 0.039358347343966704,
     "revenue30d": null
   }

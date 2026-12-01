@@ -1,9 +1,9 @@
 {
   "ticker": "EW",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/EW/analysis",
-  "targetMean": 114.01519,
+  "targetMean": 114.20037,
   "targetHigh": 126,
   "targetLow": 84,
   "recommendationKey": "buy",
@@ -96,9 +96,9 @@
     "analystCount": 24
   },
   "revisions": {
-    "eps7d": -0.00004644928401742465,
+    "eps7d": 0,
     "eps30d": 0.004767302306974308,
-    "eps60d": 0.004820899901315068,
+    "eps60d": 0.004830950086850416,
     "eps90d": 0.004820899901315068,
     "revenue30d": null
   }

@@ -1,16 +1,16 @@
 {
   "ticker": "MCO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/MCO/analysis",
-  "targetMean": 553.6667,
+  "targetMean": 555.7727,
   "targetHigh": 600,
   "targetLow": 480,
   "recommendationKey": "buy",
-  "analystCount": 21,
+  "analystCount": 22,
   "distribution": {
     "strongBuy": 5,
-    "buy": 13,
+    "buy": 14,
     "hold": 6,
     "sell": 0,
     "strongSell": 0
@@ -19,38 +19,38 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 1926320810,
-      "revenueGrowth": 0.0198,
-      "epsAvg": 3.58026,
+      "revenueAvg": 1926146030,
+      "revenueGrowth": 0.0197,
+      "epsAvg": 3.58025,
       "epsGrowth": -0.0164,
-      "analystCount": 21
+      "analystCount": 22
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 2194858430,
-      "revenueGrowth": 0.0557,
-      "epsAvg": 4.69342,
-      "epsGrowth": 0.083900005,
-      "analystCount": 19
+      "revenueAvg": 2194267870,
+      "revenueGrowth": 0.0554,
+      "epsAvg": 4.69025,
+      "epsGrowth": 0.0832,
+      "analystCount": 20
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 8218306130,
+      "revenueAvg": 8217928580,
       "revenueGrowth": 0.0648,
-      "epsAvg": 16.75997,
-      "epsGrowth": 0.121800005,
-      "analystCount": 24
+      "epsAvg": 16.75837,
+      "epsGrowth": 0.121700004,
+      "analystCount": 25
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 8766779280,
-      "revenueGrowth": 0.066700004,
-      "epsAvg": 18.58675,
-      "epsGrowth": 0.109,
-      "analystCount": 24
+      "revenueAvg": 8763925680,
+      "revenueGrowth": 0.0664,
+      "epsAvg": 18.57248,
+      "epsGrowth": 0.1083,
+      "analystCount": 25
     }
   ],
   "history": [
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 1926320810,
-    "revenueGrowth": 0.0198,
-    "epsAvg": 3.58026,
+    "revenueAvg": 1926146030,
+    "revenueGrowth": 0.0197,
+    "epsAvg": 3.58025,
     "epsGrowth": -0.0164,
-    "analystCount": 21
+    "analystCount": 22
   },
   "revisions": {
-    "eps7d": -0.00020103392283399302,
-    "eps30d": -0.0025145486727348176,
-    "eps60d": -0.011942779829683725,
-    "eps90d": -0.012524929960436082,
+    "eps7d": -0.00028634202242172613,
+    "eps30d": -0.0018921819591737332,
+    "eps60d": -0.012037105270139237,
+    "eps90d": -0.012619199825600669,
     "revenue30d": null
   }
 }

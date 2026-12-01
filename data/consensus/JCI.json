@@ -1,7 +1,7 @@
 {
   "ticker": "JCI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/JCI/analysis",
   "targetMean": 174.90475,
   "targetHigh": 201,
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 6513639120,
       "revenueGrowth": 0.1236,
-      "epsAvg": 1.21276,
-      "epsGrowth": 0.36270002,
+      "epsAvg": 1.21285,
+      "epsGrowth": 0.3628,
       "analystCount": 17
     },
     {
@@ -30,8 +30,8 @@
       "endDate": "2027-03-31",
       "revenueAvg": 6843570970,
       "revenueGrowth": 0.1142,
-      "epsAvg": 1.49822,
-      "epsGrowth": 0.259,
+      "epsAvg": 1.49835,
+      "epsGrowth": 0.2591,
       "analystCount": 16
     },
     {
@@ -39,7 +39,7 @@
       "endDate": "2027-09-30",
       "revenueAvg": 28444048260,
       "revenueGrowth": 0.1082,
-      "epsAvg": 6.32289,
+      "epsAvg": 6.32331,
       "epsGrowth": 0.22540002,
       "analystCount": 21
     },
@@ -48,7 +48,7 @@
       "endDate": "2028-09-30",
       "revenueAvg": 30745906840,
       "revenueGrowth": 0.0809,
-      "epsAvg": 7.42973,
+      "epsAvg": 7.43022,
       "epsGrowth": 0.1751,
       "analystCount": 22
     }
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 6513639120,
     "revenueGrowth": 0.1236,
-    "epsAvg": 1.21276,
-    "epsGrowth": 0.36270002,
+    "epsAvg": 1.21285,
+    "epsGrowth": 0.3628,
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": 0.00001581580283382955,
-    "eps30d": 0.03174932118427232,
-    "eps60d": 0.04121628297599056,
-    "eps90d": 0.04802118952391532,
+    "eps7d": 0.00006642532133249723,
+    "eps30d": 0.0007121594097623252,
+    "eps60d": 0.03619711524280533,
+    "eps90d": 0.04809080466819271,
     "revenue30d": null
   }
 }

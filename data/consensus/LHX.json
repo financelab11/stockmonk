@@ -1,7 +1,7 @@
 {
   "ticker": "LHX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/LHX/analysis",
   "targetMean": 332.86365,
   "targetHigh": 402,
@@ -96,9 +96,9 @@
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": -0.00048242356626959637,
-    "eps30d": 0.03286972258761822,
-    "eps60d": 0.019391207059226367,
+    "eps7d": -0.00013139506684523017,
+    "eps30d": 0.005601626241746871,
+    "eps60d": 0.020749323922623297,
     "eps90d": 0.026500163206032656,
     "revenue30d": null
   }

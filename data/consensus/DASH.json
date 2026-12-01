@@ -1,7 +1,7 @@
 {
   "ticker": "DASH",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/DASH/analysis",
   "targetMean": 250.39105,
   "targetHigh": 340,
@@ -96,10 +96,10 @@
     "analystCount": 30
   },
   "revisions": {
-    "eps7d": 0.0008134316110939288,
-    "eps30d": 0.08972322035544322,
+    "eps7d": 0,
+    "eps30d": 0.017995884788596372,
     "eps60d": 0.08489351087322228,
-    "eps90d": 0.07282802825465895,
+    "eps90d": 0.07374376090884027,
     "revenue30d": null
   }
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "GSK",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/GSK/analysis",
-  "targetMean": 59.12444,
+  "targetMean": 57.52,
   "targetHigh": 70,
   "targetLow": 49,
   "recommendationKey": "hold",
@@ -11,18 +11,18 @@
   "distribution": {
     "strongBuy": 1,
     "buy": 2,
-    "hold": 5,
+    "hold": 4,
     "sell": 1,
-    "strongSell": 0
+    "strongSell": 1
   },
   "estimates": [
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 8828415300,
-      "revenueGrowth": 0.024400001,
-      "epsAvg": 0.73676,
-      "epsGrowth": 0.054899998,
+      "revenueAvg": 8835336870,
+      "revenueGrowth": 0.0252,
+      "epsAvg": 0.72765,
+      "epsGrowth": 0.0418,
       "analystCount": 2
     },
     {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 33832566240,
-      "revenueGrowth": 0.0357,
-      "epsAvg": 4.76116,
-      "epsGrowth": 0.0107,
+      "revenueAvg": 33841066370,
+      "revenueGrowth": 0.0359,
+      "epsAvg": 4.74083,
+      "epsGrowth": 0.0063,
       "analystCount": 4
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 35275949280,
+      "revenueAvg": 35285524080,
       "revenueGrowth": 0.0427,
-      "epsAvg": 4.95799,
-      "epsGrowth": 0.041300002,
+      "epsAvg": 4.94361,
+      "epsGrowth": 0.0428,
       "analystCount": 5
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 8828415300,
-    "revenueGrowth": 0.024400001,
-    "epsAvg": 0.73676,
-    "epsGrowth": 0.054899998,
+    "revenueAvg": 8835336870,
+    "revenueGrowth": 0.0252,
+    "epsAvg": 0.72765,
+    "epsGrowth": 0.0418,
     "analystCount": 2
   },
   "revisions": {
-    "eps7d": 0.008598537888433011,
-    "eps30d": -0.007330620142108835,
-    "eps60d": -0.007254037260605362,
-    "eps90d": 0.0017737174213559026,
+    "eps7d": -0.004269967822967624,
+    "eps30d": -0.004269967822967624,
+    "eps60d": -0.011569286452947192,
+    "eps90d": -0.011493030577883534,
     "revenue30d": null
   }
 }

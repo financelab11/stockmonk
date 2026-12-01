@@ -1,7 +1,7 @@
 {
   "ticker": "ANET",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/ANET/analysis",
   "targetMean": 248.61214,
   "targetHigh": 305,
@@ -97,9 +97,9 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.06312621599760981,
-    "eps60d": 0.06435163231807395,
-    "eps90d": 0.06414202564514015,
+    "eps30d": 0.06149928455363418,
+    "eps60d": 0.06437233869222325,
+    "eps90d": 0.06422999863837053,
     "revenue30d": null
   }
 }

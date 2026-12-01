@@ -1,10 +1,10 @@
 {
   "ticker": "LLY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/LLY/analysis",
-  "targetMean": 1479.3713,
-  "targetHigh": 1700,
+  "targetMean": 1482.6472,
+  "targetHigh": 1720,
   "targetLow": 940,
   "recommendationKey": "buy",
   "analystCount": 29,
@@ -97,7 +97,7 @@
   },
   "revisions": {
     "eps7d": 0.000032693664869576367,
-    "eps30d": 0.03756603576063422,
+    "eps30d": 0.008379756490858314,
     "eps60d": -0.03926520469000083,
     "eps90d": -0.03348267001677696,
     "revenue30d": null

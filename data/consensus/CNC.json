@@ -1,7 +1,7 @@
 {
   "ticker": "CNC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/CNC/analysis",
   "targetMean": 76.11111,
   "targetHigh": 90,
@@ -96,8 +96,8 @@
     "analystCount": 18
   },
   "revisions": {
-    "eps7d": 0.0018624405921199294,
-    "eps30d": 0.08365236190328007,
+    "eps7d": 0,
+    "eps30d": 0.001415125573475784,
     "eps60d": 0.08365236190328007,
     "eps90d": 0.08326869749403953,
     "revenue30d": null

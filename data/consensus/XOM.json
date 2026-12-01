@@ -1,11 +1,11 @@
 {
   "ticker": "XOM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/XOM/analysis",
-  "targetMean": 184.18182,
+  "targetMean": 184.40909,
   "targetHigh": 213,
-  "targetLow": 160,
+  "targetLow": 162,
   "recommendationKey": "buy",
   "analystCount": 22,
   "distribution": {
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 436264961430,
       "revenueGrowth": 0.31309998,
-      "epsAvg": 13.67991,
-      "epsGrowth": 0.9571,
+      "epsAvg": 13.70341,
+      "epsGrowth": 0.9604,
       "analystCount": 20
     },
     {
@@ -49,7 +49,7 @@
       "revenueAvg": 436429736180,
       "revenueGrowth": 0.0004,
       "epsAvg": 12.48524,
-      "epsGrowth": -0.087299995,
+      "epsGrowth": -0.0889,
       "analystCount": 24
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 18
   },
   "revisions": {
-    "eps7d": -0.000768419983886548,
-    "eps30d": 0.030310767270246064,
-    "eps60d": 0.15301970092090467,
-    "eps90d": 0.1751591371801149,
+    "eps7d": 0.0017178475589385567,
+    "eps30d": 0.0011097133155371086,
+    "eps60d": 0.11925513728699633,
+    "eps90d": 0.17717788143528423,
     "revenue30d": null
   }
 }

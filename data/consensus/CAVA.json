@@ -1,7 +1,7 @@
 {
   "ticker": "CAVA",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/CAVA/analysis",
   "targetMean": 75.41667,
   "targetHigh": 110,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 337940090,
-      "revenueGrowth": 0.2289,
+      "revenueAvg": 337969260,
+      "revenueGrowth": 0.229,
       "epsAvg": 0.01775,
       "epsGrowth": -0.5563,
       "analystCount": 23
@@ -28,28 +28,28 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 528821010,
-      "revenueGrowth": 0.2066,
-      "epsAvg": 0.2419,
-      "epsGrowth": 0.20950001,
+      "revenueAvg": 529308510,
+      "revenueGrowth": 0.2077,
+      "epsAvg": 0.24249,
+      "epsGrowth": 0.2125,
       "analystCount": 17
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 1500726750,
+      "revenueAvg": 1500753680,
       "revenueGrowth": 0.2722,
-      "epsAvg": 0.5249,
-      "epsGrowth": -0.027999999,
+      "epsAvg": 0.52528,
+      "epsGrowth": -0.0273,
       "analystCount": 27
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 1814778390,
-      "revenueGrowth": 0.2093,
-      "epsAvg": 0.70519,
-      "epsGrowth": 0.3435,
+      "revenueAvg": 1815839930,
+      "revenueGrowth": 0.21,
+      "epsAvg": 0.7063,
+      "epsGrowth": 0.3446,
       "analystCount": 27
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 337940090,
-    "revenueGrowth": 0.2289,
+    "revenueAvg": 337969260,
+    "revenueGrowth": 0.229,
     "epsAvg": 0.01775,
     "epsGrowth": -0.5563,
     "analystCount": 23
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": -0.04033201696650568,
-    "eps60d": -0.03999853686193455,
-    "eps90d": -0.03764002713455428,
+    "eps7d": 0.0007239474185558592,
+    "eps30d": -0.031920383339476555,
+    "eps60d": -0.040286481647269445,
+    "eps90d": -0.037931097639150924,
     "revenue30d": null
   }
 }

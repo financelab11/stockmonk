@@ -1,7 +1,7 @@
 {
   "ticker": "UBER",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/UBER/analysis",
   "targetMean": 98.16174,
   "targetHigh": 150,
@@ -19,37 +19,37 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 15661369900,
-      "revenueGrowth": 0.09020001,
-      "epsAvg": 1.00823,
-      "epsGrowth": 6.2015996,
+      "revenueAvg": 15657175030,
+      "revenueGrowth": 0.089899994,
+      "epsAvg": 1.00423,
+      "epsGrowth": 6.1731,
       "analystCount": 30
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 15525352010,
-      "revenueGrowth": 0.1759,
-      "epsAvg": 0.96064,
-      "epsGrowth": 6.3895,
+      "revenueAvg": 15527976010,
+      "revenueGrowth": 0.1761,
+      "epsAvg": 0.95683,
+      "epsGrowth": 6.3602004,
       "analystCount": 21
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 57785726310,
+      "revenueAvg": 57787732010,
       "revenueGrowth": 0.1109,
-      "epsAvg": 2.58997,
-      "epsGrowth": -0.45240003,
+      "epsAvg": 2.56774,
+      "epsGrowth": -0.4571,
       "analystCount": 36
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 66944005760,
-      "revenueGrowth": 0.1585,
-      "epsAvg": 4.39175,
-      "epsGrowth": 0.6957,
+      "revenueAvg": 66942410110,
+      "revenueGrowth": 0.1584,
+      "epsAvg": 4.3877,
+      "epsGrowth": 0.70879996,
       "analystCount": 37
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 15661369900,
-    "revenueGrowth": 0.09020001,
-    "epsAvg": 1.00823,
-    "epsGrowth": 6.2015996,
+    "revenueAvg": 15657175030,
+    "revenueGrowth": 0.089899994,
+    "epsAvg": 1.00423,
+    "epsGrowth": 6.1731,
     "analystCount": 30
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": -0.18433078131938374,
-    "eps60d": -0.18869993139892927,
-    "eps90d": -0.19922023553710055,
+    "eps7d": -0.008583111001285726,
+    "eps30d": -0.1915329055496433,
+    "eps60d": -0.19566340994308296,
+    "eps90d": -0.20932524102933603,
     "revenue30d": null
   }
 }

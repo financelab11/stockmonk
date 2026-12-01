@@ -1,12 +1,12 @@
 {
   "ticker": "KNSL",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/KNSL/analysis",
   "targetMean": 354.55557,
   "targetHigh": 405,
   "targetLow": 285,
-  "recommendationKey": "hold",
+  "recommendationKey": "none",
   "analystCount": 9,
   "distribution": {
     "strongBuy": 0,

@@ -1,7 +1,7 @@
 {
   "ticker": "NOC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/NOC/analysis",
   "targetMean": 638.24,
   "targetHigh": 815,
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 44059698070,
+      "revenueAvg": 44059714070,
       "revenueGrowth": 0.0502,
       "epsAvg": 29.75058,
       "epsGrowth": 0.1295,
@@ -46,7 +46,7 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 46911471210,
+      "revenueAvg": 46911451210,
       "revenueGrowth": 0.0647,
       "epsAvg": 29.9315,
       "epsGrowth": 0.0061000003,

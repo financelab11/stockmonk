@@ -1,7 +1,7 @@
 {
   "ticker": "KNSA",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/KNSA/analysis",
   "targetMean": 111.57143,
   "targetHigh": 134,
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 1048882180,
+      "revenueAvg": 1048878390,
       "revenueGrowth": 0.548,
       "epsAvg": 1.47,
       "epsGrowth": 0.96,
@@ -46,7 +46,7 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 1353476440,
+      "revenueAvg": 1353428040,
       "revenueGrowth": 0.2904,
       "epsAvg": 2.01,
       "epsGrowth": 0.3673,
@@ -97,7 +97,7 @@
   },
   "revisions": {
     "eps7d": -0.001697792869269965,
-    "eps30d": -0.05769230769230771,
+    "eps30d": -0.016722408026755953,
     "eps60d": 0.2699784017278617,
     "eps90d": 0.2699784017278617,
     "revenue30d": null

@@ -1,10 +1,10 @@
 {
   "ticker": "OTIS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/OTIS/analysis",
-  "targetMean": 86.30769,
-  "targetHigh": 96,
+  "targetMean": 87.07692,
+  "targetHigh": 100,
   "targetLow": 73,
   "recommendationKey": "buy",
   "analystCount": 13,
@@ -37,18 +37,18 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 15367678230,
-      "revenueGrowth": 0.064899996,
-      "epsAvg": 4.0662,
-      "epsGrowth": 0.004,
+      "revenueAvg": 15378035380,
+      "revenueGrowth": 0.0656,
+      "epsAvg": 4.06953,
+      "epsGrowth": 0.0047999998,
       "analystCount": 15
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 16041505610,
-      "revenueGrowth": 0.0438,
-      "epsAvg": 4.47812,
+      "revenueAvg": 16056428690,
+      "revenueGrowth": 0.044099998,
+      "epsAvg": 4.48169,
       "epsGrowth": 0.1013,
       "analystCount": 14
     }
@@ -96,10 +96,10 @@
     "analystCount": 9
   },
   "revisions": {
-    "eps7d": -0.000987661600601375,
-    "eps30d": 0.006143956133687567,
-    "eps60d": 0.006689476576928977,
-    "eps90d": 0.002364042883097106,
+    "eps7d": -0.000169524006073285,
+    "eps30d": 0.00027283318831394787,
+    "eps60d": 0.006967934141145271,
+    "eps90d": 0.0031849253440681125,
     "revenue30d": null
   }
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "DIS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/DIS/analysis",
   "targetMean": 131.34355,
   "targetHigh": 144,
@@ -19,38 +19,38 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 27887425980,
-      "revenueGrowth": 0.0734,
-      "epsAvg": 2.05957,
-      "epsGrowth": 0.2635,
-      "analystCount": 15
+      "revenueAvg": 27924559320,
+      "revenueGrowth": 0.0748,
+      "epsAvg": 2.06085,
+      "epsGrowth": 0.2643,
+      "analystCount": 16
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 27083469620,
-      "revenueGrowth": 0.0761,
-      "epsAvg": 1.82318,
-      "epsGrowth": 0.16129999,
-      "analystCount": 15
+      "revenueAvg": 27077202950,
+      "revenueGrowth": 0.0759,
+      "epsAvg": 1.82173,
+      "epsGrowth": 0.1603,
+      "analystCount": 16
     },
     {
       "period": "Current fiscal year",
       "endDate": "2027-09-30",
-      "revenueAvg": 106633243780,
-      "revenueGrowth": 0.0419,
-      "epsAvg": 7.59748,
-      "epsGrowth": 0.08229999,
+      "revenueAvg": 106642763780,
+      "revenueGrowth": 0.042,
+      "epsAvg": 7.60357,
+      "epsGrowth": 0.083100006,
       "analystCount": 23
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-09-30",
-      "revenueAvg": 111514704840,
-      "revenueGrowth": 0.0458,
-      "epsAvg": 8.5524,
-      "epsGrowth": 0.1257,
-      "analystCount": 21
+      "revenueAvg": 111573729440,
+      "revenueGrowth": 0.0462,
+      "epsAvg": 8.56229,
+      "epsGrowth": 0.1261,
+      "analystCount": 22
     }
   ],
   "history": [
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 27887425980,
-    "revenueGrowth": 0.0734,
-    "epsAvg": 2.05957,
-    "epsGrowth": 0.2635,
-    "analystCount": 15
+    "revenueAvg": 27924559320,
+    "revenueGrowth": 0.0748,
+    "epsAvg": 2.06085,
+    "epsGrowth": 0.2643,
+    "analystCount": 16
   },
   "revisions": {
-    "eps7d": 0.01435115400688125,
-    "eps30d": 0.013505437392612896,
-    "eps60d": 0.016284675497007628,
-    "eps90d": 0.02000271195906822,
+    "eps7d": 0.0005908609989631053,
+    "eps30d": 0.014051353589723536,
+    "eps60d": 0.01678512446426561,
+    "eps90d": 0.01840846596563428,
     "revenue30d": null
   }
 }

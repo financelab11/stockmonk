@@ -1,17 +1,17 @@
 {
   "ticker": "CEG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/CEG/analysis",
-  "targetMean": 339.68,
+  "targetMean": 337.8626,
   "targetHigh": 399,
   "targetLow": 240,
   "recommendationKey": "buy",
   "analystCount": 23,
   "distribution": {
     "strongBuy": 6,
-    "buy": 14,
-    "hold": 5,
+    "buy": 13,
+    "hold": 6,
     "sell": 0,
     "strongSell": 0
   },
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 35836358050,
       "revenueGrowth": 0.4035,
-      "epsAvg": 12.57588,
-      "epsGrowth": 0.3393,
+      "epsAvg": 12.59536,
+      "epsGrowth": 0.3414,
       "analystCount": 19
     },
     {
@@ -48,9 +48,9 @@
       "endDate": "2027-12-31",
       "revenueAvg": 36486624300,
       "revenueGrowth": 0.018099999,
-      "epsAvg": 13.40093,
-      "epsGrowth": 0.0656,
-      "analystCount": 21
+      "epsAvg": 13.40952,
+      "epsGrowth": 0.0646,
+      "analystCount": 22
     }
   ],
   "history": [
@@ -104,10 +104,10 @@
     "analystCount": 5
   },
   "revisions": {
-    "eps7d": 0.005107105350232288,
-    "eps30d": 0.03723901758275461,
-    "eps60d": 0.0354779744750926,
-    "eps90d": 0.0354779744750926,
+    "eps7d": 0.002346035454739326,
+    "eps30d": 0.03255213030033732,
+    "eps60d": 0.03708192671881427,
+    "eps90d": 0.03708192671881427,
     "revenue30d": null
   }
 }

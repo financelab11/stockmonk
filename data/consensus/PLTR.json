@@ -1,16 +1,16 @@
 {
   "ticker": "PLTR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/PLTR/analysis",
-  "targetMean": 221.92654,
-  "targetHigh": 273,
+  "targetMean": 223.06032,
+  "targetHigh": 274,
   "targetLow": 80,
   "recommendationKey": "buy",
-  "analystCount": 29,
+  "analystCount": 31,
   "distribution": {
     "strongBuy": 3,
-    "buy": 21,
+    "buy": 23,
     "hold": 8,
     "sell": 1,
     "strongSell": 1
@@ -19,38 +19,38 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 2671797880,
-      "revenueGrowth": 0.89919996,
-      "epsAvg": 0.52023,
-      "epsGrowth": 1.0809,
-      "analystCount": 24
+      "revenueAvg": 2674889040,
+      "revenueGrowth": 0.90139997,
+      "epsAvg": 0.52291,
+      "epsGrowth": 1.0916001,
+      "analystCount": 26
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 2716509160,
-      "revenueGrowth": 0.6639,
-      "epsAvg": 0.51941,
-      "epsGrowth": 0.574,
-      "analystCount": 19
+      "revenueAvg": 2717945520,
+      "revenueGrowth": 0.66480005,
+      "epsAvg": 0.51994,
+      "epsGrowth": 0.5756,
+      "analystCount": 20
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 8550116739,
-      "revenueGrowth": 0.91050005,
-      "epsAvg": 1.70465,
-      "epsGrowth": 1.2729,
-      "analystCount": 30
+      "revenueAvg": 8552740700,
+      "revenueGrowth": 0.911,
+      "epsAvg": 1.70655,
+      "epsGrowth": 1.2754,
+      "analystCount": 32
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 13174045850,
-      "revenueGrowth": 0.54080003,
-      "epsAvg": 2.5449,
-      "epsGrowth": 0.4929,
-      "analystCount": 31
+      "revenueAvg": 13211108920,
+      "revenueGrowth": 0.5447,
+      "epsAvg": 2.56248,
+      "epsGrowth": 0.5016,
+      "analystCount": 33
     }
   ],
   "history": [
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 2671797880,
-    "revenueGrowth": 0.89919996,
-    "epsAvg": 0.52023,
-    "epsGrowth": 1.0809,
-    "analystCount": 24
+    "revenueAvg": 2674889040,
+    "revenueGrowth": 0.90139997,
+    "epsAvg": 0.52291,
+    "epsGrowth": 1.0916001,
+    "analystCount": 26
   },
   "revisions": {
-    "eps7d": 0.001762994740398982,
-    "eps30d": 0.05590312190287405,
-    "eps60d": 0.05777046942384656,
-    "eps90d": 0.06359813317360485,
+    "eps7d": 0.002879558075985056,
+    "eps30d": 0.05702764976958541,
+    "eps60d": 0.05334790015554414,
+    "eps90d": 0.0647836178496557,
     "revenue30d": null
   }
 }

@@ -1,13 +1,13 @@
 {
   "ticker": "EQT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/EQT/analysis",
-  "targetMean": 66.5,
+  "targetMean": 66.52174,
   "targetHigh": 77,
   "targetLow": 52,
   "recommendationKey": "strong_buy",
-  "analystCount": 22,
+  "analystCount": 23,
   "distribution": {
     "strongBuy": 3,
     "buy": 15,

@@ -1,11 +1,11 @@
 {
   "ticker": "BABA",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/BABA/analysis",
-  "targetMean": 158.0486,
-  "targetHigh": 205.91325,
-  "targetLow": 78.248886,
+  "targetMean": 157.56966,
+  "targetHigh": 205.33849,
+  "targetLow": 78.03047,
   "recommendationKey": "strong_buy",
   "analystCount": 40,
   "distribution": {
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 305226563410,
-      "revenueGrowth": 0.0716,
+      "revenueAvg": 305145118960,
+      "revenueGrowth": 0.0713,
       "epsAvg": 15.18461,
       "epsGrowth": 1.1417,
       "analystCount": 17
@@ -28,8 +28,8 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 270056714640,
-      "revenueGrowth": 0.1096,
+      "revenueAvg": 269753914639,
+      "revenueGrowth": 0.1084,
       "epsAvg": 11.5624,
       "epsGrowth": 17.649,
       "analystCount": 15
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2027-03-31",
-      "revenueAvg": 1114850472640,
+      "revenueAvg": 1114829677180,
       "revenueGrowth": 0.089099996,
       "epsAvg": 43.69325,
       "epsGrowth": 0.6303,
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2028-03-31",
-      "revenueAvg": 1238396401300,
-      "revenueGrowth": 0.1108,
+      "revenueAvg": 1238996469490,
+      "revenueGrowth": 0.1114,
       "epsAvg": 61.08442,
       "epsGrowth": 0.398,
       "analystCount": 30
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 305226563410,
-    "revenueGrowth": 0.0716,
+    "revenueAvg": 305145118960,
+    "revenueGrowth": 0.0713,
     "epsAvg": 15.18461,
     "epsGrowth": 1.1417,
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": -0.012555142738334246,
-    "eps30d": -0.017064993064400902,
+    "eps7d": 0.0021274990258137727,
+    "eps30d": -0.019365474087723156,
     "eps60d": -0.006580544887214712,
-    "eps90d": -0.018394357299444053,
+    "eps90d": -0.018004533159828084,
     "revenue30d": null
   }
 }

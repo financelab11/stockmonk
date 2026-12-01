@@ -1,7 +1,7 @@
 {
   "ticker": "EMR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/EMR/analysis",
   "targetMean": 183.1068,
   "targetHigh": 209,
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 4593015410,
       "revenueGrowth": 0.056799997,
-      "epsAvg": 1.62119,
-      "epsGrowth": 0.1104,
+      "epsAvg": 1.6213,
+      "epsGrowth": 0.1105,
       "analystCount": 22
     },
     {
@@ -30,8 +30,8 @@
       "endDate": "2027-03-31",
       "revenueAvg": 4850745340,
       "revenueGrowth": 0.0633,
-      "epsAvg": 1.73802,
-      "epsGrowth": 0.1286,
+      "epsAvg": 1.73814,
+      "epsGrowth": 0.1287,
       "analystCount": 21
     },
     {
@@ -39,8 +39,8 @@
       "endDate": "2027-09-30",
       "revenueAvg": 19997354030,
       "revenueGrowth": 0.0535,
-      "epsAvg": 7.30829,
-      "epsGrowth": 0.109,
+      "epsAvg": 7.30867,
+      "epsGrowth": 0.1091,
       "analystCount": 28
     },
     {
@@ -48,7 +48,7 @@
       "endDate": "2028-09-30",
       "revenueAvg": 21084928740,
       "revenueGrowth": 0.0544,
-      "epsAvg": 8.0406,
+      "epsAvg": 8.04105,
       "epsGrowth": 0.100200005,
       "analystCount": 26
     }
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 4593015410,
     "revenueGrowth": 0.056799997,
-    "epsAvg": 1.62119,
-    "epsGrowth": 0.1104,
+    "epsAvg": 1.6213,
+    "epsGrowth": 0.1105,
     "analystCount": 22
   },
   "revisions": {
-    "eps7d": 0.000012314933909962633,
-    "eps30d": 0.0059116297379062654,
-    "eps60d": 0.005915783359553783,
-    "eps90d": 0.008105353036679697,
+    "eps7d": 0.00006431132152928676,
+    "eps30d": 0.006518080684832395,
+    "eps60d": 0.004932075679243253,
+    "eps90d": 0.008157770227863015,
     "revenue30d": null
   }
 }

@@ -1,19 +1,19 @@
 {
   "ticker": "ASTS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/ASTS/analysis",
-  "targetMean": 58.18333,
+  "targetMean": 55.68333,
   "targetHigh": 108,
   "targetLow": 30,
-  "recommendationKey": "hold",
+  "recommendationKey": "buy",
   "analystCount": 12,
   "distribution": {
     "strongBuy": 1,
     "buy": 4,
-    "hold": 6,
+    "hold": 7,
     "sell": 1,
-    "strongSell": 1
+    "strongSell": 0
   },
   "estimates": [
     {

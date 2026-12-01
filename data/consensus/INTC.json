@@ -1,9 +1,9 @@
 {
   "ticker": "INTC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/INTC/analysis",
-  "targetMean": 89.90698,
+  "targetMean": 89.2093,
   "targetHigh": 160,
   "targetLow": 60,
   "recommendationKey": "hold",
@@ -46,7 +46,7 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 69075302740,
+      "revenueAvg": 69075196360,
       "revenueGrowth": 0.1191,
       "epsAvg": 1.78829,
       "epsGrowth": 0.2037,

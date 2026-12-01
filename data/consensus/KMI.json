@@ -1,7 +1,7 @@
 {
   "ticker": "KMI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/KMI/analysis",
   "targetMean": 37.36364,
   "targetHigh": 43,
@@ -30,8 +30,8 @@
       "endDate": "2027-03-31",
       "revenueAvg": 4747163500,
       "revenueGrowth": -0.0167,
-      "epsAvg": 0.4319,
-      "epsGrowth": -0.100200005,
+      "epsAvg": 0.4317,
+      "epsGrowth": -0.100600004,
       "analystCount": 8
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 18521400140,
       "revenueGrowth": 0.0091,
-      "epsAvg": 1.53932,
-      "epsGrowth": -0.0255,
+      "epsAvg": 1.53908,
+      "epsGrowth": -0.0256,
       "analystCount": 21
     }
   ],
@@ -96,9 +96,9 @@
     "analystCount": 15
   },
   "revisions": {
-    "eps7d": 0.0009505522708694869,
-    "eps30d": 0.011993772464297336,
-    "eps60d": 0.012791905513022783,
+    "eps7d": 0,
+    "eps30d": 0.006204651577599529,
+    "eps60d": 0.013903599144986512,
     "eps90d": 0.019077911688043514,
     "revenue30d": null
   }

@@ -1,7 +1,7 @@
 {
   "ticker": "GWRE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/GWRE/analysis",
   "targetMean": 211.06667,
   "targetHigh": 258,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-10-31",
-      "revenueAvg": 376350930,
-      "revenueGrowth": 0.1314,
+      "revenueAvg": 376330290,
+      "revenueGrowth": 0.1313,
       "epsAvg": 0.722,
       "epsGrowth": 0.0939,
       "analystCount": 16
@@ -28,16 +28,16 @@
     {
       "period": "Following quarter",
       "endDate": "2027-01-31",
-      "revenueAvg": 418210670,
-      "revenueGrowth": 0.16459998,
-      "epsAvg": 1.06603,
-      "epsGrowth": -0.0889,
+      "revenueAvg": 418560000,
+      "revenueGrowth": 0.1656,
+      "epsAvg": 1.0667,
+      "epsGrowth": -0.0883,
       "analystCount": 15
     },
     {
       "period": "Current fiscal year",
       "endDate": "2027-07-31",
-      "revenueAvg": 1718462220,
+      "revenueAvg": 1718444570,
       "revenueGrowth": 0.16479999,
       "epsAvg": 4.17531,
       "epsGrowth": 0.2173,
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2028-07-31",
-      "revenueAvg": 1987448850,
-      "revenueGrowth": 0.1565,
-      "epsAvg": 5.34227,
-      "epsGrowth": 0.2795,
+      "revenueAvg": 1986819440,
+      "revenueGrowth": 0.15619999,
+      "epsAvg": 5.34352,
+      "epsGrowth": 0.2798,
       "analystCount": 16
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-10-31",
-    "revenueAvg": 376350930,
-    "revenueGrowth": 0.1314,
+    "revenueAvg": 376330290,
+    "revenueGrowth": 0.1313,
     "epsAvg": 0.722,
     "epsGrowth": 0.0939,
     "analystCount": 16
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": -0.0010431445544744067,
+    "eps30d": 0.0032775304144729844,
     "eps60d": -0.00310863757153812,
-    "eps90d": 0.02085319876186409,
+    "eps90d": 0.01929560307303957,
     "revenue30d": null
   }
 }

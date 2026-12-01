@@ -1,9 +1,9 @@
 {
   "ticker": "BIIB",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/BIIB/analysis",
-  "targetMean": 269.1978,
+  "targetMean": 269.4478,
   "targetHigh": 350,
   "targetLow": 175,
   "recommendationKey": "buy",
@@ -46,7 +46,7 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 10774608840,
+      "revenueAvg": 10774620440,
       "revenueGrowth": 0.0176,
       "epsAvg": 16.24017,
       "epsGrowth": 0.2958,
@@ -96,8 +96,8 @@
     "analystCount": 28
   },
   "revisions": {
-    "eps7d": -0.0004896870628506855,
-    "eps30d": 0.013876765135365732,
+    "eps7d": 0,
+    "eps30d": 0.00034482318233486353,
     "eps60d": 0.009226190236521381,
     "eps90d": 0.009692092766943494,
     "revenue30d": null

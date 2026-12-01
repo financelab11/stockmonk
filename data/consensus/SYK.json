@@ -1,18 +1,18 @@
 {
   "ticker": "SYK",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/SYK/analysis",
-  "targetMean": 341.48407,
+  "targetMean": 338.7525,
   "targetHigh": 410,
-  "targetLow": 275,
+  "targetLow": 265,
   "recommendationKey": "buy",
-  "analystCount": 27,
+  "analystCount": 28,
   "distribution": {
     "strongBuy": 8,
     "buy": 14,
-    "hold": 8,
-    "sell": 0,
+    "hold": 7,
+    "sell": 1,
     "strongSell": 0
   },
   "estimates": [
@@ -30,8 +30,8 @@
       "endDate": "2027-03-31",
       "revenueAvg": 6523696020,
       "revenueGrowth": 0.0837,
-      "epsAvg": 3.17875,
-      "epsGrowth": 0.2226,
+      "epsAvg": 3.1775,
+      "epsGrowth": 0.22209999,
       "analystCount": 16
     },
     {
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 28722245810,
-      "revenueGrowth": 0.0712,
-      "epsAvg": 16.2881,
-      "epsGrowth": 0.098000005,
+      "revenueAvg": 28713174380,
+      "revenueGrowth": 0.0709,
+      "epsAvg": 16.28121,
+      "epsGrowth": 0.0975,
       "analystCount": 29
     }
   ],
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": -0.008026260710708222,
-    "eps60d": -0.010785276703628943,
+    "eps30d": 0.00006674019323638092,
+    "eps60d": -0.010353686466090584,
     "eps90d": -0.012237638846163579,
     "revenue30d": null
   }

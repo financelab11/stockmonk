@@ -1,17 +1,17 @@
 {
   "ticker": "PG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/PG/analysis",
-  "targetMean": 176.69565,
+  "targetMean": 177.26086,
   "targetHigh": 197,
   "targetLow": 151,
   "recommendationKey": "buy",
   "analystCount": 23,
   "distribution": {
     "strongBuy": 5,
-    "buy": 9,
-    "hold": 10,
+    "buy": 10,
+    "hold": 9,
     "sell": 0,
     "strongSell": 1
   },
@@ -48,8 +48,8 @@
       "endDate": "2028-06-30",
       "revenueAvg": 92714905300,
       "revenueGrowth": 0.0323,
-      "epsAvg": 7.42602,
-      "epsGrowth": 0.0641,
+      "epsAvg": 7.43052,
+      "epsGrowth": 0.0647,
       "analystCount": 20
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 18
   },
   "revisions": {
-    "eps7d": -0.00009456224129700264,
-    "eps30d": 0.00006018528469797779,
-    "eps60d": -0.000124646476802881,
-    "eps90d": -0.0013765491543953345,
+    "eps7d": -0.0000229258220698636,
+    "eps30d": -0.0004296843109368176,
+    "eps60d": 0.0000845480548214983,
+    "eps90d": -0.000124646476802881,
     "revenue30d": null
   }
 }

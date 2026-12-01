@@ -1,7 +1,7 @@
 {
   "ticker": "RTX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/RTX/analysis",
   "targetMean": 227.875,
   "targetHigh": 250,
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 97466513550,
+      "revenueAvg": 97466508330,
       "revenueGrowth": 0.1,
       "epsAvg": 7.72355,
       "epsGrowth": 0.22790001,
@@ -46,7 +46,7 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 105141102130,
+      "revenueAvg": 105141081700,
       "revenueGrowth": 0.0787,
       "epsAvg": 8.09163,
       "epsGrowth": 0.0477,
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0.002631346647142596,
-    "eps30d": 0.012202441798900177,
-    "eps60d": 0.06637626332357649,
+    "eps30d": 0.007398103257800104,
+    "eps60d": 0.06614074319474361,
     "eps90d": 0.06638215266003589,
     "revenue30d": null
   }

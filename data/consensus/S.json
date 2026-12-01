@@ -1,9 +1,9 @@
 {
   "ticker": "S",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/S/analysis",
-  "targetMean": 25.28333,
+  "targetMean": 25.41667,
   "targetHigh": 31,
   "targetLow": 17.5,
   "recommendationKey": "buy",
@@ -11,9 +11,9 @@
   "distribution": {
     "strongBuy": 3,
     "buy": 15,
-    "hold": 16,
+    "hold": 15,
     "sell": 0,
-    "strongSell": 0
+    "strongSell": 1
   },
   "estimates": [
     {
@@ -99,7 +99,7 @@
     "eps7d": 0,
     "eps30d": 0,
     "eps60d": 0,
-    "eps90d": -0.009797234451540904,
+    "eps90d": -0.006285003111387799,
     "revenue30d": null
   }
 }

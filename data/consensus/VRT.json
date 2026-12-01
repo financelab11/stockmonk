@@ -1,7 +1,7 @@
 {
   "ticker": "VRT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/VRT/analysis",
   "targetMean": 326.886,
   "targetHigh": 416,
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 14717513400,
+      "revenueAvg": 14717458450,
       "revenueGrowth": 0.4387,
       "epsAvg": 7.1907,
       "epsGrowth": 0.71209997,
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 19589744040,
-      "revenueGrowth": 0.33099997,
+      "revenueAvg": 19589903420,
+      "revenueGrowth": 0.33110002,
       "epsAvg": 9.90613,
       "epsGrowth": 0.37759998,
       "analystCount": 31

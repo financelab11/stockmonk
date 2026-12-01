@@ -1,7 +1,7 @@
 {
   "ticker": "BA",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/BA/analysis",
   "targetMean": 233.03703,
   "targetHigh": 305,
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": -0.001037186324870376,
-    "eps30d": 0.8457961326418468,
-    "eps60d": 0.8885584714891086,
+    "eps30d": 0.08774239821014707,
+    "eps60d": 0.8753310509657,
     "eps90d": 0.8901393255082868,
     "revenue30d": null
   }

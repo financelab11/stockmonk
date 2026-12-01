@@ -1,9 +1,9 @@
 {
   "ticker": "SG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/SG/analysis",
-  "targetMean": 12.175,
+  "targetMean": 12.3,
   "targetHigh": 15,
   "targetLow": 8.1,
   "recommendationKey": "buy",
@@ -96,9 +96,9 @@
     "analystCount": 6
   },
   "revisions": {
-    "eps7d": -0.5745792542074579,
-    "eps30d": -0.5798250855559781,
-    "eps60d": -0.6949680574177775,
+    "eps7d": 0,
+    "eps30d": -0.5745792542074579,
+    "eps60d": -0.5830638206123329,
     "eps90d": -0.6994132048342595,
     "revenue30d": null
   }

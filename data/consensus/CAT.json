@@ -1,7 +1,7 @@
 {
   "ticker": "CAT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/CAT/analysis",
   "targetMean": 807.2604,
   "targetHigh": 1027,
@@ -30,8 +30,8 @@
       "endDate": "2027-03-31",
       "revenueAvg": 19417400000,
       "revenueGrowth": 0.115,
-      "epsAvg": 6.53584,
-      "epsGrowth": 0.17979999,
+      "epsAvg": 6.52226,
+      "epsGrowth": 0.17729999,
       "analystCount": 14
     },
     {
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 88576973420,
-      "revenueGrowth": 0.1161,
-      "epsAvg": 32.18296,
-      "epsGrowth": 0.1907,
+      "revenueAvg": 88442285450,
+      "revenueGrowth": 0.1144,
+      "epsAvg": 32.16057,
+      "epsGrowth": 0.1899,
       "analystCount": 27
     }
   ],

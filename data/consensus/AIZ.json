@@ -1,12 +1,12 @@
 {
   "ticker": "AIZ",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/AIZ/analysis",
   "targetMean": 355.16666,
   "targetHigh": 377,
   "targetLow": 338,
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "none",
   "analystCount": 6,
   "distribution": {
     "strongBuy": 3,

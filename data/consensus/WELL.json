@@ -1,9 +1,9 @@
 {
   "ticker": "WELL",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/WELL/analysis",
-  "targetMean": 265.45456,
+  "targetMean": 266.68182,
   "targetHigh": 292,
   "targetLow": 230,
   "recommendationKey": "buy",

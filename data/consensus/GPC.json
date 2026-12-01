@@ -1,10 +1,10 @@
 {
   "ticker": "GPC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/GPC/analysis",
-  "targetMean": 139,
-  "targetHigh": 170,
+  "targetMean": 137.7,
+  "targetHigh": 165,
   "targetLow": 122,
   "recommendationKey": "buy",
   "analystCount": 10,
@@ -96,9 +96,9 @@
     "analystCount": 10
   },
   "revisions": {
-    "eps7d": -0.0004216990518360886,
-    "eps30d": -0.01939199627673671,
-    "eps60d": -0.019895026824755302,
+    "eps7d": 0,
+    "eps30d": -0.0004216990518360886,
+    "eps60d": -0.01982790146525415,
     "eps90d": -0.019895026824755302,
     "revenue30d": null
   }

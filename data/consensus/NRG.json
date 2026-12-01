@@ -1,16 +1,16 @@
 {
   "ticker": "NRG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/NRG/analysis",
-  "targetMean": 156.625,
+  "targetMean": 155.94118,
   "targetHigh": 221,
   "targetLow": 104,
   "recommendationKey": "strong_buy",
-  "analystCount": 16,
+  "analystCount": 17,
   "distribution": {
     "strongBuy": 3,
-    "buy": 11,
+    "buy": 12,
     "hold": 2,
     "sell": 0,
     "strongSell": 0
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 35427542970,
-      "revenueGrowth": 0.1535,
+      "revenueAvg": 35524725100,
+      "revenueGrowth": 0.1567,
       "epsAvg": 8.81542,
       "epsGrowth": 0.0698,
       "analystCount": 8
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 35220740000,
-      "revenueGrowth": -0.0058,
+      "revenueAvg": 35553397500,
+      "revenueGrowth": 0.0008,
       "epsAvg": 9.80317,
       "epsGrowth": 0.111999996,
       "analystCount": 6

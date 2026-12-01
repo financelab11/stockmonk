@@ -1,17 +1,17 @@
 {
   "ticker": "WFC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/WFC/analysis",
-  "targetMean": 97.375,
+  "targetMean": 96.64,
   "targetHigh": 108,
-  "targetLow": 88,
+  "targetLow": 79,
   "recommendationKey": "buy",
-  "analystCount": 24,
+  "analystCount": 25,
   "distribution": {
     "strongBuy": 5,
     "buy": 14,
-    "hold": 8,
+    "hold": 9,
     "sell": 0,
     "strongSell": 0
   },
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 88181562590,
-      "revenueGrowth": 0.053600002,
+      "revenueAvg": 88193147810,
+      "revenueGrowth": 0.0537,
       "epsAvg": 7.34156,
       "epsGrowth": 0.1728,
       "analystCount": 21
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 92891287410,
-      "revenueGrowth": 0.053400002,
+      "revenueAvg": 92871573000,
+      "revenueGrowth": 0.053000003,
       "epsAvg": 8.05513,
       "epsGrowth": 0.097200006,
       "analystCount": 21

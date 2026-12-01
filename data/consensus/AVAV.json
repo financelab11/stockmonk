@@ -1,7 +1,7 @@
 {
   "ticker": "AVAV",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/AVAV/analysis",
   "targetMean": 210.85709,
   "targetHigh": 315,
@@ -97,9 +97,9 @@
   },
   "revisions": {
     "eps7d": -0.0024293360734934932,
-    "eps30d": -0.002453814608171845,
+    "eps30d": -0.0024293360734934932,
     "eps60d": -0.003926432979586836,
-    "eps90d": 0.003297815235967949,
+    "eps90d": 0.004847769531660218,
     "revenue30d": null
   }
 }

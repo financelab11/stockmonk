@@ -1,11 +1,11 @@
 {
   "ticker": "BNTX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/BNTX/analysis",
-  "targetMean": 111.90078,
-  "targetHigh": 143.22139,
-  "targetLow": 74.08007,
+  "targetMean": 112.59483,
+  "targetHigh": 156.22061,
+  "targetLow": 73.74129,
   "recommendationKey": "buy",
   "analystCount": 20,
   "distribution": {
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 363687060,
-      "revenueGrowth": -0.5992,
+      "revenueAvg": 363737060,
+      "revenueGrowth": -0.5991,
       "epsAvg": -1.7706,
       "epsGrowth": -4.3655,
       "analystCount": 5
@@ -89,8 +89,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 363687060,
-    "revenueGrowth": -0.5992,
+    "revenueAvg": 363737060,
+    "revenueGrowth": -0.5991,
     "epsAvg": -1.7706,
     "epsGrowth": -4.3655,
     "analystCount": 5

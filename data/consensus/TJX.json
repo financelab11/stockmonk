@@ -1,7 +1,7 @@
 {
   "ticker": "TJX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/TJX/analysis",
   "targetMean": 165.4,
   "targetHigh": 190,
@@ -96,10 +96,10 @@
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": 0.00024311198656956634,
+    "eps7d": -0.0002735988581552551,
     "eps30d": -0.0015687668269828148,
     "eps60d": -0.00403137419348687,
-    "eps90d": -0.0035432455213605385,
+    "eps90d": -0.0047029556809761175,
     "revenue30d": null
   }
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "NXT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/NXT/analysis",
   "targetMean": 126.31034,
   "targetHigh": 164,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 1016335400,
-      "revenueGrowth": 0.1176,
+      "revenueAvg": 1016341650,
+      "revenueGrowth": 0.1177,
       "epsAvg": 0.95539,
       "epsGrowth": -0.13149999,
       "analystCount": 18
@@ -28,7 +28,7 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 1310676750,
+      "revenueAvg": 1310670870,
       "revenueGrowth": null,
       "epsAvg": 1.29995,
       "epsGrowth": null,
@@ -39,17 +39,17 @@
       "endDate": "2027-03-31",
       "revenueAvg": 4374034370,
       "revenueGrowth": null,
-      "epsAvg": 4.77302,
+      "epsAvg": 4.77352,
       "epsGrowth": null,
       "analystCount": 20
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-03-31",
-      "revenueAvg": 5316332900,
-      "revenueGrowth": 0.21540001,
-      "epsAvg": 5.53802,
-      "epsGrowth": 0.1603,
+      "revenueAvg": 5321682900,
+      "revenueGrowth": 0.2167,
+      "epsAvg": 5.51393,
+      "epsGrowth": 0.1551,
       "analystCount": 22
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 1016335400,
-    "revenueGrowth": 0.1176,
+    "revenueAvg": 1016341650,
+    "revenueGrowth": 0.1177,
     "epsAvg": 0.95539,
     "epsGrowth": -0.13149999,
     "analystCount": 18
   },
   "revisions": {
-    "eps7d": -0.0034803922592068215,
-    "eps30d": -0.03384464659468611,
-    "eps60d": 0.025296116650842304,
-    "eps90d": 0.025296116650842304,
+    "eps7d": 0.00010475547975929977,
+    "eps30d": -0.00317620747045666,
+    "eps60d": 0.025403522037437343,
+    "eps90d": 0.025403522037437343,
     "revenue30d": null
   }
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "MOS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/MOS/analysis",
-  "targetMean": 25.16667,
+  "targetMean": 24.88889,
   "targetHigh": 35,
   "targetLow": 18,
   "recommendationKey": "buy",
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 12056431990,
+      "revenueAvg": 12056434760,
       "revenueGrowth": 0.00029999999,
       "epsAvg": -0.23879,
       "epsGrowth": -1.1051999,
@@ -46,11 +46,11 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 12474165720,
-      "revenueGrowth": 0.0346,
-      "epsAvg": 1.10881,
-      "epsGrowth": 5.6435,
-      "analystCount": 12
+      "revenueAvg": 12481120980,
+      "revenueGrowth": 0.0352,
+      "epsAvg": 1.22284,
+      "epsGrowth": 6.121,
+      "analystCount": 11
     }
   ],
   "history": [
@@ -96,9 +96,9 @@
     "analystCount": 10
   },
   "revisions": {
-    "eps7d": -0.09308773262438275,
-    "eps30d": -1.7018693786373522,
-    "eps60d": -1.6073454230994226,
+    "eps7d": -0.09312217538262879,
+    "eps30d": -1.6910632632980263,
+    "eps60d": -1.5793061620572537,
     "eps90d": -1.5794186159371058,
     "revenue30d": null
   }

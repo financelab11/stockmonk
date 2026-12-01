@@ -1,7 +1,7 @@
 {
   "ticker": "APO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/APO/analysis",
   "targetMean": 146.7619,
   "targetHigh": 173,
@@ -96,10 +96,10 @@
     "analystCount": 19
   },
   "revisions": {
-    "eps7d": 0.0001729788358055817,
-    "eps30d": -0.012433671314386996,
-    "eps60d": -0.023730669845815067,
-    "eps90d": -0.02394224024363123,
+    "eps7d": 0,
+    "eps30d": -0.011362336655579619,
+    "eps60d": -0.0210816394466542,
+    "eps90d": -0.023889912945084357,
     "revenue30d": null
   }
 }

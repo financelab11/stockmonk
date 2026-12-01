@@ -1,9 +1,9 @@
 {
   "ticker": "PFE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/PFE/analysis",
-  "targetMean": 30.22115,
+  "targetMean": 30.25962,
   "targetHigh": 37,
   "targetLow": 25,
   "recommendationKey": "buy",
@@ -97,7 +97,7 @@
   },
   "revisions": {
     "eps7d": -0.00042592786747752687,
-    "eps30d": 0.031818397040023205,
+    "eps30d": 0.0310582096412253,
     "eps60d": 0.025009911235645443,
     "eps90d": 0.024941040509033785,
     "revenue30d": null

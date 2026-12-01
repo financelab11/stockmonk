@@ -1,7 +1,7 @@
 {
   "ticker": "AAP",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/AAP/analysis",
   "targetMean": 48.47619,
   "targetHigh": 70,
@@ -96,9 +96,9 @@
     "analystCount": 24
   },
   "revisions": {
-    "eps7d": -0.001727778180925954,
-    "eps30d": -0.029740313826643106,
-    "eps60d": -0.03585076310528612,
+    "eps7d": -0.001462089370644848,
+    "eps30d": -0.024125851684452027,
+    "eps60d": -0.03510043487264447,
     "eps90d": -0.03451030195678695,
     "revenue30d": null
   }

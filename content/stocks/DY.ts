@@ -3,159 +3,158 @@ import type { StockStory } from "./types";
 export const DY: StockStory = {
   "ticker": "DY",
   "kicker": "Industrials & Cyclicals · Telecom infrastructure contracting",
-  "title": "Dycom turns fibre build-outs into revenue at a 6.1% operating margin",
-  "dek": "A 14,276-person contractor that engineers and builds telecom networks for carriers. Revenue grew 37.8%, but a 1.2% operating margin in one quarter shows how little separates profit from loss in labour-intensive work.",
+  "title": "Dycom Industries: the balance sheet behind $6.9B of revenue",
+  "dek": "Dycom Industries' revenue rose 37.8% to $6.9B, at a 6.1% operating margin. The key risk is cycle.",
   "readingMinutes": 10,
   "takeaways": [
-    "Revenue: $6.9B trailing twelve months, +37.8% year over year.",
+    "Revenue: $6.9B, +37.8% year over year.",
     "Profitability: 6.1% operating margin and 4.8% net margin.",
-    "Cash: $468.7M free cash flow, a 6.8% margin.",
-    "factor summary: 44/100 average percentile across the factor set."
+    "Cash: $468.7M free cash flow, a 6.8% margin, against $2.5B of net debt.",
+    "Valuation: 16.3x trailing earnings and 9.8x EV/EBITDA."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/67215/000006721526000008/dy-20260131.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000067215&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
-      "Dycom Industries, Inc. generated $6.9B of revenue over the last twelve months, +37.8% versus the prior year. The cycle drives near-term results, so the important question is what the business earns through a full cycle.",
-      "The latest reported quarter was Q2 FY27, with $2B of revenue and an operating margin of 7.7%. The stock closed at $218.37 on Nov 23, 2026, giving a market capitalization of $6.6B.",
-      "The shares sit 8% of the way up their 52-week range ($186.25 to $566.47). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "Dycom Industries' revenue rose 37.8% to $6.9B at a 6.1% operating margin, generating $468.7M of free cash flow. The latest quarter (Q2 FY27) grew 45.6%.",
+      "Communications is 98.3% of revenue and Building Systems is 1.7%. The risk is cycle. The business is not a single homogeneous pool; the segment weights explain most of the margin difference.",
+      "At $179.85, the equity is worth $5.4B, or 16.3x trailing earnings and 9.8x EV/EBITDA. The earnings multiple is 35.7% below the 25.3x peer median. The stock is 4% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
-    "quote": "DY is a Industrials & Cyclicals business with $6.9B of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "Dycom Industries' revenue rose 37.8% to $6.9B, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "The work divides into engineering, construction, installation and maintenance. Engineering covers route design and permitting support. Construction covers trenching, conduit, cable placement and splicing. Installation connects the network to homes and businesses. Maintenance keeps the plant running after it is built.",
-      "The customer relationship is concentrated by nature. Telecom networks are built by a handful of large carriers, and each one uses a small number of preferred contractors for each region. Winning a master service agreement is the key commercial event; it gives the contractor a multi-year volume commitment without promising a specific dollar amount.",
-      "Dycom operates across the United States and in Canada, and the workforce is the constraint on growth. Hiring and retaining skilled crews takes time, and a contractor cannot simply add capacity when a customer accelerates a build. That is why labour availability, not demand, often sets the revenue ceiling."
+      "Dycom Industries, Inc. provides specialty contracting services to the digital infrastructure, telecommunications infrastructure, and utility industries in the United States.",
+      "Dycom Industries does not report a product gross margin; operating costs sit inside the operating line, leaving a 6.1% operating margin. That is 2.5 points below the peer median of 8.6%.",
+      "Capex is 3.5% of revenue, so the business is asset-light. Net debt is $2.5B, or 3.1x EBITDA. Return on invested capital was 6.7%. That is 3.6 points below the peer median of 10.4%."
     ],
     "bullets": [
       {
-        "title": "Fibre and network construction",
-        "detail": "Trenching, conduit, cable and splicing for new fibre routes. The growth engine of the last few years."
+        "title": "Revenue mix",
+        "detail": "Communications at 98.3% and Building Systems at 1.7%. The largest segment sets the consolidated margin; the second is the next swing factor."
       },
       {
-        "title": "Engineering and permitting",
-        "detail": "Design work that precedes construction. Lower revenue per mile but earlier in the project and stickier."
+        "title": "Margin engine",
+        "detail": "Operating margin 6.1%. Operating costs are the main cost line, so the margin depends on spreading the cost base over more revenue."
       },
       {
-        "title": "Maintenance and installation",
-        "detail": "Ongoing repair and customer connections. Less cyclical than new build and keeps crews utilised between projects."
+        "title": "Capital intensity",
+        "detail": "Capex 3.5% of revenue; $2.5B of net debt; ROIC 6.7%."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Most work is billed on a unit-price or cost-plus basis: a fixed price per foot of trench, per splice or per installation, sometimes with a markup on materials. Dycom buys the cable, conduit and equipment, pays the crews, and keeps the difference. Gross margin of 14.1% means the company retains about 14 cents of every revenue dollar after direct job costs.",
-      "Operating margin of 6.1% leaves very little room for error. Corporate overhead, insurance, fleet costs and depreciation on equipment all come out of that 14.1%. A job that runs over on labour or a crew that sits idle can turn a profitable contract into a loss.",
-      "The operating leverage is severe in both directions. When crews are fully utilised, incremental revenue drops through at a high rate. When a customer pauses a programme, the crews and equipment remain and the margin collapses. Q4 FY26, with a 1.2% operating margin, is what that looks like in practice."
+      "Revenue is converted into profit after operating costs; the mix between recurring and transactional revenue decides how much of the margin is repeatable. Order momentum shows where the cycle is heading.",
+      "The operating margin is 6.1%, 2.5 points below the peer median of 8.6%. Operating leverage, not the absolute growth rate, is the swing factor."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 8.5% a year across the fiscal years in the dataset, and the latest quarter changed +45.6% year over year. Third-party estimates for the current fiscal year point to $7.6B of revenue and $16.72 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of 6.1% and return on invested capital of 6.7% are the filters to watch as revenue scales."
+      "Revenue compounded at 8.5% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) grew 45.6% year over year. The current-year consensus looks for $7.7B of revenue and $17.62 of EPS.",
+      "Revenue is scaling ahead of the margin, which makes cost discipline the next test. The consensus estimate is the first test; the second is whether incremental revenue carries the same margin as the base."
     ],
     "bullets": [
       {
         "title": "Backlog and orders",
-        "detail": "Order momentum shows where the cycle is heading."
+        "detail": "Order momentum shows where the cycle is heading. Revenue growth is 37.8%."
       },
       {
         "title": "Price and productivity",
-        "detail": "Pricing and cost programmes protect margins."
+        "detail": "Pricing and cost programmes protect margins. The operating margin is 6.1%."
       },
       {
         "title": "End-market recovery",
-        "detail": "Construction, manufacturing and infrastructure spending drive demand."
+        "detail": "Construction, manufacturing and infrastructure spending drive demand. Return on invested capital is 6.7%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is 6.1%, the net margin is 4.8% and diluted EPS is $10.95. The latest quarter's operating margin was 7.7%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is 16.0%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The operating margin moved from 2.8% in FY2019 to 6.6% in FY2026. The trailing operating margin is 6.1%, the net margin is 4.8%, and diluted EPS is $10.95, up 23.0% year over year.",
+      "The 9.2-point spread between return on equity and return on invested capital suggests some of the equity return comes from the balance sheet. A single year of returns is less informative than the direction of margins and capital intensity."
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex over the trailing period was $468.7M, a 6.8% margin. Net debt is $2.5B. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "Free cash flow after capex was $468.7M, or 6.8% of revenue. Operating cash flow covered 228.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.5% of revenue, which is low relative to the revenue base.",
+      "Net debt is $2.5B, or 3.1x EBITDA. Interest cover is 3.8x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade at 20.0x trailing earnings and 11.4x EV/EBITDA. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $490.45; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $179.85, the shares trade at 16.3x trailing earnings and 9.8x EV/EBITDA, with an 8.7% free-cash-flow yield. The earnings yield is 6.1%. The earnings multiple is 35.7% below the 25.3x peer median.",
+      "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts contribute to the third-party consensus. The mean target is $490.45, with a range of $300.00 to $625.00. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $7.6B of revenue and $16.72 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "11 analysts in the third-party consensus carry a mean target of $291.64, 62.2% above the latest close. The range runs from $180.00 to $400.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $7.7B of revenue and $17.62 of EPS. EPS estimates are up 3.6% over 30 days and up 3.4% over 90 days. That implies 11.9% growth from the trailing base."
     ]
   },
   "risks": {
-    "intro": "Dycom's risks are concentrated in its customers and its cost base. A contractor with a 6.1% operating margin has little room to absorb a pause in spending, a wage increase or a bad winter.",
+    "intro": "The thesis would break if the current growth and margin prove cyclical rather than structural. The risks below are ranked by how quickly they would change that view.",
     "items": [
       {
-        "title": "Customer capex",
+        "title": "Cycle",
         "severity": "High",
-        "detail": "A handful of telecom carriers fund most of the work. A decision to slow a fibre programme would cut revenue with little warning.",
-        "watch": "Carrier capital spending guidance and Dycom's backlog."
+        "detail": "Demand can fall faster than costs.",
+        "watch": "Orders, backlog and utilisation."
       },
       {
-        "title": "Labour availability and cost",
+        "title": "Input costs",
         "severity": "High",
-        "detail": "Skilled crews are scarce. Wage inflation or a shortage of splicers would raise costs on fixed-price work.",
-        "watch": "Headcount, revenue per employee and gross margin."
+        "detail": "Materials and labour can outrun price.",
+        "watch": "Price-cost spread."
       },
       {
-        "title": "Weather and seasonality",
+        "title": "Execution",
         "severity": "Medium",
-        "detail": "Q4 FY26 operating margin of 1.2% shows what a bad quarter does. Winter slows outdoor work and fixed costs remain.",
-        "watch": "Quarterly margin against the same quarter a year earlier."
+        "detail": "Project and acquisition execution can hit margins.",
+        "watch": "Segment margins and project updates."
       },
       {
         "title": "Leverage",
         "severity": "Medium",
-        "detail": "Net debt of $2.28B is 2.9x EBITDA. A seasonal cash swing or a contract loss would tighten the ratio.",
-        "watch": "Net debt to EBITDA and interest cover."
+        "detail": "Debt can constrain the downturn strategy.",
+        "watch": "Net debt/EBITDA and maturities."
       },
       {
-        "title": "Fixed-price contract risk",
+        "title": "Valuation",
         "severity": "Medium",
-        "detail": "Unit-price contracts transfer cost overruns to the contractor. A job that runs long can wipe out the margin on the whole programme.",
-        "watch": "Gross margin by project type and any contract charges."
+        "detail": "Peak earnings can make multiples look low.",
+        "watch": "Mid-cycle margins."
       }
     ],
     "watchlist": [
       {
-        "title": "Backlog",
-        "detail": "The contracted work not yet performed. The clearest read on the next few quarters."
+        "title": "Orders",
+        "detail": "The leading indicator for the cycle."
       },
       {
-        "title": "Revenue per employee",
-        "detail": "Shows whether growth is coming from productivity or simply more crews."
+        "title": "Price-cost",
+        "detail": "Protects margins through inflation."
       },
       {
-        "title": "Carrier capex",
-        "detail": "The upstream driver. Dycom's revenue follows the carriers' construction budgets."
+        "title": "Balance sheet",
+        "detail": "Leverage determines downturn resilience."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "Dycom is a scaled contractor in a genuine build cycle. Revenue grew 37.8% and free cash flow reached $468.7M, and the company has the crews and the agreements to keep working as long as carriers keep spending.",
-      "The fragility is in the margin. A 6.1% operating margin means a single bad quarter can cut profit to almost nothing, as Q4 FY26 showed. Return on invested capital of 7.9% is below what most investors would call a good return, and the 17.4% return on equity exists because of leverage.",
-      "How much of the growth is a cyclical peak, how concentrated the customer base is, and whether a mid-single-digit margin survives a slower year: those are the questions that matter. At 10.7x EBITDA the shares already assume some of that caution."
+      "The investment case rests on valuation and the durability of 6.1% margins. $2.5B of net debt is the weak link.",
+      "What would change the view is leverage falling below 2.6x EBITDA, not a single quarter. The key exposure is cycle.",
+      "The scorecard puts the composite at 45/100. Focus on the valuation-to-balance sheet spread rather than the average."
     ],
     "questions": [
-      "How much of revenue comes from the largest customers?",
-      "Is the current build cycle a peak or a plateau?",
-      "What is the sustainable operating margin through a full year?",
-      "How much of the $2.28B net debt matures in the next three years?"
+      "What is mid-cycle earnings power?",
+      "How much backlog is firm versus optional?",
+      "Can the balance sheet handle a downturn?",
+      "Is growth organic or acquired?"
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-12-01"
 };

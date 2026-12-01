@@ -1,12 +1,12 @@
 {
   "ticker": "MORN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/MORN/analysis",
   "targetMean": 254.33333,
   "targetHigh": 260,
   "targetLow": 245,
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "analystCount": 3,
   "distribution": {
     "strongBuy": 0,
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 2674120070,
+      "revenueAvg": 2674253410,
       "revenueGrowth": 0.0935,
       "epsAvg": 13.12057,
       "epsGrowth": 0.3307,
@@ -46,7 +46,7 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 2830066540,
+      "revenueAvg": 2830099880,
       "revenueGrowth": 0.0583,
       "epsAvg": 14.95613,
       "epsGrowth": 0.1399,
@@ -96,8 +96,8 @@
     "analystCount": 2
   },
   "revisions": {
-    "eps7d": 0.06106692437396144,
-    "eps30d": 0.0653410567204511,
+    "eps7d": 0,
+    "eps30d": 0.02115218631482052,
     "eps60d": 0.0653410567204511,
     "eps90d": 0.0653410567204511,
     "revenue30d": null

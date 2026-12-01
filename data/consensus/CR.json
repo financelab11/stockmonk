@@ -1,12 +1,12 @@
 {
   "ticker": "CR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/CR/analysis",
   "targetMean": 241.4,
   "targetHigh": 260,
   "targetLow": 198,
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "none",
   "analystCount": 10,
   "distribution": {
     "strongBuy": 1,

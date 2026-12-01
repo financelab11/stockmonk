@@ -3,159 +3,158 @@ import type { StockStory } from "./types";
 export const CRWV: StockStory = {
   "ticker": "CRWV",
   "kicker": "AI cloud · GPU infrastructure",
-  "title": "CoreWeave's gross margin is 67% and its net margin is negative 25%",
-  "dek": "The gap is not operations. It is the cost of financing a fleet of accelerators with debt, and thirty-eight analysts disagree about whether that is a problem or the point.",
+  "title": "CoreWeave: the balance sheet behind $7.6B of revenue",
+  "dek": "CoreWeave's revenue rose 115.3% to $7.6B, at a -3.0% operating margin. The key risk is customer concentration.",
   "readingMinutes": 9,
   "takeaways": [
-    "Revenue: $7.6B trailing twelve months, +115.3% year over year.",
+    "Revenue: $7.6B, +115.3% year over year.",
     "Profitability: -3.0% operating margin and -25.4% net margin.",
-    "Cash: -$13.7B free cash flow, a -179.9% margin.",
-    "factor summary: 52/100 average percentile across the factor set."
+    "Cash: -$13.7B free cash flow, against $5.5B of net cash.",
+    "Valuation: no meaningful earnings multiple and 4.5x EV/EBITDA."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
   "irUrl": "https://www.coreweave.com",
   "bigPicture": {
     "paragraphs": [
-      "CoreWeave, Inc. generated $7.6B of revenue over the last twelve months, +115.3% versus the prior year. Growth is tied to AI data-center spending, and the key question is how much of that spending becomes durable recurring demand.",
-      "The latest reported quarter was Q2 FY26, with $2.6B of revenue and an operating margin of -1.9%. The stock closed at $48.33 on Nov 23, 2026, giving a market capitalization of $26.9B.",
-      "The shares sit 9% of the way up their 52-week range ($39.28 to $138.25). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "CoreWeave's revenue rose 115.3% to $7.6B at a -3.0% operating margin, burning $13.7B of cash. The latest quarter (Q2 FY26) grew 112.5%. The next test is whether the current profitability can be sustained.",
+      "Revenue is reported as one consolidated line. The US is the largest geography at 93.6% of revenue. The risk is customer concentration. The absence of a segment split puts more weight on the group margin and cash conversion.",
+      "At $47.96, the equity is worth $22.3B, or no meaningful earnings multiple and 4.5x EV/EBITDA. The stock is 10% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
-    "quote": "CRWV is a AI Infrastructure & Power business with $7.6B of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "CoreWeave's revenue rose 115.3% to $7.6B, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "The product is contracted access to clusters of accelerators, with the networking, storage and orchestration software needed to run training and inference workloads. Customers sign multi-year commitments because moving a model to a different provider is disruptive and expensive, and because capacity is scarce in the sizes they need.",
-      "Delivering that product requires physical assets: buildings, power, cooling, networking and the machines themselves. CoreWeave does not make chips; it buys them, installs them and rents them. That places it in a capital-intensive position between a supplier with pricing power and customers who are large enough to negotiate.",
-      "The competitive position depends on utilisation and on the cost of capital. A provider that keeps its fleet busy and finances it cheaply can earn a return on a 67.4% gross margin. A provider that does neither is left with depreciation and interest on equipment that is losing value every quarter, which is the risk that the negative net margin is pointing at."
+      "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific.",
+      "CoreWeave earned a 67.4% gross margin, and compute, power and hardware absorbed 70.5% of revenue, leaving a -3.0% operating margin. That is 15.2 points below the peer median of 12.2%.",
+      "Capital spending runs at 135.8% of revenue, which is a meaningful claim on cash flow. The balance sheet carries $5.5B of net cash. Return on invested capital was -3.6%. That is 22.4 points below the peer median of 18.8%."
     ],
     "bullets": [
       {
-        "title": "Contracted capacity",
-        "detail": "Multi-year commitments for accelerator clusters. The revenue is agreed in advance, which is why growth has been so fast."
+        "title": "Revenue mix",
+        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
       },
       {
-        "title": "Owned infrastructure",
-        "detail": "Buildings, power and networking as well as the machines. More capital than a reseller, more control than a tenant."
+        "title": "Margin engine",
+        "detail": "Gross margin 67.4%, operating margin -3.0%. Compute, power and hardware are the bridge between the two."
       },
       {
-        "title": "Customer profile",
-        "detail": "AI labs and enterprises that need capacity at a scale they cannot assemble themselves. Few, large, and technically demanding."
+        "title": "Capital intensity",
+        "detail": "Capex 135.8% of revenue; $5.5B of net cash; ROIC -3.6%."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Revenue is a contracted rate for capacity over time. A 67.4% gross margin means the direct cost of delivering an hour of compute, including power, cooling and the depreciation of the equipment, takes about a third of the price. That is a healthy spread and it is the reason the business has been able to grow at all.",
-      "Operating expenses consume nearly all of the remaining gross profit. Sales, engineering and administration brought the operating margin to negative 1.9%, which means the company is roughly at break-even before it pays for the money it borrowed. That is not unusual for a business expanding this quickly, and it does mean the operating result is close to a threshold: a modest improvement in utilisation or pricing would push it positive.",
-      "The financing cost is what turns a near-zero operating margin into a 25.4% net loss. Interest on debt, and the amortisation of whatever fees and leases sit alongside it, is charged after operating profit. For a company with $7.59B of revenue and a fleet that has to be replaced every few years, the interest line is not a peripheral item. It is the difference between a viable infrastructure business and an expensive one."
+      "Compute demand, utilization and pricing drive revenue; power and hardware drive the cost. Compute, networking, optics and power equipment all scale with cluster size.",
+      "The operating margin is -3.0%, 15.2 points below the peer median of 12.2%. Operating leverage, not the absolute growth rate, is the swing factor."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 373.4% a year across the fiscal years in the dataset, and the latest quarter changed +112.5% year over year. Third-party estimates for the current fiscal year point to $13.1B of revenue and -$4.75 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of -3.0% and return on invested capital of -3.6% are the filters to watch as revenue scales."
+      "Revenue compounded at 373.4% a year from FY2023 to FY2025. The latest quarter (Q2 FY26) grew 112.5% year over year. The current-year consensus looks for 155.6% revenue growth, with EPS of -4.71 in the reporting currency.",
+      "The growth rate is doing the work; the margin has to catch up for the model to earn its cost of capital. The consensus estimate is the first test; the second is whether incremental revenue carries the same margin as the base."
     ],
     "bullets": [
       {
         "title": "AI cluster build-out",
-        "detail": "Compute, networking, optics and power equipment all scale with cluster size."
+        "detail": "Compute, networking, optics and power equipment all scale with cluster size. Revenue growth is 115.3%."
       },
       {
         "title": "Customer expansion",
-        "detail": "Hyperscalers and neoclouds are adding capacity faster than traditional IT budgets."
+        "detail": "Hyperscalers and neoclouds are adding capacity faster than traditional IT budgets. The operating margin is -3.0%."
       },
       {
         "title": "Product content",
-        "detail": "More content per system can grow revenue faster than the underlying unit market."
+        "detail": "More content per system can grow revenue faster than the underlying unit market. Return on invested capital is -3.6%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is -3.0%, the net margin is -25.4% and diluted EPS is -$3.70. The latest quarter's operating margin was -1.9%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is -38.4%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The operating margin moved from -6.1% in FY2023 to -0.9% in FY2025. The trailing operating margin is -3.0%, the net margin is -25.4%, and diluted EPS is -$3.70, down 10.8% year over year.",
+      "The business is consuming capital rather than earning on it; scale has to change that. A single year of returns is less informative than the direction of margins and capital intensity."
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF over the trailing period was -$13.7B, a -179.9% margin. The balance sheet carries $5.5B of net cash. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "FCF was -$13.7B. Capex absorbed 135.8% of revenue, which is a meaningful claim on cash. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "The balance sheet carries $5.5B of net cash. Interest cover is -0.1x. The net cash position is optionality: it can fund investment, acquisitions or returns."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade with no meaningful trailing earnings multiple and 5.7x EV/EBITDA. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $114.55; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $47.96, the shares trade at no meaningful earnings multiple and 4.5x EV/EBITDA, with a -61.1% free-cash-flow yield. The market's expectation is embedded in the price; the question is whether it is too high or too low.",
+      "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "38 analysts contribute to the third-party consensus. The mean target is $114.55, with a range of $39.00 to $268.00. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $13.1B of revenue and -$4.75 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "39 analysts in the third-party consensus carry a mean target of $112.67, 134.9% above the latest close. The range runs from $39.00 to $268.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for 155.6% revenue growth, with EPS of -4.71 in the reporting currency. EPS estimates are down 9.2% over 30 days and down 9.1% over 90 days."
     ]
   },
   "risks": {
-    "intro": "CoreWeave's risks are financial as much as operational. The demand has been proven; the question is whether the capital structure allows the company to serve it profitably.",
+    "intro": "The central risk is customer concentration.",
     "items": [
       {
-        "title": "Financing cost",
+        "title": "Operating losses",
         "severity": "High",
-        "detail": "A negative 1.9% operating margin becomes a negative 25.4% net margin after interest. The debt is the difference between the two.",
-        "watch": "Interest expense, the maturity schedule and the cost of any new borrowing."
+        "detail": "The trailing operating margin is -3.0%, which means the current cost base is not covered by revenue.",
+        "watch": "Path to operating breakeven and cash runway."
       },
       {
-        "title": "Customer concentration",
+        "title": "Capex cycle",
         "severity": "High",
-        "detail": "A few large contracts account for much of the revenue. A renegotiation or a customer failure would hit revenue and the ability to service debt together.",
-        "watch": "Revenue from the largest customers and the remaining contract terms."
+        "detail": "AI spending can pause if returns disappoint.",
+        "watch": "Hyperscaler capex guidance and backlog."
       },
       {
-        "title": "Equipment obsolescence",
-        "severity": "High",
-        "detail": "Accelerators lose value as new generations arrive. A fleet bought at one performance level has to compete with newer capacity.",
-        "watch": "Depreciation policy, the useful life assumed and the pace of new chip generations."
-      },
-      {
-        "title": "Utilisation",
+        "title": "Supply chain",
         "severity": "Medium",
-        "detail": "A 67.4% gross margin assumes the capacity is rented. Idle equipment still depreciates and still carries its share of the debt.",
-        "watch": "Revenue per unit of installed capacity and any disclosure on contracted backlog."
+        "detail": "Optics, power and advanced packaging can be constrained.",
+        "watch": "Lead times and supplier concentration."
       },
       {
-        "title": "Capital intensity",
+        "title": "Competition",
         "severity": "Medium",
-        "detail": "Negative $13.65B of free cash flow means the company depends on continued access to capital markets at a workable price.",
-        "watch": "The split between debt and equity raised, and the terms of each."
+        "detail": "New entrants can pressure pricing as capacity catches up.",
+        "watch": "Design wins and gross margin."
+      },
+      {
+        "title": "Financing and dilution",
+        "severity": "Medium",
+        "detail": "Growth may require capital in a rising-rate environment.",
+        "watch": "Cash burn, debt and share count."
       }
     ],
     "watchlist": [
       {
-        "title": "Operating margin",
-        "detail": "It has ranged from negative 6.9% to positive 3.8%. Crossing zero sustainably would change the equity story."
+        "title": "AI order momentum",
+        "detail": "Bookings and backlog are the leading indicator."
       },
       {
-        "title": "Debt disclosure",
-        "detail": "The missing balance sheet detail is the most important thing to find in the filings."
+        "title": "Gross margin",
+        "detail": "Mix and pricing determine whether growth creates value."
       },
       {
-        "title": "Contracted revenue",
-        "detail": "The portion of future revenue already signed is what separates an infrastructure business from a spot rental one."
+        "title": "Cash burn",
+        "detail": "Growth companies must eventually fund themselves."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "CoreWeave is a GPU cloud with $7.59B of trailing revenue growing 115.3%, a 67.4% gross margin and a negative 25.4% net margin. It spent $13.65B more than it earned to build capacity, and it finances that capacity with debt. The operating business is close to break-even; the capital structure is not.",
-      "The educational point is that the distance between gross margin and net margin measures the cost of the balance sheet, not the quality of the product. A company can have a good product, a growing market and a negative net margin at the same time, and the reason is usually that the assets are financed rather than owned outright. Whether that is sensible depends on the return on the assets against the interest rate, and that comparison is not in the data here.",
-      "What is not known is the size and terms of the debt, the concentration of the contract book, and how quickly the equipment has to be replaced. The AI build-out created this business; it does not determine whether the financing structure will leave anything for the equity."
+      "The investment case rests on valuation and the durability of -3.0% margins. The weak link is cash generation.",
+      "What would change the view is the free-cash-flow margin rising above -176.9%, not a single quarter. The key exposure is customer concentration.",
+      "On the scorecard, the composite is 52/100. The spread between valuation and cash generation is the useful part; the average hides it."
     ],
     "questions": [
-      "What is the total debt, its maturity profile and its average interest rate?",
-      "What share of revenue comes from the largest contracts?",
-      "Over how many years are the accelerators depreciated, and does that match their economic life?",
-      "What utilisation rate does the installed fleet run at today?"
+      "How concentrated is revenue among AI customers?",
+      "What happens if hyperscaler capex growth slows?",
+      "Is the product differentiated or capacity-constrained?",
+      "How much dilution is priced into the model?"
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-12-01"
 };

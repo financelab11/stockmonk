@@ -1,12 +1,12 @@
 {
   "ticker": "CROX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/CROX/analysis",
-  "targetMean": 164.66667,
+  "targetMean": 165.08333,
   "targetHigh": 190,
   "targetLow": 128,
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "analystCount": 12,
   "distribution": {
     "strongBuy": 3,
@@ -96,10 +96,10 @@
     "analystCount": 13
   },
   "revisions": {
-    "eps7d": 0.047890222395026605,
-    "eps30d": 0.049039489218581034,
+    "eps7d": 0,
+    "eps30d": 0,
     "eps60d": 0.049039489218581034,
-    "eps90d": 0.05004358885129934,
+    "eps90d": 0.049039489218581034,
     "revenue30d": null
   }
 }

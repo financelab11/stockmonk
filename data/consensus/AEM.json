@@ -1,7 +1,7 @@
 {
   "ticker": "AEM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/AEM/analysis",
   "targetMean": 207.86858,
   "targetHigh": 253,
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 15316213600,
       "revenueGrowth": 0.0218,
-      "epsAvg": 11.51304,
-      "epsGrowth": -0.0023999999,
+      "epsAvg": 11.51193,
+      "epsGrowth": -0.0025,
       "analystCount": 18
     }
   ],
@@ -96,9 +96,9 @@
     "analystCount": 13
   },
   "revisions": {
-    "eps7d": -0.00035253051077954733,
-    "eps30d": -0.00483397128072649,
-    "eps60d": -0.04684732005480552,
+    "eps7d": -0.0011856616294798616,
+    "eps30d": -0.0013516027568543088,
+    "eps60d": -0.043688117683810535,
     "eps90d": -0.04898603271393853,
     "revenue30d": null
   }

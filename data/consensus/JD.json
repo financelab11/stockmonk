@@ -1,11 +1,11 @@
 {
   "ticker": "JD",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/JD/analysis",
-  "targetMean": 36.898098,
-  "targetHigh": 49.15635,
-  "targetLow": 23.087181,
+  "targetMean": 36.792046,
+  "targetHigh": 49.01914,
+  "targetLow": 23.022738,
   "recommendationKey": "strong_buy",
   "analystCount": 35,
   "distribution": {
@@ -96,8 +96,8 @@
     "analystCount": 15
   },
   "revisions": {
-    "eps7d": -0.0032517051683824683,
-    "eps30d": -0.04876813469523622,
+    "eps7d": -0.0004028207180232224,
+    "eps30d": -0.0471032253785868,
     "eps60d": -0.08312274565575073,
     "eps90d": -0.08758070962298503,
     "revenue30d": null

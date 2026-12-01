@@ -1,9 +1,9 @@
 {
   "ticker": "BMY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/BMY/analysis",
-  "targetMean": 65.29167,
+  "targetMean": 65.375,
   "targetHigh": 80,
   "targetLow": 40,
   "recommendationKey": "buy",
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 12675540260,
-      "revenueGrowth": 0.0139,
+      "revenueAvg": 12670198250,
+      "revenueGrowth": 0.0135,
       "epsAvg": 1.50032,
       "epsGrowth": 0.1907,
       "analystCount": 22
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 50233990700,
-      "revenueGrowth": 0.0423,
+      "revenueAvg": 50210287080,
+      "revenueGrowth": 0.0418,
       "epsAvg": 6.45124,
       "epsGrowth": 0.049000002,
       "analystCount": 27
@@ -47,8 +47,8 @@
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
       "revenueAvg": 48801101900,
-      "revenueGrowth": -0.028499998,
-      "epsAvg": 6.68891,
+      "revenueGrowth": -0.028099999,
+      "epsAvg": 6.68855,
       "epsGrowth": 0.0368,
       "analystCount": 28
     }
@@ -89,15 +89,15 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 12675540260,
-    "revenueGrowth": 0.0139,
+    "revenueAvg": 12670198250,
+    "revenueGrowth": 0.0135,
     "epsAvg": 1.50032,
     "epsGrowth": 0.1907,
     "analystCount": 22
   },
   "revisions": {
     "eps7d": 0.000057356604613145734,
-    "eps30d": -0.010236331612958671,
+    "eps30d": 0.0036841351928260657,
     "eps60d": -0.0715676553170238,
     "eps90d": -0.07164113810749051,
     "revenue30d": null

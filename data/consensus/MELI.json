@@ -1,9 +1,9 @@
 {
   "ticker": "MELI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/MELI/analysis",
-  "targetMean": 2152.7593,
+  "targetMean": 2148.913,
   "targetHigh": 2700,
   "targetLow": 1600,
   "recommendationKey": "buy",
@@ -37,20 +37,20 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 41802030480,
-      "revenueGrowth": 0.4468,
-      "epsAvg": 36.5907,
-      "epsGrowth": -0.0713,
-      "analystCount": 22
+      "revenueAvg": 41798430480,
+      "revenueGrowth": 0.44669998,
+      "epsAvg": 36.5985,
+      "epsGrowth": -0.071100004,
+      "analystCount": 23
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 53774859700,
-      "revenueGrowth": 0.2864,
-      "epsAvg": 51.89361,
-      "epsGrowth": 0.4182,
-      "analystCount": 22
+      "revenueAvg": 53751744310,
+      "revenueGrowth": 0.286,
+      "epsAvg": 51.67824,
+      "epsGrowth": 0.412,
+      "analystCount": 23
     }
   ],
   "history": [
@@ -96,10 +96,10 @@
     "analystCount": 11
   },
   "revisions": {
-    "eps7d": -0.005202536236415312,
-    "eps30d": -0.045820348019874,
-    "eps60d": -0.03275894746942709,
-    "eps90d": -0.04427390235951967,
+    "eps7d": 0.00021316891997158471,
+    "eps30d": -0.04127229951880895,
+    "eps60d": -0.041094705997019476,
+    "eps90d": -0.04407017125949708,
     "revenue30d": null
   }
 }

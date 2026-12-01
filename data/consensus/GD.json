@@ -1,7 +1,7 @@
 {
   "ticker": "GD",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/GD/analysis",
   "targetMean": 417.96274,
   "targetHigh": 480,
@@ -46,7 +46,7 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 59851781230,
+      "revenueAvg": 59851764560,
       "revenueGrowth": 0.053400002,
       "epsAvg": 18.98859,
       "epsGrowth": 0.0937,
@@ -96,9 +96,9 @@
     "analystCount": 15
   },
   "revisions": {
-    "eps7d": -0.0004214286084393004,
-    "eps30d": 0.021364798732159906,
-    "eps60d": 0.021964186280315046,
+    "eps7d": -0.0001986684034316344,
+    "eps30d": -0.00133273206046014,
+    "eps60d": 0.021709195292721972,
     "eps90d": 0.021366601250899953,
     "revenue30d": null
   }

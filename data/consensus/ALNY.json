@@ -1,7 +1,7 @@
 {
   "ticker": "ALNY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/ALNY/analysis",
   "targetMean": 285,
   "targetHigh": 410,
@@ -96,9 +96,9 @@
     "analystCount": 13
   },
   "revisions": {
-    "eps7d": -0.0009514170574482783,
-    "eps30d": 1.5742017706333158,
-    "eps60d": 1.5689430236212636,
+    "eps7d": 0,
+    "eps30d": 0.002320609313225752,
+    "eps60d": 1.5722232158421758,
     "eps90d": 1.5487728003840537,
     "revenue30d": null
   }

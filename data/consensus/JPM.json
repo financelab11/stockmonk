@@ -1,16 +1,16 @@
 {
   "ticker": "JPM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/JPM/analysis",
-  "targetMean": 373.65216,
+  "targetMean": 374.125,
   "targetHigh": 425,
   "targetLow": 312,
   "recommendationKey": "buy",
-  "analystCount": 23,
+  "analystCount": 24,
   "distribution": {
     "strongBuy": 5,
-    "buy": 10,
+    "buy": 11,
     "hold": 11,
     "sell": 0,
     "strongSell": 0
@@ -28,17 +28,17 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 54032484140,
-      "revenueGrowth": 0.0842,
-      "epsAvg": 6.24161,
-      "epsGrowth": 0.0508,
+      "revenueAvg": 54000341280,
+      "revenueGrowth": 0.0836,
+      "epsAvg": 6.23536,
+      "epsGrowth": 0.0497,
       "analystCount": 8
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 207754214680,
-      "revenueGrowth": 0.1387,
+      "revenueAvg": 207508133700,
+      "revenueGrowth": 0.1374,
       "epsAvg": 23.91318,
       "epsGrowth": 0.21200001,
       "analystCount": 13
@@ -46,11 +46,11 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 217270970830,
-      "revenueGrowth": 0.0458,
-      "epsAvg": 25.57306,
-      "epsGrowth": 0.0694,
-      "analystCount": 15
+      "revenueAvg": 217688441400,
+      "revenueGrowth": 0.049099997,
+      "epsAvg": 25.68037,
+      "epsGrowth": 0.0739,
+      "analystCount": 16
     }
   ],
   "history": [

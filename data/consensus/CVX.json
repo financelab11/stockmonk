@@ -1,9 +1,9 @@
 {
   "ticker": "CVX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/CVX/analysis",
-  "targetMean": 241.625,
+  "targetMean": 242.29167,
   "targetHigh": 272,
   "targetLow": 202,
   "recommendationKey": "buy",
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 250240324590,
       "revenueGrowth": 0.3238,
-      "epsAvg": 18.28326,
-      "epsGrowth": 1.508,
+      "epsAvg": 18.31743,
+      "epsGrowth": 1.5127001,
       "analystCount": 24
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 239326889300,
       "revenueGrowth": -0.0436,
-      "epsAvg": 16.47361,
-      "epsGrowth": -0.099,
+      "epsAvg": 16.48169,
+      "epsGrowth": -0.100200005,
       "analystCount": 26
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 20
   },
   "revisions": {
-    "eps7d": -0.0028882725010935806,
-    "eps30d": 0.04305425767517934,
-    "eps60d": 0.09872191186792678,
-    "eps90d": 0.1472569259247638,
+    "eps7d": 0.00006606166556211157,
+    "eps30d": -0.0011042836389334454,
+    "eps60d": 0.10063313310456357,
+    "eps90d": 0.1494010604586955,
     "revenue30d": null
   }
 }

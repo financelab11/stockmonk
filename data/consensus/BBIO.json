@@ -1,7 +1,7 @@
 {
   "ticker": "BBIO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/BBIO/analysis",
   "targetMean": 109.25,
   "targetHigh": 156,
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 304428240,
       "revenueGrowth": 0.97449994,
-      "epsAvg": -0.504,
-      "epsGrowth": 0.4632,
+      "epsAvg": -0.50324,
+      "epsGrowth": 0.46400002,
       "analystCount": 5
     },
     {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 1097793880,
+      "revenueAvg": 1097811860,
       "revenueGrowth": 1.1865001,
-      "epsAvg": -2.44667,
+      "epsAvg": -2.44682,
       "epsGrowth": 0.3534,
       "analystCount": 6
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 1673889460,
+      "revenueAvg": 1673899540,
       "revenueGrowth": 0.5248,
-      "epsAvg": -0.23571,
-      "epsGrowth": 0.90370005,
+      "epsAvg": -0.23617,
+      "epsGrowth": 0.90349996,
       "analystCount": 7
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 304428240,
     "revenueGrowth": 0.97449994,
-    "epsAvg": -0.504,
-    "epsGrowth": 0.4632,
+    "epsAvg": -0.50324,
+    "epsGrowth": 0.46400002,
     "analystCount": 5
   },
   "revisions": {
-    "eps7d": 0.0003638920916844146,
-    "eps30d": -0.06544308632543916,
-    "eps60d": -0.05323788333172097,
-    "eps90d": -0.08871598519103419,
+    "eps7d": 0.0004252222194964794,
+    "eps30d": -0.022054356514788043,
+    "eps60d": -0.05317983941182147,
+    "eps90d": -0.08866011635616,
     "revenue30d": null
   }
 }

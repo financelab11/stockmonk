@@ -10,25 +10,25 @@ export const IRDM: StockStory = {
     "Revenue: $903M, +3.6% year over year.",
     "Profitability: 19.0% operating margin and 18.1% net margin.",
     "Cash: $277.6M free cash flow, a 30.7% margin, against $2B of net debt.",
-    "Valuation: 27.6x trailing earnings and 16.5x EV/EBITDA."
+    "Valuation: 29.2x trailing earnings and 17.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-01",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000009/irdm-20251231.htm",
   "irUrl": "https://www.iridium.com",
   "bigPicture": {
     "paragraphs": [
       "Iridium Communications' revenue rose 3.6% to $903M at a 19.0% operating margin, generating $277.6M of free cash flow. The latest quarter (Q3 FY26) grew 8.3%.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 55.0% of revenue. The catalyst is ioT and government contracts. The exposure is subscriber growth and capex.",
-      "At $42.45, the equity is worth $4.5B, or 27.6x trailing earnings and 16.5x EV/EBITDA. The earnings multiple is 132.1% above the 11.9x peer median. The stock is 64% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $44.97, the equity is worth $4.8B, or 29.2x trailing earnings and 17.2x EV/EBITDA. The earnings multiple is 146.5% above the 11.9x peer median. The stock is 70% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Iridium operates a satellite-communications network, a subscription business where subscriber growth, ARPU and constellation capex determine cash flow."
   },
   "whatItDoes": {
     "paragraphs": [
       "Iridium Communications Inc. provides mobile voice and data communications services and products to businesses, the United States and foreign governments, non-governmental organizations, and consumers in the United States, Canada, and internationally.",
-      "Iridium Communications does not report a product gross margin; fulfillment, incentives and technology sit inside the operating line, leaving a 19.0% operating margin. That is 1.3 points above the peer median of 17.7%.",
-      "Capital spending runs at 11.1% of revenue, which is a meaningful claim on cash flow. Net debt is $2B, or 5.1x EBITDA. Return on invested capital was 4.7%. That is 11.0 points below the peer median of 15.7%."
+      "Iridium Communications does not report a product gross margin; fulfillment, incentives and technology sit inside the operating line, leaving a 19.0% operating margin. That is roughly in line with the peer median of 19.5%.",
+      "Capital spending runs at 11.1% of revenue, which is a meaningful claim on cash flow. Net debt is $2B, or 5.1x EBITDA. Return on invested capital was 4.7%. That is 3.7 points below the peer median of 8.4%."
     ],
     "bullets": [
       {
@@ -48,12 +48,12 @@ export const IRDM: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "User growth, transaction volume and take rate drive revenue. The edge is satellite network and spectrum.",
-      "The operating margin is 19.0%, 1.3 points above the peer median of 17.7%. The next dollar of revenue matters less than the margin it carries."
+      "The operating margin is 19.0%, roughly in line with the peer median of 19.5%. The next dollar of revenue matters less than the margin it carries."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 7.6% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 8.3% year over year. The current-year consensus looks for $928.5M of revenue and $1.49 of EPS.",
+      "Revenue compounded at 7.6% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 8.3% year over year. The current-year consensus looks for $930.4M of revenue and $1.49 of EPS.",
       "The next leg depends on ioT and government contracts. For Iridium Communications, user growth is only worth paying for if take rate and contribution margin hold."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const IRDM: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $277.6M, or 30.7% of revenue. Operating cash flow covered 349.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 11.1% of revenue, which is a meaningful claim on cash.",
+      "Cash generation was $277.6M, or 30.7% of revenue. Operating cash flow covered 349.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 11.1% of revenue, which is a meaningful claim on cash.",
       "Net debt is $2B, or 5.1x EBITDA. Interest cover is 2.0x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $42.45, the shares trade at 27.6x trailing earnings and 16.5x EV/EBITDA, with a 6.2% free-cash-flow yield. The earnings yield is 3.6%. The earnings multiple is 132.1% above the 11.9x peer median.",
+      "At $44.97, the shares trade at 29.2x trailing earnings and 17.2x EV/EBITDA, with a 5.8% free-cash-flow yield. The earnings yield is 3.4%. The earnings multiple is 146.5% above the 11.9x peer median.",
       "The multiple is above the peer median, leaving less room for disappointment. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "3 analysts in the third-party consensus carry a mean target of $48.00, 13.1% above the latest close. The range runs from $36.00 to $54.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $928.5M of revenue and $1.49 of EPS. EPS estimates are up 38.0% over 30 days and up 38.0% over 90 days. That implies 2.8% growth from the trailing base."
+      "3 analysts in the third-party consensus carry a mean target of $51.33, 14.2% above the latest close. The range runs from $46.00 to $54.00. The narrow range means the published views differ mainly on timing. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $930.4M of revenue and $1.49 of EPS. EPS estimates are up 38.0% over 30 days and up 38.0% over 90 days. That implies 3.0% growth from the trailing base."
     ]
   },
   "risks": {

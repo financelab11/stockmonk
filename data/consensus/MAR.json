@@ -1,9 +1,9 @@
 {
   "ticker": "MAR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/MAR/analysis",
-  "targetMean": 422.80768,
+  "targetMean": 424.30768,
   "targetHigh": 479,
   "targetLow": 302,
   "recommendationKey": "buy",
@@ -21,35 +21,35 @@
       "endDate": "2026-12-31",
       "revenueAvg": 7204700410,
       "revenueGrowth": 0.0769,
-      "epsAvg": 3.20669,
-      "epsGrowth": 0.24290001,
-      "analystCount": 20
+      "epsAvg": 3.2046,
+      "epsGrowth": 0.24209999,
+      "analystCount": 21
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
       "revenueAvg": 7023077250,
       "revenueGrowth": 0.0555,
-      "epsAvg": 3.03857,
-      "epsGrowth": 0.1171,
-      "analystCount": 17
+      "epsAvg": 3.04247,
+      "epsGrowth": 0.118599996,
+      "analystCount": 16
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
       "revenueAvg": 27969638340,
       "revenueGrowth": 0.0681,
-      "epsAvg": 12.11947,
-      "epsGrowth": 0.20950001,
-      "analystCount": 25
+      "epsAvg": 12.11852,
+      "epsGrowth": 0.2094,
+      "analystCount": 26
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
       "revenueAvg": 29667305900,
       "revenueGrowth": 0.060700003,
-      "epsAvg": 13.48586,
-      "epsGrowth": 0.11270001,
+      "epsAvg": 13.51242,
+      "epsGrowth": 0.115,
       "analystCount": 29
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 7204700410,
     "revenueGrowth": 0.0769,
-    "epsAvg": 3.20669,
-    "epsGrowth": 0.24290001,
-    "analystCount": 20
+    "epsAvg": 3.2046,
+    "epsGrowth": 0.24209999,
+    "analystCount": 21
   },
   "revisions": {
-    "eps7d": 0.004749556050398951,
-    "eps30d": 0.03305670297298091,
-    "eps60d": 0.033753705085829866,
-    "eps90d": 0.034396025424039856,
+    "eps7d": 0.0012103566875718563,
+    "eps30d": 0.032440657230437875,
+    "eps60d": 0.03273012369561412,
+    "eps90d": 0.03431494298197335,
     "revenue30d": null
   }
 }

@@ -1,12 +1,12 @@
 {
   "ticker": "COST",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/COST/analysis",
-  "targetMean": 1083.6945,
+  "targetMean": 1087.8611,
   "targetHigh": 1315,
   "targetLow": 770,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 36,
   "distribution": {
     "strongBuy": 5,
@@ -98,7 +98,7 @@
   "revisions": {
     "eps7d": -0.0000669934018067142,
     "eps30d": 0.0012394627036595995,
-    "eps60d": 0.003300762123260359,
+    "eps60d": 0.002306444130286245,
     "eps90d": 0.005772174822994192,
     "revenue30d": null
   }

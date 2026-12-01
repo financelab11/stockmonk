@@ -1,11 +1,11 @@
 {
   "ticker": "ACM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/ACM/analysis",
-  "targetMean": 96.70833,
+  "targetMean": 96.79167,
   "targetHigh": 110,
-  "targetLow": 86,
+  "targetLow": 87,
   "recommendationKey": "buy",
   "analystCount": 12,
   "distribution": {
@@ -39,8 +39,8 @@
       "endDate": "2027-09-30",
       "revenueAvg": 16512403620,
       "revenueGrowth": 0.0938,
-      "epsAvg": 6.24934,
-      "epsGrowth": 0.5507,
+      "epsAvg": 6.25011,
+      "epsGrowth": 0.5509,
       "analystCount": 13
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2028-09-30",
       "revenueAvg": 17342863760,
       "revenueGrowth": 0.050300002,
-      "epsAvg": 7.08138,
-      "epsGrowth": 0.1331,
+      "epsAvg": 7.08388,
+      "epsGrowth": 0.13340001,
       "analystCount": 12
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 10
   },
   "revisions": {
-    "eps7d": 0.0010716602724805124,
-    "eps30d": 0.0010716602724805124,
-    "eps60d": -0.022839817931923023,
-    "eps90d": -0.022839817931923023,
+    "eps7d": 0.00012321301129403217,
+    "eps30d": 0.0011950053262637095,
+    "eps60d": -0.022719419083373826,
+    "eps90d": -0.022719419083373826,
     "revenue30d": null
   }
 }

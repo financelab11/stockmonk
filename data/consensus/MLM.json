@@ -1,12 +1,12 @@
 {
   "ticker": "MLM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/MLM/analysis",
   "targetMean": 626,
   "targetHigh": 800,
   "targetLow": 500,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 24,
   "distribution": {
     "strongBuy": 4,

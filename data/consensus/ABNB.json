@@ -1,11 +1,11 @@
 {
   "ticker": "ABNB",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/ABNB/analysis",
-  "targetMean": 205.8764,
+  "targetMean": 207.10718,
   "targetHigh": 245,
-  "targetLow": 147,
+  "targetLow": 161,
   "recommendationKey": "buy",
   "analystCount": 39,
   "distribution": {
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 16184603500,
-      "revenueGrowth": 0.122600004,
+      "revenueAvg": 16187676670,
+      "revenueGrowth": 0.1228,
       "epsAvg": 6.39231,
       "epsGrowth": 0.1454,
       "analystCount": 38

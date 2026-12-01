@@ -1,7 +1,7 @@
 {
   "ticker": "VST",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/VST/analysis",
   "targetMean": 197.05217,
   "targetHigh": 270,
@@ -11,9 +11,9 @@
   "distribution": {
     "strongBuy": 4,
     "buy": 19,
-    "hold": 2,
+    "hold": 1,
     "sell": 0,
-    "strongSell": 0
+    "strongSell": 1
   },
   "estimates": [
     {
@@ -96,10 +96,10 @@
     "analystCount": 4
   },
   "revisions": {
-    "eps7d": 0.0046742117677607276,
-    "eps30d": -0.018106873167291204,
-    "eps60d": -0.02369732030390792,
-    "eps90d": -0.03138349198070156,
+    "eps7d": 0,
+    "eps30d": 0.018364873683229144,
+    "eps60d": -0.03573694666302529,
+    "eps90d": -0.03661234162111915,
     "revenue30d": null
   }
 }

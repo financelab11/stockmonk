@@ -1,7 +1,7 @@
 {
   "ticker": "EPAM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/EPAM/analysis",
   "targetMean": 174.11765,
   "targetHigh": 215,

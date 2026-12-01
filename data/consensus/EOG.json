@@ -1,9 +1,9 @@
 {
   "ticker": "EOG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/EOG/analysis",
-  "targetMean": 167.58621,
+  "targetMean": 167.6207,
   "targetHigh": 200,
   "targetLow": 147,
   "recommendationKey": "buy",
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 8258540080,
       "revenueGrowth": 0.4648,
-      "epsAvg": 5.46553,
-      "epsGrowth": 1.4077001,
+      "epsAvg": 5.46614,
+      "epsGrowth": 1.408,
       "analystCount": 26
     },
     {
@@ -30,8 +30,8 @@
       "endDate": "2027-03-31",
       "revenueAvg": 7518478200,
       "revenueGrowth": 0.0863,
-      "epsAvg": 4.45452,
-      "epsGrowth": 0.30629998,
+      "epsAvg": 4.47457,
+      "epsGrowth": 0.31219998,
       "analystCount": 22
     },
     {
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 32501761830,
       "revenueGrowth": 0.4361,
-      "epsAvg": 18.80891,
-      "epsGrowth": 0.8513,
+      "epsAvg": 18.83617,
+      "epsGrowth": 0.85400003,
       "analystCount": 27
     },
     {
@@ -49,7 +49,7 @@
       "revenueAvg": 29049952300,
       "revenueGrowth": -0.1062,
       "epsAvg": 17.0108,
-      "epsGrowth": -0.0956,
+      "epsGrowth": -0.09689999,
       "analystCount": 29
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 8258540080,
     "revenueGrowth": 0.4648,
-    "epsAvg": 5.46553,
-    "epsGrowth": 1.4077001,
+    "epsAvg": 5.46614,
+    "epsGrowth": 1.408,
     "analystCount": 26
   },
   "revisions": {
-    "eps7d": 0.00446990981676576,
-    "eps30d": 0.05330915603263042,
-    "eps60d": 0.11351396472424868,
-    "eps90d": 0.13685066259689638,
+    "eps7d": 0.0013305945306876232,
+    "eps30d": 0.05256578756199892,
+    "eps60d": 0.10133976808692768,
+    "eps90d": 0.1465991309884549,
     "revenue30d": null
   }
 }

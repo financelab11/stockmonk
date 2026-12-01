@@ -1,11 +1,11 @@
 {
   "ticker": "HAPN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/HAPN/analysis",
-  "targetMean": 23.71429,
+  "targetMean": 23.21429,
   "targetHigh": 29,
-  "targetLow": 20,
+  "targetLow": 19.5,
   "recommendationKey": "buy",
   "analystCount": 7,
   "distribution": {
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 261219000,
-      "revenueGrowth": -0.0197,
+      "revenueAvg": 261173330,
+      "revenueGrowth": -0.0199,
       "epsAvg": 0.456,
       "epsGrowth": 0.30290002,
       "analystCount": 5
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 1039458600,
-      "revenueGrowth": 0.040700004,
+      "revenueAvg": 1039417330,
+      "revenueGrowth": 0.040599998,
       "epsAvg": 1.892,
       "epsGrowth": 0.631,
       "analystCount": 5
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 1246510710,
-      "revenueGrowth": 0.1992,
+      "revenueAvg": 1241375860,
+      "revenueGrowth": 0.1943,
       "epsAvg": 2.386,
       "epsGrowth": 0.2611,
       "analystCount": 5
@@ -89,8 +89,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 261219000,
-    "revenueGrowth": -0.0197,
+    "revenueAvg": 261173330,
+    "revenueGrowth": -0.0199,
     "epsAvg": 0.456,
     "epsGrowth": 0.30290002,
     "analystCount": 5

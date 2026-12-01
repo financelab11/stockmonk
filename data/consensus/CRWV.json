@@ -1,17 +1,17 @@
 {
   "ticker": "CRWV",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/CRWV/analysis",
-  "targetMean": 114.44737,
+  "targetMean": 112.66667,
   "targetHigh": 268,
   "targetLow": 39,
   "recommendationKey": "buy",
-  "analystCount": 38,
+  "analystCount": 39,
   "distribution": {
     "strongBuy": 7,
     "buy": 24,
-    "hold": 7,
+    "hold": 8,
     "sell": 2,
     "strongSell": 1
   },
@@ -19,9 +19,9 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 4850880010,
-      "revenueGrowth": 2.0858,
-      "epsAvg": -0.94,
+      "revenueAvg": 4843712010,
+      "revenueGrowth": 2.0812,
+      "epsAvg": -0.99,
       "epsGrowth": null,
       "analystCount": 10
     },
@@ -30,27 +30,27 @@
       "endDate": "2027-03-31",
       "revenueAvg": 5413853440,
       "revenueGrowth": 1.6053,
-      "epsAvg": -1.01,
+      "epsAvg": -1.05,
       "epsGrowth": null,
       "analystCount": 9
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 13117947410,
-      "revenueGrowth": 1.5566001,
-      "epsAvg": -4.73909,
-      "epsGrowth": -0.72330004,
-      "analystCount": 24
+      "revenueAvg": 13113662950,
+      "revenueGrowth": 1.5558,
+      "epsAvg": -4.70632,
+      "epsGrowth": -0.7114,
+      "analystCount": 25
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 27138304320,
-      "revenueGrowth": 1.0688,
-      "epsAvg": -3.59911,
-      "epsGrowth": 0.24049999,
-      "analystCount": 25
+      "revenueAvg": 27145535170,
+      "revenueGrowth": 1.07,
+      "epsAvg": -3.5303,
+      "epsGrowth": 0.2499,
+      "analystCount": 26
     }
   ],
   "history": [
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 4850880010,
-    "revenueGrowth": 2.0858,
-    "epsAvg": -0.94,
+    "revenueAvg": 4843712010,
+    "revenueGrowth": 2.0812,
+    "epsAvg": -0.99,
     "epsGrowth": null,
     "analystCount": 10
   },
   "revisions": {
-    "eps7d": -0.002630698355708283,
-    "eps30d": -0.08533848009650191,
-    "eps60d": -0.07373615956687873,
-    "eps90d": -0.08643343755903654,
+    "eps7d": -0.009005935874030646,
+    "eps30d": -0.09166320868516298,
+    "eps60d": -0.07943580645602977,
+    "eps90d": -0.09062768701633706,
     "revenue30d": null
   }
 }

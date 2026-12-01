@@ -1,7 +1,7 @@
 {
   "ticker": "LEU",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/LEU/analysis",
   "targetMean": 177.9,
   "targetHigh": 300,
@@ -9,8 +9,8 @@
   "recommendationKey": "buy",
   "analystCount": 20,
   "distribution": {
-    "strongBuy": 2,
-    "buy": 12,
+    "strongBuy": 1,
+    "buy": 13,
     "hold": 7,
     "sell": 0,
     "strongSell": 0

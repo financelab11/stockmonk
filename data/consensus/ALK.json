@@ -1,7 +1,7 @@
 {
   "ticker": "ALK",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/ALK/analysis",
   "targetMean": 52.125,
   "targetHigh": 78,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 4112346040,
-      "revenueGrowth": 0.13229999,
+      "revenueAvg": 4111956040,
+      "revenueGrowth": 0.1321,
       "epsAvg": -2.14365,
       "epsGrowth": -5.9852004,
       "analystCount": 15
@@ -37,10 +37,10 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 15784340700,
+      "revenueAvg": 15784062130,
       "revenueGrowth": 0.108500004,
-      "epsAvg": -4.75405,
-      "epsGrowth": -2.9484,
+      "epsAvg": -4.6978,
+      "epsGrowth": -2.9253,
       "analystCount": 16
     },
     {
@@ -49,7 +49,7 @@
       "revenueAvg": 17387561970,
       "revenueGrowth": 0.1016,
       "epsAvg": 2.40513,
-      "epsGrowth": 1.5058999,
+      "epsGrowth": 1.512,
       "analystCount": 13
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 4112346040,
-    "revenueGrowth": 0.13229999,
+    "revenueAvg": 4111956040,
+    "revenueGrowth": 0.1321,
     "epsAvg": -2.14365,
     "epsGrowth": -5.9852004,
     "analystCount": 15
   },
   "revisions": {
-    "eps7d": -0.009108436246156981,
-    "eps30d": 0.3690213932540267,
-    "eps60d": 1.3923479888687043,
-    "eps90d": 2.2178271434469785,
+    "eps7d": -0.011832016911896281,
+    "eps30d": -0.003719774183834068,
+    "eps60d": 0.944308784941519,
+    "eps90d": 1.844410537724254,
     "revenue30d": null
   }
 }

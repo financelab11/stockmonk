@@ -1,7 +1,7 @@
 {
   "ticker": "SNPS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/SNPS/analysis",
   "targetMean": 591.4865,
   "targetHigh": 700,
@@ -96,10 +96,10 @@
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": -0.00008586531430987421,
+    "eps7d": 0,
     "eps30d": -0.00008586531430987421,
-    "eps60d": -0.00003831096215334284,
-    "eps90d": 0.026387353054241336,
+    "eps60d": 0.00000858734252129345,
+    "eps90d": -0.00021199453172981997,
     "revenue30d": null
   }
 }

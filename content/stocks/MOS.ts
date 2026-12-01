@@ -10,17 +10,17 @@ export const MOS: StockStory = {
     "Revenue: $11.9B, +0.0% year over year.",
     "Profitability: -5.1% operating margin and -9.4% net margin.",
     "Cash: -$808.3M free cash flow, a -6.8% margin, against $5.6B of net debt.",
-    "Valuation: no meaningful earnings multiple and 21.4x EV/EBITDA."
+    "Valuation: no meaningful earnings multiple and 21.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-01",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1285785/000128578526000017/mos-20251231.htm",
   "irUrl": "https://www.mosaicco.com",
   "bigPicture": {
     "paragraphs": [
       "The Mosaic's revenue was flat at $11.9B at a -5.1% operating margin, burning $808.3M of cash. The latest quarter (Q3 FY26) fell 10.2%. The market is already paying for a view; the financials are the check.",
       "Mosaic Fertilizantes is 40.2% of revenue and Phosphates is 32.2%. Total Foreign is the largest geography at 64.1% of revenue. The upside is nutrient prices and plant utilization. What would break it is crop prices and fertiliser affordability.",
-      "At $20.32, the equity is worth $6.5B, or no meaningful earnings multiple and 21.4x EV/EBITDA. The stock is 22% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $21.03, the equity is worth $6.7B, or no meaningful earnings multiple and 21.8x EV/EBITDA. The stock is 26% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Mosaic produces phosphate and potash fertiliser, a commodity business where crop prices, nutrient affordability and plant utilisation drive margins."
   },
@@ -79,20 +79,20 @@ export const MOS: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was -$808.3M, or -6.8% of revenue. Operating cash flow covered 152.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 11.4% of revenue, which is a meaningful claim on cash.",
+      "Free cash flow after capex was -$808.3M, or -6.8% of revenue. Operating cash flow covered 152.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 11.4% of revenue, which is a meaningful claim on cash.",
       "Net debt is $5.6B, or 9.9x EBITDA. Interest cover is -3.6x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $20.32, the shares trade at no meaningful earnings multiple and 21.4x EV/EBITDA, with a -12.5% free-cash-flow yield. The multiple is a summary of expectations, not an independent estimate of value.",
+      "At $21.03, the shares trade at no meaningful earnings multiple and 21.8x EV/EBITDA, with a -12.1% free-cash-flow yield. The multiple is a summary of expectations, not an independent estimate of value.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the third-party consensus carry a mean target of $25.17, 23.9% above the latest close. The range runs from $18.00 to $35.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $12.1B of revenue and -$0.24 of EPS. EPS estimates are down 170.2% over 30 days and down 157.9% over 90 days. That implies 1.3% growth from the trailing base."
+      "18 analysts in the third-party consensus carry a mean target of $24.89, 18.3% above the latest close. The range runs from $18.00 to $35.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $12.1B of revenue and -$0.24 of EPS. EPS estimates are down 169.1% over 30 days and down 157.9% over 90 days. That implies 1.3% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const MOS: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of -5.1% margins. $5.6B of net debt is the weak link.",
       "What would change the view is leverage falling below 9.4x EBITDA, not a single quarter. The key exposure is crop prices and fertiliser affordability.",
-      "The scorecard averages 20/100, but the dispersion matters more: valuation is 69/100 and balance sheet is 1/100."
+      "The scorecard averages 19/100, but the dispersion matters more: valuation is 68/100 and balance sheet is 1/100."
     ],
     "questions": [
       "What is the mid-cycle margin?",

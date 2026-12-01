@@ -1,7 +1,7 @@
 {
   "ticker": "DKS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/DKS/analysis",
   "targetMean": 167.90417,
   "targetHigh": 210,
@@ -39,8 +39,8 @@
       "endDate": "2027-01-31",
       "revenueAvg": 22141398970,
       "revenueGrowth": 0.28620002,
-      "epsAvg": 11.89716,
-      "epsGrowth": -0.0987,
+      "epsAvg": 11.91985,
+      "epsGrowth": -0.096999995,
       "analystCount": 26
     },
     {
@@ -96,10 +96,10 @@
     "analystCount": 23
   },
   "revisions": {
-    "eps7d": 0.0415511786345244,
-    "eps30d": 0.03866592982355055,
-    "eps60d": 0.04248573907100228,
-    "eps90d": 0.033564999826250164,
+    "eps7d": 0.04353760196943934,
+    "eps30d": 0.04064685047584882,
+    "eps60d": 0.044509639490672326,
+    "eps90d": 0.04421683190087533,
     "revenue30d": null
   }
 }

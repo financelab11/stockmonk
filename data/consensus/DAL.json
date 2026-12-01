@@ -1,9 +1,9 @@
 {
   "ticker": "DAL",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/DAL/analysis",
-  "targetMean": 101.65,
+  "targetMean": 101.85833,
   "targetHigh": 125,
   "targetLow": 53,
   "recommendationKey": "strong_buy",
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 75186897030,
-      "revenueGrowth": 0.1866,
+      "revenueAvg": 75246322280,
+      "revenueGrowth": 0.1875,
       "epsAvg": 5.35897,
       "epsGrowth": -0.0792,
       "analystCount": 23
@@ -46,11 +46,11 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 77352592830,
-      "revenueGrowth": 0.028800001,
-      "epsAvg": 7.29467,
-      "epsGrowth": 0.5702,
-      "analystCount": 9
+      "revenueAvg": 77465176170,
+      "revenueGrowth": 0.0295,
+      "epsAvg": 7.094,
+      "epsGrowth": 0.527,
+      "analystCount": 8
     }
   ],
   "history": [
@@ -96,10 +96,10 @@
     "analystCount": 19
   },
   "revisions": {
-    "eps7d": -0.004674841293131338,
-    "eps30d": -0.005157098435977114,
-    "eps60d": -0.1451103195126192,
-    "eps90d": -0.18427758158792007,
+    "eps7d": 0,
+    "eps30d": -0.004916952158129706,
+    "eps60d": -0.08932916881916309,
+    "eps90d": -0.1726690565070661,
     "revenue30d": null
   }
 }

@@ -1,17 +1,17 @@
 {
   "ticker": "ZS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/ZS/analysis",
-  "targetMean": 256.4585,
+  "targetMean": 256.52155,
   "targetHigh": 340,
   "targetLow": 170,
   "recommendationKey": "buy",
-  "analystCount": 40,
+  "analystCount": 39,
   "distribution": {
-    "strongBuy": 5,
-    "buy": 16,
-    "hold": 22,
+    "strongBuy": 3,
+    "buy": 17,
+    "hold": 23,
     "sell": 0,
     "strongSell": 0
   },
@@ -19,38 +19,38 @@
     {
       "period": "Next quarter",
       "endDate": "2027-01-31",
-      "revenueAvg": 961353600,
-      "revenueGrowth": 0.1785,
-      "epsAvg": 1.19753,
-      "epsGrowth": 0.1857,
-      "analystCount": 39
+      "revenueAvg": 961494270,
+      "revenueGrowth": 0.17870001,
+      "epsAvg": 1.19788,
+      "epsGrowth": 0.186,
+      "analystCount": 38
     },
     {
       "period": "Following quarter",
       "endDate": "2027-04-30",
-      "revenueAvg": 995662310,
-      "revenueGrowth": 0.1707,
-      "epsAvg": 1.23809,
-      "epsGrowth": 0.1464,
-      "analystCount": 39
+      "revenueAvg": 995545130,
+      "revenueGrowth": 0.1706,
+      "epsAvg": 1.2377,
+      "epsGrowth": 0.146,
+      "analystCount": 38
     },
     {
       "period": "Current fiscal year",
       "endDate": "2027-07-31",
-      "revenueAvg": 3945109310,
-      "revenueGrowth": 0.1768,
-      "epsAvg": 4.96727,
-      "epsGrowth": 0.17989999,
-      "analystCount": 43
+      "revenueAvg": 3945047240,
+      "revenueGrowth": 0.1767,
+      "epsAvg": 4.96818,
+      "epsGrowth": 0.18010001,
+      "analystCount": 42
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-07-31",
-      "revenueAvg": 4596607130,
-      "revenueGrowth": 0.16510001,
-      "epsAvg": 5.68597,
-      "epsGrowth": 0.1447,
-      "analystCount": 42
+      "revenueAvg": 4594782700,
+      "revenueGrowth": 0.16469999,
+      "epsAvg": 5.68848,
+      "epsGrowth": 0.145,
+      "analystCount": 41
     }
   ],
   "history": [
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2027-01-31",
-    "revenueAvg": 961353600,
-    "revenueGrowth": 0.1785,
-    "epsAvg": 1.19753,
-    "epsGrowth": 0.1857,
-    "analystCount": 39
+    "revenueAvg": 961494270,
+    "revenueGrowth": 0.17870001,
+    "epsAvg": 1.19788,
+    "epsGrowth": 0.186,
+    "analystCount": 38
   },
   "revisions": {
-    "eps7d": 0.012156630213077335,
-    "eps30d": 0.012119507965907106,
-    "eps60d": 0.012037023831595661,
-    "eps90d": 0.08036269677975016,
+    "eps7d": 0.0021502686827286066,
+    "eps30d": 0.012304927472446936,
+    "eps60d": 0.012222428227106175,
+    "eps90d": 0.08056061838539463,
     "revenue30d": null
   }
 }

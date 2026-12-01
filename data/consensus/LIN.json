@@ -1,9 +1,9 @@
 {
   "ticker": "LIN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/LIN/analysis",
-  "targetMean": 555.8889,
+  "targetMean": 557.2,
   "targetHigh": 601,
   "targetLow": 420,
   "recommendationKey": "buy",
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 38402556590,
       "revenueGrowth": 0.0479,
-      "epsAvg": 18.27749,
-      "epsGrowth": 0.1381,
+      "epsAvg": 18.29749,
+      "epsGrowth": 0.1393,
       "analystCount": 10
     }
   ],
@@ -97,7 +97,7 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.0019008652349201682,
+    "eps30d": 0.0017809389195002634,
     "eps60d": 0.0017204262585368557,
     "eps90d": 0.0018683590046231213,
     "revenue30d": null

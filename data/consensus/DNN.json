@@ -1,11 +1,11 @@
 {
   "ticker": "DNN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/DNN/analysis",
-  "targetMean": 4.2522783,
-  "targetHigh": 5.649182,
-  "targetLow": 3.4723685,
+  "targetMean": 4.2505474,
+  "targetHigh": 5.646882,
+  "targetLow": 3.470955,
   "recommendationKey": "strong_buy",
   "analystCount": 3,
   "distribution": {

@@ -1,9 +1,9 @@
 {
   "ticker": "DPZ",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/DPZ/analysis",
-  "targetMean": 357.07144,
+  "targetMean": 357.42856,
   "targetHigh": 425,
   "targetLow": 257,
   "recommendationKey": "buy",
@@ -19,36 +19,36 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 1667004510,
-      "revenueGrowth": 0.0855,
-      "epsAvg": 6.35552,
-      "epsGrowth": 0.1879,
+      "revenueAvg": 1670048090,
+      "revenueGrowth": 0.0875,
+      "epsAvg": 6.35585,
+      "epsGrowth": 0.188,
       "analystCount": 22
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 1180940220,
+      "revenueAvg": 1180931510,
       "revenueGrowth": 0.026400002,
-      "epsAvg": 4.5068,
-      "epsGrowth": 0.0912,
-      "analystCount": 17
+      "epsAvg": 4.50285,
+      "epsGrowth": 0.090299994,
+      "analystCount": 16
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 5187254970,
+      "revenueAvg": 5187388520,
       "revenueGrowth": 0.050100002,
-      "epsAvg": 19.12747,
-      "epsGrowth": 0.088599995,
+      "epsAvg": 19.12774,
+      "epsGrowth": 0.0887,
       "analystCount": 26
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 5270858480,
+      "revenueAvg": 5270969490,
       "revenueGrowth": 0.0161,
-      "epsAvg": 20.67028,
+      "epsAvg": 20.67044,
       "epsGrowth": 0.080699995,
       "analystCount": 26
     }
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 1667004510,
-    "revenueGrowth": 0.0855,
-    "epsAvg": 6.35552,
-    "epsGrowth": 0.1879,
+    "revenueAvg": 1670048090,
+    "revenueGrowth": 0.0875,
+    "epsAvg": 6.35585,
+    "epsGrowth": 0.188,
     "analystCount": 22
   },
   "revisions": {
-    "eps7d": -0.000056982857047360724,
-    "eps30d": 0.0007811625247089449,
-    "eps60d": 0.004144151805939744,
-    "eps90d": 0.005409852007011828,
+    "eps7d": 0.000014115823995464183,
+    "eps30d": 0.0007942421109470299,
+    "eps60d": 0.004423556594113309,
+    "eps90d": 0.005424044195526223,
     "revenue30d": null
   }
 }

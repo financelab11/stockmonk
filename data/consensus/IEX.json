@@ -1,12 +1,12 @@
 {
   "ticker": "IEX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/IEX/analysis",
   "targetMean": 262.92856,
   "targetHigh": 283,
   "targetLow": 228,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 14,
   "distribution": {
     "strongBuy": 1,

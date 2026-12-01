@@ -1,17 +1,17 @@
 {
   "ticker": "BAC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-01",
   "sourceUrl": "https://finance.yahoo.com/quote/BAC/analysis",
-  "targetMean": 62.47727,
+  "targetMean": 62.1087,
   "targetHigh": 71,
-  "targetLow": 56,
-  "recommendationKey": "strong_buy",
-  "analystCount": 22,
+  "targetLow": 54,
+  "recommendationKey": "buy",
+  "analystCount": 23,
   "distribution": {
     "strongBuy": 6,
     "buy": 16,
-    "hold": 3,
+    "hold": 4,
     "sell": 0,
     "strongSell": 0
   },
@@ -21,9 +21,9 @@
       "endDate": "2026-12-31",
       "revenueAvg": 30235461020,
       "revenueGrowth": 0.0659,
-      "epsAvg": 1.10278,
-      "epsGrowth": 0.12529999,
-      "analystCount": 14
+      "epsAvg": 1.10134,
+      "epsGrowth": 0.1238,
+      "analystCount": 13
     },
     {
       "period": "Following quarter",
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 122488158160,
-      "revenueGrowth": 0.083000004,
-      "epsAvg": 4.36754,
-      "epsGrowth": 0.1463,
-      "analystCount": 18
+      "revenueAvg": 122535325600,
+      "revenueGrowth": 0.083500005,
+      "epsAvg": 4.37346,
+      "epsGrowth": 0.1479,
+      "analystCount": 19
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 130231445220,
-      "revenueGrowth": 0.063200004,
-      "epsAvg": 5.09634,
-      "epsGrowth": 0.16690001,
+      "revenueAvg": 130223000700,
+      "revenueGrowth": 0.0627,
+      "epsAvg": 5.09676,
+      "epsGrowth": 0.16540001,
       "analystCount": 17
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 30235461020,
     "revenueGrowth": 0.0659,
-    "epsAvg": 1.10278,
-    "epsGrowth": 0.12529999,
-    "analystCount": 14
+    "epsAvg": 1.10134,
+    "epsGrowth": 0.1238,
+    "analystCount": 13
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": -0.014199460551411414,
-    "eps60d": -0.0635935808239444,
-    "eps90d": -0.06671111367536164,
+    "eps7d": 0.0013554541000195819,
+    "eps30d": -0.003781269504289364,
+    "eps60d": -0.05467113667459944,
+    "eps90d": -0.06544608342789016,
     "revenue30d": null
   }
 }

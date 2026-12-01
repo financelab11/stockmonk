@@ -299,10 +299,14 @@ function scoreFor(row: RawRow, spec: PortfolioSpec): number {
   );
   const totalWeight = available.reduce((sum, part) => sum + part.weight, 0);
   if (totalWeight === 0) return 0;
-  const score = available.reduce((sum, part) => sum + part.value * part.weight, 0) / totalWeight;
+  const score =
+    available.reduce((sum, part) => sum + part.value * part.weight, 0) /
+    totalWeight;
   const penalty = ((100 - totalWeight) / 100) * 6;
   const researchTilt =
-    row.research && (spec.primaryCategory === "Fundamental" || spec.primaryCategory === "Thematic")
+    row.research &&
+    (spec.primaryCategory === "Fundamental" ||
+      spec.primaryCategory === "Thematic")
       ? 1.2
       : 0;
   const dividendTilt =
@@ -340,12 +344,21 @@ function matches(
   const filters = spec.filters;
   if (row.archived || isSecurityExcluded(row.name)) return false;
   if (!Number.isFinite(row.price) || row.price <= 0) return false;
-  if (filters.tickers?.length && !allowedTickers(filters.tickers).has(row.ticker))
+  if (
+    filters.tickers?.length &&
+    !allowedTickers(filters.tickers).has(row.ticker)
+  )
     return false;
   if (filters.researchOnly && !row.research) return false;
-  if (filters.minMarketCap != null && (row.marketCap ?? 0) < filters.minMarketCap)
+  if (
+    filters.minMarketCap != null &&
+    (row.marketCap ?? 0) < filters.minMarketCap
+  )
     return false;
-  if (filters.maxMarketCap != null && (row.marketCap ?? 0) > filters.maxMarketCap)
+  if (
+    filters.maxMarketCap != null &&
+    (row.marketCap ?? 0) > filters.maxMarketCap
+  )
     return false;
 
   if (!options.ignoreSectors && filters.sectors?.length) {
@@ -353,12 +366,20 @@ function matches(
   }
   if (!options.ignoreIndustries && filters.industries?.length) {
     const haystack = row.industry.toLowerCase();
-    if (!filters.industries.some((keyword) => haystack.includes(keyword.toLowerCase())))
+    if (
+      !filters.industries.some((keyword) =>
+        haystack.includes(keyword.toLowerCase()),
+      )
+    )
       return false;
   }
   if (filters.excludeIndustries?.length) {
     const haystack = row.industry.toLowerCase();
-    if (filters.excludeIndustries.some((keyword) => haystack.includes(keyword.toLowerCase())))
+    if (
+      filters.excludeIndustries.some((keyword) =>
+        haystack.includes(keyword.toLowerCase()),
+      )
+    )
       return false;
   }
 
@@ -565,7 +586,8 @@ function cappedWeights(raw: number[], cap: number): number[] {
     if (largestIndex < 0 || freeSum <= 0) break;
     if (largestWeight <= capValue + 1e-12) {
       for (let index = 0; index < n; index += 1) {
-        if (!fixed[index]) weights[index] = (remaining * values[index]) / freeSum;
+        if (!fixed[index])
+          weights[index] = (remaining * values[index]) / freeSum;
       }
       remaining = 0;
       break;
@@ -653,7 +675,8 @@ function periodMetrics(
   let maxDrawdown = 0;
   for (let index = start; index < portfolio.length; index += 1) {
     peak = Math.max(peak, portfolio[index]);
-    if (peak > 0) maxDrawdown = Math.min(maxDrawdown, portfolio[index] / peak - 1);
+    if (peak > 0)
+      maxDrawdown = Math.min(maxDrawdown, portfolio[index] / peak - 1);
   }
   const elapsedDays =
     (new Date(dates[dates.length - 1]).getTime() -
@@ -662,10 +685,11 @@ function periodMetrics(
   const annualised =
     elapsedDays > 0 ? (1 + portfolioReturn) ** (365 / elapsedDays) - 1 : null;
   const sharpe =
-    annualised != null && volatility > 0 ? (annualised - 0.043) / volatility : null;
+    annualised != null && volatility > 0
+      ? (annualised - 0.043) / volatility
+      : null;
   return {
-    period:
-      label ?? (days === 30 ? "1M" : days === 182 ? "6M" : "1Y"),
+    period: label ?? (days === 30 ? "1M" : days === 182 ? "6M" : "1Y"),
     portfolioReturn,
     benchmarkReturn,
     excessReturn: portfolioReturn - benchmarkReturn,
@@ -754,7 +778,8 @@ function buildPerformance(
     const returns: Array<{ weight: number; value: number }> = [];
     for (const stock of stockSeries) {
       const current = stock.prices.get(point.date);
-      if (current == null || stock.previous == null || stock.previous <= 0) continue;
+      if (current == null || stock.previous == null || stock.previous <= 0)
+        continue;
       returns.push({
         weight: stock.weight,
         value: current / stock.previous - 1,
@@ -785,9 +810,7 @@ function buildPerformance(
   );
   const seriesById = ids
     .map((id) => benchmarkSeriesFor(dates, portfolio, id))
-    .filter(
-      (item): item is PortfolioBenchmarkSeries => item != null,
-    );
+    .filter((item): item is PortfolioBenchmarkSeries => item != null);
   if (!seriesById.length) return unavailablePerformance();
   const primary =
     seriesById.find((item) => item.id === benchmarkId) ?? seriesById[0];
@@ -867,8 +890,7 @@ function buildReview(
   return {
     asOf,
     status: changes.length ? "proposed" : "none",
-    note:
-      "Rules-based review using the latest Stockmonk scores and metrics. Proposals are explainable candidates, not executed trades or recommendations.",
+    note: "Rules-based review using the latest Stockmonk scores and metrics. Proposals are explainable candidates, not executed trades or recommendations.",
     changes,
   };
 }
@@ -889,8 +911,10 @@ function horizonFor(spec: PortfolioSpec): string {
 function buildMethodology(spec: PortfolioSpec, relaxed: boolean) {
   const filters = spec.filters;
   const criteria: string[] = [];
-  if (filters.researchOnly) criteria.push("Full Stockmonk research report required");
-  if (filters.sectors?.length) criteria.push(`Sector: ${filters.sectors.join(", ")}`);
+  if (filters.researchOnly)
+    criteria.push("Full Stockmonk research report required");
+  if (filters.sectors?.length)
+    criteria.push(`Sector: ${filters.sectors.join(", ")}`);
   if (filters.industries?.length)
     criteria.push(`Industry keywords: ${filters.industries.join(", ")}`);
   if (filters.minMarketCap)
@@ -903,13 +927,18 @@ function buildMethodology(spec: PortfolioSpec, relaxed: boolean) {
     criteria.push(`FCF margin at least ${pct(filters.minFcfMargin)}`);
   if (filters.minDividendYield != null)
     criteria.push(`Dividend yield at least ${pct(filters.minDividendYield)}`);
-  if (filters.maxPe != null) criteria.push(`P/E at most ${filters.maxPe.toFixed(0)}x`);
+  if (filters.maxPe != null)
+    criteria.push(`P/E at most ${filters.maxPe.toFixed(0)}x`);
   if (filters.minCoverage != null)
-    criteria.push(`Minimum score coverage ${(filters.minCoverage * 100).toFixed(0)}%`);
+    criteria.push(
+      `Minimum score coverage ${(filters.minCoverage * 100).toFixed(0)}%`,
+    );
   if (filters.minRoicTrend != null)
     criteria.push(`ROIC trend at least ${filters.minRoicTrend.toFixed(2)}`);
   if (filters.minRelativeVolume != null)
-    criteria.push(`20-day/60-day relative volume at least ${filters.minRelativeVolume.toFixed(2)}x`);
+    criteria.push(
+      `20-day/60-day relative volume at least ${filters.minRelativeVolume.toFixed(2)}x`,
+    );
   if (filters.maxDistFrom52wHigh != null)
     criteria.push(
       `Within ${Math.abs(filters.maxDistFrom52wHigh * 100).toFixed(0)}% of the 52-week closing high`,
@@ -934,7 +963,9 @@ function buildMethodology(spec: PortfolioSpec, relaxed: boolean) {
       `The performance shown is a current-constituent simulation, not a live track record. Rebalancing proposals are generated from the same rules and remain proposed until a future review is executed.`,
     ],
     scoreWeights: spec.weights,
-    selectionCriteria: criteria.length ? criteria : ["Broad US-listed coverage with a liquidity and price filter"],
+    selectionCriteria: criteria.length
+      ? criteria
+      : ["Broad US-listed coverage with a liquidity and price filter"],
     weighting:
       spec.weighting === "score"
         ? "Score-proportional with a single-stock cap"
@@ -983,7 +1014,10 @@ function buildRationale(
 function buildReport(
   spec: PortfolioSpec,
   constituents: PortfolioConstituent[],
-  allocations: { sectors: PortfolioAllocation[]; marketCap: PortfolioAllocation[] },
+  allocations: {
+    sectors: PortfolioAllocation[];
+    marketCap: PortfolioAllocation[];
+  },
   performance: ReturnType<typeof buildPerformance>,
   review: PortfolioReview,
 ) {
@@ -1061,8 +1095,10 @@ function firstOfMonth(date: string): string {
 function main() {
   const rawRows = readJson<RawRow[]>(SCREENER);
   const search = readJson<Array<{ ticker: string; industry: string }>>(SEARCH);
-  if (!rawRows || !search) throw new Error("Missing screener or search-index data");
-  for (const item of search) industryMap.set(item.ticker, item.industry || "Other");
+  if (!rawRows || !search)
+    throw new Error("Missing screener or search-index data");
+  for (const item of search)
+    industryMap.set(item.ticker, item.industry || "Other");
   const universe = rawRows.map((row) => {
     const composite = compositeScore(row, {
       weights: { growth: 25, quality: 25, valuation: 25, technical: 25 },
@@ -1078,6 +1114,14 @@ function main() {
     } satisfies Row;
   });
 
+  const previous = new Map<string, PortfolioDetail>();
+  if (fs.existsSync(OUT)) {
+    for (const file of fs.readdirSync(OUT)) {
+      if (!file.endsWith(".json") || file === "index.json") continue;
+      const detail = readJson<PortfolioDetail>(path.join(OUT, file));
+      if (detail?.slug) previous.set(detail.slug, detail);
+    }
+  }
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
   const generatedAt = new Date().toISOString();
@@ -1090,10 +1134,15 @@ function main() {
       .sort((a, b) => b.score - a.score);
     const selected = selectRows(spec, ranked);
     if (selected.length < 5)
-      throw new Error(`${spec.slug} selected only ${selected.length} companies`);
+      throw new Error(
+        `${spec.slug} selected only ${selected.length} companies`,
+      );
     const volByTicker = new Map<string, number | null>();
     for (const row of selected) {
-      volByTicker.set(row.ticker, annualizedVolatility(lastYearPrices(row.ticker)));
+      volByTicker.set(
+        row.ticker,
+        annualizedVolatility(lastYearPrices(row.ticker)),
+      );
     }
     const weights = roundWeights(
       cappedWeights(
@@ -1131,21 +1180,34 @@ function main() {
       if (isSecurityExcluded(item.name))
         throw new Error(`${spec.slug}: excluded security ${item.ticker}`);
     }
-    const benchmarkIds =
-      PORTFOLIO_BENCHMARK_GROUP[spec.benchmark] ?? [spec.benchmark, "SPY"];
+    const benchmarkIds = PORTFOLIO_BENCHMARK_GROUP[spec.benchmark] ?? [
+      spec.benchmark,
+      "SPY",
+    ];
     const performance = buildPerformance(
       constituents,
       spec.benchmark,
       benchmarkIds,
     );
-    const oneYear = performance.metrics.find((metric) => metric.period === "1Y");
-    const oneMonth = performance.metrics.find((metric) => metric.period === "1M");
-    const sixMonth = performance.metrics.find((metric) => metric.period === "6M");
+    const oneYear = performance.metrics.find(
+      (metric) => metric.period === "1Y",
+    );
+    const oneMonth = performance.metrics.find(
+      (metric) => metric.period === "1M",
+    );
+    const sixMonth = performance.metrics.find(
+      (metric) => metric.period === "6M",
+    );
     const allocations = {
       sectors: buildAllocations(constituents, "sector"),
       marketCap: buildAllocations(constituents, "marketCap"),
     };
-    const review = buildReview(spec, selected, ranked, generatedAt.slice(0, 10));
+    const review = buildReview(
+      spec,
+      selected,
+      ranked,
+      generatedAt.slice(0, 10),
+    );
     for (const change of review.changes) {
       const holding = constituents.find(
         (item) => item.ticker === change.ticker,
@@ -1163,13 +1225,23 @@ function main() {
     }
     const methodology = buildMethodology(spec, filtered.relaxed);
     const rationale = buildRationale(spec, constituents);
-    const report = buildReport(spec, constituents, allocations, performance, review);
+    const report = buildReport(
+      spec,
+      constituents,
+      allocations,
+      performance,
+      review,
+    );
     const benchmarkOptions = performance.benchmarks.map((item) => ({
       id: item.id,
       name: item.name,
     }));
     const generatedDate = generatedAt.slice(0, 10);
-    const constructedDate = firstOfMonth(generatedDate);
+    const existing = previous.get(spec.slug);
+    const constructedDate =
+      existing?.createdAt?.slice(0, 10) ?? firstOfMonth(generatedDate);
+    const lastRebalanced =
+      existing?.rebalance?.lastRebalanced?.slice(0, 10) ?? constructedDate;
 
     const summary: PortfolioSummary = {
       slug: spec.slug,
@@ -1216,9 +1288,9 @@ function main() {
       benchmarkOptions,
       rebalance: {
         frequency: spec.rebalanceFrequency,
-        lastRebalanced: constructedDate,
+        lastRebalanced,
         nextRebalance: addMonths(
-          constructedDate,
+          lastRebalanced,
           spec.rebalanceFrequency === "Monthly" ? 1 : 3,
         ),
         events: [
@@ -1250,11 +1322,7 @@ function main() {
     researchUniverseSize: universe.filter((row) => row.research).length,
     portfolios: summaries,
   };
-  fs.writeFileSync(
-    path.join(OUT, "index.json"),
-    JSON.stringify(index),
-    "utf8",
-  );
+  fs.writeFileSync(path.join(OUT, "index.json"), JSON.stringify(index), "utf8");
   console.log(
     `[portfolios] wrote ${summaries.length} portfolios from ${universe.length} companies (${index.researchUniverseSize} research-covered)`,
   );

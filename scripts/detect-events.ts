@@ -410,17 +410,41 @@ const counts = emptyCounts();
 for (const row of Object.values(rows)) {
   counts[row.status] += 1;
 }
-const manifest: StoryFreshnessManifest = {
+let manifest: StoryFreshnessManifest = {
   generatedAt: new Date().toISOString(),
   total: Object.keys(rows).length,
   counts,
   tickers: rows,
 };
 
+if (ONLY) {
+  const existingManifest = readJson<StoryFreshnessManifest>(MANIFEST_FILE);
+  if (existingManifest) {
+    const mergedTickers = {
+      ...existingManifest.tickers,
+      ...rows,
+    };
+    const mergedCounts = emptyCounts();
+    for (const row of Object.values(mergedTickers)) {
+      mergedCounts[row.status] += 1;
+    }
+    manifest = {
+      generatedAt: new Date().toISOString(),
+      total: Object.keys(mergedTickers).length,
+      counts: mergedCounts,
+      tickers: mergedTickers,
+    };
+    nextState.tickers = {
+      ...(previousState?.tickers ?? {}),
+      ...nextState.tickers,
+    };
+  }
+}
+
 const pending = events.filter((item) => item.status === "rewrite-pending");
 const summary = {
   generatedAt: manifest.generatedAt,
-  counts,
+  counts: manifest.counts,
   pending: pending.map((item) => ({
     ticker: item.ticker,
     name: item.name,
@@ -437,7 +461,7 @@ writeJson(EVENTS_FILE, summary);
 writeJson(STATE_FILE, nextState);
 
 console.log(
-  `[events] ${manifest.total} stories · ${counts.current} current · ${counts["rewrite-pending"]} rewrite-pending · ${counts["data-stale"]} data-stale · ${counts["source-gap"]} source-gap · ${counts.archived} archived`,
+  `[events] ${manifest.total} stories · ${manifest.counts.current} current · ${manifest.counts["rewrite-pending"]} rewrite-pending · ${manifest.counts["data-stale"]} data-stale · ${manifest.counts["source-gap"]} source-gap · ${manifest.counts.archived} archived`,
 );
 if (pending.length) {
   console.log(

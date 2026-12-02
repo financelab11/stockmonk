@@ -39,13 +39,22 @@ export function V2ScoreStrip({
           </span>
         );
       })}
-      <span className="ml-auto inline-flex items-baseline gap-1 border-l border-line pl-2.5">
+      <span
+        className="ml-auto inline-flex items-baseline gap-1 border-l border-line pl-2.5"
+        title={`Composite uses ${record.composite.factors.length} of 4 factors with at least 70% coverage`}
+      >
         <span className="font-semibold text-faint">Score</span>
         <span className="tabular font-semibold text-ink">
           {record.composite.score == null
             ? "Incomplete"
             : round(record.composite.score, 0)}
         </span>
+        {record.composite.status === "complete" &&
+          record.composite.factors.length < 4 && (
+            <span className="text-[9px] font-semibold text-faint">
+              {record.composite.factors.length}F
+            </span>
+          )}
       </span>
     </div>
   );

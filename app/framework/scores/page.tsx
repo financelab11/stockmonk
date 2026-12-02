@@ -81,10 +81,12 @@ export default function V2MethodologyPage() {
             Four scores. One evidence trail.
           </h1>
           <p className="mt-3 max-w-2xl text-[14px] leading-relaxed text-ink-soft">
-            Growth, Quality, Valuation and Technical are calculated independently
-            from the same dataset. The composite is a fixed weighted sum, not an
-            editorial verdict. Every input can be traced to its value, period,
-            source, formula, points earned and coverage.
+            Growth, Quality, Valuation and Technical are calculated
+            independently from the same dataset. The composite is a weighted sum
+            over the factors that clear the coverage bar, with the weights
+            renormalised; it needs at least two factors. It is not an editorial
+            verdict. Every input can be traced to its value, period, source,
+            formula, points earned and coverage.
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
             <a href="#formula" className="btn btn-primary">
@@ -127,8 +129,8 @@ export default function V2MethodologyPage() {
           </h2>
           <div className="mt-3 rounded-xl border border-line bg-paper-deep p-4">
             <p className="font-mono text-[13px] leading-relaxed text-ink">
-              Composite = Growth × 0.25 + Quality × 0.35 + Valuation × 0.25 +
-              Technical × 0.15
+              Composite = Σ (Factor score × Factor weight) ÷ Σ Factor weight,
+              over factors with a score and ≥70% coverage (minimum 2 factors)
             </p>
           </div>
           <div className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
@@ -152,22 +154,25 @@ export default function V2MethodologyPage() {
           </h2>
           <div className="prose-editorial mt-3">
             <p>
-              Each component has a maximum point total. A metric that is genuinely
-              inapplicable is marked N/A and removed from that component&apos;s
-              denominator. Missing data is not treated as zero. The score uses
-              only the points that can actually be evidenced.
+              Each component has a maximum point total. A metric that is
+              genuinely inapplicable is marked N/A and removed from that
+              component&apos;s denominator. Missing data is not treated as zero.
+              The score uses only the points that can actually be evidenced.
             </p>
             <p>
               A component with too little data is marked{" "}
-              <strong>Provisional</strong>. If any of the four components is
-              provisional, the composite is shown as <strong>Incomplete</strong>{" "}
-              rather than producing a misleading total. The individual scores
-              remain visible.
+              <strong>Provisional</strong>. The composite uses every component
+              with a score and at least 70% coverage, requires at least two such
+              components, and renormalises the 25/35/25/15 weights across them.
+              If fewer than two clear the bar, the composite is shown as{" "}
+              <strong>Incomplete</strong> rather than producing a misleading
+              total. The individual scores remain visible.
             </p>
             <p>
-              Scores are deterministic. The narrative may interpret the evidence,
-              but it cannot change a score, create a missing metric or turn an N/A
-              into zero. Each score record carries the market-data date.
+              Scores are deterministic. The narrative may interpret the
+              evidence, but it cannot change a score, create a missing metric or
+              turn an N/A into zero. Each score record carries the market-data
+              date.
             </p>
           </div>
         </section>
@@ -182,10 +187,18 @@ export default function V2MethodologyPage() {
                 <tr>
                   <th className="px-3 py-2 font-semibold">Company</th>
                   <th className="px-3 py-2 text-right font-semibold">Growth</th>
-                  <th className="px-3 py-2 text-right font-semibold">Quality</th>
-                  <th className="px-3 py-2 text-right font-semibold">Valuation</th>
-                  <th className="px-3 py-2 text-right font-semibold">Technical</th>
-                  <th className="px-3 py-2 text-right font-semibold">Composite</th>
+                  <th className="px-3 py-2 text-right font-semibold">
+                    Quality
+                  </th>
+                  <th className="px-3 py-2 text-right font-semibold">
+                    Valuation
+                  </th>
+                  <th className="px-3 py-2 text-right font-semibold">
+                    Technical
+                  </th>
+                  <th className="px-3 py-2 text-right font-semibold">
+                    Composite
+                  </th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-line text-[12.5px]">
@@ -200,20 +213,20 @@ export default function V2MethodologyPage() {
                       </Link>
                       <span className="ml-1.5 text-muted">{record.name}</span>
                     </td>
-                    {(["growth", "quality", "valuation", "technical"] as const).map(
-                      (key) => {
-                        const score = record.scores[key];
-                        return (
-                          <td
-                            key={key}
-                            className="tabular px-3 py-2 text-right text-ink"
-                            title={classifyComponent(score.score)}
-                          >
-                            {score.score == null ? "N/A" : round(score.score, 0)}
-                          </td>
-                        );
-                      },
-                    )}
+                    {(
+                      ["growth", "quality", "valuation", "technical"] as const
+                    ).map((key) => {
+                      const score = record.scores[key];
+                      return (
+                        <td
+                          key={key}
+                          className="tabular px-3 py-2 text-right text-ink"
+                          title={classifyComponent(score.score)}
+                        >
+                          {score.score == null ? "N/A" : round(score.score, 0)}
+                        </td>
+                      );
+                    })}
                     <td className="tabular px-3 py-2 text-right font-semibold text-ink">
                       {record.composite.score == null
                         ? "Incomplete"
@@ -239,9 +252,9 @@ export default function V2MethodologyPage() {
             <p>
               Moat and management are scored from observable evidence such as
               margin durability, returns above the cost of capital, dilution,
-              capital returns and surprise history. They are not a substitute for
-              reading the filing, and insider/Form 4 evidence is not yet part of
-              the automated score.
+              capital returns and surprise history. They are not a substitute
+              for reading the filing, and insider/Form 4 evidence is not yet
+              part of the automated score.
             </p>
             <p>
               Technical scores are a description of price behaviour, not a

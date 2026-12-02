@@ -11,7 +11,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { getCoverageGroup } from "../config/coverage";
 import { sectorEtf } from "../config/sector-etfs";
-import { SCORE_TICKERS } from "../config/universe";
+import { SCORE_TICKERS, isArchivedTicker } from "../config/universe";
 import {
   consensusSchema,
   rangePricePointSchema,
@@ -173,9 +173,8 @@ function main() {
   );
 
   const stocksPath = path.join(ROOT, "public", "data", "stocks.json");
-  const stocks = readJson<Array<{ ticker: string; v2Scores?: unknown }>>(
-    stocksPath,
-  );
+  const stocks =
+    readJson<Array<{ ticker: string; v2Scores?: unknown }>>(stocksPath);
   if (stocks) {
     for (const stock of stocks) {
       const record = records[stock.ticker];
@@ -198,6 +197,7 @@ function main() {
     incomplete: 0,
     provisional: 0,
     byComposite: {} as Record<string, number>,
+    byFactorCount: {} as Record<string, number>,
   };
   for (const record of Object.values(records)) {
     if (record.composite.status === "complete") distributions.complete += 1;
@@ -211,12 +211,25 @@ function main() {
     }
     distributions.byComposite[record.composite.classification] =
       (distributions.byComposite[record.composite.classification] ?? 0) + 1;
+    const factorKey = String(record.composite.factors.length);
+    distributions.byFactorCount[factorKey] =
+      (distributions.byFactorCount[factorKey] ?? 0) + 1;
   }
 
+  const active = Object.values(records).filter(
+    (record) => !isArchivedTicker(record.ticker),
+  );
+  const activeComplete = active.filter(
+    (record) => record.composite.status === "complete",
+  ).length;
   console.log(
-    `[scores-v2] ${Object.keys(records).length} companies · ${distributions.complete} complete · ${distributions.incomplete} incomplete · ${distributions.provisional} with a provisional component`,
+    `[scores-v2] ${Object.keys(records).length} companies · ${active.length} active · ${activeComplete} active complete · ${active.length - activeComplete} active incomplete · ${distributions.provisional} with a provisional component`,
+  );
+  console.log(
+    `[scores-v2] all records: ${distributions.complete} complete · ${distributions.incomplete} incomplete`,
   );
   console.log("[scores-v2] composite distribution", distributions.byComposite);
+  console.log("[scores-v2] factors used", distributions.byFactorCount);
 }
 
 main();

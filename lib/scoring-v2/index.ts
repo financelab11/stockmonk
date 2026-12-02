@@ -50,7 +50,9 @@ export function scoreCompany(input: V2Input): V2ScoreRecord {
     enterpriseValue,
     asOf,
     scores,
-    composite: compositeScore(scores, asOf),
+    composite: compositeScore(scores, asOf, {
+      forceIncomplete: Boolean(archived),
+    }),
     methodologyVersion: METHODOLOGY_VERSION,
     generatedAt: new Date().toISOString(),
   };

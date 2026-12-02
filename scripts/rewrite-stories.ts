@@ -388,16 +388,16 @@ const BANNED_REPLACEMENTS: Array<[RegExp, string]> = [
 
 const SECTION_PADDING: Record<string, string> = {
   bigPicture:
-    "The figures are drawn from the latest filing and the market snapshot shown above.",
+    "The figures in this section are drawn from the latest filing and the market snapshot shown above, so they describe the reported period rather than an intraday quote.",
   growth:
-    "The comparison uses reported periods and the same accounting basis throughout.",
+    "The comparison uses reported periods and the same accounting basis throughout, so changes in the figures reflect the business rather than a change in how the data was assembled.",
   performance:
-    "The quarter shown is the latest reported period in the dataset.",
-  cash: "The cash figures are trailing twelve-month values unless the section says otherwise.",
+    "The quarter shown is the latest reported period in the dataset, and the comparison uses the same accounting basis as the earlier periods in the table.",
+  cash: "The cash figures are trailing twelve-month values unless the section says otherwise, and they are drawn from the same reported statements as the income figures.",
   valuation:
-    "The multiples use the latest close and the reported trailing figures.",
+    "The multiples use the latest close and the reported trailing figures, so they will move with the share price even when the underlying business has not changed.",
   analysts:
-    "The consensus is a third-party snapshot and can change without notice.",
+    "The consensus is a third-party snapshot and can change without notice; it is shown for context and is not a Stockmonk rating or price target.",
 };
 
 function wordCount(text: string): number {
@@ -442,13 +442,17 @@ function polishGenerated(rewrite: Rewrite): Rewrite {
     section: keyof typeof SECTION_PADDING,
   ): T => ({
     ...block,
-    paragraphs: block.paragraphs.map((paragraph) => {
-      let text = polishText(paragraph);
-      if (wordCount(text) < 25) {
-        text = `${text} ${SECTION_PADDING[section]}`;
-      }
-      return text;
-    }),
+    paragraphs: block.paragraphs
+      .map((paragraph) => {
+        const clean = paragraph.trim();
+        if (!clean) return "";
+        let text = polishText(clean);
+        if (wordCount(text) < 25) {
+          text = `${text} ${SECTION_PADDING[section]}`;
+        }
+        return text;
+      })
+      .filter((paragraph) => paragraph.length > 0),
   });
   rewrite.takeaways = rewrite.takeaways.map(polishText);
   rewrite.bigPicture = polishBlock(rewrite.bigPicture, "bigPicture");

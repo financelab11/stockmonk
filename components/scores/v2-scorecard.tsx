@@ -19,7 +19,13 @@ function barTone(score: number | null): string {
   return "bg-rose-500";
 }
 
-function ComponentCard({ score }: { score: ComponentScore }) {
+function ComponentCard({
+  score,
+  excluded = false,
+}: {
+  score: ComponentScore;
+  excluded?: boolean;
+}) {
   const value = score.score == null ? null : round(score.score, 0);
   return (
     <div className={`rounded-xl border p-3 ${tone(value)}`}>
@@ -46,6 +52,9 @@ function ComponentCard({ score }: { score: ComponentScore }) {
       {score.status === "provisional" && (
         <div className="mt-1.5 text-[10px] opacity-75">Provisional</div>
       )}
+      {excluded && (
+        <div className="mt-1.5 text-[10px] opacity-75">Not in composite</div>
+      )}
     </div>
   );
 }
@@ -60,6 +69,23 @@ export function V2Scorecard({
   showEvidenceLink?: boolean;
 }) {
   const composite = record.composite;
+  const factorCount = composite.factors.length;
+  const includedWeight = composite.factors.reduce(
+    (sum, key) => sum + composite.components[key].weight,
+    0,
+  );
+  const weightsText = composite.factors
+    .map((key) => {
+      const weight =
+        includedWeight > 0
+          ? Math.round(
+              (composite.components[key].weight / includedWeight) * 100,
+            )
+          : 0;
+      return `${record.scores[key].label} ${weight}%`;
+    })
+    .join(" · ");
+  const showExcluded = composite.status === "complete" && factorCount < 4;
   return (
     <section
       aria-label="Stockmonk research scores"
@@ -95,7 +121,11 @@ export function V2Scorecard({
       <div className="mt-3 grid grid-cols-2 gap-2 lg:grid-cols-4">
         {(["growth", "quality", "valuation", "technical"] as const).map(
           (key) => (
-            <ComponentCard key={key} score={record.scores[key]} />
+            <ComponentCard
+              key={key}
+              score={record.scores[key]}
+              excluded={showExcluded && !composite.components[key].included}
+            />
           ),
         )}
       </div>
@@ -104,6 +134,9 @@ export function V2Scorecard({
         <div className="flex items-baseline gap-2">
           <span className="display text-[13px] font-medium text-muted">
             Composite
+            {composite.status === "complete" && factorCount < 4
+              ? ` · ${factorCount}-factor`
+              : ""}
           </span>
           <span className="tabular text-[28px] font-semibold leading-none text-ink">
             {composite.score == null ? "Incomplete" : round(composite.score, 0)}
@@ -115,14 +148,18 @@ export function V2Scorecard({
           )}
         </div>
         <div className="text-right text-[10.5px] text-muted">
-          <p>Growth 25% · Quality 35% · Valuation 25% · Technical 15%</p>
+          <p>{weightsText || "No qualifying factors"}</p>
+          {composite.status === "complete" && factorCount < 4 && (
+            <p className="mt-0.5">
+              Renormalised over {factorCount} of 4 factors with ≥70% coverage
+            </p>
+          )}
         </div>
       </div>
       {composite.status === "incomplete" && (
         <p className="mt-2 text-[10.5px] leading-relaxed text-[#7a5415]">
-          One or more components have too little data for a reliable composite,
-          so the composite is intentionally shown as Incomplete. The available
-          component scores are still displayed.
+          {composite.reason ??
+            "Fewer than two components have enough data for a reliable composite, so the composite is intentionally shown as Incomplete. The available component scores are still displayed."}
         </p>
       )}
     </section>

@@ -232,11 +232,14 @@ periods.
 - `pnpm sync:v2` upserts the normalized `research_scores`,
   `research_evidence`, `company_kpis` and `research_articles` tables when a
   direct database password is configured.
-- Every component has a coverage ratio. Below 70% it is `provisional`; if any
-  component is below 70% the composite is `Incomplete` rather than a synthetic
-  total. N/A inputs are excluded from the denominator, never scored as zero.
-  The public pages show the provisional/incomplete state and the formula, but
-  not numeric coverage percentages or per-metric source labels.
+- Every component has a coverage ratio. Below 70% it is `provisional`. The
+  composite uses every component that has a score and at least 70% coverage,
+  requires at least two such components, and renormalises the 25/35/25/15
+  weights across them. Fewer than two qualifying components is shown as
+  `Incomplete` rather than a synthetic total. N/A inputs are excluded from the
+  denominator, never scored as zero. Archived companies are always incomplete.
+  The public pages show the factors used and the incomplete state, but not
+  numeric coverage percentages or per-metric source labels.
 - Technical scores use SPY and sector ETFs. `pnpm ingest:benchmark` refreshes
   SPY, QQQ, IWM, DIA plus XLK, XLC, XLY, XLP, XLV, XLF, XLI, XLE, XLU, XLB and
   XLRE. Portfolio comparisons use the same benchmark files.

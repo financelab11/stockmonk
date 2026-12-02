@@ -203,10 +203,12 @@ per company under `public/data/v2/companies/`, and attaches the summary to
 unavailable KPIs are shown as N/A with a reason. `pnpm sync:v2` upserts the
 normalized `research_scores`, `research_evidence`, `company_kpis` and
 `research_articles` tables. Each component carries a coverage ratio; below 70% it
-is provisional and the composite is shown as `Incomplete`. The methodology is at
-`/framework/scores`, the article scorecard links to it, and the full evidence
-trail is at `/stocks/{ticker}/scores`. Scores are descriptive, not ratings or
-recommendations.
+is provisional. The composite uses the factors that have a score and at least
+70% coverage, requires at least two, and renormalises the 25/35/25/15 weights
+across them; fewer than two qualifying factors is shown as `Incomplete`. The
+methodology is at `/framework/scores`, the article scorecard links to it, and the
+full evidence trail is at `/stocks/{ticker}/scores`. Scores are descriptive, not
+ratings or recommendations.
 
 Every article follows the 10-section structure: investment snapshot, business
 model, industry and competition, growth drivers, financial performance, cash flow

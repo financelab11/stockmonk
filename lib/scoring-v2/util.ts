@@ -6,7 +6,7 @@ import type {
   V2ScoreRecord,
 } from "./types";
 
-export const METHODOLOGY_VERSION = "2.0.0";
+export const METHODOLOGY_VERSION = "2.1.0";
 export const COMPOSITE_WEIGHTS: Record<ScoreKey, number> = {
   growth: 0.25,
   quality: 0.35,
@@ -14,6 +14,7 @@ export const COMPOSITE_WEIGHTS: Record<ScoreKey, number> = {
   technical: 0.15,
 };
 export const COVERAGE_THRESHOLD = 0.7;
+export const MINIMUM_COMPOSITE_FACTORS = 2;
 
 export function finite(value: number | null | undefined): value is number {
   return value != null && Number.isFinite(value);
@@ -145,40 +146,66 @@ export function componentScore(args: {
 export function compositeScore(
   scores: Record<ScoreKey, ComponentScore>,
   asOf: string | null,
+  options: { forceIncomplete?: boolean } = {},
 ): CompositeScore {
+  const keys = Object.keys(COMPOSITE_WEIGHTS) as ScoreKey[];
+  const qualifying = keys.filter(
+    (key) =>
+      scores[key].score != null && scores[key].coverage >= COVERAGE_THRESHOLD,
+  );
+  const included =
+    !options.forceIncomplete && qualifying.length >= MINIMUM_COMPOSITE_FACTORS;
+  const factors = included ? qualifying : [];
+  const includedWeight = factors.reduce(
+    (sum, key) => sum + COMPOSITE_WEIGHTS[key],
+    0,
+  );
+  const weighted = factors.reduce(
+    (sum, key) => sum + (scores[key].score ?? 0) * COMPOSITE_WEIGHTS[key],
+    0,
+  );
+  const includedCoverage =
+    includedWeight > 0
+      ? factors.reduce(
+          (sum, key) => sum + scores[key].coverage * COMPOSITE_WEIGHTS[key],
+          0,
+        ) / includedWeight
+      : 0;
+  const coverage = keys.reduce(
+    (sum, key) => sum + scores[key].coverage * COMPOSITE_WEIGHTS[key],
+    0,
+  );
+  const score =
+    included && includedWeight > 0 ? round(weighted / includedWeight, 1) : null;
   const components = Object.fromEntries(
-    (Object.keys(COMPOSITE_WEIGHTS) as ScoreKey[]).map((key) => [
+    keys.map((key) => [
       key,
       {
         score: scores[key].score,
         coverage: scores[key].coverage,
         weight: COMPOSITE_WEIGHTS[key],
+        included: factors.includes(key),
       },
     ]),
   ) as CompositeScore["components"];
-  const allComplete = (Object.keys(COMPOSITE_WEIGHTS) as ScoreKey[]).every(
-    (key) =>
-      scores[key].score != null && scores[key].coverage >= COVERAGE_THRESHOLD,
-  );
-  const weighted = (Object.keys(COMPOSITE_WEIGHTS) as ScoreKey[]).reduce(
-    (sum, key) => sum + (scores[key].score ?? 0) * COMPOSITE_WEIGHTS[key],
-    0,
-  );
-  const coverage = (Object.keys(COMPOSITE_WEIGHTS) as ScoreKey[]).reduce(
-    (sum, key) => sum + scores[key].coverage * COMPOSITE_WEIGHTS[key],
-    0,
-  );
-  const score = allComplete ? round(weighted, 1) : null;
+  const reason = options.forceIncomplete
+    ? "Archived coverage: the company no longer trades, so a composite is not calculated."
+    : included
+      ? undefined
+      : `Fewer than ${MINIMUM_COMPOSITE_FACTORS} components have a score and at least ${Math.round(COVERAGE_THRESHOLD * 100)}% coverage.`;
   return {
     score,
     coverage: round(coverage, 3),
-    status: allComplete ? "complete" : "incomplete",
-    classification:
-      score == null ? "Incomplete" : classifyComposite(score),
+    includedCoverage: round(includedCoverage, 3),
+    status: included ? "complete" : "incomplete",
+    classification: score == null ? "Incomplete" : classifyComposite(score),
     formula:
-      "Growth × 0.25 + Quality × 0.35 + Valuation × 0.25 + Technical × 0.15",
+      "Weighted average of the factors with at least 70% coverage; weights are renormalised over the included factors (minimum 2).",
     methodologyVersion: METHODOLOGY_VERSION,
     asOf,
+    factors,
+    minimumFactors: MINIMUM_COMPOSITE_FACTORS,
+    reason,
     components,
   };
 }

@@ -30,12 +30,24 @@ export type ComponentScore = {
 export type CompositeScore = {
   score: number | null;
   coverage: number;
+  includedCoverage: number;
   status: CompositeStatus;
   classification: string;
   formula: string;
   methodologyVersion: string;
   asOf: string | null;
-  components: Record<ScoreKey, { score: number | null; coverage: number; weight: number }>;
+  factors: ScoreKey[];
+  minimumFactors: number;
+  reason?: string;
+  components: Record<
+    ScoreKey,
+    {
+      score: number | null;
+      coverage: number;
+      weight: number;
+      included: boolean;
+    }
+  >;
 };
 
 export type V2ScoreRecord = {

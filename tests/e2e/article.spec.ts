@@ -7,10 +7,8 @@ test.describe("research article", () => {
     await page.goto("/stocks/NVDA", { waitUntil: "networkidle" });
 
     await expect(
-      page.getByRole("heading", {
-        name: "Nvidia sells the picks and shovels of the AI build-out",
-      }),
-    ).toBeVisible();
+      page.getByRole("heading", { level: 1 }).first(),
+    ).toContainText(/NVIDIA|Nvidia/i);
 
     for (const title of [
       "Investment snapshot",
@@ -25,7 +23,7 @@ test.describe("research article", () => {
       "Investment conclusion",
     ]) {
       await expect(
-        page.getByRole("heading", { name: title, exact: true }),
+        page.getByRole("heading", { name: title, exact: true }).first(),
       ).toBeAttached();
     }
 

@@ -1,10 +1,5 @@
 import Link from "next/link";
-import {
-  ArrowDownRight,
-  ArrowUpRight,
-  Clock3,
-  ExternalLink,
-} from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, Bell, Clock3 } from "lucide-react";
 import { StockLogoStatic } from "@/components/stock-logo-static";
 import { WatchlistButton } from "@/components/watchlist/watchlist-button";
 import {
@@ -26,23 +21,21 @@ function DailyChange({ identity }: { identity: CompanyIdentity }) {
         ? "text-danger"
         : "text-muted";
   const label =
-    identity.change == null || identity.changePct == null
+    identity.changePct == null
       ? "Daily change unavailable"
-      : `Daily change ${positive ? "up" : negative ? "down" : "flat"} ${formatPrice(
-          Math.abs(identity.change),
-          identity.currency,
-        )} or ${formatPercent(Math.abs(identity.changePct), { signed: false })}`;
+      : `Daily change ${positive ? "up" : negative ? "down" : "flat"} ${formatPercent(
+          Math.abs(identity.changePct),
+        )}`;
 
   return (
-    <div className={`flex items-center gap-2 ${tone}`} aria-label={label}>
+    <div className={`flex items-center gap-1.5 ${tone}`} aria-label={label}>
       {Icon && <Icon aria-hidden="true" className="size-4" />}
-      <span className="tabular text-[20px] font-semibold leading-none">
-        {formatPrice(identity.change, identity.currency, { sign: true })}
-      </span>
-      <span className="tabular text-[13px] font-medium">
+      <span className="tabular text-[13px] font-semibold">
         {formatPercent(identity.changePct, { signed: true })}
       </span>
-      <span className="text-[10.5px] font-medium text-muted">today</span>
+      <span className="tabular text-[10.5px] font-medium text-muted">
+        {formatPrice(identity.change, identity.currency, { sign: true })}
+      </span>
     </div>
   );
 }
@@ -55,118 +48,79 @@ export function CompanyIdentityHeader({
   return (
     <header
       aria-labelledby="company-name"
-      className="card-flat overflow-hidden"
+      className="border-b border-line pb-4"
     >
-      <div className="flex flex-col gap-5 p-4 sm:p-5 lg:flex-row lg:items-start lg:justify-between">
-        <div className="flex min-w-0 items-start gap-3.5 sm:gap-4">
+      <div className="flex flex-col gap-4 pt-1 sm:flex-row sm:items-start sm:justify-between">
+        <div className="flex min-w-0 items-start gap-3">
           <StockLogoStatic
             ticker={identity.ticker}
-            size={64}
+            size={54}
             initials={identity.initials}
             priority
-            className="mt-0.5 rounded-xl"
+            className="rounded-xl"
           />
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2">
-              <p className="eyebrow">Score evidence</p>
+              <h1
+                id="company-name"
+                className="text-balance text-[24px] font-semibold leading-tight tracking-[-0.035em] text-ink sm:text-[30px]"
+              >
+                {identity.name}
+              </h1>
               {identity.archived && (
-                <span className="inline-flex items-center rounded-md border border-line-strong bg-paper-deep px-2 py-0.5 text-[10px] font-semibold text-muted">
-                  Archived coverage
+                <span className="rounded-md border border-line bg-paper-deep px-2 py-0.5 text-[10px] font-semibold text-muted">
+                  Archived
                 </span>
               )}
             </div>
-            <h1
-              id="company-name"
-              className="mt-1 text-balance text-[24px] font-semibold leading-tight tracking-[-0.035em] text-ink sm:text-[30px]"
-            >
-              {identity.name}
-            </h1>
-            <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11.5px] text-muted">
-              <span className="tabular font-semibold text-ink">
+            <p className="mt-1 text-[12px] text-muted">
+              <span className="tabular font-semibold text-ink-soft">
                 {identity.ticker}
               </span>
-              <span aria-hidden="true" className="text-line-strong">
+              <span aria-hidden="true" className="mx-1.5">
                 /
               </span>
-              <span>Exchange {identity.exchange || "US"}</span>
-              <span aria-hidden="true" className="text-line-strong">
+              {identity.exchange || "US"}
+              <span aria-hidden="true" className="mx-1.5">
                 /
               </span>
-              <span>{identity.sector || "Sector N/A"}</span>
-            </div>
-            <p className="mt-1 max-w-2xl text-[12px] leading-relaxed text-ink-soft">
-              {identity.industry && identity.industry !== "N/A"
-                ? identity.industry
-                : "Industry classification is not available for this company."}
+              {identity.sector || "Sector unavailable"}
             </p>
           </div>
         </div>
 
-        <div className="flex shrink-0 flex-col items-start gap-3 lg:items-end">
-          <div className="text-left lg:text-right">
-            <p className="stat-label">Last close</p>
-            <p className="tabular mt-0.5 text-[32px] font-semibold leading-none tracking-[-0.03em] text-ink">
+        <div className="flex shrink-0 flex-col items-start gap-2 sm:items-end">
+          <div className="flex items-baseline gap-2.5">
+            <p className="tabular text-[30px] font-semibold leading-none tracking-[-0.03em] text-ink">
               {formatPrice(identity.price, identity.currency)}
             </p>
             <DailyChange identity={identity} />
           </div>
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[10.5px] text-muted">
+            <span>
+              Market cap{" "}
+              <span className="tabular font-semibold text-ink-soft">
+                {formatMarketCap(identity.marketCap, identity.currency)}
+              </span>
+            </span>
+            <span className="inline-flex items-center gap-1">
+              <Clock3 aria-hidden="true" className="size-3" />
+              {identity.asOf ? formatDate(identity.asOf) : "Date unavailable"}
+            </span>
+          </div>
+          <div className="flex items-center gap-2">
             <WatchlistButton ticker={identity.ticker} className="text-[11px]" />
-            {identity.isResearch && (
-              <Link
-                href={`/stocks/${identity.ticker}`}
-                className="btn btn-ghost text-[11px]"
-              >
-                Research report
-                <ExternalLink aria-hidden="true" className="size-3.5" />
-              </Link>
-            )}
+            <Link
+              href="/framework#pro-cta-title"
+              className="btn btn-ghost text-[11px]"
+              title="Alerts are part of Stockmonk Pro"
+            >
+              <Bell aria-hidden="true" className="size-3.5" />
+              Set alert
+            </Link>
           </div>
         </div>
       </div>
-
-      <dl className="grid grid-cols-2 border-t border-line bg-paper-deep/55 sm:grid-cols-4">
-        <div className="border-r border-line px-4 py-3">
-          <dt className="text-[10px] font-medium uppercase tracking-[0.06em] text-muted">
-            Market cap
-          </dt>
-          <dd className="tabular mt-0.5 text-[14px] font-semibold text-ink">
-            {formatMarketCap(identity.marketCap, identity.currency)}
-          </dd>
-        </div>
-        <div className="px-4 py-3 sm:border-r sm:border-line">
-          <dt className="text-[10px] font-medium uppercase tracking-[0.06em] text-muted">
-            Previous close
-          </dt>
-          <dd className="tabular mt-0.5 text-[14px] font-semibold text-ink">
-            {formatPrice(identity.prevClose, identity.currency)}
-          </dd>
-        </div>
-        <div className="border-r border-line px-4 py-3">
-          <dt className="text-[10px] font-medium uppercase tracking-[0.06em] text-muted">
-            Currency
-          </dt>
-          <dd className="mt-0.5 text-[14px] font-semibold text-ink">
-            {identity.currency}
-          </dd>
-        </div>
-        <div className="px-4 py-3">
-          <dt className="text-[10px] font-medium uppercase tracking-[0.06em] text-muted">
-            Market data
-          </dt>
-          <dd className="mt-0.5 text-[11px] font-medium leading-snug text-ink-soft">
-            {identity.asOf ? formatDate(identity.asOf) : "Date unavailable"}
-          </dd>
-        </div>
-      </dl>
-
-      <p className="flex items-start gap-1.5 border-t border-line px-4 py-2.5 text-[10.5px] leading-relaxed text-muted">
-        <Clock3 aria-hidden="true" className="mt-0.5 size-3 shrink-0" />
-        <span>
-          Market data may be delayed. Prices are the latest available daily
-          close, not an intraday quote.
-        </span>
-      </p>
     </header>
   );
 }

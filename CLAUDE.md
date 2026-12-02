@@ -248,9 +248,11 @@ periods.
 - The score evidence page (`/stocks/{ticker}/scores`) is a shared template for all
   covered names. It renders existing score evidence only: `lib/format-financial.ts`
   owns number formatting, `lib/score-presentation.ts` maps earned points to status,
-  and `components/scores/*` owns the identity header, daily price chart, factor
-  cards, evidence cards and sticky section navigation. The frontend never
-  recalculates scores or points.
+  and `components/scores/*` owns the identity header, price chart, score overview,
+  financial visualizations, progressive evidence tables and sticky section
+  navigation. `lib/company-financials.ts` derives chart-ready annual series from
+  the reported statements, and `lib/investment-insights.ts` builds rule-based
+  observations from those series. The frontend never recalculates scores or points.
 - Every company article follows the 10-section structure: investment snapshot,
   business model, industry and competition, growth drivers, financial performance,
   cash flow and balance sheet, valuation, expectations and catalysts, risks and

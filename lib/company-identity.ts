@@ -28,6 +28,20 @@ type ScreenerRow = {
   price: number | null;
   asOf: string | null;
   return1d: number | null;
+  return1m: number | null;
+  return3m: number | null;
+  return6m: number | null;
+  return1y: number | null;
+  pe: number | null;
+  evEbitda: number | null;
+  peg: number | null;
+  dividendYield: number | null;
+  roe: number | null;
+  operatingMargin: number | null;
+  netMargin: number | null;
+  fcfMargin: number | null;
+  revenueGrowth: number | null;
+  netDebtEbitda: number | null;
   archived: boolean;
   research: boolean;
 };
@@ -119,6 +133,13 @@ function readProcessed(ticker: string): TickerData | null {
   const parsed = tickerDataSchema.safeParse(raw);
   return parsed.success ? parsed.data : null;
 }
+
+export type ScreenerSnapshot = ScreenerRow;
+
+export const getScreenerSnapshot = cache(
+  (rawTicker: string): ScreenerSnapshot | null =>
+    screenerRows().get(rawTicker.trim().toUpperCase()) ?? null,
+);
 
 export const getCompanyIdentity = cache(
   (rawTicker: string): CompanyIdentity | null => {

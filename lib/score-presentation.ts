@@ -112,6 +112,25 @@ export function statusStyle(status: ScoreStatus): StatusStyle {
   return STYLES[status];
 }
 
+const COMPOSITE_LABEL_TO_STATUS: Record<string, ScoreStatus> = {
+  Exceptional: "Strong",
+  Strong: "Strong",
+  Good: "Good",
+  Average: "Average",
+  Weak: "Weak",
+  Poor: "Poor",
+  Incomplete: "Unavailable",
+};
+
+/** The composite uses its own 85/75/65/50/35 bands, not the factor bands. */
+export function statusFromClassification(
+  classification: string | null | undefined,
+): ScoreStatus {
+  return classification
+    ? (COMPOSITE_LABEL_TO_STATUS[classification] ?? "Unavailable")
+    : "Unavailable";
+}
+
 export function factorStatusLabel(score: number | null | undefined): string {
   return factorBand(score);
 }

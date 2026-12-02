@@ -1,51 +1,72 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const SECTIONS = [
   { id: "overview", label: "Overview" },
+  { id: "financials", label: "Financials" },
   { id: "growth", label: "Growth" },
-  { id: "quality", label: "Quality" },
   { id: "valuation", label: "Valuation" },
-  { id: "technical", label: "Technical" },
+  { id: "momentum", label: "Momentum" },
+  { id: "insights", label: "Insights" },
 ] as const;
 
 export function ScoreSectionNav() {
   const [active, setActive] = useState<string>("overview");
+  const linksRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const elements = SECTIONS.map((section) =>
       document.getElementById(section.id),
     ).filter((element): element is HTMLElement => element != null);
     if (!elements.length) return;
-    if (typeof IntersectionObserver === "undefined") return;
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort(
-            (left, right) =>
-              left.boundingClientRect.top - right.boundingClientRect.top,
-          );
-        if (visible[0]?.target.id) setActive(visible[0].target.id);
-      },
-      { rootMargin: "-140px 0px -55% 0px", threshold: [0, 0.1, 0.5] },
-    );
-    elements.forEach((element) => observer.observe(element));
-    return () => observer.disconnect();
+    const update = () => {
+      const offset = 180;
+      let current = elements[0].id;
+      for (const element of elements) {
+        if (element.getBoundingClientRect().top <= offset) {
+          current = element.id;
+        }
+      }
+      setActive(current);
+    };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
   }, []);
+
+  useEffect(() => {
+    const container = linksRef.current;
+    const link = container?.querySelector<HTMLAnchorElement>(
+      `a[href="#${active}"]`,
+    );
+    if (!container || !link) return;
+    const containerRect = container.getBoundingClientRect();
+    const linkRect = link.getBoundingClientRect();
+    const left =
+      container.scrollLeft +
+      linkRect.left -
+      containerRect.left -
+      (container.clientWidth - linkRect.width) / 2;
+    container.scrollTo({ left, behavior: "smooth" });
+  }, [active]);
 
   return (
     <nav
       aria-label="Score sections"
       className="sticky top-16 z-30 -mx-4 mt-3 border-y border-line bg-paper/95 px-4 py-2 backdrop-blur-md sm:-mx-6 sm:px-6"
     >
-      <div className="flex gap-1 overflow-x-auto pb-0.5">
+      <div ref={linksRef} className="flex gap-1 overflow-x-auto pb-0.5">
         {SECTIONS.map((section) => (
           <a
             key={section.id}
             href={`#${section.id}`}
+            onClick={() => setActive(section.id)}
             aria-current={active === section.id ? "location" : undefined}
             className={`inline-flex min-h-9 shrink-0 items-center rounded-md px-3 text-[10.5px] font-semibold transition-colors ${
               active === section.id

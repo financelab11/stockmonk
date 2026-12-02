@@ -15,7 +15,7 @@ const ScorePriceChart = dynamic(() => import("./score-price-chart"), {
           Loading daily price history…
         </p>
       </div>
-      <div className="h-[360px] p-4">
+      <div className="h-[320px] p-4">
         <div className="skeleton h-full w-full rounded-lg" />
       </div>
     </div>
@@ -66,9 +66,9 @@ export function ScorePriceChartPanel({
               Historical price data is not available for this security yet.
             </p>
             <p className="mx-auto mt-1 max-w-md text-[11.5px] leading-relaxed text-muted">
-              The score evidence is complete, but the market-data feed does not
-              currently include a daily history for this listing. No prices have
-              been estimated or filled in.
+              The score evidence remains available, but the market-data feed
+              does not currently include a daily history for this listing. No
+              prices have been estimated or filled in.
             </p>
           </div>
         </div>

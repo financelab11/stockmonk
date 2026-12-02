@@ -29,6 +29,21 @@
   --color-positive-soft: #eaf5f1;
   --color-danger: #d65353;
   --color-danger-soft: #fbefef;
+
+  /* Evidence-page semantic scale. Text variants are chosen for AA contrast on
+     their soft backgrounds; labels always accompany the colour. */
+  --color-score-strong: #0f6b4f;
+  --color-score-strong-soft: #e8f3ee;
+  --color-score-good: #2d7a63;
+  --color-score-good-soft: #edf7f3;
+  --color-score-average: #59697b;
+  --color-score-average-soft: #f1f4f7;
+  --color-score-weak: #96610c;
+  --color-score-weak-soft: #fbf4e6;
+  --color-score-poor: #9c3f42;
+  --color-score-poor-soft: #fbeeee;
+  --color-score-unavailable: #5f6f82;
+  --color-score-unavailable-soft: #f4f6f8;
   --color-night: #17263c;
   --color-night-soft: #253a52;
   --color-sky: #355c7d;

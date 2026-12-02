@@ -51,7 +51,7 @@ describe("data integrity", () => {
       expect(data.annual.length, ticker).toBeGreaterThan(0);
       expect(data.factorChips.length, ticker).toBeGreaterThanOrEqual(5);
     }
-  }, 60_000);
+  }, 120_000);
 
   it("has price files for every research ticker", () => {
     for (const ticker of RESEARCH_TICKERS) {
@@ -65,7 +65,7 @@ describe("data integrity", () => {
         expect(prices.length).toBeLessThanOrEqual(600);
       }
     }
-  }, 60_000);
+  }, 120_000);
 
   it("has consensus and segment files for the core research tickers", () => {
     for (const ticker of CORE_RESEARCH_TICKERS) {

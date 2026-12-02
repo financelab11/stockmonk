@@ -3,37 +3,40 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/seo/json-ld";
 import { RecentlyViewedTracker } from "@/components/home/recently-viewed-tracker";
-import { ScoreEvidenceTable } from "@/components/scores/score-evidence-table";
-import { V2Scorecard } from "@/components/scores/v2-scorecard";
+import { CompanyIdentityHeader } from "@/components/scores/company-identity-header";
+import { FactorScoreGrid } from "@/components/scores/factor-score-grid";
+import { ScoreFactorSection } from "@/components/scores/score-factor-section";
+import { ScorePriceChartPanel } from "@/components/scores/score-price-chart-lazy";
+import { ScoreSectionNav } from "@/components/scores/score-section-nav";
 import { Disclaimer } from "@/components/ui/disclaimer";
-import { isResearchTicker } from "@/config/universe";
+import {
+  getCompanyIdentity,
+  getCompanyPriceHistory,
+} from "@/lib/company-identity";
 import { getV2Score } from "@/lib/scores-v2-data";
 import type { ScoreKey } from "@/lib/scoring-v2/types";
-import { classifyComponent, round } from "@/lib/scoring-v2/util";
-import { formatDate } from "@/lib/format";
 import { breadcrumbJsonLd } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
-const ORDER: Array<{ key: ScoreKey; label: string; body: string }> = [
+const ORDER: Array<{
+  key: ScoreKey;
+  body: string;
+}> = [
   {
     key: "growth",
-    label: "Growth evidence",
     body: "Revenue and EPS growth, demand quality, surprises, revisions, forward estimates and reinvestment.",
   },
   {
     key: "quality",
-    label: "Quality evidence",
     body: "Returns, margins, cash conversion, moat evidence, capital allocation and balance-sheet resilience.",
   },
   {
     key: "valuation",
-    label: "Valuation evidence",
     body: "Own-history and peer multiples, growth-adjusted multiples, earnings and free-cash-flow yields.",
   },
   {
     key: "technical",
-    label: "Technical evidence",
     body: "Market and sector trend, moving averages, relative strength, volume, base/breakout, momentum and entry risk.",
   },
 ];
@@ -61,8 +64,12 @@ export default async function ScoreEvidencePage({
   const { ticker } = await params;
   const record = getV2Score(ticker);
   if (!record) notFound();
+  const identity = getCompanyIdentity(record.ticker);
+  if (!identity) notFound();
 
-  const hasResearch = isResearchTicker(record.ticker);
+  const history = getCompanyPriceHistory(record.ticker);
+  const hasResearch = identity.isResearch;
+  const asOf = identity.asOf ?? record.asOf;
   const crumbs = hasResearch
     ? [
         { name: "Home", path: "/" },
@@ -81,10 +88,10 @@ export default async function ScoreEvidencePage({
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
       <RecentlyViewedTracker ticker={record.ticker} />
 
-      <div className="container-page max-w-[1100px] py-8">
+      <div className="container-page max-w-[1180px] py-5 sm:py-7">
         <nav
           aria-label="Breadcrumb"
-          className="flex flex-wrap items-center gap-1.5 text-[11px] text-muted"
+          className="flex flex-wrap items-center gap-1.5 text-[10.5px] text-muted"
         >
           <Link href="/discover" className="hover:text-ink">
             Discover
@@ -104,82 +111,74 @@ export default async function ScoreEvidencePage({
           <span className="text-ink">Score evidence</span>
         </nav>
 
-        <h1 className="display mt-3 text-[30px] leading-tight tracking-[-0.025em] text-ink sm:text-[38px]">
-          {record.name}
-        </h1>
-        <p className="mt-1.5 text-[13px] text-muted">
-          {record.ticker} · Score evidence · Data as of{" "}
-          {record.asOf ? formatDate(record.asOf) : "N/A"}
-        </p>
+        <div className="mt-3">
+          <CompanyIdentityHeader identity={identity} />
+        </div>
 
-        <div className="mt-3 flex flex-wrap items-center gap-2">
-          {hasResearch ? (
-            <>
+        <div className="mt-3">
+          <ScorePriceChartPanel
+            points={history}
+            ticker={record.ticker}
+            currency={identity.currency}
+            asOf={asOf}
+          />
+        </div>
+
+        <ScoreSectionNav />
+
+        <div className="mt-6 space-y-9">
+          <section
+            id="overview"
+            aria-labelledby="overview-heading"
+            className="scroll-mt-4"
+          >
+            <div className="flex flex-wrap items-end justify-between gap-2">
+              <div>
+                <p className="eyebrow">Overview</p>
+                <h2
+                  id="overview-heading"
+                  className="mt-1 text-[22px] font-semibold tracking-[-0.025em] text-ink"
+                >
+                  How the score is built
+                </h2>
+              </div>
               <Link
-                href={`/stocks/${record.ticker}`}
-                className="inline-flex items-center rounded-full border border-line bg-surface px-3 py-1.5 text-[10.5px] font-semibold text-ink-soft transition hover:border-brand/40 hover:text-brand"
+                href="/framework/scores"
+                className="text-[10.5px] font-semibold text-brand hover:text-brand-deep"
               >
-                Research report
+                Full methodology →
               </Link>
-              <span className="inline-flex items-center rounded-full border border-brand/30 bg-brand-soft px-3 py-1.5 text-[10.5px] font-semibold text-brand-deep">
-                Score evidence
-              </span>
-            </>
-          ) : (
-            <>
-              <span className="inline-flex items-center rounded-full border border-brand/30 bg-brand-soft px-3 py-1.5 text-[10.5px] font-semibold text-brand-deep">
-                Score evidence
-              </span>
-              <span className="inline-flex items-center rounded-full border border-dashed border-line bg-paper-deep px-3 py-1.5 text-[10.5px] font-semibold text-muted">
-                Research coverage coming soon
-              </span>
-            </>
-          )}
-        </div>
+            </div>
+            <div className="mt-3">
+              <FactorScoreGrid record={record} />
+            </div>
+            <p className="mt-3 max-w-3xl text-[10.5px] leading-relaxed text-muted">
+              Each factor is built from the metric evidence below. A
+              metric&apos;s status is derived from the points it earned in the
+              scoring engine, not from whether the raw number looks high or low.
+              Expand any metric to see its formula, source and reporting period.
+            </p>
+            {!hasResearch && (
+              <p className="mt-3 rounded-lg border border-line bg-paper-deep px-3 py-2.5 text-[11px] leading-relaxed text-muted">
+                <span className="font-semibold text-ink">
+                  Research coverage coming soon.
+                </span>{" "}
+                The four-factor score and complete evidence trail are live for
+                this company. A ten-section research report is not published
+                yet.
+              </p>
+            )}
+          </section>
 
-        {!hasResearch && (
-          <div className="mt-3 rounded-xl border border-line bg-paper-deep px-4 py-3 text-[12px] leading-relaxed text-muted">
-            <span className="font-semibold text-ink">
-              Research coverage coming soon.
-            </span>{" "}
-            The four-factor score and the complete evidence trail are live. The
-            ten-section research report is not published for this company yet.
-          </div>
-        )}
-
-        <div className="mt-4">
-          <V2Scorecard record={record} showEvidenceLink={false} />
-        </div>
-
-        <div className="mt-8 space-y-8">
-          {ORDER.map((section) => {
-            const component = record.scores[section.key];
-            return (
-              <section key={section.key}>
-                <div className="flex flex-wrap items-end justify-between gap-2 border-b border-line pb-2">
-                  <div>
-                    <h2 className="display text-[22px] leading-tight tracking-[-0.015em] text-ink">
-                      {section.label}
-                    </h2>
-                    <p className="mt-0.5 max-w-2xl text-[12px] text-muted">
-                      {section.body}
-                    </p>
-                  </div>
-                  <p className="text-[12px] text-muted">
-                    <span className="tabular text-[18px] font-semibold text-ink">
-                      {component.score == null
-                        ? "N/A"
-                        : round(component.score, 0)}
-                    </span>{" "}
-                    · {classifyComponent(component.score)}
-                    {component.status === "provisional" ? " · provisional" : ""}
-                  </p>
-                </div>
-
-                <ScoreEvidenceTable evidence={component.evidence} />
-              </section>
-            );
-          })}
+          {ORDER.map((section) => (
+            <ScoreFactorSection
+              key={section.key}
+              record={record}
+              factorKey={section.key}
+              description={section.body}
+              asOf={asOf}
+            />
+          ))}
         </div>
 
         <div className="mt-10">

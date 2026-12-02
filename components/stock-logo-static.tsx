@@ -44,16 +44,20 @@ export function StockLogoStatic({
   size = 40,
   className = "",
   priority = false,
+  initials,
 }: {
   ticker: string;
   size?: number;
   className?: string;
   priority?: boolean;
+  initials?: string;
 }) {
   const logoFile = resolveLogoFile(ticker);
   const src = logoFile ? `/logos/${logoFile}` : null;
   const color = PALETTE[hash(ticker) % PALETTE.length];
-  const initials = ticker.replace(/[^A-Z0-9]/g, "").slice(0, 2);
+  const fallback =
+    initials?.trim().slice(0, 2).toUpperCase() ||
+    ticker.replace(/[^A-Z0-9]/g, "").slice(0, 2);
 
   return (
     <span
@@ -76,7 +80,7 @@ export function StockLogoStatic({
           className={`flex size-full items-center justify-center font-semibold ${color}`}
           style={{ fontSize: Math.max(10, size * 0.32) }}
         >
-          {initials}
+          {fallback}
         </span>
       )}
     </span>

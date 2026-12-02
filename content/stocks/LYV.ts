@@ -3,24 +3,24 @@ import type { StockStory } from "./types";
 export const LYV: StockStory = {
   "ticker": "LYV",
   "kicker": "Internet Platforms · Entertainment",
-  "title": "Live Nation Entertainment: growth of 13.5% and a 283.4x earnings multiple",
+  "title": "Live Nation Entertainment: growth of 13.5% and a 286.7x earnings multiple",
   "dek": "Live Nation Entertainment's revenue rose 13.5% to $27.9B, at a 3.2% operating margin. The key risk is event attendance and regulation.",
   "readingMinutes": 10,
   "takeaways": [
     "Revenue: $27.9B, +13.5% year over year.",
     "Profitability: 3.2% operating margin and 0.5% net margin.",
     "Cash: $893M free cash flow, a 3.2% margin, against $1.5B of net debt.",
-    "Valuation: 283.4x trailing earnings and 27.6x EV/EBITDA."
+    "Valuation: 286.7x trailing earnings and 27.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1335258/000133525826000009/lyv-20251231.htm",
   "irUrl": "https://www.livenationentertainment.com",
   "bigPicture": {
     "paragraphs": [
       "Live Nation Entertainment's revenue rose 13.5% to $27.9B at a 3.2% operating margin, generating $893M of free cash flow. The latest quarter (Q3 FY26) grew 18.9%.",
       "Concerts is 82.8% of revenue and Ticketing is 12.2%. Total Domestic Operations is the largest geography at 56.9% of revenue. The upside is ticket pricing and venue growth. What would break it is event attendance and regulation.",
-      "At $181.64, the equity is worth $42.8B, or 283.4x trailing earnings and 27.6x EV/EBITDA. The earnings multiple is 1281.1% above the 20.5x peer median. The stock is 87% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $183.79, the equity is worth $43.3B, or 286.7x trailing earnings and 27.9x EV/EBITDA. The earnings multiple is 1244.2% above the 21.3x peer median. The stock is 91% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Live Nation runs concerts, ticketing and sponsorship, a scale business where event attendance, ticket pricing and venue economics drive profit."
   },
@@ -53,7 +53,7 @@ export const LYV: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 12.9% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 18.9% year over year. The current-year consensus looks for $28.5B of revenue and -$0.43 of EPS.",
+      "Revenue compounded at 12.9% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 18.9% year over year. The current-year consensus looks for $28.5B of revenue and -$0.44 of EPS.",
       "The next leg depends on ticket pricing and venue growth. For Live Nation Entertainment, user growth is only worth paying for if take rate and contribution margin hold."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const LYV: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $893M, or 3.2% of revenue. Operating cash flow covered 281.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.8% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $893M, or 3.2% of revenue. Operating cash flow covered 281.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.8% of revenue, which is low relative to the revenue base.",
       "Net debt is $1.5B, or 0.9x EBITDA. Interest cover is 2.4x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $181.64, the shares trade at 283.4x trailing earnings and 27.6x EV/EBITDA, with a 2.1% free-cash-flow yield. The earnings yield is 0.4%. The earnings multiple is 1281.1% above the 20.5x peer median.",
+      "At $183.79, the shares trade at 286.7x trailing earnings and 27.9x EV/EBITDA, with a 2.1% free-cash-flow yield. The earnings yield is 0.3%. The earnings multiple is 1244.2% above the 21.3x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the third-party consensus carry a mean target of $203.96, 12.3% above the latest close. The range runs from $145.00 to $221.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $28.5B of revenue and -$0.43 of EPS. EPS estimates are down 4.7% over 30 days and down 1.9% over 90 days. That implies 2.3% growth from the trailing base."
+      "24 analysts in the third-party consensus carry a mean target of $203.96, 11.0% above the latest close. The range runs from $145.00 to $221.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $28.5B of revenue and -$0.44 of EPS. EPS estimates are down 4.2% over 30 days and down 1.5% over 90 days. That implies 2.3% growth from the trailing base."
     ]
   },
   "risks": {
@@ -147,8 +147,8 @@ export const LYV: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of 3.2% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 226.7x earnings, not a single quarter. The key exposure is event attendance and regulation.",
-      "The scorecard averages 27/100, but the dispersion matters more: balance sheet is 45/100 and valuation is 14/100."
+      "What would change the view is the multiple falling below 229.4x earnings, not a single quarter. The key exposure is event attendance and regulation.",
+      "The scorecard averages 27/100, but the dispersion matters more: balance sheet is 46/100 and valuation is 13/100."
     ],
     "questions": [
       "How much growth is users versus take rate?",

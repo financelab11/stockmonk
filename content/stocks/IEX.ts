@@ -10,25 +10,25 @@ export const IEX: StockStory = {
     "Revenue: $3.7B, +6.9% year over year.",
     "Profitability: 20.9% operating margin and 14.6% net margin.",
     "Cash: $667.1M free cash flow, an 18.2% margin, against $1.2B of net debt.",
-    "Valuation: 30.7x trailing earnings and 20.9x EV/EBITDA."
+    "Valuation: 31.8x trailing earnings and 21.5x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm",
   "irUrl": "https://www.idexcorp.com",
   "bigPicture": {
     "paragraphs": [
       "IDEX's revenue rose 6.9% to $3.7B at a 20.9% operating margin, generating $667.1M of free cash flow. The latest quarter (Q3 FY26) grew 8.3%. The scale of the revenue base matters less than the margin it earns.",
       "Health & Science Technologies is 43.1% of revenue and Fluid & Metering Technologies is 35.4%. The US is the largest geography at 50.9% of revenue. The near-term driver is aftermarket and margin. The risk is industrial demand and acquisitions.",
-      "At $224.12, the equity is worth $16.5B, or 30.7x trailing earnings and 20.9x EV/EBITDA. The earnings multiple is 2.1% above the 30.1x peer median. The stock is 72% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $231.66, the equity is worth $17B, or 31.8x trailing earnings and 21.5x EV/EBITDA. The earnings multiple is 12.3% above the 28.3x peer median. The stock is 83% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "IDEX makes niche flow, health and safety products, a diversified industrial where pricing, aftermarket mix and acquisitions drive margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "IDEX Corporation, together with its subsidiaries, provides applied solutions in the United States, North America, Europe, Asia, and internationally.",
-      "IDEX earned a 44.9% gross margin, and materials, labor and capacity absorbed 24.0% of revenue, leaving a 20.9% operating margin. That is 15.1 points above the peer median of 5.8%.",
-      "Capital spending runs at 1.7% of revenue, which is low relative to the revenue base. Net debt is $1.2B, or 1.4x EBITDA. Return on invested capital was 10.1%. That is 3.8 points above the peer median of 6.3%."
+      "IDEX earned a 44.9% gross margin, and materials, labor and capacity absorbed 24.0% of revenue, leaving a 20.9% operating margin. That is 3.5 points above the peer median of 17.4%.",
+      "Capital spending runs at 1.7% of revenue, which is low relative to the revenue base. Net debt is $1.2B, or 1.4x EBITDA. Return on invested capital was 10.1%. That is roughly in line with the peer median of 9.8%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const IEX: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The edge is niche flow and safety products.",
-      "The operating margin is 20.9%, 15.1 points above the peer median of 5.8%. The next dollar of revenue matters less than the margin it carries."
+      "The operating margin is 20.9%, 3.5 points above the peer median of 17.4%. The next dollar of revenue matters less than the margin it carries."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const IEX: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $667.1M, or 18.2% of revenue. Operating cash flow covered 140.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.7% of revenue, which is low relative to the revenue base.",
+      "FCF was $667.1M, or 18.2% of revenue. Operating cash flow covered 140.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.7% of revenue, which is low relative to the revenue base.",
       "Net debt is $1.2B, or 1.4x EBITDA. The maturity profile and interest cover determine how much flexibility the balance sheet leaves. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $224.12, the shares trade at 30.7x trailing earnings and 20.9x EV/EBITDA, with a 4.1% free-cash-flow yield. The earnings yield is 3.3%. The earnings multiple is 2.1% above the 30.1x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is in line with the peer median, so the debate is company-specific."
+      "At $231.66, the shares trade at 31.8x trailing earnings and 21.5x EV/EBITDA, with a 3.9% free-cash-flow yield. The earnings yield is 3.1%. The earnings multiple is 12.3% above the 28.3x peer median.",
+      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $262.93, 17.3% above the latest close. The range runs from $228.00 to $283.00. That is the published view, not a Stockmonk target.",
+      "14 analysts in the third-party consensus carry a mean target of $262.93, 13.5% above the latest close. The range runs from $228.00 to $283.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $3.7B of revenue and $8.95 of EPS. EPS estimates are up 1.4% over 30 days and up 1.4% over 90 days. That implies 1.8% growth from the trailing base."
     ]
   },
@@ -146,9 +146,9 @@ export const IEX: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on cash generation and the durability of 20.9% margins. $1.2B of net debt is the weak link.",
-      "What would change the view is leverage falling below 1.0x EBITDA, not a single quarter. The key exposure is industrial demand and acquisitions.",
-      "On the scorecard, the composite is 46/100. The spread between cash generation and balance sheet is the useful part; the average hides it."
+      "The investment case rests on cash generation and the durability of 20.9% margins. The weak link is valuation.",
+      "What would change the view is the multiple falling below 25.4x earnings, not a single quarter. The key exposure is industrial demand and acquisitions.",
+      "On the scorecard, the composite is 46/100. The spread between cash generation and valuation is the useful part; the average hides it."
     ],
     "questions": [
       "How much revenue is recurring versus project-based?",

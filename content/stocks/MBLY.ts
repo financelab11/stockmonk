@@ -13,14 +13,14 @@ export const MBLY: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm",
   "irUrl": "https://www.mobileye.com",
   "bigPicture": {
     "paragraphs": [
       "Mobileye Global's revenue rose 3.4% to $2B, generating $317M of free cash flow. The latest quarter (Q3 FY26) fell 2.4%. The scale of the revenue base matters less than the margin it earns.",
       "Mobileye is 97.9% of revenue and Other Bets is 2.1%. China is the largest geography at 22.6% of revenue. The catalyst is superVision and autonomy programmes. The exposure is auto production and programme delays.",
-      "At $4.53, the equity is worth $3.8B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 1% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $4.57, the equity is worth $1.2B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 2% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Mobileye sells ADAS and autonomous-driving chips and software, a design-win business where auto production and program ramps drive revenue."
   },
@@ -79,19 +79,19 @@ export const MBLY: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $317M, or 15.8% of revenue. Capex absorbed 3.9% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
+      "FCF was $317M, or 15.8% of revenue. Capex absorbed 3.9% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
       "The balance sheet carries $1.3B of net cash. The balance sheet is a source of flexibility rather than a constraint. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $4.53, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with an 8.2% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
+      "At $4.57, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 27.5% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the third-party consensus carry a mean target of $9.24, 104.2% above the latest close. The range runs from $5.00 to $18.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "24 analysts in the third-party consensus carry a mean target of $9.24, 102.2% above the latest close. The range runs from $5.00 to $18.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $2B of revenue and $0.50 of EPS. EPS estimates are up 0.8% over 30 days and up 0.7% over 90 days. That implies 0.3% growth from the trailing base."
     ]
   },

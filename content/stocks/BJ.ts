@@ -10,17 +10,17 @@ export const BJ: StockStory = {
     "Revenue: $23.7B, +12.2% year over year.",
     "Profitability: 4.0% operating margin and 2.8% net margin.",
     "Cash: $531.5M free cash flow, a 2.2% margin, against $440.2M of net debt.",
-    "Valuation: 19.7x trailing earnings and 10.7x EV/EBITDA."
+    "Valuation: 18.8x trailing earnings and 10.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/bj-20260131.htm",
   "irUrl": "https://www.bjs.com",
   "bigPicture": {
     "paragraphs": [
       "BJ's Wholesale Club Holdings' revenue rose 12.2% to $23.7B at a 4.0% operating margin, generating $531.5M of free cash flow. The latest quarter (Q3 FY27) grew 17.5%.",
       "Revenue is reported as one consolidated line. The catalyst is membership income and new clubs. The exposure is traffic and grocery competition. The business is judged on whether the consolidated margin and returns can improve from here.",
-      "At $103.37, the equity is worth $13.1B, or 19.7x trailing earnings and 10.7x EV/EBITDA. The earnings multiple is 58.2% below the 47.2x peer median. The stock is 67% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $98.67, the equity is worth $12.5B, or 18.8x trailing earnings and 10.2x EV/EBITDA. The earnings multiple is 59.8% below the 46.9x peer median. The stock is 51% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "BJ's is a membership warehouse club, a low-margin retail model where membership income, traffic and private-label mix drive returns."
   },
@@ -79,20 +79,20 @@ export const BJ: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $531.5M, or 2.2% of revenue. Operating cash flow covered 178.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.0% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $531.5M, or 2.2% of revenue. Operating cash flow covered 178.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $440.2M, or 0.3x EBITDA. Interest cover is 20.1x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $103.37, the shares trade at 19.7x trailing earnings and 10.7x EV/EBITDA, with a 4.1% free-cash-flow yield. The earnings yield is 5.1%. The earnings multiple is 58.2% below the 47.2x peer median.",
+      "At $98.67, the shares trade at 18.8x trailing earnings and 10.2x EV/EBITDA, with a 4.3% free-cash-flow yield. The earnings yield is 5.3%. The earnings multiple is 59.8% below the 46.9x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $110.95, 7.3% above the latest close. The range runs from $82.00 to $130.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $24.4B of revenue and $4.73 of EPS. EPS estimates are up 0.4% over 30 days and up 4.0% over 90 days. That implies 2.7% growth from the trailing base."
+      "21 analysts in the third-party consensus carry a mean target of $110.81, 12.3% above the latest close. The range runs from $82.00 to $130.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $24.4B of revenue and $4.73 of EPS. EPS estimates are up 0.4% over 30 days and up 4.0% over 90 days. That implies 2.6% growth from the trailing base."
     ]
   },
   "risks": {

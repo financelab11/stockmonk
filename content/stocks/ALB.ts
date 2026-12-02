@@ -10,24 +10,24 @@ export const ALB: StockStory = {
     "Revenue: $6.2B, +24.4% year over year.",
     "Profitability: 10.0% operating margin and 11.1% net margin.",
     "Cash: $1.4B free cash flow, a 23.5% margin, against $35.4M of net debt.",
-    "Valuation: 14.0x trailing earnings and 7.6x EV/EBITDA."
+    "Valuation: 14.3x trailing earnings and 7.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/alb-20251231.htm",
   "irUrl": "https://www.albemarle.com",
   "bigPicture": {
     "paragraphs": [
       "Albemarle's revenue rose 24.4% to $6.2B at a 10.0% operating margin, generating $1.4B of free cash flow. The latest quarter (Q3 FY26) grew 18.8%. The margin and the multiple are the two numbers that matter from here.",
       "Energy Storage is 52.7% of revenue and Specialties is 26.6%. China is the largest geography at 39.4% of revenue. The upside is volume growth from new capacity and the signing of index-linked contracts. What would break it is lithium prices.",
-      "At $80.71, the equity is worth $9.5B, or 14.0x trailing earnings and 7.6x EV/EBITDA. The earnings multiple is 58.3% below the 33.5x peer median. The stock is 3% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $82.45, the equity is worth $9.7B, or 14.3x trailing earnings and 7.7x EV/EBITDA. The earnings multiple is 47.6% below the 27.2x peer median. The stock is 4% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Albemarle is a lithium producer whose earnings swing with battery-grade lithium prices and the pace of EV demand."
   },
   "whatItDoes": {
     "paragraphs": [
       "Albemarle Corporation provides energy storage solutions worldwide.",
-      "Albemarle earned a 25.8% gross margin, and energy, feedstock and maintenance absorbed 15.8% of revenue, leaving a 10.0% operating margin. That is 4.5 points below the peer median of 14.6%.",
+      "Albemarle earned a 25.8% gross margin, and energy, feedstock and maintenance absorbed 15.8% of revenue, leaving a 10.0% operating margin. That is 3.2 points below the peer median of 13.3%.",
       "Capex is 9.6% of revenue, so the business is capital-hungry. Net debt is $35.4M, or 0.0x EBITDA. Return on invested capital was 2.5%. That is 7.4 points below the peer median of 9.9%."
     ],
     "bullets": [
@@ -48,12 +48,12 @@ export const ALB: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Commodity prices, volumes and input costs drive revenue and margin. The moat is access to low-cost lithium resources and processing capacity, which matters most when prices are weak.",
-      "The operating margin is 10.0%, 4.5 points below the peer median of 14.6%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "The operating margin is 10.0%, 3.2 points below the peer median of 13.3%. Operating leverage, not the absolute growth rate, is the swing factor."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 6.2% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 18.8% year over year. The current-year consensus looks for $6B of revenue and $10.45 of EPS.",
+      "Revenue compounded at 6.2% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 18.8% year over year. The current-year consensus looks for $6B of revenue and $10.43 of EPS.",
       "The next leg depends on volume growth from new capacity and the signing of index-linked contracts. For Albemarle, volume growth is only worth paying for if the price-cost spread holds."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const ALB: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.4B, or 23.5% of revenue. Capex absorbed 9.6% of revenue, which is a meaningful claim on cash. Operating cash flow and the balance sheet are the better tests at this stage.",
+      "Cash generation was $1.4B, or 23.5% of revenue. Capex absorbed 9.6% of revenue, which is a meaningful claim on cash. Operating cash flow and the balance sheet are the better tests at this stage.",
       "Net debt is $35.4M, or 0.0x EBITDA. Interest cover is 4.1x. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $80.71, the shares trade at 14.0x trailing earnings and 7.6x EV/EBITDA, with a 15.2% free-cash-flow yield. The earnings yield is 7.2%. The earnings multiple is 58.3% below the 33.5x peer median.",
+      "At $82.45, the shares trade at 14.3x trailing earnings and 7.7x EV/EBITDA, with a 14.8% free-cash-flow yield. The earnings yield is 7.0%. The earnings multiple is 47.6% below the 27.2x peer median.",
       "The shares trade on mid-cycle lithium prices; the spot earnings multiple is close to meaningless. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $140.55, 74.1% above the latest close. The range runs from $86.00 to $211.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $6B of revenue and $10.45 of EPS. EPS estimates are down 7.5% over 30 days and down 9.6% over 90 days. That implies a 2.0% decline from the trailing base."
+      "21 analysts in the third-party consensus carry a mean target of $139.79, 69.5% above the latest close. The range runs from $86.00 to $211.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $6B of revenue and $10.43 of EPS. EPS estimates are down 7.5% over 30 days and down 9.8% over 90 days. That implies a 2.1% decline from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const ALB: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 10.0% margins. The weak link is profitability.",
       "What would change the view is return on invested capital rising above 4.5%, not a single quarter. The key exposure is lithium prices.",
-      "The scorecard averages 57/100, but the dispersion matters more: valuation is 87/100 and profitability is 28/100."
+      "The scorecard averages 57/100, but the dispersion matters more: valuation is 85/100 and profitability is 28/100."
     ],
     "questions": [
       "What is the mid-cycle margin?",

@@ -10,25 +10,25 @@ export const FIVN: StockStory = {
     "Revenue: $1.2B, +10.1% year over year.",
     "Profitability: 4.4% operating margin and 4.5% net margin.",
     "Cash: $213.7M free cash flow, a 17.2% margin, against $40.6M of net debt.",
-    "Valuation: 32.5x trailing earnings and 14.4x EV/EBITDA."
+    "Valuation: 30.8x trailing earnings and 13.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000023/fivn-20251231.htm",
   "irUrl": "https://www.five9.com",
   "bigPicture": {
     "paragraphs": [
       "Five9's revenue rose 10.1% to $1.2B at a 4.4% operating margin, generating $213.7M of free cash flow. The latest quarter (Q3 FY26) grew 13.1%. The consensus estimate and the current multiple frame the near-term debate.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 88.5% of revenue. The upside is AI attach and retention. What would break it is seat growth and competition.",
-      "At $24.38, the equity is worth $1.8B, or 32.5x trailing earnings and 14.4x EV/EBITDA. The earnings multiple is 63.3% below the 88.7x peer median. The stock is 42% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $22.90, the equity is worth $1.7B, or 30.8x trailing earnings and 13.7x EV/EBITDA. The earnings multiple is 12.0% below the 35.0x peer median. The stock is 36% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Five9 sells contact-center software, so seat growth, AI attach and retention drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "Five9, Inc., together with its subsidiaries, provides intelligent cloud software for contact centers in the United States and internationally.",
-      "Five9 earned a 54.5% gross margin, and R&D and sales and marketing absorbed 50.1% of revenue, leaving a 4.4% operating margin. That is 15.9 points below the peer median of 20.3%.",
-      "Capex is 2.0% of revenue, so the business is asset-light. Net debt is $40.6M, or 0.3x EBITDA. Return on invested capital was 3.0%. That is 10.0 points below the peer median of 13.0%."
+      "Five9 earned a 54.5% gross margin, and R&D and sales and marketing absorbed 50.1% of revenue, leaving a 4.4% operating margin. That is 4.9 points below the peer median of 9.3%.",
+      "Capex is 2.0% of revenue, so the business is asset-light. Net debt is $40.6M, or 0.3x EBITDA. Return on invested capital was 3.0%. That is 4.1 points below the peer median of 7.2%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const FIVN: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is contact-centre software.",
-      "The operating margin is 4.4%, 15.9 points below the peer median of 20.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is 4.4%, 4.9 points below the peer median of 9.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const FIVN: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $213.7M, or 17.2% of revenue. Operating cash flow covered 573.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
+      "FCF was $213.7M, or 17.2% of revenue. Operating cash flow covered 573.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $40.6M, or 0.3x EBITDA. Interest cover is 4.1x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $24.38, the shares trade at 32.5x trailing earnings and 14.4x EV/EBITDA, with an 11.7% free-cash-flow yield. The earnings yield is 3.1%. The earnings multiple is 63.3% below the 88.7x peer median.",
+      "At $22.90, the shares trade at 30.8x trailing earnings and 13.7x EV/EBITDA, with a 12.4% free-cash-flow yield. The earnings yield is 3.2%. The earnings multiple is 12.0% below the 35.0x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the third-party consensus carry a mean target of $35.50, 45.6% above the latest close. The range runs from $24.00 to $50.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "20 analysts in the third-party consensus carry a mean target of $35.50, 55.0% above the latest close. The range runs from $24.00 to $50.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $1.3B of revenue and $3.20 of EPS. EPS estimates are down 1.9% over 30 days and down 1.9% over 90 days. That implies 2.5% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const FIVN: StockStory = {
     "paragraphs": [
       "The investment case rests on growth and the durability of 4.4% margins. The weak link is profitability.",
       "What would change the view is return on invested capital rising above 5.0%, not a single quarter. The key exposure is seat growth and competition.",
-      "The scorecard averages 50/100, but the dispersion matters more: growth is 63/100 and profitability is 22/100."
+      "The scorecard averages 50/100, but the dispersion matters more: growth is 64/100 and profitability is 23/100."
     ],
     "questions": [
       "How much growth comes from existing customers?",

@@ -10,17 +10,17 @@ export const GFL: StockStory = {
     "Revenue: $4.8B, +12.9% year over year.",
     "Profitability: operating margin not meaningful; net margin 57.6%; gross margin 20.7%.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 6.9x trailing earnings and no meaningful EV/EBITDA multiple."
+    "Valuation: 6.6x trailing earnings and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1780232/000110465921028535/gfl-20201231x20f.htm",
   "irUrl": "https://gflenv.com",
   "bigPicture": {
     "paragraphs": [
       "GFL Environmental's revenue rose 12.9% to $4.8B. The consensus estimate and the current multiple frame the near-term debate. The scale of the revenue base matters less than the margin it earns.",
       "Revenue is reported as one consolidated line. What could lift the return is pricing and acquisitions. The thing to watch is volume and pricing. The absence of a segment split puts more weight on the group margin and cash conversion.",
-      "At $43.19, the equity is worth $19.1B, or 6.9x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 78.7% below the 32.2x peer median. The stock is 74% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $42.57, the equity is worth $18.3B, or 6.6x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 79.3% below the 31.7x peer median. The stock is 70% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "GFL provides waste management, so volume, pricing and acquisition integration drive margins."
   },
@@ -79,19 +79,19 @@ export const GFL: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow is not meaningful at this stage. The cash profile is better judged through the balance sheet than the free-cash-flow margin. Capex and working capital are the relevant cash variables here.",
+      "The cash statement is not meaningful at this stage. The cash profile is better judged through the balance sheet than the free-cash-flow margin. Capex and working capital are the relevant cash variables here.",
       "Net debt is $5.4B. The test is whether that cash is reinvested at a return above the cost of capital. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $43.19, the shares trade at 6.9x trailing earnings and no meaningful EV/EBITDA multiple. The earnings yield is 14.6%. The earnings multiple is 78.7% below the 32.2x peer median.",
+      "At $42.57, the shares trade at 6.6x trailing earnings and no meaningful EV/EBITDA multiple. The earnings yield is 15.2%. The earnings multiple is 79.3% below the 31.7x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the third-party consensus carry a mean target of $51.39, 19.0% above the latest close. The range runs from $40.06 to $65.58. That is the published view, not a Stockmonk target.",
+      "13 analysts in the third-party consensus carry a mean target of $51.21, 20.3% above the latest close. The range runs from $39.92 to $65.34. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $8.1B of revenue and $0.81 of EPS. EPS estimates are down 4.7% over 30 days and down 1.7% over 90 days. That implies 67.1% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const GFL: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of the current economics. The weak link is cash generation.",
       "What would change the view is cash conversion improving, not a single quarter. The key exposure is volume and pricing.",
-      "The scorecard puts the composite at 43/100. Focus on the valuation-to-cash generation spread rather than the average."
+      "The scorecard puts the composite at 44/100. Focus on the valuation-to-cash generation spread rather than the average."
     ],
     "questions": [
       "How much revenue is recurring versus project-based?",

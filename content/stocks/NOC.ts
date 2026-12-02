@@ -10,25 +10,25 @@ export const NOC: StockStory = {
     "Revenue: $43.6B, +6.5% year over year.",
     "Profitability: 10.6% operating margin and 10.4% net margin.",
     "Cash: $3.8B free cash flow, an 8.8% margin, against $11.5B of net debt.",
-    "Valuation: 17.5x trailing earnings and 14.7x EV/EBITDA."
+    "Valuation: 17.6x trailing earnings and 14.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/noc-20251231.htm",
   "irUrl": "https://www.northropgrumman.com",
   "bigPicture": {
     "paragraphs": [
       "Northrop Grumman's revenue rose 6.5% to $43.6B at a 10.6% operating margin, generating $3.8B of free cash flow. The latest quarter (Q3 FY26) grew 6.7%.",
       "Aeronautics Systems is 31.0% of revenue and Mission Systems is 29.8%. The US is the largest geography at 85.7% of revenue. The catalyst is backlog and space programmes. The exposure is programme execution and budgets.",
-      "At $555.78, the equity is worth $79B, or 17.5x trailing earnings and 14.7x EV/EBITDA. The earnings multiple is 48.2% below the 33.7x peer median. The stock is 28% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $558.59, the equity is worth $79.4B, or 17.6x trailing earnings and 14.8x EV/EBITDA. The earnings multiple is 41.0% below the 29.7x peer median. The stock is 29% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Northrop Grumman is a defense prime with aerospace, mission and space franchises, so backlog, program execution and budget priorities drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "Northrop Grumman Corporation operates as an aerospace and defense technology company in the United States, Asia/Pacific, Europe, and internationally.",
-      "Northrop Grumman does not report a product gross margin; program costs and fixed-price execution sit inside the operating line, leaving a 10.6% operating margin. That is 1.2 points below the peer median of 11.8%.",
-      "Capital spending runs at 3.3% of revenue, which is low relative to the revenue base. Net debt is $11.5B, or 1.9x EBITDA. Return on invested capital was 11.8%. That is 7.1 points below the peer median of 18.9%."
+      "Northrop Grumman does not report a product gross margin; program costs and fixed-price execution sit inside the operating line, leaving a 10.6% operating margin. That is 4.5 points above the peer median of 6.1%.",
+      "Capital spending runs at 3.3% of revenue, which is low relative to the revenue base. Net debt is $11.5B, or 1.9x EBITDA. Return on invested capital was 11.8%. That is 5.9 points above the peer median of 5.9%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const NOC: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Contracted backlog converts into revenue as programmes deliver; budgets set the addressable market. The edge is defense prime and space franchise.",
-      "The operating margin is 10.6%, 1.2 points below the peer median of 11.8%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is 10.6%, 4.5 points above the peer median of 6.1%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const NOC: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3.8B, or 8.8% of revenue. Operating cash flow covered 113.7% of net income; reported profit is converting into cash cleanly. Capex absorbed 3.3% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $3.8B, or 8.8% of revenue. Operating cash flow covered 113.7% of net income; reported profit is converting into cash cleanly. Capex absorbed 3.3% of revenue, which is low relative to the revenue base.",
       "Net debt is $11.5B, or 1.9x EBITDA. Interest cover is 7.1x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $555.78, the shares trade at 17.5x trailing earnings and 14.7x EV/EBITDA, with a 4.8% free-cash-flow yield. The earnings yield is 5.7%. The earnings multiple is 48.2% below the 33.7x peer median.",
+      "At $558.59, the shares trade at 17.6x trailing earnings and 14.8x EV/EBITDA, with a 4.8% free-cash-flow yield. The earnings yield is 5.7%. The earnings multiple is 41.0% below the 29.7x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "25 analysts in the third-party consensus carry a mean target of $638.24, 14.8% above the latest close. The range runs from $430.00 to $815.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "25 analysts in the third-party consensus carry a mean target of $638.24, 14.3% above the latest close. The range runs from $430.00 to $815.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $44.1B of revenue and $29.75 of EPS. EPS estimates are up 2.7% over 30 days and up 2.6% over 90 days. That implies 1.1% growth from the trailing base."
     ]
   },

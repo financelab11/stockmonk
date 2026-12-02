@@ -10,25 +10,25 @@ export const GSK: StockStory = {
     "Revenue: $44B, +11.7% year over year.",
     "Profitability: 24.3% operating margin and 19.3% net margin.",
     "Cash: $8.6B free cash flow, a 19.6% margin, against $19.3B of net debt.",
-    "Valuation: 12.1x trailing earnings and 8.8x EV/EBITDA."
+    "Valuation: 12.1x trailing earnings and 8.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000113139926000004/gsk-20251231.htm",
   "irUrl": "https://www.gsk.com",
   "bigPicture": {
     "paragraphs": [
       "GSK's revenue rose 11.7% to $44B at a 24.3% operating margin, generating $8.6B of free cash flow. The consensus estimate and the current multiple frame the near-term debate.",
       "Revenue is reported as one consolidated line. What could lift the return is oncology launches and vaccine data. The thing to watch is patent cliff and vaccine competition.",
-      "At $50.88, the equity is worth $102.6B, or 12.1x trailing earnings and 8.8x EV/EBITDA. The earnings multiple is 74.7% below the 47.9x peer median. The stock is 32% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $51.03, the equity is worth $102.8B, or 12.1x trailing earnings and 8.9x EV/EBITDA. The earnings multiple is 71.8% below the 43.1x peer median. The stock is 33% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "GSK is a vaccines and specialty-medicines company whose value depends on vaccine franchises, oncology launches and the patent timetable."
   },
   "whatItDoes": {
     "paragraphs": [
       "GSK plc, together with its subsidiaries, engages in the research, development, and manufacture of vaccines, specialty medicines, and general medicines to prevent and treat disease in the United Kingdom, the United States, and internationally.",
-      "GSK earned a 72.4% gross margin, and R&D, manufacturing and commercial spend absorbed 48.1% of revenue, leaving a 24.3% operating margin. That is 11.8 points above the peer median of 12.5%.",
-      "Capex is 4.1% of revenue, so the business is asset-light. Net debt is $19.3B, or 1.4x EBITDA. Return on invested capital was 21.8%. That is 14.1 points above the peer median of 7.7%."
+      "GSK earned a 72.4% gross margin, and R&D, manufacturing and commercial spend absorbed 48.1% of revenue, leaving a 24.3% operating margin. That is 3.6 points above the peer median of 20.7%.",
+      "Capex is 4.1% of revenue, so the business is asset-light. Net debt is $19.3B, or 1.4x EBITDA. Return on invested capital was 21.8%. That is 9.9 points above the peer median of 12.0%."
     ],
     "bullets": [
       {
@@ -48,12 +48,12 @@ export const GSK: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Revenue depends on a small number of programmes, patent life and payer coverage. The edge is vaccines and specialty medicines.",
-      "The operating margin is 24.3%, 11.8 points above the peer median of 12.5%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is 24.3%, 3.6 points above the peer median of 20.7%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 1.7% a year from FY2018 to FY2025. The current-year consensus looks for $33.8B of revenue and $4.76 of EPS. The market already has a growth expectation; the filings are the test.",
+      "Revenue compounded at 1.7% a year from FY2018 to FY2025. The current-year consensus looks for $33.8B of revenue and $4.74 of EPS. The market already has a growth expectation; the filings are the test.",
       "The next leg depends on oncology launches and vaccine data. For GSK, revenue growth is only worth paying for if the patent runway and launch curve support it."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const GSK: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $8.6B, or 19.6% of revenue. Operating cash flow covered 123.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.1% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $8.6B, or 19.6% of revenue. Operating cash flow covered 123.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.1% of revenue, which is low relative to the revenue base.",
       "Net debt is $19.3B, or 1.4x EBITDA. The test is whether that cash is reinvested at a return above the cost of capital. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $50.88, the shares trade at 12.1x trailing earnings and 8.8x EV/EBITDA, with an 8.4% free-cash-flow yield. The earnings yield is 8.3%. The earnings multiple is 74.7% below the 47.9x peer median.",
+      "At $51.03, the shares trade at 12.1x trailing earnings and 8.9x EV/EBITDA, with an 8.4% free-cash-flow yield. The earnings yield is 8.2%. The earnings multiple is 71.8% below the 43.1x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "9 analysts in the third-party consensus carry a mean target of $59.12, 16.2% above the latest close. The range runs from $49.00 to $70.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $33.8B of revenue and $4.76 of EPS. EPS estimates are down 0.7% over 30 days and up 0.2% over 90 days. That implies a 23.1% decline from the trailing base."
+      "9 analysts in the third-party consensus carry a mean target of $57.52, 12.7% above the latest close. The range runs from $49.00 to $70.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $33.8B of revenue and $4.74 of EPS. EPS estimates are down 0.4% over 30 days and down 1.1% over 90 days. That implies a 23.1% decline from the trailing base."
     ]
   },
   "risks": {

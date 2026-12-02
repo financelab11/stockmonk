@@ -3,32 +3,32 @@ import type { StockStory } from "./types";
 export const CROX: StockStory = {
   "ticker": "CROX",
   "kicker": "Consumer Retail & Leisure · Footwear & Accessories",
-  "title": "Crocs: growth of 0.7% and an 11.0x earnings multiple",
+  "title": "Crocs: growth of 0.7% and an 11.1x earnings multiple",
   "dek": "Crocs' revenue was flat at $4.1B, at a 22.6% operating margin. The key risk is HEYDUDE integration and consumer demand.",
   "readingMinutes": 10,
   "takeaways": [
     "Revenue: $4.1B, +0.7% year over year.",
     "Profitability: 22.6% operating margin and 16.2% net margin.",
     "Cash: $754M free cash flow, an 18.4% margin, against $1.1B of net debt.",
-    "Valuation: 11.0x trailing earnings and 8.4x EV/EBITDA."
+    "Valuation: 11.1x trailing earnings and 8.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
   "irUrl": "https://www.crocs.com",
   "bigPicture": {
     "paragraphs": [
       "Crocs' revenue was flat at $4.1B at a 22.6% operating margin, generating $754M of free cash flow. The latest quarter (Q3 FY26) grew 4.6%. The next test is whether the current profitability can be sustained.",
       "Crocs Brand is 82.3% of revenue and HEYDUDE Brand is 17.7%. The US is the largest geography at 55.9% of revenue. The catalyst is international growth and HEYDUDE turnaround. The exposure is HEYDUDE integration and consumer demand.",
-      "At $159.77, the equity is worth $7.3B, or 11.0x trailing earnings and 8.4x EV/EBITDA. The earnings multiple is 92.5% below the 146.1x peer median. The stock is 95% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $160.93, the equity is worth $7.4B, or 11.1x trailing earnings and 8.4x EV/EBITDA. The earnings multiple is 37.1% below the 17.6x peer median. The stock is 95% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Crocs sells casual footwear, a brand-driven business where HEYDUDE integration and international growth determine the next leg."
   },
   "whatItDoes": {
     "paragraphs": [
       "Crocs, Inc. together with its subsidiaries, designs, develops, manufactures, markets, distributes, and sells casual lifestyle footwear and accessories for men, women, and kids under the Crocs and HEYDUDE Brands in the United States and internationally.",
-      "Crocs earned a 59.4% gross margin, and cost of goods, occupancy and labor absorbed 36.9% of revenue, leaving a 22.6% operating margin. That is 5.7 points above the peer median of 16.9%.",
-      "Capital spending runs at 1.2% of revenue, which is low relative to the revenue base. Net debt is $1.1B, or 1.1x EBITDA. Return on invested capital was 27.5%. That is roughly in line with the peer median of 27.0%."
+      "Crocs earned a 59.4% gross margin, and cost of goods, occupancy and labor absorbed 36.9% of revenue, leaving a 22.6% operating margin. That is 12.4 points above the peer median of 10.1%.",
+      "Capital spending runs at 1.2% of revenue, which is low relative to the revenue base. Net debt is $1.1B, or 1.1x EBITDA. Return on invested capital was 27.5%. That is 14.1 points above the peer median of 13.4%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const CROX: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Traffic, basket size and inventory turns drive revenue; markdowns and occupancy drive the margin. The edge is crocs brand and HEYDUDE distribution.",
-      "The operating margin is 22.6%, 5.7 points above the peer median of 16.9%. Inventory turns and markdown discipline decide whether volume growth reaches the operating line."
+      "The operating margin is 22.6%, 12.4 points above the peer median of 10.1%. Inventory turns and markdown discipline decide whether volume growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const CROX: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $754M, or 18.4% of revenue. Capex absorbed 1.2% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "FCF was $754M, or 18.4% of revenue. Capex absorbed 1.2% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
       "Net debt is $1.1B, or 1.1x EBITDA. Interest cover is 11.5x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $159.77, the shares trade at 11.0x trailing earnings and 8.4x EV/EBITDA, with a 10.3% free-cash-flow yield. The earnings yield is 9.1%. The earnings multiple is 92.5% below the 146.1x peer median.",
+      "At $160.93, the shares trade at 11.1x trailing earnings and 8.4x EV/EBITDA, with a 10.2% free-cash-flow yield. The earnings yield is 9.0%. The earnings multiple is 37.1% below the 17.6x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the third-party consensus carry a mean target of $164.67, 3.1% above the latest close. The range runs from $128.00 to $190.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $4.2B of revenue and $14.63 of EPS. EPS estimates are up 4.9% over 30 days and up 5.0% over 90 days. That implies 1.8% growth from the trailing base."
+      "12 analysts in the third-party consensus carry a mean target of $165.08, 2.6% above the latest close. The range runs from $128.00 to $190.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $4.2B of revenue and $14.63 of EPS. EPS estimates are little changed over 30 days and up 4.9% over 90 days. That implies 1.8% growth from the trailing base."
     ]
   },
   "risks": {

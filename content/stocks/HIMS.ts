@@ -18,7 +18,7 @@ export const HIMS: StockStory = {
     "paragraphs": [
       "Hims & Hers Health's revenue rose 28.0% to $2.6B at a -6.0% operating margin, generating $61.6M of free cash flow. The latest quarter (Q2 FY26) grew 38.2%.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 94.3% of revenue. The risk is trial failure. The business is judged on whether the consolidated margin and returns can improve from here.",
-      "At $15.00, the equity is worth $3.5B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 6% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $15.42, the equity is worth $3.5B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 7% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Hims & Hers Health's revenue rose 28.0% to $2.6B, and the investment case depends on whether the current margin and growth are repeatable."
   },
@@ -83,13 +83,13 @@ export const HIMS: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At $15.00, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 1.8% free-cash-flow yield. The multiple is a summary of expectations, not an independent estimate of value.",
+      "At $15.42, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 1.8% free-cash-flow yield. The multiple is a summary of expectations, not an independent estimate of value.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the third-party consensus carry a mean target of $26.15, 74.4% above the latest close. The range runs from $18.00 to $40.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
+      "13 analysts in the third-party consensus carry a mean target of $26.15, 69.6% above the latest close. The range runs from $18.00 to $40.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $3.1B of revenue and -$0.94 of EPS. EPS estimates are up 67.6% over 30 days and up 95.3% over 90 days. That implies 21.8% growth from the trailing base."
     ]
   },
@@ -156,5 +156,5 @@ export const HIMS: StockStory = {
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-28"
+  "narrativeUpdatedAt": "2026-12-02"
 };

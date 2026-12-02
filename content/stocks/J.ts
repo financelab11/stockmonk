@@ -10,17 +10,17 @@ export const J: StockStory = {
     "Revenue: $15.8B, +31.1% year over year.",
     "Profitability: 4.9% operating margin and 2.4% net margin.",
     "Cash: $528.5M free cash flow, a 3.3% margin, against $2.3B of net debt.",
-    "Valuation: 43.8x trailing earnings and 22.1x EV/EBITDA."
+    "Valuation: 44.0x trailing earnings and 22.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/52988/000162828026075495/jec-20261002.htm",
   "irUrl": "https://www.jacobs.com",
   "bigPicture": {
     "paragraphs": [
       "Jacobs Solutions' revenue rose 31.1% to $15.8B at a 4.9% operating margin, generating $528.5M of free cash flow. The latest quarter (Q4 FY26) grew 49.4%.",
       "Infrastructure Advanced Facilities is 91.1% of revenue and PA Consulting is 8.9%. The US is the largest geography at 67.7% of revenue. The near-term driver is backlog and data-centre work. The risk is government budgets and project timing.",
-      "At $143.89, the equity is worth $16.7B, or 43.8x trailing earnings and 22.1x EV/EBITDA. The earnings multiple is 90.8% above the 23.0x peer median. The stock is 68% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $144.66, the equity is worth $16.8B, or 44.0x trailing earnings and 22.2x EV/EBITDA. The earnings multiple is 78.1% above the 24.7x peer median. The stock is 69% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Jacobs is an infrastructure and advanced-facilities consultant, a backlog business tied to government, water and data-center spending."
   },
@@ -53,7 +53,7 @@ export const J: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 3.1% a year from FY2019 to FY2026. The latest quarter (Q4 FY26) grew 49.4% year over year. The current-year consensus looks for $17.3B of revenue and $8.23 of EPS.",
+      "Revenue compounded at 3.1% a year from FY2019 to FY2026. The latest quarter (Q4 FY26) grew 49.4% year over year. The current-year consensus looks for $17.3B of revenue and $8.27 of EPS.",
       "The next leg depends on backlog and data-centre work. The growth rate is doing the work; the margin has to catch up for the model to earn its cost of capital."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const J: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $528.5M, or 3.3% of revenue. Operating cash flow covered 163.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.6% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $528.5M, or 3.3% of revenue. Operating cash flow covered 163.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.6% of revenue, which is low relative to the revenue base.",
       "Net debt is $2.3B, or 2.7x EBITDA. Interest cover is 4.2x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $143.89, the shares trade at 43.8x trailing earnings and 22.1x EV/EBITDA, with a 3.2% free-cash-flow yield. The earnings yield is 2.3%. The earnings multiple is 90.8% above the 23.0x peer median.",
+      "At $144.66, the shares trade at 44.0x trailing earnings and 22.2x EV/EBITDA, with a 3.1% free-cash-flow yield. The earnings yield is 2.3%. The earnings multiple is 78.1% above the 24.7x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "15 analysts in the third-party consensus carry a mean target of $172.53, 19.9% above the latest close. The range runs from $144.00 to $205.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $17.3B of revenue and $8.23 of EPS. EPS estimates are up 0.3% over 30 days and little changed over 90 days. That implies 9.7% growth from the trailing base."
+      "15 analysts in the third-party consensus carry a mean target of $172.53, 19.3% above the latest close. The range runs from $144.00 to $205.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $17.3B of revenue and $8.27 of EPS. EPS estimates are up 0.8% over 30 days and up 0.5% over 90 days. That implies 9.7% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const J: StockStory = {
     "paragraphs": [
       "The investment case rests on growth and the durability of 4.9% margins. $2.3B of net debt is the weak link.",
       "What would change the view is leverage falling below 2.2x EBITDA, not a single quarter. The key exposure is government budgets and project timing.",
-      "On the scorecard, the composite is 34/100. The spread between growth and balance sheet is the useful part; the average hides it."
+      "On the scorecard, the composite is 35/100. The spread between growth and balance sheet is the useful part; the average hides it."
     ],
     "questions": [
       "How much revenue is recurring versus project-based?",

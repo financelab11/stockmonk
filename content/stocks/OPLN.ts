@@ -10,17 +10,17 @@ export const OPLN: StockStory = {
     "Revenue: $2.1B, +12.8% year over year.",
     "Profitability: 11.9% operating margin and 9.2% net margin.",
     "Cash: $379.6M free cash flow, a 17.8% margin, against $289.3M of net debt.",
-    "Valuation: 22.0x trailing earnings and 13.5x EV/EBITDA."
+    "Valuation: 21.5x trailing earnings and 13.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1395942/000139594226000006/opln-20251231.htm",
   "irUrl": "https://corporate.openlane.com",
   "bigPicture": {
     "paragraphs": [
       "OPENLANE's revenue rose 12.8% to $2.1B at an 11.9% operating margin, generating $379.6M of free cash flow. The latest quarter (Q3 FY26) grew 12.6%. The consensus estimate and the current multiple frame the near-term debate.",
       "Marketplace is 77.6% of revenue and Finance is 22.4%. The US is the largest geography at 57.3% of revenue. What could lift the return is take rate and international growth. The thing to watch is auction volumes and dealer penetration.",
-      "At $35.82, the equity is worth $4.3B, or 22.0x trailing earnings and 13.5x EV/EBITDA. The stock is 61% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $34.91, the equity is worth $4.2B, or 21.5x trailing earnings and 13.2x EV/EBITDA. The stock is 55% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "OPENLANE runs a digital wholesale-vehicle marketplace, a network business where auction volumes, take rate and dealer penetration drive revenue."
   },
@@ -79,19 +79,19 @@ export const OPLN: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $379.6M, or 17.8% of revenue. Operating cash flow covered 220.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.6% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $379.6M, or 17.8% of revenue. Operating cash flow covered 220.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.6% of revenue, which is low relative to the revenue base.",
       "Net debt is $289.3M, or 0.8x EBITDA. Interest cover is 6.4x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $35.82, the shares trade at 22.0x trailing earnings and 13.5x EV/EBITDA, with an 8.7% free-cash-flow yield. The earnings yield is 4.5%. The valuation debate is about durability, not the next quarter.",
+      "At $34.91, the shares trade at 21.5x trailing earnings and 13.2x EV/EBITDA, with a 9.0% free-cash-flow yield. The earnings yield is 4.7%. The valuation debate is about durability, not the next quarter.",
       "The multiple is mid-range for the peer group; the debate is about durability rather than a re-rating. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "9 analysts in the third-party consensus carry a mean target of $45.11, 25.9% above the latest close. The range runs from $39.00 to $50.00. That is the published view, not a Stockmonk target.",
+      "9 analysts in the third-party consensus carry a mean target of $45.11, 29.2% above the latest close. The range runs from $39.00 to $50.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $2.2B of revenue and $1.48 of EPS. EPS estimates are up 2.3% over 30 days and up 2.5% over 90 days. That implies 2.4% growth from the trailing base."
     ]
   },

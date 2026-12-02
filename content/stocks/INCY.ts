@@ -10,25 +10,25 @@ export const INCY: StockStory = {
     "Revenue: $6B, +24.9% year over year.",
     "Profitability: 10.4% operating margin and 6.7% net margin.",
     "Cash: $740M free cash flow, a 12.3% margin, against $3.3B of net cash.",
-    "Valuation: 61.9x trailing earnings and 30.0x EV/EBITDA."
+    "Valuation: 61.0x trailing earnings and 29.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm",
   "irUrl": "https://www.incyte.com",
   "bigPicture": {
     "paragraphs": [
       "Incyte's revenue rose 24.9% to $6B at a 10.4% operating margin, generating $740M of free cash flow. The latest quarter (Q3 FY26) grew 14.0%. The consensus estimate and the current multiple frame the near-term debate.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 93.4% of revenue. The upside is pipeline readouts and label expansion. What would break it is patent timing and launches.",
-      "At $122.60, the equity is worth $25B, or 61.9x trailing earnings and 30.0x EV/EBITDA. The earnings multiple is 117.5% above the 28.5x peer median. The stock is 77% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $120.67, the equity is worth $24.6B, or 61.0x trailing earnings and 29.4x EV/EBITDA. The earnings multiple is 228.2% above the 18.6x peer median. The stock is 72% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Incyte is a commercial biopharma with a JAKAFI base and a pipeline in oncology and inflammation, so patent timing and new launches matter."
   },
   "whatItDoes": {
     "paragraphs": [
       "Incyte Corporation, a biopharmaceutical company, engages in the discovery, development, and commercialization of therapeutics in the United States, Europe, Canada, and Japan.",
-      "Incyte earned a 92.7% gross margin, and R&D, manufacturing and commercial spend absorbed 82.3% of revenue, leaving a 10.4% operating margin. That is 21.1 points above the peer median of -10.7%.",
-      "Capex is 0.4% of revenue, so the business is asset-light. The balance sheet carries $3.3B of net cash. Return on invested capital was 5.6%. That is 29.4 points above the peer median of -23.7%."
+      "Incyte earned a 92.7% gross margin, and R&D, manufacturing and commercial spend absorbed 82.3% of revenue, leaving a 10.4% operating margin. That is 28.4 points above the peer median of -18.0%.",
+      "Capex is 0.4% of revenue, so the business is asset-light. The balance sheet carries $3.3B of net cash. Return on invested capital was 5.6%. That is roughly in line with the peer median of 5.2%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const INCY: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Revenue depends on a small number of programmes, patent life and payer coverage. The edge is JAKAFI franchise and oncology pipeline.",
-      "The operating margin is 10.4%, 21.1 points above the peer median of -10.7%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "The operating margin is 10.4%, 28.4 points above the peer median of -18.0%. Operating leverage, not the absolute growth rate, is the swing factor."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const INCY: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $740M, or 12.3% of revenue. Operating cash flow covered 109.9% of net income; reported profit is converting into cash cleanly. Capex absorbed 0.4% of revenue, which is low relative to the revenue base.",
+      "FCF was $740M, or 12.3% of revenue. Operating cash flow covered 109.9% of net income; reported profit is converting into cash cleanly. Capex absorbed 0.4% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $3.3B of net cash. Interest cover is 268.0x. Management can fund the next phase without needing the capital markets. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $122.60, the shares trade at 61.9x trailing earnings and 30.0x EV/EBITDA, with a 3.0% free-cash-flow yield. The earnings yield is 1.6%. The earnings multiple is 117.5% above the 28.5x peer median.",
+      "At $120.67, the shares trade at 61.0x trailing earnings and 29.4x EV/EBITDA, with a 3.0% free-cash-flow yield. The earnings yield is 1.6%. The earnings multiple is 228.2% above the 18.6x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the third-party consensus carry a mean target of $132.63, 8.2% above the latest close. The range runs from $100.00 to $157.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $6.1B of revenue and $3.37 of EPS. EPS estimates are up 8.6% over 30 days and down 3.7% over 90 days. That implies 0.7% growth from the trailing base."
+      "25 analysts in the third-party consensus carry a mean target of $133.40, 10.5% above the latest close. The range runs from $100.00 to $157.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $6.1B of revenue and $3.37 of EPS. EPS estimates are down 2.8% over 30 days and down 3.8% over 90 days. That implies 0.7% growth from the trailing base."
     ]
   },
   "risks": {
@@ -147,7 +147,7 @@ export const INCY: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of 10.4% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 49.6x earnings, not a single quarter. The key exposure is patent timing and launches.",
+      "What would change the view is the multiple falling below 48.8x earnings, not a single quarter. The key exposure is patent timing and launches.",
       "The scorecard averages 47/100, but the dispersion matters more: balance sheet is 93/100 and valuation is 17/100."
     ],
     "questions": [

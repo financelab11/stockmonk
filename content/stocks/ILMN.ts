@@ -10,25 +10,25 @@ export const ILMN: StockStory = {
     "Revenue: $4.5B, +5.8% year over year.",
     "Profitability: 21.2% operating margin and 19.7% net margin.",
     "Cash: $1.1B free cash flow, a 23.3% margin, against $452M of net debt.",
-    "Valuation: 34.2x trailing earnings and 26.3x EV/EBITDA."
+    "Valuation: 36.0x trailing earnings and 27.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1110803/000111080326000024/ilmn-20251228.htm",
   "irUrl": "https://www.illumina.com",
   "bigPicture": {
     "paragraphs": [
       "Illumina's revenue rose 5.8% to $4.5B at a 21.2% operating margin, generating $1.1B of free cash flow. The latest quarter (Q3 FY26) grew 4.2%. The next test is whether the current profitability can be sustained.",
       "Sequencing is 91.8% of revenue and Microarray is 8.2%. Americas is the largest geography at 55.4% of revenue. The catalyst is novaSeq X adoption and consumables. The exposure is China and biotech funding.",
-      "At $202.26, the equity is worth $30.6B, or 34.2x trailing earnings and 26.3x EV/EBITDA. The earnings multiple is 3.5% above the 33.0x peer median. The stock is 46% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $212.99, the equity is worth $32.2B, or 36.0x trailing earnings and 27.7x EV/EBITDA. The earnings multiple is 10.9% above the 32.4x peer median. The stock is 51% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Illumina sells gene-sequencing instruments and consumables, a platform business where installed-base growth and consumable pull-through drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "Illumina, Inc. provides sequencing- and array-based solutions for genetic and genomic analysis in the Americas, Europe, Greater China, the Asia Pacific, the Middle East, and Africa.",
-      "Illumina earned a 67.9% gross margin, and manufacturing, R&D and hospital selling absorbed 46.7% of revenue, leaving a 21.2% operating margin. That is 2.0 points above the peer median of 19.1%.",
-      "Capital spending runs at 3.3% of revenue, which is low relative to the revenue base. Net debt is $452M, or 0.4x EBITDA. Return on invested capital was 16.5%. That is 8.5 points above the peer median of 7.9%."
+      "Illumina earned a 67.9% gross margin, and manufacturing, R&D and hospital selling absorbed 46.7% of revenue, leaving a 21.2% operating margin. That is roughly in line with the peer median of 21.3%.",
+      "Capital spending runs at 3.3% of revenue, which is low relative to the revenue base. Net debt is $452M, or 0.4x EBITDA. Return on invested capital was 16.5%. That is 7.4 points above the peer median of 9.1%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const ILMN: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Procedure volumes and the installed base drive consumable and device revenue. The edge is sequencing installed base and consumables.",
-      "The operating margin is 21.2%, 2.0 points above the peer median of 19.1%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is 21.2%, roughly in line with the peer median of 21.3%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const ILMN: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.1B, or 23.3% of revenue. Operating cash flow covered 126.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.3% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $1.1B, or 23.3% of revenue. Operating cash flow covered 126.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.3% of revenue, which is low relative to the revenue base.",
       "Net debt is $452M, or 0.4x EBITDA. Interest cover is 9.8x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $202.26, the shares trade at 34.2x trailing earnings and 26.3x EV/EBITDA, with a 3.5% free-cash-flow yield. The earnings yield is 2.9%. The earnings multiple is 3.5% above the 33.0x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is in line with the peer median, so the debate is company-specific."
+      "At $212.99, the shares trade at 36.0x trailing earnings and 27.7x EV/EBITDA, with a 3.3% free-cash-flow yield. The earnings yield is 2.8%. The earnings multiple is 10.9% above the 32.4x peer median.",
+      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the third-party consensus carry a mean target of $261.45, 29.3% above the latest close. The range runs from $165.00 to $365.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "20 analysts in the third-party consensus carry a mean target of $257.45, 20.9% above the latest close. The range runs from $165.00 to $365.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $4.6B of revenue and $5.48 of EPS. EPS estimates are up 2.3% over 30 days and up 2.3% over 90 days. That implies 2.0% growth from the trailing base."
     ]
   },
@@ -147,7 +147,7 @@ export const ILMN: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 21.2% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 27.3x earnings, not a single quarter. The key exposure is China and biotech funding.",
+      "What would change the view is the multiple falling below 28.8x earnings, not a single quarter. The key exposure is China and biotech funding.",
       "The composite of 54/100 blends a strong cash generation reading with a weak valuation one; the gap is the story."
     ],
     "questions": [

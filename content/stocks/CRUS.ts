@@ -10,25 +10,25 @@ export const CRUS: StockStory = {
     "Revenue: $2B, +5.1% year over year.",
     "Profitability: 22.5% operating margin and 20.2% net margin.",
     "Cash: $526.2M free cash flow, a 25.7% margin, against $720.1M of net cash.",
-    "Valuation: 13.8x trailing earnings and 9.7x EV/EBITDA."
+    "Valuation: 14.1x trailing earnings and 9.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm",
   "irUrl": "https://www.cirrus.com",
   "bigPicture": {
     "paragraphs": [
       "Cirrus Logic's revenue rose 5.1% to $2B at a 22.5% operating margin, generating $526.2M of free cash flow. The latest quarter (Q2 FY27) was flat.",
       "Revenue is reported as one consolidated line. China is the largest geography at 53.4% of revenue. What could lift the return is content per device and Android diversification. The thing to watch is customer concentration and smartphone cycles.",
-      "At $114.34, the equity is worth $5.7B, or 13.8x trailing earnings and 9.7x EV/EBITDA. The earnings multiple is 61.8% below the 36.1x peer median. The stock is 12% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $116.62, the equity is worth $5.8B, or 14.1x trailing earnings and 9.9x EV/EBITDA. The earnings multiple is 84.0% below the 88.0x peer median. The stock is 15% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Cirrus Logic sells audio and mixed-signal chips, a concentrated customer base where content per device and smartphone cycles drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "Cirrus Logic, Inc., a fabless semiconductor company, develops mixed-signal processing solutions and audio products in China, the United States, and internationally.",
-      "Cirrus Logic earned a 53.1% gross margin, and materials, manufacturing and design absorbed 30.7% of revenue, leaving a 22.5% operating margin. That is 19.3 points below the peer median of 41.8%.",
-      "Capex is 0.7% of revenue, so the business is asset-light. The balance sheet carries $720.1M of net cash. Return on invested capital was 17.4%. That is roughly in line with the peer median of 17.5%."
+      "Cirrus Logic earned a 53.1% gross margin, and materials, manufacturing and design absorbed 30.7% of revenue, leaving a 22.5% operating margin. That is 5.2 points above the peer median of 17.2%.",
+      "Capex is 0.7% of revenue, so the business is asset-light. The balance sheet carries $720.1M of net cash. Return on invested capital was 17.4%. That is 8.3 points above the peer median of 9.1%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const CRUS: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Unit volumes, content per device and utilization drive revenue and margin. The edge is audio and mixed-signal design wins with Apple.",
-      "The operating margin is 22.5%, 19.3 points below the peer median of 41.8%. Utilization and mix decide whether volume growth reaches the operating line."
+      "The operating margin is 22.5%, 5.2 points above the peer median of 17.2%. Utilization and mix decide whether volume growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const CRUS: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $526.2M, or 25.7% of revenue. Operating cash flow covered 157.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.7% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $526.2M, or 25.7% of revenue. Operating cash flow covered 157.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.7% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $720.1M of net cash. Interest cover is 452.3x. That gives management room to invest or return capital without leaning on the balance sheet."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $114.34, the shares trade at 13.8x trailing earnings and 9.7x EV/EBITDA, with a 9.2% free-cash-flow yield. The earnings yield is 7.3%. The earnings multiple is 61.8% below the 36.1x peer median.",
+      "At $116.62, the shares trade at 14.1x trailing earnings and 9.9x EV/EBITDA, with a 9.0% free-cash-flow yield. The earnings yield is 7.1%. The earnings multiple is 84.0% below the 88.0x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "3 analysts in the third-party consensus carry a mean target of $136.67, 19.5% above the latest close. The range runs from $95.00 to $170.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "3 analysts in the third-party consensus carry a mean target of $136.67, 17.2% above the latest close. The range runs from $95.00 to $170.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $2B of revenue and $7.83 of EPS. EPS estimates are down 7.2% over 30 days and down 7.2% over 90 days. That implies a 4.2% decline from the trailing base."
     ]
   },
@@ -146,9 +146,9 @@ export const CRUS: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 22.5% margins. The weak link is growth.",
+      "The investment case rests on balance sheet and the durability of 22.5% margins. The weak link is growth.",
       "What would change the view is organic growth returning above 8.1%, not a single quarter. The key exposure is customer concentration and smartphone cycles.",
-      "The scorecard puts the composite at 69/100. Focus on the valuation-to-growth spread rather than the average."
+      "The scorecard puts the composite at 69/100. Focus on the balance sheet-to-growth spread rather than the average."
     ],
     "questions": [
       "Where are we in the inventory cycle?",

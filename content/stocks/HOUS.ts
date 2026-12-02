@@ -13,7 +13,7 @@ export const HOUS: StockStory = {
     "Valuation: final consideration 1.436 Compass Class A shares per Anywhere share; no live multiple or consensus target."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1398987/000139898725000020/hous-20241231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001398987&type=&dateb=&owner=include&count=40",
   "bigPicture": {

@@ -10,25 +10,25 @@ export const MTCH: StockStory = {
     "Revenue: $3.5B, +0.5% year over year.",
     "Profitability: 29.7% operating margin and 20.7% net margin.",
     "Cash: $1.1B free cash flow, a 32.7% margin, against $2.8B of net debt.",
-    "Valuation: 12.9x trailing earnings and 11.1x EV/EBITDA."
+    "Valuation: 13.3x trailing earnings and 11.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000025/mtch-20251231.htm",
   "irUrl": "https://mtch.com",
   "bigPicture": {
     "paragraphs": [
       "Match Group's revenue was flat at $3.5B at a 29.7% operating margin, generating $1.1B of free cash flow. The latest quarter (Q3 FY26) fell 2.5%.",
       "Tinder is 55.2% of revenue and Hinge is 19.8%. Non-US is the largest geography at 56.1% of revenue. The catalyst is product innovation and international. The exposure is paying users and ARPU.",
-      "At $41.02, the equity is worth $9.3B, or 12.9x trailing earnings and 11.1x EV/EBITDA. The earnings multiple is 62.7% below the 34.7x peer median. The stock is 68% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $42.12, the equity is worth $9.6B, or 13.3x trailing earnings and 11.4x EV/EBITDA. The earnings multiple is 40.1% below the 22.2x peer median. The stock is 75% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Match Group owns dating apps, a consumer-subscription business where paying users, ARPU and product innovation determine growth."
   },
   "whatItDoes": {
     "paragraphs": [
       "Match Group, Inc. provides digital technologies in the United States and internationally.",
-      "Match Group earned a 75.8% gross margin, and fulfillment, incentives and technology absorbed 46.1% of revenue, leaving a 29.7% operating margin. That is 8.6 points above the peer median of 21.1%.",
-      "Capital spending runs at 1.6% of revenue, which is low relative to the revenue base. Net debt is $2.8B, or 2.6x EBITDA. Return on invested capital was 24.4%. That is 5.8 points above the peer median of 18.6%."
+      "Match Group earned a 75.8% gross margin, and fulfillment, incentives and technology absorbed 46.1% of revenue, leaving a 29.7% operating margin. That is 29.9 points above the peer median of -0.2%.",
+      "Capital spending runs at 1.6% of revenue, which is low relative to the revenue base. Net debt is $2.8B, or 2.6x EBITDA. Return on invested capital was 24.4%. That is 23.5 points above the peer median of 0.9%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const MTCH: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "User growth, transaction volume and take rate drive revenue. The edge is dating-app portfolio and network effects.",
-      "The operating margin is 29.7%, 8.6 points above the peer median of 21.1%. The next dollar of revenue matters less than the margin it carries."
+      "The operating margin is 29.7%, 29.9 points above the peer median of -0.2%. The next dollar of revenue matters less than the margin it carries."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const MTCH: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.1B, or 32.7% of revenue. Operating cash flow covered 176.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.6% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $1.1B, or 32.7% of revenue. Operating cash flow covered 176.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.6% of revenue, which is low relative to the revenue base.",
       "Net debt is $2.8B, or 2.6x EBITDA. Interest cover is 6.1x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $41.02, the shares trade at 12.9x trailing earnings and 11.1x EV/EBITDA, with a 12.2% free-cash-flow yield. The earnings yield is 7.7%. The earnings multiple is 62.7% below the 34.7x peer median.",
+      "At $42.12, the shares trade at 13.3x trailing earnings and 11.4x EV/EBITDA, with an 11.9% free-cash-flow yield. The earnings yield is 7.5%. The earnings multiple is 40.1% below the 22.2x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the third-party consensus carry a mean target of $45.00, 9.7% above the latest close. The range runs from $36.00 to $52.00. That is the published view, not a Stockmonk target.",
+      "17 analysts in the third-party consensus carry a mean target of $45.00, 6.8% above the latest close. The range runs from $36.00 to $52.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $3.5B of revenue and $3.85 of EPS. EPS estimates are down 2.5% over 30 days and down 4.0% over 90 days. That implies a 0.2% decline from the trailing base."
     ]
   },

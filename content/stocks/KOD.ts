@@ -13,14 +13,14 @@ export const KOD: StockStory = {
     "Valuation: no meaningful earnings multiple; the equity is an option on the programme."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526134887/kod-20251231.htm",
   "irUrl": "https://kodiak.com",
   "bigPicture": {
     "paragraphs": [
       "Kodiak Sciences Inc., a clinical stage biopharmaceutical company, engages in the research, development, and commercialization of therapeutics to treat retinal diseases. Kodiak Sciences burned $172.8M over the past year and carries $87.9M of net cash. Less than a year of runway is the first thing to understand about the equity.",
       "Kodiak is a clinical-stage retinal-disease biotech with no product revenue, so the investment case is a binary bet on its durability data and cash runway. The next milestone is durability data and financing. The main risk is binary trial readouts and cash runway.",
-      "At $109.99, the equity is worth $7.2B. There is no meaningful earnings multiple; the market is valuing the programme rather than current cash flow. The stock is 94% of the way up its 52-week range."
+      "At $118.26, the equity is worth $7.7B. There is no meaningful earnings multiple; the market is valuing the programme rather than current cash flow. The stock is 100% of the way up its 52-week range."
     ],
     "quote": "Kodiak is a clinical-stage retinal-disease biotech with no product revenue, so the investment case is a binary bet on its durability data and cash runway."
   },
@@ -86,13 +86,13 @@ export const KOD: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "There is no meaningful earnings multiple. At $109.99, the equity is worth $7.2B; the market is valuing the programme rather than current profit. The stock is 94% of the way up its 52-week range.",
+      "There is no meaningful earnings multiple. At $118.26, the equity is worth $7.7B; the market is valuing the programme rather than current profit. The stock is 100% of the way up its 52-week range.",
       "The valuation is an option on durability data and financing. A re-rating needs milestone evidence, not a near-term earnings beat, and the cash runway sets the timetable."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "6 analysts in the third-party consensus carry a mean target of $130.17, 18.3% above the latest close. The range runs from $103.00 to $150.00. That is the published view, not a Stockmonk target.",
+      "6 analysts in the third-party consensus carry a mean target of $130.17, 10.1% above the latest close. The range runs from $103.00 to $150.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $0 of revenue and -$4.00 of EPS. Consensus revenue and EPS estimates are not a useful anchor at this stage; the target is a milestone-based view, not an earnings forecast."
     ]
   },

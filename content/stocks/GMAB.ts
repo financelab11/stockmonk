@@ -10,25 +10,25 @@ export const GMAB: StockStory = {
     "Revenue: $2.8B, +106.9% year over year.",
     "Profitability: 35.7% operating margin and 36.3% net margin.",
     "Cash: $1.1B free cash flow, a 30.9% margin, against $1.1B of net cash.",
-    "Valuation: 34.9x trailing earnings and no meaningful EV/EBITDA multiple."
+    "Valuation: 35.7x trailing earnings and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000014/gmab-20251231_d2.htm",
   "irUrl": "https://www.genmab.com",
   "bigPicture": {
     "paragraphs": [
       "Genmab A/S's revenue rose 106.9% to $2.8B at a 35.7% operating margin, generating $1.1B of free cash flow. The latest quarter (Q2 FY25) grew 18.7%.",
       "Revenue is reported as one consolidated line. The upside is pipeline readouts and royalties. What would break it is clinical failure and patent timing. Without a segment split, the consolidated margin is the cleanest unit of analysis.",
-      "At $56.67, the equity is worth $34.9B, or 34.9x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 22.7% above the 28.5x peer median. The stock is 91% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $57.89, the equity is worth $35.7B, or 35.7x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 92.2% above the 18.6x peer median. The stock is 94% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Genmab develops antibody therapeutics, so royalty streams and pipeline readouts drive value."
   },
   "whatItDoes": {
     "paragraphs": [
       "Genmab A/S, a biotechnology company, develops antibody-based products and product candidates for the treatment of cancer and other diseases in Denmark.",
-      "Genmab A/S earned an 80.7% gross margin, and R&D, manufacturing and commercial spend absorbed 44.9% of revenue, leaving a 35.7% operating margin. That is 46.4 points above the peer median of -10.7%.",
-      "Capex is 1.3% of revenue, so the business is asset-light. The balance sheet carries $1.1B of net cash. Return on invested capital was 13.6%. That is 37.4 points above the peer median of -23.7%."
+      "Genmab A/S earned an 80.7% gross margin, and R&D, manufacturing and commercial spend absorbed 44.9% of revenue, leaving a 35.7% operating margin. That is 53.8 points above the peer median of -18.0%.",
+      "Capex is 1.3% of revenue, so the business is asset-light. The balance sheet carries $1.1B of net cash. Return on invested capital was 13.6%. That is 8.5 points above the peer median of 5.2%."
     ],
     "bullets": [
       {
@@ -48,12 +48,12 @@ export const GMAB: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Revenue depends on a small number of programmes, patent life and payer coverage. The edge is antibody platform and royalties.",
-      "The operating margin is 35.7%, 46.4 points above the peer median of -10.7%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is 35.7%, 53.8 points above the peer median of -18.0%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 34.7% a year from FY2018 to FY2025. The latest quarter (Q2 FY25) grew 18.7% year over year. The current-year consensus looks for 28.1% revenue growth, with EPS of 1.26 in the reporting currency.",
+      "Revenue compounded at 34.7% a year from FY2018 to FY2025. The latest quarter (Q2 FY25) grew 18.7% year over year. The current-year consensus looks for 28.2% revenue growth, with EPS of 1.26 in the reporting currency.",
       "The next leg depends on pipeline readouts and royalties. For Genmab A/S, revenue growth is only worth paying for if the patent runway and launch curve support it."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const GMAB: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.1B, or 30.9% of revenue. Operating cash flow covered 123.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.3% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $1.1B, or 30.9% of revenue. Operating cash flow covered 123.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.3% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $1.1B of net cash. Management can fund the next phase without needing the capital markets. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $56.67, the shares trade at 34.9x trailing earnings and no meaningful EV/EBITDA multiple, with a 3.3% free-cash-flow yield. The earnings yield is 2.9%. The earnings multiple is 22.7% above the 28.5x peer median.",
+      "At $57.89, the shares trade at 35.7x trailing earnings and no meaningful EV/EBITDA multiple, with a 3.2% free-cash-flow yield. The earnings yield is 2.8%. The earnings multiple is 92.2% above the 18.6x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the third-party consensus carry a mean target of $66.15, 16.7% above the latest close. The range runs from $56.00 to $80.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 28.1% revenue growth, with EPS of 1.26 in the reporting currency. EPS estimates are up 13.4% over 30 days and up 8.9% over 90 days."
+      "11 analysts in the third-party consensus carry a mean target of $66.15, 14.3% above the latest close. The range runs from $56.00 to $80.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for 28.2% revenue growth, with EPS of 1.26 in the reporting currency. EPS estimates are up 11.4% over 30 days and up 9.3% over 90 days."
     ]
   },
   "risks": {

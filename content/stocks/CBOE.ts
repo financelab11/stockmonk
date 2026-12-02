@@ -10,25 +10,25 @@ export const CBOE: StockStory = {
     "Revenue: $5.3B, +14.3% year over year.",
     "Profitability: 36.4% operating margin and 28.0% net margin.",
     "Cash: $3.1B free cash flow, a 58.1% margin, against $1.3B of net cash.",
-    "Valuation: 25.0x trailing earnings and 17.6x EV/EBITDA."
+    "Valuation: 25.3x trailing earnings and 17.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1374310/000162828026010013/cboe-20251231.htm",
   "irUrl": "https://www.cboe.com",
   "bigPicture": {
     "paragraphs": [
       "Cboe Global Markets' revenue rose 14.3% to $5.3B at a 36.4% operating margin, generating $3.1B of free cash flow. The latest quarter (Q3 FY26) grew 19.0%.",
       "Options is 51.6% of revenue and North American Equities is 35.5%. What could lift the return is options volume and product expansion. The thing to watch is volumes and fee compression.",
-      "At $354.77, the equity is worth $37B, or 25.0x trailing earnings and 17.6x EV/EBITDA. The earnings multiple is 3.8% below the 26.0x peer median. The stock is 84% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $358.65, the equity is worth $37.4B, or 25.3x trailing earnings and 17.8x EV/EBITDA. The earnings multiple is 5.6% above the 23.9x peer median. The stock is 86% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Cboe operates options and equities exchanges, a toll-road business where volumes, product mix and pricing determine revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "Cboe Global Markets, Inc., through its subsidiaries, operates as a derivatives and securities exchange network that delivers trading, clearing, and investment solutions in the United States and internationally.",
-      "Cboe Global Markets earned a 53.9% gross margin, and technology, data and compensation absorbed 17.5% of revenue, leaving a 36.4% operating margin. That is 8.5 points below the peer median of 44.9%.",
-      "Capex is 1.3% of revenue, so the business is asset-light. The balance sheet carries $1.3B of net cash. Return on invested capital was 19.1%. That is 2.2 points above the peer median of 16.9%."
+      "Cboe Global Markets earned a 53.9% gross margin, and technology, data and compensation absorbed 17.5% of revenue, leaving a 36.4% operating margin. That is 1.9 points above the peer median of 34.4%.",
+      "Capex is 1.3% of revenue, so the business is asset-light. The balance sheet carries $1.3B of net cash. Return on invested capital was 19.1%. That is 4.0 points above the peer median of 15.1%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const CBOE: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Activity, client assets and subscriptions drive revenue; take rate and data pricing drive the margin. The edge is options exchange network and proprietary products.",
-      "The operating margin is 36.4%, 8.5 points below the peer median of 44.9%. The shape of the incremental margin will decide whether growth creates value."
+      "The operating margin is 36.4%, 1.9 points above the peer median of 34.4%. The shape of the incremental margin will decide whether growth creates value."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const CBOE: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3.1B, or 58.1% of revenue. Operating cash flow covered 159.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.3% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $3.1B, or 58.1% of revenue. Operating cash flow covered 159.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.3% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $1.3B of net cash. Interest cover is 36.3x. That gives management room to invest or return capital without leaning on the balance sheet."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $354.77, the shares trade at 25.0x trailing earnings and 17.6x EV/EBITDA, with an 8.3% free-cash-flow yield. The earnings yield is 4.0%. The earnings multiple is 3.8% below the 26.0x peer median.",
+      "At $358.65, the shares trade at 25.3x trailing earnings and 17.8x EV/EBITDA, with an 8.2% free-cash-flow yield. The earnings yield is 4.0%. The earnings multiple is 5.6% above the 23.9x peer median.",
       "The multiple is in line with the peer median, so the debate is company-specific. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "15 analysts in the third-party consensus carry a mean target of $360.27, 1.6% above the latest close. The range runs from $299.00 to $461.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 19.0% revenue growth, with EPS of 14.51 in the reporting currency. EPS estimates are up 2.6% over 30 days and up 2.3% over 90 days."
+      "15 analysts in the third-party consensus carry a mean target of $360.27, 0.5% above the latest close. The range runs from $299.00 to $461.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for 19.0% revenue growth, with EPS of 14.51 in the reporting currency. EPS estimates are up 2.9% over 30 days and up 2.4% over 90 days."
     ]
   },
   "risks": {
@@ -147,7 +147,7 @@ export const CBOE: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 36.4% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 20.0x earnings, not a single quarter. The key exposure is volumes and fee compression.",
+      "What would change the view is the multiple falling below 20.2x earnings, not a single quarter. The key exposure is volumes and fee compression.",
       "The scorecard puts the composite at 74/100. Focus on the cash generation-to-valuation spread rather than the average."
     ],
     "questions": [

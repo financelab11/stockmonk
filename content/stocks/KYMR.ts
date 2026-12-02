@@ -13,14 +13,14 @@ export const KYMR: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526073395/kymr-20251231.htm",
   "irUrl": "https://www.kymeratx.com",
   "bigPicture": {
     "paragraphs": [
       "Kymera Therapeutics' revenue rose 133.8% to $102.2M. The market is already paying for a view; the financials are the check. The operating margin and cash conversion are the next things to test.",
       "Revenue is reported as one consolidated line. The upside is pipeline readouts. What would break it is clinical failure and cash runway. The business is judged on whether the consolidated margin and returns can improve from here.",
-      "At $171.62, the equity is worth $14.7B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 93% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $173.00, the equity is worth $17.1B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 94% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Kymera is a clinical-stage protein-degradation biotech, so the value sits in pipeline readouts and the cash needed to reach them."
   },
@@ -28,7 +28,7 @@ export const KYMR: StockStory = {
     "paragraphs": [
       "Kymera Therapeutics, Inc., a clinical-stage biopharmaceutical company, focuses on discovering and developing small molecule therapeutics that selectively degrade disease-causing proteins by harnessing the body's own natural protein degradation system.",
       "The operating margin is not meaningful on the current data, although the gross margin is 0.0%. R&D, manufacturing and commercial spend remain the main cost line, so the margin trend is the number to watch.",
-      "Capex is 1.4% of revenue, so the business is asset-light. The balance sheet carries $1.6B of net cash. Return on invested capital was -19.8%. That is 3.9 points above the peer median of -23.7%."
+      "Capex is 1.4% of revenue, so the business is asset-light. The balance sheet carries $1.6B of net cash. Return on invested capital was -19.8%. That is 25.0 points below the peer median of 5.2%."
     ],
     "bullets": [
       {
@@ -53,7 +53,7 @@ export const KYMR: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 54.0% a year from FY2019 to FY2025. The current-year consensus looks for 154.7% revenue growth, with EPS of -3.92 in the reporting currency.",
+      "Revenue compounded at 54.0% a year from FY2019 to FY2025. The current-year consensus looks for 154.8% revenue growth, with EPS of -3.91 in the reporting currency.",
       "The next leg depends on pipeline readouts. Growth is outrunning the margin; the question is whether scale eventually pays for itself. Growth is only valuable if the new revenue earns a similar return to the existing business."
     ],
     "bullets": [
@@ -85,14 +85,14 @@ export const KYMR: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At $171.62, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -2.0% free-cash-flow yield. The multiple is a summary of expectations, not an independent estimate of value.",
+      "At $173.00, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -1.7% free-cash-flow yield. The multiple is a summary of expectations, not an independent estimate of value.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "23 analysts in the third-party consensus carry a mean target of $182.35, 6.3% above the latest close. The range runs from $134.00 to $251.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 154.7% revenue growth, with EPS of -3.92 in the reporting currency. EPS estimates are up 1.9% over 30 days and up 3.3% over 90 days."
+      "22 analysts in the third-party consensus carry a mean target of $188.05, 8.7% above the latest close. The range runs from $134.00 to $251.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for 154.8% revenue growth, with EPS of -3.91 in the reporting currency. EPS estimates are up 1.4% over 30 days and up 3.4% over 90 days."
     ]
   },
   "risks": {

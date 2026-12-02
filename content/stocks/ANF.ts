@@ -10,17 +10,17 @@ export const ANF: StockStory = {
     "Revenue: $5.3B, +4.7% year over year.",
     "Profitability: 13.7% operating margin and 10.0% net margin.",
     "Cash: $566.5M free cash flow, a 10.6% margin, against $638M of net cash.",
-    "Valuation: 14.6x trailing earnings and 8.0x EV/EBITDA."
+    "Valuation: 14.7x trailing earnings and 8.1x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-28",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000012/anf-20260131.htm",
   "irUrl": "https://corporate.abercrombie.com",
   "bigPicture": {
     "paragraphs": [
       "Abercrombie & Fitch's revenue rose 4.7% to $5.3B at a 13.7% operating margin, generating $566.5M of free cash flow. The latest quarter (Q2 FY27) grew 4.8%.",
       "Revenue is reported as one consolidated line. Americas is the largest geography at 81.5% of revenue. What could lift the return is comparable sales in the core Abercrombie brand and international expansion. The thing to watch is a fashion misstep or a consumer slowdown.",
-      "At $184.43, the equity is worth $7.8B, or 14.6x trailing earnings and 8.0x EV/EBITDA. The earnings multiple is 34.0% below the 22.1x peer median. The stock is 99% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $186.12, the equity is worth $7.9B, or 14.7x trailing earnings and 8.1x EV/EBITDA. The earnings multiple is 29.9% below the 21.0x peer median. The stock is 96% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Abercrombie is a apparel brand that has rebuilt its product and store fleet, so the question is whether the current brand heat can be sustained."
   },
@@ -53,7 +53,7 @@ export const ANF: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 5.6% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) grew 4.8% year over year. The current-year consensus looks for $5.6B of revenue and $13.63 of EPS.",
+      "Revenue compounded at 5.6% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) grew 4.8% year over year. The current-year consensus looks for $5.6B of revenue and $13.95 of EPS.",
       "The next leg depends on comparable sales in the core Abercrombie brand and international expansion. For Abercrombie & Fitch, sales growth is only worth paying for if inventory turns and markdowns stay under control."
     ],
     "bullets": [
@@ -85,14 +85,14 @@ export const ANF: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At $184.43, the shares trade at 14.6x trailing earnings and 8.0x EV/EBITDA, with a 7.2% free-cash-flow yield. The earnings yield is 6.8%. The earnings multiple is 34.0% below the 22.1x peer median.",
+      "At $186.12, the shares trade at 14.7x trailing earnings and 8.1x EV/EBITDA, with a 7.2% free-cash-flow yield. The earnings yield is 6.8%. The earnings multiple is 29.9% below the 21.0x peer median.",
       "The multiple reflects peak brand momentum; it assumes comps stay positive without heavy markdowns. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the third-party consensus carry a mean target of $188.73, 2.3% above the latest close. The range runs from $165.00 to $220.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $5.6B of revenue and $13.63 of EPS. EPS estimates are up 1.4% over 30 days and up 0.4% over 90 days. That implies 5.0% growth from the trailing base."
+      "11 analysts in the third-party consensus carry a mean target of $189.64, 1.9% above the latest close. The range runs from $165.00 to $220.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $5.6B of revenue and $13.95 of EPS. EPS estimates are up 3.8% over 30 days and up 2.8% over 90 days. That implies 5.0% growth from the trailing base."
     ]
   },
   "risks": {

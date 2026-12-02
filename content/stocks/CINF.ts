@@ -10,17 +10,17 @@ export const CINF: StockStory = {
     "Revenue: $13.3B, +9.9% year over year.",
     "Profitability: 24.8% operating margin and 20.1% net margin.",
     "Cash: $3.1B free cash flow, a 23.2% margin, against $589M of net cash.",
-    "Valuation: 11.1x trailing earnings and 9.6x EV/EBITDA."
+    "Valuation: 10.9x trailing earnings and 9.5x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/20286/000002028626000008/cinf-20251231.htm",
   "irUrl": "https://www.cinfin.com",
   "bigPicture": {
     "paragraphs": [
       "Cincinnati Financial's revenue rose 9.9% to $13.3B, with a 16.5% return on equity, generating $3.1B of free cash flow. The latest quarter (Q3 FY26) fell 18.2%.",
       "Commercial Lines Insurance is 38.5% of revenue and Personal Lines Insurance is 25.4%. The catalyst is commercial-lines pricing and investment income. The exposure is catastrophe losses and reserve development.",
-      "At $192.37, the equity is worth $29.5B, or 11.1x trailing earnings and 9.6x EV/EBITDA. The earnings multiple is 25.8% below the 14.9x peer median. The stock is 92% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $189.89, the equity is worth $29.2B, or 10.9x trailing earnings and 9.5x EV/EBITDA. The earnings multiple is 26.1% below the 14.8x peer median. The stock is 86% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Cincinnati Financial is a property-casualty insurer, so underwriting discipline, reserve development and investment income drive returns."
   },
@@ -79,19 +79,19 @@ export const CINF: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3.1B, or 23.2% of revenue. Operating cash flow covered 130.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.2% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $3.1B, or 23.2% of revenue. Operating cash flow covered 130.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.2% of revenue, which is low relative to the revenue base.",
       "For an insurer, reserves and the investment portfolio matter more than net debt. For an insurer, cash flow includes investment income and reserve movements, so the margin is not directly comparable to an industrial."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $192.37, the shares trade at 11.1x trailing earnings and 9.6x EV/EBITDA, with a 10.4% free-cash-flow yield. The earnings yield is 9.0%. The earnings multiple is 25.8% below the 14.9x peer median.",
+      "At $189.89, the shares trade at 10.9x trailing earnings and 9.5x EV/EBITDA, with a 10.6% free-cash-flow yield. The earnings yield is 9.1%. The earnings multiple is 26.1% below the 14.8x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price. For an insurer, price-to-book and return on equity are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "6 analysts in the third-party consensus carry a mean target of $192.83, 0.2% above the latest close. The range runs from $179.00 to $204.00. The narrow range means the published views differ mainly on timing. That is the published view, not a Stockmonk target.",
+      "6 analysts in the third-party consensus carry a mean target of $192.83, 1.6% above the latest close. The range runs from $179.00 to $204.00. The narrow range means the published views differ mainly on timing. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $13.2B of revenue and $9.46 of EPS. EPS estimates are up 9.8% over 30 days and up 12.0% over 90 days. That implies a 0.4% decline from the trailing base."
     ]
   },

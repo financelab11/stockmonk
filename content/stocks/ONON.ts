@@ -3,159 +3,158 @@ import type { StockStory } from "./types";
 export const ONON: StockStory = {
   "ticker": "ONON",
   "kicker": "Consumer & Brands · Performance footwear and apparel",
-  "title": "On Holding turned a running shoe into a 62.8%-gross-margin brand",
-  "dek": "The Swiss company grew revenue 54.3% a year and pushed operating income from $89.1M to $453.8M in four years. Now the questions are wholesale dependence, apparel attach and whether the multiple can survive a slower decade.",
+  "title": "On Holding AG: margins, cash conversion and the multiple",
+  "dek": "On Holding AG's revenue rose 48.3% to $2.4B, at a 10.1% operating margin. The key risk is consumer trends.",
   "readingMinutes": 10,
   "takeaways": [
-    "Revenue: $2.4B trailing twelve months, +48.3% year over year.",
+    "Revenue: $2.4B, +48.3% year over year.",
     "Profitability: 10.1% operating margin and 1.6% net margin.",
-    "Cash: $362M free cash flow, a 9.5% margin.",
-    "factor summary: 49/100 average percentile across the factor set."
+    "Cash: $362M free cash flow, a 9.5% margin, against $440M of net cash.",
+    "Valuation: 247.6x trailing earnings and 14.0x EV/EBITDA."
   ],
   "filingUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001858985&type=10-K&dateb=&owner=include&count=40",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001858985&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
-      "On Holding AG generated $2.4B of revenue over the last twelve months, +48.3% versus the prior year. The model depends on unit growth, brand heat and whether new customers return.",
-      "The latest reported quarter was Q2 FY25, with $945.1M of revenue and an operating margin of 12.4%. The stock closed at $30.99 on Nov 23, 2026, giving a market capitalization of $10.4B.",
-      "The shares sit 19% of the way up their 52-week range ($26.37 to $51.08). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "On Holding AG's revenue rose 48.3% to $2.4B at a 10.1% operating margin, generating $362M of free cash flow. The latest quarter (Q2 FY25) grew 49.9%.",
+      "Revenue is reported as one consolidated line. The risk is consumer trends. The business is judged on whether the consolidated margin and returns can improve from here.",
+      "At $30.91, the equity is worth $9.3B, or 247.6x trailing earnings and 14.0x EV/EBITDA. The earnings multiple is 2135.8% above the 11.1x peer median. The stock is 18% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
-    "quote": "ONON is a Consumer & Brands business with $2.4B of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "On Holding AG's revenue rose 48.3% to $2.4B, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "On sells through three channels: independent retailers and distributors, its own e-commerce site, and a small number of branded stores. Wholesale gives reach and credibility with runners; direct channels give higher margin and control over pricing and presentation. The mix between them is the most important number the company does not put in a single line.",
-      "The product range starts with performance running and expands into trail, tennis, training and lifestyle. Apparel and accessories are attached to the shoe business: a customer who buys a shoe may buy socks, a jacket or a bag, which lifts the basket without requiring a new customer. That attach rate is the cheapest form of growth available.",
-      "Geographically the brand is strongest in Europe, where it started, and has been building in the United States and Asia. Each region has a different channel mix: Europe is more wholesale, the United States is more direct, and Asia is earlier. The brief does not break out the split, so the reader should treat regional commentary as qualitative."
+      "On Holding AG, together with its subsidiaries, develops and distributes performance sports products under the On brand in Switzerland, the rest of Europe, the Middle East, Africa, the United States, the rest of the Americas, and the Asia-Pacific.",
+      "On Holding AG earned a 59.9% gross margin, and operating costs absorbed 49.7% of revenue, leaving a 10.1% operating margin. That is 12.4 points below the peer median of 22.6%.",
+      "Capital spending runs at 3.9% of revenue, which is low relative to the revenue base. The balance sheet carries $440M of net cash. Return on invested capital was 9.3%. That is 18.3 points below the peer median of 27.5%."
     ],
     "bullets": [
       {
-        "title": "Performance running",
-        "detail": "The core. Shoes used for training and racing, where credibility with serious runners drives the rest of the brand."
+        "title": "Revenue mix",
+        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
       },
       {
-        "title": "Trail, tennis and training",
-        "detail": "Adjacent categories that reuse the sole platform and reach different athletes."
+        "title": "Margin engine",
+        "detail": "Gross margin 59.9%, operating margin 10.1%. Operating costs are the bridge between the two."
       },
       {
-        "title": "Apparel and accessories",
-        "detail": "Attach sales that raise the basket and deepen the relationship with existing customers."
+        "title": "Capital intensity",
+        "detail": "Capex 3.9% of revenue; $440M of net cash; ROIC 9.3%."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "On designs the product and outsources manufacturing, then sells the finished shoe to retailers, distributors or directly to consumers. Gross margin was 62.8%: the cost of making a pair of shoes is roughly a third of the wholesale price, and the rest covers design, marketing and the brand.",
-      "The gap between 62.8% gross margin and 12.5% operating margin is where the business model lives. Selling costs, sponsorships, marketing, distribution and the cost of running direct channels absorb most of the gross profit. Athletic brands compete for attention through athletes, events and retail presence, and that spending is not optional.",
-      "The operating leverage comes from scale in two places. Fixed marketing and corporate costs spread over more revenue, and a higher share of direct sales carries a better margin than wholesale. Both effects were visible between FY2022 and FY2025, when operating income grew much faster than revenue."
+      "Revenue is converted into profit after operating costs; the mix between recurring and transactional revenue decides how much of the margin is repeatable. New stores, products or users expand the revenue base.",
+      "The operating margin is 10.1%, 12.4 points below the peer median of 22.6%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 54.9% a year across the fiscal years in the dataset, and the latest quarter changed +49.9% year over year. Third-party estimates for the current fiscal year point to $3.5B of revenue and $1.50 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of 10.1% and return on invested capital of 9.3% are the filters to watch as revenue scales."
+      "Revenue compounded at 54.9% a year from FY2019 to FY2025. The latest quarter (Q2 FY25) grew 49.9% year over year. The current-year consensus looks for $3.5B of revenue and $1.50 of EPS.",
+      "For On Holding AG, the quality of growth depends on how much comes from volume, price and acquisitions rather than from buying revenue. Growth is only valuable if the new revenue earns a similar return to the existing business."
     ],
     "bullets": [
       {
         "title": "Unit growth",
-        "detail": "New stores, products or users expand the revenue base."
+        "detail": "New stores, products or users expand the revenue base. Revenue growth is 48.3%."
       },
       {
         "title": "Brand pricing",
-        "detail": "Pricing power shows whether the brand is strengthening."
+        "detail": "Pricing power shows whether the brand is strengthening. The operating margin is 10.1%."
       },
       {
         "title": "Repeat purchase",
-        "detail": "Retention determines the lifetime value of a customer."
+        "detail": "Retention determines the lifetime value of a customer. Return on invested capital is 9.3%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is 10.1%, the net margin is 1.6% and diluted EPS is not available. The latest quarter's operating margin was 12.4%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is 2.1%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The operating margin moved from 2.1% in FY2019 to 12.5% in FY2025. The trailing operating margin is 10.1%, the net margin is 1.6%, and diluted EPS is not meaningful on the current data.",
+      "Return on equity of 2.1% and return on invested capital of 9.3% are close enough that operating performance explains most of the return. The trend in returns matters more than the level, especially for a business with cyclical end markets."
     ]
   },
   "cash": {
     "paragraphs": [
-      "Cash generation over the trailing period was $362M, a 9.5% margin. The balance sheet carries $440M of net cash. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "Cash generation was $362M, or 9.5% of revenue. Operating cash flow covered 176.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.9% of revenue, which is low relative to the revenue base.",
+      "The balance sheet carries $440M of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade at 275.0x trailing earnings and 15.6x EV/EBITDA. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $44.14; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $30.91, the shares trade at 247.6x trailing earnings and 14.0x EV/EBITDA, with a 3.9% free-cash-flow yield. The earnings yield is 0.4%. The earnings multiple is 2135.8% above the 11.1x peer median.",
+      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "31 analysts contribute to the third-party consensus. The mean target is $44.14, with a range of $19.79 to $64.79. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $3.5B of revenue and $1.50 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "31 analysts in the third-party consensus carry a mean target of $43.64, 41.2% above the latest close. The range runs from $19.75 to $64.01. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $3.5B of revenue and $1.50 of EPS. EPS estimates are up 4.9% over 30 days and up 6.4% over 90 days. That implies 48.0% growth from the trailing base."
     ]
   },
   "risks": {
-    "intro": "On's balance sheet is strong and its margin is improving. The risks are commercial: a brand built on one design idea, a wholesale channel that controls shelf space, and a valuation that assumes several more years of fast growth.",
+    "intro": "The thesis would break if the current growth and margin prove cyclical rather than structural. The risks below are ranked by how quickly they would change that view.",
     "items": [
       {
-        "title": "Design concentration",
+        "title": "Consumer trends",
         "severity": "High",
-        "detail": "The visible sole technology is the brand's signature. If it stops feeling new, or a competitor copies the look, pricing power weakens.",
-        "watch": "New product launches, full-price sell-through and gross margin."
+        "detail": "Tastes and fashions can change quickly.",
+        "watch": "Comparable sales and repeat rates."
       },
       {
-        "title": "Wholesale dependence",
+        "title": "Competition",
         "severity": "High",
-        "detail": "Independent retailers and distributors control access to customers. A lost account or a shift in shelf space would hit revenue before direct channels can compensate.",
-        "watch": "Channel mix disclosure and the growth rate of direct sales."
+        "detail": "New brands can take share with lower prices.",
+        "watch": "Market share and promotional activity."
       },
       {
-        "title": "Inventory and fashion risk",
+        "title": "Input costs",
         "severity": "Medium",
-        "detail": "Shoe brands build inventory before a season. If a colourway or model misses, the stock is marked down and the gross margin falls.",
-        "watch": "Inventory growth relative to revenue and discounting activity."
+        "detail": "Ingredients, freight and labour can pressure margins.",
+        "watch": "Gross margin and price increases."
       },
       {
-        "title": "Competitive intensity",
+        "title": "Expansion execution",
         "severity": "Medium",
-        "detail": "Nike, Adidas, Hoka and a long list of running specialists all want the same shelf space and the same runner.",
-        "watch": "Market share data and promotional intensity in running specialty."
+        "detail": "New stores or products may not earn the same returns.",
+        "watch": "New-unit productivity and payback."
       },
       {
-        "title": "Growth deceleration",
+        "title": "Valuation",
         "severity": "Medium",
-        "detail": "A 45.2x earnings multiple on a 12.5% margin needs profit growth. If revenue growth slows to the high teens, the multiple has to compress.",
-        "watch": "Forward revenue estimates and the operating margin trend."
+        "detail": "High-growth brands can de-rate quickly.",
+        "watch": "Forward growth versus multiple."
       }
     ],
     "watchlist": [
       {
-        "title": "Operating margin",
-        "detail": "The clearest evidence that scale is translating into profit rather than just revenue."
+        "title": "Comparable sales",
+        "detail": "Shows demand without new units."
       },
       {
-        "title": "Direct-to-consumer mix",
-        "detail": "A rising share supports margin and gives the company control over pricing."
+        "title": "Repeat purchase",
+        "detail": "Retention is the proof of brand strength."
       },
       {
-        "title": "Apparel attach",
-        "detail": "Apparel revenue per shoe customer is the cheapest test of whether the brand extends beyond footwear."
+        "title": "Unit economics",
+        "detail": "New units must earn their capital."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "On is one of the few recent footwear entrants to reach $3.63B of revenue while earning a 12.5% operating margin. The operating leverage between FY2022 and FY2025 is real, and the $1.28B net cash balance means the company can fund its own expansion.",
-      "The uncertainty sits in two places. The dataset does not include free cash flow or reliable quarterly detail, so the quality of the earnings is harder to verify than the revenue line. And the valuation at 45.2x earnings assumes margin expansion that has not yet happened.",
-      "How much of growth comes from new customers versus more spend per customer, how much of the business is wholesale, and what operating margin the company can hold if revenue growth halves: those matter more than another quarter of 30%-plus growth."
+      "The investment case rests on balance sheet and the durability of 10.1% margins. The weak link is valuation.",
+      "What would change the view is the multiple falling below 198.1x earnings, not a single quarter. The key exposure is consumer trends.",
+      "On the scorecard, the composite is 50/100. The spread between balance sheet and valuation is the useful part; the average hides it."
     ],
     "questions": [
-      "What share of revenue is direct-to-consumer, and how fast is it growing?",
-      "How much of the gross margin is protected by the design and how much by full-price selling?",
-      "Can operating margin keep expanding if revenue growth slows to the high teens?",
-      "Why did free cash flow not appear in the reported data, and what does inventory consume?"
+      "Is growth driven by new units or same-store demand?",
+      "How loyal is the customer base?",
+      "What happens if input costs rise?",
+      "How much of the valuation is brand premium?"
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-12-02"
 };

@@ -10,17 +10,17 @@ export const EBAY: StockStory = {
     "Revenue: $12.4B, +15.7% year over year.",
     "Profitability: 20.3% operating margin and 16.9% net margin.",
     "Cash: $2.4B free cash flow, a 19.5% margin, against $4B of net debt.",
-    "Valuation: 23.9x trailing earnings and 17.9x EV/EBITDA."
+    "Valuation: 22.9x trailing earnings and 17.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000027/ebay-20251231.htm",
   "irUrl": "https://www.ebayinc.com",
   "bigPicture": {
     "paragraphs": [
       "EBay's revenue rose 15.7% to $12.4B at a 20.3% operating margin, generating $2.4B of free cash flow. The latest quarter (Q3 FY26) grew 13.7%. The consensus estimate and the current multiple frame the near-term debate.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 52.2% of revenue. What could lift the return is advertising and focus categories. The thing to watch is GMV and take rate.",
-      "At $114.50, the equity is worth $50.3B, or 23.9x trailing earnings and 17.9x EV/EBITDA. The earnings multiple is 15.5% below the 28.3x peer median. The stock is 73% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $109.39, the equity is worth $48B, or 22.9x trailing earnings and 17.2x EV/EBITDA. The earnings multiple is 10.2% above the 20.8x peer median. The stock is 63% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "eBay is a marketplace for secondary goods, so GMV, take rate and advertising drive revenue."
   },
@@ -79,19 +79,19 @@ export const EBAY: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2.4B, or 19.5% of revenue. Operating cash flow covered 96.5% of net income; reported profit is converting into cash cleanly. Capex absorbed 4.2% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $2.4B, or 19.5% of revenue. Operating cash flow covered 96.5% of net income; reported profit is converting into cash cleanly. Capex absorbed 4.2% of revenue, which is low relative to the revenue base.",
       "Net debt is $4B, or 1.3x EBITDA. Interest cover is 10.0x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $114.50, the shares trade at 23.9x trailing earnings and 17.9x EV/EBITDA, with a 4.8% free-cash-flow yield. The earnings yield is 4.2%. The earnings multiple is 15.5% below the 28.3x peer median.",
-      "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "At $109.39, the shares trade at 22.9x trailing earnings and 17.2x EV/EBITDA, with a 5.0% free-cash-flow yield. The earnings yield is 4.4%. The earnings multiple is 10.2% above the 20.8x peer median.",
+      "The multiple is above the peer median, leaving less room for disappointment. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts in the third-party consensus carry a mean target of $127.11, 11.0% above the latest close. The range runs from $71.00 to $153.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "27 analysts in the third-party consensus carry a mean target of $127.11, 16.2% above the latest close. The range runs from $71.00 to $153.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $12.7B of revenue and $6.27 of EPS. EPS estimates are up 2.2% over 30 days and up 2.4% over 90 days. That implies 2.1% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const EBAY: StockStory = {
     "paragraphs": [
       "The investment case rests on profitability and the durability of 20.3% margins. $4B of net debt is the weak link.",
       "What would change the view is leverage falling below 1.0x EBITDA, not a single quarter. The key exposure is GMV and take rate.",
-      "The scorecard puts the composite at 54/100. Focus on the profitability-to-balance sheet spread rather than the average."
+      "The scorecard puts the composite at 55/100. Focus on the profitability-to-balance sheet spread rather than the average."
     ],
     "questions": [
       "How much growth is users versus take rate?",

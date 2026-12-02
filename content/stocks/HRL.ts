@@ -10,17 +10,17 @@ export const HRL: StockStory = {
     "Revenue: $12.1B, +0.7% year over year.",
     "Profitability: 4.7% operating margin and 2.8% net margin.",
     "Cash: $780.9M free cash flow, a 6.4% margin, against $1.5B of net debt.",
-    "Valuation: 36.8x trailing earnings and 16.7x EV/EBITDA."
+    "Valuation: 35.8x trailing earnings and 16.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/48465/000004846525000059/hrl-20251026.htm",
   "irUrl": "https://www.hormelfoods.com",
   "bigPicture": {
     "paragraphs": [
       "Hormel Foods' revenue was flat at $12.1B at a 4.7% operating margin, generating $780.9M of free cash flow. The latest quarter (Q3 FY26) fell 2.4%.",
       "Retail is 61.6% of revenue and Foodservice is 32.6%. The US is the largest geography at 94.5% of revenue. The near-term driver is brand investment and margin. The risk is volume and input costs.",
-      "At $22.92, the equity is worth $12.6B, or 36.8x trailing earnings and 16.7x EV/EBITDA. The earnings multiple is 29.8% above the 28.4x peer median. The stock is 52% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $22.27, the equity is worth $12.3B, or 35.8x trailing earnings and 16.2x EV/EBITDA. The earnings multiple is 28.7% above the 27.8x peer median. The stock is 43% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Hormel sells branded meat and shelf-stable foods, a mature consumer business where volume, input costs and brand investment determine margins."
   },
@@ -79,20 +79,20 @@ export const HRL: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $780.9M, or 6.4% of revenue. Operating cash flow covered 176.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.6% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $780.9M, or 6.4% of revenue. Operating cash flow covered 176.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.6% of revenue, which is low relative to the revenue base.",
       "Net debt is $1.5B, or 1.8x EBITDA. Interest cover is 7.3x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $22.92, the shares trade at 36.8x trailing earnings and 16.7x EV/EBITDA, with a 6.2% free-cash-flow yield. The earnings yield is 2.7%. The earnings multiple is 29.8% above the 28.4x peer median.",
+      "At $22.27, the shares trade at 35.8x trailing earnings and 16.2x EV/EBITDA, with a 6.4% free-cash-flow yield. The earnings yield is 2.8%. The earnings multiple is 28.7% above the 27.8x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "8 analysts in the third-party consensus carry a mean target of $25.06, 9.3% above the latest close. The range runs from $23.00 to $28.00. The range is tight, so the debate is about timing rather than direction. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $12.1B of revenue and $1.48 of EPS. EPS estimates are little changed over 30 days and down 0.9% over 90 days. That implies a 0.4% decline from the trailing base."
+      "8 analysts in the third-party consensus carry a mean target of $25.06, 12.5% above the latest close. The range runs from $23.00 to $28.00. The range is tight, so the debate is about timing rather than direction. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $12.1B of revenue and $1.48 of EPS. EPS estimates are little changed over 30 days and down 0.3% over 90 days. That implies a 0.5% decline from the trailing base."
     ]
   },
   "risks": {

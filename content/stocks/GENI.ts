@@ -13,22 +13,22 @@ export const GENI: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1834489/000119312526110749/geni-20251231.htm",
   "irUrl": "https://www.geniussports.com",
   "bigPicture": {
     "paragraphs": [
       "Genius Sports' revenue rose 31.0% to $669.5M at a -22.6% operating margin, generating $64.5M of free cash flow. The margin and the multiple are the two numbers that matter from here.",
       "Revenue is reported as one consolidated line. Americas is the largest geography at 47.2% of revenue. The upside is new leagues and margin. What would break it is league rights and betting volumes.",
-      "At $5.70, the equity is worth $1.5B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 24% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $5.81, the equity is worth $1.6B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 26% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Genius Sports provides sports data and betting technology, so league rights, betting volumes and margin mix drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "Genius Sports Limited provides technology-led products and services to the sports, sports betting, and sports media industries in the Americas, Europe, and internationally.",
-      "Genius Sports earned a 23.0% gross margin, and fulfillment, incentives and technology absorbed 45.6% of revenue, leaving a -22.6% operating margin. That is 43.7 points below the peer median of 21.1%.",
-      "Capex is 3.3% of revenue, so the business is asset-light. The balance sheet carries $280.6M of net cash. Return on invested capital was -18.4%. That is 37.1 points below the peer median of 18.6%."
+      "Genius Sports earned a 23.0% gross margin, and fulfillment, incentives and technology absorbed 45.6% of revenue, leaving a -22.6% operating margin. That is 39.5 points below the peer median of 16.9%.",
+      "Capex is 3.3% of revenue, so the business is asset-light. The balance sheet carries $280.6M of net cash. Return on invested capital was -18.4%. That is 28.1 points below the peer median of 9.7%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const GENI: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "User growth, transaction volume and take rate drive revenue. The edge is sports data and betting technology.",
-      "The operating margin is -22.6%, 43.7 points below the peer median of 21.1%. The shape of the incremental margin will decide whether growth creates value."
+      "The operating margin is -22.6%, 39.5 points below the peer median of 16.9%. The shape of the incremental margin will decide whether growth creates value."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const GENI: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $64.5M, or 9.6% of revenue. Capex absorbed 3.3% of revenue, which is low relative to the revenue base. Operating cash flow and the balance sheet are the better tests at this stage.",
+      "Free cash flow after capex was $64.5M, or 9.6% of revenue. Capex absorbed 3.3% of revenue, which is low relative to the revenue base. Operating cash flow and the balance sheet are the better tests at this stage.",
       "The balance sheet carries $280.6M of net cash. Management can fund the next phase without needing the capital markets. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $5.70, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 4.2% free-cash-flow yield. A multiple only means something relative to growth, returns and the cost of capital.",
+      "At $5.81, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 4.1% free-cash-flow yield. A multiple only means something relative to growth, returns and the cost of capital.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $10.24, 79.5% above the latest close. The range runs from $6.00 to $15.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "21 analysts in the third-party consensus carry a mean target of $10.24, 76.2% above the latest close. The range runs from $6.00 to $15.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $1B of revenue and $0.62 of EPS. EPS estimates are little changed over 30 days and up 19.2% over 90 days. That implies 53.0% growth from the trailing base."
     ]
   },

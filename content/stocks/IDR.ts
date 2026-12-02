@@ -3,159 +3,158 @@ import type { StockStory } from "./types";
 export const IDR: StockStory = {
   "ticker": "IDR",
   "kicker": "Gold · Narrow-vein underground mining",
-  "title": "A 40-person gold miner with a 45% operating margin",
-  "dek": "The Golden Chest is a narrow-vein underground mine, so tonnage is small and grade does the work. Low fixed costs are what keep the margin intact.",
+  "title": "Idaho Strategic Resources: cash generation and the multiple",
+  "dek": "Idaho Strategic Resources' revenue rose 66.8% to $50.9M, at a 45.1% operating margin. The key risk is permitting.",
   "readingMinutes": 9,
   "takeaways": [
-    "Revenue: $50.9M trailing twelve months, +66.8% year over year.",
+    "Revenue: $50.9M, +66.8% year over year.",
     "Profitability: 45.1% operating margin and 44.0% net margin.",
-    "Cash: $16.8M free cash flow, a 33.0% margin.",
-    "factor summary: 81/100 average percentile across the factor set."
+    "Cash: $16.8M free cash flow, a 33.0% margin, against $5.3M of net cash.",
+    "Valuation: 10.8x trailing earnings and 9.2x EV/EBITDA."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1030192/000165495426002560/idr_10k.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001030192&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
-      "Idaho Strategic Resources, Inc. generated $50.9M of revenue over the last twelve months, +66.8% versus the prior year. The opportunity is large but early; permits, financing and construction execution determine who captures it.",
-      "The latest reported quarter was Q2 FY26, with $10.7M of revenue and an operating margin of 34.1%. The stock closed at $14.86 on Nov 23, 2026, giving a market capitalization of $235.2M.",
-      "The shares sit 3% of the way up their 52-week range ($13.66 to $53.30). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "Idaho Strategic Resources' revenue rose 66.8% to $50.9M at a 45.1% operating margin, generating $16.8M of free cash flow. The latest quarter (Q2 FY26) grew 13.2%.",
+      "Revenue is reported as one consolidated line. The risk is permitting. The absence of a segment split puts more weight on the group margin and cash conversion.",
+      "At $15.31, the equity is worth $242.4M, or 10.8x trailing earnings and 9.2x EV/EBITDA. The earnings multiple is 42.7% below the 18.9x peer median. The stock is 5% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
-    "quote": "IDR is a Nuclear, Metals & Energy business with $50.9M of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "Idaho Strategic Resources' revenue rose 66.8% to $50.9M, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "The Golden Chest is an underground mine accessed by decline and shafts, with ore extracted from stopes along narrow mineralised structures. Ore goes to an on-site mill that concentrates the gold, and the concentrate or doré is sold to a refiner. Silver and base metals in the ore provide by-product credits that reduce the net cost of the gold.",
-      "The claim structure matters for how the asset is held. Patented claims are private land owned outright, which brings surface rights and a clearer path to permits. Unpatented claims are held under federal mining law and depend on annual filings and continued compliance. The mix of the two shapes both the permitting route and the royalty obligations on the ground.",
-      "The company employs 40 people, which is small enough that each additional miner or mill operator is a visible cost. That is also the source of the margin: with a lean team and a single mine, there is no corporate layer to absorb the cash that a higher gold price generates."
+      "Idaho Strategic Resources, Inc., a resource-based company, engages in the exploration, development, and extraction of gold, silver, and base metal mineral resources in the North Idaho.",
+      "Idaho Strategic Resources earned a 64.1% gross margin, and operating costs absorbed 19.1% of revenue, leaving a 45.1% operating margin. That is 7.7 points below the peer median of 52.8%.",
+      "Capex is 13.2% of revenue, so the business is capital-hungry. The balance sheet carries $5.3M of net cash. Return on invested capital was 15.4%. That is 6.4 points above the peer median of 9.0%."
     ],
     "bullets": [
       {
-        "title": "The mine",
-        "detail": "An underground narrow-vein operation at Murray, Idaho, with a decline, stopes and an on-site mill."
+        "title": "Revenue mix",
+        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
       },
       {
-        "title": "The land position",
-        "detail": "280 acres of patented claims and 1,390 acres of unpatented claims, which carry different ownership and permitting rules."
+        "title": "Margin engine",
+        "detail": "Gross margin 64.1%, operating margin 45.1%. Operating costs are the bridge between the two."
       },
       {
-        "title": "The production mix",
-        "detail": "Gold is the main product, with silver and base metals as credits that lower the net cost per ounce."
+        "title": "Capital intensity",
+        "detail": "Capex 13.2% of revenue; $5.3M of net cash; ROIC 15.4%."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Revenue is ounces of gold sold at the market price, plus credits for the silver and base metals in the concentrate. The cost side is mining, hauling, milling and administration per ounce. Because the mine is small, the fixed portion of that cost is modest, and a high-grade stope can be very profitable while a low-grade one is marginal.",
-      "The gross margin of 64.1% and operating margin of 45.1% are exceptional for a miner. They reflect a period of high gold prices combined with a grade profile that suited the mill. The 44.0% net margin means very little is lost between operating profit and the bottom line, which is what happens when a company carries net cash rather than a large interest bill.",
-      "The sensitivity is to grade and price together. A 20% fall in the gold price would cut revenue by a fifth while most costs stayed put. A fall in the grade of ore mined would do the same thing from the other direction, and grades in narrow veins are not smooth from month to month."
+      "Revenue is converted into profit after operating costs; the mix between recurring and transactional revenue decides how much of the margin is repeatable. Data centers and electrification are increasing long-run electricity demand.",
+      "The operating margin is 45.1%, 7.7 points below the peer median of 52.8%. What matters is whether new revenue carries the same margin as the base."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 42.1% a year across the fiscal years in the dataset, and the latest quarter changed +13.2% year over year. Third-party estimates for the current fiscal year point to $49.3M of revenue and $1.10 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of 45.1% and return on invested capital of 15.4% are the filters to watch as revenue scales."
+      "Revenue compounded at 42.1% a year from FY2018 to FY2025. The latest quarter (Q2 FY26) grew 13.2% year over year. The current-year consensus looks for $49.3M of revenue and $1.10 of EPS.",
+      "For Idaho Strategic Resources, the quality of growth depends on how much comes from volume, price and acquisitions rather than from buying revenue. The consensus estimate is the first test; the second is whether incremental revenue carries the same margin as the base."
     ],
     "bullets": [
       {
         "title": "Power demand",
-        "detail": "Data centers and electrification are increasing long-run electricity demand."
+        "detail": "Data centers and electrification are increasing long-run electricity demand. Revenue growth is 66.8%."
       },
       {
         "title": "Policy support",
-        "detail": "Tax credits and government programmes can improve project economics."
+        "detail": "Tax credits and government programmes can improve project economics. The operating margin is 45.1%."
       },
       {
         "title": "Contracted capacity",
-        "detail": "Long-term agreements can underwrite new build."
+        "detail": "Long-term agreements can underwrite new build. Return on invested capital is 15.4%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is 45.1%, the net margin is 44.0% and diluted EPS is $1.46. The latest quarter's operating margin was 34.1%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is 18.6%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The operating margin moved from 22.7% in FY2018 to 36.8% in FY2025. The trailing operating margin is 45.1%, the net margin is 44.0%, and diluted EPS is $1.46, up 121.2% year over year.",
+      "Return on equity of 18.6% and return on invested capital of 15.4% are close enough that operating performance explains most of the return. A single year of returns is less informative than the direction of margins and capital intensity."
     ]
   },
   "cash": {
     "paragraphs": [
-      "The cash statement over the trailing period was $16.8M, a 33.0% margin. The balance sheet carries $5.3M of net cash. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "The cash statement was $16.8M, or 33.0% of revenue. Operating cash flow covered 114.3% of net income; reported profit is converting into cash cleanly. Capex absorbed 13.2% of revenue, which is a meaningful claim on cash.",
+      "The balance sheet carries $5.3M of net cash. Management can fund the next phase without needing the capital markets. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade at 10.5x trailing earnings and 8.9x EV/EBITDA. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $40.00; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $15.31, the shares trade at 10.8x trailing earnings and 9.2x EV/EBITDA, with a 6.9% free-cash-flow yield. The earnings yield is 9.2%. The earnings multiple is 42.7% below the 18.9x peer median.",
+      "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "1 analysts contribute to the third-party consensus. The mean target is $40.00, with a range of $40.00 to $40.00. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $49.3M of revenue and $1.10 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "1 analysts in the third-party consensus carry a mean target of $40.00, 161.3% above the latest close. The range runs from $40.00 to $40.00. The clustered targets suggest the market is close to the analysts' central case. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $49.3M of revenue and $1.10 of EPS. EPS estimates are down 20.9% over 30 days and down 20.9% over 90 days. That implies a 3.1% decline from the trailing base."
     ]
   },
   "risks": {
-    "intro": "For a single-mine producer, the risks are geological and operational before they are financial. The balance sheet is strong enough that none of them is immediately threatening.",
+    "intro": "The thesis would break if the current growth and margin prove cyclical rather than structural. The risks below are ranked by how quickly they would change that view.",
     "items": [
       {
-        "title": "Grade and reserve risk",
+        "title": "Permitting",
         "severity": "High",
-        "detail": "The mine's economics depend on the grade delivered to the mill. Narrow veins are unpredictable, and a run of lower-grade stopes cuts revenue without any change in effort.",
-        "watch": "Ounces produced, grade mined and the reserve statement each year."
+        "detail": "Licensing can take years and change project economics.",
+        "watch": "Regulatory milestones and dockets."
       },
       {
-        "title": "Gold price",
+        "title": "Construction execution",
         "severity": "High",
-        "detail": "Costs are largely fixed per tonne, so the margin moves with the price. The current 45.1% operating margin would compress quickly in a weaker market.",
-        "watch": "Realised gold price and the all-in sustaining cost per ounce."
+        "detail": "Cost and schedule overruns are common in large projects.",
+        "watch": "Capex guidance and project updates."
       },
       {
-        "title": "Single-asset concentration",
-        "severity": "High",
-        "detail": "Almost all revenue comes from one mine. A fire, a flooding event, a ground-control problem or a permitting issue stops the entire business.",
-        "watch": "Operational continuity disclosures and any interruption to milling."
-      },
-      {
-        "title": "Permitting and claims",
+        "title": "Financing",
         "severity": "Medium",
-        "detail": "The unpatented claims depend on federal mining law and annual compliance. A change in the rules or a lapse in filings affects the land position.",
-        "watch": "Claim maintenance filings, permit renewals and any regulatory changes affecting unpatented claims."
+        "detail": "Capital intensity can require debt and equity.",
+        "watch": "Funding commitments and dilution."
       },
       {
-        "title": "Key people",
+        "title": "Commodity prices",
         "severity": "Medium",
-        "detail": "A 40-person company depends on a small technical team. Losing the mine manager or the geologist in charge of grade control is a real operational risk.",
-        "watch": "Management changes and the depth of the technical team."
+        "detail": "Uranium and power prices affect project value.",
+        "watch": "Contract prices and spot exposure."
+      },
+      {
+        "title": "Technology risk",
+        "severity": "Medium",
+        "detail": "New reactor designs have limited operating history.",
+        "watch": "Design certification and first-of-a-kind costs."
       }
     ],
     "watchlist": [
       {
-        "title": "Grade mined",
-        "detail": "The variable that explains most of the quarter-to-quarter swing in margin."
+        "title": "Permits",
+        "detail": "Licensing is the gate to revenue."
       },
       {
-        "title": "All-in sustaining cost",
-        "detail": "The cost per ounce including development spending is what determines the margin at a normal gold price."
+        "title": "Contracted offtake",
+        "detail": "Long-term agreements support project finance."
       },
       {
-        "title": "Reserve replacement",
-        "detail": "A mine that does not replace what it extracts is running down its only asset."
+        "title": "Capex",
+        "detail": "Construction cost is the largest variable."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "Idaho Strategic Resources is a small, high-margin gold miner with one underground mine, 40 employees and $50.9M of trailing revenue. It has moved from losses to a 45.1% operating margin in three years and holds $48.6M of net cash.",
-      "The educational point is how a small miner differs from a large one. There is no portfolio to average out a bad stope, so grade and price both hit the results directly. The upside is a low cost base that turns a good grade into a large margin.",
-      "What is not known is how many years of reserves the mine has and what grade the next stopes will deliver. The single analyst estimate of flat revenue next year implies the company does not expect a step change in output."
+      "The investment case rests on growth and the durability of 45.1% margins. $5.3M of net cash is the weak link.",
+      "What would change the view is leverage falling below 1.0x EBITDA, not a single quarter. The key exposure is permitting.",
+      "The scorecard averages 82/100, but the dispersion matters more: growth is 91/100 and balance sheet is 65/100."
     ],
     "questions": [
-      "How many years of reserves are defined at the Golden Chest?",
-      "What grade was mined in the last quarter, and how does it compare with the reserve grade?",
-      "What would the operating margin be at a 20% lower gold price?",
-      "How much capital is needed to lift mill throughput, and what would that add in ounces?"
+      "Which permits are still outstanding?",
+      "How much of the project is contracted?",
+      "What is the cost per megawatt?",
+      "How much dilution is required?"
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-12-02"
 };

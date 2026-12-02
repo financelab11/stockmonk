@@ -10,25 +10,25 @@ export const BMY: StockStory = {
     "Revenue: $50B, +4.2% year over year.",
     "Profitability: 22.6% operating margin and 18.5% net margin.",
     "Cash: $9.3B free cash flow, an 18.6% margin, against $30.7B of net debt.",
-    "Valuation: 13.7x trailing earnings and 11.1x EV/EBITDA."
+    "Valuation: 13.7x trailing earnings and 11.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm",
   "irUrl": "https://www.bms.com",
   "bigPicture": {
     "paragraphs": [
       "Bristol-Myers Squibb's revenue rose 4.2% to $50B at a 22.6% operating margin, generating $9.3B of free cash flow. The latest quarter (Q3 FY26) grew 6.9%.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 69.1% of revenue. The catalyst is new launches and pipeline data. The exposure is patent cliffs and pipeline replacement.",
-      "At $61.97, the equity is worth $126.7B, or 13.7x trailing earnings and 11.1x EV/EBITDA. The earnings multiple is 71.4% below the 47.9x peer median. The stock is 67% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $62.15, the equity is worth $127B, or 13.7x trailing earnings and 11.2x EV/EBITDA. The earnings multiple is 68.1% below the 43.1x peer median. The stock is 68% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Bristol Myers is a large pharma facing patent cliffs in oncology and immunology, so pipeline replacement is the central issue."
   },
   "whatItDoes": {
     "paragraphs": [
       "Bristol-Myers Squibb Company discovers, develops, licenses, manufactures, markets, distributes, and sells biopharmaceutical products worldwide.",
-      "Bristol-Myers Squibb does not report a product gross margin; R&D, manufacturing and commercial spend sit inside the operating line, leaving a 22.6% operating margin. That is 10.2 points above the peer median of 12.5%.",
-      "Capital spending runs at 2.6% of revenue, which is low relative to the revenue base. Net debt is $30.7B, or 2.2x EBITDA. Return on invested capital was 13.8%. That is 6.1 points above the peer median of 7.7%."
+      "Bristol-Myers Squibb does not report a product gross margin; R&D, manufacturing and commercial spend sit inside the operating line, leaving a 22.6% operating margin. That is 1.2 points above the peer median of 21.5%.",
+      "Capital spending runs at 2.6% of revenue, which is low relative to the revenue base. Net debt is $30.7B, or 2.2x EBITDA. Return on invested capital was 13.8%. That is roughly in line with the peer median of 12.9%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const BMY: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Revenue depends on a small number of programmes, patent life and payer coverage. The edge is oncology and immunology portfolio.",
-      "The operating margin is 22.6%, 10.2 points above the peer median of 12.5%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "The operating margin is 22.6%, 1.2 points above the peer median of 21.5%. Operating leverage, not the absolute growth rate, is the swing factor."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const BMY: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $9.3B, or 18.6% of revenue. Operating cash flow covered 200.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.6% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $9.3B, or 18.6% of revenue. Operating cash flow covered 200.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.6% of revenue, which is low relative to the revenue base.",
       "Net debt is $30.7B, or 2.2x EBITDA. Interest cover is 6.9x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $61.97, the shares trade at 13.7x trailing earnings and 11.1x EV/EBITDA, with a 7.3% free-cash-flow yield. The earnings yield is 7.3%. The earnings multiple is 71.4% below the 47.9x peer median.",
+      "At $62.15, the shares trade at 13.7x trailing earnings and 11.2x EV/EBITDA, with a 7.3% free-cash-flow yield. The earnings yield is 7.3%. The earnings multiple is 68.1% below the 43.1x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the third-party consensus carry a mean target of $65.25, 5.3% above the latest close. The range runs from $40.00 to $80.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $50.2B of revenue and $6.45 of EPS. EPS estimates are down 1.4% over 30 days and down 7.2% over 90 days. That implies 0.4% growth from the trailing base."
+      "24 analysts in the third-party consensus carry a mean target of $65.38, 5.2% above the latest close. The range runs from $40.00 to $80.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $50.2B of revenue and $6.45 of EPS. EPS estimates are up 0.4% over 30 days and down 7.2% over 90 days. That implies 0.4% growth from the trailing base."
     ]
   },
   "risks": {

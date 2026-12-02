@@ -13,14 +13,14 @@ export const CYBR: StockStory = {
     "Valuation: final consideration $45.00 in cash plus 2.2005 PANW shares per CYBR share; no live multiple or consensus target."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1598110/000117891325000811/zk2532806.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001598110&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
       "CyberArk Software last traded at $409.20 on Feb 11, 2026, when the Palo Alto Networks transaction closed. The final consideration was $45.00 in cash plus 2.2005 PANW shares per CYBR share. The figures below are the last reported record, not a live quote.",
       "The final reported mix was a single consolidated revenue line, with the US the largest geography at 50.3%. The business no longer sets its own capital allocation or pricing; it sits inside Palo Alto Networks.",
-      "The archived valuation is n/a trailing earnings and n/a EV/EBITDA, based on the final consideration and the last statements. It is a historical reference, not a current multiple."
+      "The archived valuation is n/a trailing earnings and no meaningful EV/EBITDA multiple, based on the final consideration and the last statements. It is a historical reference, not a current multiple."
     ],
     "quote": "CyberArk Software is no longer a live market; the useful question is what its final record says about the business Palo Alto Networks bought."
   },
@@ -148,7 +148,7 @@ export const CYBR: StockStory = {
     "paragraphs": [
       "CyberArk Software is an archived Software company with $1B of final revenue, a -7.3% operating margin and a 22.1% free-cash-flow margin. The Palo Alto Networks transaction valued the equity at $45.00 in cash plus 2.2005 PANW shares per CYBR share.",
       "There is no current price, target or rating to update. The archived factor scores are a historical description of the business at the point of the transaction.",
-      "The composite of 63/100 blends a strong valuation reading with a weak profitability one; the gap is the story."
+      "The composite of 64/100 blends a strong valuation reading with a weak profitability one; the gap is the story."
     ],
     "questions": [
       "What did the final financial record show?",

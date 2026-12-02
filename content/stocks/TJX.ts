@@ -3,158 +3,158 @@ import type { StockStory } from "./types";
 export const TJX: StockStory = {
   "ticker": "TJX",
   "kicker": "Retail · Off-price apparel and home",
-  "title": "TJX buys what other retailers could not sell and turns it quickly",
-  "dek": "Off-price retail runs on a 16.7% gross margin, yet TJX converts it into a 12.9% operating margin and a 93.1% return on invested capital. Inventory speed does the work.",
+  "title": "The TJX Companies: growth of 7.7% and a 25.2x earnings multiple",
+  "dek": "The TJX Companies' revenue rose 7.7% to $62.4B, at a 12.9% operating margin. The key risk is consumer spending.",
   "readingMinutes": 9,
   "takeaways": [
-    "Revenue: $62.4B trailing twelve months, +7.7% year over year.",
+    "Revenue: $62.4B, +7.7% year over year.",
     "Profitability: 12.9% operating margin and 9.7% net margin.",
-    "Cash: $5.9B free cash flow, a 9.4% margin.",
-    "factor summary: 54/100 average percentile across the factor set."
+    "Cash: $5.9B free cash flow, a 9.4% margin, against $3.1B of net cash.",
+    "Valuation: 25.2x trailing earnings and 16.0x EV/EBITDA."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000109198&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
-      "The TJX Companies, Inc. generated $62.4B of revenue over the last twelve months, +7.7% versus the prior year. The business depends on traffic, basket size and the cost of serving the next customer.",
-      "The latest reported quarter was Q2 FY27, with $15.2B of revenue and an operating margin of 13.3%. The stock closed at $139.25 on Nov 23, 2026, giving a market capitalization of $153.8B.",
-      "The shares sit 35% of the way up their 52-week range ($122.78 to $170.00). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "The TJX Companies' revenue rose 7.7% to $62.4B at a 12.9% operating margin, generating $5.9B of free cash flow. The latest quarter (Q2 FY27) grew 5.4%.",
+      "Marmaxx is 60.6% of revenue and Home Goods is 16.8%. The risk is consumer spending. That mix is the first thing to understand: it drives both the consolidated margin and the risk.",
+      "At $138.75, the equity is worth $152.6B, or 25.2x trailing earnings and 16.0x EV/EBITDA. The earnings multiple is 70.7% above the 14.7x peer median. The stock is 34% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
-    "quote": "TJX is a Consumer Discretionary business with $62.4B of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "The TJX Companies' revenue rose 7.7% to $62.4B, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "The stores sell family apparel, footwear and accessories alongside home basics, accent furniture, lighting and decor. The format is a treasure hunt: the same store may have a different assortment next week, and there is no attempt to keep a consistent range. That is deliberate, because it encourages frequent visits and makes price comparison harder.",
-      "Buying is decentralised and opportunistic. Merchants work with thousands of vendor relationships, take small quantities at short notice and distribute through a network of warehouses rather than a single national supply chain. Inventory is owned, but it is bought close to the selling season, which limits markdown risk. The dataset does not split revenue by banner or country."
+      "The TJX Companies, Inc., together with its subsidiaries, operates as an off-price apparel and home fashions retailer worldwide.",
+      "The TJX Companies earned a 31.0% gross margin, and cost of goods, marketing and distribution absorbed 18.1% of revenue, leaving a 12.9% operating margin. That is roughly in line with the peer median of 13.7%.",
+      "Capital spending runs at 3.1% of revenue, which is low relative to the revenue base. The balance sheet carries $3.1B of net cash. Return on invested capital was 44.9%. That is 15.7 points above the peer median of 29.2%."
     ],
     "bullets": [
       {
-        "title": "Apparel",
-        "detail": "Branded clothing, footwear and accessories bought as closeouts. The core of the treasure-hunt appeal."
+        "title": "Revenue mix",
+        "detail": "Marmaxx at 60.6%, Home Goods at 16.8% and TJX International at 13.2%. The largest segment sets the consolidated margin; the second is the next swing factor."
       },
       {
-        "title": "Home fashions",
-        "detail": "Decor, furniture and housewares. Higher ticket, more seasonal, and a growing part of the mix."
+        "title": "Margin engine",
+        "detail": "Gross margin 31.0%, operating margin 12.9%. Cost of goods, marketing and distribution are the bridge between the two."
       },
       {
-        "title": "Buying and distribution",
-        "detail": "Opportunistic purchasing plus a warehouse network that can move goods to stores within weeks."
+        "title": "Capital intensity",
+        "detail": "Capex 3.1% of revenue; $3.1B of net cash; ROIC 44.9%."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "The model is buy low and sell at a discount to full price. Gross margin is 16.7%, well below a department store's, because the customer is being offered a bargain and expects to see it. The company compensates with faster inventory turns and fewer markdowns, since goods bought after the season was planned are already priced to sell.",
-      "The operating margin of 12.9% is the result of that combination plus a lean cost structure: leased stores, limited advertising and a buying organisation that is judged on what it paid rather than on how much it bought. A department store with the same gross margin would struggle to earn anything.",
-      "Capital intensity is low because stores are leased and inventory is the main investment. That is why a 12.9% operating margin produces a 93.1% return on invested capital. The risk embedded in that return is supply: if closeout goods become scarce, the company must either pay more or sell less, and both reduce the margin."
+      "Volume, price and mix drive revenue; input costs and marketing drive the margin. Same-store or same-customer growth shows demand without new locations.",
+      "The operating margin is 12.9%, roughly in line with the peer median of 13.7%. The shape of the incremental margin will decide whether growth creates value."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 6.5% a year across the fiscal years in the dataset, and the latest quarter changed +5.4% year over year. Third-party estimates for the current fiscal year point to $64.1B of revenue and $5.23 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of 12.9% and return on invested capital of 44.9% are the filters to watch as revenue scales."
+      "Revenue compounded at 6.5% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) grew 5.4% year over year. The current-year consensus looks for $64.1B of revenue and $5.23 of EPS.",
+      "For The TJX Companies, volume growth is only worth paying for if pricing covers input costs. The next filing should show whether the pace came from demand, pricing or acquisitions."
     ],
     "bullets": [
       {
         "title": "Comparable sales",
-        "detail": "Same-store or same-customer growth shows demand without new locations."
+        "detail": "Same-store or same-customer growth shows demand without new locations. Revenue growth is 7.7%."
       },
       {
         "title": "Unit growth",
-        "detail": "New stores, products or markets add revenue but also fixed costs."
+        "detail": "New stores, products or markets add revenue but also fixed costs. The operating margin is 12.9%."
       },
       {
         "title": "Margin mix",
-        "detail": "Private label, services and digital orders can lift profitability."
+        "detail": "Private label, services and digital orders can lift profitability. Return on invested capital is 44.9%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is 12.9%, the net margin is 9.7% and diluted EPS is $5.40. The latest quarter's operating margin was 13.3%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is 57.0%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The operating margin moved from 10.7% in FY2019 to 12.1% in FY2026. The trailing operating margin is 12.9%, the net margin is 9.7%, and diluted EPS is $5.40, up 23.0% year over year.",
+      "The 12.1-point spread between return on equity and return on invested capital suggests some of the equity return comes from the balance sheet. Comparisons with peers are useful, but the company's own history is the better test."
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex over the trailing period was $5.9B, a 9.4% margin. The balance sheet carries $3.1B of net cash. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "Free cash flow after capex was $5.9B, or 9.4% of revenue. Operating cash flow covered 125.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.1% of revenue, which is low relative to the revenue base.",
+      "The balance sheet carries $3.1B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade at 25.4x trailing earnings and 16.1x EV/EBITDA. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $165.55; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $138.75, the shares trade at 25.2x trailing earnings and 16.0x EV/EBITDA, with a 3.9% free-cash-flow yield. The earnings yield is 4.0%. The earnings multiple is 70.7% above the 14.7x peer median.",
+      "The multiple is above the peer median, leaving less room for disappointment. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts contribute to the third-party consensus. The mean target is $165.55, with a range of $135.00 to $190.00. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $64.1B of revenue and $5.23 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "20 analysts in the third-party consensus carry a mean target of $165.40, 19.2% above the latest close. The range runs from $135.00 to $190.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $64.1B of revenue and $5.23 of EPS. EPS estimates are down 0.2% over 30 days and down 0.5% over 90 days. That implies 2.7% growth from the trailing base."
     ]
   },
   "risks": {
-    "intro": "TJX depends on a supply of other companies' excess inventory. That supply is cyclical in the opposite direction to the economy, which makes the business more defensive than most retailers but not immune.",
+    "intro": "The thesis would break if the current growth and margin prove cyclical rather than structural. The risks below are ranked by how quickly they would change that view.",
     "items": [
       {
-        "title": "Closeout supply",
-        "severity": "High",
-        "detail": "If brands plan inventory better or full-price demand is strong, there is less excess to buy. The company then pays more for the same goods.",
-        "watch": "Gross margin and commentary on the availability of branded merchandise."
-      },
-      {
         "title": "Consumer spending",
-        "severity": "Medium",
-        "detail": "Apparel and home goods are discretionary. A squeeze on household budgets reduces visits even when prices are attractive.",
+        "severity": "High",
+        "detail": "Discretionary budgets are sensitive to confidence and rates.",
         "watch": "Comparable sales and transaction counts."
       },
       {
-        "title": "Store growth execution",
-        "severity": "Medium",
-        "detail": "New stores have to earn the same returns as the existing base. A weaker site produces lower sales per square foot and a lower margin.",
-        "watch": "New store productivity and the pace of openings."
-      },
-      {
-        "title": "Inventory and markdowns",
-        "severity": "Medium",
-        "detail": "Buying close to the season limits markdown risk, but a buying mistake still has to be cleared, and the format has no way to reorder a winner.",
-        "watch": "Inventory per store and the markdown rate."
+        "title": "Input and labour costs",
+        "severity": "High",
+        "detail": "Food, freight and wages can compress margins.",
+        "watch": "Gross margin and operating cost per unit."
       },
       {
         "title": "Competition",
         "severity": "Medium",
-        "detail": "Other off-price chains and online marketplaces compete for the same closeout goods and the same bargain-seeking customer.",
-        "watch": "Traffic trends and promotional intensity."
+        "detail": "Price and convenience competition can erode traffic.",
+        "watch": "Market share and promotional intensity."
+      },
+      {
+        "title": "Inventory",
+        "severity": "Medium",
+        "detail": "Fashion, seasonal and perishable inventory can become markdowns.",
+        "watch": "Inventory days and markdown cadence."
+      },
+      {
+        "title": "Expansion execution",
+        "severity": "Medium",
+        "detail": "New stores or markets may not earn the same returns.",
+        "watch": "New-unit productivity and capex."
       }
     ],
     "watchlist": [
       {
         "title": "Comparable sales",
-        "detail": "The test of whether the treasure-hunt format still brings customers back."
+        "detail": "Track traffic versus ticket size separately."
       },
       {
         "title": "Gross margin",
-        "detail": "The clearest read on how much the company is paying for closeout inventory."
+        "detail": "A mix shift toward lower-margin categories can hide pricing gains."
       },
       {
-        "title": "Inventory turns",
-        "detail": "Speed is the substitute for mark-up; slower turns would undermine the returns."
+        "title": "New-unit returns",
+        "detail": "Growth is only valuable if new locations earn their cost of capital."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "TJX is an off-price retailer with $62.4B of revenue, a 12.9% operating margin and $5.9B of free cash flow. It holds $3.4B of net cash and earns a 93.1% return on invested capital.",
-      "The margin is low by retail standards but the returns are high, because the company does not tie up much capital in stores or inventory. That combination is the whole investment case and the whole risk: it depends on buying well and turning fast.",
-      "The open question is supply. Off-price works best when full-price retail is overstocked, and the last five years have been good for that. A cleaner inventory environment would test the model."
+      "The investment case rests on profitability and the durability of 12.9% margins. The weak link is cash generation.",
+      "What would change the view is the free-cash-flow margin rising above 12.4%, not a single quarter. The key exposure is consumer spending.",
+      "On the scorecard, the composite is 54/100. The spread between profitability and cash generation is the useful part; the average hides it."
     ],
     "questions": [
-      "How much of sales growth came from new stores versus existing ones?",
-      "Is gross margin holding as the supply of closeout goods changes?",
-      "What does a new store earn on the capital it consumes?",
-      "How much inventory is committed before the season starts?"
+      "Is growth coming from traffic or prices?",
+      "How much of the margin is protected by sourcing scale?",
+      "What happens to inventory if demand slows?",
+      "Do new units earn the same returns as the base?"
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-12-02"
 };

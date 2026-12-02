@@ -10,17 +10,17 @@ export const BR: StockStory = {
     "Revenue: $7.6B, +7.1% year over year.",
     "Profitability: 17.0% operating margin and 13.9% net margin.",
     "Cash: $1.3B free cash flow, a 17.6% margin, against $2.8B of net debt.",
-    "Valuation: 20.1x trailing earnings and 16.8x EV/EBITDA."
+    "Valuation: 19.8x trailing earnings and 16.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1383312/000162828026052243/br-20260630.htm",
   "irUrl": "https://www.broadridge.com",
   "bigPicture": {
     "paragraphs": [
       "Broadridge Financial Solutions' revenue rose 7.1% to $7.6B at a 17.0% operating margin, generating $1.3B of free cash flow. The latest quarter (Q1 FY27) grew 5.0%.",
       "Investor Communication Solutions is 74.4% of revenue and Global Technology & Operations is 25.6%. The US is the largest geography at 85.3% of revenue. The catalyst is recurring revenue growth and margin. The exposure is client retention and volume-based fees.",
-      "At $187.10, the equity is worth $21.2B, or 20.1x trailing earnings and 16.8x EV/EBITDA. The earnings multiple is 2.3% below the 20.5x peer median. The stock is 54% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $184.70, the equity is worth $20.9B, or 19.8x trailing earnings and 16.6x EV/EBITDA. The earnings multiple is 0.7% above the 19.7x peer median. The stock is 51% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Broadridge provides investor communications and back-office technology, a recurring-revenue business embedded in proxy, fund and trading workflows."
   },
@@ -79,19 +79,19 @@ export const BR: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.3B, or 17.6% of revenue. Operating cash flow covered 119.7% of net income; reported profit is converting into cash cleanly. Capex absorbed 0.9% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $1.3B, or 17.6% of revenue. Operating cash flow covered 119.7% of net income; reported profit is converting into cash cleanly. Capex absorbed 0.9% of revenue, which is low relative to the revenue base.",
       "Net debt is $2.8B, or 2.0x EBITDA. Interest cover is 11.3x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $187.10, the shares trade at 20.1x trailing earnings and 16.8x EV/EBITDA, with a 6.3% free-cash-flow yield. The earnings yield is 5.0%. The earnings multiple is 2.3% below the 20.5x peer median.",
+      "At $184.70, the shares trade at 19.8x trailing earnings and 16.6x EV/EBITDA, with a 6.4% free-cash-flow yield. The earnings yield is 5.0%. The earnings multiple is 0.7% above the 19.7x peer median.",
       "The multiple is in line with the peer median, so the debate is company-specific. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "8 analysts in the third-party consensus carry a mean target of $209.25, 11.8% above the latest close. The range runs from $180.00 to $230.00. That is the published view, not a Stockmonk target.",
+      "9 analysts in the third-party consensus carry a mean target of $208.44, 12.9% above the latest close. The range runs from $180.00 to $230.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $7.9B of revenue and $10.60 of EPS. EPS estimates are up 0.5% over 30 days and up 0.5% over 90 days. That implies 4.0% growth from the trailing base."
     ]
   },

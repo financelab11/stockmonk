@@ -10,17 +10,17 @@ export const MAR: StockStory = {
     "Revenue: $27.4B, +5.8% year over year.",
     "Profitability: 15.8% operating margin and 9.7% net margin.",
     "Cash: $2.8B free cash flow, a 10.3% margin, against $430M of net cash.",
-    "Valuation: 40.3x trailing earnings and 24.9x EV/EBITDA."
+    "Valuation: 40.9x trailing earnings and 25.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm",
   "irUrl": "https://www.marriott.com",
   "bigPicture": {
     "paragraphs": [
       "Marriott International's revenue rose 5.8% to $27.4B at a 15.8% operating margin, generating $2.8B of free cash flow. The latest quarter (Q3 FY26) grew 8.0%.",
       "US & Canada is 73.9% of revenue and Corporate / other is 10.6%. Non-US is the largest geography at 21.7% of revenue. The catalyst is system growth and loyalty. The exposure is revPAR and unit growth.",
-      "At $415.69, the equity is worth $107B, or 40.3x trailing earnings and 24.9x EV/EBITDA. The earnings multiple is 15.7% below the 47.8x peer median. The stock is 88% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $420.95, the equity is worth $108.4B, or 40.9x trailing earnings and 25.2x EV/EBITDA. The earnings multiple is 15.4% below the 48.3x peer median. The stock is 92% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Marriott is an asset-light hotel franchisor, so system growth, revenue per available room and loyalty economics drive fee income."
   },
@@ -79,20 +79,20 @@ export const MAR: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2.8B, or 10.3% of revenue. Operating cash flow covered 123.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.2% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $2.8B, or 10.3% of revenue. Operating cash flow covered 123.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.2% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $430M of net cash. Interest cover is 5.0x. The balance sheet is a source of flexibility rather than a constraint. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $415.69, the shares trade at 40.3x trailing earnings and 24.9x EV/EBITDA, with a 2.6% free-cash-flow yield. The earnings yield is 2.5%. The earnings multiple is 15.7% below the 47.8x peer median.",
+      "At $420.95, the shares trade at 40.9x trailing earnings and 25.2x EV/EBITDA, with a 2.6% free-cash-flow yield. The earnings yield is 2.4%. The earnings multiple is 15.4% below the 48.3x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "26 analysts in the third-party consensus carry a mean target of $422.81, 1.7% above the latest close. The range runs from $302.00 to $479.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $28B of revenue and $12.12 of EPS. EPS estimates are up 3.3% over 30 days and up 3.4% over 90 days. That implies 2.0% growth from the trailing base."
+      "26 analysts in the third-party consensus carry a mean target of $424.31, 0.8% above the latest close. The range runs from $302.00 to $479.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $28B of revenue and $12.12 of EPS. EPS estimates are up 3.2% over 30 days and up 3.4% over 90 days. That implies 2.0% growth from the trailing base."
     ]
   },
   "risks": {
@@ -147,7 +147,7 @@ export const MAR: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of 15.8% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 32.3x earnings, not a single quarter. The key exposure is revPAR and unit growth.",
+      "What would change the view is the multiple falling below 32.7x earnings, not a single quarter. The key exposure is revPAR and unit growth.",
       "The composite of 38/100 blends a strong balance sheet reading with a weak valuation one; the gap is the story."
     ],
     "questions": [

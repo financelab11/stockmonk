@@ -10,17 +10,17 @@ export const CG: StockStory = {
     "Revenue: $3.6B, -7.6% year over year.",
     "Profitability: 13.3% operating margin and 9.8% net margin.",
     "Cash: -$2.2B free cash flow, a -61.1% margin, against $1.6B of net cash.",
-    "Valuation: 38.7x trailing earnings and 17.8x EV/EBITDA."
+    "Valuation: 40.3x trailing earnings and 18.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1527166/000152716626000009/cg-20251231.htm",
   "irUrl": "https://www.carlyle.com",
   "bigPicture": {
     "paragraphs": [
       "The Carlyle Group's revenue fell 7.6% to $3.6B at a 13.3% operating margin, burning $2.2B of cash. The latest quarter (Q3 FY26) was flat. The operating margin and cash conversion are the next things to test.",
       "Global Segments is 55.3% of revenue and Global Private Equity is 25.4%. Americas is the largest geography at 68.7% of revenue. The near-term driver is credit fundraising and realisations. The risk is fundraising and carry timing.",
-      "At $38.82, the equity is worth $13.7B, or 38.7x trailing earnings and 17.8x EV/EBITDA. The earnings multiple is 53.1% above the 25.3x peer median. The stock is 11% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $40.42, the equity is worth $14.3B, or 40.3x trailing earnings and 18.6x EV/EBITDA. The earnings multiple is 56.6% above the 25.7x peer median. The stock is 16% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Carlyle is an alternative manager with private equity, credit and real-asset funds, so fundraising and carry realisations drive earnings."
   },
@@ -79,19 +79,19 @@ export const CG: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was -$2.2B, or -61.1% of revenue. Operating cash flow covered -405.0% of net income; working capital is absorbing part of the reported profit. Capex absorbed 2.8% of revenue, which is low relative to the revenue base.",
+      "Cash generation was -$2.2B, or -61.1% of revenue. Operating cash flow covered -405.0% of net income; working capital is absorbing part of the reported profit. Capex absorbed 2.8% of revenue, which is low relative to the revenue base.",
       "For an asset manager, fee-related earnings and fund balances matter more than net debt. Consolidated cash flow includes fund-level balances, so the margin is not directly comparable to an operating company."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $38.82, the shares trade at 38.7x trailing earnings and 17.8x EV/EBITDA, with a -16.1% free-cash-flow yield. The earnings yield is 2.6%. The earnings multiple is 53.1% above the 25.3x peer median.",
+      "At $40.42, the shares trade at 40.3x trailing earnings and 18.6x EV/EBITDA, with a -15.4% free-cash-flow yield. The earnings yield is 2.5%. The earnings multiple is 56.6% above the 25.7x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment. For an asset manager, fee-related earnings and distributable earnings are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the third-party consensus carry a mean target of $49.32, 27.1% above the latest close. The range runs from $40.00 to $73.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "19 analysts in the third-party consensus carry a mean target of $49.32, 22.0% above the latest close. The range runs from $40.00 to $73.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $3.7B of revenue and $3.63 of EPS. EPS estimates are up 2.5% over 30 days and down 0.6% over 90 days. That implies 2.2% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const CG: StockStory = {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of 13.3% margins. The weak link is cash generation.",
       "What would change the view is the free-cash-flow margin rising above -58.1%, not a single quarter. The key exposure is fundraising and carry timing.",
-      "On the scorecard, the composite is 36/100. The spread between balance sheet and cash generation is the useful part; the average hides it."
+      "On the scorecard, the composite is 35/100. The spread between balance sheet and cash generation is the useful part; the average hides it."
     ],
     "questions": [
       "How much of earnings is recurring management fee?",

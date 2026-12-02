@@ -10,17 +10,17 @@ export const AVY: StockStory = {
     "Revenue: $9.4B, +6.8% year over year.",
     "Profitability: 10.4% operating margin and 7.6% net margin.",
     "Cash: $1B free cash flow, an 11.1% margin, against $3.3B of net debt.",
-    "Valuation: 20.4x trailing earnings and 13.5x EV/EBITDA."
+    "Valuation: 20.2x trailing earnings and 13.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/8818/000000881826000015/avy-20251231.htm",
   "irUrl": "https://www.averydennison.com",
   "bigPicture": {
     "paragraphs": [
       "Avery Dennison's revenue rose 6.8% to $9.4B at a 10.4% operating margin, generating $1B of free cash flow. The latest quarter (Q3 FY26) grew 5.2%.",
       "Materials Group is 68.8% of revenue and Solutions Group is 31.2%. The US is the largest geography at 31.1% of revenue. The catalyst is digital ID and apparel volume recovery. The exposure is industrial demand and raw-material costs.",
-      "At $191.35, the equity is worth $14.4B, or 20.4x trailing earnings and 13.5x EV/EBITDA. The earnings multiple is 15.5% below the 24.2x peer median. The stock is 83% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $189.43, the equity is worth $14.3B, or 20.2x trailing earnings and 13.4x EV/EBITDA. The earnings multiple is 15.5% below the 23.9x peer median. The stock is 79% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Avery Dennison makes labels and packaging materials, a GDP-plus business where pricing, volume and the digital-ID mix drive margins."
   },
@@ -79,19 +79,19 @@ export const AVY: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1B, or 11.1% of revenue. Operating cash flow covered 128.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.8% of revenue, which is low relative to the revenue base.",
+      "FCF was $1B, or 11.1% of revenue. Operating cash flow covered 128.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.8% of revenue, which is low relative to the revenue base.",
       "Net debt is $3.3B, or 2.5x EBITDA. Interest cover is 6.7x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $191.35, the shares trade at 20.4x trailing earnings and 13.5x EV/EBITDA, with a 7.2% free-cash-flow yield. The earnings yield is 4.9%. The earnings multiple is 15.5% below the 24.2x peer median.",
+      "At $189.43, the shares trade at 20.2x trailing earnings and 13.4x EV/EBITDA, with a 7.3% free-cash-flow yield. The earnings yield is 5.0%. The earnings multiple is 15.5% below the 23.9x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "10 analysts in the third-party consensus carry a mean target of $203.30, 6.2% above the latest close. The range runs from $182.00 to $230.00. That is the published view, not a Stockmonk target.",
+      "10 analysts in the third-party consensus carry a mean target of $203.30, 7.3% above the latest close. The range runs from $182.00 to $230.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $9.4B of revenue and $10.19 of EPS. EPS estimates are up 0.2% over 30 days and up 0.3% over 90 days. That implies 0.2% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const AVY: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 10.4% margins. $3.3B of net debt is the weak link.",
       "What would change the view is leverage falling below 2.0x EBITDA, not a single quarter. The key exposure is industrial demand and raw-material costs.",
-      "The composite of 41/100 blends a strong valuation reading with a weak balance sheet one; the gap is the story."
+      "The composite of 42/100 blends a strong valuation reading with a weak balance sheet one; the gap is the story."
     ],
     "questions": [
       "What is the mid-cycle margin?",

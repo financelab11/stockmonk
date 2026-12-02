@@ -10,17 +10,17 @@ export const AEM: StockStory = {
     "Revenue: $15B, +17.1% year over year.",
     "Profitability: operating margin not meaningful; net margin not meaningful.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: no meaningful earnings multiple and 110.1x EV/EBITDA."
+    "Valuation: no meaningful earnings multiple and 118.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2809/000104746913003581/a2211934z20-f.htm",
   "irUrl": "https://www.agnicoeagle.com",
   "bigPicture": {
     "paragraphs": [
       "Agnico Eagle Mines' revenue rose 17.1% to $15B. The latest quarter (Q2 FY14) grew 116.1%. The consensus estimate and the current multiple frame the near-term debate.",
       "Revenue is reported as one consolidated line. The upside is production growth from Canadian and Australian assets and the pace of cost inflation. What would break it is gold-price weakness or cost inflation.",
-      "At $158.16, the equity is worth $80B, or no meaningful earnings multiple and 110.1x EV/EBITDA. The stock is 20% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $169.95, the equity is worth $85.9B, or no meaningful earnings multiple and 118.2x EV/EBITDA. The stock is 29% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Agnico Eagle is a senior gold miner whose cash flow is geared to the gold price, production volumes and cost inflation."
   },
@@ -79,20 +79,20 @@ export const AEM: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow is not meaningful at this stage. The cash profile is better judged through the balance sheet than the free-cash-flow margin. Capex and working capital are the relevant cash variables here.",
+      "FCF is not meaningful at this stage. The cash profile is better judged through the balance sheet than the free-cash-flow margin. Capex and working capital are the relevant cash variables here.",
       "Net debt is $1.1B, or 1.5x EBITDA. Interest cover is 6.9x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $158.16, the shares trade at no meaningful earnings multiple and 110.1x EV/EBITDA. The valuation debate is about durability, not the next quarter. The peer comparison is a starting point; the company's own history is the second reference.",
+      "At $169.95, the shares trade at no meaningful earnings multiple and 118.2x EV/EBITDA. The valuation debate is about durability, not the next quarter. The peer comparison is a starting point; the company's own history is the second reference.",
       "The shares trade on free-cash-flow yield and net asset value, so the gold-price assumption matters more than the trailing P/E. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $207.87, 31.4% above the latest close. The range runs from $90.00 to $253.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $15B of revenue and $11.54 of EPS. EPS estimates are down 0.5% over 30 days and down 4.9% over 90 days. That implies a 0.4% decline from the trailing base."
+      "14 analysts in the third-party consensus carry a mean target of $207.87, 22.3% above the latest close. The range runs from $90.00 to $253.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $15B of revenue and $11.54 of EPS. EPS estimates are down 0.1% over 30 days and down 4.9% over 90 days. That implies a 0.4% decline from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const AEM: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of the current economics. The weak link is cash generation.",
       "What would change the view is return on invested capital rising above 8.0%, not a single quarter. The key exposure is gold-price weakness or cost inflation.",
-      "The scorecard averages 32/100, but the dispersion matters more: valuation is 53/100 and cash generation is 14/100."
+      "The scorecard averages 32/100, but the dispersion matters more: valuation is 52/100 and cash generation is 14/100."
     ],
     "questions": [
       "What is the mid-cycle margin?",

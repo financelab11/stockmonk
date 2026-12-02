@@ -10,25 +10,25 @@ export const ALK: StockStory = {
     "Revenue: $15.3B, +8.2% year over year.",
     "Profitability: -1.9% operating margin and -2.6% net margin.",
     "Cash: $675M free cash flow, a 4.4% margin, against $3.7B of net debt.",
-    "Valuation: no meaningful earnings multiple and 14.6x EV/EBITDA."
+    "Valuation: no meaningful earnings multiple and 14.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000010/alk-20251231.htm",
   "irUrl": "https://www.alaskaair.com",
   "bigPicture": {
     "paragraphs": [
       "Alaska Air Group's revenue rose 8.2% to $15.3B at a -1.9% operating margin, generating $675M of free cash flow. The latest quarter (Q3 FY26) grew 14.4%.",
       "Alaska Airlines is 63.8% of revenue and Hawaiian Airlines is 23.1%. North America is the largest geography at 81.7% of revenue. The catalyst is hawaiian integration, corporate travel recovery and premium-seat growth. The exposure is integration disruption, fuel prices and a leisure-demand slowdown.",
-      "At $36.07, the equity is worth $4.1B, or no meaningful earnings multiple and 14.6x EV/EBITDA. The stock is 13% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $37.10, the equity is worth $4.2B, or no meaningful earnings multiple and 14.8x EV/EBITDA. The stock is 17% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Alaska Air is a premium-leisure airline integrating Hawaiian, so the question is whether network synergies can offset integration and fuel costs."
   },
   "whatItDoes": {
     "paragraphs": [
       "Alaska Air Group operates in Airlines.",
-      "Alaska Air Group does not report a product gross margin; fuel, labor and maintenance sit inside the operating line, leaving a -1.9% operating margin. That is 7.8 points below the peer median of 5.9%.",
-      "Capital spending runs at 2.0% of revenue, which is low relative to the revenue base. Net debt is $3.7B, or 7.0x EBITDA. Return on invested capital was -2.4%. That is 13.0 points below the peer median of 10.6%."
+      "Alaska Air Group does not report a product gross margin; fuel, labor and maintenance sit inside the operating line, leaving a -1.9% operating margin. That is 6.3 points below the peer median of 4.4%.",
+      "Capital spending runs at 2.0% of revenue, which is low relative to the revenue base. Net debt is $3.7B, or 7.0x EBITDA. Return on invested capital was -2.4%. That is 12.1 points below the peer median of 9.7%."
     ],
     "bullets": [
       {
@@ -48,12 +48,12 @@ export const ALK: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Passenger or freight volumes and pricing per unit drive revenue; fuel and labor drive the cost. The moat is a West Coast network, a loyal co-brand card and a cost structure that has historically been below the large network carriers.",
-      "The operating margin is -1.9%, 7.8 points below the peer median of 5.9%. The shape of the incremental margin will decide whether growth creates value."
+      "The operating margin is -1.9%, 6.3 points below the peer median of 4.4%. The shape of the incremental margin will decide whether growth creates value."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 8.1% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 14.4% year over year. The current-year consensus looks for $15.8B of revenue and -$4.75 of EPS.",
+      "Revenue compounded at 8.1% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 14.4% year over year. The current-year consensus looks for $15.8B of revenue and -$4.70 of EPS.",
       "The next leg depends on hawaiian integration, corporate travel recovery and premium-seat growth. For Alaska Air Group, traffic growth is only worth paying for if pricing covers fuel and labor."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const ALK: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $675M, or 4.4% of revenue. Operating cash flow covered 1249.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
+      "FCF was $675M, or 4.4% of revenue. Operating cash flow covered 1249.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $3.7B, or 7.0x EBITDA. Interest cover is -0.9x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $36.07, the shares trade at no meaningful earnings multiple and 14.6x EV/EBITDA, with a 16.6% free-cash-flow yield. What matters is whether the current multiple is above or below the company's own history.",
+      "At $37.10, the shares trade at no meaningful earnings multiple and 14.8x EV/EBITDA, with a 16.1% free-cash-flow yield. What matters is whether the current multiple is above or below the company's own history.",
       "The multiple is an airline multiple; it assumes integration synergies and mid-cycle margins. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $52.13, 44.5% above the latest close. The range runs from $33.00 to $78.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $15.8B of revenue and -$4.75 of EPS. EPS estimates are up 36.9% over 30 days and up 221.8% over 90 days. That implies 3.1% growth from the trailing base."
+      "16 analysts in the third-party consensus carry a mean target of $52.13, 40.5% above the latest close. The range runs from $33.00 to $78.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $15.8B of revenue and -$4.70 of EPS. EPS estimates are down 0.4% over 30 days and up 184.4% over 90 days. That implies 3.1% growth from the trailing base."
     ]
   },
   "risks": {

@@ -10,17 +10,17 @@ export const AIZ: StockStory = {
     "Revenue: $13.8B, +9.4% year over year.",
     "Profitability: 9.8% operating margin and 7.8% net margin.",
     "Cash: $1.8B free cash flow, a 13.3% margin, against $2.1B of net cash.",
-    "Valuation: 14.9x trailing earnings and 8.6x EV/EBITDA."
+    "Valuation: 14.8x trailing earnings and 8.5x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1267238/000126723826000010/aiz-20251231.htm",
   "irUrl": "https://www.assurant.com",
   "bigPicture": {
     "paragraphs": [
       "Assurant's revenue rose 9.4% to $13.8B, with a 17.9% return on equity, generating $1.8B of free cash flow. The latest quarter (Q3 FY26) grew 9.2%.",
       "Global Lifestyle is 77.6% of revenue and Global Housing is 22.7%. The US is the largest geography at 82.3% of revenue. The catalyst is mobile-device protection growth and global housing margins. The exposure is higher claims severity, device inflation and partner concentration.",
-      "At $326.86, the equity is worth $16B, or 14.9x trailing earnings and 8.6x EV/EBITDA. The earnings multiple is 14.9% above the 13.0x peer median. The stock is 100% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $324.03, the equity is worth $15.9B, or 14.8x trailing earnings and 8.5x EV/EBITDA. The earnings multiple is 15.4% above the 12.8x peer median. The stock is 95% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Assurant sells protection products attached to devices, homes and autos, a fee-like insurance model that depends on partner relationships and claims costs."
   },
@@ -79,19 +79,19 @@ export const AIZ: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.8B, or 13.3% of revenue. Operating cash flow covered 210.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.7% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $1.8B, or 13.3% of revenue. Operating cash flow covered 210.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.7% of revenue, which is low relative to the revenue base.",
       "For an insurer, reserves and the investment portfolio matter more than net debt. For an insurer, cash flow includes investment income and reserve movements, so the margin is not directly comparable to an industrial."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $326.86, the shares trade at 14.9x trailing earnings and 8.6x EV/EBITDA, with an 11.4% free-cash-flow yield. The earnings yield is 6.7%. The earnings multiple is 14.9% above the 13.0x peer median.",
+      "At $324.03, the shares trade at 14.8x trailing earnings and 8.5x EV/EBITDA, with an 11.5% free-cash-flow yield. The earnings yield is 6.7%. The earnings multiple is 15.4% above the 12.8x peer median.",
       "The multiple reflects a specialized insurer with recurring, fee-like revenue; claims trends are the swing factor. The multiple is above the peer median, leaving less room for disappointment. For an insurer, price-to-book and return on equity are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "6 analysts in the third-party consensus carry a mean target of $355.17, 8.7% above the latest close. The range runs from $338.00 to $377.00. The narrow range means the published views differ mainly on timing. That is the published view, not a Stockmonk target.",
+      "6 analysts in the third-party consensus carry a mean target of $355.17, 9.6% above the latest close. The range runs from $338.00 to $377.00. The narrow range means the published views differ mainly on timing. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $14B of revenue and $24.35 of EPS. EPS estimates are up 8.3% over 30 days and up 10.5% over 90 days. That implies 2.1% growth from the trailing base."
     ]
   },

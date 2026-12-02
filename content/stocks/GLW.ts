@@ -10,17 +10,17 @@ export const GLW: StockStory = {
     "Revenue: $17.7B, +18.8% year over year.",
     "Profitability: 16.5% operating margin and 12.6% net margin.",
     "Cash: $2.5B free cash flow, a 13.9% margin, against $5.7B of net debt.",
-    "Valuation: 37.7x trailing earnings and 20.8x EV/EBITDA."
+    "Valuation: 41.8x trailing earnings and 23.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
   "irUrl": "https://www.corning.com",
   "bigPicture": {
     "paragraphs": [
       "Corning's revenue rose 18.8% to $17.7B at a 16.5% operating margin, generating $2.5B of free cash flow. The latest quarter (Q3 FY26) grew 18.4%. The operating margin and cash conversion are the next things to test.",
       "Revenue is reported as one consolidated line. The near-term driver is AI data-centre fibre. The risk is display pricing and AI demand. Without a segment split, the consolidated margin is the cleanest unit of analysis.",
-      "At $97.89, the equity is worth $84.3B, or 37.7x trailing earnings and 20.8x EV/EBITDA. The earnings multiple is 71.1% above the 22.0x peer median. The stock is 9% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $108.60, the equity is worth $93.5B, or 41.8x trailing earnings and 23.0x EV/EBITDA. The earnings multiple is 72.1% above the 24.3x peer median. The stock is 14% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Corning makes optical fiber, display glass and specialty materials, so AI data-center demand and display pricing drive margins."
   },
@@ -79,20 +79,20 @@ export const GLW: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2.5B, or 13.9% of revenue. Operating cash flow covered 168.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 7.2% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $2.5B, or 13.9% of revenue. Operating cash flow covered 168.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 7.2% of revenue, which is low relative to the revenue base.",
       "Net debt is $5.7B, or 1.3x EBITDA. Interest cover is 8.0x. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $97.89, the shares trade at 37.7x trailing earnings and 20.8x EV/EBITDA, with a 2.9% free-cash-flow yield. The earnings yield is 2.7%. The earnings multiple is 71.1% above the 22.0x peer median.",
+      "At $108.60, the shares trade at 41.8x trailing earnings and 23.0x EV/EBITDA, with a 2.6% free-cash-flow yield. The earnings yield is 2.4%. The earnings multiple is 72.1% above the 24.3x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the third-party consensus carry a mean target of $171.89, 75.6% above the latest close. The range runs from $120.00 to $220.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $19.4B of revenue and $3.38 of EPS. EPS estimates are up 2.4% over 30 days and up 3.1% over 90 days. That implies 9.7% growth from the trailing base."
+      "18 analysts in the third-party consensus carry a mean target of $171.89, 58.3% above the latest close. The range runs from $120.00 to $220.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $19.4B of revenue and $3.38 of EPS. EPS estimates are little changed over 30 days and up 3.1% over 90 days. That implies 9.7% growth from the trailing base."
     ]
   },
   "risks": {
@@ -147,8 +147,8 @@ export const GLW: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on growth and the durability of 16.5% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 30.2x earnings, not a single quarter. The key exposure is display pricing and AI demand.",
-      "On the scorecard, the composite is 49/100. The spread between growth and valuation is the useful part; the average hides it."
+      "What would change the view is the multiple falling below 33.5x earnings, not a single quarter. The key exposure is display pricing and AI demand.",
+      "On the scorecard, the composite is 48/100. The spread between growth and valuation is the useful part; the average hides it."
     ],
     "questions": [
       "How much revenue is recurring versus project-based?",

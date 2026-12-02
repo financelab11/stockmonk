@@ -10,25 +10,25 @@ export const AME: StockStory = {
     "Revenue: $8.2B, +14.3% year over year.",
     "Profitability: 26.0% operating margin and 19.9% net margin.",
     "Cash: $1.9B free cash flow, a 23.6% margin, against $6B of net debt.",
-    "Valuation: 31.7x trailing earnings and 22.5x EV/EBITDA."
+    "Valuation: 33.2x trailing earnings and 23.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231.htm",
   "irUrl": "https://www.ametek.com",
   "bigPicture": {
     "paragraphs": [
       "AMETEK's revenue rose 14.3% to $8.2B at a 26.0% operating margin, generating $1.9B of free cash flow. The latest quarter (Q3 FY26) grew 17.3%. The consensus estimate and the current multiple frame the near-term debate.",
       "Electronic Instruments Group is 66.5% of revenue and Electromechanical Group is 33.5%. The US is the largest geography at 51.8% of revenue. The upside is order growth in aerospace and automation, plus the margin contribution from recent deals. What would break it is industrial capex weakness and acquisition multiples.",
-      "At $225.51, the equity is worth $51.7B, or 31.7x trailing earnings and 22.5x EV/EBITDA. The earnings multiple is 5.4% above the 30.1x peer median. The stock is 46% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $236.09, the equity is worth $54.1B, or 33.2x trailing earnings and 23.4x EV/EBITDA. The earnings multiple is 17.9% above the 28.2x peer median. The stock is 62% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "AMETEK is a serial acquirer of niche electronic and electromechanical instruments, so the quality of acquisitions and pricing power drive returns."
   },
   "whatItDoes": {
     "paragraphs": [
       "AMETEK, Inc. manufactures and sells electronic instruments (EIG) and electromechanical (EMG) devices in the United States and internationally.",
-      "AMETEK earned a 36.4% gross margin, and materials, labor and capacity absorbed 10.4% of revenue, leaving a 26.0% operating margin. That is 20.3 points above the peer median of 5.8%.",
-      "Capex is 1.6% of revenue, so the business is asset-light. Net debt is $6B, or 2.3x EBITDA. Return on invested capital was 9.6%. That is 3.3 points above the peer median of 6.3%."
+      "AMETEK earned a 36.4% gross margin, and materials, labor and capacity absorbed 10.4% of revenue, leaving a 26.0% operating margin. That is 9.8 points above the peer median of 16.2%.",
+      "Capex is 1.6% of revenue, so the business is asset-light. Net debt is $6B, or 2.3x EBITDA. Return on invested capital was 9.6%. That is roughly in line with the peer median of 9.7%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const AME: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The moat is brand specification and application engineering in niches where the instrument is a small part of the customer's total cost.",
-      "The operating margin is 26.0%, 20.3 points above the peer median of 5.8%. The shape of the incremental margin will decide whether growth creates value."
+      "The operating margin is 26.0%, 9.8 points above the peer median of 16.2%. The shape of the incremental margin will decide whether growth creates value."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const AME: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.9B, or 23.6% of revenue. Operating cash flow covered 121.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.6% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $1.9B, or 23.6% of revenue. Operating cash flow covered 121.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.6% of revenue, which is low relative to the revenue base.",
       "Net debt is $6B, or 2.3x EBITDA. Interest cover is 18.8x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $225.51, the shares trade at 31.7x trailing earnings and 22.5x EV/EBITDA, with a 3.7% free-cash-flow yield. The earnings yield is 3.2%. The earnings multiple is 5.4% above the 30.1x peer median.",
-      "The multiple is a premium industrial multiple; it assumes the acquisition engine keeps compounding. The multiple is in line with the peer median, so the debate is company-specific."
+      "At $236.09, the shares trade at 33.2x trailing earnings and 23.4x EV/EBITDA, with a 3.6% free-cash-flow yield. The earnings yield is 3.0%. The earnings multiple is 17.9% above the 28.2x peer median.",
+      "The multiple is a premium industrial multiple; it assumes the acquisition engine keeps compounding. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the third-party consensus carry a mean target of $288.83, 28.1% above the latest close. The range runs from $217.00 to $329.00. That is the published view, not a Stockmonk target.",
+      "18 analysts in the third-party consensus carry a mean target of $288.83, 22.3% above the latest close. The range runs from $217.00 to $329.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $8.6B of revenue and $8.57 of EPS. EPS estimates are up 2.3% over 30 days and up 2.9% over 90 days. That implies 5.4% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const AME: StockStory = {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 26.0% margins. $6B of net debt is the weak link.",
       "What would change the view is leverage falling below 1.8x EBITDA, not a single quarter. The key exposure is industrial capex weakness and acquisition multiples.",
-      "The scorecard averages 49/100, but the dispersion matters more: cash generation is 74/100 and balance sheet is 23/100."
+      "The scorecard averages 48/100, but the dispersion matters more: cash generation is 74/100 and balance sheet is 23/100."
     ],
     "questions": [
       "How much revenue is recurring versus project-based?",

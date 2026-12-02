@@ -10,17 +10,17 @@ export const HAPN: StockStory = {
     "Revenue: $1B, +10.0% year over year.",
     "Profitability: 25.8% operating margin and 20.2% net margin.",
     "Cash: reported free cash flow of -$2.9B is not comparable to the reported revenue line.",
-    "Valuation: 8.0x trailing earnings and no meaningful EV/EBITDA multiple."
+    "Valuation: 8.3x trailing earnings and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1409970/000140997026000018/lc-20251231.htm",
   "irUrl": "https://www.happen.com",
   "bigPicture": {
     "paragraphs": [
       "Happen's revenue rose 10.0% to $1B, with a 13.2% return on equity. The latest quarter (Q3 FY26) fell 1.2%. The spread between asset yields and funding costs is the core variable.",
       "Lending Club Bank is 98.2% of revenue and Lending Club Corporation is 3.8%. The upside is deposit growth and credit normalisation. What would break it is credit and funding costs.",
-      "At $14.59, the equity is worth $1.7B, or 8.0x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 33.6% below the 12.0x peer median. The stock is 18% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $15.09, the equity is worth $1.7B, or 8.3x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 31.5% below the 12.1x peer median. The stock is 24% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Happen is the renamed LendingClub bank, a digital lender where credit quality, funding costs and the loan marketplace determine earnings."
   },
@@ -85,14 +85,14 @@ export const HAPN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At $14.59, the shares trade at 8.0x trailing earnings and no meaningful EV/EBITDA multiple, with a -171.0% free-cash-flow yield. The earnings yield is 12.5%. The earnings multiple is 33.6% below the 12.0x peer median.",
+      "At $15.09, the shares trade at 8.3x trailing earnings and no meaningful EV/EBITDA multiple, with a -165.4% free-cash-flow yield. The earnings yield is 12.1%. The earnings multiple is 31.5% below the 12.1x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price. For a bank, price-to-book and P/E are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "8 analysts in the third-party consensus carry a mean target of $23.88, 63.6% above the latest close. The range runs from $20.00 to $29.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $1B of revenue and $1.89 of EPS. EPS estimates are up 2.5% over 30 days and up 2.0% over 90 days. That implies a 0.4% decline from the trailing base."
+      "7 analysts in the third-party consensus carry a mean target of $23.21, 53.8% above the latest close. The range runs from $19.50 to $29.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $1B of revenue and $1.89 of EPS. EPS estimates are up 2.5% over 30 days and up 2.0% over 90 days. That implies a 0.5% decline from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const HAPN: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 13.2% returns on equity. The weak link is cash generation.",
       "What would change the view is the free-cash-flow margin rising above -272.2%, not a single quarter. The key exposure is credit and funding costs.",
-      "The scorecard averages 59/100, but the dispersion matters more: valuation is 99/100 and cash generation is 4/100."
+      "The scorecard averages 60/100, but the dispersion matters more: valuation is 98/100 and cash generation is 4/100."
     ],
     "questions": [
       "How much of net interest income is rate-sensitive?",

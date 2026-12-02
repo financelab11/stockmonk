@@ -10,25 +10,25 @@ export const AZN: StockStory = {
     "Revenue: $49.6B, +70.9% year over year.",
     "Profitability: 18.7% operating margin and 13.2% net margin.",
     "Cash: $11.8B free cash flow, a 20.0% margin, against $24.1B of net debt.",
-    "Valuation: 43.6x trailing earnings and no meaningful EV/EBITDA multiple."
+    "Valuation: 43.1x trailing earnings and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/901832/000110465926019130/azn-20251231x20f.htm",
   "irUrl": "https://www.astrazeneca.com",
   "bigPicture": {
     "paragraphs": [
       "AstraZeneca's revenue rose 70.9% to $49.6B at an 18.7% operating margin, generating $11.8B of free cash flow. The latest quarter (Q2 FY25) grew 11.7%. The market is already paying for a view; the financials are the check.",
       "Revenue is reported as one consolidated line. What could lift the return is oncology launches and pipeline data. The thing to watch is patent cliff and pipeline readouts.",
-      "At $184.51, the equity is worth $286.2B, or 43.6x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 8.8% below the 47.9x peer median. The stock is 52% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $182.13, the equity is worth $282.5B, or 43.1x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 60.3% above the 26.9x peer median. The stock is 48% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "AstraZeneca is a global pharma with oncology, respiratory and rare-disease franchises, so patent timing and pipeline readouts matter more than the quarter."
   },
   "whatItDoes": {
     "paragraphs": [
       "AstraZeneca PLC, a biopharmaceutical company, focuses on the discovery, development, manufacture, and commercialization of prescription medicines.",
-      "AstraZeneca earned an 80.6% gross margin, and R&D, manufacturing and commercial spend absorbed 62.0% of revenue, leaving an 18.7% operating margin. That is 6.2 points above the peer median of 12.5%.",
-      "Capex is 5.7% of revenue, so the business is asset-light. Net debt is $24.1B. Return on invested capital was 10.1%. That is 2.4 points above the peer median of 7.7%."
+      "AstraZeneca earned an 80.6% gross margin, and R&D, manufacturing and commercial spend absorbed 62.0% of revenue, leaving an 18.7% operating margin. That is 4.8 points below the peer median of 23.5%.",
+      "Capex is 5.7% of revenue, so the business is asset-light. Net debt is $24.1B. Return on invested capital was 10.1%. That is 4.6 points below the peer median of 14.7%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const AZN: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Revenue depends on a small number of programmes, patent life and payer coverage. The edge is oncology, respiratory and rare-disease franchises with global scale.",
-      "The operating margin is 18.7%, 6.2 points above the peer median of 12.5%. What matters is whether new revenue carries the same margin as the base."
+      "The operating margin is 18.7%, 4.8 points below the peer median of 23.5%. What matters is whether new revenue carries the same margin as the base."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const AZN: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $11.8B, or 20.0% of revenue. Operating cash flow covered 142.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.7% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $11.8B, or 20.0% of revenue. Operating cash flow covered 142.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.7% of revenue, which is low relative to the revenue base.",
       "Net debt is $24.1B. The maturity profile and interest cover determine how much flexibility the balance sheet leaves. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $184.51, the shares trade at 43.6x trailing earnings and no meaningful EV/EBITDA multiple, with a 4.1% free-cash-flow yield. The earnings yield is 2.3%. The earnings multiple is 8.8% below the 47.9x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is in line with the peer median, so the debate is company-specific."
+      "At $182.13, the shares trade at 43.1x trailing earnings and no meaningful EV/EBITDA multiple, with a 4.2% free-cash-flow yield. The earnings yield is 2.3%. The earnings multiple is 60.3% above the 26.9x peer median.",
+      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the third-party consensus carry a mean target of $208.99, 13.3% above the latest close. The range runs from $158.00 to $240.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $63.4B of revenue and $10.14 of EPS. EPS estimates are up 0.9% over 30 days and up 0.8% over 90 days. That implies 27.9% growth from the trailing base."
+      "12 analysts in the third-party consensus carry a mean target of $209.34, 14.9% above the latest close. The range runs from $158.00 to $240.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $63.4B of revenue and $10.14 of EPS. EPS estimates are down 0.2% over 30 days and up 0.8% over 90 days. That implies 27.9% growth from the trailing base."
     ]
   },
   "risks": {

@@ -10,25 +10,25 @@ export const AKAM: StockStory = {
     "Revenue: $4.4B, +6.2% year over year.",
     "Profitability: 9.1% operating margin and 8.8% net margin.",
     "Cash: $545.2M free cash flow, a 12.4% margin, against $4.2B of net cash.",
-    "Valuation: 32.6x trailing earnings and 7.4x EV/EBITDA."
+    "Valuation: 35.0x trailing earnings and 8.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1086222/000108622226000022/akam-20251231.htm",
   "irUrl": "https://www.akamai.com",
   "bigPicture": {
     "paragraphs": [
       "Akamai Technologies' revenue rose 6.2% to $4.4B at a 9.1% operating margin, generating $545.2M of free cash flow. The latest quarter (Q3 FY26) grew 6.4%.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 50.8% of revenue. The near-term driver is security and compute revenue growth as a share of the total. The risk is cloudflare and hyperscaler edge offerings.",
-      "At $87.65, the equity is worth $12.6B, or 32.6x trailing earnings and 7.4x EV/EBITDA. The earnings multiple is 63.2% below the 88.7x peer median. The stock is 12% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $94.10, the equity is worth $13.6B, or 35.0x trailing earnings and 8.2x EV/EBITDA. The earnings multiple is 14.6% above the 30.5x peer median. The stock is 19% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Akamai is evolving from a content-delivery network into security and cloud computing, so the mix shift matters more than the legacy CDN business."
   },
   "whatItDoes": {
     "paragraphs": [
       "Akamai Technologies, Inc. engages in the provision of security, delivery, and cloud computing solutions in the United States and internationally.",
-      "Akamai Technologies earned a 56.4% gross margin, and fulfillment, incentives and technology absorbed 47.3% of revenue, leaving a 9.1% operating margin. That is 11.2 points below the peer median of 20.3%.",
-      "Capital spending runs at 11.6% of revenue, which is a meaningful claim on cash flow. The balance sheet carries $4.2B of net cash. Return on invested capital was 6.1%. That is 7.0 points below the peer median of 13.0%."
+      "Akamai Technologies earned a 56.4% gross margin, and fulfillment, incentives and technology absorbed 47.3% of revenue, leaving a 9.1% operating margin. That is 3.1 points below the peer median of 12.2%.",
+      "Capital spending runs at 11.6% of revenue, which is a meaningful claim on cash flow. The balance sheet carries $4.2B of net cash. Return on invested capital was 6.1%. That is 12.7 points below the peer median of 18.8%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const AKAM: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "User growth, transaction volume and take rate drive revenue. The moat is a globally distributed edge network and long-standing relationships with large content and enterprise customers.",
-      "The operating margin is 9.1%, 11.2 points below the peer median of 20.3%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "The operating margin is 9.1%, 3.1 points below the peer median of 12.2%. Operating leverage, not the absolute growth rate, is the swing factor."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const AKAM: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $545.2M, or 12.4% of revenue. Operating cash flow covered 336.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 11.6% of revenue, which is a meaningful claim on cash.",
+      "Free cash flow after capex was $545.2M, or 12.4% of revenue. Operating cash flow covered 336.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 11.6% of revenue, which is a meaningful claim on cash.",
       "The balance sheet carries $4.2B of net cash. Interest cover is 11.1x. The net cash position is optionality: it can fund investment, acquisitions or returns."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $87.65, the shares trade at 32.6x trailing earnings and 7.4x EV/EBITDA, with a 4.3% free-cash-flow yield. The earnings yield is 3.1%. The earnings multiple is 63.2% below the 88.7x peer median.",
-      "The multiple is a low-growth infrastructure multiple; a faster security mix would justify a higher one. The multiple is below the peer median, so some of the risk is already in the price."
+      "At $94.10, the shares trade at 35.0x trailing earnings and 8.2x EV/EBITDA, with a 4.0% free-cash-flow yield. The earnings yield is 2.9%. The earnings multiple is 14.6% above the 30.5x peer median.",
+      "The multiple is a low-growth infrastructure multiple; a faster security mix would justify a higher one. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the third-party consensus carry a mean target of $128.60, 46.7% above the latest close. The range runs from $73.00 to $225.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "22 analysts in the third-party consensus carry a mean target of $128.60, 36.7% above the latest close. The range runs from $73.00 to $225.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $4.5B of revenue and $6.55 of EPS. EPS estimates are down 1.4% over 30 days and down 2.2% over 90 days. That implies 1.5% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const AKAM: StockStory = {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of 9.1% margins. The weak link is growth.",
       "What would change the view is organic growth returning above 9.2%, not a single quarter. The key exposure is cloudflare and hyperscaler edge offerings.",
-      "On the scorecard, the composite is 51/100. The spread between balance sheet and growth is the useful part; the average hides it."
+      "On the scorecard, the composite is 50/100. The spread between balance sheet and growth is the useful part; the average hides it."
     ],
     "questions": [
       "How much growth is users versus take rate?",

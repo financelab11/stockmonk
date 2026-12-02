@@ -10,17 +10,17 @@ export const BX: StockStory = {
     "Revenue: $16.1B, +22.1% year over year.",
     "Profitability: 50.7% operating margin and 22.1% net margin.",
     "Cash: $5.8B free cash flow, a 36.2% margin, against $10.5B of net debt.",
-    "Valuation: 41.2x trailing earnings and 21.6x EV/EBITDA."
+    "Valuation: 25.7x trailing earnings and 14.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
   "irUrl": "https://www.blackstone.com",
   "bigPicture": {
     "paragraphs": [
       "Blackstone's revenue rose 22.1% to $16.1B at a 50.7% operating margin, generating $5.8B of free cash flow. The latest quarter (Q3 FY26) fell 0.8%. The next test is whether the current profitability can be sustained.",
       "Revenue is reported as one consolidated line. The near-term driver is fundraising and carry realisations. The risk is fundraising and real-estate valuations. The absence of a segment split puts more weight on the group margin and cash conversion.",
-      "At $118.60, the equity is worth $146.4B, or 41.2x trailing earnings and 21.6x EV/EBITDA. The earnings multiple is 63.0% above the 25.3x peer median. The stock is 27% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $121.71, the equity is worth $91.4B, or 25.7x trailing earnings and 14.0x EV/EBITDA. The earnings multiple is 1.1% below the 26.0x peer median. The stock is 32% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Blackstone is the largest alternative manager, so fundraising, real-estate valuations and carry realisations drive earnings."
   },
@@ -79,19 +79,19 @@ export const BX: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $5.8B, or 36.2% of revenue. Operating cash flow covered 154.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.7% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $5.8B, or 36.2% of revenue. Operating cash flow covered 154.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.7% of revenue, which is low relative to the revenue base.",
       "For an asset manager, fee-related earnings and fund balances matter more than net debt. Consolidated cash flow includes fund-level balances, so the margin is not directly comparable to an operating company."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $118.60, the shares trade at 41.2x trailing earnings and 21.6x EV/EBITDA, with a 4.0% free-cash-flow yield. The earnings yield is 2.4%. The earnings multiple is 63.0% above the 25.3x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment. For an asset manager, fee-related earnings and distributable earnings are more relevant than EV/EBITDA."
+      "At $121.71, the shares trade at 25.7x trailing earnings and 14.0x EV/EBITDA, with a 6.4% free-cash-flow yield. The earnings yield is 3.9%. The earnings multiple is 1.1% below the 26.0x peer median.",
+      "The multiple is in line with the peer median, so the debate is company-specific. For an asset manager, fee-related earnings and distributable earnings are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "23 analysts in the third-party consensus carry a mean target of $139.04, 17.2% above the latest close. The range runs from $118.00 to $169.00. That is the published view, not a Stockmonk target.",
+      "23 analysts in the third-party consensus carry a mean target of $139.04, 14.2% above the latest close. The range runs from $118.00 to $169.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $14.8B of revenue and $5.93 of EPS. EPS estimates are up 0.3% over 30 days and down 1.4% over 90 days. That implies an 8.1% decline from the trailing base."
     ]
   },
@@ -146,9 +146,9 @@ export const BX: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on profitability and the durability of 50.7% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 32.9x earnings, not a single quarter. The key exposure is fundraising and real-estate valuations.",
-      "On the scorecard, the composite is 63/100. The spread between profitability and valuation is the useful part; the average hides it."
+      "The investment case rests on profitability and the durability of 50.7% margins. $10.5B of net debt is the weak link.",
+      "What would change the view is leverage falling below 1.0x EBITDA, not a single quarter. The key exposure is fundraising and real-estate valuations.",
+      "On the scorecard, the composite is 69/100. The spread between profitability and balance sheet is the useful part; the average hides it."
     ],
     "questions": [
       "How much of earnings is recurring management fee?",

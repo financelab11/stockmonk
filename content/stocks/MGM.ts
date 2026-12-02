@@ -13,14 +13,14 @@ export const MGM: StockStory = {
     "Valuation: 12.7x trailing earnings and 5.1x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/789570/000078957026000018/mgm-20251231.htm",
   "irUrl": "https://www.mgmresorts.com",
   "bigPicture": {
     "paragraphs": [
       "MGM Resorts International's revenue rose 2.6% to $17.7B at a 7.0% operating margin, generating $1.4B of free cash flow. The latest quarter (Q3 FY26) fell 0.9%.",
       "Las Vegas Strip Resorts is 48.1% of revenue and MGM China is 25.4%. The US is the largest geography at 70.8% of revenue. What could lift the return is macao recovery and Las Vegas events. The thing to watch is gaming volumes and capex.",
-      "At $34.72, the equity is worth $8.8B, or 12.7x trailing earnings and 5.1x EV/EBITDA. The earnings multiple is 18.3% below the 15.5x peer median. The stock is 32% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $34.74, the equity is worth $8.8B, or 12.7x trailing earnings and 5.1x EV/EBITDA. The earnings multiple is 16.0% below the 15.1x peer median. The stock is 32% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "MGM operates casinos and entertainment resorts, so gaming volumes, hotel occupancy and Macao/Strip capex determine cash flow."
   },
@@ -79,20 +79,20 @@ export const MGM: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.4B, or 7.9% of revenue. Operating cash flow covered 1228.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 6.0% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $1.4B, or 7.9% of revenue. Operating cash flow covered 1228.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 6.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $3.3B, or 1.4x EBITDA. Interest cover is 3.1x. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $34.72, the shares trade at 12.7x trailing earnings and 5.1x EV/EBITDA, with a 15.9% free-cash-flow yield. The earnings yield is 7.9%. The earnings multiple is 18.3% below the 15.5x peer median.",
+      "At $34.74, the shares trade at 12.7x trailing earnings and 5.1x EV/EBITDA, with a 15.9% free-cash-flow yield. The earnings yield is 7.9%. The earnings multiple is 16.0% below the 15.1x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the third-party consensus carry a mean target of $37.84, 9.0% above the latest close. The range runs from $26.00 to $57.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $17.5B of revenue and $1.47 of EPS. EPS estimates are down 11.5% over 30 days and down 18.9% over 90 days. That implies a 1.0% decline from the trailing base."
+      "19 analysts in the third-party consensus carry a mean target of $37.84, 8.9% above the latest close. The range runs from $26.00 to $57.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $17.5B of revenue and $1.47 of EPS. EPS estimates are down 1.8% over 30 days and down 18.9% over 90 days. That implies a 1.0% decline from the trailing base."
     ]
   },
   "risks": {

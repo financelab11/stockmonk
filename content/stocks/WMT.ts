@@ -3,159 +3,158 @@ import type { StockStory } from "./types";
 export const WMT: StockStory = {
   "ticker": "WMT",
   "kicker": "Retail · Mass merchandise and grocery",
-  "title": "Walmart's revenue barely moves, but its profit has doubled",
-  "dek": "A 4.4% operating margin on $728B of sales leaves little room for error. The interesting fact is that operating income grew far faster than revenue for three years, and the multiple now assumes that continues.",
+  "title": "Walmart: cash generation and the multiple",
+  "dek": "Walmart's revenue rose 6.1% to $728.5B, at a 4.4% operating margin. The key risk is consumer spending.",
   "readingMinutes": 9,
   "takeaways": [
-    "Revenue: $728.5B trailing twelve months, +6.1% year over year.",
+    "Revenue: $728.5B, +6.1% year over year.",
     "Profitability: 4.4% operating margin and 3.0% net margin.",
-    "Cash: $13.5B free cash flow, a 1.9% margin.",
-    "factor summary: 33/100 average percentile across the factor set."
+    "Cash: $13.5B free cash flow, a 1.9% margin, against $38.9B of net debt.",
+    "Valuation: 46.9x trailing earnings and 22.7x EV/EBITDA."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000104169&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
-      "Walmart Inc. generated $728.5B of revenue over the last twelve months, +6.1% versus the prior year. The business depends on traffic, basket size and the cost of serving the next customer.",
-      "The latest reported quarter was Q2 FY27, with $186.1B of revenue and an operating margin of 5.0%. The stock closed at $129.58 on Nov 23, 2026, giving a market capitalization of $1.03T.",
-      "The shares sit 83% of the way up their 52-week range ($102.15 to $135.16). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "Walmart's revenue rose 6.1% to $728.5B at a 4.4% operating margin, generating $13.5B of free cash flow. The latest quarter (Q2 FY27) grew 5.9%. The scale of the revenue base matters less than the margin it earns.",
+      "Walmart US is 68.4% of revenue and Walmart International is 18.5%. The US is the largest geography at 82.3% of revenue. The risk is consumer spending.",
+      "At $130.03, the equity is worth $1.03T, or 46.9x trailing earnings and 22.7x EV/EBITDA. The earnings multiple is 149.0% above the 18.8x peer median. The stock is 84% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
-    "quote": "WMT is a Consumer Staples business with $728.5B of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "Walmart's revenue rose 6.1% to $728.5B, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "A Walmart store is a distribution point as much as a shop. Trucks arrive on a schedule set by the company's own logistics network, goods move from backroom to shelf within a day, and unsold food is marked down before it spoils. That machine is the competitive advantage: it lets the company sell at prices smaller competitors cannot match and still earn a profit.",
-      "Customers are broadly the whole consumer market, with a heavy weighting toward households managing a budget. In a strong economy they trade up; in a weak one they trade down into Walmart, which makes the business defensive but also means the mix of what they buy shifts with the cycle.",
-      "The company has been building businesses that sit on top of the stores: advertising, a marketplace for third-party sellers, membership, and fulfilment for online orders. These earn higher margins than merchandise and use assets the stores already have, which is the mechanism behind the profit growth described below."
+      "Walmart Inc. engages in the operation of retail and wholesale stores and clubs, ecommerce websites, and mobile applications worldwide.",
+      "Walmart earned a 24.5% gross margin, and cost of goods, marketing and distribution absorbed 20.0% of revenue, leaving a 4.4% operating margin. That is roughly in line with the peer median of 4.0%.",
+      "Capital spending runs at 3.7% of revenue, which is low relative to the revenue base. Net debt is $38.9B, or 0.8x EBITDA. Return on invested capital was 16.7%. That is 5.3 points below the peer median of 22.0%."
     ],
     "bullets": [
       {
-        "title": "Walmart U.S.",
-        "detail": "The largest segment. Stores, groceries, general merchandise and the growing online and marketplace business."
+        "title": "Revenue mix",
+        "detail": "Walmart US at 68.4%, Walmart International at 18.5% and Sams Club US at 13.2%. The largest segment sets the consolidated margin; the second is the next swing factor."
       },
       {
-        "title": "Walmart International",
-        "detail": "Retail operations outside the United States, with results translated from local currencies."
+        "title": "Margin engine",
+        "detail": "Gross margin 24.5%, operating margin 4.4%. Cost of goods, marketing and distribution are the bridge between the two."
       },
       {
-        "title": "Sam's Club",
-        "detail": "Membership warehouses. A different model from the core stores, with fee revenue and bulk merchandise."
+        "title": "Capital intensity",
+        "detail": "Capex 3.7% of revenue; $38.9B of net debt; ROIC 16.7%."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Revenue is the total of everything sold through stores and online. Cost of sales takes the wholesale price of the goods, freight and shrinkage. What remains is the 24.5% gross margin, and out of that come store wages, rent, utilities, advertising and corporate costs, leaving 4.4% at the operating line.",
-      "The operating leverage comes from spreading fixed costs over more sales per store and from selling more services per customer. A store's rent, management and systems cost roughly the same whether it is busy or quiet. Advertising revenue from suppliers and marketplace commissions, meanwhile, arrive with very little incremental cost. Both effects raise profit faster than revenue.",
-      "The constraint is wages. Walmart is one of the largest private employers in the United States, so a change in the hourly wage rate moves the cost base across thousands of stores at once. Automation of checkout and inventory tasks offsets some of that, but it also requires capital spending that has to earn a return."
+      "Volume, price and mix drive revenue; input costs and marketing drive the margin. Same-store or same-customer growth shows demand without new locations.",
+      "The operating margin is 4.4%, roughly in line with the peer median of 4.0%. What matters is whether new revenue carries the same margin as the base."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 4.8% a year across the fiscal years in the dataset, and the latest quarter changed +5.9% year over year. Third-party estimates for the current fiscal year point to $753.9B of revenue and $2.89 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of 4.4% and return on invested capital of 16.7% are the filters to watch as revenue scales."
+      "Revenue compounded at 4.8% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) grew 5.9% year over year. The current-year consensus looks for $754B of revenue and $2.89 of EPS.",
+      "For Walmart, volume growth is only worth paying for if pricing covers input costs. Growth is only valuable if the new revenue earns a similar return to the existing business."
     ],
     "bullets": [
       {
         "title": "Comparable sales",
-        "detail": "Same-store or same-customer growth shows demand without new locations."
+        "detail": "Same-store or same-customer growth shows demand without new locations. Revenue growth is 6.1%."
       },
       {
         "title": "Unit growth",
-        "detail": "New stores, products or markets add revenue but also fixed costs."
+        "detail": "New stores, products or markets add revenue but also fixed costs. The operating margin is 4.4%."
       },
       {
         "title": "Margin mix",
-        "detail": "Private label, services and digital orders can lift profitability."
+        "detail": "Private label, services and digital orders can lift profitability. Return on invested capital is 16.7%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is 4.4%, the net margin is 3.0% and diluted EPS is $2.77. The latest quarter's operating margin was 5.0%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is 22.5%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The operating margin moved from 4.3% in FY2019 to 4.2% in FY2026. The trailing operating margin is 4.4%, the net margin is 3.0%, and diluted EPS is $2.77, up 3.7% year over year.",
+      "Return on equity of 22.5% and return on invested capital of 16.7% are close enough that operating performance explains most of the return. The trend in returns matters more than the level, especially for a business with cyclical end markets."
     ]
   },
   "cash": {
     "paragraphs": [
-      "Cash generation over the trailing period was $13.5B, a 1.9% margin. Net debt is $38.9B. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "Cash generation was $13.5B, or 1.9% of revenue. Operating cash flow covered 189.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.7% of revenue, which is low relative to the revenue base.",
+      "Net debt is $38.9B, or 0.8x EBITDA. Interest cover is 17.4x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade at 46.6x trailing earnings and 22.5x EV/EBITDA. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $136.15; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $130.03, the shares trade at 46.9x trailing earnings and 22.7x EV/EBITDA, with a 1.3% free-cash-flow yield. The earnings yield is 2.1%. The earnings multiple is 149.0% above the 18.8x peer median.",
+      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "41 analysts contribute to the third-party consensus. The mean target is $136.15, with a range of $81.00 to $155.00. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $753.9B of revenue and $2.89 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "41 analysts in the third-party consensus carry a mean target of $136.80, 5.2% above the latest close. The range runs from $81.00 to $155.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $754B of revenue and $2.89 of EPS. EPS estimates are up 0.1% over 30 days and up 0.1% over 90 days. That implies 3.5% growth from the trailing base."
     ]
   },
   "risks": {
-    "intro": "Walmart's risks are cost and mix rather than demand. The stores are ubiquitous and the balance sheet is sound; the questions are whether wages and tariffs can be absorbed and whether the higher-margin businesses are large enough to keep lifting profit.",
+    "intro": "The central risk is consumer spending.",
     "items": [
       {
-        "title": "Wage and benefit costs",
+        "title": "Valuation",
         "severity": "High",
-        "detail": "Labour is the largest controllable cost after the goods themselves. A rise in hourly pay across the store base compresses the margin faster than price increases can offset.",
-        "watch": "Operating margin per quarter and management commentary on wage investment."
+        "detail": "At 46.9x trailing earnings and a 1.3% free-cash-flow yield, the price already assumes a long period of strong growth.",
+        "watch": "Forward growth versus the current multiple."
       },
       {
-        "title": "Tariffs and import costs",
+        "title": "Input and labour costs",
         "severity": "High",
-        "detail": "General merchandise is heavily sourced from abroad. Duties raise landed cost, and a low-price retailer has limited room to pass them through.",
-        "watch": "Gross margin, sourcing mix and any change in price gaps versus competitors."
+        "detail": "Food, freight and wages can compress margins.",
+        "watch": "Gross margin and operating cost per unit."
       },
       {
-        "title": "Mix shift toward low-margin categories",
+        "title": "Competition",
         "severity": "Medium",
-        "detail": "When customers trade down, they buy more food and less general merchandise. That supports revenue and hurts margin at the same time.",
-        "watch": "The split between grocery and general merchandise sales."
+        "detail": "Price and convenience competition can erode traffic.",
+        "watch": "Market share and promotional intensity."
       },
       {
-        "title": "E-commerce investment",
+        "title": "Inventory",
         "severity": "Medium",
-        "detail": "Fulfilling online orders from stores is expensive. The capital and labour spent on it have to be recovered through volume or fees.",
-        "watch": "E-commerce growth, fulfilment cost per order and marketplace revenue."
+        "detail": "Fashion, seasonal and perishable inventory can become markdowns.",
+        "watch": "Inventory days and markdown cadence."
       },
       {
-        "title": "International currency and regulation",
-        "severity": "Low",
-        "detail": "Results outside the United States are translated into dollars, so currency moves affect reported revenue without changing the underlying business.",
-        "watch": "Constant-currency growth versus reported growth."
+        "title": "Expansion execution",
+        "severity": "Medium",
+        "detail": "New stores or markets may not earn the same returns.",
+        "watch": "New-unit productivity and capex."
       }
     ],
     "watchlist": [
       {
-        "title": "Operating margin",
-        "detail": "The 4.4% figure is the whole story. A sustained move above 5% would validate the mix shift."
+        "title": "Comparable sales",
+        "detail": "Track traffic versus ticket size separately."
       },
       {
-        "title": "Grocery versus general merchandise",
-        "detail": "The mix tells you whether customers are trading down and what that does to margin."
+        "title": "Gross margin",
+        "detail": "A mix shift toward lower-margin categories can hide pricing gains."
       },
       {
-        "title": "Free cash flow",
-        "detail": "At a 1.9% margin, small changes in inventory or capital spending move the cash figure a long way."
+        "title": "New-unit returns",
+        "detail": "Growth is only valuable if new locations earn their cost of capital."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "Walmart is the largest retailer in this coverage group and one of the most efficient. Trailing revenue of $728.5B produced $13.51B of free cash flow and a 4.4% operating margin, and net income has more than doubled since fiscal 2023.",
-      "The educational point is that scale retail is a fixed-cost business. Once the stores, trucks and systems exist, extra sales drop through to profit at a much higher rate than the headline margin suggests. The profit growth of the last three years is what that looks like when it works.",
-      "The open question is valuation. At 44.9x earnings, the shares already price several more years of margin expansion. A reader should ask how much of the recent improvement was recovery from a weak fiscal 2023 and how much is a permanent change in the mix."
+      "The investment case rests on profitability and the durability of 4.4% margins. The weak link is cash generation.",
+      "What would change the view is the free-cash-flow margin rising above 4.9%, not a single quarter. The key exposure is consumer spending.",
+      "The composite of 34/100 blends a strong profitability reading with a weak cash generation one; the gap is the story."
     ],
     "questions": [
-      "How much of the operating income recovery since fiscal 2023 came from cost cuts rather than mix?",
-      "What share of profit now comes from advertising, marketplace and membership rather than merchandise?",
-      "Is traffic growing, or is the average basket doing the work?",
-      "What would 4% revenue growth and a flat margin imply for the multiple?"
+      "Is growth coming from traffic or prices?",
+      "How much of the margin is protected by sourcing scale?",
+      "What happens to inventory if demand slows?",
+      "Do new units earn the same returns as the base?"
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-12-02"
 };

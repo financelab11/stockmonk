@@ -10,17 +10,17 @@ export const KMI: StockStory = {
     "Revenue: $16.7B, +13.4% year over year.",
     "Profitability: 31.7% operating margin and 21.5% net margin.",
     "Cash: $3.1B free cash flow, an 18.4% margin, against $32.2B of net debt.",
-    "Valuation: 19.5x trailing earnings and 13.1x EV/EBITDA."
+    "Valuation: 19.8x trailing earnings and 13.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000011/kmi-20251231.htm",
   "irUrl": "https://www.kindermorgan.com",
   "bigPicture": {
     "paragraphs": [
       "Kinder Morgan's revenue rose 13.4% to $16.7B at a 31.7% operating margin, generating $3.1B of free cash flow. The latest quarter (Q3 FY26) grew 12.4%.",
       "Natural Gas Pipelines is 72.3% of revenue and Products Pipelines is 17.7%. The US is the largest geography at 111.3% of revenue. What could lift the return is gas demand and expansion projects. The thing to watch is volumes and contract rates.",
-      "At $31.60, the equity is worth $70.4B, or 19.5x trailing earnings and 13.1x EV/EBITDA. The earnings multiple is 2.9% below the 20.1x peer median. The stock is 63% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $31.98, the equity is worth $71.2B, or 19.8x trailing earnings and 13.2x EV/EBITDA. The earnings multiple is 5.5% below the 20.9x peer median. The stock is 67% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Kinder Morgan owns natural-gas pipelines and terminals, a fee-based midstream business where volumes, contract rates and capex drive cash flow."
   },
@@ -79,20 +79,20 @@ export const KMI: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3.1B, or 18.4% of revenue. Operating cash flow covered 193.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 18.1% of revenue, which is a meaningful claim on cash.",
+      "FCF was $3.1B, or 18.4% of revenue. Operating cash flow covered 193.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 18.1% of revenue, which is a meaningful claim on cash.",
       "Net debt is $32.2B, or 4.1x EBITDA. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $31.60, the shares trade at 19.5x trailing earnings and 13.1x EV/EBITDA, with a 4.4% free-cash-flow yield. The earnings yield is 5.1%. The earnings multiple is 2.9% below the 20.1x peer median.",
+      "At $31.98, the shares trade at 19.8x trailing earnings and 13.2x EV/EBITDA, with a 4.3% free-cash-flow yield. The earnings yield is 5.1%. The earnings multiple is 5.5% below the 20.9x peer median.",
       "The multiple is in line with the peer median, so the debate is company-specific. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the third-party consensus carry a mean target of $37.36, 18.2% above the latest close. The range runs from $32.00 to $43.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $18.4B of revenue and $1.58 of EPS. EPS estimates are up 1.2% over 30 days and up 1.9% over 90 days. That implies 9.6% growth from the trailing base."
+      "22 analysts in the third-party consensus carry a mean target of $37.36, 16.8% above the latest close. The range runs from $32.00 to $43.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $18.4B of revenue and $1.58 of EPS. EPS estimates are up 0.6% over 30 days and up 1.9% over 90 days. That implies 9.6% growth from the trailing base."
     ]
   },
   "risks": {

@@ -3,159 +3,159 @@ import type { StockStory } from "./types";
 export const NVDA: StockStory = {
   "ticker": "NVDA",
   "kicker": "Semiconductors · AI infrastructure",
-  "title": "Nvidia sells the picks and shovels of the AI build-out",
-  "dek": "Revenue grew 106% and guidance rose again, yet the shares are down 16% over a year. The gap between the business and the multiple is the report.",
+  "title": "NVIDIA: the balance sheet behind $303B of revenue",
+  "dek": "NVIDIA's revenue rose 83.4% to $303B, at a 65.2% operating margin. The key risk is technology substitution.",
   "readingMinutes": 12,
   "takeaways": [
-    "Revenue: $303B trailing twelve months, +83.4% year over year.",
+    "Revenue: $303B, +83.4% year over year.",
     "Profitability: 65.2% operating margin and 63.7% net margin.",
-    "Cash: $127B free cash flow, a 41.9% margin.",
-    "factor summary: 80/100 average percentile across the factor set."
+    "Cash: $127B free cash flow, a 41.9% margin, against $11.9B of net debt.",
+    "Valuation: 19.1x trailing earnings and 18.4x EV/EBITDA."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
   "irUrl": "https://investor.nvidia.com/",
   "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27pr.htm",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-02",
   "bigPicture": {
     "paragraphs": [
-      "NVIDIA Corporation generated $303B of revenue over the last twelve months, +83.4% versus the prior year. The business is judged on whether it can keep converting a technical advantage into recurring revenue.",
-      "The latest reported quarter was Q2 FY27, with $96.2B of revenue and an operating margin of 66.2%. The stock closed at $165.05 on Nov 23, 2026, giving a market capitalization of $3.99T.",
-      "The shares sit 34% of the way up their 52-week range ($124.50 to $243.37). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "NVIDIA's revenue rose 83.4% to $303B at a 65.2% operating margin, generating $127B of free cash flow. The latest quarter (Q2 FY27) grew 105.9%. The margin and the multiple are the two numbers that matter from here.",
+      "Compute & Networking is 89.6% of revenue and Graphics is 10.4%. The US is the largest geography at 69.3% of revenue. The risk is technology substitution.",
+      "At $152.55, the equity is worth $3.68T, or 19.1x trailing earnings and 18.4x EV/EBITDA. The earnings multiple is 78.3% below the 88.0x peer median. The stock is 24% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
-    "quote": "NVDA is a Technology business with $303B of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "NVIDIA's revenue rose 83.4% to $303B, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "Nvidia designs chips and the systems around them. Data-center customers buy GPU modules, full server systems, InfiniBand and Ethernet networking, and the software stack that makes those pieces usable. The company outsources fabrication to partners such as TSMC, which keeps capital intensity lower than an integrated manufacturer but ties Nvidia to a narrow supply base.",
-      "The Graphics segment still serves gaming, professional visualization and automotive customers. It is a real business with loyal users, but at $7.9B against $96.2B of quarterly revenue it is now a supporting act. The reportable segment split understates the importance of software: CUDA, libraries and developer tools create switching costs that are not visible as a separate revenue line."
+      "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally.",
+      "NVIDIA earned a 74.7% gross margin, and R&D, manufacturing and channel costs absorbed 9.5% of revenue, leaving a 65.2% operating margin. That is 48.0 points above the peer median of 17.2%.",
+      "Capex is 2.0% of revenue, so the business is asset-light. Net debt is $11.9B, or 0.1x EBITDA. Return on invested capital was 63.0%. That is 53.9 points above the peer median of 9.1%."
     ],
     "bullets": [
       {
-        "title": "Compute & Networking",
-        "detail": "Data-center GPUs, networking and systems. $88.3B of the $96.2B reported in Q2 FY2027, or 91.8% of revenue."
+        "title": "Revenue mix",
+        "detail": "Compute & Networking at 89.6% and Graphics at 10.4%. The largest segment sets the consolidated margin; the second is the next swing factor."
       },
       {
-        "title": "Graphics",
-        "detail": "Gaming, professional visualization and automotive chips. $7.9B in Q2, up 46% year over year, and a useful demand diversifier."
+        "title": "Margin engine",
+        "detail": "Gross margin 74.7%, operating margin 65.2%. R&D, manufacturing and channel costs are the bridge between the two."
       },
       {
-        "title": "Supply chain",
-        "detail": "Fabless model with leading-edge capacity concentrated at TSMC. Execution depends on packaging and memory availability as much as chip design."
+        "title": "Capital intensity",
+        "detail": "Capex 2.0% of revenue; $11.9B of net debt; ROIC 63.0%."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Nvidia earns a gross margin above 70% because customers are buying a complete platform, not a commodity chip. The value comes from performance per watt, the maturity of the software ecosystem and the fact that switching a trained model to another accelerator is expensive. That pricing power is the source of the unusually high operating margin, and it is why a 75.0% gross margin survived a quarter in which revenue rose 18% sequentially.",
-      "The demand mix matters more than the billing geography. In Q2, hyperscale customers accounted for $48.7B of Data Center revenue and AI clouds, industrial and enterprise customers accounted for $40.3B, up 138% year over year. The second group is the faster-growing one, which is a meaningful change from the earlier phase of the build-out when a handful of cloud budgets drove almost everything.",
-      "China is now a policy variable rather than a revenue line in guidance. Management excluded Data Center compute revenue from China from the third-quarter outlook, so the guidance is a statement about the rest of the world. A useful way to read the mix is to separate where revenue is recognized from where demand originates: hyperscalers and sovereign AI projects are global, but the billing location and the export-licence regime determine what Nvidia can actually ship."
+      "Product cycles and customer expansion drive revenue; gross margin and R&D leverage drive the profit. New products and platform transitions create refresh demand and pricing power.",
+      "The operating margin is 65.2%, 48.0 points above the peer median of 17.2%. Operating leverage, not the absolute growth rate, is the swing factor."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 51.6% a year across the fiscal years in the dataset, and the latest quarter changed +105.9% year over year. Third-party estimates for the current fiscal year point to $423.7B of revenue and $9.67 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of 65.2% and return on invested capital of 63.0% are the filters to watch as revenue scales."
+      "Revenue compounded at 51.6% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) grew 105.9% year over year. The current-year consensus looks for 96.3% revenue growth, with EPS of 9.67 in the reporting currency.",
+      "For NVIDIA, growth is only worth paying for if gross margin and R&D leverage hold. The next filing should show whether the pace came from demand, pricing or acquisitions."
     ],
     "bullets": [
       {
         "title": "Product cycle",
-        "detail": "New products and platform transitions create refresh demand and pricing power."
+        "detail": "New products and platform transitions create refresh demand and pricing power. Revenue growth is 83.4%."
       },
       {
         "title": "Customer expansion",
-        "detail": "Land-and-expand selling raises revenue per existing customer and lengthens the relationship."
+        "detail": "Land-and-expand selling raises revenue per existing customer and lengthens the relationship. The operating margin is 65.2%."
       },
       {
         "title": "Operating leverage",
-        "detail": "Incremental revenue can carry high gross margins once development and sales costs are in place."
+        "detail": "Incremental revenue can carry high gross margins once development and sales costs are in place. Return on invested capital is 63.0%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is 65.2%, the net margin is 63.7% and diluted EPS is $7.91. The latest quarter's operating margin was 66.2%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is 84.2%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The operating margin moved from 32.5% in FY2019 to 60.4% in FY2026. The trailing operating margin is 65.2%, the net margin is 63.7%, and diluted EPS is $7.91, up 124.7% year over year.",
+      "Return on equity of 84.2% is well above the 63.0% return on invested capital; leverage or acquisition goodwill explains most of the gap. Comparisons with peers are useful, but the company's own history is the better test."
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex over the trailing period was $127B, a 41.9% margin. Net debt is $11.9B. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "Free cash flow after capex was $127B, or 41.9% of revenue. Operating cash flow covered 85.6% of net income; reported profit is converting into cash cleanly. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
+      "Net debt is $11.9B, or 0.1x EBITDA. Interest cover is 426.7x. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade at 20.7x trailing earnings and 19.9x EV/EBITDA. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $244.71; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $152.55, the shares trade at 19.1x trailing earnings and 18.4x EV/EBITDA, with a 3.4% free-cash-flow yield. The earnings yield is 5.2%. The earnings multiple is 78.3% below the 88.0x peer median.",
+      "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "58 analysts contribute to the third-party consensus. The mean target is $244.71, with a range of $130.00 to $425.00. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $423.7B of revenue and $9.67 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "58 analysts in the third-party consensus carry a mean target of $239.11, 56.7% above the latest close. The range runs from $130.00 to $369.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for 96.3% revenue growth, with EPS of 9.67 in the reporting currency. EPS estimates are up 3.9% over 30 days and up 4.1% over 90 days."
     ]
   },
   "risks": {
-    "intro": "Nvidia's risks are mostly strategic rather than financial. The balance sheet is strong; the uncertainty is about demand concentration, geopolitics and the durability of pricing power at the top of the margin range.",
+    "intro": "The thesis would break if the current growth and margin prove cyclical rather than structural. The risks below are ranked by how quickly they would change that view.",
     "items": [
+      {
+        "title": "Technology substitution",
+        "severity": "High",
+        "detail": "A faster or cheaper architecture can reset the competitive position quickly.",
+        "watch": "Product roadmaps, design wins and customer concentration."
+      },
       {
         "title": "Customer concentration",
         "severity": "High",
-        "detail": "A small number of hyperscale customers still account for a large share of data-center revenue, even as the non-hyperscale group grows faster. A coordinated capex pause would hit revenue and margins at the same time.",
-        "watch": "Hyperscaler capital-expenditure guidance and the hyperscale versus AI-cloud split in each quarter."
+        "detail": "A small number of large buyers can swing revenue and pricing.",
+        "watch": "Top-customer disclosures and order trends."
       },
       {
-        "title": "Export controls and China",
-        "severity": "High",
-        "detail": "Third-quarter guidance assumes no Data Center compute revenue from China. Further tightening, or a decision to re-enter with lower-spec products, changes both the revenue base and the margin mix.",
-        "watch": "Licence rules, the China commentary on each call and whether guidance starts to include any China compute again."
-      },
-      {
-        "title": "Supply-chain concentration",
+        "title": "Valuation",
         "severity": "Medium",
-        "detail": "Leading-edge fabrication and advanced packaging are concentrated in Taiwan. A disruption would be difficult to route around quickly enough to protect the guided quarter.",
-        "watch": "TSMC capacity announcements, CoWoS packaging availability and lead times."
+        "detail": "High expectations leave less room for a growth disappointment.",
+        "watch": "Forward estimates versus the current multiple."
       },
       {
-        "title": "Custom silicon and competition",
+        "title": "Supply chain",
         "severity": "Medium",
-        "detail": "Large customers are designing their own accelerators and AMD is improving its data-centre lineup. Custom chips may not replace Nvidia, but they can cap pricing at the margin.",
-        "watch": "Design wins at hyperscalers and the pace of Nvidia's annual architecture transitions."
+        "detail": "Advanced components and manufacturing capacity can constrain shipments.",
+        "watch": "Lead times, inventory and supplier concentration."
       },
       {
-        "title": "Cyclicality of peak margins",
+        "title": "Regulation and export controls",
         "severity": "Medium",
-        "detail": "The operating margin has ranged from 15.7% to 66.2% in four years. A demand air pocket would compress the multiple and the earnings base together, and the current multiple is set on the top of that range.",
-        "watch": "Inventory, days sales outstanding and gross-margin guidance."
+        "detail": "Cross-border rules can remove addressable market or raise compliance costs.",
+        "watch": "Export-licence changes and geographic mix."
       }
     ],
     "watchlist": [
       {
-        "title": "Hyperscaler capex",
-        "detail": "The quarterly capex plans of the largest cloud customers remain the leading indicator for the order book."
+        "title": "Growth durability",
+        "detail": "Compare revenue growth with the prior four quarters."
       },
       {
         "title": "Gross margin",
-        "detail": "Guidance is 74.0% for the third quarter. A sustained move below the low 70s would suggest pricing pressure or a richer mix of lower-margin systems."
+        "detail": "A falling gross margin can signal pricing pressure or a richer hardware mix."
       },
       {
-        "title": "China policy",
-        "detail": "Track the absolute dollar contribution if compute sales resume, not just the percentage, because the base is changing quickly."
+        "title": "Customer concentration",
+        "detail": "Track large-customer disclosures and order momentum."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "Nvidia is a high-quality platform business enjoying an extraordinary demand cycle. The latest quarter shows real pricing power: revenue up 106%, a 75% gross margin, $127B of trailing free cash flow and a net cash balance sheet.",
-      "The educational point is the difference between a good company and a good investment at a given price. At {{pe}} trailing earnings against 83% trailing growth, the multiple looks reasonable, but both the multiple and the growth depend on the same variable: sustained AI infrastructure spending. The shares are {{return1y}} over a year while EPS rose, which is what multiple compression looks like before it shows up in the headlines.",
-      "A reader should leave with three questions: how concentrated the customer base remains after the shift toward AI clouds and enterprise; how much of the 66% operating margin is cycle versus platform; and what a 12-month pause in hyperscaler capex would do to the earnings base and the multiple together."
+      "The investment case rests on profitability and the durability of 65.2% margins. The weak link is valuation.",
+      "What would change the view is the multiple falling below 15.3x earnings, not a single quarter. The key exposure is technology substitution.",
+      "The scorecard puts the composite at 80/100. Focus on the profitability-to-valuation spread rather than the average."
     ],
     "questions": [
-      "What share of data-center revenue comes from the top few customers, and is that share falling?",
-      "How much of the 66% operating margin survives if gross margin normalises toward the guided 74%?",
-      "What happens to the multiple if growth decelerates to 20% while the earnings base keeps rising?",
-      "Is China priced as optionality or excluded entirely after the third-quarter guidance?"
+      "How much of growth is volume versus price?",
+      "What would a pause in customer spending do to margins?",
+      "Is the product advantage durable or one cycle long?",
+      "How much of the valuation depends on the next product cycle?"
     ]
   }
 };

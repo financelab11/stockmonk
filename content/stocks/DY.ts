@@ -156,5 +156,5 @@ export const DY: StockStory = {
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-01"
+  "narrativeUpdatedAt": "2026-12-02"
 };

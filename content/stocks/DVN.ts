@@ -10,24 +10,24 @@ export const DVN: StockStory = {
     "Revenue: $23.2B, +34.0% year over year.",
     "Profitability: 19.6% operating margin and 15.5% net margin.",
     "Cash: $5.2B free cash flow, a 22.5% margin, against $11.1B of net debt.",
-    "Valuation: 13.5x trailing earnings and 6.3x EV/EBITDA."
+    "Valuation: 13.9x trailing earnings and 6.5x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1090012/000119312526056485/dvn-20251231.htm",
   "irUrl": "https://www.devonenergy.com",
   "bigPicture": {
     "paragraphs": [
       "Devon Energy's revenue rose 34.0% to $23.2B at a 19.6% operating margin, generating $5.2B of free cash flow. The latest quarter (Q3 FY26) grew 82.9%.",
       "Revenue is reported as one consolidated line. The catalyst is production and capital returns. The exposure is oil prices. The absence of a segment split puts more weight on the group margin and cash conversion.",
-      "At $42.59, the equity is worth $48.5B, or 13.5x trailing earnings and 6.3x EV/EBITDA. The earnings multiple is 3.6% above the 13.0x peer median. The stock is 45% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $43.93, the equity is worth $50.1B, or 13.9x trailing earnings and 6.5x EV/EBITDA. The earnings multiple is 27.3% above the 10.9x peer median. The stock is 52% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Devon is a shale oil producer, so oil prices, Permian inventory and capital discipline drive cash flow."
   },
   "whatItDoes": {
     "paragraphs": [
       "Devon Energy Corporation, an independent energy company, engages in the exploration, development, and production of oil, natural gas, and natural gas liquids in the United States.",
-      "Devon Energy does not report a product gross margin; lifting costs, royalties and maintenance sit inside the operating line, leaving a 19.6% operating margin. That is 13.0 points below the peer median of 32.6%.",
+      "Devon Energy does not report a product gross margin; lifting costs, royalties and maintenance sit inside the operating line, leaving a 19.6% operating margin. That is 9.8 points below the peer median of 29.4%.",
       "Capital spending runs at 15.5% of revenue, which is a meaningful claim on cash flow. Net debt is $11.1B, or 1.2x EBITDA. Return on invested capital was 6.7%. That is 4.7 points below the peer median of 11.4%."
     ],
     "bullets": [
@@ -48,7 +48,7 @@ export const DVN: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Commodity prices, production volumes and differentials drive revenue and cash flow. The edge is permian inventory.",
-      "The operating margin is 19.6%, 13.0 points below the peer median of 32.6%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "The operating margin is 19.6%, 9.8 points below the peer median of 29.4%. Operating leverage, not the absolute growth rate, is the swing factor."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const DVN: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $5.2B, or 22.5% of revenue. Operating cash flow covered 254.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 15.5% of revenue, which is a meaningful claim on cash.",
+      "The cash statement was $5.2B, or 22.5% of revenue. Operating cash flow covered 254.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 15.5% of revenue, which is a meaningful claim on cash.",
       "Net debt is $11.1B, or 1.2x EBITDA. Interest cover is 8.6x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $42.59, the shares trade at 13.5x trailing earnings and 6.3x EV/EBITDA, with a 10.7% free-cash-flow yield. The earnings yield is 7.4%. The earnings multiple is 3.6% above the 13.0x peer median.",
-      "The multiple is in line with the peer median, so the debate is company-specific. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "At $43.93, the shares trade at 13.9x trailing earnings and 6.5x EV/EBITDA, with a 10.4% free-cash-flow yield. The earnings yield is 7.2%. The earnings multiple is 27.3% above the 10.9x peer median.",
+      "The multiple is above the peer median, leaving less room for disappointment. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts in the third-party consensus carry a mean target of $59.81, 40.4% above the latest close. The range runs from $44.00 to $71.00. That is the published view, not a Stockmonk target.",
+      "27 analysts in the third-party consensus carry a mean target of $59.81, 36.2% above the latest close. The range runs from $44.00 to $71.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $25.7B of revenue and $5.61 of EPS. EPS estimates are up 0.8% over 30 days and up 2.3% over 90 days. That implies 10.6% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const DVN: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 19.6% margins. $11.1B of net debt is the weak link.",
       "What would change the view is leverage falling below 1.0x EBITDA, not a single quarter. The key exposure is oil prices.",
-      "The composite of 62/100 blends a strong valuation reading with a weak balance sheet one; the gap is the story."
+      "The composite of 61/100 blends a strong valuation reading with a weak balance sheet one; the gap is the story."
     ],
     "questions": [
       "What price is needed to cover capex and the dividend?",

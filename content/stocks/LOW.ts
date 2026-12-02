@@ -3,158 +3,158 @@ import type { StockStory } from "./types";
 export const LOW: StockStory = {
   "ticker": "LOW",
   "kicker": "Retail · Home improvement and trade supply",
-  "title": "Lowe's is the smaller home-improvement chain with the larger debt load",
-  "dek": "Revenue of $90.4B produces an 11.4% operating margin against $38.6B of net debt. The shares are cheaper than the market leader's for reasons the balance sheet explains.",
+  "title": "Lowe's Companies: the balance sheet behind $90.4B of revenue",
+  "dek": "Lowe's Companies' revenue rose 8.2% to $90.4B, at an 11.4% operating margin. The key risk is consumer spending.",
   "readingMinutes": 9,
   "takeaways": [
-    "Revenue: $90.4B trailing twelve months, +8.2% year over year.",
+    "Revenue: $90.4B, +8.2% year over year.",
     "Profitability: 11.4% operating margin and 7.3% net margin.",
-    "Cash: $7B free cash flow, a 7.7% margin.",
-    "factor summary: 43/100 average percentile across the factor set."
+    "Cash: $7B free cash flow, a 7.7% margin, against $31.8B of net debt.",
+    "Valuation: 20.0x trailing earnings and 12.9x EV/EBITDA."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000029/low-20260130.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000060667&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
-      "Lowe's Companies, Inc. generated $90.4B of revenue over the last twelve months, +8.2% versus the prior year. The business depends on traffic, basket size and the cost of serving the next customer.",
-      "The latest reported quarter was Q2 FY27, with $26B of revenue and an operating margin of 13.7%. The stock closed at $226.14 on Nov 23, 2026, giving a market capitalization of $126.9B.",
-      "The shares sit 42% of the way up their 52-week range ($178.45 to $293.06). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "Lowe's Companies' revenue rose 8.2% to $90.4B at an 11.4% operating margin, generating $7B of free cash flow. The latest quarter (Q2 FY27) grew 8.3%.",
+      "Revenue is reported as one consolidated line. The US is the largest geography at 99.9% of revenue. The risk is consumer spending. The business is judged on whether the consolidated margin and returns can improve from here.",
+      "At $236.67, the equity is worth $132.8B, or 20.0x trailing earnings and 12.9x EV/EBITDA. The earnings multiple is 15.7% below the 23.7x peer median. The stock is 51% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
-    "quote": "LOW is a Consumer Discretionary business with $90.4B of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "Lowe's Companies' revenue rose 8.2% to $90.4B, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "Stores organise the assortment by project: kitchens and appliances, paint and flooring, plumbing, electrical, tools, outdoor and garden. Installation services extend the sale from the product to the job. The store is still the core channel, supported by delivery and a website that mostly drives trips rather than replacing them.",
-      "The customer mix is the strategic variable. Professional contractors buy more often and in larger tickets, and they are less sensitive to a weak housing market than homeowners planning a cosmetic renovation. Lowe's has a smaller professional business than the leader, which is both a structural disadvantage today and the clearest source of growth if execution improves."
+      "Lowe's Companies, Inc., together with its subsidiaries, operates as a home improvement retailer in the United States and Canada.",
+      "Lowe's Companies earned a 33.1% gross margin, and cost of goods, marketing and distribution absorbed 21.7% of revenue, leaving an 11.4% operating margin. That is 1.9 points above the peer median of 9.4%.",
+      "Capital spending runs at 2.4% of revenue, which is low relative to the revenue base. Net debt is $31.8B, or 2.5x EBITDA. Return on invested capital was 28.1%. That is 11.3 points above the peer median of 16.8%."
     ],
     "bullets": [
       {
-        "title": "Do-it-yourself",
-        "detail": "Homeowners buying for a project. Seasonal, promotion-sensitive and exposed to housing turnover."
+        "title": "Revenue mix",
+        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
       },
       {
-        "title": "Professional",
-        "detail": "Contractors and trades. Bigger tickets, repeat purchases, more demand for delivery and credit."
+        "title": "Margin engine",
+        "detail": "Gross margin 33.1%, operating margin 11.4%. Cost of goods, marketing and distribution are the bridge between the two."
       },
       {
-        "title": "Installed services",
-        "detail": "Kitchens, flooring and roofing sold with installation. Higher ticket, more coordination, different margin."
+        "title": "Capital intensity",
+        "detail": "Capex 2.4% of revenue; $31.8B of net debt; ROIC 28.1%."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Merchandise is sold at a 33.1% gross margin, and operating costs take it down to 11.4%. The gap to the leader is not a pricing decision; it comes from lower sales per store and less purchasing leverage, which spread the same store footprint over less revenue.",
-      "The interesting part of the record is what happened during the revenue decline. Revenue fell from $97.06B in FY2023 to $83.67B in FY2025, yet operating income rose from $10.16B to $10.47B and the operating margin improved from 10.5% to 12.5%. Cost reduction did the work that volume could not. The limit of that approach is obvious: there is only so much cost to take out, and the next improvement has to come from sales.",
-      "Capital intensity is low because stores are largely leased and inventory turns. That is why a 11.4% operating margin produces a 28.4% return on invested capital. The debt sits above that operating business, and it is serviced from the same cash flow."
+      "Volume, price and mix drive revenue; input costs and marketing drive the margin. Same-store or same-customer growth shows demand without new locations.",
+      "The operating margin is 11.4%, 1.9 points above the peer median of 9.4%. Operating leverage, not the absolute growth rate, is the swing factor."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 2.8% a year across the fiscal years in the dataset, and the latest quarter changed +8.3% year over year. Third-party estimates for the current fiscal year point to $92.4B of revenue and $12.25 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of 11.4% and return on invested capital of 28.1% are the filters to watch as revenue scales."
+      "Revenue compounded at 2.8% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) grew 8.3% year over year. The current-year consensus looks for $92.4B of revenue and $12.26 of EPS.",
+      "For Lowe's Companies, volume growth is only worth paying for if pricing covers input costs. Growth is only valuable if the new revenue earns a similar return to the existing business."
     ],
     "bullets": [
       {
         "title": "Comparable sales",
-        "detail": "Same-store or same-customer growth shows demand without new locations."
+        "detail": "Same-store or same-customer growth shows demand without new locations. Revenue growth is 8.2%."
       },
       {
         "title": "Unit growth",
-        "detail": "New stores, products or markets add revenue but also fixed costs."
+        "detail": "New stores, products or markets add revenue but also fixed costs. The operating margin is 11.4%."
       },
       {
         "title": "Margin mix",
-        "detail": "Private label, services and digital orders can lift profitability."
+        "detail": "Private label, services and digital orders can lift profitability. Return on invested capital is 28.1%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is 11.4%, the net margin is 7.3% and diluted EPS is $11.83. The latest quarter's operating margin was 13.7%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is -89.3%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The operating margin moved from 5.6% in FY2019 to 11.8% in FY2026. The trailing operating margin is 11.4%, the net margin is 7.3%, and diluted EPS is $11.83, down 3.0% year over year.",
+      "Return on equity is negative because the equity base is negative; the 28.1% return on invested capital is the operating measure that matters. The trend in returns matters more than the level, especially for a business with cyclical end markets."
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF over the trailing period was $7B, a 7.7% margin. Net debt is $31.8B. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "FCF was $7B, or 7.7% of revenue. Operating cash flow covered 148.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.4% of revenue, which is low relative to the revenue base.",
+      "Net debt is $31.8B, or 2.5x EBITDA. The maturity profile and interest cover determine how much flexibility the balance sheet leaves. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade at 19.1x trailing earnings and 12.4x EV/EBITDA. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $248.76; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $236.67, the shares trade at 20.0x trailing earnings and 12.9x EV/EBITDA, with a 5.3% free-cash-flow yield. The earnings yield is 5.0%. The earnings multiple is 15.7% below the 23.7x peer median.",
+      "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "33 analysts contribute to the third-party consensus. The mean target is $248.76, with a range of $190.00 to $290.00. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $92.4B of revenue and $12.25 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "33 analysts in the third-party consensus carry a mean target of $249.91, 5.6% above the latest close. The range runs from $190.00 to $290.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $92.4B of revenue and $12.26 of EPS. EPS estimates are down 0.2% over 30 days and down 0.4% over 90 days. That implies 2.2% growth from the trailing base."
     ]
   },
   "risks": {
-    "intro": "Lowe's carries the most leverage in its peer group and sells into the most cyclical part of the consumer economy. The risks below are ordered by how directly they reach the cash flow.",
+    "intro": "The thesis would break if the current growth and margin prove cyclical rather than structural. The risks below are ranked by how quickly they would change that view.",
     "items": [
       {
-        "title": "Housing and renovation demand",
+        "title": "Consumer spending",
         "severity": "High",
-        "detail": "Big-ticket projects are financed or funded from home equity. High rates delay them, and the lost sale is rarely recovered later.",
-        "watch": "Comparable sales and the count of big-ticket transactions."
+        "detail": "Discretionary budgets are sensitive to confidence and rates.",
+        "watch": "Comparable sales and transaction counts."
       },
       {
-        "title": "Leverage",
+        "title": "Input and labour costs",
         "severity": "High",
-        "detail": "$38.6B of net debt at 3.0x EBITDA leaves little room if cash flow falls. Refinancing costs flow straight to the equity.",
-        "watch": "Net debt to EBITDA, interest expense and maturities."
+        "detail": "Food, freight and wages can compress margins.",
+        "watch": "Gross margin and operating cost per unit."
       },
       {
-        "title": "Professional execution",
+        "title": "Competition",
         "severity": "Medium",
-        "detail": "The growth plan depends on winning contractors from a larger rival. That requires delivery capacity and reliability, not just price.",
-        "watch": "Professional sales growth and investment in delivery."
+        "detail": "Price and convenience competition can erode traffic.",
+        "watch": "Market share and promotional intensity."
       },
       {
-        "title": "Margin sustainability",
+        "title": "Inventory",
         "severity": "Medium",
-        "detail": "Much of the recent margin improvement came from cost cuts during a revenue decline. That lever is finite.",
-        "watch": "Gross margin and operating expense versus sales."
+        "detail": "Fashion, seasonal and perishable inventory can become markdowns.",
+        "watch": "Inventory days and markdown cadence."
       },
       {
-        "title": "Competitive pricing",
+        "title": "Expansion execution",
         "severity": "Medium",
-        "detail": "A smaller chain has to match promotional prices without the same purchasing scale, which compresses margin on every matched item.",
-        "watch": "Price gaps against the leader and promotional intensity."
+        "detail": "New stores or markets may not earn the same returns.",
+        "watch": "New-unit productivity and capex."
       }
     ],
     "watchlist": [
       {
         "title": "Comparable sales",
-        "detail": "The test of whether the recent revenue recovery is real or a rebound from a low base."
-      },
-      {
-        "title": "Debt reduction",
-        "detail": "Lower leverage would narrow the discount to the leader faster than a margin improvement would."
+        "detail": "Track traffic versus ticket size separately."
       },
       {
         "title": "Gross margin",
-        "detail": "Where purchasing scale and promotional pressure show up first."
+        "detail": "A mix shift toward lower-margin categories can hide pricing gains."
+      },
+      {
+        "title": "New-unit returns",
+        "detail": "Growth is only valuable if new locations earn their cost of capital."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "Lowe's is a $90.4B home-improvement retailer earning an 11.4% operating margin and a 28.4% return on invested capital, with $7.0B of free cash flow and $38.6B of net debt.",
-      "The cost cuts that held profit steady during the revenue decline were real, but they cannot be repeated indefinitely. Future improvement has to come from sales per store, professional customers and a housing recovery.",
-      "The valuation reflects the constraints rather than ignoring them. At 12.9x EV/EBITDA the shares are cheaper than the leader's, and the leverage explains most of the difference."
+      "The investment case rests on valuation and the durability of 11.4% margins. $31.8B of net debt is the weak link.",
+      "What would change the view is leverage falling below 2.0x EBITDA, not a single quarter. The key exposure is consumer spending.",
+      "On the scorecard, the composite is 44/100. The spread between valuation and balance sheet is the useful part; the average hides it."
     ],
     "questions": [
-      "How much of the margin recovery came from cost cuts rather than sales?",
-      "What is the interest cost on the debt, and when does it mature?",
-      "Is the professional business growing faster than the do-it-yourself base?",
-      "Can free cash flow fund the dividend and debt reduction at the same time?"
+      "Is growth coming from traffic or prices?",
+      "How much of the margin is protected by sourcing scale?",
+      "What happens to inventory if demand slows?",
+      "Do new units earn the same returns as the base?"
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-12-02"
 };

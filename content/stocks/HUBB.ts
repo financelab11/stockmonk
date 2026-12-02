@@ -10,17 +10,17 @@ export const HUBB: StockStory = {
     "Revenue: $6.6B, +16.0% year over year.",
     "Profitability: 20.2% operating margin and 13.8% net margin.",
     "Cash: $928M free cash flow, a 14.1% margin, against $4.7B of net debt.",
-    "Valuation: 24.8x trailing earnings and 16.8x EV/EBITDA."
+    "Valuation: 25.5x trailing earnings and 17.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/48898/000162828026007500/hubb-20251231.htm",
   "irUrl": "https://www.hubbell.com",
   "bigPicture": {
     "paragraphs": [
       "Hubbell's revenue rose 16.0% to $6.6B at a 20.2% operating margin, generating $928M of free cash flow. The latest quarter (Q3 FY26) grew 24.6%. The consensus estimate and the current multiple frame the near-term debate.",
       "Utility Solutions is 62.8% of revenue and Electrical is 37.2%. The US is the largest geography at 92.6% of revenue. What could lift the return is grid investment and pricing. The thing to watch is utility capex and industrial demand.",
-      "At $426.52, the equity is worth $22.5B, or 24.8x trailing earnings and 16.8x EV/EBITDA. The earnings multiple is 15.3% below the 29.3x peer median. The stock is 15% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $438.21, the equity is worth $23.2B, or 25.5x trailing earnings and 17.2x EV/EBITDA. The earnings multiple is 19.0% below the 31.4x peer median. The stock is 22% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Hubbell sells electrical and utility equipment, a grid-infrastructure business tied to utility capex, electrification and replacement demand."
   },
@@ -79,19 +79,19 @@ export const HUBB: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $928M, or 14.1% of revenue. Operating cash flow covered 116.1% of net income; reported profit is converting into cash cleanly. Capex absorbed 2.4% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $928M, or 14.1% of revenue. Operating cash flow covered 116.1% of net income; reported profit is converting into cash cleanly. Capex absorbed 2.4% of revenue, which is low relative to the revenue base.",
       "Net debt is $4.7B, or 2.9x EBITDA. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $426.52, the shares trade at 24.8x trailing earnings and 16.8x EV/EBITDA, with a 4.1% free-cash-flow yield. The earnings yield is 4.0%. The earnings multiple is 15.3% below the 29.3x peer median.",
+      "At $438.21, the shares trade at 25.5x trailing earnings and 17.2x EV/EBITDA, with a 4.0% free-cash-flow yield. The earnings yield is 3.9%. The earnings multiple is 19.0% below the 31.4x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the third-party consensus carry a mean target of $533.62, 25.1% above the latest close. The range runs from $470.00 to $600.00. That is the published view, not a Stockmonk target.",
+      "13 analysts in the third-party consensus carry a mean target of $533.62, 21.8% above the latest close. The range runs from $470.00 to $600.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $6.9B of revenue and $20.59 of EPS. EPS estimates are up 0.4% over 30 days and up 0.6% over 90 days. That implies 5.0% growth from the trailing base."
     ]
   },

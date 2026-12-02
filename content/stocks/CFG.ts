@@ -10,17 +10,17 @@ export const CFG: StockStory = {
     "Revenue: $1.8B, +10.1% year over year.",
     "Profitability: operating margin not meaningful; net margin not meaningful.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 11.4x trailing earnings and 9.3x EV/EBITDA."
+    "Valuation: 11.5x trailing earnings and 9.3x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/759944/000075994426000028/cfg-20251231.htm",
   "irUrl": "https://www.citizensbank.com",
   "bigPicture": {
     "paragraphs": [
       "Citizens Financial Group's revenue rose 10.1% to $1.8B, with a 9.0% return on equity. The latest quarter (Q3 FY26) grew 2.2%. The multiple and the capital return are the two numbers that matter from here.",
       "Consumer Banking is 58.4% of revenue and Commercial Banking is 41.6%. The catalyst is deposit growth and capital returns. The exposure is credit and net interest margin.",
-      "At $61.51, the equity is worth $25.8B, or 11.4x trailing earnings and 9.3x EV/EBITDA. The earnings multiple is 5.4% below the 12.0x peer median. The stock is 36% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $62.09, the equity is worth $26B, or 11.5x trailing earnings and 9.3x EV/EBITDA. The earnings multiple is 4.8% below the 12.1x peer median. The stock is 39% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Citizens is a regional bank, so net interest margin, credit costs and capital returns drive earnings."
   },
@@ -79,19 +79,19 @@ export const CFG: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow is not meaningful for a bank; operating cash flow and balance-sheet movements are the better indicators. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "Free cash flow after capex is not meaningful for a bank; operating cash flow and balance-sheet movements are the better indicators. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
       "For a bank, deposits and regulatory capital matter more than a conventional net-debt figure. Cash flow is shaped by balance-sheet movements, so the free-cash-flow margin is less comparable than it is for an industrial."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $61.51, the shares trade at 11.4x trailing earnings and 9.3x EV/EBITDA. The earnings yield is 8.8%. The earnings multiple is 5.4% below the 12.0x peer median.",
+      "At $62.09, the shares trade at 11.5x trailing earnings and 9.3x EV/EBITDA. The earnings yield is 8.7%. The earnings multiple is 4.8% below the 12.1x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is in line with the peer median, so the debate is company-specific. For a bank, price-to-book and P/E are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the third-party consensus carry a mean target of $76.50, 24.4% above the latest close. The range runs from $65.00 to $87.00. That is the published view, not a Stockmonk target.",
+      "19 analysts in the third-party consensus carry a mean target of $76.50, 23.2% above the latest close. The range runs from $65.00 to $87.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for 11.1% revenue growth, with EPS of 5.30 in the reporting currency. EPS estimates are little changed over 30 days and little changed over 90 days."
     ]
   },

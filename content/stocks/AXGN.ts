@@ -13,21 +13,21 @@ export const AXGN: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000031/axgn-20251231.htm",
   "irUrl": "https://www.axogeninc.com",
   "bigPicture": {
     "paragraphs": [
       "Axogen's revenue rose 24.3% to $266.9M at a -5.2% operating margin, generating $22M of free cash flow. The latest quarter (Q3 FY26) grew 26.2%. The scale of the revenue base matters less than the margin it earns.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 98.8% of revenue. The near-term driver is new indication data and sales-force expansion. The risk is procedure adoption and reimbursement.",
-      "At $59.77, the equity is worth $3.6B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 99% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $61.11, the equity is worth $3.7B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 100% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Axogen sells peripheral-nerve repair products, a small medtech franchise where procedure adoption and reimbursement are the gating factors."
   },
   "whatItDoes": {
     "paragraphs": [
       "Axogen, Inc., together with its subsidiaries, engages in the development and commercialization of the technologies used for peripheral nerve regeneration and repair worldwide.",
-      "Axogen earned a 74.2% gross margin, and R&D, manufacturing and commercial spend absorbed 79.4% of revenue, leaving a -5.2% operating margin. That is 21.3 points below the peer median of 16.1%.",
+      "Axogen earned a 74.2% gross margin, and R&D, manufacturing and commercial spend absorbed 79.4% of revenue, leaving a -5.2% operating margin. That is 25.3 points below the peer median of 20.1%.",
       "Capital spending runs at 1.4% of revenue, which is low relative to the revenue base. The balance sheet carries $348.1M of net cash. Return on invested capital was -2.2%. That is 11.5 points below the peer median of 9.3%."
     ],
     "bullets": [
@@ -48,7 +48,7 @@ export const AXGN: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Revenue depends on a small number of programmes, patent life and payer coverage. The edge is peripheral nerve repair products with clinical evidence and surgeon relationships.",
-      "The operating margin is -5.2%, 21.3 points below the peer median of 16.1%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "The operating margin is -5.2%, 25.3 points below the peer median of 20.1%. Operating leverage, not the absolute growth rate, is the swing factor."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const AXGN: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $22M, or 8.3% of revenue. Capex absorbed 1.4% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
+      "The cash statement was $22M, or 8.3% of revenue. Capex absorbed 1.4% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
       "The balance sheet carries $348.1M of net cash. Interest cover is -5.7x. The net cash position is optionality: it can fund investment, acquisitions or returns."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $59.77, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 0.6% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
+      "At $61.11, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 0.6% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the third-party consensus carry a mean target of $60.09, 0.5% above the latest close. The range runs from $56.00 to $65.00. The range is tight, so the debate is about timing rather than direction. That is the published view, not a Stockmonk target.",
+      "11 analysts in the third-party consensus carry a mean target of $60.09, 1.7% below the latest close. The range runs from $56.00 to $65.00. The range is tight, so the debate is about timing rather than direction. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $290.3M of revenue and $0.55 of EPS. EPS estimates are up 15.9% over 30 days and up 20.9% over 90 days. That implies 8.8% growth from the trailing base."
     ]
   },

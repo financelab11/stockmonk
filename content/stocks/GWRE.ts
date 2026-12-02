@@ -10,25 +10,25 @@ export const GWRE: StockStory = {
     "Revenue: $1.5B, +22.7% year over year.",
     "Profitability: 10.2% operating margin and 9.4% net margin.",
     "Cash: $377.7M free cash flow, a 25.6% margin, against $1.2B of net cash.",
-    "Valuation: 88.1x trailing earnings and 62.2x EV/EBITDA."
+    "Valuation: 88.7x trailing earnings and 62.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000046/gwre-20260731.htm",
   "irUrl": "https://www.guidewire.com",
   "bigPicture": {
     "paragraphs": [
       "Guidewire Software's revenue rose 22.7% to $1.5B at a 10.2% operating margin, generating $377.7M of free cash flow. The latest quarter (Q4 FY26) grew 15.3%.",
       "Revenue is reported as one consolidated line. Americas is the largest geography at 76.8% of revenue. What could lift the return is cloud deals and margin. The thing to watch is cloud migration and renewals.",
-      "At $148.56, the equity is worth $12.3B, or 88.1x trailing earnings and 62.2x EV/EBITDA. The earnings multiple is 408.7% above the 17.3x peer median. The stock is 36% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $149.57, the equity is worth $12.4B, or 88.7x trailing earnings and 62.7x EV/EBITDA. The earnings multiple is 194.4% above the 30.1x peer median. The stock is 37% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Guidewire sells core software to property-casualty insurers, a mission-critical vertical SaaS business where cloud migrations and renewals drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "Guidewire Software, Inc. provides a platform for property and casualty (P&C) insurers the United States, Canada, other Americas, Europe, the Middle East, Africa, and Asia-Pacific.",
-      "Guidewire Software earned a 64.2% gross margin, and R&D and sales and marketing absorbed 54.1% of revenue, leaving a 10.2% operating margin. That is 18.0 points below the peer median of 28.2%.",
-      "Capex is 0.8% of revenue, so the business is asset-light. The balance sheet carries $1.2B of net cash. Return on invested capital was 10.7%. That is 4.8 points below the peer median of 15.5%."
+      "Guidewire Software earned a 64.2% gross margin, and R&D and sales and marketing absorbed 54.1% of revenue, leaving a 10.2% operating margin. That is 16.1 points below the peer median of 26.3%.",
+      "Capex is 0.8% of revenue, so the business is asset-light. The balance sheet carries $1.2B of net cash. Return on invested capital was 10.7%. That is 14.9 points below the peer median of 25.6%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const GWRE: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is core system for property-and-casualty insurers.",
-      "The operating margin is 10.2%, 18.0 points below the peer median of 28.2%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is 10.2%, 16.1 points below the peer median of 26.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const GWRE: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $377.7M, or 25.6% of revenue. Operating cash flow covered 279.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.8% of revenue, which is low relative to the revenue base.",
+      "FCF was $377.7M, or 25.6% of revenue. Operating cash flow covered 279.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.8% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $1.2B of net cash. Interest cover is 15.0x. That gives management room to invest or return capital without leaning on the balance sheet."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $148.56, the shares trade at 88.1x trailing earnings and 62.2x EV/EBITDA, with a 3.1% free-cash-flow yield. The earnings yield is 1.1%. The earnings multiple is 408.7% above the 17.3x peer median.",
+      "At $149.57, the shares trade at 88.7x trailing earnings and 62.7x EV/EBITDA, with a 3.1% free-cash-flow yield. The earnings yield is 1.1%. The earnings multiple is 194.4% above the 30.1x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "15 analysts in the third-party consensus carry a mean target of $211.07, 42.1% above the latest close. The range runs from $170.00 to $258.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $1.7B of revenue and $4.18 of EPS. EPS estimates are down 0.3% over 30 days and up 2.1% over 90 days. That implies 16.5% growth from the trailing base."
+      "15 analysts in the third-party consensus carry a mean target of $211.07, 41.1% above the latest close. The range runs from $170.00 to $258.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $1.7B of revenue and $4.18 of EPS. EPS estimates are up 0.3% over 30 days and up 1.9% over 90 days. That implies 16.5% growth from the trailing base."
     ]
   },
   "risks": {
@@ -147,8 +147,8 @@ export const GWRE: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of 10.2% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 70.5x earnings, not a single quarter. The key exposure is cloud migration and renewals.",
-      "The scorecard puts the composite at 60/100. Focus on the balance sheet-to-valuation spread rather than the average."
+      "What would change the view is the multiple falling below 71.0x earnings, not a single quarter. The key exposure is cloud migration and renewals.",
+      "The scorecard puts the composite at 61/100. Focus on the balance sheet-to-valuation spread rather than the average."
     ],
     "questions": [
       "How much growth comes from existing customers?",

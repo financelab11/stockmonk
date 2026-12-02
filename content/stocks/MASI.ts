@@ -13,7 +13,7 @@ export const MASI: StockStory = {
     "Valuation: final consideration $180.00 per share in cash; no live multiple or consensus target."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/937556/000093755626000017/masi-20260103.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000937556&type=&dateb=&owner=include&count=40",
   "bigPicture": {

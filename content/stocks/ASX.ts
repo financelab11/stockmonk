@@ -10,25 +10,25 @@ export const ASX: StockStory = {
     "Revenue: $20.7B, +13.7% year over year.",
     "Profitability: 8.0% operating margin and 6.4% net margin.",
     "Cash: -$716.7M free cash flow, a -3.5% margin, against $4.2B of net debt.",
-    "Valuation: 47.5x trailing earnings and 17.6x EV/EBITDA."
+    "Valuation: 55.7x trailing earnings and 20.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
   "irUrl": "https://www.aseglobal.com",
   "bigPicture": {
     "paragraphs": [
       "ASE Technology Holding Co.'s revenue rose 13.7% to $20.7B at an 8.0% operating margin, burning $716.7M of cash. The scale of the revenue base matters less than the margin it earns.",
       "Revenue is reported as one consolidated line. The catalyst is advanced packaging demand from AI chips. The exposure is utilization and the semiconductor cycle. The business is judged on whether the consolidated margin and returns can improve from here.",
-      "At $28.38, the equity is worth $62.7B, or 47.5x trailing earnings and 17.6x EV/EBITDA. The earnings multiple is 31.8% above the 36.1x peer median. The stock is 42% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $33.27, the equity is worth $73.4B, or 55.7x trailing earnings and 20.4x EV/EBITDA. The earnings multiple is 36.7% below the 88.0x peer median. The stock is 56% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "ASE is the world's largest chip packaging and test house, a scale business whose margins follow utilisation and advanced-packaging mix."
   },
   "whatItDoes": {
     "paragraphs": [
       "ASE Technology Holding Co. operates in Semiconductors.",
-      "ASE Technology Holding Co. earned a 17.7% gross margin, and materials, manufacturing and design absorbed 9.7% of revenue, leaving an 8.0% operating margin. That is 33.8 points below the peer median of 41.8%.",
-      "Capital spending runs at 25.5% of revenue, which is a meaningful claim on cash flow. Net debt is $4.2B, or 1.1x EBITDA. Return on invested capital was 7.7%. That is 9.8 points below the peer median of 17.5%."
+      "ASE Technology Holding Co. earned a 17.7% gross margin, and materials, manufacturing and design absorbed 9.7% of revenue, leaving an 8.0% operating margin. That is 13.6 points below the peer median of 21.6%.",
+      "Capital spending runs at 25.5% of revenue, which is a meaningful claim on cash flow. Net debt is $4.2B, or 1.1x EBITDA. Return on invested capital was 7.7%. That is 2.5 points below the peer median of 10.2%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const ASX: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Unit volumes, content per device and utilization drive revenue and margin. The edge is scale in chip packaging and test, with advanced-packaging know-how.",
-      "The operating margin is 8.0%, 33.8 points below the peer median of 41.8%. Utilization and mix decide whether volume growth reaches the operating line."
+      "The operating margin is 8.0%, 13.6 points below the peer median of 21.6%. Utilization and mix decide whether volume growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const ASX: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was -$716.7M, or -3.5% of revenue. Operating cash flow covered 345.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 25.5% of revenue, which is a meaningful claim on cash.",
+      "Cash generation was -$716.7M, or -3.5% of revenue. Operating cash flow covered 345.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 25.5% of revenue, which is a meaningful claim on cash.",
       "Net debt is $4.2B, or 1.1x EBITDA. The maturity profile and interest cover determine how much flexibility the balance sheet leaves. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $28.38, the shares trade at 47.5x trailing earnings and 17.6x EV/EBITDA, with a -1.1% free-cash-flow yield. The earnings yield is 2.1%. The earnings multiple is 31.8% above the 36.1x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "At $33.27, the shares trade at 55.7x trailing earnings and 20.4x EV/EBITDA, with a -1.0% free-cash-flow yield. The earnings yield is 1.8%. The earnings multiple is 36.7% below the 88.0x peer median.",
+      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "2 analysts in the third-party consensus carry a mean target of $54.94, 93.6% above the latest close. The range runs from $51.88 to $58.00. The narrow range means the published views differ mainly on timing. That is the published view, not a Stockmonk target.",
+      "2 analysts in the third-party consensus carry a mean target of $54.94, 65.1% above the latest close. The range runs from $51.88 to $58.00. The narrow range means the published views differ mainly on timing. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for 34.7% revenue growth, with EPS of 1.25 in the reporting currency. EPS estimates are up 8.9% over 30 days and up 11.4% over 90 days."
     ]
   },
@@ -148,7 +148,7 @@ export const ASX: StockStory = {
     "paragraphs": [
       "The investment case rests on growth and the durability of 8.0% margins. The weak link is cash generation.",
       "What would change the view is the free-cash-flow margin rising above -0.5%, not a single quarter. The key exposure is utilization and the semiconductor cycle.",
-      "The composite of 36/100 blends a strong growth reading with a weak cash generation one; the gap is the story."
+      "The composite of 34/100 blends a strong growth reading with a weak cash generation one; the gap is the story."
     ],
     "questions": [
       "Where are we in the inventory cycle?",

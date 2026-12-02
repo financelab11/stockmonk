@@ -10,17 +10,17 @@ export const DPZ: StockStory = {
     "Revenue: $5.1B, +4.5% year over year.",
     "Profitability: 19.7% operating margin and 12.0% net margin.",
     "Cash: $635.7M free cash flow, a 12.5% margin, against $3.3B of net debt.",
-    "Valuation: 19.6x trailing earnings and 14.0x EV/EBITDA."
+    "Valuation: 18.9x trailing earnings and 13.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
   "irUrl": "https://biz.dominos.com",
   "bigPicture": {
     "paragraphs": [
       "Domino's Pizza's revenue rose 4.5% to $5.1B at a 19.7% operating margin, generating $635.7M of free cash flow. The latest quarter (Q3 FY26) grew 3.4%.",
       "Supply Chain is 62.9% of revenue and US Stores is 32.6%. The near-term driver is store growth and supply chain. The risk is same-store sales and franchisee economics.",
-      "At $362.42, the equity is worth $11.9B, or 19.6x trailing earnings and 14.0x EV/EBITDA. The earnings multiple is 53.1% below the 41.7x peer median. The stock is 50% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $349.90, the equity is worth $11.5B, or 18.9x trailing earnings and 13.6x EV/EBITDA. The earnings multiple is 56.9% below the 43.8x peer median. The stock is 42% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Domino's is a global pizza franchisor, so same-store sales, store growth and supply-chain margins drive earnings."
   },
@@ -79,19 +79,19 @@ export const DPZ: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $635.7M, or 12.5% of revenue. Operating cash flow covered 131.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.4% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $635.7M, or 12.5% of revenue. Operating cash flow covered 131.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.4% of revenue, which is low relative to the revenue base.",
       "Net debt is $3.3B, or 3.0x EBITDA. Interest cover is 5.0x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $362.42, the shares trade at 19.6x trailing earnings and 14.0x EV/EBITDA, with a 5.3% free-cash-flow yield. The earnings yield is 5.1%. The earnings multiple is 53.1% below the 41.7x peer median.",
+      "At $349.90, the shares trade at 18.9x trailing earnings and 13.6x EV/EBITDA, with a 5.5% free-cash-flow yield. The earnings yield is 5.3%. The earnings multiple is 56.9% below the 43.8x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "28 analysts in the third-party consensus carry a mean target of $357.07, 1.5% below the latest close. The range runs from $257.00 to $425.00. That is the published view, not a Stockmonk target.",
+      "28 analysts in the third-party consensus carry a mean target of $357.43, 2.2% above the latest close. The range runs from $257.00 to $425.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $5.2B of revenue and $19.13 of EPS. EPS estimates are little changed over 30 days and up 0.5% over 90 days. That implies 2.4% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const DPZ: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 19.7% margins. $3.3B of net debt is the weak link.",
       "What would change the view is leverage falling below 2.5x EBITDA, not a single quarter. The key exposure is same-store sales and franchisee economics.",
-      "On the scorecard, the composite is 39/100. The spread between valuation and balance sheet is the useful part; the average hides it."
+      "On the scorecard, the composite is 40/100. The spread between valuation and balance sheet is the useful part; the average hides it."
     ],
     "questions": [
       "Is demand growing or is capacity being added?",

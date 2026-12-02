@@ -10,25 +10,25 @@ export const EXEL: StockStory = {
     "Revenue: $2.5B, +9.1% year over year.",
     "Profitability: 40.2% operating margin and 35.5% net margin.",
     "Cash: $1.2B free cash flow, a 46.5% margin, against $1.4B of net cash.",
-    "Valuation: 18.5x trailing earnings and 14.5x EV/EBITDA."
+    "Valuation: 18.6x trailing earnings and 14.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/939767/000093976726000021/exel-20260102.htm",
   "irUrl": "https://www.exelixis.com",
   "bigPicture": {
     "paragraphs": [
       "Exelixis' revenue rose 9.1% to $2.5B at a 40.2% operating margin, generating $1.2B of free cash flow. The latest quarter (Q3 FY27) grew 10.2%. The scale of the revenue base matters less than the margin it earns.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 92.3% of revenue. The near-term driver is pipeline readouts and label expansion. The risk is patent timing and pipeline.",
-      "At $67.05, the equity is worth $16.4B, or 18.5x trailing earnings and 14.5x EV/EBITDA. The earnings multiple is 35.1% below the 28.5x peer median. The stock is 80% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $67.38, the equity is worth $16.4B, or 18.6x trailing earnings and 14.6x EV/EBITDA. The earnings multiple is 48.0% below the 35.7x peer median. The stock is 81% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Exelixis sells oncology therapies, so cabozantinib franchise durability and pipeline readouts drive value."
   },
   "whatItDoes": {
     "paragraphs": [
       "Exelixis, Inc., an oncology company, focuses on the discovery, development, and commercialization of new medicines for difficult-to-treat cancers in the United States.",
-      "Exelixis earned a 96.4% gross margin, and R&D, manufacturing and commercial spend absorbed 56.2% of revenue, leaving a 40.2% operating margin. That is 50.9 points above the peer median of -10.7%.",
-      "Capital spending runs at 0.3% of revenue, which is low relative to the revenue base. The balance sheet carries $1.4B of net cash. Return on invested capital was 43.2%. That is 67.0 points above the peer median of -23.7%."
+      "Exelixis earned a 96.4% gross margin, and R&D, manufacturing and commercial spend absorbed 56.2% of revenue, leaving a 40.2% operating margin. That is 58.2 points above the peer median of -18.0%.",
+      "Capital spending runs at 0.3% of revenue, which is low relative to the revenue base. The balance sheet carries $1.4B of net cash. Return on invested capital was 43.2%. That is 39.4 points above the peer median of 3.8%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const EXEL: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Revenue depends on a small number of programmes, patent life and payer coverage. The edge is cabozantinib franchise.",
-      "The operating margin is 40.2%, 50.9 points above the peer median of -10.7%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "The operating margin is 40.2%, 58.2 points above the peer median of -18.0%. Operating leverage, not the absolute growth rate, is the swing factor."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const EXEL: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.2B, or 46.5% of revenue. Operating cash flow covered 113.0% of net income; reported profit is converting into cash cleanly. Capex absorbed 0.3% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $1.2B, or 46.5% of revenue. Operating cash flow covered 113.0% of net income; reported profit is converting into cash cleanly. Capex absorbed 0.3% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $1.4B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $67.05, the shares trade at 18.5x trailing earnings and 14.5x EV/EBITDA, with a 7.1% free-cash-flow yield. The earnings yield is 5.4%. The earnings multiple is 35.1% below the 28.5x peer median.",
+      "At $67.38, the shares trade at 18.6x trailing earnings and 14.6x EV/EBITDA, with a 7.1% free-cash-flow yield. The earnings yield is 5.4%. The earnings multiple is 48.0% below the 35.7x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $61.36, 8.5% below the latest close. The range runs from $41.00 to $78.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "14 analysts in the third-party consensus carry a mean target of $61.36, 8.9% below the latest close. The range runs from $41.00 to $78.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $2.6B of revenue and $3.75 of EPS. EPS estimates are up 4.5% over 30 days and up 6.1% over 90 days. That implies 2.3% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const EXEL: StockStory = {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 40.2% margins. The weak link is growth.",
       "What would change the view is organic growth returning above 12.1%, not a single quarter. The key exposure is patent timing and pipeline.",
-      "On the scorecard, the composite is 79/100. The spread between cash generation and growth is the useful part; the average hides it."
+      "On the scorecard, the composite is 78/100. The spread between cash generation and growth is the useful part; the average hides it."
     ],
     "questions": [
       "When does the largest patent expire?",

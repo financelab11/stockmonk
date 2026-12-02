@@ -10,17 +10,17 @@ export const FISV: StockStory = {
     "Revenue: $20.8B, -1.7% year over year.",
     "Profitability: -10.9% operating margin and -18.9% net margin.",
     "Cash: $3.2B free cash flow, a 15.2% margin, against $26.5B of net debt.",
-    "Valuation: no meaningful earnings multiple and 9.0x EV/EBITDA."
+    "Valuation: no meaningful earnings multiple and 9.1x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/798354/000079835426000009/fi-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000798354&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
       "Fiserv's revenue was flat at $20.8B at a -10.9% operating margin, generating $3.2B of free cash flow. The latest quarter (Q3 FY26) fell 1.3%. The operating margin and cash conversion are the next things to test.",
       "Merchant Solutions is 47.8% of revenue and Financial Solutions is 45.6%. The catalyst is clover and margin. The exposure is take rate and integration. That mix is the first thing to understand: it drives both the consolidated margin and the risk.",
-      "At $59.77, the equity is worth $31.8B, or no meaningful earnings multiple and 9.0x EV/EBITDA. The stock is 60% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $58.59, the equity is worth $32.7B, or no meaningful earnings multiple and 9.1x EV/EBITDA. The stock is 55% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Fiserv sells merchant acquiring and banking software, so volume, take rate and integration drive margins."
   },
@@ -79,19 +79,19 @@ export const FISV: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3.2B, or 15.2% of revenue. Operating cash flow covered 174.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 8.5% of revenue, which is a meaningful claim on cash.",
+      "Cash generation was $3.2B, or 15.2% of revenue. Operating cash flow covered 174.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 8.5% of revenue, which is a meaningful claim on cash.",
       "Net debt is $26.5B, or 4.3x EBITDA. Interest cover is -1.5x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $59.77, the shares trade at no meaningful earnings multiple and 9.0x EV/EBITDA, with a 9.9% free-cash-flow yield. What matters is whether the current multiple is above or below the company's own history.",
+      "At $58.59, the shares trade at no meaningful earnings multiple and 9.1x EV/EBITDA, with a 9.7% free-cash-flow yield. What matters is whether the current multiple is above or below the company's own history.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "28 analysts in the third-party consensus carry a mean target of $66.00, 10.4% above the latest close. The range runs from $43.00 to $106.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "28 analysts in the third-party consensus carry a mean target of $66.00, 12.7% above the latest close. The range runs from $43.00 to $106.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $19.5B of revenue and $7.28 of EPS. EPS estimates are up 0.5% over 30 days and up 0.2% over 90 days. That implies a 6.1% decline from the trailing base."
     ]
   },

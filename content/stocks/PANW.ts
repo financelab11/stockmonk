@@ -10,7 +10,7 @@ export const PANW: StockStory = {
     "Revenue: $11.5B, +24.5% year over year.",
     "Profitability: 6.1% operating margin and 2.7% net margin.",
     "Cash: $4.1B free cash flow, a 35.8% margin, against $1.3B of net cash.",
-    "Valuation: 980.8x trailing earnings and 193.4x EV/EBITDA."
+    "Valuation: 1080.3x trailing earnings and 213.1x EV/EBITDA."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/panw-20260731.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001327567&type=&dateb=&owner=include&count=40",
@@ -18,7 +18,7 @@ export const PANW: StockStory = {
     "paragraphs": [
       "Palo Alto Networks' revenue rose 24.5% to $11.5B at a 6.1% operating margin, generating $4.1B of free cash flow. The latest quarter (Q4 FY26) grew 34.5%.",
       "Revenue is reported as one consolidated line. Americas is the largest geography at 66.9% of revenue. The risk is technology substitution. The absence of a segment split puts more weight on the group margin and cash conversion.",
-      "At $366.76, the equity is worth $301.1B, or 980.8x trailing earnings and 193.4x EV/EBITDA. The earnings multiple is 2810.9% above the 33.7x peer median. The stock is 78% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $403.96, the equity is worth $331.7B, or 1080.3x trailing earnings and 213.1x EV/EBITDA. The earnings multiple is 2987.6% above the 35.0x peer median. The stock is 90% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Palo Alto Networks' revenue rose 24.5% to $11.5B, and the investment case depends on whether the current margin and growth are repeatable."
   },
@@ -83,14 +83,14 @@ export const PANW: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At $366.76, the shares trade at 980.8x trailing earnings and 193.4x EV/EBITDA, with a 1.4% free-cash-flow yield. The earnings yield is 0.1%. The earnings multiple is 2810.9% above the 33.7x peer median.",
+      "At $403.96, the shares trade at 1080.3x trailing earnings and 213.1x EV/EBITDA, with a 1.2% free-cash-flow yield. The earnings yield is 0.1%. The earnings multiple is 2987.6% above the 35.0x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "51 analysts in the third-party consensus carry a mean target of $412.12, 12.4% above the latest close. The range runs from $190.00 to $510.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $14.6B of revenue and $4.28 of EPS. EPS estimates are up 2.3% over 30 days and up 3.8% over 90 days. That implies 26.9% growth from the trailing base."
+      "51 analysts in the third-party consensus carry a mean target of $412.12, 2.0% above the latest close. The range runs from $190.00 to $510.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $14.6B of revenue and $4.28 of EPS. EPS estimates are up 2.4% over 30 days and up 4.1% over 90 days. That implies 26.9% growth from the trailing base."
     ]
   },
   "risks": {
@@ -99,7 +99,7 @@ export const PANW: StockStory = {
       {
         "title": "Valuation",
         "severity": "High",
-        "detail": "At 980.8x trailing earnings and a 1.4% free-cash-flow yield, the price already assumes a long period of strong growth.",
+        "detail": "At 1080.3x trailing earnings and a 1.2% free-cash-flow yield, the price already assumes a long period of strong growth.",
         "watch": "Forward growth versus the current multiple."
       },
       {
@@ -145,8 +145,8 @@ export const PANW: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 6.1% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 784.7x earnings, not a single quarter. The key exposure is technology substitution.",
-      "On the scorecard, the composite is 47/100. The spread between cash generation and valuation is the useful part; the average hides it."
+      "What would change the view is the multiple falling below 864.2x earnings, not a single quarter. The key exposure is technology substitution.",
+      "On the scorecard, the composite is 46/100. The spread between cash generation and valuation is the useful part; the average hides it."
     ],
     "questions": [
       "How much of growth is volume versus price?",
@@ -156,5 +156,5 @@ export const PANW: StockStory = {
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-28"
+  "narrativeUpdatedAt": "2026-12-02"
 };

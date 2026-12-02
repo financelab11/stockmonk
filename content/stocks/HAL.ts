@@ -10,17 +10,17 @@ export const HAL: StockStory = {
     "Revenue: $22.5B, +1.5% year over year.",
     "Profitability: 12.6% operating margin and 8.9% net margin.",
     "Cash: $1.6B free cash flow, a 7.1% margin, against $5.2B of net debt.",
-    "Valuation: 13.0x trailing earnings and 7.8x EV/EBITDA."
+    "Valuation: 13.4x trailing earnings and 8.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000015/hal-20251231.htm",
   "irUrl": "https://www.halliburton.com",
   "bigPicture": {
     "paragraphs": [
       "Halliburton's revenue was flat at $22.5B at a 12.6% operating margin, generating $1.6B of free cash flow. The latest quarter (Q3 FY26) grew 1.8%. The margin and the multiple are the two numbers that matter from here.",
       "Completion & Production is 57.6% of revenue and Drilling & Evaluation is 42.4%. North America is the largest geography at 40.9% of revenue. What could lift the return is international growth and completion intensity. The thing to watch is drilling activity and capex.",
-      "At $31.53, the equity is worth $26.1B, or 13.0x trailing earnings and 7.8x EV/EBITDA. The earnings multiple is 18.2% below the 15.9x peer median. The stock is 33% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $32.44, the equity is worth $26.8B, or 13.4x trailing earnings and 8.0x EV/EBITDA. The earnings multiple is 18.6% below the 16.4x peer median. The stock is 36% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Halliburton sells oilfield services and equipment, so drilling activity, completion intensity and international capex drive the cycle."
   },
@@ -79,19 +79,19 @@ export const HAL: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.6B, or 7.1% of revenue. Operating cash flow covered 228.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.6% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $1.6B, or 7.1% of revenue. Operating cash flow covered 228.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.6% of revenue, which is low relative to the revenue base.",
       "Net debt is $5.2B, or 1.3x EBITDA. Leverage is only a problem if the cash flow cannot service it through a downturn. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $31.53, the shares trade at 13.0x trailing earnings and 7.8x EV/EBITDA, with a 6.1% free-cash-flow yield. The earnings yield is 7.7%. The earnings multiple is 18.2% below the 15.9x peer median.",
+      "At $32.44, the shares trade at 13.4x trailing earnings and 8.0x EV/EBITDA, with a 6.0% free-cash-flow yield. The earnings yield is 7.5%. The earnings multiple is 18.6% below the 16.4x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "25 analysts in the third-party consensus carry a mean target of $43.56, 38.2% above the latest close. The range runs from $29.00 to $51.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "25 analysts in the third-party consensus carry a mean target of $43.56, 34.3% above the latest close. The range runs from $29.00 to $51.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $22.5B of revenue and $2.33 of EPS. EPS estimates are down 0.5% over 30 days and down 0.7% over 90 days. That implies 0.3% growth from the trailing base."
     ]
   },

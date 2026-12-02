@@ -13,7 +13,7 @@ export const CWAN: StockStory = {
     "Valuation: final consideration $24.55 per share in cash; no live multiple or consensus target."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1866368/000186636826000011/cwan-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001866368&type=&dateb=&owner=include&count=40",
   "bigPicture": {
@@ -148,7 +148,7 @@ export const CWAN: StockStory = {
     "paragraphs": [
       "Clearwater Analytics is an archived Payments company with $825.7M of final revenue, a -0.7% operating margin and an 18.5% free-cash-flow margin. The Permira and Warburg Pincus transaction valued the equity at $24.55 per share in cash.",
       "There is no current price, target or rating to update. The archived factor scores are a historical description of the business at the point of the transaction.",
-      "The scorecard puts the composite at 37/100. Focus on the cash generation-to-balance sheet spread rather than the average."
+      "The scorecard puts the composite at 38/100. Focus on the cash generation-to-balance sheet spread rather than the average."
     ],
     "questions": [
       "What did the final financial record show?",

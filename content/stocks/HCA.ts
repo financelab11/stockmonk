@@ -13,14 +13,14 @@ export const HCA: StockStory = {
     "Valuation: 15.1x trailing earnings and 11.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
   "irUrl": "https://www.hcahealthcare.com",
   "bigPicture": {
     "paragraphs": [
       "HCA Healthcare's revenue rose 5.8% to $78.7B at a 12.5% operating margin, generating $6B of free cash flow. The latest quarter (Q3 FY26) grew 3.6%.",
       "American Group is 35.0% of revenue and Atlantic Group is 32.7%. The catalyst is volume growth and margin. The exposure is reimbursement and labor. That mix is the first thing to understand: it drives both the consolidated margin and the risk.",
-      "At $489.38, the equity is worth $102.2B, or 15.1x trailing earnings and 11.8x EV/EBITDA. The earnings multiple is 6.0% below the 16.1x peer median. The stock is 67% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $490.66, the equity is worth $102.5B, or 15.1x trailing earnings and 11.8x EV/EBITDA. The earnings multiple is 5.8% below the 16.1x peer median. The stock is 67% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "HCA operates hospitals and surgery centers, a volume-driven healthcare business where reimbursement, acuity and labor costs determine margins."
   },
@@ -79,19 +79,19 @@ export const HCA: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $6B, or 7.6% of revenue. Operating cash flow covered 186.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 6.3% of revenue, which is low relative to the revenue base.",
+      "FCF was $6B, or 7.6% of revenue. Operating cash flow covered 186.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 6.3% of revenue, which is low relative to the revenue base.",
       "Net debt is $57.2B, or 4.2x EBITDA. Interest cover is 4.2x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $489.38, the shares trade at 15.1x trailing earnings and 11.8x EV/EBITDA, with a 5.8% free-cash-flow yield. The earnings yield is 6.6%. The earnings multiple is 6.0% below the 16.1x peer median.",
+      "At $490.66, the shares trade at 15.1x trailing earnings and 11.8x EV/EBITDA, with a 5.8% free-cash-flow yield. The earnings yield is 6.6%. The earnings multiple is 5.8% below the 16.1x peer median.",
       "The multiple is in line with the peer median, so the debate is company-specific. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the third-party consensus carry a mean target of $485.68, 0.8% below the latest close. The range runs from $380.00 to $585.00. That is the published view, not a Stockmonk target.",
+      "22 analysts in the third-party consensus carry a mean target of $485.68, 1.0% below the latest close. The range runs from $380.00 to $585.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $79.2B of revenue and $30.08 of EPS. EPS estimates are up 2.0% over 30 days and up 2.0% over 90 days. That implies 0.6% growth from the trailing base."
     ]
   },

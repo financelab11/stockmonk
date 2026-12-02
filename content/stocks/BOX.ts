@@ -10,25 +10,25 @@ export const BOX: StockStory = {
     "Revenue: $1.2B, +9.6% year over year.",
     "Profitability: 9.4% operating margin and 10.6% net margin.",
     "Cash: $389.2M free cash flow, a 31.5% margin, against $8.1M of net debt.",
-    "Valuation: 48.2x trailing earnings and 41.0x EV/EBITDA."
+    "Valuation: 46.4x trailing earnings and 39.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1372612/000119312526098466/box-20260131.htm",
   "irUrl": "https://www.box.com",
   "bigPicture": {
     "paragraphs": [
       "Box's revenue rose 9.6% to $1.2B at a 9.4% operating margin, generating $389.2M of free cash flow. The latest quarter (Q2 FY27) grew 9.2%. The market is already paying for a view; the financials are the check.",
       "Revenue is reported as one consolidated line. What could lift the return is AI content features and margin expansion. The thing to watch is competition from Microsoft and slower seat growth.",
-      "At $45.88, the equity is worth $6.3B, or 48.2x trailing earnings and 41.0x EV/EBITDA. The earnings multiple is 45.7% below the 88.7x peer median. The stock is 96% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $44.16, the equity is worth $6.1B, or 46.4x trailing earnings and 39.4x EV/EBITDA. The earnings multiple is 51.8% above the 30.5x peer median. The stock is 87% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Box sells cloud content management to enterprises, a mature SaaS business where retention and margin expansion matter more than logo growth."
   },
   "whatItDoes": {
     "paragraphs": [
       "Box, Inc. provides a cloud content management platform that enables organizations of various sizes to manage cloud content from anywhere and on any device in Poland, Australia, Canada, the European Union, France, Israel, Japan, Singapore, Switzerland, the United Kingdom, and the United States.",
-      "Box earned a 79.5% gross margin, and R&D and sales and marketing absorbed 70.1% of revenue, leaving a 9.4% operating margin. That is 10.9 points below the peer median of 20.3%.",
-      "Capex is 0.5% of revenue, so the business is asset-light. Net debt is $8.1M, or 0.1x EBITDA. Return on invested capital was 115.1%. That is 102.1 points above the peer median of 13.0%."
+      "Box earned a 79.5% gross margin, and R&D and sales and marketing absorbed 70.1% of revenue, leaving a 9.4% operating margin. That is 2.6 points below the peer median of 12.0%.",
+      "Capex is 0.5% of revenue, so the business is asset-light. Net debt is $8.1M, or 0.1x EBITDA. Return on invested capital was 115.1%. That is 107.9 points above the peer median of 7.2%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const BOX: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is content management embedded in enterprise workflows.",
-      "The operating margin is 9.4%, 10.9 points below the peer median of 20.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is 9.4%, 2.6 points below the peer median of 12.0%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const BOX: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $389.2M, or 31.5% of revenue. Operating cash flow covered 308.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.5% of revenue, which is low relative to the revenue base.",
+      "FCF was $389.2M, or 31.5% of revenue. Operating cash flow covered 308.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.5% of revenue, which is low relative to the revenue base.",
       "Net debt is $8.1M, or 0.1x EBITDA. Interest cover is 11.5x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $45.88, the shares trade at 48.2x trailing earnings and 41.0x EV/EBITDA, with a 6.2% free-cash-flow yield. The earnings yield is 2.1%. The earnings multiple is 45.7% below the 88.7x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is below the peer median, so some of the risk is already in the price."
+      "At $44.16, the shares trade at 46.4x trailing earnings and 39.4x EV/EBITDA, with a 6.4% free-cash-flow yield. The earnings yield is 2.2%. The earnings multiple is 51.8% above the 30.5x peer median.",
+      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "7 analysts in the third-party consensus carry a mean target of $48.00, 4.6% above the latest close. The range runs from $35.00 to $60.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "7 analysts in the third-party consensus carry a mean target of $48.00, 8.7% above the latest close. The range runs from $35.00 to $60.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $1.3B of revenue and $1.54 of EPS. EPS estimates are little changed over 30 days and down 5.7% over 90 days. That implies 4.5% growth from the trailing base."
     ]
   },
@@ -147,7 +147,7 @@ export const BOX: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 9.4% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 38.5x earnings, not a single quarter. The key exposure is competition from Microsoft and slower seat growth.",
+      "What would change the view is the multiple falling below 37.1x earnings, not a single quarter. The key exposure is competition from Microsoft and slower seat growth.",
       "The scorecard puts the composite at 52/100. Focus on the cash generation-to-valuation spread rather than the average."
     ],
     "questions": [

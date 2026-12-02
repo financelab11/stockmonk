@@ -10,17 +10,17 @@ export const RGLD: StockStory = {
     "Revenue: $1.8B, +105.2% year over year.",
     "Profitability: 62.0% operating margin and 47.7% net margin.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 24.0x trailing earnings and 13.9x EV/EBITDA."
+    "Valuation: 25.5x trailing earnings and 14.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/85535/000008553526000008/rgld-20251231.htm",
   "irUrl": "https://www.royalgold.com",
   "bigPicture": {
     "paragraphs": [
       "Royal Gold's revenue rose 105.2% to $1.8B at a 62.0% operating margin. The latest quarter (Q3 FY26) grew 84.4%. The margin and the multiple are the two numbers that matter from here.",
       "Stream Interest is 66.6% of revenue and Royalty Interest is 33.4%. North America is the largest geography at 42.8% of revenue. What could lift the return is stream acquisitions and production. The thing to watch is gold prices and production.",
-      "At $237.59, the equity is worth $20.1B, or 24.0x trailing earnings and 13.9x EV/EBITDA. The earnings multiple is 113.8% above the 11.2x peer median. The stock is 43% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $252.48, the equity is worth $21.3B, or 25.5x trailing earnings and 14.8x EV/EBITDA. The earnings multiple is 114.4% above the 11.9x peer median. The stock is 55% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Royal Gold owns precious-metal streams and royalties, a high-margin financing model where production volumes and gold prices drive cash flow."
   },
@@ -79,20 +79,20 @@ export const RGLD: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow is not meaningful at this stage. Operating cash flow and the balance sheet are the better tests at this stage. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "Free cash flow after capex is not meaningful at this stage. Operating cash flow and the balance sheet are the better tests at this stage. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
       "The balance sheet carries $38.4M of net cash. That gives management room to invest or return capital without leaning on the balance sheet. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $237.59, the shares trade at 24.0x trailing earnings and 13.9x EV/EBITDA. The earnings yield is 4.2%. The earnings multiple is 113.8% above the 11.2x peer median.",
+      "At $252.48, the shares trade at 25.5x trailing earnings and 14.8x EV/EBITDA. The earnings yield is 3.9%. The earnings multiple is 114.4% above the 11.9x peer median.",
       "The multiple is above the peer median, leaving less room for disappointment. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the third-party consensus carry a mean target of $313.50, 31.9% above the latest close. The range runs from $222.00 to $380.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 81.7% revenue growth, with EPS of 10.68 in the reporting currency. EPS estimates are up 1.9% over 30 days and up 1.6% over 90 days."
+      "12 analysts in the third-party consensus carry a mean target of $313.50, 24.2% above the latest close. The range runs from $222.00 to $380.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for 81.7% revenue growth, with EPS of 10.68 in the reporting currency. EPS estimates are up 0.6% over 30 days and up 1.6% over 90 days."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const RGLD: StockStory = {
     "paragraphs": [
       "The investment case rests on growth and the durability of 62.0% margins. The weak link is cash generation.",
       "What would change the view is return on invested capital rising above 13.3%, not a single quarter. The key exposure is gold prices and production.",
-      "The scorecard puts the composite at 58/100. Focus on the growth-to-cash generation spread rather than the average."
+      "The scorecard puts the composite at 57/100. Focus on the growth-to-cash generation spread rather than the average."
     ],
     "questions": [
       "What is the mid-cycle margin?",

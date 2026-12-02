@@ -10,24 +10,24 @@ export const EMN: StockStory = {
     "Revenue: $9B, +0.3% year over year.",
     "Profitability: 7.2% operating margin and 6.9% net margin.",
     "Cash: $469M free cash flow, a 5.2% margin, against $5.2B of net debt.",
-    "Valuation: 11.2x trailing earnings and 10.3x EV/EBITDA."
+    "Valuation: 11.3x trailing earnings and 10.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/915389/000091538926000013/emn-20251231.htm",
   "irUrl": "https://www.eastman.com",
   "bigPicture": {
     "paragraphs": [
       "Eastman Chemical's revenue was flat at $9B at a 7.2% operating margin, generating $469M of free cash flow. The latest quarter (Q3 FY26) grew 8.3%.",
       "Advanced Materials is 32.9% of revenue and Chemical Intermediates is 22.0%. All Foreign Countries is the largest geography at 47.3% of revenue. The catalyst is pricing and volume. The exposure is industrial demand and feedstock.",
-      "At $61.26, the equity is worth $7B, or 11.2x trailing earnings and 10.3x EV/EBITDA. The earnings multiple is 66.6% below the 33.5x peer median. The stock is 11% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $61.93, the equity is worth $7.1B, or 11.3x trailing earnings and 10.4x EV/EBITDA. The earnings multiple is 58.4% below the 27.2x peer median. The stock is 14% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Eastman makes specialty chemicals, so volume, pricing and feedstock costs drive margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "Eastman Chemical Company operates as a specialty materials company in the United States, China, and internationally.",
-      "Eastman Chemical earned a 20.6% gross margin, and energy, feedstock and maintenance absorbed 13.4% of revenue, leaving a 7.2% operating margin. That is 7.4 points below the peer median of 14.6%.",
+      "Eastman Chemical earned a 20.6% gross margin, and energy, feedstock and maintenance absorbed 13.4% of revenue, leaving a 7.2% operating margin. That is 6.1 points below the peer median of 13.3%.",
       "Capital spending runs at 6.0% of revenue, which is low relative to the revenue base. Net debt is $5.2B, or 4.4x EBITDA. Return on invested capital was 5.1%. That is 4.8 points below the peer median of 9.9%."
     ],
     "bullets": [
@@ -48,7 +48,7 @@ export const EMN: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Commodity prices, volumes and input costs drive revenue and margin. The edge is specialty chemicals and circular economy.",
-      "The operating margin is 7.2%, 7.4 points below the peer median of 14.6%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is 7.2%, 6.1 points below the peer median of 13.3%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const EMN: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $469M, or 5.2% of revenue. Operating cash flow covered 204.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 6.0% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $469M, or 5.2% of revenue. Operating cash flow covered 204.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 6.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $5.2B, or 4.4x EBITDA. Interest cover is 3.0x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $61.26, the shares trade at 11.2x trailing earnings and 10.3x EV/EBITDA, with a 6.7% free-cash-flow yield. The earnings yield is 8.9%. The earnings multiple is 66.6% below the 33.5x peer median.",
+      "At $61.93, the shares trade at 11.3x trailing earnings and 10.4x EV/EBITDA, with a 6.6% free-cash-flow yield. The earnings yield is 8.8%. The earnings multiple is 58.4% below the 27.2x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $74.94, 22.3% above the latest close. The range runs from $62.00 to $84.00. That is the published view, not a Stockmonk target.",
+      "16 analysts in the third-party consensus carry a mean target of $74.94, 21.0% above the latest close. The range runs from $62.00 to $84.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $9.2B of revenue and $6.11 of EPS. EPS estimates are down 3.0% over 30 days and down 4.4% over 90 days. That implies 1.9% growth from the trailing base."
     ]
   },

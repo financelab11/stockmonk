@@ -18,7 +18,7 @@ export const BBIO: StockStory = {
     "paragraphs": [
       "BridgeBio Pharma's revenue rose 167.3% to $945.5M at a -38.5% operating margin, burning $369.8M of cash. The latest quarter (Q3 FY26) grew 192.6%. The scale of the revenue base matters less than the margin it earns.",
       "Revenue is reported as one consolidated line. The risk is trial failure. The business is judged on whether the consolidated margin and returns can improve from here.",
-      "At $91.12, the equity is worth $17.8B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 93% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $89.11, the equity is worth $17.4B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 86% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "BridgeBio Pharma's revenue rose 167.3% to $945.5M, and the investment case depends on whether the current margin and growth are repeatable."
   },
@@ -83,14 +83,14 @@ export const BBIO: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At $91.12, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -2.1% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
+      "At $89.11, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -2.1% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the third-party consensus carry a mean target of $109.25, 19.9% above the latest close. The range runs from $80.00 to $156.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 118.7% revenue growth, with EPS of -2.45 in the reporting currency. EPS estimates are down 6.5% over 30 days and down 8.9% over 90 days."
+      "20 analysts in the third-party consensus carry a mean target of $109.25, 22.6% above the latest close. The range runs from $80.00 to $156.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for 118.7% revenue growth, with EPS of -2.45 in the reporting currency. EPS estimates are down 2.2% over 30 days and down 8.9% over 90 days."
     ]
   },
   "risks": {
@@ -156,5 +156,5 @@ export const BBIO: StockStory = {
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-28"
+  "narrativeUpdatedAt": "2026-12-02"
 };

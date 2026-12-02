@@ -10,25 +10,25 @@ export const ASML: StockStory = {
     "Revenue: $38.4B, +30.5% year over year.",
     "Profitability: 34.6% operating margin and 29.4% net margin.",
     "Cash: $13B free cash flow, a 33.9% margin, against $12.5B of net cash.",
-    "Valuation: 43.7x trailing earnings and 33.2x EV/EBITDA."
+    "Valuation: 44.9x trailing earnings and 34.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
   "irUrl": "https://www.asml.com",
   "bigPicture": {
     "paragraphs": [
       "ASML Holding N.V's revenue rose 30.5% to $38.4B at a 34.6% operating margin, generating $13B of free cash flow. The consensus estimate and the current multiple frame the near-term debate.",
       "New Systems is 62.3% of revenue and Corporate / other is 36.2%. China is the largest geography at 24.8% of revenue. What could lift the return is high-NA EUV adoption and memory capex recovery. The thing to watch is leading-edge fab capex and export controls.",
-      "At $1,280.73, the equity is worth $493.6B, or 43.7x trailing earnings and 33.2x EV/EBITDA. The earnings multiple is 37.0% above the 31.9x peer median. The stock is 27% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $1,316.13, the equity is worth $507.3B, or 44.9x trailing earnings and 34.2x EV/EBITDA. The earnings multiple is 32.5% above the 33.9x peer median. The stock is 31% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "ASML is the monopoly supplier of EUV lithography, so revenue is tied to leading-edge fab capex and the pace of the next node transition."
   },
   "whatItDoes": {
     "paragraphs": [
       "ASML Holding N.V operates in Semiconductor Equipment & Materials.",
-      "ASML Holding N.V earned a 52.8% gross margin, and materials, manufacturing and design absorbed 18.2% of revenue, leaving a 34.6% operating margin. That is 6.9 points above the peer median of 27.7%.",
-      "Capex is 4.8% of revenue, so the business is asset-light. The balance sheet carries $12.5B of net cash. Return on invested capital was 44.4%. That is 25.9 points above the peer median of 18.4%."
+      "ASML Holding N.V earned a 52.8% gross margin, and materials, manufacturing and design absorbed 18.2% of revenue, leaving a 34.6% operating margin. That is 16.3 points above the peer median of 18.3%.",
+      "Capex is 4.8% of revenue, so the business is asset-light. The balance sheet carries $12.5B of net cash. Return on invested capital was 44.4%. That is 33.6 points above the peer median of 10.8%."
     ],
     "bullets": [
       {
@@ -48,12 +48,12 @@ export const ASML: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Unit volumes, content per device and utilization drive revenue and margin. The edge is monopoly in EUV lithography with decades of process know-how.",
-      "The operating margin is 34.6%, 6.9 points above the peer median of 27.7%. Utilization and mix decide whether volume growth reaches the operating line."
+      "The operating margin is 34.6%, 16.3 points above the peer median of 18.3%. Utilization and mix decide whether volume growth reaches the operating line."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 17.4% a year from FY2018 to FY2025. The current-year consensus looks for $44.5B of revenue and $41.41 of EPS. The market already has a growth expectation; the filings are the test.",
+      "Revenue compounded at 17.4% a year from FY2018 to FY2025. The current-year consensus looks for $44.5B of revenue and $41.37 of EPS. The market already has a growth expectation; the filings are the test.",
       "The next leg depends on high-NA EUV adoption and memory capex recovery. For ASML Holding N.V, volume growth is only worth paying for if utilization and mix hold."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const ASML: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $13B, or 33.9% of revenue. Operating cash flow covered 131.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.8% of revenue, which is low relative to the revenue base.",
+      "FCF was $13B, or 33.9% of revenue. Operating cash flow covered 131.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.8% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $12.5B of net cash. That gives management room to invest or return capital without leaning on the balance sheet. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $1,280.73, the shares trade at 43.7x trailing earnings and 33.2x EV/EBITDA, with a 2.6% free-cash-flow yield. The earnings yield is 2.3%. The earnings multiple is 37.0% above the 31.9x peer median.",
+      "At $1,316.13, the shares trade at 44.9x trailing earnings and 34.2x EV/EBITDA, with a 2.6% free-cash-flow yield. The earnings yield is 2.2%. The earnings multiple is 32.5% above the 33.9x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the third-party consensus carry a mean target of $2,109.94, 64.7% above the latest close. The range runs from $850.06 to $2,792.40. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $44.5B of revenue and $41.41 of EPS. EPS estimates are up 8.0% over 30 days and up 8.8% over 90 days. That implies 15.9% growth from the trailing base."
+      "16 analysts in the third-party consensus carry a mean target of $2,078.06, 57.9% above the latest close. The range runs from $842.38 to $2,863.05. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $44.5B of revenue and $41.37 of EPS. EPS estimates are up 0.5% over 30 days and up 8.3% over 90 days. That implies 15.9% growth from the trailing base."
     ]
   },
   "risks": {
@@ -147,7 +147,7 @@ export const ASML: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on profitability and the durability of 34.6% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 35.0x earnings, not a single quarter. The key exposure is leading-edge fab capex and export controls.",
+      "What would change the view is the multiple falling below 35.9x earnings, not a single quarter. The key exposure is leading-edge fab capex and export controls.",
       "The scorecard puts the composite at 70/100. Focus on the profitability-to-valuation spread rather than the average."
     ],
     "questions": [

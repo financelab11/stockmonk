@@ -10,17 +10,17 @@ export const APO: StockStory = {
     "Revenue: $30.8B, +12.2% year over year.",
     "Profitability: 9.9% operating margin and -3.0% net margin.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: no meaningful earnings multiple and 12.9x EV/EBITDA."
+    "Valuation: no meaningful earnings multiple and 13.5x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000013/apo-20251231.htm",
   "irUrl": "https://www.apollo.com/institutional/homepage",
   "bigPicture": {
     "paragraphs": [
       "Apollo Global Management's revenue rose 12.2% to $30.8B at a 9.9% operating margin. The latest quarter (Q3 FY26) fell 51.8%. The scale of the revenue base matters less than the margin it earns.",
       "Retirement Services is 84.4% of revenue and Asset Management is 15.6%. The catalyst is net inflows, spread income and the deployment of dry powder. The exposure is credit losses in the insurance portfolio or a slowdown in fundraising.",
-      "At $118.57, the equity is worth $70B, or no meaningful earnings multiple and 12.9x EV/EBITDA. The stock is 35% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $123.58, the equity is worth $73B, or no meaningful earnings multiple and 13.5x EV/EBITDA. The stock is 45% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Apollo is an alternative-asset manager with a large retirement-services balance sheet, so fee growth and spread income are both part of the story."
   },
@@ -79,20 +79,20 @@ export const APO: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
+      "FCF is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
       "For an asset manager, fee-related earnings and fund balances matter more than net debt. Consolidated cash flow includes fund-level balances, so the margin is not directly comparable to an operating company."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $118.57, the shares trade at no meaningful earnings multiple and 12.9x EV/EBITDA. The peer comparison is a starting point; the company's own history is the second reference.",
+      "At $123.58, the shares trade at no meaningful earnings multiple and 13.5x EV/EBITDA. The peer comparison is a starting point; the company's own history is the second reference.",
       "The multiple is a sum of fee-related earnings and spread income; credit quality is the swing factor. For an asset manager, fee-related earnings and distributable earnings are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $146.76, 23.8% above the latest close. The range runs from $124.00 to $173.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 21.0% revenue growth, with EPS of 8.56 in the reporting currency. EPS estimates are down 1.2% over 30 days and down 2.4% over 90 days."
+      "21 analysts in the third-party consensus carry a mean target of $146.76, 18.8% above the latest close. The range runs from $124.00 to $173.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for 21.0% revenue growth, with EPS of 8.56 in the reporting currency. EPS estimates are down 1.1% over 30 days and down 2.4% over 90 days."
     ]
   },
   "risks": {
@@ -146,9 +146,9 @@ export const APO: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 9.9% margins. The weak link is cash generation.",
+      "The investment case rests on balance sheet and the durability of 9.9% margins. The weak link is cash generation.",
       "What would change the view is return on invested capital rising above 7.0%, not a single quarter. The key exposure is credit losses in the insurance portfolio or a slowdown in fundraising.",
-      "The composite of 48/100 blends a strong valuation reading with a weak cash generation one; the gap is the story."
+      "The composite of 48/100 blends a strong balance sheet reading with a weak cash generation one; the gap is the story."
     ],
     "questions": [
       "How much of earnings is recurring management fee?",

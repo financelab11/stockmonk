@@ -10,25 +10,25 @@ export const ADP: StockStory = {
     "Revenue: $22.3B, +6.5% year over year.",
     "Profitability: 26.4% operating margin and 20.3% net margin.",
     "Cash: $5B free cash flow, a 22.3% margin, against $1.4B of net debt.",
-    "Valuation: 27.7x trailing earnings and 19.6x EV/EBITDA."
+    "Valuation: 27.5x trailing earnings and 19.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/8670/000000867026000030/adp-20260630.htm",
   "irUrl": "https://www.adp.com",
   "bigPicture": {
     "paragraphs": [
       "Automatic Data Processing's revenue rose 6.5% to $22.3B at a 26.4% operating margin, generating $5B of free cash flow. The latest quarter (Q1 FY27) grew 6.1%.",
       "Employer Services is 67.6% of revenue and Professional Employee Organization Services is 32.5%. The US is the largest geography at 87.8% of revenue. What could lift the return is pricing, new-business bookings and the yield on client funds. The thing to watch is a weaker labor market.",
-      "At $317.96, the equity is worth $125.5B, or 27.7x trailing earnings and 19.6x EV/EBITDA. The earnings multiple is 60.1% above the 17.3x peer median. The stock is 100% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $315.16, the equity is worth $124.4B, or 27.5x trailing earnings and 19.4x EV/EBITDA. The earnings multiple is 8.8% below the 30.1x peer median. The stock is 96% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "ADP sells payroll and human-capital software, a recurring-revenue business whose growth tracks employment and client funds rather than a single product cycle."
   },
   "whatItDoes": {
     "paragraphs": [
       "Automatic Data Processing, Inc. provides cloud-based human capital management (HCM) solutions worldwide.",
-      "Automatic Data Processing earned a 46.4% gross margin, and R&D and sales and marketing absorbed 20.0% of revenue, leaving a 26.4% operating margin. That is 1.8 points below the peer median of 28.2%.",
-      "Capex is 2.1% of revenue, so the business is asset-light. Net debt is $1.4B, or 0.2x EBITDA. Return on invested capital was 45.0%. That is 29.5 points above the peer median of 15.5%."
+      "Automatic Data Processing earned a 46.4% gross margin, and R&D and sales and marketing absorbed 20.0% of revenue, leaving a 26.4% operating margin. That is 3.4 points above the peer median of 23.0%.",
+      "Capex is 2.1% of revenue, so the business is asset-light. Net debt is $1.4B, or 0.2x EBITDA. Return on invested capital was 45.0%. That is 26.3 points above the peer median of 18.7%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const ADP: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The moat is switching cost and regulatory complexity: payroll is embedded in how clients pay people and file taxes.",
-      "The operating margin is 26.4%, 1.8 points below the peer median of 28.2%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is 26.4%, 3.4 points above the peer median of 23.0%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const ADP: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $5B, or 22.3% of revenue. Operating cash flow covered 123.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.1% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $5B, or 22.3% of revenue. Operating cash flow covered 123.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.1% of revenue, which is low relative to the revenue base.",
       "Net debt is $1.4B, or 0.2x EBITDA. Interest cover is 12.5x. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $317.96, the shares trade at 27.7x trailing earnings and 19.6x EV/EBITDA, with a 4.0% free-cash-flow yield. The earnings yield is 3.6%. The earnings multiple is 60.1% above the 17.3x peer median.",
-      "The multiple is a premium recurring-revenue multiple; it assumes steady employment growth and continued pricing power. The multiple is above the peer median, leaving less room for disappointment."
+      "At $315.16, the shares trade at 27.5x trailing earnings and 19.4x EV/EBITDA, with a 4.0% free-cash-flow yield. The earnings yield is 3.6%. The earnings multiple is 8.8% below the 30.1x peer median.",
+      "The multiple is a premium recurring-revenue multiple; it assumes steady employment growth and continued pricing power. The multiple is in line with the peer median, so the debate is company-specific."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the third-party consensus carry a mean target of $304.94, 4.1% below the latest close. The range runs from $250.00 to $365.00. That is the published view, not a Stockmonk target.",
+      "17 analysts in the third-party consensus carry a mean target of $304.94, 3.2% below the latest close. The range runs from $250.00 to $365.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $23.3B of revenue and $12.37 of EPS. EPS estimates are up 0.8% over 30 days and up 0.9% over 90 days. That implies 4.6% growth from the trailing base."
     ]
   },

@@ -10,25 +10,25 @@ export const DGX: StockStory = {
     "Revenue: $11.8B, +9.1% year over year.",
     "Profitability: 14.6% operating margin and 9.5% net margin.",
     "Cash: $1.4B free cash flow, an 11.6% margin, against $4.8B of net debt.",
-    "Valuation: 26.0x trailing earnings and 14.8x EV/EBITDA."
+    "Valuation: 25.6x trailing earnings and 14.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1022079/000102207926000015/dgx-20251231.htm",
   "irUrl": "https://www.questdiagnostics.com",
   "bigPicture": {
     "paragraphs": [
       "Quest Diagnostics' revenue rose 9.1% to $11.8B at a 14.6% operating margin, generating $1.4B of free cash flow. The latest quarter (Q3 FY26) grew 10.0%.",
       "Diagnostic Information Services Business is 97.7% of revenue and Other Bets is 2.3%. The upside is margin and esoteric mix. What would break it is reimbursement and volume.",
-      "At $267.14, the equity is worth $29.4B, or 26.0x trailing earnings and 14.8x EV/EBITDA. The earnings multiple is 25.7% below the 35.1x peer median. The stock is 99% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $262.99, the equity is worth $28.9B, or 25.6x trailing earnings and 14.6x EV/EBITDA. The earnings multiple is 27.7% below the 35.5x peer median. The stock is 94% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Quest Diagnostics runs diagnostic labs, a volume business where reimbursement, test mix and lab efficiency drive margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "Quest Diagnostics Incorporated provides diagnostic testing and services in the United States.",
-      "Quest Diagnostics does not report a product gross margin; lab supplies, labor and logistics sit inside the operating line, leaving a 14.6% operating margin. That is 6.2 points below the peer median of 20.8%.",
-      "Capex is 4.5% of revenue, so the business is asset-light. Net debt is $4.8B, or 2.1x EBITDA. Return on invested capital was 10.1%. That is 2.1 points above the peer median of 7.9%."
+      "Quest Diagnostics does not report a product gross margin; lab supplies, labor and logistics sit inside the operating line, leaving a 14.6% operating margin. That is 7.1 points below the peer median of 21.7%.",
+      "Capex is 4.5% of revenue, so the business is asset-light. Net debt is $4.8B, or 2.1x EBITDA. Return on invested capital was 10.1%. That is roughly in line with the peer median of 10.3%."
     ],
     "bullets": [
       {
@@ -79,19 +79,19 @@ export const DGX: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.4B, or 11.6% of revenue. Operating cash flow covered 190.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.5% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $1.4B, or 11.6% of revenue. Operating cash flow covered 190.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.5% of revenue, which is low relative to the revenue base.",
       "Net debt is $4.8B, or 2.1x EBITDA. Interest cover is 6.9x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $267.14, the shares trade at 26.0x trailing earnings and 14.8x EV/EBITDA, with a 4.7% free-cash-flow yield. The earnings yield is 3.8%. The earnings multiple is 25.7% below the 35.1x peer median.",
+      "At $262.99, the shares trade at 25.6x trailing earnings and 14.6x EV/EBITDA, with a 4.8% free-cash-flow yield. The earnings yield is 3.9%. The earnings multiple is 27.7% below the 35.5x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "15 analysts in the third-party consensus carry a mean target of $257.27, 3.7% below the latest close. The range runs from $235.00 to $279.00. The clustered targets suggest the market is close to the analysts' central case. That is the published view, not a Stockmonk target.",
+      "15 analysts in the third-party consensus carry a mean target of $257.53, 2.1% below the latest close. The range runs from $235.00 to $279.00. The clustered targets suggest the market is close to the analysts' central case. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $12.1B of revenue and $11.32 of EPS. EPS estimates are up 0.2% over 30 days and up 1.1% over 90 days. That implies 2.1% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const DGX: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 14.6% margins. $4.8B of net debt is the weak link.",
       "What would change the view is leverage falling below 1.6x EBITDA, not a single quarter. The key exposure is reimbursement and volume.",
-      "The scorecard averages 43/100, but the dispersion matters more: valuation is 55/100 and balance sheet is 26/100."
+      "The scorecard averages 43/100, but the dispersion matters more: valuation is 54/100 and balance sheet is 26/100."
     ],
     "questions": [
       "How much of growth is volume versus price?",

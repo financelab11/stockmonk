@@ -10,17 +10,17 @@ export const NTES: StockStory = {
     "Revenue: $16.1B, +11.6% year over year.",
     "Profitability: 31.8% operating margin and 30.9% net margin.",
     "Cash: $7.1B free cash flow, a 44.1% margin, against $10B of net cash.",
-    "Valuation: 13.2x trailing earnings and 10.2x EV/EBITDA."
+    "Valuation: 13.6x trailing earnings and 10.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/ntes-20251231x20f.htm",
   "irUrl": "https://ir.netease.com",
   "bigPicture": {
     "paragraphs": [
       "NetEase's revenue rose 11.6% to $16.1B at a 31.8% operating margin, generating $7.1B of free cash flow. The scale of the revenue base matters less than the margin it earns.",
       "Netease Cloud Music is 48.2% of revenue and Innovative Businesses & Others is 42.3%. The near-term driver is new game launches and licensing. The risk is game approvals and competition.",
-      "At $102.57, the equity is worth $65.7B, or 13.2x trailing earnings and 10.2x EV/EBITDA. The stock is 7% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $105.61, the equity is worth $67.6B, or 13.6x trailing earnings and 10.6x EV/EBITDA. The stock is 13% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "NetEase is a Chinese gaming and music company, so game launches, licensing and in-game monetisation drive the earnings."
   },
@@ -53,7 +53,7 @@ export const NTES: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 11.7% a year from FY2018 to FY2025. The current-year consensus looks for 3.1% revenue growth, with EPS of 58.77 in the reporting currency.",
+      "Revenue compounded at 11.7% a year from FY2018 to FY2025. The current-year consensus looks for 3.2% revenue growth, with EPS of 58.53 in the reporting currency.",
       "The next leg depends on new game launches and licensing. For NetEase, user growth is only worth paying for if take rate and contribution margin hold."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const NTES: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $7.1B, or 44.1% of revenue. Operating cash flow covered 145.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.9% of revenue, which is low relative to the revenue base.",
+      "FCF was $7.1B, or 44.1% of revenue. Operating cash flow covered 145.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.9% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $10B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $102.57, the shares trade at 13.2x trailing earnings and 10.2x EV/EBITDA, with a 10.8% free-cash-flow yield. The earnings yield is 7.6%. The peer comparison is a starting point; the company's own history is the second reference.",
+      "At $105.61, the shares trade at 13.6x trailing earnings and 10.6x EV/EBITDA, with a 10.5% free-cash-flow yield. The earnings yield is 7.4%. The peer comparison is a starting point; the company's own history is the second reference.",
       "The multiple is mid-range for the peer group; the debate is about durability rather than a re-rating. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "33 analysts in the third-party consensus carry a mean target of $153.78, 49.9% above the latest close. The range runs from $111.27 to $186.88. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 3.1% revenue growth, with EPS of 58.77 in the reporting currency. EPS estimates are down 4.3% over 30 days and down 5.4% over 90 days."
+      "33 analysts in the third-party consensus carry a mean target of $152.69, 44.6% above the latest close. The range runs from $111.18 to $186.74. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for 3.2% revenue growth, with EPS of 58.53 in the reporting currency. EPS estimates are down 4.7% over 30 days and down 5.6% over 90 days."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const NTES: StockStory = {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 31.8% margins. The weak link is growth.",
       "What would change the view is organic growth returning above 14.6%, not a single quarter. The key exposure is game approvals and competition.",
-      "On the scorecard, the composite is 79/100. The spread between cash generation and growth is the useful part; the average hides it."
+      "On the scorecard, the composite is 78/100. The spread between cash generation and growth is the useful part; the average hides it."
     ],
     "questions": [
       "How much growth is users versus take rate?",

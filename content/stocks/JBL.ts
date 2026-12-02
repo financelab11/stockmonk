@@ -10,17 +10,17 @@ export const JBL: StockStory = {
     "Revenue: $36B, +20.6% year over year.",
     "Profitability: 4.7% operating margin and 2.9% net margin.",
     "Cash: $1.4B free cash flow, a 3.8% margin, against $1.6B of net debt.",
-    "Valuation: 22.0x trailing earnings and 10.3x EV/EBITDA."
+    "Valuation: 24.3x trailing earnings and 11.3x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm",
   "irUrl": "https://www.jabil.com",
   "bigPicture": {
     "paragraphs": [
       "Jabil's revenue rose 20.6% to $36B at a 4.7% operating margin, generating $1.4B of free cash flow. The latest quarter (Q4 FY26) grew 28.6%. The operating margin and cash conversion are the next things to test.",
       "Intelligent Infrastructure is 49.7% of revenue and Regulated Industries is 35.3%. Non-US is the largest geography at 73.1% of revenue. The catalyst is AI and data-centre programmes. The exposure is customer concentration and mix.",
-      "At $222.93, the equity is worth $23B, or 22.0x trailing earnings and 10.3x EV/EBITDA. The earnings multiple is 4.4% below the 23.1x peer median. The stock is 9% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $245.94, the equity is worth $25.3B, or 24.3x trailing earnings and 11.3x EV/EBITDA. The earnings multiple is 9.4% below the 26.8x peer median. The stock is 18% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Jabil provides electronics manufacturing and supply-chain services, a scale business where program ramps, mix and capital efficiency drive margins."
   },
@@ -79,19 +79,19 @@ export const JBL: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.4B, or 3.8% of revenue. Operating cash flow covered 192.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.7% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $1.4B, or 3.8% of revenue. Operating cash flow covered 192.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.7% of revenue, which is low relative to the revenue base.",
       "Net debt is $1.6B, or 0.7x EBITDA. Leverage is only a problem if the cash flow cannot service it through a downturn. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $222.93, the shares trade at 22.0x trailing earnings and 10.3x EV/EBITDA, with a 6.0% free-cash-flow yield. The earnings yield is 4.5%. The earnings multiple is 4.4% below the 23.1x peer median.",
+      "At $245.94, the shares trade at 24.3x trailing earnings and 11.3x EV/EBITDA, with a 5.4% free-cash-flow yield. The earnings yield is 4.1%. The earnings multiple is 9.4% below the 26.8x peer median.",
       "The multiple is in line with the peer median, so the debate is company-specific. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "9 analysts in the third-party consensus carry a mean target of $406.11, 82.2% above the latest close. The range runs from $270.00 to $475.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "9 analysts in the third-party consensus carry a mean target of $406.11, 65.1% above the latest close. The range runs from $270.00 to $475.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $44.8B of revenue and $17.69 of EPS. EPS estimates are little changed over 30 days and up 5.1% over 90 days. That implies 24.6% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const JBL: StockStory = {
     "paragraphs": [
       "The investment case rests on growth and the durability of 4.7% margins. The weak link is cash generation.",
       "What would change the view is the free-cash-flow margin rising above 6.8%, not a single quarter. The key exposure is customer concentration and mix.",
-      "The composite of 54/100 blends a strong growth reading with a weak cash generation one; the gap is the story."
+      "The composite of 52/100 blends a strong growth reading with a weak cash generation one; the gap is the story."
     ],
     "questions": [
       "How much revenue is recurring versus project-based?",

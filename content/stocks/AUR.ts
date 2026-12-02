@@ -13,14 +13,14 @@ export const AUR: StockStory = {
     "Valuation: no meaningful earnings multiple; the equity is an option on the programme."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1828108/000182810826000016/aur-20251231.htm",
   "irUrl": "https://aurora.tech",
   "bigPicture": {
     "paragraphs": [
       "Aurora Innovation, Inc. engages in the self-driving technology business in the United States. Aurora Innovation burned $800M over the past year and carries $141M of net cash. Less than a year of runway is the first thing to understand about the equity.",
       "Aurora is a pre-revenue autonomy developer, so the investment case is an option on driverless-trucking milestones and the cash runway to reach them. The next milestone is a driverless commercial launch and fleet partnerships. Commercial launch delays and cash burn could force another financing before the programme reaches scale.",
-      "At $3.65, the equity is worth $7.4B. There is no meaningful earnings multiple; the market is valuing the programme rather than current cash flow. The stock is 4% of the way up its 52-week range."
+      "At $4.16, the equity is worth $7.2B. There is no meaningful earnings multiple; the market is valuing the programme rather than current cash flow. The stock is 14% of the way up its 52-week range."
     ],
     "quote": "Aurora is a pre-revenue autonomy developer, so the investment case is an option on driverless-trucking milestones and the cash runway to reach them."
   },
@@ -86,13 +86,13 @@ export const AUR: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "There is no meaningful earnings multiple. At $3.65, the equity is worth $7.4B; the market is valuing the programme rather than current profit. The stock is 4% of the way up its 52-week range.",
+      "There is no meaningful earnings multiple. At $4.16, the equity is worth $7.2B; the market is valuing the programme rather than current profit. The stock is 14% of the way up its 52-week range.",
       "The valuation is an option on a driverless commercial launch and fleet partnerships. A re-rating needs milestone evidence, not a near-term earnings beat, and the cash runway sets the timetable."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the third-party consensus carry a mean target of $11.55, 216.4% above the latest close. The range runs from $3.59 to $18.00. That is the published view, not a Stockmonk target.",
+      "12 analysts in the third-party consensus carry a mean target of $11.55, 177.6% above the latest close. The range runs from $3.59 to $18.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $9.1M of revenue and -$0.46 of EPS. Consensus revenue and EPS estimates are not a useful anchor at this stage; the target is a milestone-based view, not an earnings forecast."
     ]
   },

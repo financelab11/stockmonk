@@ -10,25 +10,25 @@ export const HUBS: StockStory = {
     "Revenue: $3.6B, +20.1% year over year.",
     "Profitability: 5.3% operating margin and 5.9% net margin.",
     "Cash: $842.5M free cash flow, a 23.5% margin, against $1.3B of net cash.",
-    "Valuation: 48.6x trailing earnings and 25.1x EV/EBITDA."
+    "Valuation: 45.6x trailing earnings and 23.3x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/hubs-20251231.htm",
   "irUrl": "https://www.hubspot.com",
   "bigPicture": {
     "paragraphs": [
       "HubSpot's revenue rose 20.1% to $3.6B at a 5.3% operating margin, generating $842.5M of free cash flow. The latest quarter (Q3 FY26) grew 17.1%. The operating margin and cash conversion are the next things to test.",
       "Revenue is reported as one consolidated line. Americas is the largest geography at 59.8% of revenue. The near-term driver is multi-hub adoption and AI. The risk is seat growth and retention.",
-      "At $212.45, the equity is worth $10.4B, or 48.6x trailing earnings and 25.1x EV/EBITDA. The earnings multiple is 180.8% above the 17.3x peer median. The stock is 18% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $198.99, the equity is worth $9.7B, or 45.6x trailing earnings and 23.3x EV/EBITDA. The earnings multiple is 51.2% above the 30.1x peer median. The stock is 12% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "HubSpot sells CRM and marketing software to small and mid-sized businesses, so seat growth, retention and multi-hub adoption drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "HubSpot, Inc., together with its subsidiaries, provides a cloud-based customer relationship management (CRM) platform for businesses in the Americas, Europe, and the Asia Pacific.",
-      "HubSpot earned an 83.0% gross margin, and R&D and sales and marketing absorbed 77.7% of revenue, leaving a 5.3% operating margin. That is 22.8 points below the peer median of 28.2%.",
-      "Capital spending runs at 1.5% of revenue, which is low relative to the revenue base. The balance sheet carries $1.3B of net cash. Return on invested capital was 10.4%. That is 5.1 points below the peer median of 15.5%."
+      "HubSpot earned an 83.0% gross margin, and R&D and sales and marketing absorbed 77.7% of revenue, leaving a 5.3% operating margin. That is 21.0 points below the peer median of 26.3%.",
+      "Capital spending runs at 1.5% of revenue, which is low relative to the revenue base. The balance sheet carries $1.3B of net cash. Return on invested capital was 10.4%. That is 15.2 points below the peer median of 25.6%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const HUBS: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is CRM platform for small and mid-sized businesses.",
-      "The operating margin is 5.3%, 22.8 points below the peer median of 28.2%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is 5.3%, 21.0 points below the peer median of 26.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const HUBS: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $842.5M, or 23.5% of revenue. Operating cash flow covered 1656.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.5% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $842.5M, or 23.5% of revenue. Operating cash flow covered 1656.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.5% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $1.3B of net cash. Interest cover is 180.1x. The net cash position is optionality: it can fund investment, acquisitions or returns."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $212.45, the shares trade at 48.6x trailing earnings and 25.1x EV/EBITDA, with an 8.1% free-cash-flow yield. The earnings yield is 2.1%. The earnings multiple is 180.8% above the 17.3x peer median.",
+      "At $198.99, the shares trade at 45.6x trailing earnings and 23.3x EV/EBITDA, with an 8.7% free-cash-flow yield. The earnings yield is 2.2%. The earnings multiple is 51.2% above the 30.1x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts in the third-party consensus carry a mean target of $225.53, 6.2% above the latest close. The range runs from $170.00 to $300.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $3.7B of revenue and $13.62 of EPS. EPS estimates are up 2.4% over 30 days and up 2.8% over 90 days. That implies 2.8% growth from the trailing base."
+      "27 analysts in the third-party consensus carry a mean target of $225.53, 13.3% above the latest close. The range runs from $170.00 to $300.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $3.7B of revenue and $13.62 of EPS. EPS estimates are up 2.3% over 30 days and up 2.5% over 90 days. That implies 2.8% growth from the trailing base."
     ]
   },
   "risks": {
@@ -147,7 +147,7 @@ export const HUBS: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of 5.3% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 38.9x earnings, not a single quarter. The key exposure is seat growth and retention.",
+      "What would change the view is the multiple falling below 36.4x earnings, not a single quarter. The key exposure is seat growth and retention.",
       "On the scorecard, the composite is 52/100. The spread between balance sheet and valuation is the useful part; the average hides it."
     ],
     "questions": [

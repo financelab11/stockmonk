@@ -10,17 +10,17 @@ export const ENPH: StockStory = {
     "Revenue: $1.2B, -19.9% year over year.",
     "Profitability: 4.2% operating margin and 7.5% net margin.",
     "Cash: $135.4M free cash flow, an 11.2% margin, against $358.7M of net cash.",
-    "Valuation: 30.4x trailing earnings and 18.1x EV/EBITDA."
+    "Valuation: 31.9x trailing earnings and 19.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000013/enph-20251231.htm",
   "irUrl": "https://www.enphase.com",
   "bigPicture": {
     "paragraphs": [
       "Enphase Energy's revenue fell 19.9% to $1.2B at a 4.2% operating margin, generating $135.4M of free cash flow. The latest quarter (Q3 FY26) fell 28.5%.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 80.7% of revenue. The upside is storage and international. What would break it is residential solar demand.",
-      "At $20.85, the equity is worth $2.8B, or 30.4x trailing earnings and 18.1x EV/EBITDA. The earnings multiple is 140.0% above the 12.7x peer median. The stock is 3% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $21.89, the equity is worth $2.9B, or 31.9x trailing earnings and 19.2x EV/EBITDA. The earnings multiple is 140.4% above the 13.3x peer median. The stock is 5% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Enphase sells solar microinverters and storage, so residential solar demand, channel inventory and competition drive revenue."
   },
@@ -53,7 +53,7 @@ export const ENPH: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 24.6% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) fell 28.5% year over year. The current-year consensus looks for $1.1B of revenue and $1.66 of EPS.",
+      "Revenue compounded at 24.6% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) fell 28.5% year over year. The current-year consensus looks for $1.1B of revenue and $1.62 of EPS.",
       "The next leg depends on storage and international. The top line is shrinking, so the margin has to be defended on a smaller base. Growth is only valuable if the new revenue earns a similar return to the existing business."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const ENPH: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $135.4M, or 11.2% of revenue. Operating cash flow covered 79.3% of net income; working capital is absorbing part of the reported profit. Capex absorbed 3.4% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $135.4M, or 11.2% of revenue. Operating cash flow covered 79.3% of net income; working capital is absorbing part of the reported profit. Capex absorbed 3.4% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $358.7M of net cash. Interest cover is 24.0x. Management can fund the next phase without needing the capital markets. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $20.85, the shares trade at 30.4x trailing earnings and 18.1x EV/EBITDA, with a 4.9% free-cash-flow yield. The earnings yield is 3.3%. The earnings multiple is 140.0% above the 12.7x peer median.",
+      "At $21.89, the shares trade at 31.9x trailing earnings and 19.2x EV/EBITDA, with a 4.7% free-cash-flow yield. The earnings yield is 3.1%. The earnings multiple is 140.4% above the 13.3x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "25 analysts in the third-party consensus carry a mean target of $39.26, 88.3% above the latest close. The range runs from $16.00 to $212.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $1.1B of revenue and $1.66 of EPS. EPS estimates are down 16.2% over 30 days and down 17.9% over 90 days. That implies an 8.6% decline from the trailing base."
+      "25 analysts in the third-party consensus carry a mean target of $38.46, 75.7% above the latest close. The range runs from $16.00 to $212.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $1.1B of revenue and $1.62 of EPS. EPS estimates are up 1.4% over 30 days and down 18.8% over 90 days. That implies an 8.2% decline from the trailing base."
     ]
   },
   "risks": {

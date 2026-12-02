@@ -13,7 +13,7 @@ export const CTRA: StockStory = {
     "Valuation: final consideration 0.70 Devon shares per Coterra share; no live multiple or consensus target."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/858470/000085847026000073/cog-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000858470&type=&dateb=&owner=include&count=40",
   "bigPicture": {

@@ -10,17 +10,17 @@ export const DKS: StockStory = {
     "Revenue: $21.1B, +53.5% year over year.",
     "Profitability: 5.5% operating margin and 4.0% net margin.",
     "Cash: $239.4M free cash flow, a 1.1% margin, against $913.7M of net cash.",
-    "Valuation: 17.4x trailing earnings and 7.8x EV/EBITDA."
+    "Valuation: 11.7x trailing earnings and 5.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-28",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1089063/000108906326000007/dks-20260131.htm",
   "irUrl": "https://www.dickssportinggoods.com",
   "bigPicture": {
     "paragraphs": [
       "DICK'S Sporting Goods' revenue rose 53.5% to $21.1B at a 5.5% operating margin, generating $239.4M of free cash flow. The latest quarter (Q2 FY27) grew 53.2%.",
       "DICKS is 82.0% of revenue and Foot Locker is 18.0%. The US is the largest geography at 82.0% of revenue. The near-term driver is comparable sales and margin. The risk is foot Locker integration and consumer demand.",
-      "At $164.41, the equity is worth $14.6B, or 17.4x trailing earnings and 7.8x EV/EBITDA. The earnings multiple is 34.6% below the 26.7x peer median. The stock is 36% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $150.55, the equity is worth $9.8B, or 11.7x trailing earnings and 5.0x EV/EBITDA. The earnings multiple is 54.9% below the 26.0x peer median. The stock is 24% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Dick's is a sporting-goods retailer, so comparable sales, Foot Locker integration and inventory turns drive margins."
   },
@@ -53,7 +53,7 @@ export const DKS: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 10.7% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) grew 53.2% year over year. The current-year consensus looks for $22.1B of revenue and $11.90 of EPS.",
+      "Revenue compounded at 10.7% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) grew 53.2% year over year. The current-year consensus looks for $22.1B of revenue and $11.92 of EPS.",
       "The next leg depends on comparable sales and margin. The growth rate is doing the work; the margin has to catch up for the model to earn its cost of capital."
     ],
     "bullets": [
@@ -85,14 +85,14 @@ export const DKS: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At $164.41, the shares trade at 17.4x trailing earnings and 7.8x EV/EBITDA, with a 1.6% free-cash-flow yield. The earnings yield is 5.7%. The earnings multiple is 34.6% below the 26.7x peer median.",
-      "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "At $150.55, the shares trade at 11.7x trailing earnings and 5.0x EV/EBITDA, with a 2.4% free-cash-flow yield. The earnings yield is 8.5%. The earnings multiple is 54.9% below the 26.0x peer median.",
+      "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the third-party consensus carry a mean target of $167.90, 2.1% above the latest close. The range runs from $99.00 to $210.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $22.1B of revenue and $11.90 of EPS. EPS estimates are up 3.9% over 30 days and up 3.4% over 90 days. That implies 4.7% growth from the trailing base."
+      "24 analysts in the third-party consensus carry a mean target of $167.90, 11.5% above the latest close. The range runs from $99.00 to $210.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $22.1B of revenue and $11.92 of EPS. EPS estimates are up 4.1% over 30 days and up 4.4% over 90 days. That implies 4.7% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const DKS: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 5.5% margins. The weak link is cash generation.",
       "What would change the view is the free-cash-flow margin rising above 4.1%, not a single quarter. The key exposure is foot Locker integration and consumer demand.",
-      "On the scorecard, the composite is 54/100. The spread between valuation and cash generation is the useful part; the average hides it."
+      "On the scorecard, the composite is 56/100. The spread between valuation and cash generation is the useful part; the average hides it."
     ],
     "questions": [
       "Is growth coming from traffic or price?",

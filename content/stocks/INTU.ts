@@ -3,159 +3,158 @@ import type { StockStory } from "./types";
 export const INTU: StockStory = {
   "ticker": "INTU",
   "kicker": "Technology · Small-business and consumer finance software",
-  "title": "Intuit's year is decided between January and April",
-  "dek": "Tax season produces one quarter with a 47% operating margin and three that look ordinary. Only the annual numbers are a fair read.",
+  "title": "Intuit: 27.4% margins and the price being paid",
+  "dek": "Intuit's revenue rose 13.9% to $21.4B, at a 27.4% operating margin. The key risk is technology substitution.",
   "readingMinutes": 9,
   "takeaways": [
-    "Revenue: $21.4B trailing twelve months, +13.9% year over year.",
+    "Revenue: $21.4B, +13.9% year over year.",
     "Profitability: 27.4% operating margin and 21.3% net margin.",
-    "Cash: $8.7B free cash flow, a 40.4% margin.",
-    "factor summary: 67/100 average percentile across the factor set."
+    "Cash: $8.7B free cash flow, a 40.4% margin, against $3B of net debt.",
+    "Valuation: 15.6x trailing earnings and 12.2x EV/EBITDA."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896878&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
-      "Intuit Inc. generated $21.4B of revenue over the last twelve months, +13.9% versus the prior year. The business is judged on whether it can keep converting a technical advantage into recurring revenue.",
-      "The latest reported quarter was Q4 FY26, with $4.4B of revenue and an operating margin of 10.9%. The stock closed at $275.46 on Nov 23, 2026, giving a market capitalization of $73.6B.",
-      "The shares sit 5% of the way up their 52-week range ($252.84 to $681.20). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "Intuit's revenue rose 13.9% to $21.4B at a 27.4% operating margin, generating $8.7B of free cash flow. The latest quarter (Q4 FY26) grew 13.7%. The scale of the revenue base matters less than the margin it earns.",
+      "Global Business Solutions is 60.0% of revenue and Consumer is 40.0%. The risk is technology substitution. The mix matters because the segments earn different margins and grow at different rates.",
+      "At $270.54, the equity is worth $71.3B, or 15.6x trailing earnings and 12.2x EV/EBITDA. The earnings multiple is 48.2% below the 30.1x peer median. The stock is 4% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
-    "quote": "INTU is a Technology business with $21.4B of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "Intuit's revenue rose 13.9% to $21.4B, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "The small business segment sells accounting, payroll, payments and marketing tools, mostly on subscription. The consumer segment sells tax preparation, either as software the customer uses or as a service where a professional does the work. Credit Karma earns money from financial-product offers rather than from consumers directly.",
-      "Customers are small businesses, self-employed people, consumers and accounting professionals. The segments reinforce each other: a small business that uses QuickBooks for its books is a natural buyer of payroll and payments, and its owner is a natural buyer of tax software.",
-      "The company employs 10,600 people. Most of the cost base is product development and marketing, and the marketing spend is concentrated in the months before tax season, which is one reason the quarterly margins are so uneven."
+      "Intuit Inc. provides financial management, payments and capital, compliance, and marketing products and services in the United States.",
+      "Intuit does not report a product gross margin; R&D, manufacturing and channel costs sit inside the operating line, leaving a 27.4% operating margin. That is 1.1 points above the peer median of 26.3%.",
+      "Capital spending runs at 0.8% of revenue, which is low relative to the revenue base. Net debt is $3B, or 0.5x EBITDA. Return on invested capital was 16.7%. That is 8.9 points below the peer median of 25.6%."
     ],
     "bullets": [
       {
-        "title": "Small business",
-        "detail": "Accounting, payroll, payments and marketing. Subscription revenue that renews monthly or annually."
+        "title": "Revenue mix",
+        "detail": "Global Business Solutions at 60.0% and Consumer at 40.0%. The largest segment sets the consolidated margin; the second is the next swing factor."
       },
       {
-        "title": "Consumer tax",
-        "detail": "Software and assisted tax preparation. Revenue is recognized almost entirely in one fiscal quarter."
+        "title": "Margin engine",
+        "detail": "Operating margin 27.4%. R&D, manufacturing and channel costs are the main cost line, so incremental revenue matters more than product mix."
       },
       {
-        "title": "Credit Karma",
-        "detail": "A consumer finance marketplace earning fees from lenders and financial-product providers."
+        "title": "Capital intensity",
+        "detail": "Capex 0.8% of revenue; $3B of net debt; ROIC 16.7%."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "The tax business has a peculiar economics. The cost of building the software is fixed and largely incurred before the season, and the cost of serving one more return is small. Revenue arrives in a narrow window, so the fixed cost base is absorbed almost entirely in one quarter. That is how a company earns a 47.0% operating margin in Q3 and 10.9% in Q4 on the same products.",
-      "The small business side behaves more like conventional software. Gross margin of 64.3% is the blend of software, payments processing and services across both segments. Payments revenue carries a much lower margin than a software license because a share goes to the card networks and banks.",
-      "Free cash flow of 40.4% of revenue is far above the 27.4% operating margin. Two things explain it: deferred revenue collected before the tax season, and non-cash charges. In FY2026, free cash flow of $8.66B was nearly twice net income of $4.57B, which is the cash-collection effect at its clearest."
+      "Product cycles and customer expansion drive revenue; gross margin and R&D leverage drive the profit. New products and platform transitions create refresh demand and pricing power.",
+      "The operating margin is 27.4%, 1.1 points above the peer median of 26.3%. The next dollar of revenue matters less than the margin it carries."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 17.9% a year across the fiscal years in the dataset, and the latest quarter changed +13.7% year over year. Third-party estimates for the current fiscal year point to $23.2B of revenue and $22.95 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of 27.4% and return on invested capital of 16.7% are the filters to watch as revenue scales."
+      "Revenue compounded at 17.9% a year from FY2019 to FY2026. The latest quarter (Q4 FY26) grew 13.7% year over year. The current-year consensus looks for $23.2B of revenue and $22.95 of EPS.",
+      "For Intuit, growth is only worth paying for if gross margin and R&D leverage hold. Growth is only valuable if the new revenue earns a similar return to the existing business."
     ],
     "bullets": [
       {
         "title": "Product cycle",
-        "detail": "New products and platform transitions create refresh demand and pricing power."
+        "detail": "New products and platform transitions create refresh demand and pricing power. Revenue growth is 13.9%."
       },
       {
         "title": "Customer expansion",
-        "detail": "Land-and-expand selling raises revenue per existing customer and lengthens the relationship."
+        "detail": "Land-and-expand selling raises revenue per existing customer and lengthens the relationship. The operating margin is 27.4%."
       },
       {
         "title": "Operating leverage",
-        "detail": "Incremental revenue can carry high gross margins once development and sales costs are in place."
+        "detail": "Incremental revenue can carry high gross margins once development and sales costs are in place. Return on invested capital is 16.7%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is 27.4%, the net margin is 21.3% and diluted EPS is $16.57. The latest quarter's operating margin was 10.9%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is 24.0%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The operating margin moved from 27.3% in FY2019 to 27.4% in FY2026. The trailing operating margin is 27.4%, the net margin is 21.3%, and diluted EPS is $16.57, up 20.7% year over year.",
+      "Return on equity of 24.0% and return on invested capital of 16.7% are close enough that operating performance explains most of the return. The trend in returns matters more than the level, especially for a business with cyclical end markets."
     ]
   },
   "cash": {
     "paragraphs": [
-      "The cash statement over the trailing period was $8.7B, a 40.4% margin. Net debt is $3B. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "The cash statement was $8.7B, or 40.4% of revenue. Operating cash flow covered 193.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.8% of revenue, which is low relative to the revenue base.",
+      "Net debt is $3B, or 0.5x EBITDA. Interest cover is 23.0x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade at 16.1x trailing earnings and 12.6x EV/EBITDA. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $362.66; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $270.54, the shares trade at 15.6x trailing earnings and 12.2x EV/EBITDA, with a 12.2% free-cash-flow yield. The earnings yield is 6.4%. The earnings multiple is 48.2% below the 30.1x peer median.",
+      "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "31 analysts contribute to the third-party consensus. The mean target is $362.66, with a range of $270.00 to $670.00. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $23.2B of revenue and $22.95 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "32 analysts in the third-party consensus carry a mean target of $356.21, 31.7% above the latest close. The range runs from $270.00 to $670.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $23.2B of revenue and $22.95 of EPS. EPS estimates are little changed over 30 days and down 3.9% over 90 days. That implies 8.0% growth from the trailing base."
     ]
   },
   "risks": {
-    "intro": "Intuit's risks are about the durability of a franchise that depends on a regulated, seasonal activity and on customers choosing to pay for help.",
+    "intro": "The thesis would break if the current growth and margin prove cyclical rather than structural. The risks below are ranked by how quickly they would change that view.",
     "items": [
       {
-        "title": "Tax-season concentration",
+        "title": "Technology substitution",
         "severity": "High",
-        "detail": "Most of the year's profit arrives in one quarter. A weak season cannot be recovered later in the year.",
-        "watch": "Third-quarter revenue and the number of returns filed through the software products."
+        "detail": "A faster or cheaper architecture can reset the competitive position quickly.",
+        "watch": "Product roadmaps, design wins and customer concentration."
       },
       {
-        "title": "Competition in tax and accounting",
+        "title": "Customer concentration",
         "severity": "High",
-        "detail": "Free and low-cost filing alternatives, including ones built by tax authorities, and new AI tools can take share at the low end of the market.",
-        "watch": "Consumer segment revenue and the mix between software and assisted preparation."
+        "detail": "A small number of large buyers can swing revenue and pricing.",
+        "watch": "Top-customer disclosures and order trends."
       },
       {
-        "title": "Regulation",
+        "title": "Valuation",
         "severity": "Medium",
-        "detail": "Tax filing rules and government-provided filing services are set by policy, not by the market.",
-        "watch": "Changes to filing requirements and any expansion of public filing systems."
+        "detail": "High expectations leave less room for a growth disappointment.",
+        "watch": "Forward estimates versus the current multiple."
       },
       {
-        "title": "Small-business churn",
+        "title": "Supply chain",
         "severity": "Medium",
-        "detail": "Small businesses fail at a high rate, so the base requires constant replacement before it can grow.",
-        "watch": "Subscriber counts and revenue per small business customer."
+        "detail": "Advanced components and manufacturing capacity can constrain shipments.",
+        "watch": "Lead times, inventory and supplier concentration."
       },
       {
-        "title": "Credit Karma cyclicality",
-        "severity": "Low",
-        "detail": "Marketplace revenue depends on lending and credit-card volumes, which slow when consumers borrow less.",
-        "watch": "Segment revenue and the volume of financial-product offers."
+        "title": "Regulation and export controls",
+        "severity": "Medium",
+        "detail": "Cross-border rules can remove addressable market or raise compliance costs.",
+        "watch": "Export-licence changes and geographic mix."
       }
     ],
     "watchlist": [
       {
-        "title": "Third-quarter revenue",
-        "detail": "One quarter carries the year. Its growth rate is the single most important number in the report."
+        "title": "Growth durability",
+        "detail": "Compare revenue growth with the prior four quarters."
       },
       {
-        "title": "Consumer segment mix",
-        "detail": "Whether revenue is shifting toward the lower-priced software product or the higher-priced assisted service."
+        "title": "Gross margin",
+        "detail": "A falling gross margin can signal pricing pressure or a richer hardware mix."
       },
       {
-        "title": "Free cash flow",
-        "detail": "The 40.4% margin is what supports a 10.8x multiple. Watch whether it holds as growth slows."
+        "title": "Customer concentration",
+        "detail": "Track large-customer disclosures and order momentum."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "Intuit owns two franchises that most small businesses and many consumers interact with annually: the accounting system and the tax return. Revenue of $21.45B is growing 13.9%, operating margin is 27.4% and free cash flow is 40.4% of revenue.",
-      "The market has repriced the shares sharply. A 47.0% decline over a year and a 42.2% decline over five years, against 68% revenue growth, means the multiple has compressed far more than the business has slowed. At 10.8x free cash flow the price now assumes modest growth.",
-      "The educational point is that seasonality distorts every quarterly comparison. For a business like this, the annual table and the cash-flow statement are the honest documents, and the quarterly margins are a description of the calendar rather than of the business."
+      "The investment case rests on cash generation and the durability of 27.4% margins. $3B of net debt is the weak link.",
+      "What would change the view is leverage falling below 1.0x EBITDA, not a single quarter. The key exposure is technology substitution.",
+      "The composite of 70/100 blends a strong cash generation reading with a weak balance sheet one; the gap is the story."
     ],
     "questions": [
-      "How much of the growth comes from price rather than more customers?",
-      "What share of consumer tax revenue is software versus assisted preparation?",
-      "Why has the multiple compressed while revenue kept growing?",
-      "How exposed is the tax franchise to free public filing alternatives?"
+      "How much of growth is volume versus price?",
+      "What would a pause in customer spending do to margins?",
+      "Is the product advantage durable or one cycle long?",
+      "How much of the valuation depends on the next product cycle?"
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-12-02"
 };

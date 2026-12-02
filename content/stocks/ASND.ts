@@ -13,22 +13,22 @@ export const ASND: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1612042/000119312526046590/asnd-20251231.htm",
   "irUrl": "https://ascendispharma.com",
   "bigPicture": {
     "paragraphs": [
       "Ascendis Pharma A/S's revenue rose 124.1% to $837.5M at an -18.0% operating margin. The latest quarter (Q4 FY25) grew 74.3%. The operating margin and cash conversion are the next things to test.",
       "Revenue is reported as one consolidated line. The near-term driver is transCon launch metrics and new indications. The risk is launch execution and label expansion.",
-      "At $273.68, the equity is worth $18B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 91% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $277.41, the equity is worth $18.2B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 95% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Ascendis uses its TransCon platform to make long-acting versions of existing drugs, so label expansion and launch execution are the value drivers."
   },
   "whatItDoes": {
     "paragraphs": [
       "Ascendis Pharma A/S, operates as a biopharmaceutical company that focuses on developing TransCon-based therapies for unmet medical needs in Europe, the United States, and internationally.",
-      "Ascendis Pharma A/S earned an 86.9% gross margin, and R&D, manufacturing and commercial spend absorbed 104.9% of revenue, leaving an -18.0% operating margin. That is 7.3 points below the peer median of -10.7%.",
-      "Capex is not disclosed in the current data. Net debt is $233.3M. Return on invested capital was -15.6%. That is 8.2 points above the peer median of -23.7%."
+      "Ascendis Pharma A/S earned an 86.9% gross margin, and R&D, manufacturing and commercial spend absorbed 104.9% of revenue, leaving an -18.0% operating margin. That is 36.4 points below the peer median of 18.4%.",
+      "Capex is not disclosed in the current data. Net debt is $233.3M. Return on invested capital was -15.6%. That is 30.5 points below the peer median of 15.0%."
     ],
     "bullets": [
       {
@@ -48,12 +48,12 @@ export const ASND: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Revenue depends on a small number of programmes, patent life and payer coverage. TransCon platform creates long-acting versions of validated drugs.",
-      "The operating margin is -18.0%, 7.3 points below the peer median of -10.7%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is -18.0%, 36.4 points below the peer median of 18.4%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 83.4% a year from FY2018 to FY2025. The latest quarter (Q4 FY25) grew 74.3% year over year. The current-year consensus looks for $1.4B of revenue and $12.56 of EPS.",
+      "Revenue compounded at 83.4% a year from FY2018 to FY2025. The latest quarter (Q4 FY25) grew 74.3% year over year. The current-year consensus looks for $1.4B of revenue and $12.57 of EPS.",
       "The next leg depends on transCon launch metrics and new indications. The growth rate is doing the work; the margin has to catch up for the model to earn its cost of capital."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const ASND: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow is not meaningful at this stage. Operating cash flow and the balance sheet are the better tests at this stage. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "Cash generation is not meaningful at this stage. Operating cash flow and the balance sheet are the better tests at this stage. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
       "Net debt is $233.3M. Leverage is only a problem if the cash flow cannot service it through a downturn. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $273.68, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple. What matters is whether the current multiple is above or below the company's own history.",
+      "At $277.41, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple. What matters is whether the current multiple is above or below the company's own history.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $315.47, 15.3% above the latest close. The range runs from $272.31 to $354.55. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $1.4B of revenue and $12.56 of EPS. EPS estimates are down 1.8% over 30 days and up 10.8% over 90 days. That implies 64.7% growth from the trailing base."
+      "21 analysts in the third-party consensus carry a mean target of $312.55, 12.7% above the latest close. The range runs from $269.79 to $351.27. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $1.4B of revenue and $12.57 of EPS. EPS estimates are up 24.7% over 30 days and up 10.9% over 90 days. That implies 64.7% growth from the trailing base."
     ]
   },
   "risks": {

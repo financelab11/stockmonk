@@ -10,17 +10,17 @@ export const AJG: StockStory = {
     "Revenue: $16.4B, +25.6% year over year.",
     "Profitability: 13.1% operating margin and 10.4% net margin.",
     "Cash: $2.9B free cash flow, a 17.6% margin, against $12.8B of net debt.",
-    "Valuation: 44.2x trailing earnings and 24.7x EV/EBITDA."
+    "Valuation: 43.8x trailing earnings and 24.5x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/354190/000162828026008662/ajg-20251231.htm",
   "irUrl": "https://www.ajg.com",
   "bigPicture": {
     "paragraphs": [
       "Arthur J. Gallagher &'s revenue rose 25.6% to $16.4B at a 13.1% operating margin, generating $2.9B of free cash flow. The latest quarter (Q3 FY26) grew 18.2%.",
       "Brokerage is 87.4% of revenue and Risk Management is 12.5%. The US is the largest geography at 67.4% of revenue. The near-term driver is organic growth in brokerage and the margin contribution from recent acquisitions. The risk is a soft commercial-rate market.",
-      "At $293.23, the equity is worth $75.2B, or 44.2x trailing earnings and 24.7x EV/EBITDA. The earnings multiple is 74.1% above the 25.4x peer median. The stock is 99% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $290.22, the equity is worth $74.4B, or 43.8x trailing earnings and 24.5x EV/EBITDA. The earnings multiple is 96.9% above the 22.2x peer median. The stock is 96% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Arthur J. Gallagher is an insurance broker that grows by acquiring agencies and retaining clients, so organic growth and acquisition multiples matter together."
   },
@@ -79,19 +79,19 @@ export const AJG: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2.9B, or 17.6% of revenue. Operating cash flow covered 129.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.9% of revenue, which is low relative to the revenue base.",
+      "FCF was $2.9B, or 17.6% of revenue. Operating cash flow covered 129.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.9% of revenue, which is low relative to the revenue base.",
       "Net debt is $12.8B, or 3.6x EBITDA. Interest cover is 3.3x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $293.23, the shares trade at 44.2x trailing earnings and 24.7x EV/EBITDA, with a 3.8% free-cash-flow yield. The earnings yield is 2.3%. The earnings multiple is 74.1% above the 25.4x peer median.",
+      "At $290.22, the shares trade at 43.8x trailing earnings and 24.5x EV/EBITDA, with a 3.9% free-cash-flow yield. The earnings yield is 2.3%. The earnings multiple is 96.9% above the 22.2x peer median.",
       "The multiple assumes continued double-digit earnings growth from a mix of organic growth and acquisitions. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the third-party consensus carry a mean target of $301.50, 2.8% above the latest close. The range runs from $253.00 to $388.00. That is the published view, not a Stockmonk target.",
+      "18 analysts in the third-party consensus carry a mean target of $301.50, 3.9% above the latest close. The range runs from $253.00 to $388.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $16.6B of revenue and $13.09 of EPS. EPS estimates are down 0.1% over 30 days and down 0.7% over 90 days. That implies 1.4% growth from the trailing base."
     ]
   },

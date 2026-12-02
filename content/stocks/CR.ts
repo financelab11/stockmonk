@@ -10,25 +10,25 @@ export const CR: StockStory = {
     "Revenue: $2.8B, +21.5% year over year.",
     "Profitability: 17.7% operating margin and 12.4% net margin.",
     "Cash: $379.8M free cash flow, a 13.8% margin, against $612.8M of net debt.",
-    "Valuation: 35.7x trailing earnings and 22.1x EV/EBITDA."
+    "Valuation: 37.0x trailing earnings and 22.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1944013/000194401326000095/cr-20251231.htm",
   "irUrl": "https://www.craneco.com",
   "bigPicture": {
     "paragraphs": [
       "Crane's revenue rose 21.5% to $2.8B at a 17.7% operating margin, generating $379.8M of free cash flow. The latest quarter (Q3 FY26) grew 28.1%. The market is already paying for a view; the financials are the check.",
       "Process Flow Technologies is 54.5% of revenue and Aerospace & Electronics is 45.5%. The US is the largest geography at 59.4% of revenue. What could lift the return is aerospace aftermarket and margin. The thing to watch is industrial demand and acquisition integration.",
-      "At $211.37, the equity is worth $12.2B, or 35.7x trailing earnings and 22.1x EV/EBITDA. The earnings multiple is 18.8% above the 30.1x peer median. The stock is 73% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $218.51, the equity is worth $12.6B, or 37.0x trailing earnings and 22.8x EV/EBITDA. The earnings multiple is 31.3% above the 28.2x peer median. The stock is 83% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Crane is a diversified industrial with flow-control and aerospace businesses, so aftermarket mix and acquisition integration drive margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "Crane Company, together with its subsidiaries, engages in the manufacture and sale of engineered industrial products in the United States, Canada, the United Kingdom, Continental Europe, and internationally.",
-      "Crane does not report a product gross margin; materials, labor and capacity sit inside the operating line, leaving a 17.7% operating margin. That is 11.9 points above the peer median of 5.8%.",
-      "Capex is 1.9% of revenue, so the business is asset-light. Net debt is $612.8M, or 1.1x EBITDA. Return on invested capital was 11.6%. That is 5.3 points above the peer median of 6.3%."
+      "Crane does not report a product gross margin; materials, labor and capacity sit inside the operating line, leaving a 17.7% operating margin. That is 1.4 points above the peer median of 16.2%.",
+      "Capex is 1.9% of revenue, so the business is asset-light. Net debt is $612.8M, or 1.1x EBITDA. Return on invested capital was 11.6%. That is 2.1 points above the peer median of 9.5%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const CR: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The edge is niche flow-control and aerospace aftermarket.",
-      "The operating margin is 17.7%, 11.9 points above the peer median of 5.8%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is 17.7%, 1.4 points above the peer median of 16.2%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const CR: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $379.8M, or 13.8% of revenue. Operating cash flow covered 107.7% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.9% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $379.8M, or 13.8% of revenue. Operating cash flow covered 107.7% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.9% of revenue, which is low relative to the revenue base.",
       "Net debt is $612.8M, or 1.1x EBITDA. Interest cover is 10.0x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $211.37, the shares trade at 35.7x trailing earnings and 22.1x EV/EBITDA, with a 3.1% free-cash-flow yield. The earnings yield is 2.8%. The earnings multiple is 18.8% above the 30.1x peer median.",
+      "At $218.51, the shares trade at 37.0x trailing earnings and 22.8x EV/EBITDA, with a 3.0% free-cash-flow yield. The earnings yield is 2.7%. The earnings multiple is 31.3% above the 28.2x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "10 analysts in the third-party consensus carry a mean target of $241.40, 14.2% above the latest close. The range runs from $198.00 to $260.00. That is the published view, not a Stockmonk target.",
+      "10 analysts in the third-party consensus carry a mean target of $241.40, 10.5% above the latest close. The range runs from $198.00 to $260.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $2.9B of revenue and $7.35 of EPS. EPS estimates are up 4.7% over 30 days and up 5.2% over 90 days. That implies 5.6% growth from the trailing base."
     ]
   },
@@ -147,7 +147,7 @@ export const CR: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on profitability and the durability of 17.7% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 28.6x earnings, not a single quarter. The key exposure is industrial demand and acquisition integration.",
+      "What would change the view is the multiple falling below 29.6x earnings, not a single quarter. The key exposure is industrial demand and acquisition integration.",
       "The scorecard puts the composite at 46/100. Focus on the profitability-to-valuation spread rather than the average."
     ],
     "questions": [

@@ -10,17 +10,17 @@ export const NVS: StockStory = {
     "Revenue: $0.",
     "Profitability: operating margin not meaningful; net margin not meaningful.",
     "Cash: reported free cash flow of $17.8B is not comparable to the reported revenue line.",
-    "Valuation: 26.1x trailing earnings and no meaningful EV/EBITDA multiple."
+    "Valuation: 25.2x trailing earnings and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
   "irUrl": "https://www.novartis.com",
   "bigPicture": {
     "paragraphs": [
       "Novartis AG's reported revenue is not available in the current extract. Free cash flow was $17.8B. The consensus estimate and the current multiple frame the near-term debate.",
       "Revenue is reported as one consolidated line. The upside is launch execution and pipeline data. What would break it is patent cliff and pipeline. The absence of a segment split puts more weight on the group margin and cash conversion.",
-      "At $155.69, the equity is worth $294B, or 26.1x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 45.5% below the 47.9x peer median. The stock is 64% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $150.60, the equity is worth $284.4B, or 25.2x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 41.5% below the 43.1x peer median. The stock is 52% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Novartis is a global pharma focused on innovative medicines, so patent timing, launch execution and pipeline readouts drive the out-year."
   },
@@ -28,7 +28,7 @@ export const NVS: StockStory = {
     "paragraphs": [
       "Novartis AG researches, develops, manufactures, distributes, markets, and sells pharmaceutical medicines in Switzerland and internationally.",
       "The operating margin is not meaningful on the current data. R&D, manufacturing and commercial spend remain the main cost line, so the margin trend is the number to watch.",
-      "Capex is not disclosed in the current data. The balance sheet carries $4.8B of net cash. Return on invested capital was 27.2%. That is 19.5 points above the peer median of 7.7%."
+      "Capex is not disclosed in the current data. The balance sheet carries $4.8B of net cash. Return on invested capital was 27.2%. That is 15.2 points above the peer median of 12.0%."
     ],
     "bullets": [
       {
@@ -53,7 +53,7 @@ export const NVS: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Reported revenue is not available in the current extract. The current-year consensus looks for $57.9B of revenue and $9.11 of EPS. The market already has a growth expectation; the filings are the test.",
+      "Reported revenue is not available in the current extract. The current-year consensus looks for $57.8B of revenue and $9.11 of EPS. The market already has a growth expectation; the filings are the test.",
       "The next leg depends on launch execution and pipeline data. For Novartis AG, revenue growth is only worth paying for if the patent runway and launch curve support it."
     ],
     "bullets": [
@@ -85,14 +85,14 @@ export const NVS: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At $155.69, the shares trade at 26.1x trailing earnings and no meaningful EV/EBITDA multiple, with a 6.1% free-cash-flow yield. The earnings yield is 3.8%. The earnings multiple is 45.5% below the 47.9x peer median.",
+      "At $150.60, the shares trade at 25.2x trailing earnings and no meaningful EV/EBITDA multiple, with a 6.3% free-cash-flow yield. The earnings yield is 4.0%. The earnings multiple is 41.5% below the 43.1x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "10 analysts in the third-party consensus carry a mean target of $157.10, 0.9% above the latest close. The range runs from $130.00 to $185.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $57.9B of revenue and $9.11 of EPS. EPS estimates are up 3.1% over 30 days and up 3.4% over 90 days."
+      "10 analysts in the third-party consensus carry a mean target of $157.10, 4.3% above the latest close. The range runs from $130.00 to $185.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $57.8B of revenue and $9.11 of EPS. EPS estimates are down 0.2% over 30 days and up 3.4% over 90 days."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const NVS: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of the current economics. The weak link is cash generation.",
       "What would change the view is return on invested capital rising above 29.2%, not a single quarter. The key exposure is patent cliff and pipeline.",
-      "The scorecard averages 43/100, but the dispersion matters more: valuation is 74/100 and cash generation is 14/100."
+      "The scorecard averages 43/100, but the dispersion matters more: valuation is 75/100 and cash generation is 14/100."
     ],
     "questions": [
       "When does the largest patent expire?",

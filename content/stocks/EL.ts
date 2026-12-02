@@ -10,17 +10,17 @@ export const EL: StockStory = {
     "Revenue: $15.3B, +5.8% year over year.",
     "Profitability: 6.7% operating margin and 2.4% net margin.",
     "Cash: $1.5B free cash flow, a 9.9% margin, against $3.6B of net debt.",
-    "Valuation: 107.5x trailing earnings and 23.9x EV/EBITDA."
+    "Valuation: 77.4x trailing earnings and 17.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
   "irUrl": "https://www.elcompanies.com",
   "bigPicture": {
     "paragraphs": [
       "The Estée Lauder Companies' revenue rose 5.8% to $15.3B at a 6.7% operating margin, generating $1.5B of free cash flow. The latest quarter (Q1 FY27) grew 6.7%.",
       "Revenue is reported as one consolidated line. Other Countries is the largest geography at 49.0% of revenue. What could lift the return is brand innovation and margin. The thing to watch is travel retail and China.",
-      "At $109.21, the equity is worth $39.6B, or 107.5x trailing earnings and 23.9x EV/EBITDA. The earnings multiple is 208.9% above the 34.8x peer median. The stock is 78% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $114.94, the equity is worth $28.5B, or 77.4x trailing earnings and 17.7x EV/EBITDA. The earnings multiple is 128.0% above the 33.9x peer median. The stock is 88% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Estee Lauder sells prestige beauty, so travel retail, China and brand innovation drive growth."
   },
@@ -79,19 +79,19 @@ export const EL: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.5B, or 9.9% of revenue. Operating cash flow covered 974.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.0% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $1.5B, or 9.9% of revenue. Operating cash flow covered 974.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $3.6B, or 2.0x EBITDA. Interest cover is 3.1x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $109.21, the shares trade at 107.5x trailing earnings and 23.9x EV/EBITDA, with a 3.8% free-cash-flow yield. The earnings yield is 0.9%. The earnings multiple is 208.9% above the 34.8x peer median.",
+      "At $114.94, the shares trade at 77.4x trailing earnings and 17.7x EV/EBITDA, with a 5.3% free-cash-flow yield. The earnings yield is 1.3%. The earnings multiple is 128.0% above the 33.9x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "28 analysts in the third-party consensus carry a mean target of $116.49, 6.7% above the latest close. The range runs from $70.00 to $132.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
+      "28 analysts in the third-party consensus carry a mean target of $116.49, 1.4% above the latest close. The range runs from $70.00 to $132.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $15.9B of revenue and $3.43 of EPS. EPS estimates are up 3.2% over 30 days and up 7.6% over 90 days. That implies 3.9% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const EL: StockStory = {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 6.7% margins. The weak link is growth.",
       "What would change the view is organic growth returning above 8.8%, not a single quarter. The key exposure is travel retail and China.",
-      "The scorecard puts the composite at 25/100. Focus on the cash generation-to-growth spread rather than the average."
+      "The scorecard puts the composite at 27/100. Focus on the cash generation-to-growth spread rather than the average."
     ],
     "questions": [
       "Is growth coming from traffic or price?",

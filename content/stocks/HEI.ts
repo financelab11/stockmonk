@@ -10,25 +10,25 @@ export const HEI: StockStory = {
     "Revenue: $5.2B, +20.7% year over year.",
     "Profitability: 24.0% operating margin and 16.4% net margin.",
     "Cash: $1B free cash flow, a 19.9% margin, against $2.3B of net debt.",
-    "Valuation: 55.1x trailing earnings and 33.5x EV/EBITDA."
+    "Valuation: 22.3x trailing earnings and 14.5x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm",
   "irUrl": "https://www.heico.com",
   "bigPicture": {
     "paragraphs": [
       "HEICO's revenue rose 20.7% to $5.2B at a 24.0% operating margin, generating $1B of free cash flow. The latest quarter (Q3 FY26) grew 23.1%. The next test is whether the current profitability can be sustained.",
       "Flight Support Group is 69.5% of revenue and Electronic Technologies Group is 31.5%. North America is the largest geography at 61.9% of revenue. The near-term driver is aftermarket growth and acquisitions. The risk is flight hours and acquisition multiples.",
-      "At $334.46, the equity is worth $46.7B, or 55.1x trailing earnings and 33.5x EV/EBITDA. The earnings multiple is 63.7% above the 33.7x peer median. The stock is 65% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $342.19, the equity is worth $18.9B, or 22.3x trailing earnings and 14.5x EV/EBITDA. The earnings multiple is 25.0% below the 29.7x peer median. The stock is 71% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "HEICO sells aftermarket aerospace parts and electronic technologies, a niche business where PMA approvals, flight hours and acquisitions drive growth."
   },
   "whatItDoes": {
     "paragraphs": [
       "HEICO Corporation provides aerospace, defense, and electronic related products and services in the United States and internationally.",
-      "HEICO earned a 39.8% gross margin, and program costs and fixed-price execution absorbed 15.8% of revenue, leaving a 24.0% operating margin. That is 12.3 points above the peer median of 11.8%.",
-      "Capital spending runs at 1.4% of revenue, which is low relative to the revenue base. Net debt is $2.3B, or 1.6x EBITDA. Return on invested capital was 13.6%. That is 5.3 points below the peer median of 18.9%."
+      "HEICO earned a 39.8% gross margin, and program costs and fixed-price execution absorbed 15.8% of revenue, leaving a 24.0% operating margin. That is 17.9 points above the peer median of 6.1%.",
+      "Capital spending runs at 1.4% of revenue, which is low relative to the revenue base. Net debt is $2.3B, or 1.6x EBITDA. Return on invested capital was 13.6%. That is 7.7 points above the peer median of 5.9%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const HEI: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Contracted backlog converts into revenue as programmes deliver; budgets set the addressable market. The edge is PMA parts and aerospace aftermarket.",
-      "The operating margin is 24.0%, 12.3 points above the peer median of 11.8%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is 24.0%, 17.9 points above the peer median of 6.1%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const HEI: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1B, or 19.9% of revenue. Operating cash flow covered 135.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.4% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $1B, or 19.9% of revenue. Operating cash flow covered 135.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.4% of revenue, which is low relative to the revenue base.",
       "Net debt is $2.3B, or 1.6x EBITDA. Interest cover is 9.4x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $334.46, the shares trade at 55.1x trailing earnings and 33.5x EV/EBITDA, with a 2.2% free-cash-flow yield. The earnings yield is 1.8%. The earnings multiple is 63.7% above the 33.7x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "At $342.19, the shares trade at 22.3x trailing earnings and 14.5x EV/EBITDA, with a 5.5% free-cash-flow yield. The earnings yield is 4.5%. The earnings multiple is 25.0% below the 29.7x peer median.",
+      "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the third-party consensus carry a mean target of $390.70, 16.8% above the latest close. The range runs from $294.00 to $491.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "20 analysts in the third-party consensus carry a mean target of $390.70, 14.2% above the latest close. The range runs from $294.00 to $491.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $5.4B of revenue and $6.36 of EPS. EPS estimates are up 0.3% over 30 days and up 4.1% over 90 days. That implies 4.4% growth from the trailing base."
     ]
   },
@@ -146,9 +146,9 @@ export const HEI: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on profitability and the durability of 24.0% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 44.1x earnings, not a single quarter. The key exposure is flight hours and acquisition multiples.",
-      "On the scorecard, the composite is 50/100. The spread between profitability and valuation is the useful part; the average hides it."
+      "The investment case rests on profitability and the durability of 24.0% margins. $2.3B of net debt is the weak link.",
+      "What would change the view is leverage falling below 1.1x EBITDA, not a single quarter. The key exposure is flight hours and acquisition multiples.",
+      "On the scorecard, the composite is 59/100. The spread between profitability and balance sheet is the useful part; the average hides it."
     ],
     "questions": [
       "How much backlog converts in the next year?",

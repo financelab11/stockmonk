@@ -10,17 +10,17 @@ export const BAX: StockStory = {
     "Revenue: $11.6B, +5.3% year over year.",
     "Profitability: -1.9% operating margin and -6.2% net margin.",
     "Cash: $558M free cash flow, a 4.8% margin, against $1.1B of net cash.",
-    "Valuation: no meaningful earnings multiple and 17.8x EV/EBITDA."
+    "Valuation: no meaningful earnings multiple and 17.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/10456/000162828026007733/bax-20251231.htm",
   "irUrl": "https://www.baxter.com",
   "bigPicture": {
     "paragraphs": [
       "Baxter International's revenue rose 5.3% to $11.6B at a -1.9% operating margin, generating $558M of free cash flow. The latest quarter (Q3 FY26) grew 5.0%.",
       "Medical Products & Therapies is 47.1% of revenue and Healthcare Systems & Technologies is 27.3%. The US is the largest geography at 54.4% of revenue. The upside is portfolio simplification and margin programme. What would break it is margin recovery and integration execution.",
-      "At $27.48, the equity is worth $14.2B, or no meaningful earnings multiple and 17.8x EV/EBITDA. The stock is 82% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $26.65, the equity is worth $13.8B, or no meaningful earnings multiple and 17.2x EV/EBITDA. The stock is 77% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Baxter sells hospital equipment and supplies, a medtech business rebuilding margins after portfolio changes and operational setbacks."
   },
@@ -79,19 +79,19 @@ export const BAX: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $558M, or 4.8% of revenue. Capex absorbed 4.4% of revenue, which is low relative to the revenue base. Operating cash flow and the balance sheet are the better tests at this stage.",
+      "Free cash flow after capex was $558M, or 4.8% of revenue. Capex absorbed 4.4% of revenue, which is low relative to the revenue base. Operating cash flow and the balance sheet are the better tests at this stage.",
       "The balance sheet carries $1.1B of net cash. Interest cover is -5.8x. Management can fund the next phase without needing the capital markets. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $27.48, the shares trade at no meaningful earnings multiple and 17.8x EV/EBITDA, with a 3.9% free-cash-flow yield. A multiple only means something relative to growth, returns and the cost of capital.",
+      "At $26.65, the shares trade at no meaningful earnings multiple and 17.2x EV/EBITDA, with a 4.0% free-cash-flow yield. A multiple only means something relative to growth, returns and the cost of capital.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the third-party consensus carry a mean target of $27.25, 0.8% below the latest close. The range runs from $23.00 to $40.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "12 analysts in the third-party consensus carry a mean target of $27.25, 2.3% above the latest close. The range runs from $23.00 to $40.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $11.7B of revenue and $2.11 of EPS. EPS estimates are up 2.9% over 30 days and up 2.8% over 90 days. That implies 1.0% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const BAX: StockStory = {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of -1.9% margins. The weak link is profitability.",
       "What would change the view is return on invested capital rising above -0.4%, not a single quarter. The key exposure is margin recovery and integration execution.",
-      "The scorecard averages 49/100, but the dispersion matters more: balance sheet is 82/100 and profitability is 14/100."
+      "The scorecard averages 50/100, but the dispersion matters more: balance sheet is 82/100 and profitability is 14/100."
     ],
     "questions": [
       "How much revenue is recurring versus capital equipment?",

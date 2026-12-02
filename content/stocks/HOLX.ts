@@ -13,7 +13,7 @@ export const HOLX: StockStory = {
     "Valuation: final consideration $76.00 per share in cash plus a contingent value right; no live multiple or consensus target."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/859737/000085973725000072/holx-20250927.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000859737&type=&dateb=&owner=include&count=40",
   "bigPicture": {
@@ -148,7 +148,7 @@ export const HOLX: StockStory = {
     "paragraphs": [
       "Hologic is an archived Healthcare company with $4.1B of final revenue, a 17.5% operating margin and a 25.2% free-cash-flow margin. The Blackstone and TPG transaction valued the equity at $76.00 per share in cash plus a contingent value right.",
       "There is no current price, target or rating to update. The archived factor scores are a historical description of the business at the point of the transaction.",
-      "The scorecard averages 49/100, but the dispersion matters more: cash generation is 76/100 and growth is 18/100."
+      "The scorecard averages 49/100, but the dispersion matters more: cash generation is 77/100 and growth is 19/100."
     ],
     "questions": [
       "What did the final financial record show?",

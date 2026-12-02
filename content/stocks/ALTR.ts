@@ -13,7 +13,7 @@ export const ALTR: StockStory = {
     "Valuation: final consideration $113.00 per share in cash; no live multiple or consensus target."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1701732/000095017025024197/altr-20241231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001701732&type=&dateb=&owner=include&count=40",
   "bigPicture": {

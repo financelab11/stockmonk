@@ -10,17 +10,17 @@ export const GPC: StockStory = {
     "Revenue: $25.3B, +5.3% year over year.",
     "Profitability: -0.0% operating margin and 0.1% net margin.",
     "Cash: $762.8M free cash flow, a 3.0% margin, against $4.3B of net debt.",
-    "Valuation: 547.3x trailing earnings and 37.9x EV/EBITDA."
+    "Valuation: 545.3x trailing earnings and 37.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/40987/000004098726000003/gpc-20251231.htm",
   "irUrl": "https://www.genpt.com",
   "bigPicture": {
     "paragraphs": [
       "Genuine Parts' revenue rose 5.3% to $25.3B at a -0.0% operating margin, generating $762.8M of free cash flow. The latest quarter (Q3 FY26) grew 4.2%.",
       "North America Automotive is 39.2% of revenue and Industrial Parts is 36.7%. North America is the largest geography at 73.7% of revenue. The near-term driver is cost programme and international growth. The risk is industrial demand and auto aftermarket.",
-      "At $123.22, the equity is worth $17B, or 547.3x trailing earnings and 37.9x EV/EBITDA. The earnings multiple is 1806.4% above the 28.7x peer median. The stock is 53% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $122.79, the equity is worth $16.9B, or 545.3x trailing earnings and 37.8x EV/EBITDA. The earnings multiple is 1847.9% above the 28.0x peer median. The stock is 53% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Genuine Parts distributes automotive and industrial replacement parts, a steady aftermarket business where same-store demand and acquisition integration drive growth."
   },
@@ -79,20 +79,20 @@ export const GPC: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $762.8M, or 3.0% of revenue. Operating cash flow covered 1350.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.9% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $762.8M, or 3.0% of revenue. Operating cash flow covered 1350.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.9% of revenue, which is low relative to the revenue base.",
       "Net debt is $4.3B, or 7.7x EBITDA. Interest cover is -0.1x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $123.22, the shares trade at 547.3x trailing earnings and 37.9x EV/EBITDA, with a 4.5% free-cash-flow yield. The earnings yield is 0.2%. The earnings multiple is 1806.4% above the 28.7x peer median.",
+      "At $122.79, the shares trade at 545.3x trailing earnings and 37.8x EV/EBITDA, with a 4.5% free-cash-flow yield. The earnings yield is 0.2%. The earnings multiple is 1847.9% above the 28.0x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "10 analysts in the third-party consensus carry a mean target of $139.00, 12.8% above the latest close. The range runs from $122.00 to $170.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $25.5B of revenue and $7.59 of EPS. EPS estimates are down 1.9% over 30 days and down 2.0% over 90 days. That implies 0.8% growth from the trailing base."
+      "10 analysts in the third-party consensus carry a mean target of $137.70, 12.1% above the latest close. The range runs from $122.00 to $165.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $25.5B of revenue and $7.59 of EPS. EPS estimates are little changed over 30 days and down 2.0% over 90 days. That implies 0.8% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const GPC: StockStory = {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of -0.0% margins. $4.3B of net debt is the weak link.",
       "What would change the view is leverage falling below 7.2x EBITDA, not a single quarter. The key exposure is industrial demand and auto aftermarket.",
-      "On the scorecard, the composite is 11/100. The spread between cash generation and balance sheet is the useful part; the average hides it."
+      "On the scorecard, the composite is 12/100. The spread between cash generation and balance sheet is the useful part; the average hides it."
     ],
     "questions": [
       "Is growth coming from traffic or price?",

@@ -10,25 +10,25 @@ export const JAZZ: StockStory = {
     "Revenue: $4.7B, +13.5% year over year.",
     "Profitability: 9.0% operating margin and 4.4% net margin.",
     "Cash: $1.6B free cash flow, a 34.4% margin, against $3.5B of net debt.",
-    "Valuation: 76.6x trailing earnings and 41.9x EV/EBITDA."
+    "Valuation: 77.3x trailing earnings and 42.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000013/jazz-20251231.htm",
   "irUrl": "https://www.jazzpharma.com",
   "bigPicture": {
     "paragraphs": [
       "Jazz Pharmaceuticals' revenue rose 13.5% to $4.7B at a 9.0% operating margin, generating $1.6B of free cash flow. The latest quarter (Q3 FY26) grew 10.4%.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 89.8% of revenue. The upside is launch execution and pipeline. What would break it is patent timing and launches.",
-      "At $245.65, the equity is worth $15.8B, or 76.6x trailing earnings and 41.9x EV/EBITDA. The earnings multiple is 168.8% above the 28.5x peer median. The stock is 81% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $248.02, the equity is worth $15.9B, or 77.3x trailing earnings and 42.2x EV/EBITDA. The earnings multiple is 316.2% above the 18.6x peer median. The stock is 83% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Jazz Pharmaceuticals sells sleep and oncology therapies, a specialty-pharma business where launch execution and patent timing drive the out-year."
   },
   "whatItDoes": {
     "paragraphs": [
       "Jazz Pharmaceuticals plc identifies, develops, and commercializes pharmaceutical products in the United States, Europe, and internationally.",
-      "Jazz Pharmaceuticals does not report a product gross margin; R&D, manufacturing and commercial spend sit inside the operating line, leaving a 9.0% operating margin. That is 19.7 points above the peer median of -10.7%.",
-      "Capex is 1.2% of revenue, so the business is asset-light. Net debt is $3.5B, or 7.7x EBITDA. Return on invested capital was 3.5%. That is 27.2 points above the peer median of -23.7%."
+      "Jazz Pharmaceuticals does not report a product gross margin; R&D, manufacturing and commercial spend sit inside the operating line, leaving a 9.0% operating margin. That is 27.0 points above the peer median of -18.0%.",
+      "Capex is 1.2% of revenue, so the business is asset-light. Net debt is $3.5B, or 7.7x EBITDA. Return on invested capital was 3.5%. That is 1.7 points below the peer median of 5.2%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const JAZZ: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Revenue depends on a small number of programmes, patent life and payer coverage. The edge is sleep and oncology specialty products.",
-      "The operating margin is 9.0%, 19.7 points above the peer median of -10.7%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is 9.0%, 27.0 points above the peer median of -18.0%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const JAZZ: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.6B, or 34.4% of revenue. Capex absorbed 1.2% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "Cash generation was $1.6B, or 34.4% of revenue. Capex absorbed 1.2% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
       "Net debt is $3.5B, or 7.7x EBITDA. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $245.65, the shares trade at 76.6x trailing earnings and 41.9x EV/EBITDA, with a 10.3% free-cash-flow yield. The earnings yield is 1.3%. The earnings multiple is 168.8% above the 28.5x peer median.",
+      "At $248.02, the shares trade at 77.3x trailing earnings and 42.2x EV/EBITDA, with a 10.2% free-cash-flow yield. The earnings yield is 1.3%. The earnings multiple is 316.2% above the 18.6x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the third-party consensus carry a mean target of $297.50, 21.1% above the latest close. The range runs from $220.00 to $330.00. That is the published view, not a Stockmonk target.",
+      "22 analysts in the third-party consensus carry a mean target of $297.50, 20.0% above the latest close. The range runs from $220.00 to $330.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $4.8B of revenue and $14.90 of EPS. EPS estimates are down 6.8% over 30 days and down 40.5% over 90 days. That implies 1.9% growth from the trailing base."
     ]
   },

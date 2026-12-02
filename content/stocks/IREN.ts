@@ -3,159 +3,158 @@ import type { StockStory } from "./types";
 export const IREN: StockStory = {
   "ticker": "IREN",
   "kicker": "Bitcoin mining · Data-centre capacity",
-  "title": "IREN is converting a mining business into a landlord",
-  "dek": "A 72.2% gross margin and a negative 173.4% operating margin in the same year. The gap is what happens when a commodity producer borrows to become an infrastructure owner.",
+  "title": "IREN: the balance sheet behind $666.7M of revenue",
+  "dek": "IREN's revenue rose 46.4% to $666.7M. The key risk is customer concentration.",
   "readingMinutes": 9,
   "takeaways": [
-    "Revenue: $666.7M trailing twelve months, +46.4% year over year.",
-    "Profitability: -173.4% operating margin and -202.5% net margin.",
-    "Cash: -$2.5B free cash flow, a -369.2% margin.",
-    "factor summary: 43/100 average percentile across the factor set."
+    "Revenue: $666.7M, +46.4% year over year.",
+    "Profitability: operating margin not meaningful; net margin not meaningful; gross margin 72.2%.",
+    "Cash: reported free cash flow of -$2.5B is not comparable to the reported revenue line.",
+    "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001878848&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
-      "IREN Limited generated $666.7M of revenue over the last twelve months, +46.4% versus the prior year. Growth is tied to AI data-center spending, and the key question is how much of that spending becomes durable recurring demand.",
-      "The latest reported quarter was Q1 FY27, with $200M of revenue and an operating margin of -93.0%. The stock closed at $14.64 on Nov 23, 2026, giving a market capitalization of $6.2B.",
-      "The shares sit 5% of the way up their 52-week range ($11.75 to $70.71). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "IREN's revenue rose 46.4% to $666.7M. The latest quarter (Q1 FY27) grew 2757.1%. The scale of the revenue base matters less than the margin it earns.",
+      "Bitcoin Mining is 81.8% of revenue and AI Cloud Services is 18.2%. AU is the largest geography at 81.8% of revenue. The risk is customer concentration.",
+      "At $14.89, the equity is worth $6.3B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 6% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
-    "quote": "IREN is a AI Infrastructure & Power business with $666.7M of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "IREN's revenue rose 46.4% to $666.7M, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "The operating asset is data-centre capacity. Land, a power connection, buildings, cooling and electrical distribution are the expensive parts, and they are shared between mining and AI hosting. A mining rig and an accelerator rack need the same things: a lot of electricity, a way to remove the heat, and a network connection.",
-      "The mining operation is the incumbent business. It generates revenue by producing bitcoin, which means the revenue line moves with the coin price and the network difficulty rather than with a customer contract. That is why the quarterly revenue series is erratic: mining economics change with the market, and the reported periods include reclassifications and one-off items that make a simple trend hard to read.",
-      "The AI hosting operation is the new business. Capacity is rented to customers who need accelerators, usually on multi-year terms. The attraction for the customer is speed and price; the attraction for IREN is contracted revenue that does not move with a commodity price. The cost is that the build requires capital before the first invoice."
+      "IREN Limited operates as a vertically integrated AI cloud services platform in Australia and Canada.",
+      "The operating margin is not meaningful on the current data, although the gross margin is 72.2%. Compute, power and hardware remain the main cost line, so the margin trend is the number to watch.",
+      "Capital spending runs at 449.7% of revenue, which is a meaningful claim on cash flow. Net debt is $6.4B. Return on invested capital was -6.1%. That is 19.4 points below the peer median of 13.3%."
     ],
     "bullets": [
       {
-        "title": "Mining",
-        "detail": "Bitcoin production at owned sites. Revenue follows the coin price and network difficulty, and cost follows the power price."
+        "title": "Revenue mix",
+        "detail": "Bitcoin Mining at 81.8% and AI Cloud Services at 18.2%. The largest segment sets the consolidated margin; the second is the next swing factor."
       },
       {
-        "title": "AI hosting",
-        "detail": "Accelerator capacity rented on contract. The strategic destination and the reason for the capital spending."
+        "title": "Margin engine",
+        "detail": "The operating margin is not meaningful on the current data, although the gross margin is 72.2%. Compute, power and hardware are the cost line to watch."
       },
       {
-        "title": "Power and sites",
-        "detail": "Land, interconnection and cooling shared by both businesses. The scarce asset that makes the conversion possible."
+        "title": "Capital intensity",
+        "detail": "Capex 449.7% of revenue; $6.4B of net debt; ROIC -6.1%."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Mining revenue is the coin output multiplied by the market price. The cost is dominated by electricity, which is why miners locate where power is cheap and why a change in the power price or the network difficulty can wipe out the margin. Gross margin of 72.2% is the spread between the coins produced and the direct cost of producing them, before the depreciation of the rigs.",
-      "Hosting revenue is a rental rate per unit of capacity per unit of time. The cost is power, cooling, maintenance and depreciation on the building and the equipment. A hosting contract has a known price and a known term, which makes the revenue more predictable than mining, but the capital required to serve it is much larger per dollar of revenue.",
-      "The operating margin is where the two businesses meet their overheads. Negative 173.4% means the costs below the gross line came to more than twice the revenue line itself. That cannot be field staff at 102 employees. It is depreciation, impairments, share-based payments and fair-value movements on financial instruments, and the quarterly record shows how violent those can be: one quarter reported an operating margin of negative 1,085.7% on $7.0M of revenue."
+      "Compute demand, utilization and pricing drive revenue; power and hardware drive the cost. Compute, networking, optics and power equipment all scale with cluster size.",
+      "The operating margin is not meaningful on the current data. Operating leverage, not the absolute growth rate, is the swing factor."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 110.8% a year across the fiscal years in the dataset, and the latest quarter changed +2757.1% year over year. Third-party estimates for the current fiscal year point to $2.4B of revenue and -$1.66 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of -173.4% and return on invested capital of -6.1% are the filters to watch as revenue scales."
+      "Revenue compounded at 110.8% a year from FY2023 to FY2026. The latest quarter (Q1 FY27) grew 2757.1% year over year. The current-year consensus looks for $2.4B of revenue and -$1.66 of EPS.",
+      "The growth rate is doing the work; the margin has to catch up for the model to earn its cost of capital. Growth is only valuable if the new revenue earns a similar return to the existing business."
     ],
     "bullets": [
       {
         "title": "AI cluster build-out",
-        "detail": "Compute, networking, optics and power equipment all scale with cluster size."
+        "detail": "Compute, networking, optics and power equipment all scale with cluster size. Revenue growth is 46.4%."
       },
       {
         "title": "Customer expansion",
-        "detail": "Hyperscalers and neoclouds are adding capacity faster than traditional IT budgets."
+        "detail": "Hyperscalers and neoclouds are adding capacity faster than traditional IT budgets. Revenue growth is 46.4%."
       },
       {
         "title": "Product content",
-        "detail": "More content per system can grow revenue faster than the underlying unit market."
+        "detail": "More content per system can grow revenue faster than the underlying unit market. Return on invested capital is -6.1%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is -173.4%, the net margin is -202.5% and diluted EPS is -$4.08. The latest quarter's operating margin was -93.0%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is -26.4%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The reported margin history includes figures that are not comparable across years, so the trailing margin is the cleaner reference. The trailing operating margin is not meaningful on the current data, the net margin is not meaningful on the current data, and diluted EPS is -$4.08.",
+      "The business is consuming capital rather than earning on it; scale has to change that. The trend in returns matters more than the level, especially for a business with cyclical end markets."
     ]
   },
   "cash": {
     "paragraphs": [
-      "Cash generation over the trailing period was -$2.5B, a -369.2% margin. Net debt is $6.4B. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "Reported free cash flow was -$2.5B, but it is not comparable to the reported revenue line in the current data. Capex and working capital are the relevant cash variables here.",
+      "Net debt is $6.4B. Interest cover is -10.9x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade with no meaningful trailing earnings multiple and no meaningful EV/EBITDA multiple. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $52.74; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $14.89, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -39.0% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
+      "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts contribute to the third-party consensus. The mean target is $52.74, with a range of $23.00 to $80.00. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $2.4B of revenue and -$1.66 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "19 analysts in the third-party consensus carry a mean target of $52.74, 254.2% above the latest close. The range runs from $23.00 to $80.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $2.4B of revenue and -$1.66 of EPS. EPS estimates are down 51.5% over 30 days and up 65.4% over 90 days. That implies 254.4% growth from the trailing base."
     ]
   },
   "risks": {
-    "intro": "IREN's risks are leverage, execution, commodity exposure and a set of accounts that are hard to read while the business is being rebuilt.",
+    "intro": "The central risk is customer concentration.",
     "items": [
       {
-        "title": "Leverage",
+        "title": "Operating losses",
         "severity": "High",
-        "detail": "$6.38B of net debt against $707.0M of FY2026 revenue. Interest has to be paid whether or not the hosting contracts arrive on schedule.",
-        "watch": "Net debt, interest expense and the maturity profile of the borrowings."
+        "detail": "The trailing operating margin is -173.4%, which means the current cost base is not covered by revenue.",
+        "watch": "Path to operating breakeven and cash runway."
       },
       {
-        "title": "Negative returns on capital",
+        "title": "Capex cycle",
         "severity": "High",
-        "detail": "Return on invested capital is negative 7.9%. The asset base is not yet earning what it cost, and the build is still growing it.",
-        "watch": "Return on invested capital as capacity comes online, and the operating margin excluding one-off charges."
+        "detail": "AI spending can pause if returns disappoint.",
+        "watch": "Hyperscaler capex guidance and backlog."
       },
       {
-        "title": "Commodity revenue",
-        "severity": "High",
-        "detail": "Mining revenue moves with the coin price and network difficulty. A fall in either reduces the cash available to service debt.",
-        "watch": "The split between mining and hosting revenue, and the cost of production per coin."
-      },
-      {
-        "title": "Execution on the conversion",
+        "title": "Supply chain",
         "severity": "Medium",
-        "detail": "Converting a mining site to accelerator hosting requires power, cooling and networking upgrades. Delays push revenue past the interest payments.",
-        "watch": "Contract announcements, delivery schedules and the capacity actually energised."
+        "detail": "Optics, power and advanced packaging can be constrained.",
+        "watch": "Lead times and supplier concentration."
       },
       {
-        "title": "Reporting clarity",
+        "title": "Competition",
         "severity": "Medium",
-        "detail": "Quarterly revenue ranges from $7.0M to $200.0M and operating margins from negative 63.0% to negative 1,085.7%, which makes trends hard to establish.",
-        "watch": "Restatements and the disclosure of one-off items in each period."
+        "detail": "New entrants can pressure pricing as capacity catches up.",
+        "watch": "Design wins and gross margin."
+      },
+      {
+        "title": "Financing and dilution",
+        "severity": "Medium",
+        "detail": "Growth may require capital in a rising-rate environment.",
+        "watch": "Cash burn, debt and share count."
       }
     ],
     "watchlist": [
       {
-        "title": "Net debt",
-        "detail": "The number that decides whether the conversion is a strategy or a refinancing risk."
+        "title": "AI order momentum",
+        "detail": "Bookings and backlog are the leading indicator."
       },
       {
-        "title": "Hosting contracts",
-        "detail": "Contracted revenue is what turns a commodity producer into an infrastructure owner."
+        "title": "Gross margin",
+        "detail": "Mix and pricing determine whether growth creates value."
       },
       {
-        "title": "Operating margin excluding charges",
-        "detail": "The reported figure is too volatile to use. The underlying margin is the one that matters."
+        "title": "Cash burn",
+        "detail": "Growth companies must eventually fund themselves."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "IREN is a bitcoin miner with 102 employees, $666.7M of trailing revenue, a 72.2% gross margin and $6.38B of net debt. It is spending heavily to convert its power and sites into AI hosting capacity, and the financial statements currently show the cost of that conversion rather than the benefit.",
-      "The educational point is that a high gross margin says very little about a capital-intensive business. The gross margin describes the spread on a unit of production. The operating margin, the return on invested capital and the free cash flow describe whether the capital employed to produce those units is earning its keep. Here the first is attractive and the other three are negative, which is what a build-out looks like before it is finished.",
-      "What is not known is the contracted revenue from AI hosting, the cost and maturity of the debt, and the true operating margin once one-off items are removed. The AI build-out is the reason for the conversion; it does not reduce the interest bill, and it does not make the timing risk disappear."
+      "The investment case rests on valuation and the durability of the current economics. The weak link is cash generation.",
+      "What would change the view is the free-cash-flow margin rising above -366.2%, not a single quarter. The key exposure is customer concentration.",
+      "On the scorecard, the composite is 43/100. The spread between valuation and cash generation is the useful part; the average hides it."
     ],
     "questions": [
-      "How much of the $6.38B of net debt matures in the next two years?",
-      "What contracted hosting revenue is already signed, and at what rate per unit of capacity?",
-      "What is the operating margin once impairments and fair-value movements are excluded?",
-      "How much of revenue is still mining rather than hosting?"
+      "How concentrated is revenue among AI customers?",
+      "What happens if hyperscaler capex growth slows?",
+      "Is the product differentiated or capacity-constrained?",
+      "How much dilution is priced into the model?"
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-12-02"
 };

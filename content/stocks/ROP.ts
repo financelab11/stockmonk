@@ -10,25 +10,25 @@ export const ROP: StockStory = {
     "Revenue: $8.4B, +9.2% year over year.",
     "Profitability: 28.0% operating margin and 30.7% net margin.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 18.5x trailing earnings and 23.9x EV/EBITDA."
+    "Valuation: 18.4x trailing earnings and 23.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/882835/000088283526000009/rop-20251231.htm",
   "irUrl": "https://www.ropertech.com",
   "bigPicture": {
     "paragraphs": [
       "Roper Technologies' revenue rose 9.2% to $8.4B at a 28.0% operating margin. The latest quarter (Q3 FY26) grew 7.6%. The consensus estimate and the current multiple frame the near-term debate.",
       "Application Software is 56.7% of revenue and Technology Enabled Products is 23.0%. The US is the largest geography at 87.0% of revenue. What could lift the return is recurring revenue and capital deployment. The thing to watch is acquisition multiples and leverage.",
-      "At $484.68, the equity is worth $48B, or 18.5x trailing earnings and 23.9x EV/EBITDA. The earnings multiple is 6.9% above the 17.3x peer median. The stock is 89% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $482.14, the equity is worth $47.7B, or 18.4x trailing earnings and 23.8x EV/EBITDA. The earnings multiple is 38.8% below the 30.1x peer median. The stock is 88% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Roper owns vertical software and technology-enabled products, a serial acquirer where recurring revenue and capital deployment drive returns."
   },
   "whatItDoes": {
     "paragraphs": [
       "Roper Technologies, Inc. designs and develops vertical software and technology enabled products in the United States, Canada, Europe, Asia, and internationally.",
-      "Roper Technologies earned a 69.7% gross margin, and materials, labor and capacity absorbed 41.6% of revenue, leaving a 28.0% operating margin. That is roughly in line with the peer median of 28.2%.",
-      "Capex is not disclosed in the current data. Net debt is $9.4B, or 3.9x EBITDA. Return on invested capital was 7.0%. That is 8.5 points below the peer median of 15.5%."
+      "Roper Technologies earned a 69.7% gross margin, and materials, labor and capacity absorbed 41.6% of revenue, leaving a 28.0% operating margin. That is 1.7 points above the peer median of 26.3%.",
+      "Capex is not disclosed in the current data. Net debt is $9.4B, or 3.9x EBITDA. Return on invested capital was 7.0%. That is 18.6 points below the peer median of 25.6%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const ROP: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The edge is vertical software and niche products.",
-      "The operating margin is 28.0%, roughly in line with the peer median of 28.2%. The shape of the incremental margin will decide whether growth creates value."
+      "The operating margin is 28.0%, 1.7 points above the peer median of 26.3%. The shape of the incremental margin will decide whether growth creates value."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const ROP: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow is not meaningful at this stage. The cash profile is better judged through the balance sheet than the free-cash-flow margin. Capex and working capital are the relevant cash variables here.",
+      "FCF is not meaningful at this stage. The cash profile is better judged through the balance sheet than the free-cash-flow margin. Capex and working capital are the relevant cash variables here.",
       "Net debt is $9.4B, or 3.9x EBITDA. Interest cover is 5.8x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $484.68, the shares trade at 18.5x trailing earnings and 23.9x EV/EBITDA. The earnings yield is 5.4%. The earnings multiple is 6.9% above the 17.3x peer median.",
-      "The multiple is in line with the peer median, so the debate is company-specific. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "At $482.14, the shares trade at 18.4x trailing earnings and 23.8x EV/EBITDA. The earnings yield is 5.4%. The earnings multiple is 38.8% below the 30.1x peer median.",
+      "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $469.18, 3.2% below the latest close. The range runs from $335.00 to $550.00. That is the published view, not a Stockmonk target.",
+      "14 analysts in the third-party consensus carry a mean target of $469.18, 2.7% below the latest close. The range runs from $335.00 to $550.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $8.6B of revenue and $22.38 of EPS. EPS estimates are up 0.7% over 30 days and up 0.7% over 90 days. That implies 1.6% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const ROP: StockStory = {
     "paragraphs": [
       "The investment case rests on growth and the durability of 28.0% margins. $9.4B of net debt is the weak link.",
       "What would change the view is leverage falling below 3.4x EBITDA, not a single quarter. The key exposure is acquisition multiples and leverage.",
-      "The scorecard puts the composite at 38/100. Focus on the growth-to-balance sheet spread rather than the average."
+      "The scorecard puts the composite at 39/100. Focus on the growth-to-balance sheet spread rather than the average."
     ],
     "questions": [
       "How much revenue is recurring versus project-based?",

@@ -3,31 +3,31 @@ import type { StockStory } from "./types";
 export const EPAM: StockStory = {
   "ticker": "EPAM",
   "kicker": "Enterprise Software · Information Technology Services",
-  "title": "EPAM Systems: growth of 6.6% and a 20.0x earnings multiple",
+  "title": "EPAM Systems: growth of 6.6% and a 19.7x earnings multiple",
   "dek": "EPAM Systems' revenue rose 6.6% to $5.6B, at a 10.5% operating margin. The key risk is client spending and utilization.",
   "readingMinutes": 10,
   "takeaways": [
     "Revenue: $5.6B, +6.6% year over year.",
     "Profitability: 10.5% operating margin and 7.5% net margin.",
     "Cash: $470.4M free cash flow, an 8.3% margin, against $940.2M of net cash.",
-    "Valuation: 20.0x trailing earnings and 10.5x EV/EBITDA."
+    "Valuation: 19.7x trailing earnings and 10.3x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1352010/000135201026000015/epam-20251231.htm",
   "irUrl": "https://www.epam.com",
   "bigPicture": {
     "paragraphs": [
       "EPAM Systems' revenue rose 6.6% to $5.6B at a 10.5% operating margin, generating $470.4M of free cash flow. The latest quarter (Q3 FY26) grew 2.3%.",
       "Americas is 58.0% of revenue and Europe is 42.0%. North America is the largest geography at 58.0% of revenue. The upside is AI engineering and headcount. What would break it is client spending and utilization.",
-      "At $166.48, the equity is worth $8.5B, or 20.0x trailing earnings and 10.5x EV/EBITDA. The earnings multiple is 2.8% below the 20.5x peer median. The stock is 63% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $164.06, the equity is worth $8.4B, or 19.7x trailing earnings and 10.3x EV/EBITDA. The earnings multiple is 0.7% below the 19.8x peer median. The stock is 61% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "EPAM provides digital-engineering services, so client spending, headcount and utilisation drive margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "EPAM Systems, Inc. provides digital platform engineering and software development services worldwide.",
-      "EPAM Systems earned a 29.9% gross margin, and R&D and sales and marketing absorbed 19.3% of revenue, leaving a 10.5% operating margin. That is 5.2 points below the peer median of 15.7%.",
+      "EPAM Systems earned a 29.9% gross margin, and R&D and sales and marketing absorbed 19.3% of revenue, leaving a 10.5% operating margin. That is 4.7 points below the peer median of 15.2%.",
       "Capex is 0.7% of revenue, so the business is asset-light. The balance sheet carries $940.2M of net cash. Return on invested capital was 12.0%. That is 4.5 points above the peer median of 7.5%."
     ],
     "bullets": [
@@ -48,7 +48,7 @@ export const EPAM: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is digital-engineering talent and client relationships.",
-      "The operating margin is 10.5%, 5.2 points below the peer median of 15.7%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is 10.5%, 4.7 points below the peer median of 15.2%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const EPAM: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $470.4M, or 8.3% of revenue. Operating cash flow covered 173.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.7% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $470.4M, or 8.3% of revenue. Operating cash flow covered 173.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.7% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $940.2M of net cash. Management can fund the next phase without needing the capital markets. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $166.48, the shares trade at 20.0x trailing earnings and 10.5x EV/EBITDA, with a 5.5% free-cash-flow yield. The earnings yield is 5.0%. The earnings multiple is 2.8% below the 20.5x peer median.",
+      "At $164.06, the shares trade at 19.7x trailing earnings and 10.3x EV/EBITDA, with a 5.6% free-cash-flow yield. The earnings yield is 5.1%. The earnings multiple is 0.7% below the 19.8x peer median.",
       "The multiple is in line with the peer median, so the debate is company-specific. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the third-party consensus carry a mean target of $172.88, 3.8% above the latest close. The range runs from $138.00 to $215.00. That is the published view, not a Stockmonk target.",
+      "17 analysts in the third-party consensus carry a mean target of $174.12, 6.1% above the latest close. The range runs from $138.00 to $215.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $5.7B of revenue and $13.28 of EPS. EPS estimates are up 1.0% over 30 days and up 1.0% over 90 days. That implies 0.1% growth from the trailing base."
     ]
   },

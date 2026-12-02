@@ -3,145 +3,158 @@ import type { StockStory } from "./types";
 export const APLD: StockStory = {
   "ticker": "APLD",
   "kicker": "Data-centre development · AI hosting",
-  "title": "Applied Digital is a landlord with 55 employees and a $4.5B bill",
-  "dek": "Revenue grew 467% and free cash flow was negative $4.46B. Building shells for AI tenants is a real estate business, and it is judged on leases, not on gross margin.",
+  "title": "Applied Digital: margins, cash conversion and the multiple",
+  "dek": "Applied Digital's revenue rose 277.4% to $516M, at a -58.9% operating margin. The key risk is customer concentration.",
   "readingMinutes": 9,
   "takeaways": [
-    "Revenue: $516M trailing twelve months, +277.4% year over year.",
+    "Revenue: $516M, +277.4% year over year.",
     "Profitability: -58.9% operating margin and -68.1% net margin.",
-    "Cash: -$4.5B free cash flow, a -863.5% margin.",
-    "factor summary: 52/100 average percentile across the factor set."
+    "Cash: reported free cash flow of -$4.5B is not comparable to the reported revenue line.",
+    "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001144879&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
-      "Applied Digital Corporation generated $516M of revenue over the last twelve months, +277.4% versus the prior year. Growth is tied to AI data-center spending, and the key question is how much of that spending becomes durable recurring demand.",
-      "The latest reported quarter was Q1 FY27, with $262.8M of revenue and an operating margin of -23.7%. The stock closed at $13.82 on Nov 23, 2026, giving a market capitalization of $4.2B.",
-      "The shares sit 6% of the way up their 52-week range ($11.31 to $50.73). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "Applied Digital's revenue rose 277.4% to $516M at a -58.9% operating margin. The latest quarter (Q1 FY27) grew 224.7%. The consensus estimate and the current multiple frame the near-term debate.",
+      "HPC Hosting Business is 44.3% of revenue and Corporate / other is 30.5%. The risk is customer concentration. The business is not a single homogeneous pool; the segment weights explain most of the margin difference.",
+      "At $13.88, the equity is worth $4.2B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 8% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
-    "quote": "APLD is a AI Infrastructure & Power business with $516M of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "Applied Digital's revenue rose 277.4% to $516M, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "The product is a data hall with power, cooling and networking, leased to a customer who installs their own accelerators. In some cases the company provides the equipment as well. The customer is buying time and certainty: a site with an interconnection, a shell that meets the cooling and power density they need, and a contract that fixes the price.",
-      "The development process is sequential and slow. A site needs land, a power connection, permits, construction, electrical equipment with long lead times, and commissioning. Each stage can take months, and the revenue only begins when the hall is energised and the tenant takes possession. That is why the income statement lags the capital spending by years rather than quarters.",
-      "The competitive position depends on three things: the quality of the sites, the speed of delivery, and the price of the capital used to build. Sites near cheap power with existing interconnection rights are scarce, and that scarcity is the company's main asset. Speed and cost of capital are where it competes with larger developers and with the hyperscalers building for themselves."
+      "Applied Digital Corporation designs, develops, and operates digital infrastructure solutions to high-performance computing (HPC) and artificial intelligence industries in North America.",
+      "Applied Digital does not report a product gross margin; compute, power and hardware sit inside the operating line, leaving a -58.9% operating margin. That is 74.1 points below the peer median of 15.2%.",
+      "Capex is 555.4% of revenue, so the business is capital-hungry. Net debt is $3.4B. Return on invested capital was -3.0%. That is 14.3 points below the peer median of 11.3%."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue mix",
+        "detail": "HPC Hosting Business at 44.3%, Corporate / other at 30.5% and Data Center Hosting Business at 25.3%. The largest segment sets the consolidated margin; the second is the next swing factor."
+      },
+      {
+        "title": "Margin engine",
+        "detail": "Operating margin -58.9%. Compute, power and hardware are the main cost line, so the margin depends on spreading the cost base over more revenue."
+      },
+      {
+        "title": "Capital intensity",
+        "detail": "Capex 555.4% of revenue; $3.4B of net debt; ROIC -3.0%."
+      }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Revenue comes from leasing capacity, usually on multi-year contracts with escalation clauses. A gross margin of 66.4% is the spread between the rent and the direct cost of operating the building: power, cooling, maintenance and site staff. That is a good margin for a landlord, and it is the reason the model is attractive when the building is full.",
-      "The costs below the gross line are what turn the margin negative. Depreciation on a newly built hall is large and starts immediately. Development and general expenses run ahead of revenue. Share-based compensation is a real cost in a company that pays employees partly in equity. And in some periods there are impairments and write-downs on assets that did not perform as planned.",
-      "The financing is the third layer. The company has used equity as well as debt, which is why net debt is $3.43B rather than a larger one. That choice protects the balance sheet in a delay and dilutes existing holders in a rally. A reader should treat the share count as an input to the valuation, not an afterthought."
+      "Compute demand, utilization and pricing drive revenue; power and hardware drive the cost. Compute, networking, optics and power equipment all scale with cluster size.",
+      "The operating margin is -58.9%, 74.1 points below the peer median of 15.2%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 190.8% a year across the fiscal years in the dataset, and the latest quarter changed +224.7% year over year. Third-party estimates for the current fiscal year point to $957.5M of revenue and -$1.06 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of -58.9% and return on invested capital of -3.0% are the filters to watch as revenue scales."
+      "Revenue compounded at 190.8% a year from FY2021 to FY2026. The latest quarter (Q1 FY27) grew 224.7% year over year. The current-year consensus looks for $957.5M of revenue and -$1.06 of EPS.",
+      "Revenue is scaling ahead of the margin, which makes cost discipline the next test. The consensus estimate is the first test; the second is whether incremental revenue carries the same margin as the base."
     ],
     "bullets": [
       {
         "title": "AI cluster build-out",
-        "detail": "Compute, networking, optics and power equipment all scale with cluster size."
+        "detail": "Compute, networking, optics and power equipment all scale with cluster size. Revenue growth is 277.4%."
       },
       {
         "title": "Customer expansion",
-        "detail": "Hyperscalers and neoclouds are adding capacity faster than traditional IT budgets."
+        "detail": "Hyperscalers and neoclouds are adding capacity faster than traditional IT budgets. The operating margin is -58.9%."
       },
       {
         "title": "Product content",
-        "detail": "More content per system can grow revenue faster than the underlying unit market."
+        "detail": "More content per system can grow revenue faster than the underlying unit market. Return on invested capital is -3.0%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is -58.9%, the net margin is -68.1% and diluted EPS is -$1.65. The latest quarter's operating margin was -23.7%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is -21.9%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The reported margin history includes figures that are not comparable across years, so the trailing margin is the cleaner reference. The trailing operating margin is -58.9%, the net margin is -68.1%, and diluted EPS is -$1.65, up 47.3% year over year.",
+      "Negative returns on both equity and invested capital point to the operating model, not leverage. A single year of returns is less informative than the direction of margins and capital intensity."
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF over the trailing period was -$4.5B, a -863.5% margin. Net debt is $3.4B. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "Reported free cash flow was -$4.5B, but it is not comparable to the reported revenue line in the current data. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "Net debt is $3.4B. Interest cover is -3.1x. The test is whether that cash is reinvested at a return above the cost of capital. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade with no meaningful trailing earnings multiple and no meaningful EV/EBITDA multiple. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $54.31; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $13.88, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -106.2% free-cash-flow yield. The valuation debate is about durability, not the next quarter.",
+      "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts contribute to the third-party consensus. The mean target is $54.31, with a range of $22.00 to $93.00. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $957.5M of revenue and -$1.06 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "16 analysts in the third-party consensus carry a mean target of $54.31, 291.3% above the latest close. The range runs from $22.00 to $93.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $957.5M of revenue and -$1.06 of EPS. EPS estimates are little changed over 30 days and up 11.5% over 90 days. That implies 85.6% growth from the trailing base."
     ]
   },
   "risks": {
-    "intro": "Applied Digital's risks are delivery, tenant concentration, dilution and the gap between a good gross margin and a negative operating margin.",
+    "intro": "The central risk is customer concentration.",
     "items": [
       {
-        "title": "Construction and energisation delays",
+        "title": "Operating losses",
         "severity": "High",
-        "detail": "Revenue begins when a hall is powered and occupied. A delay in equipment or interconnection pushes revenue past the period in which the cost was incurred.",
-        "watch": "Capacity under construction, megawatts energised and the leasing schedule."
+        "detail": "The trailing operating margin is -58.9%, which means the current cost base is not covered by revenue.",
+        "watch": "Path to operating breakeven and cash runway."
       },
       {
-        "title": "Tenant concentration",
+        "title": "Capex cycle",
         "severity": "High",
-        "detail": "A small number of large tenants can account for most of the leased capacity. One renegotiation changes the revenue base.",
-        "watch": "Disclosure of revenue from the largest tenants and the remaining lease term."
+        "detail": "AI spending can pause if returns disappoint.",
+        "watch": "Hyperscaler capex guidance and backlog."
       },
       {
-        "title": "Dilution",
-        "severity": "High",
-        "detail": "The build has been funded with equity. Every capital raise solves the funding problem and reduces the claim of existing holders.",
-        "watch": "Share count growth and the terms of any new issuance."
-      },
-      {
-        "title": "Depreciation on new assets",
+        "title": "Supply chain",
         "severity": "Medium",
-        "detail": "A 66.4% gross margin turns into a negative operating margin once depreciation on a new hall is charged. The margin only works at high occupancy.",
-        "watch": "Occupancy, depreciation as a share of revenue and the operating margin by quarter."
+        "detail": "Optics, power and advanced packaging can be constrained.",
+        "watch": "Lead times and supplier concentration."
       },
       {
-        "title": "Reporting quality",
+        "title": "Competition",
         "severity": "Medium",
-        "detail": "One quarter reports negative revenue and a 132.4% operating margin, which signals a restatement or reclassification.",
-        "watch": "Restatements and the note explaining unusual period items."
+        "detail": "New entrants can pressure pricing as capacity catches up.",
+        "watch": "Design wins and gross margin."
+      },
+      {
+        "title": "Financing and dilution",
+        "severity": "Medium",
+        "detail": "Growth may require capital in a rising-rate environment.",
+        "watch": "Cash burn, debt and share count."
       }
     ],
     "watchlist": [
       {
-        "title": "Megawatts leased",
-        "detail": "The unit of account for this business. Revenue follows the megawatts that are contracted and energised."
+        "title": "AI order momentum",
+        "detail": "Bookings and backlog are the leading indicator."
       },
       {
-        "title": "Capital raised",
-        "detail": "The pace of issuance relative to the build determines what the existing shares are worth."
+        "title": "Gross margin",
+        "detail": "Mix and pricing determine whether growth creates value."
       },
       {
-        "title": "Operating margin excluding one-offs",
-        "detail": "The reported figure includes impairments and charges that obscure the underlying economics."
+        "title": "Cash burn",
+        "detail": "Growth companies must eventually fund themselves."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "Applied Digital is a data-centre developer with 55 employees, $774.7M of trailing revenue, a 66.4% gross margin and $3.43B of net debt. It spent $4.46B more than it earned to build capacity for AI tenants, and it funded that with equity and debt.",
-      "The educational point is that a landlord's income statement is a poor guide to a landlord's business during the construction phase. The gross margin describes a leased building. The operating margin describes a building that has been depreciated but not yet fully occupied. Neither describes the value of the site, the power connection or the lease, which is where the economics actually sit.",
-      "What is not known is the contracted revenue from signed leases, the cost and schedule of the capacity under construction, and how much dilution is still to come. The AI build-out is why anyone would build these halls; it does not tell a reader whether this developer will finish them on budget or at a price that rewards the shareholders who funded it."
+      "The investment case rests on valuation and the durability of -58.9% margins. The weak link is cash generation.",
+      "What would change the view is the free-cash-flow margin rising above -860.5%, not a single quarter. The key exposure is customer concentration.",
+      "The scorecard puts the composite at 52/100. Focus on the valuation-to-cash generation spread rather than the average."
     ],
     "questions": [
-      "How many megawatts are leased, and how many are energised and billing?",
-      "What is the remaining construction cost, and how will it be funded?",
-      "What share of revenue comes from the largest tenants?",
-      "How much has the share count grown over the past three years?"
+      "How concentrated is revenue among AI customers?",
+      "What happens if hyperscaler capex growth slows?",
+      "Is the product differentiated or capacity-constrained?",
+      "How much dilution is priced into the model?"
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-12-02"
 };

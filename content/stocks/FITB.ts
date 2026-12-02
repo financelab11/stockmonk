@@ -13,14 +13,14 @@ export const FITB: StockStory = {
     "Valuation: 18.1x trailing earnings and 11.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/35527/000003552726000124/fitb-20251231.htm",
   "irUrl": "https://www.53.com",
   "bigPicture": {
     "paragraphs": [
       "Fifth Third Bancorp's revenue rose 23.5% to $12.3B, with a 7.7% return on equity, generating $2.8B of free cash flow. The latest quarter (Q3 FY26) grew 38.9%.",
       "Revenue is reported as one consolidated line. What could lift the return is deposit growth and capital. The thing to watch is credit losses or a compression in net interest margin.",
-      "At $51.40, the equity is worth $46.4B, or 18.1x trailing earnings and 11.0x EV/EBITDA. The earnings multiple is 59.4% above the 11.4x peer median. The stock is 51% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $51.36, the equity is worth $46.4B, or 18.1x trailing earnings and 11.0x EV/EBITDA. The earnings multiple is 57.8% above the 11.5x peer median. The stock is 51% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Fifth Third is a regional bank, so net interest margin, credit and fees drive earnings."
   },
@@ -79,19 +79,19 @@ export const FITB: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2.8B, or 22.6% of revenue. Operating cash flow covered 179.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.7% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $2.8B, or 22.6% of revenue. Operating cash flow covered 179.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.7% of revenue, which is low relative to the revenue base.",
       "For a bank, deposits and regulatory capital matter more than a conventional net-debt figure. Cash flow is shaped by balance-sheet movements, so the free-cash-flow margin is less comparable than it is for an industrial."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $51.40, the shares trade at 18.1x trailing earnings and 11.0x EV/EBITDA, with a 6.0% free-cash-flow yield. The earnings yield is 5.5%. The earnings multiple is 59.4% above the 11.4x peer median.",
+      "At $51.36, the shares trade at 18.1x trailing earnings and 11.0x EV/EBITDA, with a 6.0% free-cash-flow yield. The earnings yield is 5.5%. The earnings multiple is 57.8% above the 11.5x peer median.",
       "The multiple is above the peer median, leaving less room for disappointment. For a bank, price-to-book and P/E are more relevant than EV/EBITDA. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $61.54, 19.7% above the latest close. The range runs from $55.00 to $67.00. The targets are tightly grouped, which reduces the information in the mean. That is the published view, not a Stockmonk target.",
+      "21 analysts in the third-party consensus carry a mean target of $61.54, 19.8% above the latest close. The range runs from $55.00 to $67.00. The targets are tightly grouped, which reduces the information in the mean. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $12.9B of revenue and $3.03 of EPS. EPS estimates are down 0.6% over 30 days and down 1.4% over 90 days. That implies 4.4% growth from the trailing base."
     ]
   },

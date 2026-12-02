@@ -10,17 +10,17 @@ export const EXP: StockStory = {
     "Revenue: $2.3B, +1.6% year over year.",
     "Profitability: 23.5% operating margin and 16.1% net margin.",
     "Cash: $155.5M free cash flow, a 6.6% margin, against $241.2M of net cash.",
-    "Valuation: 15.1x trailing earnings and 7.7x EV/EBITDA."
+    "Valuation: 15.0x trailing earnings and 7.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/918646/000119312526230979/exp-20260331.htm",
   "irUrl": "https://www.eaglematerials.com",
   "bigPicture": {
     "paragraphs": [
       "Eagle Materials' revenue was flat at $2.3B at a 23.5% operating margin, generating $155.5M of free cash flow. The latest quarter (Q2 FY27) grew 2.2%.",
       "Cement is 56.3% of revenue and Gypsum Wallboard is 33.1%. What could lift the return is infrastructure spending and pricing. The thing to watch is construction demand and pricing.",
-      "At $186.88, the equity is worth $5.7B, or 15.1x trailing earnings and 7.7x EV/EBITDA. The earnings multiple is 22.2% below the 19.4x peer median. The stock is 31% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $185.33, the equity is worth $5.6B, or 15.0x trailing earnings and 7.6x EV/EBITDA. The earnings multiple is 24.2% below the 19.7x peer median. The stock is 30% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Eagle Materials makes cement and wallboard, so construction demand, pricing and capacity drive margins."
   },
@@ -79,19 +79,19 @@ export const EXP: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $155.5M, or 6.6% of revenue. Operating cash flow covered 144.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 17.8% of revenue, which is a meaningful claim on cash.",
+      "The cash statement was $155.5M, or 6.6% of revenue. Operating cash flow covered 144.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 17.8% of revenue, which is a meaningful claim on cash.",
       "The balance sheet carries $241.2M of net cash. That gives management room to invest or return capital without leaning on the balance sheet. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $186.88, the shares trade at 15.1x trailing earnings and 7.7x EV/EBITDA, with a 2.7% free-cash-flow yield. The earnings yield is 6.6%. The earnings multiple is 22.2% below the 19.4x peer median.",
+      "At $185.33, the shares trade at 15.0x trailing earnings and 7.6x EV/EBITDA, with a 2.8% free-cash-flow yield. The earnings yield is 6.7%. The earnings multiple is 24.2% below the 19.7x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "10 analysts in the third-party consensus carry a mean target of $194.10, 3.9% above the latest close. The range runs from $165.00 to $225.00. That is the published view, not a Stockmonk target.",
+      "10 analysts in the third-party consensus carry a mean target of $194.10, 4.7% above the latest close. The range runs from $165.00 to $225.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $2.3B of revenue and $11.20 of EPS. EPS estimates are down 7.6% over 30 days and down 11.7% over 90 days. That implies a 0.2% decline from the trailing base."
     ]
   },

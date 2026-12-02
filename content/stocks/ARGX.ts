@@ -3,24 +3,24 @@ import type { StockStory } from "./types";
 export const ARGX: StockStory = {
   "ticker": "ARGX",
   "kicker": "Pharma & Biotech · Biotechnology",
-  "title": "argenx SE: growth of 52.1% and a 47.3x earnings multiple",
+  "title": "argenx SE: growth of 52.1% and a 48.6x earnings multiple",
   "dek": "Argenx SE's revenue rose 52.1% to $5.9B. The key risk is label expansion or competitor data.",
   "readingMinutes": 10,
   "takeaways": [
     "Revenue: $5.9B, +52.1% year over year.",
     "Profitability: operating margin not meaningful; net margin not meaningful.",
     "Cash: $679M free cash flow, against $3.5B of net cash.",
-    "Valuation: 47.3x trailing earnings and no meaningful EV/EBITDA multiple."
+    "Valuation: 48.6x trailing earnings and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000032/argx-20251231.htm",
   "irUrl": "https://argenx.com",
   "bigPicture": {
     "paragraphs": [
       "Argenx SE's revenue rose 52.1% to $5.9B, generating $679M of free cash flow. The operating margin and cash conversion are the next things to test.",
       "Revenue is reported as one consolidated line. The near-term driver is VYVGART label expansions and new indication data. The risk is label expansion or competitor data.",
-      "At $970.90, the equity is worth $61.1B, or 47.3x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 65.9% above the 28.5x peer median. The stock is 75% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $997.85, the equity is worth $62.8B, or 48.6x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 161.5% above the 18.6x peer median. The stock is 82% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "argenx is a commercial-stage immunology company whose value rests on VYVGART's label expansion and the durability of its FcRn franchise."
   },
@@ -28,7 +28,7 @@ export const ARGX: StockStory = {
     "paragraphs": [
       "argenx SE, a commercial-stage biopharma company, develops various therapies for the treatment of autoimmune diseases in the United States, Japan, China, the Netherlands, and internationally.",
       "The operating margin is not meaningful on the current data. R&D, manufacturing and commercial spend remain the main cost line, so the margin trend is the number to watch.",
-      "Capital spending runs at 0.1% of revenue, which is low relative to the revenue base. The balance sheet carries $3.5B of net cash. Return on invested capital was 16.3%. That is 40.1 points above the peer median of -23.7%."
+      "Capital spending runs at 0.1% of revenue, which is low relative to the revenue base. The balance sheet carries $3.5B of net cash. Return on invested capital was 16.3%. That is 12.5 points above the peer median of 3.8%."
     ],
     "bullets": [
       {
@@ -79,19 +79,19 @@ export const ARGX: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $679M. Operating cash flow covered 53.0% of net income; working capital is absorbing part of the reported profit. Capex absorbed 0.1% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $679M. Operating cash flow covered 53.0% of net income; working capital is absorbing part of the reported profit. Capex absorbed 0.1% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $3.5B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $970.90, the shares trade at 47.3x trailing earnings and no meaningful EV/EBITDA multiple, with a 1.1% free-cash-flow yield. The earnings yield is 2.1%. The earnings multiple is 65.9% above the 28.5x peer median.",
+      "At $997.85, the shares trade at 48.6x trailing earnings and no meaningful EV/EBITDA multiple, with a 1.1% free-cash-flow yield. The earnings yield is 2.1%. The earnings multiple is 161.5% above the 18.6x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "23 analysts in the third-party consensus carry a mean target of $1,149.74, 18.4% above the latest close. The range runs from $861.00 to $1,353.00. That is the published view, not a Stockmonk target.",
+      "23 analysts in the third-party consensus carry a mean target of $1,149.74, 15.2% above the latest close. The range runs from $861.00 to $1,353.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $6.5B of revenue and $28.40 of EPS. EPS estimates are up 0.4% over 30 days and up 4.7% over 90 days. That implies 9.8% growth from the trailing base."
     ]
   },

@@ -10,17 +10,17 @@ export const HLT: StockStory = {
     "Revenue: $12.7B, +8.1% year over year.",
     "Profitability: 24.0% operating margin and 13.4% net margin.",
     "Cash: $1.9B free cash flow, a 15.2% margin, against $12B of net debt.",
-    "Valuation: 47.8x trailing earnings and 28.7x EV/EBITDA."
+    "Valuation: 48.3x trailing earnings and 29.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000007/hlt-20251231.htm",
   "irUrl": "https://www.hilton.com",
   "bigPicture": {
     "paragraphs": [
       "Hilton Worldwide Holdings' revenue rose 8.1% to $12.7B at a 24.0% operating margin, generating $1.9B of free cash flow. The latest quarter (Q3 FY26) grew 6.6%.",
       "Corporate / other is 60.1% of revenue and Managementand Franchise is 29.7%. The US is the largest geography at 79.1% of revenue. The catalyst is system growth and loyalty. The exposure is revPAR and unit growth.",
-      "At $365.49, the equity is worth $81.3B, or 47.8x trailing earnings and 28.7x EV/EBITDA. The earnings multiple is 18.6% above the 40.3x peer median. The stock is 86% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $368.85, the equity is worth $82.1B, or 48.3x trailing earnings and 29.0x EV/EBITDA. The earnings multiple is 18.2% above the 40.9x peer median. The stock is 89% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Hilton is an asset-light hotel franchisor, so system growth, revenue per available room and unit economics drive fee income."
   },
@@ -79,19 +79,19 @@ export const HLT: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.9B, or 15.2% of revenue. Operating cash flow covered 146.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.8% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $1.9B, or 15.2% of revenue. Operating cash flow covered 146.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.8% of revenue, which is low relative to the revenue base.",
       "Net debt is $12B, or 3.7x EBITDA. Interest cover is 4.4x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $365.49, the shares trade at 47.8x trailing earnings and 28.7x EV/EBITDA, with a 2.4% free-cash-flow yield. The earnings yield is 2.1%. The earnings multiple is 18.6% above the 40.3x peer median.",
+      "At $368.85, the shares trade at 48.3x trailing earnings and 29.0x EV/EBITDA, with a 2.4% free-cash-flow yield. The earnings yield is 2.1%. The earnings multiple is 18.2% above the 40.9x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts in the third-party consensus carry a mean target of $375.48, 2.7% above the latest close. The range runs from $275.00 to $425.00. That is the published view, not a Stockmonk target.",
+      "27 analysts in the third-party consensus carry a mean target of $375.48, 1.8% above the latest close. The range runs from $275.00 to $425.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $13B of revenue and $9.14 of EPS. EPS estimates are up 1.0% over 30 days and up 1.1% over 90 days. That implies 2.2% growth from the trailing base."
     ]
   },

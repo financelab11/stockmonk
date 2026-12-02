@@ -10,25 +10,25 @@ export const LH: StockStory = {
     "Revenue: $14.6B, +6.0% year over year.",
     "Profitability: 10.3% operating margin and 6.9% net margin.",
     "Cash: $1.3B free cash flow, an 8.8% margin, against $5.6B of net debt.",
-    "Valuation: 30.1x trailing earnings and 16.2x EV/EBITDA."
+    "Valuation: 30.0x trailing earnings and 16.1x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/920148/000092014826000111/lh-20251231.htm",
   "irUrl": "https://www.labcorp.com",
   "bigPicture": {
     "paragraphs": [
       "Labcorp Holdings' revenue rose 6.0% to $14.6B at a 10.3% operating margin, generating $1.3B of free cash flow. The latest quarter (Q3 FY26) grew 6.9%.",
       "Diagnostics is 78.0% of revenue and Biopharma Laboratory Services is 22.2%. The catalyst is margin and esoteric mix. The exposure is reimbursement and volume. The business is not a single homogeneous pool; the segment weights explain most of the margin difference.",
-      "At $371.67, the equity is worth $30.2B, or 30.1x trailing earnings and 16.2x EV/EBITDA. The earnings multiple is 14.3% below the 35.1x peer median. The stock is 95% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $370.44, the equity is worth $30.1B, or 30.0x trailing earnings and 16.1x EV/EBITDA. The earnings multiple is 15.5% below the 35.5x peer median. The stock is 94% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Labcorp runs diagnostic labs and biopharma research services, a volume business where reimbursement, test mix and lab efficiency drive margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "Labcorp Holdings operates in Diagnostics & Research.",
-      "Labcorp Holdings earned a 29.0% gross margin, and lab supplies, labor and logistics absorbed 18.7% of revenue, leaving a 10.3% operating margin. That is 10.5 points below the peer median of 20.8%.",
-      "Capital spending runs at 3.0% of revenue, which is low relative to the revenue base. Net debt is $5.6B, or 2.5x EBITDA. Return on invested capital was 8.1%. That is roughly in line with the peer median of 8.9%."
+      "Labcorp Holdings earned a 29.0% gross margin, and lab supplies, labor and logistics absorbed 18.7% of revenue, leaving a 10.3% operating margin. That is 11.4 points below the peer median of 21.7%.",
+      "Capital spending runs at 3.0% of revenue, which is low relative to the revenue base. Net debt is $5.6B, or 2.5x EBITDA. Return on invested capital was 8.1%. That is 3.3 points below the peer median of 11.3%."
     ],
     "bullets": [
       {
@@ -79,19 +79,19 @@ export const LH: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.3B, or 8.8% of revenue. Operating cash flow covered 187.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.0% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $1.3B, or 8.8% of revenue. Operating cash flow covered 187.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $5.6B, or 2.5x EBITDA. Interest cover is 6.5x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $371.67, the shares trade at 30.1x trailing earnings and 16.2x EV/EBITDA, with a 4.3% free-cash-flow yield. The earnings yield is 3.3%. The earnings multiple is 14.3% below the 35.1x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is below the peer median, so some of the risk is already in the price."
+      "At $370.44, the shares trade at 30.0x trailing earnings and 16.1x EV/EBITDA, with a 4.3% free-cash-flow yield. The earnings yield is 3.3%. The earnings multiple is 15.5% below the 35.5x peer median.",
+      "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $391.00, 5.2% above the latest close. The range runs from $347.00 to $420.00. The narrow range means the published views differ mainly on timing. That is the published view, not a Stockmonk target.",
+      "16 analysts in the third-party consensus carry a mean target of $391.00, 5.6% above the latest close. The range runs from $347.00 to $420.00. The narrow range means the published views differ mainly on timing. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $14.8B of revenue and $18.49 of EPS. EPS estimates are up 0.7% over 30 days and up 0.7% over 90 days. That implies 1.6% growth from the trailing base."
     ]
   },

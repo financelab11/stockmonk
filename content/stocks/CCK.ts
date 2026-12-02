@@ -13,14 +13,14 @@ export const CCK: StockStory = {
     "Valuation: 15.6x trailing earnings and 9.5x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1219601/000162828026012904/cck-20251231.htm",
   "irUrl": "https://www.crowncork.com",
   "bigPicture": {
     "paragraphs": [
       "Crown Holdings' revenue rose 13.4% to $13.8B at a 12.0% operating margin, generating $1B of free cash flow. The latest quarter (Q3 FY26) grew 15.9%.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 38.9% of revenue. What could lift the return is capacity utilization and beverage demand. The thing to watch is volume and metal costs.",
-      "At $124.11, the equity is worth $13.4B, or 15.6x trailing earnings and 9.5x EV/EBITDA. The earnings multiple is 41.0% below the 26.5x peer median. The stock is 94% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $123.64, the equity is worth $13.4B, or 15.6x trailing earnings and 9.5x EV/EBITDA. The earnings multiple is 40.5% below the 26.2x peer median. The stock is 92% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Crown makes metal packaging for food and beverages, a volume business where capacity utilisation and metal costs determine margins."
   },
@@ -79,19 +79,19 @@ export const CCK: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1B, or 7.3% of revenue. Operating cash flow covered 207.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.0% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $1B, or 7.3% of revenue. Operating cash flow covered 207.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $5.2B, or 2.7x EBITDA. Interest cover is 4.2x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $124.11, the shares trade at 15.6x trailing earnings and 9.5x EV/EBITDA, with a 7.5% free-cash-flow yield. The earnings yield is 6.4%. The earnings multiple is 41.0% below the 26.5x peer median.",
+      "At $123.64, the shares trade at 15.6x trailing earnings and 9.5x EV/EBITDA, with a 7.6% free-cash-flow yield. The earnings yield is 6.4%. The earnings multiple is 40.5% below the 26.2x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the third-party consensus carry a mean target of $136.15, 9.7% above the latest close. The range runs from $118.00 to $155.00. That is the published view, not a Stockmonk target.",
+      "13 analysts in the third-party consensus carry a mean target of $136.15, 10.1% above the latest close. The range runs from $118.00 to $155.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $14B of revenue and $8.41 of EPS. EPS estimates are up 0.2% over 30 days and up 0.1% over 90 days. That implies 1.8% growth from the trailing base."
     ]
   },

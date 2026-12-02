@@ -3,32 +3,32 @@ import type { StockStory } from "./types";
 export const MORN: StockStory = {
   "ticker": "MORN",
   "kicker": "Payments & Financial Software · Financial Data & Stock Exchanges",
-  "title": "Morningstar: growth of 9.4% and a 19.9x earnings multiple",
+  "title": "Morningstar: growth of 9.4% and a 19.3x earnings multiple",
   "dek": "Morningstar's revenue rose 9.4% to $2.6B, at a 24.5% operating margin. The key risk is subscriptions and competition.",
   "readingMinutes": 10,
   "takeaways": [
     "Revenue: $2.6B, +9.4% year over year.",
     "Profitability: 24.5% operating margin and 17.0% net margin.",
     "Cash: $492.8M free cash flow, an 18.8% margin, against $1.2B of net debt.",
-    "Valuation: 19.9x trailing earnings and 11.8x EV/EBITDA."
+    "Valuation: 19.3x trailing earnings and 11.5x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1289419/000128941926000013/morn-20251231.htm",
   "irUrl": "https://www.morningstar.com",
   "bigPicture": {
     "paragraphs": [
       "Morningstar's revenue rose 9.4% to $2.6B at a 24.5% operating margin, generating $492.8M of free cash flow. The latest quarter (Q3 FY26) grew 8.9%. The next test is whether the current profitability can be sustained.",
       "Morningstar Data & Analytics is 34.0% of revenue and Pitch Book is 27.5%. The US is the largest geography at 71.8% of revenue. The catalyst is pitchBook and index growth. The exposure is subscriptions and competition.",
-      "At $238.93, the equity is worth $8.9B, or 19.9x trailing earnings and 11.8x EV/EBITDA. The earnings multiple is 23.4% below the 26.0x peer median. The stock is 89% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $232.15, the equity is worth $8.6B, or 19.3x trailing earnings and 11.5x EV/EBITDA. The earnings multiple is 23.5% below the 25.3x peer median. The stock is 83% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Morningstar sells investment data, research and index products, a recurring-revenue business where subscriptions, retention and PitchBook growth drive margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "Morningstar, Inc. provides independent investment insights for investors in the United States, Asia, Australia, Canada, Continental Europe, the United Kingdom, and internationally.",
-      "Morningstar earned a 63.1% gross margin, and technology, data and compensation absorbed 38.5% of revenue, leaving a 24.5% operating margin. That is 20.3 points below the peer median of 44.9%.",
-      "Capital spending runs at 5.6% of revenue, which is low relative to the revenue base. Net debt is $1.2B, or 1.4x EBITDA. Return on invested capital was 17.9%. That is roughly in line with the peer median of 16.9%."
+      "Morningstar earned a 63.1% gross margin, and technology, data and compensation absorbed 38.5% of revenue, leaving a 24.5% operating margin. That is 13.9 points below the peer median of 38.5%.",
+      "Capital spending runs at 5.6% of revenue, which is low relative to the revenue base. Net debt is $1.2B, or 1.4x EBITDA. Return on invested capital was 17.9%. That is 2.7 points above the peer median of 15.1%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const MORN: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Activity, client assets and subscriptions drive revenue; take rate and data pricing drive the margin. The edge is investment data and index franchise.",
-      "The operating margin is 24.5%, 20.3 points below the peer median of 44.9%. The shape of the incremental margin will decide whether growth creates value."
+      "The operating margin is 24.5%, 13.9 points below the peer median of 38.5%. The shape of the incremental margin will decide whether growth creates value."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const MORN: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $492.8M, or 18.8% of revenue. Operating cash flow covered 157.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.6% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $492.8M, or 18.8% of revenue. Operating cash flow covered 157.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.6% of revenue, which is low relative to the revenue base.",
       "Net debt is $1.2B, or 1.4x EBITDA. The test is whether that cash is reinvested at a return above the cost of capital. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $238.93, the shares trade at 19.9x trailing earnings and 11.8x EV/EBITDA, with a 5.6% free-cash-flow yield. The earnings yield is 5.0%. The earnings multiple is 23.4% below the 26.0x peer median.",
+      "At $232.15, the shares trade at 19.3x trailing earnings and 11.5x EV/EBITDA, with a 5.7% free-cash-flow yield. The earnings yield is 5.2%. The earnings multiple is 23.5% below the 25.3x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "3 analysts in the third-party consensus carry a mean target of $254.33, 6.4% above the latest close. The range runs from $245.00 to $260.00. The narrow range means the published views differ mainly on timing. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $2.7B of revenue and $13.12 of EPS. EPS estimates are up 6.5% over 30 days and up 6.5% over 90 days. That implies 2.0% growth from the trailing base."
+      "3 analysts in the third-party consensus carry a mean target of $254.33, 9.6% above the latest close. The range runs from $245.00 to $260.00. The narrow range means the published views differ mainly on timing. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $2.7B of revenue and $13.12 of EPS. EPS estimates are up 2.1% over 30 days and up 6.5% over 90 days. That implies 2.0% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const MORN: StockStory = {
     "paragraphs": [
       "The investment case rests on profitability and the durability of 24.5% margins. $1.2B of net debt is the weak link.",
       "What would change the view is leverage falling below 1.0x EBITDA, not a single quarter. The key exposure is subscriptions and competition.",
-      "The composite of 59/100 blends a strong profitability reading with a weak balance sheet one; the gap is the story."
+      "The composite of 60/100 blends a strong profitability reading with a weak balance sheet one; the gap is the story."
     ],
     "questions": [
       "How much of revenue is recurring versus activity-linked?",

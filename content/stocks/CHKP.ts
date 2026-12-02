@@ -10,25 +10,25 @@ export const CHKP: StockStory = {
     "Revenue: $2.7B, +6.3% year over year.",
     "Profitability: 30.5% operating margin and 38.8% net margin.",
     "Cash: $1.2B free cash flow, a 43.0% margin, against $3.8B of net cash.",
-    "Valuation: 15.7x trailing earnings and 14.9x EV/EBITDA."
+    "Valuation: 16.3x trailing earnings and 15.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1015922/000117891326001932/zk2634942.htm",
   "irUrl": "https://www.checkpoint.com",
   "bigPicture": {
     "paragraphs": [
       "Check Point Software Technologies' revenue rose 6.3% to $2.7B at a 30.5% operating margin, generating $1.2B of free cash flow. The latest quarter (Q4 FY25) grew 5.9%.",
       "Revenue is reported as one consolidated line. EMEA is the largest geography at 43.1% of revenue. The near-term driver is product refresh and cloud security. The risk is renewals and cloud competition.",
-      "At $162.50, the equity is worth $16.6B, or 15.7x trailing earnings and 14.9x EV/EBITDA. The earnings multiple is 82.3% below the 88.7x peer median. The stock is 57% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $169.06, the equity is worth $17.3B, or 16.3x trailing earnings and 15.7x EV/EBITDA. The earnings multiple is 53.3% below the 35.0x peer median. The stock is 65% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Check Point sells network security software, a mature franchise where renewals, product refresh and cloud security matter."
   },
   "whatItDoes": {
     "paragraphs": [
       "Check Point Software Technologies Ltd. develops, markets, and supports a range of products and services for IT security worldwide.",
-      "Check Point Software Technologies earned an 86.7% gross margin, and R&D and sales and marketing absorbed 56.2% of revenue, leaving a 30.5% operating margin. That is 10.2 points above the peer median of 20.3%.",
-      "Capital spending runs at 1.0% of revenue, which is low relative to the revenue base. The balance sheet carries $3.8B of net cash. Return on invested capital was 29.3%. That is 16.3 points above the peer median of 13.0%."
+      "Check Point Software Technologies earned an 86.7% gross margin, and R&D and sales and marketing absorbed 56.2% of revenue, leaving a 30.5% operating margin. That is 21.2 points above the peer median of 9.3%.",
+      "Capital spending runs at 1.0% of revenue, which is low relative to the revenue base. The balance sheet carries $3.8B of net cash. Return on invested capital was 29.3%. That is 22.1 points above the peer median of 7.2%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const CHKP: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is network-security installed base.",
-      "The operating margin is 30.5%, 10.2 points above the peer median of 20.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is 30.5%, 21.2 points above the peer median of 9.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const CHKP: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.2B, or 43.0% of revenue. Operating cash flow covered 113.5% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.0% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $1.2B, or 43.0% of revenue. Operating cash flow covered 113.5% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.0% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $3.8B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $162.50, the shares trade at 15.7x trailing earnings and 14.9x EV/EBITDA, with a 7.1% free-cash-flow yield. The earnings yield is 6.4%. The earnings multiple is 82.3% below the 88.7x peer median.",
+      "At $169.06, the shares trade at 16.3x trailing earnings and 15.7x EV/EBITDA, with a 6.8% free-cash-flow yield. The earnings yield is 6.1%. The earnings multiple is 53.3% below the 35.0x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "30 analysts in the third-party consensus carry a mean target of $153.42, 5.6% below the latest close. The range runs from $130.00 to $192.00. That is the published view, not a Stockmonk target.",
+      "30 analysts in the third-party consensus carry a mean target of $153.42, 9.3% below the latest close. The range runs from $130.00 to $192.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $2.8B of revenue and $10.30 of EPS. EPS estimates are down 1.3% over 30 days and down 1.3% over 90 days. That implies 1.4% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const CHKP: StockStory = {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 30.5% margins. The weak link is growth.",
       "What would change the view is organic growth returning above 9.3%, not a single quarter. The key exposure is renewals and cloud competition.",
-      "On the scorecard, the composite is 78/100. The spread between cash generation and growth is the useful part; the average hides it."
+      "On the scorecard, the composite is 77/100. The spread between cash generation and growth is the useful part; the average hides it."
     ],
     "questions": [
       "How much growth comes from existing customers?",

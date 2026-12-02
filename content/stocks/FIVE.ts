@@ -10,17 +10,17 @@ export const FIVE: StockStory = {
     "Revenue: $5.3B, +25.6% year over year.",
     "Profitability: 14.7% operating margin and 11.7% net margin.",
     "Cash: $599.3M free cash flow, an 11.3% margin, against $1.2B of net cash.",
-    "Valuation: 19.5x trailing earnings and 11.1x EV/EBITDA."
+    "Valuation: 19.2x trailing earnings and 10.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000010/five-20260131.htm",
   "irUrl": "https://www.fivebelow.com",
   "bigPicture": {
     "paragraphs": [
       "Five Below's revenue rose 25.6% to $5.3B at a 14.7% operating margin, generating $599.3M of free cash flow. The latest quarter (Q2 FY27) grew 22.9%.",
       "Revenue is reported as one consolidated line. The near-term driver is store growth and margin. The risk is comparable sales and shrink. The absence of a segment split puts more weight on the group margin and cash conversion.",
-      "At $219.28, the equity is worth $12.1B, or 19.5x trailing earnings and 11.1x EV/EBITDA. The earnings multiple is 22.0% below the 25.0x peer median. The stock is 58% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $216.06, the equity is worth $11.9B, or 19.2x trailing earnings and 10.9x EV/EBITDA. The earnings multiple is 13.8% below the 22.3x peer median. The stock is 54% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Five Below is a value retailer, so comparable sales, new stores and shrink drive margins."
   },
@@ -79,20 +79,20 @@ export const FIVE: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $599.3M, or 11.3% of revenue. Operating cash flow covered 163.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.3% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $599.3M, or 11.3% of revenue. Operating cash flow covered 163.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.3% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $1.2B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $219.28, the shares trade at 19.5x trailing earnings and 11.1x EV/EBITDA, with a 5.0% free-cash-flow yield. The earnings yield is 5.1%. The earnings multiple is 22.0% below the 25.0x peer median.",
+      "At $216.06, the shares trade at 19.2x trailing earnings and 10.9x EV/EBITDA, with a 5.0% free-cash-flow yield. The earnings yield is 5.2%. The earnings multiple is 13.8% below the 22.3x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "23 analysts in the third-party consensus carry a mean target of $301.00, 37.3% above the latest close. The range runs from $226.00 to $420.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $5.7B of revenue and $10.34 of EPS. EPS estimates are up 0.9% over 30 days and up 12.1% over 90 days. That implies 7.9% growth from the trailing base."
+      "24 analysts in the third-party consensus carry a mean target of $302.88, 40.2% above the latest close. The range runs from $226.00 to $420.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $5.7B of revenue and $10.34 of EPS. EPS estimates are up 0.9% over 30 days and up 11.7% over 90 days. That implies 7.9% growth from the trailing base."
     ]
   },
   "risks": {

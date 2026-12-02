@@ -10,17 +10,17 @@ export const CPRT: StockStory = {
     "Revenue: $4.7B, +0.4% year over year.",
     "Profitability: 35.4% operating margin and 31.8% net margin.",
     "Cash: $1.3B free cash flow, a 27.2% margin, against $1.9B of net cash.",
-    "Valuation: 20.5x trailing earnings and 15.6x EV/EBITDA."
+    "Valuation: 19.9x trailing earnings and 15.1x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/900075/000119312526405731/cprt-20260731.htm",
   "irUrl": "https://www.copart.com",
   "bigPicture": {
     "paragraphs": [
       "Copart's revenue was flat at $4.7B at a 35.4% operating margin, generating $1.3B of free cash flow. The latest quarter (Q4 FY26) grew 2.4%. The consensus estimate and the current multiple frame the near-term debate.",
       "US is 81.6% of revenue and International is 18.4%. The US is the largest geography at 81.6% of revenue. What could lift the return is international expansion and fee per unit. The thing to watch is vehicle volumes and international growth.",
-      "At $32.90, the equity is worth $30.5B, or 20.5x trailing earnings and 15.6x EV/EBITDA. The earnings multiple is 53.3% below the 43.9x peer median. The stock is 45% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $31.95, the equity is worth $29.6B, or 19.9x trailing earnings and 15.1x EV/EBITDA. The earnings multiple is 54.2% below the 43.5x peer median. The stock is 39% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Copart runs online vehicle auctions, a high-margin marketplace where salvage volumes, international growth and fee per unit drive returns."
   },
@@ -79,19 +79,19 @@ export const CPRT: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.3B, or 27.2% of revenue. Operating cash flow covered 108.1% of net income; reported profit is converting into cash cleanly. Capex absorbed 7.2% of revenue, which is low relative to the revenue base.",
+      "FCF was $1.3B, or 27.2% of revenue. Operating cash flow covered 108.1% of net income; reported profit is converting into cash cleanly. Capex absorbed 7.2% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $1.9B of net cash. That gives management room to invest or return capital without leaning on the balance sheet. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $32.90, the shares trade at 20.5x trailing earnings and 15.6x EV/EBITDA, with a 4.2% free-cash-flow yield. The earnings yield is 4.9%. The earnings multiple is 53.3% below the 43.9x peer median.",
+      "At $31.95, the shares trade at 19.9x trailing earnings and 15.1x EV/EBITDA, with a 4.3% free-cash-flow yield. The earnings yield is 5.0%. The earnings multiple is 54.2% below the 43.5x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the third-party consensus carry a mean target of $38.73, 17.7% above the latest close. The range runs from $25.00 to $55.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "11 analysts in the third-party consensus carry a mean target of $38.73, 21.2% above the latest close. The range runs from $25.00 to $55.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $5.5B of revenue and $1.60 of EPS. EPS estimates are down 1.4% over 30 days and down 4.3% over 90 days. That implies 17.8% growth from the trailing base."
     ]
   },

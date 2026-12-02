@@ -13,14 +13,14 @@ export const CTVA: StockStory = {
     "Valuation: 7.1x trailing earnings and 3.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/ctva-20251231.htm",
   "irUrl": "https://www.corteva.com",
   "bigPicture": {
     "paragraphs": [
       "Corteva's revenue was flat at $17.7B at a 7.7% operating margin, burning $149M of cash. The latest quarter (Q3 FY26) fell 6.1%. The scale of the revenue base matters less than the margin it earns.",
       "Seed is 56.9% of revenue and Crop Protection is 43.1%. The US is the largest geography at 47.5% of revenue. The near-term driver is new trait launches and pricing. The risk is crop prices and channel inventory.",
-      "At $8.15, the equity is worth $5.4B, or 7.1x trailing earnings and 3.4x EV/EBITDA. The earnings multiple is 6.1% above the 6.7x peer median. The stock is 5% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $8.12, the equity is worth $5.4B, or 7.1x trailing earnings and 3.4x EV/EBITDA. The earnings multiple is 4.3% above the 6.8x peer median. The stock is 4% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Corteva sells seeds and crop protection, an agricultural-input business where volume, pricing and trait royalties drive margins."
   },
@@ -79,19 +79,19 @@ export const CTVA: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was -$149M, or -0.8% of revenue. Operating cash flow covered 311.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.3% of revenue, which is low relative to the revenue base.",
+      "Cash generation was -$149M, or -0.8% of revenue. Operating cash flow covered 311.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.3% of revenue, which is low relative to the revenue base.",
       "Net debt is $3.5B, or 1.3x EBITDA. Interest cover is 6.7x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $8.15, the shares trade at 7.1x trailing earnings and 3.4x EV/EBITDA, with a -2.7% free-cash-flow yield. The earnings yield is 14.1%. The earnings multiple is 6.1% above the 6.7x peer median.",
+      "At $8.12, the shares trade at 7.1x trailing earnings and 3.4x EV/EBITDA, with a -2.7% free-cash-flow yield. The earnings yield is 14.1%. The earnings multiple is 4.3% above the 6.8x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is in line with the peer median, so the debate is company-specific."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the third-party consensus carry a mean target of $12.91, 58.5% above the latest close. The range runs from $10.00 to $16.00. That is the published view, not a Stockmonk target.",
+      "17 analysts in the third-party consensus carry a mean target of $12.91, 59.0% above the latest close. The range runs from $10.00 to $16.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $7.4B of revenue and $1.15 of EPS. EPS estimates are up 7.2% over 30 days and n/a over 90 days. That implies a 58.3% decline from the trailing base."
     ]
   },

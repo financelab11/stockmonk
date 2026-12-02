@@ -13,14 +13,14 @@ export const CFLT: StockStory = {
     "Valuation: final consideration $31.00 per share in cash; no live multiple or consensus target."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1699838/000169983826000006/cflt-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001699838&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
       "Confluent last traded at $31.00 on Mar 17, 2026, when the IBM transaction closed. The final consideration was $31.00 per share in cash. The figures below are the last reported record, not a live quote.",
       "The final reported mix was a single consolidated revenue line, with the US the largest geography at 57.0%. The business no longer sets its own capital allocation or pricing; it sits inside IBM.",
-      "The archived valuation is n/a trailing earnings and n/a EV/EBITDA, based on the final consideration and the last statements. It is a historical reference, not a current multiple."
+      "The archived valuation is n/a trailing earnings and no meaningful EV/EBITDA multiple, based on the final consideration and the last statements. It is a historical reference, not a current multiple."
     ],
     "quote": "Confluent is no longer a live market; the useful question is what its final record says about the business IBM bought."
   },

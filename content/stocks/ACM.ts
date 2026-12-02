@@ -10,17 +10,17 @@ export const ACM: StockStory = {
     "Revenue: $15.1B, -6.5% year over year.",
     "Profitability: 4.1% operating margin and 1.9% net margin.",
     "Cash: $343.5M free cash flow, a 2.3% margin, against $1.4B of net debt.",
-    "Valuation: 36.3x trailing earnings and 14.3x EV/EBITDA."
+    "Valuation: 36.4x trailing earnings and 14.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/868857/000086885726000026/acm-20261002.htm",
   "irUrl": "https://aecom.com",
   "bigPicture": {
     "paragraphs": [
       "Aecom's revenue fell 6.5% to $15.1B at a 4.1% operating margin, generating $343.5M of free cash flow. The latest quarter (Q4 FY26) fell 7.1%. The market is already paying for a view; the financials are the check.",
       "Americas is 76.0% of revenue and International is 24.0%. Americas is the largest geography at 76.0% of revenue. What could lift the return is backlog conversion in water, transportation and data-center work, plus margin improvement in the Americas. The thing to watch is government budget delays and fixed-price project execution.",
-      "At $82.86, the equity is worth $10.7B, or 36.3x trailing earnings and 14.3x EV/EBITDA. The earnings multiple is 58.2% above the 23.0x peer median. The stock is 50% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $83.07, the equity is worth $10.7B, or 36.4x trailing earnings and 14.4x EV/EBITDA. The earnings multiple is 47.3% above the 24.7x peer median. The stock is 51% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "AECOM is an infrastructure consultant whose revenue follows government and private construction budgets, with a backlog that is longer than a typical industrial order book."
   },
@@ -79,19 +79,19 @@ export const ACM: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $343.5M, or 2.3% of revenue. Operating cash flow covered 182.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.3% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $343.5M, or 2.3% of revenue. Operating cash flow covered 182.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.3% of revenue, which is low relative to the revenue base.",
       "Net debt is $1.4B, or 1.7x EBITDA. Interest cover is 3.2x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $82.86, the shares trade at 36.3x trailing earnings and 14.3x EV/EBITDA, with a 3.2% free-cash-flow yield. The earnings yield is 2.8%. The earnings multiple is 58.2% above the 23.0x peer median.",
+      "At $83.07, the shares trade at 36.4x trailing earnings and 14.4x EV/EBITDA, with a 3.2% free-cash-flow yield. The earnings yield is 2.7%. The earnings multiple is 47.3% above the 24.7x peer median.",
       "The multiple assumes steady backlog growth and mid-single-digit margins; a budget slowdown would compress both. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the third-party consensus carry a mean target of $96.71, 16.7% above the latest close. The range runs from $86.00 to $110.00. That is the published view, not a Stockmonk target.",
+      "12 analysts in the third-party consensus carry a mean target of $96.79, 16.5% above the latest close. The range runs from $87.00 to $110.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $16.5B of revenue and $6.25 of EPS. EPS estimates are up 0.1% over 30 days and down 2.3% over 90 days. That implies 9.4% growth from the trailing base."
     ]
   },

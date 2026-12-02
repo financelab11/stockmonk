@@ -10,17 +10,17 @@ export const AAP: StockStory = {
     "Revenue: $8B, -3.7% year over year.",
     "Profitability: 2.7% operating margin and 0.9% net margin.",
     "Cash: -$108M free cash flow, a -1.3% margin, against $303M of net debt.",
-    "Valuation: 36.9x trailing earnings and 10.3x EV/EBITDA."
+    "Valuation: 35.6x trailing earnings and 10.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1158449/000119312526051305/aap-20260103.htm",
   "irUrl": "https://www.AdvanceAutoParts.com",
   "bigPicture": {
     "paragraphs": [
       "Advance Auto Parts' revenue fell 3.7% to $8B at a 2.7% operating margin, burning $108M of cash. The latest quarter (Q3 FY27) fell 1.2%. The operating margin and cash conversion are the next things to test.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 96.6% of revenue. The near-term driver is evidence that store closures, distribution changes and SG&A cuts are lifting operating margin without losing professional customers. The risk is the DIY customer.",
-      "At $45.79, the equity is worth $2.8B, or 36.9x trailing earnings and 10.3x EV/EBITDA. The earnings multiple is 28.5% above the 28.7x peer median. The stock is 29% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $44.16, the equity is worth $2.7B, or 35.6x trailing earnings and 10.0x EV/EBITDA. The earnings multiple is 27.0% above the 28.0x peer median. The stock is 23% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Advance Auto is a turnaround story in a mature aftermarket, where the question is whether a smaller, better-run store base can earn a normal margin again."
   },
@@ -79,20 +79,20 @@ export const AAP: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was -$108M, or -1.3% of revenue. Operating cash flow covered -104.5% of net income; working capital is absorbing part of the reported profit. Capex absorbed 3.1% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was -$108M, or -1.3% of revenue. Operating cash flow covered -104.5% of net income; working capital is absorbing part of the reported profit. Capex absorbed 3.1% of revenue, which is low relative to the revenue base.",
       "Net debt is $303M, or 1.0x EBITDA. Leverage is only a problem if the cash flow cannot service it through a downturn. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $45.79, the shares trade at 36.9x trailing earnings and 10.3x EV/EBITDA, with a -3.9% free-cash-flow yield. The earnings yield is 2.7%. The earnings multiple is 28.5% above the 28.7x peer median.",
+      "At $44.16, the shares trade at 35.6x trailing earnings and 10.0x EV/EBITDA, with a -4.0% free-cash-flow yield. The earnings yield is 2.8%. The earnings multiple is 27.0% above the 28.0x peer median.",
       "The multiple looks low against trailing earnings because the earnings base is depressed; the real question is what mid-cycle margin the chain can earn. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $48.48, 5.9% above the latest close. The range runs from $32.00 to $70.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $8.5B of revenue and $2.89 of EPS. EPS estimates are down 3.0% over 30 days and down 3.5% over 90 days. That implies 5.8% growth from the trailing base."
+      "21 analysts in the third-party consensus carry a mean target of $48.48, 9.8% above the latest close. The range runs from $32.00 to $70.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $8.5B of revenue and $2.89 of EPS. EPS estimates are down 2.4% over 30 days and down 3.5% over 90 days. That implies 5.8% growth from the trailing base."
     ]
   },
   "risks": {

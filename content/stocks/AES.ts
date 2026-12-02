@@ -13,7 +13,7 @@ export const AES: StockStory = {
     "Valuation: 6.0x trailing earnings and 3.3x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000063/aes-20251231.htm",
   "irUrl": "https://www.aes.com",
   "bigPicture": {
@@ -79,7 +79,7 @@ export const AES: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was -$1.5B, or -11.2% of revenue. Operating cash flow covered 473.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 43.7% of revenue, which is a meaningful claim on cash.",
+      "Free cash flow after capex was -$1.5B, or -11.2% of revenue. Operating cash flow covered 473.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 43.7% of revenue, which is a meaningful claim on cash.",
       "The balance sheet carries $2B of net cash. Interest cover is 0.6x. That gives management room to invest or return capital without leaning on the balance sheet."
     ]
   },
@@ -148,7 +148,7 @@ export const AES: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 6.8% margins. The weak link is cash generation.",
       "What would change the view is the free-cash-flow margin rising above -8.2%, not a single quarter. The key exposure is construction delays, higher financing costs and volatile merchant power prices.",
-      "The scorecard puts the composite at 59/100. Focus on the valuation-to-cash generation spread rather than the average."
+      "The scorecard puts the composite at 60/100. Focus on the valuation-to-cash generation spread rather than the average."
     ],
     "questions": [
       "How much of the capex plan is already approved?",

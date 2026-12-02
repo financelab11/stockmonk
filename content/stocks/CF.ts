@@ -10,17 +10,17 @@ export const CF: StockStory = {
     "Revenue: $7.9B, +17.9% year over year.",
     "Profitability: 41.6% operating margin and 32.2% net margin.",
     "Cash: $2.1B free cash flow, a 26.2% margin, against $397M of net debt.",
-    "Valuation: 6.7x trailing earnings and 4.2x EV/EBITDA."
+    "Valuation: 6.8x trailing earnings and 4.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1324404/000132440426000007/cf-20251231.htm",
   "irUrl": "https://www.cfindustries.com",
   "bigPicture": {
     "paragraphs": [
       "CF Industries Holdings' revenue rose 17.9% to $7.9B at a 41.6% operating margin, generating $2.1B of free cash flow. The latest quarter (Q3 FY26) grew 12.1%.",
       "Ammonia is 30.7% of revenue and UAN is 30.5%. North America is the largest geography at 84.6% of revenue. What could lift the return is blue ammonia and plant utilization. The thing to watch is gas spreads and fertiliser prices.",
-      "At $117.11, the equity is worth $17.1B, or 6.7x trailing earnings and 4.2x EV/EBITDA. The earnings multiple is 5.7% below the 7.1x peer median. The stock is 63% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $118.67, the equity is worth $17.4B, or 6.8x trailing earnings and 4.2x EV/EBITDA. The earnings multiple is 4.1% below the 7.1x peer median. The stock is 65% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "CF Industries makes nitrogen fertiliser, a commodity business where gas spreads, urea prices and plant utilisation drive margins."
   },
@@ -79,20 +79,20 @@ export const CF: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2.1B, or 26.2% of revenue. Operating cash flow covered 153.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 12.0% of revenue, which is a meaningful claim on cash.",
+      "FCF was $2.1B, or 26.2% of revenue. Operating cash flow covered 153.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 12.0% of revenue, which is a meaningful claim on cash.",
       "Net debt is $397M, or 0.1x EBITDA. Interest cover is 11.1x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $117.11, the shares trade at 6.7x trailing earnings and 4.2x EV/EBITDA, with a 12.1% free-cash-flow yield. The earnings yield is 14.9%. The earnings multiple is 5.7% below the 7.1x peer median.",
+      "At $118.67, the shares trade at 6.8x trailing earnings and 4.2x EV/EBITDA, with a 12.0% free-cash-flow yield. The earnings yield is 14.7%. The earnings multiple is 4.1% below the 7.1x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is in line with the peer median, so the debate is company-specific."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the third-party consensus carry a mean target of $130.04, 11.0% above the latest close. The range runs from $105.00 to $195.72. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $8.1B of revenue and $14.80 of EPS. EPS estimates are down 3.6% over 30 days and down 1.9% over 90 days. That implies 1.9% growth from the trailing base."
+      "20 analysts in the third-party consensus carry a mean target of $130.09, 9.6% above the latest close. The range runs from $105.00 to $195.72. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $8.1B of revenue and $14.80 of EPS. EPS estimates are down 3.9% over 30 days and down 1.9% over 90 days. That implies 1.9% growth from the trailing base."
     ]
   },
   "risks": {

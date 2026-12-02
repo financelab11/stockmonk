@@ -10,17 +10,17 @@ export const BURL: StockStory = {
     "Revenue: $12.4B, +11.1% year over year.",
     "Profitability: 7.6% operating margin and 5.8% net margin.",
     "Cash: $304.8M free cash flow, a 2.5% margin, against $1.5B of net debt.",
-    "Valuation: 22.0x trailing earnings and 12.2x EV/EBITDA."
+    "Valuation: 21.0x trailing earnings and 11.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1579298/000119312526116001/burl-20260131.htm",
   "irUrl": "https://www.burlington.com",
   "bigPicture": {
     "paragraphs": [
       "Burlington Stores' revenue rose 11.1% to $12.4B at a 7.6% operating margin, generating $304.8M of free cash flow. The latest quarter (Q3 FY27) grew 8.4%.",
       "Revenue is reported as one consolidated line. What could lift the return is comparable sales and new stores. The thing to watch is inventory and consumer spending.",
-      "At $250.90, the equity is worth $15.8B, or 22.0x trailing earnings and 12.2x EV/EBITDA. The earnings multiple is 60.3% above the 13.7x peer median. The stock is 16% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $240.51, the equity is worth $15B, or 21.0x trailing earnings and 11.7x EV/EBITDA. The earnings multiple is 42.7% above the 14.7x peer median. The stock is 9% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Burlington is an off-price retailer, a traffic-driven model where buying discipline and inventory turns determine margins."
   },
@@ -79,19 +79,19 @@ export const BURL: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $304.8M, or 2.5% of revenue. Operating cash flow covered 201.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 8.5% of revenue, which is a meaningful claim on cash.",
+      "Cash generation was $304.8M, or 2.5% of revenue. Operating cash flow covered 201.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 8.5% of revenue, which is a meaningful claim on cash.",
       "Net debt is $1.5B, or 1.1x EBITDA. Interest cover is 12.7x. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $250.90, the shares trade at 22.0x trailing earnings and 12.2x EV/EBITDA, with a 1.9% free-cash-flow yield. The earnings yield is 4.5%. The earnings multiple is 60.3% above the 13.7x peer median.",
+      "At $240.51, the shares trade at 21.0x trailing earnings and 11.7x EV/EBITDA, with a 2.0% free-cash-flow yield. The earnings yield is 4.8%. The earnings multiple is 42.7% above the 14.7x peer median.",
       "The multiple is above the peer median, leaving less room for disappointment. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the third-party consensus carry a mean target of $329.59, 31.4% above the latest close. The range runs from $240.00 to $440.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "17 analysts in the third-party consensus carry a mean target of $329.59, 37.0% above the latest close. The range runs from $240.00 to $440.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $12.7B of revenue and $11.56 of EPS. EPS estimates are down 2.0% over 30 days and down 1.8% over 90 days. That implies 2.6% growth from the trailing base."
     ]
   },

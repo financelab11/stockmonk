@@ -3,159 +3,158 @@ import type { StockStory } from "./types";
 export const MP: StockStory = {
   "ticker": "MP",
   "kicker": "Rare earths · Mining and magnetics",
-  "title": "MP Materials is a mine trying to become a manufacturer",
-  "dek": "A 60% gross margin and a negative operating margin in the same year. The gap is the cost of building a magnet business downstream of a commodity.",
+  "title": "MP Materials: the balance sheet behind $399.5M of revenue",
+  "dek": "MP Materials' revenue rose 71.6% to $399.5M, at a -20.5% operating margin. The key risk is permitting.",
   "readingMinutes": 9,
   "takeaways": [
-    "Revenue: $399.5M trailing twelve months, +71.6% year over year.",
+    "Revenue: $399.5M, +71.6% year over year.",
     "Profitability: -20.5% operating margin and -9.9% net margin.",
-    "Cash: -$537.3M free cash flow, a -134.5% margin.",
-    "factor summary: 44/100 average percentile across the factor set."
+    "Cash: -$537.3M free cash flow, against $401.7M of net cash.",
+    "Valuation: no meaningful earnings multiple and 134.2x EV/EBITDA."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000008/mp-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001801368&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
-      "MP Materials Corp. generated $399.5M of revenue over the last twelve months, +71.6% versus the prior year. The opportunity is large but early; permits, financing and construction execution determine who captures it.",
-      "The latest reported quarter was Q3 FY26, with $147.7M of revenue and an operating margin of -14.9%. The stock closed at $35.54 on Nov 23, 2026, giving a market capitalization of $6.3B.",
-      "The shares sit 8% of the way up their 52-week range ($31.90 to $76.80). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "MP Materials' revenue rose 71.6% to $399.5M at a -20.5% operating margin, burning $537.3M of cash. The latest quarter (Q3 FY26) grew 175.7%. The consensus estimate and the current multiple frame the near-term debate.",
+      "Materials is 71.5% of revenue and Magnetics is 29.8%. The risk is permitting. The business is not a single homogeneous pool; the segment weights explain most of the margin difference.",
+      "At $37.14, the equity is worth $6.6B, or no meaningful earnings multiple and 134.2x EV/EBITDA. The stock is 12% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
-    "quote": "MP is a Nuclear, Metals & Energy business with $399.5M of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "MP Materials' revenue rose 71.6% to $399.5M, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "Mountain Pass is one of the few large rare earth deposits in the Western Hemisphere, and owning the mineral rights plus the separation technology is the core asset. Mining is the easy part: ore is dug, crushed and processed into a concentrate. Separation is the hard part, because the elements are chemically similar and the solvent-extraction circuits that split them are capital intensive and finicky to operate.",
-      "The downstream plan is to convert separated oxides into metal, then alloy, then magnets. Each step adds capital and know-how, and each step has a customer with a specification to meet. Automotive and defence buyers qualify a supplier over years, so a new plant has to prove consistency before it earns a premium.",
-      "The company employs 486 people, which is a small team for a mining and chemical operation of this output and explains why the fixed cost base is as low as it is. The customer base is split between commodity buyers of concentrate and oxide, and the newer industrial customers for magnetic materials."
+      "MP Materials Corp., together with its subsidiaries, produces rare earth materials in the Western Hemisphere.",
+      "MP Materials does not report a product gross margin; operating costs sit inside the operating line, leaving a -20.5% operating margin. That is 1064.4 points above the peer median of -1084.9%.",
+      "Capex is 43.1% of revenue, so the business is capital-hungry. The balance sheet carries $401.7M of net cash. Return on invested capital was -2.2%. That is 1.6 points above the peer median of -3.9%."
     ],
     "bullets": [
       {
-        "title": "Upstream",
-        "detail": "Mining and separation at Mountain Pass. Sells concentrate and separated oxides into a market priced by global supply."
+        "title": "Revenue mix",
+        "detail": "Materials at 71.5% and Magnetics at 29.8%. The largest segment sets the consolidated margin; the second is the next swing factor."
       },
       {
-        "title": "Downstream",
-        "detail": "Metal, alloy and magnet production. Higher value added, longer qualification cycles and much more capital per unit of revenue."
+        "title": "Margin engine",
+        "detail": "Operating margin -20.5%. Operating costs are the main cost line, so the margin depends on spreading the cost base over more revenue."
       },
       {
-        "title": "The heavy rare earths",
-        "detail": "Neodymium, praseodymium and samarium carry the magnet premium. Cerium and lanthanum are abundant and price-sensitive."
+        "title": "Capital intensity",
+        "detail": "Capex 43.1% of revenue; $401.7M of net cash; ROIC -2.2%."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Upstream economics are simple: sell a tonne of oxide at the market price and subtract the cost of mining, chemicals, energy and labour. A 60.4% gross margin says that spread is wide at current prices. The catch is that the price is set globally, and rare earth prices have moved enough in the last five years to turn a large profit into a large loss.",
-      "The operating loss comes from everything below the gross line: the cost of running a separation plant below capacity, development spending on the downstream assets, depreciation on new equipment, and the corporate overhead of a company with two builds in progress. Those costs are largely fixed in the short run, so they weigh most heavily in the years when the downstream plants are not yet producing.",
-      "In the finished-magnet business the economics change. A qualified supplier sells a specified material at a negotiated price with an agreed cost pass-through, which produces a steadier margin than selling oxide into a spot market. That steadiness is the prize, and it is why the company is willing to accept negative free cash flow to get there."
+      "Revenue is converted into profit after operating costs; the mix between recurring and transactional revenue decides how much of the margin is repeatable. Data centers and electrification are increasing long-run electricity demand.",
+      "The operating margin is -20.5%, 1064.4 points above the peer median of -1084.9%. Operating leverage, not the absolute growth rate, is the swing factor."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 20.6% a year across the fiscal years in the dataset, and the latest quarter changed +175.7% year over year. Third-party estimates for the current fiscal year point to $467.9M of revenue and -$0.05 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of -20.5% and return on invested capital of -2.2% are the filters to watch as revenue scales."
+      "Revenue compounded at 20.6% a year from FY2019 to FY2025. The latest quarter (Q3 FY26) grew 175.7% year over year. The current-year consensus looks for 108.5% revenue growth, with EPS of -0.05 in the reporting currency.",
+      "Revenue is scaling ahead of the margin, which makes cost discipline the next test. The consensus estimate is the first test; the second is whether incremental revenue carries the same margin as the base."
     ],
     "bullets": [
       {
         "title": "Power demand",
-        "detail": "Data centers and electrification are increasing long-run electricity demand."
+        "detail": "Data centers and electrification are increasing long-run electricity demand. Revenue growth is 71.6%."
       },
       {
         "title": "Policy support",
-        "detail": "Tax credits and government programmes can improve project economics."
+        "detail": "Tax credits and government programmes can improve project economics. The operating margin is -20.5%."
       },
       {
         "title": "Contracted capacity",
-        "detail": "Long-term agreements can underwrite new build."
+        "detail": "Long-term agreements can underwrite new build. Return on invested capital is -2.2%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is -20.5%, the net margin is -9.9% and diluted EPS is -$0.20. The latest quarter's operating margin was -14.9%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is -2.0%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The operating margin moved from -10.4% in FY2019 to -66.6% in FY2025. The trailing operating margin is -20.5%, the net margin is -9.9%, and diluted EPS is -$0.20, down 71.4% year over year.",
+      "Negative returns on both equity and invested capital point to the operating model, not leverage. A single year of returns is less informative than the direction of margins and capital intensity."
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex over the trailing period was -$537.3M, a -134.5% margin. The balance sheet carries $401.7M of net cash. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "Free cash flow after capex was -$537.3M. Capex absorbed 43.1% of revenue, which is a meaningful claim on cash. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "The balance sheet carries $401.7M of net cash. Interest cover is -2.1x. That gives management room to invest or return capital without leaning on the balance sheet."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade with no meaningful trailing earnings multiple and 128.0x EV/EBITDA. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $64.50; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $37.14, the shares trade at no meaningful earnings multiple and 134.2x EV/EBITDA, with an -8.1% free-cash-flow yield. The valuation debate is about durability, not the next quarter.",
+      "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts contribute to the third-party consensus. The mean target is $64.50, with a range of $40.00 to $100.00. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $467.9M of revenue and -$0.05 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "16 analysts in the third-party consensus carry a mean target of $64.50, 73.7% above the latest close. The range runs from $40.00 to $100.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for 108.5% revenue growth, with EPS of -0.05 in the reporting currency. EPS estimates are up 1427.1% over 30 days and up 590.6% over 90 days."
     ]
   },
   "risks": {
-    "intro": "MP Materials carries commodity price risk at the top of the chain and execution risk at the bottom. The balance sheet is strong enough that neither is immediately existential.",
+    "intro": "The central risk is permitting.",
     "items": [
       {
-        "title": "Rare earth prices",
+        "title": "Operating losses",
         "severity": "High",
-        "detail": "Neodymium and praseodymium prices determine the upstream margin. FY2022 and FY2025 show how far operating income can travel in three years on price alone.",
-        "watch": "Realised price per kilogramme of oxide and the mix between light and heavy rare earths."
+        "detail": "The trailing operating margin is -20.5%, which means the current cost base is not covered by revenue.",
+        "watch": "Path to operating breakeven and cash runway."
       },
       {
-        "title": "Downstream execution",
+        "title": "Construction execution",
         "severity": "High",
-        "detail": "Building separation, metal and magnet capacity is a multi-step industrial project. Each stage has its own yield and qualification problems, and a delay pushes revenue into a later year.",
-        "watch": "Magnet shipment volumes, plant commissioning dates and disclosed start-up costs."
+        "detail": "Cost and schedule overruns are common in large projects.",
+        "watch": "Capex guidance and project updates."
       },
       {
-        "title": "Customer qualification",
+        "title": "Financing",
         "severity": "Medium",
-        "detail": "Automotive and defence customers qualify suppliers over years and require consistent specifications. A plant that cannot hold tolerance does not convert into revenue.",
-        "watch": "Announced supply agreements and the number of qualified customers."
+        "detail": "Capital intensity can require debt and equity.",
+        "watch": "Funding commitments and dilution."
       },
       {
-        "title": "Capital intensity",
+        "title": "Commodity prices",
         "severity": "Medium",
-        "detail": "Free cash flow has been negative for three years running. Net cash of $401.7M covers a lot, but not an open-ended build.",
-        "watch": "Capital expenditure guidance, the split between maintenance and growth, and the cash balance."
+        "detail": "Uranium and power prices affect project value.",
+        "watch": "Contract prices and spot exposure."
       },
       {
-        "title": "Concentration of processing",
+        "title": "Technology risk",
         "severity": "Medium",
-        "detail": "Most of the world's separation and magnet capacity sits in one country. That is the reason the business exists, but it also means trade policy can change the price of inputs and outputs simultaneously.",
-        "watch": "Export rules, tariffs and any change to the terms on which concentrate or oxide can be sold."
+        "detail": "New reactor designs have limited operating history.",
+        "watch": "Design certification and first-of-a-kind costs."
       }
     ],
     "watchlist": [
       {
-        "title": "Magnet volumes",
-        "detail": "The downstream thesis only becomes measurable when the company reports tonnes shipped, not when it announces capacity."
+        "title": "Permits",
+        "detail": "Licensing is the gate to revenue."
       },
       {
-        "title": "Realised oxide price",
-        "detail": "Upstream margin moves with the price of neodymium and praseodymium, whatever the volume trend."
+        "title": "Contracted offtake",
+        "detail": "Long-term agreements support project finance."
       },
       {
-        "title": "Growth capital",
-        "detail": "Separate optional expansion from spending needed to keep the existing plant running."
+        "title": "Capex",
+        "detail": "Construction cost is the largest variable."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "MP Materials is a rare earth miner with a high gross margin, a negative operating margin and a large capital programme aimed at making magnets. Revenue of $399.5M is growing quickly from a low base, and the balance sheet holds $401.7M of net cash.",
-      "The educational point is that a commodity producer and a manufacturer have different economics even when they own the same molecule. Mining earns a spread that swings with price; manufacturing earns a conversion margin that depends on qualification and utilisation.",
-      "What is not known from these tables is the cost per tonne of magnet capacity and the price at which those magnets will sell. Until both are visible, the $6.31B market value is a view on a construction project."
+      "The investment case rests on balance sheet and the durability of -20.5% margins. The weak link is cash generation.",
+      "What would change the view is the free-cash-flow margin rising above -131.5%, not a single quarter. The key exposure is permitting.",
+      "The scorecard puts the composite at 44/100. Focus on the balance sheet-to-cash generation spread rather than the average."
     ],
     "questions": [
-      "How many tonnes of magnets were shipped in the last quarter, and at what margin?",
-      "What share of revenue comes from oxide versus finished magnetic material?",
-      "What is the capital cost per tonne of new magnet capacity?",
-      "How much of the downstream output is contracted with qualified customers?"
+      "Which permits are still outstanding?",
+      "How much of the project is contracted?",
+      "What is the cost per megawatt?",
+      "How much dilution is required?"
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-12-02"
 };

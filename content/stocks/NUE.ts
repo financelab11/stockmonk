@@ -10,17 +10,17 @@ export const NUE: StockStory = {
     "Revenue: $38.8B, +21.8% year over year.",
     "Profitability: 13.1% operating margin and 9.3% net margin.",
     "Cash: $2.7B free cash flow, a 6.8% margin, against $2.9B of net debt.",
-    "Valuation: 15.5x trailing earnings and 9.2x EV/EBITDA."
+    "Valuation: 16.2x trailing earnings and 9.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm",
   "irUrl": "https://nucor.com",
   "bigPicture": {
     "paragraphs": [
       "Nucor's revenue rose 21.8% to $38.8B at a 13.1% operating margin, generating $2.7B of free cash flow. The latest quarter (Q3 FY26) grew 32.0%. The next test is whether the current profitability can be sustained.",
       "Steel Mills is 61.6% of revenue and Raw Materials is 32.6%. The catalyst is mill utilization and infrastructure demand. The exposure is steel prices and utilization.",
-      "At $248.13, the equity is worth $55.8B, or 15.5x trailing earnings and 9.2x EV/EBITDA. The stock is 70% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $258.87, the equity is worth $58.2B, or 16.2x trailing earnings and 9.6x EV/EBITDA. The stock is 78% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Nucor is a steel producer and recycler, a commodity business where mill utilisation, scrap spreads and end-market demand drive margins."
   },
@@ -53,7 +53,7 @@ export const NUE: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 3.8% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 32.0% year over year. The current-year consensus looks for $41.7B of revenue and $19.98 of EPS.",
+      "Revenue compounded at 3.8% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 32.0% year over year. The current-year consensus looks for $41.7B of revenue and $19.97 of EPS.",
       "The next leg depends on mill utilization and infrastructure demand. For Nucor, volume growth is only worth paying for if the price-cost spread holds. The consensus estimate is the first test; the second is whether incremental revenue carries the same margin as the base."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const NUE: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2.7B, or 6.8% of revenue. Operating cash flow covered 185.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 8.8% of revenue, which is a meaningful claim on cash.",
+      "Free cash flow after capex was $2.7B, or 6.8% of revenue. Operating cash flow covered 185.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 8.8% of revenue, which is a meaningful claim on cash.",
       "Net debt is $2.9B, or 0.5x EBITDA. Interest cover is 36.6x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $248.13, the shares trade at 15.5x trailing earnings and 9.2x EV/EBITDA, with a 4.8% free-cash-flow yield. The earnings yield is 6.4%. The market's expectation is embedded in the price; the question is whether it is too high or too low.",
+      "At $258.87, the shares trade at 16.2x trailing earnings and 9.6x EV/EBITDA, with a 4.6% free-cash-flow yield. The earnings yield is 6.2%. The market's expectation is embedded in the price; the question is whether it is too high or too low.",
       "The multiple is mid-range for the peer group; the debate is about durability rather than a re-rating. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $304.56, 22.7% above the latest close. The range runs from $226.00 to $345.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $41.7B of revenue and $19.98 of EPS. EPS estimates are up 2.5% over 30 days and up 6.7% over 90 days. That implies 7.5% growth from the trailing base."
+      "16 analysts in the third-party consensus carry a mean target of $304.56, 17.7% above the latest close. The range runs from $226.00 to $345.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $41.7B of revenue and $19.97 of EPS. EPS estimates are up 2.5% over 30 days and up 6.6% over 90 days. That implies 7.5% growth from the trailing base."
     ]
   },
   "risks": {
@@ -146,9 +146,9 @@ export const NUE: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 13.1% margins. The weak link is cash generation.",
+      "The investment case rests on growth and the durability of 13.1% margins. The weak link is cash generation.",
       "What would change the view is the free-cash-flow margin rising above 9.8%, not a single quarter. The key exposure is steel prices and utilization.",
-      "The composite of 59/100 blends a strong valuation reading with a weak cash generation one; the gap is the story."
+      "The composite of 59/100 blends a strong growth reading with a weak cash generation one; the gap is the story."
     ],
     "questions": [
       "What is the mid-cycle margin?",

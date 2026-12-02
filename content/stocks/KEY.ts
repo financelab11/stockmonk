@@ -10,17 +10,17 @@ export const KEY: StockStory = {
     "Revenue: $1.9B, +10.3% year over year.",
     "Profitability: operating margin not meaningful; net margin not meaningful.",
     "Cash: $1.5B free cash flow, an 80.0% margin, against $2.1B of net debt.",
-    "Valuation: 10.0x trailing earnings and 5.9x EV/EBITDA."
+    "Valuation: 10.1x trailing earnings and 5.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/91576/000162828026010546/key-20251231.htm",
   "irUrl": "https://www.key.com",
   "bigPicture": {
     "paragraphs": [
       "KeyCorp's revenue rose 10.3% to $1.9B, with an 11.9% return on equity, generating $1.5B of free cash flow. The latest quarter (Q3 FY26) grew 16.9%.",
       "Commercial Bank is 53.7% of revenue and Consumer Bank is 46.3%. What could lift the return is deposit growth and capital returns. The thing to watch is credit and net interest margin.",
-      "At $20.13, the equity is worth $21.3B, or 10.0x trailing earnings and 5.9x EV/EBITDA. The earnings multiple is 16.6% below the 12.0x peer median. The stock is 32% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $20.34, the equity is worth $21.5B, or 10.1x trailing earnings and 5.9x EV/EBITDA. The earnings multiple is 16.0% below the 12.1x peer median. The stock is 36% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "KeyCorp is a regional bank, so net interest margin, credit quality and fee income drive earnings through the rate cycle."
   },
@@ -79,19 +79,19 @@ export const KEY: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.5B, or 80.0% of revenue. Operating cash flow covered 120.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.6% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $1.5B, or 80.0% of revenue. Operating cash flow covered 120.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.6% of revenue, which is low relative to the revenue base.",
       "For a bank, deposits and regulatory capital matter more than a conventional net-debt figure. Cash flow is shaped by balance-sheet movements, so the free-cash-flow margin is less comparable than it is for an industrial."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $20.13, the shares trade at 10.0x trailing earnings and 5.9x EV/EBITDA, with a 7.1% free-cash-flow yield. The earnings yield is 10.0%. The earnings multiple is 16.6% below the 12.0x peer median.",
+      "At $20.34, the shares trade at 10.1x trailing earnings and 5.9x EV/EBITDA, with a 7.1% free-cash-flow yield. The earnings yield is 9.9%. The earnings multiple is 16.0% below the 12.1x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price. For a bank, price-to-book and P/E are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the third-party consensus carry a mean target of $25.15, 24.9% above the latest close. The range runs from $22.00 to $43.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "20 analysts in the third-party consensus carry a mean target of $25.15, 23.6% above the latest close. The range runs from $22.00 to $43.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for 7.8% revenue growth, with EPS of 1.89 in the reporting currency. EPS estimates are up 0.3% over 30 days and up 3.2% over 90 days."
     ]
   },

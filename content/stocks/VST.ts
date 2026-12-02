@@ -10,7 +10,7 @@ export const VST: StockStory = {
     "Revenue: $19B, +18.6% year over year.",
     "Profitability: 18.8% operating margin and 11.7% net margin.",
     "Cash: $2.3B free cash flow, an 11.9% margin, against $19.2B of net debt.",
-    "Valuation: 18.8x trailing earnings and 11.2x EV/EBITDA."
+    "Valuation: 19.4x trailing earnings and 11.5x EV/EBITDA."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001692819&type=&dateb=&owner=include&count=40",
@@ -18,7 +18,7 @@ export const VST: StockStory = {
     "paragraphs": [
       "Vistra's revenue rose 18.6% to $19B at an 18.8% operating margin, generating $2.3B of free cash flow. The latest quarter (Q2 FY26) grew 17.3%. The consensus estimate and the current multiple frame the near-term debate.",
       "Retail is 74.1% of revenue and Texas is 25.2%. The risk is regulatory outcomes. The business is not a single homogeneous pool; the segment weights explain most of the margin difference.",
-      "At $122.65, the equity is worth $41.6B, or 18.8x trailing earnings and 11.2x EV/EBITDA. The earnings multiple is 5.6% below the 19.9x peer median. The stock is 16% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $126.87, the equity is worth $43.1B, or 19.4x trailing earnings and 11.5x EV/EBITDA. The earnings multiple is 3.6% below the 20.1x peer median. The stock is 22% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Vistra's revenue rose 18.6% to $19B, and the investment case depends on whether the current margin and growth are repeatable."
   },
@@ -83,14 +83,14 @@ export const VST: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At $122.65, the shares trade at 18.8x trailing earnings and 11.2x EV/EBITDA, with a 5.4% free-cash-flow yield. The earnings yield is 5.3%. The earnings multiple is 5.6% below the 19.9x peer median.",
+      "At $126.87, the shares trade at 19.4x trailing earnings and 11.5x EV/EBITDA, with a 5.2% free-cash-flow yield. The earnings yield is 5.2%. The earnings multiple is 3.6% below the 20.1x peer median.",
       "The multiple is in line with the peer median, so the debate is company-specific. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "23 analysts in the third-party consensus carry a mean target of $197.05, 60.7% above the latest close. The range runs from $106.00 to $270.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $22.3B of revenue and $9.29 of EPS. EPS estimates are down 1.8% over 30 days and down 3.1% over 90 days. That implies 17.7% growth from the trailing base."
+      "23 analysts in the third-party consensus carry a mean target of $197.05, 55.3% above the latest close. The range runs from $106.00 to $270.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $22.3B of revenue and $9.29 of EPS. EPS estimates are up 1.8% over 30 days and down 3.7% over 90 days. That implies 17.7% growth from the trailing base."
     ]
   },
   "risks": {
@@ -146,7 +146,7 @@ export const VST: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 18.8% margins. $19.2B of net debt is the weak link.",
       "What would change the view is leverage falling below 3.0x EBITDA, not a single quarter. The key exposure is regulatory outcomes.",
-      "The scorecard puts the composite at 47/100. Focus on the valuation-to-balance sheet spread rather than the average."
+      "The scorecard puts the composite at 46/100. Focus on the valuation-to-balance sheet spread rather than the average."
     ],
     "questions": [
       "How much of the capex plan is already approved?",
@@ -156,5 +156,5 @@ export const VST: StockStory = {
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-28"
+  "narrativeUpdatedAt": "2026-12-02"
 };

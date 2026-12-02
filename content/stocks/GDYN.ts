@@ -10,24 +10,24 @@ export const GDYN: StockStory = {
     "Revenue: $432.7M, +6.6% year over year.",
     "Profitability: 1.7% operating margin and 1.8% net margin.",
     "Cash: $26.3M free cash flow, a 6.1% margin, against $304.3M of net cash.",
-    "Valuation: 145.3x trailing earnings and 29.1x EV/EBITDA."
+    "Valuation: 148.2x trailing earnings and 29.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1743725/000174372526000007/gdyn-20251231.htm",
   "irUrl": "https://www.griddynamics.com",
   "bigPicture": {
     "paragraphs": [
       "Grid Dynamics Holdings' revenue rose 6.6% to $432.7M at a 1.7% operating margin, generating $26.3M of free cash flow. The latest quarter (Q3 FY26) grew 9.7%.",
       "Revenue is reported as one consolidated line. North America is the largest geography at 70.3% of revenue. The near-term driver is AI demand and headcount. The risk is client spending and utilization.",
-      "At $14.19, the equity is worth $1.1B, or 145.3x trailing earnings and 29.1x EV/EBITDA. The earnings multiple is 623.6% above the 20.1x peer median. The stock is 99% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $14.47, the equity is worth $1.2B, or 148.2x trailing earnings and 29.9x EV/EBITDA. The earnings multiple is 652.6% above the 19.7x peer median. The stock is 99% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Grid Dynamics provides AI and digital-engineering services, so client spending and utilisation drive margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "Grid Dynamics Holdings, Inc., together with its subsidiaries, provides enterprise artificial intelligence and digital transformation services in North America, Europe, and internationally.",
-      "Grid Dynamics Holdings earned a 36.5% gross margin, and R&D and sales and marketing absorbed 34.9% of revenue, leaving a 1.7% operating margin. That is 14.0 points below the peer median of 15.7%.",
+      "Grid Dynamics Holdings earned a 36.5% gross margin, and R&D and sales and marketing absorbed 34.9% of revenue, leaving a 1.7% operating margin. That is 13.5 points below the peer median of 15.2%.",
       "Capital spending runs at 3.5% of revenue, which is low relative to the revenue base. The balance sheet carries $304.3M of net cash. Return on invested capital was 0.7%. That is 10.6 points below the peer median of 11.3%."
     ],
     "bullets": [
@@ -48,12 +48,12 @@ export const GDYN: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is AI and digital-engineering services.",
-      "The operating margin is 1.7%, 14.0 points below the peer median of 15.7%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is 1.7%, 13.5 points below the peer median of 15.2%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 23.9% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 9.7% year over year. The current-year consensus looks for $440.3M of revenue and $0.54 of EPS.",
+      "Revenue compounded at 23.9% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 9.7% year over year. The current-year consensus looks for $441.7M of revenue and $0.54 of EPS.",
       "The next leg depends on AI demand and headcount. For Grid Dynamics Holdings, subscription growth is only worth paying for if retention and sales efficiency hold."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const GDYN: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $26.3M, or 6.1% of revenue. Operating cash flow covered 419.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.5% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $26.3M, or 6.1% of revenue. Operating cash flow covered 419.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.5% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $304.3M of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $14.19, the shares trade at 145.3x trailing earnings and 29.1x EV/EBITDA, with a 2.3% free-cash-flow yield. The earnings yield is 0.7%. The earnings multiple is 623.6% above the 20.1x peer median.",
+      "At $14.47, the shares trade at 148.2x trailing earnings and 29.9x EV/EBITDA, with a 2.3% free-cash-flow yield. The earnings yield is 0.7%. The earnings multiple is 652.6% above the 19.7x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "5 analysts in the third-party consensus carry a mean target of $13.00, 8.4% below the latest close. The range runs from $10.00 to $16.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $440.3M of revenue and $0.54 of EPS. EPS estimates are up 15.9% over 30 days and up 15.9% over 90 days. That implies 1.8% growth from the trailing base."
+      "6 analysts in the third-party consensus carry a mean target of $13.33, 7.9% below the latest close. The range runs from $10.00 to $16.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $441.7M of revenue and $0.54 of EPS. EPS estimates are up 16.3% over 30 days and up 16.3% over 90 days. That implies 2.1% growth from the trailing base."
     ]
   },
   "risks": {
@@ -147,7 +147,7 @@ export const GDYN: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of 1.7% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 116.2x earnings, not a single quarter. The key exposure is client spending and utilization.",
+      "What would change the view is the multiple falling below 118.5x earnings, not a single quarter. The key exposure is client spending and utilization.",
       "On the scorecard, the composite is 35/100. The spread between balance sheet and valuation is the useful part; the average hides it."
     ],
     "questions": [

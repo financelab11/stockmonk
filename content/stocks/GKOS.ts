@@ -13,21 +13,21 @@ export const GKOS: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1192448/000119312526061944/gkos-20251231.htm",
   "irUrl": "https://www.glaukos.com",
   "bigPicture": {
     "paragraphs": [
       "Glaukos' revenue rose 46.9% to $690.3M at a -25.5% operating margin, generating $36M of free cash flow. The latest quarter (Q3 FY26) grew 58.0%. The scale of the revenue base matters less than the margin it earns.",
       "Development & Commercialization Of Ophthalmic Therapies is the whole revenue base. The US is the largest geography at 73.9% of revenue. The catalyst is procedure growth and new products. The exposure is reimbursement and adoption.",
-      "At $259.28, the equity is worth $15.3B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 100% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $262.21, the equity is worth $15.5B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 97% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Glaukos sells ophthalmic devices, so procedure adoption and reimbursement drive growth."
   },
   "whatItDoes": {
     "paragraphs": [
       "Glaukos Corporation, an ophthalmic pharmaceutical and medical technology company, develops therapies for the treatment of glaucoma, corneal disorders, and retinal diseases in the United States and internationally.",
-      "Glaukos earned a 64.8% gross margin, and manufacturing, R&D and hospital selling absorbed 90.3% of revenue, leaving a -25.5% operating margin. That is 41.6 points below the peer median of 16.1%.",
+      "Glaukos earned a 64.8% gross margin, and manufacturing, R&D and hospital selling absorbed 90.3% of revenue, leaving a -25.5% operating margin. That is 45.6 points below the peer median of 20.1%.",
       "Capital spending runs at 1.1% of revenue, which is low relative to the revenue base. The balance sheet carries $162.3M of net cash. Return on invested capital was -19.4%. That is 28.7 points below the peer median of 9.3%."
     ],
     "bullets": [
@@ -48,7 +48,7 @@ export const GKOS: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Procedure volumes and the installed base drive consumable and device revenue. The edge is ophthalmic devices and procedures.",
-      "The operating margin is -25.5%, 41.6 points below the peer median of 16.1%. What matters is whether new revenue carries the same margin as the base."
+      "The operating margin is -25.5%, 45.6 points below the peer median of 20.1%. What matters is whether new revenue carries the same margin as the base."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const GKOS: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $36M, or 5.2% of revenue. Capex absorbed 1.1% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
+      "Cash generation was $36M, or 5.2% of revenue. Capex absorbed 1.1% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
       "The balance sheet carries $162.3M of net cash. Interest cover is -36.6x. The balance sheet is a source of flexibility rather than a constraint. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $259.28, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 0.2% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
+      "At $262.21, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 0.2% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the third-party consensus carry a mean target of $248.08, 4.3% below the latest close. The range runs from $225.00 to $280.00. That is the published view, not a Stockmonk target.",
+      "13 analysts in the third-party consensus carry a mean target of $248.08, 5.4% below the latest close. The range runs from $225.00 to $280.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $780.5M of revenue and $0.64 of EPS. EPS estimates are down 314.7% over 30 days and down 319.8% over 90 days. That implies 13.1% growth from the trailing base."
     ]
   },

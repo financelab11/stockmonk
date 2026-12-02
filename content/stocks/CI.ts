@@ -10,17 +10,17 @@ export const CI: StockStory = {
     "Revenue: $286.3B, +6.8% year over year.",
     "Profitability: 3.4% operating margin and 2.1% net margin.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 12.0x trailing earnings and 7.4x EV/EBITDA."
+    "Valuation: 11.9x trailing earnings and 7.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000006/ci-20251231.htm",
   "irUrl": "https://www.thecignagroup.com",
   "bigPicture": {
     "paragraphs": [
       "The Cigna Group's revenue rose 6.8% to $286.3B at a 3.4% operating margin. The latest quarter (Q3 FY26) grew 5.6%. The scale of the revenue base matters less than the margin it earns.",
       "Evernorth is 85.5% of revenue and Cigna Healthcare is 17.2%. The catalyst is evernorth growth and specialty-pharmacy economics. The exposure is medical cost trend and client retention.",
-      "At $272.73, the equity is worth $71.9B, or 12.0x trailing earnings and 7.4x EV/EBITDA. The earnings multiple is 33.6% below the 18.1x peer median. The stock is 25% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $271.29, the equity is worth $71.5B, or 11.9x trailing earnings and 7.4x EV/EBITDA. The earnings multiple is 34.6% below the 18.2x peer median. The stock is 22% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Cigna is a managed-care and pharmacy-benefits company, so medical costs, client retention and Evernorth margins drive earnings."
   },
@@ -79,19 +79,19 @@ export const CI: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
+      "Cash generation is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
       "For a managed-care insurer, reserves and investment income matter more than net debt. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $272.73, the shares trade at 12.0x trailing earnings and 7.4x EV/EBITDA. The earnings yield is 8.3%. The earnings multiple is 33.6% below the 18.1x peer median.",
+      "At $271.29, the shares trade at 11.9x trailing earnings and 7.4x EV/EBITDA. The earnings yield is 8.4%. The earnings multiple is 34.6% below the 18.2x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "25 analysts in the third-party consensus carry a mean target of $344.40, 26.3% above the latest close. The range runs from $304.00 to $400.00. That is the published view, not a Stockmonk target.",
+      "25 analysts in the third-party consensus carry a mean target of $344.40, 26.9% above the latest close. The range runs from $304.00 to $400.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $288.6B of revenue and $30.66 of EPS. EPS estimates are up 0.5% over 30 days and up 0.5% over 90 days. That implies 0.8% growth from the trailing base."
     ]
   },

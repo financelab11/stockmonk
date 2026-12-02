@@ -10,17 +10,17 @@ export const BRO: StockStory = {
     "Revenue: $6.9B, +26.1% year over year.",
     "Profitability: 22.5% operating margin and 17.7% net margin.",
     "Cash: $1.5B free cash flow, a 21.5% margin, against $6.7B of net debt.",
-    "Valuation: 21.3x trailing earnings and 20.1x EV/EBITDA."
+    "Valuation: 20.9x trailing earnings and 19.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/79282/000119312526046984/bro-20251231.htm",
   "irUrl": "https://www.bbrown.com",
   "bigPicture": {
     "paragraphs": [
       "Brown & Brown's revenue rose 26.1% to $6.9B at a 22.5% operating margin, generating $1.5B of free cash flow. The latest quarter (Q3 FY26) grew 7.4%.",
       "Retail is 57.7% of revenue and Specialty Distribution is 40.8%. The US is the largest geography at 85.7% of revenue. The upside is organic growth and acquired revenue. What would break it is commercial rates and acquisition integration.",
-      "At $78.43, the equity is worth $26B, or 21.3x trailing earnings and 20.1x EV/EBITDA. The earnings multiple is 17.0% below the 25.7x peer median. The stock is 86% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $76.71, the equity is worth $25.4B, or 20.9x trailing earnings and 19.7x EV/EBITDA. The earnings multiple is 17.5% below the 25.3x peer median. The stock is 80% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Brown & Brown is an insurance broker growing through acquisitions and organic retention, so local market density and producer productivity drive returns."
   },
@@ -79,19 +79,19 @@ export const BRO: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.5B, or 21.5% of revenue. Operating cash flow covered 137.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.0% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $1.5B, or 21.5% of revenue. Operating cash flow covered 137.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $6.7B, or 4.1x EBITDA. Interest cover is 3.9x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $78.43, the shares trade at 21.3x trailing earnings and 20.1x EV/EBITDA, with a 5.7% free-cash-flow yield. The earnings yield is 4.7%. The earnings multiple is 17.0% below the 25.7x peer median.",
+      "At $76.71, the shares trade at 20.9x trailing earnings and 19.7x EV/EBITDA, with a 5.8% free-cash-flow yield. The earnings yield is 4.8%. The earnings multiple is 17.5% below the 25.3x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the third-party consensus carry a mean target of $76.00, 3.1% below the latest close. The range runs from $60.00 to $85.00. That is the published view, not a Stockmonk target.",
+      "18 analysts in the third-party consensus carry a mean target of $76.00, 0.9% below the latest close. The range runs from $60.00 to $85.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $6.9B of revenue and $4.43 of EPS. EPS estimates are down 1.1% over 30 days and down 1.1% over 90 days. That implies a 0.1% decline from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const BRO: StockStory = {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 22.5% margins. $6.7B of net debt is the weak link.",
       "What would change the view is leverage falling below 3.6x EBITDA, not a single quarter. The key exposure is commercial rates and acquisition integration.",
-      "The scorecard averages 47/100, but the dispersion matters more: cash generation is 69/100 and balance sheet is 10/100."
+      "The scorecard averages 47/100, but the dispersion matters more: cash generation is 70/100 and balance sheet is 10/100."
     ],
     "questions": [
       "How much of growth is organic versus acquired?",

@@ -13,14 +13,14 @@ export const FIS: StockStory = {
     "Valuation: 4.1x trailing earnings and 7.5x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1136893/000113689326000013/fis-20251231.htm",
   "irUrl": "https://www.fisglobal.com",
   "bigPicture": {
     "paragraphs": [
       "Fidelity National Information Services' revenue rose 23.6% to $12.9B at a 16.4% operating margin, generating $2.8B of free cash flow. The latest quarter (Q3 FY26) grew 27.1%.",
       "Banking Solutions is 68.2% of revenue and Capital Market Solutions is 29.9%. North America is the largest geography at 77.8% of revenue. The near-term driver is margin and cloud. The risk is renewals and cloud migration.",
-      "At $27.78, the equity is worth $14.3B, or 4.1x trailing earnings and 7.5x EV/EBITDA. The earnings multiple is 79.9% below the 20.5x peer median. The stock is 5% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $27.60, the equity is worth $14.2B, or 4.1x trailing earnings and 7.5x EV/EBITDA. The earnings multiple is 79.3% below the 19.8x peer median. The stock is 5% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "FIS sells banking and capital-markets software, so renewals, cloud migration and margin improvement drive earnings."
   },
@@ -79,19 +79,19 @@ export const FIS: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2.8B, or 21.5% of revenue. Operating cash flow covered 682.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.2% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $2.8B, or 21.5% of revenue. Operating cash flow covered 682.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.2% of revenue, which is low relative to the revenue base.",
       "Net debt is $20B, or 4.4x EBITDA. Interest cover is 3.0x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $27.78, the shares trade at 4.1x trailing earnings and 7.5x EV/EBITDA, with a 19.4% free-cash-flow yield. The earnings yield is 24.2%. The earnings multiple is 79.9% below the 20.5x peer median.",
+      "At $27.60, the shares trade at 4.1x trailing earnings and 7.5x EV/EBITDA, with a 19.5% free-cash-flow yield. The earnings yield is 24.3%. The earnings multiple is 79.3% below the 19.8x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "23 analysts in the third-party consensus carry a mean target of $34.70, 24.9% above the latest close. The range runs from $25.00 to $61.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "23 analysts in the third-party consensus carry a mean target of $34.70, 25.7% above the latest close. The range runs from $25.00 to $61.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $13.5B of revenue and $5.86 of EPS. EPS estimates are down 5.4% over 30 days and down 5.4% over 90 days. That implies 4.1% growth from the trailing base."
     ]
   },

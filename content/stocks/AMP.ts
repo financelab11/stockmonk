@@ -13,14 +13,14 @@ export const AMP: StockStory = {
     "Valuation: 10.5x trailing earnings and 6.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/820027/000082002726000011/amp-20251231.htm",
   "irUrl": "https://www.ameriprise.com",
   "bigPicture": {
     "paragraphs": [
       "Ameriprise Financial's revenue rose 8.8% to $20.1B at a 26.3% operating margin, generating $7.3B of free cash flow. The latest quarter (Q3 FY26) grew 6.1%.",
       "Advice & Wealth Management is 57.1% of revenue and Asset Management is 18.7%. The near-term driver is advisor recruiting, client net flows and margin in the advice segment. The risk is market declines.",
-      "At $501.46, the equity is worth $43.5B, or 10.5x trailing earnings and 6.4x EV/EBITDA. The earnings multiple is 72.9% below the 38.7x peer median. The stock is 53% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $504.38, the equity is worth $43.8B, or 10.5x trailing earnings and 6.4x EV/EBITDA. The earnings multiple is 59.5% below the 26.0x peer median. The stock is 55% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Ameriprise is a wealth-management and asset-management business whose earnings depend on advisor productivity, client assets and markets."
   },
@@ -79,19 +79,19 @@ export const AMP: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $7.3B, or 36.4% of revenue. Operating cash flow covered 233.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.8% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $7.3B, or 36.4% of revenue. Operating cash flow covered 233.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.8% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $10.1B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $501.46, the shares trade at 10.5x trailing earnings and 6.4x EV/EBITDA, with a 16.8% free-cash-flow yield. The earnings yield is 9.6%. The earnings multiple is 72.9% below the 38.7x peer median.",
+      "At $504.38, the shares trade at 10.5x trailing earnings and 6.4x EV/EBITDA, with a 16.7% free-cash-flow yield. The earnings yield is 9.5%. The earnings multiple is 59.5% below the 26.0x peer median.",
       "The multiple is a wealth-manager multiple; it assumes steady net flows and market-level returns. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the third-party consensus carry a mean target of $545.18, 8.7% above the latest close. The range runs from $447.00 to $638.00. That is the published view, not a Stockmonk target.",
+      "11 analysts in the third-party consensus carry a mean target of $545.18, 8.1% above the latest close. The range runs from $447.00 to $638.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $19.9B of revenue and $46.06 of EPS. EPS estimates are down 0.8% over 30 days and down 0.8% over 90 days. That implies a 1.0% decline from the trailing base."
     ]
   },

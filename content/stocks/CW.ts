@@ -10,25 +10,25 @@ export const CW: StockStory = {
     "Revenue: $3.7B, +10.7% year over year.",
     "Profitability: 18.9% operating margin and 14.9% net margin.",
     "Cash: $589.7M free cash flow, a 15.8% margin, against $876M of net debt.",
-    "Valuation: 29.1x trailing earnings and 20.7x EV/EBITDA."
+    "Valuation: 30.2x trailing earnings and 21.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/26324/000162828026007587/cw-20251231.htm",
   "irUrl": "https://www.curtisswright.com",
   "bigPicture": {
     "paragraphs": [
       "Curtiss-Wright's revenue rose 10.7% to $3.7B at an 18.9% operating margin, generating $589.7M of free cash flow. The latest quarter (Q3 FY26) grew 9.6%. The next test is whether the current profitability can be sustained.",
       "Naval Power is 43.0% of revenue and Defense Electronics is 29.2%. The US is the largest geography at 72.8% of revenue. The near-term driver is backlog conversion and nuclear. The risk is defense budgets and programme timing.",
-      "At $445.49, the equity is worth $16.2B, or 29.1x trailing earnings and 20.7x EV/EBITDA. The earnings multiple is 13.6% below the 33.7x peer median. The stock is 3% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $462.29, the equity is worth $16.8B, or 30.2x trailing earnings and 21.4x EV/EBITDA. The earnings multiple is 11.3% above the 27.1x peer median. The stock is 8% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Curtiss-Wright sells engineered products to aerospace, defense and nuclear markets, so backlog and programme execution drive returns."
   },
   "whatItDoes": {
     "paragraphs": [
       "Curtiss-Wright Corporation, together with its subsidiaries, provides engineered products, solutions, and services mainly to aerospace and defense, commercial nuclear power, process, and industrial markets worldwide.",
-      "Curtiss-Wright earned a 38.1% gross margin, and materials, labor and capacity absorbed 19.1% of revenue, leaving an 18.9% operating margin. That is 7.2 points above the peer median of 11.8%.",
-      "Capital spending runs at 2.4% of revenue, which is low relative to the revenue base. Net debt is $876M, or 1.1x EBITDA. Return on invested capital was 15.0%. That is 4.0 points below the peer median of 18.9%."
+      "Curtiss-Wright earned a 38.1% gross margin, and materials, labor and capacity absorbed 19.1% of revenue, leaving an 18.9% operating margin. That is 12.8 points above the peer median of 6.1%.",
+      "Capital spending runs at 2.4% of revenue, which is low relative to the revenue base. Net debt is $876M, or 1.1x EBITDA. Return on invested capital was 15.0%. That is 9.1 points above the peer median of 5.9%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const CW: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The edge is defense and nuclear engineering niches.",
-      "The operating margin is 18.9%, 7.2 points above the peer median of 11.8%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is 18.9%, 12.8 points above the peer median of 6.1%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const CW: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $589.7M, or 15.8% of revenue. Operating cash flow covered 132.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.4% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $589.7M, or 15.8% of revenue. Operating cash flow covered 132.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.4% of revenue, which is low relative to the revenue base.",
       "Net debt is $876M, or 1.1x EBITDA. Interest cover is 16.8x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $445.49, the shares trade at 29.1x trailing earnings and 20.7x EV/EBITDA, with a 3.6% free-cash-flow yield. The earnings yield is 3.4%. The earnings multiple is 13.6% below the 33.7x peer median.",
-      "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "At $462.29, the shares trade at 30.2x trailing earnings and 21.4x EV/EBITDA, with a 3.5% free-cash-flow yield. The earnings yield is 3.3%. The earnings multiple is 11.3% above the 27.1x peer median.",
+      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "8 analysts in the third-party consensus carry a mean target of $616.25, 38.3% above the latest close. The range runs from $472.00 to $870.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "8 analysts in the third-party consensus carry a mean target of $616.25, 33.3% above the latest close. The range runs from $472.00 to $870.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $3.8B of revenue and $15.54 of EPS. EPS estimates are up 1.3% over 30 days and up 1.6% over 90 days. That implies 2.5% growth from the trailing base."
     ]
   },
@@ -147,7 +147,7 @@ export const CW: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on profitability and the durability of 18.9% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 23.3x earnings, not a single quarter. The key exposure is defense budgets and programme timing.",
+      "What would change the view is the multiple falling below 24.2x earnings, not a single quarter. The key exposure is defense budgets and programme timing.",
       "On the scorecard, the composite is 50/100. The spread between profitability and valuation is the useful part; the average hides it."
     ],
     "questions": [

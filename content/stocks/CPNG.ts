@@ -13,14 +13,14 @@ export const CPNG: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1834584/000183458426000024/cpng-20251231.htm",
   "irUrl": "https://www.aboutcoupang.com",
   "bigPicture": {
     "paragraphs": [
       "Coupang's revenue rose 7.4% to $36.2B at a -3.4% operating margin, burning $412M of cash. The latest quarter (Q3 FY26) grew 7.5%. The scale of the revenue base matters less than the margin it earns.",
       "Product Commerce is 85.7% of revenue and Developing Offerings is 14.3%. The catalyst is developing offerings and margin. The exposure is margin investment and competition.",
-      "At $15.81, the equity is worth $28.3B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 16% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $16.35, the equity is worth $26.7B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 21% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Coupang is a Korean e-commerce and logistics platform, so active customers, basket size and fulfilment density drive margins."
   },
@@ -79,19 +79,19 @@ export const CPNG: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was -$412M, or -1.1% of revenue. Operating cash flow covered 852.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.5% of revenue, which is low relative to the revenue base.",
+      "The cash statement was -$412M, or -1.1% of revenue. Operating cash flow covered 852.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.5% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $3.8B of net cash. Interest cover is -16.3x. The balance sheet is a source of flexibility rather than a constraint. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $15.81, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -1.5% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
+      "At $16.35, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -1.5% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the third-party consensus carry a mean target of $22.53, 42.5% above the latest close. The range runs from $11.00 to $32.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "18 analysts in the third-party consensus carry a mean target of $22.53, 37.8% above the latest close. The range runs from $11.00 to $32.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $37.7B of revenue and -$0.78 of EPS. EPS estimates are up 74.9% over 30 days and up 79.7% over 90 days. That implies 4.2% growth from the trailing base."
     ]
   },

@@ -13,7 +13,7 @@ export const LNG: StockStory = {
     "Valuation: 20.9x trailing earnings and 10.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-01",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/lng-20251231.htm",
   "irUrl": "https://www.cheniere.com",
   "bigPicture": {

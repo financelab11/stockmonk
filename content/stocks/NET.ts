@@ -13,22 +13,22 @@ export const NET: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm",
   "irUrl": "https://www.cloudflare.com",
   "bigPicture": {
     "paragraphs": [
       "Cloudflare's revenue rose 35.7% to $2.7B at a -14.1% operating margin, generating $359.5M of free cash flow. The latest quarter (Q3 FY26) grew 39.2%. The margin and the multiple are the two numbers that matter from here.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 49.5% of revenue. The upside is AI and security attach. What would break it is consumption growth and competition.",
-      "At $276.72, the equity is worth $99.2B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 56% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $331.75, the equity is worth $107.8B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 82% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Cloudflare sells edge security, networking and compute, a usage-based platform where customer growth and product attach drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "Cloudflare, Inc. operates as a cloud services provider that delivers a range of services to businesses worldwide.",
-      "Cloudflare earned a 71.9% gross margin, and R&D and sales and marketing absorbed 86.0% of revenue, leaving a -14.1% operating margin. That is 34.4 points below the peer median of 20.3%.",
-      "Capex is 11.5% of revenue, so the business is capital-hungry. The balance sheet carries $686.8M of net cash. Return on invested capital was -5.1%. That is 18.2 points below the peer median of 13.0%."
+      "Cloudflare earned a 71.9% gross margin, and R&D and sales and marketing absorbed 86.0% of revenue, leaving a -14.1% operating margin. That is 23.3 points below the peer median of 9.3%.",
+      "Capex is 11.5% of revenue, so the business is capital-hungry. The balance sheet carries $686.8M of net cash. Return on invested capital was -5.1%. That is 12.3 points below the peer median of 7.2%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const NET: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is edge network and security platform.",
-      "The operating margin is -14.1%, 34.4 points below the peer median of 20.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is -14.1%, 23.3 points below the peer median of 9.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const NET: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $359.5M, or 13.2% of revenue. Capex absorbed 11.5% of revenue, which is a meaningful claim on cash. Operating cash flow and the balance sheet are the better tests at this stage.",
+      "Cash generation was $359.5M, or 13.2% of revenue. Capex absorbed 11.5% of revenue, which is a meaningful claim on cash. Operating cash flow and the balance sheet are the better tests at this stage.",
       "The balance sheet carries $686.8M of net cash. Interest cover is -31.8x. Management can fund the next phase without needing the capital markets. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $276.72, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 0.4% free-cash-flow yield. A multiple only means something relative to growth, returns and the cost of capital.",
+      "At $331.75, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 0.3% free-cash-flow yield. A multiple only means something relative to growth, returns and the cost of capital.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "32 analysts in the third-party consensus carry a mean target of $343.25, 24.0% above the latest close. The range runs from $190.00 to $430.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "32 analysts in the third-party consensus carry a mean target of $343.25, 3.5% above the latest close. The range runs from $190.00 to $430.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $3B of revenue and $1.35 of EPS. EPS estimates are up 7.1% over 30 days and up 7.5% over 90 days. That implies 8.5% growth from the trailing base."
     ]
   },

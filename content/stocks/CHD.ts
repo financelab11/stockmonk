@@ -10,17 +10,17 @@ export const CHD: StockStory = {
     "Revenue: $6.2B, +1.7% year over year.",
     "Profitability: 18.0% operating margin and 12.4% net margin.",
     "Cash: $1.1B free cash flow, a 16.9% margin, against $1.8B of net debt.",
-    "Valuation: 34.8x trailing earnings and 22.2x EV/EBITDA."
+    "Valuation: 33.9x trailing earnings and 21.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/313927/000119312526048139/chd-20251231.htm",
   "irUrl": "https://www.churchdwight.com",
   "bigPicture": {
     "paragraphs": [
       "Church & Dwight Co.'s revenue was flat at $6.2B at an 18.0% operating margin, generating $1.1B of free cash flow. The latest quarter (Q3 FY26) grew 1.0%.",
       "Consumer Domestic is 77.0% of revenue and Consumer International is 18.2%. The upside is pricing and innovation. What would break it is volume and input costs.",
-      "At $114.29, the equity is worth $27B, or 34.8x trailing earnings and 22.2x EV/EBITDA. The earnings multiple is 10.3% below the 38.8x peer median. The stock is 97% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $111.42, the equity is worth $26.3B, or 33.9x trailing earnings and 21.7x EV/EBITDA. The earnings multiple is 11.2% below the 38.2x peer median. The stock is 88% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Church & Dwight owns value brands in household and personal care, a steady consumer business where volume, pricing and gross margin matter."
   },
@@ -79,20 +79,20 @@ export const CHD: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.1B, or 16.9% of revenue. Operating cash flow covered 165.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
+      "FCF was $1.1B, or 16.9% of revenue. Operating cash flow covered 165.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $1.8B, or 1.4x EBITDA. Interest cover is 11.6x. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $114.29, the shares trade at 34.8x trailing earnings and 22.2x EV/EBITDA, with a 3.9% free-cash-flow yield. The earnings yield is 2.9%. The earnings multiple is 10.3% below the 38.8x peer median.",
+      "At $111.42, the shares trade at 33.9x trailing earnings and 21.7x EV/EBITDA, with a 4.0% free-cash-flow yield. The earnings yield is 2.9%. The earnings multiple is 11.2% below the 38.2x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the third-party consensus carry a mean target of $111.61, 2.3% below the latest close. The range runs from $78.00 to $125.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $6.2B of revenue and $3.77 of EPS. EPS estimates are little changed over 30 days and down 0.1% over 90 days. That implies a 0.0% decline from the trailing base."
+      "18 analysts in the third-party consensus carry a mean target of $111.83, 0.4% above the latest close. The range runs from $78.00 to $125.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $6.2B of revenue and $3.77 of EPS. EPS estimates are little changed over 30 days and little changed over 90 days. That implies a 0.0% decline from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const CHD: StockStory = {
     "paragraphs": [
       "The investment case rests on profitability and the durability of 18.0% margins. The weak link is growth.",
       "What would change the view is organic growth returning above 4.7%, not a single quarter. The key exposure is volume and input costs.",
-      "The scorecard averages 42/100, but the dispersion matters more: profitability is 59/100 and growth is 24/100."
+      "The scorecard averages 43/100, but the dispersion matters more: profitability is 60/100 and growth is 25/100."
     ],
     "questions": [
       "Is growth coming from traffic or prices?",

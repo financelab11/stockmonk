@@ -10,17 +10,17 @@ export const MET: StockStory = {
     "Revenue: $2.8B, +16.5% year over year.",
     "Profitability: operating margin not meaningful; net margin not meaningful.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 12.2x trailing earnings and 5.1x EV/EBITDA."
+    "Valuation: 12.4x trailing earnings and 5.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000013/met-20251231.htm",
   "irUrl": "https://www.metlife.com",
   "bigPicture": {
     "paragraphs": [
       "MetLife's revenue rose 16.5% to $2.8B, with a 23.1% return on equity. The latest quarter (Q3 FY26) grew 17.2%. The return on equity and credit costs are the next things to test.",
       "EMEA is 129.5% of revenue and Met Life Investment Management is 38.5%. The near-term driver is group benefits and capital returns. The risk is investment spreads and reserves.",
-      "At $99.65, the equity is worth $62.6B, or 12.2x trailing earnings and 5.1x EV/EBITDA. The earnings multiple is 11.9% below the 13.9x peer median. The stock is 82% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $100.86, the equity is worth $63.4B, or 12.4x trailing earnings and 5.2x EV/EBITDA. The earnings multiple is 10.3% below the 13.8x peer median. The stock is 85% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "MetLife sells life insurance and employee benefits, a spread business where underwriting, investment income and capital returns drive value."
   },
@@ -79,19 +79,19 @@ export const MET: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
+      "Cash generation is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
       "For an insurer, reserves and the investment portfolio matter more than net debt. For an insurer, cash flow includes investment income and reserve movements, so the margin is not directly comparable to an industrial."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $99.65, the shares trade at 12.2x trailing earnings and 5.1x EV/EBITDA. The earnings yield is 8.2%. The earnings multiple is 11.9% below the 13.9x peer median.",
+      "At $100.86, the shares trade at 12.4x trailing earnings and 5.2x EV/EBITDA. The earnings yield is 8.1%. The earnings multiple is 10.3% below the 13.8x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. For an insurer, price-to-book and return on equity are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the third-party consensus carry a mean target of $111.71, 12.1% above the latest close. The range runs from $84.00 to $131.00. That is the published view, not a Stockmonk target.",
+      "17 analysts in the third-party consensus carry a mean target of $111.71, 10.8% above the latest close. The range runs from $84.00 to $131.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for 0.7% revenue growth, with EPS of 10.25 in the reporting currency. EPS estimates are up 0.3% over 30 days and up 2.8% over 90 days."
     ]
   },
@@ -146,9 +146,9 @@ export const MET: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 23.1% returns on equity. The weak link is cash generation.",
+      "The investment case rests on balance sheet and the durability of 23.1% returns on equity. The weak link is cash generation.",
       "What would change the view is return on invested capital rising above 25.2%, not a single quarter. The key exposure is investment spreads and reserves.",
-      "On the scorecard, the composite is 71/100. The spread between valuation and cash generation is the useful part; the average hides it."
+      "On the scorecard, the composite is 71/100. The spread between balance sheet and cash generation is the useful part; the average hides it."
     ],
     "questions": [
       "What is the catastrophe loss budget?",

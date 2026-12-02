@@ -10,17 +10,17 @@ export const MELI: StockStory = {
     "Revenue: $26.8B, +43.6% year over year.",
     "Profitability: 10.7% operating margin and 7.1% net margin.",
     "Cash: $12.3B free cash flow, a 45.8% margin, against $5.8B of net debt.",
-    "Valuation: 39.1x trailing earnings and 20.2x EV/EBITDA."
+    "Valuation: 41.4x trailing earnings and 21.3x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm",
   "irUrl": "https://www.mercadolibre.com",
   "bigPicture": {
     "paragraphs": [
       "MercadoLibre's revenue rose 43.6% to $26.8B at a 10.7% operating margin, generating $12.3B of free cash flow. The latest quarter (Q3 FY26) grew 44.2%. The consensus estimate and the current multiple frame the near-term debate.",
       "Brazil is 74.8% of revenue and Argentina is 29.3%. The US is the largest geography at 0.3% of revenue. The upside is GMV and fintech growth. What would break it is credit and competition.",
-      "At $1,457.24, the equity is worth $73.9B, or 39.1x trailing earnings and 20.2x EV/EBITDA. The earnings multiple is 37.9% above the 28.3x peer median. The stock is 12% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $1,542.00, the equity is worth $78.2B, or 41.4x trailing earnings and 21.3x EV/EBITDA. The earnings multiple is 99.3% above the 20.8x peer median. The stock is 21% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "MercadoLibre runs e-commerce and fintech in Latin America, so GMV, take rate, credit growth and logistics density drive the earnings."
   },
@@ -53,7 +53,7 @@ export const MELI: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 46.0% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 44.2% year over year. The current-year consensus looks for $41.8B of revenue and $36.59 of EPS.",
+      "Revenue compounded at 46.0% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 44.2% year over year. The current-year consensus looks for $41.8B of revenue and $36.60 of EPS.",
       "The next leg depends on GMV and fintech growth. For MercadoLibre, user growth is only worth paying for if take rate and contribution margin hold."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const MELI: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $12.3B, or 45.8% of revenue. Operating cash flow covered 606.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.0% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $12.3B, or 45.8% of revenue. Operating cash flow covered 606.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $5.8B, or 1.5x EBITDA. The test is whether that cash is reinvested at a return above the cost of capital. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $1,457.24, the shares trade at 39.1x trailing earnings and 20.2x EV/EBITDA, with a 16.6% free-cash-flow yield. The earnings yield is 2.6%. The earnings multiple is 37.9% above the 28.3x peer median.",
+      "At $1,542.00, the shares trade at 41.4x trailing earnings and 21.3x EV/EBITDA, with a 15.7% free-cash-flow yield. The earnings yield is 2.4%. The earnings multiple is 99.3% above the 20.8x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "26 analysts in the third-party consensus carry a mean target of $2,152.76, 47.7% above the latest close. The range runs from $1,600.00 to $2,700.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $41.8B of revenue and $36.59 of EPS. EPS estimates are down 4.6% over 30 days and down 4.5% over 90 days. That implies 56.2% growth from the trailing base."
+      "26 analysts in the third-party consensus carry a mean target of $2,148.91, 39.4% above the latest close. The range runs from $1,600.00 to $2,700.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $41.8B of revenue and $36.60 of EPS. EPS estimates are down 4.1% over 30 days and down 4.4% over 90 days. That implies 56.2% growth from the trailing base."
     ]
   },
   "risks": {
@@ -147,8 +147,8 @@ export const MELI: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 10.7% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 31.3x earnings, not a single quarter. The key exposure is credit and competition.",
-      "The scorecard averages 53/100, but the dispersion matters more: cash generation is 96/100 and valuation is 33/100."
+      "What would change the view is the multiple falling below 33.1x earnings, not a single quarter. The key exposure is credit and competition.",
+      "The scorecard averages 52/100, but the dispersion matters more: cash generation is 96/100 and valuation is 30/100."
     ],
     "questions": [
       "How much growth is users versus take rate?",

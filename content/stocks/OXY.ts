@@ -10,24 +10,24 @@ export const OXY: StockStory = {
     "Revenue: $24.7B, +32.1% year over year.",
     "Profitability: 28.8% operating margin and 33.5% net margin.",
     "Cash: $5.9B free cash flow, a 23.7% margin, against $7B of net debt.",
-    "Valuation: 6.6x trailing earnings and 4.2x EV/EBITDA."
+    "Valuation: 6.6x trailing earnings and 4.3x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/797468/000162828026009059/oxy-20251231.htm",
   "irUrl": "https://www.oxy.com",
   "bigPicture": {
     "paragraphs": [
       "Occidental Petroleum's revenue rose 32.1% to $24.7B at a 28.8% operating margin, generating $5.9B of free cash flow. The latest quarter (Q3 FY26) grew 26.9%.",
       "Oil & Gas is 96.9% of revenue and Midstream & Marketing is 5.9%. The US is the largest geography at 83.6% of revenue. The catalyst is debt reduction and production. The exposure is oil prices and debt.",
-      "At $54.33, the equity is worth $54.3B, or 6.6x trailing earnings and 4.2x EV/EBITDA. The earnings multiple is 52.1% below the 13.7x peer median. The stock is 54% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $55.13, the equity is worth $55.1B, or 6.6x trailing earnings and 4.3x EV/EBITDA. The earnings multiple is 49.2% below the 13.1x peer median. The stock is 57% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Occidental is an oil and gas producer with a large Permian position and a chemicals arm, so oil prices, production and debt reduction drive the equity."
   },
   "whatItDoes": {
     "paragraphs": [
       "Occidental Petroleum Corporation, together with its subsidiaries, engages in the acquisition, exploration, and development of oil and gas properties in the United States and internationally.",
-      "Occidental Petroleum does not report a product gross margin; lifting costs, royalties and maintenance sit inside the operating line, leaving a 28.8% operating margin. That is 3.9 points below the peer median of 32.6%.",
+      "Occidental Petroleum does not report a product gross margin; lifting costs, royalties and maintenance sit inside the operating line, leaving a 28.8% operating margin. That is roughly in line with the peer median of 29.4%.",
       "Capital spending runs at 26.0% of revenue, which is a meaningful claim on cash flow. Net debt is $7B, or 0.5x EBITDA. Return on invested capital was 9.8%. That is 1.6 points below the peer median of 11.4%."
     ],
     "bullets": [
@@ -48,7 +48,7 @@ export const OXY: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Commodity prices, production volumes and differentials drive revenue and cash flow. The edge is permian inventory and chemicals.",
-      "The operating margin is 28.8%, 3.9 points below the peer median of 32.6%. The shape of the incremental margin will decide whether growth creates value."
+      "The operating margin is 28.8%, roughly in line with the peer median of 29.4%. The shape of the incremental margin will decide whether growth creates value."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const OXY: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $5.9B, or 23.7% of revenue. Operating cash flow covered 444.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 26.0% of revenue, which is a meaningful claim on cash.",
+      "The cash statement was $5.9B, or 23.7% of revenue. Operating cash flow covered 444.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 26.0% of revenue, which is a meaningful claim on cash.",
       "Net debt is $7B, or 0.5x EBITDA. Interest cover is 8.4x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $54.33, the shares trade at 6.6x trailing earnings and 4.2x EV/EBITDA, with a 10.8% free-cash-flow yield. The earnings yield is 15.3%. The earnings multiple is 52.1% below the 13.7x peer median.",
+      "At $55.13, the shares trade at 6.6x trailing earnings and 4.3x EV/EBITDA, with a 10.6% free-cash-flow yield. The earnings yield is 15.0%. The earnings multiple is 49.2% below the 13.1x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts in the third-party consensus carry a mean target of $70.63, 30.0% above the latest close. The range runs from $60.00 to $80.00. That is the published view, not a Stockmonk target.",
+      "27 analysts in the third-party consensus carry a mean target of $70.63, 28.1% above the latest close. The range runs from $60.00 to $80.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $27.9B of revenue and $7.32 of EPS. EPS estimates are up 6.7% over 30 days and up 25.5% over 90 days. That implies 12.9% growth from the trailing base."
     ]
   },

@@ -10,25 +10,25 @@ export const APPF: StockStory = {
     "Revenue: $1.1B, +20.0% year over year.",
     "Profitability: 18.8% operating margin and 15.6% net margin.",
     "Cash: $282.1M free cash flow, a 25.9% margin, against $258.5M of net cash.",
-    "Valuation: 44.6x trailing earnings and 32.5x EV/EBITDA."
+    "Valuation: 29.7x trailing earnings and 21.3x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1433195/000143319526000011/appf-20251231.htm",
   "irUrl": "https://www.appfolio.com",
   "bigPicture": {
     "paragraphs": [
       "AppFolio's revenue rose 20.0% to $1.1B at an 18.8% operating margin, generating $282.1M of free cash flow. The latest quarter (Q3 FY26) grew 18.6%. The consensus estimate and the current multiple frame the near-term debate.",
       "Revenue is reported as one consolidated line. The upside is value-added services and AI features that raise revenue per unit. What would break it is a housing slowdown.",
-      "At $213.43, the equity is worth $7.6B, or 44.6x trailing earnings and 32.5x EV/EBITDA. The earnings multiple is 157.1% above the 17.3x peer median. The stock is 72% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $208.94, the equity is worth $5B, or 29.7x trailing earnings and 21.3x EV/EBITDA. The earnings multiple is 2.2% above the 29.0x peer median. The stock is 67% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "AppFolio sells property-management software to small and mid-sized managers, a vertical SaaS business with a long runway of customer expansion."
   },
   "whatItDoes": {
     "paragraphs": [
       "AppFolio, Inc., together with its subsidiaries, provides cloud-based platform for the real estate industry in the United States.",
-      "AppFolio does not report a product gross margin; R&D and sales and marketing sit inside the operating line, leaving an 18.8% operating margin. That is 9.4 points below the peer median of 28.2%.",
-      "Capex is 0.3% of revenue, so the business is asset-light. The balance sheet carries $258.5M of net cash. Return on invested capital was 28.1%. That is 12.6 points above the peer median of 15.5%."
+      "AppFolio does not report a product gross margin; R&D and sales and marketing sit inside the operating line, leaving an 18.8% operating margin. That is 7.5 points below the peer median of 26.3%.",
+      "Capex is 0.3% of revenue, so the business is asset-light. The balance sheet carries $258.5M of net cash. Return on invested capital was 28.1%. That is 9.4 points above the peer median of 18.7%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const APPF: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The moat is workflow lock-in: leases, payments, maintenance and accounting all run through the platform.",
-      "The operating margin is 18.8%, 9.4 points below the peer median of 28.2%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is 18.8%, 7.5 points below the peer median of 26.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const APPF: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $282.1M, or 25.9% of revenue. Operating cash flow covered 171.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.3% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $282.1M, or 25.9% of revenue. Operating cash flow covered 171.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.3% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $258.5M of net cash. Management can fund the next phase without needing the capital markets. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $213.43, the shares trade at 44.6x trailing earnings and 32.5x EV/EBITDA, with a 3.7% free-cash-flow yield. The earnings yield is 2.2%. The earnings multiple is 157.1% above the 17.3x peer median.",
-      "The multiple assumes durable growth and margin expansion as the customer base scales. The multiple is above the peer median, leaving less room for disappointment."
+      "At $208.94, the shares trade at 29.7x trailing earnings and 21.3x EV/EBITDA, with a 5.6% free-cash-flow yield. The earnings yield is 3.4%. The earnings multiple is 2.2% above the 29.0x peer median.",
+      "The multiple assumes durable growth and margin expansion as the customer base scales. The multiple is in line with the peer median, so the debate is company-specific."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "8 analysts in the third-party consensus carry a mean target of $245.91, 15.2% above the latest close. The range runs from $217.29 to $280.00. That is the published view, not a Stockmonk target.",
+      "8 analysts in the third-party consensus carry a mean target of $245.91, 17.7% above the latest close. The range runs from $217.29 to $280.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $1.1B of revenue and $6.85 of EPS. EPS estimates are down 0.8% over 30 days and down 0.7% over 90 days. That implies 3.5% growth from the trailing base."
     ]
   },
@@ -147,8 +147,8 @@ export const APPF: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 18.8% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 35.6x earnings, not a single quarter. The key exposure is a housing slowdown.",
-      "The scorecard averages 60/100, but the dispersion matters more: cash generation is 79/100 and valuation is 19/100."
+      "What would change the view is the multiple falling below 23.7x earnings, not a single quarter. The key exposure is a housing slowdown.",
+      "The scorecard averages 64/100, but the dispersion matters more: cash generation is 79/100 and valuation is 38/100."
     ],
     "questions": [
       "How much growth comes from existing customers?",

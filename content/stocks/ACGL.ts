@@ -10,17 +10,17 @@ export const ACGL: StockStory = {
     "Revenue: $18.8B, -3.9% year over year.",
     "Profitability: 25.9% operating margin and 23.3% net margin.",
     "Cash: $5.6B free cash flow, a 30.0% margin, against $1.2B of net cash.",
-    "Valuation: 8.2x trailing earnings and no meaningful EV/EBITDA multiple."
+    "Valuation: 8.1x trailing earnings and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/947484/000094748426000017/acgl-20251231.htm",
   "irUrl": "https://www.archgroup.com",
   "bigPicture": {
     "paragraphs": [
       "Arch Capital Group's revenue fell 3.9% to $18.8B, with a 19.0% return on equity, generating $5.6B of free cash flow. The latest quarter (Q3 FY26) fell 8.9%.",
       "Revenue is reported as one consolidated line. The upside is rate change at the January renewals and whether mortgage insurance losses stay benign. What would break it is a soft reinsurance market or a large catastrophe year.",
-      "At $110.79, the equity is worth $36.1B, or 8.2x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 39.5% below the 13.6x peer median. The stock is 89% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $109.11, the equity is worth $35.5B, or 8.1x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 27.2% below the 11.1x peer median. The stock is 83% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Arch Capital is a disciplined specialty underwriter whose returns depend on pricing cycles in reinsurance, specialty lines and mortgage insurance."
   },
@@ -79,19 +79,19 @@ export const ACGL: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $5.6B, or 30.0% of revenue. Operating cash flow covered 140.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.2% of revenue, which is low relative to the revenue base.",
+      "FCF was $5.6B, or 30.0% of revenue. Operating cash flow covered 140.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.2% of revenue, which is low relative to the revenue base.",
       "For an insurer, reserves and the investment portfolio matter more than net debt. For an insurer, cash flow includes investment income and reserve movements, so the margin is not directly comparable to an industrial."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $110.79, the shares trade at 8.2x trailing earnings and no meaningful EV/EBITDA multiple, with a 15.6% free-cash-flow yield. The earnings yield is 12.1%. The earnings multiple is 39.5% below the 13.6x peer median.",
+      "At $109.11, the shares trade at 8.1x trailing earnings and no meaningful EV/EBITDA multiple, with a 15.8% free-cash-flow yield. The earnings yield is 12.3%. The earnings multiple is 27.2% below the 11.1x peer median.",
       "The shares trade on price-to-book and normalized ROE, so the debate is whether current underwriting margins are above or below mid-cycle. The multiple is below the peer median, so some of the risk is already in the price. For an insurer, price-to-book and return on equity are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the third-party consensus carry a mean target of $114.26, 3.1% above the latest close. The range runs from $97.00 to $140.00. That is the published view, not a Stockmonk target.",
+      "19 analysts in the third-party consensus carry a mean target of $114.26, 4.7% above the latest close. The range runs from $97.00 to $140.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $15.8B of revenue and $10.23 of EPS. EPS estimates are up 4.8% over 30 days and up 9.1% over 90 days. That implies a 15.8% decline from the trailing base."
     ]
   },

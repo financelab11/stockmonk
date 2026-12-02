@@ -10,25 +10,25 @@ export const DOV: StockStory = {
     "Revenue: $8.6B, +8.2% year over year.",
     "Profitability: 17.0% operating margin and 13.6% net margin.",
     "Cash: $1.2B free cash flow, a 13.9% margin, against $2.3B of net debt.",
-    "Valuation: 23.3x trailing earnings and 15.9x EV/EBITDA."
+    "Valuation: 23.4x trailing earnings and 15.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/29905/000002990526000009/dov-20251231.htm",
   "irUrl": "https://www.dovercorporation.com",
   "bigPicture": {
     "paragraphs": [
       "Dover's revenue rose 8.2% to $8.6B at a 17.0% operating margin, generating $1.2B of free cash flow. The latest quarter (Q3 FY26) grew 7.5%. The market is already paying for a view; the financials are the check.",
       "Pumps Process Solutions is 26.6% of revenue and Clean Energy Fueling is 26.3%. The US is the largest geography at 54.4% of revenue. What could lift the return is segment margin and acquisitions. The thing to watch is industrial demand.",
-      "At $204.22, the equity is worth $27.2B, or 23.3x trailing earnings and 15.9x EV/EBITDA. The earnings multiple is 22.6% below the 30.1x peer median. The stock is 39% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $205.09, the equity is worth $27.3B, or 23.4x trailing earnings and 15.9x EV/EBITDA. The earnings multiple is 29.2% below the 33.0x peer median. The stock is 40% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Dover sells industrial equipment and clean-energy fueling, a diversified industrial where segment mix and acquisitions drive margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "Dover Corporation provides equipment and components, consumable supplies, aftermarket parts, software and digital solutions, and support services worldwide.",
-      "Dover earned a 39.7% gross margin, and materials, labor and capacity absorbed 22.6% of revenue, leaving a 17.0% operating margin. That is 11.3 points above the peer median of 5.8%.",
-      "Capex is 2.6% of revenue, so the business is asset-light. Net debt is $2.3B, or 1.2x EBITDA. Return on invested capital was 10.0%. That is 3.7 points above the peer median of 6.3%."
+      "Dover earned a 39.7% gross margin, and materials, labor and capacity absorbed 22.6% of revenue, leaving a 17.0% operating margin. That is roughly in line with the peer median of 16.5%.",
+      "Capex is 2.6% of revenue, so the business is asset-light. Net debt is $2.3B, or 1.2x EBITDA. Return on invested capital was 10.0%. That is roughly in line with the peer median of 9.5%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const DOV: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The edge is diversified industrial niches.",
-      "The operating margin is 17.0%, 11.3 points above the peer median of 5.8%. What matters is whether new revenue carries the same margin as the base."
+      "The operating margin is 17.0%, roughly in line with the peer median of 16.5%. What matters is whether new revenue carries the same margin as the base."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const DOV: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.2B, or 13.9% of revenue. Operating cash flow covered 122.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.6% of revenue, which is low relative to the revenue base.",
+      "FCF was $1.2B, or 13.9% of revenue. Operating cash flow covered 122.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.6% of revenue, which is low relative to the revenue base.",
       "Net debt is $2.3B, or 1.2x EBITDA. Interest cover is 12.7x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $204.22, the shares trade at 23.3x trailing earnings and 15.9x EV/EBITDA, with a 4.4% free-cash-flow yield. The earnings yield is 4.3%. The earnings multiple is 22.6% below the 30.1x peer median.",
+      "At $205.09, the shares trade at 23.4x trailing earnings and 15.9x EV/EBITDA, with a 4.4% free-cash-flow yield. The earnings yield is 4.3%. The earnings multiple is 29.2% below the 33.0x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the third-party consensus carry a mean target of $238.00, 16.5% above the latest close. The range runs from $178.00 to $284.00. That is the published view, not a Stockmonk target.",
+      "19 analysts in the third-party consensus carry a mean target of $238.00, 16.0% above the latest close. The range runs from $178.00 to $284.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $8.7B of revenue and $10.69 of EPS. EPS estimates are up 0.3% over 30 days and up 0.1% over 90 days. That implies 1.5% growth from the trailing base."
     ]
   },

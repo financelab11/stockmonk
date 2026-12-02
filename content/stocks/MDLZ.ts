@@ -10,17 +10,17 @@ export const MDLZ: StockStory = {
     "Revenue: $39.9B, +6.0% year over year.",
     "Profitability: 13.7% operating margin and 10.2% net margin.",
     "Cash: $3.7B free cash flow, a 9.2% margin, against $18.3B of net debt.",
-    "Valuation: 21.1x trailing earnings and 15.2x EV/EBITDA."
+    "Valuation: 20.8x trailing earnings and 15.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/mdlz-20251231.htm",
   "irUrl": "https://www.mondelezinternational.com",
   "bigPicture": {
     "paragraphs": [
       "Mondelez International's revenue rose 6.0% to $39.9B at a 13.7% operating margin, generating $3.7B of free cash flow. The latest quarter (Q3 FY26) grew 2.3%.",
       "Europe is 39.0% of revenue and North America is 27.7%. Non-US is the largest geography at 75.8% of revenue. The upside is pricing and emerging markets. What would break it is volume and cocoa costs.",
-      "At $68.00, the equity is worth $86.1B, or 21.1x trailing earnings and 15.2x EV/EBITDA. The stock is 95% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $66.96, the equity is worth $84.8B, or 20.8x trailing earnings and 15.0x EV/EBITDA. The stock is 89% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Mondelez owns global snack brands, a mature consumer business where volume, pricing and emerging-market growth determine margins."
   },
@@ -79,19 +79,19 @@ export const MDLZ: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3.7B, or 9.2% of revenue. Operating cash flow covered 184.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.2% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $3.7B, or 9.2% of revenue. Operating cash flow covered 184.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.2% of revenue, which is low relative to the revenue base.",
       "Net debt is $18.3B, or 2.7x EBITDA. Interest cover is 9.2x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $68.00, the shares trade at 21.1x trailing earnings and 15.2x EV/EBITDA, with a 4.2% free-cash-flow yield. The earnings yield is 4.7%. The multiple is a summary of expectations, not an independent estimate of value.",
+      "At $66.96, the shares trade at 20.8x trailing earnings and 15.0x EV/EBITDA, with a 4.3% free-cash-flow yield. The earnings yield is 4.8%. The multiple is a summary of expectations, not an independent estimate of value.",
       "The multiple is mid-range for the peer group; the debate is about durability rather than a re-rating. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the third-party consensus carry a mean target of $70.64, 3.9% above the latest close. The range runs from $56.00 to $77.00. That is the published view, not a Stockmonk target.",
+      "22 analysts in the third-party consensus carry a mean target of $70.64, 5.5% above the latest close. The range runs from $56.00 to $77.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $39.9B of revenue and $3.05 of EPS. EPS estimates are up 0.2% over 30 days and up 0.2% over 90 days. That implies 0.1% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const MDLZ: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 13.7% margins. $18.3B of net debt is the weak link.",
       "What would change the view is leverage falling below 2.2x EBITDA, not a single quarter. The key exposure is volume and cocoa costs.",
-      "The scorecard averages 40/100, but the dispersion matters more: valuation is 61/100 and balance sheet is 20/100."
+      "The scorecard averages 40/100, but the dispersion matters more: valuation is 60/100 and balance sheet is 20/100."
     ],
     "questions": [
       "Is growth coming from traffic or prices?",

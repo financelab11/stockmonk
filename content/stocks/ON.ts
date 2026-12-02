@@ -10,25 +10,25 @@ export const ON: StockStory = {
     "Revenue: $6.4B, +2.9% year over year.",
     "Profitability: 12.3% operating margin and 10.8% net margin.",
     "Cash: $1.6B free cash flow, a 25.4% margin, against $137M of net debt.",
-    "Valuation: 34.0x trailing earnings and 15.1x EV/EBITDA."
+    "Valuation: 38.6x trailing earnings and 17.1x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1097864/000109786426000006/on-20251231.htm",
   "irUrl": "https://www.onsemi.com",
   "bigPicture": {
     "paragraphs": [
       "ON Semiconductor's revenue rose 2.9% to $6.4B at a 12.3% operating margin, generating $1.6B of free cash flow. The latest quarter (Q3 FY26) grew 11.1%.",
       "Power Solutions Group is 46.8% of revenue and Analog Mixed Signal Group is 37.7%. HK is the largest geography at 27.3% of revenue. What could lift the return is electrification and AI power. The thing to watch is auto and industrial demand.",
-      "At $60.24, the equity is worth $23.5B, or 34.0x trailing earnings and 15.1x EV/EBITDA. The earnings multiple is 5.6% below the 36.1x peer median. The stock is 14% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $68.29, the equity is worth $26.6B, or 38.6x trailing earnings and 17.1x EV/EBITDA. The earnings multiple is 56.2% below the 88.0x peer median. The stock is 22% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "ON Semiconductor sells power and sensing chips into autos and industrials, a content-growth story tied to electrification and factory automation."
   },
   "whatItDoes": {
     "paragraphs": [
       "ON Semiconductor Corporation provides intelligent sensing and power solutions in Hong Kong, Singapore, the United Kingdom, the United States, and internationally.",
-      "ON Semiconductor earned a 38.7% gross margin, and materials, manufacturing and design absorbed 26.4% of revenue, leaving a 12.3% operating margin. That is 29.5 points below the peer median of 41.8%.",
-      "Capex is 5.4% of revenue, so the business is asset-light. Net debt is $137M, or 0.1x EBITDA. Return on invested capital was 5.1%. That is 12.4 points below the peer median of 17.5%."
+      "ON Semiconductor earned a 38.7% gross margin, and materials, manufacturing and design absorbed 26.4% of revenue, leaving a 12.3% operating margin. That is 4.9 points below the peer median of 17.2%.",
+      "Capex is 5.4% of revenue, so the business is asset-light. Net debt is $137M, or 0.1x EBITDA. Return on invested capital was 5.1%. That is 4.0 points below the peer median of 9.1%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const ON: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Unit volumes, content per device and utilization drive revenue and margin. The edge is power and sensing chips for autos and industrials.",
-      "The operating margin is 12.3%, 29.5 points below the peer median of 41.8%. Utilization and mix decide whether volume growth reaches the operating line."
+      "The operating margin is 12.3%, 4.9 points below the peer median of 17.2%. Utilization and mix decide whether volume growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const ON: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.6B, or 25.4% of revenue. Operating cash flow covered 1454.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.4% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $1.6B, or 25.4% of revenue. Operating cash flow covered 1454.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.4% of revenue, which is low relative to the revenue base.",
       "Net debt is $137M, or 0.1x EBITDA. Interest cover is 13.6x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $60.24, the shares trade at 34.0x trailing earnings and 15.1x EV/EBITDA, with a 6.9% free-cash-flow yield. The earnings yield is 2.9%. The earnings multiple is 5.6% below the 36.1x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is in line with the peer median, so the debate is company-specific."
+      "At $68.29, the shares trade at 38.6x trailing earnings and 17.1x EV/EBITDA, with a 6.1% free-cash-flow yield. The earnings yield is 2.6%. The earnings multiple is 56.2% below the 88.0x peer median.",
+      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "25 analysts in the third-party consensus carry a mean target of $95.36, 58.3% above the latest close. The range runs from $75.00 to $125.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "25 analysts in the third-party consensus carry a mean target of $95.36, 39.6% above the latest close. The range runs from $75.00 to $125.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $6.6B of revenue and $3.29 of EPS. EPS estimates are up 2.6% over 30 days and up 2.8% over 90 days. That implies 3.7% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const ON: StockStory = {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 12.3% margins. The weak link is profitability.",
       "What would change the view is return on invested capital rising above 7.1%, not a single quarter. The key exposure is auto and industrial demand.",
-      "The scorecard puts the composite at 54/100. Focus on the cash generation-to-profitability spread rather than the average."
+      "The scorecard puts the composite at 52/100. Focus on the cash generation-to-profitability spread rather than the average."
     ],
     "questions": [
       "Where are we in the inventory cycle?",

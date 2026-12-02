@@ -10,17 +10,17 @@ export const LULU: StockStory = {
     "Revenue: $11.1B, +1.7% year over year.",
     "Profitability: 17.8% operating margin and 12.8% net margin.",
     "Cash: $1.4B free cash flow, a 12.2% margin, against $1.4B of net cash.",
-    "Valuation: 8.7x trailing earnings and 4.4x EV/EBITDA."
+    "Valuation: 7.5x trailing earnings and 3.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm",
   "irUrl": "https://corporate.lululemon.com",
   "bigPicture": {
     "paragraphs": [
       "Lululemon athletica's revenue was flat at $11.1B at a 17.8% operating margin, generating $1.4B of free cash flow. The latest quarter (Q2 FY27) fell 4.3%.",
       "Americas is 70.7% of revenue and China Mainland is 15.8%. Americas is the largest geography at 70.7% of revenue. The near-term driver is international growth and menswear. The risk is product innovation and consumer demand.",
-      "At $106.82, the equity is worth $12.4B, or 8.7x trailing earnings and 4.4x EV/EBITDA. The earnings multiple is 60.4% below the 22.0x peer median. The stock is 12% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $101.06, the equity is worth $10.7B, or 7.5x trailing earnings and 3.7x EV/EBITDA. The earnings multiple is 64.2% below the 21.0x peer median. The stock is 8% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Lululemon sells technical athletic apparel, a brand-led business where product innovation, international growth and full-price sell-through drive margins."
   },
@@ -53,7 +53,7 @@ export const LULU: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 19.0% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) fell 4.3% year over year. The current-year consensus looks for $10.5B of revenue and $9.71 of EPS.",
+      "Revenue compounded at 19.0% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) fell 4.3% year over year. The current-year consensus looks for $10.5B of revenue and $9.67 of EPS.",
       "The next leg depends on international growth and menswear. For lululemon athletica, sales growth is only worth paying for if inventory turns and markdowns stay under control."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const LULU: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.4B, or 12.2% of revenue. Operating cash flow covered 101.5% of net income; reported profit is converting into cash cleanly. Capex absorbed 6.1% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $1.4B, or 12.2% of revenue. Operating cash flow covered 101.5% of net income; reported profit is converting into cash cleanly. Capex absorbed 6.1% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $1.4B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $106.82, the shares trade at 8.7x trailing earnings and 4.4x EV/EBITDA, with a 10.9% free-cash-flow yield. The earnings yield is 11.5%. The earnings multiple is 60.4% below the 22.0x peer median.",
+      "At $101.06, the shares trade at 7.5x trailing earnings and 3.7x EV/EBITDA, with a 12.7% free-cash-flow yield. The earnings yield is 13.3%. The earnings multiple is 64.2% below the 21.0x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "29 analysts in the third-party consensus carry a mean target of $104.40, 2.3% below the latest close. The range runs from $44.00 to $255.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $10.5B of revenue and $9.71 of EPS. EPS estimates are up 0.2% over 30 days and down 12.2% over 90 days. That implies a 5.7% decline from the trailing base."
+      "29 analysts in the third-party consensus carry a mean target of $104.23, 3.1% above the latest close. The range runs from $44.00 to $255.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $10.5B of revenue and $9.67 of EPS. EPS estimates are down 0.4% over 30 days and down 12.5% over 90 days. That implies a 5.7% decline from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const LULU: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 17.8% margins. The weak link is growth.",
       "What would change the view is organic growth returning above 4.7%, not a single quarter. The key exposure is product innovation and consumer demand.",
-      "On the scorecard, the composite is 61/100. The spread between valuation and growth is the useful part; the average hides it."
+      "On the scorecard, the composite is 62/100. The spread between valuation and growth is the useful part; the average hides it."
     ],
     "questions": [
       "Is growth coming from traffic or price?",

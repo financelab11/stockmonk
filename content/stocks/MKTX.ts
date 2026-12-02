@@ -10,17 +10,17 @@ export const MKTX: StockStory = {
     "Revenue: $871.6M, +3.9% year over year.",
     "Profitability: 39.1% operating margin and 33.5% net margin.",
     "Cash: $352.4M free cash flow, a 40.4% margin, against $289.1M of net cash.",
-    "Valuation: 20.0x trailing earnings and 13.2x EV/EBITDA."
+    "Valuation: 19.9x trailing earnings and 13.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1278021/000119312526067009/mktx-20251231.htm",
   "irUrl": "https://www.marketaxess.com",
   "bigPicture": {
     "paragraphs": [
       "MarketAxess Holdings' revenue rose 3.9% to $871.6M at a 39.1% operating margin, generating $352.4M of free cash flow. The latest quarter (Q3 FY26) grew 0.8%.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 67.2% of revenue. The catalyst is dealer participation and new products. The exposure is volumes and fee compression.",
-      "At $165.54, the equity is worth $5.8B, or 20.0x trailing earnings and 13.2x EV/EBITDA. The earnings multiple is 31.8% above the 15.1x peer median. The stock is 65% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $165.50, the equity is worth $5.8B, or 19.9x trailing earnings and 13.2x EV/EBITDA. The earnings multiple is 42.2% above the 14.0x peer median. The stock is 65% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "MarketAxess runs an electronic corporate-bond trading platform, a network business where volumes, dealer participation and take rate drive revenue."
   },
@@ -28,7 +28,7 @@ export const MKTX: StockStory = {
     "paragraphs": [
       "MarketAxess Holdings Inc., together with its subsidiaries, operates an electronic trading platform for institutional investor and broker-dealer firms in the United States, the United Kingdom, and internationally.",
       "MarketAxess Holdings does not report a product gross margin; technology, data and compensation sit inside the operating line, leaving a 39.1% operating margin. That is 4.5 points below the peer median of 43.7%.",
-      "Capital spending runs at 0.9% of revenue, which is low relative to the revenue base. The balance sheet carries $289.1M of net cash. Return on invested capital was 21.0%. That is 14.6 points above the peer median of 6.3%."
+      "Capital spending runs at 0.9% of revenue, which is low relative to the revenue base. The balance sheet carries $289.1M of net cash. Return on invested capital was 21.0%. That is 7.7 points above the peer median of 13.3%."
     ],
     "bullets": [
       {
@@ -79,20 +79,20 @@ export const MKTX: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $352.4M, or 40.4% of revenue. Operating cash flow covered 154.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.9% of revenue, which is low relative to the revenue base.",
+      "FCF was $352.4M, or 40.4% of revenue. Operating cash flow covered 154.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.9% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $289.1M of net cash. Interest cover is 47.6x. The balance sheet is a source of flexibility rather than a constraint. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $165.54, the shares trade at 20.0x trailing earnings and 13.2x EV/EBITDA, with a 6.0% free-cash-flow yield. The earnings yield is 5.0%. The earnings multiple is 31.8% above the 15.1x peer median.",
+      "At $165.50, the shares trade at 19.9x trailing earnings and 13.2x EV/EBITDA, with a 6.0% free-cash-flow yield. The earnings yield is 5.0%. The earnings multiple is 42.2% above the 14.0x peer median.",
       "The multiple is above the peer median, leaving less room for disappointment. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
       "9 analysts in the third-party consensus carry a mean target of $162.22, 2.0% below the latest close. The range runs from $124.00 to $167.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $887.8M of revenue and $7.85 of EPS. EPS estimates are down 1.6% over 30 days and down 1.6% over 90 days. That implies 1.9% growth from the trailing base."
+      "The current-year consensus looks for $887.8M of revenue and $7.85 of EPS. EPS estimates are up 0.2% over 30 days and down 1.6% over 90 days. That implies 1.9% growth from the trailing base."
     ]
   },
   "risks": {

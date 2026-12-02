@@ -10,25 +10,25 @@ export const MPWR: StockStory = {
     "Revenue: $3.7B, +40.5% year over year.",
     "Profitability: 29.5% operating margin and 23.9% net margin.",
     "Cash: $609.4M free cash flow, a 16.3% margin, against $1.1B of net cash.",
-    "Valuation: 62.8x trailing earnings and 47.1x EV/EBITDA."
+    "Valuation: 71.8x trailing earnings and 54.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1280452/000143774926006113/mpwr20251231_10k.htm",
   "irUrl": "https://www.monolithicpower.com",
   "bigPicture": {
     "paragraphs": [
       "Monolithic Power Systems' revenue rose 40.5% to $3.7B at a 29.5% operating margin, generating $609.4M of free cash flow. The latest quarter (Q3 FY26) grew 63.1%.",
       "Revenue is reported as one consolidated line. China is the largest geography at 55.3% of revenue. The near-term driver is AI data-centre power content. The risk is auto and industrial demand, and competition.",
-      "At $1,150.83, the equity is worth $56.1B, or 62.8x trailing earnings and 47.1x EV/EBITDA. The earnings multiple is 74.3% above the 36.1x peer median. The stock is 31% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $1,315.85, the equity is worth $64.2B, or 71.8x trailing earnings and 54.0x EV/EBITDA. The earnings multiple is 18.4% below the 88.0x peer median. The stock is 51% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Monolithic Power sells power-management chips into data centers, autos and industrials, a content-growth story tied to electrification and AI power demand."
   },
   "whatItDoes": {
     "paragraphs": [
       "Monolithic Power Systems, Inc. provides semiconductor-based power electronics solutions in China, Taiwan, South Korea, Southeast Asia, Europe, the United States, Japan, and internationally.",
-      "Monolithic Power Systems earned a 55.3% gross margin, and materials, manufacturing and design absorbed 25.8% of revenue, leaving a 29.5% operating margin. That is 12.3 points below the peer median of 41.8%.",
-      "Capital spending runs at 4.6% of revenue, which is low relative to the revenue base. The balance sheet carries $1.1B of net cash. Return on invested capital was 23.0%. That is 5.5 points above the peer median of 17.5%."
+      "Monolithic Power Systems earned a 55.3% gross margin, and materials, manufacturing and design absorbed 25.8% of revenue, leaving a 29.5% operating margin. That is 12.3 points above the peer median of 17.2%.",
+      "Capital spending runs at 4.6% of revenue, which is low relative to the revenue base. The balance sheet carries $1.1B of net cash. Return on invested capital was 23.0%. That is 13.9 points above the peer median of 9.1%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const MPWR: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Unit volumes, content per device and utilization drive revenue and margin. The edge is power-management design wins.",
-      "The operating margin is 29.5%, 12.3 points below the peer median of 41.8%. Utilization and mix decide whether volume growth reaches the operating line."
+      "The operating margin is 29.5%, 12.3 points above the peer median of 17.2%. Utilization and mix decide whether volume growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const MPWR: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $609.4M, or 16.3% of revenue. Operating cash flow covered 134.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.6% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $609.4M, or 16.3% of revenue. Operating cash flow covered 134.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.6% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $1.1B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $1,150.83, the shares trade at 62.8x trailing earnings and 47.1x EV/EBITDA, with a 1.1% free-cash-flow yield. The earnings yield is 1.6%. The earnings multiple is 74.3% above the 36.1x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "At $1,315.85, the shares trade at 71.8x trailing earnings and 54.0x EV/EBITDA, with a 0.9% free-cash-flow yield. The earnings yield is 1.4%. The earnings multiple is 18.4% below the 88.0x peer median.",
+      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $1,831.36, 59.1% above the latest close. The range runs from $1,500.00 to $2,163.00. That is the published view, not a Stockmonk target.",
+      "14 analysts in the third-party consensus carry a mean target of $1,831.36, 39.2% above the latest close. The range runs from $1,500.00 to $2,163.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $4.3B of revenue and $29.24 of EPS. EPS estimates are up 6.5% over 30 days and up 6.8% over 90 days. That implies 16.2% growth from the trailing base."
     ]
   },
@@ -147,8 +147,8 @@ export const MPWR: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on profitability and the durability of 29.5% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 50.3x earnings, not a single quarter. The key exposure is auto and industrial demand, and competition.",
-      "On the scorecard, the composite is 55/100. The spread between profitability and valuation is the useful part; the average hides it."
+      "What would change the view is the multiple falling below 57.5x earnings, not a single quarter. The key exposure is auto and industrial demand, and competition.",
+      "On the scorecard, the composite is 56/100. The spread between profitability and valuation is the useful part; the average hides it."
     ],
     "questions": [
       "Where are we in the inventory cycle?",

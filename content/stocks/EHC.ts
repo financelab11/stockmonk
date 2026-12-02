@@ -10,17 +10,17 @@ export const EHC: StockStory = {
     "Revenue: $6.3B, +9.4% year over year.",
     "Profitability: 16.8% operating margin and 10.2% net margin.",
     "Cash: $457.2M free cash flow, a 7.2% margin, against $2.5B of net debt.",
-    "Valuation: 20.8x trailing earnings and 11.2x EV/EBITDA."
+    "Valuation: 20.8x trailing earnings and 11.1x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/785161/000078516126000081/ehc-20251231.htm",
   "irUrl": "https://www.encompasshealth.com",
   "bigPicture": {
     "paragraphs": [
       "Encompass Health's revenue rose 9.4% to $6.3B at a 16.8% operating margin, generating $457.2M of free cash flow. The latest quarter (Q3 FY26) grew 8.9%.",
       "Inpatient Rehabilitation is the whole revenue base. The catalyst is admissions and margin. The exposure is labor and reimbursement. The absence of a segment split puts more weight on the group margin and cash conversion.",
-      "At $136.90, the equity is worth $13.4B, or 20.8x trailing earnings and 11.2x EV/EBITDA. The earnings multiple is 58.2% above the 13.2x peer median. The stock is 86% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $136.61, the equity is worth $13.4B, or 20.8x trailing earnings and 11.1x EV/EBITDA. The earnings multiple is 57.4% above the 13.2x peer median. The stock is 86% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Encompass operates inpatient rehabilitation hospitals, so admissions, acuity and labor costs drive margins."
   },
@@ -79,19 +79,19 @@ export const EHC: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $457.2M, or 7.2% of revenue. Operating cash flow covered 207.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 11.6% of revenue, which is a meaningful claim on cash.",
+      "Cash generation was $457.2M, or 7.2% of revenue. Operating cash flow covered 207.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 11.6% of revenue, which is a meaningful claim on cash.",
       "Net debt is $2.5B, or 1.7x EBITDA. Interest cover is 8.4x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $136.90, the shares trade at 20.8x trailing earnings and 11.2x EV/EBITDA, with a 3.4% free-cash-flow yield. The earnings yield is 4.8%. The earnings multiple is 58.2% above the 13.2x peer median.",
+      "At $136.61, the shares trade at 20.8x trailing earnings and 11.1x EV/EBITDA, with a 3.4% free-cash-flow yield. The earnings yield is 4.8%. The earnings multiple is 57.4% above the 13.2x peer median.",
       "The multiple is above the peer median, leaving less room for disappointment. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the third-party consensus carry a mean target of $156.08, 14.0% above the latest close. The range runs from $142.00 to $177.00. That is the published view, not a Stockmonk target.",
+      "12 analysts in the third-party consensus carry a mean target of $156.08, 14.3% above the latest close. The range runs from $142.00 to $177.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $6.5B of revenue and $6.28 of EPS. EPS estimates are up 2.7% over 30 days and up 2.9% over 90 days. That implies 2.2% growth from the trailing base."
     ]
   },

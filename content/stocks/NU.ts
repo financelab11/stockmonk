@@ -10,17 +10,17 @@ export const NU: StockStory = {
     "Revenue: $11.5B, +43.4% year over year.",
     "Profitability: operating margin not meaningful; net margin 17.1%; gross margin 45.6%.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 31.7x trailing earnings and no meaningful EV/EBITDA multiple."
+    "Valuation: 25.1x trailing earnings and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-28",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1691493/000129281426002166/nuform20f_2025.htm",
   "irUrl": "https://nubank.com.br",
   "bigPicture": {
     "paragraphs": [
       "Nu Holdings' revenue rose 43.4% to $11.5B, with a 25.8% return on equity. The spread between asset yields and funding costs is the core variable.",
       "Revenue is reported as one consolidated line. The upside is customer growth and deposit funding. What would break it is credit losses or a funding-cost shock.",
-      "At $12.91, the equity is worth $62.5B, or 31.7x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 174.0% above the 11.6x peer median. The stock is 22% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $12.97, the equity is worth $49.5B, or 25.1x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 118.7% above the 11.5x peer median. The stock is 23% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Nu Holdings is a Latin American digital bank, so customer growth, deposit funding and credit quality drive the earnings model."
   },
@@ -85,14 +85,14 @@ export const NU: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At $12.91, the shares trade at 31.7x trailing earnings and no meaningful EV/EBITDA multiple. The earnings yield is 3.2%. The earnings multiple is 174.0% above the 11.6x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment. For a bank, price-to-book and P/E are more relevant than EV/EBITDA."
+      "At $12.97, the shares trade at 25.1x trailing earnings and no meaningful EV/EBITDA multiple. The earnings yield is 4.0%. The earnings multiple is 118.7% above the 11.5x peer median.",
+      "The multiple is above the peer median, leaving less room for disappointment. For a bank, price-to-book and P/E are more relevant than EV/EBITDA. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "23 analysts in the third-party consensus carry a mean target of $17.28, 33.8% above the latest close. The range runs from $12.00 to $23.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $22.4B of revenue and $0.85 of EPS. EPS estimates are down 0.3% over 30 days and up 0.3% over 90 days. That implies 94.8% growth from the trailing base."
+      "23 analysts in the third-party consensus carry a mean target of $17.19, 32.5% above the latest close. The range runs from $11.00 to $23.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $22.4B of revenue and $0.85 of EPS. EPS estimates are down 0.1% over 30 days and up 0.8% over 90 days. That implies 94.8% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const NU: StockStory = {
     "paragraphs": [
       "The investment case rests on growth and the durability of 25.8% returns on equity. The weak link is cash generation.",
       "What would change the view is cash conversion improving, not a single quarter. The key exposure is credit losses or a funding-cost shock.",
-      "The scorecard averages 49/100, but the dispersion matters more: growth is 86/100 and cash generation is 14/100."
+      "The scorecard averages 50/100, but the dispersion matters more: growth is 86/100 and cash generation is 14/100."
     ],
     "questions": [
       "How much of net interest income is rate-sensitive?",

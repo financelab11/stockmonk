@@ -10,25 +10,25 @@ export const LHX: StockStory = {
     "Revenue: $39.6B, +5.3% year over year.",
     "Profitability: 10.6% operating margin and 5.2% net margin.",
     "Cash: $3.6B free cash flow, a 9.2% margin, against $6.2B of net debt.",
-    "Valuation: 23.9x trailing earnings and 10.3x EV/EBITDA."
+    "Valuation: 24.4x trailing earnings and 10.5x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000015/hrs-20260102.htm",
   "irUrl": "https://www.l3harris.com",
   "bigPicture": {
     "paragraphs": [
       "L3Harris Technologies' revenue rose 5.3% to $39.6B at a 10.6% operating margin, generating $3.6B of free cash flow. The latest quarter (Q3 FY27) grew 7.1%.",
       "Revenue is reported as one consolidated line. The catalyst is backlog and margin. The exposure is programme execution and budgets. The business is judged on whether the consolidated margin and returns can improve from here.",
-      "At $261.95, the equity is worth $48.8B, or 23.9x trailing earnings and 10.3x EV/EBITDA. The earnings multiple is 29.2% below the 33.7x peer median. The stock is 20% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $267.41, the equity is worth $49.8B, or 24.4x trailing earnings and 10.5x EV/EBITDA. The earnings multiple is 18.1% below the 29.7x peer median. The stock is 24% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "L3Harris sells defense electronics and mission systems, a backlog business where program execution and defense budgets drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "L3Harris Technologies, Inc. provides mission-critical solutions for government and commercial customers worldwide.",
-      "L3Harris Technologies does not report a product gross margin; program costs and fixed-price execution sit inside the operating line, leaving a 10.6% operating margin. That is 1.1 points below the peer median of 11.8%.",
-      "Capital spending runs at 1.1% of revenue, which is low relative to the revenue base. Net debt is $6.2B, or 1.2x EBITDA. Return on invested capital was 12.9%. That is 6.0 points below the peer median of 18.9%."
+      "L3Harris Technologies does not report a product gross margin; program costs and fixed-price execution sit inside the operating line, leaving a 10.6% operating margin. That is 4.5 points above the peer median of 6.1%.",
+      "Capital spending runs at 1.1% of revenue, which is low relative to the revenue base. Net debt is $6.2B, or 1.2x EBITDA. Return on invested capital was 12.9%. That is 7.0 points above the peer median of 5.9%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const LHX: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Contracted backlog converts into revenue as programmes deliver; budgets set the addressable market. The edge is defense electronics and mission systems.",
-      "The operating margin is 10.6%, 1.1 points below the peer median of 11.8%. The shape of the incremental margin will decide whether growth creates value."
+      "The operating margin is 10.6%, 4.5 points above the peer median of 6.1%. The shape of the incremental margin will decide whether growth creates value."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const LHX: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3.6B, or 9.2% of revenue. Operating cash flow covered 193.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.1% of revenue, which is low relative to the revenue base.",
+      "FCF was $3.6B, or 9.2% of revenue. Operating cash flow covered 193.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.1% of revenue, which is low relative to the revenue base.",
       "Net debt is $6.2B, or 1.2x EBITDA. The maturity profile and interest cover determine how much flexibility the balance sheet leaves. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $261.95, the shares trade at 23.9x trailing earnings and 10.3x EV/EBITDA, with a 7.5% free-cash-flow yield. The earnings yield is 4.2%. The earnings multiple is 29.2% below the 33.7x peer median.",
+      "At $267.41, the shares trade at 24.4x trailing earnings and 10.5x EV/EBITDA, with a 7.3% free-cash-flow yield. The earnings yield is 4.1%. The earnings multiple is 18.1% below the 29.7x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the third-party consensus carry a mean target of $332.86, 27.1% above the latest close. The range runs from $252.00 to $402.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 8.2% revenue growth, with EPS of 12.33 in the reporting currency. EPS estimates are up 3.3% over 30 days and up 2.7% over 90 days."
+      "22 analysts in the third-party consensus carry a mean target of $332.86, 24.5% above the latest close. The range runs from $252.00 to $402.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for 8.2% revenue growth, with EPS of 12.33 in the reporting currency. EPS estimates are up 0.6% over 30 days and up 2.7% over 90 days."
     ]
   },
   "risks": {

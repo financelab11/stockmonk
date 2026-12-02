@@ -10,17 +10,17 @@ export const LPLA: StockStory = {
     "Revenue: $20.4B, +31.0% year over year.",
     "Profitability: 9.2% operating margin and 6.8% net margin.",
     "Cash: $1B free cash flow, a 4.9% margin, against $6.6B of net debt.",
-    "Valuation: 15.3x trailing earnings and 12.0x EV/EBITDA."
+    "Valuation: 15.8x trailing earnings and 12.3x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1397911/000162828026010705/lpla-20251231.htm",
   "irUrl": "https://www.lpl.com",
   "bigPicture": {
     "paragraphs": [
       "LPL Financial Holdings' revenue rose 31.0% to $20.4B at a 9.2% operating margin, generating $1B of free cash flow. The latest quarter (Q3 FY26) grew 17.4%.",
       "Revenue is reported as one consolidated line. What could lift the return is advisor recruiting and margin. The thing to watch is recruited assets and fee rates.",
-      "At $272.83, the equity is worth $21.2B, or 15.3x trailing earnings and 12.0x EV/EBITDA. The earnings multiple is 0.8% above the 15.1x peer median. The stock is 9% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $282.86, the equity is worth $22B, or 15.8x trailing earnings and 12.3x EV/EBITDA. The earnings multiple is 12.8% above the 14.0x peer median. The stock is 16% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "LPL provides brokerage and advisory infrastructure to independent advisors, so recruited assets, fee rates and advisor productivity drive earnings."
   },
@@ -28,7 +28,7 @@ export const LPLA: StockStory = {
     "paragraphs": [
       "LPL Financial Holdings Inc., together with its subsidiaries, provides an integrated platform of brokerage and investment advisory services to independent financial advisors and financial advisors at institutions in the United States.",
       "LPL Financial Holdings does not report a product gross margin; technology, data and compensation sit inside the operating line, leaving a 9.2% operating margin. That is 34.5 points below the peer median of 43.7%.",
-      "Capex is 2.8% of revenue, so the business is asset-light. Net debt is $6.6B, or 2.8x EBITDA. Return on invested capital was 10.2%. That is 3.9 points above the peer median of 6.3%."
+      "Capex is 2.8% of revenue, so the business is asset-light. Net debt is $6.6B, or 2.8x EBITDA. Return on invested capital was 10.2%. That is 3.1 points below the peer median of 13.3%."
     ],
     "bullets": [
       {
@@ -79,19 +79,19 @@ export const LPLA: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1B, or 4.9% of revenue. Operating cash flow covered -47.7% of net income; working capital is absorbing part of the reported profit. Capex absorbed 2.8% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $1B, or 4.9% of revenue. Operating cash flow covered -47.7% of net income; working capital is absorbing part of the reported profit. Capex absorbed 2.8% of revenue, which is low relative to the revenue base.",
       "Net debt is $6.6B, or 2.8x EBITDA. Interest cover is 4.6x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $272.83, the shares trade at 15.3x trailing earnings and 12.0x EV/EBITDA, with a 4.7% free-cash-flow yield. The earnings yield is 6.6%. The earnings multiple is 0.8% above the 15.1x peer median.",
-      "The multiple is in line with the peer median, so the debate is company-specific. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
+      "At $282.86, the shares trade at 15.8x trailing earnings and 12.3x EV/EBITDA, with a 4.6% free-cash-flow yield. The earnings yield is 6.3%. The earnings multiple is 12.8% above the 14.0x peer median.",
+      "The multiple is above the peer median, leaving less room for disappointment. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $399.69, 46.5% above the latest close. The range runs from $304.00 to $526.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "16 analysts in the third-party consensus carry a mean target of $399.69, 41.3% above the latest close. The range runs from $304.00 to $526.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $20.8B of revenue and $23.42 of EPS. EPS estimates are down 1.0% over 30 days and down 2.6% over 90 days. That implies 2.1% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const LPLA: StockStory = {
     "paragraphs": [
       "The investment case rests on growth and the durability of 9.2% margins. $6.6B of net debt is the weak link.",
       "What would change the view is leverage falling below 2.3x EBITDA, not a single quarter. The key exposure is recruited assets and fee rates.",
-      "The scorecard puts the composite at 48/100. Focus on the growth-to-balance sheet spread rather than the average."
+      "The scorecard puts the composite at 47/100. Focus on the growth-to-balance sheet spread rather than the average."
     ],
     "questions": [
       "How much of revenue is recurring versus activity-linked?",

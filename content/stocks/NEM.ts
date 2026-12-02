@@ -10,17 +10,17 @@ export const NEM: StockStory = {
     "Revenue: $26.6B, +23.7% year over year.",
     "Profitability: 52.8% operating margin and 34.7% net margin.",
     "Cash: $10.1B free cash flow, a 37.9% margin, against $3.7B of net cash.",
-    "Valuation: 11.2x trailing earnings and 6.0x EV/EBITDA."
+    "Valuation: 11.9x trailing earnings and 6.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1164727/000116472726000010/nem-20251231.htm",
   "irUrl": "https://www.newmont.com",
   "bigPicture": {
     "paragraphs": [
       "Newmont's revenue rose 23.7% to $26.6B at a 52.8% operating margin, generating $10.1B of free cash flow. The latest quarter (Q3 FY26) grew 15.2%. The scale of the revenue base matters less than the margin it earns.",
       "Nevada Gold Mines is 15.7% of revenue and Penasquito is 15.1%. United Kingdom is the largest geography at 57.6% of revenue. The catalyst is production growth and cost control. The exposure is gold prices and cost inflation.",
-      "At $99.63, the equity is worth $103.5B, or 11.2x trailing earnings and 6.0x EV/EBITDA. The earnings multiple is 33.8% below the 16.9x peer median. The stock is 26% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $105.56, the equity is worth $109.7B, or 11.9x trailing earnings and 6.4x EV/EBITDA. The earnings multiple is 37.3% below the 18.9x peer median. The stock is 37% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Newmont is the largest gold miner, so production volumes, gold prices and cost inflation across a global mine portfolio drive cash flow."
   },
@@ -79,19 +79,19 @@ export const NEM: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $10.1B, or 37.9% of revenue. Operating cash flow covered 145.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 11.4% of revenue, which is a meaningful claim on cash.",
+      "The cash statement was $10.1B, or 37.9% of revenue. Operating cash flow covered 145.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 11.4% of revenue, which is a meaningful claim on cash.",
       "The balance sheet carries $3.7B of net cash. The balance sheet is a source of flexibility rather than a constraint. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $99.63, the shares trade at 11.2x trailing earnings and 6.0x EV/EBITDA, with a 9.7% free-cash-flow yield. The earnings yield is 8.9%. The earnings multiple is 33.8% below the 16.9x peer median.",
+      "At $105.56, the shares trade at 11.9x trailing earnings and 6.4x EV/EBITDA, with a 9.2% free-cash-flow yield. The earnings yield is 8.4%. The earnings multiple is 37.3% below the 18.9x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $133.80, 34.3% above the latest close. The range runs from $70.00 to $165.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "16 analysts in the third-party consensus carry a mean target of $133.80, 26.8% above the latest close. The range runs from $70.00 to $165.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $26.2B of revenue and $9.16 of EPS. EPS estimates are little changed over 30 days and down 0.2% over 90 days. That implies a 1.5% decline from the trailing base."
     ]
   },
@@ -146,9 +146,9 @@ export const NEM: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 52.8% margins. $3.7B of net cash is the weak link.",
+      "The investment case rests on cash generation and the durability of 52.8% margins. $3.7B of net cash is the weak link.",
       "What would change the view is leverage falling below 1.0x EBITDA, not a single quarter. The key exposure is gold prices and cost inflation.",
-      "The composite of 82/100 blends a strong valuation reading with a weak balance sheet one; the gap is the story."
+      "The composite of 81/100 blends a strong cash generation reading with a weak balance sheet one; the gap is the story."
     ],
     "questions": [
       "What is the mid-cycle margin?",

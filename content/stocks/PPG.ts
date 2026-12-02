@@ -13,21 +13,21 @@ export const PPG: StockStory = {
     "Valuation: 17.4x trailing earnings and 10.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000046/ppg-20251231.htm",
   "irUrl": "https://www.ppg.com",
   "bigPicture": {
     "paragraphs": [
       "PPG Industries' revenue rose 6.4% to $16.7B at a 15.1% operating margin, generating $1.3B of free cash flow. The latest quarter (Q3 FY26) grew 6.6%.",
       "Industrial Coatings is 41.1% of revenue and Performance Coatings is 34.7%. North America is the largest geography at 33.8% of revenue. The upside is pricing and volume recovery. What would break it is industrial demand and raw materials.",
-      "At $124.00, the equity is worth $27.4B, or 17.4x trailing earnings and 10.7x EV/EBITDA. The earnings multiple is 48.1% below the 33.5x peer median. The stock is 75% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $124.21, the equity is worth $27.4B, or 17.4x trailing earnings and 10.7x EV/EBITDA. The earnings multiple is 36.0% below the 27.2x peer median. The stock is 75% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "PPG makes industrial and architectural coatings, a volume business where pricing, raw materials and end-market mix determine margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "PPG Industries, Inc. manufactures and distributes paints, coatings, and specialty materials in the United States, Canada, the Asia Pacific, Latin America, Europe, the Middle East, and Africa.",
-      "PPG Industries earned a 40.9% gross margin, and energy, feedstock and maintenance absorbed 25.8% of revenue, leaving a 15.1% operating margin. That is 3.1 points above the peer median of 12.0%.",
+      "PPG Industries earned a 40.9% gross margin, and energy, feedstock and maintenance absorbed 25.8% of revenue, leaving a 15.1% operating margin. That is 4.4 points above the peer median of 10.7%.",
       "Capex is 4.7% of revenue, so the business is asset-light. Net debt is $5.2B, or 1.7x EBITDA. Return on invested capital was 12.6%. That is 5.1 points above the peer median of 7.5%."
     ],
     "bullets": [
@@ -48,7 +48,7 @@ export const PPG: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Commodity prices, volumes and input costs drive revenue and margin. The edge is coatings brand and specification.",
-      "The operating margin is 15.1%, 3.1 points above the peer median of 12.0%. The shape of the incremental margin will decide whether growth creates value."
+      "The operating margin is 15.1%, 4.4 points above the peer median of 10.7%. The shape of the incremental margin will decide whether growth creates value."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const PPG: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.3B, or 7.7% of revenue. Operating cash flow covered 123.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.7% of revenue, which is low relative to the revenue base.",
+      "FCF was $1.3B, or 7.7% of revenue. Operating cash flow covered 123.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.7% of revenue, which is low relative to the revenue base.",
       "Net debt is $5.2B, or 1.7x EBITDA. Interest cover is 12.7x. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $124.00, the shares trade at 17.4x trailing earnings and 10.7x EV/EBITDA, with a 4.7% free-cash-flow yield. The earnings yield is 5.8%. The earnings multiple is 48.1% below the 33.5x peer median.",
+      "At $124.21, the shares trade at 17.4x trailing earnings and 10.7x EV/EBITDA, with a 4.7% free-cash-flow yield. The earnings yield is 5.7%. The earnings multiple is 36.0% below the 27.2x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the third-party consensus carry a mean target of $130.14, 5.0% above the latest close. The range runs from $115.00 to $140.00. The clustered targets suggest the market is close to the analysts' central case. That is the published view, not a Stockmonk target.",
+      "22 analysts in the third-party consensus carry a mean target of $130.14, 4.8% above the latest close. The range runs from $115.00 to $140.00. The clustered targets suggest the market is close to the analysts' central case. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $16.8B of revenue and $8.01 of EPS. EPS estimates are up 1.7% over 30 days and up 1.5% over 90 days. That implies 0.8% growth from the trailing base."
     ]
   },
@@ -146,9 +146,9 @@ export const PPG: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 15.1% margins. The weak link is cash generation.",
-      "What would change the view is the free-cash-flow margin rising above 10.7%, not a single quarter. The key exposure is industrial demand and raw materials.",
-      "The scorecard averages 48/100, but the dispersion matters more: valuation is 76/100 and cash generation is 30/100."
+      "The investment case rests on valuation and the durability of 15.1% margins. $5.2B of net debt is the weak link.",
+      "What would change the view is leverage falling below 1.2x EBITDA, not a single quarter. The key exposure is industrial demand and raw materials.",
+      "The scorecard averages 49/100, but the dispersion matters more: valuation is 74/100 and balance sheet is 31/100."
     ],
     "questions": [
       "What is the mid-cycle margin?",

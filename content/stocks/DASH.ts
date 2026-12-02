@@ -10,17 +10,17 @@ export const DASH: StockStory = {
     "Revenue: $17.1B, +35.0% year over year.",
     "Profitability: 5.3% operating margin and 6.2% net margin.",
     "Cash: $2.7B free cash flow, a 15.8% margin, against $6.8B of net cash.",
-    "Valuation: 69.0x trailing earnings and 32.6x EV/EBITDA."
+    "Valuation: 65.2x trailing earnings and 30.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/dash-20251231.htm",
   "irUrl": "https://www.doordash.com",
   "bigPicture": {
     "paragraphs": [
       "DoorDash's revenue rose 35.0% to $17.1B at a 5.3% operating margin, generating $2.7B of free cash flow. The latest quarter (Q3 FY26) grew 34.0%. The operating margin and cash conversion are the next things to test.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 83.5% of revenue. The catalyst is advertising and new categories. The exposure is take rate and courier costs.",
-      "At $168.18, the equity is worth $73.3B, or 69.0x trailing earnings and 32.6x EV/EBITDA. The earnings multiple is 188.0% above the 23.9x peer median. The stock is 26% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $168.12, the equity is worth $69.3B, or 65.2x trailing earnings and 30.6x EV/EBITDA. The earnings multiple is 213.9% above the 20.8x peer median. The stock is 26% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "DoorDash is a local-delivery marketplace, so order volume, take rate, advertising and courier costs drive profitability."
   },
@@ -53,7 +53,7 @@ export const DASH: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 73.4% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 34.0% year over year. The current-year consensus looks for $17.9B of revenue and $2.80 of EPS.",
+      "Revenue compounded at 73.4% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 34.0% year over year. The current-year consensus looks for $17.9B of revenue and $2.81 of EPS.",
       "The next leg depends on advertising and new categories. The top line is growing faster than profit, so operating leverage is the thing to prove."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const DASH: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2.7B, or 15.8% of revenue. Operating cash flow covered 260.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.5% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $2.7B, or 15.8% of revenue. Operating cash flow covered 260.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.5% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $6.8B of net cash. The balance sheet is a source of flexibility rather than a constraint. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $168.18, the shares trade at 69.0x trailing earnings and 32.6x EV/EBITDA, with a 3.7% free-cash-flow yield. The earnings yield is 1.4%. The earnings multiple is 188.0% above the 23.9x peer median.",
+      "At $168.12, the shares trade at 65.2x trailing earnings and 30.6x EV/EBITDA, with a 3.9% free-cash-flow yield. The earnings yield is 1.5%. The earnings multiple is 213.9% above the 20.8x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
       "38 analysts in the third-party consensus carry a mean target of $250.39, 48.9% above the latest close. The range runs from $200.00 to $340.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $17.9B of revenue and $2.80 of EPS. EPS estimates are up 8.8% over 30 days and up 8.4% over 90 days. That implies 5.2% growth from the trailing base."
+      "The current-year consensus looks for $17.9B of revenue and $2.81 of EPS. EPS estimates are up 1.8% over 30 days and up 7.4% over 90 days. That implies 5.2% growth from the trailing base."
     ]
   },
   "risks": {
@@ -147,7 +147,7 @@ export const DASH: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of 5.3% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 55.2x earnings, not a single quarter. The key exposure is take rate and courier costs.",
+      "What would change the view is the multiple falling below 52.1x earnings, not a single quarter. The key exposure is take rate and courier costs.",
       "The composite of 52/100 blends a strong balance sheet reading with a weak valuation one; the gap is the story."
     ],
     "questions": [

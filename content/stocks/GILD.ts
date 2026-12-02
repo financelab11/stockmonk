@@ -13,22 +13,22 @@ export const GILD: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm",
   "irUrl": "https://www.gilead.com",
   "bigPicture": {
     "paragraphs": [
       "Gilead Sciences' revenue rose 6.5% to $31B at a -7.6% operating margin, generating $13.8B of free cash flow. The latest quarter (Q3 FY26) grew 6.8%.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 70.9% of revenue. The catalyst is HIV launches and pipeline. The exposure is patent timing and launches.",
-      "At $178.10, the equity is worth $220.9B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 97% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $175.06, the equity is worth $217.1B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 93% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Gilead sells HIV, oncology and cell therapies, so patent timing, launches and pipeline readouts drive value."
   },
   "whatItDoes": {
     "paragraphs": [
       "Gilead Sciences, Inc., a biopharmaceutical company, discovers, develops, and commercializes medicines in the areas of unmet medical need in the United States, Europe, and internationally.",
-      "Gilead Sciences earned a 78.8% gross margin, and R&D, manufacturing and commercial spend absorbed 86.4% of revenue, leaving a -7.6% operating margin. That is 20.1 points below the peer median of 12.5%.",
-      "Capital spending runs at 1.8% of revenue, which is low relative to the revenue base. Net debt is $22.2B, or 1.6x EBITDA. Return on invested capital was -4.5%. That is 12.2 points below the peer median of 7.7%."
+      "Gilead Sciences earned a 78.8% gross margin, and R&D, manufacturing and commercial spend absorbed 86.4% of revenue, leaving a -7.6% operating margin. That is 31.1 points below the peer median of 23.5%.",
+      "Capital spending runs at 1.8% of revenue, which is low relative to the revenue base. Net debt is $22.2B, or 1.6x EBITDA. Return on invested capital was -4.5%. That is 19.2 points below the peer median of 14.7%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const GILD: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Revenue depends on a small number of programmes, patent life and payer coverage. The edge is HIV and oncology franchise.",
-      "The operating margin is -7.6%, 20.1 points below the peer median of 12.5%. What matters is whether new revenue carries the same margin as the base."
+      "The operating margin is -7.6%, 31.1 points below the peer median of 23.5%. What matters is whether new revenue carries the same margin as the base."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const GILD: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $13.8B, or 44.5% of revenue. Operating cash flow covered 117.7% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.8% of revenue, which is low relative to the revenue base.",
+      "FCF was $13.8B, or 44.5% of revenue. Operating cash flow covered 117.7% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.8% of revenue, which is low relative to the revenue base.",
       "Net debt is $22.2B, or 1.6x EBITDA. Interest cover is -2.3x. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $178.10, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 6.2% free-cash-flow yield. What matters is whether the current multiple is above or below the company's own history.",
+      "At $175.06, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 6.3% free-cash-flow yield. What matters is whether the current multiple is above or below the company's own history.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "26 analysts in the third-party consensus carry a mean target of $175.92, 1.2% below the latest close. The range runs from $131.00 to $200.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $31.4B of revenue and -$0.99 of EPS. EPS estimates are up 131.4% over 30 days and up 133.6% over 90 days. That implies 1.3% growth from the trailing base."
+      "26 analysts in the third-party consensus carry a mean target of $175.92, 0.5% above the latest close. The range runs from $131.00 to $200.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $31.4B of revenue and -$0.99 of EPS. EPS estimates are up 0.2% over 30 days and up 130.2% over 90 days. That implies 1.3% growth from the trailing base."
     ]
   },
   "risks": {

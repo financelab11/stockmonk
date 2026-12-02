@@ -10,17 +10,17 @@ export const VLTO: StockStory = {
     "Revenue: $5.8B, +6.4% year over year.",
     "Profitability: 21.8% operating margin and 17.3% net margin.",
     "Cash: $1.1B free cash flow, an 18.8% margin, against $1.4B of net debt.",
-    "Valuation: 29.2x trailing earnings and 22.4x EV/EBITDA."
+    "Valuation: 28.9x trailing earnings and 22.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000011/vlto-20251231.htm",
   "irUrl": "https://www.veralto.com",
   "bigPicture": {
     "paragraphs": [
       "Veralto's revenue rose 6.4% to $5.8B at a 21.8% operating margin, generating $1.1B of free cash flow. The latest quarter (Q3 FY26) grew 7.5%. The consensus estimate and the current multiple frame the near-term debate.",
       "Water Quality is 60.3% of revenue and Product & Quality Innovation is 39.7%. North America is the largest geography at 48.0% of revenue. What could lift the return is recurring revenue and margin. The thing to watch is industrial demand and separation execution.",
-      "At $120.49, the equity is worth $29.3B, or 29.2x trailing earnings and 22.4x EV/EBITDA. The stock is 100% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $119.09, the equity is worth $29B, or 28.9x trailing earnings and 22.2x EV/EBITDA. The stock is 95% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Veralto sells water-quality and product-integrity solutions, a recurring-revenue industrial where consumables, service and pricing drive margins."
   },
@@ -79,19 +79,19 @@ export const VLTO: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.1B, or 18.8% of revenue. Operating cash flow covered 114.6% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.1% of revenue, which is low relative to the revenue base.",
+      "FCF was $1.1B, or 18.8% of revenue. Operating cash flow covered 114.6% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.1% of revenue, which is low relative to the revenue base.",
       "Net debt is $1.4B, or 1.0x EBITDA. Interest cover is 13.2x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $120.49, the shares trade at 29.2x trailing earnings and 22.4x EV/EBITDA, with a 3.7% free-cash-flow yield. The earnings yield is 3.4%. The valuation debate is about durability, not the next quarter.",
+      "At $119.09, the shares trade at 28.9x trailing earnings and 22.2x EV/EBITDA, with a 3.8% free-cash-flow yield. The earnings yield is 3.5%. The valuation debate is about durability, not the next quarter.",
       "The multiple is mid-range for the peer group; the debate is about durability rather than a re-rating. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $124.81, 3.6% above the latest close. The range runs from $100.00 to $136.00. That is the published view, not a Stockmonk target.",
+      "16 analysts in the third-party consensus carry a mean target of $124.81, 4.8% above the latest close. The range runs from $100.00 to $136.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $5.9B of revenue and $4.51 of EPS. EPS estimates are up 2.4% over 30 days and up 2.5% over 90 days. That implies 2.4% growth from the trailing base."
     ]
   },

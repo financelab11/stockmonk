@@ -10,17 +10,17 @@ export const ELV: StockStory = {
     "Revenue: $201.8B, +3.6% year over year.",
     "Profitability: 2.7% operating margin and 2.5% net margin.",
     "Cash: $6.5B free cash flow, a 3.2% margin, against $6.1B of net cash.",
-    "Valuation: 16.7x trailing earnings and 11.5x EV/EBITDA."
+    "Valuation: 16.5x trailing earnings and 11.3x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm",
   "irUrl": "https://www.elevancehealth.com",
   "bigPicture": {
     "paragraphs": [
       "Elevance Health's revenue rose 3.6% to $201.8B at a 2.7% operating margin, generating $6.5B of free cash flow. The latest quarter (Q3 FY26) grew 1.4%.",
       "Revenue is reported as one consolidated line. The upside is rate filings and margin recovery. What would break it is medical cost trend and policy changes.",
-      "At $395.11, the equity is worth $85.4B, or 16.7x trailing earnings and 11.5x EV/EBITDA. The earnings multiple is 5.7% above the 15.7x peer median. The stock is 68% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $390.34, the equity is worth $84.3B, or 16.5x trailing earnings and 11.3x EV/EBITDA. The earnings multiple is 2.9% above the 16.0x peer median. The stock is 66% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Elevance is a managed-care insurer, so medical costs, enrollment and rate updates drive margins."
   },
@@ -79,19 +79,19 @@ export const ELV: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $6.5B, or 3.2% of revenue. Operating cash flow covered 75.8% of net income; working capital is absorbing part of the reported profit. Capex absorbed 0.6% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $6.5B, or 3.2% of revenue. Operating cash flow covered 75.8% of net income; working capital is absorbing part of the reported profit. Capex absorbed 0.6% of revenue, which is low relative to the revenue base.",
       "For a managed-care insurer, reserves and investment income matter more than net debt. Management can fund the next phase without needing the capital markets. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $395.11, the shares trade at 16.7x trailing earnings and 11.5x EV/EBITDA, with a 7.6% free-cash-flow yield. The earnings yield is 6.0%. The earnings multiple is 5.7% above the 15.7x peer median.",
+      "At $390.34, the shares trade at 16.5x trailing earnings and 11.3x EV/EBITDA, with a 7.7% free-cash-flow yield. The earnings yield is 6.1%. The earnings multiple is 2.9% above the 16.0x peer median.",
       "The multiple is in line with the peer median, so the debate is company-specific. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $482.38, 22.1% above the latest close. The range runs from $406.00 to $523.00. That is the published view, not a Stockmonk target.",
+      "21 analysts in the third-party consensus carry a mean target of $482.38, 23.6% above the latest close. The range runs from $406.00 to $523.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $198.8B of revenue and $29.14 of EPS. EPS estimates are up 7.0% over 30 days and up 7.3% over 90 days. That implies a 1.5% decline from the trailing base."
     ]
   },

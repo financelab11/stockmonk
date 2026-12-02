@@ -10,25 +10,25 @@ export const BIIB: StockStory = {
     "Revenue: $10.3B, +2.3% year over year.",
     "Profitability: 4.3% operating margin and 3.4% net margin.",
     "Cash: $2.1B free cash flow, a 20.1% margin, against $6B of net debt.",
-    "Valuation: 112.1x trailing earnings and 33.9x EV/EBITDA."
+    "Valuation: 111.0x trailing earnings and 33.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/875045/000087504526000013/biib-20251231.htm",
   "irUrl": "https://www.biogen.com",
   "bigPicture": {
     "paragraphs": [
       "Biogen's revenue rose 2.3% to $10.3B at a 4.3% operating margin, generating $2.1B of free cash flow. The latest quarter (Q3 FY26) grew 10.6%. The scale of the revenue base matters less than the margin it earns.",
       "Revenue is reported as one consolidated line. Non-US is the largest geography at 36.1% of revenue. The near-term driver is new neurology launches and pipeline data. The risk is multiple-sclerosis erosion and launch execution.",
-      "At $263.61, the equity is worth $39B, or 112.1x trailing earnings and 33.9x EV/EBITDA. The earnings multiple is 149.2% above the 45.0x peer median. The stock is 94% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $260.89, the equity is worth $38.6B, or 111.0x trailing earnings and 33.6x EV/EBITDA. The earnings multiple is 313.0% above the 26.9x peer median. The stock is 92% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Biogen is a biopharma transitioning from a multiple-sclerosis base to new neurology and rare-disease launches."
   },
   "whatItDoes": {
     "paragraphs": [
       "Biogen Inc. discovers, develops, manufactures, and delivers therapies in the United States, Europe, Germany, Asia, and internationally.",
-      "Biogen does not report a product gross margin; R&D, manufacturing and commercial spend sit inside the operating line, leaving a 4.3% operating margin. That is 8.1 points below the peer median of 12.5%.",
-      "Capital spending runs at 1.5% of revenue, which is low relative to the revenue base. Net debt is $6B, or 4.5x EBITDA. Return on invested capital was 1.3%. That is 6.4 points below the peer median of 7.7%."
+      "Biogen does not report a product gross margin; R&D, manufacturing and commercial spend sit inside the operating line, leaving a 4.3% operating margin. That is 19.1 points below the peer median of 23.5%.",
+      "Capital spending runs at 1.5% of revenue, which is low relative to the revenue base. Net debt is $6B, or 4.5x EBITDA. Return on invested capital was 1.3%. That is 13.4 points below the peer median of 14.7%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const BIIB: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Revenue depends on a small number of programmes, patent life and payer coverage. The edge is neurology franchise and pipeline.",
-      "The operating margin is 4.3%, 8.1 points below the peer median of 12.5%. What matters is whether new revenue carries the same margin as the base."
+      "The operating margin is 4.3%, 19.1 points below the peer median of 23.5%. What matters is whether new revenue carries the same margin as the base."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const BIIB: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2.1B, or 20.1% of revenue. Operating cash flow covered 170.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.5% of revenue, which is low relative to the revenue base.",
+      "FCF was $2.1B, or 20.1% of revenue. Operating cash flow covered 170.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.5% of revenue, which is low relative to the revenue base.",
       "Net debt is $6B, or 4.5x EBITDA. Interest cover is 1.5x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $263.61, the shares trade at 112.1x trailing earnings and 33.9x EV/EBITDA, with a 5.3% free-cash-flow yield. The earnings yield is 0.9%. The earnings multiple is 149.2% above the 45.0x peer median.",
+      "At $260.89, the shares trade at 111.0x trailing earnings and 33.6x EV/EBITDA, with a 5.4% free-cash-flow yield. The earnings yield is 0.9%. The earnings multiple is 313.0% above the 26.9x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "32 analysts in the third-party consensus carry a mean target of $269.20, 2.1% above the latest close. The range runs from $175.00 to $350.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $10.6B of revenue and $12.53 of EPS. EPS estimates are up 1.3% over 30 days and up 1.0% over 90 days. That implies 2.8% growth from the trailing base."
+      "32 analysts in the third-party consensus carry a mean target of $269.45, 3.3% above the latest close. The range runs from $175.00 to $350.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $10.6B of revenue and $12.53 of EPS. EPS estimates are little changed over 30 days and up 1.0% over 90 days. That implies 2.8% growth from the trailing base."
     ]
   },
   "risks": {

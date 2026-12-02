@@ -10,17 +10,17 @@ export const MSA: StockStory = {
     "Revenue: $2B, +8.1% year over year.",
     "Profitability: 20.2% operating margin and 15.0% net margin.",
     "Cash: $322M free cash flow, a 16.0% margin, against $967.1M of net debt.",
-    "Valuation: 22.2x trailing earnings and 15.8x EV/EBITDA."
+    "Valuation: 22.8x trailing earnings and 16.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/66570/000006657026000005/msa-20251231.htm",
   "irUrl": "https://www.msasafety.com",
   "bigPicture": {
     "paragraphs": [
       "MSA Safety's revenue rose 8.1% to $2B at a 20.2% operating margin, generating $322M of free cash flow. The latest quarter (Q3 FY26) grew 14.5%.",
       "Americas is 67.3% of revenue and International is 32.7%. The US is the largest geography at 50.3% of revenue. What could lift the return is new products and margin. The thing to watch is industrial capex and regulation.",
-      "At $174.48, the equity is worth $6.7B, or 22.2x trailing earnings and 15.8x EV/EBITDA. The earnings multiple is 5.1% below the 23.4x peer median. The stock is 35% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $179.58, the equity is worth $6.9B, or 22.8x trailing earnings and 16.2x EV/EBITDA. The earnings multiple is 8.4% below the 24.9x peer median. The stock is 45% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "MSA Safety sells breathing apparatus, gas detection and fall protection, a safety-equipment business where industrial capex and regulation drive demand."
   },
@@ -53,7 +53,7 @@ export const MSA: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 4.7% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 14.5% year over year. The current-year consensus looks for $2.1B of revenue and $9.08 of EPS.",
+      "Revenue compounded at 4.7% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 14.5% year over year. The current-year consensus looks for $2.1B of revenue and $9.12 of EPS.",
       "The next leg depends on new products and margin. For MSA Safety, volume growth is only worth paying for if pricing covers input costs. The next filing should show whether the pace came from demand, pricing or acquisitions."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const MSA: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $322M, or 16.0% of revenue. Operating cash flow covered 130.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.4% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $322M, or 16.0% of revenue. Operating cash flow covered 130.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.4% of revenue, which is low relative to the revenue base.",
       "Net debt is $967.1M, or 2.0x EBITDA. Interest cover is 10.8x. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $174.48, the shares trade at 22.2x trailing earnings and 15.8x EV/EBITDA, with a 4.8% free-cash-flow yield. The earnings yield is 4.5%. The earnings multiple is 5.1% below the 23.4x peer median.",
+      "At $179.58, the shares trade at 22.8x trailing earnings and 16.2x EV/EBITDA, with a 4.7% free-cash-flow yield. The earnings yield is 4.4%. The earnings multiple is 8.4% below the 24.9x peer median.",
       "The multiple is in line with the peer median, so the debate is company-specific. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "6 analysts in the third-party consensus carry a mean target of $205.50, 17.8% above the latest close. The range runs from $190.00 to $220.00. The targets are tightly grouped, which reduces the information in the mean. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $2.1B of revenue and $9.08 of EPS. EPS estimates are down 0.2% over 30 days and down 1.1% over 90 days. That implies 3.8% growth from the trailing base."
+      "5 analysts in the third-party consensus carry a mean target of $207.60, 15.6% above the latest close. The range runs from $190.00 to $220.00. The targets are tightly grouped, which reduces the information in the mean. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $2.1B of revenue and $9.12 of EPS. EPS estimates are up 0.6% over 30 days and down 0.5% over 90 days. That implies 3.9% growth from the trailing base."
     ]
   },
   "risks": {

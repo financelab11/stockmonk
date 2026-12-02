@@ -3,24 +3,24 @@ import type { StockStory } from "./types";
 export const FND: StockStory = {
   "ticker": "FND",
   "kicker": "Consumer Retail & Leisure · Home Improvement Retail",
-  "title": "Floor & Decor Holdings: growth of 1.8% and a 22.1x earnings multiple",
+  "title": "Floor & Decor Holdings: growth of 1.8% and a 22.5x earnings multiple",
   "dek": "Floor & Decor Holdings' revenue was flat at $4.7B, at a 6.5% operating margin. The key risk is housing turnover and consumer demand.",
   "readingMinutes": 10,
   "takeaways": [
     "Revenue: $4.7B, +1.8% year over year.",
     "Profitability: 6.5% operating margin and 5.1% net margin.",
     "Cash: $342.5M free cash flow, a 7.2% margin, against $197M of net cash.",
-    "Valuation: 22.1x trailing earnings and 9.2x EV/EBITDA."
+    "Valuation: 22.5x trailing earnings and 9.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1507079/000162828026009770/fnd-20251225.htm",
   "irUrl": "https://www.flooranddecor.com",
   "bigPicture": {
     "paragraphs": [
       "Floor & Decor Holdings' revenue was flat at $4.7B at a 6.5% operating margin, generating $342.5M of free cash flow. The latest quarter (Q3 FY26) grew 3.0%.",
       "Retail is 94.8% of revenue and Other Bets is 5.2%. The catalyst is comparable sales and new stores. The exposure is housing turnover and consumer demand.",
-      "At $50.81, the equity is worth $5.3B, or 22.1x trailing earnings and 9.2x EV/EBITDA. The earnings multiple is 2.3% below the 22.6x peer median. The stock is 23% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $51.73, the equity is worth $5.4B, or 22.5x trailing earnings and 9.4x EV/EBITDA. The earnings multiple is 0.2% above the 22.5x peer median. The stock is 26% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Floor & Decor sells hard-surface flooring, so housing turnover, comparable sales and new stores drive margins."
   },
@@ -79,19 +79,19 @@ export const FND: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $342.5M, or 7.2% of revenue. Operating cash flow covered 183.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 6.7% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $342.5M, or 7.2% of revenue. Operating cash flow covered 183.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 6.7% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $197M of net cash. Interest cover is 230.8x. The balance sheet is a source of flexibility rather than a constraint. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $50.81, the shares trade at 22.1x trailing earnings and 9.2x EV/EBITDA, with a 6.5% free-cash-flow yield. The earnings yield is 4.5%. The earnings multiple is 2.3% below the 22.6x peer median.",
+      "At $51.73, the shares trade at 22.5x trailing earnings and 9.4x EV/EBITDA, with a 6.4% free-cash-flow yield. The earnings yield is 4.4%. The earnings multiple is 0.2% above the 22.5x peer median.",
       "The multiple is in line with the peer median, so the debate is company-specific. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the third-party consensus carry a mean target of $50.00, 1.6% below the latest close. The range runs from $34.00 to $65.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "22 analysts in the third-party consensus carry a mean target of $50.00, 3.3% below the latest close. The range runs from $34.00 to $65.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $4.8B of revenue and $1.91 of EPS. EPS estimates are down 3.3% over 30 days and down 3.3% over 90 days. That implies 1.5% growth from the trailing base."
     ]
   },

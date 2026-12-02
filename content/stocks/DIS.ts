@@ -3,158 +3,158 @@ import type { StockStory } from "./types";
 export const DIS: StockStory = {
   "ticker": "DIS",
   "kicker": "Media · Studios, parks and streaming",
-  "title": "Disney turns one library of characters into tickets, merchandise and subscriptions",
-  "dek": "Four businesses share the same stories. Parks and products supply the profit and the capital spending, while streaming has only recently started paying its way.",
+  "title": "The Walt Disney: margins, cash conversion and the multiple",
+  "dek": "The Walt Disney's revenue rose 4.6% to $98.9B, at an 18.4% operating margin. The key risk is advertising cycle.",
   "readingMinutes": 9,
   "takeaways": [
-    "Revenue: $98.9B trailing twelve months, +4.6% year over year.",
+    "Revenue: $98.9B, +4.6% year over year.",
     "Profitability: 18.4% operating margin and 8.7% net margin.",
-    "Cash: $8.3B free cash flow, a 8.4% margin.",
-    "factor summary: 49/100 average percentile across the factor set."
+    "Cash: $8.3B free cash flow, an 8.4% margin, against $5.2B of net cash.",
+    "Valuation: 25.5x trailing earnings and 9.0x EV/EBITDA."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000155/dis-20250927.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001744489&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
-      "The Walt Disney Company generated $98.9B of revenue over the last twelve months, +4.6% versus the prior year. The key question is whether audience, content or network scale can be monetised without giving away the margin.",
-      "The latest reported quarter was Q3 FY26, with $25.2B of revenue and an operating margin of 22.0%. The stock closed at $120.27 on Nov 23, 2026, giving a market capitalization of $205.4B.",
-      "The shares sit 90% of the way up their 52-week range ($92.19 to $123.37). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "The Walt Disney's revenue rose 4.6% to $98.9B at an 18.4% operating margin, generating $8.3B of free cash flow. The latest quarter (Q3 FY26) grew 6.8%.",
+      "Entertainment is 45.0% of revenue and Experiences is 38.3%. Americas is the largest geography at 80.9% of revenue. The risk is advertising cycle. The mix matters because the segments earn different margins and grow at different rates.",
+      "At $128.59, the equity is worth $219.6B, or 25.5x trailing earnings and 9.0x EV/EBITDA. The earnings multiple is 83.2% below the 151.9x peer median. The stock is 100% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
-    "quote": "DIS is a Communication business with $98.9B of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "The Walt Disney's revenue rose 4.6% to $98.9B, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "Media networks combine the linear channels, which earn affiliate fees from distributors and advertising from advertisers, with the streaming service, which earns subscription and advertising revenue directly from households. Parks and resorts sell admission, food, merchandise and hotel nights, and the cruise line sells berths. Studio entertainment produces and distributes film and television. Consumer products licenses characters to manufacturers and retailers.",
-      "The segments are not independent. A hit film raises park attendance, fills cruise ships and sells toys, so content success is monetised in several places at once. That is also the weakness: a weak slate shows up in three segments, and none of the pieces is large enough to carry the group alone. The company employs 182,700 people and operates worldwide, though the dataset does not provide a geographic split."
+      "The Walt Disney Company operates as an entertainment company in Americas, Europe, and the Asia Pacific.",
+      "The Walt Disney does not report a product gross margin; operating costs sit inside the operating line, leaving an 18.4% operating margin. That is 1.2 points above the peer median of 17.3%.",
+      "Capital spending runs at 8.1% of revenue, which is a meaningful claim on cash flow. The balance sheet carries $5.2B of net cash. Return on invested capital was 12.0%. That is 5.3 points below the peer median of 17.3%."
     ],
     "bullets": [
       {
-        "title": "Media networks",
-        "detail": "Linear channels plus the streaming service. Subscription fees, advertising and carriage deals."
+        "title": "Revenue mix",
+        "detail": "Entertainment at 45.0%, Experiences at 38.3% and Sports at 18.7%. The largest segment sets the consolidated margin; the second is the next swing factor."
       },
       {
-        "title": "Parks and resorts",
-        "detail": "Admissions, hotels, food and merchandise. Capital-heavy, with high incremental margins once a park is built."
+        "title": "Margin engine",
+        "detail": "Operating margin 18.4%. Operating costs are the main cost line, so incremental revenue matters more than product mix."
       },
       {
-        "title": "Studio and products",
-        "detail": "Film and television production, plus licensing of characters to consumer goods."
+        "title": "Capital intensity",
+        "detail": "Capex 8.1% of revenue; $5.2B of net cash; ROIC 12.0%."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "There are three revenue types under one roof. Subscriptions arrive as affiliate fees and streaming charges, advertising is sold against audiences on television and on the ad tier of streaming, and parks take money at the gate and inside. Licensing characters is the highest-margin activity; running a park is the most capital-intensive; producing content is the most hit-driven.",
-      "The cost structure follows. Content is amortised over its expected life and dominates the media segments. Parks carry labour, maintenance and depreciation on land and rides. Consolidated gross margin is 27.3%, operating margin 18.4% and net margin 8.7%; the fall from operating to net margin reflects interest on $41.7B of net debt and the tax charge.",
-      "Operating leverage is strong once a park is full and weak when it is not. The marginal cost of one more visitor is small, but the fixed cost of the park is there whether anyone comes. That is why a modest change in attendance moves segment profit much more than it moves revenue."
+      "Revenue is converted into profit after operating costs; the mix between recurring and transactional revenue decides how much of the margin is repeatable. A diversified revenue base reduces dependence on a single budget line.",
+      "The operating margin is 18.4%, 1.2 points above the peer median of 17.3%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 6.8% a year across the fiscal years in the dataset, and the latest quarter changed +6.8% year over year. Third-party estimates for the current fiscal year point to $106.7B of revenue and $7.61 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of 18.4% and return on invested capital of 12.0% are the filters to watch as revenue scales."
+      "Revenue compounded at 6.8% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 6.8% year over year. The current-year consensus looks for $106.6B of revenue and $7.60 of EPS.",
+      "For The Walt Disney, the quality of growth depends on how much comes from volume, price and acquisitions rather than from buying revenue. Growth is only valuable if the new revenue earns a similar return to the existing business."
     ],
     "bullets": [
       {
         "title": "Advertising and subscription mix",
-        "detail": "A diversified revenue base reduces dependence on a single budget line."
+        "detail": "A diversified revenue base reduces dependence on a single budget line. Revenue growth is 4.6%."
       },
       {
         "title": "Engagement",
-        "detail": "Time spent and daily users determine the inventory available to sell."
+        "detail": "Time spent and daily users determine the inventory available to sell. The operating margin is 18.4%."
       },
       {
         "title": "Pricing",
-        "detail": "Subscription and ad pricing can expand revenue without proportional cost."
+        "detail": "Subscription and ad pricing can expand revenue without proportional cost. Return on invested capital is 12.0%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is 18.4%, the net margin is 8.7% and diluted EPS is $4.85. The latest quarter's operating margin was 22.0%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is 7.8%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The operating margin moved from 26.4% in FY2018 to 18.6% in FY2025. The trailing operating margin is 18.4%, the net margin is 8.7%, and diluted EPS is $4.85, down 24.1% year over year.",
+      "Return on equity of 7.8% and return on invested capital of 12.0% are close enough that operating performance explains most of the return. The trend in returns matters more than the level, especially for a business with cyclical end markets."
     ]
   },
   "cash": {
     "paragraphs": [
-      "The cash statement over the trailing period was $8.3B, a 8.4% margin. The balance sheet carries $5.2B of net cash. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "The cash statement was $8.3B, or 8.4% of revenue. Operating cash flow covered 145.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 8.1% of revenue, which is a meaningful claim on cash.",
+      "The balance sheet carries $5.2B of net cash. Interest cover is 10.0x. The balance sheet is a source of flexibility rather than a constraint. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade at 23.9x trailing earnings and 8.4x EV/EBITDA. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $131.34; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $128.59, the shares trade at 25.5x trailing earnings and 9.0x EV/EBITDA, with a 3.8% free-cash-flow yield. The earnings yield is 3.9%. The earnings multiple is 83.2% below the 151.9x peer median.",
+      "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "31 analysts contribute to the third-party consensus. The mean target is $131.34, with a range of $86.00 to $144.00. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $106.7B of revenue and $7.61 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "31 analysts in the third-party consensus carry a mean target of $131.34, 2.1% above the latest close. The range runs from $86.00 to $144.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $106.6B of revenue and $7.60 of EPS. EPS estimates are up 1.4% over 30 days and up 1.8% over 90 days. That implies 7.9% growth from the trailing base."
     ]
   },
   "risks": {
-    "intro": "Disney's risks sit in the consumer economy and in the cost of its own assets. The balance sheet is adequate, so the pressure comes through the income statement first.",
+    "intro": "The thesis would break if the current growth and margin prove cyclical rather than structural. The risks below are ranked by how quickly they would change that view.",
     "items": [
       {
-        "title": "Park attendance and pricing",
+        "title": "Advertising cycle",
         "severity": "High",
-        "detail": "Travel and leisure spending is discretionary. Parks carry fixed costs, so a fall in attendance hits profit harder than revenue.",
-        "watch": "Attendance, per-capita spending and hotel occupancy in the parks segment."
+        "detail": "Ad budgets fall quickly when confidence weakens.",
+        "watch": "Ad pricing, impressions and advertiser count."
       },
       {
-        "title": "Decline of linear television",
+        "title": "Content and network costs",
         "severity": "High",
-        "detail": "Cable subscribers keep falling, taking affiliate fees and advertising with them. Streaming has to replace that profit, not just the revenue.",
-        "watch": "Affiliate fee revenue, channel subscribers and streaming segment profit."
+        "detail": "Programming, rights and infrastructure can grow faster than revenue.",
+        "watch": "Content spend and segment margins."
       },
       {
-        "title": "Content spending",
+        "title": "Competition for attention",
         "severity": "Medium",
-        "detail": "Film and series budgets are committed before the audience is known. A weak slate leaves costs without a corresponding return.",
-        "watch": "Content spend versus studio and streaming revenue, and the number of titles that travel across segments."
+        "detail": "Users can move to another platform with little switching cost.",
+        "watch": "Engagement and time-spent disclosures."
       },
       {
-        "title": "Streaming competition",
+        "title": "Regulation",
         "severity": "Medium",
-        "detail": "Price increases are the easiest way to improve streaming margins, but they also encourage churn in a market with several close substitutes.",
-        "watch": "Streaming subscribers, churn and advertising revenue."
+        "detail": "Privacy, competition and content rules can change distribution or targeting.",
+        "watch": "Regulatory proceedings and platform rules."
       },
       {
-        "title": "Capital intensity",
+        "title": "Valuation",
         "severity": "Medium",
-        "detail": "Cruise ships and park expansions consume years of cash before they earn. A weak consumer arriving at the same time as a big project is the difficult combination.",
-        "watch": "Capital expenditure, net debt to EBITDA and returns on new attractions."
+        "detail": "A premium multiple assumes the monetisation gap closes.",
+        "watch": "Forward revenue and margin estimates."
       }
     ],
     "watchlist": [
       {
-        "title": "Park spending per guest",
-        "detail": "Attendance gets the headlines, but the profit comes from what each visitor spends once inside."
+        "title": "Engagement",
+        "detail": "Daily users and time spent are the leading indicators."
       },
       {
-        "title": "Streaming margin",
-        "detail": "The segment has to earn enough to replace the profit that linear television is losing."
+        "title": "Ad pricing",
+        "detail": "Price per ad shows whether demand is keeping up with inventory."
       },
       {
         "title": "Content spend",
-        "detail": "Watch whether spending on film and series is producing hits that feed the other segments."
+        "detail": "Watch content and infrastructure costs relative to revenue."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "Disney is a portfolio of assets built on a single library of characters. It earned $17.55B of operating income in FY2025 on $94.42B of revenue, and it generates $8.3B of free cash flow after spending heavily on parks, ships and content.",
-      "The unresolved question is the handover from linear television to streaming. One is shrinking with high margins; the other is growing with thinner ones. Until streaming profit exceeds the linear profit it replaces, the group margin has a ceiling.",
-      "The balance sheet is not the problem at 1.8x EBITDA. The problem is that the capital programme and the content slate are both discretionary in theory and committed in practice, which leaves little room to react quickly if the consumer retrenches."
+      "The investment case rests on balance sheet and the durability of 18.4% margins. The weak link is growth.",
+      "What would change the view is organic growth returning above 7.6%, not a single quarter. The key exposure is advertising cycle.",
+      "The composite of 48/100 blends a strong balance sheet reading with a weak growth one; the gap is the story."
     ],
     "questions": [
-      "How much of parks profit growth came from price rather than attendance?",
-      "Does streaming profit now exceed the profit lost from linear channels?",
-      "What is the return on the capital going into new cruise ships and park expansions?",
-      "How much of free cash flow is committed to content before any dividend is paid?"
+      "How much of revenue is advertising versus subscriptions?",
+      "Is engagement growing or merely stable?",
+      "What does a weaker ad market do to margins?",
+      "How defensible is the audience against new formats?"
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-12-02"
 };

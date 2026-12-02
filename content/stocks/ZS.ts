@@ -10,25 +10,25 @@ export const ZS: StockStory = {
     "Revenue: $3.4B, +25.4% year over year.",
     "Profitability: -4.0% operating margin and -1.9% net margin.",
     "Cash: $852.4M free cash flow, a 25.4% margin, against $928.4M of net cash.",
-    "Valuation: no meaningful earnings multiple and 989.2x EV/EBITDA."
+    "Valuation: no meaningful earnings multiple and 1167.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm",
   "irUrl": "https://www.zscaler.com",
   "bigPicture": {
     "paragraphs": [
       "Zscaler's revenue rose 25.4% to $3.4B at a -4.0% operating margin, generating $852.4M of free cash flow. The latest quarter (Q4 FY26) grew 24.9%. The market is already paying for a view; the financials are the check.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 53.4% of revenue. What could lift the return is enterprise adoption and AI security. The thing to watch is consumption growth and competition.",
-      "At $221.53, the equity is worth $36.4B, or no meaningful earnings multiple and 989.2x EV/EBITDA. The stock is 69% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $260.46, the equity is worth $42.7B, or no meaningful earnings multiple and 1167.6x EV/EBITDA. The stock is 95% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Zscaler sells cloud security gateways, a consumption-based platform where enterprise adoption, retention and workload growth drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "Zscaler operates in Software - Infrastructure.",
-      "Zscaler earned a 76.8% gross margin, and R&D and sales and marketing absorbed 80.8% of revenue, leaving a -4.0% operating margin. That is 24.3 points below the peer median of 20.3%.",
-      "Capex is 8.3% of revenue, so the business is capital-hungry. The balance sheet carries $928.4M of net cash. Return on invested capital was -4.1%. That is 17.1 points below the peer median of 13.0%."
+      "Zscaler earned a 76.8% gross margin, and R&D and sales and marketing absorbed 80.8% of revenue, leaving a -4.0% operating margin. That is 13.2 points below the peer median of 9.3%.",
+      "Capex is 8.3% of revenue, so the business is capital-hungry. The balance sheet carries $928.4M of net cash. Return on invested capital was -4.1%. That is 11.2 points below the peer median of 7.2%."
     ],
     "bullets": [
       {
@@ -48,12 +48,12 @@ export const ZS: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is cloud security gateway and zero-trust architecture.",
-      "The operating margin is -4.0%, 24.3 points below the peer median of 20.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is -4.0%, 13.2 points below the peer median of 9.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 41.0% a year from FY2019 to FY2026. The latest quarter (Q4 FY26) grew 24.9% year over year. The current-year consensus looks for $3.9B of revenue and $4.96 of EPS.",
+      "Revenue compounded at 41.0% a year from FY2019 to FY2026. The latest quarter (Q4 FY26) grew 24.9% year over year. The current-year consensus looks for $3.9B of revenue and $4.97 of EPS.",
       "The next leg depends on enterprise adoption and AI security. Revenue is scaling ahead of the margin, which makes cost discipline the next test. Growth is only valuable if the new revenue earns a similar return to the existing business."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const ZS: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $852.4M, or 25.4% of revenue. Capex absorbed 8.3% of revenue, which is a meaningful claim on cash. Capex and working capital are the relevant cash variables here.",
+      "The cash statement was $852.4M, or 25.4% of revenue. Capex absorbed 8.3% of revenue, which is a meaningful claim on cash. Capex and working capital are the relevant cash variables here.",
       "The balance sheet carries $928.4M of net cash. Interest cover is -11.3x. That gives management room to invest or return capital without leaning on the balance sheet."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $221.53, the shares trade at no meaningful earnings multiple and 989.2x EV/EBITDA, with a 2.3% free-cash-flow yield. The multiple is a summary of expectations, not an independent estimate of value.",
+      "At $260.46, the shares trade at no meaningful earnings multiple and 1167.6x EV/EBITDA, with a 2.0% free-cash-flow yield. The multiple is a summary of expectations, not an independent estimate of value.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "40 analysts in the third-party consensus carry a mean target of $252.66, 14.1% above the latest close. The range runs from $170.00 to $340.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $3.9B of revenue and $4.96 of EPS. EPS estimates are up 1.1% over 30 days and up 7.9% over 90 days. That implies 17.6% growth from the trailing base."
+      "39 analysts in the third-party consensus carry a mean target of $256.52, 1.5% below the latest close. The range runs from $170.00 to $340.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $3.9B of revenue and $4.97 of EPS. EPS estimates are up 1.2% over 30 days and up 8.1% over 90 days. That implies 17.7% growth from the trailing base."
     ]
   },
   "risks": {

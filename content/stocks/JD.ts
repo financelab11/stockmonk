@@ -10,17 +10,17 @@ export const JD: StockStory = {
     "Revenue: $187.1B, +17.8% year over year.",
     "Profitability: 0.2% operating margin and 1.8% net margin.",
     "Cash: $1.6B free cash flow, a 0.9% margin, against $30.8B of net cash.",
-    "Valuation: 10.7x trailing earnings and 2.5x EV/EBITDA."
+    "Valuation: 10.9x trailing earnings and 2.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1549802/000119312526157870/d53690d20f.htm",
   "irUrl": "https://www.jd.com",
   "bigPicture": {
     "paragraphs": [
       "JD.com's revenue rose 17.8% to $187.1B at a 0.2% operating margin, generating $1.6B of free cash flow. The next test is whether the current profitability can be sustained.",
       "Jd Logistics is 116.0% of revenue and New Business is 26.3%. The near-term driver is margin and category mix. The risk is consumer weakness and competition.",
-      "At $26.17, the equity is worth $35.3B, or 10.7x trailing earnings and 2.5x EV/EBITDA. The earnings multiple is 62.3% below the 28.3x peer median. The stock is 17% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $26.60, the equity is worth $35.9B, or 10.9x trailing earnings and 2.9x EV/EBITDA. The earnings multiple is 47.7% below the 20.8x peer median. The stock is 21% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "JD.com is a Chinese direct-retail and logistics platform, so active customers, category mix and fulfillment efficiency drive the thin margin."
   },
@@ -53,7 +53,7 @@ export const JD: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 15.8% a year from FY2018 to FY2025. The current-year consensus looks for 4.0% revenue growth, with EPS of 20.59 in the reporting currency.",
+      "Revenue compounded at 15.8% a year from FY2018 to FY2025. The current-year consensus looks for 4.0% revenue growth, with EPS of 20.55 in the reporting currency.",
       "The next leg depends on margin and category mix. The growth rate is doing the work; the margin has to catch up for the model to earn its cost of capital."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const JD: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.6B, or 0.9% of revenue. Operating cash flow covered 82.1% of net income; reported profit is converting into cash cleanly. Capex absorbed 0.6% of revenue, which is low relative to the revenue base.",
+      "FCF was $1.6B, or 0.9% of revenue. Operating cash flow covered 82.1% of net income; reported profit is converting into cash cleanly. Capex absorbed 0.6% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $30.8B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $26.17, the shares trade at 10.7x trailing earnings and 2.5x EV/EBITDA, with a 4.5% free-cash-flow yield. The earnings yield is 9.4%. The earnings multiple is 62.3% below the 28.3x peer median.",
+      "At $26.60, the shares trade at 10.9x trailing earnings and 2.9x EV/EBITDA, with a 4.4% free-cash-flow yield. The earnings yield is 9.2%. The earnings multiple is 47.7% below the 20.8x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "35 analysts in the third-party consensus carry a mean target of $36.82, 40.7% above the latest close. The range runs from $23.04 to $49.06. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 4.0% revenue growth, with EPS of 20.59 in the reporting currency. EPS estimates are down 4.7% over 30 days and down 8.6% over 90 days."
+      "35 analysts in the third-party consensus carry a mean target of $36.79, 38.3% above the latest close. The range runs from $23.02 to $49.02. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for 4.0% revenue growth, with EPS of 20.55 in the reporting currency. EPS estimates are down 4.7% over 30 days and down 8.8% over 90 days."
     ]
   },
   "risks": {

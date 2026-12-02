@@ -13,7 +13,7 @@ export const IRDM: StockStory = {
     "Valuation: 29.2x trailing earnings and 17.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-01",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000009/irdm-20251231.htm",
   "irUrl": "https://www.iridium.com",
   "bigPicture": {

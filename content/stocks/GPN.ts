@@ -10,17 +10,17 @@ export const GPN: StockStory = {
     "Revenue: $11.5B, +48.5% year over year.",
     "Profitability: 6.8% operating margin and -11.2% net margin.",
     "Cash: -$169M free cash flow, a -1.5% margin, against $17B of net debt.",
-    "Valuation: no meaningful earnings multiple and 11.3x EV/EBITDA."
+    "Valuation: no meaningful earnings multiple and 11.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1123360/000112336026000008/gpn-20251231.htm",
   "irUrl": "https://www.globalpayments.com",
   "bigPicture": {
     "paragraphs": [
       "Global Payments' revenue rose 48.5% to $11.5B at a 6.8% operating margin, burning $169M of cash. The latest quarter (Q3 FY26) grew 63.7%. The consensus estimate and the current multiple frame the near-term debate.",
       "Merchant Solutions is the whole revenue base. Americas is the largest geography at 79.7% of revenue. What could lift the return is worldpay integration and margin. The thing to watch is take rate and acquisition integration.",
-      "At $96.26, the equity is worth $25.5B, or no meaningful earnings multiple and 11.3x EV/EBITDA. The stock is 84% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $94.88, the equity is worth $25.1B, or no meaningful earnings multiple and 11.2x EV/EBITDA. The stock is 81% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Global Payments sells merchant acquiring and payment software, so volume growth, take rate and the integration of acquisitions determine returns."
   },
@@ -79,20 +79,20 @@ export const GPN: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was -$169M, or -1.5% of revenue. Operating cash flow covered 189.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.4% of revenue, which is low relative to the revenue base.",
+      "The cash statement was -$169M, or -1.5% of revenue. Operating cash flow covered 189.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.4% of revenue, which is low relative to the revenue base.",
       "Net debt is $17B, or 4.5x EBITDA. Interest cover is 0.8x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $96.26, the shares trade at no meaningful earnings multiple and 11.3x EV/EBITDA, with a -0.7% free-cash-flow yield. The valuation debate is about durability, not the next quarter.",
+      "At $94.88, the shares trade at no meaningful earnings multiple and 11.2x EV/EBITDA, with a -0.7% free-cash-flow yield. The valuation debate is about durability, not the next quarter.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "33 analysts in the third-party consensus carry a mean target of $109.30, 13.5% above the latest close. The range runs from $70.00 to $194.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $12.3B of revenue and $13.65 of EPS. EPS estimates are little changed over 30 days and down 0.2% over 90 days. That implies 7.4% growth from the trailing base."
+      "34 analysts in the third-party consensus carry a mean target of $109.62, 15.5% above the latest close. The range runs from $70.00 to $194.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $12.3B of revenue and $13.65 of EPS. EPS estimates are little changed over 30 days and down 0.1% over 90 days. That implies 7.4% growth from the trailing base."
     ]
   },
   "risks": {

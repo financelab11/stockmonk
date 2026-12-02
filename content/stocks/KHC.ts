@@ -13,14 +13,14 @@ export const KHC: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000009/khc-20251227.htm",
   "irUrl": "https://www.kraftheinzcompany.com",
   "bigPicture": {
     "paragraphs": [
       "The Kraft Heinz's revenue was flat at $24.8B at a -13.4% operating margin, generating $3.5B of free cash flow. The latest quarter (Q3 FY26) fell 2.0%.",
       "North America is 74.5% of revenue and International is 14.2%. The US is the largest geography at 67.3% of revenue. The near-term driver is pricing and brand reinvestment. The risk is volume pressure and brand relevance.",
-      "At $26.26, the equity is worth $31.1B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 74% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $25.35, the equity is worth $30B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 61% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Kraft Heinz owns mature food brands, so volume recovery, pricing and brand reinvestment determine whether the portfolio can grow again."
   },
@@ -53,7 +53,7 @@ export const KHC: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at -0.7% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) fell 2.0% year over year. The current-year consensus looks for $24.7B of revenue and $2.09 of EPS.",
+      "Revenue compounded at -0.7% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) fell 2.0% year over year. The current-year consensus looks for $24.7B of revenue and $2.10 of EPS.",
       "The next leg depends on pricing and brand reinvestment. The top line is shrinking, so the margin has to be defended on a smaller base."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const KHC: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3.5B, or 14.3% of revenue. Capex absorbed 3.2% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "FCF was $3.5B, or 14.3% of revenue. Capex absorbed 3.2% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
       "Net debt is $15.2B. Interest cover is -5.1x. The test is whether that cash is reinvested at a return above the cost of capital. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $26.26, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with an 11.4% free-cash-flow yield. The market's expectation is embedded in the price; the question is whether it is too high or too low.",
+      "At $25.35, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with an 11.8% free-cash-flow yield. The market's expectation is embedded in the price; the question is whether it is too high or too low.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the third-party consensus carry a mean target of $25.15, 4.3% below the latest close. The range runs from $20.00 to $41.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $24.7B of revenue and $2.09 of EPS. EPS estimates are up 2.2% over 30 days and up 2.0% over 90 days. That implies a 0.4% decline from the trailing base."
+      "17 analysts in the third-party consensus carry a mean target of $25.18, 0.7% below the latest close. The range runs from $20.00 to $41.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $24.7B of revenue and $2.10 of EPS. EPS estimates are up 2.3% over 30 days and up 2.1% over 90 days. That implies a 0.4% decline from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const KHC: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of -13.4% margins. The weak link is profitability.",
       "What would change the view is return on invested capital rising above -3.0%, not a single quarter. The key exposure is volume pressure and brand relevance.",
-      "On the scorecard, the composite is 47/100. The spread between valuation and profitability is the useful part; the average hides it."
+      "On the scorecard, the composite is 48/100. The spread between valuation and profitability is the useful part; the average hides it."
     ],
     "questions": [
       "Is growth coming from traffic or prices?",

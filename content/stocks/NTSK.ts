@@ -13,22 +13,22 @@ export const NTSK: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526135011/ck0002063196-20260131.htm",
   "irUrl": "https://www.netskope.com",
   "bigPicture": {
     "paragraphs": [
       "Netskope's revenue rose 30.4% to $802.6M at a -94.7% operating margin, burning $70.1M of cash. The latest quarter (Q2 FY27) grew 29.2%. The scale of the revenue base matters less than the margin it earns.",
       "Revenue is reported as one consolidated line. Americas is the largest geography at 56.5% of revenue. The catalyst is platform consolidation and ARR growth. The exposure is competition and cash burn.",
-      "At $25.23, the equity is worth $10.3B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 92% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $28.64, the equity is worth $7.7B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 97% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Netskope sells cloud security and network analytics, a high-growth cybersecurity business where platform consolidation and retention drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "Netskope, Inc., a cybersecurity company, provides security, networking, and analytics solutions to largest enterprises to mid-sized companies worldwide.",
-      "Netskope earned a 69.9% gross margin, and R&D and sales and marketing absorbed 164.6% of revenue, leaving a -94.7% operating margin. That is 115.0 points below the peer median of 20.3%.",
-      "Capital spending runs at 2.9% of revenue, which is low relative to the revenue base. The balance sheet carries $1.1B of net cash. Return on invested capital was -382.8%. That is 395.9 points below the peer median of 13.0%."
+      "Netskope earned a 69.9% gross margin, and R&D and sales and marketing absorbed 164.6% of revenue, leaving a -94.7% operating margin. That is 103.9 points below the peer median of 9.3%.",
+      "Capital spending runs at 2.9% of revenue, which is low relative to the revenue base. The balance sheet carries $1.1B of net cash. Return on invested capital was -382.8%. That is 390.0 points below the peer median of 7.2%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const NTSK: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is cloud security and network analytics.",
-      "The operating margin is -94.7%, 115.0 points below the peer median of 20.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is -94.7%, 103.9 points below the peer median of 9.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const NTSK: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was -$70.1M, or -8.7% of revenue. Capex absorbed 2.9% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
+      "The cash statement was -$70.1M, or -8.7% of revenue. Capex absorbed 2.9% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
       "The balance sheet carries $1.1B of net cash. The balance sheet is a source of flexibility rather than a constraint. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $25.23, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -0.7% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
+      "At $28.64, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -0.9% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the third-party consensus carry a mean target of $23.87, 5.4% below the latest close. The range runs from $17.00 to $30.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
+      "19 analysts in the third-party consensus carry a mean target of $24.47, 14.5% below the latest close. The range runs from $17.00 to $30.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $890.5M of revenue and -$0.15 of EPS. EPS estimates are down 0.7% over 30 days and down 17.4% over 90 days. That implies 10.9% growth from the trailing base."
     ]
   },

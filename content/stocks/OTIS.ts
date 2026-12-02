@@ -10,25 +10,25 @@ export const OTIS: StockStory = {
     "Revenue: $15.1B, +5.8% year over year.",
     "Profitability: 15.3% operating margin and 10.3% net margin.",
     "Cash: $1.7B free cash flow, an 11.1% margin, against $7.4B of net debt.",
-    "Valuation: 19.4x trailing earnings and 15.1x EV/EBITDA."
+    "Valuation: 19.2x trailing earnings and 15.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1781335/000178133526000011/otis-20251231.htm",
   "irUrl": "https://www.otis.com",
   "bigPicture": {
     "paragraphs": [
       "Otis Worldwide's revenue rose 5.8% to $15.1B at a 15.3% operating margin, generating $1.7B of free cash flow. The latest quarter (Q3 FY26) grew 6.1%.",
       "Services is 65.4% of revenue and New Equipment is 34.6%. Other is the largest geography at 59.5% of revenue. The upside is service growth and margin. What would break it is construction and China.",
-      "At $79.17, the equity is worth $30.1B, or 19.4x trailing earnings and 15.1x EV/EBITDA. The earnings multiple is 35.6% below the 30.1x peer median. The stock is 50% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $78.67, the equity is worth $30B, or 19.2x trailing earnings and 15.0x EV/EBITDA. The earnings multiple is 31.9% below the 28.3x peer median. The stock is 49% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Otis makes and services elevators and escalators, an installed-base business where service contracts and new-equipment cycles drive margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "Otis Worldwide Corporation engages in manufacturing, installation, and servicing of elevators and escalators in the United States, China, and internationally.",
-      "Otis Worldwide does not report a product gross margin; materials, labor and capacity sit inside the operating line, leaving a 15.3% operating margin. That is 9.6 points above the peer median of 5.8%.",
-      "Capex is 1.0% of revenue, so the business is asset-light. Net debt is $7.4B, or 3.0x EBITDA. Return on invested capital was 62.5%. That is 56.2 points above the peer median of 6.3%."
+      "Otis Worldwide does not report a product gross margin; materials, labor and capacity sit inside the operating line, leaving a 15.3% operating margin. That is 2.0 points below the peer median of 17.4%.",
+      "Capex is 1.0% of revenue, so the business is asset-light. Net debt is $7.4B, or 3.0x EBITDA. Return on invested capital was 62.5%. That is 52.8 points above the peer median of 9.8%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const OTIS: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The edge is elevator installed base and service.",
-      "The operating margin is 15.3%, 9.6 points above the peer median of 5.8%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is 15.3%, 2.0 points below the peer median of 17.4%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const OTIS: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.7B, or 11.1% of revenue. Operating cash flow covered 115.3% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.0% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $1.7B, or 11.1% of revenue. Operating cash flow covered 115.3% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $7.4B, or 3.0x EBITDA. Interest cover is 9.6x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $79.17, the shares trade at 19.4x trailing earnings and 15.1x EV/EBITDA, with a 5.6% free-cash-flow yield. The earnings yield is 5.2%. The earnings multiple is 35.6% below the 30.1x peer median.",
+      "At $78.67, the shares trade at 19.2x trailing earnings and 15.0x EV/EBITDA, with a 5.6% free-cash-flow yield. The earnings yield is 5.2%. The earnings multiple is 31.9% below the 28.3x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the third-party consensus carry a mean target of $86.31, 9.0% above the latest close. The range runs from $73.00 to $96.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $15.4B of revenue and $4.07 of EPS. EPS estimates are up 0.6% over 30 days and up 0.2% over 90 days. That implies 1.5% growth from the trailing base."
+      "13 analysts in the third-party consensus carry a mean target of $87.08, 10.7% above the latest close. The range runs from $73.00 to $100.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $15.4B of revenue and $4.07 of EPS. EPS estimates are little changed over 30 days and up 0.3% over 90 days. That implies 1.6% growth from the trailing base."
     ]
   },
   "risks": {

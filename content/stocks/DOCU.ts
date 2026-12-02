@@ -10,25 +10,25 @@ export const DOCU: StockStory = {
     "Revenue: $3.4B, +8.6% year over year.",
     "Profitability: 12.0% operating margin and 9.8% net margin.",
     "Cash: $1.2B free cash flow, a 35.7% margin, against $528.2M of net cash.",
-    "Valuation: 45.5x trailing earnings and 27.6x EV/EBITDA."
+    "Valuation: 43.8x trailing earnings and 26.5x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000021/docu-20260131.htm",
   "irUrl": "https://www.docusign.com",
   "bigPicture": {
     "paragraphs": [
       "DocuSign's revenue rose 8.6% to $3.4B at a 12.0% operating margin, generating $1.2B of free cash flow. The latest quarter (Q2 FY27) grew 9.4%. The market is already paying for a view; the financials are the check.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 70.6% of revenue. The upside is IAM and margin. What would break it is seat growth and competition.",
-      "At $80.26, the equity is worth $15B, or 45.5x trailing earnings and 27.6x EV/EBITDA. The earnings multiple is 162.4% above the 17.3x peer median. The stock is 88% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $77.35, the equity is worth $14.5B, or 43.8x trailing earnings and 26.5x EV/EBITDA. The earnings multiple is 45.4% above the 30.1x peer median. The stock is 81% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "DocuSign sells e-signature and agreement software, a mature SaaS business where retention and expansion matter."
   },
   "whatItDoes": {
     "paragraphs": [
       "DocuSign, Inc. provides electronic signature solution in the United States and internationally.",
-      "DocuSign earned a 79.5% gross margin, and R&D and sales and marketing absorbed 67.5% of revenue, leaving a 12.0% operating margin. That is 16.2 points below the peer median of 28.2%.",
-      "Capex is 3.2% of revenue, so the business is asset-light. The balance sheet carries $528.2M of net cash. Return on invested capital was 17.5%. That is 2.1 points above the peer median of 15.5%."
+      "DocuSign earned a 79.5% gross margin, and R&D and sales and marketing absorbed 67.5% of revenue, leaving a 12.0% operating margin. That is 14.3 points below the peer median of 26.3%.",
+      "Capex is 3.2% of revenue, so the business is asset-light. The balance sheet carries $528.2M of net cash. Return on invested capital was 17.5%. That is 8.1 points below the peer median of 25.6%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const DOCU: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is e-signature installed base.",
-      "The operating margin is 12.0%, 16.2 points below the peer median of 28.2%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is 12.0%, 14.3 points below the peer median of 26.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const DOCU: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.2B, or 35.7% of revenue. Operating cash flow covered 376.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.2% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $1.2B, or 35.7% of revenue. Operating cash flow covered 376.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.2% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $528.2M of net cash. Interest cover is 170.4x. Management can fund the next phase without needing the capital markets. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $80.26, the shares trade at 45.5x trailing earnings and 27.6x EV/EBITDA, with an 8.0% free-cash-flow yield. The earnings yield is 2.2%. The earnings multiple is 162.4% above the 17.3x peer median.",
+      "At $77.35, the shares trade at 43.8x trailing earnings and 26.5x EV/EBITDA, with an 8.3% free-cash-flow yield. The earnings yield is 2.3%. The earnings multiple is 45.4% above the 30.1x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "15 analysts in the third-party consensus carry a mean target of $73.93, 7.9% below the latest close. The range runs from $60.00 to $90.00. That is the published view, not a Stockmonk target.",
+      "15 analysts in the third-party consensus carry a mean target of $73.93, 4.4% below the latest close. The range runs from $60.00 to $90.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $3.5B of revenue and $4.62 of EPS. EPS estimates are little changed over 30 days and up 2.2% over 90 days. That implies 4.3% growth from the trailing base."
     ]
   },
@@ -147,7 +147,7 @@ export const DOCU: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 12.0% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 36.4x earnings, not a single quarter. The key exposure is seat growth and competition.",
+      "What would change the view is the multiple falling below 35.1x earnings, not a single quarter. The key exposure is seat growth and competition.",
       "The scorecard averages 59/100, but the dispersion matters more: cash generation is 90/100 and valuation is 22/100."
     ],
     "questions": [

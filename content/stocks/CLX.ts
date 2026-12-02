@@ -3,24 +3,24 @@ import type { StockStory } from "./types";
 export const CLX: StockStory = {
   "ticker": "CLX",
   "kicker": "Consumer Staples · Household & Personal Products",
-  "title": "The Clorox: growth of -6.0% and a 22.5x earnings multiple",
+  "title": "The Clorox: growth of -6.0% and a 22.8x earnings multiple",
   "dek": "The Clorox's revenue fell 6.0% to $6.7B, at an 11.8% operating margin. The key risk is volume recovery and input costs.",
   "readingMinutes": 10,
   "takeaways": [
     "Revenue: $6.7B, -6.0% year over year.",
     "Profitability: 11.8% operating margin and 8.9% net margin.",
     "Cash: $266M free cash flow, a 4.0% margin, against $5B of net debt.",
-    "Valuation: 22.5x trailing earnings and 17.8x EV/EBITDA."
+    "Valuation: 22.8x trailing earnings and 18.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/21076/000002107626000034/clx-20260630.htm",
   "irUrl": "https://www.thecloroxcompany.com",
   "bigPicture": {
     "paragraphs": [
       "The Clorox's revenue fell 6.0% to $6.7B at an 11.8% operating margin, generating $266M of free cash flow. The latest quarter (Q4 FY26) fell 4.2%.",
       "Health & Wellness is 38.0% of revenue and Household is 28.2%. The US is the largest geography at 85.6% of revenue. The upside is innovation and pricing. What would break it is volume recovery and input costs.",
-      "At $110.39, the equity is worth $13.4B, or 22.5x trailing earnings and 17.8x EV/EBITDA. The earnings multiple is 42.0% below the 38.8x peer median. The stock is 63% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $111.65, the equity is worth $13.5B, or 22.8x trailing earnings and 18.0x EV/EBITDA. The earnings multiple is 40.4% below the 38.2x peer median. The stock is 65% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Clorox sells household staples, a mature consumer business where volume recovery and pricing power determine margins."
   },
@@ -79,20 +79,20 @@ export const CLX: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $266M, or 4.0% of revenue. Operating cash flow covered 121.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.3% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $266M, or 4.0% of revenue. Operating cash flow covered 121.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.3% of revenue, which is low relative to the revenue base.",
       "Net debt is $5B, or 4.8x EBITDA. Interest cover is 6.2x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $110.39, the shares trade at 22.5x trailing earnings and 17.8x EV/EBITDA, with a 2.0% free-cash-flow yield. The earnings yield is 4.4%. The earnings multiple is 42.0% below the 38.8x peer median.",
+      "At $111.65, the shares trade at 22.8x trailing earnings and 18.0x EV/EBITDA, with a 2.0% free-cash-flow yield. The earnings yield is 4.4%. The earnings multiple is 40.4% below the 38.2x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $97.69, 11.5% below the latest close. The range runs from $74.00 to $142.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $7.6B of revenue and $5.73 of EPS. EPS estimates are down 0.3% over 30 days and down 1.6% over 90 days. That implies 14.4% growth from the trailing base."
+      "16 analysts in the third-party consensus carry a mean target of $97.69, 12.5% below the latest close. The range runs from $74.00 to $142.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $7.6B of revenue and $5.73 of EPS. EPS estimates are up 0.5% over 30 days and down 1.4% over 90 days. That implies 14.4% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const CLX: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 11.8% margins. $5B of net debt is the weak link.",
       "What would change the view is leverage falling below 4.3x EBITDA, not a single quarter. The key exposure is volume recovery and input costs.",
-      "The scorecard averages 28/100, but the dispersion matters more: valuation is 52/100 and balance sheet is 6/100."
+      "The scorecard averages 28/100, but the dispersion matters more: valuation is 51/100 and balance sheet is 7/100."
     ],
     "questions": [
       "Is growth coming from traffic or prices?",

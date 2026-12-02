@@ -10,17 +10,17 @@ export const BABA: StockStory = {
     "Revenue: $148.5B, +8.1% year over year.",
     "Profitability: 4.9% operating margin and 10.1% net margin.",
     "Cash: $10.9B free cash flow, a 7.4% margin, against $33.5B of net cash.",
-    "Valuation: 14.1x trailing earnings and 14.5x EV/EBITDA."
+    "Valuation: 14.6x trailing earnings and 15.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/baba-20260331.htm",
   "irUrl": "https://www.alibabagroup.com",
   "bigPicture": {
     "paragraphs": [
       "Alibaba Group Holding's revenue rose 8.1% to $148.5B at a 4.9% operating margin, generating $10.9B of free cash flow. The next test is whether the current profitability can be sustained.",
       "International Digital Commerce Group is the whole revenue base. The near-term driver is cloud growth and take-rate recovery. The risk is regulation, competition and consumer weakness.",
-      "At $85.19, the equity is worth $211.9B, or 14.1x trailing earnings and 14.5x EV/EBITDA. The earnings multiple is 50.2% below the 28.3x peer median. The stock is 4% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $88.03, the equity is worth $219B, or 14.6x trailing earnings and 15.0x EV/EBITDA. The earnings multiple is 36.3% below the 22.9x peer median. The stock is 7% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Alibaba is a Chinese e-commerce and cloud group whose value depends on GMV, take rate, cloud growth and the regulatory environment."
   },
@@ -79,20 +79,20 @@ export const BABA: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $10.9B, or 7.4% of revenue. Operating cash flow covered 73.6% of net income; working capital is absorbing part of the reported profit. Capex absorbed 0.1% of revenue, which is low relative to the revenue base.",
+      "FCF was $10.9B, or 7.4% of revenue. Operating cash flow covered 73.6% of net income; working capital is absorbing part of the reported profit. Capex absorbed 0.1% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $33.5B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $85.19, the shares trade at 14.1x trailing earnings and 14.5x EV/EBITDA, with a 5.2% free-cash-flow yield. The earnings yield is 7.1%. The earnings multiple is 50.2% below the 28.3x peer median.",
+      "At $88.03, the shares trade at 14.6x trailing earnings and 15.0x EV/EBITDA, with a 5.0% free-cash-flow yield. The earnings yield is 6.9%. The earnings multiple is 36.3% below the 22.9x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "40 analysts in the third-party consensus carry a mean target of $157.73, 85.2% above the latest close. The range runs from $78.09 to $205.50. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 8.9% revenue growth, with EPS of 43.69 in the reporting currency. EPS estimates are down 1.7% over 30 days and down 2.2% over 90 days."
+      "40 analysts in the third-party consensus carry a mean target of $157.57, 79.0% above the latest close. The range runs from $78.03 to $205.34. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for 8.9% revenue growth, with EPS of 43.69 in the reporting currency. EPS estimates are down 1.9% over 30 days and down 1.8% over 90 days."
     ]
   },
   "risks": {

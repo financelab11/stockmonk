@@ -3,32 +3,32 @@ import type { StockStory } from "./types";
 export const AMGN: StockStory = {
   "ticker": "AMGN",
   "kicker": "Pharma & Biotech · Drug Manufacturers - General",
-  "title": "Amgen: growth of 8.2% and a 27.2x earnings multiple",
+  "title": "Amgen: growth of 8.2% and a 26.9x earnings multiple",
   "dek": "Amgen's revenue rose 8.2% to $38.9B, at a 32.4% operating margin. The key risk is patent expirations and pricing pressure.",
   "readingMinutes": 10,
   "takeaways": [
     "Revenue: $38.9B, +8.2% year over year.",
     "Profitability: 32.4% operating margin and 24.1% net margin.",
     "Cash: $9.6B free cash flow, a 24.6% margin, against $40.8B of net debt.",
-    "Valuation: 27.2x trailing earnings and 17.3x EV/EBITDA."
+    "Valuation: 26.9x trailing earnings and 17.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm",
   "irUrl": "https://www.amgen.com",
   "bigPicture": {
     "paragraphs": [
       "Amgen's revenue rose 8.2% to $38.9B at a 32.4% operating margin, generating $9.6B of free cash flow. The latest quarter (Q3 FY26) grew 8.5%. The margin and the multiple are the two numbers that matter from here.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 71.9% of revenue. The upside is mariTide data and launch preparation, plus the pace of biosimilar competition. What would break it is patent expirations and pricing pressure.",
-      "At $471.58, the equity is worth $255.1B, or 27.2x trailing earnings and 17.3x EV/EBITDA. The earnings multiple is 43.2% below the 47.9x peer median. The stock is 93% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $466.52, the equity is worth $252.3B, or 26.9x trailing earnings and 17.2x EV/EBITDA. The earnings multiple is 37.6% below the 43.1x peer median. The stock is 90% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Amgen is a mature biopharma with a patent cliff in some products and a large obesity opportunity in MariTide, so the pipeline is doing most of the work."
   },
   "whatItDoes": {
     "paragraphs": [
       "Amgen Inc. discovers, develops, manufactures, and delivers human therapeutics worldwide.",
-      "Amgen earned a 67.2% gross margin, and R&D, manufacturing and commercial spend absorbed 34.8% of revenue, leaving a 32.4% operating margin. That is 20.0 points above the peer median of 12.5%.",
-      "Capex is 4.8% of revenue, so the business is asset-light. Net debt is $40.8B, or 2.4x EBITDA. Return on invested capital was 15.7%. That is 8.0 points above the peer median of 7.7%."
+      "Amgen earned a 67.2% gross margin, and R&D, manufacturing and commercial spend absorbed 34.8% of revenue, leaving a 32.4% operating margin. That is 11.8 points above the peer median of 20.7%.",
+      "Capex is 4.8% of revenue, so the business is asset-light. Net debt is $40.8B, or 2.4x EBITDA. Return on invested capital was 15.7%. That is 3.7 points above the peer median of 12.0%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const AMGN: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Revenue depends on a small number of programmes, patent life and payer coverage. The moat is biologics manufacturing, commercial scale and a portfolio of durable franchises in inflammation, bone and oncology.",
-      "The operating margin is 32.4%, 20.0 points above the peer median of 12.5%. The shape of the incremental margin will decide whether growth creates value."
+      "The operating margin is 32.4%, 11.8 points above the peer median of 20.7%. The shape of the incremental margin will decide whether growth creates value."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const AMGN: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $9.6B, or 24.6% of revenue. Operating cash flow covered 129.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.8% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $9.6B, or 24.6% of revenue. Operating cash flow covered 129.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.8% of revenue, which is low relative to the revenue base.",
       "Net debt is $40.8B, or 2.4x EBITDA. Interest cover is 4.8x. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $471.58, the shares trade at 27.2x trailing earnings and 17.3x EV/EBITDA, with a 3.8% free-cash-flow yield. The earnings yield is 3.7%. The earnings multiple is 43.2% below the 47.9x peer median.",
+      "At $466.52, the shares trade at 26.9x trailing earnings and 17.2x EV/EBITDA, with a 3.8% free-cash-flow yield. The earnings yield is 3.7%. The earnings multiple is 37.6% below the 43.1x peer median.",
       "The multiple assumes the base business funds the pipeline while obesity becomes a second growth engine. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "30 analysts in the third-party consensus carry a mean target of $440.78, 6.5% below the latest close. The range runs from $230.00 to $550.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "30 analysts in the third-party consensus carry a mean target of $440.78, 5.5% below the latest close. The range runs from $230.00 to $550.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $39.5B of revenue and $23.55 of EPS. EPS estimates are up 2.3% over 30 days and up 2.2% over 90 days. That implies 1.5% growth from the trailing base."
     ]
   },

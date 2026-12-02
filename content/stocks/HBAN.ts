@@ -10,17 +10,17 @@ export const HBAN: StockStory = {
     "Revenue: $1.9B, +19.6% year over year.",
     "Profitability: operating margin not meaningful; net margin not meaningful.",
     "Cash: $2.9B free cash flow, against $6.6B of net debt.",
-    "Valuation: 12.0x trailing earnings and 9.6x EV/EBITDA."
+    "Valuation: 12.1x trailing earnings and 9.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/49196/000004919626000015/hban-20251231.htm",
   "irUrl": "https://www.huntington.com",
   "bigPicture": {
     "paragraphs": [
       "Huntington Bancshares' revenue rose 19.6% to $1.9B, with a 7.7% return on equity, generating $2.9B of free cash flow. The latest quarter (Q3 FY26) grew 14.2%.",
       "Consumer & Business Banking is 77.3% of revenue and Commercial Banking is 22.9%. What could lift the return is deposit growth and capital. The thing to watch is credit and net interest margin.",
-      "At $14.85, the equity is worth $29.9B, or 12.0x trailing earnings and 9.6x EV/EBITDA. The earnings multiple is 5.8% above the 11.4x peer median. The stock is 12% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $14.90, the equity is worth $30B, or 12.1x trailing earnings and 9.6x EV/EBITDA. The earnings multiple is 5.1% above the 11.5x peer median. The stock is 13% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Huntington is a regional bank, so net interest margin, credit costs and fee income drive returns through the rate cycle."
   },
@@ -79,19 +79,19 @@ export const HBAN: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2.9B. Operating cash flow covered 112.3% of net income; reported profit is converting into cash cleanly. Capex absorbed 14.3% of revenue, which is a meaningful claim on cash.",
+      "Cash generation was $2.9B. Operating cash flow covered 112.3% of net income; reported profit is converting into cash cleanly. Capex absorbed 14.3% of revenue, which is a meaningful claim on cash.",
       "For a bank, deposits and regulatory capital matter more than a conventional net-debt figure. Cash flow is shaped by balance-sheet movements, so the free-cash-flow margin is less comparable than it is for an industrial."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $14.85, the shares trade at 12.0x trailing earnings and 9.6x EV/EBITDA, with a 9.8% free-cash-flow yield. The earnings yield is 8.3%. The earnings multiple is 5.8% above the 11.4x peer median.",
+      "At $14.90, the shares trade at 12.1x trailing earnings and 9.6x EV/EBITDA, with a 9.7% free-cash-flow yield. The earnings yield is 8.3%. The earnings multiple is 5.1% above the 11.5x peer median.",
       "The multiple is in line with the peer median, so the debate is company-specific. For a bank, price-to-book and P/E are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the third-party consensus carry a mean target of $18.82, 26.7% above the latest close. The range runs from $17.00 to $22.50. That is the published view, not a Stockmonk target.",
+      "19 analysts in the third-party consensus carry a mean target of $18.82, 26.3% above the latest close. The range runs from $17.00 to $22.50. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for 35.1% revenue growth, with EPS of 1.54 in the reporting currency. EPS estimates are up 0.3% over 30 days and down 3.3% over 90 days."
     ]
   },

@@ -3,159 +3,158 @@ import type { StockStory } from "./types";
 export const ROAD: StockStory = {
   "ticker": "ROAD",
   "kicker": "Industrials & Cyclicals · Asphalt paving and aggregates",
-  "title": "Construction Partners is a rock quarry with a paving crew attached",
-  "dek": "Asphalt is cheap per ton and expensive to haul, so the business is local by physics. The report explains the vertical integration, the weather-driven quarterly swings and the 3.6x leverage taken on to expand.",
+  "title": "Construction Partners: margins, cash conversion and the multiple",
+  "dek": "Construction Partners' revenue rose 41.9% to $3.5B, at an 8.6% operating margin. The key risk is cycle.",
   "readingMinutes": 11,
   "takeaways": [
-    "Revenue: $3.5B trailing twelve months, +41.9% year over year.",
+    "Revenue: $3.5B, +41.9% year over year.",
     "Profitability: 8.6% operating margin and 4.1% net margin.",
-    "Cash: $175.6M free cash flow, a 5.0% margin.",
-    "factor summary: 43/100 average percentile across the factor set."
+    "Cash: $175.6M free cash flow, a 5.0% margin, against $1.7B of net debt.",
+    "Valuation: 25.3x trailing earnings and 11.4x EV/EBITDA."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1718227/000162828025053871/road-20250930.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001718227&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
-      "Construction Partners, Inc. generated $3.5B of revenue over the last twelve months, +41.9% versus the prior year. The cycle drives near-term results, so the important question is what the business earns through a full cycle.",
-      "The latest reported quarter was Q3 FY26, with $999.4M of revenue and an operating margin of 10.9%. The stock closed at $71.80 on Nov 23, 2026, giving a market capitalization of $4.1B.",
-      "The shares sit 3% of the way up their 52-week range ($69.01 to $151.00). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "Construction Partners' revenue rose 41.9% to $3.5B at an 8.6% operating margin, generating $175.6M of free cash flow. The latest quarter (Q3 FY26) grew 28.2%.",
+      "Revenue is reported as one consolidated line. The risk is cycle. Without a segment split, the consolidated margin is the cleanest unit of analysis. The absence of a segment split puts more weight on the group margin and cash conversion.",
+      "At $74.75, the equity is worth $3.6B, or 25.3x trailing earnings and 11.4x EV/EBITDA. The earnings multiple is 2.4% above the 24.7x peer median. The stock is 9% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
-    "quote": "ROAD is a Industrials & Cyclicals business with $3.5B of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "Construction Partners' revenue rose 41.9% to $3.5B, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "The customer is mostly government. State departments of transportation, counties and municipalities fund road and bridge work, and the majority of the company's public projects are maintenance rather than new construction. Maintenance is steadier because a road wears out on a schedule regardless of the economic cycle.",
-      "Private work fills the gaps: paving and sitework for office and industrial parks, shopping centres, local businesses and residential developments. That work is more cyclical and more competitive, but it uses the same crews and plants, so it improves utilisation in periods when public lettings are light.",
-      "The company employed 11,000 people at the last count, which is a large workforce for a $3.48B revenue base. Paving is labour-intensive at the crew level, and the workforce is the constraint on how much work can be executed in a season. The five-state footprint matters because it keeps crews and plants within economic hauling distance of each other."
+      "Construction Partners, Inc., a civil infrastructure company, provides construction and maintenance of roadways in the United States.",
+      "Construction Partners earned a 15.8% gross margin, and operating costs absorbed 7.2% of revenue, leaving an 8.6% operating margin. That is 2.5 points above the peer median of 6.1%.",
+      "Capital spending runs at 4.0% of revenue, which is low relative to the revenue base. Net debt is $1.7B, or 3.6x EBITDA. Return on invested capital was 7.9%. That is 2.4 points below the peer median of 10.4%."
     ],
     "bullets": [
       {
-        "title": "Public roads and bridges",
-        "detail": "State and local contracts, mostly maintenance. Funded by fuel taxes and federal highway money, so lettings depend on budgets."
+        "title": "Revenue mix",
+        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
       },
       {
-        "title": "Private paving and sitework",
-        "detail": "Industrial parks, retail and residential development. More cyclical, but it uses the same equipment and crews."
+        "title": "Margin engine",
+        "detail": "Gross margin 15.8%, operating margin 8.6%. Operating costs are the bridge between the two."
       },
       {
-        "title": "Materials",
-        "detail": "Asphalt and aggregate produced in-house. The vertical integration is the cost advantage and the reason margin is possible at 8.6%."
+        "title": "Capital intensity",
+        "detail": "Capex 4.0% of revenue; $1.7B of net debt; ROIC 7.9%."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "The company bids on projects, wins them at a price, and executes with its own crews, plants and material. Revenue is recognised as work is performed, usually on a percentage-of-completion basis. Gross margin was 15.8%, which is normal for heavy civil construction: the work is competitive, the equipment is expensive and the labour is skilled.",
-      "The operating leverage comes from utilisation. A paving crew and an asphalt plant have fixed costs whether they run at full output or half. In a busy season, the same equipment spreads over more tons and the margin rises. In a slow or rainy month, the costs stay and the revenue does not.",
-      "Vertical integration shifts profit between lines rather than creating it from nothing. The aggregate and asphalt operations earn a margin when they sell to the paving crews, and the paving crews earn a margin on the contract. The consolidated result is what matters, and it is more stable than a pure contractor's because the material cost is controlled."
+      "Revenue is converted into profit after operating costs; the mix between recurring and transactional revenue decides how much of the margin is repeatable. Order momentum shows where the cycle is heading.",
+      "The operating margin is 8.6%, 2.5 points above the peer median of 6.1%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 22.5% a year across the fiscal years in the dataset, and the latest quarter changed +28.2% year over year. Third-party estimates for the current fiscal year point to $4.2B of revenue and $3.12 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of 8.6% and return on invested capital of 7.9% are the filters to watch as revenue scales."
+      "Revenue compounded at 22.5% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 28.2% year over year. The current-year consensus looks for $4.2B of revenue and $3.12 of EPS.",
+      "The growth rate is doing the work; the margin has to catch up for the model to earn its cost of capital. The next filing should show whether the pace came from demand, pricing or acquisitions."
     ],
     "bullets": [
       {
         "title": "Backlog and orders",
-        "detail": "Order momentum shows where the cycle is heading."
+        "detail": "Order momentum shows where the cycle is heading. Revenue growth is 41.9%."
       },
       {
         "title": "Price and productivity",
-        "detail": "Pricing and cost programmes protect margins."
+        "detail": "Pricing and cost programmes protect margins. The operating margin is 8.6%."
       },
       {
         "title": "End-market recovery",
-        "detail": "Construction, manufacturing and infrastructure spending drive demand."
+        "detail": "Construction, manufacturing and infrastructure spending drive demand. Return on invested capital is 7.9%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is 8.6%, the net margin is 4.1% and diluted EPS is $2.55. The latest quarter's operating margin was 10.9%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is 13.7%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The operating margin moved from 9.0% in FY2018 to 8.0% in FY2025. The trailing operating margin is 8.6%, the net margin is 4.1%, and diluted EPS is $2.55, up 86.1% year over year.",
+      "Return on equity of 13.7% and return on invested capital of 7.9% are close enough that operating performance explains most of the return. Comparisons with peers are useful, but the company's own history is the better test."
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF over the trailing period was $175.6M, a 5.0% margin. Net debt is $1.7B. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "FCF was $175.6M, or 5.0% of revenue. Operating cash flow covered 286.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.0% of revenue, which is low relative to the revenue base.",
+      "Net debt is $1.7B, or 3.6x EBITDA. Interest cover is 2.7x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade at 28.9x trailing earnings and 12.5x EV/EBITDA. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $103.71; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $74.75, the shares trade at 25.3x trailing earnings and 11.4x EV/EBITDA, with a 4.9% free-cash-flow yield. The earnings yield is 3.9%. The earnings multiple is 2.4% above the 24.7x peer median.",
+      "The multiple is in line with the peer median, so the debate is company-specific. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "7 analysts contribute to the third-party consensus. The mean target is $103.71, with a range of $80.00 to $120.00. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $4.2B of revenue and $3.12 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "7 analysts in the third-party consensus carry a mean target of $103.71, 38.7% above the latest close. The range runs from $80.00 to $120.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $4.2B of revenue and $3.12 of EPS. EPS estimates are down 17.2% over 30 days and down 19.7% over 90 days. That implies 20.8% growth from the trailing base."
     ]
   },
   "risks": {
-    "intro": "Roadbuilding risks are physical and political. Weather decides the quarter, state budgets decide the year, and leverage decides how much room the company has when either turns.",
+    "intro": "The thesis would break if the current growth and margin prove cyclical rather than structural. The risks below are ranked by how quickly they would change that view.",
     "items": [
       {
-        "title": "Weather",
+        "title": "Cycle",
         "severity": "High",
-        "detail": "Rain and cold shut down paving. A wet spring can push revenue into the next quarter and leave crews idle with fixed costs.",
-        "watch": "Quarterly revenue and margin against the prior year, and management commentary on weather days."
+        "detail": "Demand can fall faster than costs.",
+        "watch": "Orders, backlog and utilisation."
       },
       {
-        "title": "State and federal budgets",
+        "title": "Input costs",
         "severity": "High",
-        "detail": "Most revenue is publicly funded. A shortfall in fuel-tax receipts or a delay in federal highway money would reduce lettings.",
-        "watch": "DOT letting schedules and backlog."
+        "detail": "Materials and labour can outrun price.",
+        "watch": "Price-cost spread."
+      },
+      {
+        "title": "Execution",
+        "severity": "Medium",
+        "detail": "Project and acquisition execution can hit margins.",
+        "watch": "Segment margins and project updates."
       },
       {
         "title": "Leverage",
-        "severity": "High",
-        "detail": "Net debt of $1.67B is 3.6x EBITDA. A revenue decline would push the ratio higher while interest costs stay fixed.",
-        "watch": "Net debt to EBITDA and interest cover."
+        "severity": "Medium",
+        "detail": "Debt can constrain the downturn strategy.",
+        "watch": "Net debt/EBITDA and maturities."
       },
       {
-        "title": "Acquisition integration",
+        "title": "Valuation",
         "severity": "Medium",
-        "detail": "Buying paving companies and quarries adds revenue but also goodwill and execution risk. Integrations can distract management and depress margin.",
-        "watch": "Acquired revenue contribution and segment margin."
-      },
-      {
-        "title": "Asphalt and labour costs",
-        "severity": "Medium",
-        "detail": "Liquid asphalt is a petroleum product and its price moves with oil. Fixed-price contracts signed before a spike compress margin.",
-        "watch": "Gross margin and the timing of contract re-pricing."
+        "detail": "Peak earnings can make multiples look low.",
+        "watch": "Mid-cycle margins."
       }
     ],
     "watchlist": [
       {
-        "title": "Backlog",
-        "detail": "The contracted work not yet performed. The best forward indicator for a contractor."
+        "title": "Orders",
+        "detail": "The leading indicator for the cycle."
       },
       {
-        "title": "Seasonal margin",
-        "detail": "Compare Q3 with Q3, not Q3 with Q1. The quarterly pattern is weather, not performance."
+        "title": "Price-cost",
+        "detail": "Protects margins through inflation."
       },
       {
-        "title": "Leverage",
-        "detail": "At 3.6x EBITDA, the balance sheet is the constraint on further acquisitions."
+        "title": "Balance sheet",
+        "detail": "Leverage determines downturn resilience."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "Construction Partners owns a genuinely local advantage: asphalt plants and aggregate pits close to the work, in a region where population and road spending are growing. Revenue tripled between FY2021 and FY2025 and operating income grew faster.",
-      "The costs of that growth are visible. Net debt is $1.67B, return on invested capital is 8.9%, and the company depends on state budgets and dry weather to earn its margin. The shares have fallen 31.6% in a year, but at 30.6x earnings they are not priced for a downturn.",
-      "What was acquired, what the backlog looks like and whether the 8.9% return on capital can improve as the acquired assets are integrated: those matter more than the next quarter's weather."
+      "The investment case rests on growth and the durability of 8.6% margins. $1.7B of net debt is the weak link.",
+      "What would change the view is leverage falling below 3.1x EBITDA, not a single quarter. The key exposure is cycle.",
+      "On the scorecard, the composite is 43/100. The spread between growth and balance sheet is the useful part; the average hides it."
     ],
     "questions": [
-      "How much of the revenue growth was acquisition versus organic?",
-      "What is the backlog, and how much is maintenance versus new construction?",
-      "Can return on invested capital rise above the cost of capital?",
-      "How much of the debt is fixed-rate, and when does it mature?"
+      "What is mid-cycle earnings power?",
+      "How much backlog is firm versus optional?",
+      "Can the balance sheet handle a downturn?",
+      "Is growth organic or acquired?"
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-12-02"
 };

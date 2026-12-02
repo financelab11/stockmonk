@@ -10,17 +10,17 @@ export const CART: StockStory = {
     "Revenue: $4.1B, +14.2% year over year.",
     "Profitability: 14.4% operating margin and 11.6% net margin.",
     "Cash: $1.2B free cash flow, a 29.2% margin, against $935M of net cash.",
-    "Valuation: 28.3x trailing earnings and 17.7x EV/EBITDA."
+    "Valuation: 27.9x trailing earnings and 17.5x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1579091/000157909126000018/cart-20251231.htm",
   "irUrl": "https://www.instacart.com",
   "bigPicture": {
     "paragraphs": [
       "Maplebear's revenue rose 14.2% to $4.1B at a 14.4% operating margin, generating $1.2B of free cash flow. The latest quarter (Q3 FY26) grew 16.6%. The next test is whether the current profitability can be sustained.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 96.2% of revenue. The near-term driver is advertising growth and order density. The risk is take rate and courier costs.",
-      "At $57.85, the equity is worth $13.7B, or 28.3x trailing earnings and 17.7x EV/EBITDA. The earnings multiple is 18.4% above the 23.9x peer median. The stock is 86% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $57.02, the equity is worth $13.5B, or 27.9x trailing earnings and 17.5x EV/EBITDA. The earnings multiple is 34.6% above the 20.8x peer median. The stock is 83% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Instacart is a grocery-delivery platform earning fees on order volume, so take rate, advertising and basket size drive profitability."
   },
@@ -79,19 +79,19 @@ export const CART: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.2B, or 29.2% of revenue. Operating cash flow covered 217.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.5% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $1.2B, or 29.2% of revenue. Operating cash flow covered 217.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.5% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $935M of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $57.85, the shares trade at 28.3x trailing earnings and 17.7x EV/EBITDA, with an 8.8% free-cash-flow yield. The earnings yield is 3.5%. The earnings multiple is 18.4% above the 23.9x peer median.",
+      "At $57.02, the shares trade at 27.9x trailing earnings and 17.5x EV/EBITDA, with a 9.0% free-cash-flow yield. The earnings yield is 3.6%. The earnings multiple is 34.6% above the 20.8x peer median.",
       "The multiple is above the peer median, leaving less room for disappointment. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $62.29, 7.7% above the latest close. The range runs from $49.00 to $65.00. That is the published view, not a Stockmonk target.",
+      "21 analysts in the third-party consensus carry a mean target of $62.29, 9.2% above the latest close. The range runs from $49.00 to $65.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $4.3B of revenue and $2.27 of EPS. EPS estimates are down 1.6% over 30 days and down 2.3% over 90 days. That implies 3.5% growth from the trailing base."
     ]
   },
@@ -147,7 +147,7 @@ export const CART: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 14.4% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 22.7x earnings, not a single quarter. The key exposure is take rate and courier costs.",
+      "What would change the view is the multiple falling below 22.3x earnings, not a single quarter. The key exposure is take rate and courier costs.",
       "On the scorecard, the composite is 62/100. The spread between cash generation and valuation is the useful part; the average hides it."
     ],
     "questions": [

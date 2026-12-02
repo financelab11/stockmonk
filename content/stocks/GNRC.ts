@@ -10,25 +10,25 @@ export const GNRC: StockStory = {
     "Revenue: $4.6B, +6.1% year over year.",
     "Profitability: 10.4% operating margin and 6.5% net margin.",
     "Cash: $414.5M free cash flow, a 9.0% margin, against $903.2M of net debt.",
-    "Valuation: 39.1x trailing earnings and 18.9x EV/EBITDA."
+    "Valuation: 43.0x trailing earnings and 20.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926004568/gnrc20251231_10k.htm",
   "irUrl": "https://www.generac.com",
   "bigPicture": {
     "paragraphs": [
       "Generac Holdings' revenue rose 6.1% to $4.6B at a 10.4% operating margin, generating $414.5M of free cash flow. The latest quarter (Q3 FY26) grew 16.2%.",
       "Domestic is 83.0% of revenue and International is 18.5%. The near-term driver is clean-energy products and international. The risk is outage activity and consumer demand.",
-      "At $199.48, the equity is worth $11.8B, or 39.1x trailing earnings and 18.9x EV/EBITDA. The earnings multiple is 29.8% above the 30.1x peer median. The stock is 40% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $219.48, the equity is worth $12.9B, or 43.0x trailing earnings and 20.6x EV/EBITDA. The earnings multiple is 51.9% above the 28.3x peer median. The stock is 52% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Generac sells backup generators and energy technology, so outage activity, residential demand and clean-energy products drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "Generac Holdings Inc. designs, manufactures, and distributes energy technology products and solutions worldwide.",
-      "Generac Holdings earned a 39.9% gross margin, and fuel, operations and capital absorbed 29.6% of revenue, leaving a 10.4% operating margin. That is 4.6 points above the peer median of 5.8%.",
-      "Capital spending runs at 3.7% of revenue, which is low relative to the revenue base. Net debt is $903.2M, or 1.3x EBITDA. Return on invested capital was 8.3%. That is 2.0 points above the peer median of 6.3%."
+      "Generac Holdings earned a 39.9% gross margin, and fuel, operations and capital absorbed 29.6% of revenue, leaving a 10.4% operating margin. That is 7.0 points below the peer median of 17.4%.",
+      "Capital spending runs at 3.7% of revenue, which is low relative to the revenue base. Net debt is $903.2M, or 1.3x EBITDA. Return on invested capital was 8.3%. That is 1.4 points below the peer median of 9.8%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const GNRC: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Regulated rate base and allowed returns drive revenue; fuel and capital costs drive the margin. The edge is backup-generator installed base.",
-      "The operating margin is 10.4%, 4.6 points above the peer median of 5.8%. What matters is whether new revenue carries the same margin as the base."
+      "The operating margin is 10.4%, 7.0 points below the peer median of 17.4%. What matters is whether new revenue carries the same margin as the base."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const GNRC: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $414.5M, or 9.0% of revenue. Operating cash flow covered 274.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.7% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $414.5M, or 9.0% of revenue. Operating cash flow covered 274.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.7% of revenue, which is low relative to the revenue base.",
       "Net debt is $903.2M, or 1.3x EBITDA. Interest cover is 7.3x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $199.48, the shares trade at 39.1x trailing earnings and 18.9x EV/EBITDA, with a 3.5% free-cash-flow yield. The earnings yield is 2.6%. The earnings multiple is 29.8% above the 30.1x peer median.",
+      "At $219.48, the shares trade at 43.0x trailing earnings and 20.6x EV/EBITDA, with a 3.2% free-cash-flow yield. The earnings yield is 2.3%. The earnings multiple is 51.9% above the 28.3x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the third-party consensus carry a mean target of $289.06, 44.9% above the latest close. The range runs from $227.00 to $375.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "18 analysts in the third-party consensus carry a mean target of $289.06, 31.7% above the latest close. The range runs from $227.00 to $375.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $4.9B of revenue and $9.90 of EPS. EPS estimates are up 2.0% over 30 days and up 1.6% over 90 days. That implies 6.9% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const GNRC: StockStory = {
     "paragraphs": [
       "The investment case rests on profitability and the durability of 10.4% margins. The weak link is growth.",
       "What would change the view is organic growth returning above 9.1%, not a single quarter. The key exposure is outage activity and consumer demand.",
-      "On the scorecard, the composite is 35/100. The spread between profitability and growth is the useful part; the average hides it."
+      "On the scorecard, the composite is 34/100. The spread between profitability and growth is the useful part; the average hides it."
     ],
     "questions": [
       "How much of the capex plan is already approved?",

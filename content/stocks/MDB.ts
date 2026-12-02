@@ -10,25 +10,25 @@ export const MDB: StockStory = {
     "Revenue: $2.8B, +25.5% year over year.",
     "Profitability: -0.5% operating margin and 2.1% net margin.",
     "Cash: $659M free cash flow, a 23.7% margin, against $2.4B of net cash.",
-    "Valuation: 421.0x trailing earnings and 2671.3x EV/EBITDA."
+    "Valuation: 447.8x trailing earnings and 2859.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026016799/mdb-20260131.htm",
   "irUrl": "https://www.mongodb.com",
   "bigPicture": {
     "paragraphs": [
       "MongoDB's revenue rose 25.5% to $2.8B at a -0.5% operating margin, generating $659M of free cash flow. The latest quarter (Q2 FY27) grew 30.5%. The consensus estimate and the current multiple frame the near-term debate.",
       "Revenue is reported as one consolidated line. Americas is the largest geography at 60.8% of revenue. The upside is atlas consumption and AI. What would break it is workload growth and competition.",
-      "At $307.79, the equity is worth $24.8B, or 421.0x trailing earnings and 2671.3x EV/EBITDA. The earnings multiple is 374.7% above the 88.7x peer median. The stock is 36% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $327.89, the equity is worth $26.4B, or 447.8x trailing earnings and 2859.7x EV/EBITDA. The earnings multiple is 1179.8% above the 35.0x peer median. The stock is 44% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "MongoDB sells a general-purpose document database, a developer-led business where workload growth, Atlas consumption and retention drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "MongoDB, Inc., together with its subsidiaries, provides general purpose database platform worldwide.",
-      "MongoDB earned a 72.7% gross margin, and R&D and sales and marketing absorbed 73.2% of revenue, leaving a -0.5% operating margin. That is 20.8 points below the peer median of 20.3%.",
-      "Capex is 0.2% of revenue, so the business is asset-light. The balance sheet carries $2.4B of net cash. Return on invested capital was -0.4%. That is 13.4 points below the peer median of 13.0%."
+      "MongoDB earned a 72.7% gross margin, and R&D and sales and marketing absorbed 73.2% of revenue, leaving a -0.5% operating margin. That is 9.8 points below the peer median of 9.3%.",
+      "Capex is 0.2% of revenue, so the business is asset-light. The balance sheet carries $2.4B of net cash. Return on invested capital was -0.4%. That is 7.6 points below the peer median of 7.2%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const MDB: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is document database and developer adoption.",
-      "The operating margin is -0.5%, 20.8 points below the peer median of 20.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is -0.5%, 9.8 points below the peer median of 9.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const MDB: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $659M, or 23.7% of revenue. Capex absorbed 0.2% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "The cash statement was $659M, or 23.7% of revenue. Capex absorbed 0.2% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
       "The balance sheet carries $2.4B of net cash. Interest cover is -6.1x. Management can fund the next phase without needing the capital markets. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $307.79, the shares trade at 421.0x trailing earnings and 2671.3x EV/EBITDA, with a 2.7% free-cash-flow yield. The earnings yield is 0.2%. The earnings multiple is 374.7% above the 88.7x peer median.",
+      "At $327.89, the shares trade at 447.8x trailing earnings and 2859.7x EV/EBITDA, with a 2.5% free-cash-flow yield. The earnings yield is 0.2%. The earnings multiple is 1179.8% above the 35.0x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "38 analysts in the third-party consensus carry a mean target of $450.19, 46.3% above the latest close. The range runs from $335.00 to $560.00. That is the published view, not a Stockmonk target.",
+      "38 analysts in the third-party consensus carry a mean target of $445.45, 35.9% above the latest close. The range runs from $335.00 to $560.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $3B of revenue and $6.55 of EPS. EPS estimates are up 0.2% over 30 days and up 7.0% over 90 days. That implies 8.8% growth from the trailing base."
     ]
   },
@@ -147,8 +147,8 @@ export const MDB: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of -0.5% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 336.8x earnings, not a single quarter. The key exposure is workload growth and competition.",
-      "The scorecard averages 46/100, but the dispersion matters more: balance sheet is 100/100 and valuation is 1/100."
+      "What would change the view is the multiple falling below 358.2x earnings, not a single quarter. The key exposure is workload growth and competition.",
+      "The scorecard averages 47/100, but the dispersion matters more: balance sheet is 100/100 and valuation is 1/100."
     ],
     "questions": [
       "How much growth comes from existing customers?",

@@ -10,17 +10,17 @@ export const FNF: StockStory = {
     "Revenue: $2.3B, +10.2% year over year.",
     "Profitability: operating margin not meaningful; net margin 46.4%.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 11.6x trailing earnings and 3.6x EV/EBITDA."
+    "Valuation: 11.4x trailing earnings and 3.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1331875/000133187526000026/fnf-20251231.htm",
   "irUrl": "https://www.fnf.com",
   "bigPicture": {
     "paragraphs": [
       "Fidelity National Financial's revenue rose 10.2% to $2.3B, with a 14.2% return on equity. The latest quarter (Q3 FY26) grew 9.0%. The return on equity and credit costs are the next things to test.",
       "Corporate / other is 77.3% of revenue and Corporate & Other is 16.2%. The near-term driver is mortgage recovery and investment income. The risk is mortgage volumes and claims.",
-      "At $45.21, the equity is worth $12.1B, or 11.6x trailing earnings and 3.6x EV/EBITDA. The stock is 36% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $44.63, the equity is worth $12B, or 11.4x trailing earnings and 3.6x EV/EBITDA. The stock is 33% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Fidelity National Financial sells title insurance, so mortgage volumes, claims and investment income drive earnings."
   },
@@ -79,19 +79,19 @@ export const FNF: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
+      "FCF is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
       "For an insurer, reserves and the investment portfolio matter more than net debt. For an insurer, cash flow includes investment income and reserve movements, so the margin is not directly comparable to an industrial."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $45.21, the shares trade at 11.6x trailing earnings and 3.6x EV/EBITDA. The earnings yield is 8.6%. The peer comparison is a starting point; the company's own history is the second reference.",
+      "At $44.63, the shares trade at 11.4x trailing earnings and 3.6x EV/EBITDA. The earnings yield is 8.7%. The peer comparison is a starting point; the company's own history is the second reference.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. For an insurer, price-to-book and return on equity are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "4 analysts in the third-party consensus carry a mean target of $54.75, 21.1% above the latest close. The range runs from $49.00 to $59.00. The range is tight, so the debate is about timing rather than direction. That is the published view, not a Stockmonk target.",
+      "4 analysts in the third-party consensus carry a mean target of $54.75, 22.7% above the latest close. The range runs from $49.00 to $59.00. The range is tight, so the debate is about timing rather than direction. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for 0.3% revenue growth, with EPS of 4.88 in the reporting currency. EPS estimates are down 3.7% over 30 days and down 5.3% over 90 days."
     ]
   },

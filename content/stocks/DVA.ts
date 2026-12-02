@@ -10,17 +10,17 @@ export const DVA: StockStory = {
     "Revenue: $14.2B, +6.4% year over year.",
     "Profitability: 15.0% operating margin and 6.5% net margin.",
     "Cash: $1.3B free cash flow, a 9.1% margin, against $10.1B of net debt.",
-    "Valuation: 11.3x trailing earnings and 7.2x EV/EBITDA."
+    "Valuation: 11.3x trailing earnings and 7.3x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/927066/000092706626000012/dva-20251231.htm",
   "irUrl": "https://www.davita.com",
   "bigPicture": {
     "paragraphs": [
       "DaVita's revenue rose 6.4% to $14.2B at a 15.0% operating margin, generating $1.3B of free cash flow. The latest quarter (Q3 FY26) grew 4.6%. The margin and the multiple are the two numbers that matter from here.",
       "US Dialysis & Related Lab Services is 86.0% of revenue and Other Bets is 14.0%. The upside is volume and margin. What would break it is reimbursement and labor.",
-      "At $164.73, the equity is worth $10.4B, or 11.3x trailing earnings and 7.2x EV/EBITDA. The earnings multiple is 37.3% below the 18.0x peer median. The stock is 44% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $165.31, the equity is worth $10.4B, or 11.3x trailing earnings and 7.3x EV/EBITDA. The earnings multiple is 37.1% below the 18.0x peer median. The stock is 44% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "DaVita runs kidney-dialysis centers, so treatment volumes, reimbursement and labor costs drive margins."
   },
@@ -79,19 +79,19 @@ export const DVA: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.3B, or 9.1% of revenue. Operating cash flow covered 252.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.1% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $1.3B, or 9.1% of revenue. Operating cash flow covered 252.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.1% of revenue, which is low relative to the revenue base.",
       "Net debt is $10.1B, or 3.6x EBITDA. Interest cover is 3.6x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $164.73, the shares trade at 11.3x trailing earnings and 7.2x EV/EBITDA, with a 12.5% free-cash-flow yield. The earnings yield is 8.9%. The earnings multiple is 37.3% below the 18.0x peer median.",
+      "At $165.31, the shares trade at 11.3x trailing earnings and 7.3x EV/EBITDA, with a 12.4% free-cash-flow yield. The earnings yield is 8.8%. The earnings multiple is 37.1% below the 18.0x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "7 analysts in the third-party consensus carry a mean target of $222.29, 34.9% above the latest close. The range runs from $165.00 to $287.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "7 analysts in the third-party consensus carry a mean target of $222.29, 34.5% above the latest close. The range runs from $165.00 to $287.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $14.2B of revenue and $14.76 of EPS. EPS estimates are down 0.4% over 30 days and down 0.6% over 90 days. That implies 0.5% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const DVA: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 15.0% margins. $10.1B of net debt is the weak link.",
       "What would change the view is leverage falling below 3.1x EBITDA, not a single quarter. The key exposure is reimbursement and labor.",
-      "The scorecard averages 50/100, but the dispersion matters more: valuation is 92/100 and balance sheet is 13/100."
+      "The scorecard averages 50/100, but the dispersion matters more: valuation is 90/100 and balance sheet is 13/100."
     ],
     "questions": [
       "How much of growth is volume versus rate?",

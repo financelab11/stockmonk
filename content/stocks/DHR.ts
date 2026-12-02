@@ -10,25 +10,25 @@ export const DHR: StockStory = {
     "Revenue: $25.6B, +5.5% year over year.",
     "Profitability: 20.4% operating margin and 16.9% net margin.",
     "Cash: $5.7B free cash flow, a 22.4% margin, against $22.9B of net debt.",
-    "Valuation: 37.3x trailing earnings and 30.7x EV/EBITDA."
+    "Valuation: 37.2x trailing earnings and 30.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm",
   "irUrl": "https://www.danaher.com",
   "bigPicture": {
     "paragraphs": [
       "Danaher's revenue rose 5.5% to $25.6B at a 20.4% operating margin, generating $5.7B of free cash flow. The latest quarter (Q3 FY26) grew 8.3%. The operating margin and cash conversion are the next things to test.",
       "Diagnostics is 40.5% of revenue and Life Sciences is 29.9%. All Other Countries is the largest geography at 48.7% of revenue. The near-term driver is bioprocessing recovery and margin. The risk is bioprocessing demand.",
-      "At $229.35, the equity is worth $161.4B, or 37.3x trailing earnings and 30.7x EV/EBITDA. The earnings multiple is 16.0% above the 32.1x peer median. The stock is 84% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $228.98, the equity is worth $161.1B, or 37.2x trailing earnings and 30.6x EV/EBITDA. The earnings multiple is 14.6% above the 32.4x peer median. The stock is 83% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Danaher sells life-science and diagnostics tools, a portfolio where bioprocessing demand and post-Covid normalisation drive growth."
   },
   "whatItDoes": {
     "paragraphs": [
       "Danaher Corporation designs, manufactures, and markets professional, medical, research, and industrial products and services in the United States, China, and internationally.",
-      "Danaher earned a 58.6% gross margin, and manufacturing, R&D and hospital selling absorbed 38.2% of revenue, leaving a 20.4% operating margin. That is roughly in line with the peer median of 19.5%.",
-      "Capital spending runs at 4.5% of revenue, which is low relative to the revenue base. Net debt is $22.9B, or 3.8x EBITDA. Return on invested capital was 5.7%. That is 3.4 points below the peer median of 9.1%."
+      "Danaher earned a 58.6% gross margin, and manufacturing, R&D and hospital selling absorbed 38.2% of revenue, leaving a 20.4% operating margin. That is 1.3 points below the peer median of 21.7%.",
+      "Capital spending runs at 4.5% of revenue, which is low relative to the revenue base. Net debt is $22.9B, or 3.8x EBITDA. Return on invested capital was 5.7%. That is 5.7 points below the peer median of 11.3%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const DHR: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Procedure volumes and the installed base drive consumable and device revenue. The edge is life-science and diagnostics tools.",
-      "The operating margin is 20.4%, roughly in line with the peer median of 19.5%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "The operating margin is 20.4%, 1.3 points below the peer median of 21.7%. Operating leverage, not the absolute growth rate, is the swing factor."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const DHR: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $5.7B, or 22.4% of revenue. Operating cash flow covered 177.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.5% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $5.7B, or 22.4% of revenue. Operating cash flow covered 177.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.5% of revenue, which is low relative to the revenue base.",
       "Net debt is $22.9B, or 3.8x EBITDA. Interest cover is 14.5x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $229.35, the shares trade at 37.3x trailing earnings and 30.7x EV/EBITDA, with a 3.5% free-cash-flow yield. The earnings yield is 2.7%. The earnings multiple is 16.0% above the 32.1x peer median.",
+      "At $228.98, the shares trade at 37.2x trailing earnings and 30.6x EV/EBITDA, with a 3.6% free-cash-flow yield. The earnings yield is 2.7%. The earnings multiple is 14.6% above the 32.4x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $259.86, 13.3% above the latest close. The range runs from $220.00 to $310.00. That is the published view, not a Stockmonk target.",
+      "21 analysts in the third-party consensus carry a mean target of $259.86, 13.5% above the latest close. The range runs from $220.00 to $310.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $26.3B of revenue and $8.59 of EPS. EPS estimates are little changed over 30 days and up 1.0% over 90 days. That implies 2.6% growth from the trailing base."
     ]
   },

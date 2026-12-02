@@ -10,25 +10,25 @@ export const DXCM: StockStory = {
     "Revenue: $5.1B, +13.0% year over year.",
     "Profitability: 24.0% operating margin and 19.4% net margin.",
     "Cash: $1.1B free cash flow, a 21.5% margin, against $961.4M of net cash.",
-    "Valuation: 31.9x trailing earnings and 20.5x EV/EBITDA."
+    "Valuation: 31.1x trailing earnings and 19.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000027/dxcm-20251231.htm",
   "irUrl": "https://www.dexcom.com",
   "bigPicture": {
     "paragraphs": [
       "DexCom's revenue rose 13.0% to $5.1B at a 24.0% operating margin, generating $1.1B of free cash flow. The latest quarter (Q3 FY26) grew 11.2%. The operating margin and cash conversion are the next things to test.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 71.5% of revenue. The catalyst is CGM adoption and new markets. The exposure is reimbursement and competition.",
-      "At $84.82, the equity is worth $31.6B, or 31.9x trailing earnings and 20.5x EV/EBITDA. The earnings multiple is 39.1% above the 23.0x peer median. The stock is 78% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $82.51, the equity is worth $30.8B, or 31.1x trailing earnings and 19.9x EV/EBITDA. The earnings multiple is 7.6% above the 28.9x peer median. The stock is 72% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "DexCom sells continuous glucose monitors, so CGM adoption, reimbursement and competition drive growth."
   },
   "whatItDoes": {
     "paragraphs": [
       "DexCom, Inc., a medical device company, focuses on the design, development, and commercialization of continuous glucose monitoring (CGM) systems for the management of diabetes and metabolic health in the United States and internationally.",
-      "DexCom earned a 63.4% gross margin, and manufacturing, R&D and hospital selling absorbed 39.4% of revenue, leaving a 24.0% operating margin. That is 7.9 points above the peer median of 16.1%.",
-      "Capital spending runs at 7.1% of revenue, which is low relative to the revenue base. The balance sheet carries $961.4M of net cash. Return on invested capital was 37.9%. That is 28.6 points above the peer median of 9.3%."
+      "DexCom earned a 63.4% gross margin, and manufacturing, R&D and hospital selling absorbed 39.4% of revenue, leaving a 24.0% operating margin. That is 7.8 points above the peer median of 16.2%.",
+      "Capital spending runs at 7.1% of revenue, which is low relative to the revenue base. The balance sheet carries $961.4M of net cash. Return on invested capital was 37.9%. That is 30.7 points above the peer median of 7.2%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const DXCM: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Procedure volumes and the installed base drive consumable and device revenue. The edge is CGM technology and installed base.",
-      "The operating margin is 24.0%, 7.9 points above the peer median of 16.1%. The next dollar of revenue matters less than the margin it carries."
+      "The operating margin is 24.0%, 7.8 points above the peer median of 16.2%. The next dollar of revenue matters less than the margin it carries."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const DXCM: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.1B, or 21.5% of revenue. Operating cash flow covered 172.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 7.1% of revenue, which is low relative to the revenue base.",
+      "FCF was $1.1B, or 21.5% of revenue. Operating cash flow covered 172.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 7.1% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $961.4M of net cash. Interest cover is 128.8x. The balance sheet is a source of flexibility rather than a constraint. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $84.82, the shares trade at 31.9x trailing earnings and 20.5x EV/EBITDA, with a 3.5% free-cash-flow yield. The earnings yield is 3.1%. The earnings multiple is 39.1% above the 23.0x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "At $82.51, the shares trade at 31.1x trailing earnings and 19.9x EV/EBITDA, with a 3.6% free-cash-flow yield. The earnings yield is 3.2%. The earnings multiple is 7.6% above the 28.9x peer median.",
+      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is in line with the peer median, so the debate is company-specific."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "26 analysts in the third-party consensus carry a mean target of $98.58, 16.2% above the latest close. The range runs from $79.00 to $120.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $5.2B of revenue and $2.70 of EPS. EPS estimates are up 1.3% over 30 days and up 1.4% over 90 days. That implies 2.4% growth from the trailing base."
+      "26 analysts in the third-party consensus carry a mean target of $99.15, 20.2% above the latest close. The range runs from $79.00 to $120.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $5.2B of revenue and $2.70 of EPS. EPS estimates are little changed over 30 days and up 1.4% over 90 days. That implies 2.4% growth from the trailing base."
     ]
   },
   "risks": {
@@ -147,8 +147,8 @@ export const DXCM: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on profitability and the durability of 24.0% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 25.5x earnings, not a single quarter. The key exposure is reimbursement and competition.",
-      "The composite of 65/100 blends a strong profitability reading with a weak valuation one; the gap is the story."
+      "What would change the view is the multiple falling below 24.8x earnings, not a single quarter. The key exposure is reimbursement and competition.",
+      "The composite of 66/100 blends a strong profitability reading with a weak valuation one; the gap is the story."
     ],
     "questions": [
       "How much revenue is recurring versus capital equipment?",

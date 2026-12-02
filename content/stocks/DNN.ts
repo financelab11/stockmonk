@@ -13,14 +13,14 @@ export const DNN: StockStory = {
     "Valuation: no meaningful earnings multiple; the equity is an option on the programme."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1063259/000094523405000896/o17695e20vf.txt",
   "irUrl": "https://denisonmines.com",
   "bigPicture": {
     "paragraphs": [
       "Denison Mines Corp. engages in the acquisition, exploration, and development of uranium bearing properties in Canada. Denison Mines burned $86.6M over the past year and carries $340.2M of net cash. 3.9 years of runway is the first thing to understand about the equity.",
       "Denison is a pre-revenue uranium developer, so the value is an option on the Wheeler River project and the uranium price. The next milestone is project financing and offtake. The main risk is permitting and uranium prices.",
-      "At $1.76, the equity is worth $1.6B. There is no meaningful earnings multiple; the market is valuing the programme rather than current cash flow. The stock is 5% of the way up its 52-week range."
+      "At $1.99, the equity is worth $1.8B. There is no meaningful earnings multiple; the market is valuing the programme rather than current cash flow. The stock is 13% of the way up its 52-week range."
     ],
     "quote": "Denison is a pre-revenue uranium developer, so the value is an option on the Wheeler River project and the uranium price."
   },
@@ -86,13 +86,13 @@ export const DNN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "There is no meaningful earnings multiple. At $1.76, the equity is worth $1.6B; the market is valuing the programme rather than current profit. The stock is 5% of the way up its 52-week range.",
+      "There is no meaningful earnings multiple. At $1.99, the equity is worth $1.8B; the market is valuing the programme rather than current profit. The stock is 13% of the way up its 52-week range.",
       "The valuation is an option on project financing and offtake. A re-rating needs milestone evidence, not a near-term earnings beat, and the cash runway sets the timetable."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "3 analysts in the third-party consensus carry a mean target of $4.27, 141.7% above the latest close. The range runs from $3.48 to $5.67. That is the published view, not a Stockmonk target.",
+      "3 analysts in the third-party consensus carry a mean target of $4.25, 113.6% above the latest close. The range runs from $3.47 to $5.65. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $14.3M of revenue and -$0.06 of EPS. Consensus revenue and EPS estimates are not a useful anchor at this stage; the target is a milestone-based view, not an earnings forecast."
     ]
   },

@@ -10,24 +10,24 @@ export const FANG: StockStory = {
     "Revenue: $18.6B, +21.1% year over year.",
     "Profitability: 12.6% operating margin and 12.6% net margin.",
     "Cash: $7.9B free cash flow, a 42.6% margin, against $14.2B of net debt.",
-    "Valuation: 21.5x trailing earnings and 8.5x EV/EBITDA."
+    "Valuation: 21.8x trailing earnings and 8.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1539838/000153983826000010/fang-20251231.htm",
   "irUrl": "https://www.diamondbackenergy.com",
   "bigPicture": {
     "paragraphs": [
       "Diamondback Energy's revenue rose 21.1% to $18.6B at a 12.6% operating margin, generating $7.9B of free cash flow. The latest quarter (Q3 FY26) grew 38.4%.",
       "Revenue is reported as one consolidated line. The catalyst is production and capital returns. The exposure is oil prices. The business is judged on whether the consolidated margin and returns can improve from here.",
-      "At $180.70, the equity is worth $50.4B, or 21.5x trailing earnings and 8.5x EV/EBITDA. The earnings multiple is 67.9% above the 12.8x peer median. The stock is 53% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $182.88, the equity is worth $51.1B, or 21.8x trailing earnings and 8.6x EV/EBITDA. The earnings multiple is 99.4% above the 10.9x peer median. The stock is 56% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Diamondback is a Permian oil producer, so oil prices, inventory and capital returns drive cash flow."
   },
   "whatItDoes": {
     "paragraphs": [
       "Diamondback Energy, Inc., an independent oil and natural gas company, acquires, develops, explores, and exploits unconventional, onshore oil and natural gas reserves in the Permian Basin in West Texas, the United States.",
-      "Diamondback Energy does not report a product gross margin; lifting costs, royalties and maintenance sit inside the operating line, leaving a 12.6% operating margin. That is 20.0 points below the peer median of 32.6%.",
+      "Diamondback Energy does not report a product gross margin; lifting costs, royalties and maintenance sit inside the operating line, leaving a 12.6% operating margin. That is 16.8 points below the peer median of 29.4%.",
       "Capital spending runs at 31.9% of revenue, which is a meaningful claim on cash flow. Net debt is $14.2B, or 1.9x EBITDA. Return on invested capital was 3.5%. That is 7.9 points below the peer median of 11.4%."
     ],
     "bullets": [
@@ -48,7 +48,7 @@ export const FANG: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Commodity prices, production volumes and differentials drive revenue and cash flow. The edge is permian inventory.",
-      "The operating margin is 12.6%, 20.0 points below the peer median of 32.6%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is 12.6%, 16.8 points below the peer median of 29.4%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const FANG: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $7.9B, or 42.6% of revenue. Operating cash flow covered 526.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 31.9% of revenue, which is a meaningful claim on cash.",
+      "The cash statement was $7.9B, or 42.6% of revenue. Operating cash flow covered 526.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 31.9% of revenue, which is a meaningful claim on cash.",
       "Net debt is $14.2B, or 1.9x EBITDA. The maturity profile and interest cover determine how much flexibility the balance sheet leaves. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $180.70, the shares trade at 21.5x trailing earnings and 8.5x EV/EBITDA, with a 15.7% free-cash-flow yield. The earnings yield is 4.6%. The earnings multiple is 67.9% above the 12.8x peer median.",
+      "At $182.88, the shares trade at 21.8x trailing earnings and 8.6x EV/EBITDA, with a 15.5% free-cash-flow yield. The earnings yield is 4.6%. The earnings multiple is 99.4% above the 10.9x peer median.",
       "The multiple is above the peer median, leaving less room for disappointment. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "29 analysts in the third-party consensus carry a mean target of $237.38, 31.4% above the latest close. The range runs from $185.00 to $266.00. That is the published view, not a Stockmonk target.",
+      "29 analysts in the third-party consensus carry a mean target of $237.38, 29.8% above the latest close. The range runs from $185.00 to $266.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $20.2B of revenue and $23.23 of EPS. EPS estimates are up 3.0% over 30 days and up 13.5% over 90 days. That implies 8.5% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const FANG: StockStory = {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 12.6% margins. $14.2B of net debt is the weak link.",
       "What would change the view is leverage falling below 1.4x EBITDA, not a single quarter. The key exposure is oil prices.",
-      "The composite of 54/100 blends a strong cash generation reading with a weak balance sheet one; the gap is the story."
+      "The composite of 55/100 blends a strong cash generation reading with a weak balance sheet one; the gap is the story."
     ],
     "questions": [
       "What price is needed to cover capex and the dividend?",

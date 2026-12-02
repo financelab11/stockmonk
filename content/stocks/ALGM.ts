@@ -10,25 +10,25 @@ export const ALGM: StockStory = {
     "Revenue: $1B, +27.9% year over year.",
     "Profitability: 7.5% operating margin and 3.1% net margin.",
     "Cash: $104.4M free cash flow, a 10.4% margin, against $88.3M of net debt.",
-    "Valuation: 159.6x trailing earnings and 34.7x EV/EBITDA."
+    "Valuation: 175.8x trailing earnings and 38.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/866291/000119312526233537/algm-20260327.htm",
   "irUrl": "https://www.allegromicro.com",
   "bigPicture": {
     "paragraphs": [
       "Allegro MicroSystems' revenue rose 27.9% to $1B at a 7.5% operating margin, generating $104.4M of free cash flow. The latest quarter (Q2 FY27) grew 29.2%.",
       "Revenue is reported as one consolidated line. China is the largest geography at 28.0% of revenue. What could lift the return is content growth in EVs and industrial automation, plus inventory normalization. The thing to watch is auto production cuts and inventory corrections.",
-      "At $26.48, the equity is worth $4.9B, or 159.6x trailing earnings and 34.7x EV/EBITDA. The earnings multiple is 342.7% above the 36.1x peer median. The stock is 3% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $29.16, the equity is worth $5.4B, or 175.8x trailing earnings and 38.2x EV/EBITDA. The earnings multiple is 153.3% above the 69.4x peer median. The stock is 9% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Allegro sells magnetic sensors and power ICs into autos and industrials, a content-growth story tied to electrification and automation."
   },
   "whatItDoes": {
     "paragraphs": [
       "Allegro MicroSystems, Inc., together with its subsidiaries, designs, develops, manufactures, and markets sensor integrated circuits (ICs) and application-specific power ICs for sensing, motion control, and power management functions of complex electromechanical or power conversion systems.",
-      "Allegro MicroSystems earned a 47.9% gross margin, and materials, manufacturing and design absorbed 40.4% of revenue, leaving a 7.5% operating margin. That is 34.3 points below the peer median of 41.8%.",
-      "Capex is 3.8% of revenue, so the business is asset-light. Net debt is $88.3M, or 0.6x EBITDA. Return on invested capital was 4.3%. That is 13.2 points below the peer median of 17.5%."
+      "Allegro MicroSystems earned a 47.9% gross margin, and materials, manufacturing and design absorbed 40.4% of revenue, leaving a 7.5% operating margin. That is 14.1 points below the peer median of 21.6%.",
+      "Capex is 3.8% of revenue, so the business is asset-light. Net debt is $88.3M, or 0.6x EBITDA. Return on invested capital was 4.3%. That is 5.9 points below the peer median of 10.2%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const ALGM: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Unit volumes, content per device and utilization drive revenue and margin. The moat is application-specific analog and sensor design, qualified into customer platforms over multi-year cycles.",
-      "The operating margin is 7.5%, 34.3 points below the peer median of 41.8%. Utilization and mix decide whether volume growth reaches the operating line."
+      "The operating margin is 7.5%, 14.1 points below the peer median of 21.6%. Utilization and mix decide whether volume growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const ALGM: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $104.4M, or 10.4% of revenue. Capex absorbed 3.8% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "FCF was $104.4M, or 10.4% of revenue. Capex absorbed 3.8% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
       "Net debt is $88.3M, or 0.6x EBITDA. Interest cover is 4.0x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $26.48, the shares trade at 159.6x trailing earnings and 34.7x EV/EBITDA, with a 2.1% free-cash-flow yield. The earnings yield is 0.6%. The earnings multiple is 342.7% above the 36.1x peer median.",
+      "At $29.16, the shares trade at 175.8x trailing earnings and 38.2x EV/EBITDA, with a 1.9% free-cash-flow yield. The earnings yield is 0.6%. The earnings multiple is 153.3% above the 69.4x peer median.",
       "The multiple assumes auto content growth resumes; a prolonged inventory correction would compress it. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $47.64, 79.9% above the latest close. The range runs from $40.00 to $62.00. That is the published view, not a Stockmonk target.",
+      "14 analysts in the third-party consensus carry a mean target of $47.64, 63.4% above the latest close. The range runs from $40.00 to $62.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $1.1B of revenue and $1.05 of EPS. EPS estimates are down 0.8% over 30 days and up 1.7% over 90 days. That implies 10.0% growth from the trailing base."
     ]
   },
@@ -147,7 +147,7 @@ export const ALGM: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of 7.5% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 127.7x earnings, not a single quarter. The key exposure is auto production cuts and inventory corrections.",
+      "What would change the view is the multiple falling below 140.6x earnings, not a single quarter. The key exposure is auto production cuts and inventory corrections.",
       "The scorecard puts the composite at 34/100. Focus on the balance sheet-to-valuation spread rather than the average."
     ],
     "questions": [

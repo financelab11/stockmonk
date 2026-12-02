@@ -10,17 +10,17 @@ export const MPC: StockStory = {
     "Revenue: $174.8B, +31.2% year over year.",
     "Profitability: 12.5% operating margin and 8.4% net margin.",
     "Cash: $20.8B free cash flow, an 11.9% margin, against $19.4B of net debt.",
-    "Valuation: 6.4x trailing earnings and 4.5x EV/EBITDA."
+    "Valuation: 6.9x trailing earnings and 4.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm",
   "irUrl": "https://www.marathonpetroleum.com",
   "bigPicture": {
     "paragraphs": [
       "Marathon Petroleum's revenue rose 31.2% to $174.8B at a 12.5% operating margin, generating $20.8B of free cash flow. The latest quarter (Q3 FY26) grew 61.0%.",
       "Refining & Marketing is 93.7% of revenue and Midstream is 8.7%. The catalyst is utilization and capital returns. The exposure is crack spreads and crude differentials.",
-      "At $346.08, the equity is worth $94.3B, or 6.4x trailing earnings and 4.5x EV/EBITDA. The stock is 55% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $371.64, the equity is worth $101.2B, or 6.9x trailing earnings and 4.8x EV/EBITDA. The stock is 63% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Marathon Petroleum refines and markets fuel, a crack-spread business where utilisation, crude differentials and midstream integration drive cash flow."
   },
@@ -79,19 +79,19 @@ export const MPC: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $20.8B, or 11.9% of revenue. Operating cash flow covered 203.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $20.8B, or 11.9% of revenue. Operating cash flow covered 203.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $19.4B, or 0.8x EBITDA. Interest cover is 12.9x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $346.08, the shares trade at 6.4x trailing earnings and 4.5x EV/EBITDA, with a 22.1% free-cash-flow yield. The earnings yield is 15.5%. The peer comparison is a starting point; the company's own history is the second reference.",
+      "At $371.64, the shares trade at 6.9x trailing earnings and 4.8x EV/EBITDA, with a 20.6% free-cash-flow yield. The earnings yield is 14.5%. The peer comparison is a starting point; the company's own history is the second reference.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the third-party consensus carry a mean target of $447.18, 29.2% above the latest close. The range runs from $236.00 to $564.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "17 analysts in the third-party consensus carry a mean target of $447.18, 20.3% above the latest close. The range runs from $236.00 to $564.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $184.3B of revenue and $67.53 of EPS. EPS estimates are up 1.6% over 30 days and up 33.0% over 90 days. That implies 5.5% growth from the trailing base."
     ]
   },

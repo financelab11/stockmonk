@@ -13,14 +13,14 @@ export const NEWR: StockStory = {
     "Valuation: final consideration $87.00 per share in cash; no live multiple or consensus target."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1448056/000144805623000033/newr-20230331.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001448056&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
       "New Relic last traded at $87.00 on Nov 8, 2023, when the Francisco Partners and TPG transaction closed. The final consideration was $87.00 per share in cash. The figures below are the last reported record, not a live quote.",
       "The final reported mix was a single consolidated revenue line, with the US the largest geography at 64.6%. The business no longer sets its own capital allocation or pricing; it sits inside Francisco Partners and TPG.",
-      "The archived valuation is n/a trailing earnings and n/a EV/EBITDA, based on the final consideration and the last statements. It is a historical reference, not a current multiple."
+      "The archived valuation is n/a trailing earnings and no meaningful EV/EBITDA multiple, based on the final consideration and the last statements. It is a historical reference, not a current multiple."
     ],
     "quote": "New Relic is no longer a live market; the useful question is what its final record says about the business Francisco Partners and TPG bought."
   },

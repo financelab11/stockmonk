@@ -10,25 +10,25 @@ export const MCO: StockStory = {
     "Revenue: $8.2B, +9.0% year over year.",
     "Profitability: 44.6% operating margin and 35.3% net margin.",
     "Cash: $3B free cash flow, a 36.4% margin, against $5.3B of net debt.",
-    "Valuation: 29.2x trailing earnings and 21.6x EV/EBITDA."
+    "Valuation: 28.9x trailing earnings and 21.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1059556/000162828026009136/mco-20251231.htm",
   "irUrl": "https://www.moodys.com",
   "bigPicture": {
     "paragraphs": [
       "Moody's' revenue rose 9.0% to $8.2B at a 44.6% operating margin, generating $3B of free cash flow. The latest quarter (Q3 FY26) grew 0.8%. The consensus estimate and the current multiple frame the near-term debate.",
       "Moodys Investors Service is 55.9% of revenue and Moodys Analytics is 46.8%. The US is the largest geography at 54.0% of revenue. The upside is issuance recovery and analytics. What would break it is issuance volumes and regulation.",
-      "At $488.08, the equity is worth $84.2B, or 29.2x trailing earnings and 21.6x EV/EBITDA. The earnings multiple is 19.5% above the 24.4x peer median. The stock is 59% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $482.68, the equity is worth $83.2B, or 28.9x trailing earnings and 21.4x EV/EBITDA. The earnings multiple is 20.7% above the 23.9x peer median. The stock is 56% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Moody's sells credit ratings and analytics, a toll-road business where issuance volumes, recurring data subscriptions and pricing drive margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "Moody's Corporation, together with its subsidiaries, operates as an integrated risk assessment firm in the United States, the rest of the Americas, Europe, the Middle East, Africa, and the Asia Pacific.",
-      "Moody's earned a 74.6% gross margin, and technology, data and compensation absorbed 30.1% of revenue, leaving a 44.6% operating margin. That is 1.7 points above the peer median of 42.9%.",
-      "Capex is 4.0% of revenue, so the business is asset-light. Net debt is $5.3B, or 1.3x EBITDA. Return on invested capital was 28.0%. That is 11.0 points above the peer median of 16.9%."
+      "Moody's earned a 74.6% gross margin, and technology, data and compensation absorbed 30.1% of revenue, leaving a 44.6% operating margin. That is 12.3 points above the peer median of 32.3%.",
+      "Capex is 4.0% of revenue, so the business is asset-light. Net debt is $5.3B, or 1.3x EBITDA. Return on invested capital was 28.0%. That is 12.8 points above the peer median of 15.1%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const MCO: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Activity, client assets and subscriptions drive revenue; take rate and data pricing drive the margin. The edge is credit-rating franchise and data.",
-      "The operating margin is 44.6%, 1.7 points above the peer median of 42.9%. What matters is whether new revenue carries the same margin as the base."
+      "The operating margin is 44.6%, 12.3 points above the peer median of 32.3%. What matters is whether new revenue carries the same margin as the base."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const MCO: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3B, or 36.4% of revenue. Operating cash flow covered 118.0% of net income; reported profit is converting into cash cleanly. Capex absorbed 4.0% of revenue, which is low relative to the revenue base.",
+      "FCF was $3B, or 36.4% of revenue. Operating cash flow covered 118.0% of net income; reported profit is converting into cash cleanly. Capex absorbed 4.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $5.3B, or 1.3x EBITDA. The test is whether that cash is reinvested at a return above the cost of capital. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $488.08, the shares trade at 29.2x trailing earnings and 21.6x EV/EBITDA, with a 3.5% free-cash-flow yield. The earnings yield is 3.4%. The earnings multiple is 19.5% above the 24.4x peer median.",
+      "At $482.68, the shares trade at 28.9x trailing earnings and 21.4x EV/EBITDA, with a 3.6% free-cash-flow yield. The earnings yield is 3.5%. The earnings multiple is 20.7% above the 23.9x peer median.",
       "The multiple is above the peer median, leaving less room for disappointment. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $553.67, 13.4% above the latest close. The range runs from $480.00 to $600.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $8.2B of revenue and $16.76 of EPS. EPS estimates are down 0.3% over 30 days and down 1.3% over 90 days. That implies 0.5% growth from the trailing base."
+      "22 analysts in the third-party consensus carry a mean target of $555.77, 15.1% above the latest close. The range runs from $480.00 to $600.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $8.2B of revenue and $16.76 of EPS. EPS estimates are down 0.2% over 30 days and down 1.3% over 90 days. That implies 0.5% growth from the trailing base."
     ]
   },
   "risks": {
@@ -147,8 +147,8 @@ export const MCO: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on profitability and the durability of 44.6% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 23.4x earnings, not a single quarter. The key exposure is issuance volumes and regulation.",
-      "The scorecard averages 62/100, but the dispersion matters more: profitability is 91/100 and valuation is 39/100."
+      "What would change the view is the multiple falling below 23.1x earnings, not a single quarter. The key exposure is issuance volumes and regulation.",
+      "The scorecard averages 63/100, but the dispersion matters more: profitability is 91/100 and valuation is 39/100."
     ],
     "questions": [
       "How much of revenue is recurring versus activity-linked?",

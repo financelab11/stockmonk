@@ -10,17 +10,17 @@ export const CNC: StockStory = {
     "Revenue: $178.9B, +7.7% year over year.",
     "Profitability: 0.6% operating margin and 0.8% net margin.",
     "Cash: $3.9B free cash flow, a 2.2% margin, against $8B of net cash.",
-    "Valuation: 22.2x trailing earnings and 10.9x EV/EBITDA."
+    "Valuation: 22.6x trailing earnings and 11.1x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1071739/000107173926000049/cnc-20251231.htm",
   "irUrl": "https://www.centene.com",
   "bigPicture": {
     "paragraphs": [
       "Centene's revenue rose 7.7% to $178.9B at a 0.6% operating margin, generating $3.9B of free cash flow. The latest quarter (Q3 FY26) was flat. The scale of the revenue base matters less than the margin it earns.",
       "Medicaid is 63.3% of revenue and Commercial is 24.1%. The catalyst is rate updates and membership stabilisation. The exposure is medicaid redeterminations and acuity. The mix matters because the segments earn different margins and grow at different rates.",
-      "At $65.53, the equity is worth $32.4B, or 22.2x trailing earnings and 10.9x EV/EBITDA. The earnings multiple is 55.1% above the 14.3x peer median. The stock is 73% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $66.55, the equity is worth $32.9B, or 22.6x trailing earnings and 11.1x EV/EBITDA. The earnings multiple is 59.0% above the 14.2x peer median. The stock is 75% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Centene is a managed-care company focused on Medicaid, so enrollment, acuity and state rate updates drive margins."
   },
@@ -79,20 +79,20 @@ export const CNC: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3.9B, or 2.2% of revenue. Capex absorbed 0.4% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
+      "Cash generation was $3.9B, or 2.2% of revenue. Capex absorbed 0.4% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
       "For a managed-care insurer, reserves and investment income matter more than net debt. The balance sheet is a source of flexibility rather than a constraint."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $65.53, the shares trade at 22.2x trailing earnings and 10.9x EV/EBITDA, with a 12.2% free-cash-flow yield. The earnings yield is 4.5%. The earnings multiple is 55.1% above the 14.3x peer median.",
+      "At $66.55, the shares trade at 22.6x trailing earnings and 11.1x EV/EBITDA, with a 12.0% free-cash-flow yield. The earnings yield is 4.4%. The earnings multiple is 59.0% above the 14.2x peer median.",
       "The multiple is above the peer median, leaving less room for disappointment. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the third-party consensus carry a mean target of $76.11, 16.1% above the latest close. The range runs from $62.00 to $90.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $200.2B of revenue and $5.29 of EPS. EPS estimates are up 8.4% over 30 days and up 8.3% over 90 days. That implies 11.9% growth from the trailing base."
+      "18 analysts in the third-party consensus carry a mean target of $76.11, 14.4% above the latest close. The range runs from $62.00 to $90.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $200.2B of revenue and $5.29 of EPS. EPS estimates are up 0.1% over 30 days and up 8.3% over 90 days. That implies 11.9% growth from the trailing base."
     ]
   },
   "risks": {

@@ -10,17 +10,17 @@ export const GL: StockStory = {
     "Revenue: $6.3B, +5.6% year over year.",
     "Profitability: 23.3% operating margin and 18.9% net margin.",
     "Cash: $1.3B free cash flow, a 21.3% margin, against $2.9B of net debt.",
-    "Valuation: 9.9x trailing earnings and 10.0x EV/EBITDA."
+    "Valuation: 9.8x trailing earnings and 10.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/320335/000032033526000090/gl-20251231.htm",
   "irUrl": "https://home.globelifeinsurance.com",
   "bigPicture": {
     "paragraphs": [
       "Globe Life's revenue rose 5.6% to $6.3B, with a 17.9% return on equity, generating $1.3B of free cash flow. The latest quarter (Q3 FY26) grew 5.5%.",
       "Revenue is reported as one consolidated line. The upside is premium growth and investment income. What would break it is underwriting and persistency. Without a segment split, the consolidated margin is the cleanest unit of analysis.",
-      "At $155.33, the equity is worth $11.7B, or 9.9x trailing earnings and 10.0x EV/EBITDA. The earnings multiple is 34.3% below the 15.0x peer median. The stock is 42% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $154.67, the equity is worth $11.7B, or 9.8x trailing earnings and 10.0x EV/EBITDA. The earnings multiple is 34.5% below the 15.0x peer median. The stock is 41% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Globe Life sells life and supplemental health insurance, so underwriting, persistency and investment income drive earnings."
   },
@@ -79,19 +79,19 @@ export const GL: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.3B, or 21.3% of revenue. Operating cash flow covered 120.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.3% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $1.3B, or 21.3% of revenue. Operating cash flow covered 120.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.3% of revenue, which is low relative to the revenue base.",
       "For an insurer, reserves and the investment portfolio matter more than net debt. For an insurer, cash flow includes investment income and reserve movements, so the margin is not directly comparable to an industrial."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $155.33, the shares trade at 9.9x trailing earnings and 10.0x EV/EBITDA, with an 11.4% free-cash-flow yield. The earnings yield is 10.1%. The earnings multiple is 34.3% below the 15.0x peer median.",
+      "At $154.67, the shares trade at 9.8x trailing earnings and 10.0x EV/EBITDA, with an 11.4% free-cash-flow yield. The earnings yield is 10.2%. The earnings multiple is 34.5% below the 15.0x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price. For an insurer, price-to-book and return on equity are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the third-party consensus carry a mean target of $184.82, 19.0% above the latest close. The range runs from $161.00 to $218.00. That is the published view, not a Stockmonk target.",
+      "11 analysts in the third-party consensus carry a mean target of $184.82, 19.5% above the latest close. The range runs from $161.00 to $218.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $6.4B of revenue and $15.49 of EPS. EPS estimates are down 0.5% over 30 days and down 1.5% over 90 days. That implies 1.8% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const GL: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 17.9% returns on equity. $2.9B of net debt is the weak link.",
       "What would change the view is leverage falling below 1.2x EBITDA, not a single quarter. The key exposure is underwriting and persistency.",
-      "The scorecard averages 56/100, but the dispersion matters more: valuation is 88/100 and balance sheet is 31/100."
+      "The scorecard averages 56/100, but the dispersion matters more: valuation is 86/100 and balance sheet is 32/100."
     ],
     "questions": [
       "What is the catastrophe loss budget?",

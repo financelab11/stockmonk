@@ -13,14 +13,14 @@ export const CAG: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/23217/000110465926083905/tmb-20260531x10k.htm",
   "irUrl": "https://www.conagrabrands.com",
   "bigPicture": {
     "paragraphs": [
       "Conagra Brands' revenue was flat at $11.2B at a -15.2% operating margin, generating $877M of free cash flow. The latest quarter (Q1 FY27) fell 1.4%.",
       "Refrigerated & Frozen is 41.1% of revenue and Grocery & Snacks is 40.9%. Non-US is the largest geography at 8.4% of revenue. The upside is pricing and brand reinvestment. What would break it is volume pressure and input costs.",
-      "At $15.56, the equity is worth $7.4B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 39% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $14.79, the equity is worth $7.1B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 29% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Conagra is a packaged-food company with mature brands, so volume, pricing and input costs determine whether it can stabilise margins."
   },
@@ -79,19 +79,19 @@ export const CAG: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $877M, or 7.8% of revenue. Capex absorbed 3.8% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
+      "Cash generation was $877M, or 7.8% of revenue. Capex absorbed 3.8% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
       "Net debt is $7.4B. Interest cover is -4.5x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $15.56, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with an 11.8% free-cash-flow yield. The multiple is a summary of expectations, not an independent estimate of value.",
+      "At $14.79, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 12.4% free-cash-flow yield. The multiple is a summary of expectations, not an independent estimate of value.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "15 analysts in the third-party consensus carry a mean target of $13.74, 11.7% below the latest close. The range runs from $11.00 to $16.00. That is the published view, not a Stockmonk target.",
+      "15 analysts in the third-party consensus carry a mean target of $13.74, 7.1% below the latest close. The range runs from $11.00 to $16.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $10.8B of revenue and $1.45 of EPS. EPS estimates are down 0.3% over 30 days and up 0.6% over 90 days. That implies a 3.7% decline from the trailing base."
     ]
   },

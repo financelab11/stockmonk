@@ -10,17 +10,17 @@ export const GEO: StockStory = {
     "Revenue: $2.9B, +14.8% year over year.",
     "Profitability: 13.0% operating margin and 5.7% net margin.",
     "Cash: $217.2M free cash flow, a 7.5% margin, against $180.1M of net cash.",
-    "Valuation: 23.4x trailing earnings and 7.2x EV/EBITDA."
+    "Valuation: 24.9x trailing earnings and 7.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/923796/000119312526071747/geo-20251231.htm",
   "irUrl": "https://www.geogroup.com",
   "bigPicture": {
     "paragraphs": [
       "The GEO Group's revenue rose 14.8% to $2.9B at a 13.0% operating margin, generating $217.2M of free cash flow. The latest quarter (Q3 FY26) grew 11.5%.",
       "GEO Secure Services is 76.9% of revenue and Electronic Monitoring & Supervision Services is 12.2%. The US is the largest geography at 92.5% of revenue. The upside is contract awards and reimbursement. What would break it is contract wins and occupancy.",
-      "At $29.63, the equity is worth $3.9B, or 23.4x trailing earnings and 7.2x EV/EBITDA. The earnings multiple is 5.3% above the 22.2x peer median. The stock is 81% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $31.61, the equity is worth $4.2B, or 24.9x trailing earnings and 7.8x EV/EBITDA. The earnings multiple is 9.2% above the 22.8x peer median. The stock is 91% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "GEO operates secure facilities and monitoring for governments, so contract wins, occupancy and reimbursement drive revenue."
   },
@@ -79,19 +79,19 @@ export const GEO: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $217.2M, or 7.5% of revenue. Operating cash flow covered 28.5% of net income; working capital is absorbing part of the reported profit. Capex absorbed 6.8% of revenue, which is low relative to the revenue base.",
+      "FCF was $217.2M, or 7.5% of revenue. Operating cash flow covered 28.5% of net income; working capital is absorbing part of the reported profit. Capex absorbed 6.8% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $180.1M of net cash. Interest cover is 2.5x. Management can fund the next phase without needing the capital markets. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $29.63, the shares trade at 23.4x trailing earnings and 7.2x EV/EBITDA, with a 5.6% free-cash-flow yield. The earnings yield is 4.3%. The earnings multiple is 5.3% above the 22.2x peer median.",
+      "At $31.61, the shares trade at 24.9x trailing earnings and 7.8x EV/EBITDA, with a 5.2% free-cash-flow yield. The earnings yield is 4.0%. The earnings multiple is 9.2% above the 22.8x peer median.",
       "The multiple is in line with the peer median, so the debate is company-specific. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "4 analysts in the third-party consensus carry a mean target of $40.94, 38.2% above the latest close. The range runs from $40.00 to $42.75. The clustered targets suggest the market is close to the analysts' central case. That is the published view, not a Stockmonk target.",
+      "4 analysts in the third-party consensus carry a mean target of $40.94, 29.5% above the latest close. The range runs from $40.00 to $42.75. The clustered targets suggest the market is close to the analysts' central case. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $3B of revenue and $1.43 of EPS. EPS estimates are up 9.7% over 30 days and up 9.7% over 90 days. That implies 2.8% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const GEO: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 13.0% margins. The weak link is cash generation.",
       "What would change the view is the free-cash-flow margin rising above 10.5%, not a single quarter. The key exposure is contract wins and occupancy.",
-      "The scorecard averages 54/100, but the dispersion matters more: valuation is 74/100 and cash generation is 30/100."
+      "The scorecard averages 53/100, but the dispersion matters more: valuation is 70/100 and cash generation is 31/100."
     ],
     "questions": [
       "How much revenue is recurring versus project-based?",

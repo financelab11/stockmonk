@@ -10,17 +10,17 @@ export const BDX: StockStory = {
     "Revenue: $20.2B, +4.4% year over year.",
     "Profitability: 11.6% operating margin and 5.7% net margin.",
     "Cash: $2.4B free cash flow, an 11.8% margin, against $15.6B of net debt.",
-    "Valuation: 52.9x trailing earnings and 16.5x EV/EBITDA."
+    "Valuation: 51.4x trailing earnings and 16.1x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/10795/000001079526000039/bdx-20260930.htm",
   "irUrl": "https://www.bd.com",
   "bigPicture": {
     "paragraphs": [
       "Becton, Dickinson and's revenue rose 4.4% to $20.2B at an 11.6% operating margin, generating $2.4B of free cash flow. The latest quarter (Q4 FY26) grew 5.4%.",
       "Medical Essentials is 34.5% of revenue and Interventional is 28.6%. The US is the largest geography at 62.0% of revenue. The near-term driver is BD Alaris remediation and biosciences recovery. The risk is hospital capex and procedure volumes.",
-      "At $222.04, the equity is worth $60.5B, or 52.9x trailing earnings and 16.5x EV/EBITDA. The earnings multiple is 6.1% above the 49.8x peer median. The stock is 100% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $216.79, the equity is worth $58.8B, or 51.4x trailing earnings and 16.1x EV/EBITDA. The earnings multiple is 2.2% above the 50.3x peer median. The stock is 93% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Becton Dickinson sells medical devices and lab equipment, a broad medtech franchise where hospital capex and procedure volumes drive growth."
   },
@@ -79,19 +79,19 @@ export const BDX: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2.4B, or 11.8% of revenue. Operating cash flow covered 314.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.3% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $2.4B, or 11.8% of revenue. Operating cash flow covered 314.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.3% of revenue, which is low relative to the revenue base.",
       "Net debt is $15.6B, or 3.4x EBITDA. Interest cover is 5.4x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $222.04, the shares trade at 52.9x trailing earnings and 16.5x EV/EBITDA, with a 3.9% free-cash-flow yield. The earnings yield is 1.9%. The earnings multiple is 6.1% above the 49.8x peer median.",
+      "At $216.79, the shares trade at 51.4x trailing earnings and 16.1x EV/EBITDA, with a 4.1% free-cash-flow yield. The earnings yield is 1.9%. The earnings multiple is 2.2% above the 50.3x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is in line with the peer median, so the debate is company-specific."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $226.14, 1.8% above the latest close. The range runs from $195.00 to $242.00. That is the published view, not a Stockmonk target.",
+      "14 analysts in the third-party consensus carry a mean target of $226.14, 4.3% above the latest close. The range runs from $195.00 to $242.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $19.8B of revenue and $13.22 of EPS. EPS estimates are down 0.7% over 30 days and down 0.6% over 90 days. That implies a 2.2% decline from the trailing base."
     ]
   },

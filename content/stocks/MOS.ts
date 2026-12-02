@@ -13,7 +13,7 @@ export const MOS: StockStory = {
     "Valuation: no meaningful earnings multiple and 21.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-01",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1285785/000128578526000017/mos-20251231.htm",
   "irUrl": "https://www.mosaicco.com",
   "bigPicture": {

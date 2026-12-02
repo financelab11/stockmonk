@@ -13,14 +13,14 @@ export const MRNA: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm",
   "irUrl": "https://www.modernatx.com",
   "bigPicture": {
     "paragraphs": [
       "Moderna's revenue rose 13.1% to $2.5B, burning $2B of cash. The latest quarter (Q3 FY26) grew 29.2%. The scale of the revenue base matters less than the margin it earns.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 61.7% of revenue. The near-term driver is respiratory vaccines and oncology. The risk is post-Covid revenue and clinical failure.",
-      "At $224.98, the equity is worth $91B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 78% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $243.80, the equity is worth $98.6B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 86% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Moderna is an mRNA platform company whose post-Covid value depends on respiratory vaccines, oncology and the cash runway to commercialise them."
   },
@@ -28,7 +28,7 @@ export const MRNA: StockStory = {
     "paragraphs": [
       "Moderna, Inc., a biotechnology company, provides messenger RNA medicines in the United States, Europe, and internationally.",
       "The operating margin is not meaningful on the current data, although the gross margin is 28.0%. R&D, manufacturing and commercial spend remain the main cost line, so the margin trend is the number to watch.",
-      "Capital spending runs at 7.6% of revenue, which is low relative to the revenue base. The balance sheet carries $7.4B of net cash. Return on invested capital was -31.2%. That is 7.4 points below the peer median of -23.7%."
+      "Capital spending runs at 7.6% of revenue, which is low relative to the revenue base. The balance sheet carries $7.4B of net cash. Return on invested capital was -31.2%. That is 36.3 points below the peer median of 5.2%."
     ],
     "bullets": [
       {
@@ -79,19 +79,19 @@ export const MRNA: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was -$2B, or -78.0% of revenue. Capex absorbed 7.6% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
+      "Cash generation was -$2B, or -78.0% of revenue. Capex absorbed 7.6% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
       "The balance sheet carries $7.4B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $224.98, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -2.2% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
+      "At $243.80, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -2.0% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the third-party consensus carry a mean target of $163.74, 27.2% below the latest close. The range runs from $45.00 to $305.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "19 analysts in the third-party consensus carry a mean target of $163.74, 32.8% below the latest close. The range runs from $45.00 to $305.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $2.4B of revenue and -$7.29 of EPS. EPS estimates are down 14.2% over 30 days and down 14.6% over 90 days. That implies a 4.4% decline from the trailing base."
     ]
   },

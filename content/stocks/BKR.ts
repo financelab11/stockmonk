@@ -10,17 +10,17 @@ export const BKR: StockStory = {
     "Revenue: $28.7B, +3.7% year over year.",
     "Profitability: 11.2% operating margin and 10.1% net margin.",
     "Cash: $3.2B free cash flow, an 11.2% margin, against $15B of net debt.",
-    "Valuation: 15.9x trailing earnings and 12.9x EV/EBITDA."
+    "Valuation: 16.4x trailing earnings and 13.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000007/bkr-20251231.htm",
   "irUrl": "https://www.bakerhughes.com",
   "bigPicture": {
     "paragraphs": [
       "Baker Hughes' revenue rose 3.7% to $28.7B at an 11.2% operating margin, generating $3.2B of free cash flow. The latest quarter (Q3 FY26) grew 14.5%.",
       "Oilfield Services & Equipment is 51.6% of revenue and Industrial & Energy Technology is 48.4%. Non-US is the largest geography at 72.2% of revenue. The upside is LNG orders and international service growth. What would break it is energy capex and gas-turbine demand.",
-      "At $46.36, the equity is worth $46B, or 15.9x trailing earnings and 12.9x EV/EBITDA. The earnings multiple is 22.3% above the 13.0x peer median. The stock is 8% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $47.89, the equity is worth $47.6B, or 16.4x trailing earnings and 13.2x EV/EBITDA. The earnings multiple is 22.8% above the 13.4x peer median. The stock is 14% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Baker Hughes sells oilfield equipment and industrial technology, so energy capex, LNG orders and service utilisation drive the cycle."
   },
@@ -53,7 +53,7 @@ export const BKR: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 2.8% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 14.5% year over year. The current-year consensus looks for $29.6B of revenue and $2.54 of EPS.",
+      "Revenue compounded at 2.8% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 14.5% year over year. The current-year consensus looks for $29.6B of revenue and $2.49 of EPS.",
       "The next leg depends on LNG orders and international service growth. For Baker Hughes, production growth is only worth paying for if the reinvestment return clears the cost of capital."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const BKR: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3.2B, or 11.2% of revenue. Operating cash flow covered 147.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.4% of revenue, which is low relative to the revenue base.",
+      "FCF was $3.2B, or 11.2% of revenue. Operating cash flow covered 147.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.4% of revenue, which is low relative to the revenue base.",
       "Net debt is $15B, or 3.2x EBITDA. Interest cover is 8.2x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $46.36, the shares trade at 15.9x trailing earnings and 12.9x EV/EBITDA, with a 7.0% free-cash-flow yield. The earnings yield is 6.3%. The earnings multiple is 22.3% above the 13.0x peer median.",
+      "At $47.89, the shares trade at 16.4x trailing earnings and 13.2x EV/EBITDA, with a 6.8% free-cash-flow yield. The earnings yield is 6.1%. The earnings multiple is 22.8% above the 13.4x peer median.",
       "The multiple is above the peer median, leaving less room for disappointment. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the third-party consensus carry a mean target of $69.75, 50.5% above the latest close. The range runs from $51.00 to $85.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $29.6B of revenue and $2.54 of EPS. EPS estimates are down 0.6% over 30 days and down 2.5% over 90 days. That implies 3.1% growth from the trailing base."
+      "24 analysts in the third-party consensus carry a mean target of $69.29, 44.7% above the latest close. The range runs from $51.00 to $85.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $29.6B of revenue and $2.49 of EPS. EPS estimates are down 2.5% over 30 days and down 4.3% over 90 days. That implies 3.2% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const BKR: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 11.2% margins. $15B of net debt is the weak link.",
       "What would change the view is leverage falling below 2.7x EBITDA, not a single quarter. The key exposure is energy capex and gas-turbine demand.",
-      "The scorecard averages 39/100, but the dispersion matters more: valuation is 74/100 and balance sheet is 16/100."
+      "The scorecard averages 39/100, but the dispersion matters more: valuation is 71/100 and balance sheet is 16/100."
     ],
     "questions": [
       "What price is needed to cover capex and the dividend?",

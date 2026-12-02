@@ -10,17 +10,17 @@ export const COTY: StockStory = {
     "Revenue: $5.8B, -0.2% year over year.",
     "Profitability: -1.7% operating margin and -9.7% net margin.",
     "Cash: $421.6M free cash flow, a 7.3% margin, against $2.5B of net debt.",
-    "Valuation: no meaningful earnings multiple and 16.6x EV/EBITDA."
+    "Valuation: no meaningful earnings multiple and 17.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1024305/000102430526000048/coty-20260630.htm",
   "irUrl": "https://www.coty.com",
   "bigPicture": {
     "paragraphs": [
       "Coty's revenue was flat at $5.8B at a -1.7% operating margin, generating $421.6M of free cash flow. The latest quarter (Q1 FY27) fell 1.4%. The consensus estimate and the current multiple frame the near-term debate.",
       "Prestige is 65.5% of revenue and Consumer Beauty is 34.5%. The US is the largest geography at 24.6% of revenue. The upside is prestige growth and margin expansion. What would break it is travel retail and brand momentum.",
-      "At $4.24, the equity is worth $3.7B, or no meaningful earnings multiple and 16.6x EV/EBITDA. The stock is 95% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $4.40, the equity is worth $3.9B, or no meaningful earnings multiple and 17.0x EV/EBITDA. The stock is 98% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Coty sells prestige and consumer beauty brands, a brand portfolio where pricing, innovation and channel mix determine margins."
   },
@@ -79,19 +79,19 @@ export const COTY: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $421.6M, or 7.3% of revenue. Capex absorbed 3.3% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "Cash generation was $421.6M, or 7.3% of revenue. Capex absorbed 3.3% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
       "Net debt is $2.5B, or 6.7x EBITDA. Interest cover is -0.6x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $4.24, the shares trade at no meaningful earnings multiple and 16.6x EV/EBITDA, with an 11.3% free-cash-flow yield. The valuation debate is about durability, not the next quarter.",
+      "At $4.40, the shares trade at no meaningful earnings multiple and 17.0x EV/EBITDA, with a 10.9% free-cash-flow yield. The valuation debate is about durability, not the next quarter.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $3.41, 19.7% below the latest close. The range runs from $1.50 to $4.50. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "14 analysts in the third-party consensus carry a mean target of $3.41, 22.5% below the latest close. The range runs from $1.50 to $4.50. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $5.7B of revenue and $0.36 of EPS. EPS estimates are up 8.6% over 30 days and up 3.5% over 90 days. That implies a 1.0% decline from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const COTY: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of -1.7% margins. $2.5B of net debt is the weak link.",
       "What would change the view is leverage falling below 6.2x EBITDA, not a single quarter. The key exposure is travel retail and brand momentum.",
-      "The scorecard averages 32/100, but the dispersion matters more: valuation is 77/100 and balance sheet is 3/100."
+      "The scorecard averages 33/100, but the dispersion matters more: valuation is 76/100 and balance sheet is 4/100."
     ],
     "questions": [
       "Is growth coming from traffic or price?",

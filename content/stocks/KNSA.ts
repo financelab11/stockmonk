@@ -10,17 +10,17 @@ export const KNSA: StockStory = {
     "Revenue: $946M, +58.2% year over year.",
     "Profitability: 13.8% operating margin and 11.6% net margin.",
     "Cash: $197.2M free cash flow, a 20.8% margin, against $568.8M of net cash.",
-    "Valuation: 72.9x trailing earnings and 56.0x EV/EBITDA."
+    "Valuation: 45.6x trailing earnings and 33.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1730430/000110465926019168/knsa-20251231x10k.htm",
   "irUrl": "https://www.kiniksa.com",
   "bigPicture": {
     "paragraphs": [
       "Kiniksa Pharmaceuticals International's revenue rose 58.2% to $946M at a 13.8% operating margin, generating $197.2M of free cash flow. The latest quarter (Q3 FY26) grew 58.1%.",
       "Pharmaceutical is the whole revenue base. The US is the largest geography at 99.9% of revenue. What could lift the return is ARCALYST growth and pipeline. The thing to watch is label expansion and competition.",
-      "At $101.59, the equity is worth $8B, or 72.9x trailing earnings and 56.0x EV/EBITDA. The earnings multiple is 206.2% above the 23.8x peer median. The stock is 97% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $102.20, the equity is worth $5B, or 45.6x trailing earnings and 33.4x EV/EBITDA. The earnings multiple is 89.5% above the 24.0x peer median. The stock is 96% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Kiniksa commercializes ARCALYST and royalty-bearing immunology assets, a small biopharma where label expansion and partnership revenue drive value."
   },
@@ -79,20 +79,20 @@ export const KNSA: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $197.2M, or 20.8% of revenue. Operating cash flow covered 233.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.2% of revenue, which is low relative to the revenue base.",
+      "FCF was $197.2M, or 20.8% of revenue. Operating cash flow covered 233.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.2% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $568.8M of net cash. That gives management room to invest or return capital without leaning on the balance sheet. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $101.59, the shares trade at 72.9x trailing earnings and 56.0x EV/EBITDA, with a 2.5% free-cash-flow yield. The earnings yield is 1.4%. The earnings multiple is 206.2% above the 23.8x peer median.",
+      "At $102.20, the shares trade at 45.6x trailing earnings and 33.4x EV/EBITDA, with a 4.0% free-cash-flow yield. The earnings yield is 2.2%. The earnings multiple is 89.5% above the 24.0x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "7 analysts in the third-party consensus carry a mean target of $111.57, 9.8% above the latest close. The range runs from $98.00 to $134.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $1B of revenue and $1.47 of EPS. EPS estimates are up 27.2% over 30 days and up 27.2% over 90 days. That implies 10.9% growth from the trailing base."
+      "7 analysts in the third-party consensus carry a mean target of $111.57, 9.2% above the latest close. The range runs from $98.00 to $134.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $1B of revenue and $1.47 of EPS. EPS estimates are down 1.7% over 30 days and up 27.0% over 90 days. That implies 10.9% growth from the trailing base."
     ]
   },
   "risks": {
@@ -147,8 +147,8 @@ export const KNSA: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on growth and the durability of 13.8% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 58.3x earnings, not a single quarter. The key exposure is label expansion and competition.",
-      "The scorecard puts the composite at 64/100. Focus on the growth-to-valuation spread rather than the average."
+      "What would change the view is the multiple falling below 36.4x earnings, not a single quarter. The key exposure is label expansion and competition.",
+      "The scorecard puts the composite at 65/100. Focus on the growth-to-valuation spread rather than the average."
     ],
     "questions": [
       "When does the largest patent expire?",

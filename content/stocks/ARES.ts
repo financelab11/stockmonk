@@ -10,17 +10,17 @@ export const ARES: StockStory = {
     "Revenue: $5.8B, +7.6% year over year.",
     "Profitability: 19.9% operating margin and 7.5% net margin.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 101.3x trailing earnings and 32.5x EV/EBITDA."
+    "Valuation: 71.4x trailing earnings and 22.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1176948/000162828026011413/ares-20251231.htm",
   "irUrl": "https://www.ares.com",
   "bigPicture": {
     "paragraphs": [
       "Ares Management's revenue rose 7.6% to $5.8B at a 19.9% operating margin. The latest quarter (Q3 FY26) fell 13.5%. The market is already paying for a view; the financials are the check.",
       "Credit Group is 45.2% of revenue and Corporate / other is 34.3%. The upside is deployment of dry powder and insurance spread income. What would break it is credit losses or slower fundraising.",
-      "At $132.10, the equity is worth $43.9B, or 101.3x trailing earnings and 32.5x EV/EBITDA. The earnings multiple is 301.1% above the 25.3x peer median. The stock is 43% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $137.88, the equity is worth $30.9B, or 71.4x trailing earnings and 22.8x EV/EBITDA. The earnings multiple is 177.8% above the 25.7x peer median. The stock is 49% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Ares is an alternative manager whose earnings depend on credit fundraising, deployment and the carry realised on private-credit and real-asset vintages."
   },
@@ -79,19 +79,19 @@ export const ARES: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
+      "The cash statement is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
       "For an asset manager, fee-related earnings and fund balances matter more than net debt. Consolidated cash flow includes fund-level balances, so the margin is not directly comparable to an operating company."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $132.10, the shares trade at 101.3x trailing earnings and 32.5x EV/EBITDA. The earnings yield is 1.0%. The earnings multiple is 301.1% above the 25.3x peer median.",
+      "At $137.88, the shares trade at 71.4x trailing earnings and 22.8x EV/EBITDA. The earnings yield is 1.4%. The earnings multiple is 177.8% above the 25.7x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment. For an asset manager, fee-related earnings and distributable earnings are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $147.86, 11.9% above the latest close. The range runs from $129.00 to $171.00. That is the published view, not a Stockmonk target.",
+      "21 analysts in the third-party consensus carry a mean target of $147.86, 7.2% above the latest close. The range runs from $129.00 to $171.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $4.9B of revenue and $5.64 of EPS. EPS estimates are down 2.0% over 30 days and down 3.6% over 90 days. That implies a 15.0% decline from the trailing base."
     ]
   },
@@ -146,9 +146,9 @@ export const ARES: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on profitability and the durability of 19.9% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 81.1x earnings, not a single quarter. The key exposure is credit losses or slower fundraising.",
-      "The scorecard averages 41/100, but the dispersion matters more: profitability is 75/100 and valuation is 13/100."
+      "The investment case rests on profitability and the durability of 19.9% margins. The weak link is cash generation.",
+      "What would change the view is return on invested capital rising above 27.3%, not a single quarter. The key exposure is credit losses or slower fundraising.",
+      "The scorecard averages 42/100, but the dispersion matters more: profitability is 75/100 and cash generation is 14/100."
     ],
     "questions": [
       "How much of earnings is recurring management fee?",

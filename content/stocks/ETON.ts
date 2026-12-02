@@ -10,17 +10,17 @@ export const ETON: StockStory = {
     "Revenue: $141.1M, +100.6% year over year.",
     "Profitability: 28.8% operating margin and 35.3% net margin.",
     "Cash: $38.2M free cash flow, a 27.1% margin, against $32.6M of net cash.",
-    "Valuation: 37.3x trailing earnings and 40.0x EV/EBITDA."
+    "Valuation: 37.7x trailing earnings and 40.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926009059/eton20251231_10k.htm",
   "irUrl": "https://www.etonpharma.com",
   "bigPicture": {
     "paragraphs": [
       "Eton Pharmaceuticals' revenue rose 100.6% to $141.1M at a 28.8% operating margin, generating $38.2M of free cash flow. The latest quarter (Q3 FY26) grew 157.9%.",
       "Revenue is reported as one consolidated line. The near-term driver is product launches and acquisitions. The risk is launch execution and competition. The absence of a segment split puts more weight on the group margin and cash conversion.",
-      "At $64.43, the equity is worth $1.9B, or 37.3x trailing earnings and 40.0x EV/EBITDA. The earnings multiple is 56.6% above the 23.8x peer median. The stock is 89% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $65.13, the equity is worth $1.9B, or 37.7x trailing earnings and 40.4x EV/EBITDA. The earnings multiple is 56.7% above the 24.0x peer median. The stock is 90% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Eton sells rare-disease pharmaceuticals, so product launches and acquisitions drive growth."
   },
@@ -79,19 +79,19 @@ export const ETON: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $38.2M, or 27.1% of revenue. Capex absorbed 0.2% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "Free cash flow after capex was $38.2M, or 27.1% of revenue. Capex absorbed 0.2% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
       "The balance sheet carries $32.6M of net cash. Interest cover is 18.9x. The net cash position is optionality: it can fund investment, acquisitions or returns."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $64.43, the shares trade at 37.3x trailing earnings and 40.0x EV/EBITDA, with a 2.1% free-cash-flow yield. The earnings yield is 2.7%. The earnings multiple is 56.6% above the 23.8x peer median.",
+      "At $65.13, the shares trade at 37.7x trailing earnings and 40.4x EV/EBITDA, with a 2.0% free-cash-flow yield. The earnings yield is 2.7%. The earnings multiple is 56.7% above the 24.0x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "4 analysts in the third-party consensus carry a mean target of $80.75, 25.3% above the latest close. The range runs from $80.00 to $82.00. The range is tight, so the debate is about timing rather than direction. That is the published view, not a Stockmonk target.",
+      "4 analysts in the third-party consensus carry a mean target of $80.75, 24.0% above the latest close. The range runs from $80.00 to $82.00. The range is tight, so the debate is about timing rather than direction. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for 125.0% revenue growth, with EPS of 1.78 in the reporting currency. EPS estimates are up 26.8% over 30 days and up 26.8% over 90 days."
     ]
   },
@@ -147,7 +147,7 @@ export const ETON: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on profitability and the durability of 28.8% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 29.8x earnings, not a single quarter. The key exposure is launch execution and competition.",
+      "What would change the view is the multiple falling below 30.1x earnings, not a single quarter. The key exposure is launch execution and competition.",
       "On the scorecard, the composite is 62/100. The spread between profitability and valuation is the useful part; the average hides it."
     ],
     "questions": [

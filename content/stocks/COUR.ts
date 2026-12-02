@@ -13,14 +13,14 @@ export const COUR: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1651562/000165156226000015/cour-20251231.htm",
   "irUrl": "https://www.coursera.org",
   "bigPicture": {
     "paragraphs": [
       "Coursera's revenue rose 44.3% to $1.1B at a -16.0% operating margin, generating $14.9M of free cash flow. The latest quarter (Q3 FY26) grew 94.0%. The consensus estimate and the current multiple frame the near-term debate.",
       "Consumer is 66.3% of revenue and Enterprise is 33.7%. The US is the largest geography at 50.8% of revenue. What could lift the return is enterprise contracts and AI credentials. The thing to watch is learner growth and AI disruption.",
-      "At $3.70, the equity is worth $939.7M, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 6% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $3.72, the equity is worth $942.3M, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 6% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Coursera is an online learning platform, so learner growth, enterprise contracts and content costs drive the path to profit."
   },
@@ -79,19 +79,19 @@ export const COUR: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $14.9M, or 1.4% of revenue. Capex absorbed 0.1% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "The cash statement was $14.9M, or 1.4% of revenue. Capex absorbed 0.1% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
       "The balance sheet carries $775.5M of net cash. That gives management room to invest or return capital without leaning on the balance sheet. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $3.70, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 1.6% free-cash-flow yield. The valuation debate is about durability, not the next quarter.",
+      "At $3.72, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 1.6% free-cash-flow yield. The valuation debate is about durability, not the next quarter.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "8 analysts in the third-party consensus carry a mean target of $5.56, 50.1% above the latest close. The range runs from $4.50 to $7.00. That is the published view, not a Stockmonk target.",
+      "8 analysts in the third-party consensus carry a mean target of $5.56, 49.5% above the latest close. The range runs from $4.50 to $7.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for 62.8% revenue growth, with EPS of 0.63 in the reporting currency. EPS estimates are down 0.4% over 30 days and down 0.4% over 90 days."
     ]
   },

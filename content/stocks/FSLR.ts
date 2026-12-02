@@ -13,14 +13,14 @@ export const FSLR: StockStory = {
     "Valuation: 8.5x trailing earnings and 5.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000021/fslr-20251231.htm",
   "irUrl": "https://www.firstsolar.com",
   "bigPicture": {
     "paragraphs": [
       "First Solar's revenue was flat at $5B at a 37.7% operating margin, generating $232.8M of free cash flow. The latest quarter (Q3 FY26) fell 22.8%.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 95.7% of revenue. The upside is bookings and capacity. What would break it is policy credits and bookings.",
-      "At $147.46, the equity is worth $15.8B, or 8.5x trailing earnings and 5.8x EV/EBITDA. The earnings multiple is 63.9% below the 23.6x peer median. The stock is 6% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $147.97, the equity is worth $15.9B, or 8.5x trailing earnings and 5.8x EV/EBITDA. The earnings multiple is 65.8% below the 25.0x peer median. The stock is 6% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "First Solar makes thin-film solar modules, so bookings, manufacturing capacity and policy credits drive margins."
   },
@@ -79,20 +79,20 @@ export const FSLR: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $232.8M, or 4.6% of revenue. Operating cash flow covered 134.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 17.3% of revenue, which is a meaningful claim on cash.",
+      "FCF was $232.8M, or 4.6% of revenue. Operating cash flow covered 134.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 17.3% of revenue, which is a meaningful claim on cash.",
       "The balance sheet carries $1.4B of net cash. Interest cover is 70.3x. Management can fund the next phase without needing the capital markets. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $147.46, the shares trade at 8.5x trailing earnings and 5.8x EV/EBITDA, with a 1.5% free-cash-flow yield. The earnings yield is 11.7%. The earnings multiple is 63.9% below the 23.6x peer median.",
+      "At $147.97, the shares trade at 8.5x trailing earnings and 5.8x EV/EBITDA, with a 1.5% free-cash-flow yield. The earnings yield is 11.7%. The earnings multiple is 65.8% below the 25.0x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "30 analysts in the third-party consensus carry a mean target of $250.67, 70.0% above the latest close. The range runs from $169.00 to $328.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $4.8B of revenue and $17.59 of EPS. EPS estimates are up 0.7% over 30 days and up 0.6% over 90 days. That implies a 4.3% decline from the trailing base."
+      "30 analysts in the third-party consensus carry a mean target of $250.67, 69.4% above the latest close. The range runs from $169.00 to $328.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $4.8B of revenue and $17.59 of EPS. EPS estimates are down 0.2% over 30 days and up 0.6% over 90 days. That implies a 4.4% decline from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const FSLR: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 37.7% margins. The weak link is cash generation.",
       "What would change the view is the free-cash-flow margin rising above 7.6%, not a single quarter. The key exposure is policy credits and bookings.",
-      "The scorecard averages 61/100, but the dispersion matters more: valuation is 96/100 and cash generation is 23/100."
+      "The scorecard averages 61/100, but the dispersion matters more: valuation is 95/100 and cash generation is 23/100."
     ],
     "questions": [
       "How much of the capex plan is already approved?",

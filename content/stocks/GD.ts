@@ -10,25 +10,25 @@ export const GD: StockStory = {
     "Revenue: $56.5B, +9.7% year over year.",
     "Profitability: 10.4% operating margin and 8.2% net margin.",
     "Cash: $4.1B free cash flow, a 7.3% margin, against $3.4B of net debt.",
-    "Valuation: 20.9x trailing earnings and 14.8x EV/EBITDA."
+    "Valuation: 21.1x trailing earnings and 14.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/gd-20251231.htm",
   "irUrl": "https://www.gd.com",
   "bigPicture": {
     "paragraphs": [
       "General Dynamics' revenue rose 9.7% to $56.5B at a 10.4% operating margin, generating $4.1B of free cash flow. The latest quarter (Q3 FY26) grew 12.9%.",
       "Marine Systems is 31.8% of revenue and Technologies is 25.6%. North America is the largest geography at 84.8% of revenue. The upside is gulfstream and backlog. What would break it is programme execution and budgets.",
-      "At $360.11, the equity is worth $97.3B, or 20.9x trailing earnings and 14.8x EV/EBITDA. The earnings multiple is 38.0% below the 33.7x peer median. The stock is 57% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $363.08, the equity is worth $98.1B, or 21.1x trailing earnings and 14.9x EV/EBITDA. The earnings multiple is 29.2% below the 29.7x peer median. The stock is 60% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "General Dynamics is a defense prime with aerospace and marine franchises, so backlog and program execution drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "General Dynamics Corporation operates as an aerospace and defense company worldwide.",
-      "General Dynamics does not report a product gross margin; program costs and fixed-price execution sit inside the operating line, leaving a 10.4% operating margin. That is 1.4 points below the peer median of 11.8%.",
-      "Capex is 2.1% of revenue, so the business is asset-light. Net debt is $3.4B, or 0.5x EBITDA. Return on invested capital was 13.7%. That is 5.2 points below the peer median of 18.9%."
+      "General Dynamics does not report a product gross margin; program costs and fixed-price execution sit inside the operating line, leaving a 10.4% operating margin. That is 4.2 points above the peer median of 6.1%.",
+      "Capex is 2.1% of revenue, so the business is asset-light. Net debt is $3.4B, or 0.5x EBITDA. Return on invested capital was 13.7%. That is 7.9 points above the peer median of 5.9%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const GD: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Contracted backlog converts into revenue as programmes deliver; budgets set the addressable market. The edge is defense prime and Gulfstream.",
-      "The operating margin is 10.4%, 1.4 points below the peer median of 11.8%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is 10.4%, 4.2 points above the peer median of 6.1%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const GD: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $4.1B, or 7.3% of revenue. Operating cash flow covered 121.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.1% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $4.1B, or 7.3% of revenue. Operating cash flow covered 121.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.1% of revenue, which is low relative to the revenue base.",
       "Net debt is $3.4B, or 0.5x EBITDA. Interest cover is 25.9x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $360.11, the shares trade at 20.9x trailing earnings and 14.8x EV/EBITDA, with a 4.2% free-cash-flow yield. The earnings yield is 4.8%. The earnings multiple is 38.0% below the 33.7x peer median.",
+      "At $363.08, the shares trade at 21.1x trailing earnings and 14.9x EV/EBITDA, with a 4.2% free-cash-flow yield. The earnings yield is 4.7%. The earnings multiple is 29.2% below the 29.7x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the third-party consensus carry a mean target of $417.96, 16.1% above the latest close. The range runs from $320.00 to $480.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $56.8B of revenue and $17.36 of EPS. EPS estimates are up 2.1% over 30 days and up 2.1% over 90 days. That implies 0.5% growth from the trailing base."
+      "22 analysts in the third-party consensus carry a mean target of $417.96, 15.1% above the latest close. The range runs from $320.00 to $480.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $56.8B of revenue and $17.36 of EPS. EPS estimates are down 0.1% over 30 days and up 2.1% over 90 days. That implies 0.5% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const GD: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 10.4% margins. The weak link is cash generation.",
       "What would change the view is the free-cash-flow margin rising above 10.3%, not a single quarter. The key exposure is programme execution and budgets.",
-      "The scorecard averages 47/100, but the dispersion matters more: valuation is 62/100 and cash generation is 29/100."
+      "The scorecard averages 48/100, but the dispersion matters more: valuation is 60/100 and cash generation is 30/100."
     ],
     "questions": [
       "How much backlog converts in the next year?",

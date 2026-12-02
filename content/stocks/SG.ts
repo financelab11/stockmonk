@@ -10,17 +10,17 @@ export const SG: StockStory = {
     "Revenue: $685.4M, +0.0% year over year.",
     "Profitability: -20.7% operating margin and 2.8% net margin.",
     "Cash: -$101.2M free cash flow, a -14.8% margin, against $119.8M of net cash.",
-    "Valuation: 73.3x trailing earnings and no meaningful EV/EBITDA multiple."
+    "Valuation: 70.6x trailing earnings and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1477815/000162828026012520/sg-20251228.htm",
   "irUrl": "https://www.sweetgreen.com",
   "bigPicture": {
     "paragraphs": [
       "Sweetgreen's revenue was flat at $685.4M at a -20.7% operating margin, burning $101.2M of cash. The latest quarter (Q3 FY26) grew 2.1%. The next test is whether the current profitability can be sustained.",
       "Revenue is reported as one consolidated line. The near-term driver is same-store sales and new units. The risk is unit economics and consumer demand. The absence of a segment split puts more weight on the group margin and cash conversion.",
-      "At $11.72, the equity is worth $1.4B, or 73.3x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 111.6% above the 34.6x peer median. The stock is 77% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $12.54, the equity is worth $1.3B, or 70.6x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 96.4% above the 35.9x peer median. The stock is 86% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Sweetgreen is a fast-casual restaurant chain, so same-store sales, new-unit payback and food/labor costs determine the path to profit."
   },
@@ -79,20 +79,20 @@ export const SG: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was -$101.2M, or -14.8% of revenue. Capex absorbed 15.5% of revenue, which is a meaningful claim on cash. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "Cash generation was -$101.2M, or -14.8% of revenue. Capex absorbed 15.5% of revenue, which is a meaningful claim on cash. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
       "The balance sheet carries $119.8M of net cash. Interest cover is -1323.6x. The net cash position is optionality: it can fund investment, acquisitions or returns."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $11.72, the shares trade at 73.3x trailing earnings and no meaningful EV/EBITDA multiple, with a -7.2% free-cash-flow yield. The earnings yield is 1.4%. The earnings multiple is 111.6% above the 34.6x peer median.",
+      "At $12.54, the shares trade at 70.6x trailing earnings and no meaningful EV/EBITDA multiple, with a -7.5% free-cash-flow yield. The earnings yield is 1.4%. The earnings multiple is 96.4% above the 35.9x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the third-party consensus carry a mean target of $12.18, 3.9% above the latest close. The range runs from $8.10 to $15.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $699.9M of revenue and -$0.08 of EPS. EPS estimates are down 58.0% over 30 days and down 69.9% over 90 days. That implies 2.1% growth from the trailing base."
+      "12 analysts in the third-party consensus carry a mean target of $12.30, 1.9% below the latest close. The range runs from $8.10 to $15.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $699.9M of revenue and -$0.08 of EPS. EPS estimates are down 57.5% over 30 days and down 69.9% over 90 days. That implies 2.1% growth from the trailing base."
     ]
   },
   "risks": {

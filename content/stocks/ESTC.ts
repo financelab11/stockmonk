@@ -3,144 +3,158 @@ import type { StockStory } from "./types";
 export const ESTC: StockStory = {
   "ticker": "ESTC",
   "kicker": "Software & Cyber · Search, observability and security",
-  "title": "Elastic sells a search engine by the gigabyte, and that changes the economics",
-  "dek": "Revenue of $1.80B grew 16.2% while the operating line stayed near breakeven. Usage pricing makes the product easier to adopt and the revenue harder to forecast.",
+  "title": "Elastic N.V: cash generation and the multiple",
+  "dek": "Elastic N.V's revenue rose 16.2% to $1.8B, at a -2.6% operating margin. The key risk is competition.",
   "readingMinutes": 9,
   "takeaways": [
-    "Revenue: $1.8B trailing twelve months, +16.2% year over year.",
+    "Revenue: $1.8B, +16.2% year over year.",
     "Profitability: -2.6% operating margin and 20.8% net margin.",
-    "Cash: $349M free cash flow, a 19.4% margin.",
-    "factor summary: 48/100 average percentile across the factor set."
+    "Cash: $349M free cash flow, a 19.4% margin, against $889.8M of net cash.",
+    "Valuation: 23.9x trailing earnings and no meaningful EV/EBITDA multiple."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000018/estc-20260430.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001707753&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
-      "Elastic N.V. Generated $1.8B of revenue over the last twelve months, +16.2% versus the prior year. The model depends on net revenue retention, sales efficiency and the cost of acquiring the next customer.",
-      "The latest reported quarter was Q1 FY27, with $478.1M of revenue and an operating margin of -4.9%. The stock closed at $81.45 on Nov 23, 2026, giving a market capitalization of $8.6B.",
-      "The shares sit 60% of the way up their 52-week range ($42.05 to $108.00). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "Elastic N.V's revenue rose 16.2% to $1.8B at a -2.6% operating margin, generating $349M of free cash flow. The latest quarter (Q1 FY27) grew 15.1%.",
+      "Revenue is reported as one consolidated line. The US is the largest geography at 54.5% of revenue. The risk is competition. Without a segment split, the consolidated margin is the cleanest unit of analysis.",
+      "At $84.97, the equity is worth $9B, or 23.9x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 20.7% below the 30.1x peer median. The stock is 65% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
-    "quote": "ESTC is a Software & Cyber business with $1.8B of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "Elastic N.V's revenue rose 16.2% to $1.8B, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "Customers choose between running the software themselves and buying it as a hosted service. Self-managed deployments suit large organisations with data-residency constraints and existing infrastructure teams. The hosted service suits everyone who would rather pay for capacity than hire for it, and it is the part of the business that grows with the customer's data volume.",
-      "The buying centre is technical: platform engineers, site reliability teams and security operations. That matters because the decision to adopt is often made by an individual developer and the decision to pay is made later, by a manager facing a production incident. The company employs 1,936 people and reports one revenue line, with no segment or geography split in the dataset."
+      "Elastic N.V operates in Software - Application.",
+      "Elastic N.V earned a 75.5% gross margin, and R&D and sales and marketing absorbed 78.1% of revenue, leaving a -2.6% operating margin. That is 28.9 points below the peer median of 26.3%.",
+      "Capex is 0.3% of revenue, so the business is asset-light. The balance sheet carries $889.8M of net cash. Return on invested capital was -2.0%. That is 27.6 points below the peer median of 25.6%."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue mix",
+        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+      },
+      {
+        "title": "Margin engine",
+        "detail": "Gross margin 75.5%, operating margin -2.6%. R&D and sales and marketing are the bridge between the two."
+      },
+      {
+        "title": "Capital intensity",
+        "detail": "Capex 0.3% of revenue; $889.8M of net cash; ROIC -2.0%."
+      }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "There are two revenue mechanics underneath the single reported line. Self-managed subscriptions are sold as annual tiers with support and extra features. The hosted service is billed on consumption — storage, compute and data ingest — so the bill moves month to month with how much the customer indexes and queries.",
-      "Consumption pricing is genuinely customer-friendly at the start: a team can begin small and grow without renegotiating. It also means revenue falls when a customer tidies up its logging pipeline, a routine event in every observability account. A seat-based product loses revenue only when someone leaves; a consumption product loses revenue when someone becomes more efficient. That is the single most important difference between Elastic and a per-user software company.",
-      "Gross margin is 75.5%. The shortfall from a pure licence business is the cost of running other people's workloads: servers, storage and the people who keep them available. Operating margin is -2.6%, so sales and research spending consume the gross profit. The company is close enough to breakeven that small changes in growth have large effects on the margin."
+      "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. Expansion within existing customers compounds revenue.",
+      "The operating margin is -2.6%, 28.9 points below the peer median of 26.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 30.4% a year across the fiscal years in the dataset, and the latest quarter changed +15.1% year over year. Third-party estimates for the current fiscal year point to $2B of revenue and $3.38 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of -2.6% and return on invested capital of -2.0% are the filters to watch as revenue scales."
+      "Revenue compounded at 30.4% a year from FY2019 to FY2026. The latest quarter (Q1 FY27) grew 15.1% year over year. The current-year consensus looks for $2B of revenue and $3.39 of EPS.",
+      "Growth is outrunning the margin; the question is whether scale eventually pays for itself. The next filing should show whether the pace came from demand, pricing or acquisitions."
     ],
     "bullets": [
       {
         "title": "Net revenue retention",
-        "detail": "Expansion within existing customers compounds revenue."
+        "detail": "Expansion within existing customers compounds revenue. Revenue growth is 16.2%."
       },
       {
         "title": "New customer adds",
-        "detail": "New logos broaden the base and fund future expansion."
+        "detail": "New logos broaden the base and fund future expansion. The operating margin is -2.6%."
       },
       {
         "title": "Operating leverage",
-        "detail": "Scale should improve margins as sales and R&D mature."
+        "detail": "Scale should improve margins as sales and R&D mature. Return on invested capital is -2.0%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is -2.6%, the net margin is 20.8% and diluted EPS is $3.50. The latest quarter's operating margin was -4.9%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is 29.0%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The operating margin moved from -37.3% in FY2019 to -1.9% in FY2026. The trailing operating margin is -2.6%, the net margin is 20.8%, and diluted EPS is $3.50.",
+      "Return on equity of 29.0% is well above the -2.0% return on invested capital; leverage or acquisition goodwill explains most of the gap. Comparisons with peers are useful, but the company's own history is the better test."
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF over the trailing period was $349M, a 19.4% margin. The balance sheet carries $889.8M of net cash. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "FCF was $349M, or 19.4% of revenue. Operating cash flow covered 88.9% of net income; reported profit is converting into cash cleanly. Capex absorbed 0.3% of revenue, which is low relative to the revenue base.",
+      "The balance sheet carries $889.8M of net cash. Interest cover is -1.9x. Management can fund the next phase without needing the capital markets. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade at 23.0x trailing earnings and no meaningful EV/EBITDA multiple. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $103.19; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $84.97, the shares trade at 23.9x trailing earnings and no meaningful EV/EBITDA multiple, with a 3.9% free-cash-flow yield. The earnings yield is 4.2%. The earnings multiple is 20.7% below the 30.1x peer median.",
+      "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts contribute to the third-party consensus. The mean target is $103.19, with a range of $70.00 to $132.00. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $2B of revenue and $3.38 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "26 analysts in the third-party consensus carry a mean target of $102.54, 20.7% above the latest close. The range runs from $70.00 to $132.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $2B of revenue and $3.39 of EPS. EPS estimates are up 0.8% over 30 days and up 0.6% over 90 days. That implies 11.2% growth from the trailing base."
     ]
   },
   "risks": {
-    "intro": "Elastic's risks are concentrated in its pricing mechanic and its open-source heritage. The balance sheet is strong; the uncertainty is how much revenue survives when customers optimise.",
+    "intro": "The central risk is competition.",
     "items": [
       {
-        "title": "Consumption volatility",
+        "title": "Operating losses",
         "severity": "High",
-        "detail": "Hosted revenue moves with data ingested and queries run. A customer that halves its log volume halves that part of the bill without cancelling anything.",
-        "watch": "Growth in hosted revenue versus self-managed subscription revenue."
+        "detail": "The trailing operating margin is -2.6%, which means the current cost base is not covered by revenue.",
+        "watch": "Path to operating breakeven and cash runway."
       },
       {
-        "title": "Open-source and managed-service competition",
+        "title": "Retention",
         "severity": "High",
-        "detail": "The engine's availability has always created a tension: it drives adoption, and it also lets cloud platforms offer a managed version that competes with the paid service.",
-        "watch": "Changes to licensing terms and the growth rate of the hosted business."
+        "detail": "Churn or downselling can offset new sales.",
+        "watch": "Net revenue retention and renewal rates."
       },
       {
-        "title": "Purpose-built search alternatives",
+        "title": "AI disruption",
         "severity": "Medium",
-        "detail": "Specialist vector databases and retrieval services are competing for the AI workload that Elastic wants to serve. A general engine is convenient; a specialised one can be faster.",
-        "watch": "Product announcements around vector search and the attach rate in AI projects."
+        "detail": "AI-native tools can change the software stack.",
+        "watch": "Product adoption and competitive launches."
       },
       {
-        "title": "Hosted gross margin",
+        "title": "Sales efficiency",
         "severity": "Medium",
-        "detail": "Renting infrastructure rather than owning it keeps capital spending low but places a floor under the cost of delivery.",
-        "watch": "Gross margin by quarter and any shift toward owned capacity."
+        "detail": "Growth can become expensive if payback lengthens.",
+        "watch": "CAC payback and sales productivity."
       },
       {
-        "title": "Concentration of large spenders",
+        "title": "Valuation",
         "severity": "Medium",
-        "detail": "Consumption models are sensitive to a few accounts that spend heavily. One customer reducing ingest can move a quarter.",
-        "watch": "The revenue contribution of the largest customers and net expansion rates."
+        "detail": "High multiples assume durable growth.",
+        "watch": "Forward ARR and margin estimates."
       }
     ],
     "watchlist": [
       {
-        "title": "Hosted revenue growth",
-        "detail": "The consumption side is the growth engine and the volatility source; its rate explains most of the quarter-to-quarter noise."
+        "title": "Net retention",
+        "detail": "The single most important SaaS metric."
       },
       {
-        "title": "Operating margin",
-        "detail": "At -2.6% the company is close enough to breakeven that a small revenue miss changes the sign."
+        "title": "Sales efficiency",
+        "detail": "Payback shows whether growth creates value."
       },
       {
-        "title": "Free-cash-flow margin",
-        "detail": "The 19.4% margin is what supports the valuation while earnings are unreliable."
+        "title": "Free cash flow",
+        "detail": "The bridge from growth to profitability."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "Elastic has a real technology franchise, three products built on one engine, and a distribution model that has put its software in front of far more developers than it could ever have sold to directly. It has converted that reach into $1.80B of revenue and a healthy cash flow.",
-      "The lesson in its accounts is about pricing mechanics. Consumption revenue behaves differently from seat revenue: it expands without a sales call and contracts without a cancellation. That makes the growth rate noisier and the customer relationship more efficient, and it puts a premium on understanding what the customer is actually buying.",
-      "The reader should finish by deciding whether the AI search wave expands Elastic's market or merely changes who competes in it."
+      "The investment case rests on valuation and the durability of -2.6% margins. The weak link is profitability.",
+      "What would change the view is return on invested capital rising above -0.0%, not a single quarter. The key exposure is competition.",
+      "The scorecard averages 50/100, but the dispersion matters more: valuation is 77/100 and profitability is 14/100."
     ],
     "questions": [
-      "What share of revenue is consumption-based, and how does it grow relative to subscription?",
-      "How much of the FY2026 net profit came from the one quarter, and from what item?",
-      "Is the AI search opportunity adding new customers or selling more to existing ones?",
-      "Does gross margin hold at 75% as hosted usage grows?"
+      "How much growth comes from existing customers?",
+      "Is AI a tailwind or a substitute?",
+      "When does the business reach durable free cash flow?",
+      "How expensive is the next dollar of growth?"
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-12-02"
 };

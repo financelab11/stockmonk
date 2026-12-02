@@ -10,24 +10,24 @@ export const RPM: StockStory = {
     "Revenue: $8B, +6.0% year over year.",
     "Profitability: 11.4% operating margin and 8.7% net margin.",
     "Cash: $705.6M free cash flow, an 8.9% margin, against $1.7B of net debt.",
-    "Valuation: 19.8x trailing earnings and 13.6x EV/EBITDA."
+    "Valuation: 19.7x trailing earnings and 13.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/110621/000119312526312142/rpm-20260531.htm",
   "irUrl": "https://www.rpminc.com",
   "bigPicture": {
     "paragraphs": [
       "RPM International's revenue rose 6.0% to $8B at an 11.4% operating margin, generating $705.6M of free cash flow. The latest quarter (Q1 FY27) grew 4.8%.",
       "Construction Products Group is 39.0% of revenue and Consumer is 33.8%. The US is the largest geography at 70.2% of revenue. The upside is pricing and acquisitions. What would break it is construction demand and input costs.",
-      "At $107.07, the equity is worth $13.7B, or 19.8x trailing earnings and 13.6x EV/EBITDA. The earnings multiple is 41.0% below the 33.5x peer median. The stock is 49% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $106.63, the equity is worth $13.6B, or 19.7x trailing earnings and 13.6x EV/EBITDA. The earnings multiple is 24.5% below the 26.1x peer median. The stock is 48% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "RPM sells specialty coatings and sealants, a brand-and-project business where pricing, volume and acquisition integration drive margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "RPM International Inc. provides specialty chemicals for the construction, industrial, specialty, and consumer markets.",
-      "RPM International earned a 41.2% gross margin, and energy, feedstock and maintenance absorbed 29.7% of revenue, leaving an 11.4% operating margin. That is roughly in line with the peer median of 12.0%.",
+      "RPM International earned a 41.2% gross margin, and energy, feedstock and maintenance absorbed 29.7% of revenue, leaving an 11.4% operating margin. That is 1.2 points below the peer median of 12.6%.",
       "Capex is 2.8% of revenue, so the business is asset-light. Net debt is $1.7B, or 1.5x EBITDA. Return on invested capital was 12.6%. That is 5.1 points above the peer median of 7.5%."
     ],
     "bullets": [
@@ -48,7 +48,7 @@ export const RPM: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Commodity prices, volumes and input costs drive revenue and margin. The edge is specialty coatings and brands.",
-      "The operating margin is 11.4%, roughly in line with the peer median of 12.0%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is 11.4%, 1.2 points below the peer median of 12.6%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const RPM: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $705.6M, or 8.9% of revenue. Operating cash flow covered 135.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.8% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $705.6M, or 8.9% of revenue. Operating cash flow covered 135.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.8% of revenue, which is low relative to the revenue base.",
       "Net debt is $1.7B, or 1.5x EBITDA. Interest cover is 8.4x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $107.07, the shares trade at 19.8x trailing earnings and 13.6x EV/EBITDA, with a 5.2% free-cash-flow yield. The earnings yield is 5.1%. The earnings multiple is 41.0% below the 33.5x peer median.",
+      "At $106.63, the shares trade at 19.7x trailing earnings and 13.6x EV/EBITDA, with a 5.2% free-cash-flow yield. The earnings yield is 5.1%. The earnings multiple is 24.5% below the 26.1x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $124.56, 16.3% above the latest close. The range runs from $107.00 to $147.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $8.3B of revenue and $5.91 of EPS. EPS estimates are little changed over 30 days and down 1.6% over 90 days. That implies 3.6% growth from the trailing base."
+      "16 analysts in the third-party consensus carry a mean target of $124.56, 16.8% above the latest close. The range runs from $107.00 to $147.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $8.3B of revenue and $5.91 of EPS. EPS estimates are little changed over 30 days and down 1.5% over 90 days. That implies 3.6% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const RPM: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 11.4% margins. The weak link is growth.",
       "What would change the view is organic growth returning above 9.0%, not a single quarter. The key exposure is construction demand and input costs.",
-      "The scorecard averages 43/100, but the dispersion matters more: valuation is 67/100 and growth is 30/100."
+      "The scorecard averages 43/100, but the dispersion matters more: valuation is 66/100 and growth is 31/100."
     ],
     "questions": [
       "What is the mid-cycle margin?",

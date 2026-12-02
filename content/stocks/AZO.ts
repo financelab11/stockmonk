@@ -10,17 +10,17 @@ export const AZO: StockStory = {
     "Revenue: $20.3B, +7.4% year over year.",
     "Profitability: 18.3% operating margin and 12.6% net margin.",
     "Cash: $1.8B free cash flow, an 8.9% margin, against $8.8B of net debt.",
-    "Valuation: 21.3x trailing earnings and 14.4x EV/EBITDA."
+    "Valuation: 20.4x trailing earnings and 13.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/866787/000110465926118791/azo-20260829x10k.htm",
   "irUrl": "https://www.autozone.com",
   "bigPicture": {
     "paragraphs": [
       "AutoZone's revenue rose 7.4% to $20.3B at an 18.3% operating margin, generating $1.8B of free cash flow. The latest quarter (Q4 FY26) grew 5.6%. The operating margin and cash conversion are the next things to test.",
       "Auto Parts Locations is the whole revenue base. The US is the largest geography at 86.6% of revenue. The near-term driver is commercial programme growth and buybacks. The risk is DIY demand and inventory turns.",
-      "At $3,402.48, the equity is worth $54.8B, or 21.3x trailing earnings and 14.4x EV/EBITDA. The earnings multiple is 42.3% below the 36.9x peer median. The stock is 53% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $3,266.23, the equity is worth $52.6B, or 20.4x trailing earnings and 13.9x EV/EBITDA. The earnings multiple is 42.5% below the 35.6x peer median. The stock is 42% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "AutoZone is an aftermarket retailer with a mature store base, so same-store sales, inventory turns and buybacks drive per-share value."
   },
@@ -53,7 +53,7 @@ export const AZO: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 8.0% a year from FY2019 to FY2026. The latest quarter (Q4 FY26) grew 5.6% year over year. The current-year consensus looks for $21.8B of revenue and $169.15 of EPS.",
+      "Revenue compounded at 8.0% a year from FY2019 to FY2026. The latest quarter (Q4 FY26) grew 5.6% year over year. The current-year consensus looks for $21.8B of revenue and $168.72 of EPS.",
       "The next leg depends on commercial programme growth and buybacks. For AutoZone, sales growth is only worth paying for if inventory turns and markdowns stay under control."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const AZO: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.8B, or 8.9% of revenue. Operating cash flow covered 126.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 7.0% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $1.8B, or 8.9% of revenue. Operating cash flow covered 126.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 7.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $8.8B, or 2.0x EBITDA. Leverage is only a problem if the cash flow cannot service it through a downturn. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $3,402.48, the shares trade at 21.3x trailing earnings and 14.4x EV/EBITDA, with a 3.3% free-cash-flow yield. The earnings yield is 4.7%. The earnings multiple is 42.3% below the 36.9x peer median.",
+      "At $3,266.23, the shares trade at 20.4x trailing earnings and 13.9x EV/EBITDA, with a 3.5% free-cash-flow yield. The earnings yield is 4.9%. The earnings multiple is 42.5% below the 35.6x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the third-party consensus carry a mean target of $3,655.58, 7.4% above the latest close. The range runs from $3,000.00 to $4,450.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $21.8B of revenue and $169.15 of EPS. EPS estimates are down 0.2% over 30 days and down 3.4% over 90 days. That implies 7.2% growth from the trailing base."
+      "24 analysts in the third-party consensus carry a mean target of $3,680.58, 12.7% above the latest close. The range runs from $3,000.00 to $4,450.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $21.8B of revenue and $168.72 of EPS. EPS estimates are down 0.4% over 30 days and down 3.6% over 90 days. That implies 7.1% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const AZO: StockStory = {
     "paragraphs": [
       "The investment case rests on profitability and the durability of 18.3% margins. $8.8B of net debt is the weak link.",
       "What would change the view is leverage falling below 1.5x EBITDA, not a single quarter. The key exposure is DIY demand and inventory turns.",
-      "On the scorecard, the composite is 47/100. The spread between profitability and balance sheet is the useful part; the average hides it."
+      "On the scorecard, the composite is 48/100. The spread between profitability and balance sheet is the useful part; the average hides it."
     ],
     "questions": [
       "Is growth coming from traffic or price?",

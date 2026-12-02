@@ -10,25 +10,25 @@ export const ACIW: StockStory = {
     "Revenue: $1.8B, +1.9% year over year.",
     "Profitability: 14.9% operating margin and 9.5% net margin.",
     "Cash: $358.1M free cash flow, a 20.3% margin, against $598.2M of net debt.",
-    "Valuation: 30.9x trailing earnings and 16.1x EV/EBITDA."
+    "Valuation: 30.5x trailing earnings and 15.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/935036/000093503626000011/aciw-20251231.htm",
   "irUrl": "https://www.aciworldwide.com",
   "bigPicture": {
     "paragraphs": [
       "ACI Worldwide's revenue was flat at $1.8B at a 14.9% operating margin, generating $358.1M of free cash flow. The latest quarter (Q3 FY26) fell 11.5%.",
       "Payment Software is 53.5% of revenue and Billers is 46.5%. The US is the largest geography at 57.6% of revenue. The catalyst is cloud migration and renewal pricing, especially in the biller segment. The exposure is cloud-native competitors and in-house bank platforms.",
-      "At $51.53, the equity is worth $5.2B, or 30.9x trailing earnings and 16.1x EV/EBITDA. The earnings multiple is 65.1% below the 88.7x peer median. The stock is 54% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $50.89, the equity is worth $5.1B, or 30.5x trailing earnings and 15.9x EV/EBITDA. The earnings multiple is 12.7% below the 35.0x peer median. The stock is 51% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "ACI Worldwide runs payments infrastructure for banks and billers, a recurring-revenue business where renewals matter more than new logos."
   },
   "whatItDoes": {
     "paragraphs": [
       "ACI Worldwide, Inc. develops, markets, installs, and supports software products and services for facilitating electronic payments in the United States and worldwide.",
-      "ACI Worldwide earned a 47.0% gross margin, and R&D and sales and marketing absorbed 32.1% of revenue, leaving a 14.9% operating margin. That is 5.4 points below the peer median of 20.3%.",
-      "Capital spending runs at 0.7% of revenue, which is low relative to the revenue base. Net debt is $598.2M, or 1.7x EBITDA. Return on invested capital was 8.3%. That is 4.8 points below the peer median of 13.0%."
+      "ACI Worldwide earned a 47.0% gross margin, and R&D and sales and marketing absorbed 32.1% of revenue, leaving a 14.9% operating margin. That is 5.7 points above the peer median of 9.3%.",
+      "Capital spending runs at 0.7% of revenue, which is low relative to the revenue base. Net debt is $598.2M, or 1.7x EBITDA. Return on invested capital was 8.3%. That is 9.4 points below the peer median of 17.7%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const ACIW: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The moat is mission-critical software embedded in payment rails; ripping it out is risky and slow, which supports renewal rates and pricing.",
-      "The operating margin is 14.9%, 5.4 points below the peer median of 20.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is 14.9%, 5.7 points above the peer median of 9.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const ACIW: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $358.1M, or 20.3% of revenue. Operating cash flow covered 142.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.7% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $358.1M, or 20.3% of revenue. Operating cash flow covered 142.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.7% of revenue, which is low relative to the revenue base.",
       "Net debt is $598.2M, or 1.7x EBITDA. Interest cover is 5.2x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $51.53, the shares trade at 30.9x trailing earnings and 16.1x EV/EBITDA, with a 6.9% free-cash-flow yield. The earnings yield is 3.2%. The earnings multiple is 65.1% below the 88.7x peer median.",
+      "At $50.89, the shares trade at 30.5x trailing earnings and 15.9x EV/EBITDA, with a 7.0% free-cash-flow yield. The earnings yield is 3.3%. The earnings multiple is 12.7% below the 35.0x peer median.",
       "The multiple reflects a mature software vendor; upside depends on accelerating recurring revenue rather than a re-rating. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "4 analysts in the third-party consensus carry a mean target of $69.75, 35.4% above the latest close. The range runs from $63.00 to $74.00. The narrow range means the published views differ mainly on timing. That is the published view, not a Stockmonk target.",
+      "4 analysts in the third-party consensus carry a mean target of $69.75, 37.1% above the latest close. The range runs from $63.00 to $74.00. The narrow range means the published views differ mainly on timing. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $1.9B of revenue and $3.49 of EPS. EPS estimates are down 3.1% over 30 days and down 2.9% over 90 days. That implies 8.2% growth from the trailing base."
     ]
   },

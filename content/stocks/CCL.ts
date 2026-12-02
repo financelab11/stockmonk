@@ -10,17 +10,17 @@ export const CCL: StockStory = {
     "Revenue: $27.6B, +5.2% year over year.",
     "Profitability: 16.0% operating margin and 11.4% net margin.",
     "Cash: $3.2B free cash flow, an 11.5% margin, against $23.3B of net debt.",
-    "Valuation: 12.0x trailing earnings and 8.3x EV/EBITDA."
+    "Valuation: 12.3x trailing earnings and 8.5x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000007/ccl-20251130.htm",
   "irUrl": "https://www.carnivalcorp.com",
   "bigPicture": {
     "paragraphs": [
       "Carnival Corporation's revenue rose 5.2% to $27.6B at a 16.0% operating margin, generating $3.2B of free cash flow. The latest quarter (Q3 FY26) grew 3.5%.",
       "North America is 66.1% of revenue and Europe is 31.8%. The US is the largest geography at 55.8% of revenue. The near-term driver is occupancy and pricing recovery. The risk is fuel, labor and consumer demand.",
-      "At $27.98, the equity is worth $37.6B, or 12.0x trailing earnings and 8.3x EV/EBITDA. The earnings multiple is 29.4% below the 17.0x peer median. The stock is 52% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $28.64, the equity is worth $38.5B, or 12.3x trailing earnings and 8.5x EV/EBITDA. The earnings multiple is 28.6% below the 17.2x peer median. The stock is 57% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Carnival is a cruise operator, so occupancy, ticket pricing and fuel costs determine the earnings recovery."
   },
@@ -79,19 +79,19 @@ export const CCL: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3.2B, or 11.5% of revenue. Operating cash flow covered 225.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 13.1% of revenue, which is a meaningful claim on cash.",
+      "The cash statement was $3.2B, or 11.5% of revenue. Operating cash flow covered 225.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 13.1% of revenue, which is a meaningful claim on cash.",
       "Net debt is $23.3B, or 3.2x EBITDA. Interest cover is 3.8x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $27.98, the shares trade at 12.0x trailing earnings and 8.3x EV/EBITDA, with an 8.4% free-cash-flow yield. The earnings yield is 8.3%. The earnings multiple is 29.4% below the 17.0x peer median.",
-      "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
+      "At $28.64, the shares trade at 12.3x trailing earnings and 8.5x EV/EBITDA, with an 8.2% free-cash-flow yield. The earnings yield is 8.1%. The earnings multiple is 28.6% below the 17.2x peer median.",
+      "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts in the third-party consensus carry a mean target of $33.56, 20.0% above the latest close. The range runs from $23.00 to $43.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
+      "27 analysts in the third-party consensus carry a mean target of $33.56, 17.2% above the latest close. The range runs from $23.00 to $43.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $27.7B of revenue and $2.26 of EPS. EPS estimates are little changed over 30 days and up 0.9% over 90 days. That implies 0.5% growth from the trailing base."
     ]
   },

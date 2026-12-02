@@ -10,17 +10,17 @@ export const JCI: StockStory = {
     "Revenue: $25.7B, +8.8% year over year.",
     "Profitability: 13.3% operating margin and 11.1% net margin.",
     "Cash: $3.4B free cash flow, a 13.3% margin, against $8.7B of net debt.",
-    "Valuation: 28.5x trailing earnings and 22.1x EV/EBITDA."
+    "Valuation: 29.4x trailing earnings and 22.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/833444/000083344426000108/jci-20260930.htm",
   "irUrl": "https://www.johnsoncontrols.com",
   "bigPicture": {
     "paragraphs": [
       "Johnson Controls International's revenue rose 8.8% to $25.7B at a 13.3% operating margin, generating $3.4B of free cash flow. The latest quarter (Q4 FY26) grew 10.4%.",
       "Americas is 67.8% of revenue and EMEA is 19.9%. The US is the largest geography at 57.5% of revenue. The near-term driver is service growth and margin. The risk is construction and retrofit demand.",
-      "At $135.52, the equity is worth $81.3B, or 28.5x trailing earnings and 22.1x EV/EBITDA. The earnings multiple is 27.2% below the 39.2x peer median. The stock is 52% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $139.77, the equity is worth $83.9B, or 29.4x trailing earnings and 22.7x EV/EBITDA. The earnings multiple is 28.9% below the 41.3x peer median. The stock is 60% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Johnson Controls sells building equipment and services, a installation-and-aftermarket business tied to construction, efficiency retrofits and service contracts."
   },
@@ -79,20 +79,20 @@ export const JCI: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3.4B, or 13.3% of revenue. Operating cash flow covered 135.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.8% of revenue, which is low relative to the revenue base.",
+      "FCF was $3.4B, or 13.3% of revenue. Operating cash flow covered 135.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.8% of revenue, which is low relative to the revenue base.",
       "Net debt is $8.7B, or 2.1x EBITDA. Interest cover is 15.4x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $135.52, the shares trade at 28.5x trailing earnings and 22.1x EV/EBITDA, with a 4.2% free-cash-flow yield. The earnings yield is 3.5%. The earnings multiple is 27.2% below the 39.2x peer median.",
+      "At $139.77, the shares trade at 29.4x trailing earnings and 22.7x EV/EBITDA, with a 4.1% free-cash-flow yield. The earnings yield is 3.4%. The earnings multiple is 28.9% below the 41.3x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $174.90, 29.1% above the latest close. The range runs from $136.00 to $201.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $28.4B of revenue and $6.32 of EPS. EPS estimates are up 3.2% over 30 days and up 4.8% over 90 days. That implies 10.8% growth from the trailing base."
+      "21 analysts in the third-party consensus carry a mean target of $174.90, 25.1% above the latest close. The range runs from $136.00 to $201.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $28.4B of revenue and $6.32 of EPS. EPS estimates are little changed over 30 days and up 4.8% over 90 days. That implies 10.8% growth from the trailing base."
     ]
   },
   "risks": {

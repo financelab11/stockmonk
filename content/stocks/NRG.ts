@@ -10,17 +10,17 @@ export const NRG: StockStory = {
     "Revenue: $34.5B, +17.2% year over year.",
     "Profitability: 7.8% operating margin and 3.6% net margin.",
     "Cash: $689M free cash flow, a 2.0% margin, against $22.9B of net debt.",
-    "Valuation: 15.1x trailing earnings and 9.3x EV/EBITDA."
+    "Valuation: 16.0x trailing earnings and 9.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/nrg-20251231.htm",
   "irUrl": "https://www.nrg.com",
   "bigPicture": {
     "paragraphs": [
       "NRG Energy's revenue rose 17.2% to $34.5B at a 7.8% operating margin, generating $689M of free cash flow. The latest quarter (Q3 FY26) grew 24.5%.",
       "East is 47.0% of revenue and Texas is 36.7%. The upside is home services and hedging. What would break it is power prices and customer growth.",
-      "At $90.65, the equity is worth $19B, or 15.1x trailing earnings and 9.3x EV/EBITDA. The earnings multiple is 28.5% below the 21.2x peer median. The stock is 10% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $96.10, the equity is worth $20.2B, or 16.0x trailing earnings and 9.6x EV/EBITDA. The earnings multiple is 26.5% below the 21.8x peer median. The stock is 15% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "NRG sells electricity and home services, a retail-and-generation business where customer growth, power prices and hedging drive earnings."
   },
@@ -53,7 +53,7 @@ export const NRG: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 20.7% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 24.5% year over year. The current-year consensus looks for $35.4B of revenue and $8.82 of EPS.",
+      "Revenue compounded at 20.7% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 24.5% year over year. The current-year consensus looks for $35.5B of revenue and $8.82 of EPS.",
       "The next leg depends on home services and hedging. Growth is outrunning the margin; the question is whether scale eventually pays for itself. The next filing should show whether the pace came from demand, pricing or acquisitions."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const NRG: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $689M, or 2.0% of revenue. Operating cash flow covered 221.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.3% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $689M, or 2.0% of revenue. Operating cash flow covered 221.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.3% of revenue, which is low relative to the revenue base.",
       "Net debt is $22.9B, or 5.1x EBITDA. Interest cover is 2.4x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $90.65, the shares trade at 15.1x trailing earnings and 9.3x EV/EBITDA, with a 3.6% free-cash-flow yield. The earnings yield is 6.6%. The earnings multiple is 28.5% below the 21.2x peer median.",
+      "At $96.10, the shares trade at 16.0x trailing earnings and 9.6x EV/EBITDA, with a 3.4% free-cash-flow yield. The earnings yield is 6.2%. The earnings multiple is 26.5% below the 21.8x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $156.63, 72.8% above the latest close. The range runs from $104.00 to $221.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $35.4B of revenue and $8.82 of EPS. EPS estimates are up 0.5% over 30 days and down 0.2% over 90 days. That implies 2.7% growth from the trailing base."
+      "17 analysts in the third-party consensus carry a mean target of $155.94, 62.3% above the latest close. The range runs from $104.00 to $221.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $35.5B of revenue and $8.82 of EPS. EPS estimates are up 0.5% over 30 days and down 0.2% over 90 days. That implies 3.0% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const NRG: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 7.8% margins. $22.9B of net debt is the weak link.",
       "What would change the view is leverage falling below 4.6x EBITDA, not a single quarter. The key exposure is power prices and customer growth.",
-      "The scorecard averages 36/100, but the dispersion matters more: valuation is 82/100 and balance sheet is 5/100."
+      "The scorecard averages 35/100, but the dispersion matters more: valuation is 78/100 and balance sheet is 6/100."
     ],
     "questions": [
       "How much of the capex plan is already approved?",

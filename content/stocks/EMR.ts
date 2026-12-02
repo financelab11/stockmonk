@@ -10,25 +10,25 @@ export const EMR: StockStory = {
     "Revenue: $19B, +5.4% year over year.",
     "Profitability: 18.4% operating margin and 14.2% net margin.",
     "Cash: $3.5B free cash flow, an 18.6% margin, against $10.4B of net debt.",
-    "Valuation: 31.8x trailing earnings and 19.3x EV/EBITDA."
+    "Valuation: 33.2x trailing earnings and 20.1x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000054/emr-20260930.htm",
   "irUrl": "https://www.emerson.com",
   "bigPicture": {
     "paragraphs": [
       "Emerson Electric's revenue rose 5.4% to $19B at an 18.4% operating margin, generating $3.5B of free cash flow. The latest quarter (Q4 FY26) grew 7.1%.",
       "Final Control is 32.6% of revenue and Control Systems & Software is 24.1%. The US is the largest geography at 42.5% of revenue. The catalyst is software mix and margin. The exposure is process capex.",
-      "At $155.93, the equity is worth $85.5B, or 31.8x trailing earnings and 19.3x EV/EBITDA. The earnings multiple is 5.7% above the 30.1x peer median. The stock is 67% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $162.72, the equity is worth $89.3B, or 33.2x trailing earnings and 20.1x EV/EBITDA. The earnings multiple is 17.8% above the 28.2x peer median. The stock is 81% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Emerson sells automation and software, so process-industry capex and software mix drive growth."
   },
   "whatItDoes": {
     "paragraphs": [
       "Emerson Electric Co., a technology and software company, provides various solutions in the Americas, Asia, the Middle East, Africa, and Europe.",
-      "Emerson Electric earned a 53.4% gross margin, and materials, labor and capacity absorbed 35.0% of revenue, leaving an 18.4% operating margin. That is 12.6 points above the peer median of 5.8%.",
-      "Capital spending runs at 2.3% of revenue, which is low relative to the revenue base. Net debt is $10.4B, or 2.1x EBITDA. Return on invested capital was 8.2%. That is 1.9 points above the peer median of 6.3%."
+      "Emerson Electric earned a 53.4% gross margin, and materials, labor and capacity absorbed 35.0% of revenue, leaving an 18.4% operating margin. That is 2.1 points above the peer median of 16.2%.",
+      "Capital spending runs at 2.3% of revenue, which is low relative to the revenue base. Net debt is $10.4B, or 2.1x EBITDA. Return on invested capital was 8.2%. That is 1.6 points below the peer median of 9.8%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const EMR: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The edge is automation installed base.",
-      "The operating margin is 18.4%, 12.6 points above the peer median of 5.8%. What matters is whether new revenue carries the same margin as the base."
+      "The operating margin is 18.4%, 2.1 points above the peer median of 16.2%. What matters is whether new revenue carries the same margin as the base."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const EMR: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3.5B, or 18.6% of revenue. Operating cash flow covered 147.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.3% of revenue, which is low relative to the revenue base.",
+      "FCF was $3.5B, or 18.6% of revenue. Operating cash flow covered 147.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.3% of revenue, which is low relative to the revenue base.",
       "Net debt is $10.4B, or 2.1x EBITDA. Leverage is only a problem if the cash flow cannot service it through a downturn. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $155.93, the shares trade at 31.8x trailing earnings and 19.3x EV/EBITDA, with a 4.1% free-cash-flow yield. The earnings yield is 3.1%. The earnings multiple is 5.7% above the 30.1x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is in line with the peer median, so the debate is company-specific."
+      "At $162.72, the shares trade at 33.2x trailing earnings and 20.1x EV/EBITDA, with a 4.0% free-cash-flow yield. The earnings yield is 3.0%. The earnings multiple is 17.8% above the 28.2x peer median.",
+      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "28 analysts in the third-party consensus carry a mean target of $183.11, 17.4% above the latest close. The range runs from $113.00 to $209.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $20B of revenue and $7.31 of EPS. EPS estimates are up 0.3% over 30 days and up 0.9% over 90 days. That implies 5.3% growth from the trailing base."
+      "28 analysts in the third-party consensus carry a mean target of $183.11, 12.5% above the latest close. The range runs from $113.00 to $209.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $20B of revenue and $7.31 of EPS. EPS estimates are up 0.7% over 30 days and up 0.8% over 90 days. That implies 5.3% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const EMR: StockStory = {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 18.4% margins. $10.4B of net debt is the weak link.",
       "What would change the view is leverage falling below 1.6x EBITDA, not a single quarter. The key exposure is process capex.",
-      "The composite of 43/100 blends a strong cash generation reading with a weak balance sheet one; the gap is the story."
+      "The composite of 42/100 blends a strong cash generation reading with a weak balance sheet one; the gap is the story."
     ],
     "questions": [
       "How much revenue is recurring versus project-based?",

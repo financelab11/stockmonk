@@ -13,14 +13,14 @@ export const ACHC: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1520697/000119312526078266/achc-20251231.htm",
   "irUrl": "https://www.acadiahealthcare.com",
   "bigPicture": {
     "paragraphs": [
       "Acadia Healthcare Company's revenue rose 4.5% to $3.4B at a -31.7% operating margin, burning $23.9M of cash. The latest quarter (Q3 FY26) grew 5.1%. The consensus estimate and the current multiple frame the near-term debate.",
       "United States Facilities is the whole revenue base. The upside is occupancy and rate improvement at acquired facilities, plus evidence that labor cost per patient is stabilizing. What would break it is labor shortages and reimbursement pressure.",
-      "At $35.35, the equity is worth $3.3B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 85% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $35.25, the equity is worth $3.3B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 84% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Acadia is a behavioral-health operator whose growth comes from beds, acquisitions and payer mix rather than from a single blockbuster product."
   },
@@ -79,19 +79,19 @@ export const ACHC: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was -$23.9M, or -0.7% of revenue. Capex absorbed 16.8% of revenue, which is a meaningful claim on cash. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "FCF was -$23.9M, or -0.7% of revenue. Capex absorbed 16.8% of revenue, which is a meaningful claim on cash. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
       "Net debt is $2.2B. Interest cover is -7.1x. The test is whether that cash is reinvested at a return above the cost of capital. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $35.35, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -0.7% free-cash-flow yield. The valuation debate is about durability, not the next quarter.",
+      "At $35.25, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -0.7% free-cash-flow yield. The valuation debate is about durability, not the next quarter.",
       "The EBITDA multiple assumes the acquisition pipeline keeps adding beds at similar returns while leverage comes down. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $39.07, 10.5% above the latest close. The range runs from $19.00 to $46.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "14 analysts in the third-party consensus carry a mean target of $39.07, 10.8% above the latest close. The range runs from $19.00 to $46.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $3.5B of revenue and $1.74 of EPS. EPS estimates are up 12.2% over 30 days and up 12.2% over 90 days. That implies 1.2% growth from the trailing base."
     ]
   },

@@ -10,17 +10,17 @@ export const CTAS: StockStory = {
     "Revenue: $11.6B, +9.5% year over year.",
     "Profitability: 23.4% operating margin and 17.8% net margin.",
     "Cash: $2B free cash flow, a 17.6% margin, against $2.2B of net debt.",
-    "Valuation: 43.9x trailing earnings and 28.8x EV/EBITDA."
+    "Valuation: 43.5x trailing earnings and 28.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000028/ctas-20260531.htm",
   "irUrl": "https://www.cintas.com",
   "bigPicture": {
     "paragraphs": [
       "Cintas' revenue rose 9.5% to $11.6B at a 23.4% operating margin, generating $2B of free cash flow. The latest quarter (Q1 FY27) grew 10.9%. The market is already paying for a view; the financials are the check.",
       "Uniform Rental & Facility Services is 76.5% of revenue and First Aid & Safety Services is 12.4%. The upside is cross-sell and margin. What would break it is labor costs and retention.",
-      "At $228.02, the equity is worth $90.5B, or 43.9x trailing earnings and 28.8x EV/EBITDA. The earnings multiple is 114.0% above the 20.5x peer median. The stock is 92% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $225.80, the equity is worth $89.7B, or 43.5x trailing earnings and 28.6x EV/EBITDA. The earnings multiple is 118.2% above the 19.9x peer median. The stock is 89% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Cintas rents uniforms and provides facility services, a route-based business where retention, route density and cross-sell drive margins."
   },
@@ -79,19 +79,19 @@ export const CTAS: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2B, or 17.6% of revenue. Operating cash flow covered 113.8% of net income; reported profit is converting into cash cleanly. Capex absorbed 3.4% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $2B, or 17.6% of revenue. Operating cash flow covered 113.8% of net income; reported profit is converting into cash cleanly. Capex absorbed 3.4% of revenue, which is low relative to the revenue base.",
       "Net debt is $2.2B, or 0.7x EBITDA. Interest cover is 25.3x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $228.02, the shares trade at 43.9x trailing earnings and 28.8x EV/EBITDA, with a 2.2% free-cash-flow yield. The earnings yield is 2.3%. The earnings multiple is 114.0% above the 20.5x peer median.",
+      "At $225.80, the shares trade at 43.5x trailing earnings and 28.6x EV/EBITDA, with a 2.3% free-cash-flow yield. The earnings yield is 2.3%. The earnings multiple is 118.2% above the 19.9x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $218.44, 4.2% below the latest close. The range runs from $181.00 to $250.00. That is the published view, not a Stockmonk target.",
+      "16 analysts in the third-party consensus carry a mean target of $218.44, 3.3% below the latest close. The range runs from $181.00 to $250.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $12.2B of revenue and $5.54 of EPS. EPS estimates are little changed over 30 days and up 0.9% over 90 days. That implies 5.9% growth from the trailing base."
     ]
   },
@@ -147,8 +147,8 @@ export const CTAS: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on profitability and the durability of 23.4% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 35.2x earnings, not a single quarter. The key exposure is labor costs and retention.",
-      "The scorecard averages 51/100, but the dispersion matters more: profitability is 80/100 and valuation is 22/100."
+      "What would change the view is the multiple falling below 34.8x earnings, not a single quarter. The key exposure is labor costs and retention.",
+      "The scorecard averages 51/100, but the dispersion matters more: profitability is 80/100 and valuation is 21/100."
     ],
     "questions": [
       "How much revenue is recurring versus project-based?",

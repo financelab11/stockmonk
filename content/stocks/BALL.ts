@@ -10,17 +10,17 @@ export const BALL: StockStory = {
     "Revenue: $15.1B, +19.2% year over year.",
     "Profitability: 4.2% operating margin and 3.5% net margin.",
     "Cash: $602M free cash flow, a 4.0% margin, against $6.9B of net debt.",
-    "Valuation: 32.7x trailing earnings and 19.0x EV/EBITDA."
+    "Valuation: 32.2x trailing earnings and 18.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/9389/000110465926017410/ball-20251231x10k.htm",
   "irUrl": "https://www.ball.com",
   "bigPicture": {
     "paragraphs": [
       "Ball's revenue rose 19.2% to $15.1B at a 4.2% operating margin, generating $602M of free cash flow. The latest quarter (Q3 FY26) grew 23.9%. The consensus estimate and the current multiple frame the near-term debate.",
       "Metal Beverage Packaging North & Central America is 47.8% of revenue and Metal Beverage Packaging Europe is 30.3%. The US is the largest geography at 46.8% of revenue. The upside is capacity utilization and beverage demand. What would break it is volume and metal costs.",
-      "At $66.99, the equity is worth $17.4B, or 32.7x trailing earnings and 19.0x EV/EBITDA. The earnings multiple is 81.2% above the 18.0x peer median. The stock is 89% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $66.09, the equity is worth $17.2B, or 32.2x trailing earnings and 18.9x EV/EBITDA. The earnings multiple is 80.1% above the 17.9x peer median. The stock is 85% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Ball makes aluminium beverage cans, a volume-driven packaging business where capacity utilisation and metal costs determine margins."
   },
@@ -79,19 +79,19 @@ export const BALL: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $602M, or 4.0% of revenue. Operating cash flow covered 137.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.1% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $602M, or 4.0% of revenue. Operating cash flow covered 137.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.1% of revenue, which is low relative to the revenue base.",
       "Net debt is $6.9B, or 5.4x EBITDA. Interest cover is 2.0x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $66.99, the shares trade at 32.7x trailing earnings and 19.0x EV/EBITDA, with a 3.5% free-cash-flow yield. The earnings yield is 3.1%. The earnings multiple is 81.2% above the 18.0x peer median.",
+      "At $66.09, the shares trade at 32.2x trailing earnings and 18.9x EV/EBITDA, with a 3.5% free-cash-flow yield. The earnings yield is 3.1%. The earnings multiple is 80.1% above the 17.9x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the third-party consensus carry a mean target of $72.62, 8.4% above the latest close. The range runs from $63.00 to $80.00. That is the published view, not a Stockmonk target.",
+      "13 analysts in the third-party consensus carry a mean target of $72.62, 9.9% above the latest close. The range runs from $63.00 to $80.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $15.5B of revenue and $4.00 of EPS. EPS estimates are down 0.4% over 30 days and down 0.6% over 90 days. That implies 2.4% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const BALL: StockStory = {
     "paragraphs": [
       "The investment case rests on growth and the durability of 4.2% margins. $6.9B of net debt is the weak link.",
       "What would change the view is leverage falling below 4.9x EBITDA, not a single quarter. The key exposure is volume and metal costs.",
-      "The scorecard averages 26/100, but the dispersion matters more: growth is 45/100 and balance sheet is 5/100."
+      "The scorecard averages 27/100, but the dispersion matters more: growth is 45/100 and balance sheet is 5/100."
     ],
     "questions": [
       "What is the mid-cycle margin?",

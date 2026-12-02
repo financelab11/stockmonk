@@ -10,17 +10,17 @@ export const SN: StockStory = {
     "Revenue: $7.3B, +15.7% year over year.",
     "Profitability: 15.6% operating margin and 11.6% net margin.",
     "Cash: $508.7M free cash flow, a 7.0% margin, against $218.8M of net debt.",
-    "Valuation: 38.5x trailing earnings and 25.4x EV/EBITDA."
+    "Valuation: 39.3x trailing earnings and 25.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm",
   "irUrl": "https://www.sharkninja.com",
   "bigPicture": {
     "paragraphs": [
       "SharkNinja's revenue rose 15.7% to $7.3B at a 15.6% operating margin, generating $508.7M of free cash flow. The latest quarter (Q3 FY26) grew 21.2%. The market is already paying for a view; the financials are the check.",
       "Revenue is reported as one consolidated line. North America is the largest geography at 67.3% of revenue. What could lift the return is new launches and international. The thing to watch is consumer demand and tariffs.",
-      "At $231.00, the equity is worth $32.6B, or 38.5x trailing earnings and 25.4x EV/EBITDA. The stock is 99% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $235.70, the equity is worth $33.2B, or 39.3x trailing earnings and 25.9x EV/EBITDA. The stock is 98% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "SharkNinja sells small appliances and cleaning products, a product-innovation business where new launches, retail distribution and international growth drive revenue."
   },
@@ -79,19 +79,19 @@ export const SN: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $508.7M, or 7.0% of revenue. Operating cash flow covered 90.4% of net income; reported profit is converting into cash cleanly. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $508.7M, or 7.0% of revenue. Operating cash flow covered 90.4% of net income; reported profit is converting into cash cleanly. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $218.8M, or 0.2x EBITDA. The maturity profile and interest cover determine how much flexibility the balance sheet leaves. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $231.00, the shares trade at 38.5x trailing earnings and 25.4x EV/EBITDA, with a 1.6% free-cash-flow yield. The earnings yield is 2.6%. The multiple is a summary of expectations, not an independent estimate of value.",
+      "At $235.70, the shares trade at 39.3x trailing earnings and 25.9x EV/EBITDA, with a 1.5% free-cash-flow yield. The earnings yield is 2.5%. The multiple is a summary of expectations, not an independent estimate of value.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $249.58, 8.0% above the latest close. The range runs from $214.00 to $300.00. That is the published view, not a Stockmonk target.",
+      "14 analysts in the third-party consensus carry a mean target of $249.58, 5.9% above the latest close. The range runs from $214.00 to $300.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $7.6B of revenue and $6.77 of EPS. EPS estimates are up 2.6% over 30 days and up 2.6% over 90 days. That implies 5.3% growth from the trailing base."
     ]
   },
@@ -147,8 +147,8 @@ export const SN: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on growth and the durability of 15.6% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 30.8x earnings, not a single quarter. The key exposure is consumer demand and tariffs.",
-      "The scorecard puts the composite at 49/100. Focus on the growth-to-valuation spread rather than the average."
+      "What would change the view is the multiple falling below 31.4x earnings, not a single quarter. The key exposure is consumer demand and tariffs.",
+      "The scorecard puts the composite at 50/100. Focus on the growth-to-valuation spread rather than the average."
     ],
     "questions": [
       "Is growth coming from traffic or price?",

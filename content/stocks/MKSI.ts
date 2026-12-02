@@ -10,17 +10,17 @@ export const MKSI: StockStory = {
     "Revenue: $4.8B, +24.6% year over year.",
     "Profitability: 18.2% operating margin and 12.6% net margin.",
     "Cash: $552M free cash flow, an 11.6% margin, against $3.3B of net debt.",
-    "Valuation: 20.6x trailing earnings and 12.9x EV/EBITDA."
+    "Valuation: 22.3x trailing earnings and 13.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm",
   "irUrl": "https://www.mks.com",
   "bigPicture": {
     "paragraphs": [
       "MKS's revenue rose 24.6% to $4.8B at an 18.2% operating margin, generating $552M of free cash flow. The latest quarter (Q3 FY26) grew 43.0%. The scale of the revenue base matters less than the margin it earns.",
       "Vacuum Solutions Division is 40.2% of revenue and Materials Solutions Division is 33.7%. Other Countries is the largest geography at 26.3% of revenue. The catalyst is semiconductor capex recovery. The exposure is fab capex and integration.",
-      "At $183.16, the equity is worth $12.4B, or 20.6x trailing earnings and 12.9x EV/EBITDA. The earnings multiple is 46.8% below the 38.7x peer median. The stock is 12% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $198.45, the equity is worth $13.4B, or 22.3x trailing earnings and 13.8x EV/EBITDA. The earnings multiple is 55.2% below the 49.8x peer median. The stock is 17% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "MKS sells vacuum, photonics and materials solutions to semiconductor and industrial customers, a cyclical equipment supplier where fab capex drives orders."
   },
@@ -79,20 +79,20 @@ export const MKSI: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $552M, or 11.6% of revenue. Operating cash flow covered 218.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.1% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $552M, or 11.6% of revenue. Operating cash flow covered 218.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.1% of revenue, which is low relative to the revenue base.",
       "Net debt is $3.3B, or 2.7x EBITDA. Interest cover is 5.1x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $183.16, the shares trade at 20.6x trailing earnings and 12.9x EV/EBITDA, with a 4.5% free-cash-flow yield. The earnings yield is 4.9%. The earnings multiple is 46.8% below the 38.7x peer median.",
+      "At $198.45, the shares trade at 22.3x trailing earnings and 13.8x EV/EBITDA, with a 4.1% free-cash-flow yield. The earnings yield is 4.5%. The earnings multiple is 55.2% below the 49.8x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $332.71, 81.7% above the latest close. The range runs from $195.00 to $499.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $5.2B of revenue and $14.83 of EPS. EPS estimates are up 12.8% over 30 days and up 12.9% over 90 days. That implies 9.7% growth from the trailing base."
+      "14 analysts in the third-party consensus carry a mean target of $332.71, 67.7% above the latest close. The range runs from $195.00 to $499.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $5.2B of revenue and $14.83 of EPS. EPS estimates are up 12.7% over 30 days and up 12.9% over 90 days. That implies 9.7% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const MKSI: StockStory = {
     "paragraphs": [
       "The investment case rests on growth and the durability of 18.2% margins. $3.3B of net debt is the weak link.",
       "What would change the view is leverage falling below 2.2x EBITDA, not a single quarter. The key exposure is fab capex and integration.",
-      "The composite of 53/100 blends a strong growth reading with a weak balance sheet one; the gap is the story."
+      "The composite of 52/100 blends a strong growth reading with a weak balance sheet one; the gap is the story."
     ],
     "questions": [
       "Where are we in the inventory cycle?",

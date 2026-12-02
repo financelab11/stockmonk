@@ -10,25 +10,25 @@ export const GGG: StockStory = {
     "Revenue: $2.3B, +5.4% year over year.",
     "Profitability: 26.8% operating margin and 22.4% net margin.",
     "Cash: $600.1M free cash flow, a 26.0% margin, against $36M of net cash.",
-    "Valuation: 22.3x trailing earnings and 15.8x EV/EBITDA."
+    "Valuation: 22.1x trailing earnings and 15.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/42888/000004288826000081/ggg-20251226.htm",
   "irUrl": "https://www.graco.com",
   "bigPicture": {
     "paragraphs": [
       "Graco's revenue rose 5.4% to $2.3B at a 26.8% operating margin, generating $600.1M of free cash flow. The latest quarter (Q3 FY26) grew 7.9%. The margin and the multiple are the two numbers that matter from here.",
       "Contractor is 47.9% of revenue and Industrial is 44.6%. The US is the largest geography at 52.3% of revenue. What could lift the return is contractor demand and margin. The thing to watch is industrial demand.",
-      "At $72.08, the equity is worth $11.6B, or 22.3x trailing earnings and 15.8x EV/EBITDA. The earnings multiple is 25.7% below the 30.1x peer median. The stock is 21% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $71.19, the equity is worth $11.4B, or 22.1x trailing earnings and 15.6x EV/EBITDA. The earnings multiple is 22.0% below the 28.3x peer median. The stock is 18% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Graco makes fluid-handling equipment, so contractor and industrial demand drive margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "Graco Inc. designs, manufactures, and markets systems and equipment used to move, measure, mix, control, dispense, and spray fluid and powder materials in the Americas, Europe, the Middle East, Africa, and the Asia Pacific.",
-      "Graco earned a 52.0% gross margin, and materials, labor and capacity absorbed 25.1% of revenue, leaving a 26.8% operating margin. That is 21.0 points above the peer median of 5.8%.",
-      "Capex is 2.0% of revenue, so the business is asset-light. The balance sheet carries $36M of net cash. Return on invested capital was 19.6%. That is 13.3 points above the peer median of 6.3%."
+      "Graco earned a 52.0% gross margin, and materials, labor and capacity absorbed 25.1% of revenue, leaving a 26.8% operating margin. That is 9.5 points above the peer median of 17.4%.",
+      "Capex is 2.0% of revenue, so the business is asset-light. The balance sheet carries $36M of net cash. Return on invested capital was 19.6%. That is 9.8 points above the peer median of 9.8%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const GGG: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The edge is fluid-handling equipment.",
-      "The operating margin is 26.8%, 21.0 points above the peer median of 5.8%. What matters is whether new revenue carries the same margin as the base."
+      "The operating margin is 26.8%, 9.5 points above the peer median of 17.4%. What matters is whether new revenue carries the same margin as the base."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const GGG: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $600.1M, or 26.0% of revenue. Operating cash flow covered 131.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
+      "FCF was $600.1M, or 26.0% of revenue. Operating cash flow covered 131.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $36M of net cash. Interest cover is 189.0x. That gives management room to invest or return capital without leaning on the balance sheet."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $72.08, the shares trade at 22.3x trailing earnings and 15.8x EV/EBITDA, with a 5.2% free-cash-flow yield. The earnings yield is 4.5%. The earnings multiple is 25.7% below the 30.1x peer median.",
+      "At $71.19, the shares trade at 22.1x trailing earnings and 15.6x EV/EBITDA, with a 5.3% free-cash-flow yield. The earnings yield is 4.5%. The earnings multiple is 22.0% below the 28.3x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "7 analysts in the third-party consensus carry a mean target of $83.29, 15.5% above the latest close. The range runs from $76.00 to $100.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $2.3B of revenue and $3.23 of EPS. EPS estimates are down 1.7% over 30 days and down 2.1% over 90 days. That implies 1.5% growth from the trailing base."
+      "7 analysts in the third-party consensus carry a mean target of $83.29, 17.0% above the latest close. The range runs from $76.00 to $100.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $2.3B of revenue and $3.23 of EPS. EPS estimates are little changed over 30 days and down 1.7% over 90 days. That implies 1.4% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const GGG: StockStory = {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 26.8% margins. The weak link is growth.",
       "What would change the view is organic growth returning above 8.4%, not a single quarter. The key exposure is industrial demand.",
-      "The scorecard puts the composite at 61/100. Focus on the cash generation-to-growth spread rather than the average."
+      "The scorecard puts the composite at 62/100. Focus on the cash generation-to-growth spread rather than the average."
     ],
     "questions": [
       "How much revenue is recurring versus project-based?",

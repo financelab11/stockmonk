@@ -13,7 +13,7 @@ export const COIN: StockStory = {
     "Valuation: no meaningful earnings multiple and 45.3x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-01",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm",
   "irUrl": "https://www.coinbase.com",
   "bigPicture": {

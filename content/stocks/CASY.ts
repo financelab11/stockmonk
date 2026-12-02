@@ -10,17 +10,17 @@ export const CASY: StockStory = {
     "Revenue: $18.7B, +13.8% year over year.",
     "Profitability: 4.2% operating margin and 4.1% net margin.",
     "Cash: $648.9M free cash flow, a 3.5% margin, against $1.9B of net debt.",
-    "Valuation: 33.0x trailing earnings and 24.2x EV/EBITDA."
+    "Valuation: 32.9x trailing earnings and 24.1x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000046/casy-20260430.htm",
   "irUrl": "https://www.caseys.com",
   "bigPicture": {
     "paragraphs": [
       "Casey's General Stores' revenue rose 13.8% to $18.7B at a 4.2% operating margin, generating $648.9M of free cash flow. The latest quarter (Q1 FY27) grew 24.3%.",
       "Revenue is reported as one consolidated line. The catalyst is food margin and store growth. The exposure is cigarette volumes and fuel margins. The absence of a segment split puts more weight on the group margin and cash conversion.",
-      "At $690.62, the equity is worth $25.5B, or 33.0x trailing earnings and 24.2x EV/EBITDA. The earnings multiple is 81.1% above the 18.2x peer median. The stock is 40% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $687.07, the equity is worth $25.4B, or 32.9x trailing earnings and 24.1x EV/EBITDA. The earnings multiple is 112.4% above the 15.5x peer median. The stock is 40% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Casey's is a convenience-store chain with a fuel and prepared-food mix, so traffic, cigarette volumes and food margins drive earnings."
   },
@@ -53,7 +53,7 @@ export const CASY: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 9.4% a year from FY2019 to FY2026. The latest quarter (Q1 FY27) grew 24.3% year over year. The current-year consensus looks for $21.1B of revenue and $21.35 of EPS.",
+      "Revenue compounded at 9.4% a year from FY2019 to FY2026. The latest quarter (Q1 FY27) grew 24.3% year over year. The current-year consensus looks for $21.1B of revenue and $21.32 of EPS.",
       "The next leg depends on food margin and store growth. For Casey's General Stores, sales growth is only worth paying for if inventory turns and markdowns stay under control."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const CASY: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $648.9M, or 3.5% of revenue. Operating cash flow covered 192.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.5% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $648.9M, or 3.5% of revenue. Operating cash flow covered 192.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.5% of revenue, which is low relative to the revenue base.",
       "Net debt is $1.9B, or 1.7x EBITDA. Interest cover is 8.6x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $690.62, the shares trade at 33.0x trailing earnings and 24.2x EV/EBITDA, with a 2.5% free-cash-flow yield. The earnings yield is 3.0%. The earnings multiple is 81.1% above the 18.2x peer median.",
+      "At $687.07, the shares trade at 32.9x trailing earnings and 24.1x EV/EBITDA, with a 2.6% free-cash-flow yield. The earnings yield is 3.0%. The earnings multiple is 112.4% above the 15.5x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the third-party consensus carry a mean target of $790.35, 14.4% above the latest close. The range runs from $709.00 to $933.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $21.1B of revenue and $21.35 of EPS. EPS estimates are up 0.2% over 30 days and down 0.1% over 90 days. That implies 13.2% growth from the trailing base."
+      "21 analysts in the third-party consensus carry a mean target of $788.67, 14.8% above the latest close. The range runs from $709.00 to $933.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $21.1B of revenue and $21.32 of EPS. EPS estimates are little changed over 30 days and down 0.4% over 90 days. That implies 13.3% growth from the trailing base."
     ]
   },
   "risks": {

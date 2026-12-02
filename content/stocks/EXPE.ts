@@ -10,17 +10,17 @@ export const EXPE: StockStory = {
     "Revenue: $16.2B, +12.9% year over year.",
     "Profitability: 17.2% operating margin and 13.0% net margin.",
     "Cash: $3.7B free cash flow, a 23.1% margin, against $107M of net cash.",
-    "Valuation: 13.7x trailing earnings and 7.8x EV/EBITDA."
+    "Valuation: 13.3x trailing earnings and 7.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/expe-20251231.htm",
   "irUrl": "https://www.expediagroup.com",
   "bigPicture": {
     "paragraphs": [
       "Expedia Group's revenue rose 12.9% to $16.2B at a 17.2% operating margin, generating $3.7B of free cash flow. The latest quarter (Q3 FY26) grew 11.9%.",
       "B2 C is 64.3% of revenue and Business To Business is 32.9%. The US is the largest geography at 59.1% of revenue. The near-term driver is b2B and advertising. The risk is bookings and marketing efficiency.",
-      "At $243.62, the equity is worth $28.9B, or 13.7x trailing earnings and 7.8x EV/EBITDA. The earnings multiple is 19.3% below the 17.0x peer median. The stock is 37% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $248.70, the equity is worth $28.1B, or 13.3x trailing earnings and 7.6x EV/EBITDA. The earnings multiple is 22.4% below the 17.2x peer median. The stock is 40% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Expedia is an online travel agency, so bookings, take rate and marketing efficiency drive margins."
   },
@@ -79,20 +79,20 @@ export const EXPE: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3.7B, or 23.1% of revenue. Operating cash flow covered 299.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.7% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $3.7B, or 23.1% of revenue. Operating cash flow covered 299.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.7% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $107M of net cash. Interest cover is 7.9x. The net cash position is optionality: it can fund investment, acquisitions or returns."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $243.62, the shares trade at 13.7x trailing earnings and 7.8x EV/EBITDA, with a 13.0% free-cash-flow yield. The earnings yield is 7.3%. The earnings multiple is 19.3% below the 17.0x peer median.",
+      "At $248.70, the shares trade at 13.3x trailing earnings and 7.6x EV/EBITDA, with a 13.3% free-cash-flow yield. The earnings yield is 7.5%. The earnings multiple is 22.4% below the 17.2x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "33 analysts in the third-party consensus carry a mean target of $332.03, 36.3% above the latest close. The range runs from $235.00 to $430.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $16.4B of revenue and $21.36 of EPS. EPS estimates are up 2.3% over 30 days and up 3.1% over 90 days. That implies 1.1% growth from the trailing base."
+      "33 analysts in the third-party consensus carry a mean target of $332.03, 33.5% above the latest close. The range runs from $235.00 to $430.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $16.4B of revenue and $21.36 of EPS. EPS estimates are up 2.2% over 30 days and up 2.6% over 90 days. That implies 1.1% growth from the trailing base."
     ]
   },
   "risks": {

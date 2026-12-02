@@ -10,17 +10,17 @@ export const AEP: StockStory = {
     "Revenue: $22.2B, +8.2% year over year.",
     "Profitability: 24.3% operating margin and 17.1% net margin.",
     "Cash: $2.6B free cash flow, an 11.7% margin, against $50.6B of net debt.",
-    "Valuation: 18.3x trailing earnings and 13.9x EV/EBITDA."
+    "Valuation: 18.2x trailing earnings and 13.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000013/aep-20251231.htm",
   "irUrl": "https://www.aep.com",
   "bigPicture": {
     "paragraphs": [
       "American Electric Power Company's revenue rose 8.2% to $22.2B at a 24.3% operating margin, generating $2.6B of free cash flow. The latest quarter (Q1 FY26) grew 5.2%.",
       "Vertically Integrated Utilities is 59.0% of revenue and Transmission & Distribution Companies is 28.1%. The near-term driver is data-center load growth and the outcome of pending rate cases. The risk is rate cases.",
-      "At $127.55, the equity is worth $69.5B, or 18.3x trailing earnings and 13.9x EV/EBITDA. The earnings multiple is 16.5% below the 21.9x peer median. The stock is 54% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $127.02, the equity is worth $69.2B, or 18.2x trailing earnings and 13.9x EV/EBITDA. The earnings multiple is 16.4% below the 21.8x peer median. The stock is 52% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "American Electric Power is a regulated utility whose earnings depend on rate-base growth, allowed returns and the cost of financing its grid."
   },
@@ -79,19 +79,19 @@ export const AEP: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2.6B, or 11.7% of revenue. Operating cash flow covered 187.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 15.5% of revenue, which is a meaningful claim on cash.",
+      "Cash generation was $2.6B, or 11.7% of revenue. Operating cash flow covered 187.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 15.5% of revenue, which is a meaningful claim on cash.",
       "Net debt is $50.6B, or 5.6x EBITDA. Interest cover is 2.6x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $127.55, the shares trade at 18.3x trailing earnings and 13.9x EV/EBITDA, with a 3.7% free-cash-flow yield. The earnings yield is 5.5%. The earnings multiple is 16.5% below the 21.9x peer median.",
+      "At $127.02, the shares trade at 18.2x trailing earnings and 13.9x EV/EBITDA, with a 3.8% free-cash-flow yield. The earnings yield is 5.5%. The earnings multiple is 16.4% below the 21.8x peer median.",
       "The multiple is a bond-proxy utility multiple; it assumes rate-base growth and constructive regulation. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the third-party consensus carry a mean target of $142.02, 11.3% above the latest close. The range runs from $126.00 to $154.00. The range is tight, so the debate is about timing rather than direction. That is the published view, not a Stockmonk target.",
+      "22 analysts in the third-party consensus carry a mean target of $142.02, 11.8% above the latest close. The range runs from $126.00 to $154.00. The range is tight, so the debate is about timing rather than direction. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $23.5B of revenue and $6.47 of EPS. EPS estimates are up 1.1% over 30 days and up 1.6% over 90 days. That implies 6.0% growth from the trailing base."
     ]
   },

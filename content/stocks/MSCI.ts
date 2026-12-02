@@ -10,25 +10,25 @@ export const MSCI: StockStory = {
     "Revenue: $3.4B, +12.3% year over year.",
     "Profitability: 55.7% operating margin and 40.3% net margin.",
     "Cash: $1.6B free cash flow, a 45.9% margin, against $6.5B of net debt.",
-    "Valuation: 32.8x trailing earnings and 26.7x EV/EBITDA."
+    "Valuation: 33.0x trailing earnings and 26.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1408198/000140819826000011/msci-20251231.htm",
   "irUrl": "https://www.msci.com",
   "bigPicture": {
     "paragraphs": [
       "MSCI's revenue rose 12.3% to $3.4B at a 55.7% operating margin, generating $1.6B of free cash flow. The latest quarter (Q3 FY26) grew 12.4%. The operating margin and cash conversion are the next things to test.",
       "Revenue is reported as one consolidated line. Americas is the largest geography at 44.9% of revenue. The catalyst is asset inflows and index products. The exposure is AUM-linked fees and competition.",
-      "At $634.08, the equity is worth $45.3B, or 32.8x trailing earnings and 26.7x EV/EBITDA. The earnings multiple is 34.1% above the 24.4x peer median. The stock is 74% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $638.18, the equity is worth $45.6B, or 33.0x trailing earnings and 26.9x EV/EBITDA. The earnings multiple is 30.5% above the 25.3x peer median. The stock is 76% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "MSCI sells indexes, analytics and ESG data, a high-margin subscription business where assets under benchmark, retention and pricing drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "MSCI Inc., together with its subsidiaries, provides research-based data, analytics, and indexes, supported by advanced technology worldwide.",
-      "MSCI does not report a product gross margin; technology, data and compensation sit inside the operating line, leaving a 55.7% operating margin. That is 13.1 points above the peer median of 42.6%.",
-      "Capital spending runs at 1.1% of revenue, which is low relative to the revenue base. Net debt is $6.5B, or 3.3x EBITDA. Return on invested capital was 44.0%. That is 27.1 points above the peer median of 16.9%."
+      "MSCI does not report a product gross margin; technology, data and compensation sit inside the operating line, leaving a 55.7% operating margin. That is 17.2 points above the peer median of 38.5%.",
+      "Capital spending runs at 1.1% of revenue, which is low relative to the revenue base. Net debt is $6.5B, or 3.3x EBITDA. Return on invested capital was 44.0%. That is 28.9 points above the peer median of 15.1%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const MSCI: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Activity, client assets and subscriptions drive revenue; take rate and data pricing drive the margin. The edge is index franchise and analytics.",
-      "The operating margin is 55.7%, 13.1 points above the peer median of 42.6%. The next dollar of revenue matters less than the margin it carries."
+      "The operating margin is 55.7%, 17.2 points above the peer median of 38.5%. The next dollar of revenue matters less than the margin it carries."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const MSCI: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.6B, or 45.9% of revenue. Operating cash flow covered 132.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.1% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $1.6B, or 45.9% of revenue. Operating cash flow covered 132.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.1% of revenue, which is low relative to the revenue base.",
       "Net debt is $6.5B, or 3.3x EBITDA. Interest cover is 6.9x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $634.08, the shares trade at 32.8x trailing earnings and 26.7x EV/EBITDA, with a 3.5% free-cash-flow yield. The earnings yield is 3.1%. The earnings multiple is 34.1% above the 24.4x peer median.",
+      "At $638.18, the shares trade at 33.0x trailing earnings and 26.9x EV/EBITDA, with a 3.5% free-cash-flow yield. The earnings yield is 3.0%. The earnings multiple is 30.5% above the 25.3x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the third-party consensus carry a mean target of $689.94, 8.8% above the latest close. The range runs from $585.00 to $760.00. That is the published view, not a Stockmonk target.",
+      "17 analysts in the third-party consensus carry a mean target of $689.94, 8.1% above the latest close. The range runs from $585.00 to $760.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $3.5B of revenue and $19.68 of EPS. EPS estimates are little changed over 30 days and little changed over 90 days. That implies 2.7% growth from the trailing base."
     ]
   },

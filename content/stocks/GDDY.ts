@@ -10,25 +10,25 @@ export const GDDY: StockStory = {
     "Revenue: $5.2B, +6.4% year over year.",
     "Profitability: 25.7% operating margin and 18.6% net margin.",
     "Cash: $1.7B free cash flow, a 33.7% margin, against $2.7B of net debt.",
-    "Valuation: 13.4x trailing earnings and 11.0x EV/EBITDA."
+    "Valuation: 13.0x trailing earnings and 10.8x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1609711/000160971126000010/gddy-20251231.htm",
   "irUrl": "https://www.godaddy.com",
   "bigPicture": {
     "paragraphs": [
       "GoDaddy's revenue rose 6.4% to $5.2B at a 25.7% operating margin, generating $1.7B of free cash flow. The latest quarter (Q3 FY26) grew 6.0%. The scale of the revenue base matters less than the margin it earns.",
       "Core Platform is 61.8% of revenue and Applications & Commerce is 38.2%. The US is the largest geography at 67.1% of revenue. The catalyst is payments and AI. The exposure is ARPU and retention.",
-      "At $106.41, the equity is worth $12.9B, or 13.4x trailing earnings and 11.0x EV/EBITDA. The earnings multiple is 84.9% below the 88.7x peer median. The stock is 58% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $103.29, the equity is worth $12.5B, or 13.0x trailing earnings and 10.8x EV/EBITDA. The earnings multiple is 62.8% below the 35.0x peer median. The stock is 53% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "GoDaddy sells domains and small-business tools, so ARPU, payments and retention drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "GoDaddy Inc. engages in the design and development of cloud-based products in the United States and internationally.",
-      "GoDaddy does not report a product gross margin; R&D and sales and marketing sit inside the operating line, leaving a 25.7% operating margin. That is 5.4 points above the peer median of 20.3%.",
-      "Capital spending runs at 0.5% of revenue, which is low relative to the revenue base. Net debt is $2.7B, or 1.9x EBITDA. Return on invested capital was 28.8%. That is 15.7 points above the peer median of 13.0%."
+      "GoDaddy does not report a product gross margin; R&D and sales and marketing sit inside the operating line, leaving a 25.7% operating margin. That is 16.5 points above the peer median of 9.3%.",
+      "Capital spending runs at 0.5% of revenue, which is low relative to the revenue base. Net debt is $2.7B, or 1.9x EBITDA. Return on invested capital was 28.8%. That is 21.6 points above the peer median of 7.2%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const GDDY: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is domain and small-business tools.",
-      "The operating margin is 25.7%, 5.4 points above the peer median of 20.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is 25.7%, 16.5 points above the peer median of 9.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const GDDY: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.7B, or 33.7% of revenue. Operating cash flow covered 182.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.5% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $1.7B, or 33.7% of revenue. Operating cash flow covered 182.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.5% of revenue, which is low relative to the revenue base.",
       "Net debt is $2.7B, or 1.9x EBITDA. Interest cover is 8.9x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $106.41, the shares trade at 13.4x trailing earnings and 11.0x EV/EBITDA, with a 13.5% free-cash-flow yield. The earnings yield is 7.5%. The earnings multiple is 84.9% below the 88.7x peer median.",
+      "At $103.29, the shares trade at 13.0x trailing earnings and 10.8x EV/EBITDA, with a 13.9% free-cash-flow yield. The earnings yield is 7.7%. The earnings multiple is 62.8% below the 35.0x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $118.94, 11.8% above the latest close. The range runs from $76.00 to $170.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "16 analysts in the third-party consensus carry a mean target of $118.94, 15.1% above the latest close. The range runs from $76.00 to $170.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $5.3B of revenue and $7.55 of EPS. EPS estimates are up 2.1% over 30 days and up 2.0% over 90 days. That implies 1.5% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const GDDY: StockStory = {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 25.7% margins. $2.7B of net debt is the weak link.",
       "What would change the view is leverage falling below 1.4x EBITDA, not a single quarter. The key exposure is ARPU and retention.",
-      "The composite of 64/100 blends a strong cash generation reading with a weak balance sheet one; the gap is the story."
+      "The composite of 65/100 blends a strong cash generation reading with a weak balance sheet one; the gap is the story."
     ],
     "questions": [
       "How much growth comes from existing customers?",

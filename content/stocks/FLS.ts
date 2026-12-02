@@ -10,25 +10,25 @@ export const FLS: StockStory = {
     "Revenue: $4.7B, +0.2% year over year.",
     "Profitability: 10.0% operating margin and 5.4% net margin.",
     "Cash: $153.7M free cash flow, a 3.3% margin, against $756M of net debt.",
-    "Valuation: 40.7x trailing earnings and 19.3x EV/EBITDA."
+    "Valuation: 41.7x trailing earnings and 19.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/30625/000003062526000003/fls-20251231.htm",
   "irUrl": "https://www.flowserve.com",
   "bigPicture": {
     "paragraphs": [
       "Flowserve's revenue was flat at $4.7B at a 10.0% operating margin, generating $153.7M of free cash flow. The latest quarter (Q3 FY26) grew 5.4%. The consensus estimate and the current multiple frame the near-term debate.",
       "FPD is 68.3% of revenue and FCD is 31.7%. The US is the largest geography at 41.6% of revenue. What could lift the return is aftermarket and margin. The thing to watch is energy capex and aftermarket.",
-      "At $81.71, the equity is worth $10.4B, or 40.7x trailing earnings and 19.3x EV/EBITDA. The earnings multiple is 35.2% above the 30.1x peer median. The stock is 63% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $83.84, the equity is worth $10.6B, or 41.7x trailing earnings and 19.7x EV/EBITDA. The earnings multiple is 47.6% above the 28.3x peer median. The stock is 71% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Flowserve makes flow-control equipment, so aftermarket, backlog and energy capex drive margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "Flowserve Corporation designs, manufactures, distributes, and services industrial flow management equipment in the United States, Canada, Mexico, Europe, the Middle East, Africa, and the Asia Pacific.",
-      "Flowserve earned a 34.2% gross margin, and materials, labor and capacity absorbed 24.2% of revenue, leaving a 10.0% operating margin. That is 4.2 points above the peer median of 5.8%.",
-      "Capex is 1.5% of revenue, so the business is asset-light. Net debt is $756M, or 1.3x EBITDA. Return on invested capital was 9.7%. That is 3.4 points above the peer median of 6.3%."
+      "Flowserve earned a 34.2% gross margin, and materials, labor and capacity absorbed 24.2% of revenue, leaving a 10.0% operating margin. That is 7.4 points below the peer median of 17.4%.",
+      "Capex is 1.5% of revenue, so the business is asset-light. Net debt is $756M, or 1.3x EBITDA. Return on invested capital was 9.7%. That is roughly in line with the peer median of 9.8%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const FLS: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The edge is flow-control installed base.",
-      "The operating margin is 10.0%, 4.2 points above the peer median of 5.8%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is 10.0%, 7.4 points below the peer median of 17.4%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const FLS: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $153.7M, or 3.3% of revenue. Operating cash flow covered 146.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.5% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $153.7M, or 3.3% of revenue. Operating cash flow covered 146.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.5% of revenue, which is low relative to the revenue base.",
       "Net debt is $756M, or 1.3x EBITDA. Interest cover is 5.1x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $81.71, the shares trade at 40.7x trailing earnings and 19.3x EV/EBITDA, with a 1.5% free-cash-flow yield. The earnings yield is 2.5%. The earnings multiple is 35.2% above the 30.1x peer median.",
+      "At $83.84, the shares trade at 41.7x trailing earnings and 19.7x EV/EBITDA, with a 1.4% free-cash-flow yield. The earnings yield is 2.4%. The earnings multiple is 47.6% above the 28.3x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "10 analysts in the third-party consensus carry a mean target of $91.20, 11.6% above the latest close. The range runs from $75.00 to $100.00. That is the published view, not a Stockmonk target.",
+      "10 analysts in the third-party consensus carry a mean target of $91.20, 8.8% above the latest close. The range runs from $75.00 to $100.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $4.8B of revenue and $4.16 of EPS. EPS estimates are up 1.1% over 30 days and up 1.0% over 90 days. That implies 3.1% growth from the trailing base."
     ]
   },

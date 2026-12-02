@@ -13,7 +13,7 @@ export const AZEK: StockStory = {
     "Valuation: final consideration $26.45 in cash plus 1.0340 James Hardie shares per AZEK share; no live multiple or consensus target."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1782754/000162828024048629/azek-20240930.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001782754&type=&dateb=&owner=include&count=40",
   "bigPicture": {
@@ -148,7 +148,7 @@ export const AZEK: StockStory = {
     "paragraphs": [
       "The AZEK Company is an archived Industrials company with $1.5B of final revenue, a 15.4% operating margin and a 13.7% free-cash-flow margin. The James Hardie transaction valued the equity at $26.45 in cash plus 1.0340 James Hardie shares per AZEK share.",
       "There is no current price, target or rating to update. The archived factor scores are a historical description of the business at the point of the transaction.",
-      "The scorecard averages 40/100, but the dispersion matters more: cash generation is 49/100 and valuation is 25/100."
+      "The scorecard averages 40/100, but the dispersion matters more: cash generation is 50/100 and valuation is 25/100."
     ],
     "questions": [
       "What did the final financial record show?",

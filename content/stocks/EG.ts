@@ -10,17 +10,17 @@ export const EG: StockStory = {
     "Revenue: $16.2B, -8.7% year over year.",
     "Profitability: 13.9% operating margin and 11.7% net margin.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 8.5x trailing earnings and no meaningful EV/EBITDA multiple."
+    "Valuation: 8.4x trailing earnings and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1095073/000109507326000006/eg-20251231.htm",
   "irUrl": "https://www.everestglobal.com",
   "bigPicture": {
     "paragraphs": [
       "Everest Group's revenue fell 8.7% to $16.2B, with a 13.3% return on equity. The latest quarter (Q3 FY26) fell 14.0%. The multiple and the capital return are the two numbers that matter from here.",
       "Revenue is reported as one consolidated line. The catalyst is pricing and reserve development. The exposure is catastrophes and reserves. The business is judged on whether the consolidated margin and returns can improve from here.",
-      "At $434.87, the equity is worth $16.1B, or 8.5x trailing earnings and no meaningful EV/EBITDA multiple. The stock is 98% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $430.80, the equity is worth $16B, or 8.4x trailing earnings and no meaningful EV/EBITDA multiple. The stock is 95% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Everest is a reinsurer, so catastrophe losses, reserve development and pricing drive returns."
   },
@@ -79,19 +79,19 @@ export const EG: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
+      "FCF is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
       "For an insurer, reserves and the investment portfolio matter more than net debt. For an insurer, cash flow includes investment income and reserve movements, so the margin is not directly comparable to an industrial."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $434.87, the shares trade at 8.5x trailing earnings and no meaningful EV/EBITDA multiple. The earnings yield is 11.7%. The peer comparison is a starting point; the company's own history is the second reference.",
+      "At $430.80, the shares trade at 8.4x trailing earnings and no meaningful EV/EBITDA multiple. The earnings yield is 11.8%. The peer comparison is a starting point; the company's own history is the second reference.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. For an insurer, price-to-book and return on equity are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $440.31, 1.3% above the latest close. The range runs from $378.00 to $530.00. That is the published view, not a Stockmonk target.",
+      "16 analysts in the third-party consensus carry a mean target of $440.31, 2.2% above the latest close. The range runs from $378.00 to $530.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $12.3B of revenue and $54.23 of EPS. EPS estimates are up 0.1% over 30 days and up 0.9% over 90 days. That implies a 24.1% decline from the trailing base."
     ]
   },

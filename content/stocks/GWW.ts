@@ -10,17 +10,17 @@ export const GWW: StockStory = {
     "Revenue: $19.4B, +9.1% year over year.",
     "Profitability: 15.8% operating margin and 11.5% net margin.",
     "Cash: $1.7B free cash flow, an 8.9% margin, against $2.1B of net debt.",
-    "Valuation: 29.8x trailing earnings and 20.1x EV/EBITDA."
+    "Valuation: 30.2x trailing earnings and 20.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000011/gww-20251231.htm",
   "irUrl": "https://www.grainger.com",
   "bigPicture": {
     "paragraphs": [
       "W.W. Grainger's revenue rose 9.1% to $19.4B at a 15.8% operating margin, generating $1.7B of free cash flow. The latest quarter (Q3 FY26) grew 11.3%.",
       "High Touch Solutions NA is 78.0% of revenue and Endless Assortment is 20.2%. The US is the largest geography at 80.5% of revenue. What could lift the return is volume growth and margin. The thing to watch is industrial demand and pricing.",
-      "At $1,410.86, the equity is worth $66B, or 29.8x trailing earnings and 20.1x EV/EBITDA. The earnings multiple is 10.9% below the 33.4x peer median. The stock is 81% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $1,432.43, the equity is worth $67.1B, or 30.2x trailing earnings and 20.4x EV/EBITDA. The earnings multiple is 11.1% below the 34.0x peer median. The stock is 85% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Grainger distributes maintenance, repair and operating supplies, a scale distribution business where pricing, availability and customer penetration drive margins."
   },
@@ -79,20 +79,20 @@ export const GWW: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1.7B, or 8.9% of revenue. Operating cash flow covered 118.1% of net income; reported profit is converting into cash cleanly. Capex absorbed 3.5% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $1.7B, or 8.9% of revenue. Operating cash flow covered 118.1% of net income; reported profit is converting into cash cleanly. Capex absorbed 3.5% of revenue, which is low relative to the revenue base.",
       "Net debt is $2.1B, or 0.6x EBITDA. Interest cover is 49.4x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $1,410.86, the shares trade at 29.8x trailing earnings and 20.1x EV/EBITDA, with a 2.6% free-cash-flow yield. The earnings yield is 3.4%. The earnings multiple is 10.9% below the 33.4x peer median.",
-      "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
+      "At $1,432.43, the shares trade at 30.2x trailing earnings and 20.4x EV/EBITDA, with a 2.6% free-cash-flow yield. The earnings yield is 3.3%. The earnings multiple is 11.1% below the 34.0x peer median.",
+      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $1,452.00, 2.9% above the latest close. The range runs from $1,180.00 to $1,645.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $19.9B of revenue and $47.71 of EPS. EPS estimates are up 2.7% over 30 days and up 2.8% over 90 days. That implies 2.8% growth from the trailing base."
+      "14 analysts in the third-party consensus carry a mean target of $1,452.00, 1.4% above the latest close. The range runs from $1,180.00 to $1,645.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $19.9B of revenue and $47.71 of EPS. EPS estimates are up 2.7% over 30 days and up 2.7% over 90 days. That implies 2.8% growth from the trailing base."
     ]
   },
   "risks": {

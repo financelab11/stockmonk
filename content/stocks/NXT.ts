@@ -10,17 +10,17 @@ export const NXT: StockStory = {
     "Revenue: $3.8B, +13.7% year over year.",
     "Profitability: 19.0% operating margin and 16.0% net margin.",
     "Cash: $512.3M free cash flow, a 13.4% margin, against $1B of net cash.",
-    "Valuation: 16.8x trailing earnings and 12.1x EV/EBITDA."
+    "Valuation: 18.0x trailing earnings and 13.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1852131/000185213126000017/nxt-20260331.htm",
   "irUrl": "https://www.nextpower.com",
   "bigPicture": {
     "paragraphs": [
       "Nextpower's revenue rose 13.7% to $3.8B at a 19.0% operating margin, generating $512.3M of free cash flow. The latest quarter (Q2 FY27) grew 22.5%. The next test is whether the current profitability can be sustained.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 76.7% of revenue. The near-term driver is backlog and international growth. The risk is utility demand and steel costs.",
-      "At $67.55, the equity is worth $10.3B, or 16.8x trailing earnings and 12.1x EV/EBITDA. The earnings multiple is 13.6% below the 19.5x peer median. The stock is 4% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $73.24, the equity is worth $11B, or 18.0x trailing earnings and 13.0x EV/EBITDA. The earnings multiple is 11.0% below the 20.2x peer median. The stock is 10% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Nextpower makes solar trackers and energy technology for utility-scale projects, a project business where installations, steel costs and backlog drive revenue."
   },
@@ -79,20 +79,20 @@ export const NXT: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $512.3M, or 13.4% of revenue. Operating cash flow covered 96.1% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.3% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $512.3M, or 13.4% of revenue. Operating cash flow covered 96.1% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.3% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $1B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $67.55, the shares trade at 16.8x trailing earnings and 12.1x EV/EBITDA, with a 5.0% free-cash-flow yield. The earnings yield is 5.9%. The earnings multiple is 13.6% below the 19.5x peer median.",
+      "At $73.24, the shares trade at 18.0x trailing earnings and 13.0x EV/EBITDA, with a 4.6% free-cash-flow yield. The earnings yield is 5.6%. The earnings multiple is 11.0% below the 20.2x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "29 analysts in the third-party consensus carry a mean target of $126.31, 87.0% above the latest close. The range runs from $70.00 to $164.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $4.4B of revenue and $4.77 of EPS. EPS estimates are down 3.4% over 30 days and up 2.5% over 90 days. That implies 14.1% growth from the trailing base."
+      "29 analysts in the third-party consensus carry a mean target of $126.31, 72.5% above the latest close. The range runs from $70.00 to $164.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $4.4B of revenue and $4.77 of EPS. EPS estimates are down 0.3% over 30 days and up 2.5% over 90 days. That implies 14.1% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const NXT: StockStory = {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of 19.0% margins. The weak link is growth.",
       "What would change the view is organic growth returning above 16.7%, not a single quarter. The key exposure is utility demand and steel costs.",
-      "On the scorecard, the composite is 64/100. The spread between balance sheet and growth is the useful part; the average hides it."
+      "On the scorecard, the composite is 63/100. The spread between balance sheet and growth is the useful part; the average hides it."
     ],
     "questions": [
       "How much of the capex plan is already approved?",

@@ -10,17 +10,17 @@ export const ERIE: StockStory = {
     "Revenue: $4.1B, +2.0% year over year.",
     "Profitability: 17.9% operating margin and 14.0% net margin.",
     "Cash: $554M free cash flow, a 13.4% margin, against $1.7B of net cash.",
-    "Valuation: 25.4x trailing earnings and 16.4x EV/EBITDA."
+    "Valuation: 22.2x trailing earnings and 14.1x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/922621/000162828026010666/erie-20251231.htm",
   "irUrl": "https://www.erieinsurance.com",
   "bigPicture": {
     "paragraphs": [
       "Erie Indemnity's revenue rose 2.0% to $4.1B at a 17.9% operating margin, generating $554M of free cash flow. The latest quarter (Q3 FY26) was flat.",
       "Management Operations is the whole revenue base. What could lift the return is policy growth and management fee. The thing to watch is policy growth and fee rates.",
-      "At $279.90, the equity is worth $14.6B, or 25.4x trailing earnings and 16.4x EV/EBITDA. The earnings multiple is 1.1% below the 25.7x peer median. The stock is 78% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $277.37, the equity is worth $12.8B, or 22.2x trailing earnings and 14.1x EV/EBITDA. The earnings multiple is 12.0% below the 25.3x peer median. The stock is 75% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Erie Indemnity manages the Erie Insurance Exchange, so policy growth and management-fee rates drive revenue."
   },
@@ -79,14 +79,14 @@ export const ERIE: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $554M, or 13.4% of revenue. Operating cash flow covered 122.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.8% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $554M, or 13.4% of revenue. Operating cash flow covered 122.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.8% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $1.7B of net cash. That gives management room to invest or return capital without leaning on the balance sheet. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $279.90, the shares trade at 25.4x trailing earnings and 16.4x EV/EBITDA, with a 3.8% free-cash-flow yield. The earnings yield is 3.9%. The earnings multiple is 1.1% below the 25.7x peer median.",
-      "The multiple is in line with the peer median, so the debate is company-specific. The multiple holds if the current economics persist and compresses if they fade."
+      "At $277.37, the shares trade at 22.2x trailing earnings and 14.1x EV/EBITDA, with a 4.3% free-cash-flow yield. The earnings yield is 4.5%. The earnings multiple is 12.0% below the 25.3x peer median.",
+      "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
@@ -148,7 +148,7 @@ export const ERIE: StockStory = {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of 17.9% margins. The weak link is growth.",
       "What would change the view is organic growth returning above 5.0%, not a single quarter. The key exposure is policy growth and fee rates.",
-      "The scorecard puts the composite at 56/100. Focus on the balance sheet-to-growth spread rather than the average."
+      "The scorecard puts the composite at 58/100. Focus on the balance sheet-to-growth spread rather than the average."
     ],
     "questions": [
       "How much of growth is organic versus acquired?",

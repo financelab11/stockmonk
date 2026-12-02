@@ -10,17 +10,17 @@ export const MRSH: StockStory = {
     "Revenue: $28.5B, +7.6% year over year.",
     "Profitability: 21.4% operating margin and 14.2% net margin.",
     "Cash: $4.2B free cash flow, a 14.6% margin, against $18.7B of net debt.",
-    "Valuation: 25.7x trailing earnings and 19.0x EV/EBITDA."
+    "Valuation: 25.3x trailing earnings and 18.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/62709/000006270926000022/mrsh-20251231.htm",
   "irUrl": "https://www.marsh.com",
   "bigPicture": {
     "paragraphs": [
       "Marsh & McLennan Companies' revenue rose 7.6% to $28.5B at a 21.4% operating margin, generating $4.2B of free cash flow. The latest quarter (Q3 FY26) grew 8.1%.",
       "Riskand Insurance Services is 64.0% of revenue and Consulting is 36.3%. The US is the largest geography at 49.5% of revenue. The near-term driver is organic growth and margin. The risk is commercial rates and integration.",
-      "At $218.34, the equity is worth $103.8B, or 25.7x trailing earnings and 19.0x EV/EBITDA. The earnings multiple is 1.1% above the 25.4x peer median. The stock is 99% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $214.75, the equity is worth $102.1B, or 25.3x trailing earnings and 18.7x EV/EBITDA. The earnings multiple is 13.6% above the 22.2x peer median. The stock is 93% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Marsh McLennan is an insurance broker and consulting group, so organic fee growth, retention and the risk/consulting mix drive earnings."
   },
@@ -79,19 +79,19 @@ export const MRSH: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $4.2B, or 14.6% of revenue. Operating cash flow covered 127.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.0% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $4.2B, or 14.6% of revenue. Operating cash flow covered 127.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $18.7B, or 2.9x EBITDA. Interest cover is 6.3x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $218.34, the shares trade at 25.7x trailing earnings and 19.0x EV/EBITDA, with a 4.0% free-cash-flow yield. The earnings yield is 3.9%. The earnings multiple is 1.1% above the 25.4x peer median.",
-      "The multiple is in line with the peer median, so the debate is company-specific. The multiple holds if the current economics persist and compresses if they fade."
+      "At $214.75, the shares trade at 25.3x trailing earnings and 18.7x EV/EBITDA, with a 4.1% free-cash-flow yield. The earnings yield is 4.0%. The earnings multiple is 13.6% above the 22.2x peer median.",
+      "The multiple is above the peer median, leaving less room for disappointment. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $210.48, 3.6% below the latest close. The range runs from $180.00 to $235.00. That is the published view, not a Stockmonk target.",
+      "21 analysts in the third-party consensus carry a mean target of $210.48, 2.0% below the latest close. The range runs from $180.00 to $235.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $28.7B of revenue and $10.49 of EPS. EPS estimates are little changed over 30 days and up 0.3% over 90 days. That implies 1.0% growth from the trailing base."
     ]
   },

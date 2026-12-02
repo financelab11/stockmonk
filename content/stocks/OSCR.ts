@@ -10,17 +10,17 @@ export const OSCR: StockStory = {
     "Revenue: $27.1M, +10.8% year over year.",
     "Profitability: operating margin not meaningful; net margin not meaningful.",
     "Cash: reported free cash flow of $4.1B is not comparable to the reported revenue line.",
-    "Valuation: 9.8x trailing earnings and no meaningful EV/EBITDA multiple."
+    "Valuation: 8.8x trailing earnings and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1568651/000156865126000011/oscr-20251231.htm",
   "irUrl": "https://www.hioscar.com",
   "bigPicture": {
     "paragraphs": [
       "Oscar Health's revenue rose 10.8% to $27.1M. The latest quarter (Q3 FY26) fell 28.5%. The market is already paying for a view; the financials are the check.",
       "Revenue is reported as one consolidated line. The upside is membership growth and margin. What would break it is medical costs and ACA subsidies. The business is judged on whether the consolidated margin and returns can improve from here.",
-      "At $27.03, the equity is worth $8.4B, or 9.8x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 45.7% below the 18.1x peer median. The stock is 59% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $27.20, the equity is worth $7.5B, or 8.8x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 52.0% below the 18.2x peer median. The stock is 59% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Oscar Health sells individual and small-group insurance, a technology-enabled insurer where membership, medical costs and ACA subsidies drive margins."
   },
@@ -85,13 +85,13 @@ export const OSCR: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At $27.03, the shares trade at 9.8x trailing earnings and no meaningful EV/EBITDA multiple, with a 49.3% free-cash-flow yield. The earnings yield is 10.2%. The earnings multiple is 45.7% below the 18.1x peer median.",
+      "At $27.20, the shares trade at 8.8x trailing earnings and no meaningful EV/EBITDA multiple, with a 55.3% free-cash-flow yield. The earnings yield is 11.4%. The earnings multiple is 52.0% below the 18.2x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "10 analysts in the third-party consensus carry a mean target of $37.00, 36.9% above the latest close. The range runs from $27.00 to $49.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "10 analysts in the third-party consensus carry a mean target of $37.00, 36.0% above the latest close. The range runs from $27.00 to $49.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for 62.9% revenue growth, with EPS of 2.48 in the reporting currency. EPS estimates are up 27.6% over 30 days and up 41.7% over 90 days."
     ]
   },
@@ -148,7 +148,7 @@ export const OSCR: StockStory = {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of the current economics. The weak link is growth.",
       "What would change the view is organic growth returning above 13.8%, not a single quarter. The key exposure is medical costs and ACA subsidies.",
-      "The scorecard averages 83/100, but the dispersion matters more: cash generation is 100/100 and growth is 25/100."
+      "The scorecard averages 83/100, but the dispersion matters more: cash generation is 100/100 and growth is 26/100."
     ],
     "questions": [
       "Is medical cost trend running above or below premium rates?",

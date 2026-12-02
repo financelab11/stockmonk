@@ -13,14 +13,14 @@ export const ARRY: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1820721/000182072126000008/arry-20251231.htm",
   "irUrl": "https://arraytechinc.com",
   "bigPicture": {
     "paragraphs": [
       "Array Technologies' revenue fell 15.9% to $1.1B at an -8.2% operating margin, generating $111.8M of free cash flow. The latest quarter (Q3 FY26) fell 16.1%.",
       "Array Legacy Operations is 83.4% of revenue and STI Operations is 16.6%. The US is the largest geography at 81.1% of revenue. The near-term driver is utility bookings and international project wins. The risk is utility-scale solar demand and steel costs.",
-      "At $4.14, the equity is worth $638.7M, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 11% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $4.44, the equity is worth $685M, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 15% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Array makes solar trackers, a project-driven business where utility-scale installations, steel costs and customer concentration drive margins."
   },
@@ -53,7 +53,7 @@ export const ARRY: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 23.6% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) fell 16.1% year over year. The current-year consensus looks for $1.4B of revenue and $0.63 of EPS.",
+      "Revenue compounded at 23.6% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) fell 16.1% year over year. The current-year consensus looks for $1.4B of revenue and $0.64 of EPS.",
       "The next leg depends on utility bookings and international project wins. The top line is shrinking, so the margin has to be defended on a smaller base."
     ],
     "bullets": [
@@ -79,20 +79,20 @@ export const ARRY: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $111.8M, or 10.0% of revenue. Capex absorbed 2.0% of revenue, which is low relative to the revenue base. Operating cash flow and the balance sheet are the better tests at this stage.",
+      "The cash statement was $111.8M, or 10.0% of revenue. Capex absorbed 2.0% of revenue, which is low relative to the revenue base. Operating cash flow and the balance sheet are the better tests at this stage.",
       "Net debt is $518.5M. Interest cover is -4.1x. Leverage is only a problem if the cash flow cannot service it through a downturn. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $4.14, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 17.5% free-cash-flow yield. What matters is whether the current multiple is above or below the company's own history.",
+      "At $4.44, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 16.3% free-cash-flow yield. What matters is whether the current multiple is above or below the company's own history.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the third-party consensus carry a mean target of $7.06, 70.5% above the latest close. The range runs from $4.00 to $12.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $1.4B of revenue and $0.63 of EPS. EPS estimates are down 15.9% over 30 days and down 15.3% over 90 days. That implies 23.5% growth from the trailing base."
+      "19 analysts in the third-party consensus carry a mean target of $6.79, 53.0% above the latest close. The range runs from $4.00 to $11.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $1.4B of revenue and $0.64 of EPS. EPS estimates are down 15.3% over 30 days and down 14.7% over 90 days. That implies 23.0% growth from the trailing base."
     ]
   },
   "risks": {

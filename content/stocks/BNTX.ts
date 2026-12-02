@@ -13,22 +13,22 @@ export const BNTX: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000017/bntx-20251231.htm",
   "irUrl": "https://www.biontech.de",
   "bigPicture": {
     "paragraphs": [
       "BioNTech SE's revenue rose 17.8% to $3.4B at a -49.0% operating margin, generating $330M of free cash flow. The next test is whether the current profitability can be sustained.",
       "Revenue is reported as one consolidated line. The catalyst is oncology readouts and partnership economics. The exposure is post-Covid revenue collapse and clinical failure. The absence of a segment split puts more weight on the group margin and cash conversion.",
-      "At $92.04, the equity is worth $22.8B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 28% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $91.69, the equity is worth $22.7B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 27% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "BioNTech is an mRNA platform company whose post-Covid value depends on oncology pipelines and partnership economics."
   },
   "whatItDoes": {
     "paragraphs": [
       "BioNTech SE, together with its subsidiaries, engages in the development and commercialization of immunotherapies in Germany.",
-      "BioNTech SE does not report a product gross margin; R&D, manufacturing and commercial spend sit inside the operating line, leaving a -49.0% operating margin. That is 38.3 points below the peer median of -10.7%.",
-      "Capital spending runs at 6.1% of revenue, which is low relative to the revenue base. The balance sheet carries $8.7B of net cash. Return on invested capital was -6.0%. That is 17.7 points above the peer median of -23.7%."
+      "BioNTech SE does not report a product gross margin; R&D, manufacturing and commercial spend sit inside the operating line, leaving a -49.0% operating margin. That is 67.4 points below the peer median of 18.4%.",
+      "Capital spending runs at 6.1% of revenue, which is low relative to the revenue base. The balance sheet carries $8.7B of net cash. Return on invested capital was -6.0%. That is 21.0 points below the peer median of 15.0%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const BNTX: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Revenue depends on a small number of programmes, patent life and payer coverage. The edge is mRNA platform and oncology pipeline.",
-      "The operating margin is -49.0%, 38.3 points below the peer median of -10.7%. The shape of the incremental margin will decide whether growth creates value."
+      "The operating margin is -49.0%, 67.4 points below the peer median of 18.4%. The shape of the incremental margin will decide whether growth creates value."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const BNTX: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $330M, or 9.8% of revenue. Capex absorbed 6.1% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "Cash generation was $330M, or 9.8% of revenue. Capex absorbed 6.1% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
       "The balance sheet carries $8.7B of net cash. The balance sheet is a source of flexibility rather than a constraint. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $92.04, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 1.4% free-cash-flow yield. The market's expectation is embedded in the price; the question is whether it is too high or too low.",
+      "At $91.69, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 1.5% free-cash-flow yield. The market's expectation is embedded in the price; the question is whether it is too high or too low.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the third-party consensus carry a mean target of $112.43, 22.2% above the latest close. The range runs from $74.43 to $143.90. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
+      "20 analysts in the third-party consensus carry a mean target of $112.59, 22.8% above the latest close. The range runs from $73.74 to $156.22. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $1.9B of revenue and -$5.09 of EPS. EPS estimates are up 6.5% over 30 days and up 2.5% over 90 days. That implies a 45.0% decline from the trailing base."
     ]
   },

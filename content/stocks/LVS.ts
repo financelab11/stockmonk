@@ -10,17 +10,17 @@ export const LVS: StockStory = {
     "Revenue: $13.6B, +10.9% year over year.",
     "Profitability: 20.9% operating margin and 11.8% net margin.",
     "Cash: $2.4B free cash flow, a 17.7% margin, against $11B of net debt.",
-    "Valuation: 15.5x trailing earnings and 8.5x EV/EBITDA."
+    "Valuation: 15.1x trailing earnings and 8.3x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
   "irUrl": "https://www.sands.com",
   "bigPicture": {
     "paragraphs": [
       "Las Vegas Sands' revenue rose 10.9% to $13.6B at a 20.9% operating margin, generating $2.4B of free cash flow. The latest quarter (Q3 FY26) fell 3.5%.",
       "Marina Bay Sands is 42.9% of revenue and Venetian Macao is 21.0%. MO is the largest geography at 57.1% of revenue. What could lift the return is macao recovery and Singapore. The thing to watch is gaming volumes and capex.",
-      "At $39.84, the equity is worth $25B, or 15.5x trailing earnings and 8.5x EV/EBITDA. The earnings multiple is 22.4% above the 12.7x peer median. The stock is 14% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $38.77, the equity is worth $24.3B, or 15.1x trailing earnings and 8.3x EV/EBITDA. The earnings multiple is 19.1% above the 12.7x peer median. The stock is 11% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Las Vegas Sands owns integrated resorts in Macao and Singapore, so gaming volumes, hotel occupancy and capex drive cash flow."
   },
@@ -79,19 +79,19 @@ export const LVS: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2.4B, or 17.7% of revenue. Operating cash flow covered 185.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 8.6% of revenue, which is a meaningful claim on cash.",
+      "Free cash flow after capex was $2.4B, or 17.7% of revenue. Operating cash flow covered 185.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 8.6% of revenue, which is a meaningful claim on cash.",
       "Net debt is $11B, or 2.6x EBITDA. Interest cover is 3.8x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $39.84, the shares trade at 15.5x trailing earnings and 8.5x EV/EBITDA, with a 9.6% free-cash-flow yield. The earnings yield is 6.5%. The earnings multiple is 22.4% above the 12.7x peer median.",
+      "At $38.77, the shares trade at 15.1x trailing earnings and 8.3x EV/EBITDA, with a 9.9% free-cash-flow yield. The earnings yield is 6.6%. The earnings multiple is 19.1% above the 12.7x peer median.",
       "The multiple is above the peer median, leaving less room for disappointment. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the third-party consensus carry a mean target of $49.15, 23.4% above the latest close. The range runs from $37.00 to $60.00. That is the published view, not a Stockmonk target.",
+      "19 analysts in the third-party consensus carry a mean target of $49.15, 26.8% above the latest close. The range runs from $37.00 to $60.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $13.5B of revenue and $2.79 of EPS. EPS estimates are down 9.1% over 30 days and down 9.5% over 90 days. That implies a 1.0% decline from the trailing base."
     ]
   },

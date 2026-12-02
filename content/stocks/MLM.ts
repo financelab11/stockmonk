@@ -10,17 +10,17 @@ export const MLM: StockStory = {
     "Revenue: $7.2B, +19.6% year over year.",
     "Profitability: 18.2% operating margin and 31.9% net margin.",
     "Cash: $875M free cash flow, a 12.1% margin, against $12.7B of net debt.",
-    "Valuation: 16.6x trailing earnings and 24.4x EV/EBITDA."
+    "Valuation: 16.8x trailing earnings and 24.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/916076/000119312526059193/mlm-20251231.htm",
   "irUrl": "https://www.martinmarietta.com",
   "bigPicture": {
     "paragraphs": [
       "Martin Marietta Materials' revenue rose 19.6% to $7.2B at an 18.2% operating margin, generating $875M of free cash flow. The latest quarter (Q3 FY26) grew 28.3%.",
       "Building Materials Business is 92.8% of revenue and Specialties is 7.2%. California & Colorado is the largest geography at 5.8% of revenue. The near-term driver is infrastructure spending and pricing. The risk is construction demand and pricing.",
-      "At $537.99, the equity is worth $38.3B, or 16.6x trailing earnings and 24.4x EV/EBITDA. The earnings multiple is 10.5% below the 18.6x peer median. The stock is 30% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $544.10, the equity is worth $38.7B, or 16.8x trailing earnings and 24.6x EV/EBITDA. The earnings multiple is 10.4% below the 18.8x peer median. The stock is 32% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Martin Marietta supplies aggregates and heavy building materials, a local-quarry business where pricing, volume and reserves determine returns."
   },
@@ -79,19 +79,19 @@ export const MLM: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $875M, or 12.1% of revenue. Operating cash flow covered 157.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 11.2% of revenue, which is a meaningful claim on cash.",
+      "The cash statement was $875M, or 12.1% of revenue. Operating cash flow covered 157.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 11.2% of revenue, which is a meaningful claim on cash.",
       "Net debt is $12.7B, or 6.1x EBITDA. Interest cover is 4.2x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $537.99, the shares trade at 16.6x trailing earnings and 24.4x EV/EBITDA, with a 2.3% free-cash-flow yield. The earnings yield is 6.0%. The earnings multiple is 10.5% below the 18.6x peer median.",
+      "At $544.10, the shares trade at 16.8x trailing earnings and 24.6x EV/EBITDA, with a 2.3% free-cash-flow yield. The earnings yield is 5.9%. The earnings multiple is 10.4% below the 18.8x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the third-party consensus carry a mean target of $626.00, 16.4% above the latest close. The range runs from $500.00 to $800.00. That is the published view, not a Stockmonk target.",
+      "24 analysts in the third-party consensus carry a mean target of $626.00, 15.1% above the latest close. The range runs from $500.00 to $800.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $7.8B of revenue and $14.95 of EPS. EPS estimates are down 12.6% over 30 days and down 19.4% over 90 days. That implies 7.6% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const MLM: StockStory = {
     "paragraphs": [
       "The investment case rests on growth and the durability of 18.2% margins. $12.7B of net debt is the weak link.",
       "What would change the view is leverage falling below 5.6x EBITDA, not a single quarter. The key exposure is construction demand and pricing.",
-      "On the scorecard, the composite is 44/100. The spread between growth and balance sheet is the useful part; the average hides it."
+      "On the scorecard, the composite is 43/100. The spread between growth and balance sheet is the useful part; the average hides it."
     ],
     "questions": [
       "What is the mid-cycle margin?",

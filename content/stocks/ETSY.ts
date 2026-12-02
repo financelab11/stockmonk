@@ -10,17 +10,17 @@ export const ETSY: StockStory = {
     "Revenue: $3B, +10.8% year over year.",
     "Profitability: 14.0% operating margin and 32.8% net margin.",
     "Cash: $592.5M free cash flow, a 19.7% margin, against $1.8B of net debt.",
-    "Valuation: 7.0x trailing earnings and 16.6x EV/EBITDA."
+    "Valuation: 6.9x trailing earnings and 16.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm",
   "irUrl": "https://www.etsy.com",
   "bigPicture": {
     "paragraphs": [
       "Etsy's revenue rose 10.8% to $3B at a 14.0% operating margin, generating $592.5M of free cash flow. The latest quarter (Q3 FY26) grew 10.9%. The consensus estimate and the current multiple frame the near-term debate.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 50.8% of revenue. What could lift the return is marketing efficiency and active buyers. The thing to watch is GMS and take rate.",
-      "At $79.62, the equity is worth $6.9B, or 7.0x trailing earnings and 16.6x EV/EBITDA. The earnings multiple is 75.5% below the 28.3x peer median. The stock is 66% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $78.64, the equity is worth $6.8B, or 6.9x trailing earnings and 16.4x EV/EBITDA. The earnings multiple is 66.9% below the 20.8x peer median. The stock is 64% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Etsy is a marketplace for handmade goods, so GMS, take rate and active buyers drive revenue."
   },
@@ -79,19 +79,19 @@ export const ETSY: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $592.5M, or 19.7% of revenue. Operating cash flow covered 425.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.5% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $592.5M, or 19.7% of revenue. Operating cash flow covered 425.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.5% of revenue, which is low relative to the revenue base.",
       "Net debt is $1.8B, or 3.5x EBITDA. Interest cover is 25.0x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $79.62, the shares trade at 7.0x trailing earnings and 16.6x EV/EBITDA, with an 8.6% free-cash-flow yield. The earnings yield is 14.4%. The earnings multiple is 75.5% below the 28.3x peer median.",
+      "At $78.64, the shares trade at 6.9x trailing earnings and 16.4x EV/EBITDA, with an 8.7% free-cash-flow yield. The earnings yield is 14.6%. The earnings multiple is 66.9% below the 20.8x peer median.",
       "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts in the third-party consensus carry a mean target of $98.48, 23.7% above the latest close. The range runs from $78.00 to $115.00. That is the published view, not a Stockmonk target.",
+      "27 analysts in the third-party consensus carry a mean target of $98.48, 25.2% above the latest close. The range runs from $78.00 to $115.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $2.9B of revenue and $4.17 of EPS. EPS estimates are up 23.3% over 30 days and up 22.4% over 90 days. That implies a 3.8% decline from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const ETSY: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 14.0% margins. $1.8B of net debt is the weak link.",
       "What would change the view is leverage falling below 3.0x EBITDA, not a single quarter. The key exposure is GMS and take rate.",
-      "The scorecard puts the composite at 54/100. Focus on the valuation-to-balance sheet spread rather than the average."
+      "The scorecard puts the composite at 55/100. Focus on the valuation-to-balance sheet spread rather than the average."
     ],
     "questions": [
       "How much growth is users versus take rate?",

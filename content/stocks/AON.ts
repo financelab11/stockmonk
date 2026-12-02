@@ -10,17 +10,17 @@ export const AON: StockStory = {
     "Revenue: $17.7B, +3.8% year over year.",
     "Profitability: 26.3% operating margin and 22.2% net margin.",
     "Cash: $3.3B free cash flow, an 18.5% margin, against $12.7B of net debt.",
-    "Valuation: 18.9x trailing earnings and 18.0x EV/EBITDA."
+    "Valuation: 18.5x trailing earnings and 17.6x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/315293/000162828026008116/aon-20251231.htm",
   "irUrl": "https://www.aon.com",
   "bigPicture": {
     "paragraphs": [
       "Aon's revenue rose 3.8% to $17.7B at a 26.3% operating margin, generating $3.3B of free cash flow. The latest quarter (Q3 FY26) grew 2.6%. The operating margin and cash conversion are the next things to test.",
       "Risk Capital is 65.7% of revenue and Human Capital is 34.4%. The US is the largest geography at 48.2% of revenue. The near-term driver is NFP synergies, middle-market organic growth and commercial-rate trends. The risk is soft commercial rates and integration costs at NFP.",
-      "At $350.25, the equity is worth $74.3B, or 18.9x trailing earnings and 18.0x EV/EBITDA. The earnings multiple is 26.5% below the 25.7x peer median. The stock is 72% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $342.36, the equity is worth $72.6B, or 18.5x trailing earnings and 17.6x EV/EBITDA. The earnings multiple is 26.9% below the 25.3x peer median. The stock is 66% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Aon is an insurance broker that earns fees on risk and people advisory, so organic growth, retention and the NFP acquisition matter more than underwriting cycles."
   },
@@ -79,19 +79,19 @@ export const AON: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $3.3B, or 18.5% of revenue. Operating cash flow covered 94.2% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.5% of revenue, which is low relative to the revenue base.",
+      "FCF was $3.3B, or 18.5% of revenue. Operating cash flow covered 94.2% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.5% of revenue, which is low relative to the revenue base.",
       "Net debt is $12.7B, or 2.6x EBITDA. Interest cover is 6.2x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $350.25, the shares trade at 18.9x trailing earnings and 18.0x EV/EBITDA, with a 4.4% free-cash-flow yield. The earnings yield is 5.3%. The earnings multiple is 26.5% below the 25.7x peer median.",
+      "At $342.36, the shares trade at 18.5x trailing earnings and 17.6x EV/EBITDA, with a 4.5% free-cash-flow yield. The earnings yield is 5.4%. The earnings multiple is 26.9% below the 25.3x peer median.",
       "The multiple assumes recurring fee growth and margin expansion; a soft rate cycle would test it. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the third-party consensus carry a mean target of $367.37, 4.9% above the latest close. The range runs from $259.00 to $435.00. That is the published view, not a Stockmonk target.",
+      "19 analysts in the third-party consensus carry a mean target of $367.37, 7.3% above the latest close. The range runs from $259.00 to $435.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $18B of revenue and $18.59 of EPS. EPS estimates are up 0.1% over 30 days and down 2.5% over 90 days. That implies 1.6% growth from the trailing base."
     ]
   },

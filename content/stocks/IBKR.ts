@@ -10,17 +10,17 @@ export const IBKR: StockStory = {
     "Revenue: $2.8B, +20.8% year over year.",
     "Profitability: operating margin not meaningful; net margin not meaningful.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 24.8x trailing earnings and 21.3x EV/EBITDA."
+    "Valuation: 7.1x trailing earnings and 5.3x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm",
   "irUrl": "https://www.interactivebrokers.com",
   "bigPicture": {
     "paragraphs": [
       "Interactive Brokers Group's revenue rose 20.8% to $2.8B. The latest quarter (Q3 FY26) grew 14.4%. The scale of the revenue base matters less than the margin it earns.",
       "Revenue is reported as one consolidated line. The US is the largest geography at 60.7% of revenue. The catalyst is account growth and net interest income. The exposure is trading volumes and rates.",
-      "At $73.72, the equity is worth $125.6B, or 24.8x trailing earnings and 21.3x EV/EBITDA. The earnings multiple is 64.1% above the 15.1x peer median. The stock is 32% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $79.05, the equity is worth $35.8B, or 7.1x trailing earnings and 5.3x EV/EBITDA. The earnings multiple is 52.1% below the 14.8x peer median. The stock is 46% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Interactive Brokers is an electronic brokerage, so client accounts, trading volume, net interest income and execution efficiency drive earnings."
   },
@@ -28,7 +28,7 @@ export const IBKR: StockStory = {
     "paragraphs": [
       "Interactive Brokers Group, Inc. operates as an automated electronic broker in the United States and internationally.",
       "The operating margin is not meaningful on the current data. Technology, data and compensation remain the main cost line, so the margin trend is the number to watch.",
-      "Capex is not disclosed in the current data. The balance sheet carries $5.9B of net cash. Return on invested capital was 81.1%. That is 74.8 points above the peer median of 6.3%."
+      "Capex is not disclosed in the current data. The balance sheet carries $5.9B of net cash. Return on invested capital was 81.1%. That is 71.4 points above the peer median of 9.7%."
     ],
     "bullets": [
       {
@@ -79,19 +79,19 @@ export const IBKR: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
+      "FCF is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
       "The balance sheet carries $5.9B of net cash. Interest cover is 1.4x. The balance sheet is a source of flexibility rather than a constraint. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $73.72, the shares trade at 24.8x trailing earnings and 21.3x EV/EBITDA. The earnings yield is 4.0%. The earnings multiple is 64.1% above the 15.1x peer median.",
-      "The multiple is above the peer median, leaving less room for disappointment. The multiple holds if the current economics persist and compresses if they fade."
+      "At $79.05, the shares trade at 7.1x trailing earnings and 5.3x EV/EBITDA. The earnings yield is 14.1%. The earnings multiple is 52.1% below the 14.8x peer median.",
+      "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $104.10, 41.2% above the latest close. The range runs from $75.00 to $120.00. That is the published view, not a Stockmonk target.",
+      "16 analysts in the third-party consensus carry a mean target of $104.10, 31.7% above the latest close. The range runs from $75.00 to $120.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for 20.8% revenue growth, with EPS of 2.70 in the reporting currency. EPS estimates are little changed over 30 days and down 0.4% over 90 days."
     ]
   },
@@ -148,7 +148,7 @@ export const IBKR: StockStory = {
     "paragraphs": [
       "The investment case rests on profitability and the durability of the current economics. The weak link is cash generation.",
       "What would change the view is return on invested capital rising above 83.1%, not a single quarter. The key exposure is trading volumes and rates.",
-      "The composite of 60/100 blends a strong profitability reading with a weak cash generation one; the gap is the story."
+      "The composite of 71/100 blends a strong profitability reading with a weak cash generation one; the gap is the story."
     ],
     "questions": [
       "How much of revenue is recurring versus activity-linked?",

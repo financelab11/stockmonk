@@ -10,17 +10,17 @@ export const NBIX: StockStory = {
     "Revenue: $3.7B, +38.0% year over year.",
     "Profitability: 24.0% operating margin and 19.0% net margin.",
     "Cash: $1B free cash flow, a 28.0% margin, against $789.7M of net cash.",
-    "Valuation: 23.8x trailing earnings and 17.3x EV/EBITDA."
+    "Valuation: 24.0x trailing earnings and 17.5x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000007/nbix-20251231.htm",
   "irUrl": "https://www.neurocrine.com",
   "bigPicture": {
     "paragraphs": [
       "Neurocrine Biosciences' revenue rose 38.0% to $3.7B at a 24.0% operating margin, generating $1B of free cash flow. The latest quarter (Q3 FY26) grew 41.2%.",
       "Revenue is reported as one consolidated line. What could lift the return is label expansion and pipeline. The thing to watch is patent timing and launches.",
-      "At $165.13, the equity is worth $16.7B, or 23.8x trailing earnings and 17.3x EV/EBITDA. The earnings multiple is 36.2% below the 37.3x peer median. The stock is 67% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $166.82, the equity is worth $16.9B, or 24.0x trailing earnings and 17.5x EV/EBITDA. The earnings multiple is 36.2% below the 37.7x peer median. The stock is 70% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Neurocrine sells neurological and endocrine therapies, a commercial biopharma where label expansion and pipeline readouts drive the out-year."
   },
@@ -79,20 +79,20 @@ export const NBIX: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $1B, or 28.0% of revenue. Operating cash flow covered 163.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.9% of revenue, which is low relative to the revenue base.",
+      "FCF was $1B, or 28.0% of revenue. Operating cash flow covered 163.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.9% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $789.7M of net cash. Interest cover is 277.2x. That gives management room to invest or return capital without leaning on the balance sheet."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $165.13, the shares trade at 23.8x trailing earnings and 17.3x EV/EBITDA, with a 6.2% free-cash-flow yield. The earnings yield is 4.2%. The earnings multiple is 36.2% below the 37.3x peer median.",
+      "At $166.82, the shares trade at 24.0x trailing earnings and 17.5x EV/EBITDA, with a 6.1% free-cash-flow yield. The earnings yield is 4.2%. The earnings multiple is 36.2% below the 37.7x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "28 analysts in the third-party consensus carry a mean target of $209.19, 26.7% above the latest close. The range runs from $150.00 to $253.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $4B of revenue and $10.59 of EPS. EPS estimates are up 3.1% over 30 days and up 3.9% over 90 days. That implies 8.0% growth from the trailing base."
+      "28 analysts in the third-party consensus carry a mean target of $209.19, 25.4% above the latest close. The range runs from $150.00 to $253.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $4B of revenue and $10.59 of EPS. EPS estimates are up 3.4% over 30 days and up 3.9% over 90 days. That implies 8.0% growth from the trailing base."
     ]
   },
   "risks": {
@@ -147,7 +147,7 @@ export const NBIX: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on growth and the durability of 24.0% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 19.0x earnings, not a single quarter. The key exposure is patent timing and launches.",
+      "What would change the view is the multiple falling below 19.2x earnings, not a single quarter. The key exposure is patent timing and launches.",
       "The scorecard puts the composite at 73/100. Focus on the growth-to-valuation spread rather than the average."
     ],
     "questions": [

@@ -10,25 +10,25 @@ export const NDSN: StockStory = {
     "Revenue: $3B, +7.0% year over year.",
     "Profitability: 26.9% operating margin and 18.6% net margin.",
     "Cash: $724M free cash flow, a 24.3% margin, against $1.8B of net debt.",
-    "Valuation: 32.0x trailing earnings and 22.3x EV/EBITDA."
+    "Valuation: 32.6x trailing earnings and 22.7x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/72331/000007233125000144/ndsn-20251031.htm",
   "irUrl": "https://www.nordson.com",
   "bigPicture": {
     "paragraphs": [
       "Nordson's revenue rose 7.0% to $3B at a 26.9% operating margin, generating $724M of free cash flow. The latest quarter (Q3 FY26) grew 10.3%. The consensus estimate and the current multiple frame the near-term debate.",
       "Industrial Precisions Solutions is 47.7% of revenue and Medical Fluid Systems is 29.9%. Americas is the largest geography at 43.2% of revenue. The upside is aftermarket and margin. What would break it is industrial demand and acquisitions.",
-      "At $318.99, the equity is worth $17.8B, or 32.0x trailing earnings and 22.3x EV/EBITDA. The earnings multiple is 6.4% above the 30.1x peer median. The stock is 81% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $324.98, the equity is worth $18.1B, or 32.6x trailing earnings and 22.7x EV/EBITDA. The earnings multiple is 15.3% above the 28.3x peer median. The stock is 87% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Nordson makes dispensing and precision-flow equipment, a niche industrial where aftermarket parts and acquisition integration drive margins."
   },
   "whatItDoes": {
     "paragraphs": [
       "Nordson Corporation engineers, manufactures, and markets products and systems to dispense, apply, and control adhesives, coatings, polymers, sealants, biomaterials, medical components, and other fluids.",
-      "Nordson earned a 55.2% gross margin, and materials, labor and capacity absorbed 28.3% of revenue, leaving a 26.9% operating margin. That is 21.1 points above the peer median of 5.8%.",
-      "Capex is 1.9% of revenue, so the business is asset-light. Net debt is $1.8B, or 2.1x EBITDA. Return on invested capital was 12.7%. That is 6.4 points above the peer median of 6.3%."
+      "Nordson earned a 55.2% gross margin, and materials, labor and capacity absorbed 28.3% of revenue, leaving a 26.9% operating margin. That is 9.5 points above the peer median of 17.4%.",
+      "Capex is 1.9% of revenue, so the business is asset-light. Net debt is $1.8B, or 2.1x EBITDA. Return on invested capital was 12.7%. That is 2.9 points above the peer median of 9.8%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const NDSN: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The edge is dispensing and precision-flow niches.",
-      "The operating margin is 26.9%, 21.1 points above the peer median of 5.8%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "The operating margin is 26.9%, 9.5 points above the peer median of 17.4%. Operating leverage, not the absolute growth rate, is the swing factor."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const NDSN: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $724M, or 24.3% of revenue. Operating cash flow covered 148.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.9% of revenue, which is low relative to the revenue base.",
+      "FCF was $724M, or 24.3% of revenue. Operating cash flow covered 148.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.9% of revenue, which is low relative to the revenue base.",
       "Net debt is $1.8B, or 2.1x EBITDA. Interest cover is 8.8x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $318.99, the shares trade at 32.0x trailing earnings and 22.3x EV/EBITDA, with a 4.1% free-cash-flow yield. The earnings yield is 3.1%. The earnings multiple is 6.4% above the 30.1x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is in line with the peer median, so the debate is company-specific."
+      "At $324.98, the shares trade at 32.6x trailing earnings and 22.7x EV/EBITDA, with a 4.0% free-cash-flow yield. The earnings yield is 3.1%. The earnings multiple is 15.3% above the 28.3x peer median.",
+      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "7 analysts in the third-party consensus carry a mean target of $349.71, 9.6% above the latest close. The range runs from $282.00 to $375.00. That is the published view, not a Stockmonk target.",
+      "7 analysts in the third-party consensus carry a mean target of $349.71, 7.6% above the latest close. The range runs from $282.00 to $375.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $3.1B of revenue and $11.95 of EPS. EPS estimates are up 0.3% over 30 days and up 3.1% over 90 days. That implies 2.6% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const NDSN: StockStory = {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 26.9% margins. $1.8B of net debt is the weak link.",
       "What would change the view is leverage falling below 1.6x EBITDA, not a single quarter. The key exposure is industrial demand and acquisitions.",
-      "The scorecard averages 50/100, but the dispersion matters more: cash generation is 75/100 and balance sheet is 26/100."
+      "The scorecard averages 49/100, but the dispersion matters more: cash generation is 76/100 and balance sheet is 26/100."
     ],
     "questions": [
       "How much revenue is recurring versus project-based?",

@@ -10,17 +10,17 @@ export const DOCS: StockStory = {
     "Revenue: $661.6M, +6.5% year over year.",
     "Profitability: 26.3% operating margin and 21.1% net margin.",
     "Cash: $244.7M free cash flow, a 37.0% margin, against $218.6M of net cash.",
-    "Valuation: 38.0x trailing earnings and 26.6x EV/EBITDA."
+    "Valuation: 26.4x trailing earnings and 18.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1516513/000151651326000025/docs-20260331.htm",
   "irUrl": "https://www.doximity.com",
   "bigPicture": {
     "paragraphs": [
       "Doximity's revenue rose 6.5% to $661.6M at a 26.3% operating margin, generating $244.7M of free cash flow. The latest quarter (Q2 FY27) grew 3.6%. The margin and the multiple are the two numbers that matter from here.",
       "Revenue is reported as one consolidated line. What could lift the return is engagement and new products. The thing to watch is pharma marketing budgets.",
-      "At $29.74, the equity is worth $5.3B, or 38.0x trailing earnings and 26.6x EV/EBITDA. The stock is 36% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "At $28.94, the equity is worth $3.7B, or 26.4x trailing earnings and 18.2x EV/EBITDA. The stock is 34% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
     ],
     "quote": "Doximity is a medical-professional network, so physician engagement and pharmaceutical marketing budgets drive revenue."
   },
@@ -79,19 +79,19 @@ export const DOCS: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $244.7M, or 37.0% of revenue. Operating cash flow covered 166.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.0% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $244.7M, or 37.0% of revenue. Operating cash flow covered 166.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.0% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $218.6M of net cash. That gives management room to invest or return capital without leaning on the balance sheet. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $29.74, the shares trade at 38.0x trailing earnings and 26.6x EV/EBITDA, with a 4.6% free-cash-flow yield. The earnings yield is 2.6%. A multiple only means something relative to growth, returns and the cost of capital.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
+      "At $28.94, the shares trade at 26.4x trailing earnings and 18.2x EV/EBITDA, with a 6.6% free-cash-flow yield. The earnings yield is 3.8%. A multiple only means something relative to growth, returns and the cost of capital.",
+      "The multiple is mid-range for the peer group; the debate is about durability rather than a re-rating. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the third-party consensus carry a mean target of $31.78, 6.9% above the latest close. The range runs from $18.00 to $41.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "18 analysts in the third-party consensus carry a mean target of $31.78, 9.8% above the latest close. The range runs from $18.00 to $41.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $680.5M of revenue and $1.35 of EPS. EPS estimates are down 0.5% over 30 days and down 0.4% over 90 days. That implies 2.9% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const DOCS: StockStory = {
     "paragraphs": [
       "The investment case rests on cash generation and the durability of 26.3% margins. The weak link is growth.",
       "What would change the view is organic growth returning above 9.5%, not a single quarter. The key exposure is pharma marketing budgets.",
-      "The scorecard puts the composite at 57/100. Focus on the cash generation-to-growth spread rather than the average."
+      "The scorecard puts the composite at 61/100. Focus on the cash generation-to-growth spread rather than the average."
     ],
     "questions": [
       "How much of growth is volume versus rate?",

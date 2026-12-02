@@ -10,25 +10,25 @@ export const DOCN: StockStory = {
     "Revenue: $1.1B, +27.6% year over year.",
     "Profitability: 12.5% operating margin and 3.1% net margin.",
     "Cash: $244.1M free cash flow, a 22.1% margin, against $204.5M of net cash.",
-    "Valuation: 238.2x trailing earnings and 22.7x EV/EBITDA."
+    "Valuation: 265.0x trailing earnings and 25.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1582961/000158296126000019/docn-20251231.htm",
   "irUrl": "https://www.digitalocean.com",
   "bigPicture": {
     "paragraphs": [
       "DigitalOcean Holdings' revenue rose 27.6% to $1.1B at a 12.5% operating margin, generating $244.1M of free cash flow. The latest quarter (Q3 FY26) grew 39.9%.",
       "Revenue is reported as one consolidated line. North America is the largest geography at 38.4% of revenue. The catalyst is AI inference demand. The exposure is AI competition and retention.",
-      "At $69.16, the equity is worth $8.2B, or 238.2x trailing earnings and 22.7x EV/EBITDA. The earnings multiple is 168.6% above the 88.7x peer median. The stock is 18% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $76.93, the equity is worth $9.1B, or 265.0x trailing earnings and 25.4x EV/EBITDA. The earnings multiple is 657.3% above the 35.0x peer median. The stock is 24% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "DigitalOcean sells cloud infrastructure to developers, so customer growth, AI inference demand and net retention drive revenue."
   },
   "whatItDoes": {
     "paragraphs": [
       "DigitalOcean Holdings, Inc., through its subsidiaries, operates an agentic inference cloud platform in North America, Europe, Asia, and internationally.",
-      "DigitalOcean Holdings earned a 54.7% gross margin, and R&D and sales and marketing absorbed 42.2% of revenue, leaving a 12.5% operating margin. That is 7.8 points below the peer median of 20.3%.",
-      "Capital spending runs at 11.7% of revenue, which is a meaningful claim on cash flow. The balance sheet carries $204.5M of net cash. Return on invested capital was 5.3%. That is 7.8 points below the peer median of 13.0%."
+      "DigitalOcean Holdings earned a 54.7% gross margin, and R&D and sales and marketing absorbed 42.2% of revenue, leaving a 12.5% operating margin. That is 3.2 points above the peer median of 9.3%.",
+      "Capital spending runs at 11.7% of revenue, which is a meaningful claim on cash flow. The balance sheet carries $204.5M of net cash. Return on invested capital was 5.3%. That is 1.9 points below the peer median of 7.2%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const DOCN: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is developer cloud platform.",
-      "The operating margin is 12.5%, 7.8 points below the peer median of 20.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The operating margin is 12.5%, 3.2 points above the peer median of 9.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const DOCN: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $244.1M, or 22.1% of revenue. Operating cash flow covered 119.4% of net income; reported profit is converting into cash cleanly. Capex absorbed 11.7% of revenue, which is a meaningful claim on cash.",
+      "FCF was $244.1M, or 22.1% of revenue. Operating cash flow covered 119.4% of net income; reported profit is converting into cash cleanly. Capex absorbed 11.7% of revenue, which is a meaningful claim on cash.",
       "The balance sheet carries $204.5M of net cash. Interest cover is 11.5x. The balance sheet is a source of flexibility rather than a constraint. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $69.16, the shares trade at 238.2x trailing earnings and 22.7x EV/EBITDA, with a 3.0% free-cash-flow yield. The earnings yield is 0.4%. The earnings multiple is 168.6% above the 88.7x peer median.",
+      "At $76.93, the shares trade at 265.0x trailing earnings and 25.4x EV/EBITDA, with a 2.7% free-cash-flow yield. The earnings yield is 0.4%. The earnings multiple is 657.3% above the 35.0x peer median.",
       "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "15 analysts in the third-party consensus carry a mean target of $159.93, 131.3% above the latest close. The range runs from $100.00 to $220.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
+      "15 analysts in the third-party consensus carry a mean target of $159.93, 107.9% above the latest close. The range runs from $100.00 to $220.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $1.2B of revenue and $1.63 of EPS. EPS estimates are up 12.4% over 30 days and up 12.3% over 90 days. That implies 9.8% growth from the trailing base."
     ]
   },
@@ -147,7 +147,7 @@ export const DOCN: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of 12.5% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 190.6x earnings, not a single quarter. The key exposure is AI competition and retention.",
+      "What would change the view is the multiple falling below 212.0x earnings, not a single quarter. The key exposure is AI competition and retention.",
       "The composite of 48/100 blends a strong balance sheet reading with a weak valuation one; the gap is the story."
     ],
     "questions": [

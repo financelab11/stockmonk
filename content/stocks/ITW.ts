@@ -10,25 +10,25 @@ export const ITW: StockStory = {
     "Revenue: $16.6B, +4.8% year over year.",
     "Profitability: 26.6% operating margin and 19.4% net margin.",
     "Cash: $2.9B free cash flow, a 17.2% margin, against $8.9B of net debt.",
-    "Valuation: 25.0x trailing earnings and 18.8x EV/EBITDA."
+    "Valuation: 25.1x trailing earnings and 18.9x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/49826/000004982626000008/itw-20251231.htm",
   "irUrl": "https://www.itw.com",
   "bigPicture": {
     "paragraphs": [
       "Illinois Tool Works' revenue rose 4.8% to $16.6B at a 26.6% operating margin, generating $2.9B of free cash flow. The latest quarter (Q3 FY26) grew 4.4%.",
       "Automotive OEM is 20.5% of revenue and Testand Measurementand Electronics is 17.6%. North America is the largest geography at 52.9% of revenue. The catalyst is margin and acquisitions. The exposure is industrial demand and pricing.",
-      "At $284.16, the equity is worth $80.8B, or 25.0x trailing earnings and 18.8x EV/EBITDA. The earnings multiple is 16.8% below the 30.1x peer median. The stock is 69% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $284.95, the equity is worth $81B, or 25.1x trailing earnings and 18.9x EV/EBITDA. The earnings multiple is 11.3% below the 28.3x peer median. The stock is 70% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "Illinois Tool Works runs a decentralized portfolio of industrial franchises, so segment margins, pricing and the 80/20 operating model drive returns."
   },
   "whatItDoes": {
     "paragraphs": [
       "Illinois Tool Works Inc. provides industrial products and equipment in North America, Europe, the Middle East, Africa, the Asia Pacific, and South America.",
-      "Illinois Tool Works earned a 53.1% gross margin, and materials, labor and capacity absorbed 26.5% of revenue, leaving a 26.6% operating margin. That is 20.8 points above the peer median of 5.8%.",
-      "Capital spending runs at 2.5% of revenue, which is low relative to the revenue base. Net debt is $8.9B, or 1.9x EBITDA. Return on invested capital was 27.2%. That is 20.9 points above the peer median of 6.3%."
+      "Illinois Tool Works earned a 53.1% gross margin, and materials, labor and capacity absorbed 26.5% of revenue, leaving a 26.6% operating margin. That is 9.3 points above the peer median of 17.4%.",
+      "Capital spending runs at 2.5% of revenue, which is low relative to the revenue base. Net debt is $8.9B, or 1.9x EBITDA. Return on invested capital was 27.2%. That is 17.4 points above the peer median of 9.8%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const ITW: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The edge is decentralised industrial franchises and the 80/20 model.",
-      "The operating margin is 26.6%, 20.8 points above the peer median of 5.8%. The incremental margin on new revenue is the number to watch."
+      "The operating margin is 26.6%, 9.3 points above the peer median of 17.4%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
@@ -79,19 +79,19 @@ export const ITW: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $2.9B, or 17.2% of revenue. Operating cash flow covered 102.0% of net income; reported profit is converting into cash cleanly. Capex absorbed 2.5% of revenue, which is low relative to the revenue base.",
+      "FCF was $2.9B, or 17.2% of revenue. Operating cash flow covered 102.0% of net income; reported profit is converting into cash cleanly. Capex absorbed 2.5% of revenue, which is low relative to the revenue base.",
       "Net debt is $8.9B, or 1.9x EBITDA. Interest cover is 14.3x. The test is whether that cash is reinvested at a return above the cost of capital."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $284.16, the shares trade at 25.0x trailing earnings and 18.8x EV/EBITDA, with a 3.6% free-cash-flow yield. The earnings yield is 4.0%. The earnings multiple is 16.8% below the 30.1x peer median.",
+      "At $284.95, the shares trade at 25.1x trailing earnings and 18.9x EV/EBITDA, with a 3.5% free-cash-flow yield. The earnings yield is 4.0%. The earnings multiple is 11.3% below the 28.3x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $294.48, 3.6% above the latest close. The range runs from $253.00 to $324.00. That is the published view, not a Stockmonk target.",
+      "14 analysts in the third-party consensus carry a mean target of $294.48, 3.3% above the latest close. The range runs from $253.00 to $324.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $16.8B of revenue and $11.48 of EPS. EPS estimates are up 0.4% over 30 days and up 0.3% over 90 days. That implies 1.1% growth from the trailing base."
     ]
   },

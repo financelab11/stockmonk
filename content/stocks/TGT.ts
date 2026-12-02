@@ -10,17 +10,17 @@ export const TGT: StockStory = {
     "Revenue: $107.7B, +2.0% year over year.",
     "Profitability: 5.6% operating margin and 4.1% net margin.",
     "Cash: $4.5B free cash flow, a 4.1% margin, against $8.8B of net debt.",
-    "Valuation: 17.8x trailing earnings and 9.4x EV/EBITDA."
+    "Valuation: 17.6x trailing earnings and 9.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
   "irUrl": "https://corporate.target.com",
   "bigPicture": {
     "paragraphs": [
       "Target's revenue was flat at $107.7B at a 5.6% operating margin, generating $4.5B of free cash flow. The latest quarter (Q2 FY27) grew 5.3%. The market is already paying for a view; the financials are the check.",
       "Revenue is reported as one consolidated line. The upside is inventory and margin recovery. What would break it is discretionary demand and shrink. The business is judged on whether the consolidated margin and returns can improve from here.",
-      "At $172.24, the equity is worth $78B, or 17.8x trailing earnings and 9.4x EV/EBITDA. The earnings multiple is 62.4% below the 47.2x peer median. The stock is 95% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $170.99, the equity is worth $77.4B, or 17.6x trailing earnings and 9.4x EV/EBITDA. The earnings multiple is 62.4% below the 46.9x peer median. The stock is 93% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Target is a general-merchandise retailer, so traffic, discretionary mix, inventory and shrink determine whether margins can recover."
   },
@@ -79,19 +79,19 @@ export const TGT: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $4.5B, or 4.1% of revenue. Operating cash flow covered 177.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.5% of revenue, which is low relative to the revenue base.",
+      "Free cash flow after capex was $4.5B, or 4.1% of revenue. Operating cash flow covered 177.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.5% of revenue, which is low relative to the revenue base.",
       "Net debt is $8.8B, or 1.0x EBITDA. Interest cover is 14.0x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $172.24, the shares trade at 17.8x trailing earnings and 9.4x EV/EBITDA, with a 5.7% free-cash-flow yield. The earnings yield is 5.6%. The earnings multiple is 62.4% below the 47.2x peer median.",
+      "At $170.99, the shares trade at 17.6x trailing earnings and 9.4x EV/EBITDA, with a 5.8% free-cash-flow yield. The earnings yield is 5.7%. The earnings multiple is 62.4% below the 46.9x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "35 analysts in the third-party consensus carry a mean target of $172.54, 0.2% above the latest close. The range runs from $130.00 to $210.00. That is the published view, not a Stockmonk target.",
+      "35 analysts in the third-party consensus carry a mean target of $172.54, 0.9% above the latest close. The range runs from $130.00 to $210.00. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $111.1B of revenue and $11.06 of EPS. EPS estimates are up 5.2% over 30 days and up 7.2% over 90 days. That implies 3.1% growth from the trailing base."
     ]
   },
@@ -148,7 +148,7 @@ export const TGT: StockStory = {
     "paragraphs": [
       "The investment case rests on valuation and the durability of 5.6% margins. The weak link is cash generation.",
       "What would change the view is the free-cash-flow margin rising above 7.1%, not a single quarter. The key exposure is discretionary demand and shrink.",
-      "The scorecard averages 44/100, but the dispersion matters more: valuation is 77/100 and cash generation is 22/100."
+      "The scorecard averages 44/100, but the dispersion matters more: valuation is 76/100 and cash generation is 22/100."
     ],
     "questions": [
       "Is growth coming from traffic or price?",

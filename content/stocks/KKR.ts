@@ -10,17 +10,17 @@ export const KKR: StockStory = {
     "Revenue: $20.3B, +19.8% year over year.",
     "Profitability: 29.2% operating margin and 16.8% net margin.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 25.1x trailing earnings and 11.0x EV/EBITDA."
+    "Valuation: 25.2x trailing earnings and 11.1x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/kkr-20251231.htm",
   "irUrl": "https://www.kkr.com",
   "bigPicture": {
     "paragraphs": [
       "KKR & Co's revenue rose 19.8% to $20.3B at a 29.2% operating margin. The latest quarter (Q3 FY26) fell 17.4%. The next test is whether the current profitability can be sustained.",
       "Insurance is 59.7% of revenue and Asset Management is 21.1%. Americas is the largest geography at 12.8% of revenue. The catalyst is fundraising and carried interest. The exposure is fundraising and credit markets.",
-      "At $93.13, the equity is worth $85.5B, or 25.1x trailing earnings and 11.0x EV/EBITDA. The earnings multiple is 35.2% below the 38.7x peer median. The stock is 17% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "At $96.43, the equity is worth $86B, or 25.2x trailing earnings and 11.1x EV/EBITDA. The earnings multiple is 3.1% below the 26.0x peer median. The stock is 22% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
     ],
     "quote": "KKR is an alternative manager with private equity, credit, real assets and an insurance balance sheet, so fundraising and spread income both matter."
   },
@@ -79,20 +79,20 @@ export const KKR: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow is not meaningful at this stage. The cash profile is better judged through the balance sheet than the free-cash-flow margin. Capex and working capital are the relevant cash variables here.",
+      "FCF is not meaningful at this stage. The cash profile is better judged through the balance sheet than the free-cash-flow margin. Capex and working capital are the relevant cash variables here.",
       "For an asset manager, fee-related earnings and fund balances matter more than net debt. Consolidated cash flow includes fund-level balances, so the margin is not directly comparable to an operating company."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $93.13, the shares trade at 25.1x trailing earnings and 11.0x EV/EBITDA. The earnings yield is 4.0%. The earnings multiple is 35.2% below the 38.7x peer median.",
-      "The multiple is below the peer median, so some of the risk is already in the price. For an asset manager, fee-related earnings and distributable earnings are more relevant than EV/EBITDA."
+      "At $96.43, the shares trade at 25.2x trailing earnings and 11.1x EV/EBITDA. The earnings yield is 4.0%. The earnings multiple is 3.1% below the 26.0x peer median.",
+      "The multiple is in line with the peer median, so the debate is company-specific. For an asset manager, fee-related earnings and distributable earnings are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the third-party consensus carry a mean target of $122.54, 31.6% above the latest close. The range runs from $103.00 to $156.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 56.4% revenue growth, with EPS of 8.42 in the reporting currency. EPS estimates are up 9.2% over 30 days and up 33.3% over 90 days."
+      "22 analysts in the third-party consensus carry a mean target of $121.99, 26.5% above the latest close. The range runs from $103.00 to $156.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for 56.4% revenue growth, with EPS of 8.42 in the reporting currency. EPS estimates are up 4.9% over 30 days and up 28.4% over 90 days."
     ]
   },
   "risks": {

@@ -3,162 +3,158 @@ import type { StockStory } from "./types";
 export const RKLB: StockStory = {
   "ticker": "RKLB",
   "kicker": "Space · Small launch and space systems",
-  "title": "Rocket Lab runs two businesses on one balance sheet",
-  "dek": "Electron sells launches, space systems sells components, and Neutron is the expensive bet in between. Revenue grew 52.5% while free cash flow fell to -$371.1M.",
+  "title": "Rocket Lab: margins, cash conversion and the multiple",
+  "dek": "Rocket Lab's revenue rose 52.5% to $769.1M, at a -29.1% operating margin. The key risk is contract concentration.",
   "readingMinutes": 9,
   "takeaways": [
-    "Revenue: $769.1M trailing twelve months, +52.5% year over year.",
+    "Revenue: $769.1M, +52.5% year over year.",
     "Profitability: -29.1% operating margin and -21.5% net margin.",
-    "Cash: -$371.1M free cash flow, a -48.3% margin.",
-    "factor summary: 46/100 average percentile across the factor set."
+    "Cash: -$371.1M free cash flow, a -48.3% margin, against $2.4B of net cash.",
+    "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001819994&type=&dateb=&owner=include&count=40",
   "bigPicture": {
     "paragraphs": [
-      "Rocket Lab Corporation generated $769.1M of revenue over the last twelve months, +52.5% versus the prior year. The business depends on contract wins, launch execution and the path from backlog to cash flow.",
-      "The latest reported quarter was Q2 FY26, with $234.1M of revenue and an operating margin of -24.6%. The stock closed at $49.63 on Nov 23, 2026, giving a market capitalization of $33.4B.",
-      "The shares sit 9% of the way up their 52-week range ($39.30 to $151.00). The analysis uses reported financials and the latest filings; they describe the business rather than recommend the stock."
+      "Rocket Lab's revenue rose 52.5% to $769.1M at a -29.1% operating margin, burning $371.1M of cash. The latest quarter (Q2 FY26) grew 62.0%. The market is already paying for a view; the financials are the check.",
+      "Space Systems is 66.9% of revenue and Launch Services is 33.1%. The US is the largest geography at 79.0% of revenue. The risk is contract concentration.",
+      "At $54.27, the equity is worth $34.3B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 13% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
-    "quote": "RKLB is a Space, Defense & Autonomy business with $769.1M of trailing revenue. The useful question is what the current margin and growth rate imply about the next few years, not whether the last quarter beat a forecast."
+    "quote": "Rocket Lab's revenue rose 52.5% to $769.1M, and the investment case depends on whether the current margin and growth are repeatable."
   },
   "whatItDoes": {
     "paragraphs": [
-      "Electron is a small rocket aimed at the part of the market that cannot fill a larger vehicle. It has been sold to government agencies, aerospace prime contractors and commercial constellation operators. Photon, the company's satellite platform, extends a launch customer relationship into the spacecraft itself, and the components business sells subsystems to customers who never buy a launch.",
-      "The two halves have different cycles. Launch revenue depends on cadence and on a small number of missions slipping or moving forward. Space systems revenue depends on how much content Rocket Lab wins per satellite and on how many satellites its customers build. Vertical integration helps: parts designed in-house can be sold to rivals as well as used on company spacecraft."
+      "Rocket Lab Corporation, a space company, provides launch services and space systems solutions in the United States, Canada, Japan, and internationally.",
+      "Rocket Lab earned a 37.3% gross margin, and operating costs absorbed 66.3% of revenue, leaving a -29.1% operating margin. That is 35.2 points below the peer median of 6.1%.",
+      "Capex is 20.3% of revenue, so the business is capital-hungry. The balance sheet carries $2.4B of net cash. Return on invested capital was -5.0%. That is 10.9 points below the peer median of 5.9%."
     ],
     "bullets": [
       {
-        "title": "Electron",
-        "detail": "Small orbital launch sold per mission. Cadence is the revenue driver and reliability is the licence to keep selling it."
+        "title": "Revenue mix",
+        "detail": "Space Systems at 66.9% and Launch Services at 33.1%. The largest segment sets the consolidated margin; the second is the next swing factor."
       },
       {
-        "title": "Space systems",
-        "detail": "Spacecraft, subsystems and components sold to primes, agencies and constellation builders. Less lumpy than launch."
+        "title": "Margin engine",
+        "detail": "Gross margin 37.3%, operating margin -29.1%. Operating costs are the bridge between the two."
       },
       {
-        "title": "Neutron",
-        "detail": "An eight-tonne payload class rocket under development. It widens the addressable market but consumes cash before it earns any."
-      },
-      {
-        "title": "Customers",
-        "detail": "Government and defence buyers, aerospace primes, and commercial operators. One large programme can move a quarter."
+        "title": "Capital intensity",
+        "detail": "Capex 20.3% of revenue; $2.4B of net cash; ROIC -5.0%."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "A launch is priced per mission, but most of the cost is fixed: the launch site, the ground crew, recovery operations, engineering support and the factory that builds the vehicle. Once those exist, the contribution from one more flight is high. That is why cadence matters more than price. A grounded fleet does not shrink the cost base, it just stops the revenue.",
-      "Space systems works on manufacturing economics. Each contract has a bill of materials, engineering hours and an expected margin, and the blended gross margin of 37.3% is the average across both halves. Components tend to carry better margins than full spacecraft integration because the scope is narrower and the customer owns the schedule risk.",
-      "Neither line yet generates enough gross profit to cover the operating base. Development spending on Neutron, plus the sales and administration needed to bid for government work, produced the -29.1% operating margin. The operating leverage only appears if gross profit grows faster than that fixed cost block."
+      "Revenue is converted into profit after operating costs; the mix between recurring and transactional revenue decides how much of the margin is repeatable. Contracted revenue provides visibility.",
+      "The operating margin is -29.1%, 35.2 points below the peer median of 6.1%. The incremental margin on new revenue is the number to watch."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 76.5% a year across the fiscal years in the dataset, and the latest quarter changed +62.0% year over year. Third-party estimates for the current fiscal year point to $983.5M of revenue and -$0.31 of EPS.",
-      "growth matters when it produces a return on capital. The operating margin of -29.1% and return on invested capital of -5.0% are the filters to watch as revenue scales."
+      "Revenue compounded at 76.5% a year from FY2020 to FY2025. The latest quarter (Q2 FY26) grew 62.0% year over year. The current-year consensus looks for $984.2M of revenue and -$0.31 of EPS.",
+      "Growth is outrunning the margin; the question is whether scale eventually pays for itself. Growth is only valuable if the new revenue earns a similar return to the existing business."
     ],
     "bullets": [
       {
         "title": "Backlog",
-        "detail": "Contracted revenue provides visibility."
+        "detail": "Contracted revenue provides visibility. Revenue growth is 52.5%."
       },
       {
         "title": "Launch cadence",
-        "detail": "More launches spread fixed costs and prove reliability."
+        "detail": "More launches spread fixed costs and prove reliability. The operating margin is -29.1%."
       },
       {
         "title": "Government budgets",
-        "detail": "Defense and space spending fund the addressable market."
+        "detail": "Defense and space spending fund the addressable market. Return on invested capital is -5.0%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The trailing operating margin is -29.1%, the net margin is -21.5% and diluted EPS is -$0.27. The latest quarter's operating margin was -24.6%. The quarter shown is the latest reported period in the dataset.",
-      "Return on equity is -4.7%. Capital intensity should be measured against the cost of capital; for an asset-light one, the more useful comparison is the cash-flow margin."
+      "The reported margin history includes figures that are not comparable across years, so the trailing margin is the cleaner reference. The trailing operating margin is -29.1%, the net margin is -21.5%, and diluted EPS is -$0.27, down 40.0% year over year.",
+      "With both returns below zero, the thesis depends on reaching profitability, not on financial engineering. The trend in returns matters more than the level, especially for a business with cyclical end markets."
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF over the trailing period was -$371.1M, a -48.3% margin. The balance sheet carries $2.4B of net cash. The cash figures are trailing twelve-month values unless the section says otherwise.",
-      "cash conversion connects earnings to distributable cash and the capital returned to owners. Net income has outrun free cash flow usually means working capital or capital expenditure is absorbing the profit."
+      "FCF was -$371.1M, or -48.3% of revenue. Capex absorbed 20.3% of revenue, which is a meaningful claim on cash. Capex and working capital are the relevant cash variables here.",
+      "The balance sheet carries $2.4B of net cash. Interest cover is -120.5x. Management can fund the next phase without needing the capital markets. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At the latest close the shares trade with no meaningful trailing earnings multiple and no meaningful EV/EBITDA multiple. The valuation reflects the growth and margin record described above, not for the past alone.",
-      "The attributed third-party mean target is $90.62; that is a consensus figure, not a Stockmonk price target. The peer comparison sets out the company with a group of similar businesses; the multiple is a starting point for questions, not a verdict."
+      "At $54.27, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -1.1% free-cash-flow yield. The multiple is a summary of expectations, not an independent estimate of value.",
+      "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts contribute to the third-party consensus. The mean target is $90.62, with a range of $40.00 to $127.00. The consensus is a third-party snapshot and can change without notice.",
-      "Current-year estimates call for $983.5M of revenue and -$0.31 of EPS. Third-party estimates can change without notice; they are shown for context, not as a recommendation."
+      "22 analysts in the third-party consensus carry a mean target of $90.32, 66.4% above the latest close. The range runs from $40.00 to $127.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $984.2M of revenue and -$0.31 of EPS. EPS estimates are up 12.0% over 30 days and up 14.8% over 90 days. That implies 28.0% growth from the trailing base."
     ]
   },
   "risks": {
-    "intro": "Rocket Lab's risks are operational before they are financial. The balance sheet is strong; the uncertainty sits in launch schedules, development milestones and a customer base that includes governments.",
+    "intro": "The central risk is contract concentration.",
     "items": [
       {
-        "title": "Launch failure",
+        "title": "Operating losses",
         "severity": "High",
-        "detail": "A failed Electron mission can ground the fleet for an extended investigation, stopping launch revenue and delaying customer satellites at the same time.",
-        "watch": "Mission outcomes, the gap between launches, and any return-to-flight statement."
+        "detail": "The trailing operating margin is -29.1%, which means the current cost base is not covered by revenue.",
+        "watch": "Path to operating breakeven and cash runway."
       },
       {
-        "title": "Neutron development",
+        "title": "Execution",
         "severity": "High",
-        "detail": "The larger rocket is the growth story and the largest consumer of cash. Slippage pushes revenue out and keeps the cost base running.",
-        "watch": "First-flight timing, engine test progress and development spending."
-      },
-      {
-        "title": "Customer concentration",
-        "severity": "Medium",
-        "detail": "Government and prime contractor programmes are large relative to total revenue, so a single award or cancellation moves the outlook.",
-        "watch": "Backlog disclosure, contract mix and the share of revenue from the largest customers."
+        "detail": "Launch or satellite failures can delay revenue.",
+        "watch": "Mission success and schedule."
       },
       {
         "title": "Cash burn",
         "severity": "Medium",
-        "detail": "Free cash flow of -$371.1M against $1.34B of net cash leaves a finite runway if development costs keep rising.",
-        "watch": "Quarterly cash used in operations, capital expenditure and any new financing."
+        "detail": "Development and manufacturing consume cash before scale.",
+        "watch": "Cash runway and capex."
       },
       {
-        "title": "Competitive pricing",
+        "title": "Regulation",
         "severity": "Medium",
-        "detail": "Larger launch providers can price small missions aggressively when they have spare capacity, which caps what Electron can charge.",
-        "watch": "Average revenue per launch and the mix of dedicated versus rideshare missions."
+        "detail": "Licences and spectrum rules can constrain operations.",
+        "watch": "FCC, FAA and defense approvals."
+      },
+      {
+        "title": "Dilution",
+        "severity": "Medium",
+        "detail": "Capital raises may fund the gap to profitability.",
+        "watch": "Share count and financing."
       }
     ],
     "watchlist": [
       {
-        "title": "Launch cadence",
-        "detail": "The number of Electron missions per quarter is the cleanest read on launch revenue and factory utilisation."
-      },
-      {
         "title": "Backlog",
-        "detail": "Contracted work tells you how much of next year's revenue is already committed rather than hoped for."
+        "detail": "Contracted revenue is the base for forecasts."
       },
       {
-        "title": "Cash used in operations",
-        "detail": "The gap between gross profit and cash burn shows how much of the loss is investment versus day-to-day cost."
+        "title": "Mission cadence",
+        "detail": "Reliability and cadence determine customer confidence."
+      },
+      {
+        "title": "Cash runway",
+        "detail": "The funding gap is a key risk."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "Rocket Lab has built a real space business with two revenue lines, a credible launch record and $769.1M of trailing sales. It has not yet shown that the business can pay for itself: operating margin is -29.1% and free cash flow is -$371.1M.",
-      "What the numbers show is that a 37.3% gross margin is not the same as a viable business. Gross profit has to cover development, bidding and administration before anything reaches shareholders, and Neutron is a large fixed cost that arrives before its revenue does.",
-      "Three things are genuinely unknown: when Neutron flies, how much of the backlog converts within twelve months, and whether space systems margins hold as volume grows. The $1.34B cash balance gives management time to answer them."
+      "The investment case rests on valuation and the durability of -29.1% margins. The weak link is cash generation.",
+      "What would change the view is the free-cash-flow margin rising above -45.3%, not a single quarter. The key exposure is contract concentration.",
+      "The scorecard averages 46/100, but the dispersion matters more: valuation is 100/100 and cash generation is 6/100."
     ],
     "questions": [
-      "How many Electron missions per year does the cost base need to break even?",
-      "How much of the $769.1M revenue base is recurring versus one-off mission work?",
-      "What does a Neutron delay of one year do to the cash balance?",
-      "Is space systems growth coming from content per satellite or from more satellites?"
+      "How much backlog converts in the next year?",
+      "What does a launch failure do to the schedule?",
+      "How dependent is the business on one agency?",
+      "When does operating cash flow turn positive?"
     ]
   },
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-12-02"
 };

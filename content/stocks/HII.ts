@@ -10,25 +10,25 @@ export const HII: StockStory = {
     "Revenue: $13.5B, +12.6% year over year.",
     "Profitability: 5.8% operating margin and 5.4% net margin.",
     "Cash: $327M free cash flow, a 2.4% margin, against $2.3B of net debt.",
-    "Valuation: 16.2x trailing earnings and 12.9x EV/EBITDA."
+    "Valuation: 16.4x trailing earnings and 13.0x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1501585/000150158526000006/hii-20251231.htm",
   "irUrl": "https://www.hii.com",
   "bigPicture": {
     "paragraphs": [
       "Huntington Ingalls Industries' revenue rose 12.6% to $13.5B at a 5.8% operating margin, generating $327M of free cash flow. The latest quarter (Q3 FY26) grew 10.8%.",
       "Newport News Shipbuilding is 52.1% of revenue and Ingalls is 24.7%. The near-term driver is shipbuilding backlog and margin. The risk is programme execution and Navy budgets.",
-      "At $300.61, the equity is worth $11.8B, or 16.2x trailing earnings and 12.9x EV/EBITDA. The earnings multiple is 52.0% below the 33.7x peer median. The stock is 22% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $304.39, the equity is worth $12B, or 16.4x trailing earnings and 13.0x EV/EBITDA. The earnings multiple is 45.0% below the 29.7x peer median. The stock is 24% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Huntington Ingalls builds and maintains military ships, a backlog business where program execution and Navy budgets determine revenue and margin."
   },
   "whatItDoes": {
     "paragraphs": [
       "Huntington Ingalls Industries, Inc. designs, builds, overhauls, and repairs military ships in the United States.",
-      "Huntington Ingalls Industries does not report a product gross margin; program costs and fixed-price execution sit inside the operating line, leaving a 5.8% operating margin. That is 6.0 points below the peer median of 11.8%.",
-      "Capital spending runs at 3.0% of revenue, which is low relative to the revenue base. Net debt is $2.3B, or 2.1x EBITDA. Return on invested capital was 7.7%. That is 11.3 points below the peer median of 18.9%."
+      "Huntington Ingalls Industries does not report a product gross margin; program costs and fixed-price execution sit inside the operating line, leaving a 5.8% operating margin. That is roughly in line with the peer median of 6.1%.",
+      "Capital spending runs at 3.0% of revenue, which is low relative to the revenue base. Net debt is $2.3B, or 2.1x EBITDA. Return on invested capital was 7.7%. That is 1.8 points above the peer median of 5.9%."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const HII: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "Contracted backlog converts into revenue as programmes deliver; budgets set the addressable market. The edge is navy shipbuilding and backlog.",
-      "The operating margin is 5.8%, 6.0 points below the peer median of 11.8%. What matters is whether new revenue carries the same margin as the base."
+      "The operating margin is 5.8%, roughly in line with the peer median of 6.1%. What matters is whether new revenue carries the same margin as the base."
     ]
   },
   "growth": {
@@ -79,20 +79,20 @@ export const HII: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $327M, or 2.4% of revenue. Operating cash flow covered 197.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.0% of revenue, which is low relative to the revenue base.",
+      "FCF was $327M, or 2.4% of revenue. Operating cash flow covered 197.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $2.3B, or 2.1x EBITDA. Interest cover is 7.8x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $300.61, the shares trade at 16.2x trailing earnings and 12.9x EV/EBITDA, with a 2.8% free-cash-flow yield. The earnings yield is 6.2%. The earnings multiple is 52.0% below the 33.7x peer median.",
+      "At $304.39, the shares trade at 16.4x trailing earnings and 13.0x EV/EBITDA, with a 2.7% free-cash-flow yield. The earnings yield is 6.1%. The earnings multiple is 45.0% below the 29.7x peer median.",
       "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the third-party consensus carry a mean target of $357.67, 19.0% above the latest close. The range runs from $300.00 to $407.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $13.7B of revenue and $19.72 of EPS. EPS estimates are up 6.6% over 30 days and up 6.4% over 90 days. That implies 0.9% growth from the trailing base."
+      "12 analysts in the third-party consensus carry a mean target of $357.67, 17.5% above the latest close. The range runs from $300.00 to $407.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $13.7B of revenue and $19.72 of EPS. EPS estimates are up 1.7% over 30 days and up 6.5% over 90 days. That implies 0.9% growth from the trailing base."
     ]
   },
   "risks": {

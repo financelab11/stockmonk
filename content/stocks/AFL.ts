@@ -10,17 +10,17 @@ export const AFL: StockStory = {
     "Revenue: $16.6B, -6.2% year over year.",
     "Profitability: 25.9% operating margin and 21.2% net margin.",
     "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 17.9x trailing earnings and 12.5x EV/EBITDA."
+    "Valuation: 17.7x trailing earnings and 12.4x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/4977/000162828026011402/afl-20251231.htm",
   "irUrl": "https://www.aflac.com",
   "bigPicture": {
     "paragraphs": [
       "Aflac's revenue fell 6.2% to $16.6B, with a 12.0% return on equity. The latest quarter (Q3 FY26) fell 31.0%. The spread between asset yields and funding costs is the core variable.",
       "Aflac Japan is 54.5% of revenue and Aflac US is 40.2%. The upside is Japan sales through new channels and US benefit enrollment. What would break it is a stronger yen or higher yen rates.",
-      "At $127.29, the equity is worth $63B, or 17.9x trailing earnings and 12.5x EV/EBITDA. The earnings multiple is 61.6% above the 11.1x peer median. The stock is 85% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $126.28, the equity is worth $62.5B, or 17.7x trailing earnings and 12.4x EV/EBITDA. The earnings multiple is 59.5% above the 11.1x peer median. The stock is 81% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Aflac sells supplemental health insurance in Japan and the US, a mature business where sales, persistency and investment yield drive earnings."
   },
@@ -79,20 +79,20 @@ export const AFL: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow is not meaningful at this stage. The cash profile is better judged through the balance sheet than the free-cash-flow margin. Capex and working capital are the relevant cash variables here.",
+      "Free cash flow after capex is not meaningful at this stage. The cash profile is better judged through the balance sheet than the free-cash-flow margin. Capex and working capital are the relevant cash variables here.",
       "For an insurer, reserves and the investment portfolio matter more than net debt. For an insurer, cash flow includes investment income and reserve movements, so the margin is not directly comparable to an industrial."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $127.29, the shares trade at 17.9x trailing earnings and 12.5x EV/EBITDA. The earnings yield is 5.6%. The earnings multiple is 61.6% above the 11.1x peer median.",
+      "At $126.28, the shares trade at 17.7x trailing earnings and 12.4x EV/EBITDA. The earnings yield is 5.6%. The earnings multiple is 59.5% above the 11.1x peer median.",
       "The multiple reflects a mature insurer with a high dividend; the debate is currency and persistency, not growth. The multiple is above the peer median, leaving less room for disappointment. For an insurer, price-to-book and return on equity are more relevant than EV/EBITDA."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "15 analysts in the third-party consensus carry a mean target of $120.60, 5.3% below the latest close. The range runs from $101.00 to $143.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $17B of revenue and $7.58 of EPS. EPS estimates are up 7.9% over 30 days and up 7.9% over 90 days. That implies 2.6% growth from the trailing base."
+      "15 analysts in the third-party consensus carry a mean target of $120.60, 4.5% below the latest close. The range runs from $101.00 to $143.00. That is the published view, not a Stockmonk target.",
+      "The current-year consensus looks for $17B of revenue and $7.58 of EPS. EPS estimates are up 7.9% over 30 days and up 8.1% over 90 days. That implies 2.6% growth from the trailing base."
     ]
   },
   "risks": {
@@ -148,7 +148,7 @@ export const AFL: StockStory = {
     "paragraphs": [
       "The investment case rests on balance sheet and the durability of 12.0% returns on equity. The weak link is cash generation.",
       "What would change the view is return on invested capital rising above 14.0%, not a single quarter. The key exposure is a stronger yen or higher yen rates.",
-      "The scorecard averages 50/100, but the dispersion matters more: balance sheet is 81/100 and cash generation is 14/100."
+      "The scorecard averages 49/100, but the dispersion matters more: balance sheet is 81/100 and cash generation is 14/100."
     ],
     "questions": [
       "What is the catastrophe loss budget?",

@@ -10,17 +10,17 @@ export const AIT: StockStory = {
     "Revenue: $5.1B, +8.5% year over year.",
     "Profitability: 11.2% operating margin and 8.4% net margin.",
     "Cash: $421.9M free cash flow, an 8.3% margin, against $18.2M of net cash.",
-    "Valuation: 24.2x trailing earnings and 17.4x EV/EBITDA."
+    "Valuation: 25.2x trailing earnings and 18.1x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/109563/000010956326000033/ait-20260630.htm",
   "irUrl": "https://www.applied.com",
   "bigPicture": {
     "paragraphs": [
       "Applied Industrial Technologies' revenue rose 8.5% to $5.1B at an 11.2% operating margin, generating $421.9M of free cash flow. The latest quarter (Q1 FY27) grew 7.6%.",
       "Service Center Based Distribution is 64.2% of revenue and Engineered Solutions is 37.3%. The US is the largest geography at 88.3% of revenue. The near-term driver is organic growth in automation and the margin contribution from acquired businesses. The risk is an industrial slowdown.",
-      "At $281.60, the equity is worth $10.3B, or 24.2x trailing earnings and 17.4x EV/EBITDA. The earnings multiple is 33.0% below the 36.2x peer median. The stock is 25% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $292.64, the equity is worth $10.7B, or 25.2x trailing earnings and 18.1x EV/EBITDA. The earnings multiple is 31.0% below the 36.5x peer median. The stock is 34% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "Applied Industrial distributes motion, fluid-power and automation components, a business that grows with industrial maintenance and small-project spending."
   },
@@ -79,19 +79,19 @@ export const AIT: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $421.9M, or 8.3% of revenue. Operating cash flow covered 116.8% of net income; reported profit is converting into cash cleanly. Capex absorbed 0.5% of revenue, which is low relative to the revenue base.",
+      "Cash generation was $421.9M, or 8.3% of revenue. Operating cash flow covered 116.8% of net income; reported profit is converting into cash cleanly. Capex absorbed 0.5% of revenue, which is low relative to the revenue base.",
       "The balance sheet carries $18.2M of net cash. Interest cover is 81.2x. The net cash position is optionality: it can fund investment, acquisitions or returns."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $281.60, the shares trade at 24.2x trailing earnings and 17.4x EV/EBITDA, with a 4.1% free-cash-flow yield. The earnings yield is 4.1%. The earnings multiple is 33.0% below the 36.2x peer median.",
+      "At $292.64, the shares trade at 25.2x trailing earnings and 18.1x EV/EBITDA, with a 3.9% free-cash-flow yield. The earnings yield is 4.0%. The earnings multiple is 31.0% below the 36.5x peer median.",
       "The multiple is a distributor multiple; it assumes steady industrial demand and modest operating leverage. The multiple is below the peer median, so some of the risk is already in the price."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "6 analysts in the third-party consensus carry a mean target of $380.00, 34.9% above the latest close. The range runs from $350.00 to $400.00. The range is tight, so the debate is about timing rather than direction. That is the published view, not a Stockmonk target.",
+      "6 analysts in the third-party consensus carry a mean target of $380.00, 29.9% above the latest close. The range runs from $350.00 to $400.00. The range is tight, so the debate is about timing rather than direction. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $5.3B of revenue and $12.13 of EPS. EPS estimates are up 0.8% over 30 days and up 2.6% over 90 days. That implies 4.2% growth from the trailing base."
     ]
   },

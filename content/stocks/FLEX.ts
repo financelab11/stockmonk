@@ -10,17 +10,17 @@ export const FLEX: StockStory = {
     "Revenue: $31B, +17.5% year over year.",
     "Profitability: 5.1% operating margin and 3.4% net margin.",
     "Cash: $783M free cash flow, a 2.5% margin, against $2.1B of net debt.",
-    "Valuation: 23.1x trailing earnings and 12.3x EV/EBITDA."
+    "Valuation: 26.8x trailing earnings and 14.2x EV/EBITDA."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000012/flex-20260331.htm",
   "irUrl": "https://www.flex.com",
   "bigPicture": {
     "paragraphs": [
       "Flex's revenue rose 17.5% to $31B at a 5.1% operating margin, generating $783M of free cash flow. The latest quarter (Q2 FY27) grew 24.8%. The margin and the multiple are the two numbers that matter from here.",
       "Integrated Technology Solutions ITS is 39.8% of revenue and Regulated Manufacturing Solutions RMS is 36.5%. Americas is the largest geography at 49.5% of revenue. The upside is AI and data-centre power. What would break it is programme ramps and customer concentration.",
-      "At $64.71, the equity is worth $23.9B, or 23.1x trailing earnings and 12.3x EV/EBITDA. The earnings multiple is 4.7% above the 22.0x peer median. The stock is 9% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "At $75.27, the equity is worth $27.8B, or 26.8x trailing earnings and 14.2x EV/EBITDA. The earnings multiple is 10.3% above the 24.3x peer median. The stock is 18% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
     ],
     "quote": "Flex provides electronics manufacturing, so program ramps, data-center power and margin mix drive revenue."
   },
@@ -79,19 +79,19 @@ export const FLEX: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $783M, or 2.5% of revenue. Operating cash flow covered 191.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
+      "The cash statement was $783M, or 2.5% of revenue. Operating cash flow covered 191.5% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
       "Net debt is $2.1B, or 1.0x EBITDA. Interest cover is 6.9x. Leverage is only a problem if the cash flow cannot service it through a downturn."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $64.71, the shares trade at 23.1x trailing earnings and 12.3x EV/EBITDA, with a 3.3% free-cash-flow yield. The earnings yield is 4.3%. The earnings multiple is 4.7% above the 22.0x peer median.",
-      "The multiple is in line with the peer median, so the debate is company-specific. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
+      "At $75.27, the shares trade at 26.8x trailing earnings and 14.2x EV/EBITDA, with a 2.8% free-cash-flow yield. The earnings yield is 3.7%. The earnings multiple is 10.3% above the 24.3x peer median.",
+      "The multiple is above the peer median, leaving less room for disappointment. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the third-party consensus carry a mean target of $144.82, 123.8% above the latest close. The range runs from $84.00 to $180.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
+      "11 analysts in the third-party consensus carry a mean target of $144.82, 92.4% above the latest close. The range runs from $84.00 to $180.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $35.5B of revenue and $5.04 of EPS. EPS estimates are up 9.0% over 30 days and up 6.7% over 90 days. That implies 14.6% growth from the trailing base."
     ]
   },
@@ -146,9 +146,9 @@ export const FLEX: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 5.1% margins. The weak link is cash generation.",
+      "The investment case rests on growth and the durability of 5.1% margins. The weak link is cash generation.",
       "What would change the view is the free-cash-flow margin rising above 5.5%, not a single quarter. The key exposure is programme ramps and customer concentration.",
-      "The scorecard averages 45/100, but the dispersion matters more: valuation is 64/100 and cash generation is 18/100."
+      "The scorecard averages 43/100, but the dispersion matters more: growth is 60/100 and cash generation is 18/100."
     ],
     "questions": [
       "How much revenue is recurring versus project-based?",

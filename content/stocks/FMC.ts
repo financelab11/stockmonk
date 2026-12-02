@@ -13,14 +13,14 @@ export const FMC: StockStory = {
     "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
   ],
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-11-26",
+  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/37785/000003778526000041/fmc-20251231.htm",
   "irUrl": "https://www.fmc.com",
   "bigPicture": {
     "paragraphs": [
       "FMC's revenue fell 22.0% to $2.8B at a -97.0% operating margin, generating $370.1M of free cash flow. The latest quarter (Q3 FY26) fell 80.5%. The next test is whether the current profitability can be sustained.",
       "Revenue is reported as one consolidated line. Latin America is the largest geography at 39.0% of revenue. The near-term driver is volume recovery and new products. The risk is channel inventory and pricing.",
-      "At $4.09, the equity is worth $637M, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 1% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "At $4.37, the equity is worth $679.8M, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 3% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
     ],
     "quote": "FMC sells crop-protection chemicals, so volume, pricing and channel inventory drive margins."
   },
@@ -79,19 +79,19 @@ export const FMC: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow was $370.1M, or 13.1% of revenue. Capex absorbed 3.4% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
+      "Free cash flow after capex was $370.1M, or 13.1% of revenue. Capex absorbed 3.4% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
       "Net debt is $3.7B. Interest cover is -10.0x. The test is whether that cash is reinvested at a return above the cost of capital. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $4.09, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 58.1% free-cash-flow yield. The market's expectation is embedded in the price; the question is whether it is too high or too low.",
+      "At $4.37, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 54.4% free-cash-flow yield. The market's expectation is embedded in the price; the question is whether it is too high or too low.",
       "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. A re-rating requires evidence that growth or returns can exceed the current expectation."
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $7.55, 84.4% above the latest close. The range runs from $4.00 to $18.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
+      "14 analysts in the third-party consensus carry a mean target of $7.55, 72.8% above the latest close. The range runs from $4.00 to $18.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
       "The current-year consensus looks for $2.8B of revenue and -$3.63 of EPS. EPS estimates are down 649.5% over 30 days and down 381.5% over 90 days. That implies a 1.7% decline from the trailing base."
     ]
   },

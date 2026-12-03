@@ -203,6 +203,17 @@ test.describe("score evidence page", () => {
     expect(overflow).toBeLessThanOrEqual(1);
   });
 
+  test("serves the ROOT ticker with its score evidence", async ({ page }) => {
+    await page.goto("/stocks/ROOT/scores", { waitUntil: "networkidle" });
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(
+      /Root, Inc/i,
+    );
+    await expect(page.getByText("Revenue and growth")).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: "What the evidence says" }),
+    ).toBeVisible();
+  });
+
   test("is explicit when a market-only name has no statements", async ({
     page,
   }) => {

@@ -28,7 +28,7 @@ import { buildPeerContext, type PeerInput } from "../lib/scoring-v2/peer";
 import { scoreCompany } from "../lib/scoring-v2";
 import type { V2ScoreRecord, V2ScoresDataset } from "../lib/scoring-v2/types";
 import { COMPOSITE_WEIGHTS, METHODOLOGY_VERSION } from "../lib/scoring-v2/util";
-import { scoreEvidenceFileName } from "../lib/scoring-v2/filename";
+import { v2ScoreFileName } from "../lib/scoring-v2/filename";
 import { tickerDir } from "./lib/data-paths";
 
 const ROOT = process.cwd();
@@ -151,7 +151,7 @@ function main() {
     const record = scoreCompany(input);
     records[ticker] = record;
     fs.writeFileSync(
-      path.join(COMPANIES_OUT, `${scoreEvidenceFileName(ticker)}.json`),
+      path.join(COMPANIES_OUT, `${v2ScoreFileName(ticker)}.json`),
       JSON.stringify(record),
       "utf8",
     );

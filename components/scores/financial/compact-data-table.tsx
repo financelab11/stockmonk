@@ -8,19 +8,19 @@ export function CompactDataTable({
   caption?: string;
 }) {
   return (
-    <table className="w-full min-w-[480px] border-collapse text-left text-[10px]">
+    <table className="w-full min-w-[480px] border-collapse text-left text-[11.5px]">
       {caption && (
-        <caption className="pb-1.5 text-left text-[9.5px] text-muted">
+        <caption className="pb-1.5 text-left text-[10.5px] text-muted">
           {caption}
         </caption>
       )}
-      <thead className="bg-paper-deep text-[9px] uppercase tracking-[0.04em] text-muted">
+      <thead className="bg-paper-deep text-[10px] uppercase tracking-[0.04em] text-muted">
         <tr>
           {columns.map((column) => (
             <th
               key={column.label}
               scope="col"
-              className={`px-2 py-1.5 font-semibold ${
+              className={`px-2.5 py-2 font-semibold ${
                 column.align === "right" ? "text-right" : ""
               }`}
             >
@@ -37,7 +37,7 @@ export function CompactDataTable({
               return (
                 <td
                   key={cellIndex}
-                  className={`px-2 py-1.5 ${align === "right" ? "tabular text-right" : ""} ${
+                  className={`px-2.5 py-2 ${align === "right" ? "tabular text-right" : ""} ${
                     cellIndex === 0 ? "font-medium text-ink" : "text-ink-soft"
                   }`}
                 >

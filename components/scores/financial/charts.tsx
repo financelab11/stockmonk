@@ -33,7 +33,7 @@ function ChartFallback({ message }: { message: string }) {
   );
 }
 
-const legendStyle = { fontSize: 10, color: LIGHT_CHART.axis };
+const legendStyle = { fontSize: 11, color: LIGHT_CHART.axis };
 
 function RevenueTrendChart({
   data,

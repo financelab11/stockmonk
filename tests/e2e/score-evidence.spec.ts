@@ -35,10 +35,6 @@ test.describe("score evidence page", () => {
     await expect(
       page.getByRole("heading", { name: "What the evidence says" }),
     ).toBeVisible();
-    await expect(page.getByText(/Methodology 2\.1\.0/)).toBeVisible();
-    await expect(
-      page.getByRole("link", { name: /Full methodology/ }),
-    ).toBeVisible();
     const growthRow = page.locator("#overview details").first();
     await growthRow.locator(":scope > summary").click();
     await expect(page.getByText("Revenue growth, 1Y").first()).toBeVisible();
@@ -156,7 +152,6 @@ test.describe("score evidence page", () => {
     await expect(
       page.getByText("Historical financial statements are not available"),
     ).toHaveCount(0);
-    await expect(page.getByText(/Data sources:/)).toBeVisible();
     const overflow = await page.evaluate(
       () => document.documentElement.scrollWidth - window.innerWidth,
     );
@@ -173,7 +168,7 @@ test.describe("score evidence page", () => {
     await expect(page.getByText("Revenue and growth")).toBeVisible();
     await expect(
       page.getByRole("heading", {
-        name: "Current multiple vs its own history",
+        name: "Valuation history",
       }),
     ).toBeVisible();
     await expect(page.getByText("Multiple history")).toBeVisible();
@@ -225,9 +220,6 @@ test.describe("score evidence page", () => {
       page.getByText(
         "Neither annual nor quarterly statements are available for this listing in the current dataset.",
       ),
-    ).toBeVisible();
-    await expect(
-      page.getByText("No reported statements are present for this listing."),
     ).toBeVisible();
     await expect(page.getByText(/Market cap/).first()).toBeVisible();
   });

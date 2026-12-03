@@ -17,31 +17,34 @@ export function ScoreEvidenceTable({
   return (
     <div>
       <div className="overflow-x-auto">
-        <table className="w-full border-collapse text-left text-[11px] sm:min-w-[600px]">
+        <table className="w-full border-collapse text-left text-[12px] sm:min-w-[600px]">
           <caption className="sr-only">
             Compact metric evidence, including value, status, contribution and
             reporting period.
           </caption>
-          <thead className="bg-paper-deep text-[9.5px] uppercase tracking-[0.05em] text-muted">
+          <thead className="bg-paper-deep text-[10.5px] uppercase tracking-[0.05em] text-muted">
             <tr>
-              <th scope="col" className="px-2.5 py-2 font-semibold">
+              <th scope="col" className="px-2.5 py-2.5 font-semibold">
                 Metric
               </th>
-              <th scope="col" className="px-2.5 py-2 text-right font-semibold">
+              <th
+                scope="col"
+                className="px-2.5 py-2.5 text-right font-semibold"
+              >
                 Value
               </th>
-              <th scope="col" className="px-2.5 py-2 font-semibold">
+              <th scope="col" className="px-2.5 py-2.5 font-semibold">
                 Status
               </th>
               <th
                 scope="col"
-                className="hidden px-2.5 py-2 text-right font-semibold sm:table-cell"
+                className="hidden px-2.5 py-2.5 text-right font-semibold sm:table-cell"
               >
                 Contribution
               </th>
               <th
                 scope="col"
-                className="hidden px-2.5 py-2 font-semibold sm:table-cell"
+                className="hidden px-2.5 py-2.5 font-semibold sm:table-cell"
               >
                 Period
               </th>
@@ -59,22 +62,22 @@ export function ScoreEvidenceTable({
                 >
                   <th
                     scope="row"
-                    className="px-2.5 py-2 text-left font-medium text-ink"
+                    className="px-2.5 py-2.5 text-left font-medium text-ink"
                   >
                     {item.label}
                   </th>
-                  <td className="tabular px-2.5 py-2 text-right font-semibold text-ink">
+                  <td className="tabular px-2.5 py-2.5 text-right font-semibold text-ink">
                     {formatMetricValue(item.value, item.unit)}
                   </td>
-                  <td className="px-2.5 py-2">
+                  <td className="px-2.5 py-2.5">
                     <ScoreStatusChip status={status} />
                   </td>
-                  <td className="tabular hidden px-2.5 py-2 text-right text-ink-soft sm:table-cell">
+                  <td className="tabular hidden px-2.5 py-2.5 text-right text-ink-soft sm:table-cell">
                     {item.available
                       ? `${formatPoints(item.points, item.maxPoints)} pts`
                       : "N/A"}
                   </td>
-                  <td className="hidden px-2.5 py-2 text-muted sm:table-cell">
+                  <td className="hidden px-2.5 py-2.5 text-muted sm:table-cell">
                     {item.period ?? "Latest period"}
                   </td>
                 </tr>
@@ -83,11 +86,11 @@ export function ScoreEvidenceTable({
           </tbody>
         </table>
       </div>
-      <details className="mt-2 rounded-md border border-line bg-paper-deep/40 px-2.5 py-2">
-        <summary className="cursor-pointer text-[10px] font-semibold text-muted hover:text-ink">
+      <details className="mt-2 rounded-md border border-line bg-paper-deep/40 px-2.5 py-2.5">
+        <summary className="cursor-pointer text-[11px] font-semibold text-muted hover:text-ink">
           Methodology and sources for these metrics
         </summary>
-        <ul className="mt-2 max-h-64 space-y-1.5 overflow-y-auto pr-2 text-[9.5px] leading-relaxed text-muted">
+        <ul className="mt-2 max-h-64 space-y-1.5 overflow-y-auto pr-2 text-[10.5px] leading-relaxed text-muted">
           {evidence.map((item) => (
             <li key={item.id}>
               <span className="font-semibold text-ink-soft">{item.label}:</span>{" "}
@@ -97,7 +100,7 @@ export function ScoreEvidenceTable({
             </li>
           ))}
         </ul>
-        <p className="mt-2 border-t border-line pt-1.5 text-[9px] text-muted">
+        <p className="mt-2 border-t border-line pt-1.5 text-[10.5px] text-muted">
           Data as of {asOf ? formatDate(asOf) : "the latest available period"}.
           N/A inputs are excluded from the denominator rather than scored as
           zero.

@@ -79,40 +79,21 @@ export function ValuationRanges({
   });
 
   return (
-    <section aria-labelledby="valuation-ranges-heading">
-      <div className="flex flex-wrap items-end justify-between gap-2">
-        <div>
-          <p className="eyebrow">Valuation context</p>
-          <h3
-            id="valuation-ranges-heading"
-            className="mt-1 text-[18px] font-semibold tracking-[-0.02em] text-ink"
-          >
-            Current multiple vs its own history
-          </h3>
-        </div>
-        <p className="max-w-md text-left text-[10px] leading-relaxed text-muted sm:text-right">
-          {historyYears
-            ? `${historyYears}-year monthly range.`
-            : "Monthly range over the available history."}{" "}
-          A lower multiple is not automatically cheaper; growth, margins and
-          risk matter.
-        </p>
-      </div>
-
+    <div>
       {rows.length ? (
-        <div className="mt-3 divide-y divide-line rounded-xl border border-line bg-surface">
+        <div className="divide-y divide-line rounded-xl border border-line bg-surface">
           {rows.map((row) => (
             <div key={row.key} className="px-4 py-3">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <div className="flex items-baseline gap-2">
-                  <span className="text-[11.5px] font-semibold text-ink">
+                  <span className="text-[12.5px] font-semibold text-ink">
                     {row.label}
                   </span>
-                  <span className="tabular text-[14px] font-semibold text-ink">
+                  <span className="tabular text-[15.5px] font-semibold text-ink">
                     {formatMultiple(row.value)}
                   </span>
                 </div>
-                <span className="text-[10px] font-semibold text-muted">
+                <span className="text-[11px] font-medium text-muted">
                   {row.change == null
                     ? "Median unavailable"
                     : `${formatPercent(Math.abs(row.change), { digits: 0 })} ${
@@ -134,7 +115,7 @@ export function ValuationRanges({
                   }}
                 />
               </div>
-              <div className="mt-1 flex justify-between text-[9px] text-muted">
+              <div className="mt-1 flex justify-between text-[10.5px] text-muted">
                 <span>{formatMultiple(row.min)} low</span>
                 <span>
                   Median{" "}
@@ -144,15 +125,9 @@ export function ValuationRanges({
               </div>
             </div>
           ))}
-          <p className="px-4 py-2.5 text-[9.5px] leading-relaxed text-muted">
-            Current multiples are shown against the same company&apos;s
-            available history, not a target price. Historical ranges are
-            descriptive and can reflect a different business mix or accounting
-            period.
-          </p>
         </div>
       ) : (
-        <div className="mt-3 rounded-xl border border-line bg-paper-deep px-4 py-6 text-center text-[11.5px] text-muted">
+        <div className="rounded-xl border border-line bg-paper-deep px-4 py-6 text-center text-[12.5px] text-muted">
           Historical multiple ranges are not available for this company.
         </div>
       )}
@@ -168,10 +143,10 @@ export function ValuationRanges({
             key={String(label)}
             className="rounded-lg border border-line bg-surface px-3 py-2"
           >
-            <dt className="text-[9px] uppercase tracking-[0.04em] text-muted">
+            <dt className="text-[10px] uppercase tracking-[0.04em] text-muted">
               {label}
             </dt>
-            <dd className="tabular mt-0.5 text-[13px] font-semibold text-ink">
+            <dd className="tabular mt-0.5 text-[14px] font-semibold text-ink">
               {label === "Dividend yield"
                 ? formatPercent(value as number | null)
                 : formatMultiple(value as number | null)}
@@ -179,12 +154,6 @@ export function ValuationRanges({
           </div>
         ))}
       </dl>
-      <p className="mt-1.5 text-[9px] leading-relaxed text-muted">
-        Current multiples use the latest processed price and reported or TTM
-        fundamentals. Forward P/E uses third-party consensus EPS and can change
-        when estimates are revised. Missing inputs are shown as N/A rather than
-        zero.
-      </p>
-    </section>
+    </div>
   );
 }

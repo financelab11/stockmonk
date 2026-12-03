@@ -61,7 +61,7 @@ function Tooltip({
 }) {
   return (
     <div
-      className="pointer-events-none absolute z-20 w-[178px] rounded-lg border border-line-strong bg-surface/95 p-2.5 text-[10.5px] shadow-float backdrop-blur-sm"
+      className="pointer-events-none absolute z-20 w-[178px] rounded-lg border border-line-strong bg-surface/95 p-2.5 text-[11.5px] shadow-float backdrop-blur-sm"
       style={{
         left: `clamp(8px, ${x + 12}px, calc(100% - 190px))`,
         top: `clamp(8px, ${y - 8}px, calc(100% - 96px))`,
@@ -138,7 +138,7 @@ export default function ScorePriceChart({
         background: { type: ColorType.Solid, color: "transparent" },
         textColor: LIGHT_CHART.axis,
         fontFamily: "Inter, system-ui, sans-serif",
-        fontSize: 10,
+        fontSize: 11,
       },
       grid: {
         vertLines: { color: LIGHT_CHART.grid },
@@ -253,11 +253,11 @@ export default function ScorePriceChart({
         <div>
           <h2
             id="share-price-heading"
-            className="text-[16px] font-semibold tracking-[-0.02em] text-ink"
+            className="text-[18px] font-semibold tracking-[-0.02em] text-ink"
           >
             Share price
           </h2>
-          <p className="mt-0.5 text-[11px] text-muted">
+          <p className="mt-0.5 text-[12px] text-muted">
             {ticker} · daily close
             {asOf
               ? Number.isFinite(asOfTime)
@@ -269,13 +269,13 @@ export default function ScorePriceChart({
         {summary && (
           <div className="text-right">
             <p
-              className={`tabular text-[15px] font-semibold leading-none ${
+              className={`tabular text-[16px] font-semibold leading-none ${
                 summary.positive ? "text-positive" : "text-danger"
               }`}
             >
               {formatSignedPercent(summary.change)}
             </p>
-            <p className="mt-1 text-[9.5px] font-medium text-muted">
+            <p className="mt-1 text-[10.5px] font-medium text-muted">
               range return {summary.periodLabel}
             </p>
           </div>
@@ -294,7 +294,7 @@ export default function ScorePriceChart({
               type="button"
               onClick={() => setRange(item)}
               aria-pressed={range === item}
-              className={`min-h-9 rounded-md px-2.5 text-[10.5px] font-semibold transition-colors ${
+              className={`min-h-9 rounded-md px-2.5 text-[11.5px] font-semibold transition-colors ${
                 range === item
                   ? "bg-surface text-ink shadow-sm"
                   : "text-muted hover:text-ink"
@@ -305,7 +305,7 @@ export default function ScorePriceChart({
           ))}
         </div>
         {(range === "1D" || range === "1W") && (
-          <p className="w-full text-[10px] leading-relaxed text-muted sm:w-auto">
+          <p className="w-full text-[11px] leading-relaxed text-muted sm:w-auto">
             Daily closes; intraday history is not available.
           </p>
         )}
@@ -333,7 +333,7 @@ export default function ScorePriceChart({
         )}
       </div>
 
-      <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line px-4 py-2.5 text-[10px] leading-relaxed text-muted sm:px-5">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line px-4 py-2.5 text-[11px] leading-relaxed text-muted sm:px-5">
         <p>
           Daily close and volume.
           {summary?.shortHistory
@@ -346,7 +346,7 @@ export default function ScorePriceChart({
             View recent sessions
           </summary>
           <div className="mt-2 max-h-52 overflow-auto rounded-md border border-line">
-            <table className="min-w-[420px] w-full border-collapse text-left text-[10px]">
+            <table className="min-w-[420px] w-full border-collapse text-left text-[11px]">
               <thead className="sticky top-0 bg-paper-deep text-muted">
                 <tr>
                   {["Date", "Close", "Volume"].map((heading) => (

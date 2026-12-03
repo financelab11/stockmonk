@@ -20,7 +20,7 @@ export const LIGHT_CHART = {
 
 export const axisProps = {
   stroke: LIGHT_CHART.axis,
-  tick: { fill: LIGHT_CHART.axis, fontSize: 10 },
+  tick: { fill: LIGHT_CHART.axis, fontSize: 11 },
   tickLine: false,
   axisLine: false,
 } as const;
@@ -30,7 +30,7 @@ export const chartTooltipStyle = {
   border: "1px solid #dce3eb",
   borderRadius: 8,
   color: LIGHT_CHART.text,
-  fontSize: 11,
+  fontSize: 12,
   padding: "7px 9px",
   boxShadow: "0 8px 24px -16px rgba(23,38,60,0.35)",
 } as const;

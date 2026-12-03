@@ -29,7 +29,10 @@ const nextConfig: NextConfig = {
       "./data/consensus/_meta.json",
     ],
     "/stocks/[ticker]": ["./public/data/articles/runtime.json.gz"],
-    "/stocks/[ticker]/scores": ["./public/data/v2/companies/**"],
+    "/stocks/[ticker]/scores": [
+      "./public/data/v2/companies/**",
+      "./public/data/evidence/**",
+    ],
     "/discover": ["./public/data/v2/companies/**"],
     "/framework/scores": [
       "./public/data/v2/companies/**",

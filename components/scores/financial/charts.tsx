@@ -18,6 +18,7 @@ import type { ChartPoint } from "@/lib/company-identity";
 import type { FinancialAnnualPoint } from "@/lib/company-financials";
 import {
   formatCompactFinancial,
+  formatCompactNumber,
   formatMultiple,
   formatPercent,
   formatPrice,
@@ -37,9 +38,11 @@ const legendStyle = { fontSize: 10, color: LIGHT_CHART.axis };
 function RevenueTrendChart({
   data,
   currency,
+  showGrowth = true,
 }: {
   data: FinancialAnnualPoint[];
   currency: string;
+  showGrowth?: boolean;
 }) {
   const rows = data.filter((point) => point.revenue != null);
   if (!rows.length)
@@ -60,17 +63,19 @@ function RevenueTrendChart({
           yAxisId="value"
           {...axisProps}
           width={48}
-          tickFormatter={(value: number) =>
-            formatCompactFinancial(value, currency)
-          }
+          tickFormatter={(value: number) => formatCompactNumber(value)}
         />
-        <YAxis
-          yAxisId="growth"
-          orientation="right"
-          {...axisProps}
-          width={38}
-          tickFormatter={(value: number) => formatPercent(value, { digits: 0 })}
-        />
+        {showGrowth && (
+          <YAxis
+            yAxisId="growth"
+            orientation="right"
+            {...axisProps}
+            width={38}
+            tickFormatter={(value: number) =>
+              formatPercent(value, { digits: 0 })
+            }
+          />
+        )}
         <Tooltip
           contentStyle={chartTooltipStyle}
           formatter={(value, name) =>
@@ -88,16 +93,18 @@ function RevenueTrendChart({
           radius={[3, 3, 0, 0]}
           maxBarSize={28}
         />
-        <Line
-          yAxisId="growth"
-          type="monotone"
-          dataKey="revenueGrowth"
-          name="Revenue growth"
-          stroke={LIGHT_CHART.green}
-          strokeWidth={2}
-          dot={{ r: 2, fill: LIGHT_CHART.green, strokeWidth: 0 }}
-          connectNulls
-        />
+        {showGrowth && (
+          <Line
+            yAxisId="growth"
+            type="monotone"
+            dataKey="revenueGrowth"
+            name="Revenue growth"
+            stroke={LIGHT_CHART.green}
+            strokeWidth={2}
+            dot={{ r: 2, fill: LIGHT_CHART.green, strokeWidth: 0 }}
+            connectNulls
+          />
+        )}
       </ComposedChart>
     </ResponsiveContainer>
   );
@@ -106,9 +113,11 @@ function RevenueTrendChart({
 function ProfitTrendChart({
   data,
   currency,
+  showEpsGrowth = true,
 }: {
   data: FinancialAnnualPoint[];
   currency: string;
+  showEpsGrowth?: boolean;
 }) {
   const rows = data.filter(
     (point) => point.operatingIncome != null || point.netIncome != null,
@@ -131,17 +140,19 @@ function ProfitTrendChart({
           yAxisId="profit"
           {...axisProps}
           width={48}
-          tickFormatter={(value: number) =>
-            formatCompactFinancial(value, currency)
-          }
+          tickFormatter={(value: number) => formatCompactNumber(value)}
         />
-        <YAxis
-          yAxisId="eps"
-          orientation="right"
-          {...axisProps}
-          width={38}
-          tickFormatter={(value: number) => formatPercent(value, { digits: 0 })}
-        />
+        {showEpsGrowth && (
+          <YAxis
+            yAxisId="eps"
+            orientation="right"
+            {...axisProps}
+            width={38}
+            tickFormatter={(value: number) =>
+              formatPercent(value, { digits: 0 })
+            }
+          />
+        )}
         <Tooltip
           contentStyle={chartTooltipStyle}
           formatter={(value, name) =>
@@ -167,16 +178,18 @@ function ProfitTrendChart({
           radius={[3, 3, 0, 0]}
           maxBarSize={22}
         />
-        <Line
-          yAxisId="eps"
-          type="monotone"
-          dataKey="epsGrowth"
-          name="EPS growth"
-          stroke={LIGHT_CHART.amber}
-          strokeWidth={1.8}
-          dot={false}
-          connectNulls
-        />
+        {showEpsGrowth && (
+          <Line
+            yAxisId="eps"
+            type="monotone"
+            dataKey="epsGrowth"
+            name="EPS growth"
+            stroke={LIGHT_CHART.amber}
+            strokeWidth={1.8}
+            dot={false}
+            connectNulls
+          />
+        )}
       </ComposedChart>
     </ResponsiveContainer>
   );
@@ -324,9 +337,7 @@ function CashFlowTrendChart({
           yAxisId="cash"
           {...axisProps}
           width={48}
-          tickFormatter={(value: number) =>
-            formatCompactFinancial(value, currency)
-          }
+          tickFormatter={(value: number) => formatCompactNumber(value)}
         />
         <YAxis
           yAxisId="margin"

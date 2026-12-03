@@ -151,6 +151,7 @@ jobs:
         run: |
           pnpm build:data
           pnpm build:scores
+          pnpm build:evidence
           pnpm build:kpis
           pnpm build:screener
           pnpm build:portfolios

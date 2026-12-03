@@ -70,7 +70,7 @@ function DataProvenance({ financials }: { financials: CompanyFinancials }) {
     <p className="mt-3 text-[9.5px] leading-relaxed text-muted">
       {financials.sources.length > 0 && (
         <>
-          Statement sources:{" "}
+          Data sources:{" "}
           {financials.sources.map((source, index) => (
             <span key={source.name}>
               {index > 0 && " · "}
@@ -91,8 +91,9 @@ function DataProvenance({ financials }: { financials: CompanyFinancials }) {
       {financials.updatedAt
         ? `Dataset updated ${formatDate(financials.updatedAt)}. `
         : ""}
-      Reported values are shown as filed; chart comparisons use the fiscal-year
-      series.
+      {financials.annual.length > 0 || financials.quarterly.length > 0
+        ? "Reported values are shown as filed; chart comparisons use the reported period series."
+        : "No reported statements are present for this listing."}
     </p>
   );
 }
@@ -122,11 +123,36 @@ function financialTable(
   );
 }
 
-function marginTable(rows: FinancialAnnualPoint[]) {
+function quarterlyTable(
+  rows: FinancialAnnualPoint[],
+  financials: CompanyFinancials,
+) {
+  return (
+    <CompactDataTable
+      caption={`Reported quarters · ${financials.currency}`}
+      columns={[
+        { label: "Quarter" },
+        { label: "Revenue", align: "right" },
+        { label: "Op. profit", align: "right" },
+        { label: "Net profit", align: "right" },
+        { label: "Diluted EPS", align: "right" },
+      ]}
+      rows={rows.map((row) => [
+        row.label,
+        formatCompactFinancial(row.revenue, financials.currency),
+        formatCompactFinancial(row.operatingIncome, financials.currency),
+        formatCompactFinancial(row.netIncome, financials.currency),
+        formatPrice(row.eps, financials.currency),
+      ])}
+    />
+  );
+}
+
+function marginTable(rows: FinancialAnnualPoint[], periodHeading = "Year") {
   return (
     <CompactDataTable
       columns={[
-        { label: "Year" },
+        { label: periodHeading },
         { label: "Gross", align: "right" },
         { label: "Operating", align: "right" },
         { label: "EBITDA", align: "right" },
@@ -152,11 +178,12 @@ function marginTable(rows: FinancialAnnualPoint[]) {
 function cashTable(
   rows: FinancialAnnualPoint[],
   financials: CompanyFinancials,
+  periodHeading = "Year",
 ) {
   return (
     <CompactDataTable
       columns={[
-        { label: "Year" },
+        { label: periodHeading },
         { label: "Operating CF", align: "right" },
         { label: "Free CF", align: "right" },
         { label: "FCF margin", align: "right" },
@@ -176,11 +203,12 @@ function cashTable(
 function healthTable(
   rows: FinancialAnnualPoint[],
   financials: CompanyFinancials,
+  periodHeading = "Year",
 ) {
   return (
     <CompactDataTable
       columns={[
-        { label: "Year" },
+        { label: periodHeading },
         { label: "Debt / equity", align: "right" },
         { label: "Debt / assets", align: "right" },
         { label: "Interest cover", align: "right" },
@@ -197,12 +225,101 @@ function healthTable(
   );
 }
 
+function QuarterlyPerformance({
+  financials,
+}: {
+  financials: CompanyFinancials;
+}) {
+  const quarterly = financials.quarterly;
+  const latest = quarterly.at(-1);
+  return (
+    <div className="mt-4 space-y-6">
+      <div className="rounded-xl border border-line bg-surface p-4">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <h3 className="text-[13px] font-semibold text-ink">
+            Recent quarterly performance
+          </h3>
+          <p className="text-[10px] text-muted">
+            {quarterly.length} reported quarters · {financials.currency}
+          </p>
+        </div>
+        <p className="mt-1 text-[10.5px] leading-relaxed text-muted">
+          Annual statements are not yet available for this listing. The charts
+          and tables below use the quarterly filings that have been reported; no
+          annual figures have been estimated.
+        </p>
+        <div className="mt-3">
+          <CurrentSnapshot financials={financials} />
+        </div>
+      </div>
+
+      <div className="grid gap-3 lg:grid-cols-2">
+        <ChartPanel
+          title="Revenue by quarter"
+          subtitle="Reported quarterly revenue."
+          table={quarterlyTable(quarterly, financials)}
+        >
+          <RevenueTrendChart
+            data={quarterly}
+            currency={financials.currency}
+            showGrowth={false}
+          />
+        </ChartPanel>
+        <ChartPanel
+          title="Profit by quarter"
+          subtitle="Operating and net profit from the quarterly filings."
+          table={quarterlyTable(quarterly, financials)}
+        >
+          <ProfitTrendChart
+            data={quarterly}
+            currency={financials.currency}
+            showEpsGrowth={false}
+          />
+        </ChartPanel>
+        <ChartPanel
+          title="Margin structure"
+          subtitle="Gross, operating, EBITDA and net margins by quarter."
+          table={marginTable(quarterly, "Quarter")}
+        >
+          <MarginTrendChart data={quarterly} />
+        </ChartPanel>
+        <ChartPanel
+          title="Cash generation"
+          subtitle="Operating and free cash flow, with the FCF margin."
+          table={cashTable(quarterly, financials, "Quarter")}
+          note={
+            latest?.cashConversion != null
+              ? `Latest FCF / operating cash flow: ${formatPercent(
+                  latest.cashConversion,
+                )} in ${latest.label}.`
+              : undefined
+          }
+        >
+          <CashFlowTrendChart data={quarterly} currency={financials.currency} />
+        </ChartPanel>
+      </div>
+
+      <div className="grid gap-3 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
+        <ChartPanel
+          title="Leverage trend"
+          subtitle="Debt / equity and debt / assets by quarter."
+          table={healthTable(quarterly, financials, "Quarter")}
+        >
+          <LeverageTrendChart data={quarterly} />
+        </ChartPanel>
+        <HealthSnapshot financials={financials} />
+      </div>
+    </div>
+  );
+}
+
 export function FinancialPerformanceSection({
   financials,
 }: {
   financials: CompanyFinancials;
 }) {
   const annual = financials.annual;
+  const quarterly = financials.quarterly;
   const latest = annual.at(-1);
 
   return (
@@ -211,19 +328,10 @@ export function FinancialPerformanceSection({
         id="financials"
         eyebrow="Financial performance"
         title="The business behind the score"
-        description="Reported fiscal-year trends. Hover or tap any chart for exact values; open “View data” for the underlying table."
+        description="Reported fiscal-year and quarterly trends. Hover or tap any chart for exact values; open “View data” for the underlying table."
       />
 
-      {!financials.available ? (
-        <div className="mt-3 rounded-xl border border-line bg-surface p-4">
-          <CurrentSnapshot financials={financials} />
-          <p className="mt-3 text-[11px] leading-relaxed text-muted">
-            Historical financial statements are not available for this listing
-            in the current dataset. The score evidence remains available above;
-            no historical values have been estimated.
-          </p>
-        </div>
-      ) : (
+      {annual.length >= 2 ? (
         <div className="mt-4 space-y-6">
           <div>
             <h3 className="text-[13px] font-semibold text-ink">
@@ -327,6 +435,19 @@ export function FinancialPerformanceSection({
             </div>
           </div>
         </div>
+      ) : quarterly.length >= 2 ? (
+        <QuarterlyPerformance financials={financials} />
+      ) : (
+        <div className="mt-3 rounded-xl border border-line bg-surface p-4">
+          <CurrentSnapshot financials={financials} />
+          <p className="mt-3 text-[11px] leading-relaxed text-muted">
+            {annual.length === 1
+              ? "Only one reported fiscal year is available for this listing, so a trend is not shown."
+              : "Neither annual nor quarterly statements are available for this listing in the current dataset."}{" "}
+            The score evidence and market data remain available above; no
+            financial values have been estimated.
+          </p>
+        </div>
       )}
       <DataProvenance financials={financials} />
     </section>
@@ -355,12 +476,25 @@ export function GrowthAnalysisSection({
         description="Reported growth is separated from forward consensus estimates. Growth rates are withheld when the prior-year base is zero or negative."
       />
       <div className="mt-3">
-        <CagrStats financials={financials} />
-        <p className="mt-1.5 text-[9.5px] leading-relaxed text-muted">
-          CAGR uses the first and last reported fiscal year in each window.
-          Growth is withheld when either endpoint is zero or negative, because a
-          percentage change from a non-positive base is not meaningful.
-        </p>
+        {annual.length >= 2 ? (
+          <>
+            <CagrStats financials={financials} />
+            <p className="mt-1.5 text-[9.5px] leading-relaxed text-muted">
+              CAGR uses the first and last reported fiscal year in each window.
+              Growth is withheld when either endpoint is zero or negative,
+              because a percentage change from a non-positive base is not
+              meaningful.
+            </p>
+          </>
+        ) : (
+          <p className="rounded-lg border border-line bg-paper-deep/50 px-3 py-2.5 text-[10.5px] leading-relaxed text-muted">
+            A comparable annual growth history is not yet available for this
+            listing.
+            {financials.quarterly.length >= 2
+              ? " Recent quarterly figures are shown under Financial performance."
+              : " Forward consensus is shown below where the provider covers the name."}
+          </p>
+        )}
       </div>
       <div className="mt-3 grid gap-3 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
         <ChartPanel
@@ -442,7 +576,7 @@ export function ValuationSection({
         <div className="space-y-4">
           <ChartPanel
             title="Multiple history"
-            subtitle="Five years of monthly multiples. The dashed line marks the current value."
+            subtitle="Monthly multiples over the available history. The dashed line marks the current value."
             table={
               <CompactDataTable
                 columns={[

@@ -4,19 +4,16 @@ import fs from "node:fs";
 import path from "node:path";
 import { cache } from "react";
 import {
-  consensusSchema,
   rangePricePointSchema,
-  tickerDataSchema,
   type Consensus,
+  type FinancialRow,
   type RangePricePoint,
-  type TickerData,
 } from "./schemas";
+import { getCompanyConsensus, getCompanyDataSource } from "./company-evidence";
 import { getScreenerSnapshot } from "./company-identity";
 import { returnOverCalendarDays } from "./scoring-v2/indicators";
 
 const ROOT = process.cwd();
-const PROCESSED = path.join(ROOT, "data", "processed");
-const CONSENSUS = path.join(ROOT, "data", "consensus");
 
 export type FinancialAnnualPoint = {
   label: string;
@@ -60,12 +57,13 @@ export type ValuationHistoryPoint = {
 export type CompanyFinancials = {
   available: boolean;
   annual: FinancialAnnualPoint[];
+  quarterly: FinancialAnnualPoint[];
   multipleHistory: ValuationHistoryPoint[];
   consensus: Consensus | null;
   currency: string;
   asOf: string | null;
   updatedAt: string | null;
-  sources: TickerData["sources"];
+  sources: Array<{ name: string; url: string; date?: string }>;
   current: {
     revenueTtm: number | null;
     revenueGrowth: number | null;
@@ -162,26 +160,6 @@ function cagr(
   return (last / first) ** (1 / years) - 1;
 }
 
-function readProcessed(ticker: string): TickerData | null {
-  const raw = readJson<unknown>(path.join(PROCESSED, ticker, "data.json"));
-  if (!raw) return null;
-  const parsed = tickerDataSchema.safeParse(raw);
-  return parsed.success ? parsed.data : null;
-}
-
-function readConsensus(ticker: string): Consensus | null {
-  for (const file of [
-    path.join(CONSENSUS, `${ticker}.json`),
-    path.join(PROCESSED, ticker, "consensus.json"),
-  ]) {
-    const raw = readJson<unknown>(file);
-    if (!raw) continue;
-    const parsed = consensusSchema.safeParse(raw);
-    if (parsed.success) return parsed.data;
-  }
-  return null;
-}
-
 function currentEstimate(consensus: Consensus | null) {
   if (!consensus) return null;
   return (
@@ -193,12 +171,52 @@ function currentEstimate(consensus: Consensus | null) {
   );
 }
 
+function toFinancialPoint(
+  row: FinancialRow,
+  previous: FinancialRow | undefined,
+  label: string,
+): FinancialAnnualPoint {
+  return {
+    label,
+    year: row.fyear,
+    reportDate: row.reportDate,
+    revenue: row.revenue,
+    operatingIncome: row.operatingIncome,
+    netIncome: row.netIncome,
+    eps: row.epsDiluted,
+    grossMargin: row.grossMargin,
+    operatingMargin: row.operatingMargin,
+    ebitda: row.ebitda,
+    ebitdaMargin: ratio(row.ebitda, row.revenue),
+    netMargin: row.netMargin,
+    roe: row.roe,
+    roa: ratio(row.netIncome, row.totalAssets),
+    roic: row.roic,
+    cfo: row.cfo,
+    fcf: row.freeCashFlow,
+    fcfMargin: row.fcfMargin,
+    cashConversion: ratio(row.freeCashFlow, row.cfo),
+    debtToEquity: ratio(row.totalDebt, row.totalEquity),
+    debtToAssets: ratio(row.totalDebt, row.totalAssets),
+    interestCover: ratio(
+      row.operatingIncome,
+      Math.abs(row.interestExpense ?? 0),
+    ),
+    netDebt: row.netDebt,
+    netDebtToEbitda: row.netDebtToEbitda,
+    revenueGrowth: growth(row.revenue, previous?.revenue),
+    ebitdaGrowth: growth(row.ebitda, previous?.ebitda),
+    epsGrowth: growth(row.epsDiluted, previous?.epsDiluted),
+    fcfGrowth: growth(row.freeCashFlow, previous?.freeCashFlow),
+  };
+}
+
 export const getCompanyFinancials = cache(
   (rawTicker: string): CompanyFinancials => {
     const ticker = rawTicker.trim().toUpperCase();
-    const data = readProcessed(ticker);
+    const data = getCompanyDataSource(ticker)?.data ?? null;
     const screen = getScreenerSnapshot(ticker);
-    const consensus = readConsensus(ticker);
+    const consensus = getCompanyConsensus(ticker);
     const estimate = currentEstimate(consensus);
     const metrics = data?.metrics;
     const price = data?.latestPrice.close ?? screen?.price ?? null;
@@ -209,44 +227,25 @@ export const getCompanyFinancials = cache(
       .sort((left, right) => left.reportDate.localeCompare(right.reportDate))
       .slice(-8);
 
-    const annual: FinancialAnnualPoint[] = annualRows.map((row, index) => {
-      const previous = annualRows[index - 1];
-      return {
-        label: `FY${String(row.fyear).slice(-2)}`,
-        year: row.fyear,
-        reportDate: row.reportDate,
-        revenue: row.revenue,
-        operatingIncome: row.operatingIncome,
-        netIncome: row.netIncome,
-        eps: row.epsDiluted,
-        grossMargin: row.grossMargin,
-        operatingMargin: row.operatingMargin,
-        ebitda: row.ebitda,
-        ebitdaMargin: ratio(row.ebitda, row.revenue),
-        netMargin: row.netMargin,
-        roe: row.roe,
-        roa: ratio(row.netIncome, row.totalAssets),
-        roic: row.roic,
-        cfo: row.cfo,
-        fcf: row.freeCashFlow,
-        fcfMargin: row.fcfMargin,
-        cashConversion: ratio(row.freeCashFlow, row.cfo),
-        debtToEquity: ratio(row.totalDebt, row.totalEquity),
-        debtToAssets: ratio(row.totalDebt, row.totalAssets),
-        interestCover: ratio(
-          row.operatingIncome,
-          Math.abs(row.interestExpense ?? 0),
-        ),
-        netDebt: row.netDebt,
-        netDebtToEbitda: row.netDebtToEbitda,
-        revenueGrowth: growth(row.revenue, previous?.revenue),
-        ebitdaGrowth: growth(row.ebitda, previous?.ebitda),
-        epsGrowth: growth(row.epsDiluted, previous?.epsDiluted),
-        fcfGrowth: growth(row.freeCashFlow, previous?.freeCashFlow),
-      };
-    });
+    const annual: FinancialAnnualPoint[] = annualRows.map((row, index) =>
+      toFinancialPoint(
+        row,
+        annualRows[index - 1],
+        `FY${String(row.fyear).slice(-2)}`,
+      ),
+    );
+
+    const quarterlyRows = (data?.quarterly ?? [])
+      .filter((row) => !row.ttm && row.reportDate)
+      .sort((left, right) => left.reportDate.localeCompare(right.reportDate))
+      .slice(-8);
+
+    const quarterly: FinancialAnnualPoint[] = quarterlyRows.map((row) =>
+      toFinancialPoint(row, undefined, `${row.period} ${row.fyear}`),
+    );
 
     const latest = annual.at(-1);
+    const latestQuarter = quarterly.at(-1);
     const multipleHistory = (data?.multipleHistory ?? [])
       .filter((row) => row.date)
       .slice(-60)
@@ -266,6 +265,7 @@ export const getCompanyFinancials = cache(
     return {
       available: annual.length > 0,
       annual,
+      quarterly,
       multipleHistory,
       consensus,
       currency: data?.currency ?? "USD",
@@ -278,20 +278,30 @@ export const getCompanyFinancials = cache(
           metrics?.revenueGrowthTtm ?? screen?.revenueGrowth ?? null,
         epsTtm: metrics?.epsTtm ?? null,
         epsGrowth: metrics?.epsGrowthTtm ?? null,
-        grossMargin: metrics?.grossMargin ?? null,
+        grossMargin: metrics?.grossMargin ?? latestQuarter?.grossMargin ?? null,
         operatingMargin:
-          metrics?.operatingMargin ?? screen?.operatingMargin ?? null,
-        ebitdaMargin: ratio(metrics?.ebitdaTtm, revenueTtm),
-        netMargin: metrics?.netMargin ?? screen?.netMargin ?? null,
-        fcfMargin: metrics?.fcfMargin ?? screen?.fcfMargin ?? null,
-        roe: metrics?.roe ?? screen?.roe ?? null,
-        roa: latest?.roa ?? null,
-        roic: metrics?.roic ?? null,
-        netDebt: metrics?.netDebt ?? null,
+          metrics?.operatingMargin ??
+          latestQuarter?.operatingMargin ??
+          screen?.operatingMargin ??
+          null,
+        ebitdaMargin:
+          ratio(metrics?.ebitdaTtm, revenueTtm) ??
+          latestQuarter?.ebitdaMargin ??
+          null,
+        netMargin: metrics?.netMargin ?? latestQuarter?.netMargin ?? null,
+        fcfMargin: metrics?.fcfMargin ?? latestQuarter?.fcfMargin ?? null,
+        roe: metrics?.roe ?? latestQuarter?.roe ?? screen?.roe ?? null,
+        roa: latest?.roa ?? latestQuarter?.roa ?? null,
+        roic: metrics?.roic ?? latestQuarter?.roic ?? null,
+        netDebt: metrics?.netDebt ?? latestQuarter?.netDebt ?? null,
         netDebtToEbitda:
-          metrics?.netDebtToEbitda ?? screen?.netDebtEbitda ?? null,
-        interestCover: metrics?.interestCover ?? null,
-        freeCashFlowTtm: metrics?.freeCashFlowTtm ?? null,
+          metrics?.netDebtToEbitda ??
+          latestQuarter?.netDebtToEbitda ??
+          screen?.netDebtEbitda ??
+          null,
+        interestCover:
+          metrics?.interestCover ?? latestQuarter?.interestCover ?? null,
+        freeCashFlowTtm: metrics?.freeCashFlowTtm ?? latestQuarter?.fcf ?? null,
         pe: metrics?.pe ?? screen?.pe ?? null,
         forwardPe,
         evEbitda: metrics?.evEbitda ?? screen?.evEbitda ?? null,

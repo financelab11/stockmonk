@@ -41,6 +41,20 @@ export function ValuationRanges({
     pfcf: financials.current.pfcf,
   };
   const history: ValuationHistoryPoint[] = financials.multipleHistory;
+  const historyTimes = history
+    .map((point) => Date.parse(point.date))
+    .filter((time) => Number.isFinite(time));
+  const historyYears =
+    historyTimes.length > 1
+      ? Math.max(
+          1,
+          Math.round(
+            (Math.max(...historyTimes) - Math.min(...historyTimes)) /
+              31_557_600_000,
+          ),
+        )
+      : null;
+  const historyLabel = historyYears ? `${historyYears}Y` : "available";
   const rows = ROWS.flatMap((row) => {
     const values = valid(history.map((point) => point[row.key]));
     const value = current[row.key];
@@ -77,8 +91,11 @@ export function ValuationRanges({
           </h3>
         </div>
         <p className="max-w-md text-left text-[10px] leading-relaxed text-muted sm:text-right">
-          Five-year monthly range. A lower multiple is not automatically
-          cheaper; growth, margins and risk matter.
+          {historyYears
+            ? `${historyYears}-year monthly range.`
+            : "Monthly range over the available history."}{" "}
+          A lower multiple is not automatically cheaper; growth, margins and
+          risk matter.
         </p>
       </div>
 
@@ -100,7 +117,7 @@ export function ValuationRanges({
                     ? "Median unavailable"
                     : `${formatPercent(Math.abs(row.change), { digits: 0 })} ${
                         row.change > 0 ? "above" : "below"
-                      } 5Y median`}
+                      } ${historyLabel} median`}
                 </span>
               </div>
               <div className="relative mt-2 h-1.5 rounded-full bg-paper-deep">
@@ -129,7 +146,7 @@ export function ValuationRanges({
           ))}
           <p className="px-4 py-2.5 text-[9.5px] leading-relaxed text-muted">
             Current multiples are shown against the same company&apos;s
-            five-year history, not a target price. Historical ranges are
+            available history, not a target price. Historical ranges are
             descriptive and can reflect a different business mix or accounting
             period.
           </p>

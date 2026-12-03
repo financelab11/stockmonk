@@ -135,22 +135,88 @@ test.describe("score evidence page", () => {
     await expect(page.getByText("N/A").first()).toBeVisible();
   });
 
-  test("uses explicit empty states for a non-research name with no history", async ({
+  test("renders full evidence for a non-research name with annual statements", async ({
     page,
   }) => {
-    await page.goto("/stocks/YMM/scores", { waitUntil: "networkidle" });
+    await page.goto("/stocks/LKNCY/scores", { waitUntil: "networkidle" });
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(
+      /Luckin Coffee/i,
+    );
+    await expect(
+      page.getByRole("heading", { name: "The business behind the score" }),
+    ).toBeVisible();
+    await expect(page.getByText("Revenue and growth")).toBeVisible();
+    await expect(page.getByText("Profit and EPS growth")).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: "What is the market paying?" }),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: "Is momentum improving?" }),
+    ).toBeVisible();
+    await expect(
+      page.getByText("Historical financial statements are not available"),
+    ).toHaveCount(0);
+    await expect(page.getByText(/Data sources:/)).toBeVisible();
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    );
+    expect(overflow).toBeLessThanOrEqual(1);
+  });
+
+  test("adds valuation history for a non-research name with multiples", async ({
+    page,
+  }) => {
+    await page.goto("/stocks/CARG/scores", { waitUntil: "networkidle" });
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(
+      /CarGurus/i,
+    );
+    await expect(page.getByText("Revenue and growth")).toBeVisible();
+    await expect(
+      page.getByRole("heading", {
+        name: "Current multiple vs its own history",
+      }),
+    ).toBeVisible();
+    await expect(page.getByText("Multiple history")).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: "Is momentum improving?" }),
+    ).toBeVisible();
+  });
+
+  test("uses recent quarterly filings when annual statements are not available", async ({
+    page,
+  }) => {
+    await page.goto("/stocks/AADX/scores", { waitUntil: "networkidle" });
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(
+      /Applied Aerospace/i,
+    );
+    await expect(
+      page.getByText("Recent quarterly performance", { exact: true }),
+    ).toBeVisible();
+    await expect(page.getByText("Revenue by quarter")).toBeVisible();
+    await expect(page.getByText("Profit by quarter")).toBeVisible();
+    await expect(
+      page.getByText(/Annual statements are not yet available/i),
+    ).toBeVisible();
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    );
+    expect(overflow).toBeLessThanOrEqual(1);
+  });
+
+  test("is explicit when a market-only name has no statements", async ({
+    page,
+  }) => {
+    await page.goto("/stocks/ABVN/scores", { waitUntil: "networkidle" });
+    await expect(
+      page.getByRole("img", { name: /ABVN share price chart/i }),
+    ).toBeVisible();
     await expect(
       page.getByText(
-        "Historical price data is not available for this security yet.",
+        "Neither annual nor quarterly statements are available for this listing in the current dataset.",
       ),
     ).toBeVisible();
     await expect(
-      page.getByText(/does not fabricate historical/i),
-    ).toBeVisible();
-    await expect(
-      page.getByText(
-        "Historical financial statements are not available for this listing in the current dataset.",
-      ),
+      page.getByText("No reported statements are present for this listing."),
     ).toBeVisible();
     await expect(page.getByText(/Market cap/).first()).toBeVisible();
   });

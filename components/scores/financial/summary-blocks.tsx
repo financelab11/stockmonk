@@ -184,7 +184,7 @@ export function HealthSnapshot({
 }: {
   financials: CompanyFinancials;
 }) {
-  const latest = financials.annual.at(-1);
+  const latest = financials.annual.at(-1) ?? financials.quarterly.at(-1);
   const current = financials.current;
   const rows = [
     {
@@ -192,14 +192,14 @@ export function HealthSnapshot({
       value: latest?.debtToEquity ?? null,
       format: (value: number | null) => formatMultiple(value),
       tone: healthTone("leverage", latest?.debtToEquity ?? null),
-      hint: "Latest fiscal year",
+      hint: "Latest reported period",
     },
     {
       label: "Debt / assets",
       value: latest?.debtToAssets ?? null,
       format: (value: number | null) => formatPercent(value),
       tone: healthTone("debtAssets", latest?.debtToAssets ?? null),
-      hint: "Latest fiscal year",
+      hint: "Latest reported period",
     },
     {
       label: "Interest cover",

@@ -152,11 +152,6 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
                           }}
                         />
                       </span>
-                      <span
-                        className={`hidden text-[10px] font-semibold sm:inline ${style.text}`}
-                      >
-                        {band}
-                      </span>
                     </span>
                   </span>
                   <span className="flex shrink-0 items-center gap-2">
@@ -165,7 +160,7 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
                         ? "N/A"
                         : formatScore(component.score)}
                     </span>
-                    <ScoreStatusChip status={status} />
+                    <ScoreStatusChip status={status} label={band} />
                     <ChevronDown
                       aria-hidden="true"
                       className="size-4 text-muted transition-transform group-open:rotate-180"

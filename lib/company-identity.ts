@@ -4,13 +4,12 @@ import fs from "node:fs";
 import path from "node:path";
 import { cache } from "react";
 import { isArchivedTicker, isResearchTicker } from "@/config/universe";
+import { getCompanyDataSource, getCompanyPrices } from "./company-evidence";
 import { initialsFromCompany } from "./format-financial";
-import { tickerDataSchema, type TickerData } from "./schemas";
 import { getV2Score } from "./scores-v2-data";
 
 const ROOT = process.cwd();
 const PUBLIC_DATA = path.join(ROOT, "public", "data");
-const PROCESSED = path.join(ROOT, "data", "processed");
 
 type SearchRow = {
   ticker: string;
@@ -47,24 +46,6 @@ type ScreenerRow = {
 };
 
 type ScreenerFile = { rows?: ScreenerRow[] } | ScreenerRow[];
-
-type RangePoint = {
-  t: number;
-  o: number;
-  h: number;
-  l: number;
-  c: number;
-  v: number;
-};
-
-type ProcessedPoint = {
-  d: string;
-  o: number;
-  h: number;
-  l: number;
-  c: number;
-  v: number;
-};
 
 export type CompanyIdentity = {
   ticker: string;
@@ -127,13 +108,6 @@ function screenerRows(): Map<string, ScreenerRow> {
   return screenerCache;
 }
 
-function readProcessed(ticker: string): TickerData | null {
-  const raw = readJson<unknown>(path.join(PROCESSED, ticker, "data.json"));
-  if (!raw) return null;
-  const parsed = tickerDataSchema.safeParse(raw);
-  return parsed.success ? parsed.data : null;
-}
-
 export type ScreenerSnapshot = ScreenerRow;
 
 export const getScreenerSnapshot = cache(
@@ -148,7 +122,7 @@ export const getCompanyIdentity = cache(
     if (!score) return null;
     const search = searchRows().get(ticker);
     const screen = screenerRows().get(ticker);
-    const data = readProcessed(ticker);
+    const data = getCompanyDataSource(ticker)?.data ?? null;
     const latest = data?.latestPrice;
 
     const price =
@@ -194,7 +168,7 @@ export const getCompanyIdentity = cache(
       exchange: score.exchange ?? data?.market ?? "US",
       sector,
       industry,
-      currency: "USD",
+      currency: data?.currency ?? "USD",
       price,
       prevClose,
       change,
@@ -212,79 +186,23 @@ export const getCompanyIdentity = cache(
   },
 );
 
-function normaliseTimestamp(value: number): number | null {
-  if (!finite(value) || value <= 0) return null;
-  return value > 10_000_000_000 ? Math.floor(value / 1000) : Math.floor(value);
-}
-
-function normalisePoint(point: {
-  time: number | null;
-  open: number;
-  high: number;
-  low: number;
-  close: number;
-  volume: number;
-}): ChartPoint | null {
-  if (
-    point.time == null ||
-    !finite(point.open) ||
-    !finite(point.high) ||
-    !finite(point.low) ||
-    !finite(point.close) ||
-    point.close <= 0
-  ) {
-    return null;
-  }
-  return {
-    time: point.time,
-    open: point.open,
-    high: point.high,
-    low: point.low,
-    close: point.close,
-    volume: finite(point.volume) && point.volume >= 0 ? point.volume : 0,
-  };
-}
-
 export const getCompanyPriceHistory = cache(
   (rawTicker: string): ChartPoint[] => {
-    const ticker = rawTicker.trim().toUpperCase();
-    const processedPoints = readJson<ProcessedPoint[]>(
-      path.join(PROCESSED, ticker, "prices.json"),
-    );
-    const publicPoints = processedPoints?.length
-      ? null
-      : readJson<RangePoint[]>(
-          path.join(PUBLIC_DATA, "prices", ticker, "MAX.json"),
-        );
-
     const merged = new Map<number, ChartPoint>();
-    if (processedPoints?.length) {
-      for (const point of processedPoints) {
-        const timestamp = Date.parse(`${point.d}T00:00:00Z`) / 1000;
-        const normalised = normalisePoint({
-          time: normaliseTimestamp(timestamp),
-          open: point.o,
-          high: point.h,
-          low: point.l,
-          close: point.c,
-          volume: point.v,
-        });
-        if (normalised) merged.set(normalised.time, normalised);
+    for (const point of getCompanyPrices(rawTicker)) {
+      const time = Date.parse(`${point.d}T00:00:00Z`) / 1000;
+      if (!finite(time) || time <= 0 || !finite(point.c) || point.c <= 0) {
+        continue;
       }
-    } else if (publicPoints?.length) {
-      for (const point of publicPoints) {
-        const normalised = normalisePoint({
-          time: normaliseTimestamp(point.t),
-          open: point.o,
-          high: point.h,
-          low: point.l,
-          close: point.c,
-          volume: point.v,
-        });
-        if (normalised) merged.set(normalised.time, normalised);
-      }
+      merged.set(Math.floor(time), {
+        time: Math.floor(time),
+        open: point.o,
+        high: point.h,
+        low: point.l,
+        close: point.c,
+        volume: finite(point.v) && point.v >= 0 ? point.v : 0,
+      });
     }
-
     return [...merged.values()].sort((left, right) => left.time - right.time);
   },
 );

@@ -111,6 +111,7 @@ jobs:
           retry pnpm ingest:earnings || echo "::warning::earnings refresh failed; keeping the previous snapshot"
           pnpm build:data
           pnpm build:scores
+          pnpm build:evidence
           pnpm build:kpis
           pnpm build:screener
           pnpm build:portfolios

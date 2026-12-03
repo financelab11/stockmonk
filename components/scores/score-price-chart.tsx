@@ -170,15 +170,18 @@ export default function ScorePriceChart({
       },
     });
 
-    const data = sliced.map((point) => ({
-      time: point.time as UTCTimestamp,
-      value: point.close,
-      volume: point.volume,
-      color:
-        point.close >= point.open
-          ? LIGHT_CHART.greenVolume
-          : LIGHT_CHART.redVolume,
-    }));
+    const data = sliced.map((point, index) => {
+      const previous = sliced[index - 1]?.close ?? point.close;
+      return {
+        time: point.time as UTCTimestamp,
+        value: point.close,
+        volume: point.volume,
+        color:
+          point.close >= previous
+            ? LIGHT_CHART.greenVolume
+            : LIGHT_CHART.redVolume,
+      };
+    });
     const pointByTime = new Map(sliced.map((point) => [point.time, point]));
 
     const area = chart.addSeries(AreaSeries, {

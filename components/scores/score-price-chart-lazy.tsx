@@ -15,7 +15,7 @@ const ScorePriceChart = dynamic(() => import("./score-price-chart"), {
           Loading daily price history…
         </p>
       </div>
-      <div className="h-[320px] p-4">
+      <div className="h-[280px] p-4">
         <div className="skeleton h-full w-full rounded-lg" />
       </div>
     </div>

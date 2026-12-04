@@ -69,7 +69,7 @@ export function StockCard({
             <span className="tabular text-[15px] font-semibold text-ink">
               {entry.price != null
                 ? formatCurrency(entry.price, 2, currency)
-                : "n/a"}
+                : "N/A"}
             </span>
             <PriceChange value={entry.changePct} className="text-[11.5px]" />
             <span className="text-[9.5px] text-faint">vs prior close</span>

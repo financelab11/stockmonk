@@ -3,11 +3,11 @@
 import { useEffect, useRef, useState } from "react";
 
 const SECTIONS = [
-  { id: "overview", label: "Overview" },
+  { id: "overview", label: "Score" },
   { id: "financials", label: "Financials" },
   { id: "growth", label: "Growth" },
-  { id: "valuation", label: "Valuation" },
-  { id: "momentum", label: "Momentum" },
+  { id: "valuation", label: "Value" },
+  { id: "momentum", label: "Tech" },
   { id: "insights", label: "Insights" },
 ] as const;
 
@@ -61,14 +61,17 @@ export function ScoreSectionNav() {
       aria-label="Score sections"
       className="sticky top-16 z-30 -mx-4 mt-3 border-y border-line bg-paper/95 px-4 py-2 backdrop-blur-md sm:-mx-6 sm:px-6"
     >
-      <div ref={linksRef} className="flex gap-1 overflow-x-auto pb-0.5">
+      <div
+        ref={linksRef}
+        className="fade-mask-r flex gap-0.5 overflow-x-auto pb-0.5 sm:gap-1"
+      >
         {SECTIONS.map((section) => (
           <a
             key={section.id}
             href={`#${section.id}`}
             onClick={() => setActive(section.id)}
             aria-current={active === section.id ? "location" : undefined}
-            className={`inline-flex min-h-9 shrink-0 items-center rounded-md px-3 text-[11.5px] font-semibold transition-colors ${
+            className={`inline-flex min-h-9 shrink-0 items-center rounded-md px-1.5 text-[10.5px] font-semibold transition-colors sm:px-3 sm:text-[11.5px] ${
               active === section.id
                 ? "bg-brand text-white"
                 : "text-muted hover:bg-surface hover:text-ink"

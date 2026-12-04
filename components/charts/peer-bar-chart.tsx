@@ -24,7 +24,11 @@ export default function PeerBarChart({ metrics }: { metrics: PeerMetric[] }) {
     (metric) => metric.company != null || metric.peers != null,
   );
   if (!data.length) {
-    return <p className="p-4 text-[12px] text-white/50">No peer comparison available.</p>;
+    return (
+      <p className="p-4 text-[12px] text-white/50">
+        No peer comparison available.
+      </p>
+    );
   }
 
   return (
@@ -35,8 +39,16 @@ export default function PeerBarChart({ metrics }: { metrics: PeerMetric[] }) {
           layout="vertical"
           margin={{ top: 8, right: 12, left: 8, bottom: 0 }}
         >
-          <CartesianGrid stroke={CHART.grid} strokeDasharray="3 5" horizontal={false} />
-          <XAxis type="number" {...axisProps} tickFormatter={(value: number) => `${value.toFixed(0)}`} />
+          <CartesianGrid
+            stroke={CHART.grid}
+            strokeDasharray="3 5"
+            horizontal={false}
+          />
+          <XAxis
+            type="number"
+            {...axisProps}
+            tickFormatter={(value: number) => `${value.toFixed(0)}`}
+          />
           <YAxis
             type="category"
             dataKey="label"
@@ -46,11 +58,31 @@ export default function PeerBarChart({ metrics }: { metrics: PeerMetric[] }) {
           />
           <Tooltip
             contentStyle={tooltipStyle}
-            formatter={(value, name) => [`${Number(value).toFixed(1)}${data[0]?.suffix ?? ""}`, name]}
+            formatter={(value, name) => [
+              `${Number(value).toFixed(1)}${data[0]?.suffix ?? ""}`,
+              name,
+            ]}
           />
-          <Legend wrapperStyle={{ fontSize: 10, color: CHART.axis }} />
-          <Bar dataKey="company" name="Company" fill={CHART.green} radius={[0, 3, 3, 0]} maxBarSize={16} />
-          <Bar dataKey="peers" name="Peer median" fill={CHART.violet} radius={[0, 3, 3, 0]} maxBarSize={16} />
+          <Legend
+            formatter={(value) => (
+              <span style={{ color: CHART.axis }}>{value}</span>
+            )}
+            wrapperStyle={{ fontSize: 10, color: CHART.axis }}
+          />
+          <Bar
+            dataKey="company"
+            name="Company"
+            fill={CHART.green}
+            radius={[0, 3, 3, 0]}
+            maxBarSize={16}
+          />
+          <Bar
+            dataKey="peers"
+            name="Peer median"
+            fill={CHART.violet}
+            radius={[0, 3, 3, 0]}
+            maxBarSize={16}
+          />
         </BarChart>
       </ResponsiveContainer>
     </div>

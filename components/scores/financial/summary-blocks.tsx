@@ -123,7 +123,7 @@ export function ForwardGrowth({
   ] as const;
   const available = rows.some(([, value]) => value != null);
   return (
-    <div className="rounded-xl border border-line bg-paper-deep/60 px-4 py-3">
+    <div className="rounded-lg border border-line bg-paper-deep/60 px-4 py-3">
       <div className="flex items-center justify-between gap-2">
         <p className="text-[11px] font-semibold uppercase tracking-[0.05em] text-muted">
           Forward consensus
@@ -234,7 +234,7 @@ export function HealthSnapshot({
   ];
 
   return (
-    <div className="rounded-xl border border-line bg-surface">
+    <div className="rounded-lg border border-line bg-surface">
       <div className="border-b border-line px-4 py-2.5">
         <p className="text-[11px] font-semibold uppercase tracking-[0.05em] text-muted">
           Balance-sheet snapshot
@@ -304,3 +304,4 @@ export function ScorePill({ value }: { value: number | null }) {
     </span>
   );
 }
+

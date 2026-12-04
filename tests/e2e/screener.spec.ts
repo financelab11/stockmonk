@@ -1,25 +1,26 @@
 import { expect, test } from "@playwright/test";
 
 test.describe("screener density", () => {
-  test("renders 100 rows per page", async ({ page }) => {
+  test("renders 30 rows per page", async ({ page }) => {
     await page.goto("/screener", { waitUntil: "networkidle" });
-    await expect(page.locator("tbody tr")).toHaveCount(100);
+    await expect(page.locator("tbody tr")).toHaveCount(30);
     await expect(
-      page.getByText(/Page 1 of \d+ · showing 100 of/i),
+      page.getByText(/Page 1 of \d+ · showing 30 of/i),
     ).toBeVisible();
   });
 
   test("keeps the company column compact on mobile", async ({ page }) => {
     const width = page.viewportSize()?.width ?? 1280;
     test.skip(
-      width >= 640,
-      "compact column only applies below the sm breakpoint",
+      width >= 1024,
+      "mobile screening rows only apply below the desktop breakpoint",
     );
 
     await page.goto("/screener", { waitUntil: "networkidle" });
-    const cell = page.locator("tbody tr").first().locator("td").nth(1);
-    const box = await cell.boundingBox();
-    expect(box?.width ?? 999).toBeLessThanOrEqual(140);
+    const row = page.locator("[data-mobile-screener-row]").first();
+    await expect(row).toBeVisible();
+    const box = await row.boundingBox();
+    expect(box?.width ?? 999).toBeLessThanOrEqual(390);
   });
 
   test("model architecture is collapsed until expanded", async ({ page }) => {

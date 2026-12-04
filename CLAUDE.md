@@ -115,27 +115,26 @@ pnpm build:screener`.
   in-page Pro upsell; Pro appears only as the header link. Prices are labelled
   "vs prior close" and fundamentals say "(TTM)" so a percentage never appears
   without a period.
-- Discover opens directly on the US directory: Featured Research / Data Quality
-  / All Companies views. Cards carry the company name, ticker and sector,
-  growth and profitability classifications, price, 1Y return, sparkline,
-  revenue, operating margin and market cap. The directory defaults to 1Y
-  returns, highest first, with market cap as the tie-breaker and missing
-  returns last. Sort options also cover market cap, revenue growth, EPS growth,
-  operating margin, growth percentile, revenue, name and the four V2
-  component scores plus the V2 composite. Data quality is a 14-point coverage
-  score: High is 14, Moderate 11–13, Limited 10 or fewer.
-- Navigation: primary nav is Portfolio, Discover and Screener. Watchlist,
-  methodology and company pages live under More. The mobile bar is Portfolio,
-  Discover, Screener, More; Watchlist is inside More. Header search is a US-only
-  global overlay (`/` or Cmd/Ctrl+K).
+- Discover opens directly on the US research directory: Directory / Screens /
+  By sector views. Rows carry the company name, ticker, sector, price, 1Y
+  return, sparkline, G/Q/V/T factor scores and the Stockmonk Score. The
+  directory defaults to the Stockmonk Score, highest first; 1Y return, market
+  cap, growth, margins and name are explicit sort options. Partial scores show
+  “3/4 factors”, strike excluded factors and explain the renormalisation. The
+  grouped research library ranks rows within each sector. Data quality remains a
+  14-point coverage score: High is 14, Moderate 11–13, Limited 10 or fewer.
+- Navigation: desktop primary rail is Discover, Screener, Portfolios and
+  Watchlist, with methodology and company pages beneath. The mobile bar is
+  Discover, Portfolio, Screener, More; Watchlist is inside More and labelled in
+  the header. Header search is a US-only command palette (`/` or Cmd/Ctrl+K).
 
 ## Design system
 
-- `app/globals.css` is the single source of colour and type tokens: off-white
-  `#F7F8FA`, white surfaces, navy `#17263C`, champagne `#B99B65`, borders
-  `#E9EEF3`, positive `#16856B` and negative `#D65353`. Existing utility names
-  (`paper`, `ink`, `brand`, `coral`, `amber`) are aliases so routes stay consistent.
-- Cards use a 10px radius, 1px border and no meaningful shadow. Financial
+- `app/globals.css` is the single source of colour and type tokens: warm paper
+  `#F4F1E8`, forest ink `#11231B`, brand `#123F2E`, saffron `#C1842B` with
+  `#8A5B14` for accessible accent text, muted `#526057` and lines `#E2DCCF`.
+  Positive `#0F7A58`, danger `#B84A3D` and score bands are semantic.
+- Cards use an 8px radius, 1px border and no meaningful shadow. Financial
   numbers use tabular figures; chart series use the restrained five-colour
   palette in `components/charts/chart-theme.ts`.
 

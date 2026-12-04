@@ -14,8 +14,8 @@ export const metadata: Metadata = {
 export default function OfflinePage() {
   return (
     <div className="container-page max-w-[720px] py-14">
-      <div className="rounded-2xl border border-line bg-surface p-6 text-center shadow-card sm:p-10">
-        <span className="mx-auto flex size-14 items-center justify-center rounded-2xl bg-brand-soft text-brand">
+      <div className="rounded-lg border border-line bg-surface p-6 text-center shadow-card sm:p-10">
+        <span className="mx-auto flex size-14 items-center justify-center rounded-lg bg-brand-soft text-brand">
           <CloudOff aria-hidden="true" className="size-6" />
         </span>
         <p className="kicker mt-5">Offline</p>
@@ -39,7 +39,7 @@ export default function OfflinePage() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="flex items-center justify-center gap-2 rounded-xl border border-line bg-paper px-3 py-3 text-[12px] font-semibold text-ink hover:bg-paper-deep"
+                className="flex items-center justify-center gap-2 rounded-lg border border-line bg-paper px-3 py-3 text-[12px] font-semibold text-ink hover:bg-paper-deep"
               >
                 <Icon aria-hidden="true" className="size-4 text-brand" />
                 {item.label}
@@ -63,3 +63,4 @@ export default function OfflinePage() {
     </div>
   );
 }
+

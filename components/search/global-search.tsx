@@ -1,8 +1,22 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { Search, X } from "lucide-react";
+import {
+  BookOpen,
+  Briefcase,
+  Compass,
+  Database,
+  Info,
+  Search,
+  SlidersHorizontal,
+  Star,
+  Target,
+  X,
+  type LucideIcon,
+} from "lucide-react";
+import { StockLogo } from "@/components/stock-logo";
+import { useFocusTrap } from "@/components/ui/use-focus-trap";
 import { useRouter } from "next/navigation";
 
 type Market = "US";
@@ -15,9 +29,79 @@ type Entry = {
   market: Market;
 };
 
+type PageDestination = {
+  label: string;
+  href: string;
+  hint: string;
+  keywords: string;
+  icon: LucideIcon;
+};
+
+const PAGES: PageDestination[] = [
+  {
+    label: "Discover companies",
+    href: "/discover",
+    hint: "Research directory",
+    keywords: "stocks companies research screener directory",
+    icon: Compass,
+  },
+  {
+    label: "US equity screener",
+    href: "/screener",
+    hint: "Filter and rank",
+    keywords: "screen filter rank valuation growth quality technical",
+    icon: SlidersHorizontal,
+  },
+  {
+    label: "Model portfolios",
+    href: "/portfolio",
+    hint: "Strategies and holdings",
+    keywords: "portfolio strategies holdings model",
+    icon: Briefcase,
+  },
+  {
+    label: "Watchlist",
+    href: "/watchlist",
+    hint: "Saved companies and portfolios",
+    keywords: "saved watchlist bookmarks",
+    icon: Star,
+  },
+  {
+    label: "Research methodology",
+    href: "/framework",
+    hint: "How the research is built",
+    keywords: "methodology framework process sources",
+    icon: BookOpen,
+  },
+  {
+    label: "Score methodology",
+    href: "/framework/scores",
+    hint: "Factor weights and bands",
+    keywords: "score factors weights bands growth quality valuation technical",
+    icon: Target,
+  },
+  {
+    label: "Data sources",
+    href: "/data-sources",
+    hint: "SEC, market data and freshness",
+    keywords: "data sources sec edgar yahoo freshness",
+    icon: Database,
+  },
+  {
+    label: "About Stockmonk",
+    href: "/about",
+    hint: "Product and editorial principles",
+    keywords: "about company editorial policy",
+    icon: Info,
+  },
+];
+
 type FuseLike = {
   search: (query: string) => Array<{ item: Entry }>;
 };
+
+type PaletteItem =
+  { kind: "page"; page: PageDestination } | { kind: "company"; entry: Entry };
 
 const SOURCES: Array<{ market: Market; path: string }> = [
   { market: "US", path: "/data/search-index.json" },
@@ -80,7 +164,26 @@ export function GlobalSearch() {
   const fuseRef = useRef<FuseLike | null>(null);
   const queryRef = useRef("");
   const inputRef = useRef<HTMLInputElement>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
   const router = useRouter();
+
+  const pageMatches = useMemo(() => {
+    const value = query.trim().toLowerCase();
+    if (!value) return PAGES;
+    return PAGES.filter((page) =>
+      `${page.label} ${page.hint} ${page.keywords}`
+        .toLowerCase()
+        .includes(value),
+    );
+  }, [query]);
+
+  const combined = useMemo<PaletteItem[]>(
+    () => [
+      ...pageMatches.map((page) => ({ kind: "page" as const, page })),
+      ...results.map((entry) => ({ kind: "company" as const, entry })),
+    ],
+    [pageMatches, results],
+  );
 
   const close = useCallback(() => {
     setOpen(false);
@@ -105,10 +208,10 @@ export function GlobalSearch() {
   }, []);
 
   const go = useCallback(
-    (entry: Entry | undefined) => {
-      if (!entry) return;
+    (item: PaletteItem | undefined) => {
+      if (!item) return;
       close();
-      router.push(hrefFor(entry));
+      router.push(item.kind === "page" ? item.page.href : hrefFor(item.entry));
     },
     [close, router],
   );
@@ -158,6 +261,8 @@ export function GlobalSearch() {
     };
   }, [open, applyResults]);
 
+  useFocusTrap(open, dialogRef);
+
   const runSearch = (value: string) => {
     queryRef.current = value;
     setQuery(value);
@@ -182,7 +287,7 @@ export function GlobalSearch() {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="group hidden h-10 items-center gap-2 rounded-full border border-line bg-surface px-3.5 text-sm text-muted transition-colors hover:border-line-strong hover:text-ink md:inline-flex"
+        className="group hidden h-10 items-center gap-2 rounded-md border border-line bg-surface px-3.5 text-sm text-muted transition-colors hover:border-line-strong hover:text-ink md:inline-flex"
         aria-keyshortcuts="/"
       >
         <Search aria-hidden="true" className="size-4" />
@@ -194,7 +299,7 @@ export function GlobalSearch() {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="inline-flex size-10 items-center justify-center rounded-full border border-line bg-surface text-ink-soft md:hidden"
+        className="inline-flex size-10 items-center justify-center rounded-md border border-line bg-surface text-ink-soft md:hidden"
         aria-label="Search companies"
       >
         <Search aria-hidden="true" className="size-4" />
@@ -204,22 +309,25 @@ export function GlobalSearch() {
         open &&
         createPortal(
           <div
-            className="fixed inset-0 z-[80] flex items-start justify-center bg-ink/40 px-4 pt-[12vh] backdrop-blur-sm"
+            className="overlay-fade-in fixed inset-0 z-[80] flex items-start justify-center bg-ink/40 px-4 pt-[12vh] backdrop-blur-sm"
             role="dialog"
             aria-modal="true"
-            aria-label="Search companies"
+            aria-label="Search companies and pages"
             onMouseDown={(event) => {
               if (event.target === event.currentTarget) close();
             }}
           >
-            <div className="w-full max-w-xl overflow-hidden rounded-2xl border border-line bg-surface shadow-float">
+            <div
+              ref={dialogRef}
+              className="palette-in w-full max-w-xl overflow-hidden rounded-lg border border-line bg-surface shadow-float"
+            >
               <div className="flex items-center gap-2 border-b border-line px-3.5 py-3">
                 <Search
                   aria-hidden="true"
                   className="size-4 shrink-0 text-muted"
                 />
                 <label htmlFor="global-search" className="sr-only">
-                  Search companies, tickers or sectors
+                  Search companies, tickers or pages
                 </label>
                 <input
                   ref={inputRef}
@@ -227,20 +335,23 @@ export function GlobalSearch() {
                   value={query}
                   onChange={(event) => runSearch(event.target.value)}
                   onKeyDown={(event) => {
+                    const lastIndex = combined.length - 1;
                     if (event.key === "ArrowDown") {
                       event.preventDefault();
                       setActiveIndex((index) =>
-                        Math.min(index + 1, results.length - 1),
+                        lastIndex < 0 ? 0 : index >= lastIndex ? 0 : index + 1,
                       );
                     } else if (event.key === "ArrowUp") {
                       event.preventDefault();
-                      setActiveIndex((index) => Math.max(index - 1, 0));
+                      setActiveIndex((index) =>
+                        lastIndex < 0 ? 0 : index <= 0 ? lastIndex : index - 1,
+                      );
                     } else if (event.key === "Enter") {
                       event.preventDefault();
-                      go(results[activeIndex]);
+                      go(combined[activeIndex]);
                     }
                   }}
-                  placeholder="Search companies, tickers or sectors…"
+                  placeholder="Search companies, tickers or pages…"
                   autoComplete="off"
                   className="min-w-0 flex-1 bg-transparent text-[14px] text-ink outline-none placeholder:text-faint"
                 />
@@ -256,62 +367,130 @@ export function GlobalSearch() {
 
               <div className="max-h-[58vh] overflow-y-auto p-1.5">
                 {query.trim() === "" && (
-                  <p className="px-3 py-6 text-center text-[11.5px] leading-relaxed text-muted">
-                    Search{" "}
-                    <span className="font-semibold text-ink">US companies</span>{" "}
+                  <p className="px-3 pb-1 pt-2 text-[11px] leading-relaxed text-muted">
+                    Jump to a page or search{" "}
+                    <span className="font-semibold text-ink">
+                      3,696 US companies
+                    </span>{" "}
                     by name, ticker or sector.
                   </p>
                 )}
+
+                {pageMatches.length > 0 && (
+                  <section aria-labelledby="palette-pages-heading">
+                    <p
+                      id="palette-pages-heading"
+                      className="px-2.5 pb-1 pt-2 text-[9.5px] font-bold uppercase tracking-[0.1em] text-muted"
+                    >
+                      Pages
+                    </p>
+                    {pageMatches.map((page, index) => {
+                      const Icon = page.icon;
+                      return (
+                        <button
+                          key={page.href}
+                          type="button"
+                          onMouseEnter={() => setActiveIndex(index)}
+                          onClick={() => go({ kind: "page", page })}
+                          className={`flex w-full items-center gap-3 rounded-md px-2.5 py-2 text-left ${
+                            index === activeIndex
+                              ? "bg-paper-deep"
+                              : "hover:bg-paper-deep"
+                          }`}
+                        >
+                          <span className="flex size-7 shrink-0 items-center justify-center rounded border border-line bg-paper text-brand">
+                            <Icon aria-hidden="true" className="size-3.5" />
+                          </span>
+                          <span className="min-w-0 flex-1">
+                            <span className="block truncate text-[12.5px] font-semibold text-ink">
+                              {page.label}
+                            </span>
+                            <span className="block truncate text-[10.5px] text-muted">
+                              {page.hint}
+                            </span>
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </section>
+                )}
+
                 {query.trim() !== "" &&
                   indexLoading &&
                   results.length === 0 && (
                     <p
-                      className="px-3 py-6 text-center text-[11.5px] text-muted"
+                      className="px-3 py-4 text-center text-[11.5px] text-muted"
                       role="status"
                     >
-                      Loading the company index…
+                      Searching companies…
                     </p>
                   )}
+
+                {results.length > 0 && (
+                  <section aria-labelledby="palette-companies-heading">
+                    <p
+                      id="palette-companies-heading"
+                      className="px-2.5 pb-1 pt-2 text-[9.5px] font-bold uppercase tracking-[0.1em] text-muted"
+                    >
+                      Companies
+                    </p>
+                    {results.map((entry, index) => {
+                      const itemIndex = pageMatches.length + index;
+                      return (
+                        <button
+                          key={`${entry.market}-${entry.ticker}`}
+                          type="button"
+                          onMouseEnter={() => setActiveIndex(itemIndex)}
+                          onClick={() => go({ kind: "company", entry })}
+                          className={`flex w-full items-center gap-3 rounded-md px-2.5 py-2 text-left ${
+                            itemIndex === activeIndex
+                              ? "bg-paper-deep"
+                              : "hover:bg-paper-deep"
+                          }`}
+                        >
+                          <StockLogo
+                            ticker={entry.ticker}
+                            size={26}
+                            className="rounded-md border-0"
+                          />
+                          <span className="min-w-0 flex-1">
+                            <span className="flex items-baseline gap-2">
+                              <span className="truncate text-[12.5px] font-semibold text-ink">
+                                {entry.name}
+                              </span>
+                              <span className="shrink-0 font-mono text-[9.5px] text-muted">
+                                {entry.ticker}
+                              </span>
+                            </span>
+                            <span className="block truncate text-[10.5px] text-muted">
+                              {entry.sector}
+                            </span>
+                          </span>
+                          {entry.research && (
+                            <span className="shrink-0 text-[9px] font-semibold text-brand">
+                              Research
+                            </span>
+                          )}
+                        </button>
+                      );
+                    })}
+                  </section>
+                )}
+
                 {query.trim() !== "" &&
                   !indexLoading &&
-                  results.length === 0 && (
+                  results.length === 0 &&
+                  pageMatches.length === 0 && (
                     <p className="px-3 py-6 text-center text-[11.5px] text-muted">
-                      No company matches “{query.trim()}”. Try a ticker or a
-                      broader term.
+                      No matches for “{query.trim()}”. Try a ticker, a company
+                      name or a page.
                     </p>
                   )}
-                {results.map((entry, index) => (
-                  <button
-                    key={`${entry.market}-${entry.ticker}`}
-                    type="button"
-                    onMouseEnter={() => setActiveIndex(index)}
-                    onClick={() => go(entry)}
-                    className={`flex w-full items-center gap-2.5 rounded-xl px-2.5 py-2 text-left ${
-                      index === activeIndex
-                        ? "bg-paper-deep"
-                        : "hover:bg-paper-deep"
-                    }`}
-                  >
-                    <span className="min-w-0 flex-1">
-                      <span className="block truncate text-[12.5px] font-semibold text-ink">
-                        {entry.name}
-                      </span>
-                      <span className="block truncate text-[10.5px] text-muted">
-                        {entry.ticker} · {entry.sector}
-                      </span>
-                    </span>
-                    {entry.research && (
-                      <span className="shrink-0 text-[9px] font-semibold text-brand">
-                        Research
-                      </span>
-                    )}
-                  </button>
-                ))}
               </div>
 
               <div className="flex items-center justify-between border-t border-line px-3.5 py-2 text-[10px] text-faint">
                 <span>↑↓ to move · Enter to open · Esc to close</span>
-                <span>US companies</span>
+                <span>Stockmonk</span>
               </div>
             </div>
           </div>,

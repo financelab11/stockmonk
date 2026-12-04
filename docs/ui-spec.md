@@ -97,7 +97,7 @@ Filter rail (sector, research-only, sort), search field, research cards, full
 universe preview. URL state: `q`, `sector`, `sort`, `view`.
 
 ### All stocks
-Dense table of All companies. URL state mirrors Discover; sticky table head.
+Ranked research rows for the 500-name Research library, grouped by sector and ranked within each sector. URL state mirrors Discover; sector headers retain the existing anchors.
 
 ### Stock report (research)
 Two-column article: 760 px reading column + 280 px sticky rail (key stats, table

@@ -22,7 +22,7 @@ export function ProCTA({
   return (
     <section
       aria-labelledby="pro-cta-title"
-      className="hero-indigo relative overflow-hidden rounded-2xl px-5 py-8 text-white sm:px-8 sm:py-10"
+      className="hero-indigo relative overflow-hidden rounded-lg px-5 py-8 text-white sm:px-8 sm:py-10"
     >
       <div className="pointer-events-none absolute -right-10 -top-16 size-64 rounded-full bg-white/10 blur-2xl" />
       <div className="pointer-events-none absolute -bottom-20 left-1/3 size-56 rounded-full bg-accent/20 blur-2xl" />
@@ -64,3 +64,4 @@ export function ProCTA({
     </section>
   );
 }
+

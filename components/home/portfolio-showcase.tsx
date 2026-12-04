@@ -32,7 +32,7 @@ export function PortfolioShowcase({
 
   return (
     <div>
-      <div className="scrollbar-none flex gap-1.5 overflow-x-auto pb-1">
+      <div className="fade-mask-r-mobile scrollbar-none -mx-1 flex gap-5 overflow-x-auto border-b border-hairline px-1">
         {HOME_PORTFOLIO_FILTERS.map((item) => (
           <button
             key={item}
@@ -42,10 +42,10 @@ export function PortfolioShowcase({
               setFilter(item);
               trackEvent("portfolio_category_changed", { category: item });
             }}
-            className={`shrink-0 rounded-md border px-2.5 py-1.5 text-[11px] font-semibold transition-colors ${
+            className={`shrink-0 border-b-2 pb-2 text-[11.5px] font-semibold transition-colors ${
               filter === item
-                ? "border-graphite bg-graphite text-white"
-                : "border-hairline bg-warm text-steel hover:border-steel/40 hover:text-graphite"
+                ? "border-graphite text-graphite"
+                : "border-transparent text-steel hover:border-line-strong hover:text-graphite"
             }`}
           >
             {item}
@@ -70,7 +70,7 @@ export function PortfolioShowcase({
       </div>
 
       {shown.length === 0 && (
-        <p className="mt-5 rounded-lg border border-dashed border-hairline bg-warm px-4 py-8 text-center text-[12px] text-steel">
+        <p className="mt-5 rounded-lg border border-hairline bg-warm px-4 py-8 text-center text-[12px] text-steel">
           No model portfolios match this category yet.
         </p>
       )}
@@ -91,3 +91,4 @@ export function PortfolioShowcase({
     </div>
   );
 }
+

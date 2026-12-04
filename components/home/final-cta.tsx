@@ -7,8 +7,8 @@ export function FinalCta() {
     <div className="overflow-hidden rounded-lg bg-graphite px-6 py-8 text-white sm:px-8 sm:py-10">
       <div className="grid gap-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
         <div>
-          <h2 className="max-w-2xl text-[24px] font-semibold leading-[1.1] tracking-[-0.03em] sm:text-[28px]">
-            Start your research.
+          <h2 className="display max-w-2xl text-[30px] leading-[1.05] tracking-[-0.03em] sm:text-[36px]">
+            Start with a company. Leave with a thesis.
           </h2>
           <div className="mt-5 flex flex-wrap gap-2">
             <TrackedLink
@@ -30,7 +30,7 @@ export function FinalCta() {
             </TrackedLink>
           </div>
         </div>
-        <p className="max-w-md border-t border-white/15 pt-3 text-[10px] leading-relaxed text-white/45 lg:border-l lg:border-t-0 lg:pl-5 lg:pt-0">
+        <p className="max-w-md border-t border-white/15 pt-3 text-[10.5px] leading-relaxed text-white/65 lg:border-l lg:border-t-0 lg:pl-5 lg:pt-0">
           {DISCLAIMER} Market data is delayed. Model-portfolio returns are
           simulated, not live investment returns.
         </p>

@@ -45,7 +45,7 @@ export function HomePortfolioCard({
             <dd className={`tabular mt-1 text-[15px] font-semibold ${tone}`}>
               {formatSignedPercent(portfolio.return1y)}
             </dd>
-            <dd className="text-[9px] text-steel">simulated</dd>
+            <dd className="text-[9.5px] text-steel">simulated</dd>
           </div>
           <div>
             <dt className="text-[10px] text-steel">Holdings</dt>

@@ -87,10 +87,10 @@ export function ProFeatures() {
           return (
             <div
               key={feature.title}
-              className="grid items-center gap-5 rounded-2xl border border-line bg-surface p-5 lg:grid-cols-2 lg:p-7"
+              className="grid items-center gap-5 rounded-lg border border-line bg-surface p-5 lg:grid-cols-2 lg:p-7"
             >
               <div className={index % 2 === 1 ? "lg:order-2" : ""}>
-                <span className="flex size-9 items-center justify-center rounded-xl bg-brand-soft text-brand">
+                <span className="flex size-9 items-center justify-center rounded-lg bg-brand-soft text-brand">
                   <Icon aria-hidden="true" className="size-4" />
                 </span>
                 <p className="mt-3 text-[10px] font-bold text-muted">
@@ -111,7 +111,7 @@ export function ProFeatures() {
                 </ul>
               </div>
               <div
-                className={`rounded-xl bg-paper-deep p-3 ${index % 2 === 1 ? "lg:order-1" : ""}`}
+                className={`rounded-lg bg-paper-deep p-3 ${index % 2 === 1 ? "lg:order-1" : ""}`}
               >
                 <div className="overflow-hidden rounded-lg border border-line bg-white">
                   <div className="flex items-center gap-1 border-b border-line bg-paper-deep px-2 py-1.5">
@@ -140,3 +140,4 @@ export function ProFeatures() {
     </section>
   );
 }
+

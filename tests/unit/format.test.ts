@@ -16,14 +16,14 @@ describe("format helpers", () => {
     expect(formatCompactCurrency(302_969_000_000)).toBe("$303B");
     expect(formatCompactCurrency(-46_900_000_000)).toBe("-$46.9B");
     expect(formatCompactCurrency(1_250_000)).toBe("$1.3M");
-    expect(formatCompactCurrency(null)).toBe("n/a");
+    expect(formatCompactCurrency(null)).toBe("N/A");
   });
 
   it("formats prices and multiples", () => {
     expect(formatCurrency(186.64)).toBe("$186.64");
-    expect(formatCurrency(null)).toBe("n/a");
+    expect(formatCurrency(null)).toBe("N/A");
     expect(formatMultiple(22.0207)).toBe("22.0x");
-    expect(formatMultiple(null)).toBe("n/a");
+    expect(formatMultiple(null)).toBe("N/A");
   });
 
   it("formats percentages and signed percentages", () => {
@@ -35,7 +35,7 @@ describe("format helpers", () => {
 
   it("formats dates without timezone drift", () => {
     expect(formatDate("2026-11-06")).toBe("Nov 6, 2026");
-    expect(formatDate(null)).toBe("n/a");
+    expect(formatDate(null)).toBe("N/A");
   });
 
   it("formats percentile ordinals", () => {
@@ -56,7 +56,7 @@ describe("format helpers", () => {
     expect(formatOrdinal(101)).toBe("101st");
     expect(formatOrdinal(111)).toBe("111th");
     expect(formatOrdinal(72.4)).toBe("72nd");
-    expect(formatOrdinal(null)).toBe("n/a");
+    expect(formatOrdinal(null)).toBe("N/A");
   });
 });
 

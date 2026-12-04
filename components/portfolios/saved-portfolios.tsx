@@ -14,9 +14,7 @@ export function SavedPortfolios({
   const { slugs, clear } = usePortfolioWatchlist();
   const saved = slugs
     .map((slug) => portfolios.find((portfolio) => portfolio.slug === slug))
-    .filter(
-      (portfolio): portfolio is PortfolioSummary => portfolio != null,
-    );
+    .filter((portfolio): portfolio is PortfolioSummary => portfolio != null);
 
   return (
     <section aria-labelledby="saved-portfolios-heading">
@@ -54,9 +52,9 @@ export function SavedPortfolios({
           ))}
         </div>
       ) : (
-        <div className="mt-3 flex flex-col gap-3 rounded-2xl border border-dashed border-line bg-surface px-4 py-5 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-3 flex flex-col gap-3 rounded-lg border border-line bg-surface px-4 py-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-start gap-3">
-            <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-brand-soft text-brand">
+            <span className="flex size-8 shrink-0 items-center justify-center rounded-md bg-brand-soft text-brand">
               <Bookmark aria-hidden="true" className="size-4" />
             </span>
             <div>
@@ -64,8 +62,7 @@ export function SavedPortfolios({
                 No portfolios saved yet
               </p>
               <p className="mt-0.5 text-[10.5px] leading-relaxed text-muted">
-                Bookmark any model portfolio to keep it here. Saved portfolios
-                use the same local-first storage as your stock watchlist.
+                Bookmark a model portfolio to keep it in this browser.
               </p>
             </div>
           </div>

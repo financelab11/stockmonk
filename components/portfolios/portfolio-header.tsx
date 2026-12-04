@@ -4,10 +4,12 @@ import { PortfolioBookmarkButton } from "./portfolio-bookmark";
 import { PortfolioLogo } from "./portfolio-logo";
 import { PortfolioShareButton } from "./portfolio-share";
 import { VolatilityBadge } from "./volatility-badge";
-import { formatCurrency, formatSignedPercent } from "@/lib/format";
+import { getLatestDataDate } from "@/lib/data-date";
+import { formatCurrency, formatDate, formatSignedPercent } from "@/lib/format";
 import type { PortfolioDetail } from "@/lib/portfolios/types";
 
 export function PortfolioHeader({ portfolio }: { portfolio: PortfolioDetail }) {
+  const dataAsOf = getLatestDataDate();
   const returnTone =
     portfolio.return1y == null
       ? "text-ink"
@@ -94,19 +96,29 @@ export function PortfolioHeader({ portfolio }: { portfolio: PortfolioDetail }) {
           </div>
         </div>
 
-        <dl className="mt-4 grid grid-cols-3 gap-y-3 rounded-xl border border-line bg-surface px-3 py-3 sm:grid-cols-6 sm:gap-0 sm:divide-x sm:divide-line sm:px-0">
+        <dl className="mt-4 grid grid-cols-2 gap-y-3 rounded-lg border border-line bg-surface px-3 py-3 sm:grid-cols-3 sm:gap-0 sm:divide-x sm:divide-line sm:px-0 lg:grid-cols-6">
           <div className="min-w-0 sm:px-4 sm:first:pl-4">
-            <dt className="stat-label text-[10px]">Min. investment</dt>
+            <dt
+              className="stat-label text-[10px]"
+              title="Capital needed to replicate the target weights, before fees."
+            >
+              Starting capital
+            </dt>
             <dd className="tabular mt-0.5 text-[14px] font-semibold text-ink">
               {formatCurrency(portfolio.minimumInvestment, 0)}
             </dd>
           </div>
           <div className="min-w-0 sm:px-4">
             <dt className="stat-label text-[10px]">1Y return</dt>
-            <dd className={`tabular mt-0.5 text-[14px] font-semibold ${returnTone}`}>
+            <dd
+              className={`tabular mt-0.5 text-[14px] font-semibold ${returnTone}`}
+            >
               {formatSignedPercent(portfolio.return1y)}
             </dd>
-            <dd className="text-[9px] text-faint">Simulated</dd>
+            <dd className="text-[9.5px] text-muted">
+              Simulated
+              {dataAsOf ? `; prices ${formatDate(dataAsOf)}` : ""}
+            </dd>
           </div>
           <div className="min-w-0 sm:px-4">
             <dt className="stat-label text-[10px]">Volatility</dt>
@@ -133,8 +145,13 @@ export function PortfolioHeader({ portfolio }: { portfolio: PortfolioDetail }) {
               className="mt-0.5 flex min-w-0 items-start gap-1 text-[11px] font-semibold leading-tight text-ink"
               title={portfolio.benchmark.name}
             >
-              <LineChart aria-hidden="true" className="mt-0.5 size-3 shrink-0 text-muted" />
-              <span className="line-clamp-2 min-w-0">{portfolio.benchmark.name}</span>
+              <LineChart
+                aria-hidden="true"
+                className="mt-0.5 size-3 shrink-0 text-muted"
+              />
+              <span className="line-clamp-2 min-w-0">
+                {portfolio.benchmark.name}
+              </span>
             </dd>
           </div>
         </dl>

@@ -15,7 +15,7 @@ export function HomeSectionHeading({
     <div className="flex items-end justify-between gap-4">
       <h2
         id={id}
-        className="text-[21px] font-semibold leading-tight tracking-[-0.025em] text-graphite sm:text-[25px]"
+        className="display text-[26px] leading-tight tracking-[-0.025em] text-graphite sm:text-[31px]"
       >
         {title}
       </h2>

@@ -43,7 +43,7 @@ export function StockLogo({
 
   return (
     <span
-      className={`relative inline-flex shrink-0 items-center justify-center overflow-hidden rounded-xl border border-line bg-white ${className}`}
+      className={`relative inline-flex shrink-0 items-center justify-center overflow-hidden rounded-lg border border-line bg-white ${className}`}
       style={{ width: size, height: size }}
       aria-hidden="true"
     >
@@ -70,3 +70,4 @@ export function StockLogo({
     </span>
   );
 }
+

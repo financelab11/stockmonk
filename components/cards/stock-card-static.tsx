@@ -41,7 +41,7 @@ export function StockCardStatic({
       <a
         href={href}
         aria-label={`${entry.name} (${entry.ticker}) research report`}
-        className="group flex h-full flex-col rounded-xl border border-line bg-surface p-4 transition-[border-color,box-shadow] hover:border-line-strong hover:shadow-[0_1px_2px_rgba(16,24,40,0.05)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+        className="group flex h-full flex-col rounded-lg border border-line bg-surface p-4 transition-[border-color,box-shadow] hover:border-line-strong hover:shadow-[0_1px_2px_rgba(16,24,40,0.05)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
       >
         <div className="flex min-h-16 items-center gap-3">
           <StockLogoStatic ticker={entry.ticker} size={40} />
@@ -69,7 +69,7 @@ export function StockCardStatic({
             <p className="tabular text-[24px] font-semibold leading-none tracking-[-0.02em] text-ink">
               {entry.price != null
                 ? formatCurrency(entry.price, 2, currency)
-                : "n/a"}
+                : "N/A"}
             </p>
             <p className="mt-1.5 flex items-baseline gap-1.5 text-[12px]">
               <span
@@ -126,3 +126,4 @@ export function StockCardStatic({
     </article>
   );
 }
+

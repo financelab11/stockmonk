@@ -11,7 +11,7 @@ import {
 } from "lightweight-charts";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { PRICE_RANGES, type PriceRange } from "@/lib/constants";
-import { formatCurrency, formatSignedPercent } from "@/lib/format";
+import { formatCurrency } from "@/lib/format";
 import type { RangePricePoint } from "@/lib/schemas";
 
 type Mode = "area" | "candles";
@@ -39,6 +39,7 @@ export default function PriceChart({
   height = 340,
   currency = "USD",
   priceBasePath = "/data/prices",
+  dark = false,
 }: {
   ticker: string;
   initialRange?: PriceRange;
@@ -46,6 +47,7 @@ export default function PriceChart({
   height?: number;
   currency?: string;
   priceBasePath?: string;
+  dark?: boolean;
 }) {
   const [range, setRange] = useState<PriceRange>(initialRange);
   const [mode, setMode] = useState<Mode>("area");
@@ -95,37 +97,45 @@ export default function PriceChart({
       height,
       layout: {
         background: { type: ColorType.Solid, color: "transparent" },
-        textColor: "#8fa0b3",
+        textColor: dark ? "#8fa0b3" : "#68766d",
         fontFamily: "Inter, system-ui, sans-serif",
         fontSize: 10,
       },
       grid: {
-        vertLines: { color: "#22354e" },
-        horzLines: { color: "#22354e" },
+        vertLines: { color: dark ? "#22354e" : "#e2dccf" },
+        horzLines: { color: dark ? "#22354e" : "#e2dccf" },
       },
-      rightPriceScale: { borderColor: "#2b4159" },
+      rightPriceScale: { borderColor: dark ? "#2b4159" : "#d8d1c2" },
       timeScale: {
-        borderColor: "#2b4159",
+        borderColor: dark ? "#2b4159" : "#d8d1c2",
         rightOffset: 2,
         barSpacing: 5,
         fixLeftEdge: true,
       },
       crosshair: {
         mode: CrosshairMode.Normal,
-        vertLine: { color: "#355c7d", labelBackgroundColor: "#355c7d" },
-        horzLine: { color: "#355c7d", labelBackgroundColor: "#355c7d" },
+        vertLine: {
+          color: dark ? "#355c7d" : "#9aa9b8",
+          labelBackgroundColor: dark ? "#355c7d" : "#2d6b51",
+        },
+        horzLine: {
+          color: dark ? "#355c7d" : "#9aa9b8",
+          labelBackgroundColor: dark ? "#355c7d" : "#2d6b51",
+        },
       },
     });
     const seriesData = toSeries(data);
 
     if (mode === "area") {
+      const positive = summary ? summary.change >= 0 : true;
+      const lineColor = positive ? "#0f7a58" : "#b84a3d";
       const series = chart.addSeries(AreaSeries, {
-        lineColor: "#16856b",
-        topColor: "rgba(47,191,143,0.34)",
-        bottomColor: "rgba(47,191,143,0.02)",
+        lineColor,
+        topColor: positive ? "rgba(15,122,88,0.16)" : "rgba(184,74,61,0.13)",
+        bottomColor: "rgba(255,255,255,0)",
         lineWidth: 2,
         priceLineVisible: true,
-        priceLineColor: "#16856b",
+        priceLineColor: lineColor,
       });
       series.setData(
         seriesData.map((point) => ({ time: point.time, value: point.value })),
@@ -177,13 +187,21 @@ export default function PriceChart({
       observer.disconnect();
       chart.remove();
     };
-  }, [data, height, mode]);
+  }, [data, height, mode, dark, summary]);
+
+  const controlShell = dark
+    ? "border-white/15 bg-white/5"
+    : "border-line bg-paper-deep";
+  const activeControl = dark ? "bg-white text-[#17263c]" : "bg-ink text-white";
+  const inactiveControl = dark
+    ? "text-white/55 hover:text-white"
+    : "text-muted hover:text-ink";
 
   return (
     <div className="relative flex h-full flex-col">
       <div className="flex flex-wrap items-center justify-between gap-2 px-4 pt-3">
         <div className="flex items-center gap-2">
-          <div className="flex rounded-full border border-white/15 bg-white/5 p-0.5">
+          <div className={`flex rounded-md border p-0.5 ${controlShell}`}>
             {PRICE_RANGES.map((item) => (
               <button
                 key={item}
@@ -195,23 +213,21 @@ export default function PriceChart({
                   window.history.replaceState(null, "", url.toString());
                 }}
                 aria-pressed={range === item}
-                className={`rounded-full px-2.5 py-1 text-[10px] font-semibold transition-colors ${
-                  range === item
-                    ? "bg-white text-[#17263c]"
-                    : "text-white/55 hover:text-white"
+                className={`rounded-sm px-2.5 py-1 text-[11px] font-semibold transition-colors ${
+                  range === item ? activeControl : inactiveControl
                 }`}
               >
                 {item}
               </button>
             ))}
           </div>
-          <div className="flex rounded-full border border-white/15 bg-white/5 p-0.5">
+          <div className={`flex rounded-md border p-0.5 ${controlShell}`}>
             <button
               type="button"
               onClick={() => setMode("area")}
               aria-pressed={mode === "area"}
-              className={`rounded-full px-2.5 py-1 text-[10px] font-semibold ${
-                mode === "area" ? "bg-white text-[#17263c]" : "text-white/55"
+              className={`rounded-sm px-2.5 py-1 text-[11px] font-semibold ${
+                mode === "area" ? activeControl : inactiveControl
               }`}
             >
               Area
@@ -220,8 +236,8 @@ export default function PriceChart({
               type="button"
               onClick={() => setMode("candles")}
               aria-pressed={mode === "candles"}
-              className={`rounded-full px-2.5 py-1 text-[10px] font-semibold ${
-                mode === "candles" ? "bg-white text-[#17263c]" : "text-white/55"
+              className={`rounded-sm px-2.5 py-1 text-[11px] font-semibold ${
+                mode === "candles" ? activeControl : inactiveControl
               }`}
             >
               Candles
@@ -230,15 +246,10 @@ export default function PriceChart({
         </div>
         {summary && (
           <div className="flex items-baseline gap-2 text-[11px]">
-            <span className="tabular font-semibold text-white">
-              {formatCurrency(summary.last, 2, currency)}
-            </span>
             <span
-              className={`tabular font-semibold ${
-                summary.change >= 0 ? "text-[#16856b]" : "text-[#d65353]"
-              }`}
+              className={`tabular font-semibold ${dark ? "text-white" : "text-ink"}`}
             >
-              {formatSignedPercent(summary.change)} over {range}
+              {formatCurrency(summary.last, 2, currency)}
             </span>
           </div>
         )}
@@ -252,7 +263,9 @@ export default function PriceChart({
       />
 
       {(loading || failed) && (
-        <p className="pointer-events-none absolute inset-x-0 top-1/2 text-center text-[11px] text-white/60">
+        <p
+          className={`pointer-events-none absolute inset-x-0 top-1/2 text-center text-[11px] ${dark ? "text-white/60" : "text-muted"}`}
+        >
           {failed
             ? "Price data unavailable for this range."
             : "Loading price history…"}

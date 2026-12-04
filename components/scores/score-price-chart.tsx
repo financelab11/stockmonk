@@ -9,11 +9,7 @@ import {
   type UTCTimestamp,
 } from "lightweight-charts";
 import { useEffect, useMemo, useRef, useState } from "react";
-import {
-  formatCompactNumber,
-  formatPrice,
-  formatSignedPercent,
-} from "@/lib/format-financial";
+import { formatCompactNumber, formatPrice } from "@/lib/format-financial";
 import type { ChartPoint } from "@/lib/company-identity";
 import { LIGHT_CHART } from "./financial/light-chart-theme";
 
@@ -133,7 +129,7 @@ export default function ScorePriceChart({
     if (!container || sliced.length < 2) return;
     const chart = createChart(container, {
       width: container.clientWidth,
-      height: 320,
+      height: 280,
       layout: {
         background: { type: ColorType.Solid, color: "transparent" },
         textColor: LIGHT_CHART.axis,
@@ -189,9 +185,8 @@ export default function ScorePriceChart({
       topColor: summary?.positive ? LIGHT_CHART.greenFill : LIGHT_CHART.redFill,
       bottomColor: "rgba(255,255,255,0)",
       lineWidth: 2,
-      priceLineVisible: true,
-      priceLineColor: tone,
-      lastValueVisible: true,
+      priceLineVisible: false,
+      lastValueVisible: false,
     });
     area.setData(
       data.map((point) => ({ time: point.time, value: point.value })),
@@ -247,7 +242,7 @@ export default function ScorePriceChart({
   return (
     <section
       aria-labelledby="share-price-heading"
-      className="rounded-xl border border-line bg-surface"
+      className="rounded-lg border border-line bg-surface"
     >
       <div className="flex flex-wrap items-start justify-between gap-3 border-b border-line px-4 py-3 sm:px-5">
         <div>
@@ -266,20 +261,6 @@ export default function ScorePriceChart({
               : ""}
           </p>
         </div>
-        {summary && (
-          <div className="text-right">
-            <p
-              className={`tabular text-[16px] font-semibold leading-none ${
-                summary.positive ? "text-positive" : "text-danger"
-              }`}
-            >
-              {formatSignedPercent(summary.change)}
-            </p>
-            <p className="mt-1 text-[10.5px] font-medium text-muted">
-              range return {summary.periodLabel}
-            </p>
-          </div>
-        )}
       </div>
 
       <div className="flex flex-wrap items-center gap-2 border-b border-line px-4 py-2.5 sm:px-5">
@@ -311,10 +292,10 @@ export default function ScorePriceChart({
         )}
       </div>
 
-      <div className="relative px-1 pb-2">
+      <div className="relative px-2 pb-2 sm:px-3">
         <div
           ref={containerRef}
-          className="relative h-[320px] w-full"
+          className="relative h-[280px] w-full"
           role="img"
           aria-label={`${ticker} share price chart, ${range} range`}
         />

@@ -39,7 +39,7 @@ export function RecentlyResearched({ bundles }: { bundles: ResearchBundle[] }) {
             <a
               key={bundle.data.ticker}
               href={`/stocks/${bundle.data.ticker}`}
-              className="group w-[178px] shrink-0 snap-start rounded-xl border border-white/12 bg-white p-3 text-ink transition-transform hover:-translate-y-0.5"
+              className="group w-[178px] shrink-0 snap-start rounded-lg border border-white/12 bg-white p-3 text-ink transition-transform hover:-translate-y-0.5"
             >
               <div className="flex items-center gap-2">
                 <StockLogoStatic ticker={bundle.data.ticker} size={28} />
@@ -85,3 +85,4 @@ export function RecentlyResearched({ bundles }: { bundles: ResearchBundle[] }) {
     </section>
   );
 }
+

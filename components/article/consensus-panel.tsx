@@ -24,7 +24,7 @@ export function ConsensusPanel({
   const financialCurrency = estimateCurrency ?? currency;
   if (!consensus) {
     return (
-      <div className="rounded-xl border border-dashed border-line bg-paper-deep p-4 text-[11.5px] leading-relaxed text-muted">
+      <div className="rounded-lg border border-dashed border-line bg-paper-deep p-4 text-[11.5px] leading-relaxed text-muted">
         Third-party consensus is not available for this company in the current
         dataset. The valuation discussion therefore relies on reported multiples
         and company filings only.
@@ -84,7 +84,7 @@ export function ConsensusPanel({
         <div>
           <p className="stat-label">Coverage</p>
           <p className="tabular mt-1 text-[20px] font-semibold text-ink">
-            {consensus.analystCount ?? "n/a"}
+            {consensus.analystCount ?? "N/A"}
           </p>
           <p className="mt-0.5 text-[10px] text-muted">
             {total} ratings in the distribution
@@ -162,10 +162,10 @@ export function ConsensusPanel({
                 <td>
                   {estimate.eps != null
                     ? formatCurrency(estimate.eps, 2, financialCurrency)
-                    : "n/a"}
+                    : "N/A"}
                 </td>
                 <td>{formatPercent(estimate.epsGrowth)}</td>
-                <td>{estimate.analysts ?? "n/a"}</td>
+                <td>{estimate.analysts ?? "N/A"}</td>
               </tr>
             ))}
           </tbody>
@@ -186,3 +186,4 @@ export function ConsensusPanel({
     </div>
   );
 }
+

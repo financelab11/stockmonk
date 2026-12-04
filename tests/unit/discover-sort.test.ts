@@ -29,9 +29,9 @@ function entry(
 }
 
 describe("discover sorting", () => {
-  it("defaults to 1Y returns", () => {
-    expect(parseSort(undefined)).toBe("return1y");
-    expect(parseSort("not-a-sort")).toBe("return1y");
+  it("defaults to the Stockmonk Score", () => {
+    expect(parseSort(undefined)).toBe("v2Composite");
+    expect(parseSort("not-a-sort")).toBe("v2Composite");
     expect(parseSort("name")).toBe("name");
   });
 

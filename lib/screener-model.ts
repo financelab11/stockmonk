@@ -92,6 +92,8 @@ export type ScreenerRow = {
   v2Technical: number | null;
   v2Composite: number | null;
   v2Coverage: number | null;
+  v2Factors: number | null;
+  v2FactorKeys: string[];
   v2Status: "complete" | "incomplete" | null;
   band: string;
   coverage: number;
@@ -1513,6 +1515,8 @@ export function scoreScreenerEntries(
       v2Technical: null,
       v2Composite: null,
       v2Coverage: null,
+      v2Factors: null,
+      v2FactorKeys: [],
       v2Status: null,
       band: band(composite),
       coverage: Math.round((availableCount / parameterCount) * 100),
@@ -1572,7 +1576,7 @@ export function formatParameterValue(
   value: number | null,
   unit: ParameterUnit,
 ): string {
-  if (value == null || !Number.isFinite(value)) return "n/a";
+  if (value == null || !Number.isFinite(value)) return "N/A";
   if (unit === "pct") return `${(value * 100).toFixed(1)}%`;
   if (unit === "x") return `${value.toFixed(1)}x`;
   if (unit === "days") return `${Math.round(value)}d`;

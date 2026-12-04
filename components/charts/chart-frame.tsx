@@ -79,14 +79,14 @@ export function ChartFrame({
         <figcaption className="border-b border-white/10 px-4 py-3">
           {title && (
             <p
-              className={`text-[12px] font-semibold ${dark ? "text-white" : "text-ink"}`}
+              className={`text-[13px] font-semibold ${dark ? "text-white" : "text-ink"}`}
             >
               {title}
             </p>
           )}
           {description && (
             <p
-              className={`mt-0.5 text-[10.5px] ${dark ? "text-white/50" : "text-muted"}`}
+              className={`mt-0.5 text-[11px] ${dark ? "text-white/65" : "text-muted"}`}
             >
               {description}
             </p>
@@ -108,7 +108,7 @@ export function ChartFrame({
           className={`border-t px-4 py-3 ${dark ? "border-white/10" : "border-line"}`}
         >
           <summary
-            className={`cursor-pointer text-[10.5px] font-semibold ${
+            className={`cursor-pointer text-[11px] font-semibold ${
               dark ? "text-white/60" : "text-muted"
             }`}
           >
@@ -131,7 +131,7 @@ export function ChartEmpty({
   message?: string;
 }) {
   return (
-    <div className="flex h-full items-center justify-center px-4 text-center text-[12px] text-white/45">
+    <div className="flex h-full items-center justify-center px-4 text-center text-[12px] text-white/70">
       {message}
     </div>
   );

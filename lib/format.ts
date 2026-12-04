@@ -20,7 +20,7 @@ export function formatCompactCurrency(
   value: number | null | undefined,
   currency = "USD",
 ): string {
-  if (value == null || !Number.isFinite(value)) return "n/a";
+  if (value == null || !Number.isFinite(value)) return "N/A";
   const sign = value < 0 ? "-" : "";
   const abs = Math.abs(value);
   const prefix = currency === "USD" ? "$" : `${currency} `;
@@ -39,7 +39,7 @@ export function formatCurrency(
   digits = 2,
   currency = "USD",
 ): string {
-  if (value == null || !Number.isFinite(value)) return "n/a";
+  if (value == null || !Number.isFinite(value)) return "N/A";
   return new Intl.NumberFormat("en-US", {
     style: "currency",
     currency,
@@ -52,7 +52,7 @@ export function formatNumber(
   value: number | null | undefined,
   digits = 0,
 ): string {
-  if (value == null || !Number.isFinite(value)) return "n/a";
+  if (value == null || !Number.isFinite(value)) return "N/A";
   return new Intl.NumberFormat("en-US", {
     maximumFractionDigits: digits,
     minimumFractionDigits: digits,
@@ -64,7 +64,7 @@ export function formatPercent(
   digits = 1,
   alreadyPercent = false,
 ): string {
-  if (value == null || !Number.isFinite(value)) return "n/a";
+  if (value == null || !Number.isFinite(value)) return "N/A";
   const pct = alreadyPercent ? value : value * 100;
   return `${pct >= 0 ? "" : "-"}${Math.abs(pct).toFixed(digits)}%`;
 }
@@ -73,7 +73,7 @@ export function formatSignedPercent(
   value: number | null | undefined,
   digits = 1,
 ): string {
-  if (value == null || !Number.isFinite(value)) return "n/a";
+  if (value == null || !Number.isFinite(value)) return "N/A";
   const pct = value * 100;
   return `${pct >= 0 ? "+" : ""}${pct.toFixed(digits)}%`;
 }
@@ -82,13 +82,13 @@ export function formatMultiple(
   value: number | null | undefined,
   suffix = "x",
 ): string {
-  if (value == null || !Number.isFinite(value)) return "n/a";
+  if (value == null || !Number.isFinite(value)) return "N/A";
   return `${value.toFixed(1)}${suffix}`;
 }
 
 /** 72 -> "72nd", 51 -> "51st", 93 -> "93rd", 11 -> "11th". */
 export function formatOrdinal(value: number | null | undefined): string {
-  if (value == null || !Number.isFinite(value)) return "n/a";
+  if (value == null || !Number.isFinite(value)) return "N/A";
   const rounded = Math.round(value);
   const mod100 = Math.abs(rounded) % 100;
   if (mod100 >= 11 && mod100 <= 13) return `${rounded}th`;
@@ -105,7 +105,7 @@ export function formatOrdinal(value: number | null | undefined): string {
 }
 
 export function formatDate(value: string | null | undefined): string {
-  if (!value) return "n/a";
+  if (!value) return "N/A";
   const date = new Date(`${value.slice(0, 10)}T00:00:00Z`);
   if (Number.isNaN(date.getTime())) return value;
   return new Intl.DateTimeFormat("en-US", {
@@ -117,7 +117,7 @@ export function formatDate(value: string | null | undefined): string {
 }
 
 export function formatMonthYear(value: string | null | undefined): string {
-  if (!value) return "n/a";
+  if (!value) return "N/A";
   const date = new Date(`${value.slice(0, 10)}T00:00:00Z`);
   if (Number.isNaN(date.getTime())) return value;
   return new Intl.DateTimeFormat("en-US", {

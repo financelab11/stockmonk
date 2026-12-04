@@ -15,7 +15,7 @@ export function DataSourcesRow({ compact = false }: { compact?: boolean }) {
         return (
           <div
             key={source.name}
-            className="flex items-center gap-2.5 rounded-xl border border-line bg-surface px-3 py-2.5"
+            className="flex items-center gap-2.5 rounded-lg border border-line bg-surface px-3 py-2.5"
           >
             <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-brand-soft text-brand">
               <Icon aria-hidden="true" className="size-4" />
@@ -34,3 +34,4 @@ export function DataSourcesRow({ compact = false }: { compact?: boolean }) {
     </div>
   );
 }
+

@@ -21,29 +21,30 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
   const composite = record.composite;
   const compositeStatus = statusFromClassification(composite.classification);
   const compositeStyle = statusStyle(compositeStatus);
+  const partial = composite.score != null && composite.factors.length < 4;
 
   return (
     <section
       id="overview"
       aria-labelledby="score-overview-heading"
-      className="scroll-mt-4"
+      className="scroll-mt-36"
     >
       <div>
-        <p className="eyebrow">Investment score</p>
+        <p className="eyebrow">Stockmonk Score</p>
         <h2
           id="score-overview-heading"
-          className="mt-1 text-[24px] font-semibold tracking-[-0.025em] text-ink"
+          className="display mt-1 text-[26px] tracking-[-0.025em] text-ink"
         >
           What the evidence says
         </h2>
       </div>
 
-      <div className="mt-3 overflow-hidden rounded-xl border border-line bg-surface">
+      <div className="mt-3 overflow-hidden rounded-lg border border-line bg-surface">
         <div className="flex flex-wrap items-end justify-between gap-4 border-b border-line p-4 sm:p-5">
           <div className="flex items-end gap-3">
             <div>
               <p className="text-[11px] font-medium uppercase tracking-[0.06em] text-muted">
-                Composite
+                Overall score
               </p>
               <p
                 className={`tabular mt-1 text-[40px] font-semibold leading-none tracking-[-0.04em] ${
@@ -57,11 +58,13 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
             </div>
             <div className="pb-1">
               <ScoreStatusChip
-                status={compositeStatus}
+                status={partial ? "Unavailable" : compositeStatus}
                 label={
                   composite.score == null
                     ? "Incomplete"
-                    : composite.classification
+                    : partial
+                      ? `Partial · ${composite.factors.length}/4`
+                      : composite.classification
                 }
               />
             </div>
@@ -74,7 +77,12 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
               </dd>
             </div>
             <div>
-              <dt className="text-muted">Coverage</dt>
+              <dt
+                className="text-muted"
+                title="Share of factor inputs with usable data."
+              >
+                Inputs with data
+              </dt>
               <dd className="tabular mt-0.5 text-[13px] font-semibold text-ink">
                 {composite.status === "complete"
                   ? formatPercent(composite.includedCoverage, { digits: 0 })
@@ -108,7 +116,7 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
                       </span>
                       {!included && (
                         <span className="sr-only">
-                          Not included in composite.
+                          Not included in the score.
                         </span>
                       )}
                       {component.status === "provisional" && (
@@ -126,13 +134,23 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
                       </span>
                     </span>
                   </span>
-                  <span className="tabular text-right text-[16px] font-semibold text-ink sm:text-[17px]">
+                  <span
+                    className={`tabular text-right text-[16px] font-semibold sm:text-[17px] ${
+                      included ? "text-ink" : "text-muted line-through"
+                    }`}
+                  >
                     {component.score == null
                       ? "N/A"
                       : formatScore(component.score)}
                   </span>
                   <span className="flex justify-end">
-                    <ScoreStatusChip status={status} label={band} />
+                    {included ? (
+                      <ScoreStatusChip status={status} label={band} />
+                    ) : (
+                      <span className="text-[10.5px] font-medium text-muted">
+                        Not counted
+                      </span>
+                    )}
                   </span>
                   <ChevronDown
                     aria-hidden="true"
@@ -152,6 +170,17 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
             );
           })}
         </div>
+
+        {partial && (
+          <p className="border-t border-line px-4 py-2.5 text-[10.5px] leading-relaxed text-muted sm:px-5">
+            Partial composite: struck factors did not meet the coverage
+            threshold and are excluded; the weights are renormalised.
+          </p>
+        )}
+        <p className="border-t border-line px-4 py-2 text-[10px] text-muted sm:px-5">
+          The composite uses unrounded factor inputs; displayed factor scores
+          are rounded. Descriptive score, not an investment recommendation.
+        </p>
 
         {composite.status === "incomplete" && (
           <p className="border-t border-line px-4 py-2.5 text-[11.5px] leading-relaxed text-score-weak sm:px-5">

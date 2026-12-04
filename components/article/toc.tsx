@@ -35,7 +35,7 @@ export function Toc({ ticker }: { ticker: string }) {
 
 export function MobileToc() {
   return (
-    <details className="group rounded-xl border border-line bg-surface lg:hidden">
+    <details className="group rounded-lg border border-line bg-surface lg:hidden">
       <summary className="flex cursor-pointer list-none items-center justify-between gap-2 px-3.5 py-2.5 text-[11.5px] font-semibold text-ink">
         <span className="flex items-center gap-2">
           <List aria-hidden="true" className="size-4 text-brand" />
@@ -61,3 +61,4 @@ export function MobileToc() {
     </details>
   );
 }
+

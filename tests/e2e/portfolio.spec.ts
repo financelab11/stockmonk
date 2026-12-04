@@ -20,19 +20,17 @@ test.describe("portfolio module", () => {
 
     await expect(
       page.getByRole("heading", {
-        name: "Invest in strategies. Not stock tips.",
+        name: "Strategies, not stock tips.",
       }),
     ).toBeVisible();
-    await expect(page.getByText("105 model strategies")).toBeVisible();
+    await expect(page.getByText("105 portfolios").first()).toBeVisible();
     await expect(page.locator("#portfolios article.card")).toHaveCount(24);
 
     await page
-      .getByRole("button", { name: "AI & Technology", exact: true })
-      .click();
+      .locator('select[aria-label="Portfolio focus"]')
+      .selectOption("AI & Technology");
     await expect(page.locator("#portfolios article.card")).toHaveCount(12);
-    await page
-      .getByRole("button", { name: "All Portfolios", exact: true })
-      .click();
+    await page.locator('select[aria-label="Portfolio focus"]').selectOption("");
 
     await page.getByPlaceholder("Search portfolios").fill("cyber");
     await expect(page.locator("#portfolios article.card")).toHaveCount(1);

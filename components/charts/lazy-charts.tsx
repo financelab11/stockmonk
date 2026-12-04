@@ -38,7 +38,7 @@ const PeerBarChart = dynamic(() => import("./peer-bar-chart"), { ssr: false });
 
 function Loading() {
   return (
-    <div className="flex h-full items-center justify-center text-[11px] text-white/40">
+    <div className="flex h-full items-center justify-center text-[11px] text-muted">
       Loading chart…
     </div>
   );
@@ -68,6 +68,7 @@ export function LazyPriceChart({
   return (
     <ChartFrame
       height={height + 58}
+      dark={false}
       title={`${ticker} price history`}
       description="Daily adjusted close. Price-only; not a recommendation."
       table={<MiniTable columns={["Date", "Close"]} rows={rows} />}
@@ -78,6 +79,7 @@ export function LazyPriceChart({
         height={height}
         currency={currency}
         priceBasePath={priceBasePath}
+        dark={false}
       />
     </ChartFrame>
   );
@@ -252,10 +254,10 @@ export function LazySurpriseChart({
             point.label,
             point.actual != null
               ? formatCurrency(point.actual, 2, currency)
-              : "n/a",
+              : "N/A",
             point.estimate != null
               ? formatCurrency(point.estimate, 2, currency)
-              : "n/a",
+              : "N/A",
           ])}
         />
       }
@@ -383,8 +385,8 @@ export function LazyPeerBarChart({
           columns={["Metric", "Company", "Peer median"]}
           rows={metrics.map((metric) => [
             metric.label,
-            metric.company != null ? metric.company.toFixed(1) : "n/a",
-            metric.peers != null ? metric.peers.toFixed(1) : "n/a",
+            metric.company != null ? metric.company.toFixed(1) : "N/A",
+            metric.peers != null ? metric.peers.toFixed(1) : "N/A",
           ])}
         />
       }

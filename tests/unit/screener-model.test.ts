@@ -77,6 +77,6 @@ describe("five-factor screener model", () => {
     expect(formatParameterValue(12.34, "x")).toBe("12.3x");
     expect(formatParameterValue(42, "days")).toBe("42d");
     expect(formatParameterValue(67.4, "score")).toBe("67");
-    expect(formatParameterValue(null, "pct")).toBe("n/a");
+    expect(formatParameterValue(null, "pct")).toBe("N/A");
   });
 });

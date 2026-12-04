@@ -1,37 +1,47 @@
 import { expect, test } from "@playwright/test";
 
 test.describe("navigation", () => {
-  test("secondary links live under More", async ({ page }) => {
+  test("desktop sidebar and mobile bar expose the research destinations", async ({
+    page,
+  }) => {
     await page.goto("/discover", { waitUntil: "networkidle" });
     const width = page.viewportSize()?.width ?? 1280;
 
     if (width >= 1024) {
       const primary = page.getByRole("navigation", { name: "Primary" });
       await expect(
-        primary.getByRole("link", { name: "Portfolio" }),
-      ).toBeVisible();
-      await expect(
         primary.getByRole("link", { name: "Discover" }),
       ).toBeVisible();
       await expect(
         primary.getByRole("link", { name: "Screener" }),
       ).toBeVisible();
-      await primary.getByRole("button", { name: "More" }).click();
+      await expect(
+        primary.getByRole("link", { name: "Portfolios" }),
+      ).toBeVisible();
+      await expect(
+        primary.getByRole("link", { name: "Watchlist" }),
+      ).toBeVisible();
+      const company = page.getByRole("navigation", { name: "Company" });
+      await expect(
+        company.getByRole("link", { name: "Methodology" }),
+      ).toBeVisible();
+      await expect(
+        company.getByRole("link", { name: "Data sources" }),
+      ).toBeVisible();
     } else {
       await page
         .getByRole("navigation", { name: "Mobile" })
         .getByRole("button", { name: "More" })
         .click();
+      await expect(
+        page.getByRole("link", { name: /Watchlist/ }).first(),
+      ).toBeVisible();
+      await expect(
+        page
+          .getByRole("link", { name: /Research methodology|Methodology/ })
+          .first(),
+      ).toBeVisible();
     }
-
-    await expect(
-      page.getByRole("link", { name: /Watchlist/ }).first(),
-    ).toBeVisible();
-    await expect(
-      page
-        .getByRole("link", { name: /Research methodology|Methodology/ })
-        .first(),
-    ).toBeVisible();
   });
 
   test("global search finds US companies", async ({ page }) => {
@@ -41,9 +51,11 @@ test.describe("navigation", () => {
     });
     await openSearch.first().click();
 
-    const dialog = page.getByRole("dialog", { name: "Search companies" });
+    const dialog = page.getByRole("dialog", {
+      name: /Search companies and pages/,
+    });
     const input = dialog.getByPlaceholder(
-      /Search companies, tickers or sectors/i,
+      /Search companies, tickers or pages/i,
     );
 
     await input.fill("MSFT");
@@ -54,9 +66,11 @@ test.describe("navigation", () => {
     await expect(page).toHaveURL(/\/stocks\/MSFT/, { timeout: 15_000 });
 
     await openSearch.first().click();
-    const dialogAgain = page.getByRole("dialog", { name: "Search companies" });
+    const dialogAgain = page.getByRole("dialog", {
+      name: /Search companies and pages/,
+    });
     const inputAgain = dialogAgain.getByPlaceholder(
-      /Search companies, tickers or sectors/i,
+      /Search companies, tickers or pages/i,
     );
     await inputAgain.fill("NVDA");
     await expect(

@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { inter, newsreader } from "./fonts";
+import { AppSidebar } from "@/components/layout/app-sidebar";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { MobileInstallPrompt } from "@/components/pwa/mobile-install-prompt";
@@ -85,7 +86,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#17263c",
+  themeColor: "#0a2a1f",
   colorScheme: "light",
 };
 
@@ -99,14 +100,19 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <a className="skip-link" href="#main">
           Skip to content
         </a>
-        <SiteHeader />
-        <main
-          id="main"
-          className="min-h-[60vh] pb-[calc(72px+env(safe-area-inset-bottom))] lg:pb-0"
-        >
-          {children}
-        </main>
-        <SiteFooter />
+        <div className="lg:grid lg:min-h-screen lg:grid-cols-[248px_minmax(0,1fr)]">
+          <AppSidebar />
+          <div className="min-w-0">
+            <SiteHeader />
+            <main
+              id="main"
+              className="min-h-[60vh] pb-[calc(72px+env(safe-area-inset-bottom))] lg:pb-0"
+            >
+              {children}
+            </main>
+            <SiteFooter />
+          </div>
+        </div>
         <script
           dangerouslySetInnerHTML={{
             __html:

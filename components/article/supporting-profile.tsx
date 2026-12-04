@@ -69,7 +69,7 @@ export function SupportingProfile({
               <StockLogoStatic
                 ticker={data.ticker}
                 size={62}
-                className="rounded-2xl"
+                className="rounded-lg"
               />
               <div>
                 <p className="font-mono text-[11px] font-semibold text-brand">
@@ -133,7 +133,7 @@ export function SupportingProfile({
       <div className="container-page max-w-[980px] py-8">
         <LazyPriceChart ticker={data.ticker} initialData={prices} />
 
-        <div className="mt-4 rounded-xl border border-line bg-surface p-4">
+        <div className="mt-4 rounded-lg border border-line bg-surface p-4">
           <p className="mb-2 text-[10px] font-bold text-muted">
             52-week position
           </p>
@@ -158,7 +158,7 @@ export function SupportingProfile({
                   "Employees",
                   data.employees
                     ? data.employees.toLocaleString("en-US")
-                    : "n/a",
+                    : "N/A",
                 ],
                 [
                   "Market cap",
@@ -171,7 +171,7 @@ export function SupportingProfile({
                   "Dividend yield",
                   data.latestPrice.dividendYield != null
                     ? formatPercent(data.latestPrice.dividendYield)
-                    : "n/a",
+                    : "N/A",
                 ],
                 ["Data as of", formatDate(data.latestPrice.asOf)],
               ].map(([label, value]) => (
@@ -211,7 +211,7 @@ export function SupportingProfile({
           <h2 className="display text-[24px] tracking-[-0.02em] text-ink">
             Latest reported quarters
           </h2>
-          <div className="mt-3 overflow-x-auto rounded-xl border border-line">
+          <div className="mt-3 overflow-x-auto rounded-lg border border-line">
             <table className="data-table min-w-[560px]">
               <thead>
                 <tr>
@@ -248,7 +248,7 @@ export function SupportingProfile({
                     <td className="text-right">
                       {row.epsDiluted != null
                         ? formatCurrency(row.epsDiluted)
-                        : "n/a"}
+                        : "N/A"}
                     </td>
                   </tr>
                 ))}
@@ -261,7 +261,7 @@ export function SupportingProfile({
           <h2 className="display text-[24px] tracking-[-0.02em] text-ink">
             Annual history
           </h2>
-          <div className="mt-3 overflow-x-auto rounded-xl border border-line">
+          <div className="mt-3 overflow-x-auto rounded-lg border border-line">
             <table className="data-table min-w-[620px]">
               <thead>
                 <tr>
@@ -298,7 +298,7 @@ export function SupportingProfile({
                     <td className="text-right">
                       {row.epsDiluted != null
                         ? formatCurrency(row.epsDiluted)
-                        : "n/a"}
+                        : "N/A"}
                     </td>
                   </tr>
                 ))}
@@ -307,7 +307,7 @@ export function SupportingProfile({
           </div>
         </section>
 
-        <section className="mt-6 rounded-xl border border-line bg-brand-soft/60 p-5">
+        <section className="mt-6 rounded-lg border border-line bg-brand-soft/60 p-5">
           <p className="text-[10px] font-bold text-brand-deep">
             Research coverage
           </p>
@@ -347,3 +347,4 @@ export function SupportingProfile({
     </>
   );
 }
+

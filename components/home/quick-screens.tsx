@@ -6,13 +6,15 @@ import type { HomeQuickScreen } from "@/lib/homepage-types";
 export function QuickScreens({ screens }: { screens: HomeQuickScreen[] }) {
   return (
     <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-      {screens.map((screen) => (
+      {screens.map((screen, index) => (
         <TrackedLink
           key={screen.id}
           href={screen.href}
           event="quick_screen_selected"
           eventProps={{ screen: screen.id }}
-          className="home-card home-card-hover group flex flex-col p-5"
+          className={`home-card home-card-hover group flex-col p-5 ${
+            index >= 3 ? "hidden sm:flex" : "flex"
+          }`}
         >
           <div className="flex items-start justify-between gap-3">
             <h3 className="text-[14px] font-semibold leading-tight text-graphite group-hover:text-brand-deep">

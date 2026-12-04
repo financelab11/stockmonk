@@ -6,9 +6,9 @@ test.describe("research article", () => {
   }) => {
     await page.goto("/stocks/NVDA", { waitUntil: "networkidle" });
 
-    await expect(
-      page.getByRole("heading", { level: 1 }).first(),
-    ).toContainText(/NVIDIA|Nvidia/i);
+    await expect(page.getByRole("heading", { level: 1 }).first()).toContainText(
+      /NVIDIA|Nvidia/i,
+    );
 
     for (const title of [
       "Investment snapshot",
@@ -86,28 +86,42 @@ test.describe("research article", () => {
   }) => {
     await page.goto("/screener", { waitUntil: "networkidle" });
     await expect(
-      page.getByRole("heading", { name: "US equity screener" }),
+      page.getByRole("heading", { name: "Screen the market." }),
     ).toBeVisible();
     await expect(
-      page.getByText(/\d[\d,]* US-listed companies/).first(),
+      page
+        .getByText(/\d[\d,]* US stocks/)
+        .filter({ visible: true })
+        .first(),
     ).toBeVisible();
 
     await page
       .getByRole("link", { name: /Quality/i })
       .first()
       .click();
-    await expect(page.getByText("ROE", { exact: true }).first()).toBeVisible();
-    await expect(page.getByText("ROIC", { exact: true }).first()).toBeVisible();
+    await expect(
+      page.getByText("ROE", { exact: true }).filter({ visible: true }).first(),
+    ).toBeVisible();
+    await expect(
+      page.getByText("ROIC", { exact: true }).filter({ visible: true }).first(),
+    ).toBeVisible();
 
     await page.getByPlaceholder("Search stocks…").fill("NVDA");
     await page.keyboard.press("Enter");
     await expect(page).toHaveURL(/q=NVDA/);
-    await expect(page.getByText("NVDA", { exact: true }).first()).toBeVisible();
-
-    await page.getByRole("link", { name: "Details" }).first().click();
     await expect(
-      page.getByRole("link", { name: "Close details" }),
+      page.getByText("NVDA", { exact: true }).filter({ visible: true }).first(),
     ).toBeVisible();
+
+    if ((page.viewportSize()?.width ?? 1280) < 1024) {
+      await page.locator("[data-mobile-screener-row]").first().click();
+      await expect(page).toHaveURL(/\/stocks\/NVDA/);
+    } else {
+      await page.getByRole("link", { name: "Details" }).first().click();
+      await expect(
+        page.getByRole("link", { name: "Close details" }),
+      ).toBeVisible();
+    }
   });
 
   test("screener quick screens and filter chips stay in sync", async ({
@@ -152,10 +166,9 @@ test.describe("research article", () => {
     }
     const scope = isMobile ? page.getByRole("dialog") : page;
     await scope.getByPlaceholder("Search for a filter").fill("market cap");
-    const card = scope
-      .locator("div.rounded-lg", { hasText: "Market cap ($B)" })
-      .last();
-    await card.locator('input[inputmode="decimal"]').nth(0).fill("100");
+    await scope
+      .getByRole("textbox", { name: "Minimum Market cap ($B)" })
+      .fill("100");
     await scope.getByRole("button", { name: /(Apply filters|Done ·)/ }).click();
     await expect(page).toHaveURL(/marketCapBMin=100/);
 
@@ -179,11 +192,9 @@ test.describe("research article", () => {
     await input.fill("MSFT");
     await input.press("Enter");
     await expect(page).toHaveURL(/\/discover\?.*q=MSFT/);
-    await expect(page.getByText("Microsoft Corporation").first()).toBeVisible();
-    await page
-      .getByRole("link", { name: /Microsoft Corporation/ })
-      .first()
-      .click();
+    const result = page.locator("#directory [data-stock-row]").first();
+    await expect(result).toContainText("Microsoft Corporation");
+    await result.click();
     await expect(page).toHaveURL(/\/stocks\/MSFT/);
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   });
@@ -206,7 +217,7 @@ test.describe("research article", () => {
     await expect(page.getByText(/NVDA/).first()).toBeVisible();
 
     await page.getByRole("button", { name: /Clear all/i }).click();
-    await expect(page.getByText(/Your watchlist is empty/i)).toBeVisible();
+    await expect(page.getByText(/No companies saved yet/i)).toBeVisible();
   });
 
   test("archived coverage is labelled and keeps the final ten-section report", async ({

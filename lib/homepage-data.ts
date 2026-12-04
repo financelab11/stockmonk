@@ -240,11 +240,12 @@ export function getQuickScreens(): HomeQuickScreen[] {
     },
     {
       id: "composite",
-      title: "Highest composite scores",
-      description: "The most balanced four-factor scores in the universe.",
-      criteria: "Composite score 80+",
-      href: "/screener?v2CompositeMin=80&sort=v2Composite&dir=desc",
-      predicate: (row) => (row.v2Composite ?? -Infinity) >= 80,
+      title: "High Stockmonk Scores",
+      description:
+        "The most balanced four-factor scores in the research universe.",
+      criteria: "Stockmonk Score 75+",
+      href: "/screener?v2CompositeMin=75&sort=v2Composite&dir=desc",
+      predicate: (row) => (row.v2Composite ?? -Infinity) >= 75,
       sort: "v2Composite",
     },
     {

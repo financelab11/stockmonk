@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Columns3 } from "lucide-react";
 
@@ -22,6 +22,23 @@ export function ColumnsMenu({
   const router = useRouter();
   const [open, setOpen] = useState(false);
   const [choice, setChoice] = useState<string[]>(selected);
+  const menuRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+    const onPointer = (event: PointerEvent) => {
+      if (!menuRef.current?.contains(event.target as Node)) setOpen(false);
+    };
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("pointerdown", onPointer);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("pointerdown", onPointer);
+    };
+  }, [open]);
 
   const toggle = (key: string) => {
     setChoice((current) =>
@@ -43,7 +60,7 @@ export function ColumnsMenu({
   const groups = [...new Set(columns.map((column) => column.group))];
 
   return (
-    <div className="relative">
+    <div className="relative" ref={menuRef}>
       <button
         type="button"
         onClick={() => setOpen((value) => !value)}
@@ -61,7 +78,7 @@ export function ColumnsMenu({
         <div
           role="dialog"
           aria-label="Choose table columns"
-          className="absolute right-0 top-11 z-40 max-h-[420px] w-72 overflow-y-auto rounded-xl border border-line bg-surface p-3 shadow-float"
+          className="absolute right-0 top-11 z-40 max-h-[420px] w-72 overflow-y-auto rounded-lg border border-line bg-surface p-3 shadow-float"
         >
           <div className="flex items-center justify-between">
             <p className="text-[11px] font-semibold text-ink">

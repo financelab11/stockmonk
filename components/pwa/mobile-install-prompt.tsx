@@ -8,6 +8,7 @@ import {
   type ReactNode,
 } from "react";
 import { Check, Copy, Download, MoreVertical, Share, X } from "lucide-react";
+import { BrandMark } from "@/components/brand-mark";
 import { trackEvent } from "@/lib/events";
 
 declare global {
@@ -101,14 +102,7 @@ function PhoneMock() {
       <div className="relative h-[174px] w-[96px] rounded-[22px] border-[5px] border-graphite bg-surface p-1.5 shadow-float">
         <div className="mx-auto h-1.5 w-8 rounded-full bg-graphite/80" />
         <div className="mt-2 flex items-center gap-1">
-          <img
-            src="/brand/logo-mark.webp"
-            alt=""
-            width={12}
-            height={12}
-            loading="eager"
-            className="size-3 rounded-[3px]"
-          />
+          <BrandMark size={12} className="shrink-0" />
           <span className="text-[6.5px] font-semibold text-graphite">
             Stockmonk
           </span>

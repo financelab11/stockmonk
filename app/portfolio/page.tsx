@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Bookmark, Layers, ShieldCheck, Sigma } from "lucide-react";
+import { ArrowRight, Bookmark, ShieldCheck, Sigma } from "lucide-react";
 import { PortfolioDiscovery } from "@/components/portfolios/portfolio-discovery";
+import { getLatestDataDate } from "@/lib/data-date";
 import { Disclaimer } from "@/components/ui/disclaimer";
 import { JsonLd } from "@/components/seo/json-ld";
 import { getPortfolioIndex } from "@/lib/portfolios/data";
@@ -49,7 +50,7 @@ export default function PortfolioPage() {
       />
 
       <header className="relative overflow-hidden border-b border-line bg-brand-deep text-white">
-        <div className="container-page relative py-7 sm:py-9">
+        <div className="container-page relative py-6 sm:py-9">
           <div className="grid gap-6 lg:grid-cols-[1.45fr_0.85fr] lg:items-center">
             <div>
               <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-2.5 py-1 text-[10px] font-semibold tracking-wide text-white/85">
@@ -57,15 +58,18 @@ export default function PortfolioPage() {
                 Stockmonk Portfolio
               </p>
               <h1 className="display mt-3 max-w-2xl text-[32px] leading-[1.04] tracking-[-0.03em] sm:text-[42px]">
-                Invest in strategies. Not stock tips.
+                Strategies, not stock tips.
               </h1>
-              <p className="mt-2.5 max-w-2xl text-[13px] leading-relaxed text-white/75 sm:text-[14px]">
-                Discover research-backed US equity model portfolios built around
-                powerful investment themes, quantitative factors and fundamental
-                strategies.
+              <p className="mt-2.5 max-w-2xl text-[13px] leading-relaxed text-white/80 sm:text-[14px]">
+                {index.portfolios.length} model portfolios built from{" "}
+                {index.universeSize.toLocaleString("en-US")} scored US
+                companies. Every holding, weight and review is visible.
               </p>
               <div className="mt-4 flex flex-wrap items-center gap-2">
-                <a href="#portfolios" className="btn btn-brand">
+                <a
+                  href="#portfolios"
+                  className="btn btn-brand hidden sm:inline-flex"
+                >
                   Explore portfolios
                   <ArrowRight aria-hidden="true" className="size-4" />
                 </a>
@@ -82,38 +86,26 @@ export default function PortfolioPage() {
               </p>
             </div>
 
-            <div className="hidden rounded-2xl border border-white/15 bg-white/[0.07] p-4 backdrop-blur-sm lg:block">
-              <div className="flex items-center justify-between">
-                <p className="text-[11px] font-medium text-white/70">
-                  Construction engine
-                </p>
-                <Layers aria-hidden="true" className="size-4 text-white/55" />
-              </div>
-              <dl className="mt-3 space-y-2.5">
+            <div className="hidden border-l border-white/15 pl-6 lg:block">
+              <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-white/65">
+                Construction engine
+              </p>
+              <dl className="mt-4 grid grid-cols-2 gap-x-5 gap-y-4">
                 {[
+                  ["Coverage", index.universeSize.toLocaleString("en-US")],
                   [
-                    "Coverage universe",
-                    index.universeSize.toLocaleString("en-US"),
-                  ],
-                  [
-                    "Full research reports",
+                    "Research",
                     index.researchUniverseSize.toLocaleString("en-US"),
                   ],
                   [
-                    "Model strategies",
+                    "Strategies",
                     index.portfolios.length.toLocaleString("en-US"),
                   ],
-                  [
-                    "Factor scores used",
-                    "Growth / Quality / Valuation / Technical",
-                  ],
+                  ["Factors", "G / Q / V / T"],
                 ].map(([label, value]) => (
-                  <div
-                    key={label}
-                    className="flex items-baseline justify-between gap-3 border-b border-white/10 pb-2 last:border-0 last:pb-0"
-                  >
-                    <dt className="text-[10.5px] text-white/60">{label}</dt>
-                    <dd className="tabular text-right text-[11.5px] font-semibold text-white">
+                  <div key={label}>
+                    <dt className="text-[10px] text-white/65">{label}</dt>
+                    <dd className="tabular mt-1 text-[19px] font-semibold text-white">
                       {value}
                     </dd>
                   </div>
@@ -125,7 +117,10 @@ export default function PortfolioPage() {
       </header>
 
       <div className="pt-5">
-        <PortfolioDiscovery portfolios={index.portfolios} />
+        <PortfolioDiscovery
+          portfolios={index.portfolios}
+          asOf={getLatestDataDate()}
+        />
       </div>
 
       <section
@@ -169,13 +164,14 @@ export default function PortfolioPage() {
             </article>
           ))}
         </div>
-        <div className="mt-4 flex flex-wrap items-center gap-2 rounded-xl border border-line bg-paper-deep px-3.5 py-3">
+        <div className="mt-4 flex flex-wrap items-center gap-2 rounded-lg border border-line bg-paper-deep px-3.5 py-3">
           <Bookmark aria-hidden="true" className="size-4 text-brand" />
           <p className="mr-auto text-[11px] text-muted">
             Save portfolios to your local-first watchlist. No account required.
           </p>
           <Link
             href="/watchlist"
+            prefetch={false}
             className="text-[11px] font-semibold text-brand hover:text-brand-deep"
           >
             Open saved portfolios

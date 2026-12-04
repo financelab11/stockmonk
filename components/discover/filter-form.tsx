@@ -51,7 +51,7 @@ const SCORE_OPTIONS = [
 ];
 
 const SCORE_FILTERS = [
-  { key: "minV2Composite", label: "Minimum composite score" },
+  { key: "minV2Composite", label: "Minimum Stockmonk Score" },
   { key: "minV2Growth", label: "Minimum growth score" },
   { key: "minV2Quality", label: "Minimum quality score" },
   { key: "minV2Valuation", label: "Minimum valuation score" },
@@ -98,6 +98,10 @@ export function FilterForm({
   const submit = () => formRef.current?.requestSubmit();
   const sectorLabel =
     sectors.find((group) => group.id === sector)?.shortName ?? sector;
+  const sectorOptions = sectors.filter(
+    (group, index, all) =>
+      all.findIndex((candidate) => candidate.id === group.id) === index,
+  );
   const sortLabel =
     SORT_OPTIONS.find((option) => option.value === sort)?.label ?? sort;
   const extraFilterCount = [
@@ -187,7 +191,7 @@ export function FilterForm({
       id="filter-form"
       action={action}
       method="get"
-      className="rounded-xl border border-line bg-surface p-3"
+      className="rounded-lg border border-line bg-surface p-3"
     >
       <div className="flex flex-col gap-2 lg:flex-row lg:items-center">
         <div className="min-w-0 lg:w-2/5 lg:flex-none">
@@ -209,7 +213,7 @@ export function FilterForm({
                 className="w-full min-w-0 bg-transparent text-[13px] font-medium text-ink outline-none"
               >
                 <option value="">All sectors</option>
-                {sectors.map((group) => (
+                {sectorOptions.map((group) => (
                   <option key={group.id} value={group.id}>
                     {group.shortName}
                   </option>

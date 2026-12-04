@@ -76,7 +76,7 @@ export function Spotlight({
           </a>
         </div>
 
-        <div className="relative overflow-hidden rounded-xl border border-line bg-paper-deep p-5">
+        <div className="relative overflow-hidden rounded-lg border border-line bg-paper-deep p-5">
           <div className="pointer-events-none absolute inset-0 grid-paper opacity-40" />
           <div className="relative">
             <div className="flex items-center justify-between">
@@ -107,11 +107,11 @@ export function Spotlight({
                 <p className="tabular mt-1 text-[11px] font-semibold text-ink">
                   {data.latestPrice.low52 != null
                     ? formatCurrency(data.latestPrice.low52)
-                    : "n/a"}{" "}
+                    : "N/A"}{" "}
                   –{" "}
                   {data.latestPrice.high52 != null
                     ? formatCurrency(data.latestPrice.high52)
-                    : "n/a"}
+                    : "N/A"}
                 </p>
               </div>
             </div>
@@ -125,3 +125,4 @@ export function Spotlight({
     </section>
   );
 }
+

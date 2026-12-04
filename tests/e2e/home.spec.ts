@@ -17,7 +17,7 @@ test.describe("homepage", () => {
     await expect(
       page.getByRole("heading", {
         level: 1,
-        name: "Your next investment idea starts here.",
+        name: "Know the business before the ticker.",
       }),
     ).toBeVisible();
     await expect(
@@ -49,8 +49,8 @@ test.describe("homepage", () => {
       page.getByRole("link", { name: "Explore portfolios" }).first(),
     ).toHaveAttribute("href", "/portfolio");
     await expect(
-      page.getByRole("link", { name: "Discover stocks" }).first(),
-    ).toHaveAttribute("href", "/discover");
+      page.getByRole("link", { name: "Open the screener" }).first(),
+    ).toHaveAttribute("href", "/screener");
 
     const portfolioCard = page.locator('main a[href^="/portfolio/"]').first();
     await expect(portfolioCard).toBeVisible();

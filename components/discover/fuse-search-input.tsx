@@ -109,7 +109,7 @@ export function FuseSearchInput({
         />
       </div>
       {open && matches.length > 0 && (
-        <ul className="absolute left-0 right-0 top-11 z-30 overflow-hidden rounded-xl border border-line bg-surface shadow-float">
+        <ul className="absolute left-0 right-0 top-11 z-30 overflow-hidden rounded-lg border border-line bg-surface shadow-float">
           {matches.map((entry) => (
             <li key={entry.ticker}>
               <button
@@ -140,3 +140,4 @@ export function FuseSearchInput({
     </div>
   );
 }
+

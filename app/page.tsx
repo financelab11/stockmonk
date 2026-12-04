@@ -23,9 +23,9 @@ import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: "StockMonk | US Stock Research, Stock Screener & Model Portfolios",
+  title: "Stockmonk | US Stock Research, Stock Screener & Model Portfolios",
   description:
-    "Discover and analyse US-listed companies with StockMonk. Explore fundamental research, quantitative stock screening, factor-based rankings and systematic investment portfolios.",
+    "Discover and analyse US-listed companies with Stockmonk. Explore fundamental research, quantitative stock screening, factor-based rankings and systematic investment portfolios.",
   alternates: { canonical: "/" },
   keywords: [
     "US stock research",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     locale: "en_US",
     url: SITE.url,
-    title: "StockMonk | US Stock Research, Stock Screener & Model Portfolios",
+    title: "Stockmonk | US Stock Research, Stock Screener & Model Portfolios",
     description:
       "Discover exceptional US-listed companies, analyse businesses through institutional-grade research and explore systematic investment strategies.",
     images: [
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "StockMonk | US Stock Research, Stock Screener & Model Portfolios",
+    title: "Stockmonk | US Stock Research, Stock Screener & Model Portfolios",
     description:
       "Discover US companies, analyse fundamentals with four-factor scores and explore systematic model portfolios.",
     images: ["/og.png"],
@@ -93,31 +93,36 @@ export default function HomePage() {
       />
 
       <section className="border-b border-hairline bg-canvas">
-        <div className="container-page grid gap-8 py-9 sm:py-11 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-12 lg:py-12">
+        <div className="container-page grid gap-8 py-9 sm:py-11 xl:grid-cols-[1.05fr_0.95fr] xl:items-center xl:gap-12 xl:py-12">
           <div>
-            <h1 className="max-w-[620px] text-[34px] font-semibold leading-[1.05] tracking-[-0.035em] text-graphite sm:text-[40px] lg:text-[44px]">
-              Your next investment idea starts here.
+            <p className="kicker">Independent US equity research</p>
+            <h1 className="display mt-2 max-w-[640px] text-[42px] leading-[0.98] tracking-[-0.035em] text-graphite sm:text-[52px] xl:text-[62px]">
+              Know the business before the ticker.
             </h1>
+            <p className="mt-4 max-w-[520px] text-[14px] leading-relaxed text-ink-soft">
+              Sourced statements, four-factor scores and model portfolios for
+              3,696 US companies. Built for research, not tips.
+            </p>
 
             <div className="mt-6 flex flex-wrap items-center gap-2">
               <TrackedLink
-                href="/portfolio"
+                href="/screener"
                 event="hero_primary_cta_clicked"
                 className="home-button home-button-primary"
               >
-                Explore portfolios
+                Open the screener
                 <ArrowRight aria-hidden="true" className="size-4" />
               </TrackedLink>
               <TrackedLink
-                href="/discover"
+                href="/portfolio"
                 event="hero_secondary_cta_clicked"
                 className="home-button home-button-secondary"
               >
-                Discover stocks
+                Explore portfolios
               </TrackedLink>
             </div>
 
-            <dl className="mt-8 grid max-w-[560px] grid-cols-3 divide-x divide-hairline border-y border-hairline">
+            <dl className="mt-9 grid max-w-[560px] grid-cols-3 divide-x divide-hairline border-y border-hairline">
               {[
                 ["US companies", stats.companies.toLocaleString("en-US")],
                 ["Research reports", stats.reports.toLocaleString("en-US")],
@@ -136,7 +141,7 @@ export default function HomePage() {
               Market data{" "}
               {stats.asOf ? formatDate(stats.asOf) : "refreshed daily"}
               {stats.scoreAsOf
-                ? ` / scores ${formatDate(stats.scoreAsOf)}`
+                ? ` · scores calculated ${formatDate(stats.scoreAsOf)}`
                 : ""}
             </p>
           </div>

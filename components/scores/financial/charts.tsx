@@ -34,6 +34,9 @@ function ChartFallback({ message }: { message: string }) {
 }
 
 const legendStyle = { fontSize: 11, color: LIGHT_CHART.axis };
+const legendFormatter = (value: string) => (
+  <span style={{ color: LIGHT_CHART.axis }}>{value}</span>
+);
 
 function RevenueTrendChart({
   data,
@@ -62,7 +65,7 @@ function RevenueTrendChart({
         <YAxis
           yAxisId="value"
           {...axisProps}
-          width={48}
+          width={56}
           tickFormatter={(value: number) => formatCompactNumber(value)}
         />
         {showGrowth && (
@@ -70,7 +73,7 @@ function RevenueTrendChart({
             yAxisId="growth"
             orientation="right"
             {...axisProps}
-            width={38}
+            width={46}
             tickFormatter={(value: number) =>
               formatPercent(value, { digits: 0 })
             }
@@ -84,7 +87,12 @@ function RevenueTrendChart({
               : [formatCompactFinancial(Number(value), currency), name]
           }
         />
-        <Legend wrapperStyle={legendStyle} iconType="circle" iconSize={6} />
+        <Legend
+          formatter={legendFormatter}
+          wrapperStyle={legendStyle}
+          iconType="circle"
+          iconSize={6}
+        />
         <Bar
           yAxisId="value"
           dataKey="revenue"
@@ -139,7 +147,7 @@ function ProfitTrendChart({
         <YAxis
           yAxisId="profit"
           {...axisProps}
-          width={48}
+          width={56}
           tickFormatter={(value: number) => formatCompactNumber(value)}
         />
         {showEpsGrowth && (
@@ -147,7 +155,7 @@ function ProfitTrendChart({
             yAxisId="eps"
             orientation="right"
             {...axisProps}
-            width={38}
+            width={46}
             tickFormatter={(value: number) =>
               formatPercent(value, { digits: 0 })
             }
@@ -161,7 +169,12 @@ function ProfitTrendChart({
               : [formatCompactFinancial(Number(value), currency), name]
           }
         />
-        <Legend wrapperStyle={legendStyle} iconType="circle" iconSize={6} />
+        <Legend
+          formatter={legendFormatter}
+          wrapperStyle={legendStyle}
+          iconType="circle"
+          iconSize={6}
+        />
         <Bar
           yAxisId="profit"
           dataKey="operatingIncome"
@@ -209,14 +222,19 @@ function MarginTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
         <XAxis dataKey="label" {...axisProps} />
         <YAxis
           {...axisProps}
-          width={38}
+          width={46}
           tickFormatter={(value: number) => formatPercent(value, { digits: 0 })}
         />
         <Tooltip
           contentStyle={chartTooltipStyle}
           formatter={(value) => formatPercent(Number(value))}
         />
-        <Legend wrapperStyle={legendStyle} iconType="circle" iconSize={6} />
+        <Legend
+          formatter={legendFormatter}
+          wrapperStyle={legendStyle}
+          iconType="circle"
+          iconSize={6}
+        />
         <Line
           type="monotone"
           dataKey="grossMargin"
@@ -272,14 +290,19 @@ function ReturnTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
         <XAxis dataKey="label" {...axisProps} />
         <YAxis
           {...axisProps}
-          width={38}
+          width={46}
           tickFormatter={(value: number) => formatPercent(value, { digits: 0 })}
         />
         <Tooltip
           contentStyle={chartTooltipStyle}
           formatter={(value) => formatPercent(Number(value))}
         />
-        <Legend wrapperStyle={legendStyle} iconType="circle" iconSize={6} />
+        <Legend
+          formatter={legendFormatter}
+          wrapperStyle={legendStyle}
+          iconType="circle"
+          iconSize={6}
+        />
         <Line
           type="monotone"
           dataKey="roe"
@@ -336,14 +359,14 @@ function CashFlowTrendChart({
         <YAxis
           yAxisId="cash"
           {...axisProps}
-          width={48}
+          width={56}
           tickFormatter={(value: number) => formatCompactNumber(value)}
         />
         <YAxis
           yAxisId="margin"
           orientation="right"
           {...axisProps}
-          width={38}
+          width={46}
           tickFormatter={(value: number) => formatPercent(value, { digits: 0 })}
         />
         <Tooltip
@@ -354,7 +377,12 @@ function CashFlowTrendChart({
               : [formatCompactFinancial(Number(value), currency), name]
           }
         />
-        <Legend wrapperStyle={legendStyle} iconType="circle" iconSize={6} />
+        <Legend
+          formatter={legendFormatter}
+          wrapperStyle={legendStyle}
+          iconType="circle"
+          iconSize={6}
+        />
         <Bar
           yAxisId="cash"
           dataKey="cfo"
@@ -402,14 +430,19 @@ function LeverageTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
         <XAxis dataKey="label" {...axisProps} />
         <YAxis
           {...axisProps}
-          width={38}
+          width={46}
           tickFormatter={(value: number) => formatPercent(value, { digits: 0 })}
         />
         <Tooltip
           contentStyle={chartTooltipStyle}
           formatter={(value) => formatPercent(Number(value))}
         />
-        <Legend wrapperStyle={legendStyle} iconType="circle" iconSize={6} />
+        <Legend
+          formatter={legendFormatter}
+          wrapperStyle={legendStyle}
+          iconType="circle"
+          iconSize={6}
+        />
         <Line
           type="monotone"
           dataKey="debtToEquity"
@@ -457,14 +490,19 @@ function GrowthTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
         <XAxis dataKey="label" {...axisProps} />
         <YAxis
           {...axisProps}
-          width={44}
+          width={52}
           tickFormatter={(value: number) => formatPercent(value, { digits: 0 })}
         />
         <Tooltip
           contentStyle={chartTooltipStyle}
           formatter={(value) => formatPercent(Number(value))}
         />
-        <Legend wrapperStyle={legendStyle} iconType="circle" iconSize={6} />
+        <Legend
+          formatter={legendFormatter}
+          wrapperStyle={legendStyle}
+          iconType="circle"
+          iconSize={6}
+        />
         <Bar
           dataKey="revenueGrowth"
           name="Revenue growth"
@@ -559,7 +597,7 @@ function ValuationHistoryChart({
             <XAxis dataKey="date" {...axisProps} minTickGap={28} />
             <YAxis
               {...axisProps}
-              width={42}
+              width={50}
               tickFormatter={(value: number) => formatMultiple(value)}
             />
             <Tooltip
@@ -624,7 +662,7 @@ function TechnicalPriceChart({ points }: { points: ChartPoint[] }) {
         <XAxis dataKey="date" {...axisProps} minTickGap={36} />
         <YAxis
           {...axisProps}
-          width={48}
+          width={56}
           domain={[
             (min: number) => Math.max(0, min * 0.96),
             (max: number) => max * 1.03,
@@ -635,7 +673,12 @@ function TechnicalPriceChart({ points }: { points: ChartPoint[] }) {
           contentStyle={chartTooltipStyle}
           formatter={(value) => formatPrice(Number(value))}
         />
-        <Legend wrapperStyle={legendStyle} iconType="plainline" iconSize={8} />
+        <Legend
+          formatter={legendFormatter}
+          wrapperStyle={legendStyle}
+          iconType="plainline"
+          iconSize={8}
+        />
         <Line
           type="monotone"
           dataKey="price"

@@ -54,7 +54,11 @@ function SectionHeading({
   );
 }
 
-export function PortfolioOverview({ portfolio }: { portfolio: PortfolioDetail }) {
+export function PortfolioOverview({
+  portfolio,
+}: {
+  portfolio: PortfolioDetail;
+}) {
   const t = portfolio.methodology;
   const profileRows: Array<[string, string]> = [
     ["Primary category", portfolio.primaryCategory],
@@ -65,11 +69,14 @@ export function PortfolioOverview({ portfolio }: { portfolio: PortfolioDetail })
     ["Investment horizon", portfolio.horizon],
     ["Rebalancing", portfolio.rebalanceFrequency],
     ["Benchmark", portfolio.benchmark.name],
-    ["Methodology", t.version],
+    [
+      "Methodology",
+      t.version.replace(/^portfolio-engine-/, "Portfolio engine v"),
+    ],
   ];
-  const displayTags = portfolio.tags.filter(
-    (tag) =>
-      tag !== portfolio.primaryCategory && tag !== portfolio.strategyType,
+  const formatVersion = t.version.replace(
+    /^portfolio-engine-/,
+    "Portfolio engine v",
   );
 
   return (
@@ -93,10 +100,7 @@ export function PortfolioOverview({ portfolio }: { portfolio: PortfolioDetail })
         </div>
 
         <div className="card p-4 sm:p-5">
-          <SectionHeading
-            kicker="At a glance"
-            title="Strategy profile"
-          />
+          <SectionHeading kicker="At a glance" title="Strategy profile" />
           <dl className="mt-3 space-y-2.5">
             {profileRows.map(([label, value]) => (
               <div
@@ -110,16 +114,6 @@ export function PortfolioOverview({ portfolio }: { portfolio: PortfolioDetail })
               </div>
             ))}
           </dl>
-          <div className="mt-3 flex flex-wrap gap-1">
-            {displayTags.map((tag) => (
-              <span
-                key={tag}
-                className="rounded-full bg-paper-deep px-2 py-0.5 text-[10px] font-medium text-muted"
-              >
-                {tag}
-              </span>
-            ))}
-          </div>
         </div>
       </section>
 
@@ -145,7 +139,7 @@ export function PortfolioOverview({ portfolio }: { portfolio: PortfolioDetail })
               </p>
               <div className="mt-3 flex flex-wrap gap-1.5">
                 <span className="rounded-full bg-paper-deep px-2.5 py-1 text-[10px] text-muted">
-                  Methodology {t.version}
+                  Methodology {formatVersion}
                 </span>
                 <span className="rounded-full bg-paper-deep px-2.5 py-1 text-[10px] text-muted">
                   {t.selectionCriteria.length} selection criteria
@@ -246,8 +240,8 @@ export function PortfolioOverview({ portfolio }: { portfolio: PortfolioDetail })
                 {portfolio.rationale.opportunity[0]}
               </p>
               <p className="mt-2 text-[11.5px] leading-relaxed text-muted">
-                {portfolio.rationale.whyTheseCompanies.length} company notes
-                and {portfolio.rationale.risks.length} principal risks.
+                {portfolio.rationale.whyTheseCompanies.length} company notes and{" "}
+                {portfolio.rationale.risks.length} principal risks.
               </p>
             </div>
           }
@@ -392,7 +386,9 @@ export function PortfolioOverview({ portfolio }: { portfolio: PortfolioDetail })
                   : "bg-positive-soft text-positive"
               }`}
             >
-              {portfolio.review.status === "proposed" ? "Proposed" : "No action"}
+              {portfolio.review.status === "proposed"
+                ? "Proposed"
+                : "No action"}
             </span>
           </div>
 
@@ -404,7 +400,7 @@ export function PortfolioOverview({ portfolio }: { portfolio: PortfolioDetail })
                 return (
                   <div
                     key={`${change.action}-${change.ticker}`}
-                    className="rounded-xl border border-line bg-paper-deep/60 p-3"
+                    className="rounded-lg border border-line bg-paper-deep/60 p-3"
                   >
                     <div className="flex flex-wrap items-center gap-2">
                       <span
@@ -445,7 +441,7 @@ export function PortfolioOverview({ portfolio }: { portfolio: PortfolioDetail })
               })}
             </div>
           ) : (
-            <p className="mt-3 rounded-xl border border-line bg-paper-deep/60 px-3 py-4 text-[12.5px] leading-[1.6] text-muted">
+            <p className="mt-3 rounded-lg border border-line bg-paper-deep/60 px-3 py-4 text-[12.5px] leading-[1.6] text-muted">
               Every current holding still clears the strategy&apos;s screen at
               the latest data date. The next scheduled review will re-run the
               ranking and surface any proposed changes.
@@ -462,7 +458,7 @@ export function PortfolioOverview({ portfolio }: { portfolio: PortfolioDetail })
         </div>
       </section>
 
-      <section className="overflow-hidden rounded-xl border border-brand/20 bg-brand-deep px-4 py-5 text-white sm:px-6">
+      <section className="overflow-hidden rounded-lg border border-brand/20 bg-brand-deep px-4 py-5 text-white sm:px-6">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="max-w-2xl">
             <p className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-2.5 py-1 text-[10px] font-medium text-white/70">

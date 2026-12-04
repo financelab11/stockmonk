@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { DeferRender } from "@/components/ui/defer-render";
 
 export function ChartPanel({
   title,
@@ -19,7 +20,7 @@ export function ChartPanel({
 }) {
   return (
     <figure
-      className={`self-start overflow-hidden rounded-xl border border-line bg-surface ${className}`}
+      className={`self-start overflow-hidden rounded-lg border border-line bg-surface ${className}`}
     >
       <figcaption className="flex flex-wrap items-start justify-between gap-2 px-4 pb-2 pt-3.5">
         <div>
@@ -32,7 +33,7 @@ export function ChartPanel({
         </div>
       </figcaption>
       <div className="px-1.5" style={{ height }}>
-        {children}
+        <DeferRender minHeight={height}>{children}</DeferRender>
       </div>
       {note && (
         <p className="border-t border-line px-4 py-2 text-[11px] leading-relaxed text-muted">

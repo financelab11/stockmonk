@@ -7,6 +7,7 @@ import { WatchlistToggle } from "./watchlist-toggle";
 import { trackEvent } from "@/lib/events";
 import {
   formatCompactCurrency,
+  formatDate,
   formatMultiple,
   formatPercent,
   formatSignedPercent,
@@ -24,7 +25,7 @@ function scoreTone(value: number | null): string {
   if (value == null) return "text-steel";
   if (value >= 75) return "text-positive";
   if (value >= 55) return "text-chart-1";
-  if (value >= 35) return "text-warning";
+  if (value >= 35) return "text-score-weak";
   return "text-danger";
 }
 
@@ -69,7 +70,7 @@ export function HeroPreview({ companies }: { companies: HomeHeroCompany[] }) {
           ))}
         </div>
         <span className="text-[10px] text-steel">
-          Data / {company.asOf ?? "latest"}
+          Data {company.asOf ? formatDate(company.asOf) : "latest"}
         </span>
       </div>
 
@@ -78,9 +79,9 @@ export function HeroPreview({ companies }: { companies: HomeHeroCompany[] }) {
           <StockLogo ticker={company.ticker} size={42} />
           <div className="min-w-0 flex-1">
             <div className="flex items-center gap-2">
-              <h3 className="truncate text-[14px] font-semibold leading-tight text-graphite sm:text-[17px]">
+              <p className="truncate text-[14px] font-semibold leading-tight text-graphite sm:text-[17px]">
                 {company.name}
-              </h3>
+              </p>
               <WatchlistToggle ticker={company.ticker} />
             </div>
             <p className="mt-0.5 truncate text-[11px] text-steel">
@@ -89,21 +90,21 @@ export function HeroPreview({ companies }: { companies: HomeHeroCompany[] }) {
           </div>
           <div className="text-right">
             <p className="tabular text-[18px] font-semibold leading-none text-graphite">
-              {company.price != null ? `$${company.price.toFixed(2)}` : "n/a"}
+              {company.price != null ? `$${company.price.toFixed(2)}` : "N/A"}
             </p>
             <p
               className={`tabular mt-1 text-[10.5px] font-semibold ${
                 (company.return1d ?? 0) >= 0 ? "text-positive" : "text-danger"
               }`}
             >
-              {formatSignedPercent(company.return1d)} today
+              {formatSignedPercent(company.return1d)} 1D
             </p>
           </div>
         </div>
 
         <div className="mt-4 grid grid-cols-[104px_1fr] gap-4">
           <div className="border-r border-hairline pr-4">
-            <p className="home-label">Composite</p>
+            <p className="home-label">Stockmonk Score</p>
             <p className="tabular mt-1 text-[42px] font-semibold leading-none tracking-[-0.04em] text-graphite">
               {company.composite == null ? "-" : Math.round(company.composite)}
             </p>

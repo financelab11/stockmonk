@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { StockCardStatic } from "@/components/cards/stock-card-static";
+import { StockListRow } from "@/components/discover/stock-list-row";
 import { DiscoveryTabs } from "@/components/discover/discovery-tabs";
 import { FilterForm } from "@/components/discover/filter-form";
 import {
@@ -10,11 +10,7 @@ import { SortSummary } from "@/components/discover/sort-summary";
 import { MarketPagination } from "@/components/market/market-pagination";
 import { Disclaimer } from "@/components/ui/disclaimer";
 import { JsonLd } from "@/components/seo/json-ld";
-import {
-  getAllCompanies,
-  getPrices,
-  getUniverse,
-} from "@/lib/data";
+import { getAllCompanies, getPrices, getUniverse } from "@/lib/data";
 import { getLatestDataDate } from "@/lib/data-date";
 import { filterUniverse, parseSort } from "@/lib/discover";
 import { DEFAULT_SORT } from "@/lib/constants";
@@ -163,26 +159,24 @@ export default async function DiscoverPage({
         ])}
       />
 
-      <header className="container-page pt-7 pb-5 sm:pt-9 sm:pb-6">
-        <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+      <header className="container-page pt-8 pb-5 sm:pt-10 sm:pb-7">
+        <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <h1 className="display text-[30px] leading-[1.05] tracking-[-0.025em] text-ink sm:text-[38px]">
+            <p className="kicker">Research directory</p>
+            <h1 className="display mt-1 text-[34px] leading-[1.03] tracking-[-0.03em] text-ink sm:text-[44px]">
               Discover companies
             </h1>
-            <p className="mt-1.5 text-[14px] leading-relaxed text-muted">
-              Explore company financials, growth and valuation.
+            <p className="mt-2 min-h-[44px] max-w-xl text-[14px] leading-relaxed text-ink-soft">
+              Sourced research, factor scores and financial context for the
+              500-name research library.
             </p>
           </div>
-          <p className="text-[12px] text-muted">
+          <p className="shrink-0 whitespace-nowrap text-[11px] text-muted">
             <span className="tabular font-semibold text-ink">
               {universe.length}
             </span>{" "}
-            companies
-            {marketAsOf && (
-              <>
-                {" · "}Market data {formatDate(marketAsOf)}
-              </>
-            )}
+            research names
+            {marketAsOf && <> · Market data {formatDate(marketAsOf)}</>}
           </p>
         </div>
       </header>
@@ -194,19 +188,18 @@ export default async function DiscoverPage({
             {
               id: "featured",
               href: featuredHref,
-              label: "Featured Research",
+              label: "Directory",
               count: featuredCount,
             },
             {
               id: "screens",
               href: screensHref,
-              label: "Data Quality",
-              count: universe.length,
+              label: "Screens",
             },
             {
               id: "all",
               href: allHref,
-              label: "All Companies",
+              label: "By sector",
               count: universe.length,
             },
           ]}
@@ -239,9 +232,12 @@ export default async function DiscoverPage({
               total={allFiltered.length}
               shown={filtered.length}
             />
+            <p className="mt-1 text-[10px] text-muted">
+              Stockmonk Scores are descriptive, not investment recommendations.
+            </p>
 
             {allFiltered.length === 0 ? (
-              <div className="mt-4 rounded-xl border border-dashed border-line bg-surface p-6 text-center">
+              <div className="mt-4 rounded-lg border border-dashed border-line bg-surface p-6 text-center">
                 <p className="text-[13px] font-semibold text-ink">
                   No companies found.
                 </p>
@@ -257,12 +253,22 @@ export default async function DiscoverPage({
               </div>
             ) : (
               <>
-                <div className="mt-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-                  {filtered.map((entry) => (
-                    <StockCardStatic
+                <div className="mt-3 hidden grid-cols-[28px_minmax(0,1.55fr)_100px_minmax(180px,1fr)_66px_18px] gap-x-3 border-b border-line pb-2 text-[9.5px] font-bold uppercase tracking-[0.1em] text-muted lg:grid xl:grid-cols-[28px_minmax(0,1.6fr)_100px_78px_minmax(220px,1fr)_66px_18px]">
+                  <span />
+                  <span>Company</span>
+                  <span>Price</span>
+                  <span className="hidden xl:block">1Y trend</span>
+                  <span>Factor scores</span>
+                  <span className="text-right">Stockmonk</span>
+                  <span />
+                </div>
+                <div className="border-t border-line sm:border-t-0">
+                  {filtered.map((entry, index) => (
+                    <StockListRow
                       key={entry.ticker}
                       entry={entry}
                       prices={priceMap.get(entry.ticker)}
+                      rank={(page - 1) * pageSize + index + 1}
                     />
                   ))}
                 </div>

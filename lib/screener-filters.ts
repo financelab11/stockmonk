@@ -61,8 +61,8 @@ export const FILTER_CATEGORIES = [
   "Growth",
   "Financial Health",
   "Momentum",
-  "Four-factor scores",
-  "Scores",
+  "Stockmonk Score",
+  "Legacy score",
 ] as const;
 
 export const FILTER_DEFS: FilterDef[] = [
@@ -317,7 +317,7 @@ export const FILTER_DEFS: FilterDef[] = [
   {
     key: "v2Composite",
     label: "Composite score",
-    category: "Four-factor scores",
+    category: "Stockmonk Score",
     unit: "score",
     description:
       "Four-factor composite: Growth 25%, Quality 35%, Valuation 25%, Technical 15%.",
@@ -326,7 +326,7 @@ export const FILTER_DEFS: FilterDef[] = [
   {
     key: "v2Growth",
     label: "Growth score",
-    category: "Four-factor scores",
+    category: "Stockmonk Score",
     unit: "score",
     description: "Deterministic growth score.",
     get: (row) => row.v2Growth,
@@ -334,7 +334,7 @@ export const FILTER_DEFS: FilterDef[] = [
   {
     key: "v2Quality",
     label: "Quality score",
-    category: "Four-factor scores",
+    category: "Stockmonk Score",
     unit: "score",
     description: "Deterministic quality score.",
     get: (row) => row.v2Quality,
@@ -342,7 +342,7 @@ export const FILTER_DEFS: FilterDef[] = [
   {
     key: "v2Valuation",
     label: "Valuation score",
-    category: "Four-factor scores",
+    category: "Stockmonk Score",
     unit: "score",
     description: "Deterministic valuation score.",
     get: (row) => row.v2Valuation,
@@ -350,7 +350,7 @@ export const FILTER_DEFS: FilterDef[] = [
   {
     key: "v2Technical",
     label: "Technical score",
-    category: "Four-factor scores",
+    category: "Stockmonk Score",
     unit: "score",
     description: "Deterministic technical score.",
     get: (row) => row.v2Technical,
@@ -378,7 +378,7 @@ export function formatFilterValue(
   value: number | null,
   unit: FilterUnit,
 ): string {
-  if (value == null || !Number.isFinite(value)) return "n/a";
+  if (value == null || !Number.isFinite(value)) return "N/A";
   if (unit === "pct")
     return formatPercent(Math.abs(value) < 0.0005 ? 0 : value);
   if (unit === "x") return formatMultiple(value);
@@ -398,11 +398,11 @@ export function formatColumnValue(row: ScreenerRow, key: string): string {
     return "Incomplete";
   }
   const column = SCREENER_COLUMNS.find((item) => item.key === key);
-  if (!column) return "n/a";
+  if (!column) return "N/A";
   const value = column.get(row);
   return column.unit === "currencyB"
     ? value == null
-      ? "n/a"
+      ? "N/A"
       : formatCompactCurrency(row.marketCap)
     : formatFilterValue(value, column.unit);
 }
@@ -512,7 +512,7 @@ export const SCREENER_COLUMNS: ColumnDef[] = [
     group: "Valuation",
     unit: "x",
     get: (row) => row.pb,
-    default: true,
+    default: false,
   },
   {
     key: "evEbitda",
@@ -536,7 +536,7 @@ export const SCREENER_COLUMNS: ColumnDef[] = [
     group: "Valuation",
     unit: "pct",
     get: (row) => row.dividendYield,
-    default: true,
+    default: false,
   },
   {
     key: "roce",
@@ -544,7 +544,7 @@ export const SCREENER_COLUMNS: ColumnDef[] = [
     group: "Profitability",
     unit: "pct",
     get: (row) => row.roce,
-    default: true,
+    default: false,
   },
   {
     key: "roe",
@@ -581,7 +581,7 @@ export const SCREENER_COLUMNS: ColumnDef[] = [
   {
     key: "growthScore",
     label: "Growth",
-    group: "Scores",
+    group: "Legacy score",
     unit: "score",
     get: (row) => row.factorScores.growth,
     default: false,
@@ -589,7 +589,7 @@ export const SCREENER_COLUMNS: ColumnDef[] = [
   {
     key: "qualityScore",
     label: "Quality",
-    group: "Scores",
+    group: "Legacy score",
     unit: "score",
     get: (row) => row.factorScores.quality,
     default: false,
@@ -597,7 +597,7 @@ export const SCREENER_COLUMNS: ColumnDef[] = [
   {
     key: "valuationScore",
     label: "Valuation",
-    group: "Scores",
+    group: "Legacy score",
     unit: "score",
     get: (row) => row.factorScores.valuation,
     default: false,
@@ -605,7 +605,7 @@ export const SCREENER_COLUMNS: ColumnDef[] = [
   {
     key: "momentumScore",
     label: "Momentum",
-    group: "Scores",
+    group: "Legacy score",
     unit: "score",
     get: (row) => row.factorScores.momentum,
     default: false,
@@ -613,23 +613,23 @@ export const SCREENER_COLUMNS: ColumnDef[] = [
   {
     key: "lowVolatilityScore",
     label: "Low vol",
-    group: "Scores",
+    group: "Legacy score",
     unit: "score",
     get: (row) => row.factorScores.lowVolatility,
     default: false,
   },
   {
     key: "composite",
-    label: "5F score",
-    group: "Scores",
+    label: "Legacy 5F",
+    group: "Legacy score",
     unit: "score",
     get: (row) => row.composite,
-    default: true,
+    default: false,
   },
   {
     key: "v2Composite",
     label: "Score",
-    group: "Four-factor scores",
+    group: "Stockmonk Score",
     unit: "score",
     get: (row) => row.v2Composite,
     default: true,
@@ -637,7 +637,7 @@ export const SCREENER_COLUMNS: ColumnDef[] = [
   {
     key: "v2Growth",
     label: "Growth",
-    group: "Four-factor scores",
+    group: "Stockmonk Score",
     unit: "score",
     get: (row) => row.v2Growth,
     default: false,
@@ -645,7 +645,7 @@ export const SCREENER_COLUMNS: ColumnDef[] = [
   {
     key: "v2Quality",
     label: "Quality",
-    group: "Four-factor scores",
+    group: "Stockmonk Score",
     unit: "score",
     get: (row) => row.v2Quality,
     default: false,
@@ -653,7 +653,7 @@ export const SCREENER_COLUMNS: ColumnDef[] = [
   {
     key: "v2Valuation",
     label: "Value",
-    group: "Four-factor scores",
+    group: "Stockmonk Score",
     unit: "score",
     get: (row) => row.v2Valuation,
     default: false,
@@ -661,7 +661,7 @@ export const SCREENER_COLUMNS: ColumnDef[] = [
   {
     key: "v2Technical",
     label: "Tech",
-    group: "Four-factor scores",
+    group: "Stockmonk Score",
     unit: "score",
     get: (row) => row.v2Technical,
     default: false,
@@ -960,7 +960,7 @@ export function buildResearchScreens(rows: ScreenerRow[]): ResearchScreen[] {
       group: "",
       min: 0,
       view: "overview",
-      sort: "composite",
+      sort: "v2Composite",
       dir: "desc",
       page: 1,
       open: "",

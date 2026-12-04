@@ -14,7 +14,7 @@ test.describe("score evidence page", () => {
     await expect(
       page.getByRole("button", { name: /Add.*watchlist/i }),
     ).toBeVisible();
-    await expect(page.getByRole("link", { name: "Set alert" })).toBeVisible();
+    await expect(page.getByRole("link", { name: "Set alert" })).toHaveCount(0);
 
     const chart = page.getByRole("img", { name: /NVDA share price chart/i });
     await expect(chart).toBeVisible();

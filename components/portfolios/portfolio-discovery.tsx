@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Fuse from "fuse.js";
+import { useFocusTrap } from "@/components/ui/use-focus-trap";
 import {
   Check,
   ChevronDown,
@@ -13,14 +14,31 @@ import {
 import { PortfolioCard, type ReturnPeriod } from "./portfolio-card";
 import { PORTFOLIO_CATEGORIES } from "@/lib/portfolios/categories";
 import type { PortfolioSummary } from "@/lib/portfolios/types";
+import { formatDate } from "@/lib/format";
 
 const PAGE_SIZE = 24;
+
+const APPROACHES = [
+  "All Portfolios",
+  "Quantitative",
+  "Thematic",
+  "Sector",
+  "Fundamental",
+  "Technical",
+  "Single-Factor",
+  "Multi-Factor",
+] as const;
+
+const FOCUS_CATEGORIES = PORTFOLIO_CATEGORIES.filter(
+  (item) => !(APPROACHES as readonly string[]).includes(item),
+);
+const FOCUS_CATEGORY_SET = new Set<string>(FOCUS_CATEGORIES);
 
 const SORTS = [
   { id: "popularity", label: "Popularity" },
   { id: "recent", label: "Recently added" },
   { id: "rebalanced", label: "Recently rebalanced" },
-  { id: "investment", label: "Minimum investment: low to high" },
+  { id: "investment", label: "Starting capital: low to high" },
   { id: "return-desc", label: "Returns: high to low" },
   { id: "return-asc", label: "Returns: low to high" },
   { id: "vol-asc", label: "Volatility: low to high" },
@@ -153,8 +171,10 @@ function FilterGroup({
 
 export function PortfolioDiscovery({
   portfolios,
+  asOf,
 }: {
   portfolios: PortfolioSummary[];
+  asOf?: string | null;
 }) {
   const [query, setQuery] = useState("");
   const [debouncedQuery, setDebouncedQuery] = useState("");
@@ -166,6 +186,28 @@ export function PortfolioDiscovery({
   const [filterOpen, setFilterOpen] = useState(false);
   const [sortOpen, setSortOpen] = useState(false);
   const [visible, setVisible] = useState(PAGE_SIZE);
+  const filterRef = useRef<HTMLDivElement>(null);
+  const sortRef = useRef<HTMLDivElement>(null);
+
+  useFocusTrap(filterOpen, filterRef);
+  useFocusTrap(sortOpen, sortRef);
+
+  useEffect(() => {
+    if (!filterOpen && !sortOpen) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setFilterOpen(false);
+        setSortOpen(false);
+      }
+    };
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [filterOpen, sortOpen]);
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
@@ -337,18 +379,15 @@ export function PortfolioDiscovery({
 
   return (
     <section id="portfolios" className="container-page scroll-mt-24">
+      <h2 className="sr-only">Portfolio library</h2>
       <div className="flex flex-col gap-3 border-b border-line pb-3 sm:flex-row sm:items-center sm:justify-between">
-        <div>
-          <h2 className="display text-[26px] tracking-[-0.02em] text-ink sm:text-[30px]">
-            Explore portfolios
-          </h2>
-          <p className="mt-1 text-[12px] text-muted">
-            <span className="tabular font-semibold text-ink">
-              {portfolios.length}
-            </span>{" "}
-            model strategies in the Stockmonk US coverage universe.
-          </p>
-        </div>
+        <p className="hidden max-w-md text-[12px] leading-relaxed text-muted sm:block">
+          <span className="tabular font-semibold text-ink">
+            {portfolios.length}
+          </span>{" "}
+          model strategies built from the same scored US universe. Every
+          holding, weight and review is visible.
+        </p>
         <div className="flex items-center gap-2">
           <label className="relative flex-1 sm:w-72">
             <span className="sr-only">Search portfolios</span>
@@ -396,18 +435,77 @@ export function PortfolioDiscovery({
         </div>
       </div>
 
-      <div className="scrollbar-none -mx-5 mt-3 flex gap-1.5 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
-        {PORTFOLIO_CATEGORIES.map((item) => (
-          <FilterChip
-            key={item}
-            label={item}
-            active={category === item}
-            onClick={() => setCategory(item)}
-          />
-        ))}
+      <div className="mt-4 flex flex-col gap-3 border-b border-line pb-2.5 lg:flex-row lg:items-end lg:justify-between">
+        <div
+          role="group"
+          aria-label="Portfolio approach"
+          className="hidden flex-wrap gap-x-5 gap-y-2 lg:flex"
+        >
+          {APPROACHES.map((item) => {
+            const active = category === item;
+            return (
+              <button
+                key={item}
+                type="button"
+                aria-pressed={active}
+                onClick={() => setCategory(item)}
+                className={`shrink-0 border-b-2 pb-1.5 text-[12.5px] font-semibold transition-colors ${
+                  active
+                    ? "border-brand text-ink"
+                    : "border-transparent text-muted hover:border-line-strong hover:text-ink"
+                }`}
+              >
+                {item === "All Portfolios" ? "All portfolios" : item}
+              </button>
+            );
+          })}
+        </div>
+
+        <label className="flex items-center gap-2 lg:hidden">
+          <span className="text-[10px] font-bold uppercase tracking-[0.1em] text-muted">
+            Approach
+          </span>
+          <select
+            value={
+              (APPROACHES as readonly string[]).includes(category)
+                ? category
+                : "All Portfolios"
+            }
+            onChange={(event) => setCategory(event.target.value)}
+            aria-label="Portfolio approach"
+            className="h-8 min-w-0 flex-1 rounded-md border border-line bg-surface px-2 text-[11.5px] font-semibold text-ink-soft outline-none focus:border-brand/60"
+          >
+            {APPROACHES.map((item) => (
+              <option key={item} value={item}>
+                {item === "All Portfolios" ? "All portfolios" : item}
+              </option>
+            ))}
+          </select>
+        </label>
+
+        <label className="flex shrink-0 items-center gap-2">
+          <span className="text-[10px] font-bold uppercase tracking-[0.1em] text-muted">
+            Focus
+          </span>
+          <select
+            value={FOCUS_CATEGORY_SET.has(category) ? category : ""}
+            onChange={(event) =>
+              setCategory(event.target.value || "All Portfolios")
+            }
+            aria-label="Portfolio focus"
+            className="h-8 max-w-[220px] rounded-md border border-line bg-surface px-2 text-[11.5px] font-semibold text-ink-soft outline-none focus:border-brand/60"
+          >
+            <option value="">Any focus</option>
+            {FOCUS_CATEGORIES.map((item) => (
+              <option key={item} value={item}>
+                {item}
+              </option>
+            ))}
+          </select>
+        </label>
       </div>
 
-      <div className="mt-4 flex flex-col gap-2 rounded-xl border border-line bg-paper-deep px-3 py-2 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mt-4 flex flex-col gap-2 rounded-lg border border-line bg-paper-deep px-3 py-2 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-[11px] text-muted">
           <span className="tabular font-semibold text-ink">
             {sorted.length}
@@ -475,7 +573,7 @@ export function PortfolioDiscovery({
           ))}
         </div>
       ) : (
-        <div className="mt-6 rounded-2xl border border-dashed border-line bg-surface px-5 py-12 text-center">
+        <div className="mt-6 rounded-lg border border-dashed border-line bg-surface px-5 py-12 text-center">
           <p className="display text-[22px] text-ink">
             No portfolios match those filters
           </p>
@@ -506,6 +604,13 @@ export function PortfolioDiscovery({
         </div>
       )}
 
+      <p className="mt-4 text-[11px] leading-relaxed text-muted">
+        Returns are simulated from current constituents at target weights,
+        price-only and before fees
+        {asOf ? `, using prices as of ${formatDate(asOf)}` : ""}. Not live
+        portfolio returns.
+      </p>
+
       {filterOpen && (
         <div
           className="portfolio-fade-in fixed inset-0 z-[70] flex items-end justify-center bg-night/45 p-0 sm:items-center sm:p-6"
@@ -515,10 +620,11 @@ export function PortfolioDiscovery({
           }}
         >
           <div
+            ref={filterRef}
             role="dialog"
             aria-modal="true"
             aria-labelledby="portfolio-filter-title"
-            className="portfolio-sheet-in flex max-h-[88vh] w-full max-w-xl flex-col rounded-t-2xl border border-line bg-surface shadow-float sm:rounded-2xl"
+            className="portfolio-sheet-in flex max-h-[88vh] w-full max-w-xl flex-col rounded-t-lg border border-line bg-surface shadow-float sm:rounded-lg"
           >
             <div className="flex items-center justify-between border-b border-line px-4 py-3">
               <div>
@@ -577,7 +683,7 @@ export function PortfolioDiscovery({
                 }
               />
               <FilterGroup
-                title="Minimum investment"
+                title="Starting capital"
                 options={[
                   "Under $1,000",
                   "$1,000-$5,000",
@@ -667,10 +773,11 @@ export function PortfolioDiscovery({
           }}
         >
           <div
+            ref={sortRef}
             role="dialog"
             aria-modal="true"
             aria-label="Sort portfolios"
-            className="portfolio-sheet-in w-full rounded-t-2xl border border-line bg-surface pb-[env(safe-area-inset-bottom)] shadow-float"
+            className="portfolio-sheet-in w-full rounded-t-lg border border-line bg-surface pb-[env(safe-area-inset-bottom)] shadow-float"
           >
             <div className="flex items-center justify-between border-b border-line px-4 py-3">
               <h2 className="text-[15px] font-semibold text-ink">Sort by</h2>

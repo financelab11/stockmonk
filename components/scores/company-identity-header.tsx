@@ -1,5 +1,4 @@
-import Link from "next/link";
-import { ArrowDownRight, ArrowUpRight, Bell, Clock3 } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, Clock3 } from "lucide-react";
 import { StockLogoStatic } from "@/components/stock-logo-static";
 import { WatchlistButton } from "@/components/watchlist/watchlist-button";
 import {
@@ -57,13 +56,13 @@ export function CompanyIdentityHeader({
             size={54}
             initials={identity.initials}
             priority
-            className="rounded-xl"
+            className="rounded-lg"
           />
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2">
               <h1
                 id="company-name"
-                className="text-balance text-[26px] font-semibold leading-tight tracking-[-0.035em] text-ink sm:text-[32px]"
+                className="display text-balance text-[28px] leading-tight tracking-[-0.035em] text-ink sm:text-[34px]"
               >
                 {identity.name}
               </h1>
@@ -110,17 +109,10 @@ export function CompanyIdentityHeader({
           </div>
           <div className="flex items-center gap-2">
             <WatchlistButton ticker={identity.ticker} className="text-[12px]" />
-            <Link
-              href="/framework#pro-cta-title"
-              className="btn btn-ghost text-[12px]"
-              title="Alerts are part of Stockmonk Pro"
-            >
-              <Bell aria-hidden="true" className="size-3.5" />
-              Set alert
-            </Link>
           </div>
         </div>
       </div>
     </header>
   );
 }
+

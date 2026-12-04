@@ -127,7 +127,7 @@ export default function V2MethodologyPage() {
           <h2 className="display text-[30px] leading-tight tracking-[-0.025em] text-ink">
             Composite formula
           </h2>
-          <div className="mt-3 rounded-xl border border-line bg-paper-deep p-4">
+          <div className="mt-3 rounded-lg border border-line bg-paper-deep p-4">
             <p className="font-mono text-[13px] leading-relaxed text-ink">
               Composite = Σ (Factor score × Factor weight) ÷ Σ Factor weight,
               over factors with a score and ≥70% coverage (minimum 2 factors)
@@ -181,7 +181,7 @@ export default function V2MethodologyPage() {
           <h2 className="display text-[30px] leading-tight tracking-[-0.025em] text-ink">
             Worked examples
           </h2>
-          <div className="mt-3 overflow-x-auto rounded-xl border border-line">
+          <div className="mt-3 overflow-x-auto rounded-lg border border-line">
             <table className="w-full min-w-[640px] border-collapse text-left">
               <thead className="bg-paper-deep text-[10.5px] text-muted">
                 <tr>
@@ -272,3 +272,4 @@ export default function V2MethodologyPage() {
     </>
   );
 }
+

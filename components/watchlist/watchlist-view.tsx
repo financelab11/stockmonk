@@ -17,38 +17,68 @@ export function WatchlistView({ items }: { items: WatchlistItem[] }) {
   const { tickers, clear } = useWatchlist();
 
   if (tickers.length === 0) {
+    const suggestions = [...items]
+      .filter((item) => item.entry.isResearch)
+      .sort(
+        (a, b) =>
+          (b.entry.marketCap ?? Number.NEGATIVE_INFINITY) -
+          (a.entry.marketCap ?? Number.NEGATIVE_INFINITY),
+      )
+      .slice(0, 3);
+
     return (
-      <div className="rounded-2xl border border-dashed border-line bg-surface px-5 py-10 text-center">
-        <span className="mx-auto flex size-12 items-center justify-center rounded-full bg-brand-soft text-brand">
-          <Bookmark aria-hidden="true" className="size-5" />
-        </span>
-        <h2 className="display mt-3 text-[24px] tracking-[-0.02em] text-ink">
-          Your watchlist is empty
-        </h2>
-        <p className="mx-auto mt-1 max-w-md text-[12px] leading-relaxed text-muted">
-          Add companies from any card or report. The list is stored in your
-          browser, works offline and never leaves your device.
-        </p>
-        <div className="mt-4 flex flex-wrap justify-center gap-2">
-          {items
-            .filter((item) => item.entry.isResearch)
-            .slice(0, 3)
-            .map((item) => (
-              <Link
-                key={item.entry.ticker}
-                href={`/stocks/${item.entry.ticker}`}
-                className="chip hover:border-brand"
-              >
-                <StockLogo ticker={item.entry.ticker} size={16} className="rounded-md border-0" />
-                <span className="font-mono">{item.entry.ticker}</span>
-                <span className="text-muted">{formatPercent(item.entry.revenueGrowthTtm)} rev</span>
-              </Link>
-            ))}
+      <div className="rounded-lg border border-line bg-surface">
+        <div className="grid gap-6 px-5 py-6 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+          <div>
+            <span className="flex size-9 items-center justify-center rounded-md bg-brand-soft text-brand">
+              <Bookmark aria-hidden="true" className="size-4" />
+            </span>
+            <h2 className="display mt-3 text-[26px] leading-tight tracking-[-0.025em] text-ink">
+              No companies saved yet
+            </h2>
+            <p className="mt-1.5 max-w-md text-[12.5px] leading-relaxed text-muted">
+              Add a company from any research page. Your list stays in this
+              browser and works offline.
+            </p>
+            <Link href="/discover" className="btn btn-primary mt-4">
+              Browse research
+              <ArrowRight aria-hidden="true" className="size-4" />
+            </Link>
+          </div>
+
+          <div>
+            <p className="text-[10px] font-bold uppercase tracking-[0.1em] text-muted">
+              Start with
+            </p>
+            <ul className="mt-1 border-t border-line">
+              {suggestions.map((item) => (
+                <li key={item.entry.ticker}>
+                  <Link
+                    href={`/stocks/${item.entry.ticker}`}
+                    className="flex items-center gap-3 border-b border-line py-2.5 transition-colors hover:bg-paper-deep/60"
+                  >
+                    <StockLogo
+                      ticker={item.entry.ticker}
+                      size={28}
+                      className="rounded-md border-0"
+                    />
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-[12.5px] font-semibold text-ink">
+                        {item.entry.name}
+                      </span>
+                      <span className="block text-[10px] text-muted">
+                        {item.entry.ticker} · {item.entry.sector}
+                      </span>
+                    </span>
+                    <span className="tabular shrink-0 text-[10px] text-muted">
+                      Rev growth {formatPercent(item.entry.revenueGrowthTtm)}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
-        <Link href="/discover" className="btn btn-brand mt-4">
-          Browse research
-          <ArrowRight aria-hidden="true" className="size-4" />
-        </Link>
       </div>
     );
   }
@@ -59,7 +89,8 @@ export function WatchlistView({ items }: { items: WatchlistItem[] }) {
     <div>
       <div className="mb-3 flex items-center justify-between gap-3">
         <p className="text-[11px] text-muted">
-          {selected.length} {selected.length === 1 ? "company" : "companies"} saved in this browser.
+          {selected.length} {selected.length === 1 ? "company" : "companies"}{" "}
+          saved in this browser.
         </p>
         <button
           type="button"

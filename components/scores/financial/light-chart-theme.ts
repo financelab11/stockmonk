@@ -5,17 +5,17 @@ export const LIGHT_CHART = {
   blue: "#355c7d",
   violet: "#7b6daa",
   coral: "#d47b54",
-  grid: "#eef2f6",
-  line: "#e9eef3",
-  crosshair: "#9aa9b8",
-  crosshairLabel: "#355c7d",
+  grid: "#e9e2d6",
+  line: "#e2dccf",
+  crosshair: "#8b978e",
+  crosshairLabel: "#2d6b51",
   greenFill: "rgba(22,133,107,0.14)",
   redFill: "rgba(214,83,83,0.12)",
   greenVolume: "rgba(22,133,107,0.26)",
   redVolume: "rgba(214,83,83,0.22)",
-  axis: "#718096",
-  text: "#3b4e63",
-  surface: "#ffffff",
+  axis: "#526057",
+  text: "#3b4d43",
+  surface: "#fffdf8",
 } as const;
 
 export const axisProps = {
@@ -26,11 +26,11 @@ export const axisProps = {
 } as const;
 
 export const chartTooltipStyle = {
-  backgroundColor: "#ffffff",
-  border: "1px solid #dce3eb",
+  backgroundColor: "#fffdf8",
+  border: "1px solid #e2dccf",
   borderRadius: 8,
   color: LIGHT_CHART.text,
   fontSize: 12,
   padding: "7px 9px",
-  boxShadow: "0 8px 24px -16px rgba(23,38,60,0.35)",
+  boxShadow: "0 8px 24px -16px rgb(17 35 27 / 0.35)",
 } as const;

@@ -3,11 +3,7 @@ import { LazyGrowthChart } from "@/components/charts/lazy-charts";
 import { StockLogo } from "@/components/stock-logo";
 import { WatchlistToggle } from "./watchlist-toggle";
 import { TrackedLink } from "./tracked-link";
-import {
-  formatMultiple,
-  formatPercent,
-  formatSignedPercent,
-} from "@/lib/format";
+import { formatMultiple, formatPercent } from "@/lib/format";
 import type { HomeFeaturedResearch } from "@/lib/homepage-types";
 
 const FACTORS = [
@@ -54,7 +50,7 @@ export function FeaturedResearch({
                 ? "-"
                 : Math.round(scoreRecord.composite)}
             </p>
-            <p className="mt-0.5 text-[9.5px] text-steel">composite</p>
+            <p className="mt-0.5 text-[9.5px] text-steel">Score</p>
           </div>
         </div>
 
@@ -115,26 +111,12 @@ export function FeaturedResearch({
         <LazyGrowthChart
           points={research.chartPoints}
           title={research.chartTitle}
+          description="Bars: revenue. Line: operating margin."
           valueLabel="Revenue"
           secondaryLabel="Operating margin"
           height={330}
           currency="USD"
-          eager
         />
-        <div className="mt-3 grid grid-cols-3 gap-2">
-          {[
-            ["1Y return", formatSignedPercent(company.return1y)],
-            ["Revenue growth", formatPercent(company.revenueGrowth)],
-            ["Operating margin", formatPercent(company.operatingMargin)],
-          ].map(([label, value]) => (
-            <div key={label} className="home-card px-3 py-2.5">
-              <p className="text-[9.5px] text-steel">{label}</p>
-              <p className="tabular mt-1 text-[12px] font-semibold text-graphite">
-                {value}
-              </p>
-            </div>
-          ))}
-        </div>
       </div>
     </div>
   );

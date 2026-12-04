@@ -20,7 +20,7 @@ export function Disclaimer({
     <div
       className={`${
         variant === "boxed"
-          ? "rounded-xl border border-line bg-paper-deep p-4"
+          ? "rounded-lg border border-line bg-paper-deep p-4"
           : "border-t border-line pt-4"
       } ${className}`}
     >
@@ -44,3 +44,4 @@ export function Disclaimer({
     </div>
   );
 }
+

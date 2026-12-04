@@ -105,7 +105,10 @@ export default async function ScoreEvidencePage({
           <CompanyIdentityHeader identity={identity} />
         </div>
 
-        <div className="mt-3">
+        <ScoreSectionNav />
+
+        <div className="mt-5 space-y-6">
+          <ScoreOverview record={record} />
           <ScorePriceChartPanel
             points={history}
             ticker={record.ticker}
@@ -114,10 +117,7 @@ export default async function ScoreEvidencePage({
           />
         </div>
 
-        <ScoreSectionNav />
-
-        <div className="mt-6 space-y-10">
-          <ScoreOverview record={record} />
+        <div className="mt-8 space-y-10">
           <FinancialPerformanceSection financials={financials} />
           <GrowthAnalysisSection financials={financials} />
           <ValuationSection financials={financials} record={record} />

@@ -7,7 +7,7 @@ export type AccordionItem = {
 
 export function Accordion({ items }: { items: AccordionItem[] }) {
   return (
-    <div className="divide-y divide-line rounded-xl border border-line bg-surface">
+    <div className="divide-y divide-line rounded-lg border border-line bg-surface">
       {items.map((item, index) => (
         <details key={item.question} className="group" open={index === 0}>
           <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-4 text-left text-[13.5px] font-semibold text-ink marker:content-none">
@@ -25,3 +25,4 @@ export function Accordion({ items }: { items: AccordionItem[] }) {
     </div>
   );
 }
+

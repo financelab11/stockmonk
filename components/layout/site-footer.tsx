@@ -1,3 +1,4 @@
+import { BrandMark } from "@/components/brand-mark";
 import { getLatestDataDate } from "@/lib/data-date";
 import { DISCLAIMER, FOOTER_COLUMNS, SITE } from "@/lib/constants";
 import { formatDate } from "@/lib/format";
@@ -10,20 +11,9 @@ export function SiteFooter() {
       <div className="container-page pb-[calc(5rem+env(safe-area-inset-bottom))] pt-10 lg:py-14">
         <div className="grid gap-9 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
           <div>
-            <a
-              href="/"
-              className="flex items-center gap-2.5 text-white"
-              aria-label="Stockmonk home"
-            >
-              <img
-                src="/brand/logo-mark.webp"
-                alt=""
-                width={38}
-                height={38}
-                loading="lazy"
-                className="size-9 rounded-[10px] ring-1 ring-white/15"
-              />
-              <span className="text-2xl font-semibold tracking-[-0.03em]">
+            <a href="/" className="flex items-center gap-2.5 text-white">
+              <BrandMark size={38} />
+              <span className="font-serif text-2xl font-medium tracking-[-0.03em]">
                 Stockmonk
               </span>
             </a>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { StockCardStatic } from "@/components/cards/stock-card-static";
+import { StockListRow } from "@/components/discover/stock-list-row";
 import { DiscoveryTabs } from "@/components/discover/discovery-tabs";
 import { FilterForm } from "@/components/discover/filter-form";
 import { SortSummary } from "@/components/discover/sort-summary";
@@ -9,18 +9,24 @@ import { SectorIcon } from "@/components/sectors/sector-icon";
 import { Disclaimer } from "@/components/ui/disclaimer";
 import { JsonLd } from "@/components/seo/json-ld";
 import { getPrices, getUniverse } from "@/lib/data";
-import { filterUniverse, groupUniverse, parseSort } from "@/lib/discover";
+import {
+  filterUniverse,
+  groupUniverse,
+  parseSort,
+  sortEntries,
+} from "@/lib/discover";
 import { DEFAULT_SORT } from "@/lib/constants";
 import { breadcrumbJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "All companies",
+  title: "Research library",
   description:
-    "The full Stockmonk US coverage universe, grouped by sector, with sourced price, growth, margin and valuation context for 500 companies.",
+    "The 500-name Stockmonk research library, grouped by sector, with sourced price, growth, margin and valuation context. The screener covers the full scored universe.",
   alternates: { canonical: "/discover/all-stocks" },
   openGraph: {
-    title: "All stocks · Stockmonk",
-    description: "The full Stockmonk US coverage universe, grouped by sector.",
+    title: "Research library · Stockmonk",
+    description:
+      "The 500-name Stockmonk research library, grouped by sector and linked to the full scored universe.",
     url: "/discover/all-stocks",
   },
 };
@@ -39,10 +45,13 @@ export default async function AllStocksPage({
 
   const universe = getUniverse();
   const filtered = filterUniverse(universe, { q, sector, sort });
-  const groups = groupUniverse(filtered);
+  const groups = groupUniverse(filtered).map((group) => ({
+    ...group,
+    entries: sortEntries(group.entries, sort),
+  }));
   const expanded = Boolean(sector || q.trim());
   const visibleEntries = groups.flatMap((group) =>
-    expanded ? group.entries : group.entries.slice(0, 3),
+    expanded ? group.entries : group.entries.slice(0, 5),
   );
   const priceMap = new Map(
     visibleEntries.map((entry) => [
@@ -74,16 +83,19 @@ export default async function AllStocksPage({
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },
           { name: "Discover", path: "/discover" },
-          { name: "All companies", path: "/discover/all-stocks" },
+          { name: "Research library", path: "/discover/all-stocks" },
         ])}
       />
 
-      <header className="container-page pt-7 pb-5 sm:pt-9 sm:pb-6">
-        <h1 className="display text-[30px] leading-[1.05] tracking-[-0.025em] text-ink sm:text-[38px]">
-          All companies
+      <header className="container-page pt-8 pb-5 sm:pt-10 sm:pb-7">
+        <p className="kicker">Research directory</p>
+        <h1 className="display mt-1 text-[34px] leading-[1.03] tracking-[-0.03em] text-ink sm:text-[44px]">
+          Research library
         </h1>
-        <p className="mt-1.5 text-[14px] leading-relaxed text-muted">
-          Coverage universe grouped by sector.
+        <p className="mt-2 max-w-xl text-[14px] leading-relaxed text-ink-soft">
+          The {universe.length}-name research library, grouped by sector. Rows
+          are ranked within each sector; the screener covers all 3,696 scored US
+          companies.
         </p>
       </header>
 
@@ -94,19 +106,18 @@ export default async function AllStocksPage({
             {
               id: "featured",
               href: featuredHref,
-              label: "Featured Research",
+              label: "Directory",
               count: featuredCount,
             },
             {
               id: "screens",
               href: screensHref,
-              label: "Data Quality",
-              count: universe.length,
+              label: "Screens",
             },
             {
               id: "all",
               href: "/discover/all-stocks",
-              label: "All Companies",
+              label: "By sector",
               count: universe.length,
             },
           ]}
@@ -123,9 +134,12 @@ export default async function AllStocksPage({
           />
 
           <SortSummary sort={sort} total={filtered.length} />
+          <p className="mt-1 text-[10px] text-muted">
+            Stockmonk Scores are descriptive, not investment recommendations.
+          </p>
 
           {groups.length === 0 ? (
-            <div className="mt-4 rounded-xl border border-dashed border-line bg-surface p-6 text-center">
+            <div className="mt-4 rounded-lg border border-dashed border-line bg-surface p-6 text-center">
               <p className="text-[13px] font-semibold text-ink">
                 No companies match those filters.
               </p>
@@ -146,7 +160,7 @@ export default async function AllStocksPage({
                   >
                     <div className="flex items-end justify-between gap-3 border-b border-line pb-2">
                       <div className="flex items-center gap-2.5">
-                        <span className="flex size-8 items-center justify-center rounded-lg bg-brand-soft text-brand">
+                        <span className="flex size-8 items-center justify-center rounded-md bg-brand-soft text-brand">
                           <SectorIcon name={group.icon} />
                         </span>
                         <div>
@@ -156,7 +170,7 @@ export default async function AllStocksPage({
                           >
                             {group.name}
                           </h2>
-                          <p className="text-[10px] text-muted">
+                          <p className="text-[11px] text-muted">
                             {group.entries.length}{" "}
                             {group.entries.length === 1
                               ? "company"
@@ -174,12 +188,13 @@ export default async function AllStocksPage({
                         <ArrowRight aria-hidden="true" className="size-3" />
                       </Link>
                     </div>
-                    <div className="mt-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-                      {visible.map((entry) => (
-                        <StockCardStatic
+                    <div className="border-t border-line sm:border-t-0">
+                      {visible.map((entry, index) => (
+                        <StockListRow
                           key={entry.ticker}
                           entry={entry}
                           prices={priceMap.get(entry.ticker)}
+                          rank={index + 1}
                         />
                       ))}
                     </div>

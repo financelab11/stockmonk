@@ -23,7 +23,7 @@ export function PeerValuation({ record }: { record: V2ScoreRecord }) {
 
   if (!rows.length) {
     return (
-      <div className="rounded-xl border border-line bg-paper-deep px-4 py-6 text-center text-[12.5px] text-muted">
+      <div className="rounded-lg border border-line bg-paper-deep px-4 py-6 text-center text-[12.5px] text-muted">
         Peer-relative valuation scores are not available for this company.
       </div>
     );
@@ -33,11 +33,15 @@ export function PeerValuation({ record }: { record: V2ScoreRecord }) {
     <section aria-labelledby="peer-valuation-heading">
       <h3
         id="peer-valuation-heading"
-        className="text-[20px] font-semibold tracking-[-0.02em] text-ink"
+        className="display text-[22px] tracking-[-0.02em] text-ink"
       >
         Relative to comparable companies
       </h3>
-      <div className="mt-3 divide-y divide-line rounded-xl border border-line bg-surface">
+      <p className="mt-1 max-w-xl text-[11.5px] leading-relaxed text-muted">
+        Each multiple is compared with the peer median. A score of 100 is the
+        cheapest end of the peer range; 0 is the most expensive.
+      </p>
+      <div className="mt-3 divide-y divide-line rounded-lg border border-line bg-surface">
         {rows.map((row) => (
           <div key={row.id} className="flex items-center gap-3 px-4 py-2.5">
             <span className="min-w-0 flex-1 text-[12px] text-ink-soft">
@@ -46,7 +50,7 @@ export function PeerValuation({ record }: { record: V2ScoreRecord }) {
             <div
               className="h-1.5 w-24 overflow-hidden rounded-full bg-paper-deep"
               role="progressbar"
-              aria-label={`${row.label} relative score`}
+              aria-label={`${row.label} peer cheapness score; 100 is cheapest`}
               aria-valuemin={0}
               aria-valuemax={100}
               aria-valuenow={Math.round(row.value)}

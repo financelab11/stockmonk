@@ -32,7 +32,7 @@ export function Sparkline({
       height={height}
       className={className}
       role="img"
-      aria-label={`Price trend from ${first?.toFixed(2) ?? "n/a"} to ${last?.toFixed(2) ?? "n/a"}`}
+      aria-label={`Price trend from ${first?.toFixed(2) ?? "N/A"} to ${last?.toFixed(2) ?? "N/A"}`}
     >
       <path
         d={path}

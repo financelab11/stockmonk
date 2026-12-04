@@ -90,7 +90,7 @@ export function PeerTable({
   };
 
   return (
-    <div className="overflow-x-auto rounded-xl border border-line">
+    <div className="overflow-x-auto rounded-lg border border-line">
       <table className="data-table min-w-[980px]">
         <thead className="bg-paper-deep">
           <tr>
@@ -174,3 +174,4 @@ export function PeerTable({
     </div>
   );
 }
+

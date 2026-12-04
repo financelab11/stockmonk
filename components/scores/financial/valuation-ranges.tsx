@@ -81,7 +81,7 @@ export function ValuationRanges({
   return (
     <div>
       {rows.length ? (
-        <div className="divide-y divide-line rounded-xl border border-line bg-surface">
+        <div className="divide-y divide-line rounded-lg border border-line bg-surface">
           {rows.map((row) => (
             <div key={row.key} className="px-4 py-3">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -127,7 +127,7 @@ export function ValuationRanges({
           ))}
         </div>
       ) : (
-        <div className="rounded-xl border border-line bg-paper-deep px-4 py-6 text-center text-[12.5px] text-muted">
+        <div className="rounded-lg border border-line bg-paper-deep px-4 py-6 text-center text-[12.5px] text-muted">
           Historical multiple ranges are not available for this company.
         </div>
       )}
@@ -157,3 +157,5 @@ export function ValuationRanges({
     </div>
   );
 }
+
+

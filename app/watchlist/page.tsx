@@ -38,39 +38,50 @@ export default function WatchlistPage() {
       />
 
       <section className="border-b border-line bg-paper-deep">
-        <div className="container-page py-7">
+        <div className="container-page py-6 sm:py-7">
           <p className="kicker">Local-first</p>
           <h1 className="display mt-1 text-[32px] leading-tight tracking-[-0.025em] text-ink sm:text-[40px]">
             Watchlist
           </h1>
-          <p className="mt-1 max-w-2xl text-[12.5px] leading-relaxed text-muted">
-            Add companies from any card or report, and bookmark model
-            portfolios from the Portfolio library. Everything is stored in your
-            browser, works offline and is never sent to a Stockmonk server.
+          <p className="mt-1.5 max-w-2xl text-[12.5px] leading-relaxed text-ink-soft">
+            Saved companies and model portfolios, stored in this browser. No
+            account, no sync, available offline.
           </p>
         </div>
       </section>
 
-      <div className="container-page space-y-6 py-6">
+      <div className="container-page space-y-7 py-6">
         <SavedPortfolios portfolios={portfolios} />
-        <div className="border-t border-line pt-5">
-          <WatchlistView items={items} />
-        </div>
-        <div className="rounded-xl border border-line bg-surface p-4">
-          <p className="text-[10px] font-bold text-muted">
-            How the storage works
-          </p>
-          <p className="mt-1 text-[11.5px] leading-relaxed text-muted">
+        <section
+          aria-labelledby="watchlist-companies-heading"
+          className="border-t border-line pt-6"
+        >
+          <p className="kicker text-[10px]">Saved companies</p>
+          <h2
+            id="watchlist-companies-heading"
+            className="display mt-1 text-[24px] tracking-[-0.02em] text-ink"
+          >
+            Companies
+          </h2>
+          <div className="mt-3">
+            <WatchlistView items={items} />
+          </div>
+        </section>
+        <Disclaimer variant="boxed" />
+        <details className="group border-t border-line pt-4">
+          <summary className="cursor-pointer list-none text-[11px] font-semibold text-muted hover:text-ink">
+            Storage details
+          </summary>
+          <p className="mt-2 max-w-2xl text-[11px] leading-relaxed text-muted">
             Stock tickers and portfolio slugs are saved under separate,
             versioned keys in{" "}
             <code className="rounded bg-paper-deep px-1 py-0.5 font-mono text-[10px]">
               localStorage
             </code>
-            . Clearing your browser data removes both lists. There is no
-            account and no sync, which is why they also work offline.
+            . Clearing browser data removes both lists. There is no account and
+            no sync, which is why they also work offline.
           </p>
-        </div>
-        <Disclaimer variant="boxed" />
+        </details>
       </div>
     </>
   );

@@ -209,7 +209,7 @@ export default function FrameworkPage() {
             files, and is rendered with a consolidated source list and as-of
             date.
           </p>
-          <div className="mt-4 rounded-xl border border-line bg-surface p-4">
+          <div className="mt-4 rounded-lg border border-line bg-surface p-4">
             <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
               {[
                 {
@@ -358,7 +358,7 @@ export default function FrameworkPage() {
               it into a recommendation.
             </p>
           </div>
-          <div className="mt-4 rounded-xl border border-line bg-coral-soft p-4">
+          <div className="mt-4 rounded-lg border border-line bg-coral-soft p-4">
             <p className="text-[11.5px] leading-relaxed text-ink-soft">
               <strong className="text-ink">The explicit line:</strong> Stockmonk
               does not provide buy, sell or hold ratings and does not publish
@@ -469,7 +469,7 @@ export default function FrameworkPage() {
             Where a company&apos;s reported data does not fit, the field is
             shown as n/a rather than forced into a formula.
           </p>
-          <div className="mt-4 overflow-x-auto rounded-xl border border-line">
+          <div className="mt-4 overflow-x-auto rounded-lg border border-line">
             <table className="data-table min-w-[720px]">
               <thead>
                 <tr>
@@ -581,7 +581,7 @@ export default function FrameworkPage() {
           <ProCTA context="page" />
         </div>
 
-        <div className="mt-6 flex items-center justify-between gap-3 rounded-xl border border-line bg-surface p-4">
+        <div className="mt-6 flex items-center justify-between gap-3 rounded-lg border border-line bg-surface p-4">
           <div className="flex items-center gap-2">
             <BookOpenCheck aria-hidden="true" className="size-4 text-brand" />
             <p className="text-[11.5px] text-ink-soft">
@@ -601,3 +601,4 @@ export default function FrameworkPage() {
     </>
   );
 }
+

@@ -118,14 +118,14 @@ function RangeFilter({
 
   return (
     <div
-      className={`rounded-lg border p-3 ${active ? "border-brand/30 bg-brand-soft/30" : "border-line bg-paper"}`}
+      className={`rounded-md border p-3 ${active ? "border-brand/30 bg-brand-soft/30" : "border-line bg-paper"}`}
     >
       <div className="flex items-start justify-between gap-2">
         <div>
-          <p className="text-[12px] font-semibold text-ink">
+          <p className="text-[12.5px] font-semibold text-ink">
             {distribution.label}
           </p>
-          <p className="mt-0.5 text-[10px] leading-snug text-muted">
+          <p className="mt-0.5 text-[11px] leading-snug text-muted">
             {distribution.description}
           </p>
         </div>
@@ -156,16 +156,17 @@ function RangeFilter({
           />
         ))}
       </div>
-      <div className="mt-1 flex justify-between text-[8.5px] text-faint">
+      <div className="mt-1 flex justify-between text-[9.5px] text-faint">
         <span>{displayValue(distribution.sliderMin, distribution.unit)}</span>
         {distribution.logScale && <span>log scale</span>}
         <span>{displayValue(distribution.sliderMax, distribution.unit)}</span>
       </div>
       <div className="mt-2 grid grid-cols-2 gap-2">
         <label className="rounded-md border border-line bg-surface px-2 py-1.5">
-          <span className="block text-[8px] font-bold text-faint">Min</span>
+          <span className="block text-[9px] font-bold text-faint">Min</span>
           <input
             inputMode="decimal"
+            aria-label={`Minimum ${distribution.label}`}
             value={toInput(min)}
             onChange={(event) =>
               onChange({
@@ -173,7 +174,7 @@ function RangeFilter({
                 max,
               })
             }
-            className="w-full bg-transparent tabular text-[11px] text-ink outline-none placeholder:text-faint"
+            className="w-full bg-transparent tabular text-[12px] text-ink outline-none placeholder:text-faint"
             placeholder={displayValue(
               distribution.sliderMin,
               distribution.unit,
@@ -181,9 +182,10 @@ function RangeFilter({
           />
         </label>
         <label className="rounded-md border border-line bg-surface px-2 py-1.5">
-          <span className="block text-[8px] font-bold text-faint">Max</span>
+          <span className="block text-[9px] font-bold text-faint">Max</span>
           <input
             inputMode="decimal"
+            aria-label={`Maximum ${distribution.label}`}
             value={toInput(max)}
             onChange={(event) =>
               onChange({
@@ -191,7 +193,7 @@ function RangeFilter({
                 max: parseInput(event.target.value, distribution.unit),
               })
             }
-            className="w-full bg-transparent tabular text-[11px] text-ink outline-none placeholder:text-faint"
+            className="w-full bg-transparent tabular text-[12px] text-ink outline-none placeholder:text-faint"
             placeholder={displayValue(
               distribution.sliderMax,
               distribution.unit,
@@ -395,7 +397,7 @@ export function ScreenerSidebar({
       ? [
           {
             key: "min",
-            label: "Composite",
+            label: "Legacy 5F",
             value: String(min),
             side: "≥",
             remove: () => setMin(0),
@@ -540,49 +542,22 @@ export function ScreenerSidebar({
                 className="min-w-0 flex-1 bg-transparent text-[11.5px] text-ink outline-none placeholder:text-faint"
               />
             </label>
-            <div className="grid grid-cols-2 gap-2">
-              <label className="rounded-lg border border-line bg-paper px-2 py-1.5">
-                <span className="block text-[8px] font-bold text-faint">
-                  Search stocks
-                </span>
-                <input
-                  value={query}
-                  onChange={(event) => setQuery(event.target.value)}
-                  placeholder="Ticker or name"
-                  className="w-full bg-transparent text-[11px] text-ink outline-none placeholder:text-faint"
-                />
-              </label>
-              <label className="rounded-lg border border-line bg-paper px-2 py-1.5">
-                <span className="block text-[8px] font-bold text-faint">
-                  Sector
-                </span>
-                <select
-                  value={group}
-                  onChange={(event) => setGroup(event.target.value)}
-                  aria-label="Filter by sector"
-                  className="w-full bg-transparent text-[11px] font-medium text-ink outline-none"
-                >
-                  <option value="">All sectors</option>
-                  {groups.map((item) => (
-                    <option key={item} value={item}>
-                      {item}
-                    </option>
-                  ))}
-                </select>
-              </label>
-            </div>
-            <label className="flex items-center justify-between rounded-lg border border-line bg-paper px-2.5 py-2 text-[10.5px] text-muted">
-              <span>Minimum five-factor score</span>
+            <label className="block rounded-lg border border-line bg-paper px-2 py-1.5">
+              <span className="block text-[9px] font-bold text-faint">
+                Sector
+              </span>
               <select
-                value={min}
-                onChange={(event) => setMin(Number(event.target.value))}
-                aria-label="Minimum five-factor score"
-                className="bg-transparent text-[11px] font-semibold text-ink outline-none"
+                value={group}
+                onChange={(event) => setGroup(event.target.value)}
+                aria-label="Filter by sector"
+                className="w-full bg-transparent text-[12px] font-medium text-ink outline-none"
               >
-                <option value={0}>Any</option>
-                <option value={50}>50+</option>
-                <option value={65}>65+</option>
-                <option value={80}>80+</option>
+                <option value="">All sectors</option>
+                {groups.map((item) => (
+                  <option key={item} value={item}>
+                    {item}
+                  </option>
+                ))}
               </select>
             </label>
           </div>

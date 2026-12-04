@@ -13,7 +13,7 @@ function InsightColumn({
   const Icon = tone === "positive" ? CheckCircle2 : AlertTriangle;
   const iconClass = tone === "positive" ? "text-score-good" : "text-score-weak";
   return (
-    <div className="rounded-xl border border-line bg-surface">
+    <div className="rounded-lg border border-line bg-surface">
       <div className="border-b border-line px-4 py-3">
         <div className="flex items-center gap-2">
           <Icon aria-hidden="true" className={`size-4 ${iconClass}`} />
@@ -58,13 +58,13 @@ export function InvestmentInsights({
     <section
       id="insights"
       aria-labelledby="insights-heading"
-      className="scroll-mt-4"
+      className="scroll-mt-36"
     >
       <div>
         <p className="eyebrow">Investment insights</p>
         <h2
           id="insights-heading"
-          className="mt-1 text-[24px] font-semibold tracking-[-0.025em] text-ink"
+          className="display mt-1 text-[26px] tracking-[-0.025em] text-ink"
         >
           What stands out
         </h2>

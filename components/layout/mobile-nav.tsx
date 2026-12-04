@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   BookOpen,
+  Bookmark,
   Briefcase,
   Compass,
   Database,
@@ -12,9 +13,9 @@ import {
   Info,
   Menu,
   SlidersHorizontal,
-  Star,
   X,
 } from "lucide-react";
+import { useFocusTrap } from "@/components/ui/use-focus-trap";
 
 const ITEMS = [
   { href: "/discover", label: "Discover", icon: Compass },
@@ -23,7 +24,7 @@ const ITEMS = [
 ] as const;
 
 const MORE_LINKS = [
-  { href: "/watchlist", label: "Watchlist", icon: Star },
+  { href: "/watchlist", label: "Watchlist", icon: Bookmark },
   { href: "/framework", label: "Research methodology", icon: BookOpen },
   {
     href: "/editorial-guidelines",
@@ -55,13 +56,13 @@ export function MobileNav() {
     document.addEventListener("keydown", onKey);
     const previous = document.body.style.overflow;
     document.body.style.overflow = "hidden";
-    const first = moreRef.current?.querySelector<HTMLAnchorElement>("a");
-    first?.focus();
     return () => {
       document.removeEventListener("keydown", onKey);
       document.body.style.overflow = previous;
     };
   }, [moreOpen]);
+
+  useFocusTrap(moreOpen, moreRef);
 
   const moreActive = MORE_PATHS.some(
     (path) => pathname === path || pathname.startsWith(`${path}/`),
@@ -74,20 +75,22 @@ export function MobileNav() {
           type="button"
           aria-label="Close more navigation"
           onClick={() => setMoreOpen(false)}
-          className="fixed inset-0 z-40 bg-night/35 lg:hidden"
+          className="overlay-fade-in fixed inset-0 z-40 bg-night/45 backdrop-blur-[2px] lg:hidden"
         />
       )}
 
       {moreOpen && (
         <div
           ref={moreRef}
-          className="fixed inset-x-0 bottom-[calc(56px+env(safe-area-inset-bottom))] z-50 mx-2 rounded-xl border border-hairline bg-warm p-2 shadow-float lg:hidden"
+          className="overlay-sheet-in fixed inset-x-2 bottom-[calc(64px+env(safe-area-inset-bottom))] z-50 rounded-lg border border-line bg-surface p-2 shadow-float lg:hidden"
           role="dialog"
           aria-modal="true"
           aria-label="More navigation"
         >
           <div className="flex items-center justify-between px-2 py-1">
-            <p className="text-[11px] font-semibold text-steel">More</p>
+            <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-muted">
+              More
+            </p>
             <button
               type="button"
               onClick={() => setMoreOpen(false)}
@@ -109,9 +112,9 @@ export function MobileNav() {
                       href={link.href}
                       onClick={() => setMoreOpen(false)}
                       aria-current={active ? "page" : undefined}
-                      className={`flex items-center gap-2.5 rounded-xl px-2.5 py-2.5 text-[12px] font-semibold ${
+                      className={`flex items-center gap-2.5 rounded-md px-3 py-3 text-[13px] font-semibold ${
                         active
-                          ? "bg-brand-soft text-brand-deep"
+                          ? "bg-brand-soft text-brand"
                           : "text-ink-soft hover:bg-paper-deep"
                       }`}
                     >
@@ -128,19 +131,21 @@ export function MobileNav() {
 
       <nav
         aria-label="Mobile"
-        className="fixed inset-x-0 bottom-0 z-50 border-t border-hairline bg-warm pb-[env(safe-area-inset-bottom)] lg:hidden"
+        className="fixed inset-x-0 bottom-0 z-50 border-t border-line bg-surface/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md lg:hidden"
       >
         <div className="grid grid-cols-4">
           {ITEMS.map((item) => {
             const Icon = item.icon;
             const active =
-              pathname === item.href || pathname.startsWith(`${item.href}/`);
+              (item.href === "/discover" && pathname.startsWith("/stocks")) ||
+              pathname === item.href ||
+              pathname.startsWith(`${item.href}/`);
             return (
               <a
                 key={item.href}
                 href={item.href}
                 aria-current={active ? "page" : undefined}
-                className={`flex min-h-14 flex-col items-center justify-center gap-1 text-[10px] font-semibold ${
+                className={`flex min-h-16 flex-col items-center justify-center gap-1 text-[10.5px] font-semibold ${
                   active ? "text-brand" : "text-muted hover:text-ink"
                 }`}
               >
@@ -157,7 +162,7 @@ export function MobileNav() {
             onClick={() => setMoreOpen((current) => !current)}
             aria-expanded={moreOpen}
             aria-haspopup="dialog"
-            className={`flex min-h-14 flex-col items-center justify-center gap-1 text-[10px] font-semibold ${
+            className={`flex min-h-16 flex-col items-center justify-center gap-1 text-[10.5px] font-semibold ${
               moreActive || moreOpen
                 ? "text-brand"
                 : "text-muted hover:text-ink"

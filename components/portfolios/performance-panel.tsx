@@ -11,7 +11,11 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { CHART, axisProps, tooltipStyle } from "@/components/charts/chart-theme";
+import {
+  CHART,
+  axisProps,
+  tooltipStyle,
+} from "@/components/charts/chart-theme";
 import { formatDate, formatSignedPercent } from "@/lib/format";
 import type {
   PortfolioPerformance,
@@ -139,7 +143,7 @@ export function PortfolioPerformancePanel({
       : chartData;
 
   return (
-    <section className="overflow-hidden rounded-xl border border-line bg-night text-white shadow-card">
+    <section className="overflow-hidden rounded-lg border border-line bg-night text-white shadow-card">
       <div className="flex flex-col gap-3 border-b border-white/10 px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <div className="flex items-center gap-2">
@@ -204,7 +208,11 @@ export function PortfolioPerformancePanel({
               data={chartData}
               margin={{ top: 6, right: 12, left: 0, bottom: 4 }}
             >
-              <CartesianGrid stroke={CHART.grid} strokeDasharray="3 3" vertical={false} />
+              <CartesianGrid
+                stroke={CHART.grid}
+                strokeDasharray="3 3"
+                vertical={false}
+              />
               <XAxis
                 dataKey="date"
                 {...axisProps}
@@ -230,8 +238,10 @@ export function PortfolioPerformancePanel({
                 width={42}
                 tickCount={5}
                 domain={[
-                  (dataMin: number) => Math.floor(Math.min(0, dataMin) / 10) * 10,
-                  (dataMax: number) => Math.ceil(Math.max(0, dataMax) / 10) * 10,
+                  (dataMin: number) =>
+                    Math.floor(Math.min(0, dataMin) / 10) * 10,
+                  (dataMax: number) =>
+                    Math.ceil(Math.max(0, dataMax) / 10) * 10,
                 ]}
                 tickFormatter={(value: number) => `${value.toFixed(0)}%`}
               />
@@ -245,7 +255,10 @@ export function PortfolioPerformancePanel({
                 ]}
               />
               <Legend
-                wrapperStyle={{ fontSize: 10, color: CHART.axis }}
+                formatter={(value) => (
+                  <span style={{ color: "#d7dfdb" }}>{value}</span>
+                )}
+                wrapperStyle={{ fontSize: 10, color: "#d7dfdb" }}
                 iconType="plainline"
               />
               <Line
@@ -327,3 +340,4 @@ export function PortfolioPerformancePanel({
     </section>
   );
 }
+

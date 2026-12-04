@@ -29,7 +29,12 @@ type V2Summary = {
     string,
     {
       scores: Record<string, { score: number | null }>;
-      composite: { score: number | null; status: string; coverage: number };
+      composite: {
+        score: number | null;
+        status: string;
+        coverage: number;
+        factors: string[];
+      };
     }
   >;
 };
@@ -121,6 +126,8 @@ async function main() {
     row.v2Technical = v2Row?.scores.technical?.score ?? null;
     row.v2Composite = v2Row?.composite.score ?? null;
     row.v2Coverage = v2Row?.composite.coverage ?? null;
+    row.v2Factors = v2Row?.composite.factors.length ?? null;
+    row.v2FactorKeys = v2Row?.composite.factors ?? [];
     row.v2Status =
       v2Row?.composite.status === "complete" ||
       v2Row?.composite.status === "incomplete"

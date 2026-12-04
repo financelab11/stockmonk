@@ -55,7 +55,7 @@ export function QualityChart({ points }: { points: QualityPoint[] }) {
                 x2={width - padding}
                 y1={y}
                 y2={y}
-                stroke="#e9eef3"
+                stroke="#e2dccf"
                 strokeDasharray="3 5"
               />
             );
@@ -63,7 +63,7 @@ export function QualityChart({ points }: { points: QualityPoint[] }) {
           <path
             d={path}
             fill="none"
-            stroke="#355c7d"
+            stroke="#2d6b51"
             strokeWidth="2.5"
             strokeLinecap="round"
           />
@@ -73,16 +73,16 @@ export function QualityChart({ points }: { points: QualityPoint[] }) {
                 cx={point.x}
                 cy={point.y}
                 r="3.5"
-                fill="#fff"
-                stroke="#355c7d"
+                fill="#fffdf8"
+                stroke="#2d6b51"
                 strokeWidth="2"
               />
               <text
                 x={point.x}
                 y={height - 8}
                 textAnchor="middle"
-                fontSize="9"
-                fill="#718096"
+                fontSize="10"
+                fill="#526057"
               >
                 FY{String(point.year).slice(-2)}
               </text>
@@ -90,12 +90,12 @@ export function QualityChart({ points }: { points: QualityPoint[] }) {
                 x={point.x}
                 y={point.y - 10}
                 textAnchor="middle"
-                fontSize="8.5"
-                fill="#60758c"
+                fontSize="10"
+                fill="#3b4d43"
               >
                 {point.operatingMargin != null
                   ? `${(point.operatingMargin * 100).toFixed(1)}%`
-                  : "n/a"}
+                  : "N/A"}
               </text>
             </g>
           ))}

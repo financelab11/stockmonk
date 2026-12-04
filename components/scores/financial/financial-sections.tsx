@@ -48,11 +48,11 @@ function SectionHeading({
   description?: string;
 }) {
   return (
-    <div id={id} className="scroll-mt-4">
+    <div id={id} className="scroll-mt-36">
       <p className="eyebrow">{eyebrow}</p>
       <h2
         id={`${id}-heading`}
-        className="mt-1 text-[24px] font-semibold tracking-[-0.025em] text-ink"
+        className="display mt-1 text-[26px] tracking-[-0.025em] text-ink"
       >
         {title}
       </h2>
@@ -198,7 +198,7 @@ function QuarterlyPerformance({
   const quarterly = financials.quarterly;
   return (
     <div className="mt-4 space-y-6">
-      <div className="rounded-xl border border-line bg-surface p-4">
+      <div className="rounded-lg border border-line bg-surface p-4">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <h3 className="text-[14px] font-semibold text-ink">
             Recent quarterly performance
@@ -353,7 +353,7 @@ export function FinancialPerformanceSection({
       ) : quarterly.length >= 2 ? (
         <QuarterlyPerformance financials={financials} />
       ) : (
-        <div className="mt-3 rounded-xl border border-line bg-surface p-4">
+        <div className="mt-3 rounded-lg border border-line bg-surface p-4">
           <CurrentSnapshot financials={financials} />
           <p className="mt-3 text-[11px] leading-relaxed text-muted">
             {annual.length === 1
@@ -424,7 +424,7 @@ export function GrowthAnalysisSection({
         </ChartPanel>
         <div className="space-y-3">
           <ForwardGrowth financials={financials} />
-          <div className="rounded-xl border border-line bg-surface px-4 py-3">
+          <div className="rounded-lg border border-line bg-surface px-4 py-3">
             <p className="text-[11px] font-semibold uppercase tracking-[0.05em] text-muted">
               Growth quality
             </p>
@@ -462,7 +462,7 @@ export function ValuationSection({
         title="What is the market paying?"
       />
       <div className="mt-3">
-        <h3 className="text-[20px] font-semibold tracking-[-0.02em] text-ink">
+        <h3 className="display text-[22px] tracking-[-0.02em] text-ink">
           Valuation history
         </h3>
         <div className="mt-3 grid gap-4 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
@@ -538,7 +538,7 @@ function TechnicalSnapshot({ record }: { record: V2ScoreRecord }) {
     ];
   });
   return (
-    <div className="rounded-xl border border-line bg-surface">
+    <div className="rounded-lg border border-line bg-surface">
       <div className="border-b border-line px-4 py-2.5">
         <p className="text-[11px] font-semibold uppercase tracking-[0.05em] text-muted">
           Technical snapshot
@@ -602,7 +602,7 @@ export function MomentumSection({
           <TechnicalPriceChart points={history} />
         </ChartPanel>
         <div className="space-y-3">
-          <div className="rounded-xl border border-line bg-surface">
+          <div className="rounded-lg border border-line bg-surface">
             <div className="border-b border-line px-4 py-2.5">
               <p className="text-[10px] font-semibold uppercase tracking-[0.05em] text-muted">
                 Price returns
@@ -623,7 +623,7 @@ export function MomentumSection({
                   "1Y": benchmark.return1y,
                 }}
               />
-              <p className="mt-3 border-t border-line pt-2 text-[9.5px] leading-relaxed text-muted">
+              <p className="mt-3 border-t border-line pt-2 text-[10.5px] leading-relaxed text-muted">
                 Bar: company return. Marker: S&amp;P 500 over a comparable
                 window.
                 {relative1y != null && (

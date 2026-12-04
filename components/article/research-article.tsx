@@ -235,30 +235,53 @@ export function ResearchArticle({
             <div className="flex min-w-0 gap-4">
               <StockLogoStatic
                 ticker={data.ticker}
-                size={62}
-                className="mt-0.5 rounded-2xl"
+                size={54}
+                className="mt-0.5 rounded-lg"
               />
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-2">
+                  <span className="text-[11.5px] font-semibold text-ink">
+                    {data.name}
+                  </span>
                   <span className="font-mono text-[11px] font-semibold text-brand">
                     {data.ticker}
                   </span>
-                  <span className="text-[10px] text-muted">·</span>
-                  <span className="text-[10px] text-muted">
-                    {data.sector}
-                    {data.industry && data.industry !== data.sector
-                      ? ` · ${data.industry}`
-                      : ""}
-                  </span>
                 </div>
-                <h1 className="display mt-1 text-[32px] leading-[1.06] tracking-[-0.028em] text-ink sm:text-[42px]">
+                <p className="mt-0.5 text-[10px] text-muted">
+                  {data.sector}
+                  {data.industry && data.industry !== data.sector
+                    ? ` · ${data.industry}`
+                    : ""}
+                </p>
+                <h1 className="display mt-1 text-[28px] leading-[1.06] tracking-[-0.028em] text-ink sm:text-[42px]">
                   {story.title}
                 </h1>
                 <p className="mt-2 max-w-2xl text-[14px] leading-relaxed text-ink-soft">
                   {story.dek}
                 </p>
-                <div className="mt-3 flex flex-wrap items-center gap-2">
-                  <FactorChips chips={data.factorChips} limit={4} />
+                <div className="mt-3 hidden flex-wrap items-center gap-2 sm:flex">
+                  <FactorChips
+                    chips={data.factorChips.filter(
+                      (chip) => chip.key !== "growth",
+                    )}
+                    limit={4}
+                  />
+                </div>
+                <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[10.5px] text-muted">
+                  <span className="inline-flex items-center gap-1">
+                    <CalendarDays aria-hidden="true" className="size-3.5" />
+                    Updated {formatDate(data.updatedAt.slice(0, 10))}
+                  </span>
+                  {sourceStory.narrativeUpdatedAt && (
+                    <span className="inline-flex items-center gap-1">
+                      <PenLine aria-hidden="true" className="size-3.5" />
+                      Analysis {formatDate(sourceStory.narrativeUpdatedAt)}
+                    </span>
+                  )}
+                  <span className="inline-flex items-center gap-1">
+                    <Clock3 aria-hidden="true" className="size-3.5" />
+                    {story.readingMinutes} min read
+                  </span>
                 </div>
               </div>
             </div>
@@ -268,84 +291,111 @@ export function ResearchArticle({
               <ShareButtons
                 title={`${data.name} (${data.ticker}) research — Stockmonk`}
               />
-              <div className="flex items-center gap-3 text-[10.5px] text-muted lg:mt-1">
-                <span className="inline-flex items-center gap-1">
-                  <CalendarDays aria-hidden="true" className="size-3.5" />
-                  Updated {formatDate(data.updatedAt.slice(0, 10))}
-                </span>
-                {sourceStory.narrativeUpdatedAt && (
-                  <span className="inline-flex items-center gap-1">
-                    <PenLine aria-hidden="true" className="size-3.5" />
-                    Analysis {formatDate(sourceStory.narrativeUpdatedAt)}
-                  </span>
-                )}
-                <span className="inline-flex items-center gap-1">
-                  <Clock3 aria-hidden="true" className="size-3.5" />
-                  {story.readingMinutes} min read
-                </span>
-              </div>
             </div>
           </div>
 
-          <div className="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-7">
-            <StatTile
-              label={archived ? "Final close" : "Last close"}
-              value={quoteMoney(data.latestPrice.close)}
-              hint={
-                <>
-                  <PriceChange value={data.latestPrice.changePct} />
-                  <span className="ml-1 text-faint">
-                    · {formatDate(data.latestPrice.asOf)}
-                  </span>
-                </>
-              }
-            />
-            <StatTile
-              label="Market cap"
-              value={quoteCompact(data.latestPrice.marketCap)}
-            />
-            <StatTile
-              label="Revenue TTM"
-              value={compact(data.metrics.revenueTtm)}
-              hint={`${formatPercent(data.metrics.revenueGrowthTtm)} YoY`}
-            />
-            <StatTile
-              label="Operating margin"
-              value={formatPercent(data.metrics.operatingMargin)}
-            />
-            <StatTile
-              label="P/E (TTM)"
-              value={formatMultiple(data.metrics.pe)}
-            />
-            <StatTile
-              label="EV/EBITDA"
-              value={formatMultiple(data.metrics.evEbitda)}
-            />
-            <StatTile
-              label={archived ? "Status" : "1Y return"}
-              value={
-                archived
+          <dl className="mt-6 grid grid-cols-2 border-y border-line sm:grid-cols-3 md:grid-cols-4 lg:flex lg:overflow-visible">
+            {[
+              {
+                label: archived ? "Final close" : "Last close",
+                value: quoteMoney(data.latestPrice.close),
+                hint: (
+                  <>
+                    <PriceChange value={data.latestPrice.changePct} />
+                    <span className="ml-1 text-faint">
+                      · {formatDate(data.latestPrice.asOf)}
+                    </span>
+                  </>
+                ),
+              },
+              {
+                label: "Market cap",
+                value: quoteCompact(data.latestPrice.marketCap),
+              },
+              {
+                label: "Revenue TTM",
+                value: compact(data.metrics.revenueTtm),
+                hint: `${formatPercent(data.metrics.revenueGrowthTtm)} YoY`,
+              },
+              {
+                label: "Operating margin",
+                value: formatPercent(data.metrics.operatingMargin),
+              },
+              {
+                label: "P/E (TTM)",
+                value: formatMultiple(data.metrics.pe),
+                hideOnMobile: true,
+              },
+              {
+                label: "EV/EBITDA",
+                value: formatMultiple(data.metrics.evEbitda),
+                hideOnMobile: true,
+              },
+              {
+                label: archived ? "Status" : "1Y return",
+                value: archived
                   ? "Archived"
-                  : formatSignedPercent(data.metrics.return1y)
-              }
-              hint={
-                archived
+                  : formatSignedPercent(data.metrics.return1y),
+                hint: archived
                   ? `Last traded ${formatDate(archived.lastTraded)}`
-                  : undefined
-              }
-              tone={
-                archived
-                  ? "default"
+                  : undefined,
+                tone: archived
+                  ? "text-ink"
                   : data.metrics.return1y != null && data.metrics.return1y >= 0
-                    ? "positive"
-                    : "caution"
-              }
-            />
-          </div>
+                    ? "text-positive"
+                    : "text-danger",
+                fullOnMobile: true,
+              },
+            ].map(
+              (item: {
+                label: string;
+                value: string;
+                hint?: ReactNode;
+                tone?: string;
+                hideOnMobile?: boolean;
+                fullOnMobile?: boolean;
+              }) => (
+                <div
+                  key={item.label}
+                  className={`min-w-0 border-b border-r border-line px-4 py-3 last:border-r-0 lg:min-w-[132px] lg:flex-1 lg:border-b-0 ${
+                    item.fullOnMobile
+                      ? "col-span-2 flex items-baseline justify-between gap-3 sm:col-span-1 sm:block md:col-span-2 lg:col-span-1"
+                      : ""
+                  } ${item.hideOnMobile ? "hidden sm:block" : ""}`}
+                >
+                  <dt className="text-[9.5px] font-bold uppercase tracking-[0.1em] text-muted">
+                    {item.label}
+                  </dt>
+                  <dd
+                    className={`tabular mt-1 text-[17px] font-semibold leading-none ${
+                      item.tone ?? "text-ink"
+                    }`}
+                  >
+                    {item.value}
+                  </dd>
+                  {item.hint && (
+                    <dd className="mt-1 text-[10px] text-muted">{item.hint}</dd>
+                  )}
+                </div>
+              ),
+            )}
+          </dl>
 
           {v2Score && (
             <div className="mt-4">
               <V2Scorecard record={v2Score} />
+            </div>
+          )}
+
+          {!archived && (
+            <div className="mt-4">
+              <LazyPriceChart
+                ticker={data.ticker}
+                initialData={prices}
+                currency={quoteCurrency}
+                priceBasePath={priceBasePath}
+                height={220}
+              />
             </div>
           )}
         </div>
@@ -374,7 +424,7 @@ export function ResearchArticle({
               />
               <Paragraphs paragraphs={story.bigPicture.paragraphs} />
               {story.bigPicture.quote && (
-                <blockquote className="my-5 rounded-xl border-l-4 border-coral bg-coral-soft px-4 py-3.5">
+                <blockquote className="my-5 rounded-lg border-l-4 border-coral bg-coral-soft px-4 py-3.5">
                   <p className="display-italic text-[18px] leading-snug text-ink">
                     “{story.bigPicture.quote}”
                   </p>
@@ -382,7 +432,7 @@ export function ResearchArticle({
               )}
               {keyStrengths.length > 0 && keyConcerns.length > 0 && (
                 <div className="mt-4 grid gap-3 sm:grid-cols-2">
-                  <div className="rounded-xl border border-emerald-200 bg-emerald-50/60 p-3.5">
+                  <div className="rounded-lg border border-emerald-200 bg-emerald-50/60 p-3.5">
                     <p className="display text-[13px] font-medium text-emerald-900">
                       Key strengths
                     </p>
@@ -398,7 +448,7 @@ export function ResearchArticle({
                       ))}
                     </ul>
                   </div>
-                  <div className="rounded-xl border border-warning/25 bg-amber-soft p-3.5">
+                  <div className="rounded-lg border border-warning/25 bg-amber-soft p-3.5">
                     <p className="display text-[13px] font-medium text-[#7a5415]">
                       Key concerns
                     </p>
@@ -416,25 +466,16 @@ export function ResearchArticle({
                   </div>
                 </div>
               )}
-              <div className="mt-5">
-                {archived ? (
-                  <div className="card-flat p-4 text-[12px] leading-relaxed text-muted">
-                    Price history is not shown because {archived.name} stopped
-                    trading on {formatDate(archived.lastTraded)}. The last
-                    available close was{" "}
-                    {formatCurrency(archived.lastClose, 2, quoteCurrency)}.
-                  </div>
-                ) : (
-                  <LazyPriceChart
-                    ticker={data.ticker}
-                    initialData={prices}
-                    currency={quoteCurrency}
-                    priceBasePath={priceBasePath}
-                  />
-                )}
-              </div>
+              {archived && (
+                <div className="mt-5 card-flat p-4 text-[12px] leading-relaxed text-muted">
+                  Price history is not shown because {archived.name} stopped
+                  trading on {formatDate(archived.lastTraded)}. The last
+                  available close was{" "}
+                  {formatCurrency(archived.lastClose, 2, quoteCurrency)}.
+                </div>
+              )}
               {archived ? (
-                <div className="mt-4 rounded-xl border border-line bg-surface p-4">
+                <div className="mt-4 rounded-lg border border-line bg-surface p-4">
                   <p className="mb-2 text-[10px] font-bold text-muted">
                     Final transaction
                   </p>
@@ -445,7 +486,7 @@ export function ResearchArticle({
                   </p>
                 </div>
               ) : (
-                <div className="mt-4 rounded-xl border border-line bg-surface p-4">
+                <div className="mt-4 rounded-lg border border-line bg-surface p-4">
                   <p className="mb-2 text-[10px] font-bold text-muted">
                     52-week position
                   </p>
@@ -497,7 +538,7 @@ export function ResearchArticle({
                     description={`Latest annual disclosure dated ${formatDate(segments.asOf)}.`}
                     currency={currency}
                   />
-                  <div className="rounded-xl border border-line bg-surface p-4">
+                  <div className="rounded-lg border border-line bg-surface p-4">
                     <SegmentBars
                       slices={segmentSlices}
                       label={segments.segmentLabel}
@@ -511,7 +552,7 @@ export function ResearchArticle({
                 </div>
               )}
               {segments && segmentSlices.length === 1 && (
-                <div className="mt-5 rounded-xl border border-line bg-surface p-4">
+                <div className="mt-5 rounded-lg border border-line bg-surface p-4">
                   <p className="text-[10px] font-bold text-muted">
                     Reported revenue
                   </p>
@@ -608,7 +649,7 @@ export function ResearchArticle({
               <Paragraphs paragraphs={story.howItMakesMoney.paragraphs} />
               {segments && (
                 <div className="mt-5 grid gap-3 md:grid-cols-2">
-                  <div className="rounded-xl border border-line bg-surface p-4">
+                  <div className="rounded-lg border border-line bg-surface p-4">
                     <SegmentBars
                       slices={segments.segments}
                       label={`${segments.segmentLabel} · revenue`}
@@ -629,7 +670,7 @@ export function ResearchArticle({
                   )}
                 </div>
               )}
-              <div className="mt-4 rounded-xl border border-line bg-surface p-4">
+              <div className="mt-4 rounded-lg border border-line bg-surface p-4">
                 <p className="text-[10px] font-bold text-muted">
                   Revenue quality
                 </p>
@@ -727,14 +768,14 @@ export function ResearchArticle({
                   />
                 </div>
               ) : (
-                <p className="mt-5 rounded-xl border border-line bg-paper-deep p-4 text-[11.5px] leading-relaxed text-muted">
+                <p className="mt-5 rounded-lg border border-line bg-paper-deep p-4 text-[11.5px] leading-relaxed text-muted">
                   This issuer files annual reports with the SEC and does not
                   publish quarterly XBRL statements, so quarterly figures are
                   not shown. Annual statements and margins are shown in the
                   financial-performance section.
                 </p>
               )}
-              <div className="mt-4 rounded-xl border border-line bg-surface p-4">
+              <div className="mt-4 rounded-lg border border-line bg-surface p-4">
                 <p className="text-[10px] font-bold text-muted">
                   Attributed forward estimates
                 </p>
@@ -777,7 +818,7 @@ export function ResearchArticle({
               <Paragraphs paragraphs={story.performance.paragraphs} />
 
               {latest && (
-                <div className="mt-4 rounded-xl border border-line bg-brand-soft/60 p-4">
+                <div className="mt-4 rounded-lg border border-line bg-brand-soft/60 p-4">
                   <p className="flex items-center gap-1.5 text-[10px] font-bold text-brand-deep">
                     <MessageSquareText
                       aria-hidden="true"
@@ -836,7 +877,7 @@ export function ResearchArticle({
               </div>
 
               {quarters.length > 0 ? (
-                <div className="mt-4 overflow-x-auto rounded-xl border border-line">
+                <div className="mt-4 overflow-x-auto rounded-lg border border-line">
                   <table className="data-table min-w-[560px]">
                     <thead>
                       <tr>
@@ -871,7 +912,7 @@ export function ResearchArticle({
                           <td className="text-right">
                             {row.epsDiluted != null
                               ? money(row.epsDiluted)
-                              : "n/a"}
+                              : "N/A"}
                           </td>
                         </tr>
                       ))}
@@ -917,7 +958,7 @@ export function ResearchArticle({
                   value={
                     data.metrics.netDebt != null
                       ? compact(Math.abs(data.metrics.netDebt))
-                      : "n/a"
+                      : "N/A"
                   }
                   tone={
                     data.metrics.netDebt != null && data.metrics.netDebt < 0
@@ -958,7 +999,7 @@ export function ResearchArticle({
               </div>
 
               <div className="mt-4 grid gap-3 md:grid-cols-2">
-                <div className="rounded-xl border border-line bg-surface p-4">
+                <div className="rounded-lg border border-line bg-surface p-4">
                   <p className="text-[10px] font-bold text-muted">
                     Current multiples
                   </p>
@@ -985,7 +1026,7 @@ export function ResearchArticle({
                     />
                   </div>
                 </div>
-                <div className="rounded-xl border border-line bg-surface p-4">
+                <div className="rounded-lg border border-line bg-surface p-4">
                   <p className="text-[10px] font-bold text-muted">
                     Own 5-year range
                   </p>
@@ -995,7 +1036,7 @@ export function ResearchArticle({
                       value={
                         ranges.pe
                           ? `${formatMultiple(ranges.pe.min)} / ${formatMultiple(ranges.pe.median)} / ${formatMultiple(ranges.pe.max)}`
-                          : "n/a"
+                          : "N/A"
                       }
                     />
                     <DataRow
@@ -1003,7 +1044,7 @@ export function ResearchArticle({
                       value={
                         ranges.evEbitda
                           ? `${formatMultiple(ranges.evEbitda.min)} / ${formatMultiple(ranges.evEbitda.median)} / ${formatMultiple(ranges.evEbitda.max)}`
-                          : "n/a"
+                          : "N/A"
                       }
                     />
                     <DataRow
@@ -1022,7 +1063,7 @@ export function ResearchArticle({
                 </div>
               </div>
 
-              <div className="mt-4 rounded-xl border border-line bg-surface p-4">
+              <div className="mt-4 rounded-lg border border-line bg-surface p-4">
                 <p className="text-[10px] font-bold text-muted">
                   Peer comparison basis
                 </p>
@@ -1151,7 +1192,7 @@ export function ResearchArticle({
               <div className="mt-4">
                 <RiskList items={story.risks.items} />
               </div>
-              <div className="mt-4 rounded-xl border border-line bg-surface p-4">
+              <div className="mt-4 rounded-lg border border-line bg-surface p-4">
                 <p className="text-[10px] font-bold text-muted">
                   What to watch
                 </p>
@@ -1193,7 +1234,7 @@ export function ResearchArticle({
                   }}
                   description="Percentile ranks within the 500-company coverage universe. 50 is the middle of the universe."
                 />
-                <div className="rounded-xl border border-line bg-surface p-4">
+                <div className="rounded-lg border border-line bg-surface p-4">
                   <p className="text-[10px] font-bold text-muted">
                     Questions to take away
                   </p>
@@ -1251,7 +1292,7 @@ export function ResearchArticle({
                     </a>
                     <p className="mt-0.5 text-[10px] text-muted">
                       {source.publisher}
-                      {source.date && source.date !== "n/a"
+                      {source.date && source.date.toLowerCase() !== "n/a"
                         ? ` · ${formatDate(source.date)}`
                         : ""}
                     </p>

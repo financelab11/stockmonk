@@ -28,7 +28,7 @@ export const FOOTER_COLUMNS = [
     links: [
       { href: "/portfolio", label: "Model portfolios" },
       { href: "/discover", label: "Discover" },
-      { href: "/discover/all-stocks", label: "All stocks" },
+      { href: "/discover/all-stocks", label: "All research" },
       { href: "/screener", label: "US screener" },
       { href: "/framework", label: "Framework" },
       { href: "/watchlist", label: "Watchlist" },
@@ -77,7 +77,7 @@ export const SORT_OPTIONS = [
   { value: "marketCap", label: "Market cap", shortLabel: "Market cap" },
   {
     value: "v2Composite",
-    label: "Composite score",
+    label: "Stockmonk Score",
     shortLabel: "Score",
   },
   { value: "v2Growth", label: "Growth score", shortLabel: "Growth" },
@@ -107,8 +107,8 @@ export const SORT_OPTIONS = [
 
 export type SortOption = (typeof SORT_OPTIONS)[number]["value"];
 
-/** Historical 12-month returns lead the directory; market cap breaks ties. */
-export const DEFAULT_SORT: SortOption = "return1y";
+/** The research directory leads with the four-factor Stockmonk Score. */
+export const DEFAULT_SORT: SortOption = "v2Composite";
 
 export const ARTICLE_SECTIONS = [
   { id: "big-picture", number: "01", title: "Investment snapshot" },

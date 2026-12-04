@@ -73,6 +73,8 @@ hairline rules, amber signal, Instrument Sans and dense financial data.
 - [x] Contrast pairs checked; positive/negative/faint text tokens adjusted to AA.
 - [x] Reduced-motion support retained.
 - [x] Visual comparisons repeated at 1440px, 1920px and 390px.
+- [x] Vercel production deployment completed and production routes audited.
+- [x] Root-layout data tracing reduced so Vercel Hobby function limits are met.
 
 ## Known limits
 

@@ -23,6 +23,7 @@ All checks were run against the repository after the final code changes.
 | `pnpm validate:portfolios` | 105 / 105 portfolios pass |
 | `pnpm build:web` | Pass; 230 static pages generated |
 | `pnpm build:tape` | 7 real quotes written to `public/data/market-tape.json` |
+| Vercel production | Deployment `c7cb1da98` completed; production serves the new terminal UI |
 | Console errors on route smoke tests | None |
 | Hydration mismatches | None in final production build |
 | Horizontal overflow | None at 360, 768, 1024, 1280 and 1920 |
@@ -34,13 +35,19 @@ project runs them.
 
 ## Accessibility and SEO
 
-Production home, Lighthouse 13.6 desktop, 2 runs:
+Production home, Lighthouse 13.6 desktop, 2 runs locally and 1 run against
+`https://stockmonk.vercel.app/`:
 
 | Category | Run 1 | Run 2 |
 |---|---|---|
 | Accessibility | 100 | 100 |
 | Best practices | 100 | 100 |
 | SEO | 100 | 100 |
+
+The deployed production URL returned accessibility 100, best practices 100 and
+SEO 100 in a separate audit. All seven production routes checked (home,
+Discover, screener, portfolio, company, score evidence, watchlist) returned
+HTTP 200 with no console errors and no horizontal overflow.
 
 A dedicated accessibility pass on the key routes (desktop) also returned 1.00:
 home, Discover, screener, portfolio, company report, score evidence, watchlist
@@ -107,6 +114,7 @@ colours, focus outlines, reduced motion and responsive stacking.
   those files are intentionally excluded from precache.
 - The first production push failed on Vercel because the root layout's tape
   imported the full screener/price loaders, which traced ~13,800 files into
-  every page function. The tape now reads a 7-quote build-generated snapshot
+  every page function. The fix reads a 7-quote build-generated snapshot
   (`public/data/market-tape.json`); the `/about` trace fell from 13,844 files
   to 195 while `/discover` and `/screener` keep only the data they actually use.
+  The follow-up deployment completed successfully.

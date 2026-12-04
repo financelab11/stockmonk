@@ -463,6 +463,9 @@ Client helpers:
 ## Current deployment state
 
 - Everything is committed and pushed to `origin/main`.
+- The Screw Street terminal redesign is live at `https://stockmonk.vercel.app`
+  (deployment `c7cb1da98`), with accessibility/best-practices/SEO 100 on the
+  production home page.
 - Supabase schema is applied to project `fqzfmvnmmiisvtgnsyqa` (Tokyo pooler,
   `aws-0-ap-northeast-1.pooler.supabase.com:6543`).
 - Migrations `202611230001_remove_india_gcc.sql` and

@@ -31,7 +31,7 @@ export function V2Scorecard({
   return (
     <section
       aria-label="Stockmonk research scores"
-      className="overflow-hidden rounded-lg border border-line bg-surface"
+      className="overflow-hidden border border-line bg-surface"
     >
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line px-4 py-3 sm:px-5">
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
@@ -63,7 +63,7 @@ export function V2Scorecard({
           {showEvidenceLink && (
             <Link
               href={`/stocks/${record.ticker}/scores`}
-              className="text-brand hover:text-brand-deep"
+              className="text-ink hover:underline"
             >
               Score evidence →
             </Link>
@@ -106,9 +106,9 @@ export function V2Scorecard({
                 </span>
               </div>
               <div className="mt-1.5 flex items-center gap-2">
-                <span className="h-1.5 flex-1 overflow-hidden rounded-full bg-paper-deep">
+                <span className="h-1.5 flex-1 overflow-hidden bg-paper-deep">
                   <span
-                    className={`block h-full rounded-full ${
+                    className={`block h-full ${
                       included ? style.bar : "bg-transparent"
                     }`}
                     style={{

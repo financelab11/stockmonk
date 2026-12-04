@@ -118,7 +118,7 @@ function RangeFilter({
 
   return (
     <div
-      className={`rounded-md border p-3 ${active ? "border-brand/30 bg-brand-soft/30" : "border-line bg-paper"}`}
+      className={`border p-2.5 ${active ? "border-[#f0d9ae] bg-accent-soft" : "border-line bg-surface"}`}
     >
       <div className="flex items-start justify-between gap-2">
         <div>
@@ -151,7 +151,7 @@ function RangeFilter({
         {distribution.bins.map((count, index) => (
           <span
             key={index}
-            className={`min-h-[2px] flex-1 rounded-t-[2px] ${active ? "bg-brand/55" : "bg-brand/25"}`}
+            className={`min-h-[2px] flex-1 ${active ? "bg-ink/70" : "bg-ink/20"}`}
             style={{ height: `${Math.max(2, (count / maxBin) * 100)}%` }}
           />
         ))}
@@ -162,7 +162,7 @@ function RangeFilter({
         <span>{displayValue(distribution.sliderMax, distribution.unit)}</span>
       </div>
       <div className="mt-2 grid grid-cols-2 gap-2">
-        <label className="rounded-md border border-line bg-surface px-2 py-1.5">
+        <label className="border border-line bg-surface px-2 py-1.5">
           <span className="block text-[9px] font-bold text-faint">Min</span>
           <input
             inputMode="decimal"
@@ -181,7 +181,7 @@ function RangeFilter({
             )}
           />
         </label>
-        <label className="rounded-md border border-line bg-surface px-2 py-1.5">
+        <label className="border border-line bg-surface px-2 py-1.5">
           <span className="block text-[9px] font-bold text-faint">Max</span>
           <input
             inputMode="decimal"
@@ -202,9 +202,9 @@ function RangeFilter({
         </label>
       </div>
       <div className="range-dual relative mt-3 h-7">
-        <div className="absolute inset-x-0 top-1/2 h-1 -translate-y-1/2 rounded-full bg-line-strong/80" />
+        <div className="absolute inset-x-0 top-1/2 h-1 -translate-y-1/2 bg-line-strong" />
         <div
-          className="absolute top-1/2 h-1 -translate-y-1/2 rounded-full bg-brand"
+          className="absolute top-1/2 h-1 -translate-y-1/2 bg-ink"
           style={{
             left: `${lowPercent}%`,
             width: `${Math.max(0, highPercent - lowPercent)}%`,
@@ -505,12 +505,14 @@ export function ScreenerSidebar({
           : "flex h-full min-h-0 flex-col"
       }
     >
-      <div className="flex gap-1 rounded-full bg-paper-deep p-1">
+      <div className="grid grid-cols-2 gap-1 border border-line bg-paper-deep p-1">
         <button
           type="button"
           onClick={() => setTab("filters")}
-          className={`flex-1 rounded-full px-3 py-2 text-[11px] font-semibold ${
-            tab === "filters" ? "bg-surface text-ink shadow-sm" : "text-muted"
+          className={`px-3 py-2 text-[11px] font-semibold transition-colors ${
+            tab === "filters"
+              ? "bg-ink text-white"
+              : "bg-surface text-muted hover:text-ink"
           }`}
         >
           Filters
@@ -518,8 +520,10 @@ export function ScreenerSidebar({
         <button
           type="button"
           onClick={() => setTab("screens")}
-          className={`flex-1 rounded-full px-3 py-2 text-[11px] font-semibold ${
-            tab === "screens" ? "bg-surface text-ink shadow-sm" : "text-muted"
+          className={`px-3 py-2 text-[11px] font-semibold transition-colors ${
+            tab === "screens"
+              ? "bg-ink text-white"
+              : "bg-surface text-muted hover:text-ink"
           }`}
         >
           Quick Screens
@@ -529,7 +533,7 @@ export function ScreenerSidebar({
       {tab === "filters" ? (
         <div className="mt-3 flex min-h-0 flex-1 flex-col">
           <div className="space-y-2">
-            <label className="flex h-9 items-center gap-2 rounded-lg border border-line bg-paper px-2.5">
+            <label className="flex h-9 items-center gap-2 border border-line-strong bg-surface px-2.5">
               <Search
                 aria-hidden="true"
                 className="size-3.5 shrink-0 text-muted"
@@ -542,7 +546,7 @@ export function ScreenerSidebar({
                 className="min-w-0 flex-1 bg-transparent text-[11.5px] text-ink outline-none placeholder:text-faint"
               />
             </label>
-            <label className="block rounded-lg border border-line bg-paper px-2 py-1.5">
+            <label className="block border border-line bg-surface px-2 py-1.5">
               <span className="block text-[9px] font-bold text-faint">
                 Sector
               </span>
@@ -583,7 +587,7 @@ export function ScreenerSidebar({
                     key={chip.key}
                     type="button"
                     onClick={chip.remove}
-                    className="inline-flex items-center gap-1 rounded-full border border-brand/20 bg-brand-soft px-2 py-1 text-[9.5px] font-medium text-brand"
+                    className="inline-flex items-center gap-1 border border-line-strong bg-paper-deep px-2 py-1 text-[9.5px] font-medium text-ink-soft"
                   >
                     {chip.label} {chip.side} {chip.value}
                     <X className="size-2.5" />
@@ -595,7 +599,7 @@ export function ScreenerSidebar({
 
           <div className="mt-3 min-h-0 flex-1 space-y-2 overflow-y-auto pr-1">
             {visibleDistributions.length === 0 && (
-              <p className="rounded-lg border border-dashed border-line p-3 text-[11px] text-muted">
+              <p className="border border-line p-3 text-[11px] text-muted">
                 No filters match “{filterSearch}”.
               </p>
             )}
@@ -832,7 +836,7 @@ export function ScreenerSidebar({
                   {screen.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="rounded-full bg-paper-deep px-1.5 py-0.5 text-[8px] font-medium text-muted"
+                      className="bg-paper-deep px-1.5 py-0.5 text-[8px] font-medium text-muted"
                     >
                       {tag}
                     </span>

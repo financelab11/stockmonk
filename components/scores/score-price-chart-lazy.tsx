@@ -58,7 +58,7 @@ export function ScorePriceChartPanel({
           )}
         </div>
         <div className="flex min-h-[240px] flex-col items-center justify-center gap-3 px-6 py-10 text-center">
-          <span className="inline-flex size-10 items-center justify-center rounded-full border border-line bg-paper-deep text-muted">
+          <span className="inline-flex size-10 items-center justify-center border border-line bg-paper-deep text-muted">
             <LineChart aria-hidden="true" className="size-4" />
           </span>
           <div>

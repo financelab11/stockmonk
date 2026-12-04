@@ -17,7 +17,7 @@ test.describe("homepage", () => {
     await expect(
       page.getByRole("heading", {
         level: 1,
-        name: "Know the business before the ticker.",
+        name: "Market heatmap",
       }),
     ).toBeVisible();
     await expect(

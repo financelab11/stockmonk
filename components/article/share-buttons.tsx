@@ -24,7 +24,7 @@ export function ShareButtons({ title }: { title: string }) {
             setCopied(false);
           }
         }}
-        className="inline-flex size-8 items-center justify-center rounded-full border border-line text-muted hover:text-ink"
+        className="inline-flex size-9 items-center justify-center border border-line-strong bg-surface text-muted hover:bg-paper-deep hover:text-ink"
         aria-label="Copy article link"
       >
         {copied ? (
@@ -37,7 +37,7 @@ export function ShareButtons({ title }: { title: string }) {
         href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`}
         target="_blank"
         rel="noreferrer noopener"
-        className="inline-flex size-8 items-center justify-center rounded-full border border-line text-muted hover:text-ink"
+        className="inline-flex size-9 items-center justify-center border border-line-strong bg-surface text-muted hover:bg-paper-deep hover:text-ink"
         aria-label="Share on LinkedIn"
       >
         <ExternalLink aria-hidden="true" className="size-3.5" />
@@ -46,7 +46,7 @@ export function ShareButtons({ title }: { title: string }) {
         href={`https://x.com/intent/tweet?text=${encodeURIComponent(title)}&url=${encodeURIComponent(url)}`}
         target="_blank"
         rel="noreferrer noopener"
-        className="inline-flex size-8 items-center justify-center rounded-full border border-line text-muted hover:text-ink"
+        className="inline-flex size-9 items-center justify-center border border-line-strong bg-surface text-muted hover:bg-paper-deep hover:text-ink"
         aria-label="Share on X"
       >
         <AtSign aria-hidden="true" className="size-3.5" />

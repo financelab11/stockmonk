@@ -16,7 +16,6 @@ export function ChartFrame({
   title,
   description,
   table,
-  dark = true,
   eager = false,
   className = "",
 }: {
@@ -71,25 +70,14 @@ export function ChartFrame({
   }, [visible]);
 
   return (
-    <figure
-      ref={ref}
-      className={`${dark ? "dark-chart-card" : "card"} overflow-hidden ${className}`}
-    >
+    <figure ref={ref} className={`card overflow-hidden ${className}`}>
       {(title || description) && (
-        <figcaption className="border-b border-white/10 px-4 py-3">
+        <figcaption className="border-b border-line px-3.5 py-2.5">
           {title && (
-            <p
-              className={`text-[13px] font-semibold ${dark ? "text-white" : "text-ink"}`}
-            >
-              {title}
-            </p>
+            <p className="text-[12px] font-semibold text-ink">{title}</p>
           )}
           {description && (
-            <p
-              className={`mt-0.5 text-[11px] ${dark ? "text-white/65" : "text-muted"}`}
-            >
-              {description}
-            </p>
+            <p className="mt-0.5 text-[10px] text-muted">{description}</p>
           )}
         </figcaption>
       )}
@@ -98,27 +86,17 @@ export function ChartFrame({
           children
         ) : (
           <div className="absolute inset-0 p-4" aria-hidden="true">
-            <div className="skeleton h-full w-full rounded-lg opacity-60" />
+            <div className="skeleton h-full w-full opacity-60" />
             <span className="sr-only">Chart loading</span>
           </div>
         )}
       </div>
       {table && (
-        <details
-          className={`border-t px-4 py-3 ${dark ? "border-white/10" : "border-line"}`}
-        >
-          <summary
-            className={`cursor-pointer text-[11px] font-semibold ${
-              dark ? "text-white/60" : "text-muted"
-            }`}
-          >
+        <details className="border-t border-line px-3.5 py-2.5">
+          <summary className="cursor-pointer text-[10px] font-semibold text-muted hover:text-ink">
             View data table
           </summary>
-          <div
-            className={`mt-2 overflow-x-auto ${dark ? "text-white/75" : "text-ink-soft"}`}
-          >
-            {table}
-          </div>
+          <div className="mt-2 overflow-x-auto text-ink-soft">{table}</div>
         </details>
       )}
     </figure>
@@ -131,7 +109,7 @@ export function ChartEmpty({
   message?: string;
 }) {
   return (
-    <div className="flex h-full items-center justify-center px-4 text-center text-[12px] text-white/70">
+    <div className="flex h-full items-center justify-center px-4 text-center text-[11px] text-muted">
       {message}
     </div>
   );

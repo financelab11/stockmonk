@@ -82,78 +82,76 @@ export default async function ScreenerPage({
         ])}
       />
 
-      <section className="border-b border-line bg-paper">
-        <div className="mx-auto w-full max-w-[1536px] px-4 py-5 sm:px-6 sm:py-7">
-          <nav
-            aria-label="Breadcrumb"
-            className="hidden items-center gap-1.5 text-[10.5px] text-muted sm:flex"
-          >
-            <a href="/" className="hover:text-ink">
-              Home
-            </a>
-            <span aria-hidden="true">›</span>
-            <span className="text-ink">US equity screener</span>
-          </nav>
-          <div className="mt-0 flex flex-col gap-5 sm:mt-3 lg:flex-row lg:items-end lg:justify-between">
-            <div>
-              <p className="kicker">Quantitative screening</p>
-              <h1 className="display mt-1 text-[34px] leading-[1.02] tracking-[-0.03em] text-ink sm:text-[46px]">
-                Screen the market.
-              </h1>
-              <p className="mt-2 hidden max-w-2xl text-[14px] leading-relaxed text-ink-soft sm:block">
-                Filter {summary.count.toLocaleString("en-US")} US-listed
-                companies by four-factor score, valuation, quality and technical
-                structure. Momentum and low volatility remain separate screening
-                lenses.
-              </p>
-            </div>
-            <div className="hidden flex-wrap items-center gap-2 sm:flex">
-              <a
-                href="/framework/scores"
-                className="inline-flex items-center gap-1.5 rounded-md border border-line bg-surface px-3 py-2 text-[11px] font-semibold text-brand"
-              >
-                Score methodology
-              </a>
-              <span className="inline-flex items-center gap-1.5 rounded-md border border-line bg-surface px-3 py-2 text-[11px] font-semibold text-ink-soft">
-                <ShieldCheck className="size-3.5 text-positive" />
-                Sourced fundamentals
-              </span>
-              <span className="rounded-md border border-line bg-surface px-3 py-2 text-[11px] font-semibold text-ink-soft">
-                {summary.count.toLocaleString("en-US")} stocks
-              </span>
-            </div>
+      <header className="container-page pt-4 pb-3 sm:pt-5">
+        <nav
+          aria-label="Breadcrumb"
+          className="hidden items-center gap-1.5 text-[10.5px] text-muted sm:flex"
+        >
+          <a href="/" className="hover:text-ink">
+            Home
+          </a>
+          <span aria-hidden="true">/</span>
+          <span className="text-ink">Screener</span>
+          <span aria-hidden="true">/</span>
+          <span className="text-ink">Street Grid</span>
+        </nav>
+        <div className="mt-1 flex flex-col gap-3 sm:mt-2 lg:flex-row lg:items-end lg:justify-between">
+          <div>
+            <h1 className="text-[30px] font-semibold leading-[1.1] tracking-[-0.03em] text-ink sm:text-[32px]">
+              Screen the market.
+            </h1>
+            <p className="mt-1 hidden max-w-2xl text-[11.5px] leading-relaxed text-muted sm:block">
+              Filter {summary.count.toLocaleString("en-US")} US-listed companies
+              by four-factor score, valuation, quality and technical structure.
+              Momentum and low volatility remain separate screening lenses.
+            </p>
           </div>
-          <p className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[10.5px] text-muted sm:mt-3">
-            <span>
-              {summary.count.toLocaleString("en-US")} US stocks ·{" "}
-              {summary.asOf ? formatDate(summary.asOf) : "latest dataset"}
+          <div className="flex flex-wrap items-center gap-1.5">
+            <a
+              href="/framework/scores"
+              className="inline-flex h-8 items-center gap-1.5 border border-line-strong bg-surface px-2.5 text-[10.5px] font-semibold text-ink hover:bg-paper-deep"
+            >
+              Score methodology
+            </a>
+            <span className="hidden h-8 items-center gap-1.5 border border-line bg-surface px-2.5 text-[10.5px] font-medium text-muted sm:inline-flex">
+              <ShieldCheck className="size-3.5 text-positive" />
+              Sourced fundamentals
             </span>
-            <span aria-hidden="true" className="hidden sm:inline">
-              ·
+            <span className="hidden h-8 items-center border border-line bg-surface px-2.5 text-[10.5px] font-medium text-muted xl:inline-flex">
+              {summary.count.toLocaleString("en-US")} stocks
             </span>
-            <span>
-              Median{" "}
-              <span className="tabular font-semibold text-ink">
-                {summary.median ?? "N/A"}
-              </span>{" "}
-              · Avg{" "}
-              <span className="tabular font-semibold text-ink">
-                {summary.average ?? "N/A"}
-              </span>
-            </span>
-          </p>
-          <p className="mt-1 text-[10px] text-muted">
-            Scores are descriptive, not investment recommendations.
-          </p>
+          </div>
         </div>
-      </section>
+        <p className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] text-muted sm:mt-3">
+          <span>
+            {summary.count.toLocaleString("en-US")} US stocks
+          </span>
+          <span aria-hidden="true">·</span>
+          <span>
+            {summary.asOf ? `Market data ${formatDate(summary.asOf)}` : "Latest dataset"}
+          </span>
+          <span aria-hidden="true">·</span>
+          <span>
+            Median{" "}
+            <span className="tabular font-semibold text-ink">
+              {summary.median ?? "N/A"}
+            </span>{" "}
+            · Avg{" "}
+            <span className="tabular font-semibold text-ink">
+              {summary.average ?? "N/A"}
+            </span>
+          </span>
+          <span aria-hidden="true">·</span>
+          <span>Descriptive scores, not investment recommendations</span>
+        </p>
+      </header>
 
-      <main className="mx-auto w-full max-w-[1536px] px-4 pb-40 pt-5 sm:px-6 lg:pb-14">
-        <div className="grid gap-4 lg:grid-cols-[290px_minmax(0,1fr)] lg:items-start">
+      <main className="container-page pb-36 pt-2 lg:pb-14">
+        <div className="grid gap-3 lg:grid-cols-[280px_minmax(0,1fr)] lg:items-start">
           <ScreenerControls {...sidebarProps} />
 
           <section className="min-w-0">
-            <div className="rounded-lg border border-line bg-surface p-3">
+            <div className="border border-line bg-surface p-2">
               <div className="flex items-center gap-2">
                 <form
                   action="/screener"
@@ -190,7 +188,7 @@ export default async function ScreenerPage({
                     name="cols"
                     value={params.cols.join(",")}
                   />
-                  <label className="flex h-9 min-w-0 flex-1 items-center gap-2 rounded-lg border border-line bg-paper px-3">
+                  <label className="flex h-9 min-w-0 flex-1 items-center gap-2 border border-line-strong bg-white px-3">
                     <Search
                       aria-hidden="true"
                       className="size-3.5 shrink-0 text-muted"
@@ -226,7 +224,7 @@ export default async function ScreenerPage({
                   <a
                     href={`/api/data/screener-export?${baseSearch}`}
                     aria-label="Download screener CSV"
-                    className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-lg border border-line bg-surface px-2 text-[11px] font-semibold text-ink-soft hover:border-line-strong hover:text-ink sm:px-3"
+                    className="inline-flex h-9 shrink-0 items-center gap-1.5 border border-line-strong bg-surface px-2 text-[11px] font-semibold text-ink-soft hover:bg-paper-deep hover:text-ink sm:px-3"
                   >
                     <Download aria-hidden="true" className="size-3.5" />
                     <span className="hidden sm:inline">Download</span>
@@ -235,7 +233,7 @@ export default async function ScreenerPage({
               </div>
             </div>
 
-            <div className="mt-3">
+            <div className="mt-2">
               <ScreenerTable
                 rows={filteredRows}
                 factors={factors}
@@ -248,13 +246,13 @@ export default async function ScreenerPage({
 
         <section
           id="methodology"
-          className="mt-10 scroll-mt-24 border-t border-line pt-8"
+          className="mt-9 scroll-mt-24 border-t border-line pt-6"
         >
           <details className="group">
             <summary className="flex cursor-pointer list-none items-start justify-between gap-3">
               <div>
                 <p className="kicker">Model architecture</p>
-                <h2 className="display mt-2 text-[24px] leading-tight tracking-[-0.02em] text-ink sm:text-[28px]">
+                <h2 className="mt-1 text-[20px] font-semibold leading-tight tracking-[-0.02em] text-ink">
                   One score, two research models
                 </h2>
                 <p className="mt-1 text-[11.5px] leading-relaxed text-muted">
@@ -262,12 +260,12 @@ export default async function ScreenerPage({
                   research lenses remain available for factor-level work.
                 </p>
               </div>
-              <span className="mt-1 inline-flex size-8 shrink-0 items-center justify-center rounded-full border border-line text-muted transition-transform group-open:rotate-180">
+              <span className="mt-0.5 inline-flex size-7 shrink-0 items-center justify-center border border-line text-muted transition-transform group-open:rotate-180">
                 <ChevronDown aria-hidden="true" className="size-4" />
               </span>
             </summary>
             <div className="mt-5 max-w-3xl">
-              <div className="rounded-lg border border-line bg-paper-deep px-3.5 py-3">
+              <div className="border border-line bg-paper-deep px-3.5 py-3">
                 <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-muted">
                   Four-factor Stockmonk Score
                 </p>
@@ -330,7 +328,7 @@ export default async function ScreenerPage({
                         {factor.description}
                       </p>
                     </div>
-                    <span className="rounded-full bg-brand-soft px-2 py-0.5 text-[10px] font-bold text-brand">
+                    <span className="border border-line bg-paper-deep px-2 py-0.5 text-[9px] font-semibold text-ink">
                       {Math.round(factor.weight * 100)}%
                     </span>
                   </div>

@@ -87,16 +87,31 @@ export default async function AllStocksPage({
         ])}
       />
 
-      <header className="container-page pt-8 pb-5 sm:pt-10 sm:pb-7">
-        <p className="kicker">Research directory</p>
-        <h1 className="display mt-1 text-[34px] leading-[1.03] tracking-[-0.03em] text-ink sm:text-[44px]">
-          Research library
-        </h1>
-        <p className="mt-2 max-w-xl text-[14px] leading-relaxed text-ink-soft">
-          The {universe.length}-name research library, grouped by sector. Rows
-          are ranked within each sector; the screener covers all 3,696 scored US
-          companies.
-        </p>
+      <header className="container-page pt-4 pb-4 sm:pt-5">
+        <nav
+          aria-label="Breadcrumb"
+          className="hidden items-center gap-1.5 text-[10.5px] text-muted sm:flex"
+        >
+          <a href="/" className="hover:text-ink">
+            Home
+          </a>
+          <span aria-hidden="true">/</span>
+          <a href="/discover" className="hover:text-ink">
+            Research
+          </a>
+          <span aria-hidden="true">/</span>
+          <span className="text-ink">Research library</span>
+        </nav>
+        <div className="mt-1 sm:mt-2">
+          <h1 className="text-[30px] font-semibold leading-[1.1] tracking-[-0.03em] text-ink sm:text-[32px]">
+            Research library
+          </h1>
+          <p className="mt-1 max-w-2xl text-[11.5px] leading-relaxed text-muted">
+            The {universe.length}-name research library, grouped by sector. Rows
+            are ranked within each sector; the screener covers all 3,696 scored
+            US companies.
+          </p>
+        </div>
       </header>
 
       <div className="container-page" id="directory">
@@ -139,7 +154,7 @@ export default async function AllStocksPage({
           </p>
 
           {groups.length === 0 ? (
-            <div className="mt-4 rounded-lg border border-dashed border-line bg-surface p-6 text-center">
+            <div className="mt-4 border border-line bg-surface p-6 text-center">
               <p className="text-[13px] font-semibold text-ink">
                 No companies match those filters.
               </p>
@@ -160,13 +175,13 @@ export default async function AllStocksPage({
                   >
                     <div className="flex items-end justify-between gap-3 border-b border-line pb-2">
                       <div className="flex items-center gap-2.5">
-                        <span className="flex size-8 items-center justify-center rounded-md bg-brand-soft text-brand">
+                        <span className="flex size-7 items-center justify-center border border-line bg-surface text-ink-soft">
                           <SectorIcon name={group.icon} />
                         </span>
                         <div>
                           <h2
                             id={`sector-${group.id}`}
-                            className="display text-[22px] leading-tight tracking-[-0.015em] text-ink"
+                            className="text-[17px] font-semibold leading-tight tracking-[-0.015em] text-ink"
                           >
                             {group.name}
                           </h2>
@@ -182,7 +197,7 @@ export default async function AllStocksPage({
                       <Link
                         prefetch={false}
                         href={sectorHref(group.id)}
-                        className="inline-flex shrink-0 items-center gap-1 text-[11px] font-semibold text-brand hover:text-brand-deep"
+                        className="inline-flex shrink-0 items-center gap-1 text-[10.5px] font-semibold text-ink hover:underline"
                       >
                         View all
                         <ArrowRight aria-hidden="true" className="size-3" />

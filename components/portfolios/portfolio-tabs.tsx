@@ -41,7 +41,7 @@ export function PortfolioTabs({
             {item.label}
             {item.count != null && (
               <span
-                className={`rounded-full px-1.5 py-0.5 text-[10px] ${
+                className={`border border-line px-1.5 py-0.5 text-[9.5px] ${
                   isActive
                     ? "bg-paper-deep text-ink"
                     : "bg-paper-deep text-muted"

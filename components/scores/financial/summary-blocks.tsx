@@ -44,9 +44,9 @@ export function ReturnBars({
         return (
           <div key={item.label} className="flex items-center gap-3">
             <span className="w-8 text-[11px] text-muted">{item.label}</span>
-            <div className="relative h-1.5 flex-1 rounded-full bg-paper-deep">
+            <div className="relative h-1.5 flex-1 bg-paper-deep">
               <div
-                className={`h-full rounded-full ${
+                className={`h-full ${
                   value == null
                     ? "bg-line-strong"
                     : positive
@@ -58,7 +58,7 @@ export function ReturnBars({
               {benchmarkLeft != null && (
                 <span
                   aria-hidden="true"
-                  className="absolute top-1/2 h-3 w-0.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-ink-soft"
+                  className="absolute top-1/2 h-3 w-0.5 -translate-x-1/2 -translate-y-1/2 bg-ink-soft"
                   style={{ left: `${benchmarkLeft}%` }}
                 />
               )}
@@ -304,4 +304,3 @@ export function ScorePill({ value }: { value: number | null }) {
     </span>
   );
 }
-

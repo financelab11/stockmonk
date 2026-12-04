@@ -15,7 +15,7 @@ export function SectionHeading({
         <span className="section-number">{number}</span>
         <h2
           data-section-id={id}
-          className="display scroll-mt-28 text-[27px] leading-[1.12] tracking-[-0.02em] text-ink sm:text-[31px]"
+          className="scroll-mt-28 text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink sm:text-[22px]"
         >
           {title}
         </h2>

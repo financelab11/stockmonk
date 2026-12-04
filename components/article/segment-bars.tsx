@@ -2,12 +2,12 @@ import type { MixSlice } from "@/lib/schemas";
 import { formatCompactCurrency, formatPercent } from "@/lib/format";
 
 const COLORS = [
-  "#355c7d",
-  "#7b6daa",
-  "#d47b54",
-  "#16856b",
-  "#b99b65",
-  "#60758c",
+  "#1d652f",
+  "#f09819",
+  "#0891b2",
+  "#a05c00",
+  "#c6303a",
+  "#8a8a8a",
 ];
 
 export function SegmentBars({
@@ -42,9 +42,9 @@ export function SegmentBars({
                 {formatPercent(slice.share, 1)}
               </span>
             </div>
-            <div className="mt-1 h-2 overflow-hidden rounded-full bg-paper-deep">
+            <div className="mt-1 h-2 overflow-hidden bg-paper-deep">
               <span
-                className="block h-full rounded-full"
+                className="block h-full "
                 style={{
                   width: `${Math.max(1, slice.share * 100)}%`,
                   backgroundColor: COLORS[index % COLORS.length],

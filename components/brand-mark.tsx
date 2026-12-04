@@ -14,27 +14,19 @@ export function BrandMark({
       focusable="false"
       className={className}
     >
-      <rect
-        x="0.5"
-        y="0.5"
-        width="39"
-        height="39"
-        rx="9"
-        fill="#123f2e"
-        stroke="rgba(255,255,255,0.14)"
-      />
+      <rect x="0" y="0" width="40" height="40" fill="#0b0b0b" />
       <text
-        x="18"
-        y="28.5"
+        x="20"
+        y="29"
         textAnchor="middle"
-        fontFamily="var(--font-serif), Georgia, 'Times New Roman', serif"
+        fontFamily="var(--font-sans), sans-serif"
         fontSize="25"
-        fontWeight="500"
-        fill="#f4f1e8"
+        fontWeight="600"
+        fill="#ffffff"
       >
         S
       </text>
-      <circle cx="30.5" cy="11" r="2.1" fill="#c1842b" />
+      <circle cx="33" cy="7" r="3" fill="#f09819" />
     </svg>
   );
 }

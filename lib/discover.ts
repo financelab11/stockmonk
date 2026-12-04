@@ -161,9 +161,12 @@ export function groupUniverse(entries: UniverseEntry[]): Array<{
   blurb: string;
   entries: UniverseEntry[];
 }> {
+  // The library is grouped by GICS sector. Coverage themes reuse several
+  // sector ids (energy, consumer-staples), so including them here would
+  // duplicate section keys and split the same group across two blocks.
   const groups = getSectorGroupsWithTickers(
     entries.map((entry) => entry.ticker),
-  );
+  ).filter((group) => group.kind === "sector");
   const byTicker = new Map(entries.map((entry) => [entry.ticker, entry]));
   return groups
     .map((group) => ({

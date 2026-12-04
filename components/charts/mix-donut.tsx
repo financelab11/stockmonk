@@ -6,12 +6,12 @@ import { CHART, tooltipStyle } from "./chart-theme";
 
 const COLORS = [
   CHART.green,
-  CHART.blue,
-  CHART.violet,
   CHART.coral,
+  CHART.blue,
   CHART.amber,
-  "#6b8fab",
-  "#a99bc9",
+  CHART.red,
+  "#8a8a8a",
+  "#d9d9d9",
 ];
 
 export type MixDatum = { name: string; revenue: number; share: number };
@@ -25,7 +25,7 @@ export default function MixDonut({
 }) {
   if (!data.length) {
     return (
-      <p className="p-4 text-[12px] text-white/50">No segment mix available.</p>
+      <p className="p-4 text-[12px] text-muted">No segment mix available.</p>
     );
   }
 
@@ -63,14 +63,14 @@ export default function MixDonut({
         {data.map((item, index) => (
           <li
             key={item.name}
-            className="flex items-center gap-1.5 text-[10.5px] text-white/70"
+            className="flex items-center gap-1.5 text-[10.5px] text-ink-soft"
           >
             <span
               className="size-2 shrink-0 rounded-full"
               style={{ backgroundColor: COLORS[index % COLORS.length] }}
             />
             <span className="truncate">{item.name}</span>
-            <span className="ml-auto tabular text-white/50">
+            <span className="ml-auto tabular text-muted">
               {formatPercent(item.share, 0)}
             </span>
           </li>

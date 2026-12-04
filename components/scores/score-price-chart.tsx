@@ -57,7 +57,7 @@ function Tooltip({
 }) {
   return (
     <div
-      className="pointer-events-none absolute z-20 w-[178px] rounded-lg border border-line-strong bg-surface/95 p-2.5 text-[11.5px] shadow-float backdrop-blur-sm"
+      className="pointer-events-none absolute z-20 w-[178px] border border-line-strong bg-surface p-2.5 text-[10.5px] shadow-[0_12px_32px_-20px_rgba(0,0,0,0.35)]"
       style={{
         left: `clamp(8px, ${x + 12}px, calc(100% - 190px))`,
         top: `clamp(8px, ${y - 8}px, calc(100% - 96px))`,
@@ -133,7 +133,8 @@ export default function ScorePriceChart({
       layout: {
         background: { type: ColorType.Solid, color: "transparent" },
         textColor: LIGHT_CHART.axis,
-        fontFamily: "Inter, system-ui, sans-serif",
+        fontFamily:
+          "var(--font-sans), 'Instrument Sans', system-ui, sans-serif",
         fontSize: 11,
       },
       grid: {

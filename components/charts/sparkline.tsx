@@ -23,7 +23,7 @@ export function Sparkline({
   const first = points[0]?.c;
   const last = points[points.length - 1]?.c;
   const up = positive ?? (first != null && last != null ? last >= first : true);
-  const color = up ? "#16856b" : "#d65353";
+  const color = up ? "#1d652f" : "#a2454e";
 
   return (
     <svg
@@ -38,8 +38,7 @@ export function Sparkline({
         d={path}
         fill="none"
         stroke={color}
-        strokeWidth="1.8"
-        strokeLinecap="round"
+        strokeWidth="1.3"
       />
     </svg>
   );

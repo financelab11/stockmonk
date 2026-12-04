@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
-import { inter, newsreader } from "./fonts";
-import { AppSidebar } from "@/components/layout/app-sidebar";
+import { instrumentSans } from "./fonts";
+import { AppRail } from "@/components/layout/app-rail";
+import { MarketTape } from "@/components/layout/market-tape";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { MobileInstallPrompt } from "@/components/pwa/mobile-install-prompt";
@@ -60,7 +61,7 @@ export const metadata: Metadata = {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "Stockmonk — independent equity research for learners",
+        alt: "Stockmonk — US equity research, screening and model portfolios",
       },
     ],
   },
@@ -86,28 +87,23 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#0a2a1f",
+  themeColor: "#ffffff",
   colorScheme: "light",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en"
-      className={`${inter.variable} ${newsreader.variable} h-full`}
-    >
+    <html lang="en" className={`${instrumentSans.variable} h-full`}>
       <body className="min-h-full bg-paper text-ink antialiased">
         <a className="skip-link" href="#main">
           Skip to content
         </a>
-        <div className="lg:grid lg:min-h-screen lg:grid-cols-[248px_minmax(0,1fr)]">
-          <AppSidebar />
-          <div className="min-w-0">
-            <SiteHeader />
-            <main
-              id="main"
-              className="min-h-[60vh] pb-[calc(72px+env(safe-area-inset-bottom))] lg:pb-0"
-            >
+        <MarketTape />
+        <SiteHeader />
+        <div className="flex min-h-[calc(100vh-104px)]">
+          <AppRail />
+          <div className="min-w-0 flex-1">
+            <main id="main" className="min-h-[60vh]">
               {children}
             </main>
             <SiteFooter />

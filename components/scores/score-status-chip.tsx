@@ -16,7 +16,7 @@ export function ScoreStatusChip({
     >
       <span
         aria-hidden="true"
-        className={`size-1.5 rounded-full ${style.dot}`}
+        className={`size-1.5 ${style.dot}`}
       />
       {label ?? style.label}
     </span>

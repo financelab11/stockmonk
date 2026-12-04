@@ -87,7 +87,7 @@ export function FuseSearchInput({
 
   return (
     <div className="relative flex min-w-0 flex-1">
-      <div className="flex h-10 min-w-0 flex-1 items-center gap-2 rounded-lg border border-line bg-white px-3 transition-[border-color,box-shadow] focus-within:border-brand/40 focus-within:ring-2 focus-within:ring-brand/10">
+      <div className="flex h-10 min-w-0 flex-1 items-center gap-2 border border-line-strong bg-white px-3 transition-colors focus-within:border-ink">
         <Search aria-hidden="true" className="size-4 shrink-0 text-muted" />
         <label htmlFor="discover-search" className="sr-only">
           Search companies
@@ -109,7 +109,7 @@ export function FuseSearchInput({
         />
       </div>
       {open && matches.length > 0 && (
-        <ul className="absolute left-0 right-0 top-11 z-30 overflow-hidden rounded-lg border border-line bg-surface shadow-float">
+        <ul className="absolute left-0 right-0 top-11 z-30 overflow-hidden border border-line bg-surface shadow-[0_16px_40px_-20px_rgba(0,0,0,0.35)]">
           {matches.map((entry) => (
             <li key={entry.ticker}>
               <button
@@ -123,7 +123,7 @@ export function FuseSearchInput({
                 }}
                 className="flex w-full items-center gap-2 px-3 py-2 text-left hover:bg-paper-deep"
               >
-                <span className="font-mono text-[10.5px] font-bold text-brand">
+                <span className="w-12 text-[10.5px] font-semibold text-ink">
                   {entry.ticker}
                 </span>
                 <span className="min-w-0 flex-1 truncate text-[12.5px] text-ink">

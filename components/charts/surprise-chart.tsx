@@ -31,7 +31,7 @@ export default function SurpriseChart({
   );
   if (!data.length) {
     return (
-      <p className="p-4 text-[12px] text-white/50">
+      <p className="p-4 text-[12px] text-muted">
         No EPS surprise history available.
       </p>
     );

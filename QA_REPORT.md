@@ -1,157 +1,106 @@
-# Stockmonk QA report
+# QA report
 
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 
-## Verification summary
+## Scope
 
-| Check                     | Result                                                              |
-| ------------------------- | ------------------------------------------------------------------- |
-| `pnpm typecheck`          | Pass                                                                |
-| `pnpm lint`               | Pass                                                                |
-| `pnpm test`               | 72/72 pass                                                          |
-| `pnpm build`              | Pass                                                                |
-| `pnpm e2e`                | 141 passed, 3 skipped                                               |
-| `pnpm validate:content`   | Pass (runs in build)                                                |
-| Contrast audit            | 0 failures across 10 routes × 2 widths                              |
-| Overflow sweep            | 0 overflow across 7 routes × 5 viewports                            |
-| Lighthouse accessibility  | 100 / 100 on `/` and `/discover`                                    |
-| Lighthouse best practices | 100 / 100                                                           |
-| Lighthouse SEO            | 100 / 100                                                           |
-| Lighthouse performance    | Category unavailable in this environment (see below)                |
-| Independent review        | 8.7/10 final acceptance (below the 9.2 bar); see `DESIGN_REVIEW.md` |
+Full Screw Street visual transformation of Stockmonk: shell, homepage,
+Discover, screener, company report, score evidence, portfolios, watchlist,
+methodology, data sources, editorial/legal pages, offline, 404, loading and
+error states.
 
-The E2E suite covers desktop and mobile Chromium at the configured Playwright projects. The 3 skipped tests are viewport-specific skips in the suite, not failures.
+All checks were run against the repository after the final code changes.
 
-## Routes checked
+## Test results
 
-`/`, `/discover`, `/discover/all-stocks`, `/screener`, `/portfolio`,
-`/portfolio/ai-infrastructure-leaders`, `/portfolio/ai-infrastructure-leaders/report`,
-`/stocks/NVDA`, `/stocks/NVDA/scores`, `/watchlist`, `/framework`,
-`/framework/scores`, `/about`, `/data-sources`, `/editorial-guidelines`,
-`/privacy`, `/terms`, `/offline`.
+| Check | Result |
+|---|---|
+| `pnpm typecheck` | Pass |
+| `pnpm lint` | Pass, no warnings |
+| `pnpm test` | 72 / 72 passed |
+| `pnpm e2e` | 144 tests: 141 passed, 3 skipped (platform-specific) |
+| `pnpm validate:content` | 500 / 500 stories pass |
+| `pnpm validate:portfolios` | 105 / 105 portfolios pass |
+| `pnpm build:web` | Pass; 230 static pages generated |
+| Console errors on route smoke tests | None |
+| Hydration mismatches | None in final production build |
+| Horizontal overflow | None at 360, 768, 1024, 1280 and 1920 |
+| Failed network requests | None on audited routes |
 
-The public app has no authenticated browser routes. Supabase remains server-side
-and was not exercised through a user login; no authenticated journey is claimed.
+Skipped tests are the intentional mobile-only checks when running the desktop
+project (mobile drawer, mobile jump menu, mobile screener rows). The mobile
+project runs them.
 
-## Viewport sweep
+## Accessibility and SEO
 
-Tested at 1440×900, 1280×800, 768×1024, 390×844 and 360×800:
+Production home, Lighthouse 13.6 desktop, 2 runs:
 
-- Home
-- Discover
-- Screener
-- Company report
+| Category | Run 1 | Run 2 |
+|---|---|---|
+| Accessibility | 100 | 100 |
+| Best practices | 100 | 100 |
+| SEO | 100 | 100 |
+
+A dedicated accessibility pass on the key routes (desktop) also returned 1.00:
+home, Discover, screener, portfolio, company report, score evidence, watchlist
+and framework. Issues found and fixed during the pass:
+
+- Heatmap sector-cap text and tile change text contrast.
+- Heatmap tiny-target slivers; small sectors now use fewer, larger tiles.
+- Header logo `aria-label` did not include the visible wordmark.
+- Rail links "Method" / "Data" did not include their accessible names.
+- Invalid `<p>` inside a `<dl>` KPI group on the company report.
+- Low-opacity daily-change value on the score page.
+
+## Performance
+
+The full LHCI performance gate could not be completed on this Windows machine:
+Lighthouse 13.6 repeatedly fails trace processing with `NO_NAVSTART`
+(`TraceElements`) after navigation. This is a local trace-gatherer failure, not
+an application error. Accessibility, best-practices and SEO collection do not
+require the trace and completed normally.
+
+Supplementary home measurements with a real Chromium page load at 1350×940:
+
+| Run | LCP | CLS | TTFB | Requests | Transfer | JS |
+|---|---|---|---|---|---|---|
+| 1 | 556 ms | 0.0000 | 20 ms | 28 | 292 KB | 172 KB |
+| 2 | 292 ms | 0.0000 | 8 ms | 28 | 292 KB | 172 KB |
+| 3 | 288 ms | 0.0000 | 8 ms | 28 | 292 KB | 172 KB |
+
+Earlier desktop LHCI home runs, before the final small-sector tile reduction,
+reported 0.91 and 1.00 performance. The final gate should be rerun in CI on a
+Linux runner where the trace gatherer is stable.
+
+## Visual verification
+
+Captured at 1440px, 1920px and 390px for:
+
+- Home / heatmap / market panel
+- Discover directory
+- Screener / Street Grid
 - Portfolio library
+- Portfolio detail and constituents
+- Portfolio report
+- Company report (top and scrolled sections)
 - Score evidence
-- Watchlist
+- Watchlist empty and saved states
+- Framework and score methodology
+- Data sources and editorial pages
+- Mobile drawer and search palette
 
-Results: no horizontal page overflow, no console errors, no failed page loads.
-The score page and screener intentionally scroll internally for tables and charts.
-
-## Interaction checks
-
-- Global search opens with `/` or `Ctrl/Cmd+K`, lists pages and companies,
-  supports arrow keys and Enter, traps Tab focus, closes on Escape, and restores
-  focus.
-- Discover search, sector, sort and additional filters compose and preserve
-  each other; the 1Y sort and sector-grouped score sort are covered by tests.
-- Screener quick screens, factor views, range filters, pagination, export link
-  and mobile filter/quick-screen sheet work; the sheet traps focus and closes on
-  Escape.
-- Company watchlist toggles persist across reloads; watchlist clear-all works.
-- Portfolio search, approach/focus filters, volatility filter, sorting and
-  bookmarks work; filter and sort dialogs close on Escape and trap focus.
-- Mobile “More” sheet traps focus and closes on Escape.
-- All primary CTAs resolve to real routes; no placeholder CTA remains.
-
-## Contrast audit
-
-A computed-style audit walked visible text nodes on:
-
-`/`, `/discover`, `/discover/all-stocks`, `/screener`, `/stocks/NVDA`,
-`/stocks/NVDA/scores`, `/portfolio`, `/portfolio/ai-infrastructure-leaders`,
-`/watchlist`, `/framework`.
-
-At 1440 and 390, all audited text met its WCAG AA threshold (4.5:1 for normal
-text, 3:1 for large text). Key fixes were:
-
-- Muted and faint text darkened; accent text uses `#8a5b14` where saffron on
-  paper would fail.
-- Score status colours retain AA contrast on their soft backgrounds.
-- Sidebar and footer focus rings use a light gold outline on dark surfaces.
-- Chart legends use the axis colour instead of the series colour.
-- Legal and simulated-return qualifiers are at least 10–10.5px on dark surfaces.
-
-## Lighthouse
-
-Home and Discover were audited with Lighthouse 13.6.0:
-
-| Route       | Accessibility | Best practices | SEO |
-| ----------- | ------------: | -------------: | --: |
-| `/`         |           100 |            100 | 100 |
-| `/discover` |           100 |            100 | 100 |
-
-Performance could not be collected on this Windows host. Every run, including
-`/offline`, failed inside Lighthouse's `TraceElements` gatherer with
-`NO_NAVSTART` (no navigation-start trace event). That is an environment/tooling
-failure, not a route failure; the same pages load normally in Chromium and
-Playwright. The performance category is therefore reported as unavailable rather
-than as a fabricated score.
-
-## Laboratory performance (Playwright + CDP)
-
-Local production build. Mobile runs use 4× CPU throttling and a 1.6 Mbps /
-750 kbps / 150 ms network profile; desktop runs are unthrottled.
-
-| Route                 | Mobile LCP | Mobile CLS | Mobile TBT | Desktop LCP | Desktop CLS | Desktop TBT |   Transfer |
-| --------------------- | ---------: | ---------: | ---------: | ----------: | ----------: | ----------: | ---------: |
-| `/`                   |      1.80s |          0 |      990ms |       0.32s |           0 |        25ms | 363–482 KB |
-| `/discover`           |      1.90s |          0 |      939ms |       0.42s |           0 |        28ms | 393–484 KB |
-| `/screener`           |      2.23s |          0 |     1037ms |       0.43s |           0 |        36ms | 385–501 KB |
-| `/stocks/NVDA`        |      1.76s |          0 |     1463ms |       0.39s |           0 |        24ms | 451–516 KB |
-| `/portfolio`          |      1.96s |          0 |     1359ms |       0.39s |           0 |        31ms | 368–436 KB |
-| `/stocks/NVDA/scores` | 2.40–3.31s |          0 | 773–1163ms |       0.38s |           0 |        35ms | 541–606 KB |
-
-Improvements that materially reduced weight and blocking time:
-
-- Removed the 144 KB italic font face; the single pull-quote uses synthetic
-  italic. Font payload is now the variable Inter and Newsreader faces only.
-- Disabled Next.js prefetch for `/watchlist`. The watchlist route serialises the
-  full local-first universe; prefetching it fetched ~3 MB on every desktop page.
-- Deferred the financial evidence charts below the fold with reserved height;
-  the score page desktop TBT fell from 356 ms to 35 ms and mobile TBT from
-  ~4.3 s to ~1.2 s.
-- Removed duplicate metric tiles and the hidden desktop table from mobile
-  rendering; the mobile list is its own component.
-
-Mobile TBT remains above Lighthouse's ideal 200 ms at 4× CPU. The app is a
-React 19/Next 16 product with a persistent interactive shell, search, charts and
-filters; further reduction would require moving more of the shell to
-server-rendered static navigation or splitting the score page into on-demand
-chart routes. That is a larger architectural change than the redesign scope.
-
-## Data-integrity checks
-
-- 3,696 scored US companies, 500 research reports and 105 model portfolios are
-  read from the existing processed data and public data layers.
-- No financial values were estimated or fabricated.
-- Missing values render as N/A, never zero; partial scores show how many factors
-  met coverage, strike excluded factors and state that weights are renormalised.
-- The Stockmonk Score uses Growth 25%, Quality 35%, Valuation 25% and Technical
-  15%, renormalised over factors with sufficient coverage. The screener’s
-  Momentum and Low-volatility tabs are explicitly labelled as screening lenses,
-  not additional factors in the score.
-- Portfolio returns remain simulated current-constituent returns; the detail
-  header and library footnote show the price date and “not live” status.
-- No buy/sell/hold ratings, Stockmonk price targets or invented consensus were
-  introduced.
+Checked: font loading, 36px tape, 68px header, 80px rail, 1320px content width,
+flat surfaces, hairline rules, table alignment, change-cell tinting, chart
+colours, focus outlines, reduced motion and responsive stacking.
 
 ## Known limitations
 
-- Lighthouse performance trace is blocked by `NO_NAVSTART` on this host.
-- Mobile TBT is above 200 ms under 4× CPU throttle; see the laboratory table.
-- No authenticated user journey exists in the public repository, so none was
-  browser-tested.
-- The production `/api/health/data` freshness endpoint may report 503 when the
-  scheduled daily refresh is stale; this is a data-operation issue and was not
-  altered by the redesign.
+- Screw Street's index, commodity, crypto and ETF quotes are not in Stockmonk's
+  ingestion, so the tape and market panel use SPY, large-cap quotes and real
+  sector medians only.
+- The desktop heatmap shows 30 companies instead of the reference's ~50 to keep
+  every tile a usable target at 1350–1440px. All 11 sectors remain represented.
+- Lighthouse performance gate: blocked by `NO_NAVSTART` as described above.
+- Service-worker precache warnings for the 3.7MB screener snapshot, 7.1MB score
+  snapshot and 6.5MB runtime archive are pre-existing deployment-size limits;
+  those files are intentionally excluded from precache.

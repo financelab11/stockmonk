@@ -280,7 +280,7 @@ tests/               Vitest unit tests and Playwright e2e specs
 - Consensus: Yahoo Finance, cross-checked with Nasdaq, named on each panel.
 - Logos: downloaded locally for identification only. See
   `public/logos/ATTRIBUTION.md`.
-- Fonts: Inter and Newsreader via Google Fonts, self-hosted with `next/font/local`.
+- Fonts: Instrument Sans, self-hosted with `next/font/local`.
 
 ## License
 

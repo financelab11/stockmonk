@@ -26,7 +26,7 @@ export function VolatilityBadge({
         {[1, 2, 3].map((bar) => (
           <span
             key={bar}
-            className={`w-[3px] rounded-sm ${
+            className={`w-[3px] ${
               bar <= filled ? "bg-current" : "bg-line-strong"
             }`}
             style={{ height: 4 + bar * 3 }}

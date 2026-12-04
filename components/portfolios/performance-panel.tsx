@@ -112,13 +112,13 @@ export function PortfolioPerformancePanel({
   if (!performance.available || !benchmark) {
     return (
       <section className="card p-5">
-        <h2 className="display text-[24px] text-ink">Performance analytics</h2>
+        <h2 className="text-[20px] font-semibold text-ink">Performance analytics</h2>
         <p className="mt-2 max-w-2xl text-[12px] leading-relaxed text-muted">
           Reliable historical price data is not available for this basket. The
           page shows N/A rather than a fabricated return. The data model is
           ready for a verified performance history when it becomes available.
         </p>
-        <p className="mt-3 rounded-lg border border-dashed border-line bg-paper-deep px-3 py-2 text-[11px] text-muted">
+        <p className="mt-3 border border-line bg-paper-deep px-3 py-2 text-[11px] text-muted">
           {performance.basis}
         </p>
       </section>
@@ -143,28 +143,28 @@ export function PortfolioPerformancePanel({
       : chartData;
 
   return (
-    <section className="overflow-hidden rounded-lg border border-line bg-night text-white shadow-card">
-      <div className="flex flex-col gap-3 border-b border-white/10 px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
+    <section className="overflow-hidden border border-line bg-surface text-ink">
+      <div className="flex flex-col gap-3 border-b border-line px-3.5 py-2.5 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <div className="flex items-center gap-2">
-            <p className="text-[11px] font-medium text-white/60">
+            <p className="text-[9px] font-semibold uppercase tracking-[0.06em] text-muted">
               Performance analytics
             </p>
-            <span className="rounded-full border border-white/15 px-2 py-0.5 text-[9px] text-white/55">
+            <span className="border border-line bg-paper-deep px-1.5 py-0.5 text-[8.5px] text-muted">
               Simulated
             </span>
           </div>
-          <h2 className="display mt-0.5 text-[22px] tracking-[-0.02em] text-white">
+          <h2 className="mt-0.5 text-[19px] font-semibold tracking-[-0.02em] text-ink">
             Portfolio vs benchmark
           </h2>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <label className="inline-flex items-center gap-1.5 text-[11px] text-white/60">
+          <label className="inline-flex items-center gap-1.5 text-[10px] text-muted">
             Benchmark
             <select
               value={benchmark.id}
               onChange={(event) => setBenchmarkId(event.target.value)}
-              className="h-8 rounded-full border border-white/15 bg-night-soft px-2.5 text-[10.5px] font-medium text-white outline-none"
+              className="h-8 border border-line-strong bg-surface px-2 text-[10.5px] font-medium text-ink outline-none"
             >
               {benchmarkOptions.map((option) => (
                 <option key={option.id} value={option.id}>
@@ -176,7 +176,7 @@ export function PortfolioPerformancePanel({
           <div
             role="group"
             aria-label="Performance period"
-            className="inline-flex rounded-full border border-white/15 bg-night-soft p-0.5"
+            className="inline-flex border border-line bg-paper-deep p-0.5"
           >
             {PERIODS.map((item) => (
               <button
@@ -184,10 +184,10 @@ export function PortfolioPerformancePanel({
                 type="button"
                 aria-pressed={period === item.id}
                 onClick={() => setPeriod(item.id)}
-                className={`rounded-full px-2.5 py-1 text-[10px] font-semibold ${
+                className={`px-2.5 py-1 text-[10px] font-semibold ${
                   period === item.id
-                    ? "bg-white text-night"
-                    : "text-white/60 hover:text-white"
+                    ? "bg-ink text-white"
+                    : "text-muted hover:text-ink"
                 }`}
               >
                 {item.id}
@@ -256,9 +256,9 @@ export function PortfolioPerformancePanel({
               />
               <Legend
                 formatter={(value) => (
-                  <span style={{ color: "#d7dfdb" }}>{value}</span>
+                  <span style={{ color: "#666666" }}>{value}</span>
                 )}
-                wrapperStyle={{ fontSize: 10, color: "#d7dfdb" }}
+                wrapperStyle={{ fontSize: 10, color: "#666666" }}
                 iconType="plainline"
               />
               <Line
@@ -274,8 +274,8 @@ export function PortfolioPerformancePanel({
                 type="monotone"
                 dataKey="benchmark"
                 name={benchmark.name}
-                stroke={CHART.blue}
-                strokeWidth={1.6}
+                stroke="#a3a3a3"
+                strokeWidth={1.4}
                 strokeDasharray="4 3"
                 dot={false}
                 activeDot={{ r: 3 }}
@@ -286,29 +286,31 @@ export function PortfolioPerformancePanel({
         <p className="sr-only">{srSummary}</p>
       </div>
 
-      <div className="grid grid-cols-2 gap-px border-t border-white/10 bg-white/10 sm:grid-cols-4 lg:grid-cols-7">
+      <div className="grid grid-cols-2 gap-px border-t border-line bg-line sm:grid-cols-4 lg:grid-cols-7">
         {summaryRows.map(([label, value]) => (
-          <div key={label} className="bg-night px-3 py-2.5">
-            <p className="text-[10px] font-medium text-white/60">{label}</p>
-            <p className="tabular mt-0.5 text-[12.5px] font-semibold text-white/90">
+          <div key={label} className="bg-surface px-3 py-2">
+            <p className="text-[8.5px] uppercase tracking-[0.04em] text-faint">
+              {label}
+            </p>
+            <p className="tabular mt-0.5 text-[11.5px] font-semibold text-ink">
               {value}
             </p>
           </div>
         ))}
       </div>
 
-      <div className="border-t border-white/10 px-4 py-2.5">
+      <div className="border-t border-line px-3.5 py-2">
         <details>
-          <summary className="cursor-pointer text-[10.5px] font-medium text-white/60">
+          <summary className="cursor-pointer text-[9.5px] font-medium text-muted hover:text-ink">
             View chart data
           </summary>
           <div className="mt-2 overflow-x-auto">
-            <table className="w-full min-w-[320px] text-left text-[10px] text-white/65">
+            <table className="w-full min-w-[320px] text-left text-[10px] text-ink-soft">
               <caption className="sr-only">
                 Sampled portfolio and benchmark returns
               </caption>
               <thead>
-                <tr className="border-b border-white/10 text-white/40">
+                <tr className="border-b border-line text-faint">
                   <th scope="col" className="py-1 font-semibold">
                     Date
                   </th>
@@ -322,7 +324,7 @@ export function PortfolioPerformancePanel({
               </thead>
               <tbody>
                 {tableRows.map((row) => (
-                  <tr key={row.date} className="border-b border-white/5">
+                  <tr key={row.date} className="border-b border-line">
                     <td className="py-1">{formatDate(row.date)}</td>
                     <td className="tabular py-1 text-right">
                       {formatSignedPercent(row.portfolio / 100)}

@@ -11,10 +11,8 @@ import { whyInteresting } from "@/lib/insights";
 import {
   formatCompactCurrency,
   formatCurrency,
-  formatDate,
   formatPercent,
   formatSignedPercent,
-  truncate,
 } from "@/lib/format";
 import type { RangePricePoint, UniverseEntry } from "@/lib/schemas";
 
@@ -31,116 +29,113 @@ export function StockCard({
 }) {
   const href = `/stocks/${entry.ticker}`;
   const currency = entry.currency ?? "USD";
+
   return (
-    <article className="card group flex h-full flex-col p-4 transition-shadow hover:shadow-md">
+    <article className="card group flex h-full flex-col p-3.5 transition-colors hover:border-line-strong">
       <div className="flex items-start gap-2.5">
-        <StockLogo ticker={entry.ticker} size={38} />
+        <StockLogo ticker={entry.ticker} size={32} />
         <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-start justify-between gap-1.5">
-            <FactorChips chips={entry.factorChips} limit={2} />
+          <div className="flex items-baseline gap-1.5">
+            <Link
+              prefetch={false}
+              href={href}
+              className="text-[12px] font-semibold text-ink hover:underline"
+            >
+              {entry.ticker}
+            </Link>
             {entry.isResearch && (
-              <span className="rounded-full bg-brand-deep px-2 py-0.5 text-[9px] font-bold text-white">
+              <span className="text-[8px] font-medium uppercase tracking-[0.06em] text-faint">
                 Research
               </span>
             )}
-          </div>
-        </div>
-      </div>
-
-      <div className="mt-3 flex items-start justify-between gap-3">
-        <div className="min-w-0">
-          <h3 className="text-[15px] font-semibold leading-snug text-ink">
-            <Link prefetch={false} href={href} className="hover:text-brand">
-              {entry.name}
-            </Link>{" "}
-            <span className="font-mono text-[11px] font-medium text-muted">
-              ({entry.ticker})
-            </span>
             {entry.archived && (
-              <span className="ml-1 rounded bg-paper-deep px-1 py-0.5 text-[9px] font-semibold text-muted ring-1 ring-line">
+              <span className="border border-line px-1 py-0.5 text-[8px] font-medium text-muted">
                 Archived
               </span>
             )}
-          </h3>
-          <p className="mt-0.5 text-[10.5px] text-muted">
-            {entry.sector} · {entry.industry}
-          </p>
-          <div className="mt-1.5 flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
-            <span className="tabular text-[15px] font-semibold text-ink">
-              {entry.price != null
-                ? formatCurrency(entry.price, 2, currency)
-                : "N/A"}
-            </span>
-            <PriceChange value={entry.changePct} className="text-[11.5px]" />
-            <span className="text-[9.5px] text-faint">vs prior close</span>
           </div>
-          {entry.asOf && (
-            <p className="mt-0.5 text-[9.5px] text-faint">
-              Price as of {formatDate(entry.asOf)}
-            </p>
-          )}
+          <Link
+            prefetch={false}
+            href={href}
+            className="mt-0.5 block truncate text-[10.5px] text-muted hover:text-ink"
+            title={entry.name}
+          >
+            {entry.name}
+          </Link>
+          <p className="mt-0.5 truncate text-[9px] text-faint">{entry.sector}</p>
+        </div>
+        {showWatchlist && <WatchlistButton ticker={entry.ticker} compact />}
+      </div>
+
+      <div className="mt-3 flex items-end justify-between gap-2">
+        <div className="min-w-0">
+          <p className="tabular text-[19px] font-semibold leading-none tracking-[-0.02em] text-ink">
+            {entry.price != null
+              ? formatCurrency(entry.price, 2, currency)
+              : "N/A"}
+          </p>
+          <div className="mt-1 flex items-baseline gap-1.5">
+            <PriceChange value={entry.changePct} className="text-[10.5px]" />
+            <span className="text-[8.5px] text-faint">1D</span>
+            <span className="tabular ml-1 text-[9.5px] text-muted">
+              {formatSignedPercent(entry.return1y)} 1Y
+            </span>
+          </div>
         </div>
         {prices && prices.length > 1 && (
           <Sparkline
             points={prices}
-            width={92}
-            height={34}
-            className="mt-1 shrink-0"
+            width={78}
+            height={28}
+            className="shrink-0"
+            positive={entry.return1y != null ? entry.return1y >= 0 : undefined}
           />
         )}
       </div>
 
-      <p className="mt-2.5 line-clamp-3 text-[12px] leading-relaxed text-muted">
-        {truncate(entry.description, 180)}
-      </p>
-
-      <dl className="mt-3 grid grid-cols-3 gap-2 border-t border-line pt-2.5">
+      <dl className="mt-3 grid grid-cols-3 gap-2 border-y border-line py-2">
         <div>
-          <dt className="stat-label">Revenue (TTM)</dt>
-          <dd className="tabular mt-0.5 text-[11.5px] font-semibold text-ink">
+          <dt className="text-[8px] uppercase tracking-[0.04em] text-faint">
+            Mkt cap
+          </dt>
+          <dd className="tabular mt-0.5 text-[10.5px] font-semibold text-ink">
+            {formatCompactCurrency(entry.marketCap, currency)}
+          </dd>
+        </div>
+        <div>
+          <dt className="text-[8px] uppercase tracking-[0.04em] text-faint">
+            Revenue
+          </dt>
+          <dd className="tabular mt-0.5 text-[10.5px] font-semibold text-ink">
             {formatCompactCurrency(entry.revenueTtm, currency)}
           </dd>
         </div>
         <div>
-          <dt className="stat-label">Op margin (TTM)</dt>
-          <dd className="tabular mt-0.5 text-[11.5px] font-semibold text-ink">
+          <dt className="text-[8px] uppercase tracking-[0.04em] text-faint">
+            Op margin
+          </dt>
+          <dd className="tabular mt-0.5 text-[10.5px] font-semibold text-ink">
             {formatPercent(entry.operatingMargin)}
-          </dd>
-        </div>
-        <div>
-          <dt className="stat-label">1Y return</dt>
-          <dd className="tabular mt-0.5 text-[11.5px] font-semibold text-ink">
-            {formatSignedPercent(entry.return1y)}
           </dd>
         </div>
       </dl>
 
       {showWhy && (
-        <div className="why-box mt-3">
-          <p className="text-[10px] font-bold text-brand-deep">
-            Research insight
-          </p>
-          <p className="mt-1 line-clamp-3 text-[11.5px] leading-relaxed">
-            {whyInteresting(entry)}
-          </p>
-        </div>
+        <p className="mt-2 line-clamp-2 text-[9.5px] leading-relaxed text-muted">
+          {whyInteresting(entry)}
+        </p>
       )}
 
-      <div className="mt-auto flex items-center justify-between gap-2 pt-3">
-        <span className="tabular text-[10.5px] text-muted">
-          {formatCompactCurrency(entry.marketCap, currency)} mkt cap
-        </span>
-        <div className="flex items-center gap-1">
-          {showWatchlist && <WatchlistButton ticker={entry.ticker} compact />}
-          <Link
-            prefetch={false}
-            href={href}
-            className="inline-flex items-center gap-1 text-[10.5px] font-semibold text-brand hover:text-brand-deep"
-          >
-            Read research
-            <ArrowUpRight aria-hidden="true" className="size-3.5" />
-          </Link>
-        </div>
+      <div className="mt-auto flex items-center justify-between gap-2 pt-2.5">
+        <FactorChips chips={entry.factorChips} limit={2} />
+        <Link
+          prefetch={false}
+          href={href}
+          className="inline-flex items-center gap-0.5 text-[9.5px] font-semibold text-ink hover:underline"
+        >
+          Research
+          <ArrowUpRight aria-hidden="true" className="size-3" />
+        </Link>
       </div>
     </article>
   );

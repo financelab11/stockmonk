@@ -3,14 +3,14 @@ import path from "node:path";
 import { logoFileName } from "@/lib/logo-filename";
 
 const PALETTE = [
-  "bg-[#0b6b53] text-white",
-  "bg-[#0b1220] text-white",
-  "bg-[#7c3aed] text-white",
-  "bg-[#0e7490] text-white",
-  "bg-[#b45309] text-white",
-  "bg-[#be123c] text-white",
-  "bg-[#1d4ed8] text-white",
-  "bg-[#065f46] text-white",
+  "bg-[#0b0b0b] text-white",
+  "bg-[#333333] text-white",
+  "bg-[#555555] text-white",
+  "bg-[#f09819] text-[#0b0b0b]",
+  "bg-[#1d652f] text-white",
+  "bg-[#0891b2] text-white",
+  "bg-[#8a8a8a] text-white",
+  "bg-[#0b0b0b] text-white",
 ];
 
 const logoFiles = new Map<string, string | null>();

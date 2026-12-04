@@ -74,10 +74,24 @@ export default function V2MethodologyPage() {
         ])}
       />
 
-      <section className="surface-tint border-b border-line">
-        <div className="container-page py-8 lg:py-12">
-          <p className="kicker">Methodology</p>
-          <h1 className="display mt-2 max-w-3xl text-[36px] leading-[1.04] tracking-[-0.03em] text-ink sm:text-[48px]">
+      <header className="container-page max-w-[920px] pt-4 pb-4 sm:pt-5">
+        <nav
+          aria-label="Breadcrumb"
+          className="hidden items-center gap-1.5 text-[10.5px] text-muted sm:flex"
+        >
+          <a href="/" className="hover:text-ink">
+            Home
+          </a>
+          <span aria-hidden="true">/</span>
+          <a href="/framework" className="hover:text-ink">
+            Methodology
+          </a>
+          <span aria-hidden="true">/</span>
+          <span className="text-ink">Scores</span>
+        </nav>
+        <div className="mt-1 sm:mt-2">
+          <p className="kicker">Score methodology</p>
+          <h1 className="mt-1 max-w-4xl text-[30px] font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-[34px]">
             Four scores. One evidence trail.
           </h1>
           <p className="mt-3 max-w-2xl text-[14px] leading-relaxed text-ink-soft">
@@ -97,18 +111,18 @@ export default function V2MethodologyPage() {
             </Link>
           </div>
         </div>
-      </section>
+      </header>
 
-      <div className="container-page max-w-[920px] py-9">
+      <div className="container-page max-w-[920px] py-6">
         <section>
-          <h2 className="display text-[30px] leading-tight tracking-[-0.025em] text-ink">
+          <h2 className="text-[22px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             The four components
           </h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             {COMPONENTS.map((component) => (
               <div key={component.name} className="card-flat p-4">
                 <div className="flex items-baseline justify-between gap-3">
-                  <h3 className="display text-[17px] leading-tight text-ink">
+                  <h3 className="text-[15px] font-semibold leading-tight text-ink">
                     {component.name}
                   </h3>
                   <span className="tabular text-[12px] font-semibold text-brand">
@@ -124,7 +138,7 @@ export default function V2MethodologyPage() {
         </section>
 
         <section id="formula" className="mt-10">
-          <h2 className="display text-[30px] leading-tight tracking-[-0.025em] text-ink">
+          <h2 className="text-[22px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             Composite formula
           </h2>
           <div className="mt-3 rounded-lg border border-line bg-paper-deep p-4">
@@ -149,7 +163,7 @@ export default function V2MethodologyPage() {
         </section>
 
         <section className="mt-10">
-          <h2 className="display text-[30px] leading-tight tracking-[-0.025em] text-ink">
+          <h2 className="text-[22px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             Data and N/A rules
           </h2>
           <div className="prose-editorial mt-3">
@@ -178,7 +192,7 @@ export default function V2MethodologyPage() {
         </section>
 
         <section className="mt-10">
-          <h2 className="display text-[30px] leading-tight tracking-[-0.025em] text-ink">
+          <h2 className="text-[22px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             Worked examples
           </h2>
           <div className="mt-3 overflow-x-auto rounded-lg border border-line">
@@ -245,7 +259,7 @@ export default function V2MethodologyPage() {
         </section>
 
         <section className="mt-10">
-          <h2 className="display text-[30px] leading-tight tracking-[-0.025em] text-ink">
+          <h2 className="text-[22px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             Limits
           </h2>
           <div className="prose-editorial mt-3">

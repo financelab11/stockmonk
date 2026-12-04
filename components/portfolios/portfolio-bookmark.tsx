@@ -32,10 +32,10 @@ export function PortfolioBookmarkButton({
       }
       aria-pressed={saved}
       title={saved ? "Remove from saved portfolios" : "Save portfolio"}
-      className={`inline-flex items-center justify-center rounded-full border transition-colors ${
+      className={`inline-flex items-center justify-center border transition-colors ${
         saved
-          ? "border-brand/30 bg-brand-soft text-brand"
-          : "border-line bg-surface text-muted hover:border-brand/40 hover:text-brand"
+          ? "border-ink bg-paper-deep text-ink"
+          : "border-line bg-surface text-muted hover:border-line-strong hover:text-ink"
       } ${compact ? "size-8" : "h-9 gap-1.5 px-3 text-[11px] font-semibold"} ${className}`}
     >
       {saved ? (

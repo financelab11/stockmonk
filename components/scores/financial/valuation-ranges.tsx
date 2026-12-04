@@ -101,7 +101,7 @@ export function ValuationRanges({
                       } ${historyLabel} median`}
                 </span>
               </div>
-              <div className="relative mt-2 h-1.5 rounded-full bg-paper-deep">
+              <div className="relative mt-2 h-1.5 bg-paper-deep">
                 <span
                   aria-hidden="true"
                   className="absolute top-1/2 h-2.5 w-px -translate-y-1/2 bg-line-strong"
@@ -109,7 +109,7 @@ export function ValuationRanges({
                 />
                 <span
                   aria-hidden="true"
-                  className="absolute top-1/2 size-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white bg-brand shadow-sm"
+                  className="absolute top-1/2 size-2.5 -translate-x-1/2 -translate-y-1/2 border-2 border-white bg-brand shadow-sm"
                   style={{
                     left: `${Math.max(0, Math.min(100, row.position))}%`,
                   }}
@@ -157,5 +157,3 @@ export function ValuationRanges({
     </div>
   );
 }
-
-

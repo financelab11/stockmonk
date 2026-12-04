@@ -70,7 +70,7 @@ export function ColumnsMenu({
       >
         <Columns3 aria-hidden="true" className="size-3.5" />
         Columns
-        <span className="rounded-full bg-paper-deep px-1.5 text-[9px] text-muted">
+        <span className="bg-paper-deep px-1.5 text-[9px] text-muted">
           {choice.length}
         </span>
       </button>

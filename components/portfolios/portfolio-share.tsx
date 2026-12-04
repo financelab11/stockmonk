@@ -38,7 +38,7 @@ export function PortfolioShareButton({
           // Clipboard access can be unavailable; leave the page unchanged.
         }
       }}
-      className="inline-flex h-9 items-center gap-1.5 rounded-full border border-line bg-surface px-3 text-[11px] font-semibold text-ink-soft transition-colors hover:border-brand/40 hover:text-brand"
+      className="inline-flex h-9 items-center gap-1.5 border border-line-strong bg-surface px-3 text-[11px] font-semibold text-ink-soft transition-colors hover:bg-paper-deep hover:text-ink"
       aria-label={copied ? "Link copied" : `Share ${name}`}
     >
       {copied ? (

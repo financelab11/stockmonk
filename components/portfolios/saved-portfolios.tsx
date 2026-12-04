@@ -23,7 +23,7 @@ export function SavedPortfolios({
           <p className="kicker text-[10px]">Saved model portfolios</p>
           <h2
             id="saved-portfolios-heading"
-            className="display mt-1 text-[24px] tracking-[-0.02em] text-ink"
+            className="mt-1 text-[20px] font-semibold tracking-[-0.02em] text-ink"
           >
             Portfolios
           </h2>

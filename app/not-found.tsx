@@ -5,7 +5,7 @@ export default function NotFound() {
   return (
     <div className="container-page max-w-[720px] py-16 text-center">
       <p className="kicker">404</p>
-      <h1 className="display mt-2 text-[38px] leading-tight tracking-[-0.03em] text-ink sm:text-[48px]">
+      <h1 className="mt-1.5 text-[30px] font-semibold leading-tight tracking-[-0.03em] text-ink sm:text-[36px]">
         That page is not in the library.
       </h1>
       <p className="mx-auto mt-2 max-w-md text-[13px] leading-relaxed text-muted">

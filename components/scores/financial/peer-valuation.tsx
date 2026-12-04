@@ -48,7 +48,7 @@ export function PeerValuation({ record }: { record: V2ScoreRecord }) {
               {row.label}
             </span>
             <div
-              className="h-1.5 w-24 overflow-hidden rounded-full bg-paper-deep"
+              className="h-1.5 w-24 overflow-hidden bg-paper-deep"
               role="progressbar"
               aria-label={`${row.label} peer cheapness score; 100 is cheapest`}
               aria-valuemin={0}
@@ -56,7 +56,7 @@ export function PeerValuation({ record }: { record: V2ScoreRecord }) {
               aria-valuenow={Math.round(row.value)}
             >
               <div
-                className="h-full rounded-full bg-brand-bright"
+                className="h-full bg-brand-bright"
                 style={{ width: `${Math.max(0, Math.min(100, row.value))}%` }}
               />
             </div>

@@ -59,7 +59,7 @@ export function ScoreSectionNav() {
   return (
     <nav
       aria-label="Score sections"
-      className="sticky top-16 z-30 -mx-4 mt-3 border-y border-line bg-paper/95 px-4 py-2 backdrop-blur-md sm:-mx-6 sm:px-6"
+      className="sticky top-[68px] z-30 -mx-4 mt-3 border-y border-line bg-surface/95 px-4 py-1.5 backdrop-blur-sm sm:-mx-6 sm:px-6"
     >
       <div
         ref={linksRef}
@@ -71,10 +71,10 @@ export function ScoreSectionNav() {
             href={`#${section.id}`}
             onClick={() => setActive(section.id)}
             aria-current={active === section.id ? "location" : undefined}
-            className={`inline-flex min-h-9 shrink-0 items-center rounded-md px-1.5 text-[10.5px] font-semibold transition-colors sm:px-3 sm:text-[11.5px] ${
+            className={`inline-flex min-h-8 shrink-0 items-center px-2 text-[10px] font-semibold transition-colors sm:px-3 sm:text-[11px] ${
               active === section.id
-                ? "bg-brand text-white"
-                : "text-muted hover:bg-surface hover:text-ink"
+                ? "bg-ink text-white"
+                : "text-muted hover:bg-paper-deep hover:text-ink"
             }`}
           >
             {section.label}

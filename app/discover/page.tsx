@@ -159,25 +159,49 @@ export default async function DiscoverPage({
         ])}
       />
 
-      <header className="container-page pt-8 pb-5 sm:pt-10 sm:pb-7">
-        <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
+      <header className="container-page pt-4 pb-4 sm:pt-5">
+        <nav
+          aria-label="Breadcrumb"
+          className="hidden items-center gap-1.5 text-[10.5px] text-muted sm:flex"
+        >
+          <a href="/" className="hover:text-ink">
+            Home
+          </a>
+          <span aria-hidden="true">/</span>
+          <span className="text-ink">Research</span>
+          <span aria-hidden="true">/</span>
+          <span className="text-ink">Discover</span>
+        </nav>
+        <div className="mt-1 flex flex-wrap items-end justify-between gap-3 sm:mt-2">
           <div>
-            <p className="kicker">Research directory</p>
-            <h1 className="display mt-1 text-[34px] leading-[1.03] tracking-[-0.03em] text-ink sm:text-[44px]">
+            <h1 className="text-[30px] font-semibold leading-[1.1] tracking-[-0.03em] text-ink sm:text-[32px]">
               Discover companies
             </h1>
-            <p className="mt-2 min-h-[44px] max-w-xl text-[14px] leading-relaxed text-ink-soft">
+            <p className="mt-1 max-w-2xl text-[11.5px] leading-relaxed text-muted">
               Sourced research, factor scores and financial context for the
               500-name research library.
             </p>
           </div>
-          <p className="shrink-0 whitespace-nowrap text-[11px] text-muted">
-            <span className="tabular font-semibold text-ink">
-              {universe.length}
-            </span>{" "}
-            research names
-            {marketAsOf && <> · Market data {formatDate(marketAsOf)}</>}
-          </p>
+          <div className="flex items-center gap-3">
+            <p className="shrink-0 whitespace-nowrap text-[10.5px] text-muted">
+              <span className="tabular font-semibold text-ink">
+                {universe.length}
+              </span>{" "}
+              research names
+              {marketAsOf && (
+                <span className="hidden sm:inline">
+                  {" "}
+                  · Market data {formatDate(marketAsOf)}
+                </span>
+              )}
+            </p>
+            <a
+              href="/screener"
+              className="hidden h-8 items-center border border-line-strong bg-surface px-2.5 text-[10.5px] font-semibold text-ink hover:bg-paper-deep sm:inline-flex"
+            >
+              Screener
+            </a>
+          </div>
         </div>
       </header>
 
@@ -237,7 +261,7 @@ export default async function DiscoverPage({
             </p>
 
             {allFiltered.length === 0 ? (
-              <div className="mt-4 rounded-lg border border-dashed border-line bg-surface p-6 text-center">
+              <div className="mt-4 border border-line bg-surface p-6 text-center">
                 <p className="text-[13px] font-semibold text-ink">
                   No companies found.
                 </p>
@@ -253,16 +277,22 @@ export default async function DiscoverPage({
               </div>
             ) : (
               <>
-                <div className="mt-3 hidden grid-cols-[28px_minmax(0,1.55fr)_100px_minmax(180px,1fr)_66px_18px] gap-x-3 border-b border-line pb-2 text-[9.5px] font-bold uppercase tracking-[0.1em] text-muted lg:grid xl:grid-cols-[28px_minmax(0,1.6fr)_100px_78px_minmax(220px,1fr)_66px_18px]">
+                <div className="hidden grid-cols-[26px_minmax(0,1fr)_92px_68px_176px_54px_14px] gap-x-3 border-b border-line pb-1.5 pt-2 text-[9px] font-semibold uppercase tracking-[0.06em] text-faint lg:grid xl:grid-cols-[26px_minmax(0,1.25fr)_96px_70px_84px_176px_54px_14px]">
                   <span />
                   <span>Company</span>
-                  <span>Price</span>
+                  <span className="text-right">Price / 1D</span>
+                  <span className="text-right">1Y</span>
                   <span className="hidden xl:block">1Y trend</span>
-                  <span>Factor scores</span>
-                  <span className="text-right">Stockmonk</span>
+                  <span className="grid grid-cols-4 gap-1 text-right">
+                    <span>G</span>
+                    <span>Q</span>
+                    <span>V</span>
+                    <span>T</span>
+                  </span>
+                  <span className="text-right">Score</span>
                   <span />
                 </div>
-                <div className="border-t border-line sm:border-t-0">
+                <div>
                   {filtered.map((entry, index) => (
                     <StockListRow
                       key={entry.ticker}

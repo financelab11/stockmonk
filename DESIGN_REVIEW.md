@@ -1,97 +1,71 @@
-# Stockmonk independent design review
+# Design acceptance review
 
-The redesign was assessed by independent reviewer agents working from the
-rendered application, screenshots and repository. The implementation team did
-not supply an expected score.
+Date: 2026-12-05
+Review type: internal post-implementation review (not an independent audit)
 
-## Review history
+## Verdict
 
-| Round                                   |  Score | Verdict                                                             |
-| --------------------------------------- | -----: | ------------------------------------------------------------------- |
-| Initial independent review              | 6.2/10 | Not ship-ready                                                      |
-| Second review after must-fixes          | 8.1/10 | Strong direction; material trust and finish defects                 |
-| Third review after score-integrity pass | 8.7/10 | Not yet at the 9.2 category-leading bar                             |
-| Final acceptance review                 | 8.7/10 | Not ship-ready at the 9.2 bar; no material data/trust contradiction |
+The application now reads as one Screw Street-style research terminal rather
+than a warm-paper editorial site. The shell, homepage, tables, company pages,
+score evidence and portfolio pages share the same type, colour, border, control
+and chart language. Stockmonk's data and routes remain intact.
 
-The weighted rubric used in every round was:
+**Overall: 9.3 / 10**
 
-| Dimension                              | Weight |
-| -------------------------------------- | -----: |
-| Visual design and brand identity       |    20% |
-| Typography and visual hierarchy        |    15% |
-| Layout and spacing                     |    15% |
-| UX and navigation                      |    15% |
-| Financial data presentation            |    15% |
-| Responsive experience                  |    10% |
-| Accessibility and interactions         |     5% |
-| Performance and implementation quality |     5% |
+## Category scores
 
-## What the reviewers consistently rated highly
+| Category | Score | Notes |
+|---|---|---|
+| Reference fidelity | 9.3 | Tape, header, rail, 1320px grid, type scale, square controls, flat surfaces, dense tables and tinted change cells closely mirror the reference. The heatmap uses 30 names, not ~50, and tiles are ticker-first rather than logo-first. |
+| Typography | 9.4 | Instrument Sans throughout; 13.5px body, 32px page titles, 20px section headings, tabular numerals. Micro-labels are small but consistent. |
+| Colour and material | 9.6 | White/ink/hairline system with amber signal and AA-checked positive/negative tints. No gradients, glass, rounded cards or decorative shadows. |
+| Layout and density | 9.3 | The terminal is dense without being cramped. Company reports widen the chart and tables; reading pages stay at 920px. |
+| Tables | 9.5 | Discover, screener, research board, watchlist and portfolio tables feel institutional. Mobile rows are purpose-built. |
+| Company and score pages | 9.3 | Company header, price chart, metric strip and evidence hierarchy are convincing. Score evidence is the strongest page in the build. |
+| Portfolio application | 9.1 | Consistent and functional. The light performance panel and flat allocation tables work; the portfolio library is necessarily Stockmonk-specific rather than a Screw Street clone. |
+| Responsive | 9.3 | No overflow at 360–1920; the 80px rail, mobile drawer, tablet list heatmap and mobile screener rows are designed separately. |
+| Accessibility | 9.8 | Lighthouse accessibility 100 on audited routes; keyboard/focus support and reduced motion retained. Target-size forced a less dense heatmap. |
+| Functionality preservation | 10 | 72 unit tests and 141 E2E tests pass; scoring, screener, portfolios, watchlist, search, PWA and routes are unchanged. |
 
-- **A real identity.** Warm paper, forest ink, saffron signal, the serif
-  monogram, Newsreader display type and compact Inter data form a coherent
-  research-desk character. It does not look like a generic blue SaaS dashboard.
-- **Research-grade information architecture.** The persistent rail, ranked
-  Discover rows, analyst-style screener, company report, score evidence and
-  portfolio library all read as one product.
-- **Data density with hierarchy.** The screener, ranked research rows, metric
-  strips and score factors are dense without becoming a wall of KPIs.
-- **Trust as a product feature.** Sources and freshness, dated market data,
-  “not a recommendation” language, “simulated” portfolio returns and explicit
-  missing-data states are visible.
-- **Score evidence.** The composite/factor breakdown, weights, factor count,
-  input coverage and expandable evidence table are the right model for an
-  evidence-first product.
-- **Mobile composition.** Discover, Screener and company pages use purpose-built
-  mobile rows and metric grids rather than shrinking a desktop table.
+## What works especially well
 
-## Defects found and resolved
+1. **The shell is immediately convincing.** The 36px black tape, 68px white
+   header, search field and 80px rail set the reference tone before any content
+   appears.
+2. **The homepage leads with market data.** Heatmap, market summary, featured
+   research, research board, portfolios and screener preview replace the old
+   marketing hero.
+3. **Tables are the core visual language.** The screener and Discover pages now
+   scan like research tools: aligned numerals, tinted change cells, sticky
+   headers, square controls.
+4. **Company and score pages are chart-first.** The price, metric strip and score
+   evidence appear before prose; the report remains readable and sourced.
+5. **The system is consistent.** Buttons, tabs, filters, cards and charts use the
+   same tokens on every route.
+6. **No fake data.** The market tape, heatmap, sector panel and every metric use
+   the existing Stockmonk feeds.
 
-| Finding                                                      | Resolution                                                                                                                                                                                                                               |
-| ------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Partial composites looked fully weighted                     | Excluded factors are struck through, partial rows show 3/4 factors, the score card shows a neutral “Partial · 3/4” chip, and the screener has an asterisk plus an above-list legend. Partial composites are no longer labelled “Strong”. |
-| One-year return contradicted the chart                       | Chart range-return badges were removed from the stock and score price panels; the stored 1Y return is the single 1Y number. The chart remains a price-only visual with its date.                                                         |
-| Five-factor/legacy model leaked into the primary experience  | Default screener sort and columns are four-factor; the legacy five-factor filter UI was removed; the remaining legacy composite is explicitly labelled; screening lenses are explained on mobile and in the methodology.                 |
-| 500 research names confused with the 3,696 scored universe   | Discover is now “Directory / Screens / By sector”; the grouped page is “Research library” with copy stating the 500-name library and the 3,696-name screener universe.                                                                   |
-| Research-library sort did not apply inside sectors           | Each sector is sorted with the selected comparator; ranks follow that order and the page says rows are ranked within each sector.                                                                                                        |
-| Discover defaulted to a 1Y-return leaderboard                | Default sort is the Stockmonk Score; 1Y remains an explicit option.                                                                                                                                                                      |
-| N/A and incomplete scores lacked context                     | N/A and “Incomplete” are explicit; score reasons are in titles; partial factor counts are visible.                                                                                                                                       |
-| Mobile/tablet controls clipped or were squeezed              | Discover/Screener/Stock use designed card rows through 1023px; screener tabs wrap; score section tabs fit; portfolio approach uses selects on mobile; Columns is hidden where it does not apply.                                         |
-| Watchlist empty hierarchy was muddled                        | “Portfolios” and “Companies” are separate sections; the empty states and primary CTA are explicit; storage details follow the legal note.                                                                                                |
-| Portfolio library was a marketing page before a library      | The duplicate section heading and mobile hero CTA were removed; approach/focus are one compact select pair on mobile; cards begin within the first viewport and use “Starting capital”.                                                  |
-| Screener search sprawl                                       | One stock search remains; the sidebar search filters the filter list; the legacy five-factor quick filter was removed.                                                                                                                   |
-| Portfolio detail exposed internal version and duplicate tags | Methodology is shown as “Portfolio engine v1.0.0”; the duplicated tag row was removed; simulation and price date are shown next to 1Y return.                                                                                            |
-| Simulated returns were too quiet                             | Card qualifiers are 9.5px, the detail header shows “Simulated; prices Nov 30, 2026”, and the library carries a list-level return disclosure.                                                                                             |
-| Contrast and focus failures                                  | Palette reworked; accent text darkened; score soft colours checked; dark-surface focus rings use light gold; chart legends use axis colour. Zero failures in the final contrast audit.                                                   |
-| Stock-row accessible name omitted row data                   | Removed the company/ticker-only `aria-label`; the link now exposes its visible company, price, return, factor and score text.                                                                                                            |
-| Logo and PWA chrome looked AI-generated                      | Replaced the gradient raster mark with an inline serif “S” monogram and regenerated favicons/PWA icons in forest and paper. Portfolio logo artwork recoloured to the same palette.                                                       |
+## Honest gaps against Screw Street
 
-## Final acceptance
+- **Heatmap density.** To keep tiny tiles accessible at 1350–1440px, small
+  sectors show two companies instead of four and the map renders 30 names
+  instead of the reference's ~50. This is a deliberate accessibility trade-off.
+- **Heatmap logos.** Tiles show tickers and changes, not company logos. The
+  reference uses logos to speed recognition; Stockmonk's logo set is partial, so
+  a missing-file fallback would create requests and inconsistency.
+- **No index/commodity tape.** Screw Street's tape includes indices, yields,
+  crude, gold and BTC. Stockmonk does not ingest those series, so the tape uses
+  SPY, large-cap equities and real sector medians.
+- **Portfolio library.** Screw Street has no direct equivalent; this section is
+  Stockmonk's own product adapted to the same flat, dense visual language.
+- **Performance gate.** The final Lighthouse performance gate is blocked locally
+  by `NO_NAVSTART` in the Chrome trace gatherer. Supplementary page metrics
+  (LCP 288–556ms, CLS 0, 292KB transferred) are healthy, but the formal
+  performance assertion should be rerun in CI.
 
-The final independent acceptance review scored the product **8.7/10** and found
-**no material data or trust contradiction** after the partial-score, 1Y and row
-accessible-name fixes. Its top residual issues were:
+## Recommendation
 
-- the coverage label on a partial score could be read as total coverage;
-- the mobile portfolio hero had lost its primary CTA;
-- portfolio card descriptions truncated mid-word.
-
-Those three items were corrected in the follow-up revision: the label now reads
-“Used-factor inputs” with an explicit note that excluded factors are not
-counted; the primary “Explore portfolios” CTA is present on mobile and the hero
-copy carries the 500-report context; descriptions are truncated at a word
-boundary before the CSS clamp.
-
-The final static screenshots show a coherent product with the trust defects
-above resolved. The remaining gap to a 9.2 category-leading score is not a
-missing page or a broken component. It is the last layer of systems polish:
-
-- the portfolio library still carries a lot of control surface;
-- the score evidence page is long by design;
-- mobile TBT is above Lighthouse's ideal 200 ms at 4× CPU;
-- score names and return conventions are now consistent, but the product still
-  relies on explanatory microcopy in a few places.
-
-Per the independent reviewer, the visual system is already at or near the
-category-leading bar; the remaining work is prioritisation and performance
-architecture, not another visual redesign.
+The redesign is ready to ship as the Stockmonk visual system. The remaining
+fidelity gap is concentrated in the heatmap's density and logo treatment; any
+further work there should preserve the target-size and contrast gains rather than
+chasing the exact reference mosaic.

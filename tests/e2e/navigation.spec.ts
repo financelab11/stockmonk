@@ -29,15 +29,13 @@ test.describe("navigation", () => {
         company.getByRole("link", { name: "Data sources" }),
       ).toBeVisible();
     } else {
-      await page
-        .getByRole("navigation", { name: "Mobile" })
-        .getByRole("button", { name: "More" })
-        .click();
+      await page.getByRole("button", { name: "Open navigation" }).click();
+      const dialog = page.getByRole("dialog", { name: "Navigation" });
       await expect(
-        page.getByRole("link", { name: /Watchlist/ }).first(),
+        dialog.getByRole("link", { name: /Watchlist/ }).first(),
       ).toBeVisible();
       await expect(
-        page
+        dialog
           .getByRole("link", { name: /Research methodology|Methodology/ })
           .first(),
       ).toBeVisible();
@@ -80,27 +78,27 @@ test.describe("navigation", () => {
     await expect(page).toHaveURL(/\/stocks\/NVDA/, { timeout: 15_000 });
   });
 
-  test("mobile bar starts with Discover, Portfolio and Screener", async ({
-    page,
-  }) => {
+  test("mobile drawer exposes the research destinations", async ({ page }) => {
     const width = page.viewportSize()?.width ?? 1280;
-    test.skip(
-      width >= 1024,
-      "bottom bar only renders below the desktop breakpoint",
-    );
+    test.skip(width >= 1024, "the drawer only renders below 1024px");
 
     await page.goto("/portfolio", { waitUntil: "networkidle" });
-    const nav = page.getByRole("navigation", { name: "Mobile" });
-    await expect(nav.getByRole("link")).toHaveText([
-      "Discover",
-      "Portfolio",
-      "Screener",
-    ]);
+    await page.getByRole("button", { name: "Open navigation" }).click();
+    const dialog = page.getByRole("dialog", { name: "Navigation" });
+    await expect(
+      dialog.getByRole("link", { name: /Discover/ }).first(),
+    ).toBeVisible();
+    await expect(
+      dialog.getByRole("link", { name: /Screener/ }).first(),
+    ).toBeVisible();
+    await expect(
+      dialog.getByRole("link", { name: /Portfolios/ }).first(),
+    ).toBeVisible();
+    await expect(
+      dialog.getByRole("link", { name: /Watchlist/ }).first(),
+    ).toBeVisible();
 
-    const more = nav.getByRole("button", { name: "More" });
-    await expect(more).toBeVisible();
-    await more.click();
-    const dialog = page.getByRole("dialog", { name: "More navigation" });
-    await expect(dialog.getByRole("link", { name: "Watchlist" })).toBeVisible();
+    await dialog.getByRole("button", { name: "Close navigation" }).click();
+    await expect(dialog).toHaveCount(0);
   });
 });

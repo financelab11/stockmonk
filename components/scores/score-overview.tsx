@@ -33,13 +33,13 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
         <p className="eyebrow">Stockmonk Score</p>
         <h2
           id="score-overview-heading"
-          className="display mt-1 text-[26px] tracking-[-0.025em] text-ink"
+          className="mt-1 text-[22px] font-semibold tracking-[-0.025em] text-ink"
         >
           What the evidence says
         </h2>
       </div>
 
-      <div className="mt-3 overflow-hidden rounded-lg border border-line bg-surface">
+      <div className="mt-3 overflow-hidden border border-line bg-surface">
         <div className="flex flex-wrap items-end justify-between gap-4 border-b border-line p-4 sm:p-5">
           <div className="flex items-end gap-3">
             <div>
@@ -106,7 +106,7 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
                     <span className="flex min-w-0 items-center gap-2">
                       <span
                         aria-hidden="true"
-                        className={`size-2 shrink-0 rounded-full ${included ? style.dot : "bg-line-strong"}`}
+                        className={`size-2 shrink-0 ${included ? style.dot : "bg-line-strong"}`}
                       />
                       <span className="truncate text-[14px] font-semibold text-ink sm:text-[15px]">
                         {label}
@@ -124,9 +124,9 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
                       )}
                     </span>
                     <span className="mt-1.5 flex min-w-0 items-center gap-2">
-                      <span className="h-1.5 w-24 shrink-0 overflow-hidden rounded-full bg-line sm:w-48">
+                      <span className="h-1.5 w-24 shrink-0 overflow-hidden bg-line sm:w-48">
                         <span
-                          className={`block h-full rounded-full ${included ? style.bar : "bg-line-strong"}`}
+                          className={`block h-full ${included ? style.bar : "bg-line-strong"}`}
                           style={{
                             width: `${Math.max(0, Math.min(100, component.score ?? 0))}%`,
                           }}

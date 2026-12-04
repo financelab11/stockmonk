@@ -11,10 +11,7 @@ export type DiscoveryTab = {
   description?: string;
 };
 
-/**
- * Compact segmented navigation for the company views. The active state is an
- * underline, which keeps the directory itself visually dominant.
- */
+/** Compact segmented navigation for the company views. */
 export function DiscoveryTabs({
   items,
   active,
@@ -27,7 +24,7 @@ export function DiscoveryTabs({
   return (
     <nav
       aria-label={label}
-      className="scrollbar-none flex gap-4 overflow-x-auto border-b border-line sm:gap-6"
+      className="flex flex-wrap items-center gap-1 border-y border-line bg-paper-deep p-1"
     >
       {items.map((item) => {
         const isActive = item.id === active;
@@ -37,24 +34,21 @@ export function DiscoveryTabs({
             href={item.href}
             prefetch={false}
             aria-current={isActive ? "page" : undefined}
-            className={`relative shrink-0 pb-3 pt-1 text-[13px] font-semibold transition-colors ${
-              isActive ? "text-ink" : "text-muted hover:text-ink"
+            className={`inline-flex h-8 shrink-0 items-center gap-1.5 px-3 text-[11px] font-semibold transition-colors ${
+              isActive
+                ? "bg-ink text-white"
+                : "text-muted hover:bg-surface hover:text-ink"
             }`}
           >
             {item.label}
             {item.count != null && (
-              <>
-                {" "}
-                <span className="tabular ml-0.5 hidden text-[11px] font-medium text-muted sm:inline">
-                  {item.count}
-                </span>
-              </>
-            )}
-            {isActive && (
               <span
-                aria-hidden="true"
-                className="absolute inset-x-0 -bottom-px h-0.5 rounded-full bg-brand"
-              />
+                className={`tabular text-[9px] font-medium ${
+                  isActive ? "text-white/60" : "text-faint"
+                }`}
+              >
+                {item.count}
+              </span>
             )}
           </Link>
         );

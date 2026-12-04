@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Bookmark, ShieldCheck, Sigma } from "lucide-react";
+import { ArrowRight, Bookmark, ShieldCheck } from "lucide-react";
 import { PortfolioDiscovery } from "@/components/portfolios/portfolio-discovery";
 import { getLatestDataDate } from "@/lib/data-date";
 import { Disclaimer } from "@/components/ui/disclaimer";
@@ -49,72 +49,74 @@ export default function PortfolioPage() {
         ]}
       />
 
-      <header className="relative overflow-hidden border-b border-line bg-brand-deep text-white">
-        <div className="container-page relative py-6 sm:py-9">
-          <div className="grid gap-6 lg:grid-cols-[1.45fr_0.85fr] lg:items-center">
-            <div>
-              <p className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-2.5 py-1 text-[10px] font-semibold tracking-wide text-white/85">
-                <Sigma aria-hidden="true" className="size-3" />
-                Stockmonk Portfolio
-              </p>
-              <h1 className="display mt-3 max-w-2xl text-[32px] leading-[1.04] tracking-[-0.03em] sm:text-[42px]">
-                Strategies, not stock tips.
-              </h1>
-              <p className="mt-2.5 max-w-2xl text-[13px] leading-relaxed text-white/80 sm:text-[14px]">
-                {index.portfolios.length} model portfolios built from{" "}
-                {index.universeSize.toLocaleString("en-US")} scored US companies
-                and {index.researchUniverseSize.toLocaleString("en-US")}{" "}
-                research reports. Every holding, weight and review is visible.
-              </p>
-              <div className="mt-4 flex flex-wrap items-center gap-2">
-                <a href="#portfolios" className="btn btn-brand">
-                  Explore portfolios
-                  <ArrowRight aria-hidden="true" className="size-4" />
-                </a>
-                <a
-                  href="#how-it-works"
-                  className="btn hidden border border-white/25 bg-white/5 text-white hover:bg-white/10 sm:inline-flex"
-                >
-                  How it works
-                </a>
-              </div>
-              <p className="mt-3 flex items-center gap-1.5 text-[10.5px] text-white/60">
-                <ShieldCheck aria-hidden="true" className="size-3.5" />
-                Model portfolios, not personal advice.
-              </p>
-            </div>
-
-            <div className="hidden border-l border-white/15 pl-6 lg:block">
-              <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-white/65">
-                Construction engine
-              </p>
-              <dl className="mt-4 grid grid-cols-2 gap-x-5 gap-y-4">
-                {[
-                  ["Coverage", index.universeSize.toLocaleString("en-US")],
-                  [
-                    "Research",
-                    index.researchUniverseSize.toLocaleString("en-US"),
-                  ],
-                  [
-                    "Strategies",
-                    index.portfolios.length.toLocaleString("en-US"),
-                  ],
-                  ["Factors", "G / Q / V / T"],
-                ].map(([label, value]) => (
-                  <div key={label}>
-                    <dt className="text-[10px] text-white/65">{label}</dt>
-                    <dd className="tabular mt-1 text-[19px] font-semibold text-white">
-                      {value}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
+      <header className="container-page pt-4 pb-4 sm:pt-5">
+        <nav
+          aria-label="Breadcrumb"
+          className="hidden items-center gap-1.5 text-[10.5px] text-muted sm:flex"
+        >
+          <a href="/" className="hover:text-ink">
+            Home
+          </a>
+          <span aria-hidden="true">/</span>
+          <span className="text-ink">Portfolio</span>
+        </nav>
+        <div className="mt-1 flex flex-col gap-4 sm:mt-2 lg:flex-row lg:items-end lg:justify-between">
+          <div>
+            <h1 className="max-w-3xl text-[30px] font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-[36px]">
+              Strategies, not stock tips.
+            </h1>
+            <p className="mt-1.5 max-w-2xl text-[11.5px] leading-relaxed text-muted">
+              {index.portfolios.length} model portfolios built from{" "}
+              {index.universeSize.toLocaleString("en-US")} scored US companies
+              and {index.researchUniverseSize.toLocaleString("en-US")} research
+              reports. Every holding, weight and review is visible.
+            </p>
+            <div className="mt-3 flex flex-wrap items-center gap-2">
+              <a href="#portfolios" className="btn btn-primary h-8 min-h-0 px-3 text-[10.5px]">
+                Explore portfolios
+                <ArrowRight aria-hidden="true" className="size-3" />
+              </a>
+              <a
+                href="#how-it-works"
+                className="btn btn-ghost h-8 min-h-0 px-3 text-[10.5px]"
+              >
+                How it works
+              </a>
+              <span className="ml-1 flex items-center gap-1.5 text-[9.5px] text-faint">
+                <ShieldCheck aria-hidden="true" className="size-3" />
+                Model portfolios, not personal advice
+              </span>
             </div>
           </div>
+
+          <dl className="grid shrink-0 grid-cols-2 border border-line sm:grid-cols-4 lg:w-[420px]">
+            {[
+              ["Coverage", index.universeSize.toLocaleString("en-US")],
+              ["Research", index.researchUniverseSize.toLocaleString("en-US")],
+              ["Strategies", index.portfolios.length.toLocaleString("en-US")],
+              ["Factors", "G / Q / V / T"],
+            ].map(([label, value], position) => (
+              <div
+                key={label}
+                className={`px-3 py-2.5 ${
+                  position % 2 === 1 ? "border-l border-line" : ""
+                } ${position > 1 ? "border-t border-line sm:border-t-0" : ""} ${
+                  position > 0 ? "sm:border-l sm:border-line" : ""
+                }`}
+              >
+                <dt className="text-[8.5px] uppercase tracking-[0.06em] text-faint">
+                  {label}
+                </dt>
+                <dd className="tabular mt-0.5 text-[14px] font-semibold text-ink">
+                  {value}
+                </dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </header>
 
-      <div className="pt-5">
+      <div className="pt-2">
         <PortfolioDiscovery
           portfolios={index.portfolios}
           asOf={getLatestDataDate()}
@@ -127,7 +129,7 @@ export default function PortfolioPage() {
       >
         <div className="max-w-2xl">
           <p className="kicker">How it works</p>
-          <h2 className="display mt-2 text-[28px] tracking-[-0.025em] text-ink sm:text-[34px]">
+          <h2 className="mt-1 text-[22px] font-semibold tracking-[-0.025em] text-ink sm:text-[26px]">
             Systematic construction, transparent reviews.
           </h2>
         </div>
@@ -149,11 +151,11 @@ export default function PortfolioPage() {
               body: "Performance is a clearly labelled current-constituent simulation. Rebalancing proposals are explainable candidates, never automatic trades.",
             },
           ].map((item) => (
-            <article key={item.step} className="card p-4">
-              <span className="tabular text-[11px] font-medium text-brand">
+            <article key={item.step} className="border border-line bg-surface p-4">
+              <span className="tabular text-[10px] font-medium text-faint">
                 {item.step}
               </span>
-              <h3 className="display mt-2 text-[17px] leading-[1.2] text-ink">
+              <h3 className="mt-1.5 text-[14px] font-semibold leading-[1.25] text-ink">
                 {item.title}
               </h3>
               <p className="mt-1.5 text-[12.5px] leading-[1.6] text-muted">
@@ -162,7 +164,7 @@ export default function PortfolioPage() {
             </article>
           ))}
         </div>
-        <div className="mt-4 flex flex-wrap items-center gap-2 rounded-lg border border-line bg-paper-deep px-3.5 py-3">
+        <div className="mt-4 flex flex-wrap items-center gap-2 border border-line bg-paper-deep px-3.5 py-3">
           <Bookmark aria-hidden="true" className="size-4 text-brand" />
           <p className="mr-auto text-[11px] text-muted">
             Save portfolios to your local-first watchlist. No account required.

@@ -5,24 +5,29 @@ export function HomeSectionHeading({
   href,
   linkLabel = "View all",
   id,
+  note,
 }: {
   title: string;
   href?: string;
   linkLabel?: string;
   id?: string;
+  note?: string;
 }) {
   return (
-    <div className="flex items-end justify-between gap-4">
-      <h2
-        id={id}
-        className="display text-[26px] leading-tight tracking-[-0.025em] text-graphite sm:text-[31px]"
-      >
-        {title}
-      </h2>
+    <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-1 border-b border-line pb-2">
+      <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+        <h2
+          id={id}
+          className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink"
+        >
+          {title}
+        </h2>
+        {note && <span className="text-[10px] text-faint">{note}</span>}
+      </div>
       {href && (
         <a
           href={href}
-          className="inline-flex shrink-0 items-center gap-1 text-[11px] font-medium text-steel hover:text-graphite"
+          className="inline-flex shrink-0 items-center gap-1 text-[10.5px] font-semibold text-ink hover:underline"
         >
           {linkLabel}
           <ArrowRight aria-hidden="true" className="size-3" />

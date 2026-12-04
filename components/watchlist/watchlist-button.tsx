@@ -21,7 +21,7 @@ export function WatchlistButton({
       onClick={() => toggle(ticker)}
       aria-pressed={active}
       aria-label={active ? `Remove from watchlist: ${ticker}` : `Add to watchlist: ${ticker}`}
-      className={`btn ${active ? "btn-brand" : "btn-ghost"} ${compact ? "px-3" : ""} ${className}`}
+      className={`btn ${active ? "btn-primary" : "btn-ghost"} ${compact ? "px-3" : ""} ${className}`}
     >
       {active ? (
         <BookmarkCheck aria-hidden="true" className="size-4" />

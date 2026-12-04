@@ -127,10 +127,10 @@ function FilterChip({
       type="button"
       aria-pressed={active}
       onClick={onClick}
-      className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-[11px] font-semibold transition-colors ${
+      className={`inline-flex shrink-0 items-center gap-1.5 border px-2.5 py-1.5 text-[10.5px] font-semibold transition-colors ${
         active
-          ? "border-brand-deep bg-brand-deep text-white"
-          : "border-line bg-surface text-ink-soft hover:border-brand/40 hover:text-brand"
+          ? "border-ink bg-ink text-white"
+          : "border-line bg-surface text-ink-soft hover:bg-paper-deep hover:text-ink"
       }`}
     >
       {active && <Check aria-hidden="true" className="size-3" />}
@@ -380,16 +380,9 @@ export function PortfolioDiscovery({
   return (
     <section id="portfolios" className="container-page scroll-mt-24">
       <h2 className="sr-only">Portfolio library</h2>
-      <div className="flex flex-col gap-3 border-b border-line pb-3 sm:flex-row sm:items-center sm:justify-between">
-        <p className="hidden max-w-md text-[12px] leading-relaxed text-muted sm:block">
-          <span className="tabular font-semibold text-ink">
-            {portfolios.length}
-          </span>{" "}
-          model strategies built from the same scored US universe. Every
-          holding, weight and review is visible.
-        </p>
+      <div className="flex flex-col gap-3 border-b border-line pb-3 sm:flex-row sm:items-center sm:justify-start">
         <div className="flex items-center gap-2">
-          <label className="relative flex-1 sm:w-72">
+          <label className="relative flex-1 sm:w-80">
             <span className="sr-only">Search portfolios</span>
             <Search
               aria-hidden="true"
@@ -400,14 +393,14 @@ export function PortfolioDiscovery({
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               placeholder="Search portfolios"
-              className="h-9 w-full rounded-full border border-line bg-surface pl-8 pr-8 text-[12px] text-ink outline-none transition-colors placeholder:text-faint focus:border-brand/50"
+              className="h-9 w-full border border-line-strong bg-surface pl-8 pr-8 text-[12px] text-ink outline-none transition-colors placeholder:text-faint focus:border-ink"
             />
             {query && (
               <button
                 type="button"
                 onClick={() => setQuery("")}
                 aria-label="Clear search"
-                className="absolute right-2 top-1/2 -translate-y-1/2 rounded-full p-1 text-faint hover:text-ink"
+                className="absolute right-2 top-1/2 -translate-y-1/2 p-1 text-faint hover:text-ink"
               >
                 <X aria-hidden="true" className="size-3.5" />
               </button>
@@ -422,12 +415,12 @@ export function PortfolioDiscovery({
                 : "Filters"
             }
             aria-expanded={filterOpen}
-            className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border border-line bg-surface px-3 text-[11px] font-semibold text-ink-soft transition-colors hover:border-brand/40 hover:text-brand"
+            className="inline-flex h-9 shrink-0 items-center gap-1.5 border border-line-strong bg-surface px-2.5 text-[10.5px] font-semibold text-ink-soft transition-colors hover:bg-paper-deep hover:text-ink"
           >
             <SlidersHorizontal aria-hidden="true" className="size-3.5" />
             Filters
             {activeFilterCount > 0 && (
-              <span className="rounded-full bg-brand-deep px-1.5 py-0.5 text-[9px] text-white">
+              <span className="bg-ink px-1.5 py-0.5 text-[9px] text-white">
                 {activeFilterCount}
               </span>
             )}
@@ -439,7 +432,7 @@ export function PortfolioDiscovery({
         <div
           role="group"
           aria-label="Portfolio approach"
-          className="hidden flex-wrap gap-x-5 gap-y-2 lg:flex"
+          className="hidden flex-wrap items-center gap-1 border border-line bg-paper-deep p-1 lg:flex"
         >
           {APPROACHES.map((item) => {
             const active = category === item;
@@ -449,10 +442,10 @@ export function PortfolioDiscovery({
                 type="button"
                 aria-pressed={active}
                 onClick={() => setCategory(item)}
-                className={`shrink-0 border-b-2 pb-1.5 text-[12.5px] font-semibold transition-colors ${
+                className={`h-7 shrink-0 px-2.5 text-[10.5px] font-semibold transition-colors ${
                   active
-                    ? "border-brand text-ink"
-                    : "border-transparent text-muted hover:border-line-strong hover:text-ink"
+                    ? "bg-ink text-white"
+                    : "text-muted hover:bg-surface hover:text-ink"
                 }`}
               >
                 {item === "All Portfolios" ? "All portfolios" : item}
@@ -473,7 +466,7 @@ export function PortfolioDiscovery({
             }
             onChange={(event) => setCategory(event.target.value)}
             aria-label="Portfolio approach"
-            className="h-8 min-w-0 flex-1 rounded-md border border-line bg-surface px-2 text-[11.5px] font-semibold text-ink-soft outline-none focus:border-brand/60"
+            className="h-8 min-w-0 flex-1 border border-line-strong bg-surface px-2 text-[11px] font-semibold text-ink-soft outline-none focus:border-ink"
           >
             {APPROACHES.map((item) => (
               <option key={item} value={item}>
@@ -493,7 +486,7 @@ export function PortfolioDiscovery({
               setCategory(event.target.value || "All Portfolios")
             }
             aria-label="Portfolio focus"
-            className="h-8 max-w-[220px] rounded-md border border-line bg-surface px-2 text-[11.5px] font-semibold text-ink-soft outline-none focus:border-brand/60"
+            className="h-8 max-w-[220px] border border-line-strong bg-surface px-2 text-[11px] font-semibold text-ink-soft outline-none focus:border-ink"
           >
             <option value="">Any focus</option>
             {FOCUS_CATEGORIES.map((item) => (
@@ -505,7 +498,7 @@ export function PortfolioDiscovery({
         </label>
       </div>
 
-      <div className="mt-4 flex flex-col gap-2 rounded-lg border border-line bg-paper-deep px-3 py-2 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mt-3 flex flex-col gap-2 border border-line bg-paper-deep px-3 py-2 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-[11px] text-muted">
           <span className="tabular font-semibold text-ink">
             {sorted.length}
@@ -517,7 +510,7 @@ export function PortfolioDiscovery({
           <div
             role="group"
             aria-label="Return period"
-            className="inline-flex rounded-full border border-line bg-surface p-0.5"
+            className="inline-flex border border-line bg-surface p-0.5"
           >
             {(["1M", "6M", "1Y"] as const).map((item) => (
               <button
@@ -525,7 +518,7 @@ export function PortfolioDiscovery({
                 type="button"
                 aria-pressed={period === item}
                 onClick={() => setPeriod(item)}
-                className={`rounded-full px-2.5 py-1 text-[10px] font-semibold ${
+                className={`px-2.5 py-1 text-[10px] font-semibold ${
                   period === item
                     ? "bg-ink text-white"
                     : "text-muted hover:text-ink"
@@ -540,7 +533,7 @@ export function PortfolioDiscovery({
             value={sort}
             onChange={(event) => setSort(event.target.value as SortId)}
             aria-label="Sort portfolios"
-            className="hidden h-8 max-w-[210px] rounded-full border border-line bg-surface px-2.5 text-[10.5px] font-semibold text-ink-soft outline-none sm:block"
+            className="hidden h-8 max-w-[210px] border border-line-strong bg-surface px-2 text-[10.5px] font-semibold text-ink-soft outline-none sm:block"
           >
             {SORTS.map((option) => (
               <option key={option.id} value={option.id}>
@@ -554,7 +547,7 @@ export function PortfolioDiscovery({
             onClick={() => setSortOpen(true)}
             aria-label="Sort portfolios"
             aria-expanded={sortOpen}
-            className="inline-flex h-8 items-center gap-1 rounded-full border border-line bg-surface px-2.5 text-[10.5px] font-semibold text-ink-soft sm:hidden"
+            className="inline-flex h-8 items-center gap-1 border border-line-strong bg-surface px-2.5 text-[10.5px] font-semibold text-ink-soft sm:hidden"
           >
             Sort
             <ChevronDown aria-hidden="true" className="size-3" />
@@ -573,8 +566,8 @@ export function PortfolioDiscovery({
           ))}
         </div>
       ) : (
-        <div className="mt-6 rounded-lg border border-dashed border-line bg-surface px-5 py-12 text-center">
-          <p className="display text-[22px] text-ink">
+        <div className="mt-6 border border-line bg-surface px-5 py-12 text-center">
+          <p className="text-[18px] font-semibold text-ink">
             No portfolios match those filters
           </p>
           <p className="mx-auto mt-1 max-w-md text-[12px] leading-relaxed text-muted">
@@ -624,7 +617,7 @@ export function PortfolioDiscovery({
             role="dialog"
             aria-modal="true"
             aria-labelledby="portfolio-filter-title"
-            className="portfolio-sheet-in flex max-h-[88vh] w-full max-w-xl flex-col rounded-t-lg border border-line bg-surface shadow-float sm:rounded-lg"
+            className="portfolio-sheet-in flex max-h-[88vh] w-full max-w-xl flex-col border border-line bg-surface shadow-[0_24px_64px_-32px_rgba(0,0,0,0.4)]"
           >
             <div className="flex items-center justify-between border-b border-line px-4 py-3">
               <div>
@@ -642,7 +635,7 @@ export function PortfolioDiscovery({
                 type="button"
                 onClick={() => setFilterOpen(false)}
                 aria-label="Close filters"
-                className="rounded-full border border-line p-1.5 text-muted hover:text-ink"
+                className="border border-line p-1.5 text-muted hover:bg-paper-deep hover:text-ink"
               >
                 <X aria-hidden="true" className="size-4" />
               </button>
@@ -777,7 +770,7 @@ export function PortfolioDiscovery({
             role="dialog"
             aria-modal="true"
             aria-label="Sort portfolios"
-            className="portfolio-sheet-in w-full rounded-t-lg border border-line bg-surface pb-[env(safe-area-inset-bottom)] shadow-float"
+            className="portfolio-sheet-in w-full border border-line bg-surface pb-[env(safe-area-inset-bottom)] shadow-[0_24px_64px_-32px_rgba(0,0,0,0.4)]"
           >
             <div className="flex items-center justify-between border-b border-line px-4 py-3">
               <h2 className="text-[15px] font-semibold text-ink">Sort by</h2>
@@ -785,7 +778,7 @@ export function PortfolioDiscovery({
                 type="button"
                 onClick={() => setSortOpen(false)}
                 aria-label="Close sorting"
-                className="rounded-full border border-line p-1.5 text-muted"
+                className="border border-line p-1.5 text-muted hover:bg-paper-deep"
               >
                 <X aria-hidden="true" className="size-4" />
               </button>

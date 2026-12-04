@@ -200,8 +200,8 @@ export function ResearchArticle({
 
   return (
     <>
-      <header className="surface-tint border-b border-line">
-        <div className="container-page py-6 lg:py-9">
+      <header className="border-b border-line bg-surface">
+        <div className="container-page py-4 sm:py-5">
           <nav
             aria-label="Breadcrumb"
             className="flex flex-wrap items-center gap-1.5 text-[10.5px] text-muted"
@@ -209,20 +209,20 @@ export function ResearchArticle({
             <Link href="/" className="hover:text-ink">
               Home
             </Link>
-            <span aria-hidden="true">›</span>
+            <span aria-hidden="true">/</span>
             <Link href={marketHref} className="hover:text-ink">
               {marketLabel}
             </Link>
-            <span aria-hidden="true">›</span>
+            <span aria-hidden="true">/</span>
             <Link href={allStocksHref} className="hover:text-ink">
               {data.sector}
             </Link>
-            <span aria-hidden="true">›</span>
+            <span aria-hidden="true">/</span>
             <span className="text-ink">{data.ticker}</span>
           </nav>
 
           {archived && (
-            <div className="mt-3 rounded-lg border border-line bg-paper-deep px-3 py-2 text-[12px] leading-relaxed text-muted">
+            <div className="mt-3 border border-line bg-paper-deep px-3 py-2 text-[11px] leading-relaxed text-muted">
               <span className="font-semibold text-ink">Archived coverage.</span>{" "}
               {archived.name} last traded on {formatDate(archived.lastTraded)}{" "}
               after the {archived.acquirer} transaction. Final consideration:{" "}
@@ -231,70 +231,102 @@ export function ResearchArticle({
             </div>
           )}
 
-          <div className="mt-5 flex flex-col gap-5 lg:flex-row lg:items-start lg:justify-between">
-            <div className="flex min-w-0 gap-4">
+          <div className="mt-3 flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
+            <div className="flex min-w-0 gap-3">
               <StockLogoStatic
                 ticker={data.ticker}
-                size={54}
-                className="mt-0.5 rounded-lg"
+                size={50}
+                className="mt-0.5"
               />
               <div className="min-w-0">
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-[11.5px] font-semibold text-ink">
+                <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                  <h1 className="text-[27px] font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-[32px]">
                     {data.name}
-                  </span>
-                  <span className="font-mono text-[11px] font-semibold text-brand">
+                  </h1>
+                  <span className="text-[11px] font-semibold text-muted">
                     {data.ticker}
                   </span>
                 </div>
-                <p className="mt-0.5 text-[10px] text-muted">
-                  {data.sector}
-                  {data.industry && data.industry !== data.sector
-                    ? ` · ${data.industry}`
-                    : ""}
-                </p>
-                <h1 className="display mt-1 text-[28px] leading-[1.06] tracking-[-0.028em] text-ink sm:text-[42px]">
-                  {story.title}
-                </h1>
-                <p className="mt-2 max-w-2xl text-[14px] leading-relaxed text-ink-soft">
-                  {story.dek}
-                </p>
-                <div className="mt-3 hidden flex-wrap items-center gap-2 sm:flex">
-                  <FactorChips
-                    chips={data.factorChips.filter(
-                      (chip) => chip.key !== "growth",
-                    )}
-                    limit={4}
-                  />
+                <div className="mt-1.5 flex flex-wrap items-center gap-1">
+                  <span className="border border-line bg-surface px-1.5 py-0.5 text-[9px] font-medium text-muted">
+                    {marketLabel}
+                  </span>
+                  <span className="border border-line bg-surface px-1.5 py-0.5 text-[9px] font-medium text-muted">
+                    {data.sector}
+                  </span>
+                  {data.industry && data.industry !== data.sector && (
+                    <span className="border border-line bg-surface px-1.5 py-0.5 text-[9px] font-medium text-muted">
+                      {data.industry}
+                    </span>
+                  )}
+                  {archived && (
+                    <span className="border border-line bg-paper-deep px-1.5 py-0.5 text-[9px] font-medium text-muted">
+                      Archived
+                    </span>
+                  )}
                 </div>
-                <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[10.5px] text-muted">
+                <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[9.5px] text-faint">
                   <span className="inline-flex items-center gap-1">
-                    <CalendarDays aria-hidden="true" className="size-3.5" />
+                    <CalendarDays aria-hidden="true" className="size-3" />
                     Updated {formatDate(data.updatedAt.slice(0, 10))}
                   </span>
                   {sourceStory.narrativeUpdatedAt && (
                     <span className="inline-flex items-center gap-1">
-                      <PenLine aria-hidden="true" className="size-3.5" />
+                      <PenLine aria-hidden="true" className="size-3" />
                       Analysis {formatDate(sourceStory.narrativeUpdatedAt)}
                     </span>
                   )}
                   <span className="inline-flex items-center gap-1">
-                    <Clock3 aria-hidden="true" className="size-3.5" />
+                    <Clock3 aria-hidden="true" className="size-3" />
                     {story.readingMinutes} min read
                   </span>
                 </div>
               </div>
             </div>
 
-            <div className="flex shrink-0 flex-wrap items-center gap-2 lg:flex-col lg:items-end">
-              <WatchlistButton ticker={data.ticker} />
-              <ShareButtons
-                title={`${data.name} (${data.ticker}) research — Stockmonk`}
+            <div className="flex shrink-0 flex-col gap-2 sm:flex-row sm:items-start lg:flex-col lg:items-end">
+              {!archived && (
+                <div className="text-left sm:text-right">
+                  <div className="flex items-baseline gap-2 sm:justify-end">
+                    <span className="tabular text-[26px] font-semibold leading-none tracking-[-0.02em] text-ink">
+                      {quoteMoney(data.latestPrice.close)}
+                    </span>
+                    <PriceChange
+                      value={data.latestPrice.changePct}
+                      className="text-[11px]"
+                    />
+                  </div>
+                  <p className="mt-1 text-[9px] text-faint">
+                    Close {formatDate(data.latestPrice.asOf)} ·{" "}
+                    {quoteCurrency}
+                  </p>
+                </div>
+              )}
+              <div className="flex flex-wrap gap-1.5">
+                <WatchlistButton ticker={data.ticker} />
+                <ShareButtons
+                  title={`${data.name} (${data.ticker}) research — Stockmonk`}
+                />
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-4 max-w-4xl border-t border-line pt-3">
+            <h2 className="text-[19px] font-semibold leading-[1.25] tracking-[-0.02em] text-ink sm:text-[22px]">
+              {story.title}
+            </h2>
+            <p className="mt-1.5 max-w-3xl text-[11.5px] leading-relaxed text-muted">
+              {story.dek}
+            </p>
+            <div className="mt-2.5 hidden flex-wrap items-center gap-1.5 sm:flex">
+              <FactorChips
+                chips={data.factorChips.filter((chip) => chip.key !== "growth")}
+                limit={4}
               />
             </div>
           </div>
 
-          <dl className="mt-6 grid grid-cols-2 border-y border-line sm:grid-cols-3 md:grid-cols-4 lg:flex lg:overflow-visible">
+          <dl className="mt-4 grid grid-cols-2 border border-line sm:grid-cols-3 md:grid-cols-4 lg:flex lg:overflow-visible">
             {[
               {
                 label: archived ? "Final close" : "Last close",
@@ -357,17 +389,17 @@ export function ResearchArticle({
               }) => (
                 <div
                   key={item.label}
-                  className={`min-w-0 border-b border-r border-line px-4 py-3 last:border-r-0 lg:min-w-[132px] lg:flex-1 lg:border-b-0 ${
+                  className={`min-w-0 border-b border-r border-line px-3 py-2.5 last:border-r-0 lg:min-w-[118px] lg:flex-1 lg:border-b-0 ${
                     item.fullOnMobile
                       ? "col-span-2 flex items-baseline justify-between gap-3 sm:col-span-1 sm:block md:col-span-2 lg:col-span-1"
                       : ""
                   } ${item.hideOnMobile ? "hidden sm:block" : ""}`}
                 >
-                  <dt className="text-[9.5px] font-bold uppercase tracking-[0.1em] text-muted">
+                  <dt className="text-[8.5px] font-semibold uppercase tracking-[0.06em] text-faint">
                     {item.label}
                   </dt>
                   <dd
-                    className={`tabular mt-1 text-[17px] font-semibold leading-none ${
+                    className={`tabular mt-1 text-[15px] font-semibold leading-none ${
                       item.tone ?? "text-ink"
                     }`}
                   >
@@ -381,12 +413,6 @@ export function ResearchArticle({
             )}
           </dl>
 
-          {v2Score && (
-            <div className="mt-4">
-              <V2Scorecard record={v2Score} />
-            </div>
-          )}
-
           {!archived && (
             <div className="mt-4">
               <LazyPriceChart
@@ -394,8 +420,14 @@ export function ResearchArticle({
                 initialData={prices}
                 currency={quoteCurrency}
                 priceBasePath={priceBasePath}
-                height={220}
+                height={300}
               />
+            </div>
+          )}
+
+          {v2Score && (
+            <div className="mt-4">
+              <V2Scorecard record={v2Score} />
             </div>
           )}
         </div>
@@ -407,7 +439,7 @@ export function ResearchArticle({
             <Toc ticker={data.ticker} />
           </aside>
 
-          <article className="article-body min-w-0 max-w-[800px]">
+          <article className="article-body min-w-0">
             <div className="mb-5 lg:hidden">
               <MobileToc />
             </div>
@@ -588,10 +620,10 @@ export function ResearchArticle({
                             {kpi.value == null
                               ? "N/A"
                               : formatKpi(kpi.value, kpi.unit)}
+                            <span className="mt-0.5 block text-[10px] font-normal text-faint">
+                              {kpi.period}
+                            </span>
                           </dd>
-                          <p className="mt-0.5 text-[10px] text-faint">
-                            {kpi.period}
-                          </p>
                         </div>
                       ))}
                   </dl>

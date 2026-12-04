@@ -1,30 +1,66 @@
 # Stockmonk reference board
 
-The reference pass focused on real financial products and premium workflow software, not generic inspiration galleries. Public pages were inspected in the browser; no MCP integrations were available.
+Last updated: 2026-12-05
 
-| Reference | What was studied | What Stockmonk adopts |
-|---|---|---|
-| **Robinhood** — robinhood.com | Consumer investing clarity, large prices, calm surfaces | Large tabular quotes, plain-language labels, restrained colour |
-| **Public.com** — public.com | Social investing and company identity | Company logos, compact identity rows, watchlist affordances |
-| **TradingView** — tradingview.com | Chart interaction, timeframes, crosshair, volume | Lightweight Charts price panel, range switcher, volume and tooltip |
-| **Koyfin** — koyfin.com | Institutional financial dashboards | Dense but aligned metric strips and comparison tables |
-| **Finviz** — finviz.com | Screening density and scanability | Screener table priorities, factor columns, compact rows |
-| **Wealthfront** — wealthfront.com | Premium wealth presentation | Warm neutral surfaces, confident editorial hierarchy |
-| **Linear** — linear.app | Navigation, type, spacing, interaction polish | Persistent sidebar, quiet borders, fast focus states |
-| **Ramp** — ramp.com | Fintech tables and operational clarity | Tabular numerals, compact rows, restrained accents |
-| **Stripe** — stripe.com | Information hierarchy and consistency | Section rhythm, hairline dividers, one accent per surface |
-| **Sharesight** — sharesight.com | Portfolio performance analytics | Return context, benchmark comparison, holdings clarity |
-| **Bloomberg Terminal** | Analytical depth and data hierarchy | Data-first layouts, but deliberately calmer and more accessible |
+## Primary reference
 
-## Design decisions
+**Screw Street — https://screwstreet.com/**
 
-1. **Persistent research sidebar over a marketing top nav.** The product is a workspace; navigation should stay visible.
-2. **Editorial serif for hierarchy, Inter for data.** The serif gives Stockmonk a research identity; Inter keeps numbers legible.
-3. **Warm paper and forest ink.** Avoids both generic blue SaaS and generic beige finance templates. Saffron is the single signal accent.
-4. **Ranked rows instead of stock cards.** Discovery should scan like a research list, not a card catalogue.
-5. **Mobile screening rows instead of horizontal table scrolling.** The desktop table remains for density; mobile gets a purpose-built row.
-6. **Compact score bands instead of four large score cards.** Scores remain visible without dominating the report.
-7. **One chart-led moment per page.** Price chart on company/score pages; portfolio performance on portfolio pages.
-8. **Progressive disclosure.** Evidence tables and detailed financial data remain available but not simultaneous.
-9. **No fabricated values.** Empty and limited-data states are explicit.
-10. **Motion is subordinate to reading.** Short colour/border transitions and disclosure states only.
+The live site was inspected in Chromium at 1440px, 1920px and 390px. Pages
+audited:
+
+- `/` (market heatmap, Stock of the Day, Today's Board, Screen the Market)
+- `/stock/NVDA` (company header, price chart, metric strip, section tabs)
+- `/street-grid` (filter panel, screen table, dense controls)
+- `/movers` (change cells, sortable table, period tabs)
+- `/sectors` and `/market-mood` (market-summary layouts)
+- mobile captures of the home, company and movers pages
+
+Evidence collected: screenshots in the local audit folder, computed styles for
+the body, headers, tables, buttons, rail and tape, and the `:root` CSS custom
+properties from the production stylesheet.
+
+## What the reference does
+
+| Reference trait | Stockmonk adaptation |
+|---|---|
+| Instrument Sans everywhere, 13.5px body | Self-hosted Instrument Sans; serif removed |
+| Market tape at 36px on `#0b0b0b` | Real Stockmonk quotes (SPY + large caps), no invented indices |
+| 68px white header with a rectangular search field | Same dimensions; StockMonk search palette |
+| 80px white icon rail with tiny labels | Home, Discover, Screener, Portfolios, Watchlist; reference links below |
+| 1320px content width | Same max width and 24px gutters |
+| Page title 32/600, section title 20/600 | Shared `.type-*` and page header rules |
+| Flat white cards, 1px `#e6e6e6`, radius 0 | `card`, `terminal-panel`, square controls |
+| Orange primary action, black secondary | Orange "Open screener"; black active segmented items |
+| Dense sortable tables with tinted change cells | Discover, screener, research board, portfolio tables |
+| Market heatmap: area = cap, colour = return | Real top-cap companies from the Stockmonk universe |
+| Right-side market summary panel | SPY quote + real sector medians, not fake indices |
+| Company page: price, chart, metric strip, tabs | Same hierarchy, with StockMonk's report title and evidence |
+| Street Grid filter panel with histogram ranges | Existing screener sidebar, restyled |
+| Quiet hover states, short transitions | 120–180ms colour/border transitions, reduced-motion support |
+
+## What was deliberately not copied
+
+- Screw Street's index, commodity, crypto and ETF quote set. Stockmonk does not
+  ingest those series, so the tape and right panel use real Stockmonk data.
+- Street AI, sign-up, alerts, premium billing and account features. Stockmonk
+  has no equivalent backend and does not fabricate one.
+- Screw Street's saved-screen account flow. Stockmonk keeps its local-first
+  watchlist and existing screener URLs.
+- Their logo, copy, data or proprietary scoring. Only the visual language,
+  dimensions and component behaviour were adapted.
+
+## Design conclusions
+
+1. **The terminal is the identity.** White paper, black ink, amber signal and
+   hairlines; no warm-paper editorial theme, serif or dark sidebar.
+2. **Density is a feature.** Tables and metric strips carry the product; cards
+   are reserved for genuinely grouped content.
+3. **Numbers need alignment and air.** Tabular numerals, right alignment, 1px
+   row rules and tinted change cells.
+4. **The homepage is a market page, not a landing page.** Heatmap and research
+   data lead; the marketing copy lives in one restrained CTA band.
+5. **One component language.** The same buttons, tabs, chips, tables and charts
+   appear on Discover, Screener, company, score, portfolio and editorial pages.
+6. **No fabricated market data.** The Stockmonk universe is the source for every
+   quote, sector median and heatmap tile.

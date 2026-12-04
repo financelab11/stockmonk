@@ -102,7 +102,7 @@ export function ConsensusPanel({
               Provider labels, not Stockmonk
             </p>
           </div>
-          <div className="mt-2 flex h-3 overflow-hidden rounded-full bg-paper-deep">
+          <div className="mt-2 flex h-3 overflow-hidden bg-paper-deep">
             <span
               className="bg-positive"
               style={{ width: `${total ? (buys / total) * 100 : 0}%` }}
@@ -118,17 +118,17 @@ export function ConsensusPanel({
           </div>
           <div className="mt-2 flex flex-wrap gap-3 text-[10.5px] text-muted">
             <span>
-              <span className="mr-1 inline-block size-2 rounded-full bg-positive" />
+              <span className="mr-1 inline-block size-2 bg-positive" />
               Buy / strong buy: {buys}{" "}
               {total ? `(${formatPercent(buys / total, 0)})` : ""}
             </span>
             <span>
-              <span className="mr-1 inline-block size-2 rounded-full bg-warning" />
+              <span className="mr-1 inline-block size-2 bg-warning" />
               Hold: {holds}{" "}
               {total ? `(${formatPercent(holds / total, 0)})` : ""}
             </span>
             <span>
-              <span className="mr-1 inline-block size-2 rounded-full bg-danger" />
+              <span className="mr-1 inline-block size-2 bg-danger" />
               Sell / strong sell: {sells}{" "}
               {total ? `(${formatPercent(sells / total, 0)})` : ""}
             </span>
@@ -186,4 +186,3 @@ export function ConsensusPanel({
     </div>
   );
 }
-

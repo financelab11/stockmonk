@@ -32,7 +32,7 @@ export default function CashFlowChart({
 }) {
   const data = points.filter((point) => point.value != null);
   if (!data.length) {
-    return <p className="p-4 text-[12px] text-white/50">No cash-flow history available.</p>;
+    return <p className="p-4 text-[12px] text-muted">No cash-flow history available.</p>;
   }
 
   return (

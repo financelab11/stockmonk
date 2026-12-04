@@ -14,12 +14,12 @@ export const metadata: Metadata = {
 export default function OfflinePage() {
   return (
     <div className="container-page max-w-[720px] py-14">
-      <div className="rounded-lg border border-line bg-surface p-6 text-center shadow-card sm:p-10">
-        <span className="mx-auto flex size-14 items-center justify-center rounded-lg bg-brand-soft text-brand">
+      <div className="border border-line bg-surface p-6 text-center sm:p-10">
+        <span className="mx-auto flex size-12 items-center justify-center border border-line bg-paper-deep text-ink">
           <CloudOff aria-hidden="true" className="size-6" />
         </span>
-        <p className="kicker mt-5">Offline</p>
-        <h1 className="display mt-2 text-[32px] leading-tight tracking-[-0.025em] text-ink sm:text-[40px]">
+        <p className="kicker mt-4">Offline</p>
+        <h1 className="mt-1.5 text-[27px] font-semibold leading-tight tracking-[-0.025em] text-ink sm:text-[32px]">
           You are offline
         </h1>
         <p className="mx-auto mt-2 max-w-lg text-[13px] leading-relaxed text-muted">
@@ -39,9 +39,9 @@ export default function OfflinePage() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="flex items-center justify-center gap-2 rounded-lg border border-line bg-paper px-3 py-3 text-[12px] font-semibold text-ink hover:bg-paper-deep"
+                className="flex items-center justify-center gap-2 border border-line bg-paper px-3 py-3 text-[11.5px] font-semibold text-ink hover:bg-paper-deep"
               >
-                <Icon aria-hidden="true" className="size-4 text-brand" />
+                <Icon aria-hidden="true" className="size-4 text-ink" />
                 {item.label}
               </Link>
             );

@@ -107,6 +107,10 @@ export default async function PortfolioReportPage({
           aria-label="Breadcrumb"
           className="flex flex-wrap items-center gap-1.5 text-[11px] text-muted"
         >
+          <Link href="/" className="hover:text-ink">
+            Home
+          </Link>
+          <span aria-hidden="true">/</span>
           <Link href="/portfolio" className="hover:text-ink">
             Portfolio
           </Link>
@@ -129,7 +133,7 @@ export default async function PortfolioReportPage({
             />
             <div>
               <p className="kicker">Portfolio research report</p>
-              <h1 className="display mt-1 max-w-4xl text-[30px] leading-[1.08] tracking-[-0.03em] text-ink sm:text-[40px]">
+              <h1 className="mt-1 max-w-4xl text-[27px] font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-[32px]">
                 {portfolio.name}
               </h1>
             </div>
@@ -177,7 +181,7 @@ export default async function PortfolioReportPage({
                   <span className="tabular text-[11px] font-medium text-brand">
                     {String(index + 1).padStart(2, "0")}
                   </span>
-                  <h2 className="display text-[23px] tracking-[-0.02em] text-ink sm:text-[26px]">
+                  <h2 className="text-[19px] font-semibold tracking-[-0.02em] text-ink sm:text-[21px]">
                     {section.title}
                   </h2>
                 </div>
@@ -199,7 +203,7 @@ export default async function PortfolioReportPage({
                 <span className="tabular text-[11px] font-medium text-brand">
                   {String(portfolio.report.sections.length + 1).padStart(2, "0")}
                 </span>
-                <h2 className="display text-[23px] tracking-[-0.02em] text-ink sm:text-[26px]">
+                <h2 className="text-[19px] font-semibold tracking-[-0.02em] text-ink sm:text-[21px]">
                   Constituent notes
                 </h2>
               </div>
@@ -217,7 +221,7 @@ export default async function PortfolioReportPage({
                   return (
                     <div
                       key={note.ticker}
-                      className="flex items-start gap-2.5 rounded-xl border border-line bg-surface p-3"
+                      className="flex items-start gap-2.5 border border-line bg-surface p-3"
                     >
                       <StockLogo ticker={item.ticker} size={32} />
                       <div className="min-w-0 flex-1">
@@ -228,7 +232,7 @@ export default async function PortfolioReportPage({
                           >
                             {item.name}
                           </Link>
-                          <span className="font-mono text-[10.5px] text-muted">
+                          <span className="text-[10.5px] text-muted">
                             {item.ticker}
                           </span>
                           <span className="tabular ml-auto text-[11px] font-medium text-ink">
@@ -240,7 +244,7 @@ export default async function PortfolioReportPage({
                         </p>
                         <Link
                           href={href}
-                          className="mt-1 inline-flex items-center gap-0.5 text-[10.5px] font-medium text-brand"
+                          className="mt-1 inline-flex items-center gap-0.5 text-[10.5px] font-medium text-ink underline decoration-line-strong underline-offset-2"
                         >
                           {item.research ? "Read company research" : "View score evidence"}
                           <ExternalLink aria-hidden="true" className="size-3" />

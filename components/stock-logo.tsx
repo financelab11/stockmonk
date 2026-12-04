@@ -3,14 +3,14 @@
 import { logoFileName } from "@/lib/logo-filename";
 
 const PALETTE = [
-  "bg-[#17263c] text-white",
-  "bg-[#355c7d] text-white",
-  "bg-[#60758c] text-white",
-  "bg-[#b99b65] text-[#17263c]",
-  "bg-[#7b6daa] text-white",
-  "bg-[#d47b54] text-white",
-  "bg-[#16856b] text-white",
-  "bg-[#0f1b2d] text-white",
+  "bg-[#0b0b0b] text-white",
+  "bg-[#333333] text-white",
+  "bg-[#555555] text-white",
+  "bg-[#f09819] text-[#0b0b0b]",
+  "bg-[#1d652f] text-white",
+  "bg-[#0891b2] text-white",
+  "bg-[#8a8a8a] text-white",
+  "bg-[#0b0b0b] text-white",
 ];
 
 function hash(value: string): number {

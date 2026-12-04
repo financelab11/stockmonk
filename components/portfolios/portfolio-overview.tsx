@@ -42,7 +42,7 @@ function SectionHeading({
   return (
     <div>
       <p className="kicker text-[10px]">{kicker}</p>
-      <h2 className="display mt-1.5 text-[24px] leading-[1.15] tracking-[-0.02em] text-ink sm:text-[27px]">
+      <h2 className="mt-1 text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink sm:text-[22px]">
         {title}
       </h2>
       {description && (
@@ -138,13 +138,13 @@ export function PortfolioOverview({
                 {t.summary}
               </p>
               <div className="mt-3 flex flex-wrap gap-1.5">
-                <span className="rounded-full bg-paper-deep px-2.5 py-1 text-[10px] text-muted">
+                <span className="bg-paper-deep px-2.5 py-1 text-[10px] text-muted">
                   Methodology {formatVersion}
                 </span>
-                <span className="rounded-full bg-paper-deep px-2.5 py-1 text-[10px] text-muted">
+                <span className="bg-paper-deep px-2.5 py-1 text-[10px] text-muted">
                   {t.selectionCriteria.length} selection criteria
                 </span>
-                <span className="rounded-full bg-paper-deep px-2.5 py-1 text-[10px] text-muted">
+                <span className="bg-paper-deep px-2.5 py-1 text-[10px] text-muted">
                   {t.constraints.length} risk controls
                 </span>
               </div>
@@ -163,9 +163,9 @@ export function PortfolioOverview({
                       </span>
                       <span className="tabular text-muted">{value}%</span>
                     </div>
-                    <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-paper-deep">
+                    <div className="mt-1 h-1.5 overflow-hidden bg-paper-deep">
                       <div
-                        className={`h-full rounded-full ${score.tone}`}
+                        className={`h-full ${score.tone}`}
                         style={{ width: `${Math.min(100, value)}%` }}
                       />
                     </div>
@@ -272,7 +272,7 @@ export function PortfolioOverview({
                     key={index}
                     className="flex gap-2 text-[13px] leading-[1.7] text-ink-soft"
                   >
-                    <span className="mt-2 size-1 shrink-0 rounded-full bg-brand" />
+                    <span className="mt-2 size-1 shrink-0 bg-brand" />
                     {item}
                   </li>
                 ))}
@@ -349,7 +349,7 @@ export function PortfolioOverview({
           <ol className="relative mt-4 space-y-3 border-l border-line pl-4">
             {portfolio.rebalance.events.map((event) => (
               <li key={`${event.date}-${event.title}`} className="relative">
-                <span className="absolute -left-[21px] top-1 size-2.5 rounded-full border-2 border-surface bg-brand" />
+                <span className="absolute -left-[21px] top-1 size-2.5 border-2 border-surface bg-brand" />
                 <p className="text-[11px] font-medium text-brand">
                   {formatDate(event.date)}
                 </p>
@@ -380,7 +380,7 @@ export function PortfolioOverview({
               description={portfolio.review.note}
             />
             <span
-              className={`rounded-full px-2.5 py-1 text-[10px] font-medium ${
+              className={`px-2.5 py-1 text-[10px] font-medium ${
                 portfolio.review.status === "proposed"
                   ? "bg-amber-soft text-amber"
                   : "bg-positive-soft text-positive"
@@ -404,7 +404,7 @@ export function PortfolioOverview({
                   >
                     <div className="flex flex-wrap items-center gap-2">
                       <span
-                        className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-medium ${style.className}`}
+                        className={`inline-flex items-center gap-1 px-2 py-0.5 text-[10px] font-medium ${style.className}`}
                       >
                         <Icon aria-hidden="true" className="size-3" />
                         {change.action}
@@ -461,11 +461,11 @@ export function PortfolioOverview({
       <section className="overflow-hidden rounded-lg border border-brand/20 bg-brand-deep px-4 py-5 text-white sm:px-6">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="max-w-2xl">
-            <p className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-2.5 py-1 text-[10px] font-medium text-white/70">
+            <p className="inline-flex items-center gap-1.5 border border-white/15 bg-white/10 px-2.5 py-1 text-[10px] font-medium text-white/70">
               <FileText aria-hidden="true" className="size-3" />
               Portfolio research report
             </p>
-            <h2 className="display mt-2 text-[24px] tracking-[-0.02em] text-white sm:text-[28px]">
+            <h2 className="mt-2 text-[20px] font-semibold tracking-[-0.02em] text-white sm:text-[22px]">
               Get the full story behind every constituent.
             </h2>
             <p className="mt-1.5 text-[12.5px] leading-[1.6] text-white/70">

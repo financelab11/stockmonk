@@ -27,13 +27,13 @@ export function WatchlistView({ items }: { items: WatchlistItem[] }) {
       .slice(0, 3);
 
     return (
-      <div className="rounded-lg border border-line bg-surface">
+      <div className="border border-line bg-surface">
         <div className="grid gap-6 px-5 py-6 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div>
-            <span className="flex size-9 items-center justify-center rounded-md bg-brand-soft text-brand">
+            <span className="flex size-8 items-center justify-center border border-line bg-paper-deep text-ink">
               <Bookmark aria-hidden="true" className="size-4" />
             </span>
-            <h2 className="display mt-3 text-[26px] leading-tight tracking-[-0.025em] text-ink">
+            <h2 className="mt-3 text-[20px] font-semibold leading-tight tracking-[-0.025em] text-ink">
               No companies saved yet
             </h2>
             <p className="mt-1.5 max-w-md text-[12.5px] leading-relaxed text-muted">
@@ -60,7 +60,7 @@ export function WatchlistView({ items }: { items: WatchlistItem[] }) {
                     <StockLogo
                       ticker={item.entry.ticker}
                       size={28}
-                      className="rounded-md border-0"
+                      className="border-0"
                     />
                     <span className="min-w-0 flex-1">
                       <span className="block truncate text-[12.5px] font-semibold text-ink">

@@ -52,7 +52,7 @@ export function PortfolioLogo({
   const Icon = style.icon;
   return (
     <span
-      className={`relative inline-flex shrink-0 items-center justify-center overflow-hidden rounded-[22%] border border-line ${style.className} ${className}`}
+      className={`relative inline-flex shrink-0 items-center justify-center overflow-hidden border border-line ${style.className} ${className}`}
       style={{ width: size, height: size }}
       aria-hidden="true"
     >

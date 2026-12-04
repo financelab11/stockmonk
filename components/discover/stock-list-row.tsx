@@ -2,7 +2,10 @@ import { ArrowUpRight } from "lucide-react";
 import { Sparkline } from "@/components/charts/sparkline";
 import { StockLogoStatic } from "@/components/stock-logo-static";
 import { getV2Score } from "@/lib/scores-v2-data";
-import { formatCurrency, formatSignedPercent } from "@/lib/format";
+import {
+  formatCurrency,
+  formatSignedPercent,
+} from "@/lib/format";
 import type { RangePricePoint, UniverseEntry } from "@/lib/schemas";
 
 function scoreTone(value: number | null | undefined) {
@@ -12,13 +15,6 @@ function scoreTone(value: number | null | undefined) {
   if (value >= 50) return "text-score-average";
   if (value >= 35) return "text-score-weak";
   return "text-score-poor";
-}
-
-function scoreBar(value: number | null | undefined) {
-  if (value == null) return "bg-line-strong";
-  if (value >= 65) return "bg-score-good";
-  if (value >= 35) return "bg-score-weak";
-  return "bg-score-poor";
 }
 
 export function StockListRow({
@@ -35,6 +31,12 @@ export function StockListRow({
   const href = entry.isResearch
     ? `/stocks/${entry.ticker}`
     : `/stocks/${entry.ticker}/scores`;
+  const dayTone =
+    entry.changePct == null
+      ? "text-muted"
+      : entry.changePct >= 0
+        ? "text-positive"
+        : "text-danger";
   const returnTone =
     entry.return1y == null
       ? "text-muted"
@@ -44,23 +46,6 @@ export function StockListRow({
   const composite = v2?.composite.score ?? null;
   const factorsUsed = v2?.composite.factors.length ?? 0;
   const incomplete = composite == null;
-  const partial = !incomplete && factorsUsed < 4;
-  const mobileScoreLabel = incomplete
-    ? "Incomplete"
-    : partial
-      ? `${factorsUsed}/4`
-      : "Score";
-  const desktopScoreLabel = incomplete
-    ? "Incomplete"
-    : partial
-      ? `${factorsUsed}/4 factors`
-      : "score";
-  const scoreTitle = incomplete
-    ? (v2?.composite.reason ??
-      "Not enough factor coverage for a composite score.")
-    : partial
-      ? `Partial composite: ${factorsUsed} of 4 factors meet the coverage threshold; weights are renormalised.`
-      : undefined;
   const includedKeys = new Set<string>(v2?.composite.factors ?? []);
   const factorScores = [
     ["G", "growth", v2?.scores.growth.score],
@@ -75,139 +60,47 @@ export function StockListRow({
       data-stock-row
       data-return1y={entry.return1y ?? ""}
       data-score={composite ?? ""}
-      className="group block border-b border-line py-3.5 transition-colors hover:bg-surface/70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-brand lg:grid lg:h-[70px] lg:grid-cols-[28px_minmax(0,1.55fr)_100px_minmax(180px,1fr)_66px_18px] lg:items-center lg:gap-x-3 xl:grid-cols-[28px_minmax(0,1.6fr)_100px_78px_minmax(220px,1fr)_66px_18px]"
+      className="group block border-b border-line py-3 transition-colors hover:bg-paper-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-ink lg:grid lg:h-[52px] lg:grid-cols-[26px_minmax(0,1fr)_92px_68px_176px_54px_14px] lg:items-center lg:gap-x-3 lg:py-0 xl:grid-cols-[26px_minmax(0,1.25fr)_96px_70px_84px_176px_54px_14px]"
     >
-      {/* Mobile: identity, quote, then one compact score band. */}
-      <span className="block lg:hidden">
-        <span className="flex items-start gap-3">
-          <StockLogoStatic ticker={entry.ticker} size={36} />
-          <span className="min-w-0 flex-1">
-            <span className="flex items-baseline gap-1.5">
-              <span
-                className="truncate text-[14px] font-semibold text-ink group-hover:text-brand"
-                title={entry.name}
-              >
-                {entry.name}
-              </span>
-              <span className="shrink-0 font-mono text-[9.5px] font-semibold text-muted">
-                {entry.ticker}
-              </span>
-            </span>
-            <span className="mt-0.5 block truncate text-[11px] text-muted">
-              {entry.sector}
-            </span>
-          </span>
-          <span className="shrink-0 text-right">
-            <span className="tabular block text-[14px] font-semibold text-ink">
-              {entry.price != null
-                ? formatCurrency(entry.price, 2, currency)
-                : "N/A"}
-            </span>
-            <span
-              className={`tabular mt-0.5 block text-[11px] font-semibold ${returnTone}`}
-            >
-              {formatSignedPercent(entry.return1y)}{" "}
-              <span className="font-normal text-muted">1Y</span>
-            </span>
-          </span>
-        </span>
-
-        <span className="mt-3 flex items-center gap-3">
-          <span className="flex shrink-0 flex-col gap-0.5">
-            <span className="flex items-baseline gap-1">
-              <span className="text-[10px] font-semibold uppercase tracking-[0.08em] text-muted">
-                Stockmonk
-              </span>
-              <span
-                className={`tabular text-[17px] font-semibold leading-none ${scoreTone(composite)}`}
-                title={scoreTitle}
-              >
-                {composite == null ? "N/A" : Math.round(composite)}
-              </span>
-            </span>
-            <span className="text-[9.5px] text-muted" title={scoreTitle}>
-              {mobileScoreLabel}
-            </span>
-          </span>
-          <span className="grid min-w-0 flex-1 grid-cols-4 gap-2.5">
-            {factorScores.map(([label, key, value]) => {
-              const included = includedKeys.has(key);
-              return (
-                <span
-                  key={label}
-                  className="min-w-0"
-                  title={
-                    included
-                      ? undefined
-                      : "Not counted in the Stockmonk Score: factor coverage is below the threshold."
-                  }
-                >
-                  <span className="flex items-baseline justify-between gap-1">
-                    <span className="text-[10px] font-semibold uppercase tracking-[0.08em] text-muted">
-                      {label}
-                    </span>
-                    <span
-                      className={`tabular text-[11px] font-semibold ${
-                        included ? scoreTone(value) : "text-muted line-through"
-                      }`}
-                    >
-                      {value == null ? "N/A" : Math.round(value)}
-                    </span>
-                  </span>
-                  <span className="mt-1 block h-1 overflow-hidden rounded-full bg-paper-deep">
-                    <span
-                      className={`block h-full rounded-full ${
-                        included ? scoreBar(value) : "bg-transparent"
-                      }`}
-                      style={{
-                        width: `${Math.max(0, Math.min(100, value ?? 0))}%`,
-                      }}
-                    />
-                  </span>
-                </span>
-              );
-            })}
-          </span>
-        </span>
-      </span>
-
-      {/* Desktop: ranked research row. */}
-      <span className="tabular hidden text-[11px] font-medium text-faint lg:block">
+      <span className="hidden tabular text-[10px] text-faint lg:block">
         {String(rank).padStart(2, "0")}
       </span>
 
-      <span className="hidden min-w-0 items-center gap-3 lg:flex">
-        <StockLogoStatic ticker={entry.ticker} size={34} />
+      <span className="hidden min-w-0 items-center gap-2.5 lg:flex">
+        <StockLogoStatic ticker={entry.ticker} size={26} />
         <span className="min-w-0">
           <span className="flex items-baseline gap-2">
+            <span className="w-[52px] shrink-0 truncate text-[11.5px] font-semibold text-ink group-hover:underline">
+              {entry.ticker}
+            </span>
             <span
-              className="truncate text-[14px] font-semibold text-ink group-hover:text-brand"
+              className="min-w-0 truncate text-[11px] text-muted"
               title={entry.name}
             >
               {entry.name}
             </span>
-            <span className="shrink-0 font-mono text-[10px] font-semibold text-muted">
-              {entry.ticker}
-            </span>
           </span>
-          <span className="mt-0.5 block truncate text-[11px] text-muted">
+          <span className="mt-0.5 block truncate text-[9px] text-faint">
             {entry.sector}
           </span>
         </span>
       </span>
 
-      <span className="hidden text-left lg:block">
-        <span className="tabular block text-[14px] font-semibold text-ink">
+      <span className="hidden text-right lg:block">
+        <span className="tabular block text-[11.5px] font-medium text-ink">
           {entry.price != null
             ? formatCurrency(entry.price, 2, currency)
             : "N/A"}
         </span>
-        <span
-          className={`tabular mt-0.5 block text-[11px] font-semibold ${returnTone}`}
-        >
-          {formatSignedPercent(entry.return1y)}{" "}
-          <span className="font-normal text-muted">1Y</span>
+        <span className={`tabular block text-[9.5px] font-semibold ${dayTone}`}>
+          {formatSignedPercent(entry.changePct)} 1D
         </span>
+      </span>
+
+      <span
+        className={`tabular hidden text-right text-[10.5px] font-medium lg:block ${returnTone}`}
+      >
+        {formatSignedPercent(entry.return1y)}
       </span>
 
       <span className="hidden xl:block">
@@ -215,48 +108,33 @@ export function StockListRow({
           <Sparkline
             points={prices}
             width={72}
-            height={26}
+            height={22}
             positive={entry.return1y != null ? entry.return1y >= 0 : undefined}
           />
         ) : (
-          <span className="text-[10px] text-faint">No history</span>
+          <span className="text-[9px] text-faint">No history</span>
         )}
       </span>
 
-      <span className="hidden grid-cols-4 gap-3 lg:grid">
+      <span className="hidden grid-cols-4 gap-1 lg:grid">
         {factorScores.map(([label, key, value]) => {
           const included = includedKeys.has(key);
           return (
             <span
               key={label}
-              className="min-w-0"
+              className="min-w-0 text-right"
               title={
                 included
-                  ? undefined
+                  ? `${key} score`
                   : "Not counted in the Stockmonk Score: factor coverage is below the threshold."
               }
             >
-              <span className="flex items-baseline justify-between gap-1">
-                <span className="text-[10px] font-semibold uppercase tracking-[0.08em] text-muted">
-                  {label}
-                </span>
-                <span
-                  className={`tabular text-[11px] font-semibold ${
-                    included ? scoreTone(value) : "text-muted line-through"
-                  }`}
-                >
-                  {value == null ? "N/A" : Math.round(value)}
-                </span>
-              </span>
-              <span className="mt-1 block h-1 overflow-hidden rounded-full bg-paper-deep">
-                <span
-                  className={`block h-full rounded-full ${
-                    included ? scoreBar(value) : "bg-transparent"
-                  }`}
-                  style={{
-                    width: `${Math.max(0, Math.min(100, value ?? 0))}%`,
-                  }}
-                />
+              <span
+                className={`tabular block text-[11px] font-medium ${
+                  included ? scoreTone(value) : "text-muted line-through"
+                }`}
+              >
+                {value == null ? "–" : Math.round(value)}
               </span>
             </span>
           );
@@ -265,23 +143,93 @@ export function StockListRow({
 
       <span className="hidden text-right lg:block">
         <span
-          className={`tabular text-[15px] font-semibold ${scoreTone(composite)}`}
-          title={scoreTitle}
+          className={`tabular text-[13px] font-semibold ${scoreTone(composite)}`}
+          title={
+            incomplete
+              ? (v2?.composite.reason ??
+                "Not enough factor coverage for a composite score.")
+              : factorsUsed < 4
+                ? `Partial composite: ${factorsUsed} of 4 factors meet the coverage threshold.`
+                : undefined
+          }
         >
           {composite == null ? "N/A" : Math.round(composite)}
         </span>
-        <span
-          className="mt-0.5 block text-[9.5px] uppercase tracking-[0.08em] text-muted"
-          title={scoreTitle}
-        >
-          {desktopScoreLabel}
-        </span>
+        {factorsUsed > 0 && factorsUsed < 4 && (
+          <span className="ml-0.5 text-[8px] text-faint">*</span>
+        )}
       </span>
 
       <ArrowUpRight
         aria-hidden="true"
-        className="hidden size-4 text-faint transition-colors group-hover:text-brand lg:block"
+        className="hidden size-3 text-faint group-hover:text-ink lg:block"
       />
+
+      {/* Mobile */}
+      <span className="block lg:hidden">
+        <span className="flex items-start gap-2.5">
+          <StockLogoStatic ticker={entry.ticker} size={32} />
+          <span className="min-w-0 flex-1">
+            <span className="flex items-baseline gap-1.5">
+              <span className="shrink-0 text-[12.5px] font-semibold text-ink">
+                {entry.ticker}
+              </span>
+              <span
+                className="truncate text-[11px] text-muted"
+                title={entry.name}
+              >
+                {entry.name}
+              </span>
+            </span>
+            <span className="mt-0.5 block truncate text-[9.5px] text-faint">
+              {entry.sector}
+            </span>
+          </span>
+          <span className="shrink-0 text-right">
+            <span className="tabular block text-[11.5px] font-medium text-ink">
+              {entry.price != null
+                ? formatCurrency(entry.price, 2, currency)
+                : "N/A"}
+            </span>
+            <span className={`tabular mt-0.5 block text-[9.5px] font-semibold ${dayTone}`}>
+              {formatSignedPercent(entry.changePct)}{" "}
+              <span className="font-normal text-muted">1D</span>
+            </span>
+          </span>
+        </span>
+
+        <span className="mt-2 flex items-end gap-4 pl-[42px]">
+          <span className="shrink-0">
+            <span className="block text-[8px] uppercase tracking-[0.06em] text-faint">
+              Score
+            </span>
+            <span
+              className={`tabular mt-0.5 block text-[14px] font-semibold ${scoreTone(composite)}`}
+            >
+              {composite == null ? "N/A" : Math.round(composite)}
+            </span>
+          </span>
+          <span className="grid flex-1 grid-cols-4 gap-2 border-l border-line pl-4">
+            {factorScores.map(([label, key, value]) => {
+              const included = includedKeys.has(key);
+              return (
+                <span key={label} className="min-w-0">
+                  <span className="block text-[8px] uppercase tracking-[0.04em] text-faint">
+                    {label}
+                  </span>
+                  <span
+                    className={`tabular mt-0.5 block text-[11px] font-semibold ${
+                      included ? scoreTone(value) : "text-muted line-through"
+                    }`}
+                  >
+                    {value == null ? "–" : Math.round(value)}
+                  </span>
+                </span>
+              );
+            })}
+          </span>
+        </span>
+      </span>
     </a>
   );
 }

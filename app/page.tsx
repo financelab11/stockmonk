@@ -1,23 +1,34 @@
 import type { Metadata } from "next";
-import { ArrowRight, Search } from "lucide-react";
-import { FeaturedResearch } from "@/components/home/featured-research";
-import { FinalCta } from "@/components/home/final-cta";
-import { HeroPreview } from "@/components/home/hero-preview";
 import { PageViewTracker } from "@/components/home/page-view-tracker";
-import { PortfolioShowcase } from "@/components/home/portfolio-showcase";
-import { QuickScreens } from "@/components/home/quick-screens";
+import { MarketHeatmap } from "@/components/home/market-heatmap";
+import { MarketsToday } from "@/components/home/markets-today";
+import { ResearchFocus } from "@/components/home/research-focus";
+import { ResearchBoard } from "@/components/home/research-board";
+import { HomePortfolioTable } from "@/components/home/home-portfolio-table";
+import { ScreenerPreview } from "@/components/home/screener-preview";
+import { LatestResearch } from "@/components/home/latest-research";
+import { FeatureLinks } from "@/components/home/feature-links";
+import { HomeFaq } from "@/components/home/home-faq";
 import { HomeSectionHeading } from "@/components/home/section-heading";
-import { TrackedLink } from "@/components/home/tracked-link";
+import { Disclaimer } from "@/components/ui/disclaimer";
 import { JsonLd } from "@/components/seo/json-ld";
 import { SITE } from "@/lib/constants";
+import { getPrices } from "@/lib/data";
 import { formatDate } from "@/lib/format";
 import {
   getFeaturedPortfolios,
   getFeaturedResearch,
-  getHeroCompanies,
   getHomepageStatistics,
   getQuickScreens,
+  getResearchBoardCompanies,
+  getResearchHighlights,
+  getScreenerPreviewRows,
 } from "@/lib/homepage-data";
+import {
+  getHeatmapSectors,
+  getSectorMoves,
+  getTapeQuotes,
+} from "@/lib/market-summary";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 
 export const revalidate = false;
@@ -64,10 +75,20 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   const stats = getHomepageStatistics();
-  const heroCompanies = getHeroCompanies();
-  const portfolios = getFeaturedPortfolios();
+  const sectors = getHeatmapSectors();
+  const sectorMoves = getSectorMoves();
+  const tape = getTapeQuotes();
+  const spyQuote = tape.find((quote) => quote.ticker === "SPY") ?? null;
+  const spyPoints = getPrices("SPY", "1M").slice(-30);
   const research = getFeaturedResearch();
+  const researchPrices = research
+    ? getPrices(research.company.ticker, "1Y").slice(-120)
+    : [];
+  const board = getResearchBoardCompanies();
+  const preview = getScreenerPreviewRows(10);
   const screens = getQuickScreens();
+  const portfolios = getFeaturedPortfolios();
+  const highlights = getResearchHighlights(6);
 
   return (
     <>
@@ -92,152 +113,190 @@ export default function HomePage() {
         ]}
       />
 
-      <section className="border-b border-hairline bg-canvas">
-        <div className="container-page grid gap-8 py-9 sm:py-11 xl:grid-cols-[1.05fr_0.95fr] xl:items-center xl:gap-12 xl:py-12">
+      <div className="container-page pt-5">
+        <section
+          aria-label="Market heatmap"
+          className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_288px]"
+        >
           <div>
-            <p className="kicker">Independent US equity research</p>
-            <h1 className="display mt-2 max-w-[640px] text-[42px] leading-[0.98] tracking-[-0.035em] text-graphite sm:text-[52px] xl:text-[62px]">
-              Know the business before the ticker.
-            </h1>
-            <p className="mt-4 max-w-[520px] text-[14px] leading-relaxed text-ink-soft">
-              Sourced statements, four-factor scores and model portfolios for
-              3,696 US companies. Built for research, not tips.
-            </p>
+            <MarketHeatmap sectors={sectors} asOf={stats.asOf} />
+          </div>
+          <div className="hidden min-h-0 xl:block">
+            <MarketsToday
+              quote={spyQuote}
+              spyPoints={spyPoints}
+              sectors={sectorMoves}
+              asOf={stats.asOf}
+            />
+          </div>
+        </section>
 
-            <div className="mt-6 flex flex-wrap items-center gap-2">
-              <TrackedLink
-                href="/screener"
-                event="hero_primary_cta_clicked"
-                className="home-button home-button-primary"
-              >
-                Open the screener
-                <ArrowRight aria-hidden="true" className="size-4" />
-              </TrackedLink>
-              <TrackedLink
-                href="/portfolio"
-                event="hero_secondary_cta_clicked"
-                className="home-button home-button-secondary"
-              >
-                Explore portfolios
-              </TrackedLink>
+        <div className="mt-4 xl:hidden">
+          <MarketsToday
+            quote={spyQuote}
+            spyPoints={spyPoints}
+            sectors={sectorMoves.slice(0, 6)}
+            asOf={stats.asOf}
+          />
+        </div>
+
+        <dl className="mt-4 grid grid-cols-2 border-y border-line sm:grid-cols-4">
+          {[
+            ["US companies", stats.companies.toLocaleString("en-US")],
+            ["Research reports", stats.reports.toLocaleString("en-US")],
+            ["Model portfolios", stats.portfolios.toLocaleString("en-US")],
+            [
+              "Score model",
+              `${Math.round(stats.weights.growth * 100)} / ${Math.round(
+                stats.weights.quality * 100,
+              )} / ${Math.round(stats.weights.valuation * 100)} / ${Math.round(
+                stats.weights.technical * 100,
+              )}`,
+            ],
+          ].map(([label, value], index) => (
+            <div
+              key={label}
+              className={`px-3 py-3 ${
+                index > 0 ? "border-l border-line" : ""
+              } ${index > 1 ? "max-sm:border-t max-sm:border-line" : ""} ${
+                index === 2 ? "max-sm:border-l-0" : ""
+              }`}
+            >
+              <dd className="tabular text-[17px] font-semibold leading-none tracking-[-0.02em] text-ink">
+                {value}
+              </dd>
+              <dt className="mt-1 text-[9px] uppercase tracking-[0.06em] text-faint">
+                {label}
+              </dt>
             </div>
+          ))}
+        </dl>
+        <p className="mt-1.5 text-[9px] text-faint">
+          As of {stats.asOf ? formatDate(stats.asOf) : "the latest ingestion"}
+          {stats.scoreAsOf
+            ? ` · scores calculated ${formatDate(stats.scoreAsOf)}`
+            : ""}{" "}
+          · descriptive, not investment advice
+        </p>
 
-            <dl className="mt-9 grid max-w-[560px] grid-cols-3 divide-x divide-hairline border-y border-hairline">
-              {[
-                ["US companies", stats.companies.toLocaleString("en-US")],
-                ["Research reports", stats.reports.toLocaleString("en-US")],
-                ["Model strategies", stats.portfolios.toLocaleString("en-US")],
-              ].map(([label, value]) => (
-                <div key={label} className="px-3 py-3 first:pl-0 last:pr-0">
-                  <dd className="tabular text-[22px] font-semibold leading-none tracking-[-0.025em] text-graphite">
-                    {value}
-                  </dd>
-                  <dt className="mt-1 text-[10px] text-steel">{label}</dt>
-                </div>
-              ))}
-            </dl>
-
-            <p className="mt-3 text-[10px] leading-relaxed text-steel">
-              Market data{" "}
-              {stats.asOf ? formatDate(stats.asOf) : "refreshed daily"}
-              {stats.scoreAsOf
-                ? ` · scores calculated ${formatDate(stats.scoreAsOf)}`
-                : ""}
-            </p>
-          </div>
-
-          <div className="min-w-0">
-            <HeroPreview companies={heroCompanies} />
-            <p className="mt-2 text-[9.5px] leading-relaxed text-steel">
-              Scores are descriptive, not recommendations.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section
-        aria-labelledby="portfolios-title"
-        className="container-page border-b border-hairline py-9 sm:py-11"
-      >
-        <HomeSectionHeading
-          id="portfolios-title"
-          title="Model portfolios"
-          href="/portfolio"
-          linkLabel="All portfolios"
-        />
-        <div className="mt-4">
-          <PortfolioShowcase portfolios={portfolios} stats={stats} />
-        </div>
-      </section>
-
-      <section
-        aria-labelledby="research-title"
-        className="container-page border-b border-hairline py-9 sm:py-11"
-      >
-        <HomeSectionHeading
-          id="research-title"
-          title="Company research"
-          href="/discover"
-          linkLabel="All research"
-        />
-        <div className="mt-4">
+        <section aria-labelledby="research-title" className="mt-9">
+          <HomeSectionHeading
+            id="research-title"
+            title="Company research"
+            href="/discover"
+            linkLabel="All research"
+            note="Statement-level work on the 500-name research library"
+          />
           {research ? (
-            <FeaturedResearch research={research} />
+            <div className="mt-3">
+              <ResearchFocus research={research} prices={researchPrices} />
+            </div>
           ) : (
-            <div className="home-card px-4 py-10 text-center text-[12px] text-steel">
+            <div className="mt-3 border border-line px-4 py-10 text-center text-[12px] text-muted">
               Company research is being rebuilt. Browse the research library in
               the meantime.
             </div>
           )}
-        </div>
-      </section>
+        </section>
 
-      <section
-        aria-labelledby="screener-title"
-        className="container-page border-b border-hairline py-9 sm:py-11"
-      >
-        <HomeSectionHeading
-          id="screener-title"
-          title="Stock screener"
-          href="/screener"
-          linkLabel="Open screener"
-        />
-
-        <form
-          action="/screener"
-          method="get"
-          role="search"
-          className="mt-4 flex max-w-2xl items-center gap-2 rounded-lg border border-hairline bg-surface p-1.5"
-        >
-          <Search
-            aria-hidden="true"
-            className="ml-2 size-4 shrink-0 text-steel"
+        <section aria-labelledby="board-title" className="mt-9">
+          <HomeSectionHeading
+            id="board-title"
+            title="Today's board"
+            href="/screener"
+            linkLabel="Open the screener"
+            note="Research names by score, move and one-year return"
           />
-          <label htmlFor="home-screener-search" className="sr-only">
-            Search the US equity screener
-          </label>
-          <input
-            id="home-screener-search"
-            name="q"
-            placeholder="Search a ticker, company or sector"
-            className="h-9 min-w-0 flex-1 bg-transparent text-[12px] text-graphite outline-none placeholder:text-steel"
+          <ResearchBoard rows={board} />
+        </section>
+
+        <section aria-labelledby="portfolios-title" className="mt-9">
+          <HomeSectionHeading
+            id="portfolios-title"
+            title="Model portfolios"
+            href="/portfolio"
+            linkLabel="All portfolios"
+            note="Simulated from current constituents"
           />
-          <button
-            type="submit"
-            className="home-button home-button-primary h-9 min-h-0 px-3"
-          >
-            Search
-          </button>
-        </form>
+          <div className="mt-3">
+            <HomePortfolioTable portfolios={portfolios} />
+          </div>
+          <p className="mt-2 text-[9.5px] leading-relaxed text-faint">
+            Returns are simulated from current constituents at target weights,
+            price-only and before fees. They are not live portfolio returns.
+          </p>
+        </section>
 
-        <div className="mt-4">
-          <QuickScreens screens={screens} />
-        </div>
-      </section>
+        <section aria-labelledby="screener-title" className="mt-9">
+          <HomeSectionHeading
+            id="screener-title"
+            title="Stock screener"
+            href="/screener"
+            linkLabel="Screen the market"
+            note="3,696 US-listed companies"
+          />
+          <ScreenerPreview rows={preview} screens={screens} />
+        </section>
 
-      <section className="container-page py-9 sm:py-11">
-        <FinalCta />
-      </section>
+        <section aria-labelledby="news-title" className="mt-9">
+          <HomeSectionHeading
+            id="news-title"
+            title="Latest research"
+            href="/discover"
+            linkLabel="Research library"
+            note="Updated from filings and market data"
+          />
+          {highlights.length > 0 ? (
+            <LatestResearch items={highlights} />
+          ) : (
+            <p className="py-6 text-[11px] text-muted">
+              Research reports are being rebuilt.
+            </p>
+          )}
+        </section>
+
+        <section aria-labelledby="else-title" className="mt-9">
+          <HomeSectionHeading
+            id="else-title"
+            title="Everything else"
+            note="The rest of the desk"
+          />
+          <div className="mt-3">
+            <FeatureLinks />
+          </div>
+        </section>
+
+        <section aria-labelledby="faq-title" className="mt-9">
+          <HomeFaq />
+        </section>
+
+        <section className="mt-9 border border-line">
+          <div className="grid gap-4 p-4 sm:p-5 md:grid-cols-[1fr_auto] md:items-center">
+            <div>
+              <p className="terminal-label">Research, not tips</p>
+              <h2 className="mt-1 text-[22px] font-semibold leading-tight tracking-[-0.025em] text-ink sm:text-[26px]">
+                Know the business before the ticker.
+              </h2>
+              <p className="mt-1.5 max-w-xl text-[11px] leading-relaxed text-muted">
+                Sourced statements, four-factor scores and model portfolios for
+                3,696 US companies. Built for research, not recommendations.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              <a href="/screener" className="btn btn-primary">
+                Open the screener
+              </a>
+              <a href="/portfolio" className="btn btn-ghost">
+                Explore portfolios
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div className="container-page mt-6">
+        <Disclaimer variant="inline" />
+      </div>
     </>
   );
 }

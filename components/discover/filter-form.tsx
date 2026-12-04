@@ -191,7 +191,7 @@ export function FilterForm({
       id="filter-form"
       action={action}
       method="get"
-      className="rounded-lg border border-line bg-surface p-3"
+      className="border border-line bg-surface p-2"
     >
       <div className="flex flex-col gap-2 lg:flex-row lg:items-center">
         <div className="min-w-0 lg:w-2/5 lg:flex-none">
@@ -204,7 +204,7 @@ export function FilterForm({
 
         <div className={`grid min-w-0 flex-1 gap-2 ${gridClass}`}>
           {showSector && (
-            <label className="flex h-10 min-w-0 items-center rounded-lg border border-line bg-white px-2.5">
+            <label className="flex h-10 min-w-0 items-center border border-line-strong bg-white px-2.5">
               <span className="sr-only">Sector</span>
               <select
                 name="sector"
@@ -222,7 +222,7 @@ export function FilterForm({
             </label>
           )}
 
-          <label className="flex h-10 min-w-0 items-center rounded-lg border border-line bg-white px-2.5">
+          <label className="flex h-10 min-w-0 items-center border border-line-strong bg-white px-2.5">
             <span className="sr-only">Sort by</span>
             <select
               name="sort"
@@ -245,16 +245,16 @@ export function FilterForm({
               aria-expanded={filtersOpen}
               aria-controls="more-filters"
               aria-label="Filters"
-              className={`inline-flex h-10 shrink-0 items-center justify-center gap-1.5 rounded-lg border px-3 text-[12px] font-semibold transition-colors ${
+              className={`inline-flex h-10 shrink-0 items-center justify-center gap-1.5 border px-3 text-[12px] font-semibold transition-colors ${
                 filtersOpen || extraFilterCount > 0
-                  ? "border-brand/40 bg-brand-soft text-brand-deep"
-                  : "border-line bg-white text-ink-soft hover:border-line-strong hover:text-ink"
+                  ? "border-ink bg-ink text-white"
+                  : "border-line-strong bg-white text-ink-soft hover:bg-paper-deep hover:text-ink"
               }`}
             >
               <SlidersHorizontal aria-hidden="true" className="size-3.5" />
               <span className="hidden sm:inline">Filters</span>
               {extraFilterCount > 0 && (
-                <span className="tabular rounded bg-brand-deep px-1 text-[10px] leading-4 text-white">
+                <span className="tabular bg-brand-deep px-1 text-[10px] leading-4 text-white">
                   {extraFilterCount}
                 </span>
               )}
@@ -268,7 +268,7 @@ export function FilterForm({
           id="more-filters"
           className="mt-3 grid gap-2 border-t border-line pt-3 sm:grid-cols-3 lg:grid-cols-4"
         >
-          <label className="flex h-10 items-center rounded-lg border border-line bg-white px-2.5">
+          <label className="flex h-10 items-center border border-line-strong bg-white px-2.5">
             <span className="sr-only">Minimum market cap</span>
             <select
               name="minCap"
@@ -283,7 +283,7 @@ export function FilterForm({
               ))}
             </select>
           </label>
-          <label className="flex h-10 items-center rounded-lg border border-line bg-white px-2.5">
+          <label className="flex h-10 items-center border border-line-strong bg-white px-2.5">
             <span className="sr-only">Minimum revenue growth</span>
             <select
               name="minGrowth"
@@ -298,7 +298,7 @@ export function FilterForm({
               ))}
             </select>
           </label>
-          <label className="flex h-10 items-center rounded-lg border border-line bg-white px-2.5">
+          <label className="flex h-10 items-center border border-line-strong bg-white px-2.5">
             <span className="sr-only">Minimum operating margin</span>
             <select
               name="minMargin"
@@ -321,7 +321,7 @@ export function FilterForm({
             return (
               <label
                 key={item.key}
-                className="flex h-10 items-center rounded-lg border border-line bg-white px-2.5"
+                className="flex h-10 items-center border border-line-strong bg-white px-2.5"
               >
                 <span className="sr-only">{item.label}</span>
                 <select
@@ -371,7 +371,7 @@ export function FilterForm({
             <a
               key={chip.key}
               href={hrefWithout(chip.key)}
-              className="inline-flex items-center gap-1 rounded-md border border-line bg-paper-deep px-1.5 py-0.5 text-[11px] font-medium text-ink-soft hover:border-line-strong hover:text-ink"
+              className="inline-flex items-center gap-1 border border-line bg-paper-deep px-1.5 py-0.5 text-[10.5px] font-medium text-ink-soft hover:border-line-strong hover:text-ink"
             >
               {chip.label}
               <X aria-hidden="true" className="size-3 text-muted" />

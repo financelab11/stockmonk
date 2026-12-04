@@ -53,7 +53,13 @@ function Score({ score }: { score: number | null }) {
 function ReturnValue({ value }: { value: number | null }) {
   return (
     <span
-      className={`tabular text-[12px] ${value == null ? "text-faint" : value >= 0 ? "text-positive" : "text-danger"}`}
+      className={`tabular inline-flex min-w-[52px] justify-end px-1 py-0.5 text-[11px] font-medium ${
+        value == null
+          ? "text-faint"
+          : value >= 0
+            ? "bg-positive-soft text-positive"
+            : "bg-danger-soft text-danger"
+      }`}
     >
       {formatPercent(value)}
     </span>
@@ -117,55 +123,59 @@ function MobileScreenerRow({ row }: { row: ScreenerRow }) {
         ))}
       </div>
 
-      <div className="mt-2 flex items-center gap-2 pl-[30px]">
-        <span className="flex items-baseline gap-1 rounded border border-line bg-surface px-1.5 py-0.5">
-          <span className="text-[9.5px] font-semibold uppercase tracking-[0.08em] text-muted">
+      <div className="mt-2.5 flex items-end gap-3 pl-[42px]">
+        <span className="shrink-0">
+          <span className="block text-[8px] uppercase tracking-[0.06em] text-faint">
             Score
           </span>
           <span
-            className={`tabular text-[11px] font-semibold ${scoreClass(row.v2Composite)}`}
+            className={`tabular mt-0.5 block text-[14px] font-semibold ${scoreClass(row.v2Composite)}`}
           >
             {row.v2Composite == null ? "N/A" : Math.round(row.v2Composite)}
           </span>
-        </span>
-        {row.v2Status === "incomplete" ? (
-          <span className="text-[9px] font-medium text-muted">Incomplete</span>
-        ) : row.v2Factors != null && row.v2Factors < 4 ? (
-          <span className="text-[9px] font-medium text-muted">
-            {row.v2Factors}/4 factors
-          </span>
-        ) : null}
-        {[
-          ["G", "growth", row.v2Growth],
-          ["Q", "quality", row.v2Quality],
-          ["V", "valuation", row.v2Valuation],
-          ["T", "technical", row.v2Technical],
-        ].map(([label, key, value]) => {
-          const included = row.v2FactorKeys.includes(String(key));
-          return (
-            <span
-              key={String(label)}
-              className="flex items-baseline gap-1 text-[10.5px] text-muted"
-              title={
-                included
-                  ? undefined
-                  : "Not counted in the Stockmonk Score: factor coverage is below the threshold."
-              }
-            >
-              <span className="font-semibold text-faint">{label}</span>
-              <span
-                className={`tabular font-semibold ${
-                  included
-                    ? scoreClass(value as number | null)
-                    : "text-muted line-through"
-                }`}
-              >
-                {value == null ? "N/A" : Math.round(value as number)}
-              </span>
+          {row.v2Status === "incomplete" ? (
+            <span className="block text-[7.5px] text-faint">Incomplete</span>
+          ) : row.v2Factors != null && row.v2Factors < 4 ? (
+            <span className="block text-[7.5px] text-faint">
+              {row.v2Factors}/4 factors
             </span>
-          );
-        })}
-        <span className="ml-auto text-[10.5px] font-semibold text-brand">
+          ) : null}
+        </span>
+        <span className="grid flex-1 grid-cols-4 gap-2 border-l border-line pl-3">
+          {[
+            ["G", "growth", row.v2Growth],
+            ["Q", "quality", row.v2Quality],
+            ["V", "valuation", row.v2Valuation],
+            ["T", "technical", row.v2Technical],
+          ].map(([label, key, value]) => {
+            const included = row.v2FactorKeys.includes(String(key));
+            return (
+              <span
+                key={String(label)}
+                className="min-w-0"
+                title={
+                  included
+                    ? undefined
+                    : "Not counted in the Stockmonk Score: factor coverage is below the threshold."
+                }
+              >
+                <span className="block text-[8px] uppercase tracking-[0.04em] text-faint">
+                  {label}
+                </span>
+                <span
+                  className={`tabular mt-0.5 block text-[11px] font-semibold ${
+                    included
+                      ? scoreClass(value as number | null)
+                      : "text-muted line-through"
+                  }`}
+                >
+                  {value == null ? "–" : Math.round(value as number)}
+                </span>
+              </span>
+            );
+          })}
+        </span>
+        <span className="shrink-0 text-[9px] font-semibold text-muted">
           {row.research ? "Research" : "Evidence"}
         </span>
       </div>
@@ -297,10 +307,10 @@ export function ScreenerTable({
               page: 1,
               open: "",
             })}
-            className={`rounded-full px-3 py-1.5 text-[10.5px] font-semibold ${
+            className={`px-2.5 py-1.5 text-[10.5px] font-semibold ${
               view === "overview"
                 ? "bg-ink text-white"
-                : "border border-line bg-surface text-muted hover:text-ink"
+                : "border border-line bg-surface text-muted hover:bg-paper-deep hover:text-ink"
             }`}
           >
             Overview
@@ -315,10 +325,10 @@ export function ScreenerTable({
                 page: 1,
                 open: "",
               })}
-              className={`rounded-full px-3 py-1.5 text-[10.5px] font-semibold ${
+              className={`px-2.5 py-1.5 text-[10.5px] font-semibold ${
                 view === factor.key
                   ? "bg-ink text-white"
-                  : "border border-line bg-surface text-muted hover:text-ink"
+                  : "border border-line bg-surface text-muted hover:bg-paper-deep hover:text-ink"
               }`}
             >
               {factor.label}
@@ -363,7 +373,7 @@ export function ScreenerTable({
         role="region"
         aria-label="Screener results table"
         tabIndex={0}
-        className="relative hidden max-h-[calc(100vh-11rem)] min-h-[320px] overflow-auto rounded-lg border border-line bg-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand lg:block"
+        className="relative hidden max-h-[calc(100vh-12rem)] min-h-[320px] overflow-auto border border-line bg-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink lg:block"
       >
         <table className="w-full min-w-max border-collapse text-left">
           <caption className="sr-only">
@@ -619,7 +629,7 @@ export function ScreenerTable({
                 <td className="px-2 py-2.5 text-right">
                   <a
                     href={href({ open: row.ticker })}
-                    className="rounded-full border border-line px-2 py-1 text-[9.5px] font-semibold text-muted hover:border-line-strong hover:text-ink"
+                    className="border border-line px-2 py-1 text-[9.5px] font-semibold text-muted hover:border-line-strong hover:bg-paper-deep hover:text-ink"
                   >
                     Details
                   </a>
@@ -696,7 +706,7 @@ export function ScreenerTable({
                     key={item}
                     href={href({ page: item })}
                     aria-current={item === currentPage ? "page" : undefined}
-                    className={`inline-flex h-8 min-w-8 items-center justify-center rounded-lg px-2 text-[11px] font-semibold ${
+                    className={`inline-flex h-8 min-w-8 items-center justify-center px-2 text-[11px] font-semibold ${
                       item === currentPage
                         ? "bg-ink text-white"
                         : "border border-line bg-surface text-muted hover:text-ink"
@@ -727,7 +737,7 @@ export function ScreenerTable({
       </div>
 
       {openRow && (
-        <section className="mt-4 rounded-lg border border-line bg-surface p-4">
+        <section className="mt-4 border border-line bg-surface p-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <StockLogoStatic ticker={openRow.ticker} size={34} />
@@ -752,7 +762,7 @@ export function ScreenerTable({
             {factors.map((factor) => (
               <div
                 key={factor.key}
-                className="rounded-lg border border-line bg-paper p-3"
+                className="border border-line bg-paper p-3"
               >
                 <div className="flex items-baseline justify-between gap-2">
                   <p className="text-[11px] font-semibold text-ink">

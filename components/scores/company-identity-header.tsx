@@ -27,12 +27,12 @@ function DailyChange({ identity }: { identity: CompanyIdentity }) {
         )}`;
 
   return (
-    <div className={`flex items-center gap-1.5 ${tone}`} aria-label={label}>
-      {Icon && <Icon aria-hidden="true" className="size-4" />}
-      <span className="tabular text-[14px] font-semibold">
+    <div className={`flex items-center gap-1 px-1.5 py-1 ${tone} ${positive ? "bg-positive-soft" : negative ? "bg-danger-soft" : ""}`} aria-label={label}>
+      {Icon && <Icon aria-hidden="true" className="size-3.5" />}
+      <span className="tabular text-[11.5px] font-semibold">
         {formatPercent(identity.changePct, { signed: true })}
       </span>
-      <span className="tabular text-[11.5px] font-medium text-muted">
+      <span className="tabular text-[10px] font-medium">
         {formatPrice(identity.change, identity.currency, { sign: true })}
       </span>
     </div>
@@ -56,23 +56,22 @@ export function CompanyIdentityHeader({
             size={54}
             initials={identity.initials}
             priority
-            className="rounded-lg"
           />
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-2">
               <h1
                 id="company-name"
-                className="display text-balance text-[28px] leading-tight tracking-[-0.035em] text-ink sm:text-[34px]"
+                className="text-balance text-[27px] font-semibold leading-tight tracking-[-0.03em] text-ink sm:text-[32px]"
               >
                 {identity.name}
               </h1>
               {identity.archived && (
-                <span className="rounded-md border border-line bg-paper-deep px-2 py-0.5 text-[10px] font-semibold text-muted">
+                <span className="border border-line bg-paper-deep px-2 py-0.5 text-[9.5px] font-medium text-muted">
                   Archived
                 </span>
               )}
             </div>
-            <p className="mt-1 text-[13px] text-muted">
+            <p className="mt-1 text-[10.5px] text-muted">
               <span className="tabular font-semibold text-ink-soft">
                 {identity.ticker}
               </span>
@@ -90,12 +89,12 @@ export function CompanyIdentityHeader({
 
         <div className="flex shrink-0 flex-col items-start gap-2 sm:items-end">
           <div className="flex items-baseline gap-2.5">
-            <p className="tabular text-[32px] font-semibold leading-none tracking-[-0.03em] text-ink">
+            <p className="tabular text-[28px] font-semibold leading-none tracking-[-0.03em] text-ink">
               {formatPrice(identity.price, identity.currency)}
             </p>
             <DailyChange identity={identity} />
           </div>
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11.5px] text-muted">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[10px] text-muted">
             <span>
               Market cap{" "}
               <span className="tabular font-semibold text-ink-soft">

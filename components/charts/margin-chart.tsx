@@ -31,7 +31,7 @@ export default function MarginChart({
     (point) => point.value != null || point.secondary != null,
   );
   if (!data.length) {
-    return <p className="p-4 text-[12px] text-white/50">No margin history available.</p>;
+    return <p className="p-4 text-[12px] text-muted">No margin history available.</p>;
   }
 
   return (

@@ -1,28 +1,29 @@
 export const CHART = {
-  blue: "#9db4c0",
-  violet: "#b9a7d6",
-  coral: "#e8a06f",
-  green: "#4fd1a5",
-  amber: "#e2b467",
-  red: "#f08f80",
-  grid: "rgba(244, 241, 232, 0.12)",
-  axis: "#b7c6bd",
-  text: "#f4f1e8",
-  surface: "#0a2a1f",
+  blue: "#0891b2",
+  violet: "#7c3aed",
+  coral: "#f09819",
+  green: "#1d652f",
+  amber: "#a05c00",
+  red: "#c6303a",
+  grid: "#ededed",
+  axis: "#d9d9d9",
+  text: "#333333",
+  surface: "#ffffff",
 } as const;
 
 export const axisProps = {
   stroke: CHART.axis,
-  tick: { fill: CHART.axis, fontSize: 11 },
+  tick: { fill: "#6f6f6f", fontSize: 10 },
   tickLine: false,
   axisLine: false,
 } as const;
 
 export const tooltipStyle = {
-  backgroundColor: "#11231b",
-  border: "1px solid rgba(244, 241, 232, 0.18)",
-  borderRadius: 8,
+  backgroundColor: "#ffffff",
+  border: "1px solid #e6e6e6",
+  borderRadius: 0,
   color: CHART.text,
   fontSize: 11,
-  padding: "8px 10px",
+  padding: "6px 8px",
+  boxShadow: "0 12px 32px -20px rgba(0, 0, 0, 0.35)",
 } as const;

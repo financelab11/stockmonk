@@ -32,7 +32,7 @@ export default function GrowthChart({
 }) {
   const data = points.filter((point) => point.value != null);
   if (!data.length) {
-    return <p className="p-4 text-[12px] text-white/50">No revenue history available.</p>;
+    return <p className="p-4 text-[12px] text-muted">No revenue history available.</p>;
   }
 
   return (

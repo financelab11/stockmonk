@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ChevronRight, LineChart, RefreshCw } from "lucide-react";
+import { LineChart, RefreshCw } from "lucide-react";
 import { PortfolioBookmarkButton } from "./portfolio-bookmark";
 import { PortfolioLogo } from "./portfolio-logo";
 import { PortfolioShareButton } from "./portfolio-share";
@@ -18,16 +18,20 @@ export function PortfolioHeader({ portfolio }: { portfolio: PortfolioDetail }) {
         : "text-danger";
 
   return (
-    <header className="border-b border-line bg-paper-deep/70">
+    <header className="border-b border-line bg-surface">
       <div className="container-page py-4 sm:py-5">
         <nav
           aria-label="Breadcrumb"
           className="flex flex-wrap items-center gap-1 text-[10.5px] text-muted"
         >
+          <Link href="/" className="hover:text-ink">
+            Home
+          </Link>
+          <span aria-hidden="true">/</span>
           <Link href="/portfolio" className="hover:text-ink">
             Portfolio
           </Link>
-          <ChevronRight aria-hidden="true" className="size-3 text-faint" />
+          <span aria-hidden="true">/</span>
           <span className="text-ink">{portfolio.name}</span>
         </nav>
 
@@ -42,16 +46,16 @@ export function PortfolioHeader({ portfolio }: { portfolio: PortfolioDetail }) {
             />
             <div className="min-w-0">
               <div className="flex flex-wrap items-center gap-1.5">
-                <span className="rounded-full bg-brand-soft px-2.5 py-1 text-[10px] font-medium text-brand">
+                <span className="border border-line bg-paper-deep px-2 py-0.5 text-[9.5px] font-medium text-ink-soft">
                   {portfolio.primaryCategory}
                 </span>
                 {portfolio.strategyType !== portfolio.primaryCategory && (
-                  <span className="rounded-full border border-line bg-surface px-2.5 py-1 text-[10px] font-medium text-muted">
+                  <span className="border border-line bg-surface px-2 py-0.5 text-[9.5px] font-medium text-muted">
                     {portfolio.strategyType}
                   </span>
                 )}
               </div>
-              <h1 className="display mt-1.5 text-[27px] leading-[1.06] tracking-[-0.03em] text-ink sm:text-[34px]">
+              <h1 className="mt-1.5 text-[26px] font-semibold leading-[1.06] tracking-[-0.03em] text-ink sm:text-[32px]">
                 {portfolio.name}
               </h1>
               <p className="mt-1.5 text-[11px] text-muted">
@@ -61,7 +65,7 @@ export function PortfolioHeader({ portfolio }: { portfolio: PortfolioDetail }) {
                 </span>{" "}
                 · Model portfolio · {portfolio.holdingsCount} holdings
               </p>
-              <p className="mt-2 max-w-3xl font-serif text-[13.5px] leading-[1.6] text-ink-soft">
+              <p className="mt-2 max-w-3xl text-[11.5px] leading-[1.6] text-ink-soft">
                 {portfolio.description}
               </p>
               <div className="mt-2.5 flex flex-wrap gap-1.5">
@@ -75,7 +79,7 @@ export function PortfolioHeader({ portfolio }: { portfolio: PortfolioDetail }) {
                   .map((tag) => (
                     <span
                       key={tag}
-                      className="rounded-full bg-surface px-2 py-0.5 text-[10px] font-medium text-muted ring-1 ring-line"
+                      className="border border-line bg-surface px-2 py-0.5 text-[9.5px] font-medium text-muted"
                     >
                       {tag}
                     </span>
@@ -96,7 +100,7 @@ export function PortfolioHeader({ portfolio }: { portfolio: PortfolioDetail }) {
           </div>
         </div>
 
-        <dl className="mt-4 grid grid-cols-2 gap-y-3 rounded-lg border border-line bg-surface px-3 py-3 sm:grid-cols-3 sm:gap-0 sm:divide-x sm:divide-line sm:px-0 lg:grid-cols-6">
+        <dl className="mt-4 grid grid-cols-2 gap-y-3 border border-line bg-surface px-3 py-3 sm:grid-cols-3 sm:gap-0 sm:divide-x sm:divide-line sm:px-0 lg:grid-cols-6">
           <div className="min-w-0 sm:px-4 sm:first:pl-4">
             <dt
               className="stat-label text-[10px]"

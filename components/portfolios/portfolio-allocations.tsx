@@ -3,13 +3,13 @@ import type { PortfolioAllocation } from "@/lib/portfolios/types";
 
 const COLORS = [
   CHART.green,
-  CHART.blue,
-  CHART.violet,
   CHART.coral,
+  CHART.blue,
   CHART.amber,
   CHART.red,
-  "#6b8fab",
-  "#c9d4df",
+  "#8a8a8a",
+  "#d9d9d9",
+  "#0b0b0b",
 ];
 
 const CAP_ORDER = [
@@ -97,7 +97,7 @@ export function SectorDonut({
             className="flex items-center gap-2 text-[11.5px] text-ink-soft"
           >
             <span
-              className="size-2 shrink-0 rounded-full"
+              className="size-2 shrink-0 "
               style={{ backgroundColor: COLORS[index % COLORS.length] }}
             />
             <span className="min-w-0 truncate">{item.label}</span>
@@ -126,7 +126,7 @@ export function MarketCapBars({
   return (
     <div>
       <div
-        className="flex h-3.5 w-full overflow-hidden rounded-full bg-paper-deep"
+        className="flex h-3.5 w-full overflow-hidden bg-paper-deep"
         role="img"
         aria-label={data
           .map((item) => `${item.label} ${(item.weight * 100).toFixed(1)}%`)
@@ -149,7 +149,7 @@ export function MarketCapBars({
             className="flex items-center gap-2 text-[11.5px]"
           >
             <span
-              className="size-2 shrink-0 rounded-full"
+              className="size-2 shrink-0 "
               style={{ backgroundColor: COLORS[index % COLORS.length] }}
             />
             <span className="truncate text-muted">{item.label}</span>

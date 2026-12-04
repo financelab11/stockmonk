@@ -55,7 +55,7 @@ export function QualityChart({ points }: { points: QualityPoint[] }) {
                 x2={width - padding}
                 y1={y}
                 y2={y}
-                stroke="#e2dccf"
+                stroke="#ededed"
                 strokeDasharray="3 5"
               />
             );
@@ -73,7 +73,7 @@ export function QualityChart({ points }: { points: QualityPoint[] }) {
                 cx={point.x}
                 cy={point.y}
                 r="3.5"
-                fill="#fffdf8"
+                fill="#ffffff"
                 stroke="#2d6b51"
                 strokeWidth="2"
               />

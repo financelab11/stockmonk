@@ -55,6 +55,17 @@ export type HomeQuickScreen = {
   featured: HomeCompany[];
 };
 
+export type HomeResearchItem = {
+  ticker: string;
+  name: string;
+  sector: string;
+  href: string;
+  title: string;
+  dek: string;
+  updated: string | null;
+  score: number | null;
+};
+
 export type HomeFeaturedResearch = {
   company: HomeCompany;
   title: string;

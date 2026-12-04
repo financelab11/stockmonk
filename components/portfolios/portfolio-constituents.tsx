@@ -141,7 +141,7 @@ export function PortfolioConstituents({
                 Where the portfolio is invested
               </h2>
             </div>
-            <span className="rounded-full bg-paper-deep px-2.5 py-1 text-[10px] font-medium text-muted">
+            <span className="bg-paper-deep px-2.5 py-1 text-[10px] font-medium text-muted">
               Target weights
             </span>
           </div>
@@ -161,7 +161,7 @@ export function PortfolioConstituents({
                 Market-cap mix and concentration
               </h2>
             </div>
-            <span className="rounded-full bg-paper-deep px-2.5 py-1 text-[10px] font-medium text-muted">
+            <span className="bg-paper-deep px-2.5 py-1 text-[10px] font-medium text-muted">
               Calculated
             </span>
           </div>
@@ -211,14 +211,14 @@ export function PortfolioConstituents({
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
                 placeholder="Search holdings"
-                className="h-8 w-full rounded-full border border-line bg-paper-deep pl-8 pr-8 text-[11px] text-ink outline-none placeholder:text-faint focus:border-brand/50"
+                className="h-8 w-full border border-line bg-paper-deep pl-8 pr-8 text-[11px] text-ink outline-none placeholder:text-faint focus:border-brand/50"
               />
               {query && (
                 <button
                   type="button"
                   onClick={() => setQuery("")}
                   aria-label="Clear holdings search"
-                  className="absolute right-2 top-1/2 -translate-y-1/2 rounded-full p-1 text-faint hover:text-ink"
+                  className="absolute right-2 top-1/2 -translate-y-1/2 p-1 text-faint hover:text-ink"
                 >
                   <X aria-hidden="true" className="size-3.5" />
                 </button>
@@ -234,7 +234,7 @@ export function PortfolioConstituents({
                 setSort({ key, direction });
               }}
               aria-label="Sort constituents"
-              className="h-8 shrink-0 rounded-full border border-line bg-surface px-2.5 text-[10px] font-semibold text-ink-soft outline-none sm:hidden"
+              className="h-8 shrink-0 border border-line bg-surface px-2.5 text-[10px] font-semibold text-ink-soft outline-none sm:hidden"
             >
               <option value="weight-desc">Weight: high</option>
               <option value="weight-asc">Weight: low</option>
@@ -341,7 +341,7 @@ export function PortfolioConstituents({
                               type="button"
                               onClick={() => copyTicker(item.ticker)}
                               aria-label={`Copy ${item.ticker} ticker`}
-                              className="inline-flex size-6 items-center justify-center rounded text-faint transition-colors hover:bg-paper-deep hover:text-ink"
+                              className="inline-flex size-6 items-center justify-center text-faint transition-colors hover:bg-paper-deep hover:text-ink"
                             >
                               {copiedTicker === item.ticker ? (
                                 <Check aria-hidden="true" className="size-3 text-positive" />
@@ -350,11 +350,11 @@ export function PortfolioConstituents({
                               )}
                             </button>
                             {item.research ? (
-                              <span className="rounded bg-brand-soft px-1.5 py-0.5 text-[9px] font-medium text-brand">
+                              <span className="bg-brand-soft px-1.5 py-0.5 text-[9px] font-medium text-brand">
                                 Report
                               </span>
                             ) : (
-                              <span className="rounded bg-paper-deep px-1.5 py-0.5 text-[9px] font-medium text-muted">
+                              <span className="bg-paper-deep px-1.5 py-0.5 text-[9px] font-medium text-muted">
                                 Scores
                               </span>
                             )}
@@ -372,9 +372,9 @@ export function PortfolioConstituents({
                       <span className="tabular text-[12px] font-medium text-ink">
                         {(item.weight * 100).toFixed(1)}%
                       </span>
-                      <span className="mt-1 block h-1 w-full overflow-hidden rounded-full bg-paper-deep">
+                      <span className="mt-1 block h-1 w-full overflow-hidden bg-paper-deep">
                         <span
-                          className="block h-full rounded-full bg-brand"
+                          className="block h-full bg-brand"
                           style={{ width: `${Math.min(100, item.weight * 100 * 4)}%` }}
                         />
                       </span>
@@ -431,7 +431,7 @@ export function PortfolioConstituents({
                         type="button"
                         onClick={() => copyTicker(item.ticker)}
                         aria-label={`Copy ${item.ticker} ticker`}
-                        className="inline-flex size-6 items-center justify-center rounded text-faint transition-colors hover:bg-paper-deep hover:text-ink"
+                        className="inline-flex size-6 items-center justify-center text-faint transition-colors hover:bg-paper-deep hover:text-ink"
                       >
                         {copiedTicker === item.ticker ? (
                           <Check aria-hidden="true" className="size-3 text-positive" />
@@ -464,9 +464,9 @@ export function PortfolioConstituents({
                     <ExternalLink aria-hidden="true" className="size-3" />
                   </Link>
                 </div>
-                <span className="mt-2 block h-1 w-full overflow-hidden rounded-full bg-paper-deep">
+                <span className="mt-2 block h-1 w-full overflow-hidden bg-paper-deep">
                   <span
-                    className="block h-full rounded-full bg-brand"
+                    className="block h-full bg-brand"
                     style={{ width: `${Math.min(100, item.weight * 100 * 4)}%` }}
                   />
                 </span>

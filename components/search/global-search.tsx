@@ -287,29 +287,31 @@ export function GlobalSearch() {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="group hidden h-10 items-center gap-2 rounded-md border border-line bg-surface px-3.5 text-sm text-muted transition-colors hover:border-line-strong hover:text-ink md:inline-flex"
+        className="group hidden h-10 w-full items-center gap-2 border border-line-strong bg-surface px-3 text-left text-[12.5px] text-muted transition-colors hover:border-[#b8b8b8] hover:text-ink md:inline-flex"
         aria-keyshortcuts="/"
       >
-        <Search aria-hidden="true" className="size-4" />
-        <span>Search companies</span>
-        <kbd className="ml-2 rounded border border-line bg-paper px-1.5 py-0.5 font-mono text-[10px] text-faint">
+        <Search aria-hidden="true" className="size-[15px] shrink-0" />
+        <span className="truncate">
+          Search companies, tickers or research
+        </span>
+        <kbd className="ml-auto border border-line bg-paper-deep px-1.5 py-0.5 text-[9px] font-medium text-faint">
           /
         </kbd>
       </button>
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="inline-flex size-10 items-center justify-center rounded-md border border-line bg-surface text-ink-soft md:hidden"
+        className="inline-flex size-10 items-center justify-center border border-line bg-surface text-ink-soft md:hidden"
         aria-label="Search companies"
       >
-        <Search aria-hidden="true" className="size-4" />
+        <Search aria-hidden="true" className="size-[17px]" />
       </button>
 
       {mounted &&
         open &&
         createPortal(
           <div
-            className="overlay-fade-in fixed inset-0 z-[80] flex items-start justify-center bg-ink/40 px-4 pt-[12vh] backdrop-blur-sm"
+            className="overlay-fade-in fixed inset-0 z-[80] flex items-start justify-center bg-ink/30 px-3 pt-[10vh] sm:px-4"
             role="dialog"
             aria-modal="true"
             aria-label="Search companies and pages"
@@ -319,12 +321,12 @@ export function GlobalSearch() {
           >
             <div
               ref={dialogRef}
-              className="palette-in w-full max-w-xl overflow-hidden rounded-lg border border-line bg-surface shadow-float"
+              className="palette-in w-full max-w-[620px] overflow-hidden border border-line bg-surface shadow-[0_24px_80px_-24px_rgba(0,0,0,0.35)]"
             >
-              <div className="flex items-center gap-2 border-b border-line px-3.5 py-3">
+              <div className="flex h-12 items-center gap-2 border-b border-line px-3.5">
                 <Search
                   aria-hidden="true"
-                  className="size-4 shrink-0 text-muted"
+                  className="size-[15px] shrink-0 text-muted"
                 />
                 <label htmlFor="global-search" className="sr-only">
                   Search companies, tickers or pages
@@ -353,12 +355,12 @@ export function GlobalSearch() {
                   }}
                   placeholder="Search companies, tickers or pages…"
                   autoComplete="off"
-                  className="min-w-0 flex-1 bg-transparent text-[14px] text-ink outline-none placeholder:text-faint"
+                  className="min-w-0 flex-1 bg-transparent text-[13px] text-ink outline-none placeholder:text-faint"
                 />
                 <button
                   type="button"
                   onClick={close}
-                  className="rounded-full p-1 text-muted hover:bg-paper-deep hover:text-ink"
+                  className="p-1 text-muted hover:bg-paper-deep hover:text-ink"
                   aria-label="Close search"
                 >
                   <X aria-hidden="true" className="size-4" />
@@ -380,7 +382,7 @@ export function GlobalSearch() {
                   <section aria-labelledby="palette-pages-heading">
                     <p
                       id="palette-pages-heading"
-                      className="px-2.5 pb-1 pt-2 text-[9.5px] font-bold uppercase tracking-[0.1em] text-muted"
+                      className="px-2.5 pb-1 pt-2 text-[9px] font-semibold uppercase tracking-[0.08em] text-faint"
                     >
                       Pages
                     </p>
@@ -392,13 +394,13 @@ export function GlobalSearch() {
                           type="button"
                           onMouseEnter={() => setActiveIndex(index)}
                           onClick={() => go({ kind: "page", page })}
-                          className={`flex w-full items-center gap-3 rounded-md px-2.5 py-2 text-left ${
+                          className={`flex w-full items-center gap-3 border-l-2 px-2.5 py-2 text-left ${
                             index === activeIndex
-                              ? "bg-paper-deep"
-                              : "hover:bg-paper-deep"
+                              ? "border-ink bg-paper-deep"
+                              : "border-transparent hover:bg-paper-deep"
                           }`}
                         >
-                          <span className="flex size-7 shrink-0 items-center justify-center rounded border border-line bg-paper text-brand">
+                          <span className="flex size-7 shrink-0 items-center justify-center border border-line bg-surface text-ink-soft">
                             <Icon aria-hidden="true" className="size-3.5" />
                           </span>
                           <span className="min-w-0 flex-1">
@@ -430,7 +432,7 @@ export function GlobalSearch() {
                   <section aria-labelledby="palette-companies-heading">
                     <p
                       id="palette-companies-heading"
-                      className="px-2.5 pb-1 pt-2 text-[9.5px] font-bold uppercase tracking-[0.1em] text-muted"
+                      className="px-2.5 pb-1 pt-2 text-[9px] font-semibold uppercase tracking-[0.08em] text-faint"
                     >
                       Companies
                     </p>
@@ -442,23 +444,23 @@ export function GlobalSearch() {
                           type="button"
                           onMouseEnter={() => setActiveIndex(itemIndex)}
                           onClick={() => go({ kind: "company", entry })}
-                          className={`flex w-full items-center gap-3 rounded-md px-2.5 py-2 text-left ${
+                          className={`flex w-full items-center gap-3 border-l-2 px-2.5 py-2 text-left ${
                             itemIndex === activeIndex
-                              ? "bg-paper-deep"
-                              : "hover:bg-paper-deep"
+                              ? "border-ink bg-paper-deep"
+                              : "border-transparent hover:bg-paper-deep"
                           }`}
                         >
                           <StockLogo
                             ticker={entry.ticker}
-                            size={26}
-                            className="rounded-md border-0"
+                            size={24}
+                            className="border-0"
                           />
                           <span className="min-w-0 flex-1">
                             <span className="flex items-baseline gap-2">
                               <span className="truncate text-[12.5px] font-semibold text-ink">
                                 {entry.name}
                               </span>
-                              <span className="shrink-0 font-mono text-[9.5px] text-muted">
+                              <span className="shrink-0 text-[9.5px] font-medium text-muted">
                                 {entry.ticker}
                               </span>
                             </span>
@@ -490,7 +492,7 @@ export function GlobalSearch() {
 
               <div className="flex items-center justify-between border-t border-line px-3.5 py-2 text-[10px] text-faint">
                 <span>↑↓ to move · Enter to open · Esc to close</span>
-                <span>Stockmonk</span>
+                <span className="font-semibold tracking-[0.04em]">STOCKMONK</span>
               </div>
             </div>
           </div>,

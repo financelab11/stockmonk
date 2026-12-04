@@ -28,7 +28,7 @@ export function ExpandablePanel({
   return (
     <section className={`card p-4 sm:p-5 ${className}`}>
       {eyebrow && <p className="kicker text-[10px]">{eyebrow}</p>}
-      <h2 className="display mt-1.5 text-[24px] leading-[1.15] tracking-[-0.02em] text-ink sm:text-[27px]">
+      <h2 className="mt-1.5 text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink sm:text-[22px]">
         {title}
       </h2>
       {description && (

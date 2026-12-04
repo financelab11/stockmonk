@@ -17,6 +17,7 @@ import type {
   HomeFeaturedResearch,
   HomeHeroCompany,
   HomeQuickScreen,
+  HomeResearchItem,
   HomeStats,
 } from "./homepage-types";
 
@@ -133,7 +134,17 @@ export function getFeaturedResearch(): HomeFeaturedResearch | null {
   const eligible = rows.filter(
     (row) => row.research && !row.archived && finite(row.v2Composite),
   );
-  const candidates = sortBy(eligible, "v2Composite").slice(0, 8);
+  const ranked = sortBy(eligible, "v2Composite");
+  const preferred = ["NVDA", "MSFT", "LLY"]
+    .map((ticker) => ranked.find((row) => row.ticker === ticker))
+    .filter((row): row is ScreenerRow => Boolean(row));
+  const candidates = [
+    ...preferred,
+    ...ranked.filter(
+      (row) => !preferred.some((item) => item.ticker === row.ticker),
+    ),
+  ].slice(0, 8);
+
   for (const row of candidates) {
     const bundle = getResearchBundle(row.ticker);
     if (!bundle) continue;
@@ -187,6 +198,74 @@ export function getFeaturedResearch(): HomeFeaturedResearch | null {
     };
   }
   return null;
+}
+
+export function getResearchBoardCompanies(): HomeCompany[] {
+  const rows = getScreenerRows().filter(
+    (row) => row.research && !row.archived && finite(row.v2Composite),
+  );
+  const buckets = [
+    sortBy(rows, "v2Composite").slice(0, 12),
+    [...rows]
+      .filter((row) => finite(row.return1d))
+      .sort((a, b) => (b.return1d as number) - (a.return1d as number))
+      .slice(0, 12),
+    [...rows]
+      .filter((row) => finite(row.return1d))
+      .sort((a, b) => (a.return1d as number) - (b.return1d as number))
+      .slice(0, 12),
+    [...rows]
+      .filter((row) => finite(row.return1y))
+      .sort((a, b) => (b.return1y as number) - (a.return1y as number))
+      .slice(0, 12),
+  ];
+  const seen = new Set<string>();
+  return buckets
+    .flat()
+    .filter((row) => {
+      if (seen.has(row.ticker)) return false;
+      seen.add(row.ticker);
+      return true;
+    })
+    .map(toCompany);
+}
+
+export function getScreenerPreviewRows(count = 10): ScreenerRow[] {
+  const rows = getScreenerRows().filter(
+    (row) => !row.archived && finite(row.v2Composite),
+  );
+  return sortBy(rows, "v2Composite").slice(0, count);
+}
+
+export function getResearchHighlights(count = 6): HomeResearchItem[] {
+  const rows = getScreenerRows().filter(
+    (row) => row.research && !row.archived && finite(row.v2Composite),
+  );
+
+  const items = rows
+    .map((row): HomeResearchItem | null => {
+      const story = getStockStory(row.ticker);
+      if (!story) return null;
+      return {
+        ticker: row.ticker,
+        name: row.name,
+        sector: row.sector,
+        href: `/stocks/${row.ticker}`,
+        title: story.title,
+        dek: story.dek,
+        updated: story.narrativeUpdatedAt ?? row.asOf,
+        score: row.v2Composite,
+      };
+    })
+    .filter((item): item is HomeResearchItem => item != null);
+
+  items.sort(
+    (a, b) =>
+      (b.updated ?? "").localeCompare(a.updated ?? "") ||
+      (b.score ?? 0) - (a.score ?? 0),
+  );
+
+  return items.slice(0, count);
 }
 
 export function getQuickScreens(): HomeQuickScreen[] {

@@ -76,34 +76,43 @@ export default function FrameworkPage() {
         ])}
       />
 
-      <section className="surface-tint border-b border-line">
-        <div className="container-page py-8 lg:py-12">
-          <p className="kicker">Methodology</p>
-          <h1 className="display mt-2 max-w-3xl text-[36px] leading-[1.04] tracking-[-0.03em] text-ink sm:text-[48px]">
+      <header className="container-page max-w-[920px] pt-4 pb-4 sm:pt-5">
+        <nav
+          aria-label="Breadcrumb"
+          className="hidden items-center gap-1.5 text-[10.5px] text-muted sm:flex"
+        >
+          <a href="/" className="hover:text-ink">
+            Home
+          </a>
+          <span aria-hidden="true">/</span>
+          <span className="text-ink">Methodology</span>
+        </nav>
+        <div className="mt-1 sm:mt-2">
+          <h1 className="max-w-4xl text-[30px] font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-[34px]">
             Read the business first. The valuation can wait.
           </h1>
-          <p className="mt-3 max-w-2xl text-[14px] leading-relaxed text-ink-soft">
+          <p className="mt-2 max-w-2xl text-[11.5px] leading-relaxed text-muted">
             Stockmonk is a research library, not a stock picker. This page
             documents the process behind every report: what we collect, how we
             calculate it, how we compare companies and where the limits are.
           </p>
-          <div className="mt-5 flex flex-wrap gap-2">
-            <a href="#methodology" className="btn btn-primary">
+          <div className="mt-3 flex flex-wrap gap-2">
+            <a href="#methodology" className="btn btn-primary h-8 min-h-0 px-3 text-[10.5px]">
               Jump to formulas
             </a>
-            <Link href="/framework/scores" className="btn btn-ghost">
+            <Link href="/framework/scores" className="btn btn-ghost h-8 min-h-0 px-3 text-[10.5px]">
               Score methodology
             </Link>
-            <Link href="/data-sources" className="btn btn-ghost">
+            <Link href="/data-sources" className="btn btn-ghost h-8 min-h-0 px-3 text-[10.5px]">
               Data sources
             </Link>
           </div>
         </div>
-      </section>
+      </header>
 
-      <div className="container-page max-w-[920px] py-9">
+      <div className="container-page max-w-[920px] py-6">
         <section>
-          <h2 className="display text-[30px] leading-tight tracking-[-0.025em] text-ink">
+          <h2 className="text-[22px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             How do we approach investing?
           </h2>
           <div className="prose-editorial mt-3">
@@ -148,7 +157,7 @@ export default function FrameworkPage() {
         </section>
 
         <section className="mt-9">
-          <h2 className="display text-[27px] leading-tight tracking-[-0.02em] text-ink">
+          <h2 className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             Quality is a distribution, not a slogan
           </h2>
           <p className="mt-2 text-[12.5px] leading-relaxed text-muted">
@@ -162,7 +171,7 @@ export default function FrameworkPage() {
         </section>
 
         <section className="mt-9">
-          <h2 className="display text-[27px] leading-tight tracking-[-0.02em] text-ink">
+          <h2 className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             How does our analysis work?
           </h2>
           <p className="mt-2 text-[12.5px] leading-relaxed text-muted">
@@ -201,7 +210,7 @@ export default function FrameworkPage() {
         </section>
 
         <section className="mt-9">
-          <h2 className="display text-[27px] leading-tight tracking-[-0.02em] text-ink">
+          <h2 className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             What data do we use?
           </h2>
           <p className="mt-2 text-[12.5px] leading-relaxed text-muted">
@@ -255,7 +264,7 @@ export default function FrameworkPage() {
               <ArrowDown aria-hidden="true" className="size-4 text-faint" />
             </div>
             <div className="rounded-lg bg-brand-deep px-4 py-3 text-center text-white">
-              <p className="display text-[19px] tracking-[-0.02em]">
+              <p className="text-[15px] font-semibold tracking-[-0.02em]">
                 Stockmonk normalisation
               </p>
               <p className="mt-0.5 text-[10px] text-white/55">
@@ -283,7 +292,7 @@ export default function FrameworkPage() {
         </section>
 
         <section className="mt-9">
-          <h2 className="display text-[27px] leading-tight tracking-[-0.02em] text-ink">
+          <h2 className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             How do we analyse the data?
           </h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
@@ -340,7 +349,7 @@ export default function FrameworkPage() {
         </section>
 
         <section className="mt-9">
-          <h2 className="display text-[27px] leading-tight tracking-[-0.02em] text-ink">
+          <h2 className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             How do we approach valuation?
           </h2>
           <div className="prose-editorial mt-3">
@@ -369,7 +378,7 @@ export default function FrameworkPage() {
         </section>
 
         <section className="mt-9">
-          <h2 className="display text-[27px] leading-tight tracking-[-0.02em] text-ink">
+          <h2 className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             The Stockmonk framework in three principles
           </h2>
           <div className="mt-4 space-y-3">
@@ -401,7 +410,7 @@ export default function FrameworkPage() {
                   <p className="font-mono text-[10px] font-semibold text-brand">
                     {principle.number}
                   </p>
-                  <h3 className="display mt-1 text-[21px] leading-tight tracking-[-0.015em] text-ink">
+                  <h3 className="mt-1 text-[16px] font-semibold leading-tight tracking-[-0.015em] text-ink">
                     {principle.title}
                   </h3>
                   <p className="mt-1.5 text-[11.5px] leading-relaxed text-muted">
@@ -414,15 +423,15 @@ export default function FrameworkPage() {
                       {Array.from({ length: 20 }).map((_, index) => (
                         <span
                           key={index}
-                          className="aspect-square rounded-[2px]"
+                          className="aspect-square"
                           style={{
                             backgroundColor:
                               index % 7 === 0
-                                ? "#b99b65"
+                                ? "#f09819"
                                 : index % 3 === 0
-                                  ? "#7b6daa"
-                                  : "#355c7d",
-                            opacity: 0.35 + (index % 5) * 0.12,
+                                  ? "#1d652f"
+                                  : "#0b0b0b",
+                            opacity: 0.45 + (index % 5) * 0.11,
                           }}
                         />
                       ))}
@@ -433,7 +442,7 @@ export default function FrameworkPage() {
                       {[24, 32, 40, 52, 58, 70, 78, 92].map((height, index) => (
                         <span
                           key={index}
-                          className="flex-1 rounded-t bg-gradient-to-t from-brand to-violet"
+                          className={`flex-1 ${index === 7 ? "bg-coral" : "bg-ink"}`}
                           style={{ height: `${height}px` }}
                         />
                       ))}
@@ -461,7 +470,7 @@ export default function FrameworkPage() {
         </section>
 
         <section id="methodology" className="mt-9 scroll-mt-24">
-          <h2 className="display text-[27px] leading-tight tracking-[-0.02em] text-ink">
+          <h2 className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             Methodology: exact formulas
           </h2>
           <p className="mt-2 text-[12.5px] leading-relaxed text-muted">

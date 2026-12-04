@@ -12,7 +12,7 @@ export function RiskList({ items }: { items: RiskItem[] }) {
       {items.map((item, index) => (
         <li key={item.title} className="card-flat p-3.5">
           <div className="flex items-start gap-2.5">
-            <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-paper-deep font-mono text-[10px] font-semibold text-muted">
+            <span className="mt-0.5 flex size-6 shrink-0 items-center justify-center bg-paper-deep font-mono text-[10px] font-semibold text-muted">
               {index + 1}
             </span>
             <div className="min-w-0 flex-1">

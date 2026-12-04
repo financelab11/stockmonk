@@ -62,19 +62,19 @@ export function ScreenerControls({
 
   return (
     <>
-      <aside className="hidden lg:sticky lg:top-24 lg:block">
-        <div className="flex h-[calc(100vh-7rem)] max-h-[calc(100vh-7rem)] flex-col overflow-hidden rounded-lg border border-line bg-surface p-3 shadow-card">
+      <aside className="hidden lg:sticky lg:top-[76px] lg:block">
+        <div className="flex h-[calc(100vh-5.5rem)] max-h-[calc(100vh-5.5rem)] flex-col overflow-hidden border border-line bg-surface p-2">
           {sidebarReady ? (
             <ScreenerSidebar {...sidebarProps} />
           ) : (
             <div aria-hidden="true" className="space-y-3">
-              <div className="h-9 rounded-full bg-paper-deep" />
+              <div className="h-9 bg-paper-deep" />
               <div className="h-9 rounded-lg border border-line bg-paper" />
               <div className="grid grid-cols-2 gap-2">
                 <div className="h-10 rounded-lg border border-line bg-paper" />
                 <div className="h-10 rounded-lg border border-line bg-paper" />
               </div>
-              <div className="h-4 w-24 rounded bg-paper-deep" />
+              <div className="h-4 w-24 bg-paper-deep" />
               <div className="h-36 rounded-lg border border-line bg-paper" />
               <div className="h-36 rounded-lg border border-line bg-paper" />
             </div>
@@ -82,12 +82,12 @@ export function ScreenerControls({
         </div>
       </aside>
 
-      <div className="fixed inset-x-0 bottom-[calc(4rem+env(safe-area-inset-bottom))] z-40 border-t border-line bg-surface/95 shadow-[0_-8px_24px_-18px_rgb(17_35_27_/_0.3)] backdrop-blur lg:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface pb-[env(safe-area-inset-bottom)] lg:hidden">
         <div className="grid grid-cols-2 gap-2 px-3 py-2">
           <button
             type="button"
             onClick={() => setSheet("filters")}
-            className="flex h-11 items-center justify-center gap-2 rounded-lg border border-line bg-paper text-[12px] font-semibold text-ink active:bg-paper-deep"
+            className="flex h-11 items-center justify-center gap-2 border border-line-strong bg-surface text-[12px] font-semibold text-ink active:bg-paper-deep"
           >
             <SlidersHorizontal
               aria-hidden="true"
@@ -95,7 +95,7 @@ export function ScreenerControls({
             />
             Filters
             {activeCount > 0 && (
-              <span className="rounded-full bg-brand px-1.5 py-0.5 text-[9px] font-bold text-white">
+              <span className="bg-brand px-1.5 py-0.5 text-[9px] font-bold text-white">
                 {activeCount}
               </span>
             )}
@@ -103,9 +103,9 @@ export function ScreenerControls({
           <button
             type="button"
             onClick={() => setSheet("screens")}
-            className="flex h-11 items-center justify-center gap-2 rounded-lg border border-line bg-paper text-[12px] font-semibold text-ink active:bg-paper-deep"
+            className="flex h-11 items-center justify-center gap-2 border border-line-strong bg-surface text-[12px] font-semibold text-ink active:bg-paper-deep"
           >
-            <Sparkles aria-hidden="true" className="size-4 text-brand" />
+            <Sparkles aria-hidden="true" className="size-4 text-ink" />
             Quick Screens
           </button>
         </div>
@@ -124,12 +124,12 @@ export function ScreenerControls({
             role="dialog"
             aria-modal="true"
             aria-label={sheet === "filters" ? "Filters" : "Quick screens"}
-            className="overlay-sheet-in relative z-10 flex h-[85vh] w-full flex-col rounded-t-lg border border-line bg-surface shadow-float"
+            className="overlay-sheet-in relative z-10 flex h-[88vh] w-full flex-col border border-line bg-surface shadow-[0_-24px_60px_-24px_rgba(0,0,0,0.35)]"
           >
             <div className="border-b border-line px-4 pb-2.5 pt-2">
               <span
                 aria-hidden="true"
-                className="mx-auto mb-2 block h-1 w-9 rounded-full bg-line-strong"
+                className="mx-auto mb-2 block h-1 w-9 bg-line-strong"
               />
               <div className="flex items-center justify-between">
                 <p className="text-[15px] font-semibold text-ink">
@@ -138,7 +138,7 @@ export function ScreenerControls({
                 <button
                   type="button"
                   onClick={close}
-                  className="rounded-full p-1.5 text-muted hover:bg-paper-deep hover:text-ink"
+                  className="p-1.5 text-muted hover:bg-paper-deep hover:text-ink"
                   aria-label="Close"
                 >
                   <X className="size-4" />

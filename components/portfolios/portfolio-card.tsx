@@ -48,14 +48,14 @@ export function PortfolioCard({
             size={44}
           />
           <div className="min-w-0 flex-1">
-            <p className="text-[10.5px] font-medium text-brand">
+            <p className="text-[9px] font-medium uppercase tracking-[0.06em] text-faint">
               {portfolio.primaryCategory}
             </p>
-            <h3 className="display mt-1 line-clamp-2 text-[18px] leading-[1.15] tracking-[-0.015em] text-ink transition-colors group-hover:text-brand-deep">
+            <h3 className="mt-1 line-clamp-2 text-[15px] font-semibold leading-[1.2] tracking-[-0.015em] text-ink transition-colors group-hover:underline">
               {portfolio.name}
             </h3>
             <p
-              className="mt-1.5 line-clamp-3 min-h-[61px] font-serif text-[13px] leading-[1.55] text-ink-soft"
+              className="mt-1.5 line-clamp-3 min-h-[54px] text-[11px] leading-[1.55] text-muted"
               title={portfolio.description}
             >
               {previewDescription(portfolio.description)}
@@ -104,13 +104,13 @@ export function PortfolioCard({
               .map((tag) => (
                 <span
                   key={tag}
-                  className="rounded-full bg-paper-deep px-2 py-0.5 text-[9px] font-semibold text-ink-soft"
+                  className="border border-line bg-paper-deep px-1.5 py-0.5 text-[8.5px] font-medium text-ink-soft"
                 >
                   {tag}
                 </span>
               ))}
           </div>
-          <span className="inline-flex items-center gap-1 text-[10px] font-semibold text-brand">
+          <span className="inline-flex items-center gap-1 text-[9.5px] font-semibold text-ink">
             Details
             <ArrowUpRight aria-hidden="true" className="size-3" />
           </span>

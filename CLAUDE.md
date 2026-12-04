@@ -123,20 +123,22 @@ pnpm build:screener`.
   “3/4 factors”, strike excluded factors and explain the renormalisation. The
   grouped research library ranks rows within each sector. Data quality remains a
   14-point coverage score: High is 14, Moderate 11–13, Limited 10 or fewer.
-- Navigation: desktop primary rail is Discover, Screener, Portfolios and
-  Watchlist, with methodology and company pages beneath. The mobile bar is
-  Discover, Portfolio, Screener, More; Watchlist is inside More and labelled in
-  the header. Header search is a US-only command palette (`/` or Cmd/Ctrl+K).
+- Navigation: a 36px market tape and 68px header sit above an 80px desktop icon
+  rail (Home, Discover, Screener, Portfolios, Watchlist; methodology/data/about
+  beneath). Mobile uses a focus-trapped hamburger drawer, not a bottom bar.
+  Header search is a US-only command palette (`/` or Cmd/Ctrl+K).
 
 ## Design system
 
-- `app/globals.css` is the single source of colour and type tokens: warm paper
-  `#F4F1E8`, forest ink `#11231B`, brand `#123F2E`, saffron `#C1842B` with
-  `#8A5B14` for accessible accent text, muted `#526057` and lines `#E2DCCF`.
-  Positive `#0F7A58`, danger `#B84A3D` and score bands are semantic.
-- Cards use an 8px radius, 1px border and no meaningful shadow. Financial
-  numbers use tabular figures; chart series use the restrained five-colour
-  palette in `components/charts/chart-theme.ts`.
+- `app/globals.css` is the single source of colour and type tokens: white paper
+  `#FFFFFF`, quiet band `#F7F7F7`, ink `#0B0B0B`, muted `#666666`, faint
+  `#6F6F6F`, lines `#E6E6E6`/`#D9D9D9`, amber signal `#F09819` and accent ink
+  `#A05C00`. Positive `#1D652F`, danger `#B32630` and score bands are semantic.
+- Surfaces are flat: 1px borders, radius 0 and no meaningful shadow. Financial
+  numbers use tabular figures; chart series use the light palette in
+  `components/charts/chart-theme.ts`.
+- Instrument Sans is self-hosted from `app/fonts/InstrumentSans-Variable.woff2`
+  and is used for headings, UI, tickers and tabular numbers.
 
 ## Mobile PWA install prompt
 

@@ -83,10 +83,14 @@ export default async function ScoreEvidencePage({
           aria-label="Breadcrumb"
           className="flex flex-wrap items-center gap-1.5 text-[10.5px] text-muted"
         >
+          <Link href="/" className="hover:text-ink">
+            Home
+          </Link>
+          <span aria-hidden="true">/</span>
           <Link href="/discover" className="hover:text-ink">
             Discover
           </Link>
-          <span aria-hidden="true">›</span>
+          <span aria-hidden="true">/</span>
           {hasResearch ? (
             <>
               <Link
@@ -95,7 +99,7 @@ export default async function ScoreEvidencePage({
               >
                 {record.ticker}
               </Link>
-              <span aria-hidden="true">›</span>
+              <span aria-hidden="true">/</span>
             </>
           ) : null}
           <span className="text-ink">Score evidence</span>

@@ -1,91 +1,170 @@
 # Stockmonk design system
 
+Last updated: 2026-12-05
+
 ## Direction
 
-**Research desk, not dashboard.** Warm paper, forest ink, saffron signal, editorial serif headings and compact tabular data. The product should feel like a well-made analyst notebook crossed with a modern consumer investing app.
+**Institutional research terminal, not a SaaS dashboard.** White paper, near-black
+ink, hairline rules, a single amber signal and dense financial tables. The
+reference is [Screw Street](https://screwstreet.com/): a market tape, a compact
+utility header, an 80px icon rail and research pages that put the chart, the
+metric strip and the evidence before the prose.
+
+Stockmonk keeps its own data, routes, scoring engine, portfolios and editorial
+rules. The visual system is shared by every route.
+
+## Reference measurements
+
+Extracted from the live reference with computed styles at 1440px and 1920px.
+
+| Element | Reference |
+|---|---|
+| Body | Instrument Sans, 13.5px, 400 |
+| Page title | 32px / 40px / 600 |
+| Section heading | 20px / 24px / 600 |
+| Home heatmap title | 24px / 29px / 600 |
+| Header | 68px, white, 1px bottom rule |
+| Market tape | 36px, `#0b0b0b` |
+| Desktop rail | 80px, white, right rule |
+| Content width | 1320px |
+| Controls | 40px tall, square |
+| Card / control radius | 0 |
+| Primary action | Black; orange is the single signal action |
+| Borders | `#e6e6e6`, strong `#d9d9d9` |
+| Positive / negative | Green, red, with tinted change cells |
 
 ## Typography
 
 | Role | Family | Treatment |
 |---|---|---|
-| Display / page titles | Newsreader | 28–62px, 500 weight, tight tracking |
-| Section headings | Newsreader | 22–31px, 500 weight |
-| UI and body | Inter | 12–15px, 400–650 weight |
-| Financial numbers | Inter tabular | `font-variant-numeric: tabular-nums` |
-| Labels / kickers | Inter | 9.5–11px, 650–700, uppercase, 0.1–0.12em tracking |
-| Tables | Inter tabular | 11.5–13px |
+| Display / page titles | Instrument Sans | 28–36px, 600, -0.03em |
+| Section headings | Instrument Sans | 19–24px, 600, -0.02em |
+| UI / body | Instrument Sans | 11–14px, 400–600 |
+| Financial numbers | Instrument Sans tabular | `font-variant-numeric: tabular-nums` |
+| Labels / metadata | Instrument Sans | 8.5–10px, 600, 0.06–0.08em uppercase |
+| Tables | Instrument Sans tabular | 10.5–12px |
 
-The serif is reserved for editorial hierarchy. Data never uses the serif.
+Instrument Sans is self-hosted from
+`app/fonts/InstrumentSans-Variable.woff2`. There is no serif role; editorial
+authority comes from hierarchy, rules and spacing rather than a second family.
 
 ## Colour tokens
 
 | Token | Value | Use |
 |---|---|---|
-| `paper` | `#f4f1e8` | Application background |
-| `paper-deep` | `#ebe5d8` | Quiet bands and hover |
-| `surface` | `#fffdf8` | Cards and panels |
-| `ink` | `#11231b` | Primary text |
-| `ink-soft` | `#3b4d43` | Secondary prose |
-| `muted` | `#526057` | Labels and metadata |
-| `faint` | `#5b6960` | Tertiary metadata; still AA on paper |
-| `steel` | `#56655c` | Muted home/card text |
-| `line` | `#e2dccf` | Dividers and borders |
-| `brand` | `#123f2e` | Primary brand, links |
-| `brand-deep` | `#0a2a1f` | Sidebar and dark surfaces |
-| `accent` | `#c1842b` | Saffron signal, bars and dark-surface accents |
-| `accent-ink` | `#8a5b14` | Accessible saffron text on paper/surface |
-| `positive` | `#0f7a58` | Gains, healthy metrics |
-| `danger` | `#b84a3d` | Losses, risk |
-| `warning` | `#8a5b14` | Caution text and bars |
-| `score-weak` | `#7d5310` | Weak score text on soft backgrounds |
-| Chart series | `#2d6b51`, `#c1842b`, `#5c7a8a`, `#b65b45`, `#7b6a9c` | Financial charts |
+| `paper` | `#ffffff` | Application background |
+| `paper-deep` | `#f7f7f7` | Quiet bands, hover, segmented controls |
+| `surface` | `#ffffff` | Cards, tables, panels |
+| `surface-soft` | `#fafafa` | Neutral blocks |
+| `ink` | `#0b0b0b` | Primary text, active controls, tape |
+| `ink-soft` | `#333333` | Secondary prose and table values |
+| `muted` | `#666666` | Labels and metadata |
+| `faint` | `#6f6f6f` | Tertiary metadata; AA on white and `#f7f7f7` |
+| `line` | `#e6e6e6` | Hairline rules |
+| `line-strong` | `#d9d9d9` | Inputs and controls |
+| `coral` | `#f09819` | Primary action, signal accent |
+| `coral-deep` | `#d9850f` | Orange hover |
+| `accent-soft` | `#fff8eb` | Selected filter / soft signal |
+| `positive` | `#1d652f` | Positive values, 5.9:1 on positive-soft |
+| `positive-soft` | `#e3ede6` | Change cells |
+| `danger` | `#b32630` | Negative values, 5.3:1 on danger-soft |
+| `danger-soft` | `#f5e5e7` | Change cells |
+| `chart-1` | `#1d652f` | Primary chart series |
+| `chart-2` | `#f09819` | Secondary / benchmark series |
+| `chart-3` | `#0891b2` | Third categorical series |
+| `chart-4` | `#b32630` | Fourth categorical series |
 
-Semantic colours always appear with a label or sign, never colour alone.
+Orange is never used for a positive price change. Green and red carry direction;
+orange is reserved for primary actions, selection and the tape accent.
 
-## Spacing and layout
+## Layout
 
-- Content container: 1200px; screener: 1536px; company/report profile: 1320px.
-- Editorial reading measure: 66ch.
-- Desktop shell: 248px persistent sidebar; 64px top bar.
-- Page rhythm: 20/28/40/56px section spacing.
-- Card/panel radius: 8px. Buttons and inputs: 6px.
-- Table rows: 36–44px.
-- Sidebar: sticky, full viewport height.
-- Mobile: single column, bottom navigation, 16px page gutters.
+- **Market tape:** 36px tall, full width, horizontally scrollable on mobile.
+- **Header:** 68px desktop, 56px mobile. Logo, search, watchlist and actions.
+- **Rail:** 80px, sticky under the header, primary links plus methodology/data/about.
+- **Mobile navigation:** a full-height drawer with focus trap; no bottom bar.
+- **Content:** `.container-page` at 1320px, 16px mobile padding, 24px tablet+.
+- **Reading pages:** 920px max width; research prose is limited to `72ch`.
+- **Company reports:** 190px sticky TOC + fluid article; peer tables can use the
+  full article width.
+- **Spacing:** 4px base. Section rhythm is 28–36px, not 80–120px.
 
-## Components
+## Component rules
 
-- `AppSidebar` / `SidebarNav`: persistent desktop navigation.
-- `SiteHeader`: search, watchlist, mobile brand.
-- `MobileNav`: bottom navigation and “More” sheet.
-- `StockListRow`: ranked research rows with price, sparkline, factor bars and a Stockmonk Score.
-- `ScoreStatusChip` / partial score treatment: excluded factors are struck through and labelled “Not counted”; partial composites use a neutral chip.
-- `DeferRender`: reserves height and mounts below-fold charts only near the viewport.
-- `MobileScreenerRow`: designed mobile screening row.
-- `V2Scorecard`: compact Stockmonk Score/factor band with partial-score treatment.
-- `ScoreOverview`: fixed-column factor evidence table.
-- `ChartPanel`: chart, disclosure table and optional note.
-- `CompactDataTable`: compact financial tables.
-- `ScoreStatusChip`: semantic score classification.
-- Existing watchlist, portfolio and search components restyled through tokens.
+### Header and rail
 
-## Interaction standards
+- White surfaces, one bottom/right hairline.
+- Search is a rectangular 40px field with a `/` shortcut.
+- Active rail items use `#f7f7f7`, a 2px black left rule and black text.
+- The mobile drawer uses 44px rows with a short description, not a bottom tab bar.
 
-- 160–200ms transitions for colour, border and transform.
-- No continuous decorative animation.
-- Focus rings always visible.
-- `prefers-reduced-motion` disables transitions.
-- Drawers, dialogs and search close on Escape and trap focus.
-- Mobile portfolio approach/focus uses compact selects; screener lenses wrap rather than clip.
-- Keyboard search: `/` or `Ctrl/Cmd+K`.
-- Charts have accessible labels and a table fallback.
-- Empty states explain what is missing and what remains available.
+### Page headers
+
+- Optional 10.5px breadcrumb using `/` separators.
+- 30–32px title, one thin subtitle at 11.5px, data date and actions.
+- No oversized marketing hero, no kicker above every title.
+
+### Tables
+
+- Flat `.data-table` / custom tables with 9px uppercase labels and 10.5–12px
+  tabular values.
+- 1px `#e6e6e6` row rules; no zebra stripes.
+- Price changes are tinted cells, not pills.
+- Sticky company columns and sticky header rows in the screener.
+- Mobile gets purpose-built rows, not a squeezed desktop table.
+
+### Cards and panels
+
+- 1px `#e6e6e6`, white, radius 0, no shadow.
+- A panel may use `#f7f7f7` for a quiet band; no nested cards.
+- Chart panels reserve their height and keep the accessible data table.
+
+### Controls
+
+- 40px height desktop, 32–36px compact.
+- Square borders; active segmented items are black with white text.
+- Native selects and inputs, styled with `.terminal-input` / `.terminal-select`.
+- Focus: 2px black outline; orange on ink surfaces.
+- Filter chips are rectangular and removable; no pill containers.
+
+### Charts
+
+- White background, faint horizontal grid (`#ededed`), 10px labels.
+- Green/red for direction; orange for the secondary series/benchmark.
+- Lightweight Charts for prices; Recharts for financial and portfolio charts.
+- Tooltips are square, white and 1px bordered.
+- Every chart has a text summary or `<details>` data table.
+
+### Score presentation
+
+- Composite score, factor weights and bands are unchanged.
+- Status chips use tinted square labels with text, not colour alone.
+- Evidence tables remain expandable; the score is never an editorial verdict.
+
+### Motion
+
+- 120–180ms colour, border and opacity transitions.
+- Drawer / sheet entrance is a short opacity/translate.
+- No entrance animation on every section, no parallax, no decorative loops.
+- `prefers-reduced-motion` collapses all animation and transitions.
+
+## Implementation
+
+- Tailwind v4 theme tokens live in `app/globals.css`.
+- All radius scales are 0; `rounded-full` is reserved for genuine dots and
+  device illustrations, not containers.
+- Component classes: `.container-page`, `.display`, `.card`, `.btn`,
+  `.terminal-*`, `.segmented`, `.change-cell`, `.rail-link`, `.table-scroll`.
+- Chart colours live in `components/charts/chart-theme.ts` and
+  `components/scores/financial/light-chart-theme.ts`.
+- No random hex colours on new surfaces outside the chart themes.
 
 ## Accessibility
 
-- Body text ≥12px; primary data ≥13px.
-- Contrast targets AA on paper/surface and on dark sidebar; the final computed-style audit has zero failures.
-- Positive/negative values use sign and colour.
-- Tables use semantic headers and captions where needed.
-- Icon-only controls have accessible names.
-- Mobile navigation remains reachable at the bottom safe area.
+- Body text and metadata meet AA on white and `#f7f7f7`.
+- Positive/negative text pairs were checked against their tinted backgrounds.
+- Keyboard: skip link, visible focus, focus-trapped drawer/palette/sheets.
+- Search has `aria-keyshortcuts="/"`, combobox-style active result handling and
+  an escape path.
+- Charts expose summaries and data tables; heatmap tiles are links with titles.
+- The dark tape and ink panels use an orange focus ring.

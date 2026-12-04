@@ -1,6 +1,6 @@
 import { Clock } from "lucide-react";
 import { formatCurrency, formatSignedPercent } from "@/lib/format";
-import { getTapeQuotes } from "@/lib/market-summary";
+import { getTapeQuotes } from "@/lib/market-tape";
 
 export function MarketTape() {
   const quotes = getTapeQuotes();

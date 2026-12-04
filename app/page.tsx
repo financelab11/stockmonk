@@ -24,11 +24,8 @@ import {
   getResearchHighlights,
   getScreenerPreviewRows,
 } from "@/lib/homepage-data";
-import {
-  getHeatmapSectors,
-  getSectorMoves,
-  getTapeQuotes,
-} from "@/lib/market-summary";
+import { getTapeQuotes } from "@/lib/market-tape";
+import { getHeatmapSectors, getSectorMoves } from "@/lib/market-summary";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 
 export const revalidate = false;

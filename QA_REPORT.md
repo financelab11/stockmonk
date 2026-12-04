@@ -22,6 +22,7 @@ All checks were run against the repository after the final code changes.
 | `pnpm validate:content` | 500 / 500 stories pass |
 | `pnpm validate:portfolios` | 105 / 105 portfolios pass |
 | `pnpm build:web` | Pass; 230 static pages generated |
+| `pnpm build:tape` | 7 real quotes written to `public/data/market-tape.json` |
 | Console errors on route smoke tests | None |
 | Hydration mismatches | None in final production build |
 | Horizontal overflow | None at 360, 768, 1024, 1280 and 1920 |
@@ -104,3 +105,8 @@ colours, focus outlines, reduced motion and responsive stacking.
 - Service-worker precache warnings for the 3.7MB screener snapshot, 7.1MB score
   snapshot and 6.5MB runtime archive are pre-existing deployment-size limits;
   those files are intentionally excluded from precache.
+- The first production push failed on Vercel because the root layout's tape
+  imported the full screener/price loaders, which traced ~13,800 files into
+  every page function. The tape now reads a 7-quote build-generated snapshot
+  (`public/data/market-tape.json`); the `/about` trace fell from 13,844 files
+  to 195 while `/discover` and `/screener` keep only the data they actually use.

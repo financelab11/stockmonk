@@ -1,14 +1,6 @@
 import "server-only";
 
-import { getPrices } from "./data";
 import { getScreenerRows } from "./screener-data";
-
-export type TapeQuote = {
-  ticker: string;
-  label: string;
-  price: number | null;
-  change: number | null;
-};
 
 export type SectorMove = {
   sector: string;
@@ -33,16 +25,6 @@ export type HeatmapSector = {
   companies: HeatmapCompany[];
 };
 
-const TAPE: Array<{ ticker: string; label: string }> = [
-  { ticker: "SPY", label: "S&P 500 ETF" },
-  { ticker: "NVDA", label: "NVIDIA" },
-  { ticker: "MSFT", label: "Microsoft" },
-  { ticker: "AAPL", label: "Apple" },
-  { ticker: "AMZN", label: "Amazon" },
-  { ticker: "GOOGL", label: "Alphabet" },
-  { ticker: "META", label: "Meta Platforms" },
-];
-
 function finite(value: number | null | undefined): value is number {
   return value != null && Number.isFinite(value);
 }
@@ -54,43 +36,6 @@ function median(values: Array<number | null>): number | null {
   return present.length % 2
     ? present[middle]
     : (present[middle - 1] + present[middle]) / 2;
-}
-
-/**
- * The tape deliberately uses only quotes Stockmonk actually ingests. SPY is
- * read from the benchmark price series; the rest come from the screener
- * snapshot. Missing tickers are skipped rather than filled in.
- */
-export function getTapeQuotes(): TapeQuote[] {
-  const rows = getScreenerRows();
-  const byTicker = new Map(rows.map((row) => [row.ticker, row]));
-  const quotes: TapeQuote[] = [];
-
-  for (const item of TAPE) {
-    if (item.ticker === "SPY") {
-      const points = getPrices("SPY", "1M");
-      const last = points.at(-1)?.c ?? null;
-      const previous = points.at(-2)?.c ?? null;
-      if (last == null) continue;
-      quotes.push({
-        ticker: "SPY",
-        label: "S&P 500 ETF",
-        price: last,
-        change: previous ? last / previous - 1 : null,
-      });
-      continue;
-    }
-    const row = byTicker.get(item.ticker);
-    if (!row) continue;
-    quotes.push({
-      ticker: row.ticker,
-      label: item.label,
-      price: row.price,
-      change: row.return1d,
-    });
-  }
-
-  return quotes;
 }
 
 export function getSectorMoves(): SectorMove[] {

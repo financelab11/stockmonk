@@ -1,0 +1,47 @@
+{
+  "asOf": "2026-11-30",
+  "quotes": [
+    {
+      "ticker": "SPY",
+      "label": "S&P 500 ETF",
+      "price": 728.3200073242188,
+      "change": 0.016213192297017676
+    },
+    {
+      "ticker": "NVDA",
+      "label": "NVIDIA",
+      "price": 152.55,
+      "change": 0.0137
+    },
+    {
+      "ticker": "MSFT",
+      "label": "Microsoft",
+      "price": 487.2,
+      "change": -0.0115
+    },
+    {
+      "ticker": "AAPL",
+      "label": "Apple",
+      "price": 354,
+      "change": -0.0127
+    },
+    {
+      "ticker": "AMZN",
+      "label": "Amazon",
+      "price": 258.74,
+      "change": 0.0182
+    },
+    {
+      "ticker": "GOOGL",
+      "label": "Alphabet",
+      "price": 295.16,
+      "change": 0.0735
+    },
+    {
+      "ticker": "META",
+      "label": "Meta Platforms",
+      "price": 633.47,
+      "change": 0.0072
+    }
+  ]
+}

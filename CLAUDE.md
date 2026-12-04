@@ -449,6 +449,11 @@ Client helpers:
   `exceeded_serverless_functions_per_deployment` even though `next build`
   succeeds. Import datasets through literal paths (or a directory-scoped
   read) so Next's own tracing stays small.
+- The root layout must stay lightweight. The market tape reads the small,
+  build-generated `public/data/market-tape.json` via `lib/market-tape.ts`
+  (`pnpm build:tape`). Never import `lib/data` or `lib/screener-data` from the
+  root layout: those loaders have dynamic price/data directories and will be
+  traced into every serverless function.
 - Vercel env (production, preview, development): `NEXT_PUBLIC_SUPABASE_URL`,
   `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `NEXT_PUBLIC_SITE_URL`. Server-side
   jobs additionally need `SUPABASE_SERVICE_ROLE_KEY` (or

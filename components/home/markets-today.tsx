@@ -5,7 +5,8 @@ import {
   formatDate,
   formatSignedPercent,
 } from "@/lib/format";
-import type { SectorMove, TapeQuote } from "@/lib/market-summary";
+import type { TapeQuote } from "@/lib/market-tape";
+import type { SectorMove } from "@/lib/market-summary";
 import type { RangePricePoint } from "@/lib/schemas";
 
 function MoveBar({ value }: { value: number | null }) {

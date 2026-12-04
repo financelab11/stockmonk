@@ -14,6 +14,15 @@ function periodReturn(portfolio: PortfolioSummary, period: ReturnPeriod) {
   return portfolio.return1y;
 }
 
+function previewDescription(text: string, max = 110): string {
+  const trimmed = text.trim();
+  if (trimmed.length <= max) return trimmed;
+  const cut = trimmed.slice(0, max);
+  const boundary = cut.lastIndexOf(" ");
+  const end = boundary > 60 ? boundary : max;
+  return `${cut.slice(0, end).replace(/[.,;:]$/, "")}…`;
+}
+
 export function PortfolioCard({
   portfolio,
   period = "1Y",
@@ -49,7 +58,7 @@ export function PortfolioCard({
               className="mt-1.5 line-clamp-3 min-h-[61px] font-serif text-[13px] leading-[1.55] text-ink-soft"
               title={portfolio.description}
             >
-              {portfolio.description}
+              {previewDescription(portfolio.description)}
             </p>
           </div>
         </div>

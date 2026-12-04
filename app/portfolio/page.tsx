@@ -62,20 +62,18 @@ export default function PortfolioPage() {
               </h1>
               <p className="mt-2.5 max-w-2xl text-[13px] leading-relaxed text-white/80 sm:text-[14px]">
                 {index.portfolios.length} model portfolios built from{" "}
-                {index.universeSize.toLocaleString("en-US")} scored US
-                companies. Every holding, weight and review is visible.
+                {index.universeSize.toLocaleString("en-US")} scored US companies
+                and {index.researchUniverseSize.toLocaleString("en-US")}{" "}
+                research reports. Every holding, weight and review is visible.
               </p>
               <div className="mt-4 flex flex-wrap items-center gap-2">
-                <a
-                  href="#portfolios"
-                  className="btn btn-brand hidden sm:inline-flex"
-                >
+                <a href="#portfolios" className="btn btn-brand">
                   Explore portfolios
                   <ArrowRight aria-hidden="true" className="size-4" />
                 </a>
                 <a
                   href="#how-it-works"
-                  className="btn border border-white/25 bg-white/5 text-white hover:bg-white/10"
+                  className="btn hidden border border-white/25 bg-white/5 text-white hover:bg-white/10 sm:inline-flex"
                 >
                   How it works
                 </a>

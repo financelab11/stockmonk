@@ -79,9 +79,9 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
             <div>
               <dt
                 className="text-muted"
-                title="Share of factor inputs with usable data."
+                title="Coverage of the factors included in this composite; excluded factors are not counted."
               >
-                Inputs with data
+                Used-factor inputs
               </dt>
               <dd className="tabular mt-0.5 text-[13px] font-semibold text-ink">
                 {composite.status === "complete"

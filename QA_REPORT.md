@@ -4,21 +4,21 @@ Last updated: 2026-12-04
 
 ## Verification summary
 
-| Check | Result |
-|---|---|
-| `pnpm typecheck` | Pass |
-| `pnpm lint` | Pass |
-| `pnpm test` | 72/72 pass |
-| `pnpm build` | Pass |
-| `pnpm e2e` | 141 passed, 3 skipped |
-| `pnpm validate:content` | Pass (runs in build) |
-| Contrast audit | 0 failures across 10 routes × 2 widths |
-| Overflow sweep | 0 overflow across 7 routes × 5 viewports |
-| Lighthouse accessibility | 100 / 100 on `/` and `/discover` |
-| Lighthouse best practices | 100 / 100 |
-| Lighthouse SEO | 100 / 100 |
-| Lighthouse performance | Category unavailable in this environment (see below) |
-| Independent review | 8.7/10 before the final trust fixes; see `DESIGN_REVIEW.md` |
+| Check                     | Result                                                              |
+| ------------------------- | ------------------------------------------------------------------- |
+| `pnpm typecheck`          | Pass                                                                |
+| `pnpm lint`               | Pass                                                                |
+| `pnpm test`               | 72/72 pass                                                          |
+| `pnpm build`              | Pass                                                                |
+| `pnpm e2e`                | 141 passed, 3 skipped                                               |
+| `pnpm validate:content`   | Pass (runs in build)                                                |
+| Contrast audit            | 0 failures across 10 routes × 2 widths                              |
+| Overflow sweep            | 0 overflow across 7 routes × 5 viewports                            |
+| Lighthouse accessibility  | 100 / 100 on `/` and `/discover`                                    |
+| Lighthouse best practices | 100 / 100                                                           |
+| Lighthouse SEO            | 100 / 100                                                           |
+| Lighthouse performance    | Category unavailable in this environment (see below)                |
+| Independent review        | 8.7/10 final acceptance (below the 9.2 bar); see `DESIGN_REVIEW.md` |
 
 The E2E suite covers desktop and mobile Chromium at the configured Playwright projects. The 3 skipped tests are viewport-specific skips in the suite, not failures.
 
@@ -86,10 +86,10 @@ text, 3:1 for large text). Key fixes were:
 
 Home and Discover were audited with Lighthouse 13.6.0:
 
-| Route | Accessibility | Best practices | SEO |
-|---|---:|---:|---:|
-| `/` | 100 | 100 | 100 |
-| `/discover` | 100 | 100 | 100 |
+| Route       | Accessibility | Best practices | SEO |
+| ----------- | ------------: | -------------: | --: |
+| `/`         |           100 |            100 | 100 |
+| `/discover` |           100 |            100 | 100 |
 
 Performance could not be collected on this Windows host. Every run, including
 `/offline`, failed inside Lighthouse's `TraceElements` gatherer with
@@ -103,14 +103,14 @@ than as a fabricated score.
 Local production build. Mobile runs use 4× CPU throttling and a 1.6 Mbps /
 750 kbps / 150 ms network profile; desktop runs are unthrottled.
 
-| Route | Mobile LCP | Mobile CLS | Mobile TBT | Desktop LCP | Desktop CLS | Desktop TBT | Transfer |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| `/` | 1.80s | 0 | 990ms | 0.32s | 0 | 25ms | 363–482 KB |
-| `/discover` | 1.90s | 0 | 939ms | 0.42s | 0 | 28ms | 393–484 KB |
-| `/screener` | 2.23s | 0 | 1037ms | 0.43s | 0 | 36ms | 385–501 KB |
-| `/stocks/NVDA` | 1.76s | 0 | 1463ms | 0.39s | 0 | 24ms | 451–516 KB |
-| `/portfolio` | 1.96s | 0 | 1359ms | 0.39s | 0 | 31ms | 368–436 KB |
-| `/stocks/NVDA/scores` | 2.40–3.31s | 0 | 773–1163ms | 0.38s | 0 | 35ms | 541–606 KB |
+| Route                 | Mobile LCP | Mobile CLS | Mobile TBT | Desktop LCP | Desktop CLS | Desktop TBT |   Transfer |
+| --------------------- | ---------: | ---------: | ---------: | ----------: | ----------: | ----------: | ---------: |
+| `/`                   |      1.80s |          0 |      990ms |       0.32s |           0 |        25ms | 363–482 KB |
+| `/discover`           |      1.90s |          0 |      939ms |       0.42s |           0 |        28ms | 393–484 KB |
+| `/screener`           |      2.23s |          0 |     1037ms |       0.43s |           0 |        36ms | 385–501 KB |
+| `/stocks/NVDA`        |      1.76s |          0 |     1463ms |       0.39s |           0 |        24ms | 451–516 KB |
+| `/portfolio`          |      1.96s |          0 |     1359ms |       0.39s |           0 |        31ms | 368–436 KB |
+| `/stocks/NVDA/scores` | 2.40–3.31s |          0 | 773–1163ms |       0.38s |           0 |        35ms | 541–606 KB |
 
 Improvements that materially reduced weight and blocking time:
 

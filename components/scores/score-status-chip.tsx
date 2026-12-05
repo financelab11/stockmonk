@@ -12,7 +12,7 @@ export function ScoreStatusChip({
   const style = statusStyle(status);
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-md border px-2 py-0.5 text-[11.5px] font-semibold leading-4 ${style.soft} ${style.text} ${style.border} ${className}`}
+      className={`inline-flex items-center gap-1.5 rounded-md border px-2 py-0.5 text-[13px] font-semibold leading-4 ${style.soft} ${style.text} ${style.border} ${className}`}
     >
       <span aria-hidden="true" className={`size-1.5 ${style.dot}`} />
       {label ?? style.label}

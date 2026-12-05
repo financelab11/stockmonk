@@ -17,29 +17,27 @@ function InsightColumn({
       <div className="border-b border-line px-4 py-3">
         <div className="flex items-center gap-2">
           <Icon aria-hidden="true" className={`size-4 ${iconClass}`} />
-          <h3 className="text-[14px] font-semibold text-ink">{title}</h3>
+          <h3 className="text-[15.5px] font-semibold text-ink">{title}</h3>
         </div>
       </div>
       <ul className="divide-y divide-line">
         {items.length ? (
           items.map((item) => (
             <li key={item.title} className="px-4 py-3">
-              <p className="text-[13.5px] font-semibold text-ink">
-                {item.title}
-              </p>
-              <p className="mt-1 text-[12.5px] leading-relaxed text-ink-soft">
+              <p className="text-[15px] font-semibold text-ink">{item.title}</p>
+              <p className="mt-1 text-[14px] leading-relaxed text-ink-soft">
                 {item.detail}
               </p>
               <a
                 href={item.href}
-                className="mt-1.5 inline-block text-[12px] font-semibold text-brand hover:text-brand-deep"
+                className="mt-1.5 inline-block text-[13.5px] font-semibold text-brand hover:text-brand-deep"
               >
                 View evidence →
               </a>
             </li>
           ))
         ) : (
-          <li className="px-4 py-4 text-[12.5px] leading-relaxed text-muted">
+          <li className="px-4 py-4 text-[14px] leading-relaxed text-muted">
             No material {tone === "positive" ? "strengths" : "red flags"} in the
             latest evidence.
           </li>
@@ -63,10 +61,9 @@ export function InvestmentInsights({
       className="scroll-mt-36"
     >
       <div>
-        <p className="eyebrow">Investment insights</p>
         <h2
           id="insights-heading"
-          className="display mt-1 text-[26px] tracking-[-0.025em] text-ink"
+          className="display mt-1 text-[28px] tracking-[-0.025em] text-ink"
         >
           What stands out
         </h2>
@@ -75,7 +72,7 @@ export function InvestmentInsights({
         <InsightColumn title="Strengths" items={strengths} tone="positive" />
         <InsightColumn title="Areas to watch" items={watch} tone="caution" />
       </div>
-      <details className="mt-2 text-[11.5px] leading-relaxed text-muted">
+      <details className="mt-2 text-[13px] leading-relaxed text-muted">
         <summary className="cursor-pointer font-semibold text-ink-soft hover:text-ink">
           How these insights are generated
         </summary>

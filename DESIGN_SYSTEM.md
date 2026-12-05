@@ -7,7 +7,7 @@ Last updated: 2026-12-05
 **Institutional research terminal, not a SaaS dashboard.** White paper, near-black
 ink, hairline rules, a single amber signal and dense financial tables. The
 reference is [Screw Street](https://screwstreet.com/): a market tape, a compact
-utility header, an 80px icon rail and research pages that put the chart, the
+utility header with inline navigation, and research pages that put the chart, the
 metric strip and the evidence before the prose.
 
 Stockmonk keeps its own data, routes, scoring engine, portfolios and editorial
@@ -19,15 +19,15 @@ Extracted from the live reference with computed styles at 1440px and 1920px.
 
 | Element               | Reference                                 |
 | --------------------- | ----------------------------------------- |
-| Body                  | Instrument Sans, 13.5px, 400              |
-| Page title            | 32px / 40px / 600                         |
-| Section heading       | 20px / 24px / 600                         |
-| Home heatmap title    | 24px / 29px / 600                         |
-| Header                | 68px, white, 1px bottom rule              |
+| Body                  | Instrument Sans, 15px, 400                |
+| Page title            | 32–38px / 1.1 / 600                       |
+| Section heading       | 22–24px / 1.2 / 600                       |
+| Home heatmap title    | 32px / 34px / 600                         |
+| Header                | 72px desktop, 64px mobile                 |
 | Market tape           | 36px, `#0b0b0b`                           |
-| Desktop rail          | 80px, white, right rule                   |
-| Content width         | 1320px                                    |
-| Controls              | 40px tall, square                         |
+| Navigation            | Inline header links; 64px mobile bar      |
+| Content width         | 1440px                                    |
+| Controls              | 44px minimum height, square               |
 | Card / control radius | 0                                         |
 | Primary action        | Black; orange is the single signal action |
 | Borders               | `#e6e6e6`, strong `#d9d9d9`               |
@@ -35,20 +35,20 @@ Extracted from the live reference with computed styles at 1440px and 1920px.
 
 ## Typography
 
-| Role                  | Family                 | Treatment                               |
-| --------------------- | ---------------------- | --------------------------------------- |
-| Display / page titles | Instrument Sans        | 28–36px, 600, -0.03em                   |
-| Section headings      | Instrument Sans        | 19–24px, 600, -0.02em                   |
-| UI / body             | Instrument Sans        | 12.5–15px, 400–600                      |
-| Financial numbers     | JetBrains Mono tabular | 11.5–14px, 400–600                      |
-| Labels / metadata     | JetBrains Mono         | 10.5–11.5px, 500, 0.04–0.08em uppercase |
-| Tables                | JetBrains Mono tabular | 13–14px                                 |
+| Role                  | Family          | Treatment                           |
+| --------------------- | --------------- | ----------------------------------- |
+| Display / page titles | Instrument Sans | 32–38px, 600, -0.03em               |
+| Section headings      | Instrument Sans | 22–24px, 600, -0.02em               |
+| UI / body             | Instrument Sans | 14–16px, 400–600                    |
+| Financial numbers     | Instrument Sans | Tabular figures, 13.5–16px, 400–600 |
+| Labels / metadata     | Instrument Sans | 12–14px, 500–600, sentence case     |
+| Tables                | Instrument Sans | Tabular figures, 13.5–15.5px        |
 
-Instrument Sans (UI) and JetBrains Mono (labels, tickers, tables, numbers) are
-self-hosted from `app/fonts/`. There is no serif role; editorial authority comes
-from hierarchy, rules and spacing rather than a second family. The reference
-pairs the same two faces, with the mono carrying most data surfaces. Nothing in
-the interface is set below 10.5px except decorative mock-phone text.
+Instrument Sans is the only family. The reference's final CSS resolves its mono
+token to Instrument Sans, so Stockmonk points `--font-mono` at the same stack
+and uses tabular figures for prices, scores and tables. JetBrains Mono was
+removed. Nothing in the interface is set below 12px except decorative mock-phone
+text. No text is uppercase and no decorative eyebrow or kicker sits above titles.
 
 ## Colour tokens
 
@@ -82,37 +82,45 @@ orange is reserved for primary actions, selection and the tape accent.
 ## Layout
 
 - **Market tape:** 36px tall, full width, horizontally scrollable on mobile.
-- **Header:** 68px desktop, 56px mobile. Logo, search, watchlist and actions.
-- **Rail:** 80px, sticky under the header, primary links plus methodology/data/about.
-- **Mobile navigation:** a full-height drawer with focus trap; no bottom bar.
-- **Content:** `.container-page` at 1320px, 16px mobile padding, 24px tablet+.
+- **Header:** 72px desktop, 64px mobile. Logo, inline primary nav, search; the
+  More menu holds Watchlist, methodology, data sources and About.
+- **Navigation:** desktop links live in the header itself; there is no icon
+  rail. Below 1024px a fixed 64px bottom bar carries Home, Discover, Screener,
+  Portfolios and More, with everything else in the More sheet.
+- **Content:** `.container-page` at 1440px, 20px mobile padding, 32px desktop.
 - **Reading pages:** 920px max width; research prose is limited to `72ch`.
 - **Company reports:** 190px sticky TOC + fluid article; peer tables can use the
   full article width.
-- **Spacing:** 4px base. Section rhythm is 28–36px, not 80–120px.
+- **Spacing:** 4px base. Section rhythm is 36–48px, not 80–120px.
 
 ## Component rules
 
-### Header and rail
+### Header and navigation
 
-- White surfaces, one bottom/right hairline.
-- Search is a rectangular 40px field with a `/` shortcut.
-- Active rail items use `#f7f7f7`, a 2px black left rule and black text.
-- The mobile drawer uses 44px rows with a short description, not a bottom tab bar.
+- White surface with one bottom hairline.
+- Search is a rectangular 44px field with a `/` shortcut.
+- Header nav uses 15.5px labels in 44px targets. The active item gets a
+  `#d9d9d9` border and black text; inactive items stay muted until hover.
+- The More popover is focus-trapped, closes on Escape or outside click and uses
+  the same square language as the header.
+- The mobile bottom bar uses 64px targets with 13px labels and a 2px top rule on
+  the active item. The More sheet is focus-trapped and lists the remaining
+  destinations with descriptions.
 
 ### Page headers
 
-- Optional 10.5px breadcrumb using `/` separators.
-- 30–32px title, one thin subtitle at 11.5px, data date and actions.
-- No oversized marketing hero, no kicker above every title.
+- Optional 13px breadcrumb using `/` separators.
+- 32–38px title, one 14.5–15.5px subtitle, data date and actions.
+- No oversized marketing hero, no uppercase eyebrow and no kicker above titles.
 
 ### Tables
 
-- Flat `.data-table` / custom tables with 9px uppercase labels and 10.5–12px
-  tabular values.
-- 1px `#e6e6e6` row rules; no zebra stripes.
+- Flat `.data-table` / custom tables with 12.5px sentence-case headers and
+  13.5–15.5px tabular values.
+- 1px `#e6e6e6` row rules; no zebra stripes. Body rows use 14px vertical padding;
+  the 1D change cell is 48px tall.
 - Price changes are tinted cells, not pills.
-- Sticky company columns and sticky header rows in the screener.
+- Sticky company columns and 36px/44px sticky header rows in the screener.
 - Mobile gets purpose-built rows, not a squeezed desktop table.
 
 ### Cards and panels
@@ -123,7 +131,7 @@ orange is reserved for primary actions, selection and the tape accent.
 
 ### Controls
 
-- 40px height desktop, 32–36px compact.
+- 44px minimum height; 36–40px only for compact icon buttons.
 - Square borders; active segmented items are black with white text.
 - Native selects and inputs, styled with `.terminal-input` / `.terminal-select`.
 - Focus: 2px black outline; orange on ink surfaces.
@@ -156,7 +164,7 @@ orange is reserved for primary actions, selection and the tape accent.
 - All radius scales are 0; `rounded-full` is reserved for genuine dots and
   device illustrations, not containers.
 - Component classes: `.container-page`, `.display`, `.card`, `.btn`,
-  `.terminal-*`, `.segmented`, `.change-cell`, `.rail-link`, `.table-scroll`.
+  `.terminal-*`, `.segmented`, `.change-cell`, `.table-scroll`.
 - Chart colours live in `components/charts/chart-theme.ts` and
   `components/scores/financial/light-chart-theme.ts`.
 - No random hex colours on new surfaces outside the chart themes.

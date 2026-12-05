@@ -1,53 +1,47 @@
 import { expect, test } from "@playwright/test";
 
 test.describe("navigation", () => {
-  test("desktop sidebar and mobile bar expose the research destinations", async ({
+  test("desktop header exposes primary destinations and the More menu", async ({
     page,
   }) => {
-    await page.goto("/discover", { waitUntil: "networkidle" });
     const width = page.viewportSize()?.width ?? 1280;
+    test.skip(width < 1024, "the header nav only renders from 1024px");
 
-    if (width >= 1024) {
-      const primary = page.getByRole("navigation", { name: "Primary" });
-      await expect(
-        primary.getByRole("link", { name: "Discover" }),
-      ).toBeVisible();
-      await expect(
-        primary.getByRole("link", { name: "Screener" }),
-      ).toBeVisible();
-      await expect(
-        primary.getByRole("link", { name: "Portfolios" }),
-      ).toBeVisible();
-      await expect(
-        primary.getByRole("link", { name: "Watchlist" }),
-      ).toBeVisible();
-      const company = page.getByRole("navigation", { name: "Company" });
-      await expect(
-        company.getByRole("link", { name: "Methodology" }),
-      ).toBeVisible();
-      await expect(
-        company.getByRole("link", { name: "Data sources" }),
-      ).toBeVisible();
-    } else {
-      await page.getByRole("button", { name: "Open navigation" }).click();
-      const dialog = page.getByRole("dialog", { name: "Navigation" });
-      await expect(
-        dialog.getByRole("link", { name: /Watchlist/ }).first(),
-      ).toBeVisible();
-      await expect(
-        dialog
-          .getByRole("link", { name: /Research methodology|Methodology/ })
-          .first(),
-      ).toBeVisible();
-    }
+    await page.goto("/discover", { waitUntil: "networkidle" });
+
+    const primary = page.getByRole("navigation", { name: "Primary", exact: true });
+    await expect(primary.getByRole("link", { name: "Discover" })).toBeVisible();
+    await expect(primary.getByRole("link", { name: "Screener" })).toBeVisible();
+    await expect(
+      primary.getByRole("link", { name: "Portfolios" }),
+    ).toBeVisible();
+    await expect(primary.getByRole("link", { name: "Watchlist" })).toHaveCount(
+      0,
+    );
+
+    await primary.getByRole("button", { name: "More" }).click();
+    const more = page.getByRole("dialog", { name: "More navigation" });
+    await expect(
+      more.getByRole("link", { name: /Watchlist/ }).first(),
+    ).toBeVisible();
+    await expect(
+      more.getByRole("link", { name: /Methodology/ }).first(),
+    ).toBeVisible();
+    await expect(
+      more.getByRole("link", { name: /Data sources/ }).first(),
+    ).toBeVisible();
+
+    await page.keyboard.press("Escape");
+    await expect(more).toHaveCount(0);
   });
 
   test("global search finds US companies", async ({ page }) => {
     await page.goto("/", { waitUntil: "networkidle" });
-    const openSearch = page.getByRole("button", {
-      name: /Search companies/,
-    });
-    await openSearch.first().click();
+    const openSearch = page
+      .getByRole("button", { name: /Search companies/ })
+      .filter({ visible: true })
+      .first();
+    await openSearch.click();
 
     const dialog = page.getByRole("dialog", {
       name: /Search companies and pages/,
@@ -63,7 +57,7 @@ test.describe("navigation", () => {
     await input.press("Enter");
     await expect(page).toHaveURL(/\/stocks\/MSFT/, { timeout: 15_000 });
 
-    await openSearch.first().click();
+    await openSearch.click();
     const dialogAgain = page.getByRole("dialog", {
       name: /Search companies and pages/,
     });
@@ -78,27 +72,30 @@ test.describe("navigation", () => {
     await expect(page).toHaveURL(/\/stocks\/NVDA/, { timeout: 15_000 });
   });
 
-  test("mobile drawer exposes the research destinations", async ({ page }) => {
+  test("mobile bottom bar exposes primary destinations and the More sheet", async ({
+    page,
+  }) => {
     const width = page.viewportSize()?.width ?? 1280;
-    test.skip(width >= 1024, "the drawer only renders below 1024px");
+    test.skip(width >= 1024, "the bottom bar only renders below 1024px");
 
     await page.goto("/portfolio", { waitUntil: "networkidle" });
-    await page.getByRole("button", { name: "Open navigation" }).click();
-    const dialog = page.getByRole("dialog", { name: "Navigation" });
+
+    const bar = page.getByRole("navigation", { name: "Mobile primary", exact: true });
+    await expect(bar.getByRole("link", { name: "Home" })).toBeVisible();
+    await expect(bar.getByRole("link", { name: "Discover" })).toBeVisible();
+    await expect(bar.getByRole("link", { name: "Screener" })).toBeVisible();
+    await expect(bar.getByRole("link", { name: "Portfolios" })).toBeVisible();
+
+    await bar.getByRole("button", { name: "More" }).click();
+    const sheet = page.getByRole("dialog", { name: "More navigation" });
     await expect(
-      dialog.getByRole("link", { name: /Discover/ }).first(),
+      sheet.getByRole("link", { name: /Watchlist/ }).first(),
     ).toBeVisible();
     await expect(
-      dialog.getByRole("link", { name: /Screener/ }).first(),
-    ).toBeVisible();
-    await expect(
-      dialog.getByRole("link", { name: /Portfolios/ }).first(),
-    ).toBeVisible();
-    await expect(
-      dialog.getByRole("link", { name: /Watchlist/ }).first(),
+      sheet.getByRole("link", { name: /Methodology/ }).first(),
     ).toBeVisible();
 
-    await dialog.getByRole("button", { name: "Close navigation" }).click();
-    await expect(dialog).toHaveCount(0);
+    await sheet.getByRole("button", { name: "Close navigation" }).click();
+    await expect(sheet).toHaveCount(0);
   });
 });

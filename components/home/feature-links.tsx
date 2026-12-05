@@ -54,11 +54,11 @@ export function FeatureLinks() {
           href={link.href}
           className="group flex min-h-[104px] flex-col border-b border-r border-line p-3.5 transition-colors hover:bg-paper-deep"
         >
-          <span className="tabular text-[10.5px] text-faint">
+          <span className="tabular text-[12px] text-faint">
             {String(index + 1).padStart(2, "0")}
           </span>
           <span className="mt-2 flex items-start justify-between gap-2">
-            <span className="text-[12.5px] font-semibold leading-tight text-ink">
+            <span className="text-[14px] font-semibold leading-tight text-ink">
               {link.title}
             </span>
             <ArrowUpRight
@@ -66,7 +66,7 @@ export function FeatureLinks() {
               className="mt-0.5 size-3 shrink-0 text-faint group-hover:text-ink"
             />
           </span>
-          <span className="mt-1 line-clamp-2 text-[11px] leading-relaxed text-muted">
+          <span className="mt-1 line-clamp-2 text-[12.5px] leading-relaxed text-muted">
             {link.description}
           </span>
         </a>

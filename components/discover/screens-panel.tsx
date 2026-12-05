@@ -114,10 +114,10 @@ export function ScreensPanel({
     <div>
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line pb-3">
         <div>
-          <h2 className="text-[15px] font-semibold text-ink">
+          <h2 className="text-[16px] font-semibold text-ink">
             Coverage quality
           </h2>
-          <p className="mt-0.5 text-[12.5px] text-muted">
+          <p className="mt-0.5 text-[14px] text-muted">
             Based on the fields available for each company.
           </p>
         </div>
@@ -153,10 +153,10 @@ export function ScreensPanel({
         {screens.map((item) => (
           <section key={item.title} className="card-flat p-4">
             <div className="flex items-baseline justify-between gap-3">
-              <h2 className="text-[14px] font-semibold text-ink">
+              <h2 className="text-[15.5px] font-semibold text-ink">
                 {item.title}
               </h2>
-              <span className="tabular text-[12px] text-muted">
+              <span className="tabular text-[13.5px] text-muted">
                 {item.matched}
               </span>
             </div>
@@ -169,13 +169,13 @@ export function ScreensPanel({
                   >
                     <StockLogoStatic ticker={entry.ticker} size={26} />
                     <span className="min-w-0 flex-1">
-                      <span className="block truncate text-[13px] font-medium text-ink">
+                      <span className="block truncate text-[14.5px] font-medium text-ink">
                         {entry.name}
-                        <span className="ml-1 font-mono text-[11px] text-muted">
+                        <span className="ml-1 font-mono text-[12.5px] text-muted">
                           {entry.ticker}
                         </span>
                       </span>
-                      <span className="mt-0.5 block truncate text-[12px] text-muted">
+                      <span className="mt-0.5 block truncate text-[13.5px] text-muted">
                         {item.metric(entry)}
                       </span>
                     </span>
@@ -183,7 +183,7 @@ export function ScreensPanel({
                 </li>
               ))}
               {item.entries.length === 0 && (
-                <li className="py-2.5 text-[12px] text-muted">
+                <li className="py-2.5 text-[13.5px] text-muted">
                   No companies match this screen.
                 </li>
               )}

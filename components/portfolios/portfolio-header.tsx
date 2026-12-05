@@ -22,7 +22,7 @@ export function PortfolioHeader({ portfolio }: { portfolio: PortfolioDetail }) {
       <div className="container-page py-4 sm:py-5">
         <nav
           aria-label="Breadcrumb"
-          className="flex flex-wrap items-center gap-1 text-[11.5px] text-muted"
+          className="flex flex-wrap items-center gap-1 text-[13px] text-muted"
         >
           <Link href="/" className="hover:text-ink">
             Home
@@ -46,26 +46,26 @@ export function PortfolioHeader({ portfolio }: { portfolio: PortfolioDetail }) {
             />
             <div className="min-w-0">
               <div className="flex flex-wrap items-center gap-1.5">
-                <span className="border border-line bg-paper-deep px-2 py-0.5 text-[11px] font-medium text-ink-soft">
+                <span className="border border-line bg-paper-deep px-2 py-0.5 text-[12.5px] font-medium text-ink-soft">
                   {portfolio.primaryCategory}
                 </span>
                 {portfolio.strategyType !== portfolio.primaryCategory && (
-                  <span className="border border-line bg-surface px-2 py-0.5 text-[11px] font-medium text-muted">
+                  <span className="border border-line bg-surface px-2 py-0.5 text-[12.5px] font-medium text-muted">
                     {portfolio.strategyType}
                   </span>
                 )}
               </div>
-              <h1 className="mt-1.5 text-[26px] font-semibold leading-[1.06] tracking-[-0.03em] text-ink sm:text-[32px]">
+              <h1 className="mt-1.5 text-[32px] font-semibold leading-[1.06] tracking-[-0.03em] text-ink sm:text-[36px]">
                 {portfolio.name}
               </h1>
-              <p className="mt-1.5 text-[12px] text-muted">
+              <p className="mt-1.5 text-[13.5px] text-muted">
                 Managed by{" "}
                 <span className="font-medium text-ink-soft">
                   Stockmonk Quant Research
                 </span>{" "}
                 · Model portfolio · {portfolio.holdingsCount} holdings
               </p>
-              <p className="mt-2 max-w-3xl text-[12px] leading-[1.6] text-ink-soft">
+              <p className="mt-2 max-w-3xl text-[13.5px] leading-[1.6] text-ink-soft">
                 {portfolio.description}
               </p>
               <div className="mt-2.5 flex flex-wrap gap-1.5">
@@ -79,7 +79,7 @@ export function PortfolioHeader({ portfolio }: { portfolio: PortfolioDetail }) {
                   .map((tag) => (
                     <span
                       key={tag}
-                      className="border border-line bg-surface px-2 py-0.5 text-[11px] font-medium text-muted"
+                      className="border border-line bg-surface px-2 py-0.5 text-[12.5px] font-medium text-muted"
                     >
                       {tag}
                     </span>
@@ -103,50 +103,50 @@ export function PortfolioHeader({ portfolio }: { portfolio: PortfolioDetail }) {
         <dl className="mt-4 grid grid-cols-2 gap-y-3 border border-line bg-surface px-3 py-3 sm:grid-cols-3 sm:gap-0 sm:divide-x sm:divide-line sm:px-0 lg:grid-cols-6">
           <div className="min-w-0 sm:px-4 sm:first:pl-4">
             <dt
-              className="stat-label text-[11px]"
+              className="stat-label text-[12.5px]"
               title="Capital needed to replicate the target weights, before fees."
             >
               Starting capital
             </dt>
-            <dd className="tabular mt-0.5 text-[14px] font-semibold text-ink">
+            <dd className="tabular mt-0.5 text-[15.5px] font-semibold text-ink">
               {formatCurrency(portfolio.minimumInvestment, 0)}
             </dd>
           </div>
           <div className="min-w-0 sm:px-4">
-            <dt className="stat-label text-[11px]">1Y return</dt>
+            <dt className="stat-label text-[12.5px]">1Y return</dt>
             <dd
-              className={`tabular mt-0.5 text-[14px] font-semibold ${returnTone}`}
+              className={`tabular mt-0.5 text-[15.5px] font-semibold ${returnTone}`}
             >
               {formatSignedPercent(portfolio.return1y)}
             </dd>
-            <dd className="text-[11px] text-muted">
+            <dd className="text-[12.5px] text-muted">
               Simulated
               {dataAsOf ? `; prices ${formatDate(dataAsOf)}` : ""}
             </dd>
           </div>
           <div className="min-w-0 sm:px-4">
-            <dt className="stat-label text-[11px]">Volatility</dt>
+            <dt className="stat-label text-[12.5px]">Volatility</dt>
             <dd className="mt-1">
               <VolatilityBadge level={portfolio.volatility} />
             </dd>
           </div>
           <div className="min-w-0 sm:px-4">
-            <dt className="stat-label text-[11px]">Holdings</dt>
-            <dd className="tabular mt-0.5 text-[14px] font-semibold text-ink">
+            <dt className="stat-label text-[12.5px]">Holdings</dt>
+            <dd className="tabular mt-0.5 text-[15.5px] font-semibold text-ink">
               {portfolio.holdingsCount}
             </dd>
           </div>
           <div className="min-w-0 sm:px-4">
-            <dt className="stat-label text-[11px]">Rebalancing</dt>
-            <dd className="mt-0.5 inline-flex items-center gap-1 text-[12.5px] font-semibold text-ink">
+            <dt className="stat-label text-[12.5px]">Rebalancing</dt>
+            <dd className="mt-0.5 inline-flex items-center gap-1 text-[14px] font-semibold text-ink">
               <RefreshCw aria-hidden="true" className="size-3 text-muted" />
               {portfolio.rebalanceFrequency}
             </dd>
           </div>
           <div className="min-w-0 sm:px-4">
-            <dt className="stat-label text-[11px]">Benchmark</dt>
+            <dt className="stat-label text-[12.5px]">Benchmark</dt>
             <dd
-              className="mt-0.5 flex min-w-0 items-start gap-1 text-[12px] font-semibold leading-tight text-ink"
+              className="mt-0.5 flex min-w-0 items-start gap-1 text-[13.5px] font-semibold leading-tight text-ink"
               title={portfolio.benchmark.name}
             >
               <LineChart

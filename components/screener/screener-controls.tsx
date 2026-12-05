@@ -82,12 +82,12 @@ export function ScreenerControls({
         </div>
       </aside>
 
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface pb-[env(safe-area-inset-bottom)] lg:hidden">
+      <div className="fixed inset-x-0 bottom-[calc(4rem+env(safe-area-inset-bottom))] z-[60] border-t border-line bg-surface lg:hidden">
         <div className="grid grid-cols-2 gap-2 px-3 py-2">
           <button
             type="button"
             onClick={() => setSheet("filters")}
-            className="flex h-11 items-center justify-center gap-2 border border-line-strong bg-surface text-[12.5px] font-semibold text-ink active:bg-paper-deep"
+            className="flex h-11 items-center justify-center gap-2 border border-line-strong bg-surface text-[14px] font-semibold text-ink active:bg-paper-deep"
           >
             <SlidersHorizontal
               aria-hidden="true"
@@ -95,7 +95,7 @@ export function ScreenerControls({
             />
             Filters
             {activeCount > 0 && (
-              <span className="bg-brand px-1.5 py-0.5 text-[10.5px] font-bold text-white">
+              <span className="bg-brand px-1.5 py-0.5 text-[12px] font-bold text-white">
                 {activeCount}
               </span>
             )}
@@ -103,7 +103,7 @@ export function ScreenerControls({
           <button
             type="button"
             onClick={() => setSheet("screens")}
-            className="flex h-11 items-center justify-center gap-2 border border-line-strong bg-surface text-[12.5px] font-semibold text-ink active:bg-paper-deep"
+            className="flex h-11 items-center justify-center gap-2 border border-line-strong bg-surface text-[14px] font-semibold text-ink active:bg-paper-deep"
           >
             <Sparkles aria-hidden="true" className="size-4 text-ink" />
             Quick Screens
@@ -112,7 +112,7 @@ export function ScreenerControls({
       </div>
 
       {sheet && (
-        <div className="fixed inset-0 z-50 flex items-end lg:hidden">
+        <div className="fixed inset-0 z-[80] flex items-end lg:hidden">
           <button
             type="button"
             aria-label="Close screener panel"
@@ -132,7 +132,7 @@ export function ScreenerControls({
                 className="mx-auto mb-2 block h-1 w-9 bg-line-strong"
               />
               <div className="flex items-center justify-between">
-                <p className="text-[15px] font-semibold text-ink">
+                <p className="text-[16px] font-semibold text-ink">
                   {sheet === "filters" ? "Filters" : "Quick Screens"}
                 </p>
                 <button

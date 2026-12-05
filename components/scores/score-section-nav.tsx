@@ -71,7 +71,7 @@ export function ScoreSectionNav() {
             href={`#${section.id}`}
             onClick={() => setActive(section.id)}
             aria-current={active === section.id ? "location" : undefined}
-            className={`inline-flex min-h-8 shrink-0 items-center px-2 text-[11px] font-semibold transition-colors sm:px-3 sm:text-[12px] ${
+            className={`inline-flex min-h-8 shrink-0 items-center px-2 text-[12.5px] font-semibold transition-colors sm:px-3 sm:text-[13.5px] ${
               active === section.id
                 ? "bg-ink text-white"
                 : "text-muted hover:bg-paper-deep hover:text-ink"

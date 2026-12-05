@@ -103,7 +103,7 @@ function PhoneMock() {
         <div className="mx-auto h-1.5 w-8 rounded-full bg-graphite/80" />
         <div className="mt-2 flex items-center gap-1">
           <BrandMark size={12} className="shrink-0" />
-          <span className="text-[9.5px] font-semibold text-graphite">
+          <span className="text-[12px] font-semibold text-graphite">
             Stockmonk
           </span>
         </div>
@@ -144,7 +144,7 @@ function PhoneMock() {
 function Step({ number, children }: { number: number; children: ReactNode }) {
   return (
     <li className="flex items-start gap-2.5">
-      <span className="tabular flex size-5 shrink-0 items-center justify-center rounded-full border border-hairline bg-surface text-[10.5px] font-semibold text-graphite">
+      <span className="tabular flex size-5 shrink-0 items-center justify-center rounded-full border border-hairline bg-surface text-[12px] font-semibold text-graphite">
         {number}
       </span>
       <span className="pt-0.5 leading-relaxed">{children}</span>
@@ -163,7 +163,7 @@ function InstallSteps({
 }) {
   if (device.browser === "in-app") {
     return (
-      <div className="mt-3 rounded-lg border border-hairline bg-paper px-3 py-3 text-[12px] text-steel">
+      <div className="mt-3 rounded-lg border border-hairline bg-paper px-3 py-3 text-[13.5px] text-steel">
         <ol className="space-y-2">
           <Step number={1}>
             Open this page in your default browser.
@@ -183,7 +183,7 @@ function InstallSteps({
 
   if (device.platform === "ios" && device.browser !== "safari") {
     return (
-      <div className="mt-3 rounded-lg border border-hairline bg-paper px-3 py-3 text-[12px] text-steel">
+      <div className="mt-3 rounded-lg border border-hairline bg-paper px-3 py-3 text-[13.5px] text-steel">
         <p className="mb-2 text-graphite">
           Stockmonk must be installed from Safari on iPhone.
         </p>
@@ -208,7 +208,7 @@ function InstallSteps({
 
   if (device.platform === "ios") {
     return (
-      <div className="mt-3 rounded-lg border border-hairline bg-paper px-3 py-3 text-[12px] text-steel">
+      <div className="mt-3 rounded-lg border border-hairline bg-paper px-3 py-3 text-[13.5px] text-steel">
         <ol className="space-y-2">
           <Step number={1}>
             Tap the <Share aria-hidden="true" className="inline size-3" /> Share
@@ -230,7 +230,7 @@ function InstallSteps({
   }
 
   return (
-    <div className="mt-3 rounded-lg border border-hairline bg-paper px-3 py-3 text-[12px] text-steel">
+    <div className="mt-3 rounded-lg border border-hairline bg-paper px-3 py-3 text-[13.5px] text-steel">
       <ol className="space-y-2">
         <Step number={1}>
           Tap the browser menu{" "}
@@ -262,7 +262,7 @@ function CopyButton({
     <button
       type="button"
       onClick={onCopy}
-      className="mt-2.5 inline-flex items-center gap-1.5 rounded-md border border-hairline bg-surface px-2.5 py-1.5 text-[11.5px] font-medium text-graphite hover:border-line-strong"
+      className="mt-2.5 inline-flex items-center gap-1.5 rounded-md border border-hairline bg-surface px-2.5 py-1.5 text-[13px] font-medium text-graphite hover:border-line-strong"
     >
       {copied ? (
         <Check aria-hidden="true" className="size-3.5 text-positive" />
@@ -494,11 +494,11 @@ export function MobileInstallPrompt() {
         <div className="px-5 pb-4 pt-4">
           <h2
             id="pwa-install-title"
-            className="text-[20px] font-semibold tracking-[-0.025em] text-graphite"
+            className="text-[21px] font-semibold tracking-[-0.025em] text-graphite"
           >
             Install Stockmonk
           </h2>
-          <p className="mt-1 text-[12.5px] leading-relaxed text-steel">
+          <p className="mt-1 text-[14px] leading-relaxed text-steel">
             Add the app to your home screen for faster access and offline
             reading.
           </p>
@@ -520,14 +520,14 @@ export function MobileInstallPrompt() {
             <button
               type="button"
               onClick={close}
-              className="text-[11.5px] font-medium text-steel hover:text-graphite"
+              className="text-[13px] font-medium text-steel hover:text-graphite"
             >
               Not now
             </button>
             <button
               type="button"
               onClick={dismissForever}
-              className="text-[11.5px] font-medium text-steel hover:text-graphite"
+              className="text-[13px] font-medium text-steel hover:text-graphite"
             >
               Don&apos;t show again
             </button>

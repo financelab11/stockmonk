@@ -47,7 +47,7 @@ export function SupportingProfile({
         <div className="container-page py-6 lg:py-9">
           <nav
             aria-label="Breadcrumb"
-            className="flex flex-wrap items-center gap-1.5 text-[11.5px] text-muted"
+            className="flex flex-wrap items-center gap-1.5 text-[13px] text-muted"
           >
             <Link href="/" className="hover:text-ink">
               Home
@@ -72,13 +72,13 @@ export function SupportingProfile({
                 className="rounded-lg"
               />
               <div>
-                <p className="font-mono text-[12px] font-semibold text-brand">
+                <p className="font-mono text-[13.5px] font-semibold text-brand">
                   {data.ticker} · {data.sector}
                 </p>
-                <h1 className="display mt-1 text-[32px] leading-[1.06] tracking-[-0.028em] text-ink sm:text-[42px]">
+                <h1 className="display mt-1 text-[34px] leading-[1.06] tracking-[-0.028em] text-ink sm:text-[46px]">
                   {data.name}
                 </h1>
-                <p className="mt-2 max-w-2xl text-[14px] leading-relaxed text-ink-soft">
+                <p className="mt-2 max-w-2xl text-[15.5px] leading-relaxed text-ink-soft">
                   {data.description}
                 </p>
                 <div className="mt-3">
@@ -134,7 +134,7 @@ export function SupportingProfile({
         <LazyPriceChart ticker={data.ticker} initialData={prices} />
 
         <div className="mt-4 rounded-lg border border-line bg-surface p-4">
-          <p className="mb-2 text-[11px] font-bold text-muted">
+          <p className="mb-2 text-[12.5px] font-bold text-muted">
             52-week position
           </p>
           <RangeBar
@@ -147,7 +147,7 @@ export function SupportingProfile({
 
         <div className="mt-6 grid gap-4 md:grid-cols-2">
           <section className="card p-4">
-            <h2 className="text-[14px] font-semibold text-ink">
+            <h2 className="text-[15.5px] font-semibold text-ink">
               Company snapshot
             </h2>
             <dl className="mt-2">
@@ -179,8 +179,8 @@ export function SupportingProfile({
                   key={label}
                   className="flex items-baseline justify-between gap-3 border-b border-line py-2 last:border-0"
                 >
-                  <dt className="text-[12px] text-muted">{label}</dt>
-                  <dd className="tabular text-right text-[12.5px] font-semibold text-ink">
+                  <dt className="text-[13.5px] text-muted">{label}</dt>
+                  <dd className="tabular text-right text-[14px] font-semibold text-ink">
                     {value}
                   </dd>
                 </div>
@@ -189,16 +189,16 @@ export function SupportingProfile({
           </section>
 
           <section className="card p-4">
-            <h2 className="text-[14px] font-semibold text-ink">
+            <h2 className="text-[15.5px] font-semibold text-ink">
               Factor screens
             </h2>
             <div className="mt-2 space-y-2.5">
               {data.factorChips.map((chip) => (
                 <div key={chip.key}>
-                  <p className="text-[12px] font-semibold text-ink">
+                  <p className="text-[13.5px] font-semibold text-ink">
                     {chip.label}
                   </p>
-                  <p className="text-[11.5px] leading-relaxed text-muted">
+                  <p className="text-[13px] leading-relaxed text-muted">
                     {chip.detail}
                   </p>
                 </div>
@@ -208,7 +208,7 @@ export function SupportingProfile({
         </div>
 
         <section className="mt-6">
-          <h2 className="display text-[24px] tracking-[-0.02em] text-ink">
+          <h2 className="display text-[26px] tracking-[-0.02em] text-ink">
             Latest reported quarters
           </h2>
           <div className="mt-3 overflow-x-auto rounded-lg border border-line">
@@ -258,7 +258,7 @@ export function SupportingProfile({
         </section>
 
         <section className="mt-6">
-          <h2 className="display text-[24px] tracking-[-0.02em] text-ink">
+          <h2 className="display text-[26px] tracking-[-0.02em] text-ink">
             Annual history
           </h2>
           <div className="mt-3 overflow-x-auto rounded-lg border border-line">
@@ -308,13 +308,13 @@ export function SupportingProfile({
         </section>
 
         <section className="mt-6 rounded-lg border border-line bg-brand-soft/60 p-5">
-          <p className="text-[11px] font-bold text-brand-deep">
+          <p className="text-[12.5px] font-bold text-brand-deep">
             Research coverage
           </p>
-          <h2 className="display mt-1 text-[23px] tracking-[-0.02em] text-ink">
+          <h2 className="display mt-1 text-[24px] tracking-[-0.02em] text-ink">
             This is a profile, not a full report.
           </h2>
-          <p className="mt-1 max-w-xl text-[12.5px] leading-relaxed text-ink-soft">
+          <p className="mt-1 max-w-xl text-[14px] leading-relaxed text-ink-soft">
             {data.ticker} is part of the 500-company coverage universe. Every
             name is assigned the ten-section research template
             {group ? `, including other names in ${group.name}` : ""}. This page
@@ -334,7 +334,7 @@ export function SupportingProfile({
             ))}
             <Link
               href="/discover"
-              className="btn btn-brand h-9 min-h-0 text-[12px]"
+              className="btn btn-brand h-9 min-h-0 text-[13.5px]"
             >
               Browse research
               <ArrowRight aria-hidden="true" className="size-3.5" />

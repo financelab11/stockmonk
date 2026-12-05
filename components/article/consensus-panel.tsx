@@ -24,7 +24,7 @@ export function ConsensusPanel({
   const financialCurrency = estimateCurrency ?? currency;
   if (!consensus) {
     return (
-      <div className="rounded-lg border border-dashed border-line bg-paper-deep p-4 text-[12px] leading-relaxed text-muted">
+      <div className="rounded-lg border border-dashed border-line bg-paper-deep p-4 text-[13.5px] leading-relaxed text-muted">
         Third-party consensus is not available for this company in the current
         dataset. The valuation discussion therefore relies on reported multiples
         and company filings only.
@@ -47,10 +47,10 @@ export function ConsensusPanel({
     <div className="card overflow-hidden">
       <div className="flex flex-wrap items-start justify-between gap-2 border-b border-line bg-paper-deep px-4 py-3">
         <div>
-          <p className="text-[11px] font-bold text-brand">
+          <p className="text-[12.5px] font-bold text-brand">
             Third-party analyst consensus
           </p>
-          <p className="mt-0.5 text-[12px] text-muted">
+          <p className="mt-0.5 text-[13.5px] text-muted">
             As of {formatDate(consensus.asOf)} · shown for context, not a
             recommendation
           </p>
@@ -60,10 +60,10 @@ export function ConsensusPanel({
       <div className="grid gap-3 border-b border-line p-4 sm:grid-cols-3">
         <div>
           <p className="stat-label">Mean target</p>
-          <p className="tabular mt-1 text-[20px] font-semibold text-ink">
+          <p className="tabular mt-1 text-[21px] font-semibold text-ink">
             {formatCurrency(consensus.targetMean, 2, currency)}
           </p>
-          <p className="mt-0.5 text-[11px] text-muted">
+          <p className="mt-0.5 text-[12.5px] text-muted">
             Range {formatCurrency(consensus.targetLow, 2, currency)} –{" "}
             {formatCurrency(consensus.targetHigh, 2, currency)}
           </p>
@@ -71,22 +71,22 @@ export function ConsensusPanel({
         <div>
           <p className="stat-label">Mean vs last close</p>
           <p
-            className={`tabular mt-1 text-[20px] font-semibold ${
+            className={`tabular mt-1 text-[21px] font-semibold ${
               implied != null && implied >= 0 ? "text-positive" : "text-danger"
             }`}
           >
             {formatSignedPercent(implied)}
           </p>
-          <p className="mt-0.5 text-[11px] text-muted">
+          <p className="mt-0.5 text-[12.5px] text-muted">
             Arithmetic, not a Stockmonk target
           </p>
         </div>
         <div>
           <p className="stat-label">Coverage</p>
-          <p className="tabular mt-1 text-[20px] font-semibold text-ink">
+          <p className="tabular mt-1 text-[21px] font-semibold text-ink">
             {consensus.analystCount ?? "N/A"}
           </p>
-          <p className="mt-0.5 text-[11px] text-muted">
+          <p className="mt-0.5 text-[12.5px] text-muted">
             {total} ratings in the distribution
           </p>
         </div>
@@ -95,10 +95,10 @@ export function ConsensusPanel({
       {consensus.distribution && (
         <div className="border-b border-line p-4">
           <div className="flex items-center justify-between">
-            <p className="text-[11px] font-bold text-muted">
+            <p className="text-[12.5px] font-bold text-muted">
               Recommendation distribution
             </p>
-            <p className="text-[11px] text-muted">
+            <p className="text-[12.5px] text-muted">
               Provider labels, not Stockmonk
             </p>
           </div>
@@ -116,7 +116,7 @@ export function ConsensusPanel({
               style={{ width: `${total ? (sells / total) * 100 : 0}%` }}
             />
           </div>
-          <div className="mt-2 flex flex-wrap gap-3 text-[11.5px] text-muted">
+          <div className="mt-2 flex flex-wrap gap-3 text-[13px] text-muted">
             <span>
               <span className="mr-1 inline-block size-2 bg-positive" />
               Buy / strong buy: {buys}{" "}
@@ -137,7 +137,7 @@ export function ConsensusPanel({
       )}
 
       <div className="overflow-x-auto p-4">
-        <p className="mb-2 text-[11px] font-bold text-muted">
+        <p className="mb-2 text-[12.5px] font-bold text-muted">
           Forward estimates
         </p>
         <table className="data-table min-w-[540px]">
@@ -172,7 +172,7 @@ export function ConsensusPanel({
         </table>
       </div>
 
-      <div className="flex gap-2 border-t border-line bg-paper-deep px-4 py-3 text-[11.5px] leading-relaxed text-muted">
+      <div className="flex gap-2 border-t border-line bg-paper-deep px-4 py-3 text-[13px] leading-relaxed text-muted">
         <Info
           aria-hidden="true"
           className="mt-0.5 size-3.5 shrink-0 text-brand"

@@ -20,23 +20,22 @@ export function SavedPortfolios({
     <section aria-labelledby="saved-portfolios-heading">
       <div className="flex flex-wrap items-end justify-between gap-2">
         <div>
-          <p className="kicker text-[11px]">Saved model portfolios</p>
           <h2
             id="saved-portfolios-heading"
-            className="mt-1 text-[20px] font-semibold tracking-[-0.02em] text-ink"
+            className="mt-1 text-[21px] font-semibold tracking-[-0.02em] text-ink"
           >
             Portfolios
           </h2>
         </div>
         <div className="flex items-center gap-3">
-          <span className="tabular text-[11px] text-muted">
+          <span className="tabular text-[12.5px] text-muted">
             {saved.length} saved
           </span>
           {saved.length > 0 && (
             <button
               type="button"
               onClick={clear}
-              className="inline-flex items-center gap-1 text-[11px] font-semibold text-muted hover:text-danger"
+              className="inline-flex items-center gap-1 text-[12.5px] font-semibold text-muted hover:text-danger"
             >
               <Trash2 aria-hidden="true" className="size-3.5" />
               Clear portfolios
@@ -58,17 +57,17 @@ export function SavedPortfolios({
               <Bookmark aria-hidden="true" className="size-4" />
             </span>
             <div>
-              <p className="text-[13px] font-semibold text-ink">
+              <p className="text-[14.5px] font-semibold text-ink">
                 No portfolios saved yet
               </p>
-              <p className="mt-0.5 text-[11.5px] leading-relaxed text-muted">
+              <p className="mt-0.5 text-[13px] leading-relaxed text-muted">
                 Bookmark a model portfolio to keep it in this browser.
               </p>
             </div>
           </div>
           <Link
             href="/portfolio"
-            className="inline-flex shrink-0 items-center gap-1 text-[12px] font-semibold text-brand hover:text-brand-deep"
+            className="inline-flex shrink-0 items-center gap-1 text-[13.5px] font-semibold text-brand hover:text-brand-deep"
           >
             Explore portfolios
             <ArrowRight aria-hidden="true" className="size-3.5" />

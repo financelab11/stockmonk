@@ -57,7 +57,7 @@ function Tooltip({
 }) {
   return (
     <div
-      className="tooltip-in pointer-events-none absolute z-20 w-[178px] border border-line-strong bg-surface p-2.5 text-[11.5px] shadow-[0_12px_32px_-20px_rgba(0,0,0,0.35)]"
+      className="tooltip-in pointer-events-none absolute z-20 w-[178px] border border-line-strong bg-surface p-2.5 text-[13px] shadow-[0_12px_32px_-20px_rgba(0,0,0,0.35)]"
       style={{
         left: `clamp(8px, ${x + 12}px, calc(100% - 190px))`,
         top: `clamp(8px, ${y - 8}px, calc(100% - 96px))`,
@@ -249,11 +249,11 @@ export default function ScorePriceChart({
         <div>
           <h2
             id="share-price-heading"
-            className="text-[18px] font-semibold tracking-[-0.02em] text-ink"
+            className="text-[19px] font-semibold tracking-[-0.02em] text-ink"
           >
             Share price
           </h2>
-          <p className="mt-0.5 text-[12.5px] text-muted">
+          <p className="mt-0.5 text-[14px] text-muted">
             {ticker} · daily close
             {asOf
               ? Number.isFinite(asOfTime)
@@ -276,7 +276,7 @@ export default function ScorePriceChart({
               type="button"
               onClick={() => setRange(item)}
               aria-pressed={range === item}
-              className={`min-h-9 rounded-md px-2.5 text-[12px] font-semibold transition-colors ${
+              className={`min-h-9 rounded-md px-2.5 text-[13.5px] font-semibold transition-colors ${
                 range === item
                   ? "bg-surface text-ink shadow-sm"
                   : "text-muted hover:text-ink"
@@ -287,7 +287,7 @@ export default function ScorePriceChart({
           ))}
         </div>
         {(range === "1D" || range === "1W") && (
-          <p className="w-full text-[12px] leading-relaxed text-muted sm:w-auto">
+          <p className="w-full text-[13.5px] leading-relaxed text-muted sm:w-auto">
             Daily closes; intraday history is not available.
           </p>
         )}
@@ -309,13 +309,13 @@ export default function ScorePriceChart({
           />
         )}
         {sliced.length < 2 && (
-          <div className="absolute inset-0 flex items-center justify-center px-6 text-center text-[12.5px] text-muted">
+          <div className="absolute inset-0 flex items-center justify-center px-6 text-center text-[14px] text-muted">
             Not enough price history for this range.
           </div>
         )}
       </div>
 
-      <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line px-4 py-2.5 text-[12px] leading-relaxed text-muted sm:px-5">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line px-4 py-2.5 text-[13.5px] leading-relaxed text-muted sm:px-5">
         <p>
           Daily close and volume.
           {summary?.shortHistory
@@ -328,7 +328,7 @@ export default function ScorePriceChart({
             View recent sessions
           </summary>
           <div className="mt-2 max-h-52 overflow-auto rounded-md border border-line">
-            <table className="min-w-[420px] w-full border-collapse text-left text-[12px]">
+            <table className="min-w-[420px] w-full border-collapse text-left text-[13.5px]">
               <thead className="sticky top-0 bg-paper-deep text-muted">
                 <tr>
                   {["Date", "Close", "Volume"].map((heading) => (

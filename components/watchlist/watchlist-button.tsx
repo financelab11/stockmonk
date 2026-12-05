@@ -20,7 +20,11 @@ export function WatchlistButton({
       type="button"
       onClick={() => toggle(ticker)}
       aria-pressed={active}
-      aria-label={active ? `Remove from watchlist: ${ticker}` : `Add to watchlist: ${ticker}`}
+      aria-label={
+        active
+          ? `Remove from watchlist: ${ticker}`
+          : `Add to watchlist: ${ticker}`
+      }
       className={`btn ${active ? "btn-primary" : "btn-ghost"} ${compact ? "px-3" : ""} ${className}`}
     >
       {active ? (
@@ -28,7 +32,9 @@ export function WatchlistButton({
       ) : (
         <Bookmark aria-hidden="true" className="size-4" />
       )}
-      {!compact && <span>{active ? "Remove from watchlist" : "Add to watchlist"}</span>}
+      {!compact && (
+        <span>{active ? "Remove from watchlist" : "Add to watchlist"}</span>
+      )}
     </button>
   );
 }

@@ -48,14 +48,14 @@ export function PortfolioCard({
             size={44}
           />
           <div className="min-w-0 flex-1">
-            <p className="text-[10.5px] font-medium uppercase tracking-[0.06em] text-faint">
+            <p className="text-[12px] font-medium text-faint">
               {portfolio.primaryCategory}
             </p>
-            <h3 className="mt-1 line-clamp-2 text-[15px] font-semibold leading-[1.2] tracking-[-0.015em] text-ink transition-colors group-hover:underline">
+            <h3 className="mt-1 line-clamp-2 text-[16px] font-semibold leading-[1.2] tracking-[-0.015em] text-ink transition-colors group-hover:underline">
               {portfolio.name}
             </h3>
             <p
-              className="mt-1.5 line-clamp-3 min-h-[54px] text-[12px] leading-[1.55] text-muted"
+              className="mt-1.5 line-clamp-3 min-h-[54px] text-[13.5px] leading-[1.55] text-muted"
               title={portfolio.description}
             >
               {previewDescription(portfolio.description)}
@@ -65,29 +65,27 @@ export function PortfolioCard({
 
         <dl className="mt-3.5 grid grid-cols-3 gap-1 border-y border-line py-2.5">
           <div>
-            <dt className="stat-label text-[11px]">Starting capital</dt>
-            <dd className="tabular mt-0.5 text-[13.5px] font-semibold text-ink">
+            <dt className="stat-label text-[12.5px]">Starting capital</dt>
+            <dd className="tabular mt-0.5 text-[15px] font-semibold text-ink">
               {formatCurrency(portfolio.minimumInvestment, 0)}
             </dd>
           </div>
           <div className="border-l border-line pl-2.5">
-            <dt className="stat-label text-[11px]">{period} return</dt>
-            <dd
-              className={`tabular mt-0.5 text-[13.5px] font-semibold ${tone}`}
-            >
+            <dt className="stat-label text-[12.5px]">{period} return</dt>
+            <dd className={`tabular mt-0.5 text-[15px] font-semibold ${tone}`}>
               {formatSignedPercent(value)}
             </dd>
-            <dd className="text-[11px] font-normal text-muted">simulated</dd>
+            <dd className="text-[12.5px] font-normal text-muted">simulated</dd>
           </div>
           <div className="border-l border-line pl-2.5">
-            <dt className="stat-label text-[11px]">Volatility</dt>
+            <dt className="stat-label text-[12.5px]">Volatility</dt>
             <dd className="mt-1">
               <VolatilityBadge level={portfolio.volatility} />
             </dd>
           </div>
         </dl>
 
-        <div className="mt-2.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-muted">
+        <div className="mt-2.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[12.5px] text-muted">
           <span>{portfolio.holdingsCount} stocks</span>
           <span aria-hidden="true">·</span>
           <span className="inline-flex items-center gap-1">
@@ -106,13 +104,13 @@ export function PortfolioCard({
               .map((tag) => (
                 <span
                   key={tag}
-                  className="border border-line bg-paper-deep px-1.5 py-0.5 text-[10.5px] font-medium text-ink-soft"
+                  className="border border-line bg-paper-deep px-1.5 py-0.5 text-[12px] font-medium text-ink-soft"
                 >
                   {tag}
                 </span>
               ))}
           </div>
-          <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-ink">
+          <span className="inline-flex items-center gap-1 text-[12.5px] font-semibold text-ink">
             Details
             <ArrowUpRight aria-hidden="true" className="size-3" />
           </span>

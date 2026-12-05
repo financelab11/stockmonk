@@ -38,7 +38,7 @@ const PeerBarChart = dynamic(() => import("./peer-bar-chart"), { ssr: false });
 
 function Loading() {
   return (
-    <div className="flex h-full items-center justify-center text-[12px] text-muted">
+    <div className="flex h-full items-center justify-center text-[13.5px] text-muted">
       Loading chart…
     </div>
   );

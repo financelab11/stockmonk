@@ -23,23 +23,21 @@ export function SegmentBars({
 }) {
   if (!slices.length) {
     return (
-      <p className="text-[12.5px] text-muted">
-        No segment disclosure available.
-      </p>
+      <p className="text-[14px] text-muted">No segment disclosure available.</p>
     );
   }
 
   return (
     <div>
-      <p className="text-[11px] font-bold text-muted">{label}</p>
+      <p className="text-[12.5px] font-bold text-muted">{label}</p>
       <div className="mt-3 space-y-2.5">
         {slices.map((slice, index) => (
           <div key={slice.name}>
             <div className="flex items-baseline justify-between gap-2">
-              <span className="truncate text-[12px] font-medium text-ink">
+              <span className="truncate text-[13.5px] font-medium text-ink">
                 {slice.name}
               </span>
-              <span className="tabular shrink-0 text-[11.5px] text-muted">
+              <span className="tabular shrink-0 text-[13px] text-muted">
                 {formatCompactCurrency(slice.revenue, currency)} ·{" "}
                 {formatPercent(slice.share, 1)}
               </span>
@@ -57,7 +55,7 @@ export function SegmentBars({
         ))}
       </div>
       {total != null && (
-        <p className="mt-3 text-[11.5px] text-muted">
+        <p className="mt-3 text-[13px] text-muted">
           Revenue shown on a reported annual basis; consolidated total{" "}
           {formatCompactCurrency(total, currency)}.
         </p>

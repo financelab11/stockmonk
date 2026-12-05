@@ -21,7 +21,10 @@ const STYLES: Record<
   Quantitative: { icon: Sigma, className: "bg-brand-soft text-brand" },
   Thematic: { icon: Sparkles, className: "bg-coral-soft text-coral-deep" },
   Sector: { icon: Layers, className: "bg-paper-deep text-brand-deep" },
-  Fundamental: { icon: BadgeCheck, className: "bg-positive-soft text-positive" },
+  Fundamental: {
+    icon: BadgeCheck,
+    className: "bg-positive-soft text-positive",
+  },
   Technical: { icon: TrendingUp, className: "bg-brand-soft text-brand" },
   "Single-Factor": { icon: Target, className: "bg-amber-soft text-amber" },
   "Multi-Factor": { icon: Boxes, className: "bg-paper-deep text-ink-soft" },
@@ -32,7 +35,10 @@ const STYLES: Record<
     className: "bg-brand-soft text-brand-deep",
   },
   Defensive: { icon: Shield, className: "bg-paper-deep text-ink-soft" },
-  "Small & Mid Cap": { icon: Sprout, className: "bg-positive-soft text-positive" },
+  "Small & Mid Cap": {
+    icon: Sprout,
+    className: "bg-positive-soft text-positive",
+  },
 };
 
 export function PortfolioLogo({

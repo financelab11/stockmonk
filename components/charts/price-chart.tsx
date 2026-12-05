@@ -214,7 +214,7 @@ export default function PriceChart({
                   window.history.replaceState(null, "", url.toString());
                 }}
                 aria-pressed={range === item}
-                className={`px-2 py-1 text-[11px] font-semibold transition-colors ${
+                className={`px-2 py-1 text-[12.5px] font-semibold transition-colors ${
                   range === item ? activeControl : inactiveControl
                 }`}
               >
@@ -227,7 +227,7 @@ export default function PriceChart({
               type="button"
               onClick={() => setMode("area")}
               aria-pressed={mode === "area"}
-              className={`px-2 py-1 text-[11px] font-semibold ${
+              className={`px-2 py-1 text-[12.5px] font-semibold ${
                 mode === "area" ? activeControl : inactiveControl
               }`}
             >
@@ -237,7 +237,7 @@ export default function PriceChart({
               type="button"
               onClick={() => setMode("candles")}
               aria-pressed={mode === "candles"}
-              className={`px-2 py-1 text-[11px] font-semibold ${
+              className={`px-2 py-1 text-[12.5px] font-semibold ${
                 mode === "candles" ? activeControl : inactiveControl
               }`}
             >
@@ -246,7 +246,7 @@ export default function PriceChart({
           </div>
         </div>
         {summary && (
-          <div className="flex items-baseline gap-2 text-[12px]">
+          <div className="flex items-baseline gap-2 text-[13.5px]">
             <span
               className={`tabular font-semibold ${dark ? "text-white" : "text-ink"}`}
             >
@@ -265,7 +265,7 @@ export default function PriceChart({
 
       {(loading || failed) && (
         <p
-          className={`pointer-events-none absolute inset-x-0 top-1/2 text-center text-[12px] ${dark ? "text-white/60" : "text-muted"}`}
+          className={`pointer-events-none absolute inset-x-0 top-1/2 text-center text-[13.5px] ${dark ? "text-white/60" : "text-muted"}`}
         >
           {failed
             ? "Price data unavailable for this range."

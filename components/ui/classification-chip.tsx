@@ -11,7 +11,7 @@ export function ClassificationChip({
   return (
     <span
       title={classification.detail}
-      className={`inline-flex items-center rounded-md border px-2 py-0.5 text-[12.5px] font-medium leading-5 ${classificationToneClass(classification.tone)} ${className}`}
+      className={`inline-flex items-center rounded-md border px-2 py-0.5 text-[14px] font-medium leading-5 ${classificationToneClass(classification.tone)} ${className}`}
     >
       {classification.label}
     </span>

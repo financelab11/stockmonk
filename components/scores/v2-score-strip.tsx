@@ -17,7 +17,7 @@ export function V2ScoreStrip({
 }) {
   return (
     <div
-      className={`flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[11.5px] ${className}`}
+      className={`flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px] ${className}`}
       aria-label="Stockmonk research scores"
     >
       {KEYS.map(([label, key]) => {
@@ -51,7 +51,7 @@ export function V2ScoreStrip({
         </span>
         {record.composite.status === "complete" &&
           record.composite.factors.length < 4 && (
-            <span className="text-[10.5px] font-semibold text-faint">
+            <span className="text-[12px] font-semibold text-faint">
               {record.composite.factors.length}F
             </span>
           )}

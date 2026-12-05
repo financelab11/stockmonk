@@ -10,8 +10,8 @@ const ScorePriceChart = dynamic(() => import("./score-price-chart"), {
   loading: () => (
     <div className="card-flat overflow-hidden">
       <div className="border-b border-line px-5 py-3">
-        <p className="text-[16px] font-semibold text-ink">Share price</p>
-        <p className="mt-0.5 text-[12px] text-muted">
+        <p className="text-[17px] font-semibold text-ink">Share price</p>
+        <p className="mt-0.5 text-[13.5px] text-muted">
           Loading daily price history…
         </p>
       </div>
@@ -43,16 +43,16 @@ export function ScorePriceChartPanel({
           <div>
             <h2
               id="share-price-empty-heading"
-              className="text-[16px] font-semibold tracking-[-0.02em] text-ink"
+              className="text-[17px] font-semibold tracking-[-0.02em] text-ink"
             >
               Share price
             </h2>
-            <p className="mt-0.5 text-[12px] text-muted">
+            <p className="mt-0.5 text-[13.5px] text-muted">
               {ticker} · daily price history
             </p>
           </div>
           {asOf && (
-            <p className="text-[11.5px] text-muted">
+            <p className="text-[13px] text-muted">
               Latest close {formatDate(asOf)}
             </p>
           )}
@@ -62,17 +62,17 @@ export function ScorePriceChartPanel({
             <LineChart aria-hidden="true" className="size-4" />
           </span>
           <div>
-            <p className="text-[13.5px] font-semibold text-ink">
+            <p className="text-[15px] font-semibold text-ink">
               Historical price data is not available for this security yet.
             </p>
-            <p className="mx-auto mt-1 max-w-md text-[12px] leading-relaxed text-muted">
+            <p className="mx-auto mt-1 max-w-md text-[13.5px] leading-relaxed text-muted">
               The score evidence remains available, but the market-data feed
               does not currently include a daily history for this listing. No
               prices have been estimated or filled in.
             </p>
           </div>
         </div>
-        <p className="border-t border-line px-4 py-2.5 text-[11px] leading-relaxed text-muted sm:px-5">
+        <p className="border-t border-line px-4 py-2.5 text-[12.5px] leading-relaxed text-muted sm:px-5">
           Market data may be delayed. This page does not fabricate historical
           prices.
         </p>

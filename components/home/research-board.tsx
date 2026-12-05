@@ -26,7 +26,7 @@ function tone(value: number | null): string {
 function changeClass(value: number | null, withCell = false): string {
   const direction = tone(value);
   if (withCell) {
-    return `tabular text-[12px] font-semibold ${
+    return `tabular text-[14px] font-semibold ${
       direction === "positive"
         ? "bg-positive-soft text-positive"
         : direction === "negative"
@@ -34,7 +34,7 @@ function changeClass(value: number | null, withCell = false): string {
           : "text-muted"
     }`;
   }
-  return `tabular text-[12px] ${
+  return `tabular text-[14px] ${
     direction === "positive"
       ? "text-positive"
       : direction === "negative"
@@ -61,7 +61,7 @@ export function ResearchBoard({ rows }: { rows: HomeCompany[] }) {
 
   return (
     <div>
-      <div className="flex flex-wrap items-center justify-between gap-2 py-2.5">
+      <div className="flex flex-wrap items-center justify-between gap-2 py-3">
         <div className="flex flex-wrap items-center gap-1">
           {TABS.map((tab) => (
             <button
@@ -69,7 +69,7 @@ export function ResearchBoard({ rows }: { rows: HomeCompany[] }) {
               type="button"
               onClick={() => setSort(tab.id)}
               aria-pressed={sort === tab.id}
-              className={`h-7 px-2.5 text-[11.5px] font-semibold transition-colors ${
+              className={`h-9 px-3 text-[13.5px] font-semibold transition-colors ${
                 sort === tab.id
                   ? "bg-ink text-white"
                   : "bg-paper-deep text-muted hover:text-ink"
@@ -79,7 +79,7 @@ export function ResearchBoard({ rows }: { rows: HomeCompany[] }) {
             </button>
           ))}
         </div>
-        <p className="text-[11px] text-faint">
+        <p className="text-[12.5px] text-faint">
           Ranked research universe · descriptive scores
         </p>
       </div>
@@ -92,28 +92,28 @@ export function ResearchBoard({ rows }: { rows: HomeCompany[] }) {
           </caption>
           <thead>
             <tr className="border-b border-line bg-surface">
-              <th className="w-9 px-2 py-2 text-left text-[10.5px] font-semibold uppercase tracking-[0.06em] text-faint">
+              <th className="w-9 px-2.5 py-3 text-left text-[12.5px] font-semibold text-faint">
                 #
               </th>
-              <th className="px-2 py-2 text-left text-[10.5px] font-semibold uppercase tracking-[0.06em] text-faint">
+              <th className="px-2.5 py-3 text-left text-[12.5px] font-semibold text-faint">
                 Company
               </th>
-              <th className="px-2 py-2 text-right text-[10.5px] font-semibold uppercase tracking-[0.06em] text-faint">
+              <th className="px-2.5 py-3 text-right text-[12.5px] font-semibold text-faint">
                 Price
               </th>
-              <th className="w-[74px] px-2 py-2 text-right text-[10.5px] font-semibold uppercase tracking-[0.06em] text-faint">
+              <th className="w-[80px] px-2.5 py-3 text-right text-[12px] font-semibold text-faint">
                 1D
               </th>
-              <th className="px-2 py-2 text-right text-[10.5px] font-semibold uppercase tracking-[0.06em] text-faint">
+              <th className="px-2.5 py-3 text-right text-[12.5px] font-semibold text-faint">
                 1Y
               </th>
-              <th className="px-2 py-2 text-right text-[10.5px] font-semibold uppercase tracking-[0.06em] text-faint">
+              <th className="px-2.5 py-3 text-right text-[12.5px] font-semibold text-faint">
                 Mkt cap
               </th>
-              <th className="px-2 py-2 text-right text-[10.5px] font-semibold uppercase tracking-[0.06em] text-faint">
+              <th className="px-2.5 py-3 text-right text-[12.5px] font-semibold text-faint">
                 P/E
               </th>
-              <th className="px-2 py-2 text-right text-[10.5px] font-semibold uppercase tracking-[0.06em] text-faint">
+              <th className="px-2.5 py-3 text-right text-[12.5px] font-semibold text-faint">
                 Score
               </th>
             </tr>
@@ -124,43 +124,43 @@ export function ResearchBoard({ rows }: { rows: HomeCompany[] }) {
                 key={row.ticker}
                 className="group border-b border-line last:border-b-0 hover:bg-paper-deep"
               >
-                <td className="px-2 py-2 text-[11px] text-faint">
+                <td className="px-2.5 py-3.5 text-[13px] text-faint">
                   {index + 1}
                 </td>
-                <td className="px-2 py-2">
+                <td className="px-2.5 py-3.5">
                   <a
                     href={row.href}
-                    className="flex items-baseline gap-2 text-[12px] font-semibold text-ink group-hover:underline"
+                    className="flex items-baseline gap-2 text-[14.5px] font-semibold text-ink group-hover:underline"
                   >
                     <span className="w-12 shrink-0">{row.ticker}</span>
-                    <span className="truncate text-[11.5px] font-normal text-muted">
+                    <span className="truncate text-[13.5px] font-normal text-muted">
                       {row.name}
                     </span>
                   </a>
                 </td>
-                <td className="tabular px-2 py-2 text-right text-[12px] text-ink">
+                <td className="tabular px-2.5 py-3.5 text-right text-[14.5px] text-ink">
                   {formatCurrency(row.price)}
                 </td>
                 <td className="px-0 py-0">
                   <span
-                    className={`flex h-9 items-center justify-end px-2 ${changeClass(row.return1d, true)}`}
+                    className={`flex h-12 items-center justify-end px-2.5 ${changeClass(row.return1d, true)}`}
                   >
                     {formatSignedPercent(row.return1d)}
                   </span>
                 </td>
                 <td
-                  className={`px-2 py-2 text-right ${changeClass(row.return1y)}`}
+                  className={`px-2.5 py-3.5 text-right ${changeClass(row.return1y)}`}
                 >
                   {formatSignedPercent(row.return1y)}
                 </td>
-                <td className="tabular px-2 py-2 text-right text-[11.5px] text-ink-soft">
+                <td className="tabular px-2.5 py-3.5 text-right text-[13.5px] text-ink-soft">
                   {formatCompactCurrency(row.marketCap)}
                 </td>
-                <td className="tabular px-2 py-2 text-right text-[11.5px] text-ink-soft">
+                <td className="tabular px-2.5 py-3.5 text-right text-[13.5px] text-ink-soft">
                   {formatMultiple(row.pe)}
                 </td>
-                <td className="px-2 py-2 text-right">
-                  <span className="tabular text-[12.5px] font-semibold text-ink">
+                <td className="px-2.5 py-3.5 text-right">
+                  <span className="tabular text-[15px] font-semibold text-ink">
                     {row.composite == null ? "N/A" : Math.round(row.composite)}
                   </span>
                 </td>
@@ -175,35 +175,35 @@ export function ResearchBoard({ rows }: { rows: HomeCompany[] }) {
           <a
             key={row.ticker}
             href={row.href}
-            className="flex items-center gap-2 border-b border-line py-2.5 last:border-b-0"
+            className="flex items-center gap-2 border-b border-line py-4 last:border-b-0"
           >
-            <span className="w-4 shrink-0 text-[10.5px] text-faint">
+            <span className="w-4 shrink-0 text-[12.5px] text-faint">
               {index + 1}
             </span>
             <span className="min-w-0 flex-1">
               <span className="flex items-baseline gap-1.5">
-                <span className="text-[12px] font-semibold text-ink">
+                <span className="text-[14.5px] font-semibold text-ink">
                   {row.ticker}
                 </span>
-                <span className="truncate text-[11px] text-muted">
+                <span className="truncate text-[13.5px] text-muted">
                   {row.name}
                 </span>
               </span>
-              <span className="mt-0.5 block text-[10.5px] text-faint">
+              <span className="mt-0.5 block text-[12.5px] text-faint">
                 {row.sector}
               </span>
             </span>
             <span className="shrink-0 text-right">
-              <span className="tabular block text-[12px] font-semibold text-ink">
+              <span className="tabular block text-[14.5px] font-semibold text-ink">
                 {formatCurrency(row.price)}
               </span>
               <span
-                className={`tabular block text-[11px] ${changeClass(row.return1d)}`}
+                className={`tabular block text-[13px] ${changeClass(row.return1d)}`}
               >
                 {formatSignedPercent(row.return1d)}
               </span>
             </span>
-            <span className="tabular w-7 shrink-0 text-right text-[12.5px] font-semibold text-ink">
+            <span className="tabular w-8 shrink-0 text-right text-[15px] font-semibold text-ink">
               {row.composite == null ? "–" : Math.round(row.composite)}
             </span>
           </a>

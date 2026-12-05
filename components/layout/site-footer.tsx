@@ -7,26 +7,26 @@ export function SiteFooter() {
   const asOf = getLatestDataDate();
 
   return (
-    <footer className="mt-12 border-t border-line bg-surface">
-      <div className="container-page pb-8 pt-9">
-        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-[1.5fr_repeat(3,0.7fr)_0.9fr]">
+    <footer className="mt-16 border-t border-line bg-surface">
+      <div className="container-page pb-10 pt-12">
+        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.5fr_repeat(3,0.7fr)_0.9fr]">
           <div>
             <a href="/" className="flex items-center gap-2.5 text-ink">
               <BrandMark size={32} />
               <span className="flex flex-col leading-none">
-                <span className="text-[15px] font-semibold tracking-[-0.03em]">
-                  STOCKMONK
+                <span className="text-[16px] font-semibold tracking-[-0.03em]">
+                  Stockmonk
                 </span>
-                <span className="mt-1 text-[10.5px] font-medium uppercase tracking-[0.16em] text-faint">
+                <span className="mt-1 text-[12px] font-medium text-faint">
                   US equity research
                 </span>
               </span>
             </a>
-            <p className="mt-3 max-w-xs text-[12px] leading-relaxed text-muted">
+            <p className="mt-3 max-w-xs text-[13.5px] leading-relaxed text-muted">
               Company research built from SEC filings and financial statements,
               with the sources shown next to the numbers.
             </p>
-            <p className="mt-3 text-[11px] text-faint">
+            <p className="mt-3 text-[13px] text-faint">
               Installable PWA <span aria-hidden="true">·</span> visited pages
               work offline
             </p>
@@ -40,7 +40,7 @@ export function SiteFooter() {
                   <li key={link.href}>
                     <a
                       href={link.href}
-                      className="text-[12px] text-ink-soft transition-colors hover:text-ink hover:underline"
+                      className="text-[14px] text-ink-soft transition-colors hover:text-ink hover:underline"
                     >
                       {link.label}
                     </a>
@@ -52,7 +52,7 @@ export function SiteFooter() {
 
           <div>
             <p className="terminal-label">Data desk</p>
-            <dl className="mt-2.5 space-y-2 text-[12px]">
+            <dl className="mt-2.5 space-y-2 text-[14px]">
               <div>
                 <dt className="text-faint">Market data</dt>
                 <dd className="tabular mt-0.5 font-medium text-ink">
@@ -72,20 +72,20 @@ export function SiteFooter() {
             </dl>
             <a
               href="/data-sources"
-              className="mt-2.5 inline-flex items-center gap-1 text-[11.5px] font-semibold text-ink underline decoration-line-strong underline-offset-2 hover:decoration-ink"
+              className="mt-3 inline-flex items-center gap-1 text-[13.5px] font-semibold text-ink underline decoration-line-strong underline-offset-2 hover:decoration-ink"
             >
               Sources and freshness
             </a>
           </div>
         </div>
 
-        <div className="mt-8 grid gap-2 border-t border-line pt-4 md:grid-cols-[120px_1fr]">
+        <div className="mt-10 grid gap-2.5 border-t border-line pt-5 md:grid-cols-[130px_1fr]">
           <p className="terminal-label pt-0.5">Important</p>
           <div>
-            <p className="max-w-4xl text-[11px] leading-relaxed text-muted">
+            <p className="max-w-4xl text-[13px] leading-relaxed text-muted">
               {DISCLAIMER}
             </p>
-            <p className="mt-1 max-w-4xl text-[11px] leading-relaxed text-faint">
+            <p className="mt-1.5 max-w-4xl text-[13px] leading-relaxed text-faint">
               Market data is delayed and may not reflect the current price.
               Nothing on this site is a solicitation or an offer to buy or sell
               any security.
@@ -93,7 +93,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-5 flex flex-col gap-1.5 border-t border-line pt-4 text-[11px] text-faint sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-6 flex flex-col gap-2 border-t border-line pt-5 text-[13px] text-faint sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {new Date().getFullYear()} {SITE.legalName}. Built for education.
           </p>

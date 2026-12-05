@@ -15,13 +15,6 @@ export const DISCLAIMER =
 export const DISCLAIMER_SHORT =
   "Informational and educational only. Not investment advice.";
 
-export const NAV_LINKS = [
-  { href: "/discover", label: "Discover" },
-  { href: "/screener", label: "Screener" },
-  { href: "/portfolio", label: "Portfolios" },
-  { href: "/watchlist", label: "Watchlist" },
-] as const;
-
 export const FOOTER_COLUMNS = [
   {
     title: "Research",

@@ -13,7 +13,7 @@ export default function AboutPage() {
   return (
     <EditorialPage
       path="/about"
-      kicker="About"
+      section="About"
       title="A research library, not a stock picker"
       dek="Stockmonk exists to make company analysis easier to read. We collect primary data, show our work, and leave the decision to you."
       updated="November 2026"

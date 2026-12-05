@@ -14,7 +14,7 @@ export function SortSummary({
     SORT_OPTIONS.find((option) => option.value === sort)?.label ?? sort;
 
   return (
-    <div className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-[12.5px] text-muted">
+    <div className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-[14px] text-muted">
       <p>
         {shown != null ? (
           <>

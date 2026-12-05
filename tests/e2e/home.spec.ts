@@ -65,11 +65,17 @@ test.describe("homepage", () => {
       .getByRole("button", { name: "Add NVDA to watchlist" })
       .first()
       .click();
-    const watchlist = page.locator('a[aria-label^="Open watchlist"]');
-    await expect(watchlist).toContainText("1");
+
+    const stored = await page.evaluate(() =>
+      window.localStorage.getItem("stockmonk:watchlist:v1"),
+    );
+    expect(stored).toContain("NVDA");
 
     await page.reload({ waitUntil: "networkidle" });
-    await expect(watchlist).toContainText("1");
+    await page.goto("/watchlist", { waitUntil: "networkidle" });
+    await expect(
+      page.getByRole("link", { name: /NVIDIA/i }).first(),
+    ).toBeVisible();
   });
 
   test("responsive layout has no horizontal overflow", async ({ page }) => {

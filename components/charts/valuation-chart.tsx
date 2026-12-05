@@ -42,7 +42,7 @@ export default function ValuationChart({
     .map((point) => ({ ...point, label: shortDate(point.label) }));
   if (!data.length) {
     return (
-      <p className="p-4 text-[12.5px] text-muted">
+      <p className="p-4 text-[14px] text-muted">
         No multiple history available.
       </p>
     );

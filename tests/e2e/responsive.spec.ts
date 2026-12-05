@@ -27,17 +27,19 @@ test.describe("responsive layout", () => {
   test("shows the correct navigation for the viewport", async ({ page }) => {
     await page.goto("/", { waitUntil: "networkidle" });
     const width = page.viewportSize()?.width ?? 1280;
-    const menuButton = page.getByRole("button", { name: "Open navigation" });
-    const primaryNav = page.getByRole("navigation", { name: "Primary" });
+    const headerNav = page.getByRole("navigation", { name: "Primary", exact: true });
+    const bottomBar = page.getByRole("navigation", { name: "Mobile primary", exact: true });
 
     if (width < 1024) {
-      await expect(menuButton).toBeVisible();
-      await menuButton.click();
+      await expect(bottomBar).toBeVisible();
+      await expect(headerNav).toBeHidden();
+      await bottomBar.getByRole("button", { name: "More" }).click();
       await expect(
-        page.getByRole("dialog", { name: "Navigation" }),
+        page.getByRole("dialog", { name: "More navigation" }),
       ).toBeVisible();
     } else {
-      await expect(primaryNav).toBeVisible();
+      await expect(headerNav).toBeVisible();
+      await expect(bottomBar).toBeHidden();
     }
   });
 

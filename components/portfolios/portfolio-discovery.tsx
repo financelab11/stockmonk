@@ -127,7 +127,7 @@ function FilterChip({
       type="button"
       aria-pressed={active}
       onClick={onClick}
-      className={`inline-flex shrink-0 items-center gap-1.5 border px-2.5 py-1.5 text-[11.5px] font-semibold transition-colors ${
+      className={`inline-flex shrink-0 items-center gap-1.5 border px-2.5 py-1.5 text-[13px] font-semibold transition-colors ${
         active
           ? "border-ink bg-ink text-white"
           : "border-line bg-surface text-ink-soft hover:bg-paper-deep hover:text-ink"
@@ -152,7 +152,7 @@ function FilterGroup({
 }) {
   return (
     <fieldset>
-      <legend className="text-[12.5px] font-semibold text-ink-soft">
+      <legend className="text-[14px] font-semibold text-ink-soft">
         {title}
       </legend>
       <div className="mt-2 flex flex-wrap gap-1.5">
@@ -393,7 +393,7 @@ export function PortfolioDiscovery({
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               placeholder="Search portfolios"
-              className="h-9 w-full border border-line-strong bg-surface pl-8 pr-8 text-[12.5px] text-ink outline-none transition-colors placeholder:text-faint focus:border-ink"
+              className="h-9 w-full border border-line-strong bg-surface pl-8 pr-8 text-[14px] text-ink outline-none transition-colors placeholder:text-faint focus:border-ink"
             />
             {query && (
               <button
@@ -415,12 +415,12 @@ export function PortfolioDiscovery({
                 : "Filters"
             }
             aria-expanded={filterOpen}
-            className="inline-flex h-9 shrink-0 items-center gap-1.5 border border-line-strong bg-surface px-2.5 text-[11.5px] font-semibold text-ink-soft transition-colors hover:bg-paper-deep hover:text-ink"
+            className="inline-flex h-9 shrink-0 items-center gap-1.5 border border-line-strong bg-surface px-2.5 text-[13px] font-semibold text-ink-soft transition-colors hover:bg-paper-deep hover:text-ink"
           >
             <SlidersHorizontal aria-hidden="true" className="size-3.5" />
             Filters
             {activeFilterCount > 0 && (
-              <span className="bg-ink px-1.5 py-0.5 text-[10.5px] text-white">
+              <span className="bg-ink px-1.5 py-0.5 text-[12px] text-white">
                 {activeFilterCount}
               </span>
             )}
@@ -442,7 +442,7 @@ export function PortfolioDiscovery({
                 type="button"
                 aria-pressed={active}
                 onClick={() => setCategory(item)}
-                className={`h-7 shrink-0 px-2.5 text-[11.5px] font-semibold transition-colors ${
+                className={`h-7 shrink-0 px-2.5 text-[13px] font-semibold transition-colors ${
                   active
                     ? "bg-ink text-white"
                     : "text-muted hover:bg-surface hover:text-ink"
@@ -455,9 +455,7 @@ export function PortfolioDiscovery({
         </div>
 
         <label className="flex items-center gap-2 lg:hidden">
-          <span className="text-[11px] font-bold uppercase tracking-[0.1em] text-muted">
-            Approach
-          </span>
+          <span className="text-[12.5px] font-bold text-muted">Approach</span>
           <select
             value={
               (APPROACHES as readonly string[]).includes(category)
@@ -466,7 +464,7 @@ export function PortfolioDiscovery({
             }
             onChange={(event) => setCategory(event.target.value)}
             aria-label="Portfolio approach"
-            className="h-8 min-w-0 flex-1 border border-line-strong bg-surface px-2 text-[12px] font-semibold text-ink-soft outline-none focus:border-ink"
+            className="h-8 min-w-0 flex-1 border border-line-strong bg-surface px-2 text-[13.5px] font-semibold text-ink-soft outline-none focus:border-ink"
           >
             {APPROACHES.map((item) => (
               <option key={item} value={item}>
@@ -477,16 +475,14 @@ export function PortfolioDiscovery({
         </label>
 
         <label className="flex shrink-0 items-center gap-2">
-          <span className="text-[11px] font-bold uppercase tracking-[0.1em] text-muted">
-            Focus
-          </span>
+          <span className="text-[12.5px] font-bold text-muted">Focus</span>
           <select
             value={FOCUS_CATEGORY_SET.has(category) ? category : ""}
             onChange={(event) =>
               setCategory(event.target.value || "All Portfolios")
             }
             aria-label="Portfolio focus"
-            className="h-8 max-w-[220px] border border-line-strong bg-surface px-2 text-[12px] font-semibold text-ink-soft outline-none focus:border-ink"
+            className="h-8 max-w-[220px] border border-line-strong bg-surface px-2 text-[13.5px] font-semibold text-ink-soft outline-none focus:border-ink"
           >
             <option value="">Any focus</option>
             {FOCUS_CATEGORIES.map((item) => (
@@ -499,7 +495,7 @@ export function PortfolioDiscovery({
       </div>
 
       <div className="mt-3 flex flex-col gap-2 border border-line bg-paper-deep px-3 py-2 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-[12px] text-muted">
+        <p className="text-[13.5px] text-muted">
           <span className="tabular font-semibold text-ink">
             {sorted.length}
           </span>{" "}
@@ -518,7 +514,7 @@ export function PortfolioDiscovery({
                 type="button"
                 aria-pressed={period === item}
                 onClick={() => setPeriod(item)}
-                className={`px-2.5 py-1 text-[11px] font-semibold ${
+                className={`px-2.5 py-1 text-[12.5px] font-semibold ${
                   period === item
                     ? "bg-ink text-white"
                     : "text-muted hover:text-ink"
@@ -533,7 +529,7 @@ export function PortfolioDiscovery({
             value={sort}
             onChange={(event) => setSort(event.target.value as SortId)}
             aria-label="Sort portfolios"
-            className="hidden h-8 max-w-[210px] border border-line-strong bg-surface px-2 text-[11.5px] font-semibold text-ink-soft outline-none sm:block"
+            className="hidden h-8 max-w-[210px] border border-line-strong bg-surface px-2 text-[13px] font-semibold text-ink-soft outline-none sm:block"
           >
             {SORTS.map((option) => (
               <option key={option.id} value={option.id}>
@@ -547,7 +543,7 @@ export function PortfolioDiscovery({
             onClick={() => setSortOpen(true)}
             aria-label="Sort portfolios"
             aria-expanded={sortOpen}
-            className="inline-flex h-8 items-center gap-1 border border-line-strong bg-surface px-2.5 text-[11.5px] font-semibold text-ink-soft sm:hidden"
+            className="inline-flex h-8 items-center gap-1 border border-line-strong bg-surface px-2.5 text-[13px] font-semibold text-ink-soft sm:hidden"
           >
             Sort
             <ChevronDown aria-hidden="true" className="size-3" />
@@ -567,10 +563,10 @@ export function PortfolioDiscovery({
         </div>
       ) : (
         <div className="mt-6 border border-line bg-surface px-5 py-12 text-center">
-          <p className="text-[18px] font-semibold text-ink">
+          <p className="text-[19px] font-semibold text-ink">
             No portfolios match those filters
           </p>
-          <p className="mx-auto mt-1 max-w-md text-[12.5px] leading-relaxed text-muted">
+          <p className="mx-auto mt-1 max-w-md text-[14px] leading-relaxed text-muted">
             Try a broader theme, a different return period or remove one of the
             advanced filters.
           </p>
@@ -597,7 +593,7 @@ export function PortfolioDiscovery({
         </div>
       )}
 
-      <p className="mt-4 text-[12px] leading-relaxed text-muted">
+      <p className="mt-4 text-[13.5px] leading-relaxed text-muted">
         Returns are simulated from current constituents at target weights,
         price-only and before fees
         {asOf ? `, using prices as of ${formatDate(asOf)}` : ""}. Not live
@@ -606,7 +602,7 @@ export function PortfolioDiscovery({
 
       {filterOpen && (
         <div
-          className="portfolio-fade-in fixed inset-0 z-[70] flex items-end justify-center bg-night/45 p-0 sm:items-center sm:p-6"
+          className="portfolio-fade-in fixed inset-0 z-[80] flex items-end justify-center bg-night/45 p-0 sm:items-center sm:p-6"
           role="presentation"
           onMouseDown={(event) => {
             if (event.target === event.currentTarget) setFilterOpen(false);
@@ -623,11 +619,11 @@ export function PortfolioDiscovery({
               <div>
                 <h2
                   id="portfolio-filter-title"
-                  className="text-[15px] font-semibold text-ink"
+                  className="text-[16px] font-semibold text-ink"
                 >
                   Filters
                 </h2>
-                <p className="text-[11px] text-muted">
+                <p className="text-[12.5px] text-muted">
                   Market: US-listed stocks only
                 </p>
               </div>
@@ -715,7 +711,7 @@ export function PortfolioDiscovery({
                 }
               />
               <fieldset>
-                <legend className="text-[12.5px] font-semibold text-ink-soft">
+                <legend className="text-[14px] font-semibold text-ink-soft">
                   Returns
                 </legend>
                 <div className="mt-2">
@@ -737,7 +733,7 @@ export function PortfolioDiscovery({
               <button
                 type="button"
                 onClick={() => setDraft(EMPTY_FILTERS)}
-                className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-muted hover:text-ink"
+                className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-muted hover:text-ink"
               >
                 <RotateCcw aria-hidden="true" className="size-3.5" />
                 Reset
@@ -748,7 +744,7 @@ export function PortfolioDiscovery({
                   setFilters(draft);
                   setFilterOpen(false);
                 }}
-                className="btn btn-primary h-9 min-h-0 px-4 text-[12.5px]"
+                className="btn btn-primary h-9 min-h-0 px-4 text-[14px]"
               >
                 Apply filters
               </button>
@@ -759,7 +755,7 @@ export function PortfolioDiscovery({
 
       {sortOpen && (
         <div
-          className="portfolio-fade-in fixed inset-0 z-[70] flex items-end justify-center bg-night/45 sm:hidden"
+          className="portfolio-fade-in fixed inset-0 z-[80] flex items-end justify-center bg-night/45 sm:hidden"
           role="presentation"
           onMouseDown={(event) => {
             if (event.target === event.currentTarget) setSortOpen(false);
@@ -773,7 +769,7 @@ export function PortfolioDiscovery({
             className="portfolio-sheet-in w-full border border-line bg-surface pb-[env(safe-area-inset-bottom)] shadow-[0_24px_64px_-32px_rgba(0,0,0,0.4)]"
           >
             <div className="flex items-center justify-between border-b border-line px-4 py-3">
-              <h2 className="text-[15px] font-semibold text-ink">Sort by</h2>
+              <h2 className="text-[16px] font-semibold text-ink">Sort by</h2>
               <button
                 type="button"
                 onClick={() => setSortOpen(false)}
@@ -792,7 +788,7 @@ export function PortfolioDiscovery({
                     setSort(option.id);
                     setSortOpen(false);
                   }}
-                  className="flex w-full items-center justify-between gap-3 px-4 py-2.5 text-left text-[12.5px] text-ink-soft hover:bg-paper-deep"
+                  className="flex w-full items-center justify-between gap-3 px-4 py-2.5 text-left text-[14px] text-ink-soft hover:bg-paper-deep"
                 >
                   {option.label}
                   {sort === option.id && (

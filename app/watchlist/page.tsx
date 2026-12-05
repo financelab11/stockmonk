@@ -40,7 +40,7 @@ export default function WatchlistPage() {
       <header className="container-page pt-4 pb-4 sm:pt-5">
         <nav
           aria-label="Breadcrumb"
-          className="hidden items-center gap-1.5 text-[11.5px] text-muted sm:flex"
+          className="hidden items-center gap-1.5 text-[13px] text-muted sm:flex"
         >
           <a href="/" className="hover:text-ink">
             Home
@@ -50,17 +50,17 @@ export default function WatchlistPage() {
         </nav>
         <div className="mt-1 flex flex-wrap items-end justify-between gap-2 sm:mt-2">
           <div>
-            <h1 className="text-[30px] font-semibold leading-tight tracking-[-0.025em] text-ink sm:text-[32px]">
+            <h1 className="text-[32px] font-semibold leading-tight tracking-[-0.025em] text-ink sm:text-[34px]">
               Watchlist
             </h1>
-            <p className="mt-1 max-w-2xl text-[12px] leading-relaxed text-muted">
+            <p className="mt-1 max-w-2xl text-[13.5px] leading-relaxed text-muted">
               Saved companies and model portfolios, stored in this browser. No
               account, no sync, available offline.
             </p>
           </div>
           <a
             href="/discover"
-            className="inline-flex h-8 items-center border border-line-strong bg-surface px-2.5 text-[11.5px] font-semibold text-ink hover:bg-paper-deep"
+            className="inline-flex h-8 items-center border border-line-strong bg-surface px-2.5 text-[13px] font-semibold text-ink hover:bg-paper-deep"
           >
             Add companies
           </a>
@@ -75,7 +75,7 @@ export default function WatchlistPage() {
         >
           <h2
             id="watchlist-companies-heading"
-            className="text-[20px] font-semibold tracking-[-0.02em] text-ink"
+            className="text-[21px] font-semibold tracking-[-0.02em] text-ink"
           >
             Saved companies
           </h2>
@@ -85,13 +85,13 @@ export default function WatchlistPage() {
         </section>
         <Disclaimer variant="boxed" />
         <details className="group border-t border-line pt-4">
-          <summary className="cursor-pointer list-none text-[12px] font-semibold text-muted hover:text-ink">
+          <summary className="cursor-pointer list-none text-[13.5px] font-semibold text-muted hover:text-ink">
             Storage details
           </summary>
-          <p className="mt-2 max-w-2xl text-[12px] leading-relaxed text-muted">
+          <p className="mt-2 max-w-2xl text-[13.5px] leading-relaxed text-muted">
             Stock tickers and portfolio slugs are saved under separate,
             versioned keys in{" "}
-            <code className="bg-paper-deep px-1 py-0.5 font-mono text-[11px]">
+            <code className="bg-paper-deep px-1 py-0.5 font-mono text-[12.5px]">
               localStorage
             </code>
             . Clearing browser data removes both lists. There is no account and

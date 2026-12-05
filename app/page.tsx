@@ -110,7 +110,7 @@ export default function HomePage() {
         ]}
       />
 
-      <div className="container-page pt-5">
+      <div className="container-page pt-7">
         <section
           aria-label="Market heatmap"
           className="grid gap-4 xl:grid-cols-[minmax(0,1fr)_288px]"
@@ -159,16 +159,14 @@ export default function HomePage() {
                 index === 2 ? "max-sm:border-l-0" : ""
               }`}
             >
-              <dd className="tabular text-[17px] font-semibold leading-none tracking-[-0.02em] text-ink">
+              <dd className="tabular text-[18px] font-semibold leading-none tracking-[-0.02em] text-ink">
                 {value}
               </dd>
-              <dt className="mt-1 text-[10.5px] uppercase tracking-[0.06em] text-faint">
-                {label}
-              </dt>
+              <dt className="mt-1 text-[12px] text-faint">{label}</dt>
             </div>
           ))}
         </dl>
-        <p className="mt-1.5 text-[10.5px] text-faint">
+        <p className="mt-1.5 text-[12px] text-faint">
           As of {stats.asOf ? formatDate(stats.asOf) : "the latest ingestion"}
           {stats.scoreAsOf
             ? ` · scores calculated ${formatDate(stats.scoreAsOf)}`
@@ -176,7 +174,7 @@ export default function HomePage() {
           · descriptive, not investment advice
         </p>
 
-        <section aria-labelledby="research-title" className="mt-9">
+        <section aria-labelledby="research-title" className="mt-12">
           <HomeSectionHeading
             id="research-title"
             title="Company research"
@@ -189,14 +187,14 @@ export default function HomePage() {
               <ResearchFocus research={research} prices={researchPrices} />
             </div>
           ) : (
-            <div className="mt-3 border border-line px-4 py-10 text-center text-[12.5px] text-muted">
+            <div className="mt-3 border border-line px-4 py-10 text-center text-[14px] text-muted">
               Company research is being rebuilt. Browse the research library in
               the meantime.
             </div>
           )}
         </section>
 
-        <section aria-labelledby="board-title" className="mt-9">
+        <section aria-labelledby="board-title" className="mt-12">
           <HomeSectionHeading
             id="board-title"
             title="Today's board"
@@ -207,7 +205,7 @@ export default function HomePage() {
           <ResearchBoard rows={board} />
         </section>
 
-        <section aria-labelledby="portfolios-title" className="mt-9">
+        <section aria-labelledby="portfolios-title" className="mt-12">
           <HomeSectionHeading
             id="portfolios-title"
             title="Model portfolios"
@@ -218,13 +216,13 @@ export default function HomePage() {
           <div className="mt-3">
             <HomePortfolioTable portfolios={portfolios} />
           </div>
-          <p className="mt-2 text-[11px] leading-relaxed text-faint">
+          <p className="mt-2 text-[12.5px] leading-relaxed text-faint">
             Returns are simulated from current constituents at target weights,
             price-only and before fees. They are not live portfolio returns.
           </p>
         </section>
 
-        <section aria-labelledby="screener-title" className="mt-9">
+        <section aria-labelledby="screener-title" className="mt-12">
           <HomeSectionHeading
             id="screener-title"
             title="Stock screener"
@@ -235,7 +233,7 @@ export default function HomePage() {
           <ScreenerPreview rows={preview} screens={screens} />
         </section>
 
-        <section aria-labelledby="news-title" className="mt-9">
+        <section aria-labelledby="news-title" className="mt-12">
           <HomeSectionHeading
             id="news-title"
             title="Latest research"
@@ -246,13 +244,13 @@ export default function HomePage() {
           {highlights.length > 0 ? (
             <LatestResearch items={highlights} />
           ) : (
-            <p className="py-6 text-[12px] text-muted">
+            <p className="py-6 text-[13.5px] text-muted">
               Research reports are being rebuilt.
             </p>
           )}
         </section>
 
-        <section aria-labelledby="else-title" className="mt-9">
+        <section aria-labelledby="else-title" className="mt-12">
           <HomeSectionHeading
             id="else-title"
             title="Everything else"
@@ -263,18 +261,18 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section aria-labelledby="faq-title" className="mt-9">
+        <section aria-labelledby="faq-title" className="mt-12">
           <HomeFaq />
         </section>
 
-        <section className="mt-9 border border-line">
+        <section className="mt-12 border border-line">
           <div className="grid gap-4 p-4 sm:p-5 md:grid-cols-[1fr_auto] md:items-center">
             <div>
               <p className="terminal-label">Research, not tips</p>
-              <h2 className="mt-1 text-[22px] font-semibold leading-tight tracking-[-0.025em] text-ink sm:text-[26px]">
+              <h2 className="mt-1 text-[23px] font-semibold leading-tight tracking-[-0.025em] text-ink sm:text-[28px]">
                 Know the business before the ticker.
               </h2>
-              <p className="mt-1.5 max-w-xl text-[12px] leading-relaxed text-muted">
+              <p className="mt-1.5 max-w-xl text-[13.5px] leading-relaxed text-muted">
                 Sourced statements, four-factor scores and model portfolios for
                 3,696 US companies. Built for research, not recommendations.
               </p>

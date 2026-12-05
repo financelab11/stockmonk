@@ -46,10 +46,10 @@ export function StockCardStatic({
         <div className="flex min-h-16 items-center gap-3">
           <StockLogoStatic ticker={entry.ticker} size={40} />
           <div className="min-w-0">
-            <h3 className="display text-[18px] leading-[1.15] text-ink transition-colors group-hover:text-brand-deep">
+            <h3 className="display text-[19px] leading-[1.15] text-ink transition-colors group-hover:text-brand-deep">
               {entry.name}
             </h3>
-            <p className="mt-1 truncate text-[12.5px] text-muted">
+            <p className="mt-1 truncate text-[14px] text-muted">
               <span className="font-medium text-ink-soft">{entry.ticker}</span>
               <span aria-hidden="true"> · </span>
               {entry.sector}
@@ -66,12 +66,12 @@ export function StockCardStatic({
 
         <div className="mt-4 flex items-end justify-between gap-3">
           <div className="min-w-0">
-            <p className="tabular text-[24px] font-semibold leading-none tracking-[-0.02em] text-ink">
+            <p className="tabular text-[26px] font-semibold leading-none tracking-[-0.02em] text-ink">
               {entry.price != null
                 ? formatCurrency(entry.price, 2, currency)
                 : "N/A"}
             </p>
-            <p className="mt-1.5 flex items-baseline gap-1.5 text-[12.5px]">
+            <p className="mt-1.5 flex items-baseline gap-1.5 text-[14px]">
               <span
                 className={`tabular font-semibold ${returnTone}`}
                 data-return1y={entry.return1y ?? ""}
@@ -99,26 +99,26 @@ export function StockCardStatic({
 
         <dl className="mt-4 grid grid-cols-3 gap-2 border-t border-line pt-3">
           <div>
-            <dt className="text-[12.5px] leading-4 text-muted">Revenue</dt>
-            <dd className="tabular mt-0.5 text-[14px] font-semibold leading-5 text-ink">
+            <dt className="text-[14px] leading-4 text-muted">Revenue</dt>
+            <dd className="tabular mt-0.5 text-[15.5px] font-semibold leading-5 text-ink">
               {formatCompactCurrency(entry.revenueTtm, currency)}
             </dd>
           </div>
           <div>
-            <dt className="text-[12.5px] leading-4 text-muted">Op margin</dt>
-            <dd className="tabular mt-0.5 text-[14px] font-semibold leading-5 text-ink">
+            <dt className="text-[14px] leading-4 text-muted">Op margin</dt>
+            <dd className="tabular mt-0.5 text-[15.5px] font-semibold leading-5 text-ink">
               {formatPercent(entry.operatingMargin)}
             </dd>
           </div>
           <div>
-            <dt className="text-[12.5px] leading-4 text-muted">Market cap</dt>
-            <dd className="tabular mt-0.5 text-[14px] font-semibold leading-5 text-ink">
+            <dt className="text-[14px] leading-4 text-muted">Market cap</dt>
+            <dd className="tabular mt-0.5 text-[15.5px] font-semibold leading-5 text-ink">
               {formatCompactCurrency(entry.marketCap, currency)}
             </dd>
           </div>
         </dl>
 
-        <span className="mt-4 inline-flex items-center gap-1 text-[12.5px] font-semibold text-brand group-hover:text-brand-deep">
+        <span className="mt-4 inline-flex items-center gap-1 text-[14px] font-semibold text-brand group-hover:text-brand-deep">
           Read research
           <ArrowUpRight aria-hidden="true" className="size-3.5" />
         </span>

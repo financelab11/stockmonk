@@ -8,9 +8,9 @@ export function MiniTable({
   caption?: string;
 }) {
   return (
-    <table className="w-full min-w-[420px] border-collapse text-[11.5px]">
+    <table className="w-full min-w-[420px] border-collapse text-[13px]">
       {caption && (
-        <caption className="pb-1 text-left text-[11px] opacity-60">
+        <caption className="pb-1 text-left text-[12.5px] opacity-60">
           {caption}
         </caption>
       )}

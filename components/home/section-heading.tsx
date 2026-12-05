@@ -18,16 +18,16 @@ export function HomeSectionHeading({
       <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
         <h2
           id={id}
-          className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink"
+          className="text-[22px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink"
         >
           {title}
         </h2>
-        {note && <span className="text-[11px] text-faint">{note}</span>}
+        {note && <span className="text-[13px] text-faint">{note}</span>}
       </div>
       {href && (
         <a
           href={href}
-          className="inline-flex shrink-0 items-center gap-1 text-[11.5px] font-semibold text-ink hover:underline"
+          className="inline-flex shrink-0 items-center gap-1 text-[13.5px] font-semibold text-ink hover:underline"
         >
           {linkLabel}
           <ArrowRight aria-hidden="true" className="size-3" />

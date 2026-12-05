@@ -32,10 +32,10 @@ export function QualityChart({ points }: { points: QualityPoint[] }) {
   return (
     <div className="card overflow-hidden">
       <div className="border-b border-line px-4 py-3">
-        <p className="text-[12.5px] font-semibold text-ink">
+        <p className="text-[14px] font-semibold text-ink">
           Median operating margin across the covered universe
         </p>
-        <p className="text-[11.5px] text-muted">
+        <p className="text-[13px] text-muted">
           Annual reported operating margin, companies with available data.
         </p>
       </div>
@@ -100,7 +100,7 @@ export function QualityChart({ points }: { points: QualityPoint[] }) {
             </g>
           ))}
         </svg>
-        <p className="px-1 text-[11px] leading-relaxed text-faint">
+        <p className="px-1 text-[12.5px] leading-relaxed text-faint">
           Median of the covered universe, not an index return. FY labels are
           fiscal years and can differ by company. Source: SEC EDGAR.
         </p>

@@ -26,7 +26,7 @@ export function TabNav({
             {item.label}
             {item.count != null && (
               <span
-                className={`px-1.5 py-0.5 text-[11px] ${
+                className={`px-1.5 py-0.5 text-[12.5px] ${
                   isActive
                     ? "bg-paper-deep text-ink"
                     : "bg-paper-deep text-muted"

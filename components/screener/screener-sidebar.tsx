@@ -122,10 +122,10 @@ function RangeFilter({
     >
       <div className="flex items-start justify-between gap-2">
         <div>
-          <p className="text-[13px] font-semibold text-ink">
+          <p className="text-[14.5px] font-semibold text-ink">
             {distribution.label}
           </p>
-          <p className="mt-0.5 text-[12px] leading-snug text-muted">
+          <p className="mt-0.5 text-[13.5px] leading-snug text-muted">
             {distribution.description}
           </p>
         </div>
@@ -133,7 +133,7 @@ function RangeFilter({
           <button
             type="button"
             onClick={() => onChange({ min: null, max: null })}
-            className="shrink-0 text-[11px] font-semibold text-danger hover:text-danger/80"
+            className="shrink-0 text-[12.5px] font-semibold text-danger hover:text-danger/80"
           >
             Remove
           </button>
@@ -156,14 +156,14 @@ function RangeFilter({
           />
         ))}
       </div>
-      <div className="mt-1 flex justify-between text-[11px] text-faint">
+      <div className="mt-1 flex justify-between text-[12.5px] text-faint">
         <span>{displayValue(distribution.sliderMin, distribution.unit)}</span>
         {distribution.logScale && <span>log scale</span>}
         <span>{displayValue(distribution.sliderMax, distribution.unit)}</span>
       </div>
       <div className="mt-2 grid grid-cols-2 gap-2">
         <label className="border border-line bg-surface px-2 py-1.5">
-          <span className="block text-[10.5px] font-bold text-faint">Min</span>
+          <span className="block text-[12px] font-bold text-faint">Min</span>
           <input
             inputMode="decimal"
             aria-label={`Minimum ${distribution.label}`}
@@ -174,7 +174,7 @@ function RangeFilter({
                 max,
               })
             }
-            className="w-full bg-transparent tabular text-[12.5px] text-ink outline-none placeholder:text-faint"
+            className="w-full bg-transparent tabular text-[14px] text-ink outline-none placeholder:text-faint"
             placeholder={displayValue(
               distribution.sliderMin,
               distribution.unit,
@@ -182,7 +182,7 @@ function RangeFilter({
           />
         </label>
         <label className="border border-line bg-surface px-2 py-1.5">
-          <span className="block text-[10.5px] font-bold text-faint">Max</span>
+          <span className="block text-[12px] font-bold text-faint">Max</span>
           <input
             inputMode="decimal"
             aria-label={`Maximum ${distribution.label}`}
@@ -193,7 +193,7 @@ function RangeFilter({
                 max: parseInput(event.target.value, distribution.unit),
               })
             }
-            className="w-full bg-transparent tabular text-[12.5px] text-ink outline-none placeholder:text-faint"
+            className="w-full bg-transparent tabular text-[14px] text-ink outline-none placeholder:text-faint"
             placeholder={displayValue(
               distribution.sliderMax,
               distribution.unit,
@@ -509,7 +509,7 @@ export function ScreenerSidebar({
         <button
           type="button"
           onClick={() => setTab("filters")}
-          className={`px-3 py-2 text-[12px] font-semibold transition-colors ${
+          className={`px-3 py-2 text-[13.5px] font-semibold transition-colors ${
             tab === "filters"
               ? "bg-ink text-white"
               : "bg-surface text-muted hover:text-ink"
@@ -520,7 +520,7 @@ export function ScreenerSidebar({
         <button
           type="button"
           onClick={() => setTab("screens")}
-          className={`px-3 py-2 text-[12px] font-semibold transition-colors ${
+          className={`px-3 py-2 text-[13.5px] font-semibold transition-colors ${
             tab === "screens"
               ? "bg-ink text-white"
               : "bg-surface text-muted hover:text-ink"
@@ -543,18 +543,18 @@ export function ScreenerSidebar({
                 value={filterSearch}
                 onChange={(event) => setFilterSearch(event.target.value)}
                 placeholder="Search for a filter"
-                className="min-w-0 flex-1 bg-transparent text-[12px] text-ink outline-none placeholder:text-faint"
+                className="min-w-0 flex-1 bg-transparent text-[13.5px] text-ink outline-none placeholder:text-faint"
               />
             </label>
             <label className="block border border-line bg-surface px-2 py-1.5">
-              <span className="block text-[10.5px] font-bold text-faint">
+              <span className="block text-[12px] font-bold text-faint">
                 Sector
               </span>
               <select
                 value={group}
                 onChange={(event) => setGroup(event.target.value)}
                 aria-label="Filter by sector"
-                className="w-full bg-transparent text-[12.5px] font-medium text-ink outline-none"
+                className="w-full bg-transparent text-[14px] font-medium text-ink outline-none"
               >
                 <option value="">All sectors</option>
                 {groups.map((item) => (
@@ -569,14 +569,14 @@ export function ScreenerSidebar({
           {activeChips.length > 0 && (
             <div className="mt-3">
               <div className="flex items-center justify-between">
-                <p className="text-[10.5px] font-bold text-muted">
+                <p className="text-[12px] font-bold text-muted">
                   {activeChips.length} active filter
                   {activeChips.length === 1 ? "" : "s"}
                 </p>
                 <button
                   type="button"
                   onClick={reset}
-                  className="flex items-center gap-1 text-[11px] font-semibold text-danger"
+                  className="flex items-center gap-1 text-[12.5px] font-semibold text-danger"
                 >
                   <RotateCcw className="size-3" /> Reset all
                 </button>
@@ -587,7 +587,7 @@ export function ScreenerSidebar({
                     key={chip.key}
                     type="button"
                     onClick={chip.remove}
-                    className="inline-flex items-center gap-1 border border-line-strong bg-paper-deep px-2 py-1 text-[11px] font-medium text-ink-soft"
+                    className="inline-flex items-center gap-1 border border-line-strong bg-paper-deep px-2 py-1 text-[12.5px] font-medium text-ink-soft"
                   >
                     {chip.label} {chip.side} {chip.value}
                     <X className="size-2.5" />
@@ -599,7 +599,7 @@ export function ScreenerSidebar({
 
           <div className="mt-3 min-h-0 flex-1 space-y-2 overflow-y-auto pr-1">
             {visibleDistributions.length === 0 && (
-              <p className="border border-line p-3 text-[12px] text-muted">
+              <p className="border border-line p-3 text-[13.5px] text-muted">
                 No filters match “{filterSearch}”.
               </p>
             )}
@@ -636,10 +636,10 @@ export function ScreenerSidebar({
                     className="flex w-full items-center justify-between py-2 text-left"
                     aria-expanded={open}
                   >
-                    <span className="text-[12.5px] font-semibold text-ink">
+                    <span className="text-[14px] font-semibold text-ink">
                       {category}
                     </span>
-                    <span className="flex items-center gap-1 text-[10.5px] text-faint">
+                    <span className="flex items-center gap-1 text-[12px] text-faint">
                       {items.length}
                       <ChevronDown
                         className={`size-3 transition-transform ${open ? "rotate-180" : ""}`}
@@ -674,14 +674,14 @@ export function ScreenerSidebar({
             <button
               type="button"
               onClick={reset}
-              className="btn btn-ghost h-9 min-h-0 px-3 text-[12px]"
+              className="btn btn-ghost h-9 min-h-0 px-3 text-[13.5px]"
             >
               Reset
             </button>
             <button
               type="button"
               onClick={apply}
-              className="btn btn-primary h-9 min-h-0 flex-1 px-3 text-[12px]"
+              className="btn btn-primary h-9 min-h-0 flex-1 px-3 text-[13.5px]"
             >
               <span aria-live="polite">
                 {variant === "sheet"
@@ -689,7 +689,7 @@ export function ScreenerSidebar({
                   : `Apply filters · ${matched}`}
               </span>
               {counting && (
-                <span className="ml-1 text-[10.5px] opacity-70">updating…</span>
+                <span className="ml-1 text-[12px] opacity-70">updating…</span>
               )}
             </button>
           </div>
@@ -697,11 +697,11 @@ export function ScreenerSidebar({
       ) : (
         <div className="mt-3 min-h-0 flex-1 overflow-y-auto pr-1">
           <div className="flex items-center justify-between">
-            <p className="text-[10.5px] font-bold text-muted">Your screens</p>
+            <p className="text-[12px] font-bold text-muted">Your screens</p>
             <button
               type="button"
               onClick={() => setCreating((value) => !value)}
-              className="inline-flex items-center gap-1 text-[11px] font-semibold text-brand"
+              className="inline-flex items-center gap-1 text-[12.5px] font-semibold text-brand"
             >
               <Plus className="size-3" /> Create screen
             </button>
@@ -712,20 +712,20 @@ export function ScreenerSidebar({
                 value={newName}
                 onChange={(event) => setNewName(event.target.value)}
                 placeholder="Name this screen"
-                className="h-8 w-full rounded-md border border-line bg-paper px-2 text-[12px] outline-none"
+                className="h-8 w-full rounded-md border border-line bg-paper px-2 text-[13.5px] outline-none"
               />
               <div className="mt-1.5 flex justify-end gap-1.5">
                 <button
                   type="button"
                   onClick={() => setCreating(false)}
-                  className="text-[11px] text-muted"
+                  className="text-[12.5px] text-muted"
                 >
                   Cancel
                 </button>
                 <button
                   type="button"
                   onClick={saveCurrent}
-                  className="text-[11px] font-semibold text-brand"
+                  className="text-[12.5px] font-semibold text-brand"
                 >
                   Save
                 </button>
@@ -734,7 +734,7 @@ export function ScreenerSidebar({
           )}
           <div className="mt-2 space-y-2">
             {saved.length === 0 && !creating && (
-              <p className="rounded-lg border border-dashed border-line p-2.5 text-[11.5px] leading-relaxed text-muted">
+              <p className="rounded-lg border border-dashed border-line p-2.5 text-[13px] leading-relaxed text-muted">
                 Save a filter combination here. Screens are stored in this
                 browser.
               </p>
@@ -749,7 +749,7 @@ export function ScreenerSidebar({
                     <input
                       value={editName}
                       onChange={(event) => setEditName(event.target.value)}
-                      className="h-7 min-w-0 flex-1 rounded-md border border-line px-2 text-[11.5px]"
+                      className="h-7 min-w-0 flex-1 rounded-md border border-line px-2 text-[13px]"
                     />
                     <button
                       type="button"
@@ -763,7 +763,7 @@ export function ScreenerSidebar({
                         );
                         setEditing(null);
                       }}
-                      className="text-[11px] font-semibold text-brand"
+                      className="text-[12.5px] font-semibold text-brand"
                     >
                       Save
                     </button>
@@ -775,10 +775,10 @@ export function ScreenerSidebar({
                       onClick={() => applySaved(screen)}
                       className="min-w-0 text-left"
                     >
-                      <p className="text-[12px] font-semibold text-ink">
+                      <p className="text-[13.5px] font-semibold text-ink">
                         {screen.name}
                       </p>
-                      <p className="mt-0.5 text-[11px] text-muted">
+                      <p className="mt-0.5 text-[12.5px] text-muted">
                         Apply saved filters
                       </p>
                     </button>
@@ -789,7 +789,7 @@ export function ScreenerSidebar({
                           setEditing(screen.id);
                           setEditName(screen.name);
                         }}
-                        className="text-[10.5px] font-semibold text-muted"
+                        className="text-[12px] font-semibold text-muted"
                       >
                         Rename
                       </button>
@@ -810,7 +810,7 @@ export function ScreenerSidebar({
             ))}
           </div>
 
-          <p className="mt-4 text-[10.5px] font-bold text-muted">
+          <p className="mt-4 text-[12px] font-bold text-muted">
             Research screens
           </p>
           <div className="mt-2 space-y-2">
@@ -822,21 +822,21 @@ export function ScreenerSidebar({
                 className="w-full rounded-lg border border-line bg-paper p-2.5 text-left transition-colors hover:border-brand/40 hover:bg-brand-soft/30"
               >
                 <div className="flex items-start justify-between gap-2">
-                  <p className="text-[12px] font-semibold text-ink">
+                  <p className="text-[13.5px] font-semibold text-ink">
                     {screen.name}
                   </p>
-                  <span className="tabular shrink-0 text-[11px] font-semibold text-brand">
+                  <span className="tabular shrink-0 text-[12.5px] font-semibold text-brand">
                     {screen.count} stocks
                   </span>
                 </div>
-                <p className="mt-1 text-[11px] leading-relaxed text-muted">
+                <p className="mt-1 text-[12.5px] leading-relaxed text-muted">
                   {screen.description}
                 </p>
                 <div className="mt-1.5 flex flex-wrap gap-1">
                   {screen.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="bg-paper-deep px-1.5 py-0.5 text-[10.5px] font-medium text-muted"
+                      className="bg-paper-deep px-1.5 py-0.5 text-[12px] font-medium text-muted"
                     >
                       {tag}
                     </span>

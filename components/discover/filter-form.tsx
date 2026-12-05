@@ -210,7 +210,7 @@ export function FilterForm({
                 name="sector"
                 defaultValue={sector}
                 onChange={submit}
-                className="w-full min-w-0 bg-transparent text-[13.5px] font-medium text-ink outline-none"
+                className="w-full min-w-0 bg-transparent text-[15px] font-medium text-ink outline-none"
               >
                 <option value="">All sectors</option>
                 {sectorOptions.map((group) => (
@@ -228,7 +228,7 @@ export function FilterForm({
               name="sort"
               defaultValue={sort}
               onChange={submit}
-              className="w-full min-w-0 bg-transparent text-[13.5px] font-medium text-ink outline-none"
+              className="w-full min-w-0 bg-transparent text-[15px] font-medium text-ink outline-none"
             >
               {SORT_OPTIONS.map((option) => (
                 <option key={option.value} value={option.value}>
@@ -245,7 +245,7 @@ export function FilterForm({
               aria-expanded={filtersOpen}
               aria-controls="more-filters"
               aria-label="Filters"
-              className={`inline-flex h-10 shrink-0 items-center justify-center gap-1.5 border px-3 text-[12.5px] font-semibold transition-colors ${
+              className={`inline-flex h-10 shrink-0 items-center justify-center gap-1.5 border px-3 text-[14px] font-semibold transition-colors ${
                 filtersOpen || extraFilterCount > 0
                   ? "border-ink bg-ink text-white"
                   : "border-line-strong bg-white text-ink-soft hover:bg-paper-deep hover:text-ink"
@@ -254,7 +254,7 @@ export function FilterForm({
               <SlidersHorizontal aria-hidden="true" className="size-3.5" />
               <span className="hidden sm:inline">Filters</span>
               {extraFilterCount > 0 && (
-                <span className="tabular bg-brand-deep px-1 text-[11px] leading-4 text-white">
+                <span className="tabular bg-brand-deep px-1 text-[12.5px] leading-4 text-white">
                   {extraFilterCount}
                 </span>
               )}
@@ -274,7 +274,7 @@ export function FilterForm({
               name="minCap"
               defaultValue={minCap}
               onChange={submit}
-              className="w-full bg-transparent text-[13px] font-medium text-ink outline-none"
+              className="w-full bg-transparent text-[14.5px] font-medium text-ink outline-none"
             >
               {CAP_OPTIONS.map((option) => (
                 <option key={option.value} value={option.value}>
@@ -289,7 +289,7 @@ export function FilterForm({
               name="minGrowth"
               defaultValue={minGrowth}
               onChange={submit}
-              className="w-full bg-transparent text-[13px] font-medium text-ink outline-none"
+              className="w-full bg-transparent text-[14.5px] font-medium text-ink outline-none"
             >
               {GROWTH_OPTIONS.map((option) => (
                 <option key={option.value} value={option.value}>
@@ -304,7 +304,7 @@ export function FilterForm({
               name="minMargin"
               defaultValue={minMargin}
               onChange={submit}
-              className="w-full bg-transparent text-[13px] font-medium text-ink outline-none"
+              className="w-full bg-transparent text-[14.5px] font-medium text-ink outline-none"
             >
               {MARGIN_OPTIONS.map((option) => (
                 <option key={option.value} value={option.value}>
@@ -313,7 +313,7 @@ export function FilterForm({
               ))}
             </select>
           </label>
-          <p className="pt-1 text-[11.5px] font-semibold text-muted sm:col-span-3 lg:col-span-4">
+          <p className="pt-1 text-[13px] font-semibold text-muted sm:col-span-3 lg:col-span-4">
             Score minimums
           </p>
           {SCORE_FILTERS.map((item) => {
@@ -328,7 +328,7 @@ export function FilterForm({
                   name={item.key}
                   defaultValue={scoreFilterValues[item.key]}
                   onChange={submit}
-                  className="w-full min-w-0 bg-transparent text-[13px] font-medium text-ink outline-none"
+                  className="w-full min-w-0 bg-transparent text-[14.5px] font-medium text-ink outline-none"
                 >
                   <option value="">Any {label}</option>
                   {SCORE_OPTIONS.slice(1).map((option) => (
@@ -371,7 +371,7 @@ export function FilterForm({
             <a
               key={chip.key}
               href={hrefWithout(chip.key)}
-              className="inline-flex items-center gap-1 border border-line bg-paper-deep px-1.5 py-0.5 text-[11.5px] font-medium text-ink-soft hover:border-line-strong hover:text-ink"
+              className="inline-flex items-center gap-1 border border-line bg-paper-deep px-1.5 py-0.5 text-[13px] font-medium text-ink-soft hover:border-line-strong hover:text-ink"
             >
               {chip.label}
               <X aria-hidden="true" className="size-3 text-muted" />
@@ -380,7 +380,7 @@ export function FilterForm({
           ))}
           <a
             href={action}
-            className="text-[12px] font-semibold text-brand hover:text-brand-deep"
+            className="text-[13.5px] font-semibold text-brand hover:text-brand-deep"
           >
             Clear all
           </a>

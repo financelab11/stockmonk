@@ -22,21 +22,21 @@ export function MarketPagination({
       {page > 1 ? (
         <a
           href={hrefFor(page - 1)}
-          className="btn btn-ghost h-9 min-h-0 px-3 text-[12px]"
+          className="btn btn-ghost h-9 min-h-0 px-3 text-[13.5px]"
         >
           Previous
         </a>
       ) : (
         <span
           aria-disabled="true"
-          className="btn btn-ghost pointer-events-none h-9 min-h-0 px-3 text-[12px] text-muted"
+          className="btn btn-ghost pointer-events-none h-9 min-h-0 px-3 text-[13.5px] text-muted"
         >
           Previous
         </span>
       )}
       {pages.map((item, index) =>
         item === "gap" ? (
-          <span key={`gap-${index}`} className="px-1 text-[11.5px] text-faint">
+          <span key={`gap-${index}`} className="px-1 text-[13px] text-faint">
             …
           </span>
         ) : (
@@ -44,7 +44,7 @@ export function MarketPagination({
             key={item}
             href={hrefFor(item)}
             aria-current={item === page ? "page" : undefined}
-            className={`inline-flex h-9 min-w-9 items-center justify-center rounded-lg px-2 text-[12px] font-semibold ${
+            className={`inline-flex h-9 min-w-9 items-center justify-center rounded-lg px-2 text-[13.5px] font-semibold ${
               item === page
                 ? "bg-brand text-white"
                 : "text-muted hover:bg-paper-deep hover:text-ink"
@@ -57,14 +57,14 @@ export function MarketPagination({
       {page < pageCount ? (
         <a
           href={hrefFor(page + 1)}
-          className="btn btn-ghost h-9 min-h-0 px-3 text-[12px]"
+          className="btn btn-ghost h-9 min-h-0 px-3 text-[13.5px]"
         >
           Next
         </a>
       ) : (
         <span
           aria-disabled="true"
-          className="btn btn-ghost pointer-events-none h-9 min-h-0 px-3 text-[12px] text-muted"
+          className="btn btn-ghost pointer-events-none h-9 min-h-0 px-3 text-[13.5px] text-muted"
         >
           Next
         </span>

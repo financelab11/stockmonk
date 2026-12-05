@@ -74,10 +74,10 @@ export function ChartFrame({
       {(title || description) && (
         <figcaption className="border-b border-line px-3.5 py-2.5">
           {title && (
-            <p className="text-[12.5px] font-semibold text-ink">{title}</p>
+            <p className="text-[14px] font-semibold text-ink">{title}</p>
           )}
           {description && (
-            <p className="mt-0.5 text-[11px] text-muted">{description}</p>
+            <p className="mt-0.5 text-[12.5px] text-muted">{description}</p>
           )}
         </figcaption>
       )}
@@ -93,7 +93,7 @@ export function ChartFrame({
       </div>
       {table && (
         <details className="border-t border-line px-3.5 py-2.5">
-          <summary className="cursor-pointer text-[11px] font-semibold text-muted hover:text-ink">
+          <summary className="cursor-pointer text-[12.5px] font-semibold text-muted hover:text-ink">
             View data table
           </summary>
           <div className="mt-2 overflow-x-auto text-ink-soft">{table}</div>
@@ -109,7 +109,7 @@ export function ChartEmpty({
   message?: string;
 }) {
   return (
-    <div className="flex h-full items-center justify-center px-4 text-center text-[12px] text-muted">
+    <div className="flex h-full items-center justify-center px-4 text-center text-[13.5px] text-muted">
       {message}
     </div>
   );

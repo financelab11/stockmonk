@@ -30,18 +30,16 @@ export default function ComponentGalleryPage() {
   return (
     <div className="container-page space-y-10 py-10">
       <div>
-        <p className="kicker">Internal</p>
-        <h1 className="display mt-1 text-[38px] tracking-[-0.03em] text-ink">
+        <h1 className="display mt-1 text-[40px] tracking-[-0.03em] text-ink">
           Component gallery
         </h1>
-        <p className="mt-1 text-[13px] text-muted">
+        <p className="mt-1 text-[14.5px] text-muted">
           Not linked from the public navigation. Used for visual QA.
         </p>
       </div>
 
       <section>
         <SectionHeader
-          eyebrow="Buttons"
           title="Actions and pills"
           description="Primary, brand, ghost and quiet variants."
         />
@@ -59,7 +57,7 @@ export default function ComponentGalleryPage() {
       </section>
 
       <section>
-        <SectionHeader eyebrow="Tabs" title="Section navigation" />
+        <SectionHeader title="Section navigation" />
         <div className="mt-3">
           <TabNav
             active="/discover"
@@ -77,7 +75,7 @@ export default function ComponentGalleryPage() {
       </section>
 
       <section>
-        <SectionHeader eyebrow="Tiles" title="Stat tiles and factors" />
+        <SectionHeader title="Stat tiles and factors" />
         <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
           <StatTile
             label="Revenue TTM"
@@ -104,14 +102,14 @@ export default function ComponentGalleryPage() {
       </section>
 
       <section>
-        <SectionHeader eyebrow="Cards" title="Stock cards" href="/discover" />
+        <SectionHeader title="Stock cards" href="/discover" />
         <div className="mt-3 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
           {entry && <StockCard entry={entry} prices={bundle?.prices} />}
         </div>
       </section>
 
       <section>
-        <SectionHeader eyebrow="Accordion" title="FAQ pattern" />
+        <SectionHeader title="FAQ pattern" />
         <div className="mt-3 max-w-2xl">
           <Accordion
             items={[
@@ -130,7 +128,7 @@ export default function ComponentGalleryPage() {
       </section>
 
       <section>
-        <SectionHeader eyebrow="Sources" title="Data-source row" />
+        <SectionHeader title="Data-source row" />
         <div className="mt-3">
           <DataSourcesRow />
         </div>
@@ -138,13 +136,13 @@ export default function ComponentGalleryPage() {
 
       <section className="grid gap-4 lg:grid-cols-2">
         <div>
-          <SectionHeader eyebrow="Demo" title="Pricing card" />
+          <SectionHeader title="Pricing card" />
           <div className="mt-3">
             <PricingCard />
           </div>
         </div>
         <div>
-          <SectionHeader eyebrow="CTA" title="Pro banner" />
+          <SectionHeader title="Pro banner" />
           <div className="mt-3">
             <ProCTA context="page" />
           </div>

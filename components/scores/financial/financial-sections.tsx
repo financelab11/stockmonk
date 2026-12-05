@@ -38,26 +38,23 @@ import { PeerValuation } from "./peer-valuation";
 
 function SectionHeading({
   id,
-  eyebrow,
   title,
   description,
 }: {
   id: string;
-  eyebrow: string;
   title: string;
   description?: string;
 }) {
   return (
     <div id={id} className="scroll-mt-36">
-      <p className="eyebrow">{eyebrow}</p>
       <h2
         id={`${id}-heading`}
-        className="display mt-1 text-[26px] tracking-[-0.025em] text-ink"
+        className="display text-[28px] tracking-[-0.025em] text-ink"
       >
         {title}
       </h2>
       {description && (
-        <p className="mt-1 max-w-3xl text-[12.5px] leading-relaxed text-muted">
+        <p className="mt-1 max-w-3xl text-[14px] leading-relaxed text-muted">
           {description}
         </p>
       )}
@@ -200,12 +197,14 @@ function QuarterlyPerformance({
     <div className="mt-4 space-y-6">
       <div className="rounded-lg border border-line bg-surface p-4">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h3 className="text-[14px] font-semibold text-ink">
+          <h3 className="text-[15.5px] font-semibold text-ink">
             Recent quarterly performance
           </h3>
-          <p className="text-[12px] text-muted">{quarterly.length} quarters</p>
+          <p className="text-[13.5px] text-muted">
+            {quarterly.length} quarters
+          </p>
         </div>
-        <p className="mt-1 text-[12px] leading-relaxed text-muted">
+        <p className="mt-1 text-[13.5px] leading-relaxed text-muted">
           Quarterly filings are shown. Annual statements are not yet available
           for this listing.
         </p>
@@ -272,16 +271,12 @@ export function FinancialPerformanceSection({
 
   return (
     <section aria-labelledby="financials-heading">
-      <SectionHeading
-        id="financials"
-        eyebrow="Financial performance"
-        title="The business behind the score"
-      />
+      <SectionHeading id="financials" title="The business behind the score" />
 
       {annual.length >= 2 ? (
         <div className="mt-4 space-y-6">
           <div>
-            <h3 className="text-[14px] font-semibold text-ink">
+            <h3 className="text-[15.5px] font-semibold text-ink">
               Revenue and earnings
             </h3>
             <div className="mt-2 grid gap-3 lg:grid-cols-2">
@@ -307,7 +302,7 @@ export function FinancialPerformanceSection({
           </div>
 
           <div>
-            <h3 className="text-[14px] font-semibold text-ink">
+            <h3 className="text-[15.5px] font-semibold text-ink">
               Profitability and returns
             </h3>
             <div className="mt-2 grid gap-3 lg:grid-cols-2">
@@ -321,7 +316,7 @@ export function FinancialPerformanceSection({
           </div>
 
           <div>
-            <h3 className="text-[14px] font-semibold text-ink">Cash flow</h3>
+            <h3 className="text-[15.5px] font-semibold text-ink">Cash flow</h3>
             <div className="mt-2">
               <ChartPanel
                 title="Cash generation"
@@ -336,7 +331,7 @@ export function FinancialPerformanceSection({
           </div>
 
           <div>
-            <h3 className="text-[14px] font-semibold text-ink">
+            <h3 className="text-[15.5px] font-semibold text-ink">
               Financial health
             </h3>
             <div className="mt-2 grid gap-3 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
@@ -355,7 +350,7 @@ export function FinancialPerformanceSection({
       ) : (
         <div className="mt-3 rounded-lg border border-line bg-surface p-4">
           <CurrentSnapshot financials={financials} />
-          <p className="mt-3 text-[12px] leading-relaxed text-muted">
+          <p className="mt-3 text-[13.5px] leading-relaxed text-muted">
             {annual.length === 1
               ? "Only one reported fiscal year is available for this listing, so a trend is not shown."
               : "Neither annual nor quarterly statements are available for this listing in the current dataset."}{" "}
@@ -383,16 +378,12 @@ export function GrowthAnalysisSection({
   ).length;
   return (
     <section aria-labelledby="growth-heading">
-      <SectionHeading
-        id="growth"
-        eyebrow="Growth analysis"
-        title="Is the business growing?"
-      />
+      <SectionHeading id="growth" title="Is the business growing?" />
       <div className="mt-3">
         {annual.length >= 2 ? (
           <CagrStats financials={financials} />
         ) : (
-          <p className="rounded-lg border border-line bg-paper-deep/50 px-3 py-2.5 text-[12px] leading-relaxed text-muted">
+          <p className="rounded-lg border border-line bg-paper-deep/50 px-3 py-2.5 text-[13.5px] leading-relaxed text-muted">
             A comparable annual growth history is not yet available for this
             listing.
           </p>
@@ -425,10 +416,10 @@ export function GrowthAnalysisSection({
         <div className="space-y-3">
           <ForwardGrowth financials={financials} />
           <div className="rounded-lg border border-line bg-surface px-4 py-3">
-            <p className="text-[12px] font-semibold uppercase tracking-[0.05em] text-muted">
+            <p className="text-[13.5px] font-semibold text-muted">
               Growth quality
             </p>
-            <p className="mt-1 text-[12.5px] leading-relaxed text-ink-soft">
+            <p className="mt-1 text-[14px] leading-relaxed text-ink-soft">
               {yearsWithGrowth
                 ? `Revenue grew in ${positiveYears} of ${yearsWithGrowth} comparable years. ${
                     latest?.revenueGrowth != null
@@ -456,13 +447,9 @@ export function ValuationSection({
 }) {
   return (
     <section aria-labelledby="valuation-heading">
-      <SectionHeading
-        id="valuation"
-        eyebrow="Valuation analysis"
-        title="What is the market paying?"
-      />
+      <SectionHeading id="valuation" title="What is the market paying?" />
       <div className="mt-3">
-        <h3 className="display text-[22px] tracking-[-0.02em] text-ink">
+        <h3 className="display text-[23px] tracking-[-0.02em] text-ink">
           Valuation history
         </h3>
         <div className="mt-3 grid gap-4 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
@@ -540,7 +527,7 @@ function TechnicalSnapshot({ record }: { record: V2ScoreRecord }) {
   return (
     <div className="rounded-lg border border-line bg-surface">
       <div className="border-b border-line px-4 py-2.5">
-        <p className="text-[12px] font-semibold uppercase tracking-[0.05em] text-muted">
+        <p className="text-[13.5px] font-semibold text-muted">
           Technical snapshot
         </p>
       </div>
@@ -551,9 +538,9 @@ function TechnicalSnapshot({ record }: { record: V2ScoreRecord }) {
               key={row.label}
               className="flex items-baseline justify-between gap-3 px-4 py-2"
             >
-              <dt className="text-[12px] text-ink-soft">{row.label}</dt>
+              <dt className="text-[13.5px] text-ink-soft">{row.label}</dt>
               <dd
-                className={`tabular text-[13px] font-semibold ${
+                className={`tabular text-[14.5px] font-semibold ${
                   row.positive
                     ? "text-score-good"
                     : row.negative
@@ -566,7 +553,7 @@ function TechnicalSnapshot({ record }: { record: V2ScoreRecord }) {
             </div>
           ))
         ) : (
-          <p className="px-4 py-4 text-[12.5px] text-muted">
+          <p className="px-4 py-4 text-[14px] text-muted">
             Technical indicators are not available for this company.
           </p>
         )}
@@ -592,11 +579,7 @@ export function MomentumSection({
       : null;
   return (
     <section aria-labelledby="momentum-heading">
-      <SectionHeading
-        id="momentum"
-        eyebrow="Momentum and technical evidence"
-        title="Is momentum improving?"
-      />
+      <SectionHeading id="momentum" title="Is momentum improving?" />
       <div className="mt-3 grid gap-3 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
         <ChartPanel title="Price and moving averages">
           <TechnicalPriceChart points={history} />
@@ -604,7 +587,7 @@ export function MomentumSection({
         <div className="space-y-3">
           <div className="rounded-lg border border-line bg-surface">
             <div className="border-b border-line px-4 py-2.5">
-              <p className="text-[11px] font-semibold uppercase tracking-[0.05em] text-muted">
+              <p className="text-[12.5px] font-semibold text-muted">
                 Price returns
               </p>
             </div>
@@ -623,7 +606,7 @@ export function MomentumSection({
                   "1Y": benchmark.return1y,
                 }}
               />
-              <p className="mt-3 border-t border-line pt-2 text-[11.5px] leading-relaxed text-muted">
+              <p className="mt-3 border-t border-line pt-2 text-[13px] leading-relaxed text-muted">
                 Bar: company return. Marker: S&amp;P 500 over a comparable
                 window.
                 {relative1y != null && (

@@ -4,7 +4,6 @@ import { useId, useState, type ReactNode } from "react";
 import { ChevronDown } from "lucide-react";
 
 export function ExpandablePanel({
-  eyebrow,
   title,
   description,
   preview,
@@ -13,7 +12,6 @@ export function ExpandablePanel({
   collapseLabel = "Show less",
   className = "",
 }: {
-  eyebrow?: string;
   title: string;
   description?: string;
   preview: ReactNode;
@@ -27,12 +25,11 @@ export function ExpandablePanel({
 
   return (
     <section className={`card p-4 sm:p-5 ${className}`}>
-      {eyebrow && <p className="kicker text-[11px]">{eyebrow}</p>}
-      <h2 className="mt-1.5 text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink sm:text-[22px]">
+      <h2 className="text-[21px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink sm:text-[23px]">
         {title}
       </h2>
       {description && (
-        <p className="mt-2 text-[13.5px] leading-[1.65] text-muted">
+        <p className="mt-2 text-[15px] leading-[1.65] text-muted">
           {description}
         </p>
       )}
@@ -55,7 +52,7 @@ export function ExpandablePanel({
         onClick={() => setOpen((current) => !current)}
         aria-expanded={open}
         aria-controls={contentId}
-        className="mt-3 inline-flex items-center gap-1 text-[12.5px] font-medium text-brand transition-colors hover:text-brand-deep"
+        className="mt-3 inline-flex items-center gap-1 text-[14px] font-medium text-brand transition-colors hover:text-brand-deep"
       >
         {open ? collapseLabel : expandLabel}
         <ChevronDown

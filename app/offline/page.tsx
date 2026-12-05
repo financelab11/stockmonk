@@ -18,11 +18,10 @@ export default function OfflinePage() {
         <span className="mx-auto flex size-12 items-center justify-center border border-line bg-paper-deep text-ink">
           <CloudOff aria-hidden="true" className="size-6" />
         </span>
-        <p className="kicker mt-4">Offline</p>
-        <h1 className="mt-1.5 text-[27px] font-semibold leading-tight tracking-[-0.025em] text-ink sm:text-[32px]">
+        <h1 className="mt-1.5 text-[32px] font-semibold leading-tight tracking-[-0.025em] text-ink sm:text-[36px]">
           You are offline
         </h1>
-        <p className="mx-auto mt-2 max-w-lg text-[13.5px] leading-relaxed text-muted">
+        <p className="mx-auto mt-2 max-w-lg text-[15px] leading-relaxed text-muted">
           Stockmonk could not reach the network. Pages you have already visited
           may still load from the service-worker cache. Your watchlist is stored
           locally and is unaffected.
@@ -39,7 +38,7 @@ export default function OfflinePage() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="flex items-center justify-center gap-2 border border-line bg-paper px-3 py-3 text-[12px] font-semibold text-ink hover:bg-paper-deep"
+                className="flex items-center justify-center gap-2 border border-line bg-paper px-3 py-3 text-[13.5px] font-semibold text-ink hover:bg-paper-deep"
               >
                 <Icon aria-hidden="true" className="size-4 text-ink" />
                 {item.label}
@@ -49,7 +48,7 @@ export default function OfflinePage() {
         </div>
 
         <div className="mt-6 border-t border-line pt-4">
-          <p className="text-[12px] text-muted">
+          <p className="text-[13.5px] text-muted">
             Tip: install Stockmonk to keep the app shell available when the
             connection drops.
           </p>

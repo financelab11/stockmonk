@@ -86,14 +86,14 @@ export function ValuationRanges({
             <div key={row.key} className="px-4 py-3">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <div className="flex items-baseline gap-2">
-                  <span className="text-[13px] font-semibold text-ink">
+                  <span className="text-[14.5px] font-semibold text-ink">
                     {row.label}
                   </span>
-                  <span className="tabular text-[15.5px] font-semibold text-ink">
+                  <span className="tabular text-[17px] font-semibold text-ink">
                     {formatMultiple(row.value)}
                   </span>
                 </div>
-                <span className="text-[12px] font-medium text-muted">
+                <span className="text-[13.5px] font-medium text-muted">
                   {row.change == null
                     ? "Median unavailable"
                     : `${formatPercent(Math.abs(row.change), { digits: 0 })} ${
@@ -115,7 +115,7 @@ export function ValuationRanges({
                   }}
                 />
               </div>
-              <div className="mt-1 flex justify-between text-[11.5px] text-muted">
+              <div className="mt-1 flex justify-between text-[13px] text-muted">
                 <span>{formatMultiple(row.min)} low</span>
                 <span>
                   Median{" "}
@@ -127,7 +127,7 @@ export function ValuationRanges({
           ))}
         </div>
       ) : (
-        <div className="rounded-lg border border-line bg-paper-deep px-4 py-6 text-center text-[13px] text-muted">
+        <div className="rounded-lg border border-line bg-paper-deep px-4 py-6 text-center text-[14.5px] text-muted">
           Historical multiple ranges are not available for this company.
         </div>
       )}
@@ -143,10 +143,8 @@ export function ValuationRanges({
             key={String(label)}
             className="rounded-lg border border-line bg-surface px-3 py-2"
           >
-            <dt className="text-[11px] uppercase tracking-[0.04em] text-muted">
-              {label}
-            </dt>
-            <dd className="tabular mt-0.5 text-[14px] font-semibold text-ink">
+            <dt className="text-[12.5px] text-muted">{label}</dt>
+            <dd className="tabular mt-0.5 text-[15.5px] font-semibold text-ink">
               {label === "Dividend yield"
                 ? formatPercent(value as number | null)
                 : formatMultiple(value as number | null)}

@@ -1,14 +1,12 @@
 import { ArrowRight } from "lucide-react";
 
 export function SectionHeader({
-  eyebrow,
   title,
   description,
   href,
   linkLabel = "View all",
   align = "left",
 }: {
-  eyebrow?: string;
   title: string;
   description?: string;
   href?: string;
@@ -22,12 +20,11 @@ export function SectionHeader({
       }`}
     >
       <div className={align === "center" ? "mx-auto max-w-2xl" : "max-w-2xl"}>
-        {eyebrow && <p className="kicker">{eyebrow}</p>}
-        <h2 className="display mt-2 text-[28px] leading-[1.1] tracking-[-0.025em] text-ink sm:text-[34px]">
+        <h2 className="display text-[30px] leading-[1.1] tracking-[-0.025em] text-ink sm:text-[36px]">
           {title}
         </h2>
         {description && (
-          <p className="mt-2 max-w-xl text-[14px] leading-relaxed text-muted">
+          <p className="mt-2 max-w-xl text-[15.5px] leading-relaxed text-muted">
             {description}
           </p>
         )}
@@ -35,10 +32,10 @@ export function SectionHeader({
       {href && (
         <a
           href={href}
-          className="inline-flex items-center gap-1.5 self-start text-[12.5px] font-semibold text-brand hover:text-brand-deep sm:self-auto"
+          className="inline-flex items-center gap-1.5 self-start text-[14px] font-semibold text-brand hover:text-brand-deep sm:self-auto"
         >
           {linkLabel}
-          <ArrowRight aria-hidden="true" className="size-3.5" />
+          <ArrowRight aria-hidden="true" className="size-4" />
         </a>
       )}
     </div>

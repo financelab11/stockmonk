@@ -18,7 +18,7 @@ export type DrawdownPoint = { label: string; value: number };
 export default function DrawdownChart({ points }: { points: DrawdownPoint[] }) {
   if (!points.length) {
     return (
-      <p className="p-4 text-[12.5px] text-muted">
+      <p className="p-4 text-[14px] text-muted">
         No drawdown history available.
       </p>
     );

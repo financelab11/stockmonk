@@ -66,11 +66,11 @@ export function ColumnsMenu({
         onClick={() => setOpen((value) => !value)}
         aria-haspopup="dialog"
         aria-expanded={open}
-        className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-line bg-surface px-3 text-[12px] font-semibold text-ink-soft hover:border-line-strong hover:text-ink"
+        className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-line bg-surface px-3 text-[13.5px] font-semibold text-ink-soft hover:border-line-strong hover:text-ink"
       >
         <Columns3 aria-hidden="true" className="size-3.5" />
         Columns
-        <span className="bg-paper-deep px-1.5 text-[10.5px] text-muted">
+        <span className="bg-paper-deep px-1.5 text-[12px] text-muted">
           {choice.length}
         </span>
       </button>
@@ -81,13 +81,13 @@ export function ColumnsMenu({
           className="dropdown-in absolute right-0 top-11 z-40 max-h-[420px] w-72 overflow-y-auto rounded-lg border border-line bg-surface p-3 shadow-float"
         >
           <div className="flex items-center justify-between">
-            <p className="text-[12px] font-semibold text-ink">
+            <p className="text-[13.5px] font-semibold text-ink">
               Visible columns
             </p>
             <button
               type="button"
               onClick={() => setOpen(false)}
-              className="text-[11px] text-muted hover:text-ink"
+              className="text-[12.5px] text-muted hover:text-ink"
             >
               Close
             </button>
@@ -95,14 +95,14 @@ export function ColumnsMenu({
           <div className="mt-2 space-y-3">
             {groups.map((group) => (
               <div key={group}>
-                <p className="text-[10.5px] font-bold text-faint">{group}</p>
+                <p className="text-[12px] font-bold text-faint">{group}</p>
                 <div className="mt-1 grid grid-cols-2 gap-x-2 gap-y-1.5">
                   {columns
                     .filter((column) => column.group === group)
                     .map((column) => (
                       <label
                         key={column.key}
-                        className="flex items-center gap-1.5 text-[11.5px] text-ink-soft"
+                        className="flex items-center gap-1.5 text-[13px] text-ink-soft"
                       >
                         <input
                           type="checkbox"
@@ -121,14 +121,14 @@ export function ColumnsMenu({
             <button
               type="button"
               onClick={() => setChoice(selected)}
-              className="text-[11.5px] text-muted"
+              className="text-[13px] text-muted"
             >
               Reset
             </button>
             <button
               type="button"
               onClick={apply}
-              className="rounded-lg bg-brand px-3 py-1.5 text-[11.5px] font-semibold text-white"
+              className="rounded-lg bg-brand px-3 py-1.5 text-[13px] font-semibold text-white"
             >
               Apply
             </button>

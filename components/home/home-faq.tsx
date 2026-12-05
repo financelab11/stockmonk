@@ -49,16 +49,16 @@ export function HomeFaq() {
   return (
     <div className="grid gap-x-8 lg:grid-cols-[280px_minmax(0,1fr)]">
       <div>
-        <h2 className="text-[20px] font-semibold leading-tight tracking-[-0.02em] text-ink">
+        <h2 className="text-[21px] font-semibold leading-tight tracking-[-0.02em] text-ink">
           Questions, answered plainly
         </h2>
-        <p className="mt-2 max-w-[240px] text-[12px] leading-relaxed text-muted">
+        <p className="mt-2 max-w-[240px] text-[13.5px] leading-relaxed text-muted">
           The rules behind the scores, the data and the portfolios. No ratings,
           no price targets, no tips.
         </p>
         <a
           href="/framework"
-          className="mt-3 inline-flex text-[11.5px] font-semibold text-ink underline decoration-line-strong underline-offset-2 hover:decoration-ink"
+          className="mt-3 inline-flex text-[13px] font-semibold text-ink underline decoration-line-strong underline-offset-2 hover:decoration-ink"
         >
           Read the full framework
         </a>
@@ -67,7 +67,7 @@ export function HomeFaq() {
       <div className="mt-4 border-t border-line lg:mt-0">
         {QUESTIONS.map((item) => (
           <details key={item.question} className="group border-b border-line">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-3 py-3 text-[12.5px] font-semibold text-ink [&::-webkit-details-marker]:hidden">
+            <summary className="flex cursor-pointer list-none items-center justify-between gap-3 py-3 text-[14px] font-semibold text-ink [&::-webkit-details-marker]:hidden">
               {item.question}
               <Plus
                 aria-hidden="true"
@@ -75,12 +75,12 @@ export function HomeFaq() {
               />
             </summary>
             <div className="pb-3 pr-6">
-              <p className="text-[12px] leading-relaxed text-muted">
+              <p className="text-[13.5px] leading-relaxed text-muted">
                 {item.answer}
               </p>
               <a
                 href={item.href}
-                className="mt-1.5 inline-flex text-[11px] font-semibold text-ink underline decoration-line-strong underline-offset-2 hover:decoration-ink"
+                className="mt-1.5 inline-flex text-[12.5px] font-semibold text-ink underline decoration-line-strong underline-offset-2 hover:decoration-ink"
               >
                 {item.linkLabel}
               </a>

@@ -79,7 +79,7 @@ export default function FrameworkPage() {
       <header className="container-page max-w-[920px] pt-4 pb-4 sm:pt-5">
         <nav
           aria-label="Breadcrumb"
-          className="hidden items-center gap-1.5 text-[11.5px] text-muted sm:flex"
+          className="hidden items-center gap-1.5 text-[13px] text-muted sm:flex"
         >
           <a href="/" className="hover:text-ink">
             Home
@@ -88,10 +88,10 @@ export default function FrameworkPage() {
           <span className="text-ink">Methodology</span>
         </nav>
         <div className="mt-1 sm:mt-2">
-          <h1 className="max-w-4xl text-[30px] font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-[34px]">
+          <h1 className="max-w-4xl text-[32px] font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-[36px]">
             Read the business first. The valuation can wait.
           </h1>
-          <p className="mt-2 max-w-2xl text-[12px] leading-relaxed text-muted">
+          <p className="mt-2 max-w-2xl text-[13.5px] leading-relaxed text-muted">
             Stockmonk is a research library, not a stock picker. This page
             documents the process behind every report: what we collect, how we
             calculate it, how we compare companies and where the limits are.
@@ -99,19 +99,19 @@ export default function FrameworkPage() {
           <div className="mt-3 flex flex-wrap gap-2">
             <a
               href="#methodology"
-              className="btn btn-primary h-8 min-h-0 px-3 text-[11.5px]"
+              className="btn btn-primary h-8 min-h-0 px-3 text-[13px]"
             >
               Jump to formulas
             </a>
             <Link
               href="/framework/scores"
-              className="btn btn-ghost h-8 min-h-0 px-3 text-[11.5px]"
+              className="btn btn-ghost h-8 min-h-0 px-3 text-[13px]"
             >
               Score methodology
             </Link>
             <Link
               href="/data-sources"
-              className="btn btn-ghost h-8 min-h-0 px-3 text-[11.5px]"
+              className="btn btn-ghost h-8 min-h-0 px-3 text-[13px]"
             >
               Data sources
             </Link>
@@ -121,7 +121,7 @@ export default function FrameworkPage() {
 
       <div className="container-page max-w-[920px] py-6">
         <section>
-          <h2 className="text-[22px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
+          <h2 className="text-[23px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             How do we approach investing?
           </h2>
           <div className="prose-editorial mt-3">
@@ -141,8 +141,10 @@ export default function FrameworkPage() {
           </div>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <div className="card p-4">
-              <p className="text-[11px] font-bold text-positive">What we do</p>
-              <ul className="mt-2 space-y-1.5 text-[12px] leading-relaxed text-ink-soft">
+              <p className="text-[12.5px] font-bold text-positive">
+                What we do
+              </p>
+              <ul className="mt-2 space-y-1.5 text-[13.5px] leading-relaxed text-ink-soft">
                 <li>• Read annual and quarterly statements.</li>
                 <li>• Trace segment and geography mix to the 10-K.</li>
                 <li>• Compute our own margins, growth and returns.</li>
@@ -151,10 +153,10 @@ export default function FrameworkPage() {
               </ul>
             </div>
             <div className="card p-4">
-              <p className="text-[11px] font-bold text-danger">
+              <p className="text-[12.5px] font-bold text-danger">
                 What we do not do
               </p>
-              <ul className="mt-2 space-y-1.5 text-[12px] leading-relaxed text-ink-soft">
+              <ul className="mt-2 space-y-1.5 text-[13.5px] leading-relaxed text-ink-soft">
                 <li>• Issue buy, sell or hold ratings.</li>
                 <li>• Publish Stockmonk price targets.</li>
                 <li>• Invent testimonials or performance claims.</li>
@@ -166,10 +168,10 @@ export default function FrameworkPage() {
         </section>
 
         <section className="mt-9">
-          <h2 className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
+          <h2 className="text-[21px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             Quality is a distribution, not a slogan
           </h2>
-          <p className="mt-2 text-[13px] leading-relaxed text-muted">
+          <p className="mt-2 text-[14.5px] leading-relaxed text-muted">
             The chart below is not a backtest or a portfolio return. It is the
             median reported operating margin of the companies in our universe,
             by fiscal year. It shows why a single year can mislead.
@@ -180,10 +182,10 @@ export default function FrameworkPage() {
         </section>
 
         <section className="mt-9">
-          <h2 className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
+          <h2 className="text-[21px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             How does our analysis work?
           </h2>
-          <p className="mt-2 text-[13px] leading-relaxed text-muted">
+          <p className="mt-2 text-[14.5px] leading-relaxed text-muted">
             Every research report follows the same ten-section structure. Three
             examples show how the emphasis changes with the business model.
           </p>
@@ -196,20 +198,20 @@ export default function FrameworkPage() {
               >
                 <div className="flex items-center gap-2">
                   <StockLogo ticker={bundle.data.ticker} size={28} />
-                  <span className="font-mono text-[11px] font-semibold text-muted">
+                  <span className="font-mono text-[12.5px] font-semibold text-muted">
                     {bundle.data.ticker}
                   </span>
                 </div>
-                <p className="mt-2 text-[12.5px] font-semibold leading-snug text-ink">
+                <p className="mt-2 text-[14px] font-semibold leading-snug text-ink">
                   {bundle.data.name}
                 </p>
-                <p className="mt-1 text-[11.5px] leading-relaxed text-muted">
+                <p className="mt-1 text-[13px] leading-relaxed text-muted">
                   {formatPercent(bundle.data.metrics.revenueGrowthTtm)} revenue
                   growth · {formatPercent(bundle.data.metrics.operatingMargin)}{" "}
                   op margin · {formatMultiple(bundle.data.metrics.evEbitda)}{" "}
                   EV/EBITDA
                 </p>
-                <span className="mt-2 inline-flex items-center gap-1 text-[11.5px] font-semibold text-brand">
+                <span className="mt-2 inline-flex items-center gap-1 text-[13px] font-semibold text-brand">
                   See the report{" "}
                   <ArrowRight aria-hidden="true" className="size-3" />
                 </span>
@@ -219,10 +221,10 @@ export default function FrameworkPage() {
         </section>
 
         <section className="mt-9">
-          <h2 className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
+          <h2 className="text-[21px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             What data do we use?
           </h2>
-          <p className="mt-2 text-[13px] leading-relaxed text-muted">
+          <p className="mt-2 text-[14.5px] leading-relaxed text-muted">
             Data flows in from four primary sources, is normalised into typed
             files, and is rendered with a consolidated source list and as-of
             date.
@@ -261,10 +263,10 @@ export default function FrameworkPage() {
                       aria-hidden="true"
                       className="mx-auto size-4 text-brand"
                     />
-                    <p className="mt-1 text-[12px] font-semibold text-ink">
+                    <p className="mt-1 text-[13.5px] font-semibold text-ink">
                       {source.label}
                     </p>
-                    <p className="text-[11px] text-muted">{source.detail}</p>
+                    <p className="text-[12.5px] text-muted">{source.detail}</p>
                   </div>
                 );
               })}
@@ -273,10 +275,10 @@ export default function FrameworkPage() {
               <ArrowDown aria-hidden="true" className="size-4 text-faint" />
             </div>
             <div className="rounded-lg bg-brand-deep px-4 py-3 text-center text-white">
-              <p className="text-[15px] font-semibold tracking-[-0.02em]">
+              <p className="text-[16px] font-semibold tracking-[-0.02em]">
                 Stockmonk normalisation
               </p>
-              <p className="mt-0.5 text-[11px] text-white/55">
+              <p className="mt-0.5 text-[12.5px] text-white/55">
                 Deduplicate periods · reconcile fiscal calendars · validate
                 schemas
               </p>
@@ -288,7 +290,7 @@ export default function FrameworkPage() {
               {["Research report", "Data screens"].map((output) => (
                 <div
                   key={output}
-                  className="rounded-lg border border-line bg-brand-soft/60 px-2 py-2 text-center text-[11.5px] font-semibold text-brand-deep"
+                  className="rounded-lg border border-line bg-brand-soft/60 px-2 py-2 text-center text-[13px] font-semibold text-brand-deep"
                 >
                   {output}
                 </div>
@@ -301,7 +303,7 @@ export default function FrameworkPage() {
         </section>
 
         <section className="mt-9">
-          <h2 className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
+          <h2 className="text-[21px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             How do we analyse the data?
           </h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
@@ -344,11 +346,11 @@ export default function FrameworkPage() {
                     <span className="flex size-8 items-center justify-center rounded-lg bg-brand-soft text-brand">
                       <Icon aria-hidden="true" className="size-4" />
                     </span>
-                    <h3 className="text-[13.5px] font-semibold text-ink">
+                    <h3 className="text-[15px] font-semibold text-ink">
                       {item.title}
                     </h3>
                   </div>
-                  <p className="mt-2 text-[12px] leading-relaxed text-muted">
+                  <p className="mt-2 text-[13.5px] leading-relaxed text-muted">
                     {item.body}
                   </p>
                 </div>
@@ -358,7 +360,7 @@ export default function FrameworkPage() {
         </section>
 
         <section className="mt-9">
-          <h2 className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
+          <h2 className="text-[21px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             How do we approach valuation?
           </h2>
           <div className="prose-editorial mt-3">
@@ -377,7 +379,7 @@ export default function FrameworkPage() {
             </p>
           </div>
           <div className="mt-4 rounded-lg border border-line bg-coral-soft p-4">
-            <p className="text-[12px] leading-relaxed text-ink-soft">
+            <p className="text-[13.5px] leading-relaxed text-ink-soft">
               <strong className="text-ink">The explicit line:</strong> Stockmonk
               does not provide buy, sell or hold ratings and does not publish
               its own price targets. If a page appears to imply otherwise, it is
@@ -387,7 +389,7 @@ export default function FrameworkPage() {
         </section>
 
         <section className="mt-9">
-          <h2 className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
+          <h2 className="text-[21px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             The Stockmonk framework in three principles
           </h2>
           <div className="mt-4 space-y-3">
@@ -416,13 +418,13 @@ export default function FrameworkPage() {
                 className="card grid gap-4 p-4 sm:grid-cols-[1fr_180px] sm:items-center"
               >
                 <div>
-                  <p className="font-mono text-[11px] font-semibold text-brand">
+                  <p className="font-mono text-[12.5px] font-semibold text-brand">
                     {principle.number}
                   </p>
-                  <h3 className="mt-1 text-[16px] font-semibold leading-tight tracking-[-0.015em] text-ink">
+                  <h3 className="mt-1 text-[17px] font-semibold leading-tight tracking-[-0.015em] text-ink">
                     {principle.title}
                   </h3>
-                  <p className="mt-1.5 text-[12px] leading-relaxed text-muted">
+                  <p className="mt-1.5 text-[13.5px] leading-relaxed text-muted">
                     {principle.body}
                   </p>
                 </div>
@@ -465,7 +467,7 @@ export default function FrameworkPage() {
                           style={{ left: "62%" }}
                         />
                       </div>
-                      <div className="mt-2 flex justify-between text-[10.5px] text-muted">
+                      <div className="mt-2 flex justify-between text-[12px] text-muted">
                         <span>Low</span>
                         <span>Median</span>
                         <span>High</span>
@@ -479,10 +481,10 @@ export default function FrameworkPage() {
         </section>
 
         <section id="methodology" className="mt-9 scroll-mt-24">
-          <h2 className="text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
+          <h2 className="text-[21px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink">
             Methodology: exact formulas
           </h2>
-          <p className="mt-2 text-[13px] leading-relaxed text-muted">
+          <p className="mt-2 text-[14.5px] leading-relaxed text-muted">
             These are the definitions used by the data pipeline and the charts.
             Where a company&apos;s reported data does not fit, the field is
             shown as n/a rather than forced into a formula.
@@ -583,7 +585,7 @@ export default function FrameworkPage() {
               </tbody>
             </table>
           </div>
-          <p className="mt-3 text-[11.5px] leading-relaxed text-muted">
+          <p className="mt-3 text-[13px] leading-relaxed text-muted">
             Consensus data is third-party and can lag. Segment mixes come from
             XBRL dimensional facts or curated 10-K member lists; the report
             names the basis. Logos are used for identification only and fall
@@ -602,13 +604,13 @@ export default function FrameworkPage() {
         <div className="mt-6 flex items-center justify-between gap-3 rounded-lg border border-line bg-surface p-4">
           <div className="flex items-center gap-2">
             <BookOpenCheck aria-hidden="true" className="size-4 text-brand" />
-            <p className="text-[12px] text-ink-soft">
+            <p className="text-[13.5px] text-ink-soft">
               Want the source list and refresh process?
             </p>
           </div>
           <Link
             href="/data-sources"
-            className="text-[12px] font-semibold text-brand hover:text-brand-deep"
+            className="text-[13.5px] font-semibold text-brand hover:text-brand-deep"
           >
             Data sources →
           </Link>

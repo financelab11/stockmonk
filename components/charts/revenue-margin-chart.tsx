@@ -121,7 +121,7 @@ export function RevenueMarginChart({
           {formatCompactCurrency(max)}
         </text>
       </svg>
-      <figcaption className="mt-1 flex items-center justify-between gap-2 text-[10.5px] text-faint">
+      <figcaption className="mt-1 flex items-center justify-between gap-2 text-[12px] text-faint">
         <span className="flex items-center gap-1.5">
           <span
             aria-hidden="true"

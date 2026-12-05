@@ -105,7 +105,7 @@ export function FuseSearchInput({
           form={formId}
           placeholder="Search companies..."
           autoComplete="off"
-          className="min-w-0 flex-1 bg-transparent text-[14px] text-ink outline-none placeholder:text-faint"
+          className="min-w-0 flex-1 bg-transparent text-[15.5px] text-ink outline-none placeholder:text-faint"
         />
       </div>
       {open && matches.length > 0 && (
@@ -123,13 +123,13 @@ export function FuseSearchInput({
                 }}
                 className="flex w-full items-center gap-2 px-3 py-2 text-left hover:bg-paper-deep"
               >
-                <span className="w-12 text-[11.5px] font-semibold text-ink">
+                <span className="w-12 text-[13px] font-semibold text-ink">
                   {entry.ticker}
                 </span>
-                <span className="min-w-0 flex-1 truncate text-[13px] text-ink">
+                <span className="min-w-0 flex-1 truncate text-[14.5px] text-ink">
                   {entry.name}
                 </span>
-                <span className="hidden shrink-0 text-[12px] text-muted sm:block">
+                <span className="hidden shrink-0 text-[13.5px] text-muted sm:block">
                   {entry.sector}
                 </span>
               </button>

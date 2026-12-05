@@ -27,10 +27,10 @@ export function DataSourcesRow({ compact = false }: { compact?: boolean }) {
               <Icon aria-hidden="true" className="size-4" />
             </span>
             <span className="min-w-0">
-              <span className="block truncate text-[12.5px] font-semibold text-ink">
+              <span className="block truncate text-[14px] font-semibold text-ink">
                 {source.name}
               </span>
-              <span className="block truncate text-[11px] text-muted">
+              <span className="block truncate text-[12.5px] text-muted">
                 {source.detail}
               </span>
             </span>

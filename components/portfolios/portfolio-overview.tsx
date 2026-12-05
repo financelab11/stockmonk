@@ -31,22 +31,19 @@ const ACTION_STYLES = {
 } as const;
 
 function SectionHeading({
-  kicker,
   title,
   description,
 }: {
-  kicker: string;
   title: string;
   description?: string;
 }) {
   return (
     <div>
-      <p className="kicker text-[11px]">{kicker}</p>
-      <h2 className="mt-1 text-[20px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink sm:text-[22px]">
+      <h2 className="text-[21px] font-semibold leading-[1.2] tracking-[-0.02em] text-ink sm:text-[23px]">
         {title}
       </h2>
       {description && (
-        <p className="mt-1.5 max-w-2xl text-[13.5px] leading-[1.6] text-muted">
+        <p className="mt-1.5 max-w-2xl text-[15px] leading-[1.6] text-muted">
           {description}
         </p>
       )}
@@ -83,10 +80,7 @@ export function PortfolioOverview({
     <div className="space-y-4">
       <section className="grid gap-3 lg:grid-cols-[1.25fr_0.75fr] lg:items-start">
         <div className="card p-4 sm:p-5">
-          <SectionHeading
-            kicker="The strategy"
-            title="What this portfolio owns and why"
-          />
+          <SectionHeading title="What this portfolio owns and why" />
           <ExpandableText
             className="mt-3"
             previewCount={2}
@@ -100,15 +94,15 @@ export function PortfolioOverview({
         </div>
 
         <div className="card p-4 sm:p-5">
-          <SectionHeading kicker="At a glance" title="Strategy profile" />
+          <SectionHeading title="Strategy profile" />
           <dl className="mt-3 space-y-2.5">
             {profileRows.map(([label, value]) => (
               <div
                 key={label}
                 className="flex items-baseline justify-between gap-3 border-b border-line/70 pb-2 last:border-0 last:pb-0"
               >
-                <dt className="text-[12px] text-muted">{label}</dt>
-                <dd className="text-right text-[12.5px] font-medium text-ink">
+                <dt className="text-[13.5px] text-muted">{label}</dt>
+                <dd className="text-right text-[14px] font-medium text-ink">
                   {value}
                 </dd>
               </div>
@@ -128,23 +122,22 @@ export function PortfolioOverview({
 
       <section className="grid gap-3 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
         <ExpandablePanel
-          eyebrow="Methodology"
           title="How the holdings were selected"
           expandLabel="Read methodology"
           collapseLabel="Show less methodology"
           preview={
             <div>
-              <p className="text-[13.5px] leading-[1.65] text-ink-soft">
+              <p className="text-[15px] leading-[1.65] text-ink-soft">
                 {t.summary}
               </p>
               <div className="mt-3 flex flex-wrap gap-1.5">
-                <span className="bg-paper-deep px-2.5 py-1 text-[11px] text-muted">
+                <span className="bg-paper-deep px-2.5 py-1 text-[12.5px] text-muted">
                   Methodology {formatVersion}
                 </span>
-                <span className="bg-paper-deep px-2.5 py-1 text-[11px] text-muted">
+                <span className="bg-paper-deep px-2.5 py-1 text-[12.5px] text-muted">
                   {t.selectionCriteria.length} selection criteria
                 </span>
-                <span className="bg-paper-deep px-2.5 py-1 text-[11px] text-muted">
+                <span className="bg-paper-deep px-2.5 py-1 text-[12.5px] text-muted">
                   {t.constraints.length} risk controls
                 </span>
               </div>
@@ -157,7 +150,7 @@ export function PortfolioOverview({
                 const value = t.scoreWeights[score.key];
                 return (
                   <div key={score.key}>
-                    <div className="flex items-center justify-between text-[12.5px]">
+                    <div className="flex items-center justify-between text-[14px]">
                       <span className="font-medium text-ink-soft">
                         {score.label} score
                       </span>
@@ -177,7 +170,7 @@ export function PortfolioOverview({
               {t.paragraphs.map((paragraph, index) => (
                 <p
                   key={index}
-                  className="text-[13.5px] leading-[1.7] text-ink-soft"
+                  className="text-[15px] leading-[1.7] text-ink-soft"
                 >
                   {paragraph}
                 </p>
@@ -185,14 +178,14 @@ export function PortfolioOverview({
             </div>
             <div className="grid gap-4 sm:grid-cols-2">
               <div>
-                <p className="text-[12.5px] font-semibold text-ink-soft">
+                <p className="text-[14px] font-semibold text-ink-soft">
                   Selection criteria
                 </p>
                 <ul className="mt-2 space-y-1.5">
                   {t.selectionCriteria.map((criterion) => (
                     <li
                       key={criterion}
-                      className="flex gap-2 text-[13px] leading-[1.6] text-muted"
+                      className="flex gap-2 text-[14.5px] leading-[1.6] text-muted"
                     >
                       <CheckCircle2
                         aria-hidden="true"
@@ -204,17 +197,17 @@ export function PortfolioOverview({
                 </ul>
               </div>
               <div>
-                <p className="text-[12.5px] font-semibold text-ink-soft">
+                <p className="text-[14px] font-semibold text-ink-soft">
                   Position sizing and controls
                 </p>
-                <p className="mt-2 text-[13px] leading-[1.6] text-muted">
+                <p className="mt-2 text-[14.5px] leading-[1.6] text-muted">
                   {t.weighting}.
                 </p>
                 <ul className="mt-2 space-y-1.5">
                   {t.constraints.map((constraint) => (
                     <li
                       key={constraint}
-                      className="flex gap-2 text-[13px] leading-[1.6] text-muted"
+                      className="flex gap-2 text-[14.5px] leading-[1.6] text-muted"
                     >
                       <Target
                         aria-hidden="true"
@@ -230,16 +223,15 @@ export function PortfolioOverview({
         </ExpandablePanel>
 
         <ExpandablePanel
-          eyebrow="Investment rationale"
           title="The evidence behind the theme"
           expandLabel="Read investment rationale"
           collapseLabel="Show less rationale"
           preview={
             <div>
-              <p className="text-[13.5px] leading-[1.65] text-ink-soft">
+              <p className="text-[15px] leading-[1.65] text-ink-soft">
                 {portfolio.rationale.opportunity[0]}
               </p>
-              <p className="mt-2 text-[12px] leading-relaxed text-muted">
+              <p className="mt-2 text-[13.5px] leading-relaxed text-muted">
                 {portfolio.rationale.whyTheseCompanies.length} company notes and{" "}
                 {portfolio.rationale.risks.length} principal risks.
               </p>
@@ -248,14 +240,14 @@ export function PortfolioOverview({
         >
           <div className="space-y-5">
             <div>
-              <h3 className="text-[12.5px] font-semibold text-ink-soft">
+              <h3 className="text-[14px] font-semibold text-ink-soft">
                 Investment opportunity
               </h3>
               <ul className="mt-2 space-y-2">
                 {portfolio.rationale.opportunity.map((item, index) => (
                   <li
                     key={index}
-                    className="text-[13.5px] leading-[1.7] text-ink-soft"
+                    className="text-[15px] leading-[1.7] text-ink-soft"
                   >
                     {item}
                   </li>
@@ -263,14 +255,14 @@ export function PortfolioOverview({
               </ul>
             </div>
             <div>
-              <h3 className="text-[12.5px] font-semibold text-ink-soft">
+              <h3 className="text-[14px] font-semibold text-ink-soft">
                 Why these companies
               </h3>
               <ul className="mt-2 space-y-2">
                 {portfolio.rationale.whyTheseCompanies.map((item, index) => (
                   <li
                     key={index}
-                    className="flex gap-2 text-[13.5px] leading-[1.7] text-ink-soft"
+                    className="flex gap-2 text-[15px] leading-[1.7] text-ink-soft"
                   >
                     <span className="mt-2 size-1 shrink-0 bg-brand" />
                     {item}
@@ -279,14 +271,14 @@ export function PortfolioOverview({
               </ul>
             </div>
             <div>
-              <h3 className="text-[12.5px] font-semibold text-ink-soft">
+              <h3 className="text-[14px] font-semibold text-ink-soft">
                 Principal risks
               </h3>
               <ul className="mt-2 space-y-2">
                 {portfolio.rationale.risks.map((item, index) => (
                   <li
                     key={index}
-                    className="flex gap-2 text-[13.5px] leading-[1.7] text-ink-soft"
+                    className="flex gap-2 text-[15px] leading-[1.7] text-ink-soft"
                   >
                     <CircleAlert
                       aria-hidden="true"
@@ -298,14 +290,14 @@ export function PortfolioOverview({
               </ul>
             </div>
             <div>
-              <h3 className="text-[12.5px] font-semibold text-ink-soft">
+              <h3 className="text-[14px] font-semibold text-ink-soft">
                 What could invalidate the thesis
               </h3>
               <ul className="mt-2 space-y-2">
                 {portfolio.rationale.invalidation.map((item, index) => (
                   <li
                     key={index}
-                    className="text-[13.5px] leading-[1.7] text-ink-soft"
+                    className="text-[15px] leading-[1.7] text-ink-soft"
                   >
                     {item}
                   </li>
@@ -319,28 +311,27 @@ export function PortfolioOverview({
       <section className="grid gap-3 lg:grid-cols-[0.8fr_1.2fr]">
         <div className="card p-4 sm:p-5">
           <SectionHeading
-            kicker="Rebalance timeline"
             title="Rules-based reviews"
             description="Only recorded events appear here. No historical rebalance events are invented."
           />
           <dl className="mt-3 grid grid-cols-2 gap-2">
             <div className="rounded-lg bg-paper-deep px-3 py-2">
-              <dt className="stat-label text-[11px]">Frequency</dt>
-              <dd className="mt-0.5 text-[13.5px] font-medium text-ink">
+              <dt className="stat-label text-[12.5px]">Frequency</dt>
+              <dd className="mt-0.5 text-[15px] font-medium text-ink">
                 {portfolio.rebalance.frequency}
               </dd>
             </div>
             <div className="rounded-lg bg-paper-deep px-3 py-2">
-              <dt className="stat-label text-[11px]">Constructed</dt>
-              <dd className="mt-0.5 text-[13.5px] font-medium text-ink">
+              <dt className="stat-label text-[12.5px]">Constructed</dt>
+              <dd className="mt-0.5 text-[15px] font-medium text-ink">
                 {formatDate(portfolio.rebalance.lastRebalanced)}
               </dd>
             </div>
             <div className="col-span-2 rounded-lg bg-brand-soft px-3 py-2">
-              <dt className="stat-label text-[11px] text-brand">
+              <dt className="stat-label text-[12.5px] text-brand">
                 Next scheduled review
               </dt>
-              <dd className="mt-0.5 inline-flex items-center gap-1 text-[13.5px] font-medium text-brand-deep">
+              <dd className="mt-0.5 inline-flex items-center gap-1 text-[15px] font-medium text-brand-deep">
                 <CalendarClock aria-hidden="true" className="size-3.5" />
                 {formatDate(portfolio.rebalance.nextRebalance)}
               </dd>
@@ -350,19 +341,19 @@ export function PortfolioOverview({
             {portfolio.rebalance.events.map((event) => (
               <li key={`${event.date}-${event.title}`} className="relative">
                 <span className="absolute -left-[21px] top-1 size-2.5 border-2 border-surface bg-brand" />
-                <p className="text-[12px] font-medium text-brand">
+                <p className="text-[13.5px] font-medium text-brand">
                   {formatDate(event.date)}
                 </p>
-                <p className="mt-0.5 text-[13px] font-medium text-ink">
+                <p className="mt-0.5 text-[14.5px] font-medium text-ink">
                   {event.title}
                 </p>
-                <p className="mt-0.5 text-[12.5px] leading-[1.6] text-muted">
+                <p className="mt-0.5 text-[14px] leading-[1.6] text-muted">
                   {event.summary}
                 </p>
               </li>
             ))}
           </ol>
-          <p className="mt-3 rounded-lg border border-dashed border-line px-3 py-2.5 text-[12px] leading-[1.6] text-muted">
+          <p className="mt-3 rounded-lg border border-dashed border-line px-3 py-2.5 text-[13.5px] leading-[1.6] text-muted">
             No later rebalance has been executed. The review below is a
             proposal-only snapshot, not a trade record.
           </p>
@@ -371,7 +362,6 @@ export function PortfolioOverview({
         <div className="card p-4 sm:p-5">
           <div className="flex flex-wrap items-start justify-between gap-2">
             <SectionHeading
-              kicker="Rebalance review"
               title={
                 portfolio.review.status === "proposed"
                   ? "Proposed changes, not executed"
@@ -380,7 +370,7 @@ export function PortfolioOverview({
               description={portfolio.review.note}
             />
             <span
-              className={`px-2.5 py-1 text-[11px] font-medium ${
+              className={`px-2.5 py-1 text-[12.5px] font-medium ${
                 portfolio.review.status === "proposed"
                   ? "bg-amber-soft text-amber"
                   : "bg-positive-soft text-positive"
@@ -404,24 +394,24 @@ export function PortfolioOverview({
                   >
                     <div className="flex flex-wrap items-center gap-2">
                       <span
-                        className={`inline-flex items-center gap-1 px-2 py-0.5 text-[11px] font-medium ${style.className}`}
+                        className={`inline-flex items-center gap-1 px-2 py-0.5 text-[12.5px] font-medium ${style.className}`}
                       >
                         <Icon aria-hidden="true" className="size-3" />
                         {change.action}
                       </span>
-                      <span className="text-[13px] font-medium text-ink">
+                      <span className="text-[14.5px] font-medium text-ink">
                         {change.name}
                       </span>
-                      <span className="font-mono text-[11.5px] text-muted">
+                      <span className="font-mono text-[13px] text-muted">
                         {change.ticker}
                       </span>
                       {change.currentWeight != null && (
-                        <span className="tabular ml-auto text-[11.5px] text-muted">
+                        <span className="tabular ml-auto text-[13px] text-muted">
                           {(change.currentWeight * 100).toFixed(1)}%
                         </span>
                       )}
                       {change.proposedWeight != null && (
-                        <span className="tabular text-[11.5px] font-medium text-ink">
+                        <span className="tabular text-[13px] font-medium text-ink">
                           {(change.proposedWeight * 100).toFixed(1)}% target
                         </span>
                       )}
@@ -430,7 +420,7 @@ export function PortfolioOverview({
                       {change.reasons.map((reason, index) => (
                         <li
                           key={index}
-                          className="text-[12.5px] leading-[1.6] text-muted"
+                          className="text-[14px] leading-[1.6] text-muted"
                         >
                           {reason}
                         </li>
@@ -441,14 +431,14 @@ export function PortfolioOverview({
               })}
             </div>
           ) : (
-            <p className="mt-3 rounded-lg border border-line bg-paper-deep/60 px-3 py-4 text-[13px] leading-[1.6] text-muted">
+            <p className="mt-3 rounded-lg border border-line bg-paper-deep/60 px-3 py-4 text-[14.5px] leading-[1.6] text-muted">
               Every current holding still clears the strategy&apos;s screen at
               the latest data date. The next scheduled review will re-run the
               ranking and surface any proposed changes.
             </p>
           )}
 
-          <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11.5px] text-muted">
+          <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] text-muted">
             <span>Analysis date: {formatDate(portfolio.review.asOf)}</span>
             <span>Data: latest Stockmonk scores and screener metrics</span>
             <span className="font-semibold text-amber">
@@ -461,14 +451,14 @@ export function PortfolioOverview({
       <section className="overflow-hidden rounded-lg border border-brand/20 bg-brand-deep px-4 py-5 text-white sm:px-6">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="max-w-2xl">
-            <p className="inline-flex items-center gap-1.5 border border-white/15 bg-white/10 px-2.5 py-1 text-[11px] font-medium text-white/70">
+            <p className="inline-flex items-center gap-1.5 border border-white/15 bg-white/10 px-2.5 py-1 text-[12.5px] font-medium text-white/70">
               <FileText aria-hidden="true" className="size-3" />
               Portfolio research report
             </p>
-            <h2 className="mt-2 text-[20px] font-semibold tracking-[-0.02em] text-white sm:text-[22px]">
+            <h2 className="mt-2 text-[21px] font-semibold tracking-[-0.02em] text-white sm:text-[23px]">
               Get the full story behind every constituent.
             </h2>
-            <p className="mt-1.5 text-[13px] leading-[1.6] text-white/70">
+            <p className="mt-1.5 text-[14.5px] leading-[1.6] text-white/70">
               Understand why each stock was selected, how it contributes to the
               portfolio and what the latest company fundamentals indicate.
             </p>

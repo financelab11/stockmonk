@@ -42,11 +42,9 @@ function scoreClass(score: number | null): string {
 
 function Score({ score }: { score: number | null }) {
   if (score == null)
-    return <span className="text-[11px] font-medium text-muted">N/A</span>;
+    return <span className="text-[12.5px] font-medium text-muted">N/A</span>;
   return (
-    <span
-      className={`tabular text-[12.5px] font-semibold ${scoreClass(score)}`}
-    >
+    <span className={`tabular text-[14px] font-semibold ${scoreClass(score)}`}>
       {Math.round(score)}
     </span>
   );
@@ -55,7 +53,7 @@ function Score({ score }: { score: number | null }) {
 function ReturnValue({ value }: { value: number | null }) {
   return (
     <span
-      className={`tabular inline-flex min-w-[52px] justify-end px-1 py-0.5 text-[12px] font-medium ${
+      className={`tabular inline-flex min-w-[52px] justify-end px-1 py-0.5 text-[13.5px] font-medium ${
         value == null
           ? "text-faint"
           : value >= 0
@@ -79,28 +77,28 @@ function MobileScreenerRow({ row }: { row: ScreenerRow }) {
       className="block border-b border-line py-3.5 transition-colors hover:bg-surface/70"
     >
       <div className="flex items-center gap-2.5">
-        <span className="tabular w-5 shrink-0 text-[11px] text-faint">
+        <span className="tabular w-5 shrink-0 text-[12.5px] text-faint">
           {row.rank}
         </span>
         <StockLogoStatic ticker={row.ticker} size={32} />
         <span className="min-w-0 flex-1">
           <span className="flex items-baseline gap-1.5">
-            <span className="truncate text-[14px] font-semibold text-ink">
+            <span className="truncate text-[15.5px] font-semibold text-ink">
               {row.name}
             </span>
-            <span className="shrink-0 font-mono text-[11px] text-muted">
+            <span className="shrink-0 font-mono text-[12.5px] text-muted">
               {row.ticker}
             </span>
           </span>
-          <span className="mt-0.5 block truncate text-[11.5px] text-muted">
+          <span className="mt-0.5 block truncate text-[13px] text-muted">
             {row.group}
           </span>
         </span>
         <span className="shrink-0 text-right">
-          <span className="tabular block text-[13.5px] font-semibold text-ink">
+          <span className="tabular block text-[15px] font-semibold text-ink">
             {formatCurrency(row.price)}
           </span>
-          <span className="tabular mt-0.5 block text-[11.5px]">
+          <span className="tabular mt-0.5 block text-[13px]">
             <ReturnValue value={row.return1y} />{" "}
             <span className="font-normal text-muted">1Y</span>
           </span>
@@ -115,10 +113,10 @@ function MobileScreenerRow({ row }: { row: ScreenerRow }) {
           ["Op margin", formatPercent(row.operatingMargin)],
         ].map(([label, value]) => (
           <span key={label} className="min-w-0">
-            <span className="block text-[11px] font-semibold uppercase tracking-[0.08em] text-muted">
+            <span className="block text-[12.5px] font-semibold text-muted">
               {label}
             </span>
-            <span className="tabular mt-0.5 block truncate text-[12px] font-semibold text-ink-soft">
+            <span className="tabular mt-0.5 block truncate text-[13.5px] font-semibold text-ink-soft">
               {value}
             </span>
           </span>
@@ -127,18 +125,16 @@ function MobileScreenerRow({ row }: { row: ScreenerRow }) {
 
       <div className="mt-2.5 flex items-end gap-3 pl-[42px]">
         <span className="shrink-0">
-          <span className="block text-[10.5px] uppercase tracking-[0.06em] text-faint">
-            Score
-          </span>
+          <span className="block text-[12px] text-faint">Score</span>
           <span
-            className={`tabular mt-0.5 block text-[14px] font-semibold ${scoreClass(row.v2Composite)}`}
+            className={`tabular mt-0.5 block text-[15.5px] font-semibold ${scoreClass(row.v2Composite)}`}
           >
             {row.v2Composite == null ? "N/A" : Math.round(row.v2Composite)}
           </span>
           {row.v2Status === "incomplete" ? (
-            <span className="block text-[10.5px] text-faint">Incomplete</span>
+            <span className="block text-[12px] text-faint">Incomplete</span>
           ) : row.v2Factors != null && row.v2Factors < 4 ? (
-            <span className="block text-[10.5px] text-faint">
+            <span className="block text-[12px] text-faint">
               {row.v2Factors}/4 factors
             </span>
           ) : null}
@@ -161,11 +157,9 @@ function MobileScreenerRow({ row }: { row: ScreenerRow }) {
                     : "Not counted in the Stockmonk Score: factor coverage is below the threshold."
                 }
               >
-                <span className="block text-[10.5px] uppercase tracking-[0.04em] text-faint">
-                  {label}
-                </span>
+                <span className="block text-[12px] text-faint">{label}</span>
                 <span
-                  className={`tabular mt-0.5 block text-[12px] font-semibold ${
+                  className={`tabular mt-0.5 block text-[13.5px] font-semibold ${
                     included
                       ? scoreClass(value as number | null)
                       : "text-muted line-through"
@@ -177,7 +171,7 @@ function MobileScreenerRow({ row }: { row: ScreenerRow }) {
             );
           })}
         </span>
-        <span className="shrink-0 text-[10.5px] font-semibold text-muted">
+        <span className="shrink-0 text-[12px] font-semibold text-muted">
           {row.research ? "Research" : "Evidence"}
         </span>
       </div>
@@ -192,7 +186,7 @@ function SortHead({
   activeSort,
   activeDir,
   align = "right",
-  stickyTop = "top-7",
+  stickyTop = "top-9",
 }: {
   label: string;
   sortKey: string;
@@ -209,7 +203,7 @@ function SortHead({
       aria-sort={
         active ? (activeDir === "desc" ? "descending" : "ascending") : undefined
       }
-      className={`sticky ${stickyTop} z-20 h-9 whitespace-nowrap bg-paper-deep px-1 text-[11px] font-semibold ${
+      className={`sticky ${stickyTop} z-20 h-11 whitespace-nowrap bg-paper-deep px-1.5 text-[12.5px] font-semibold ${
         align === "right"
           ? "text-right"
           : align === "center"
@@ -309,7 +303,7 @@ export function ScreenerTable({
               page: 1,
               open: "",
             })}
-            className={`px-2.5 py-1.5 text-[11.5px] font-semibold ${
+            className={`px-3 py-2 text-[13.5px] font-semibold ${
               view === "overview"
                 ? "bg-ink text-white"
                 : "border border-line bg-surface text-muted hover:bg-paper-deep hover:text-ink"
@@ -327,7 +321,7 @@ export function ScreenerTable({
                 page: 1,
                 open: "",
               })}
-              className={`px-2.5 py-1.5 text-[11.5px] font-semibold ${
+              className={`px-3 py-2 text-[13.5px] font-semibold ${
                 view === factor.key
                   ? "bg-ink text-white"
                   : "border border-line bg-surface text-muted hover:bg-paper-deep hover:text-ink"
@@ -337,7 +331,7 @@ export function ScreenerTable({
             </a>
           ))}
         </div>
-        <p className="text-[11.5px] text-muted">
+        <p className="text-[13px] text-muted">
           {rows.length.toLocaleString("en-US")}{" "}
           {rows.length === 1 ? "company" : "companies"} · sorted by{" "}
           {params.sort === "v2Composite"
@@ -348,13 +342,13 @@ export function ScreenerTable({
         </p>
       </div>
 
-      <p className="mb-2 text-[11px] leading-relaxed text-muted lg:hidden">
+      <p className="mb-2 text-[12.5px] leading-relaxed text-muted lg:hidden">
         The Stockmonk Score uses Growth, Quality, Valuation and Technical.
         Momentum and low volatility are additional screening lenses.
       </p>
 
       {rows.some((row) => row.v2Factors != null && row.v2Factors < 4) && (
-        <p className="mb-2 text-[11px] leading-relaxed text-muted">
+        <p className="mb-2 text-[12.5px] leading-relaxed text-muted">
           * Partial Stockmonk Score: fewer than four factors met the coverage
           threshold, so the weights are renormalised. N/A in the Stockmonk Score
           column means the composite is incomplete.
@@ -365,7 +359,7 @@ export function ScreenerTable({
         {visible.length ? (
           visible.map((row) => <MobileScreenerRow key={row.ticker} row={row} />)
         ) : (
-          <p className="py-8 text-center text-[12.5px] text-muted">
+          <p className="py-8 text-center text-[14px] text-muted">
             No stocks match those filters.
           </p>
         )}
@@ -387,7 +381,7 @@ export function ScreenerTable({
                 <th
                   colSpan={2}
                   scope="colgroup"
-                  className="sticky left-0 top-0 z-30 h-7 border-r border-line bg-paper-deep px-2 text-[10.5px] font-bold text-muted"
+                  className="sticky left-0 top-0 z-30 h-7 border-r border-line bg-paper-deep px-2 text-[12px] font-bold text-muted"
                 >
                   Company
                 </th>
@@ -400,7 +394,7 @@ export function ScreenerTable({
                       key={group}
                       colSpan={count}
                       scope="colgroup"
-                      className={`sticky top-0 z-20 h-7 border-b border-line bg-paper-deep px-1.5 text-center text-[10.5px] font-bold text-faint ${
+                      className={`sticky top-0 z-20 h-9 border-b border-line bg-paper-deep px-2 text-center text-[12.5px] font-bold text-faint ${
                         index > 0 ? "border-l border-line" : ""
                       }`}
                     >
@@ -408,20 +402,20 @@ export function ScreenerTable({
                     </th>
                   );
                 })}
-                <th className="sticky top-0 z-20 h-7 border-b border-l border-line bg-paper-deep px-1.5 text-right text-[10.5px] font-bold text-muted">
+                <th className="sticky top-0 z-20 h-9 border-b border-l border-line bg-paper-deep px-2 text-right text-[12.5px] font-bold text-muted">
                   Details
                 </th>
               </tr>
               <tr className="border-b border-line bg-paper-deep">
                 <th
                   scope="col"
-                  className="sticky left-0 top-7 z-30 h-9 w-10 border-r border-line bg-paper-deep px-2 text-[11px] font-semibold text-muted"
+                  className="sticky left-0 top-9 z-30 h-11 w-10 border-r border-line bg-paper-deep px-2 text-[12.5px] font-semibold text-muted"
                 >
                   #
                 </th>
                 <th
                   scope="col"
-                  className="sticky left-10 top-7 z-30 h-9 min-w-[124px] border-r border-line bg-paper-deep px-2 text-[11px] font-semibold shadow-[6px_0_10px_-9px_rgb(17_35_27_/_0.3)] sm:min-w-[200px]"
+                  className="sticky left-10 top-9 z-30 h-11 min-w-[124px] border-r border-line bg-paper-deep px-2 text-[12.5px] font-semibold shadow-[6px_0_10px_-9px_rgb(17_35_27_/_0.3)] sm:min-w-[200px]"
                 >
                   <a
                     href={sortHref("name")}
@@ -451,7 +445,7 @@ export function ScreenerTable({
                 ))}
                 <th
                   scope="col"
-                  className="sticky top-7 z-20 h-9 bg-paper-deep px-1.5 text-right text-[11px] font-semibold text-muted"
+                  className="sticky top-9 z-20 h-11 bg-paper-deep px-1.5 text-right text-[12.5px] font-semibold text-muted"
                 >
                   {" "}
                 </th>
@@ -462,13 +456,13 @@ export function ScreenerTable({
               <tr className="border-b border-line bg-paper-deep">
                 <th
                   scope="col"
-                  className="sticky left-0 top-0 z-30 h-9 w-10 border-r border-line bg-paper-deep px-2 text-[11px] font-semibold text-muted"
+                  className="sticky left-0 top-0 z-30 h-11 w-10 border-r border-line bg-paper-deep px-2 text-[12.5px] font-semibold text-muted"
                 >
                   #
                 </th>
                 <th
                   scope="col"
-                  className="sticky left-10 top-0 z-30 h-9 min-w-[124px] border-r border-line bg-paper-deep px-2 text-[11px] font-semibold shadow-[6px_0_10px_-9px_rgb(17_35_27_/_0.3)] sm:min-w-[200px]"
+                  className="sticky left-10 top-0 z-30 h-11 min-w-[124px] border-r border-line bg-paper-deep px-2 text-[12.5px] font-semibold shadow-[6px_0_10px_-9px_rgb(17_35_27_/_0.3)] sm:min-w-[200px]"
                 >
                   <a
                     href={sortHref("name")}
@@ -509,7 +503,7 @@ export function ScreenerTable({
                 ))}
                 <th
                   scope="col"
-                  className="sticky top-0 z-20 h-9 bg-paper-deep px-2 text-right text-[11px] font-semibold text-muted"
+                  className="sticky top-0 z-20 h-11 bg-paper-deep px-2 text-right text-[12.5px] font-semibold text-muted"
                 >
                   {" "}
                 </th>
@@ -522,26 +516,26 @@ export function ScreenerTable({
                 key={row.ticker}
                 className="group border-b border-line/70 align-middle hover:bg-paper-deep/60"
               >
-                <td className="sticky left-0 z-10 w-10 border-r border-line bg-surface px-1.5 py-2.5 tabular text-[12px] text-muted group-hover:bg-paper-deep">
+                <td className="sticky left-0 z-10 w-10 border-r border-line bg-surface px-1.5 py-3.5 tabular text-[13.5px] text-muted group-hover:bg-paper-deep">
                   {row.rank || "—"}
                 </td>
-                <td className="sticky left-10 z-10 w-[124px] min-w-[124px] max-w-[124px] border-r border-line bg-surface px-2 py-2.5 shadow-[6px_0_10px_-9px_rgb(17_35_27_/_0.22)] group-hover:bg-paper-deep sm:w-[236px] sm:min-w-[236px] sm:max-w-[236px]">
+                <td className="sticky left-10 z-10 w-[124px] min-w-[124px] max-w-[124px] border-r border-line bg-surface px-2 py-3 shadow-[6px_0_10px_-9px_rgb(17_35_27_/_0.22)] group-hover:bg-paper-deep sm:w-[236px] sm:min-w-[236px] sm:max-w-[236px]">
                   <div className="flex items-center gap-2">
                     <StockLogoStatic ticker={row.ticker} size={28} />
                     <div className="min-w-0">
                       <a
                         href={hrefForRow(row)}
                         title={row.name}
-                        className="block truncate text-[13.5px] font-semibold leading-tight text-ink hover:text-brand sm:text-[14px]"
+                        className="block truncate text-[15px] font-semibold leading-tight text-ink hover:text-brand sm:text-[15.5px]"
                       >
                         {row.name}
                       </a>
-                      <span className="mt-0.5 flex items-center gap-1.5 text-[12px] leading-tight text-muted">
+                      <span className="mt-0.5 flex items-center gap-1.5 text-[13.5px] leading-tight text-muted">
                         <span className="font-mono font-medium text-ink-soft">
                           {row.ticker}
                         </span>
                         {row.archived && (
-                          <span className="rounded bg-paper-deep px-1 py-0.5 text-[10.5px] font-semibold text-muted ring-1 ring-line">
+                          <span className="rounded bg-paper-deep px-1 py-0.5 text-[12px] font-semibold text-muted ring-1 ring-line">
                             Archived
                           </span>
                         )}
@@ -568,7 +562,7 @@ export function ScreenerTable({
                           ? "Incomplete: not enough factor coverage for a composite score."
                           : undefined
                       }
-                      className={`px-1 py-2.5 tabular text-[12.5px] ${column.key.startsWith("return") ? "" : "text-ink"} text-right`}
+                      className={`px-1 py-3.5 tabular text-[14px] ${column.key.startsWith("return") ? "" : "text-ink"} text-right`}
                     >
                       {column.key.startsWith("return") ? (
                         <ReturnValue value={column.get(row)} />
@@ -585,7 +579,7 @@ export function ScreenerTable({
                         >
                           <Score score={column.get(row)} />
                           {row.v2Factors != null && row.v2Factors < 4 && (
-                            <span className="text-[10.5px] text-muted">*</span>
+                            <span className="text-[12px] text-muted">*</span>
                           )}
                         </span>
                       ) : column.key === "composite" ||
@@ -600,7 +594,7 @@ export function ScreenerTable({
                   ))
                 ) : (
                   <>
-                    <td className="px-1.5 py-2.5 text-right">
+                    <td className="px-1.5 py-3.5 text-right">
                       <Score score={row.factorScores[view]} />
                     </td>
                     {activeFactor?.parameters.map((parameter) => {
@@ -610,14 +604,14 @@ export function ScreenerTable({
                       return (
                         <td
                           key={parameter.key}
-                          className="px-1.5 py-2.5 text-right"
+                          className="px-1.5 py-3.5 text-right"
                           title={parameter.description}
                         >
-                          <span className="tabular block text-[12px] text-ink">
+                          <span className="tabular block text-[13.5px] text-ink">
                             {formatParameterValue(result.value, parameter.unit)}
                           </span>
                           <span
-                            className={`tabular block text-[10.5px] ${scoreClass(result.score)}`}
+                            className={`tabular block text-[12px] ${scoreClass(result.score)}`}
                           >
                             {result.score == null
                               ? "—"
@@ -628,10 +622,10 @@ export function ScreenerTable({
                     })}
                   </>
                 )}
-                <td className="px-2 py-2.5 text-right">
+                <td className="px-2 py-3.5 text-right">
                   <a
                     href={href({ open: row.ticker })}
-                    className="border border-line px-2 py-1 text-[11px] font-semibold text-muted hover:border-line-strong hover:bg-paper-deep hover:text-ink"
+                    className="inline-flex h-8 items-center border border-line px-2.5 text-[12.5px] font-semibold text-muted hover:border-line-strong hover:bg-paper-deep hover:text-ink"
                   >
                     Details
                   </a>
@@ -642,12 +636,12 @@ export function ScreenerTable({
         </table>
         {visible.length === 0 && (
           <div className="p-8 text-center">
-            <p className="text-[13.5px] font-semibold text-ink">
+            <p className="text-[15px] font-semibold text-ink">
               No stocks match those filters.
             </p>
             <a
               href="/screener"
-              className="mt-2 inline-block text-[12px] font-semibold text-brand"
+              className="mt-2 inline-block text-[13.5px] font-semibold text-brand"
             >
               Reset filters
             </a>
@@ -656,7 +650,7 @@ export function ScreenerTable({
       </div>
 
       <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
-        <p className="text-[11.5px] text-muted">
+        <p className="text-[13px] text-muted">
           Page {currentPage} of {pageCount} · showing {visible.length} of{" "}
           {sorted.length.toLocaleString("en-US")}
         </p>
@@ -664,14 +658,14 @@ export function ScreenerTable({
           {currentPage > 1 ? (
             <a
               href={href({ page: currentPage - 1 })}
-              className="btn btn-ghost h-8 min-h-0 px-3 text-[12px]"
+              className="btn btn-ghost h-8 min-h-0 px-3 text-[13.5px]"
             >
               Previous
             </a>
           ) : (
             <span
               aria-disabled="true"
-              className="px-3 py-1.5 text-[12px] font-semibold text-muted"
+              className="px-3 py-1.5 text-[13.5px] font-semibold text-muted"
             >
               Previous
             </span>
@@ -699,7 +693,7 @@ export function ScreenerTable({
                 item === "gap" ? (
                   <span
                     key={`gap-${index}`}
-                    className="px-1 text-[11px] text-faint"
+                    className="px-1 text-[12.5px] text-faint"
                   >
                     …
                   </span>
@@ -708,7 +702,7 @@ export function ScreenerTable({
                     key={item}
                     href={href({ page: item })}
                     aria-current={item === currentPage ? "page" : undefined}
-                    className={`inline-flex h-8 min-w-8 items-center justify-center px-2 text-[12px] font-semibold ${
+                    className={`inline-flex h-8 min-w-8 items-center justify-center px-2 text-[13.5px] font-semibold ${
                       item === currentPage
                         ? "bg-ink text-white"
                         : "border border-line bg-surface text-muted hover:text-ink"
@@ -723,14 +717,14 @@ export function ScreenerTable({
           {currentPage < pageCount ? (
             <a
               href={href({ page: currentPage + 1 })}
-              className="btn btn-ghost h-8 min-h-0 px-3 text-[12px]"
+              className="btn btn-ghost h-8 min-h-0 px-3 text-[13.5px]"
             >
               Next
             </a>
           ) : (
             <span
               aria-disabled="true"
-              className="px-3 py-1.5 text-[12px] font-semibold text-muted"
+              className="px-3 py-1.5 text-[13.5px] font-semibold text-muted"
             >
               Next
             </span>
@@ -744,10 +738,10 @@ export function ScreenerTable({
             <div className="flex items-center gap-2">
               <StockLogoStatic ticker={openRow.ticker} size={34} />
               <div>
-                <p className="text-[14px] font-semibold text-ink">
+                <p className="text-[15.5px] font-semibold text-ink">
                   {openRow.name}
                 </p>
-                <p className="text-[11.5px] text-muted">
+                <p className="text-[13px] text-muted">
                   {openRow.ticker} · {openRow.group} · composite{" "}
                   {openRow.composite ?? "N/A"} ({openRow.band})
                 </p>
@@ -755,7 +749,7 @@ export function ScreenerTable({
             </div>
             <a
               href={href({ open: "" })}
-              className="text-[11.5px] font-semibold text-brand hover:text-brand-deep"
+              className="text-[13px] font-semibold text-brand hover:text-brand-deep"
             >
               Close details
             </a>
@@ -764,7 +758,7 @@ export function ScreenerTable({
             {factors.map((factor) => (
               <div key={factor.key} className="border border-line bg-paper p-3">
                 <div className="flex items-baseline justify-between gap-2">
-                  <p className="text-[12px] font-semibold text-ink">
+                  <p className="text-[13.5px] font-semibold text-ink">
                     {factor.label} · {Math.round(factor.weight * 100)}%
                   </p>
                   <Score score={openRow.factors[factor.key].score} />
@@ -777,7 +771,7 @@ export function ScreenerTable({
                     return (
                       <div
                         key={parameter.key}
-                        className="flex items-baseline justify-between gap-2 text-[11px]"
+                        className="flex items-baseline justify-between gap-2 text-[12.5px]"
                       >
                         <span
                           className="text-muted"
@@ -788,7 +782,7 @@ export function ScreenerTable({
                         <span className="tabular text-right text-ink">
                           {formatParameterValue(result.value, parameter.unit)}
                           <span
-                            className={`ml-1.5 text-[10.5px] ${scoreClass(result.score)}`}
+                            className={`ml-1.5 text-[12px] ${scoreClass(result.score)}`}
                           >
                             {result.score == null
                               ? "—"
@@ -802,7 +796,7 @@ export function ScreenerTable({
               </div>
             ))}
           </div>
-          <p className="mt-3 text-[11px] text-muted">
+          <p className="mt-3 text-[12.5px] text-muted">
             Price as of {openRow.asOf} ·{" "}
             <a
               href={hrefForRow(openRow)}

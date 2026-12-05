@@ -147,10 +147,10 @@ export function PeerTable({
                 <span className="flex items-center gap-2">
                   <StockLogo ticker={row.ticker} size={26} />
                   <span className="min-w-0">
-                    <span className="block max-w-[150px] truncate text-[12px] font-semibold text-ink">
+                    <span className="block max-w-[150px] truncate text-[13.5px] font-semibold text-ink">
                       {row.name}
                     </span>
-                    <span className="block font-mono text-[11px] text-muted">
+                    <span className="block font-mono text-[12.5px] text-muted">
                       {row.ticker}
                       {row.isSubject ? " · subject" : ""}
                     </span>

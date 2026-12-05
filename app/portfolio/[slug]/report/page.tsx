@@ -105,7 +105,7 @@ export default async function PortfolioReportPage({
       <div className="container-page max-w-[1100px] py-6 sm:py-8">
         <nav
           aria-label="Breadcrumb"
-          className="flex flex-wrap items-center gap-1.5 text-[12px] text-muted"
+          className="flex flex-wrap items-center gap-1.5 text-[13.5px] text-muted"
         >
           <Link href="/" className="hover:text-ink">
             Home
@@ -135,16 +135,15 @@ export default async function PortfolioReportPage({
               className="mt-0.5"
             />
             <div>
-              <p className="kicker">Portfolio research report</p>
-              <h1 className="mt-1 max-w-4xl text-[27px] font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-[32px]">
+              <h1 className="mt-1 max-w-4xl text-[29px] font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-[34px]">
                 {portfolio.name}
               </h1>
             </div>
           </div>
-          <p className="mt-2 max-w-3xl text-[14px] leading-[1.7] text-ink-soft">
+          <p className="mt-2 max-w-3xl text-[15.5px] leading-[1.7] text-ink-soft">
             {portfolio.report.dek}
           </p>
-          <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] text-muted">
+          <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] text-muted">
             <span className="inline-flex items-center gap-1 font-semibold text-brand">
               <FileText aria-hidden="true" className="size-3.5" />
               {portfolio.primaryCategory}
@@ -157,14 +156,14 @@ export default async function PortfolioReportPage({
           <div className="mt-4 flex flex-wrap gap-2">
             <Link
               href={`/portfolio/${portfolio.slug}?tab=overview`}
-              className="btn btn-ghost h-9 min-h-0 px-3 text-[12.5px]"
+              className="btn btn-ghost h-9 min-h-0 px-3 text-[14px]"
             >
               <ArrowLeft aria-hidden="true" className="size-3.5" />
               Portfolio overview
             </Link>
             <Link
               href={`/portfolio/${portfolio.slug}?tab=constituents`}
-              className="btn btn-primary h-9 min-h-0 px-3 text-[12.5px]"
+              className="btn btn-primary h-9 min-h-0 px-3 text-[14px]"
             >
               View constituents
               <ArrowRight aria-hidden="true" className="size-3.5" />
@@ -181,16 +180,16 @@ export default async function PortfolioReportPage({
                 className="scroll-mt-28"
               >
                 <div className="flex items-baseline gap-2">
-                  <span className="tabular text-[12px] font-medium text-brand">
+                  <span className="tabular text-[13.5px] font-medium text-brand">
                     {String(index + 1).padStart(2, "0")}
                   </span>
-                  <h2 className="text-[19px] font-semibold tracking-[-0.02em] text-ink sm:text-[21px]">
+                  <h2 className="text-[20px] font-semibold tracking-[-0.02em] text-ink sm:text-[22px]">
                     {section.title}
                   </h2>
                 </div>
                 <div className="prose-editorial mt-2 space-y-3">
                   {section.paragraphs.map((paragraph, pIndex) => (
-                    <p key={pIndex} className="!text-[14px] !leading-[1.75]">
+                    <p key={pIndex} className="!text-[15.5px] !leading-[1.75]">
                       {paragraph}
                     </p>
                   ))}
@@ -203,17 +202,17 @@ export default async function PortfolioReportPage({
               className="scroll-mt-28 border-t border-line pt-5"
             >
               <div className="flex items-baseline gap-2">
-                <span className="tabular text-[12px] font-medium text-brand">
+                <span className="tabular text-[13.5px] font-medium text-brand">
                   {String(portfolio.report.sections.length + 1).padStart(
                     2,
                     "0",
                   )}
                 </span>
-                <h2 className="text-[19px] font-semibold tracking-[-0.02em] text-ink sm:text-[21px]">
+                <h2 className="text-[20px] font-semibold tracking-[-0.02em] text-ink sm:text-[22px]">
                   Constituent notes
                 </h2>
               </div>
-              <p className="mt-1.5 text-[13px] leading-[1.6] text-muted">
+              <p className="mt-1.5 text-[14.5px] leading-[1.6] text-muted">
                 Notes use the latest Stockmonk screener evidence. A report link
                 is shown only where a full company report exists.
               </p>
@@ -234,23 +233,23 @@ export default async function PortfolioReportPage({
                         <div className="flex flex-wrap items-baseline gap-x-2">
                           <Link
                             href={href}
-                            className="text-[13px] font-medium text-ink hover:text-brand"
+                            className="text-[14.5px] font-medium text-ink hover:text-brand"
                           >
                             {item.name}
                           </Link>
-                          <span className="text-[11.5px] text-muted">
+                          <span className="text-[13px] text-muted">
                             {item.ticker}
                           </span>
-                          <span className="tabular ml-auto text-[12px] font-medium text-ink">
+                          <span className="tabular ml-auto text-[13.5px] font-medium text-ink">
                             {(item.weight * 100).toFixed(1)}%
                           </span>
                         </div>
-                        <p className="mt-0.5 text-[12px] leading-[1.6] text-muted">
+                        <p className="mt-0.5 text-[13.5px] leading-[1.6] text-muted">
                           {note.note}
                         </p>
                         <Link
                           href={href}
-                          className="mt-1 inline-flex items-center gap-0.5 text-[11.5px] font-medium text-ink underline decoration-line-strong underline-offset-2"
+                          className="mt-1 inline-flex items-center gap-0.5 text-[13px] font-medium text-ink underline decoration-line-strong underline-offset-2"
                         >
                           {item.research
                             ? "Read company research"
@@ -267,7 +266,9 @@ export default async function PortfolioReportPage({
 
           <aside className="space-y-3 lg:sticky lg:top-[110px] lg:self-start">
             <div className="card p-4">
-              <p className="kicker text-[11px]">Portfolio snapshot</p>
+              <h2 className="text-[15px] font-semibold text-ink">
+                Portfolio snapshot
+              </h2>
               <dl className="mt-2 space-y-2">
                 {[
                   ["Holdings", String(portfolio.holdingsCount)],
@@ -292,8 +293,8 @@ export default async function PortfolioReportPage({
                     key={label}
                     className="flex items-baseline justify-between gap-2 border-b border-line/70 pb-1.5 last:border-0 last:pb-0"
                   >
-                    <dt className="text-[11.5px] text-muted">{label}</dt>
-                    <dd className="text-right text-[12px] font-medium text-ink">
+                    <dt className="text-[13px] text-muted">{label}</dt>
+                    <dd className="text-right text-[13.5px] font-medium text-ink">
                       {value}
                     </dd>
                   </div>
@@ -302,13 +303,15 @@ export default async function PortfolioReportPage({
             </div>
 
             <div className="card p-4">
-              <p className="kicker text-[11px]">Report contents</p>
+              <h2 className="text-[15px] font-semibold text-ink">
+                Report contents
+              </h2>
               <ol className="mt-2 space-y-1.5">
                 {portfolio.report.sections.map((section, index) => (
                   <li key={section.title}>
                     <a
                       href={`#report-${index + 1}`}
-                      className="flex gap-1.5 py-1 text-[12px] leading-relaxed text-muted hover:text-brand"
+                      className="flex gap-1.5 py-1 text-[13.5px] leading-relaxed text-muted hover:text-brand"
                     >
                       <span className="tabular text-faint">
                         {String(index + 1).padStart(2, "0")}
@@ -320,7 +323,7 @@ export default async function PortfolioReportPage({
                 <li>
                   <a
                     href="#constituent-notes"
-                    className="flex gap-1.5 py-1 text-[12px] leading-relaxed text-muted hover:text-brand"
+                    className="flex gap-1.5 py-1 text-[13.5px] leading-relaxed text-muted hover:text-brand"
                   >
                     <span className="tabular text-faint">
                       {String(portfolio.report.sections.length + 1).padStart(
@@ -336,16 +339,16 @@ export default async function PortfolioReportPage({
 
             <div className="rounded-xl border border-brand/20 bg-brand-soft p-4">
               <BookOpen aria-hidden="true" className="size-4 text-brand" />
-              <p className="mt-1.5 text-[12.5px] font-medium text-brand-deep">
+              <p className="mt-1.5 text-[14px] font-medium text-brand-deep">
                 Understand every holding
               </p>
-              <p className="mt-1 text-[12px] leading-[1.6] text-muted">
+              <p className="mt-1 text-[13.5px] leading-[1.6] text-muted">
                 Open the constituent table for allocation, market cap, stock
                 returns and direct research links.
               </p>
               <Link
                 href={`/portfolio/${portfolio.slug}?tab=constituents`}
-                className="mt-2 inline-flex items-center gap-1 text-[12px] font-medium text-brand"
+                className="mt-2 inline-flex items-center gap-1 text-[13.5px] font-medium text-brand"
               >
                 Open constituents
                 <ArrowRight aria-hidden="true" className="size-3" />

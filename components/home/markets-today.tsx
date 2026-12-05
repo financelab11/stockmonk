@@ -53,10 +53,8 @@ export function MarketsToday({
   return (
     <aside className="flex h-full min-h-0 flex-col border border-line bg-surface">
       <div className="flex h-9 shrink-0 items-center justify-between border-b border-line px-3">
-        <h2 className="text-[11px] font-semibold uppercase tracking-[0.08em] text-ink">
-          Markets today
-        </h2>
-        <span className="text-[10.5px] text-faint">
+        <h2 className="text-[12.5px] font-semibold text-ink">Markets today</h2>
+        <span className="text-[12px] text-faint">
           {asOf ? formatDate(asOf) : "Latest"}
         </span>
       </div>
@@ -67,10 +65,10 @@ export function MarketsToday({
           className="flex items-center gap-2 border-b border-line px-3 py-2 transition-colors hover:bg-paper-deep"
         >
           <span className="min-w-0 flex-1">
-            <span className="block text-[12px] font-semibold text-ink">
+            <span className="block text-[13.5px] font-semibold text-ink">
               {quote.ticker}
             </span>
-            <span className="block truncate text-[11px] text-muted">
+            <span className="block truncate text-[12.5px] text-muted">
               {quote.label}
             </span>
           </span>
@@ -84,11 +82,11 @@ export function MarketsToday({
             />
           )}
           <span className="w-[58px] shrink-0 text-right">
-            <span className="tabular block text-[12px] font-semibold text-ink">
+            <span className="tabular block text-[13.5px] font-semibold text-ink">
               {formatCurrency(quote.price)}
             </span>
             <span
-              className={`tabular block text-[11px] font-medium ${changeTone}`}
+              className={`tabular block text-[12.5px] font-medium ${changeTone}`}
             >
               {formatSignedPercent(quote.change)}
             </span>
@@ -104,16 +102,16 @@ export function MarketsToday({
             className="flex h-[34px] items-center gap-2 border-b border-line px-3 last:border-b-0 hover:bg-paper-deep"
           >
             <span className="min-w-0 flex-1">
-              <span className="block truncate text-[12px] font-medium text-ink">
+              <span className="block truncate text-[13.5px] font-medium text-ink">
                 {sector.sector}
               </span>
-              <span className="block text-[10.5px] text-faint">
+              <span className="block text-[12px] text-faint">
                 {sector.count.toLocaleString("en-US")} stocks
               </span>
             </span>
             <MoveBar value={sector.median} />
             <span
-              className={`tabular w-[46px] shrink-0 text-right text-[11px] font-semibold ${
+              className={`tabular w-[46px] shrink-0 text-right text-[12.5px] font-semibold ${
                 sector.median == null
                   ? "text-muted"
                   : sector.median >= 0
@@ -128,10 +126,10 @@ export function MarketsToday({
       </div>
 
       <div className="mt-auto flex shrink-0 items-center justify-between border-t border-line px-3 py-2">
-        <span className="text-[10.5px] text-faint">Median 1D move</span>
+        <span className="text-[12px] text-faint">Median 1D move</span>
         <a
           href="/discover/all-stocks"
-          className="inline-flex items-center gap-1 text-[11px] font-semibold text-ink hover:underline"
+          className="inline-flex items-center gap-1 text-[12.5px] font-semibold text-ink hover:underline"
         >
           All companies
           <ArrowUpRight aria-hidden="true" className="size-3" />

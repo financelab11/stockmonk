@@ -32,7 +32,9 @@ export async function generateMetadata({
       title: `${portfolio.name} - Stockmonk Portfolio`,
       description: portfolio.description,
       url: `/portfolio/${portfolio.slug}`,
-      images: [{ url: "/og.png", width: 1200, height: 630, alt: portfolio.name }],
+      images: [
+        { url: "/og.png", width: 1200, height: 630, alt: portfolio.name },
+      ],
     },
     twitter: {
       card: "summary_large_image",

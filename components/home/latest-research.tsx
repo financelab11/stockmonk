@@ -13,30 +13,30 @@ export function LatestResearch({ items }: { items: HomeResearchItem[] }) {
             index % 2 === 0 ? "md:border-r md:border-line" : ""
           } ${index < items.length - 2 ? "border-b border-line" : ""}`}
         >
-          <span className="tabular w-5 shrink-0 pt-0.5 text-[11px] text-faint">
+          <span className="tabular w-5 shrink-0 pt-0.5 text-[12.5px] text-faint">
             {String(index + 1).padStart(2, "0")}
           </span>
           <span className="min-w-0 flex-1">
             <span className="flex items-baseline gap-2">
-              <span className="text-[11px] font-semibold text-ink">
+              <span className="text-[12.5px] font-semibold text-ink">
                 {item.ticker}
               </span>
-              <span className="truncate text-[10.5px] uppercase tracking-[0.05em] text-faint">
+              <span className="truncate text-[12px] text-faint">
                 {item.sector}
               </span>
             </span>
-            <span className="mt-1 block text-[13px] font-semibold leading-snug text-ink group-hover:underline">
+            <span className="mt-1 block text-[14.5px] font-semibold leading-snug text-ink group-hover:underline">
               {item.title}
             </span>
-            <span className="mt-1 line-clamp-2 block text-[11.5px] leading-relaxed text-muted">
+            <span className="mt-1 line-clamp-2 block text-[13px] leading-relaxed text-muted">
               {item.dek}
             </span>
           </span>
           <span className="shrink-0 text-right">
-            <span className="block text-[10.5px] text-faint">
+            <span className="block text-[12px] text-faint">
               {formatDate(item.updated)}
             </span>
-            <span className="tabular mt-1 inline-flex items-center gap-0.5 text-[11px] font-semibold text-ink">
+            <span className="tabular mt-1 inline-flex items-center gap-0.5 text-[12.5px] font-semibold text-ink">
               {item.score == null ? "—" : Math.round(item.score)}
               <ArrowUpRight
                 aria-hidden="true"

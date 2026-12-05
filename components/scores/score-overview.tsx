@@ -30,10 +30,9 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
       className="scroll-mt-36"
     >
       <div>
-        <p className="eyebrow">Stockmonk Score</p>
         <h2
           id="score-overview-heading"
-          className="mt-1 text-[22px] font-semibold tracking-[-0.025em] text-ink"
+          className="mt-1 text-[23px] font-semibold tracking-[-0.025em] text-ink"
         >
           What the evidence says
         </h2>
@@ -43,11 +42,11 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
         <div className="flex flex-wrap items-end justify-between gap-4 border-b border-line p-4 sm:p-5">
           <div className="flex items-end gap-3">
             <div>
-              <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-muted">
+              <p className="text-[13.5px] font-medium text-muted">
                 Overall score
               </p>
               <p
-                className={`tabular mt-1 text-[40px] font-semibold leading-none tracking-[-0.04em] ${
+                className={`tabular mt-1 text-[44px] font-semibold leading-none tracking-[-0.04em] ${
                   composite.score == null ? "text-muted" : compositeStyle.text
                 }`}
               >
@@ -69,10 +68,10 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
               />
             </div>
           </div>
-          <dl className="grid w-full grid-cols-2 gap-4 text-[12px] sm:w-auto sm:flex sm:gap-6 sm:text-right">
+          <dl className="grid w-full grid-cols-2 gap-4 text-[13.5px] sm:w-auto sm:flex sm:gap-6 sm:text-right">
             <div>
               <dt className="text-muted">Factors used</dt>
-              <dd className="mt-0.5 text-[13.5px] font-semibold text-ink">
+              <dd className="mt-0.5 text-[15px] font-semibold text-ink">
                 {composite.factors.length} of 4
               </dd>
             </div>
@@ -83,7 +82,7 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
               >
                 Used-factor inputs
               </dt>
-              <dd className="tabular mt-0.5 text-[13.5px] font-semibold text-ink">
+              <dd className="tabular mt-0.5 text-[15px] font-semibold text-ink">
                 {composite.status === "complete"
                   ? formatPercent(composite.includedCoverage, { digits: 0 })
                   : "N/A"}
@@ -108,10 +107,10 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
                         aria-hidden="true"
                         className={`size-2 shrink-0 ${included ? style.dot : "bg-line-strong"}`}
                       />
-                      <span className="truncate text-[14px] font-semibold text-ink sm:text-[15px]">
+                      <span className="truncate text-[15.5px] font-semibold text-ink sm:text-[16px]">
                         {label}
                       </span>
-                      <span className="shrink-0 text-[12px] font-medium text-muted">
+                      <span className="shrink-0 text-[13.5px] font-medium text-muted">
                         {formatPercent(component.weight, { digits: 0 })}
                       </span>
                       {!included && (
@@ -135,7 +134,7 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
                     </span>
                   </span>
                   <span
-                    className={`tabular text-right text-[16px] font-semibold sm:text-[17px] ${
+                    className={`tabular text-right text-[17px] font-semibold sm:text-[18px] ${
                       included ? "text-ink" : "text-muted line-through"
                     }`}
                   >
@@ -147,7 +146,7 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
                     {included ? (
                       <ScoreStatusChip status={status} label={band} />
                     ) : (
-                      <span className="text-[11.5px] font-medium text-muted">
+                      <span className="text-[13px] font-medium text-muted">
                         Not counted
                       </span>
                     )}
@@ -158,7 +157,7 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
                   />
                 </summary>
                 <div className="border-t border-line px-4 py-3 sm:px-5">
-                  <p className="mb-2 text-[12px] leading-relaxed text-muted">
+                  <p className="mb-2 text-[13.5px] leading-relaxed text-muted">
                     {component.summary}
                   </p>
                   <ScoreEvidenceTable
@@ -172,18 +171,18 @@ export function ScoreOverview({ record }: { record: V2ScoreRecord }) {
         </div>
 
         {partial && (
-          <p className="border-t border-line px-4 py-2.5 text-[11.5px] leading-relaxed text-muted sm:px-5">
+          <p className="border-t border-line px-4 py-2.5 text-[13px] leading-relaxed text-muted sm:px-5">
             Partial composite: struck factors did not meet the coverage
             threshold and are excluded; the weights are renormalised.
           </p>
         )}
-        <p className="border-t border-line px-4 py-2 text-[11px] text-muted sm:px-5">
+        <p className="border-t border-line px-4 py-2 text-[12.5px] text-muted sm:px-5">
           The composite uses unrounded factor inputs; displayed factor scores
           are rounded. Descriptive score, not an investment recommendation.
         </p>
 
         {composite.status === "incomplete" && (
-          <p className="border-t border-line px-4 py-2.5 text-[12px] leading-relaxed text-score-weak sm:px-5">
+          <p className="border-t border-line px-4 py-2.5 text-[13.5px] leading-relaxed text-score-weak sm:px-5">
             {composite.reason ??
               "Fewer than two factors have enough data for a composite. Component scores remain visible."}
           </p>

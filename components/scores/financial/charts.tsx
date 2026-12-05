@@ -32,7 +32,7 @@ import {
 
 function ChartFallback({ message }: { message: string }) {
   return (
-    <div className="flex h-full items-center justify-center px-5 text-center text-[12px] leading-relaxed text-muted">
+    <div className="flex h-full items-center justify-center px-5 text-center text-[13.5px] leading-relaxed text-muted">
       {message}
     </div>
   );
@@ -598,7 +598,7 @@ function ValuationHistoryChart({
             type="button"
             onClick={() => setMetric(item.key)}
             aria-pressed={metric === item.key}
-            className={`min-h-7 rounded-md px-2 text-[11px] font-semibold ${
+            className={`min-h-7 rounded-md px-2 text-[12.5px] font-semibold ${
               metric === item.key
                 ? "bg-brand text-white"
                 : "text-muted hover:bg-paper-deep hover:text-ink"

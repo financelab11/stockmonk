@@ -1,11 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { instrumentSans, jetbrainsMono } from "./fonts";
-import { AppRail } from "@/components/layout/app-rail";
+import { instrumentSans } from "./fonts";
 import { MarketTape } from "@/components/layout/market-tape";
+import { MobileNav } from "@/components/layout/mobile-nav";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { MobileInstallPrompt } from "@/components/pwa/mobile-install-prompt";
 import { SITE } from "@/lib/constants";
+import { getLatestDataDate } from "@/lib/data-date";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -92,26 +93,23 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+  const asOf = getLatestDataDate();
+
   return (
-    <html
-      lang="en"
-      className={`${instrumentSans.variable} ${jetbrainsMono.variable} h-full`}
-    >
+    <html lang="en" className={`${instrumentSans.variable} h-full`}>
       <body className="min-h-full bg-paper text-ink antialiased">
         <a className="skip-link" href="#main">
           Skip to content
         </a>
         <MarketTape />
         <SiteHeader />
-        <div className="flex min-h-[calc(100vh-104px)]">
-          <AppRail />
-          <div className="min-w-0 flex-1">
-            <main id="main" className="min-h-[60vh]">
-              {children}
-            </main>
-            <SiteFooter />
-          </div>
+        <div className="pb-[calc(4rem+env(safe-area-inset-bottom))] lg:pb-0">
+          <main id="main" className="min-h-[60vh]">
+            {children}
+          </main>
+          <SiteFooter />
         </div>
+        <MobileNav asOf={asOf} />
         <script
           dangerouslySetInnerHTML={{
             __html:

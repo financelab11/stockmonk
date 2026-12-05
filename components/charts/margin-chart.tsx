@@ -32,9 +32,7 @@ export default function MarginChart({
   );
   if (!data.length) {
     return (
-      <p className="p-4 text-[12.5px] text-muted">
-        No margin history available.
-      </p>
+      <p className="p-4 text-[14px] text-muted">No margin history available.</p>
     );
   }
 

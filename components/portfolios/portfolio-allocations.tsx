@@ -83,18 +83,18 @@ export function SectorDonut({
           })}
         </svg>
         <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center">
-          <span className="text-[11px] font-medium text-faint">Sectors</span>
-          <span className="tabular text-[20px] font-semibold text-ink">
+          <span className="text-[12.5px] font-medium text-faint">Sectors</span>
+          <span className="tabular text-[21px] font-semibold text-ink">
             {allocations.length}
           </span>
-          <span className="text-[10.5px] text-muted">{holdings} holdings</span>
+          <span className="text-[12px] text-muted">{holdings} holdings</span>
         </div>
       </div>
       <ul className="grid w-full grid-cols-1 gap-x-4 gap-y-1.5">
         {data.map((item, index) => (
           <li
             key={item.label}
-            className="flex items-center gap-2 text-[12px] text-ink-soft"
+            className="flex items-center gap-2 text-[13.5px] text-ink-soft"
           >
             <span
               className="size-2 shrink-0 "
@@ -104,7 +104,7 @@ export function SectorDonut({
             <span className="ml-auto shrink-0 tabular font-medium text-ink">
               {(item.weight * 100).toFixed(1)}%
             </span>
-            <span className="w-8 shrink-0 text-right tabular text-[11px] text-muted">
+            <span className="w-8 shrink-0 text-right tabular text-[12.5px] text-muted">
               {item.count}
             </span>
           </li>
@@ -144,7 +144,10 @@ export function MarketCapBars({
       </div>
       <ul className="mt-3 grid grid-cols-2 gap-x-4 gap-y-1.5 sm:grid-cols-4">
         {data.map((item, index) => (
-          <li key={item.label} className="flex items-center gap-2 text-[12px]">
+          <li
+            key={item.label}
+            className="flex items-center gap-2 text-[13.5px]"
+          >
             <span
               className="size-2 shrink-0 "
               style={{ backgroundColor: COLORS[index % COLORS.length] }}

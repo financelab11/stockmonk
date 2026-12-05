@@ -9,6 +9,7 @@ const ROUTES = [
   "/portfolio/ai-infrastructure-leaders/report",
   "/discover",
   "/discover/all-stocks",
+  "/markets",
   "/screener",
   "/framework",
   "/stocks/NVDA",

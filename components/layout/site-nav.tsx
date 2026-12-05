@@ -9,6 +9,7 @@ import {
   ChevronDown,
   Database,
   Info,
+  LineChart,
   Target,
 } from "lucide-react";
 import { useFocusTrap } from "@/components/ui/use-focus-trap";
@@ -16,6 +17,7 @@ import { MORE_NAV, PRIMARY_NAV, isNavActive } from "@/lib/navigation";
 import { useWatchlist } from "@/lib/watchlist";
 
 const MORE_ICONS = {
+  "/markets": LineChart,
   "/watchlist": Bookmark,
   "/framework": BookOpen,
   "/framework/scores": Target,
@@ -59,7 +61,12 @@ export function SiteNav() {
     };
   }, [open]);
 
-  const moreActive = MORE_NAV.some((item) => isNavActive(pathname, item.href));
+  const visibleMoreNav = MORE_NAV.filter(
+    (item) => !PRIMARY_NAV.some((primary) => primary.href === item.href),
+  );
+  const moreActive = visibleMoreNav.some((item) =>
+    isNavActive(pathname, item.href),
+  );
 
   return (
     <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
@@ -117,7 +124,7 @@ export function SiteNav() {
                 Research and reference
               </p>
               <ul className="p-1.5">
-                {MORE_NAV.map((item) => {
+                {visibleMoreNav.map((item) => {
                   const Icon = MORE_ICONS[item.href];
                   const active = isNavActive(pathname, item.href);
                   return (

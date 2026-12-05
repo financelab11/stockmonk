@@ -19,12 +19,12 @@ import { DEFAULT_SORT } from "@/lib/constants";
 import { breadcrumbJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Research library",
+  title: "Company directory",
   description:
     "The 500-name Stockmonk research library, grouped by sector, with sourced price, growth, margin and valuation context. The screener covers the full scored universe.",
   alternates: { canonical: "/discover/all-stocks" },
   openGraph: {
-    title: "Research library · Stockmonk",
+    title: "Company directory · Stockmonk",
     description:
       "The 500-name Stockmonk research library, grouped by sector and linked to the full scored universe.",
     url: "/discover/all-stocks",
@@ -67,9 +67,6 @@ export default async function AllStocksPage({
   if (sort !== DEFAULT_SORT) carried.set("sort", sort);
   const carry = carried.toString();
   const featuredHref = carry ? `/discover?${carry}` : "/discover";
-  const screensHref = carry
-    ? `/discover?tab=screens&${carry}`
-    : "/discover?tab=screens";
   const sectorHref = (id: string) => {
     const search = new URLSearchParams();
     if (sort !== DEFAULT_SORT) search.set("sort", sort);
@@ -82,8 +79,8 @@ export default async function AllStocksPage({
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },
-          { name: "Discover", path: "/discover" },
-          { name: "Research library", path: "/discover/all-stocks" },
+          { name: "Research", path: "/discover" },
+          { name: "Company directory", path: "/discover/all-stocks" },
         ])}
       />
 
@@ -100,11 +97,11 @@ export default async function AllStocksPage({
             Research
           </a>
           <span aria-hidden="true">/</span>
-          <span className="text-ink">Research library</span>
+          <span className="text-ink">Company directory</span>
         </nav>
         <div className="mt-1 sm:mt-2">
           <h1 className="text-[32px] font-semibold leading-[1.1] tracking-[-0.03em] text-ink sm:text-[34px]">
-            Research library
+            Company directory
           </h1>
           <p className="mt-1 max-w-2xl text-[13.5px] leading-relaxed text-muted">
             The {universe.length}-name research library, grouped by sector. Rows
@@ -121,13 +118,8 @@ export default async function AllStocksPage({
             {
               id: "featured",
               href: featuredHref,
-              label: "Directory",
+              label: "Deep-dive Research",
               count: featuredCount,
-            },
-            {
-              id: "screens",
-              href: screensHref,
-              label: "Screens",
             },
             {
               id: "all",

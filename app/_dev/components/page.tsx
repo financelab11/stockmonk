@@ -62,11 +62,10 @@ export default function ComponentGalleryPage() {
           <TabNav
             active="/discover"
             items={[
-              { href: "/discover", label: "Featured Companies" },
-              { href: "/discover?tab=screens", label: "Data-Quality Screens" },
+              { href: "/discover", label: "Research Library" },
               {
                 href: "/discover/all-stocks",
-                label: "All Stocks",
+                label: "Company Directory",
                 count: universe.length,
               },
             ]}

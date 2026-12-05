@@ -29,7 +29,7 @@ export default function OfflinePage() {
 
         <div className="mt-6 grid gap-2 sm:grid-cols-3">
           {[
-            { href: "/discover", label: "Discover", icon: Compass },
+            { href: "/discover", label: "Research", icon: Compass },
             { href: "/watchlist", label: "Watchlist", icon: Star },
             { href: "/", label: "Home", icon: Home },
           ].map((item) => {

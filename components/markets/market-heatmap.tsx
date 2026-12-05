@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState, type CSSProperties } from "react";
+import { StockLogo } from "@/components/stock-logo";
 import {
   formatCompactCurrency,
   formatDate,
@@ -36,26 +37,52 @@ function Tile({
   sector,
   ticker,
   name,
+  marketCap,
   value,
   scale,
   research,
+  showLogo,
   style,
+  onHover,
 }: {
   sector: string;
   ticker: string;
   name: string;
+  marketCap: number;
   value: number | null;
   scale: number;
   research: boolean;
+  showLogo: boolean;
   style: CSSProperties;
+  onHover: (
+    tile: {
+      ticker: string;
+      name: string;
+      sector: string;
+      marketCap: number;
+      value: number | null;
+    } | null,
+  ) => void;
 }) {
   return (
     <a
       href={research ? `/stocks/${ticker}` : `/stocks/${ticker}/scores`}
-      title={`${name} · ${sector} · ${formatSignedPercent(value)}`}
+      title={`${name} · ${sector} · ${formatSignedPercent(value)} · ${formatCompactCurrency(marketCap)} market cap`}
+      aria-label={`${name}, ${sector}, ${formatSignedPercent(value)}`}
+      onMouseEnter={() => onHover({ ticker, name, sector, marketCap, value })}
+      onMouseLeave={() => onHover(null)}
+      onFocus={() => onHover({ ticker, name, sector, marketCap, value })}
+      onBlur={() => onHover(null)}
       className="heat-tile group absolute flex flex-col items-center justify-center overflow-hidden border border-white px-1 text-center leading-none"
       style={{ ...style, backgroundColor: colorFor(value, scale) }}
     >
+      {showLogo && (
+        <StockLogo
+          ticker={ticker}
+          size={16}
+          className="mb-0.5 border-white/70"
+        />
+      )}
       <span className="heat-tile__ticker w-full truncate font-mono font-semibold text-ink">
         {ticker}
       </span>
@@ -77,6 +104,13 @@ export function MarketHeatmap({
   asOf: string | null;
 }) {
   const [period, setPeriod] = useState<HeatmapPeriod>("1d");
+  const [activeTile, setActiveTile] = useState<{
+    ticker: string;
+    name: string;
+    sector: string;
+    marketCap: number;
+    value: number | null;
+  } | null>(null);
   const active = PERIODS.find((item) => item.id === period) ?? PERIODS[0];
 
   const layout = useMemo(
@@ -93,9 +127,9 @@ export function MarketHeatmap({
     <div>
       <div className="flex flex-wrap items-end justify-between gap-2 pb-2.5">
         <div>
-          <h1 className="text-[32px] font-semibold leading-[1.1] tracking-[-0.03em] text-ink sm:text-[34px]">
+          <h2 className="text-[26px] font-semibold leading-[1.1] tracking-[-0.03em] text-ink sm:text-[30px]">
             Market heatmap
-          </h1>
+          </h2>
           <p className="mt-1 text-[13.5px] text-muted">
             Area = market cap · Colour = {active.label} return
             {asOf ? ` · Data ${formatDate(asOf)}` : ""}
@@ -167,9 +201,12 @@ export function MarketHeatmap({
                   sector={sector.sector}
                   ticker={company.ticker}
                   name={company.name}
+                  marketCap={company.marketCap}
                   value={company.returns[period]}
                   scale={active.scale}
                   research={company.research}
+                  showLogo={tile.w >= 9 && tile.h >= 8}
+                  onHover={setActiveTile}
                   style={{
                     left: `${tile.x}%`,
                     top: `${tile.y}%`,
@@ -183,6 +220,46 @@ export function MarketHeatmap({
         ))}
       </div>
 
+      <div className="mt-2 hidden min-h-14 items-center justify-between gap-4 border border-line bg-surface px-3 py-2 lg:flex">
+        {activeTile ? (
+          <>
+            <span className="flex min-w-0 items-center gap-2.5">
+              <StockLogo ticker={activeTile.ticker} size={30} />
+              <span className="min-w-0">
+                <span className="block truncate text-[14px] font-semibold text-ink">
+                  {activeTile.name}
+                </span>
+                <span className="block text-[12.5px] text-muted">
+                  {activeTile.ticker} · {activeTile.sector} ·{" "}
+                  {formatCompactCurrency(activeTile.marketCap)} market cap
+                </span>
+              </span>
+            </span>
+            <span className="flex shrink-0 items-center gap-4">
+              <span className="text-[12px] text-faint">
+                {active.label} return
+              </span>
+              <span
+                className={`tabular text-[15px] font-semibold ${
+                  activeTile.value == null
+                    ? "text-muted"
+                    : activeTile.value >= 0
+                      ? "text-positive"
+                      : "text-danger"
+                }`}
+              >
+                {formatSignedPercent(activeTile.value)}
+              </span>
+            </span>
+          </>
+        ) : (
+          <span className="text-[12.5px] text-faint">
+            Hover or focus a tile for the company, sector and {active.label}{" "}
+            return.
+          </span>
+        )}
+      </div>
+
       <div className="lg:hidden">
         {sectors.map((sector) => (
           <div key={sector.sector} className="border-b border-line py-2.5">
@@ -194,7 +271,7 @@ export function MarketHeatmap({
                 {formatCompactCurrency(sector.marketCap)}
               </p>
             </div>
-            <div className="grid grid-cols-2 gap-1">
+            <div className="grid grid-cols-1 gap-1 sm:grid-cols-2">
               {sector.companies.map((company) => {
                 const value = company.returns[period];
                 return (
@@ -208,12 +285,15 @@ export function MarketHeatmap({
                     className="flex items-center justify-between gap-2 border border-white px-2 py-2"
                     style={{ backgroundColor: colorFor(value, active.scale) }}
                   >
-                    <span className="min-w-0">
-                      <span className="block text-[13.5px] font-semibold text-ink">
-                        {company.ticker}
-                      </span>
-                      <span className="block truncate text-[12px] text-ink-soft">
-                        {company.name}
+                    <span className="flex min-w-0 items-center gap-2">
+                      <StockLogo ticker={company.ticker} size={28} />
+                      <span className="min-w-0">
+                        <span className="block text-[13.5px] font-semibold text-ink">
+                          {company.ticker}
+                        </span>
+                        <span className="block truncate text-[12px] text-ink-soft">
+                          {company.name}
+                        </span>
                       </span>
                     </span>
                     <span
@@ -255,7 +335,7 @@ export function MarketHeatmap({
           {(active.scale * 100).toFixed(0)}%
         </span>
         <span aria-hidden="true">·</span>
-        <span>Hover a tile for the company and return</span>
+        <span>Hover or focus a tile for details; tap a company to open it</span>
       </div>
     </div>
   );

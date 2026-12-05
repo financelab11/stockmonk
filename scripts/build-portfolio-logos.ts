@@ -85,6 +85,10 @@ function iconFor(portfolio: PortfolioSummary): string {
     `${portfolio.strategyType} ${portfolio.tags.join(" ")}`.toLowerCase();
 
   if (/cyber/.test(name)) return "ShieldCheck";
+  if (/quant leaders/.test(name)) return "Crown";
+  if (/systematic alpha/.test(name)) return "Target";
+  if (/market efficiency/.test(name)) return "Gauge";
+  if (/adaptive equity/.test(name)) return "RefreshCw";
   if (/data cent|data-cent/.test(name)) return "Server";
   if (/semiconductor equipment/.test(name)) return "CircuitBoard";
   if (/semiconductor|chip/.test(name)) return "Cpu";

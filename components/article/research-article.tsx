@@ -190,8 +190,8 @@ export function ResearchArticle({
   };
 
   const marketHref = "/discover";
-  const marketLabel = "Discover";
-  const allStocksHref = "/discover?tab=all-stocks";
+  const marketLabel = "Research";
+  const allStocksHref = "/discover/all-stocks";
   const priceBasePath = "/data/prices";
   const stockHref = (ticker: string) => `/stocks/${ticker}`;
   const relatedStories = related

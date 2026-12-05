@@ -192,7 +192,9 @@ test.describe("research article", () => {
     await input.fill("MSFT");
     await input.press("Enter");
     await expect(page).toHaveURL(/\/discover\?.*q=MSFT/);
-    const result = page.locator("#directory [data-stock-row]").first();
+    const result = page
+      .locator("#research-library [data-research-row]")
+      .first();
     await expect(result).toContainText("Microsoft Corporation");
     await result.click();
     await expect(page).toHaveURL(/\/stocks\/MSFT/);
@@ -213,7 +215,7 @@ test.describe("research article", () => {
 
     await page.goto("/watchlist", { waitUntil: "networkidle" });
     await expect(page.getByText(/NVDA/).first()).toBeVisible();
-    await page.reload({ waitUntil: "networkidle" });
+    await page.reload({ waitUntil: "domcontentloaded" });
     await expect(page.getByText(/NVDA/).first()).toBeVisible();
 
     await page.getByRole("button", { name: /Clear all/i }).click();

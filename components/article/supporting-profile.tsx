@@ -54,7 +54,7 @@ export function SupportingProfile({
             </Link>
             <span aria-hidden="true">›</span>
             <Link href="/discover" className="hover:text-ink">
-              Discover
+              Research
             </Link>
             <span aria-hidden="true">›</span>
             <Link href="/discover/all-stocks" className="hover:text-ink">

@@ -9,8 +9,12 @@ test.describe("navigation", () => {
 
     await page.goto("/discover", { waitUntil: "networkidle" });
 
-    const primary = page.getByRole("navigation", { name: "Primary", exact: true });
-    await expect(primary.getByRole("link", { name: "Discover" })).toBeVisible();
+    const primary = page.getByRole("navigation", {
+      name: "Primary",
+      exact: true,
+    });
+    await expect(primary.getByRole("link", { name: "Markets" })).toBeVisible();
+    await expect(primary.getByRole("link", { name: "Research" })).toBeVisible();
     await expect(primary.getByRole("link", { name: "Screener" })).toBeVisible();
     await expect(
       primary.getByRole("link", { name: "Portfolios" }),
@@ -30,6 +34,7 @@ test.describe("navigation", () => {
     await expect(
       more.getByRole("link", { name: /Data sources/ }).first(),
     ).toBeVisible();
+    await expect(more.getByRole("link", { name: /^Markets/ })).toHaveCount(0);
 
     await page.keyboard.press("Escape");
     await expect(more).toHaveCount(0);
@@ -80,14 +85,20 @@ test.describe("navigation", () => {
 
     await page.goto("/portfolio", { waitUntil: "networkidle" });
 
-    const bar = page.getByRole("navigation", { name: "Mobile primary", exact: true });
+    const bar = page.getByRole("navigation", {
+      name: "Mobile primary",
+      exact: true,
+    });
     await expect(bar.getByRole("link", { name: "Home" })).toBeVisible();
-    await expect(bar.getByRole("link", { name: "Discover" })).toBeVisible();
+    await expect(bar.getByRole("link", { name: "Research" })).toBeVisible();
     await expect(bar.getByRole("link", { name: "Screener" })).toBeVisible();
     await expect(bar.getByRole("link", { name: "Portfolios" })).toBeVisible();
 
     await bar.getByRole("button", { name: "More" }).click();
     const sheet = page.getByRole("dialog", { name: "More navigation" });
+    await expect(
+      sheet.getByRole("link", { name: /Markets/ }).first(),
+    ).toBeVisible();
     await expect(
       sheet.getByRole("link", { name: /Watchlist/ }).first(),
     ).toBeVisible();

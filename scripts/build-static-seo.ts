@@ -23,6 +23,7 @@ const staticRoutes: Array<{
 }> = [
   { path: "/", changeFrequency: "daily", priority: "1" },
   { path: "/portfolio", changeFrequency: "weekly", priority: "0.9" },
+  { path: "/markets", changeFrequency: "daily", priority: "0.9" },
   { path: "/discover", changeFrequency: "daily", priority: "0.9" },
   { path: "/discover/all-stocks", changeFrequency: "daily", priority: "0.8" },
   { path: "/screener", changeFrequency: "daily", priority: "0.9" },
@@ -81,7 +82,12 @@ const portfolioRoutes = (portfolioSummaries.portfolios ?? []).flatMap(
   ],
 );
 
-const urls = [...staticRoutes, ...stockRoutes, ...scoreRoutes, ...portfolioRoutes]
+const urls = [
+  ...staticRoutes,
+  ...stockRoutes,
+  ...scoreRoutes,
+  ...portfolioRoutes,
+]
   .map(
     (route) =>
       `  <url><loc>${SITE.url}${route.path}</loc><lastmod>${now}</lastmod><changefreq>${route.changeFrequency}</changefreq><priority>${route.priority}</priority></url>`,

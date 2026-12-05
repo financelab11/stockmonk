@@ -9,15 +9,13 @@ const REMOVED_SECTIONS = [
 ];
 
 test.describe("homepage", () => {
-  test("renders the live product sections and removes the old landing sections", async ({
-    page,
-  }) => {
+  test("renders the redesigned research-led homepage", async ({ page }) => {
     await page.goto("/", { waitUntil: "networkidle" });
 
     await expect(
       page.getByRole("heading", {
         level: 1,
-        name: "Market heatmap",
+        name: "Research beyond the headlines.",
       }),
     ).toBeVisible();
     await expect(
@@ -25,15 +23,24 @@ test.describe("homepage", () => {
     ).toBeVisible();
     await expect(page.getByText("500", { exact: true }).first()).toBeVisible();
     await expect(page.getByText("105", { exact: true }).first()).toBeVisible();
+
+    for (const heading of [
+      "Latest research",
+      "Company research",
+      "Model portfolios",
+      "The market, in one view.",
+    ]) {
+      await expect(
+        page.getByRole("heading", { name: heading }).first(),
+      ).toBeVisible();
+    }
+
     await expect(
-      page.getByRole("heading", { name: "Model portfolios" }),
-    ).toBeVisible();
+      page.getByRole("heading", { name: "Market heatmap" }),
+    ).toHaveCount(0);
     await expect(
-      page.getByRole("heading", { name: "Company research" }),
-    ).toBeVisible();
-    await expect(
-      page.getByRole("heading", { name: "Stock screener" }),
-    ).toBeVisible();
+      page.getByRole("heading", { name: "Today's board" }),
+    ).toHaveCount(0);
 
     for (const heading of REMOVED_SECTIONS) {
       await expect(page.getByRole("heading", { name: heading })).toHaveCount(0);
@@ -46,11 +53,17 @@ test.describe("homepage", () => {
     await page.goto("/", { waitUntil: "networkidle" });
 
     await expect(
+      page.getByRole("link", { name: "Explore research" }).first(),
+    ).toHaveAttribute("href", "/discover");
+    await expect(
       page.getByRole("link", { name: "Explore portfolios" }).first(),
     ).toHaveAttribute("href", "/portfolio");
     await expect(
-      page.getByRole("link", { name: "Open the screener" }).first(),
-    ).toHaveAttribute("href", "/screener");
+      page.getByRole("link", { name: "View all research" }),
+    ).toHaveAttribute("href", "/discover");
+    await expect(
+      page.getByRole("link", { name: "Explore all model portfolios" }),
+    ).toHaveAttribute("href", "https://stockmonk.vercel.app/portfolio");
 
     const portfolioCard = page.locator('main a[href^="/portfolio/"]').first();
     await expect(portfolioCard).toBeVisible();
@@ -58,23 +71,44 @@ test.describe("homepage", () => {
     await expect(page).toHaveURL(/\/portfolio\//);
   });
 
-  test("homepage watchlist action persists locally", async ({ page }) => {
+  test("featured company is stable within a day and keeps the watchlist", async ({
+    page,
+  }) => {
     await page.goto("/", { waitUntil: "networkidle" });
 
-    await page
-      .getByRole("button", { name: "Add NVDA to watchlist" })
+    const featuredName = await page
+      .locator('section[aria-labelledby="company-research-title"] h3')
       .first()
-      .click();
+      .innerText();
+    await page.reload({ waitUntil: "domcontentloaded" });
+    await expect(
+      page
+        .locator('section[aria-labelledby="company-research-title"] h3')
+        .first(),
+    ).toHaveText(featuredName);
 
+    const add = page
+      .locator(
+        'section[aria-labelledby="company-research-title"] button[aria-label^="Add "]',
+      )
+      .first();
+    const label = (await add.getAttribute("aria-label")) ?? "";
+    const ticker = label.replace(/^Add /, "").replace(/ to watchlist$/, "");
+    expect(ticker).not.toBe("");
+
+    await add.click();
     const stored = await page.evaluate(() =>
       window.localStorage.getItem("stockmonk:watchlist:v1"),
     );
-    expect(stored).toContain("NVDA");
+    expect(stored).toContain(ticker);
 
-    await page.reload({ waitUntil: "networkidle" });
-    await page.goto("/watchlist", { waitUntil: "networkidle" });
+    await page.reload({ waitUntil: "domcontentloaded" });
     await expect(
-      page.getByRole("link", { name: /NVIDIA/i }).first(),
+      page
+        .locator(
+          `section[aria-labelledby="company-research-title"] button[aria-label="Remove ${ticker} from watchlist"]`,
+        )
+        .first(),
     ).toBeVisible();
   });
 

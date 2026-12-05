@@ -1,5 +1,4 @@
 import { ArrowRight } from "lucide-react";
-import { RevenueMarginChart } from "@/components/charts/revenue-margin-chart";
 import { Sparkline } from "@/components/charts/sparkline";
 import { StockLogoStatic } from "@/components/stock-logo-static";
 import { WatchlistToggle } from "./watchlist-toggle";
@@ -35,35 +34,36 @@ export function ResearchFocus({
   prices: RangePricePoint[];
 }) {
   const { company, scoreRecord } = research;
-  const up = company.return1d != null && company.return1d >= 0;
+  const dailyUp = company.return1d != null && company.return1d >= 0;
+  const yearUp = company.return1y != null && company.return1y >= 0;
 
   return (
-    <div className="grid border border-line bg-surface lg:grid-cols-[290px_minmax(0,1fr)_250px]">
-      <div className="border-b border-line p-4 lg:border-b-0 lg:border-r">
-        <div className="flex items-start gap-2.5">
-          <StockLogoStatic ticker={company.ticker} size={40} />
+    <div className="grid border border-line bg-surface lg:grid-cols-[300px_minmax(0,1fr)] xl:grid-cols-[310px_minmax(0,1fr)_260px]">
+      <div className="border-b border-line p-5 lg:border-b-0 lg:border-r">
+        <div className="flex items-start gap-3">
+          <StockLogoStatic ticker={company.ticker} size={42} priority />
           <div className="min-w-0 flex-1">
             <div className="flex items-start gap-1.5">
-              <h3 className="min-w-0 truncate text-[16px] font-semibold leading-tight text-ink">
+              <h3 className="min-w-0 truncate text-[17px] font-semibold leading-tight tracking-[-0.015em] text-ink">
                 {company.name}
               </h3>
               <WatchlistToggle ticker={company.ticker} />
             </div>
-            <p className="mt-0.5 text-[12.5px] text-muted">
+            <p className="mt-1 text-[12.5px] text-muted">
               {company.ticker} · {company.sector}
             </p>
           </div>
         </div>
 
-        <div className="mt-4 flex items-end justify-between gap-2">
-          <p className="tabular text-[28px] font-semibold leading-none tracking-[-0.02em] text-ink">
+        <div className="mt-5 flex items-end justify-between gap-2">
+          <p className="tabular text-[32px] font-semibold leading-none tracking-[-0.03em] text-ink">
             {formatCurrency(company.price)}
           </p>
           <span
-            className={`tabular inline-flex items-center px-1.5 py-1 text-[13.5px] font-semibold ${
+            className={`tabular inline-flex items-center px-2 py-1 text-[13.5px] font-semibold ${
               company.return1d == null
                 ? "bg-paper-deep text-muted"
-                : up
+                : dailyUp
                   ? "bg-positive-soft text-positive"
                   : "bg-danger-soft text-danger"
             }`}
@@ -71,138 +71,127 @@ export function ResearchFocus({
             {formatSignedPercent(company.return1d)}
           </span>
         </div>
-        <p className="mt-1 text-[12.5px] text-faint">
+        <p className="mt-1.5 text-[12.5px] text-faint">
           Latest close · 1D change
         </p>
 
-        <div className="mt-3 border-t border-line pt-3">
+        <div className="mt-4 border-t border-line pt-4">
           {prices.length > 1 ? (
             <Sparkline
               points={prices}
-              width={250}
-              height={58}
-              positive={up}
+              width={270}
+              height={62}
+              positive={yearUp}
               className="w-full"
             />
           ) : (
-            <div className="h-[58px] bg-paper-deep" />
+            <div className="h-[62px] bg-paper-deep" />
           )}
-          <div className="mt-1 flex items-center justify-between text-[12px] text-faint">
+          <div className="mt-1.5 flex items-center justify-between text-[12px] text-faint">
             <span>1Y price</span>
-            <span className="tabular font-medium text-ink-soft">
+            <span
+              className={`tabular font-semibold ${yearUp ? "text-positive" : "text-danger"}`}
+            >
               {formatSignedPercent(company.return1y)}
             </span>
           </div>
         </div>
 
-        <div className="mt-3 flex gap-1.5">
+        <div className="mt-4 space-y-2">
           <a
             href={company.href}
-            className="inline-flex h-8 flex-1 items-center justify-center gap-1 border border-ink bg-ink px-2 text-[13px] font-semibold text-white hover:bg-[#262626]"
+            className="inline-flex h-10 w-full items-center justify-center gap-1.5 border border-ink bg-ink px-3 text-[13.5px] font-semibold text-white hover:bg-[#262626]"
           >
-            Read research
-            <ArrowRight aria-hidden="true" className="size-3" />
+            Explore company research
+            <ArrowRight aria-hidden="true" className="size-3.5" />
           </a>
           <a
             href={`/stocks/${company.ticker}/scores`}
-            className="inline-flex h-8 items-center justify-center border border-line-strong bg-surface px-2.5 text-[13px] font-semibold text-ink hover:bg-paper-deep"
+            className="inline-flex h-10 w-full items-center justify-center gap-1.5 border border-line-strong bg-surface px-3 text-[13.5px] font-semibold text-ink hover:bg-paper-deep"
           >
-            Scores
+            View scores
+            <ArrowRight aria-hidden="true" className="size-3.5" />
           </a>
         </div>
       </div>
 
-      <div className="border-b border-line p-4 lg:border-b-0 lg:border-r">
-        <div className="flex items-baseline justify-between gap-2">
-          <p className="terminal-label">Financial snapshot</p>
-          <span className="text-[12px] text-faint">TTM</span>
+      <div className="border-b border-line p-5 lg:border-b-0 xl:border-r sm:p-6">
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[12.5px] text-faint">
+          <span>Featured research</span>
+          <span aria-hidden="true">·</span>
+          <span>Updated daily</span>
         </div>
-        <dl className="mt-2 grid grid-cols-2 gap-x-5">
-          {research.metrics.map((metric, index) => (
-            <div
-              key={metric.label}
-              className={`flex items-baseline justify-between gap-2 py-2 ${
-                index < 2 ? "" : "border-t border-line"
-              } ${index % 2 === 1 ? "border-l border-line pl-5" : ""}`}
-            >
-              <dt className="text-[12.5px] text-muted">{metric.label}</dt>
-              <dd className="tabular text-[14px] font-semibold text-ink">
-                {metric.kind === "multiple"
-                  ? formatMultiple(metric.value)
-                  : metric.kind === "currency"
-                    ? formatCurrency(metric.value, 2)
-                    : formatPercent(metric.value)}
-              </dd>
-            </div>
-          ))}
-        </dl>
+        <h3 className="mt-2 max-w-2xl text-[24px] font-semibold leading-[1.2] tracking-[-0.025em] text-ink sm:text-[28px]">
+          {research.title}
+        </h3>
+        <p className="mt-3 max-w-3xl text-[14.5px] leading-relaxed text-muted">
+          {research.dek}
+        </p>
 
-        <div className="mt-3 border-t border-line pt-3">
-          <div className="flex items-baseline justify-between gap-2 pb-1">
-            <p className="terminal-label">Revenue and operating margin</p>
-            <span className="text-[12px] text-faint">Annual</span>
-          </div>
-          <RevenueMarginChart points={research.chartPoints} />
-        </div>
-      </div>
-
-      <div className="p-4">
-        <p className="terminal-label">Key financials</p>
-        <dl className="mt-2 divide-y divide-line">
+        <dl className="mt-6 grid grid-cols-2 border-t border-line sm:grid-cols-4">
           {[
-            ["Market cap", formatCompactCurrency(company.marketCap)],
-            ["Price", formatCurrency(company.price)],
-            ["1Y return", formatSignedPercent(company.return1y)],
-            ["P/E (TTM)", formatMultiple(company.pe)],
-            ["EV/EBITDA", formatMultiple(company.evEbitda)],
-            ["Revenue growth", formatPercent(company.revenueGrowth)],
-          ].map(([label, value]) => (
+            ["Revenue growth", formatPercent(company.revenueGrowth), "TTM"],
+            ["Operating margin", formatPercent(company.operatingMargin), "TTM"],
+            ["P/E", formatMultiple(company.pe), "TTM"],
+            ["Market cap", formatCompactCurrency(company.marketCap), "Latest"],
+          ].map(([label, value, basis], index) => (
             <div
               key={label}
-              className="flex items-baseline justify-between gap-2 py-[7px]"
+              className={`py-3 ${index > 0 ? "border-l border-line pl-3" : ""} ${
+                index > 1 ? "max-sm:border-t max-sm:border-line" : ""
+              } ${index === 2 ? "max-sm:border-l-0 max-sm:pl-0" : ""}`}
             >
-              <dt className="text-[12.5px] text-muted">{label}</dt>
-              <dd className="tabular text-[13.5px] font-semibold text-ink">
+              <dd className="tabular text-[17px] font-semibold leading-none text-ink">
                 {value}
               </dd>
+              <dt className="mt-1 text-[12px] text-faint">
+                {label} · {basis}
+              </dt>
             </div>
           ))}
         </dl>
 
-        <div className="mt-4 border-t border-line pt-3">
-          <div className="flex items-baseline justify-between gap-2">
-            <p className="terminal-label">Stockmonk Score</p>
-            <p
-              className={`tabular text-[28px] font-semibold leading-none ${scoreTone(scoreRecord.composite)}`}
-            >
-              {scoreRecord.composite == null
-                ? "N/A"
-                : Math.round(scoreRecord.composite)}
-            </p>
-          </div>
-          <p className="mt-0.5 text-right text-[12px] text-faint">
-            {scoreRecord.classification}
+        <p className="mt-4 text-[12.5px] leading-relaxed text-faint">
+          Statement-level work on the 500-name research library. Every figure
+          traces to a filing or the latest market data.
+        </p>
+      </div>
+
+      <div className="p-5 sm:p-6">
+        <div className="flex items-baseline justify-between gap-2">
+          <p className="text-[13px] font-semibold text-muted">
+            Stockmonk Score
           </p>
-          <dl className="mt-2 grid grid-cols-2 gap-x-4 gap-y-1.5">
-            {FACTORS.map(([key, label]) => {
-              const value = scoreRecord[key];
-              return (
-                <div
-                  key={key}
-                  className="flex items-baseline justify-between gap-1"
-                >
-                  <dt className="text-[12.5px] text-muted">{label}</dt>
-                  <dd
-                    className={`tabular text-[13px] font-semibold ${scoreTone(value)}`}
-                  >
-                    {value == null ? "N/A" : Math.round(value)}
-                  </dd>
-                </div>
-              );
-            })}
-          </dl>
+          <p
+            className={`tabular text-[42px] font-semibold leading-none tracking-[-0.04em] ${scoreTone(scoreRecord.composite)}`}
+          >
+            {scoreRecord.composite == null
+              ? "N/A"
+              : Math.round(scoreRecord.composite)}
+          </p>
         </div>
-        <p className="mt-3 border-t border-line pt-2 text-[12px] leading-relaxed text-faint">
+        <p className="mt-1 text-right text-[12.5px] text-faint">
+          {scoreRecord.classification}
+        </p>
+        <dl className="mt-4 divide-y divide-line border-y border-line">
+          {FACTORS.map(([key, label]) => {
+            const value = scoreRecord[key];
+            return (
+              <div
+                key={key}
+                className="flex items-baseline justify-between gap-2 py-2"
+              >
+                <dt className="text-[12.5px] text-muted">{label}</dt>
+                <dd
+                  className={`tabular text-[13.5px] font-semibold ${scoreTone(value)}`}
+                >
+                  {value == null ? "N/A" : Math.round(value)}
+                </dd>
+              </div>
+            );
+          })}
+        </dl>
+        <p className="mt-3 text-[12px] leading-relaxed text-faint">
           Descriptive score, not a rating or price target.
         </p>
       </div>

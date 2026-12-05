@@ -1,165 +1,100 @@
 import type { Metadata } from "next";
-import { StockListRow } from "@/components/discover/stock-list-row";
-import { DiscoveryTabs } from "@/components/discover/discovery-tabs";
-import { FilterForm } from "@/components/discover/filter-form";
-import {
-  ScreensPanel,
-  type ScreenDetail,
-} from "@/components/discover/screens-panel";
-import { SortSummary } from "@/components/discover/sort-summary";
+import { ArrowUpRight, Search } from "lucide-react";
 import { MarketPagination } from "@/components/market/market-pagination";
+import { StockLogoStatic } from "@/components/stock-logo-static";
 import { Disclaimer } from "@/components/ui/disclaimer";
 import { JsonLd } from "@/components/seo/json-ld";
-import { getAllCompanies, getPrices, getUniverse } from "@/lib/data";
-import { getLatestDataDate } from "@/lib/data-date";
-import { filterUniverse, parseSort } from "@/lib/discover";
-import { DEFAULT_SORT } from "@/lib/constants";
 import { formatDate } from "@/lib/format";
+import {
+  RESEARCH_SORTS,
+  filterResearchLibrary,
+  getResearchLibrary,
+  latestResearchDate,
+  parseResearchSort,
+  researchSectors,
+} from "@/lib/research-library";
 import { breadcrumbJsonLd } from "@/lib/seo";
 
+export const revalidate = false;
+
 export const metadata: Metadata = {
-  title: "Discover companies",
+  title: "Deep-dive Research",
   description:
-    "Explore 500 US-listed companies through structured financial research: growth, profitability, cash generation, valuation and sourced fundamentals.",
+    "The complete Stockmonk research library: 500 company reports built from SEC filings and financial statements, with sourced fundamentals, factor scores and publication dates.",
   alternates: { canonical: "/discover" },
   openGraph: {
-    title: "Discover companies · Stockmonk",
+    title: "Deep-dive Research · Stockmonk",
     description:
-      "Company research built from filings and financial statements, with the sources shown next to the numbers.",
+      "500 company research reports built from filings and financial statements, with the sources shown next to the numbers.",
     url: "/discover",
   },
 };
+
+const PAGE_SIZE = 30;
 
 function param(value: string | string[] | undefined): string {
   return typeof value === "string" ? value : "";
 }
 
-function numeric(value: string): number | null {
-  if (!value) return null;
-  const number = Number(value);
-  return Number.isFinite(number) ? number : null;
-}
-
-export default async function DiscoverPage({
+export default async function ResearchLibraryPage({
   searchParams,
 }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const params = await searchParams;
-  const q = param(params.q);
-  const sector = param(params.sector);
-  const sort = parseSort(param(params.sort));
-  const tab = params.tab === "screens" ? "screens" : "featured";
-  const minCap = param(params.minCap);
-  const minGrowth = param(params.minGrowth);
-  const minMargin = param(params.minMargin);
-  const minV2Composite = param(params.minV2Composite);
-  const minV2Growth = param(params.minV2Growth);
-  const minV2Quality = param(params.minV2Quality);
-  const minV2Valuation = param(params.minV2Valuation);
-  const minV2Technical = param(params.minV2Technical);
-  const minMarketCap = numeric(minCap);
-  const minRevenueGrowth = numeric(minGrowth);
-  const minOperatingMargin = numeric(minMargin);
-  const minCompositeScore = numeric(minV2Composite);
-  const minGrowthScore = numeric(minV2Growth);
-  const minQualityScore = numeric(minV2Quality);
-  const minValuationScore = numeric(minV2Valuation);
-  const minTechnicalScore = numeric(minV2Technical);
+  const q = param(params.q).trim();
+  const sector = param(params.sector).trim();
+  const sort = parseResearchSort(param(params.sort));
 
-  const universe = getUniverse();
-  const companies = getAllCompanies();
-  const marketAsOf = getLatestDataDate();
+  const all = getResearchLibrary();
+  const sectors = researchSectors(all);
+  const filtered = filterResearchLibrary(all, { q, sector, sort });
+  const updated = latestResearchDate(all);
 
-  const allFiltered = filterUniverse(universe, {
-    q,
-    sector,
-    sort,
-    researchOnly: !q.trim(),
-    minMarketCap: minMarketCap == null ? null : minMarketCap * 1_000_000_000,
-    minRevenueGrowth: minRevenueGrowth == null ? null : minRevenueGrowth / 100,
-    minOperatingMargin:
-      minOperatingMargin == null ? null : minOperatingMargin / 100,
-    minV2Composite: minCompositeScore,
-    minV2Growth: minGrowthScore,
-    minV2Quality: minQualityScore,
-    minV2Valuation: minValuationScore,
-    minV2Technical: minTechnicalScore,
-  });
-  const pageSize = 24;
   const requestedPage = Math.max(
     1,
     Number.parseInt(String(params.page ?? "1"), 10) || 1,
   );
-  const pageCount = Math.max(1, Math.ceil(allFiltered.length / pageSize));
+  const pageCount = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const page = Math.min(requestedPage, pageCount);
-  const filtered = allFiltered.slice((page - 1) * pageSize, page * pageSize);
-  const priceMap = new Map(
-    filtered.map((entry) => [entry.ticker, getPrices(entry.ticker, "1Y")]),
-  );
+  const visible = filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
 
-  const pageHref = (nextPage: number) => {
+  const hrefFor = (overrides: {
+    page?: number;
+    q?: string;
+    sector?: string;
+    sort?: string;
+  }) => {
+    const nextQ = overrides.q ?? q;
+    const nextSector = overrides.sector ?? sector;
+    const nextSort = overrides.sort ?? sort;
+    const nextPage = overrides.page ?? page;
     const search = new URLSearchParams();
-    if (q) search.set("q", q);
-    if (sector) search.set("sector", sector);
-    if (sort !== DEFAULT_SORT) search.set("sort", sort);
-    if (minCap) search.set("minCap", minCap);
-    if (minGrowth) search.set("minGrowth", minGrowth);
-    if (minMargin) search.set("minMargin", minMargin);
-    if (minV2Composite) search.set("minV2Composite", minV2Composite);
-    if (minV2Growth) search.set("minV2Growth", minV2Growth);
-    if (minV2Quality) search.set("minV2Quality", minV2Quality);
-    if (minV2Valuation) search.set("minV2Valuation", minV2Valuation);
-    if (minV2Technical) search.set("minV2Technical", minV2Technical);
+    if (nextQ) search.set("q", nextQ);
+    if (nextSector) search.set("sector", nextSector);
+    if (nextSort !== "newest") search.set("sort", nextSort);
     if (nextPage > 1) search.set("page", String(nextPage));
     const query = search.toString();
     return query ? `/discover?${query}` : "/discover";
   };
 
-  const carried = new URLSearchParams();
-  if (q) carried.set("q", q);
-  if (sector) carried.set("sector", sector);
-  if (sort !== DEFAULT_SORT) carried.set("sort", sort);
-  if (minCap) carried.set("minCap", minCap);
-  if (minGrowth) carried.set("minGrowth", minGrowth);
-  if (minMargin) carried.set("minMargin", minMargin);
-  if (minV2Composite) carried.set("minV2Composite", minV2Composite);
-  if (minV2Growth) carried.set("minV2Growth", minV2Growth);
-  if (minV2Quality) carried.set("minV2Quality", minV2Quality);
-  if (minV2Valuation) carried.set("minV2Valuation", minV2Valuation);
-  if (minV2Technical) carried.set("minV2Technical", minV2Technical);
-  const carry = carried.toString();
-  const featuredHref = carry ? `/discover?${carry}` : "/discover";
-  const screensHref = carry
-    ? `/discover?tab=screens&${carry}`
-    : "/discover?tab=screens";
-  const allHref = carry
-    ? `/discover/all-stocks?${carry}`
-    : "/discover/all-stocks";
-  const featuredCount = universe.filter((entry) => entry.isResearch).length;
-
-  const details: Record<string, ScreenDetail> = Object.fromEntries(
-    companies.map((company) => [
-      company.ticker,
-      {
-        fcfMargin: company.metrics.fcfMargin,
-        netDebt: company.metrics.netDebt,
-        roic: company.metrics.roic,
-        currency: company.currency ?? "USD",
-      },
-    ]),
-  );
+  const hasFilters = Boolean(q || sector);
+  const firstResult = filtered.length ? (page - 1) * PAGE_SIZE + 1 : 0;
+  const lastResult = Math.min(page * PAGE_SIZE, filtered.length);
+  const activeSort =
+    RESEARCH_SORTS.find((option) => option.id === sort)?.label ??
+    "Newest first";
 
   return (
     <>
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Home", path: "/" },
-          { name: "Discover", path: "/discover" },
+          { name: "Research", path: "/discover" },
         ])}
       />
 
-      <header className="container-page pt-4 pb-4 sm:pt-5">
+      <header className="container-page pt-4 pb-1 sm:pt-5">
         <nav
           aria-label="Breadcrumb"
           className="hidden items-center gap-1.5 text-[13px] text-muted sm:flex"
@@ -169,152 +104,231 @@ export default async function DiscoverPage({
           </a>
           <span aria-hidden="true">/</span>
           <span className="text-ink">Research</span>
-          <span aria-hidden="true">/</span>
-          <span className="text-ink">Discover</span>
         </nav>
-        <div className="mt-1 flex flex-wrap items-end justify-between gap-3 sm:mt-2">
+        <div className="mt-1 flex flex-wrap items-end justify-between gap-x-6 gap-y-4 sm:mt-2">
           <div>
-            <h1 className="text-[32px] font-semibold leading-[1.1] tracking-[-0.03em] text-ink sm:text-[34px]">
-              Discover companies
+            <h1 className="text-[32px] font-semibold leading-[1.1] tracking-[-0.03em] text-ink sm:text-[36px]">
+              Deep-dive Research
             </h1>
-            <p className="mt-1 max-w-2xl text-[13.5px] leading-relaxed text-muted">
-              Sourced research, factor scores and financial context for the
-              500-name research library.
+            <p className="mt-2 max-w-2xl text-[14.5px] leading-relaxed text-muted">
+              Long-form company research built statement by statement from SEC
+              filings. Browse all 500 reports, search the library and follow the
+              businesses behind the numbers.
+            </p>
+            <p className="mt-2 text-[13px] text-faint">
+              {all.length} research reports
+              {updated ? ` · latest analysis ${formatDate(updated)}` : ""}
             </p>
           </div>
-          <div className="flex items-center gap-3">
-            <p className="shrink-0 whitespace-nowrap text-[13px] text-muted">
-              <span className="tabular font-semibold text-ink">
-                {universe.length}
-              </span>{" "}
-              research names
-              {marketAsOf && (
-                <span className="hidden sm:inline">
-                  {" "}
-                  · Market data {formatDate(marketAsOf)}
-                </span>
-              )}
-            </p>
+          <div className="flex flex-wrap items-center gap-2">
+            <a
+              href="/discover/all-stocks"
+              className="inline-flex h-11 items-center border border-line-strong bg-surface px-4 text-[13.5px] font-semibold text-ink hover:bg-paper-deep"
+            >
+              Company directory
+            </a>
             <a
               href="/screener"
-              className="hidden h-8 items-center border border-line-strong bg-surface px-2.5 text-[13px] font-semibold text-ink hover:bg-paper-deep sm:inline-flex"
+              className="inline-flex h-11 items-center border border-line-strong bg-surface px-4 text-[13.5px] font-semibold text-ink hover:bg-paper-deep"
             >
               Screener
             </a>
           </div>
         </div>
+
+        <form
+          action="/discover"
+          method="get"
+          className="mt-6 grid gap-2 border-y border-line py-4 sm:grid-cols-2 lg:grid-cols-[minmax(0,1fr)_210px_190px_auto]"
+        >
+          <label className="relative sm:col-span-2 lg:col-span-1">
+            <span className="sr-only">Search research</span>
+            <Search
+              aria-hidden="true"
+              className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-faint"
+            />
+            <input
+              type="search"
+              name="q"
+              defaultValue={q}
+              placeholder="Search companies, tickers or research titles"
+              className="terminal-input pl-9"
+            />
+          </label>
+          <label>
+            <span className="sr-only">Sector</span>
+            <select
+              name="sector"
+              defaultValue={
+                sectors.find(
+                  (item) => item.toLowerCase() === sector.toLowerCase(),
+                ) ?? ""
+              }
+              className="terminal-select w-full"
+              aria-label="Sector"
+            >
+              <option value="">All sectors</option>
+              {sectors.map((item) => (
+                <option key={item} value={item}>
+                  {item}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label>
+            <span className="sr-only">Sort research</span>
+            <select
+              name="sort"
+              defaultValue={sort}
+              className="terminal-select w-full"
+              aria-label="Sort research"
+            >
+              {RESEARCH_SORTS.map((option) => (
+                <option key={option.id} value={option.id}>
+                  {option.label}
+                </option>
+              ))}
+            </select>
+          </label>
+          <button
+            type="submit"
+            className="btn btn-primary h-11 min-h-0 px-5 text-[14px] sm:col-span-2 lg:col-span-1"
+          >
+            Search research
+          </button>
+        </form>
+
+        <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 py-3">
+          <p className="text-[13.5px] text-muted">
+            {filtered.length === 0
+              ? "No reports match those filters"
+              : `Showing ${firstResult}–${lastResult} of ${filtered.length} reports`}
+            <span className="hidden sm:inline"> · {activeSort}</span>
+          </p>
+          <div className="flex items-center gap-3">
+            {hasFilters && (
+              <a
+                href={hrefFor({ q: "", sector: "", page: 1 })}
+                className="text-[13px] font-semibold text-muted hover:text-ink"
+              >
+                Clear filters
+              </a>
+            )}
+            <a
+              href="/discover/all-stocks"
+              className="inline-flex items-center gap-1 text-[13px] font-semibold text-ink hover:underline"
+            >
+              Browse by sector
+              <ArrowUpRight aria-hidden="true" className="size-3" />
+            </a>
+          </div>
+        </div>
       </header>
 
-      <div className="container-page" id="directory">
-        <DiscoveryTabs
-          active={tab === "screens" ? "screens" : "featured"}
-          items={[
-            {
-              id: "featured",
-              href: featuredHref,
-              label: "Directory",
-              count: featuredCount,
-            },
-            {
-              id: "screens",
-              href: screensHref,
-              label: "Screens",
-            },
-            {
-              id: "all",
-              href: allHref,
-              label: "By sector",
-              count: universe.length,
-            },
-          ]}
-        />
-
-        {tab === "screens" ? (
-          <div className="mt-4">
-            <ScreensPanel entries={universe} details={details} />
+      <div className="container-page pb-12">
+        {visible.length === 0 ? (
+          <div className="border-t border-line py-16 text-center">
+            <p className="text-[17px] font-semibold text-ink">
+              No research reports found
+            </p>
+            <p className="mx-auto mt-1 max-w-md text-[14px] leading-relaxed text-muted">
+              Try a company name, a ticker such as NVDA, or a phrase from a
+              research title.
+            </p>
+            <a href="/discover" className="btn btn-primary mt-5">
+              Reset the library
+            </a>
           </div>
         ) : (
-          <div className="mt-4">
-            <FilterForm
-              key={`${q}|${sector}|${sort}|${minCap}|${minGrowth}|${minMargin}|${minV2Composite}|${minV2Growth}|${minV2Quality}|${minV2Valuation}|${minV2Technical}`}
-              action="/discover"
-              q={q}
-              sector={sector}
-              sort={sort}
-              minCap={minCap}
-              minGrowth={minGrowth}
-              minMargin={minMargin}
-              minV2Composite={minV2Composite}
-              minV2Growth={minV2Growth}
-              minV2Quality={minV2Quality}
-              minV2Valuation={minV2Valuation}
-              minV2Technical={minV2Technical}
-            />
-
-            <SortSummary
-              sort={sort}
-              total={allFiltered.length}
-              shown={filtered.length}
-            />
-            <p className="mt-1 text-[12.5px] text-muted">
-              Stockmonk Scores are descriptive, not investment recommendations.
-            </p>
-
-            {allFiltered.length === 0 ? (
-              <div className="mt-4 border border-line bg-surface p-6 text-center">
-                <p className="text-[15px] font-semibold text-ink">
-                  No companies found.
-                </p>
-                <p className="mt-1 text-[14px] text-muted">
-                  Try a broader search or clear a filter.
-                </p>
-                <a
-                  href="/discover"
-                  className="mt-3 inline-flex text-[14px] font-semibold text-brand hover:text-brand-deep"
-                >
-                  Clear all filters
-                </a>
-              </div>
-            ) : (
-              <>
-                <div className="hidden grid-cols-[26px_minmax(0,1fr)_92px_68px_176px_54px_14px] gap-x-3 border-b border-line py-3 text-[12px] font-semibold text-faint lg:grid xl:grid-cols-[26px_minmax(0,1.25fr)_96px_70px_84px_176px_54px_14px]">
-                  <span />
-                  <span>Company</span>
-                  <span className="text-right">Price / 1D</span>
-                  <span className="text-right">1Y</span>
-                  <span className="hidden xl:block">1Y trend</span>
-                  <span className="grid grid-cols-4 gap-1 text-right">
-                    <span>G</span>
-                    <span>Q</span>
-                    <span>V</span>
-                    <span>T</span>
+          <div
+            id="research-library"
+            className="grid border-t border-line lg:grid-cols-2"
+          >
+            {visible.map((item, index) => (
+              <a
+                key={item.ticker}
+                href={item.href}
+                data-research-row
+                className="group grid grid-cols-[24px_minmax(0,1fr)] gap-x-3 border-b border-line py-5 transition-colors hover:bg-paper-deep/60 lg:grid-cols-[30px_minmax(0,1fr)] lg:px-6 lg:even:border-l"
+              >
+                <span className="tabular pt-0.5 text-[12.5px] text-faint">
+                  {String(firstResult + index).padStart(2, "0")}
+                </span>
+                <span className="min-w-0">
+                  <span className="flex flex-wrap items-start justify-between gap-x-4 gap-y-1">
+                    <span className="flex min-w-0 items-center gap-2.5">
+                      <StockLogoStatic
+                        ticker={item.ticker}
+                        size={36}
+                        priority={page === 1 && index < 6}
+                      />
+                      <span className="min-w-0">
+                        <span className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                          <span className="text-[13.5px] font-semibold text-ink">
+                            {item.ticker}
+                          </span>
+                          <span className="truncate text-[13px] text-muted">
+                            {item.name}
+                          </span>
+                          {item.archived && (
+                            <span className="border border-line bg-paper-deep px-1.5 py-0.5 text-[12px] font-medium text-faint">
+                              Archived
+                            </span>
+                          )}
+                        </span>
+                        <span className="mt-0.5 block truncate text-[12.5px] text-faint">
+                          {item.sector}
+                        </span>
+                      </span>
+                    </span>
+                    <span className="flex shrink-0 items-center gap-3 text-right">
+                      <time
+                        dateTime={item.publishedAt ?? undefined}
+                        className="text-[12.5px] text-faint"
+                      >
+                        {item.publishedAt
+                          ? formatDate(item.publishedAt)
+                          : "Undated"}
+                      </time>
+                      <span className="tabular flex min-w-8 items-center justify-end gap-0.5 text-[13.5px] font-semibold text-ink">
+                        {item.score == null ? "—" : Math.round(item.score)}
+                        <ArrowUpRight
+                          aria-hidden="true"
+                          className="size-3 text-faint group-hover:text-ink"
+                        />
+                      </span>
+                    </span>
                   </span>
-                  <span className="text-right">Score</span>
-                  <span />
-                </div>
-                <div>
-                  {filtered.map((entry, index) => (
-                    <StockListRow
-                      key={entry.ticker}
-                      entry={entry}
-                      prices={priceMap.get(entry.ticker)}
-                      rank={(page - 1) * pageSize + index + 1}
-                    />
-                  ))}
-                </div>
-                <MarketPagination
-                  page={page}
-                  pageCount={pageCount}
-                  hrefFor={pageHref}
-                  label="Research pagination"
-                />
-              </>
-            )}
+
+                  <span className="mt-3 block text-[18px] font-semibold leading-[1.3] tracking-[-0.015em] text-ink group-hover:underline">
+                    {item.title}
+                  </span>
+                  <span className="mt-1.5 line-clamp-2 block text-[14px] leading-relaxed text-muted">
+                    {item.dek}
+                  </span>
+                  <span className="mt-2 block text-[12px] text-faint">
+                    {item.readingMinutes} min read
+                  </span>
+                </span>
+              </a>
+            ))}
           </div>
         )}
+
+        <MarketPagination
+          page={page}
+          pageCount={pageCount}
+          hrefFor={(nextPage) => hrefFor({ page: nextPage })}
+          label="Research pagination"
+        />
+
+        <p className="mt-8 border-t border-line pt-4 text-[12.5px] leading-relaxed text-faint">
+          Reports are descriptive research, not investment advice. Stockmonk
+          does not publish buy, sell or hold ratings or price targets.
+        </p>
       </div>
 
-      <div className="container-page pt-8 pb-12">
+      <div className="container-page pb-12">
         <Disclaimer variant="inline" />
       </div>
     </>

@@ -1061,6 +1061,46 @@
   }
 }
 
+.tape-marquee {
+  overflow: hidden;
+}
+
+.tape-track {
+  display: flex;
+  width: max-content;
+  animation: tape-scroll 68s linear infinite;
+  will-change: transform;
+}
+
+.tape-marquee:hover .tape-track,
+.tape-marquee:focus-within .tape-track {
+  animation-play-state: paused;
+}
+
+@keyframes tape-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tape-marquee {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .tape-marquee::-webkit-scrollbar {
+    display: none;
+  }
+
+  .tape-track {
+    animation: none;
+  }
+}
+
 @keyframes rise {
   from {
     opacity: 0;

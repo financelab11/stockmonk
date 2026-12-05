@@ -1,5 +1,3 @@
-import type { ChartPoint } from "./analytics";
-
 export type HomeCompany = {
   ticker: string;
   name: string;
@@ -39,22 +37,6 @@ export type HomeStats = {
   };
 };
 
-export type HomeHeroCompany = HomeCompany & {
-  sparkPath: string;
-  sparkFirst: number | null;
-  sparkLast: number | null;
-};
-
-export type HomeQuickScreen = {
-  id: string;
-  title: string;
-  description: string;
-  criteria: string;
-  count: number;
-  href: string;
-  featured: HomeCompany[];
-};
-
 export type HomeResearchItem = {
   ticker: string;
   name: string;
@@ -70,9 +52,6 @@ export type HomeFeaturedResearch = {
   company: HomeCompany;
   title: string;
   dek: string;
-  chartPoints: ChartPoint[];
-  chartTitle: string;
-  chartDescription: string;
   scoreRecord: {
     growth: number | null;
     quality: number | null;

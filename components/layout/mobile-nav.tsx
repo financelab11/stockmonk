@@ -11,6 +11,7 @@ import {
   Database,
   Home,
   Info,
+  LineChart,
   Menu,
   SlidersHorizontal,
   Target,
@@ -23,12 +24,13 @@ import { useWatchlist } from "@/lib/watchlist";
 
 const BAR_ITEMS = [
   { href: "/", label: "Home", icon: Home },
-  { href: "/discover", label: "Discover", icon: Compass },
+  { href: "/discover", label: "Research", icon: Compass },
   { href: "/screener", label: "Screener", icon: SlidersHorizontal },
   { href: "/portfolio", label: "Portfolios", icon: Briefcase },
 ] as const;
 
 const MORE_ICONS = {
+  "/markets": LineChart,
   "/watchlist": Bookmark,
   "/framework": BookOpen,
   "/framework/scores": Target,

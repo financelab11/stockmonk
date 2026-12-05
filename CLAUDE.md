@@ -84,7 +84,11 @@ pnpm audit:numbers       # advisory numeric-drift report
 
 ## Routes
 
-- `/`, `/discover`, `/discover/all-stocks`, `/screener`
+- `/` - research-led homepage: hero, latest research, daily featured company, model portfolios
+- `/markets` - market heatmap, index and sector moves, today's research board
+- `/discover` - Deep-dive Research library with search, sector filters, sorting and 500 reports
+- `/discover/all-stocks` - company directory grouped by sector
+- `/screener` - full US screener
 - `/portfolio` - model-portfolio discovery, search, filters and sorting
 - `/portfolio/[slug]` - overview/constituents tabs via `?tab=overview|constituents`
 - `/portfolio/[slug]/report` - long-form portfolio research report
@@ -111,22 +115,18 @@ pnpm build:screener`.
   note that no split is disclosed.
 - Show the price date next to "Last close". The footer says "Market prices as
   of" and refers to market data only, not filing periods.
-- Discover leads with the research directory. There is no hero, carousel or
-  in-page Pro upsell; Pro appears only as the header link. Prices are labelled
-  "vs prior close" and fundamentals say "(TTM)" so a percentage never appears
-  without a period.
-- Discover opens directly on the US research directory: Directory / Screens /
-  By sector views. Rows carry the company name, ticker, sector, price, 1Y
-  return, sparkline, G/Q/V/T factor scores and the Stockmonk Score. The
-  directory defaults to the Stockmonk Score, highest first; 1Y return, market
-  cap, growth, margins and name are explicit sort options. Partial scores show
-  “3/4 factors”, strike excluded factors and explain the renormalisation. The
-  grouped research library ranks rows within each sector. Data quality remains a
-  14-point coverage score: High is 14, Moderate 11–13, Limited 10 or fewer.
-- Navigation: a 36px market tape and 68px header sit above an 80px desktop icon
-  rail (Home, Discover, Screener, Portfolios, Watchlist; methodology/data/about
-  beneath). Mobile uses a focus-trapped hamburger drawer, not a bottom bar.
-  Header search is a US-only command palette (`/` or Cmd/Ctrl+K).
+- Discover is now the Deep-dive Research library: all 500 reports, searchable by
+  company, ticker or title, with sector filters, newest/name/score/sector sorts
+  and two-column editorial rows. The company directory keeps the sector-grouped
+  G/Q/V/T table at `/discover/all-stocks`.
+- Markets lives at `/markets`: the cap-weighted sector heatmap, ETF and sector
+  moves, and today's research board. The homepage no longer carries those
+  sections.
+- Navigation: a 36px continuously scrolling market tape and 72px header sit
+  above inline primary links (Markets, Research, Screener, Portfolios, More).
+  Below 1024px a 64px bottom bar carries Home, Research, Screener, Portfolios and
+  More; Markets and reference links live in the More sheet. Header search is a
+  US-only command palette (`/` or Cmd/Ctrl+K).
 
 ## Design system
 
@@ -137,9 +137,8 @@ pnpm build:screener`.
 - Surfaces are flat: 1px borders, radius 0 and no meaningful shadow. Financial
   numbers use tabular figures; chart series use the light palette in
   `components/charts/chart-theme.ts`.
-- Instrument Sans (UI) and JetBrains Mono (data) are self-hosted from
-  `app/fonts/`
-  and is used for headings, UI, tickers and tabular numbers.
+- Instrument Sans is the only family, self-hosted from `app/fonts/`. It is used
+  for headings, UI, tickers and tabular numbers; nothing is set below 12px.
 
 ## Mobile PWA install prompt
 
@@ -160,11 +159,15 @@ pnpm build:screener`.
 - `app/page.tsx` is a server-rendered product surface. It reads the existing
   screener rows, score dataset, research bundles and portfolio index through
   `lib/homepage-data.ts`; it does not maintain a separate universe.
-- The landing page intentionally stays to the hero, model portfolios, company
-  research, stock screener and final CTA. Small client islands handle the
-  portfolio category filters, hero company switcher and tracked links.
-- `lib/home-portfolio-filters.ts` is shared by the homepage selector and the
-  portfolio showcase so category counts and cards cannot drift.
+- The page is deliberately limited to the hero, latest research, one featured
+  company, model-portfolio cards and a link to Markets. Market heatmap, Markets
+  today, Today's board and the screener preview live on `/markets` or
+  `/screener`.
+- `getFeaturedResearch()` selects one company per UTC day from the research
+  universe with a stable ticker order and a date hash. It does not change on
+  refresh; the page revalidates hourly.
+- `lib/home-portfolio-filters.ts` remains shared by the portfolio page and its
+  showcase; homepage portfolio cards use `getFeaturedPortfolios()`.
 - `lib/events.ts` emits provider-agnostic analytics events to `dataLayer`, a
   `stockmonk:analytics` DOM event and an optional
   `NEXT_PUBLIC_ANALYTICS_ENDPOINT` beacon. No personal data is collected.

@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { StockLogo } from "@/components/stock-logo";
 import {
   formatCompactCurrency,
   formatCurrency,
@@ -43,7 +44,7 @@ function changeClass(value: number | null, withCell = false): string {
   }`;
 }
 
-export function ResearchBoard({ rows }: { rows: HomeCompany[] }) {
+export function TodaysBoard({ rows }: { rows: HomeCompany[] }) {
   const [sort, setSort] = useState<BoardSort>("score");
 
   const sorted = useMemo(() => {
@@ -130,11 +131,19 @@ export function ResearchBoard({ rows }: { rows: HomeCompany[] }) {
                 <td className="px-2.5 py-3.5">
                   <a
                     href={row.href}
-                    className="flex items-baseline gap-2 text-[14.5px] font-semibold text-ink group-hover:underline"
+                    className="flex items-center gap-2.5 text-[14.5px] font-semibold text-ink group-hover:underline"
                   >
-                    <span className="w-12 shrink-0">{row.ticker}</span>
-                    <span className="truncate text-[13.5px] font-normal text-muted">
-                      {row.name}
+                    <StockLogo ticker={row.ticker} size={28} />
+                    <span className="min-w-0">
+                      <span className="flex items-baseline gap-2">
+                        <span className="w-12 shrink-0">{row.ticker}</span>
+                        <span className="truncate text-[13.5px] font-normal text-muted">
+                          {row.name}
+                        </span>
+                      </span>
+                      <span className="mt-0.5 block text-[12px] font-normal text-faint">
+                        {row.sector}
+                      </span>
                     </span>
                   </a>
                 </td>
@@ -175,11 +184,12 @@ export function ResearchBoard({ rows }: { rows: HomeCompany[] }) {
           <a
             key={row.ticker}
             href={row.href}
-            className="flex items-center gap-2 border-b border-line py-4 last:border-b-0"
+            className="flex items-center gap-2.5 border-b border-line py-4 last:border-b-0"
           >
             <span className="w-4 shrink-0 text-[12.5px] text-faint">
               {index + 1}
             </span>
+            <StockLogo ticker={row.ticker} size={34} />
             <span className="min-w-0 flex-1">
               <span className="flex items-baseline gap-1.5">
                 <span className="text-[14.5px] font-semibold text-ink">

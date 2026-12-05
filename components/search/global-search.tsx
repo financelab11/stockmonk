@@ -39,7 +39,7 @@ type PageDestination = {
 
 const PAGES: PageDestination[] = [
   {
-    label: "Discover companies",
+    label: "Deep-dive Research",
     href: "/discover",
     hint: "Research directory",
     keywords: "stocks companies research screener directory",

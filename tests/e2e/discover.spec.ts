@@ -1,122 +1,78 @@
 import { expect, test } from "@playwright/test";
 
-const returns = (text: string | null | undefined) => {
-  const value = Number((text ?? "").replace(/[^0-9.+-]/g, ""));
-  return Number.isFinite(value) ? value : null;
-};
-
-test.describe("discover", () => {
-  test("segmented views keep their routes", async ({ page }) => {
+test.describe("research library", () => {
+  test("renders all 500 reports as an editorial two-column library", async ({
+    page,
+  }) => {
     await page.goto("/discover", { waitUntil: "networkidle" });
-    const tabs = page.locator('nav[aria-label="Company views"] a');
-    await expect(tabs).toHaveCount(3);
-    await expect(tabs.first()).toContainText("Directory");
 
-    await tabs.nth(1).click();
-    await page.waitForURL("**/discover?tab=screens");
     await expect(
-      page.getByRole("heading", { name: "Coverage quality" }),
+      page.getByRole("heading", { level: 1, name: "Deep-dive Research" }),
+    ).toBeVisible();
+    await expect(page.getByText(/500 research reports/)).toBeVisible();
+    await expect(
+      page.getByPlaceholder(/Search companies, tickers/i),
     ).toBeVisible();
 
-    await tabs.nth(2).click();
-    await page.waitForURL("**/discover/all-stocks");
-    await expect(
-      page.getByRole("heading", { name: /Research library/ }),
-    ).toBeVisible();
-    const technologyScores = await page
-      .locator('section[aria-labelledby="sector-technology"] [data-stock-row]')
-      .evaluateAll((rows) =>
-        rows.map((row) => Number(row.getAttribute("data-score"))),
-      );
-    expect(technologyScores.length).toBeGreaterThan(1);
-    expect(technologyScores).toEqual(
-      [...technologyScores].sort((a, b) => b - a),
-    );
+    const rows = page.locator("#research-library [data-research-row]");
+    await expect(rows).toHaveCount(30);
+    await expect(rows.first()).toContainText(/min read/);
+    await expect(rows.first().locator("img")).toHaveCount(1);
+
+    const firstHref = await rows.first().getAttribute("href");
+    expect(firstHref).toMatch(/^\/stocks\//);
   });
 
-  test("defaults to 1Y returns, highest first, and keeps the sort across pages", async ({
+  test("searches by ticker or title and opens the report", async ({ page }) => {
+    await page.goto("/discover", { waitUntil: "networkidle" });
+
+    const input = page.getByPlaceholder(/Search companies, tickers/i);
+    await input.fill("MSFT");
+    await page.getByRole("button", { name: "Search research" }).click();
+
+    await expect(page).toHaveURL(/\/discover\?.*q=MSFT/);
+    const rows = page.locator("#research-library [data-research-row]");
+    await expect(rows).toHaveCount(1);
+    await expect(rows.first()).toContainText("Microsoft");
+    await rows.first().click();
+    await expect(page).toHaveURL(/\/stocks\/MSFT/);
+  });
+
+  test("sector filtering and sorting compose with pagination", async ({
     page,
   }) => {
-    await page.goto("/discover", { waitUntil: "domcontentloaded" });
-
-    await expect(page.locator('select[name="sort"]')).toHaveValue(
-      "v2Composite",
-    );
-    await expect(page.getByText("Sorted by Stockmonk Score")).toBeVisible();
-
-    const firstScore = Number(
-      await page
-        .locator("#directory [data-stock-row]")
-        .first()
-        .getAttribute("data-score"),
-    );
-    const secondScore = Number(
-      await page
-        .locator("#directory [data-stock-row]")
-        .nth(1)
-        .getAttribute("data-score"),
-    );
-    expect(firstScore).toBeGreaterThanOrEqual(secondScore);
-
-    await page.goto("/discover?sort=return1y", {
-      waitUntil: "domcontentloaded",
+    await page.goto("/discover?sector=Technology&sort=name", {
+      waitUntil: "networkidle",
     });
-    const first = returns(
-      await page
-        .locator("#directory [data-stock-row]")
-        .first()
-        .getAttribute("data-return1y"),
-    );
-    const second = returns(
-      await page
-        .locator("#directory [data-stock-row]")
-        .nth(1)
-        .getAttribute("data-return1y"),
-    );
-    expect(first).not.toBeNull();
-    expect(second).not.toBeNull();
-    expect(first!).toBeGreaterThanOrEqual(second!);
 
-    await page.goto("/discover?sort=name", { waitUntil: "domcontentloaded" });
-    await expect(page.locator('select[name="sort"]')).toHaveValue("name");
-    const hrefs = await page
+    await expect(page.getByLabel("Sector")).toHaveValue("Technology");
+    await expect(page.getByLabel("Sort research")).toHaveValue("name");
+    const rows = page.locator("#research-library [data-research-row]");
+    await expect(rows.first()).toContainText("Technology");
+
+    const nextHref = await page
       .locator('nav[aria-label="Research pagination"] a')
-      .evaluateAll((links) =>
-        links.map((link) => link.getAttribute("href") ?? ""),
-      );
-    expect(hrefs.some((href) => href.includes("sort=name"))).toBe(true);
+      .filter({ hasText: "Next" })
+      .getAttribute("href");
+    expect(nextHref).toContain("sort=name");
+    expect(nextHref).toContain("sector=Technology");
   });
 
-  test("filters compose with sorting and can be cleared", async ({ page }) => {
-    await page.goto("/discover?sector=technology&q=nvda", {
-      waitUntil: "networkidle",
-    });
-
-    await expect(page.getByText("Showing 1 of 1")).toBeVisible();
-    await expect(page.locator("#directory [data-stock-row]")).toHaveCount(1);
-    await expect(
-      page.locator("#directory [data-stock-row]").first(),
-    ).toContainText("Technology");
-
-    await page.getByRole("link", { name: "Clear all" }).click();
-    await page.waitForURL("**/discover");
-    await expect(page.getByText("500 research names")).toBeVisible();
-  });
-
-  test("additional filters survive existing sort and sector changes", async ({
+  test("keeps the directory and screener routes reachable", async ({
     page,
   }) => {
-    await page.goto("/discover?minCap=100&sort=name", {
-      waitUntil: "networkidle",
-    });
-
-    await expect(page.getByText("Market cap ≥ $100B")).toBeVisible();
-    await page.locator('select[name="sort"]').selectOption("growth");
-    await page.waitForURL(/minCap=100/);
-    await page.waitForURL(/sort=growth/);
+    await page.goto("/discover", { waitUntil: "networkidle" });
+    await expect(
+      page.getByRole("link", { name: "Company directory" }),
+    ).toHaveAttribute("href", "/discover/all-stocks");
+    await expect(
+      page.getByRole("link", { name: "Screener", exact: true }).first(),
+    ).toHaveAttribute("href", "/screener");
   });
 
-  test("mobile discovery tabs do not overflow", async ({ page }) => {
+  test("is a single column on mobile without horizontal overflow", async ({
+    page,
+  }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto("/discover", { waitUntil: "networkidle" });
 
@@ -127,8 +83,9 @@ test.describe("discover", () => {
     );
     expect(overflow).toBe(0);
 
-    const views = page.locator('nav[aria-label="Company views"] a');
-    await expect(views.first()).toBeVisible();
-    expect(await views.count()).toBeGreaterThanOrEqual(3);
+    const columns = await page
+      .locator("#research-library")
+      .evaluate((element) => getComputedStyle(element).gridTemplateColumns);
+    expect(columns.split(" ")).toHaveLength(1);
   });
 });

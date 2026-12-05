@@ -1,11 +1,17 @@
 export const PRIMARY_NAV = [
-  { href: "/discover", label: "Discover" },
+  { href: "/markets", label: "Markets" },
+  { href: "/discover", label: "Research" },
   { href: "/screener", label: "Screener" },
   { href: "/portfolio", label: "Portfolios" },
 ] as const;
 
 /** Everything that does not fit in the primary header or bottom bar. */
 export const MORE_NAV = [
+  {
+    href: "/markets",
+    label: "Markets",
+    hint: "Heatmap, sector moves and today's board",
+  },
   {
     href: "/watchlist",
     label: "Watchlist",

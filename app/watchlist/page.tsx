@@ -59,10 +59,10 @@ export default function WatchlistPage() {
             </p>
           </div>
           <a
-            href="/discover"
+            href="/discover/all-stocks"
             className="inline-flex h-8 items-center border border-line-strong bg-surface px-2.5 text-[13px] font-semibold text-ink hover:bg-paper-deep"
           >
-            Add companies
+            Company directory
           </a>
         </div>
       </header>

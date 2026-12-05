@@ -19,9 +19,10 @@ export const FOOTER_COLUMNS = [
   {
     title: "Research",
     links: [
+      { href: "/markets", label: "Markets" },
       { href: "/portfolio", label: "Model portfolios" },
-      { href: "/discover", label: "Discover" },
-      { href: "/discover/all-stocks", label: "All research" },
+      { href: "/discover", label: "Research library" },
+      { href: "/discover/all-stocks", label: "All companies" },
       { href: "/screener", label: "US screener" },
       { href: "/framework", label: "Framework" },
       { href: "/watchlist", label: "Watchlist" },

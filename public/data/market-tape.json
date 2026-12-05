@@ -8,6 +8,24 @@
       "change": 0.016213192297017676
     },
     {
+      "ticker": "QQQ",
+      "label": "Nasdaq 100 ETF",
+      "price": 650.989990234375,
+      "change": 0.02691148510986907
+    },
+    {
+      "ticker": "DIA",
+      "label": "Dow Jones ETF",
+      "price": 507.6000061035156,
+      "change": 0.012627959440179248
+    },
+    {
+      "ticker": "IWM",
+      "label": "Russell 2000 ETF",
+      "price": 273.7900085449219,
+      "change": 0.018298856388158757
+    },
+    {
       "ticker": "NVDA",
       "label": "NVIDIA",
       "price": 152.55,
@@ -42,6 +60,66 @@
       "label": "Meta Platforms",
       "price": 633.47,
       "change": 0.0072
+    },
+    {
+      "ticker": "AVGO",
+      "label": "Broadcom",
+      "price": 324.3,
+      "change": 0.0383
+    },
+    {
+      "ticker": "TSLA",
+      "label": "Tesla",
+      "price": 413.73,
+      "change": 0.0343
+    },
+    {
+      "ticker": "JPM",
+      "label": "JPMorgan Chase",
+      "price": 322.31,
+      "change": -0.002
+    },
+    {
+      "ticker": "LLY",
+      "label": "Eli Lilly",
+      "price": 1394.3199,
+      "change": 0.0014
+    },
+    {
+      "ticker": "XOM",
+      "label": "Exxon Mobil",
+      "price": 161.5,
+      "change": 0.0082
+    },
+    {
+      "ticker": "WMT",
+      "label": "Walmart",
+      "price": 130.03,
+      "change": -0.0233
+    },
+    {
+      "ticker": "V",
+      "label": "Visa",
+      "price": 428.75,
+      "change": -0.0019
+    },
+    {
+      "ticker": "UNH",
+      "label": "UnitedHealth",
+      "price": 355.13,
+      "change": 0.0106
+    },
+    {
+      "ticker": "COST",
+      "label": "Costco",
+      "price": 1079.73,
+      "change": -0.0165
+    },
+    {
+      "ticker": "NFLX",
+      "label": "Netflix",
+      "price": 61.58,
+      "change": 0.0107
     }
   ]
 }

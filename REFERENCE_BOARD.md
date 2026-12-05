@@ -28,18 +28,22 @@ resolves `--font-mono` to Instrument Sans; Stockmonk mirrors that stack.
 | Instrument Sans throughout, 15px body                              | One self-hosted family, tabular figures for numbers, nothing below 12px |
 | Market tape at 36px on `#0b0b0b`                                   | Real Stockmonk quotes (SPY + large caps), no invented indices           |
 | 72px white header with a rectangular search field                  | Same rhythm; Stockmonk wordmark and search palette                      |
-| Primary links inline in the header, secondary links in a More menu | Discover, Screener, Portfolios, More; Watchlist and reference in More   |
-| 64px mobile bottom bar                                             | Home, Discover, Screener, Portfolios, More sheet                        |
+| Primary links inline in the header, secondary links in a More menu | Markets, Research, Screener, Portfolios, More                           |
+| 64px mobile bottom bar                                             | Home, Research, Screener, Portfolios, More sheet                        |
 | 1440px content width                                               | Same max width; 20px mobile and 32px desktop gutters                    |
 | Page title 32/600, section title 22/600                            | Shared page-header rules and section headings                           |
 | Flat white cards, 1px `#e6e6e6`, radius 0                          | `card`, `terminal-panel`, square controls                               |
 | Orange primary action, black secondary                             | Orange "Open screener"; black active segmented items                    |
-| Dense sortable tables with tinted change cells                     | Discover, screener, research board, portfolio tables                    |
+| Dense sortable tables with tinted change cells                     | Screener, research board, portfolio tables                              |
 | Market heatmap: area = cap, colour = return                        | Real top-cap companies from the Stockmonk universe                      |
-| Right-side market summary panel                                    | SPY quote + real sector medians, not fake indices                       |
+| Right-side market summary panel                                    | Four real ETFs + sector medians, not fake indices                       |
 | Company page: price, chart, metric strip, tabs                     | Same hierarchy, with StockMonk's report title and evidence              |
 | Street Grid filter panel with histogram ranges                     | Existing screener sidebar, restyled                                     |
 | Quiet hover states, short transitions                              | 120–180ms colour/border transitions, reduced-motion support             |
+| Continuous exchange-style ticker tape                              | 20 real US stocks and ETFs, seamless CSS loop, pause on hover           |
+| Dated research index                                               | Deep-dive Research library, 500 reports, two editorial columns          |
+| Market heatmap and session briefing                                | Dedicated `/markets` page with logos, hover detail and today's board    |
+| Compact featured-company research card                             | One deterministic daily company, sparkline, four metrics and score      |
 
 ## What was deliberately not copied
 
@@ -64,5 +68,8 @@ resolves `--font-mono` to Instrument Sans; Stockmonk mirrors that stack.
    data lead; the marketing copy lives in one restrained CTA band.
 5. **One component language.** The same buttons, tabs, chips, tables and charts
    appear on Discover, Screener, company, score, portfolio and editorial pages.
-6. **No fabricated market data.** The Stockmonk universe is the source for every
+6. **Research is the product.** The research library, daily featured report and
+   latest-research list carry the homepage; dashboards live on Markets and the
+   screener instead of competing with the editorial surface.
+7. **No fabricated market data.** The Stockmonk universe is the source for every
    quote, sector median and heatmap tile.

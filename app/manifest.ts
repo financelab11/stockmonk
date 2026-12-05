@@ -43,10 +43,17 @@ export default function manifest(): MetadataRoute.Manifest {
     ],
     shortcuts: [
       {
-        name: "Discover",
-        short_name: "Discover",
-        description: "Featured research and data-quality screens",
+        name: "Research",
+        short_name: "Research",
+        description: "500 company research reports",
         url: "/discover",
+        icons: [{ src: "/icons/icon-192.png", sizes: "192x192" }],
+      },
+      {
+        name: "Markets",
+        short_name: "Markets",
+        description: "Heatmap, sector moves and today's board",
+        url: "/markets",
         icons: [{ src: "/icons/icon-192.png", sizes: "192x192" }],
       },
       {

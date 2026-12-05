@@ -10,6 +10,7 @@ test.describe("responsive layout", () => {
       "/portfolio/ai-infrastructure-leaders/report",
       "/discover",
       "/discover/all-stocks",
+      "/markets",
       "/framework",
       "/stocks/NVDA",
       "/watchlist",
@@ -27,8 +28,14 @@ test.describe("responsive layout", () => {
   test("shows the correct navigation for the viewport", async ({ page }) => {
     await page.goto("/", { waitUntil: "networkidle" });
     const width = page.viewportSize()?.width ?? 1280;
-    const headerNav = page.getByRole("navigation", { name: "Primary", exact: true });
-    const bottomBar = page.getByRole("navigation", { name: "Mobile primary", exact: true });
+    const headerNav = page.getByRole("navigation", {
+      name: "Primary",
+      exact: true,
+    });
+    const bottomBar = page.getByRole("navigation", {
+      name: "Mobile primary",
+      exact: true,
+    });
 
     if (width < 1024) {
       await expect(bottomBar).toBeVisible();

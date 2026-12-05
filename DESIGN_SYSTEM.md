@@ -81,13 +81,22 @@ orange is reserved for primary actions, selection and the tape accent.
 
 ## Layout
 
-- **Market tape:** 36px tall, full width, horizontally scrollable on mobile.
+- **Market tape:** 36px tall, full width, continuously scrolling with duplicated
+  content for a seamless loop; pauses on hover/focus and stops under reduced
+  motion.
 - **Header:** 72px desktop, 64px mobile. Logo, inline primary nav, search; the
-  More menu holds Watchlist, methodology, data sources and About.
+  More menu holds Markets on mobile, Watchlist, methodology, data sources and
+  About.
 - **Navigation:** desktop links live in the header itself; there is no icon
-  rail. Below 1024px a fixed 64px bottom bar carries Home, Discover, Screener,
+  rail. Below 1024px a fixed 64px bottom bar carries Home, Research, Screener,
   Portfolios and More, with everything else in the More sheet.
 - **Content:** `.container-page` at 1440px, 20px mobile padding, 32px desktop.
+- **Homepage:** 50/50 hero split on desktop, stacked on mobile; the research
+  preview and portfolio cards use 2–3 column grids that collapse to one column.
+- **Research library:** two editorial columns from 1024px, one column on mobile;
+  a candidate table is not used on this page.
+- **Markets:** heatmap plus a 360px sticky briefing rail on wide screens; a
+  stacked heatmap, briefing and board below that.
 - **Reading pages:** 920px max width; research prose is limited to `72ch`.
 - **Company reports:** 190px sticky TOC + fluid article; peer tables can use the
   full article width.
@@ -106,6 +115,47 @@ orange is reserved for primary actions, selection and the tape accent.
 - The mobile bottom bar uses 64px targets with 13px labels and a 2px top rule on
   the active item. The More sheet is focus-trapped and lists the remaining
   destinations with descriptions.
+- The official monk mark is the only brand asset in the header and footer; do
+  not substitute a drawn monogram.
+
+### Ticker
+
+- Black 36px strip with 12.5–13px tabular quotes.
+- Green for positive moves, muted red for negative moves, white tickers.
+- One duplicated track supplies the seamless loop; the duplicate is
+  `aria-hidden`.
+- The strip pauses on hover or keyboard focus and becomes a normal scroll
+  region when reduced motion is requested.
+
+### Homepage
+
+- The hero is editorial, not a dashboard: one headline, one supporting
+  paragraph, two CTAs, three figures and a bordered product visual with six real
+  company logos and daily moves.
+- Latest research is a two-column editorial list with logos, ticker, sector,
+  title, date and two-line summary.
+- The featured company preview shows only identity, price/change, a sparkline,
+  headline, four metrics and the score. It must not become a full financial
+  dashboard.
+- Portfolio cards show icon, name, category, description, 1Y simulated return
+  and volatility. No 1M, holdings, focus or minimum-capital columns.
+
+### Research library
+
+- Page title is "Deep-dive Research"; the page is a research library, not a
+  company screener.
+- Titles are the primary element at 18px; ticker/name/sector and publication
+  date are secondary.
+- Search covers company name, ticker and research title. Sector and sort are
+  URL-backed so filtered views can be shared.
+- Archived coverage stays in the library and is labelled.
+
+### Markets
+
+- Heatmap tiles carry company logos where the tile has room, ticker and return;
+  the focus/hover rail names the company, sector, market cap and period return.
+- Mobile heatmap rows are single-column and include logos, names and returns.
+- Today's board keeps its sort tabs and adds logos to every row.
 
 ### Page headers
 

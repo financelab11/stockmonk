@@ -1,7 +1,6 @@
 import "server-only";
 
-import { annualRevenueSeries, sparklinePoints } from "./analytics";
-import { getResearchBundle, getPrices } from "./data";
+import { getResearchBundle } from "./data";
 import { getV2Score, getV2Scores } from "./scores-v2-data";
 import { getPortfolioIndex } from "./portfolios/data";
 import {
@@ -15,8 +14,6 @@ import { getStockStory } from "@/content/stocks";
 import type {
   HomeCompany,
   HomeFeaturedResearch,
-  HomeHeroCompany,
-  HomeQuickScreen,
   HomeResearchItem,
   HomeStats,
 } from "./homepage-types";
@@ -91,31 +88,6 @@ export function getHomepageStatistics(): HomeStats {
   };
 }
 
-export function getHeroCompanies(): HomeHeroCompany[] {
-  const rows = getScreenerRows();
-  const eligible = rows.filter(
-    (row) => !row.archived && row.research && finite(row.v2Composite),
-  );
-  const preferred = ["NVDA", "MSFT", "LLY"]
-    .map((ticker) => eligible.find((row) => row.ticker === ticker))
-    .filter((row): row is ScreenerRow => Boolean(row));
-  const picks = [...preferred];
-  for (const row of sortBy(eligible, "v2Composite")) {
-    if (picks.length >= 3) break;
-    if (!picks.some((item) => item.ticker === row.ticker)) picks.push(row);
-  }
-
-  return picks.slice(0, 3).map((row) => {
-    const prices = getPrices(row.ticker, "1Y").slice(-90);
-    return {
-      ...toCompany(row),
-      sparkPath: sparklinePoints(prices, 280, 64),
-      sparkFirst: prices[0]?.c ?? null,
-      sparkLast: prices[prices.length - 1]?.c ?? null,
-    };
-  });
-}
-
 export function getFeaturedPortfolios(): PortfolioSummary[] {
   const all = getPortfolioIndex().portfolios;
   const selected = new Map<string, PortfolioSummary>();
@@ -129,39 +101,40 @@ export function getFeaturedPortfolios(): PortfolioSummary[] {
   return [...selected.values()].sort((a, b) => a.popularity - b.popularity);
 }
 
-export function getFeaturedResearch(): HomeFeaturedResearch | null {
-  const rows = getScreenerRows();
-  const eligible = rows.filter(
+export function getFeaturedResearch(
+  day: Date = new Date(),
+): HomeFeaturedResearch | null {
+  const rows = getScreenerRows().filter(
     (row) => row.research && !row.archived && finite(row.v2Composite),
   );
-  const ranked = sortBy(eligible, "v2Composite");
-  const preferred = ["NVDA", "MSFT", "LLY"]
-    .map((ticker) => ranked.find((row) => row.ticker === ticker))
-    .filter((row): row is ScreenerRow => Boolean(row));
-  const candidates = [
-    ...preferred,
-    ...ranked.filter(
-      (row) => !preferred.some((item) => item.ticker === row.ticker),
-    ),
-  ].slice(0, 8);
+  // A stable ticker order plus a date-derived offset makes the featured company
+  // deterministic for the whole UTC day without changing on every refresh.
+  const candidates = rows
+    .filter((row) => getStockStory(row.ticker) != null)
+    .sort((a, b) => a.ticker.localeCompare(b.ticker));
+  if (!candidates.length) return null;
 
-  for (const row of candidates) {
+  const dayKey = day.toISOString().slice(0, 10);
+  let hash = 0;
+  for (const character of dayKey) {
+    hash = (hash * 31 + character.charCodeAt(0)) >>> 0;
+  }
+  const start = hash % candidates.length;
+
+  for (let offset = 0; offset < candidates.length; offset += 1) {
+    const row = candidates[(start + offset) % candidates.length];
     const bundle = getResearchBundle(row.ticker);
-    if (!bundle) continue;
     const story = getStockStory(row.ticker);
+    if (!bundle || !story) continue;
     const score = getV2Score(row.ticker);
     const data = bundle.data;
     return {
       company: toCompany(row),
-      title: story?.title ?? `${data.name}: business and financial research`,
+      title: story.title,
       dek:
-        story?.dek ??
+        story.dek ??
         data.description ??
         `A structured review of ${data.name}'s financial statements and market position.`,
-      chartPoints: annualRevenueSeries(data, 6),
-      chartTitle: "Revenue and operating margin",
-      chartDescription:
-        "Annual revenue and operating margin. Hover or use the accessible table for exact values.",
       scoreRecord: {
         growth: row.v2Growth,
         quality: row.v2Quality,
@@ -230,13 +203,6 @@ export function getResearchBoardCompanies(): HomeCompany[] {
     .map(toCompany);
 }
 
-export function getScreenerPreviewRows(count = 10): ScreenerRow[] {
-  const rows = getScreenerRows().filter(
-    (row) => !row.archived && finite(row.v2Composite),
-  );
-  return sortBy(rows, "v2Composite").slice(0, count);
-}
-
 export function getResearchHighlights(count = 6): HomeResearchItem[] {
   const rows = getScreenerRows().filter(
     (row) => row.research && !row.archived && finite(row.v2Composite),
@@ -266,89 +232,4 @@ export function getResearchHighlights(count = 6): HomeResearchItem[] {
   );
 
   return items.slice(0, count);
-}
-
-export function getQuickScreens(): HomeQuickScreen[] {
-  const rows = getScreenerRows();
-  const definitions: Array<{
-    id: string;
-    title: string;
-    description: string;
-    criteria: string;
-    href: string;
-    predicate: (row: ScreenerRow) => boolean;
-    sort:
-      "v2Composite" | "v2Growth" | "v2Quality" | "v2Valuation" | "v2Technical";
-  }> = [
-    {
-      id: "growth",
-      title: "High-growth companies",
-      description: "Top growth scores across revenue, earnings and estimates.",
-      criteria: "Growth score 70+",
-      href: "/screener?v2GrowthMin=70&sort=v2Growth&dir=desc",
-      predicate: (row) => (row.v2Growth ?? -Infinity) >= 70,
-      sort: "v2Growth",
-    },
-    {
-      id: "quality",
-      title: "High-quality businesses",
-      description: "Returns, margins and cash conversion in the top band.",
-      criteria: "Quality score 70+",
-      href: "/screener?v2QualityMin=70&sort=v2Quality&dir=desc",
-      predicate: (row) => (row.v2Quality ?? -Infinity) >= 70,
-      sort: "v2Quality",
-    },
-    {
-      id: "valuation",
-      title: "Attractive valuations",
-      description: "Strong valuation scores versus own history and peers.",
-      criteria: "Valuation score 70+",
-      href: "/screener?v2ValuationMin=70&sort=v2Valuation&dir=desc",
-      predicate: (row) => (row.v2Valuation ?? -Infinity) >= 70,
-      sort: "v2Valuation",
-    },
-    {
-      id: "momentum",
-      title: "Strong momentum",
-      description:
-        "Improving trend, relative strength and technical structure.",
-      criteria: "Technical score 70+",
-      href: "/screener?v2TechnicalMin=70&sort=v2Technical&dir=desc",
-      predicate: (row) => (row.v2Technical ?? -Infinity) >= 70,
-      sort: "v2Technical",
-    },
-    {
-      id: "composite",
-      title: "High Stockmonk Scores",
-      description:
-        "The most balanced four-factor scores in the research universe.",
-      criteria: "Stockmonk Score 75+",
-      href: "/screener?v2CompositeMin=75&sort=v2Composite&dir=desc",
-      predicate: (row) => (row.v2Composite ?? -Infinity) >= 75,
-      sort: "v2Composite",
-    },
-    {
-      id: "ai-infrastructure",
-      title: "AI infrastructure leaders",
-      description:
-        "Compute, power and data-centre businesses in the AI build-out.",
-      criteria: "AI Infrastructure & Power",
-      href: "/screener?group=AI%20Infrastructure%20%26%20Power&sort=v2Composite&dir=desc",
-      predicate: (row) => row.group === "AI Infrastructure & Power",
-      sort: "v2Composite",
-    },
-  ];
-
-  return definitions.map((definition) => {
-    const matched = rows.filter(definition.predicate);
-    return {
-      id: definition.id,
-      title: definition.title,
-      description: definition.description,
-      criteria: definition.criteria,
-      count: matched.length,
-      href: definition.href,
-      featured: sortBy(matched, definition.sort).slice(0, 3).map(toCompany),
-    };
-  });
 }

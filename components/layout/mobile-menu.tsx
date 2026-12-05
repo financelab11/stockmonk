@@ -66,7 +66,12 @@ const SECONDARY = [
     hint: "SEC EDGAR and market data",
     icon: Database,
   },
-  { href: "/about", label: "About", hint: "The desk and its rules", icon: Info },
+  {
+    href: "/about",
+    label: "About",
+    hint: "The desk and its rules",
+    icon: Info,
+  },
 ] as const;
 
 function isActive(pathname: string, href: string): boolean {
@@ -174,13 +179,13 @@ export function MobileMenu({ asOf }: { asOf: string | null }) {
                           className="size-[17px] shrink-0 stroke-[1.7]"
                         />
                         <span className="min-w-0 flex-1">
-                          <span className="block text-[13px] font-semibold">
+                          <span className="block text-[13.5px] font-semibold">
                             {item.label}
                             {item.href === "/watchlist" && tickers.length > 0
                               ? ` (${tickers.length})`
                               : ""}
                           </span>
-                          <span className="block truncate text-[10.5px] text-muted">
+                          <span className="block truncate text-[11.5px] text-muted">
                             {item.hint}
                           </span>
                         </span>
@@ -212,10 +217,10 @@ export function MobileMenu({ asOf }: { asOf: string | null }) {
                           className="size-[15px] shrink-0 stroke-[1.7]"
                         />
                         <span className="min-w-0 flex-1">
-                          <span className="block text-[12px] font-medium">
+                          <span className="block text-[12.5px] font-medium">
                             {item.label}
                           </span>
-                          <span className="block truncate text-[10px] text-muted">
+                          <span className="block truncate text-[11px] text-muted">
                             {item.hint}
                           </span>
                         </span>
@@ -227,13 +232,13 @@ export function MobileMenu({ asOf }: { asOf: string | null }) {
             </nav>
 
             <div className="border-t border-line px-4 py-3">
-              <p className="text-[10px] text-muted">
+              <p className="text-[11px] text-muted">
                 Market data{" "}
                 <span className="font-medium text-ink">
                   {asOf ? formatDate(asOf) : "latest available session"}
                 </span>
               </p>
-              <p className="mt-0.5 text-[9.5px] leading-relaxed text-faint">
+              <p className="mt-0.5 text-[11px] leading-relaxed text-faint">
                 Descriptive research, not investment advice.
               </p>
             </div>

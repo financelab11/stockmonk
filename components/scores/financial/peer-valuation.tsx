@@ -23,7 +23,7 @@ export function PeerValuation({ record }: { record: V2ScoreRecord }) {
 
   if (!rows.length) {
     return (
-      <div className="rounded-lg border border-line bg-paper-deep px-4 py-6 text-center text-[12.5px] text-muted">
+      <div className="rounded-lg border border-line bg-paper-deep px-4 py-6 text-center text-[13px] text-muted">
         Peer-relative valuation scores are not available for this company.
       </div>
     );
@@ -37,14 +37,14 @@ export function PeerValuation({ record }: { record: V2ScoreRecord }) {
       >
         Relative to comparable companies
       </h3>
-      <p className="mt-1 max-w-xl text-[11.5px] leading-relaxed text-muted">
+      <p className="mt-1 max-w-xl text-[12px] leading-relaxed text-muted">
         Each multiple is compared with the peer median. A score of 100 is the
         cheapest end of the peer range; 0 is the most expensive.
       </p>
       <div className="mt-3 divide-y divide-line rounded-lg border border-line bg-surface">
         {rows.map((row) => (
           <div key={row.id} className="flex items-center gap-3 px-4 py-2.5">
-            <span className="min-w-0 flex-1 text-[12px] text-ink-soft">
+            <span className="min-w-0 flex-1 text-[12.5px] text-ink-soft">
               {row.label}
             </span>
             <div
@@ -60,7 +60,7 @@ export function PeerValuation({ record }: { record: V2ScoreRecord }) {
                 style={{ width: `${Math.max(0, Math.min(100, row.value))}%` }}
               />
             </div>
-            <span className="tabular w-14 text-right text-[12px] font-semibold text-ink">
+            <span className="tabular w-14 text-right text-[12.5px] font-semibold text-ink">
               {formatScore(row.value)}
             </span>
           </div>

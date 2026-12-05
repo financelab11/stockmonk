@@ -24,7 +24,9 @@ export function StatTile({
     <div className={`stat-tile ${className}`}>
       <p className="stat-label">{label}</p>
       <p className={`stat-value ${valueTone}`}>{value}</p>
-      {hint && <p className="mt-1 text-[10.5px] leading-snug text-muted">{hint}</p>}
+      {hint && (
+        <p className="mt-1 text-[11.5px] leading-snug text-muted">{hint}</p>
+      )}
     </div>
   );
 }

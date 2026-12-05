@@ -2,7 +2,7 @@
 
 import { Cell, Pie, PieChart, ResponsiveContainer, Tooltip } from "recharts";
 import { formatCompactCurrency, formatPercent } from "@/lib/format";
-import { CHART, tooltipStyle } from "./chart-theme";
+import { CHART, tooltipStyle, chartAnimation } from "./chart-theme";
 
 const COLORS = [
   CHART.green,
@@ -25,7 +25,7 @@ export default function MixDonut({
 }) {
   if (!data.length) {
     return (
-      <p className="p-4 text-[12px] text-muted">No segment mix available.</p>
+      <p className="p-4 text-[12.5px] text-muted">No segment mix available.</p>
     );
   }
 
@@ -35,6 +35,7 @@ export default function MixDonut({
         <ResponsiveContainer width="100%" height="100%">
           <PieChart>
             <Pie
+              {...chartAnimation}
               data={data}
               dataKey="revenue"
               nameKey="name"
@@ -63,7 +64,7 @@ export default function MixDonut({
         {data.map((item, index) => (
           <li
             key={item.name}
-            className="flex items-center gap-1.5 text-[10.5px] text-ink-soft"
+            className="flex items-center gap-1.5 text-[11.5px] text-ink-soft"
           >
             <span
               className="size-2 shrink-0 rounded-full"

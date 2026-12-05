@@ -39,17 +39,17 @@ export function StockCard({
             <Link
               prefetch={false}
               href={href}
-              className="text-[12px] font-semibold text-ink hover:underline"
+              className="text-[12.5px] font-semibold text-ink hover:underline"
             >
               {entry.ticker}
             </Link>
             {entry.isResearch && (
-              <span className="text-[8px] font-medium uppercase tracking-[0.06em] text-faint">
+              <span className="text-[10.5px] font-medium uppercase tracking-[0.06em] text-faint">
                 Research
               </span>
             )}
             {entry.archived && (
-              <span className="border border-line px-1 py-0.5 text-[8px] font-medium text-muted">
+              <span className="border border-line px-1 py-0.5 text-[10.5px] font-medium text-muted">
                 Archived
               </span>
             )}
@@ -57,12 +57,14 @@ export function StockCard({
           <Link
             prefetch={false}
             href={href}
-            className="mt-0.5 block truncate text-[10.5px] text-muted hover:text-ink"
+            className="mt-0.5 block truncate text-[11.5px] text-muted hover:text-ink"
             title={entry.name}
           >
             {entry.name}
           </Link>
-          <p className="mt-0.5 truncate text-[9px] text-faint">{entry.sector}</p>
+          <p className="mt-0.5 truncate text-[10.5px] text-faint">
+            {entry.sector}
+          </p>
         </div>
         {showWatchlist && <WatchlistButton ticker={entry.ticker} compact />}
       </div>
@@ -75,9 +77,9 @@ export function StockCard({
               : "N/A"}
           </p>
           <div className="mt-1 flex items-baseline gap-1.5">
-            <PriceChange value={entry.changePct} className="text-[10.5px]" />
-            <span className="text-[8.5px] text-faint">1D</span>
-            <span className="tabular ml-1 text-[9.5px] text-muted">
+            <PriceChange value={entry.changePct} className="text-[11.5px]" />
+            <span className="text-[10.5px] text-faint">1D</span>
+            <span className="tabular ml-1 text-[11px] text-muted">
               {formatSignedPercent(entry.return1y)} 1Y
             </span>
           </div>
@@ -95,33 +97,33 @@ export function StockCard({
 
       <dl className="mt-3 grid grid-cols-3 gap-2 border-y border-line py-2">
         <div>
-          <dt className="text-[8px] uppercase tracking-[0.04em] text-faint">
+          <dt className="text-[10.5px] uppercase tracking-[0.04em] text-faint">
             Mkt cap
           </dt>
-          <dd className="tabular mt-0.5 text-[10.5px] font-semibold text-ink">
+          <dd className="tabular mt-0.5 text-[11.5px] font-semibold text-ink">
             {formatCompactCurrency(entry.marketCap, currency)}
           </dd>
         </div>
         <div>
-          <dt className="text-[8px] uppercase tracking-[0.04em] text-faint">
+          <dt className="text-[10.5px] uppercase tracking-[0.04em] text-faint">
             Revenue
           </dt>
-          <dd className="tabular mt-0.5 text-[10.5px] font-semibold text-ink">
+          <dd className="tabular mt-0.5 text-[11.5px] font-semibold text-ink">
             {formatCompactCurrency(entry.revenueTtm, currency)}
           </dd>
         </div>
         <div>
-          <dt className="text-[8px] uppercase tracking-[0.04em] text-faint">
+          <dt className="text-[10.5px] uppercase tracking-[0.04em] text-faint">
             Op margin
           </dt>
-          <dd className="tabular mt-0.5 text-[10.5px] font-semibold text-ink">
+          <dd className="tabular mt-0.5 text-[11.5px] font-semibold text-ink">
             {formatPercent(entry.operatingMargin)}
           </dd>
         </div>
       </dl>
 
       {showWhy && (
-        <p className="mt-2 line-clamp-2 text-[9.5px] leading-relaxed text-muted">
+        <p className="mt-2 line-clamp-2 text-[11px] leading-relaxed text-muted">
           {whyInteresting(entry)}
         </p>
       )}
@@ -131,7 +133,7 @@ export function StockCard({
         <Link
           prefetch={false}
           href={href}
-          className="inline-flex items-center gap-0.5 text-[9.5px] font-semibold text-ink hover:underline"
+          className="inline-flex items-center gap-0.5 text-[11px] font-semibold text-ink hover:underline"
         >
           Research
           <ArrowUpRight aria-hidden="true" className="size-3" />

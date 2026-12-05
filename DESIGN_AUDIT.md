@@ -16,26 +16,26 @@ language while leaving the data engine and routes intact.
 
 ## Problems in the previous build
 
-| Area | Issue |
-|---|---|
-| Shell | Dark 248px sidebar plus a marketing-style header; no market context above the fold. |
-| Home | Hero-led landing page; the heatmap, screen table and research board were not the product. |
-| Typography | Newsreader display + Inter UI; numbers and headings did not share a terminal language. |
-| Surfaces | Rounded cards, soft shadows and repeated three-column grids. |
-| Colour | Warm paper and forest green; saffron used as a general accent rather than a signal. |
-| Discover | Card-like research rows with low scan density and mini progress bars. |
-| Screener | Strong table, but rounded controls and a card-style filter panel. |
-| Company | A large editorial title and KPI cards before the chart; no single company header pattern. |
-| Portfolios | Dark hero, card library and a dark performance panel inside a white page. |
-| Charts | Mixed dark/cream chart backgrounds and old series colours. |
-| Mobile | Bottom navigation and a mixed set of sheet styles. |
+| Area       | Issue                                                                                     |
+| ---------- | ----------------------------------------------------------------------------------------- |
+| Shell      | Dark 248px sidebar plus a marketing-style header; no market context above the fold.       |
+| Home       | Hero-led landing page; the heatmap, screen table and research board were not the product. |
+| Typography | Newsreader display + Inter UI; numbers and headings did not share a terminal language.    |
+| Surfaces   | Rounded cards, soft shadows and repeated three-column grids.                              |
+| Colour     | Warm paper and forest green; saffron used as a general accent rather than a signal.       |
+| Discover   | Card-like research rows with low scan density and mini progress bars.                     |
+| Screener   | Strong table, but rounded controls and a card-style filter panel.                         |
+| Company    | A large editorial title and KPI cards before the chart; no single company header pattern. |
+| Portfolios | Dark hero, card library and a dark performance panel inside a white page.                 |
+| Charts     | Mixed dark/cream chart backgrounds and old series colours.                                |
+| Mobile     | Bottom navigation and a mixed set of sheet styles.                                        |
 
 ## What changed
 
 - **One shell:** 36px market tape, 68px white header, 80px rail, mobile drawer and
   a white footer on every route.
-- **One type system:** self-hosted Instrument Sans for UI, headings, tickers and
-  tabular numbers; serif removed.
+- **One type system:** self-hosted Instrument Sans for UI and headings,
+  JetBrains Mono for tickers, tables and tabular numbers; serif removed.
 - **One surface language:** white, 1px hairlines, radius 0, no card shadows.
 - **One control language:** square buttons, rectangular segmented controls,
   black active states, orange primary actions.

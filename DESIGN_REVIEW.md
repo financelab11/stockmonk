@@ -14,18 +14,18 @@ and chart language. Stockmonk's data and routes remain intact.
 
 ## Category scores
 
-| Category | Score | Notes |
-|---|---|---|
-| Reference fidelity | 9.3 | Tape, header, rail, 1320px grid, type scale, square controls, flat surfaces, dense tables and tinted change cells closely mirror the reference. The heatmap uses 30 names, not ~50, and tiles are ticker-first rather than logo-first. |
-| Typography | 9.4 | Instrument Sans throughout; 13.5px body, 32px page titles, 20px section headings, tabular numerals. Micro-labels are small but consistent. |
-| Colour and material | 9.6 | White/ink/hairline system with amber signal and AA-checked positive/negative tints. No gradients, glass, rounded cards or decorative shadows. |
-| Layout and density | 9.3 | The terminal is dense without being cramped. Company reports widen the chart and tables; reading pages stay at 920px. |
-| Tables | 9.5 | Discover, screener, research board, watchlist and portfolio tables feel institutional. Mobile rows are purpose-built. |
-| Company and score pages | 9.3 | Company header, price chart, metric strip and evidence hierarchy are convincing. Score evidence is the strongest page in the build. |
-| Portfolio application | 9.1 | Consistent and functional. The light performance panel and flat allocation tables work; the portfolio library is necessarily Stockmonk-specific rather than a Screw Street clone. |
-| Responsive | 9.3 | No overflow at 360–1920; the 80px rail, mobile drawer, tablet list heatmap and mobile screener rows are designed separately. |
-| Accessibility | 9.8 | Lighthouse accessibility 100 on audited routes; keyboard/focus support and reduced motion retained. Target-size forced a less dense heatmap. |
-| Functionality preservation | 10 | 72 unit tests and 141 E2E tests pass; scoring, screener, portfolios, watchlist, search, PWA and routes are unchanged. |
+| Category                   | Score | Notes                                                                                                                                                                                                                                  |
+| -------------------------- | ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Reference fidelity         | 9.3   | Tape, header, rail, 1320px grid, type scale, square controls, flat surfaces, dense tables and tinted change cells closely mirror the reference. The heatmap uses 30 names, not ~50, and tiles are ticker-first rather than logo-first. |
+| Typography                 | 9.4   | Instrument Sans for UI and JetBrains Mono for labels, tickers, tables and numbers; 14px body, 32px page titles, 20px section headings, tabular numerals.                                                                               |
+| Colour and material        | 9.6   | White/ink/hairline system with amber signal and AA-checked positive/negative tints. No gradients, glass, rounded cards or decorative shadows.                                                                                          |
+| Layout and density         | 9.3   | The terminal is dense without being cramped. Company reports widen the chart and tables; reading pages stay at 920px.                                                                                                                  |
+| Tables                     | 9.5   | Discover, screener, research board, watchlist and portfolio tables feel institutional. Mobile rows are purpose-built.                                                                                                                  |
+| Company and score pages    | 9.3   | Company header, price chart, metric strip and evidence hierarchy are convincing. Score evidence is the strongest page in the build.                                                                                                    |
+| Portfolio application      | 9.1   | Consistent and functional. The light performance panel and flat allocation tables work; the portfolio library is necessarily Stockmonk-specific rather than a Screw Street clone.                                                      |
+| Responsive                 | 9.3   | No overflow at 360–1920; the 80px rail, mobile drawer, tablet list heatmap and mobile screener rows are designed separately.                                                                                                           |
+| Accessibility              | 9.8   | Lighthouse accessibility 100 on audited routes; keyboard/focus support and reduced motion retained. Target-size forced a less dense heatmap.                                                                                           |
+| Functionality preservation | 10    | 72 unit tests and 141 E2E tests pass; scoring, screener, portfolios, watchlist, search, PWA and routes are unchanged.                                                                                                                  |
 
 ## What works especially well
 

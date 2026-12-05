@@ -87,7 +87,7 @@ export function ScreenerControls({
           <button
             type="button"
             onClick={() => setSheet("filters")}
-            className="flex h-11 items-center justify-center gap-2 border border-line-strong bg-surface text-[12px] font-semibold text-ink active:bg-paper-deep"
+            className="flex h-11 items-center justify-center gap-2 border border-line-strong bg-surface text-[12.5px] font-semibold text-ink active:bg-paper-deep"
           >
             <SlidersHorizontal
               aria-hidden="true"
@@ -95,7 +95,7 @@ export function ScreenerControls({
             />
             Filters
             {activeCount > 0 && (
-              <span className="bg-brand px-1.5 py-0.5 text-[9px] font-bold text-white">
+              <span className="bg-brand px-1.5 py-0.5 text-[10.5px] font-bold text-white">
                 {activeCount}
               </span>
             )}
@@ -103,7 +103,7 @@ export function ScreenerControls({
           <button
             type="button"
             onClick={() => setSheet("screens")}
-            className="flex h-11 items-center justify-center gap-2 border border-line-strong bg-surface text-[12px] font-semibold text-ink active:bg-paper-deep"
+            className="flex h-11 items-center justify-center gap-2 border border-line-strong bg-surface text-[12.5px] font-semibold text-ink active:bg-paper-deep"
           >
             <Sparkles aria-hidden="true" className="size-4 text-ink" />
             Quick Screens

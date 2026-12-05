@@ -22,12 +22,12 @@ export function HomeSectionHeading({
         >
           {title}
         </h2>
-        {note && <span className="text-[10px] text-faint">{note}</span>}
+        {note && <span className="text-[11px] text-faint">{note}</span>}
       </div>
       {href && (
         <a
           href={href}
-          className="inline-flex shrink-0 items-center gap-1 text-[10.5px] font-semibold text-ink hover:underline"
+          className="inline-flex shrink-0 items-center gap-1 text-[11.5px] font-semibold text-ink hover:underline"
         >
           {linkLabel}
           <ArrowRight aria-hidden="true" className="size-3" />

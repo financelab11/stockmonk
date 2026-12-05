@@ -24,7 +24,9 @@ export function ExpandableText({
         {visible.map((paragraph, index) => (
           <p
             key={`${index}-${paragraph.slice(0, 24)}`}
-            className="text-[13.5px] leading-[1.7] text-ink-soft"
+            className={`text-[14px] leading-[1.7] text-ink-soft ${
+              expanded && index >= previewCount ? "animate-rise" : ""
+            }`}
           >
             {paragraph}
           </p>
@@ -35,7 +37,7 @@ export function ExpandableText({
           type="button"
           onClick={() => setExpanded((current) => !current)}
           aria-expanded={expanded}
-          className="mt-2 inline-flex items-center gap-1 text-[11px] font-semibold text-brand hover:text-brand-deep"
+          className="mt-2 inline-flex items-center gap-1 text-[12px] font-semibold text-brand hover:text-brand-deep"
         >
           {expanded ? (
             <>

@@ -137,7 +137,8 @@ pnpm build:screener`.
 - Surfaces are flat: 1px borders, radius 0 and no meaningful shadow. Financial
   numbers use tabular figures; chart series use the light palette in
   `components/charts/chart-theme.ts`.
-- Instrument Sans is self-hosted from `app/fonts/InstrumentSans-Variable.woff2`
+- Instrument Sans (UI) and JetBrains Mono (data) are self-hosted from
+  `app/fonts/`
   and is used for headings, UI, tickers and tabular numbers.
 
 ## Mobile PWA install prompt

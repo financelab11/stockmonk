@@ -56,11 +56,11 @@ function Tile({
       className="heat-tile group absolute flex flex-col items-center justify-center overflow-hidden border border-white px-1 text-center leading-none"
       style={{ ...style, backgroundColor: colorFor(value, scale) }}
     >
-      <span className="heat-tile__ticker w-full truncate font-semibold text-ink">
+      <span className="heat-tile__ticker w-full truncate font-mono font-semibold text-ink">
         {ticker}
       </span>
       <span
-        className="heat-tile__change mt-0.5 block w-full truncate font-medium"
+        className="heat-tile__change mt-0.5 block w-full truncate font-mono font-medium"
         style={{ color: changeColor(value) }}
       >
         {formatSignedPercent(value)}
@@ -96,7 +96,7 @@ export function MarketHeatmap({
           <h1 className="text-[24px] font-semibold leading-[1.2] tracking-[-0.025em] text-ink">
             Market heatmap
           </h1>
-          <p className="mt-1 text-[11px] text-muted">
+          <p className="mt-1 text-[12px] text-muted">
             Area = market cap · Colour = {active.label} return
             {asOf ? ` · Data ${formatDate(asOf)}` : ""}
           </p>
@@ -122,7 +122,7 @@ export function MarketHeatmap({
           </div>
           <a
             href="/screener"
-            className="hidden h-[35px] items-center border border-line-strong bg-surface px-3 text-[11px] font-semibold text-ink hover:bg-paper-deep sm:inline-flex"
+            className="hidden h-[35px] items-center border border-line-strong bg-surface px-3 text-[12px] font-semibold text-ink hover:bg-paper-deep sm:inline-flex"
           >
             Filters &amp; screen
           </a>
@@ -146,10 +146,10 @@ export function MarketHeatmap({
             }}
           >
             <div className="absolute inset-x-0 top-0 z-10 flex h-4 items-center justify-between gap-1 overflow-hidden border-b border-white bg-[#fafafa] px-1.5">
-              <span className="truncate text-[8.5px] font-semibold uppercase tracking-[0.06em] text-[#555]">
+              <span className="truncate text-[10.5px] font-semibold uppercase tracking-[0.06em] text-[#555]">
                 {sector.sector}
               </span>
-              <span className="tabular hidden shrink-0 text-[8.5px] text-[#555555] sm:inline">
+              <span className="tabular hidden shrink-0 text-[10.5px] text-[#555555] sm:inline">
                 {formatCompactCurrency(sector.marketCap)}
               </span>
             </div>
@@ -187,10 +187,10 @@ export function MarketHeatmap({
         {sectors.map((sector) => (
           <div key={sector.sector} className="border-b border-line py-2.5">
             <div className="flex items-baseline justify-between gap-2 pb-1.5">
-              <p className="truncate text-[10px] font-semibold uppercase tracking-[0.06em] text-muted">
+              <p className="truncate text-[11px] font-semibold uppercase tracking-[0.06em] text-muted">
                 {sector.sector}
               </p>
-              <p className="tabular text-[10px] text-faint">
+              <p className="tabular text-[11px] text-faint">
                 {formatCompactCurrency(sector.marketCap)}
               </p>
             </div>
@@ -209,15 +209,15 @@ export function MarketHeatmap({
                     style={{ backgroundColor: colorFor(value, active.scale) }}
                   >
                     <span className="min-w-0">
-                      <span className="block text-[11px] font-semibold text-ink">
+                      <span className="block text-[12px] font-semibold text-ink">
                         {company.ticker}
                       </span>
-                      <span className="block truncate text-[9px] text-[#4d4d4d]">
+                      <span className="block truncate text-[10.5px] text-ink-soft">
                         {company.name}
                       </span>
                     </span>
                     <span
-                      className="tabular shrink-0 text-[10.5px] font-semibold"
+                      className="tabular shrink-0 text-[11.5px] font-semibold"
                       style={{ color: changeColor(value) }}
                     >
                       {formatSignedPercent(value)}
@@ -230,13 +230,25 @@ export function MarketHeatmap({
         ))}
       </div>
 
-      <div className="mt-3 flex flex-wrap items-center gap-3 text-[9px] text-faint">
+      <div className="mt-3 flex flex-wrap items-center gap-3 text-[10.5px] text-faint">
         <span className="flex items-center gap-1.5">
-          <span className="inline-block size-2.5" style={{ background: colorFor(-active.scale, active.scale) }} />
-          <span className="inline-block size-2.5" style={{ background: colorFor(-active.scale / 2, active.scale) }} />
+          <span
+            className="inline-block size-2.5"
+            style={{ background: colorFor(-active.scale, active.scale) }}
+          />
+          <span
+            className="inline-block size-2.5"
+            style={{ background: colorFor(-active.scale / 2, active.scale) }}
+          />
           <span className="inline-block size-2.5 bg-[#f4f4f4]" />
-          <span className="inline-block size-2.5" style={{ background: colorFor(active.scale / 2, active.scale) }} />
-          <span className="inline-block size-2.5" style={{ background: colorFor(active.scale, active.scale) }} />
+          <span
+            className="inline-block size-2.5"
+            style={{ background: colorFor(active.scale / 2, active.scale) }}
+          />
+          <span
+            className="inline-block size-2.5"
+            style={{ background: colorFor(active.scale, active.scale) }}
+          />
         </span>
         <span className="tabular">
           ≤ −{(active.scale * 100).toFixed(0)}% · 0 · ≥ +

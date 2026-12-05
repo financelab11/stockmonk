@@ -85,7 +85,7 @@ export default async function ScreenerPage({
       <header className="container-page pt-4 pb-3 sm:pt-5">
         <nav
           aria-label="Breadcrumb"
-          className="hidden items-center gap-1.5 text-[10.5px] text-muted sm:flex"
+          className="hidden items-center gap-1.5 text-[11.5px] text-muted sm:flex"
         >
           <a href="/" className="hover:text-ink">
             Home
@@ -100,7 +100,7 @@ export default async function ScreenerPage({
             <h1 className="text-[30px] font-semibold leading-[1.1] tracking-[-0.03em] text-ink sm:text-[32px]">
               Screen the market.
             </h1>
-            <p className="mt-1 hidden max-w-2xl text-[11.5px] leading-relaxed text-muted sm:block">
+            <p className="mt-1 hidden max-w-2xl text-[12px] leading-relaxed text-muted sm:block">
               Filter {summary.count.toLocaleString("en-US")} US-listed companies
               by four-factor score, valuation, quality and technical structure.
               Momentum and low volatility remain separate screening lenses.
@@ -109,26 +109,26 @@ export default async function ScreenerPage({
           <div className="flex flex-wrap items-center gap-1.5">
             <a
               href="/framework/scores"
-              className="inline-flex h-8 items-center gap-1.5 border border-line-strong bg-surface px-2.5 text-[10.5px] font-semibold text-ink hover:bg-paper-deep"
+              className="inline-flex h-8 items-center gap-1.5 border border-line-strong bg-surface px-2.5 text-[11.5px] font-semibold text-ink hover:bg-paper-deep"
             >
               Score methodology
             </a>
-            <span className="hidden h-8 items-center gap-1.5 border border-line bg-surface px-2.5 text-[10.5px] font-medium text-muted sm:inline-flex">
+            <span className="hidden h-8 items-center gap-1.5 border border-line bg-surface px-2.5 text-[11.5px] font-medium text-muted sm:inline-flex">
               <ShieldCheck className="size-3.5 text-positive" />
               Sourced fundamentals
             </span>
-            <span className="hidden h-8 items-center border border-line bg-surface px-2.5 text-[10.5px] font-medium text-muted xl:inline-flex">
+            <span className="hidden h-8 items-center border border-line bg-surface px-2.5 text-[11.5px] font-medium text-muted xl:inline-flex">
               {summary.count.toLocaleString("en-US")} stocks
             </span>
           </div>
         </div>
-        <p className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] text-muted sm:mt-3">
-          <span>
-            {summary.count.toLocaleString("en-US")} US stocks
-          </span>
+        <p className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-muted sm:mt-3">
+          <span>{summary.count.toLocaleString("en-US")} US stocks</span>
           <span aria-hidden="true">·</span>
           <span>
-            {summary.asOf ? `Market data ${formatDate(summary.asOf)}` : "Latest dataset"}
+            {summary.asOf
+              ? `Market data ${formatDate(summary.asOf)}`
+              : "Latest dataset"}
           </span>
           <span aria-hidden="true">·</span>
           <span>
@@ -198,18 +198,18 @@ export default async function ScreenerPage({
                       name="q"
                       defaultValue={params.q}
                       placeholder="Search stocks…"
-                      className="min-w-0 flex-1 bg-transparent text-[12px] text-ink outline-none placeholder:text-faint"
+                      className="min-w-0 flex-1 bg-transparent text-[12.5px] text-ink outline-none placeholder:text-faint"
                     />
                   </label>
                   <button
                     type="submit"
-                    className="btn btn-ghost h-9 min-h-0 px-3 text-[11px]"
+                    className="btn btn-ghost h-9 min-h-0 px-3 text-[12px]"
                   >
                     Search
                   </button>
                 </form>
                 <div className="flex items-center gap-2">
-                  <span className="hidden text-[10.5px] text-muted sm:inline">
+                  <span className="hidden text-[11.5px] text-muted sm:inline">
                     {filteredRows.length.toLocaleString("en-US")}{" "}
                     {filteredRows.length === 1 ? "stock" : "stocks"}
                     {activeCount > 0 ? ` · ${activeCount} active` : ""}
@@ -224,7 +224,7 @@ export default async function ScreenerPage({
                   <a
                     href={`/api/data/screener-export?${baseSearch}`}
                     aria-label="Download screener CSV"
-                    className="inline-flex h-9 shrink-0 items-center gap-1.5 border border-line-strong bg-surface px-2 text-[11px] font-semibold text-ink-soft hover:bg-paper-deep hover:text-ink sm:px-3"
+                    className="inline-flex h-9 shrink-0 items-center gap-1.5 border border-line-strong bg-surface px-2 text-[12px] font-semibold text-ink-soft hover:bg-paper-deep hover:text-ink sm:px-3"
                   >
                     <Download aria-hidden="true" className="size-3.5" />
                     <span className="hidden sm:inline">Download</span>
@@ -255,7 +255,7 @@ export default async function ScreenerPage({
                 <h2 className="mt-1 text-[20px] font-semibold leading-tight tracking-[-0.02em] text-ink">
                   One score, two research models
                 </h2>
-                <p className="mt-1 text-[11.5px] leading-relaxed text-muted">
+                <p className="mt-1 text-[12px] leading-relaxed text-muted">
                   The four-factor Stockmonk Score leads every screen. The five
                   research lenses remain available for factor-level work.
                 </p>
@@ -266,10 +266,10 @@ export default async function ScreenerPage({
             </summary>
             <div className="mt-5 max-w-3xl">
               <div className="border border-line bg-paper-deep px-3.5 py-3">
-                <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-muted">
+                <p className="text-[12px] font-bold uppercase tracking-[0.1em] text-muted">
                   Four-factor Stockmonk Score
                 </p>
-                <dl className="mt-2 grid grid-cols-2 gap-x-4 gap-y-1.5 text-[12px] sm:grid-cols-4">
+                <dl className="mt-2 grid grid-cols-2 gap-x-4 gap-y-1.5 text-[12.5px] sm:grid-cols-4">
                   {[
                     ["Growth", "25%"],
                     ["Quality", "35%"],
@@ -287,13 +287,13 @@ export default async function ScreenerPage({
                     </div>
                   ))}
                 </dl>
-                <p className="mt-2 text-[10.5px] leading-relaxed text-muted">
+                <p className="mt-2 text-[11.5px] leading-relaxed text-muted">
                   Weights are renormalised over the factors with at least 70%
                   coverage. The composite requires at least two factors.
                 </p>
               </div>
 
-              <p className="mt-4 text-[12.5px] leading-relaxed text-muted">
+              <p className="mt-4 text-[13px] leading-relaxed text-muted">
                 Raw parameters are winsorized at the 2nd and 98th percentile and
                 converted to 0–100 percentiles within the company&apos;s
                 coverage group where enough peers exist, otherwise across the
@@ -301,7 +301,7 @@ export default async function ScreenerPage({
                 scores are weighted averages of available parameters. Missing
                 data is shown as n/a.
               </p>
-              <p className="mt-2 text-[12.5px] leading-relaxed text-muted">
+              <p className="mt-2 text-[13px] leading-relaxed text-muted">
                 Coverage is the current score universe of{" "}
                 {summary.count.toLocaleString("en-US")} US-listed securities.
                 The 500-name research library is a subset; every other name
@@ -313,7 +313,7 @@ export default async function ScreenerPage({
                 with an estimate.
               </p>
             </div>
-            <h3 className="mt-6 text-[11px] font-bold uppercase tracking-[0.1em] text-muted">
+            <h3 className="mt-6 text-[12px] font-bold uppercase tracking-[0.1em] text-muted">
               Five screening lenses
             </h3>
             <div className="mt-3 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
@@ -321,25 +321,25 @@ export default async function ScreenerPage({
                 <div key={factor.key} className="card p-4">
                   <div className="flex items-baseline justify-between gap-2">
                     <div>
-                      <p className="text-[12px] font-semibold text-ink">
+                      <p className="text-[12.5px] font-semibold text-ink">
                         {factor.label}
                       </p>
-                      <p className="mt-0.5 text-[10.5px] text-muted">
+                      <p className="mt-0.5 text-[11.5px] text-muted">
                         {factor.description}
                       </p>
                     </div>
-                    <span className="border border-line bg-paper-deep px-2 py-0.5 text-[9px] font-semibold text-ink">
+                    <span className="border border-line bg-paper-deep px-2 py-0.5 text-[10.5px] font-semibold text-ink">
                       {Math.round(factor.weight * 100)}%
                     </span>
                   </div>
-                  <div className="mt-2 grid gap-1 text-[10px] text-muted">
+                  <div className="mt-2 grid gap-1 text-[11px] text-muted">
                     {factor.parameters.map((parameter) => (
                       <div
                         key={parameter.key}
                         className="flex items-baseline justify-between gap-2"
                       >
                         <span>{parameter.label}</span>
-                        <span className="tabular text-[9px] text-faint">
+                        <span className="tabular text-[10.5px] text-faint">
                           {Math.round(
                             (parameter.weight /
                               factor.parameters.reduce(
@@ -356,7 +356,7 @@ export default async function ScreenerPage({
                 </div>
               ))}
             </div>
-            <p className="mt-3 max-w-3xl text-[10.5px] leading-relaxed text-muted">
+            <p className="mt-3 max-w-3xl text-[11.5px] leading-relaxed text-muted">
               The optional legacy five-factor composite weights these lenses:
               Growth 20%, Quality 25%, Valuation 20%, Momentum 20%, Low
               volatility 15%. Score bands are descriptive ranges, not investment

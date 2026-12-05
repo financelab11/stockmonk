@@ -24,20 +24,22 @@ function InsightColumn({
         {items.length ? (
           items.map((item) => (
             <li key={item.title} className="px-4 py-3">
-              <p className="text-[13px] font-semibold text-ink">{item.title}</p>
-              <p className="mt-1 text-[12px] leading-relaxed text-ink-soft">
+              <p className="text-[13.5px] font-semibold text-ink">
+                {item.title}
+              </p>
+              <p className="mt-1 text-[12.5px] leading-relaxed text-ink-soft">
                 {item.detail}
               </p>
               <a
                 href={item.href}
-                className="mt-1.5 inline-block text-[11px] font-semibold text-brand hover:text-brand-deep"
+                className="mt-1.5 inline-block text-[12px] font-semibold text-brand hover:text-brand-deep"
               >
                 View evidence →
               </a>
             </li>
           ))
         ) : (
-          <li className="px-4 py-4 text-[12px] leading-relaxed text-muted">
+          <li className="px-4 py-4 text-[12.5px] leading-relaxed text-muted">
             No material {tone === "positive" ? "strengths" : "red flags"} in the
             latest evidence.
           </li>
@@ -73,7 +75,7 @@ export function InvestmentInsights({
         <InsightColumn title="Strengths" items={strengths} tone="positive" />
         <InsightColumn title="Areas to watch" items={watch} tone="caution" />
       </div>
-      <details className="mt-2 text-[10.5px] leading-relaxed text-muted">
+      <details className="mt-2 text-[11.5px] leading-relaxed text-muted">
         <summary className="cursor-pointer font-semibold text-ink-soft hover:text-ink">
           How these insights are generated
         </summary>

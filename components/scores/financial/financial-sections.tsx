@@ -57,7 +57,7 @@ function SectionHeading({
         {title}
       </h2>
       {description && (
-        <p className="mt-1 max-w-3xl text-[12px] leading-relaxed text-muted">
+        <p className="mt-1 max-w-3xl text-[12.5px] leading-relaxed text-muted">
           {description}
         </p>
       )}
@@ -203,9 +203,9 @@ function QuarterlyPerformance({
           <h3 className="text-[14px] font-semibold text-ink">
             Recent quarterly performance
           </h3>
-          <p className="text-[11px] text-muted">{quarterly.length} quarters</p>
+          <p className="text-[12px] text-muted">{quarterly.length} quarters</p>
         </div>
-        <p className="mt-1 text-[11.5px] leading-relaxed text-muted">
+        <p className="mt-1 text-[12px] leading-relaxed text-muted">
           Quarterly filings are shown. Annual statements are not yet available
           for this listing.
         </p>
@@ -355,7 +355,7 @@ export function FinancialPerformanceSection({
       ) : (
         <div className="mt-3 rounded-lg border border-line bg-surface p-4">
           <CurrentSnapshot financials={financials} />
-          <p className="mt-3 text-[11px] leading-relaxed text-muted">
+          <p className="mt-3 text-[12px] leading-relaxed text-muted">
             {annual.length === 1
               ? "Only one reported fiscal year is available for this listing, so a trend is not shown."
               : "Neither annual nor quarterly statements are available for this listing in the current dataset."}{" "}
@@ -392,7 +392,7 @@ export function GrowthAnalysisSection({
         {annual.length >= 2 ? (
           <CagrStats financials={financials} />
         ) : (
-          <p className="rounded-lg border border-line bg-paper-deep/50 px-3 py-2.5 text-[11.5px] leading-relaxed text-muted">
+          <p className="rounded-lg border border-line bg-paper-deep/50 px-3 py-2.5 text-[12px] leading-relaxed text-muted">
             A comparable annual growth history is not yet available for this
             listing.
           </p>
@@ -425,10 +425,10 @@ export function GrowthAnalysisSection({
         <div className="space-y-3">
           <ForwardGrowth financials={financials} />
           <div className="rounded-lg border border-line bg-surface px-4 py-3">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.05em] text-muted">
+            <p className="text-[12px] font-semibold uppercase tracking-[0.05em] text-muted">
               Growth quality
             </p>
-            <p className="mt-1 text-[12px] leading-relaxed text-ink-soft">
+            <p className="mt-1 text-[12.5px] leading-relaxed text-ink-soft">
               {yearsWithGrowth
                 ? `Revenue grew in ${positiveYears} of ${yearsWithGrowth} comparable years. ${
                     latest?.revenueGrowth != null
@@ -540,7 +540,7 @@ function TechnicalSnapshot({ record }: { record: V2ScoreRecord }) {
   return (
     <div className="rounded-lg border border-line bg-surface">
       <div className="border-b border-line px-4 py-2.5">
-        <p className="text-[11px] font-semibold uppercase tracking-[0.05em] text-muted">
+        <p className="text-[12px] font-semibold uppercase tracking-[0.05em] text-muted">
           Technical snapshot
         </p>
       </div>
@@ -551,9 +551,9 @@ function TechnicalSnapshot({ record }: { record: V2ScoreRecord }) {
               key={row.label}
               className="flex items-baseline justify-between gap-3 px-4 py-2"
             >
-              <dt className="text-[11.5px] text-ink-soft">{row.label}</dt>
+              <dt className="text-[12px] text-ink-soft">{row.label}</dt>
               <dd
-                className={`tabular text-[12.5px] font-semibold ${
+                className={`tabular text-[13px] font-semibold ${
                   row.positive
                     ? "text-score-good"
                     : row.negative
@@ -566,7 +566,7 @@ function TechnicalSnapshot({ record }: { record: V2ScoreRecord }) {
             </div>
           ))
         ) : (
-          <p className="px-4 py-4 text-[12px] text-muted">
+          <p className="px-4 py-4 text-[12.5px] text-muted">
             Technical indicators are not available for this company.
           </p>
         )}
@@ -604,7 +604,7 @@ export function MomentumSection({
         <div className="space-y-3">
           <div className="rounded-lg border border-line bg-surface">
             <div className="border-b border-line px-4 py-2.5">
-              <p className="text-[10px] font-semibold uppercase tracking-[0.05em] text-muted">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.05em] text-muted">
                 Price returns
               </p>
             </div>
@@ -623,7 +623,7 @@ export function MomentumSection({
                   "1Y": benchmark.return1y,
                 }}
               />
-              <p className="mt-3 border-t border-line pt-2 text-[10.5px] leading-relaxed text-muted">
+              <p className="mt-3 border-t border-line pt-2 text-[11.5px] leading-relaxed text-muted">
                 Bar: company return. Marker: S&amp;P 500 over a comparable
                 window.
                 {relative1y != null && (

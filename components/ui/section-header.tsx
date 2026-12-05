@@ -27,7 +27,7 @@ export function SectionHeader({
           {title}
         </h2>
         {description && (
-          <p className="mt-2 max-w-xl text-[13.5px] leading-relaxed text-muted">
+          <p className="mt-2 max-w-xl text-[14px] leading-relaxed text-muted">
             {description}
           </p>
         )}
@@ -35,7 +35,7 @@ export function SectionHeader({
       {href && (
         <a
           href={href}
-          className="inline-flex items-center gap-1.5 self-start text-[12px] font-semibold text-brand hover:text-brand-deep sm:self-auto"
+          className="inline-flex items-center gap-1.5 self-start text-[12.5px] font-semibold text-brand hover:text-brand-deep sm:self-auto"
         >
           {linkLabel}
           <ArrowRight aria-hidden="true" className="size-3.5" />

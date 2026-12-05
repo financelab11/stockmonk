@@ -20,17 +20,28 @@ export const LIGHT_CHART = {
 
 export const axisProps = {
   stroke: LIGHT_CHART.axis,
-  tick: { fill: LIGHT_CHART.axis, fontSize: 10 },
+  tick: { fill: LIGHT_CHART.axis, fontSize: 11 },
   tickLine: false,
   axisLine: false,
 } as const;
+
+export const chartAnimation = {
+  get isAnimationActive(): boolean {
+    return (
+      typeof window === "undefined" ||
+      !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    );
+  },
+  animationDuration: 320,
+  animationEasing: "ease-out" as const,
+};
 
 export const chartTooltipStyle = {
   backgroundColor: "#ffffff",
   border: "1px solid #e6e6e6",
   borderRadius: 0,
   color: LIGHT_CHART.text,
-  fontSize: 11,
+  fontSize: 12,
   padding: "6px 8px",
   boxShadow: "0 12px 32px -20px rgba(0, 0, 0, 0.35)",
 } as const;

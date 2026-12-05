@@ -77,7 +77,7 @@ export default function V2MethodologyPage() {
       <header className="container-page max-w-[920px] pt-4 pb-4 sm:pt-5">
         <nav
           aria-label="Breadcrumb"
-          className="hidden items-center gap-1.5 text-[10.5px] text-muted sm:flex"
+          className="hidden items-center gap-1.5 text-[11.5px] text-muted sm:flex"
         >
           <a href="/" className="hover:text-ink">
             Home
@@ -125,11 +125,11 @@ export default function V2MethodologyPage() {
                   <h3 className="text-[15px] font-semibold leading-tight text-ink">
                     {component.name}
                   </h3>
-                  <span className="tabular text-[12px] font-semibold text-brand">
+                  <span className="tabular text-[12.5px] font-semibold text-brand">
                     {component.weight}
                   </span>
                 </div>
-                <p className="mt-2 text-[12.5px] leading-relaxed text-muted">
+                <p className="mt-2 text-[13px] leading-relaxed text-muted">
                   {component.inputs}
                 </p>
               </div>
@@ -142,7 +142,7 @@ export default function V2MethodologyPage() {
             Composite formula
           </h2>
           <div className="mt-3 rounded-lg border border-line bg-paper-deep p-4">
-            <p className="font-mono text-[13px] leading-relaxed text-ink">
+            <p className="font-mono text-[13.5px] leading-relaxed text-ink">
               Composite = Σ (Factor score × Factor weight) ÷ Σ Factor weight,
               over factors with a score and ≥70% coverage (minimum 2 factors)
             </p>
@@ -153,8 +153,10 @@ export default function V2MethodologyPage() {
                 key={range}
                 className="flex items-center justify-between rounded-lg border border-line bg-surface px-3 py-2"
               >
-                <span className="tabular text-[12px] text-muted">{range}</span>
-                <span className="text-[12px] font-semibold text-ink">
+                <span className="tabular text-[12.5px] text-muted">
+                  {range}
+                </span>
+                <span className="text-[12.5px] font-semibold text-ink">
                   {label}
                 </span>
               </div>
@@ -197,7 +199,7 @@ export default function V2MethodologyPage() {
           </h2>
           <div className="mt-3 overflow-x-auto rounded-lg border border-line">
             <table className="w-full min-w-[640px] border-collapse text-left">
-              <thead className="bg-paper-deep text-[10.5px] text-muted">
+              <thead className="bg-paper-deep text-[11.5px] text-muted">
                 <tr>
                   <th className="px-3 py-2 font-semibold">Company</th>
                   <th className="px-3 py-2 text-right font-semibold">Growth</th>
@@ -215,7 +217,7 @@ export default function V2MethodologyPage() {
                   </th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-line text-[12.5px]">
+              <tbody className="divide-y divide-line text-[13px]">
                 {examples.map((record) => (
                   <tr key={record.ticker}>
                     <td className="px-3 py-2">
@@ -251,7 +253,7 @@ export default function V2MethodologyPage() {
               </tbody>
             </table>
           </div>
-          <p className="mt-2 text-[11px] leading-relaxed text-muted">
+          <p className="mt-2 text-[12px] leading-relaxed text-muted">
             Scores are descriptive classifications, not recommendations. The
             examples use the latest available dataset and may differ from the
             live score after the next data refresh.
@@ -286,4 +288,3 @@ export default function V2MethodologyPage() {
     </>
   );
 }
-

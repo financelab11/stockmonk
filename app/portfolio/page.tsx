@@ -52,7 +52,7 @@ export default function PortfolioPage() {
       <header className="container-page pt-4 pb-4 sm:pt-5">
         <nav
           aria-label="Breadcrumb"
-          className="hidden items-center gap-1.5 text-[10.5px] text-muted sm:flex"
+          className="hidden items-center gap-1.5 text-[11.5px] text-muted sm:flex"
         >
           <a href="/" className="hover:text-ink">
             Home
@@ -65,24 +65,27 @@ export default function PortfolioPage() {
             <h1 className="max-w-3xl text-[30px] font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-[36px]">
               Strategies, not stock tips.
             </h1>
-            <p className="mt-1.5 max-w-2xl text-[11.5px] leading-relaxed text-muted">
+            <p className="mt-1.5 max-w-2xl text-[12px] leading-relaxed text-muted">
               {index.portfolios.length} model portfolios built from{" "}
               {index.universeSize.toLocaleString("en-US")} scored US companies
               and {index.researchUniverseSize.toLocaleString("en-US")} research
               reports. Every holding, weight and review is visible.
             </p>
             <div className="mt-3 flex flex-wrap items-center gap-2">
-              <a href="#portfolios" className="btn btn-primary h-8 min-h-0 px-3 text-[10.5px]">
+              <a
+                href="#portfolios"
+                className="btn btn-primary h-8 min-h-0 px-3 text-[11.5px]"
+              >
                 Explore portfolios
                 <ArrowRight aria-hidden="true" className="size-3" />
               </a>
               <a
                 href="#how-it-works"
-                className="btn btn-ghost h-8 min-h-0 px-3 text-[10.5px]"
+                className="btn btn-ghost h-8 min-h-0 px-3 text-[11.5px]"
               >
                 How it works
               </a>
-              <span className="ml-1 flex items-center gap-1.5 text-[9.5px] text-faint">
+              <span className="ml-1 flex items-center gap-1.5 text-[11px] text-faint">
                 <ShieldCheck aria-hidden="true" className="size-3" />
                 Model portfolios, not personal advice
               </span>
@@ -104,7 +107,7 @@ export default function PortfolioPage() {
                   position > 0 ? "sm:border-l sm:border-line" : ""
                 }`}
               >
-                <dt className="text-[8.5px] uppercase tracking-[0.06em] text-faint">
+                <dt className="text-[10.5px] uppercase tracking-[0.06em] text-faint">
                   {label}
                 </dt>
                 <dd className="tabular mt-0.5 text-[14px] font-semibold text-ink">
@@ -151,14 +154,17 @@ export default function PortfolioPage() {
               body: "Performance is a clearly labelled current-constituent simulation. Rebalancing proposals are explainable candidates, never automatic trades.",
             },
           ].map((item) => (
-            <article key={item.step} className="border border-line bg-surface p-4">
-              <span className="tabular text-[10px] font-medium text-faint">
+            <article
+              key={item.step}
+              className="border border-line bg-surface p-4"
+            >
+              <span className="tabular text-[11px] font-medium text-faint">
                 {item.step}
               </span>
               <h3 className="mt-1.5 text-[14px] font-semibold leading-[1.25] text-ink">
                 {item.title}
               </h3>
-              <p className="mt-1.5 text-[12.5px] leading-[1.6] text-muted">
+              <p className="mt-1.5 text-[13px] leading-[1.6] text-muted">
                 {item.body}
               </p>
             </article>
@@ -166,13 +172,13 @@ export default function PortfolioPage() {
         </div>
         <div className="mt-4 flex flex-wrap items-center gap-2 border border-line bg-paper-deep px-3.5 py-3">
           <Bookmark aria-hidden="true" className="size-4 text-brand" />
-          <p className="mr-auto text-[11px] text-muted">
+          <p className="mr-auto text-[12px] text-muted">
             Save portfolios to your local-first watchlist. No account required.
           </p>
           <Link
             href="/watchlist"
             prefetch={false}
-            className="text-[11px] font-semibold text-brand hover:text-brand-deep"
+            className="text-[12px] font-semibold text-brand hover:text-brand-deep"
           >
             Open saved portfolios
           </Link>

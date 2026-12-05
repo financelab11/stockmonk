@@ -8,8 +8,12 @@ export function MiniTable({
   caption?: string;
 }) {
   return (
-    <table className="w-full min-w-[420px] border-collapse text-[10.5px]">
-      {caption && <caption className="pb-1 text-left text-[10px] opacity-60">{caption}</caption>}
+    <table className="w-full min-w-[420px] border-collapse text-[11.5px]">
+      {caption && (
+        <caption className="pb-1 text-left text-[11px] opacity-60">
+          {caption}
+        </caption>
+      )}
       <thead>
         <tr>
           {columns.map((column) => (
@@ -27,7 +31,10 @@ export function MiniTable({
         {rows.map((row, index) => (
           <tr key={index}>
             {row.map((cell, cellIndex) => (
-              <td key={cellIndex} className="border-b border-current/10 px-1.5 py-1 tabular">
+              <td
+                key={cellIndex}
+                className="border-b border-current/10 px-1.5 py-1 tabular"
+              >
                 {cell}
               </td>
             ))}

@@ -10,7 +10,7 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { axisProps, CHART, tooltipStyle } from "./chart-theme";
+import { axisProps, CHART, tooltipStyle, chartAnimation } from "./chart-theme";
 
 export type PeerMetric = {
   label: string;
@@ -25,7 +25,7 @@ export default function PeerBarChart({ metrics }: { metrics: PeerMetric[] }) {
   );
   if (!data.length) {
     return (
-      <p className="p-4 text-[12px] text-muted">
+      <p className="p-4 text-[12.5px] text-muted">
         No peer comparison available.
       </p>
     );
@@ -70,6 +70,7 @@ export default function PeerBarChart({ metrics }: { metrics: PeerMetric[] }) {
             wrapperStyle={{ fontSize: 10, color: CHART.axis }}
           />
           <Bar
+            {...chartAnimation}
             dataKey="company"
             name="Company"
             fill={CHART.green}
@@ -77,6 +78,7 @@ export default function PeerBarChart({ metrics }: { metrics: PeerMetric[] }) {
             maxBarSize={16}
           />
           <Bar
+            {...chartAnimation}
             dataKey="peers"
             name="Peer median"
             fill={CHART.violet}

@@ -26,9 +26,7 @@ export function PortfolioBookmarkButton({
         toggle(slug);
       }}
       aria-label={
-        saved
-          ? `Saved: remove ${name} from saved portfolios`
-          : `Save ${name}`
+        saved ? `Saved: remove ${name} from saved portfolios` : `Save ${name}`
       }
       aria-pressed={saved}
       title={saved ? "Remove from saved portfolios" : "Save portfolio"}
@@ -36,7 +34,7 @@ export function PortfolioBookmarkButton({
         saved
           ? "border-ink bg-paper-deep text-ink"
           : "border-line bg-surface text-muted hover:border-line-strong hover:text-ink"
-      } ${compact ? "size-8" : "h-9 gap-1.5 px-3 text-[11px] font-semibold"} ${className}`}
+      } ${compact ? "size-8" : "h-9 gap-1.5 px-3 text-[12px] font-semibold"} ${className}`}
     >
       {saved ? (
         <BookmarkCheck aria-hidden="true" className="size-4" />

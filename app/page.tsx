@@ -162,13 +162,13 @@ export default function HomePage() {
               <dd className="tabular text-[17px] font-semibold leading-none tracking-[-0.02em] text-ink">
                 {value}
               </dd>
-              <dt className="mt-1 text-[9px] uppercase tracking-[0.06em] text-faint">
+              <dt className="mt-1 text-[10.5px] uppercase tracking-[0.06em] text-faint">
                 {label}
               </dt>
             </div>
           ))}
         </dl>
-        <p className="mt-1.5 text-[9px] text-faint">
+        <p className="mt-1.5 text-[10.5px] text-faint">
           As of {stats.asOf ? formatDate(stats.asOf) : "the latest ingestion"}
           {stats.scoreAsOf
             ? ` · scores calculated ${formatDate(stats.scoreAsOf)}`
@@ -189,7 +189,7 @@ export default function HomePage() {
               <ResearchFocus research={research} prices={researchPrices} />
             </div>
           ) : (
-            <div className="mt-3 border border-line px-4 py-10 text-center text-[12px] text-muted">
+            <div className="mt-3 border border-line px-4 py-10 text-center text-[12.5px] text-muted">
               Company research is being rebuilt. Browse the research library in
               the meantime.
             </div>
@@ -218,7 +218,7 @@ export default function HomePage() {
           <div className="mt-3">
             <HomePortfolioTable portfolios={portfolios} />
           </div>
-          <p className="mt-2 text-[9.5px] leading-relaxed text-faint">
+          <p className="mt-2 text-[11px] leading-relaxed text-faint">
             Returns are simulated from current constituents at target weights,
             price-only and before fees. They are not live portfolio returns.
           </p>
@@ -246,7 +246,7 @@ export default function HomePage() {
           {highlights.length > 0 ? (
             <LatestResearch items={highlights} />
           ) : (
-            <p className="py-6 text-[11px] text-muted">
+            <p className="py-6 text-[12px] text-muted">
               Research reports are being rebuilt.
             </p>
           )}
@@ -274,7 +274,7 @@ export default function HomePage() {
               <h2 className="mt-1 text-[22px] font-semibold leading-tight tracking-[-0.025em] text-ink sm:text-[26px]">
                 Know the business before the ticker.
               </h2>
-              <p className="mt-1.5 max-w-xl text-[11px] leading-relaxed text-muted">
+              <p className="mt-1.5 max-w-xl text-[12px] leading-relaxed text-muted">
                 Sourced statements, four-factor scores and model portfolios for
                 3,696 US companies. Built for research, not recommendations.
               </p>

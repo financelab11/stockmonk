@@ -90,7 +90,7 @@ export default async function AllStocksPage({
       <header className="container-page pt-4 pb-4 sm:pt-5">
         <nav
           aria-label="Breadcrumb"
-          className="hidden items-center gap-1.5 text-[10.5px] text-muted sm:flex"
+          className="hidden items-center gap-1.5 text-[11.5px] text-muted sm:flex"
         >
           <a href="/" className="hover:text-ink">
             Home
@@ -106,7 +106,7 @@ export default async function AllStocksPage({
           <h1 className="text-[30px] font-semibold leading-[1.1] tracking-[-0.03em] text-ink sm:text-[32px]">
             Research library
           </h1>
-          <p className="mt-1 max-w-2xl text-[11.5px] leading-relaxed text-muted">
+          <p className="mt-1 max-w-2xl text-[12px] leading-relaxed text-muted">
             The {universe.length}-name research library, grouped by sector. Rows
             are ranked within each sector; the screener covers all 3,696 scored
             US companies.
@@ -149,16 +149,16 @@ export default async function AllStocksPage({
           />
 
           <SortSummary sort={sort} total={filtered.length} />
-          <p className="mt-1 text-[10px] text-muted">
+          <p className="mt-1 text-[11px] text-muted">
             Stockmonk Scores are descriptive, not investment recommendations.
           </p>
 
           {groups.length === 0 ? (
             <div className="mt-4 border border-line bg-surface p-6 text-center">
-              <p className="text-[13px] font-semibold text-ink">
+              <p className="text-[13.5px] font-semibold text-ink">
                 No companies match those filters.
               </p>
-              <p className="mt-1 text-[11.5px] text-muted">
+              <p className="mt-1 text-[12px] text-muted">
                 Try a broader search or reset the sector filter.
               </p>
             </div>
@@ -185,7 +185,7 @@ export default async function AllStocksPage({
                           >
                             {group.name}
                           </h2>
-                          <p className="text-[11px] text-muted">
+                          <p className="text-[12px] text-muted">
                             {group.entries.length}{" "}
                             {group.entries.length === 1
                               ? "company"
@@ -197,7 +197,7 @@ export default async function AllStocksPage({
                       <Link
                         prefetch={false}
                         href={sectorHref(group.id)}
-                        className="inline-flex shrink-0 items-center gap-1 text-[10.5px] font-semibold text-ink hover:underline"
+                        className="inline-flex shrink-0 items-center gap-1 text-[11.5px] font-semibold text-ink hover:underline"
                       >
                         View all
                         <ArrowRight aria-hidden="true" className="size-3" />

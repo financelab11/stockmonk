@@ -14,10 +14,7 @@ import {
 } from "lucide-react";
 import { StockLogo } from "@/components/stock-logo";
 import { MarketCapBars, SectorDonut } from "./portfolio-allocations";
-import {
-  formatCompactCurrency,
-  formatSignedPercent,
-} from "@/lib/format";
+import { formatCompactCurrency, formatSignedPercent } from "@/lib/format";
 import type {
   PortfolioAllocation,
   PortfolioConstituent,
@@ -38,7 +35,8 @@ function SortIcon({
   active: boolean;
   direction: "asc" | "desc";
 }) {
-  if (!active) return <ArrowUpDown aria-hidden="true" className="size-3 opacity-40" />;
+  if (!active)
+    return <ArrowUpDown aria-hidden="true" className="size-3 opacity-40" />;
   return direction === "asc" ? (
     <ArrowUp aria-hidden="true" className="size-3 text-brand" />
   ) : (
@@ -90,13 +88,11 @@ export function PortfolioConstituents({
           return a.name.localeCompare(b.name) * multiplier;
         case "sector":
           return (
-            (a.sector.localeCompare(b.sector) ||
-              b.weight - a.weight) * multiplier
+            (a.sector.localeCompare(b.sector) || b.weight - a.weight) *
+            multiplier
           );
         case "marketCap":
-          return (
-            ((a.marketCap ?? -1) - (b.marketCap ?? -1)) * multiplier
-          );
+          return ((a.marketCap ?? -1) - (b.marketCap ?? -1)) * multiplier;
         case "return1y":
           return (
             ((a.return1y ?? Number.NEGATIVE_INFINITY) -
@@ -117,7 +113,10 @@ export function PortfolioConstituents({
             key,
             direction: current.direction === "asc" ? "desc" : "asc",
           }
-        : { key, direction: key === "name" || key === "sector" ? "asc" : "desc" },
+        : {
+            key,
+            direction: key === "name" || key === "sector" ? "asc" : "desc",
+          },
     );
   };
 
@@ -136,12 +135,12 @@ export function PortfolioConstituents({
         <div className="card p-4">
           <div className="flex items-start justify-between gap-3">
             <div>
-              <p className="kicker text-[10px]">Sector composition</p>
+              <p className="kicker text-[11px]">Sector composition</p>
               <h2 className="mt-1 text-[16px] font-medium text-ink">
                 Where the portfolio is invested
               </h2>
             </div>
-            <span className="bg-paper-deep px-2.5 py-1 text-[10px] font-medium text-muted">
+            <span className="bg-paper-deep px-2.5 py-1 text-[11px] font-medium text-muted">
               Target weights
             </span>
           </div>
@@ -156,12 +155,12 @@ export function PortfolioConstituents({
         <div className="card p-4">
           <div className="flex items-start justify-between gap-3">
             <div>
-              <p className="kicker text-[10px]">Holdings distribution</p>
+              <p className="kicker text-[11px]">Holdings distribution</p>
               <h2 className="mt-1 text-[16px] font-medium text-ink">
                 Market-cap mix and concentration
               </h2>
             </div>
-            <span className="bg-paper-deep px-2.5 py-1 text-[10px] font-medium text-muted">
+            <span className="bg-paper-deep px-2.5 py-1 text-[11px] font-medium text-muted">
               Calculated
             </span>
           </div>
@@ -170,17 +169,17 @@ export function PortfolioConstituents({
           </div>
           <div className="mt-5 grid grid-cols-2 gap-2 border-t border-line pt-3">
             <div>
-              <p className="stat-label text-[10px]">Top 10 weight</p>
+              <p className="stat-label text-[11px]">Top 10 weight</p>
               <p className="tabular mt-0.5 text-[16px] font-medium text-ink">
                 {(allocations.top10Weight * 100).toFixed(1)}%
               </p>
             </div>
             <div className="min-w-0">
-              <p className="stat-label text-[10px]">Largest sector</p>
+              <p className="stat-label text-[11px]">Largest sector</p>
               <p className="mt-0.5 truncate text-[14px] font-medium text-ink">
                 {allocations.sectors[0]?.label ?? "N/A"}
               </p>
-              <p className="tabular text-[10px] text-muted">
+              <p className="tabular text-[11px] text-muted">
                 {((allocations.sectors[0]?.weight ?? 0) * 100).toFixed(1)}%
               </p>
             </div>
@@ -194,7 +193,7 @@ export function PortfolioConstituents({
             <h2 className="text-[16px] font-medium text-ink">
               Stocks &amp; weights
             </h2>
-            <p className="text-[11px] text-muted">
+            <p className="text-[12px] text-muted">
               {constituents.length} holdings ·{" "}
               {Math.round(totalWeight * 10_000) / 100}% allocated
             </p>
@@ -211,7 +210,7 @@ export function PortfolioConstituents({
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
                 placeholder="Search holdings"
-                className="h-8 w-full border border-line bg-paper-deep pl-8 pr-8 text-[11px] text-ink outline-none placeholder:text-faint focus:border-brand/50"
+                className="h-8 w-full border border-line bg-paper-deep pl-8 pr-8 text-[12px] text-ink outline-none placeholder:text-faint focus:border-brand/50"
               />
               {query && (
                 <button
@@ -234,7 +233,7 @@ export function PortfolioConstituents({
                 setSort({ key, direction });
               }}
               aria-label="Sort constituents"
-              className="h-8 shrink-0 border border-line bg-surface px-2.5 text-[10px] font-semibold text-ink-soft outline-none sm:hidden"
+              className="h-8 shrink-0 border border-line bg-surface px-2.5 text-[11px] font-semibold text-ink-soft outline-none sm:hidden"
             >
               <option value="weight-desc">Weight: high</option>
               <option value="weight-asc">Weight: low</option>
@@ -248,60 +247,95 @@ export function PortfolioConstituents({
         </div>
 
         <div className="hidden overflow-x-auto sm:block">
-          <table className="w-full text-left text-[11px]">
+          <table className="w-full text-left text-[12px]">
             <caption className="sr-only">
               Portfolio constituents, weights and one-year price returns
             </caption>
-            <thead className="bg-paper-deep text-[10px] font-medium text-muted">
+            <thead className="bg-paper-deep text-[11px] font-medium text-muted">
               <tr>
-                <th scope="col" className="px-4 py-2 font-semibold" aria-sort={ariaSort("name")}>
+                <th
+                  scope="col"
+                  className="px-4 py-2 font-semibold"
+                  aria-sort={ariaSort("name")}
+                >
                   <button
                     type="button"
                     onClick={() => changeSort("name")}
                     className="inline-flex items-center gap-1 transition-colors hover:text-ink"
                   >
                     Stock
-                    <SortIcon active={sort.key === "name"} direction={sort.direction} />
+                    <SortIcon
+                      active={sort.key === "name"}
+                      direction={sort.direction}
+                    />
                   </button>
                 </th>
-                <th scope="col" className="px-3 py-2 font-semibold" aria-sort={ariaSort("sector")}>
+                <th
+                  scope="col"
+                  className="px-3 py-2 font-semibold"
+                  aria-sort={ariaSort("sector")}
+                >
                   <button
                     type="button"
                     onClick={() => changeSort("sector")}
                     className="inline-flex items-center gap-1 transition-colors hover:text-ink"
                   >
                     Sector
-                    <SortIcon active={sort.key === "sector"} direction={sort.direction} />
+                    <SortIcon
+                      active={sort.key === "sector"}
+                      direction={sort.direction}
+                    />
                   </button>
                 </th>
-                <th scope="col" className="px-3 py-2 text-right font-semibold" aria-sort={ariaSort("marketCap")}>
+                <th
+                  scope="col"
+                  className="px-3 py-2 text-right font-semibold"
+                  aria-sort={ariaSort("marketCap")}
+                >
                   <button
                     type="button"
                     onClick={() => changeSort("marketCap")}
                     className="inline-flex items-center gap-1 transition-colors hover:text-ink"
                   >
                     Market cap
-                    <SortIcon active={sort.key === "marketCap"} direction={sort.direction} />
+                    <SortIcon
+                      active={sort.key === "marketCap"}
+                      direction={sort.direction}
+                    />
                   </button>
                 </th>
-                <th scope="col" className="px-3 py-2 text-right font-semibold" aria-sort={ariaSort("weight")}>
+                <th
+                  scope="col"
+                  className="px-3 py-2 text-right font-semibold"
+                  aria-sort={ariaSort("weight")}
+                >
                   <button
                     type="button"
                     onClick={() => changeSort("weight")}
                     className="inline-flex items-center gap-1 transition-colors hover:text-ink"
                   >
                     Weight
-                    <SortIcon active={sort.key === "weight"} direction={sort.direction} />
+                    <SortIcon
+                      active={sort.key === "weight"}
+                      direction={sort.direction}
+                    />
                   </button>
                 </th>
-                <th scope="col" className="px-4 py-2 text-right font-semibold" aria-sort={ariaSort("return1y")}>
+                <th
+                  scope="col"
+                  className="px-4 py-2 text-right font-semibold"
+                  aria-sort={ariaSort("return1y")}
+                >
                   <button
                     type="button"
                     onClick={() => changeSort("return1y")}
                     className="inline-flex items-center gap-1 transition-colors hover:text-ink"
                   >
                     1Y return
-                    <SortIcon active={sort.key === "return1y"} direction={sort.direction} />
+                    <SortIcon
+                      active={sort.key === "return1y"}
+                      direction={sort.direction}
+                    />
                   </button>
                 </th>
               </tr>
@@ -326,14 +360,14 @@ export function PortfolioConstituents({
                         <div className="min-w-0">
                           <Link
                             href={href}
-                            className="flex min-h-6 items-center truncate text-[12px] font-medium text-ink transition-colors hover:text-brand"
+                            className="flex min-h-6 items-center truncate text-[12.5px] font-medium text-ink transition-colors hover:text-brand"
                           >
                             {item.name}
                           </Link>
                           <div className="mt-0.5 flex items-center gap-1.5">
                             <Link
                               href={href}
-                              className="inline-flex min-h-6 min-w-6 items-center font-mono text-[10px] text-muted hover:text-brand"
+                              className="inline-flex min-h-6 min-w-6 items-center font-mono text-[11px] text-muted hover:text-brand"
                             >
                               {item.ticker}
                             </Link>
@@ -344,17 +378,20 @@ export function PortfolioConstituents({
                               className="inline-flex size-6 items-center justify-center text-faint transition-colors hover:bg-paper-deep hover:text-ink"
                             >
                               {copiedTicker === item.ticker ? (
-                                <Check aria-hidden="true" className="size-3 text-positive" />
+                                <Check
+                                  aria-hidden="true"
+                                  className="size-3 text-positive"
+                                />
                               ) : (
                                 <Copy aria-hidden="true" className="size-3" />
                               )}
                             </button>
                             {item.research ? (
-                              <span className="bg-brand-soft px-1.5 py-0.5 text-[9px] font-medium text-brand">
+                              <span className="bg-brand-soft px-1.5 py-0.5 text-[10.5px] font-medium text-brand">
                                 Report
                               </span>
                             ) : (
-                              <span className="bg-paper-deep px-1.5 py-0.5 text-[9px] font-medium text-muted">
+                              <span className="bg-paper-deep px-1.5 py-0.5 text-[10.5px] font-medium text-muted">
                                 Scores
                               </span>
                             )}
@@ -362,24 +399,28 @@ export function PortfolioConstituents({
                         </div>
                       </div>
                     </td>
-                    <td className="max-w-[170px] truncate px-3 py-2.5 text-[11.5px] text-muted">
+                    <td className="max-w-[170px] truncate px-3 py-2.5 text-[12px] text-muted">
                       {item.sector}
                     </td>
-                    <td className="tabular px-3 py-2.5 text-right text-[11.5px] text-ink-soft">
+                    <td className="tabular px-3 py-2.5 text-right text-[12px] text-ink-soft">
                       {formatCompactCurrency(item.marketCap)}
                     </td>
                     <td className="px-3 py-2.5 text-right">
-                      <span className="tabular text-[12px] font-medium text-ink">
+                      <span className="tabular text-[12.5px] font-medium text-ink">
                         {(item.weight * 100).toFixed(1)}%
                       </span>
                       <span className="mt-1 block h-1 w-full overflow-hidden bg-paper-deep">
                         <span
                           className="block h-full bg-brand"
-                          style={{ width: `${Math.min(100, item.weight * 100 * 4)}%` }}
+                          style={{
+                            width: `${Math.min(100, item.weight * 100 * 4)}%`,
+                          }}
                         />
                       </span>
                     </td>
-                    <td className={`tabular px-4 py-2.5 text-right text-[12px] font-medium ${tone}`}>
+                    <td
+                      className={`tabular px-4 py-2.5 text-right text-[12.5px] font-medium ${tone}`}
+                    >
                       {formatSignedPercent(item.return1y)}
                     </td>
                   </tr>
@@ -388,10 +429,13 @@ export function PortfolioConstituents({
             </tbody>
             <tfoot>
               <tr className="border-t border-line bg-paper-deep">
-                <td colSpan={3} className="px-4 py-2 text-[11px] font-medium text-muted">
+                <td
+                  colSpan={3}
+                  className="px-4 py-2 text-[12px] font-medium text-muted"
+                >
                   Total target allocation
                 </td>
-                <td className="tabular px-3 py-2 text-right text-[12px] font-medium text-ink">
+                <td className="tabular px-3 py-2 text-right text-[12.5px] font-medium text-ink">
                   {(totalWeight * 100).toFixed(1)}%
                 </td>
                 <td />
@@ -419,12 +463,12 @@ export function PortfolioConstituents({
                   <div className="min-w-0 flex-1">
                     <Link
                       href={href}
-                      className="flex min-h-6 items-center truncate text-[13px] font-medium text-ink"
+                      className="flex min-h-6 items-center truncate text-[13.5px] font-medium text-ink"
                     >
                       {item.name}
                     </Link>
                     <div className="mt-0.5 flex items-center gap-1.5">
-                      <span className="font-mono text-[10.5px] text-muted">
+                      <span className="font-mono text-[11.5px] text-muted">
                         {item.ticker} · {item.sector}
                       </span>
                       <button
@@ -434,7 +478,10 @@ export function PortfolioConstituents({
                         className="inline-flex size-6 items-center justify-center text-faint transition-colors hover:bg-paper-deep hover:text-ink"
                       >
                         {copiedTicker === item.ticker ? (
-                          <Check aria-hidden="true" className="size-3 text-positive" />
+                          <Check
+                            aria-hidden="true"
+                            className="size-3 text-positive"
+                          />
                         ) : (
                           <Copy aria-hidden="true" className="size-3" />
                         )}
@@ -445,11 +492,11 @@ export function PortfolioConstituents({
                     <p className="tabular text-[14px] font-medium text-ink">
                       {(item.weight * 100).toFixed(1)}%
                     </p>
-                    <p className="text-[9.5px] text-faint">weight</p>
+                    <p className="text-[11px] text-faint">weight</p>
                   </div>
                 </div>
                 <div className="mt-2 flex items-center justify-between gap-2 border-t border-line pt-2">
-                  <div className="flex items-center gap-2 text-[10.5px] text-muted">
+                  <div className="flex items-center gap-2 text-[11.5px] text-muted">
                     <span>{formatCompactCurrency(item.marketCap)}</span>
                     <span aria-hidden="true">·</span>
                     <span className={`tabular font-medium ${tone}`}>
@@ -458,7 +505,7 @@ export function PortfolioConstituents({
                   </div>
                   <Link
                     href={href}
-                    className="inline-flex items-center gap-0.5 text-[10.5px] font-medium text-brand"
+                    className="inline-flex items-center gap-0.5 text-[11.5px] font-medium text-brand"
                   >
                     {item.research ? "Research" : "Scores"}
                     <ExternalLink aria-hidden="true" className="size-3" />
@@ -467,7 +514,9 @@ export function PortfolioConstituents({
                 <span className="mt-2 block h-1 w-full overflow-hidden bg-paper-deep">
                   <span
                     className="block h-full bg-brand"
-                    style={{ width: `${Math.min(100, item.weight * 100 * 4)}%` }}
+                    style={{
+                      width: `${Math.min(100, item.weight * 100 * 4)}%`,
+                    }}
                   />
                 </span>
               </div>
@@ -476,11 +525,10 @@ export function PortfolioConstituents({
         </div>
 
         {!filtered.length && (
-          <p className="px-4 py-10 text-center text-[12px] text-muted">
+          <p className="px-4 py-10 text-center text-[12.5px] text-muted">
             No holdings match that search.
           </p>
         )}
-
       </section>
     </div>
   );

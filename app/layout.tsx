@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { instrumentSans } from "./fonts";
+import { instrumentSans, jetbrainsMono } from "./fonts";
 import { AppRail } from "@/components/layout/app-rail";
 import { MarketTape } from "@/components/layout/market-tape";
 import { SiteFooter } from "@/components/layout/site-footer";
@@ -93,7 +93,10 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${instrumentSans.variable} h-full`}>
+    <html
+      lang="en"
+      className={`${instrumentSans.variable} ${jetbrainsMono.variable} h-full`}
+    >
       <body className="min-h-full bg-paper text-ink antialiased">
         <a className="skip-link" href="#main">
           Skip to content

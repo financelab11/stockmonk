@@ -117,7 +117,7 @@ export default function DataSourcesPage() {
 
       <h2 id="refresh">Refresh process</h2>
       <p>The pipeline is idempotent and runs at build time or on a schedule:</p>
-      <pre className="overflow-x-auto rounded-lg border border-line bg-paper-deep p-3 text-[11px] leading-relaxed text-ink-soft">
+      <pre className="overflow-x-auto rounded-lg border border-line bg-paper-deep p-3 text-[12px] leading-relaxed text-ink-soft">
         {`pnpm ingest:edgar        # SEC XBRL statements for the 500 research names
 pnpm ingest:fundamentals # Yahoo prices, market data and company profiles
 pnpm ingest:consensus    # Yahoo / Nasdaq consensus snapshots
@@ -224,4 +224,3 @@ pnpm build:data          # stocks.json + search-index.json`}
     </EditorialPage>
   );
 }
-

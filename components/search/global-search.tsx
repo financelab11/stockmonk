@@ -287,14 +287,12 @@ export function GlobalSearch() {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="group hidden h-10 w-full items-center gap-2 border border-line-strong bg-surface px-3 text-left text-[12.5px] text-muted transition-colors hover:border-[#b8b8b8] hover:text-ink md:inline-flex"
+        className="group hidden h-10 w-full items-center gap-2 border border-line-strong bg-surface px-3 text-left text-[13px] text-muted transition-colors hover:border-[#b8b8b8] hover:text-ink md:inline-flex"
         aria-keyshortcuts="/"
       >
         <Search aria-hidden="true" className="size-[15px] shrink-0" />
-        <span className="truncate">
-          Search companies, tickers or research
-        </span>
-        <kbd className="ml-auto border border-line bg-paper-deep px-1.5 py-0.5 text-[9px] font-medium text-faint">
+        <span className="truncate">Search companies, tickers or research</span>
+        <kbd className="ml-auto border border-line bg-paper-deep px-1.5 py-0.5 text-[10.5px] font-medium text-faint">
           /
         </kbd>
       </button>
@@ -355,7 +353,7 @@ export function GlobalSearch() {
                   }}
                   placeholder="Search companies, tickers or pages…"
                   autoComplete="off"
-                  className="min-w-0 flex-1 bg-transparent text-[13px] text-ink outline-none placeholder:text-faint"
+                  className="min-w-0 flex-1 bg-transparent text-[13.5px] text-ink outline-none placeholder:text-faint"
                 />
                 <button
                   type="button"
@@ -369,7 +367,7 @@ export function GlobalSearch() {
 
               <div className="max-h-[58vh] overflow-y-auto p-1.5">
                 {query.trim() === "" && (
-                  <p className="px-3 pb-1 pt-2 text-[11px] leading-relaxed text-muted">
+                  <p className="px-3 pb-1 pt-2 text-[12px] leading-relaxed text-muted">
                     Jump to a page or search{" "}
                     <span className="font-semibold text-ink">
                       3,696 US companies
@@ -382,7 +380,7 @@ export function GlobalSearch() {
                   <section aria-labelledby="palette-pages-heading">
                     <p
                       id="palette-pages-heading"
-                      className="px-2.5 pb-1 pt-2 text-[9px] font-semibold uppercase tracking-[0.08em] text-faint"
+                      className="px-2.5 pb-1 pt-2 text-[10.5px] font-semibold uppercase tracking-[0.08em] text-faint"
                     >
                       Pages
                     </p>
@@ -404,10 +402,10 @@ export function GlobalSearch() {
                             <Icon aria-hidden="true" className="size-3.5" />
                           </span>
                           <span className="min-w-0 flex-1">
-                            <span className="block truncate text-[12.5px] font-semibold text-ink">
+                            <span className="block truncate text-[13px] font-semibold text-ink">
                               {page.label}
                             </span>
-                            <span className="block truncate text-[10.5px] text-muted">
+                            <span className="block truncate text-[11.5px] text-muted">
                               {page.hint}
                             </span>
                           </span>
@@ -421,7 +419,7 @@ export function GlobalSearch() {
                   indexLoading &&
                   results.length === 0 && (
                     <p
-                      className="px-3 py-4 text-center text-[11.5px] text-muted"
+                      className="px-3 py-4 text-center text-[12px] text-muted"
                       role="status"
                     >
                       Searching companies…
@@ -432,7 +430,7 @@ export function GlobalSearch() {
                   <section aria-labelledby="palette-companies-heading">
                     <p
                       id="palette-companies-heading"
-                      className="px-2.5 pb-1 pt-2 text-[9px] font-semibold uppercase tracking-[0.08em] text-faint"
+                      className="px-2.5 pb-1 pt-2 text-[10.5px] font-semibold uppercase tracking-[0.08em] text-faint"
                     >
                       Companies
                     </p>
@@ -457,19 +455,19 @@ export function GlobalSearch() {
                           />
                           <span className="min-w-0 flex-1">
                             <span className="flex items-baseline gap-2">
-                              <span className="truncate text-[12.5px] font-semibold text-ink">
+                              <span className="truncate text-[13px] font-semibold text-ink">
                                 {entry.name}
                               </span>
-                              <span className="shrink-0 text-[9.5px] font-medium text-muted">
+                              <span className="shrink-0 text-[11px] font-medium text-muted">
                                 {entry.ticker}
                               </span>
                             </span>
-                            <span className="block truncate text-[10.5px] text-muted">
+                            <span className="block truncate text-[11.5px] text-muted">
                               {entry.sector}
                             </span>
                           </span>
                           {entry.research && (
-                            <span className="shrink-0 text-[9px] font-semibold text-brand">
+                            <span className="shrink-0 text-[10.5px] font-semibold text-brand">
                               Research
                             </span>
                           )}
@@ -483,16 +481,18 @@ export function GlobalSearch() {
                   !indexLoading &&
                   results.length === 0 &&
                   pageMatches.length === 0 && (
-                    <p className="px-3 py-6 text-center text-[11.5px] text-muted">
+                    <p className="px-3 py-6 text-center text-[12px] text-muted">
                       No matches for “{query.trim()}”. Try a ticker, a company
                       name or a page.
                     </p>
                   )}
               </div>
 
-              <div className="flex items-center justify-between border-t border-line px-3.5 py-2 text-[10px] text-faint">
+              <div className="flex items-center justify-between border-t border-line px-3.5 py-2 text-[11px] text-faint">
                 <span>↑↓ to move · Enter to open · Esc to close</span>
-                <span className="font-semibold tracking-[0.04em]">STOCKMONK</span>
+                <span className="font-semibold tracking-[0.04em]">
+                  STOCKMONK
+                </span>
               </div>
             </div>
           </div>,

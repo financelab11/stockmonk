@@ -20,7 +20,9 @@ export function SectionHeading({
           {title}
         </h2>
       </div>
-      {subtitle && <p className="mt-1.5 text-[12px] text-muted">{subtitle}</p>}
+      {subtitle && (
+        <p className="mt-1.5 text-[12.5px] text-muted">{subtitle}</p>
+      )}
     </div>
   );
 }

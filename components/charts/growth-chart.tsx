@@ -11,7 +11,7 @@ import {
   YAxis,
 } from "recharts";
 import { formatCompactCurrency, formatPercent } from "@/lib/format";
-import { axisProps, CHART, tooltipStyle } from "./chart-theme";
+import { axisProps, CHART, tooltipStyle, chartAnimation } from "./chart-theme";
 
 export type GrowthPoint = {
   label: string;
@@ -32,20 +32,38 @@ export default function GrowthChart({
 }) {
   const data = points.filter((point) => point.value != null);
   if (!data.length) {
-    return <p className="p-4 text-[12px] text-muted">No revenue history available.</p>;
+    return (
+      <p className="p-4 text-[12.5px] text-muted">
+        No revenue history available.
+      </p>
+    );
   }
 
   return (
     <div className="h-full w-full px-2 pb-2 pt-3">
       <ResponsiveContainer width="100%" height="100%">
-        <ComposedChart data={data} margin={{ top: 8, right: 8, left: 0, bottom: 0 }}>
-          <CartesianGrid stroke={CHART.grid} strokeDasharray="3 5" vertical={false} />
-          <XAxis dataKey="label" {...axisProps} interval="preserveStartEnd" minTickGap={18} />
+        <ComposedChart
+          data={data}
+          margin={{ top: 8, right: 8, left: 0, bottom: 0 }}
+        >
+          <CartesianGrid
+            stroke={CHART.grid}
+            strokeDasharray="3 5"
+            vertical={false}
+          />
+          <XAxis
+            dataKey="label"
+            {...axisProps}
+            interval="preserveStartEnd"
+            minTickGap={18}
+          />
           <YAxis
             yAxisId="left"
             {...axisProps}
             width={52}
-            tickFormatter={(value: number) => formatCompactCurrency(value, currency)}
+            tickFormatter={(value: number) =>
+              formatCompactCurrency(value, currency)
+            }
           />
           <YAxis
             yAxisId="right"
@@ -58,11 +76,13 @@ export default function GrowthChart({
             contentStyle={tooltipStyle}
             formatter={(value, name) => {
               const numeric = Number(value);
-              if (name === secondaryLabel) return [formatPercent(numeric), name];
+              if (name === secondaryLabel)
+                return [formatPercent(numeric), name];
               return [formatCompactCurrency(numeric, currency), name];
             }}
           />
           <Bar
+            {...chartAnimation}
             yAxisId="left"
             dataKey="value"
             name={valueLabel}
@@ -71,6 +91,7 @@ export default function GrowthChart({
             maxBarSize={26}
           />
           <Line
+            {...chartAnimation}
             yAxisId="right"
             type="monotone"
             dataKey="secondary"

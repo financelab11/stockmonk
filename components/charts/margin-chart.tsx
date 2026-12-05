@@ -10,7 +10,7 @@ import {
   YAxis,
 } from "recharts";
 import { formatPercent } from "@/lib/format";
-import { axisProps, CHART, tooltipStyle } from "./chart-theme";
+import { axisProps, CHART, tooltipStyle, chartAnimation } from "./chart-theme";
 
 export type MarginPoint = {
   label: string;
@@ -31,14 +31,25 @@ export default function MarginChart({
     (point) => point.value != null || point.secondary != null,
   );
   if (!data.length) {
-    return <p className="p-4 text-[12px] text-muted">No margin history available.</p>;
+    return (
+      <p className="p-4 text-[12.5px] text-muted">
+        No margin history available.
+      </p>
+    );
   }
 
   return (
     <div className="h-full w-full px-2 pb-2 pt-3">
       <ResponsiveContainer width="100%" height="100%">
-        <LineChart data={data} margin={{ top: 8, right: 8, left: 0, bottom: 0 }}>
-          <CartesianGrid stroke={CHART.grid} strokeDasharray="3 5" vertical={false} />
+        <LineChart
+          data={data}
+          margin={{ top: 8, right: 8, left: 0, bottom: 0 }}
+        >
+          <CartesianGrid
+            stroke={CHART.grid}
+            strokeDasharray="3 5"
+            vertical={false}
+          />
           <XAxis dataKey="label" {...axisProps} interval="preserveStartEnd" />
           <YAxis
             {...axisProps}
@@ -50,6 +61,7 @@ export default function MarginChart({
             formatter={(value, name) => [formatPercent(Number(value)), name]}
           />
           <Line
+            {...chartAnimation}
             type="monotone"
             dataKey="value"
             name={primaryLabel}
@@ -60,6 +72,7 @@ export default function MarginChart({
             connectNulls
           />
           <Line
+            {...chartAnimation}
             type="monotone"
             dataKey="secondary"
             name={secondaryLabel}

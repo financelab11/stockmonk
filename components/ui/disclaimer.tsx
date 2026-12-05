@@ -10,7 +10,7 @@ export function Disclaimer({
 }) {
   if (variant === "footer") {
     return (
-      <p className={`text-[11px] leading-relaxed text-muted ${className}`}>
+      <p className={`text-[12px] leading-relaxed text-muted ${className}`}>
         {DISCLAIMER}
       </p>
     );
@@ -25,10 +25,13 @@ export function Disclaimer({
       } ${className}`}
     >
       <div className="flex gap-3">
-        <Info aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-brand" />
+        <Info
+          aria-hidden="true"
+          className="mt-0.5 size-4 shrink-0 text-brand"
+        />
         <div>
-          <p className="text-[11px] leading-relaxed text-muted">{DISCLAIMER}</p>
-          <p className="mt-1 text-[11px] leading-relaxed text-faint">
+          <p className="text-[12px] leading-relaxed text-muted">{DISCLAIMER}</p>
+          <p className="mt-1 text-[12px] leading-relaxed text-faint">
             Read our{" "}
             <a href="/editorial-guidelines" className="link-underline">
               editorial guidelines
@@ -44,4 +47,3 @@ export function Disclaimer({
     </div>
   );
 }
-

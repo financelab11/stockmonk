@@ -16,7 +16,9 @@ export function RevenueMarginChart({
   const padding = { top: 14, right: 8, bottom: 18, left: 8 };
   const plotWidth = width - padding.left - padding.right;
   const plotHeight = height - padding.top - padding.bottom;
-  const values = points.map((point) => point.value).filter((value): value is number => value != null);
+  const values = points
+    .map((point) => point.value)
+    .filter((value): value is number => value != null);
   const margins = points
     .map((point) => point.secondary)
     .filter((value): value is number => value != null);
@@ -36,7 +38,10 @@ export function RevenueMarginChart({
       const y = padding.top + 6 + (1 - normalised) * (plotHeight - 18);
       return { x, y, value: point.secondary };
     })
-    .filter((point): point is { x: number; y: number; value: number } => point != null);
+    .filter(
+      (point): point is { x: number; y: number; value: number } =>
+        point != null,
+    );
 
   return (
     <figure className="min-w-0">
@@ -63,7 +68,8 @@ export function RevenueMarginChart({
 
         {points.map((point, index) => {
           const value = point.value ?? 0;
-          const barHeight = max > 0 ? Math.max(1, (value / max) * plotHeight) : 0;
+          const barHeight =
+            max > 0 ? Math.max(1, (value / max) * plotHeight) : 0;
           const x = padding.left + slot * index + (slot - barWidth) / 2;
           return (
             <g key={point.label}>
@@ -90,7 +96,9 @@ export function RevenueMarginChart({
         {linePoints.length > 1 && (
           <>
             <polyline
-              points={linePoints.map((point) => `${point.x},${point.y}`).join(" ")}
+              points={linePoints
+                .map((point) => `${point.x},${point.y}`)
+                .join(" ")}
               fill="none"
               stroke="#f09819"
               strokeWidth="1.6"
@@ -113,11 +121,17 @@ export function RevenueMarginChart({
           {formatCompactCurrency(max)}
         </text>
       </svg>
-      <figcaption className="mt-1 flex items-center justify-between gap-2 text-[9px] text-faint">
+      <figcaption className="mt-1 flex items-center justify-between gap-2 text-[10.5px] text-faint">
         <span className="flex items-center gap-1.5">
-          <span aria-hidden="true" className="inline-block size-2 bg-[#dcdcdc]" />
+          <span
+            aria-hidden="true"
+            className="inline-block size-2 bg-[#dcdcdc]"
+          />
           Revenue
-          <span aria-hidden="true" className="ml-1 inline-block size-2 bg-[#f09819]" />
+          <span
+            aria-hidden="true"
+            className="ml-1 inline-block size-2 bg-[#f09819]"
+          />
           Operating margin
         </span>
         <span>Annual filings</span>

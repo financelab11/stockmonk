@@ -8,13 +8,13 @@ export function CompactDataTable({
   caption?: string;
 }) {
   return (
-    <table className="w-full min-w-[480px] border-collapse text-left text-[11.5px]">
+    <table className="w-full min-w-[480px] border-collapse text-left text-[12px]">
       {caption && (
-        <caption className="pb-1.5 text-left text-[10.5px] text-muted">
+        <caption className="pb-1.5 text-left text-[11.5px] text-muted">
           {caption}
         </caption>
       )}
-      <thead className="bg-paper-deep text-[10px] uppercase tracking-[0.04em] text-muted">
+      <thead className="bg-paper-deep text-[11px] uppercase tracking-[0.04em] text-muted">
         <tr>
           {columns.map((column) => (
             <th

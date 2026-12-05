@@ -49,7 +49,7 @@ export function StockCardStatic({
             <h3 className="display text-[18px] leading-[1.15] text-ink transition-colors group-hover:text-brand-deep">
               {entry.name}
             </h3>
-            <p className="mt-1 truncate text-[12px] text-muted">
+            <p className="mt-1 truncate text-[12.5px] text-muted">
               <span className="font-medium text-ink-soft">{entry.ticker}</span>
               <span aria-hidden="true"> · </span>
               {entry.sector}
@@ -71,7 +71,7 @@ export function StockCardStatic({
                 ? formatCurrency(entry.price, 2, currency)
                 : "N/A"}
             </p>
-            <p className="mt-1.5 flex items-baseline gap-1.5 text-[12px]">
+            <p className="mt-1.5 flex items-baseline gap-1.5 text-[12.5px]">
               <span
                 className={`tabular font-semibold ${returnTone}`}
                 data-return1y={entry.return1y ?? ""}
@@ -99,26 +99,26 @@ export function StockCardStatic({
 
         <dl className="mt-4 grid grid-cols-3 gap-2 border-t border-line pt-3">
           <div>
-            <dt className="text-[12px] leading-4 text-muted">Revenue</dt>
+            <dt className="text-[12.5px] leading-4 text-muted">Revenue</dt>
             <dd className="tabular mt-0.5 text-[14px] font-semibold leading-5 text-ink">
               {formatCompactCurrency(entry.revenueTtm, currency)}
             </dd>
           </div>
           <div>
-            <dt className="text-[12px] leading-4 text-muted">Op margin</dt>
+            <dt className="text-[12.5px] leading-4 text-muted">Op margin</dt>
             <dd className="tabular mt-0.5 text-[14px] font-semibold leading-5 text-ink">
               {formatPercent(entry.operatingMargin)}
             </dd>
           </div>
           <div>
-            <dt className="text-[12px] leading-4 text-muted">Market cap</dt>
+            <dt className="text-[12.5px] leading-4 text-muted">Market cap</dt>
             <dd className="tabular mt-0.5 text-[14px] font-semibold leading-5 text-ink">
               {formatCompactCurrency(entry.marketCap, currency)}
             </dd>
           </div>
         </dl>
 
-        <span className="mt-4 inline-flex items-center gap-1 text-[12px] font-semibold text-brand group-hover:text-brand-deep">
+        <span className="mt-4 inline-flex items-center gap-1 text-[12.5px] font-semibold text-brand group-hover:text-brand-deep">
           Read research
           <ArrowUpRight aria-hidden="true" className="size-3.5" />
         </span>
@@ -126,4 +126,3 @@ export function StockCardStatic({
     </article>
   );
 }
-

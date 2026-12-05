@@ -17,16 +17,16 @@ export function SiteFooter() {
                 <span className="text-[15px] font-semibold tracking-[-0.03em]">
                   STOCKMONK
                 </span>
-                <span className="mt-1 text-[8px] font-medium uppercase tracking-[0.16em] text-faint">
+                <span className="mt-1 text-[10.5px] font-medium uppercase tracking-[0.16em] text-faint">
                   US equity research
                 </span>
               </span>
             </a>
-            <p className="mt-3 max-w-xs text-[11.5px] leading-relaxed text-muted">
+            <p className="mt-3 max-w-xs text-[12px] leading-relaxed text-muted">
               Company research built from SEC filings and financial statements,
               with the sources shown next to the numbers.
             </p>
-            <p className="mt-3 text-[10px] text-faint">
+            <p className="mt-3 text-[11px] text-faint">
               Installable PWA <span aria-hidden="true">·</span> visited pages
               work offline
             </p>
@@ -40,7 +40,7 @@ export function SiteFooter() {
                   <li key={link.href}>
                     <a
                       href={link.href}
-                      className="text-[11.5px] text-ink-soft transition-colors hover:text-ink hover:underline"
+                      className="text-[12px] text-ink-soft transition-colors hover:text-ink hover:underline"
                     >
                       {link.label}
                     </a>
@@ -52,7 +52,7 @@ export function SiteFooter() {
 
           <div>
             <p className="terminal-label">Data desk</p>
-            <dl className="mt-2.5 space-y-2 text-[11px]">
+            <dl className="mt-2.5 space-y-2 text-[12px]">
               <div>
                 <dt className="text-faint">Market data</dt>
                 <dd className="tabular mt-0.5 font-medium text-ink">
@@ -72,7 +72,7 @@ export function SiteFooter() {
             </dl>
             <a
               href="/data-sources"
-              className="mt-2.5 inline-flex items-center gap-1 text-[10.5px] font-semibold text-ink underline decoration-line-strong underline-offset-2 hover:decoration-ink"
+              className="mt-2.5 inline-flex items-center gap-1 text-[11.5px] font-semibold text-ink underline decoration-line-strong underline-offset-2 hover:decoration-ink"
             >
               Sources and freshness
             </a>
@@ -82,10 +82,10 @@ export function SiteFooter() {
         <div className="mt-8 grid gap-2 border-t border-line pt-4 md:grid-cols-[120px_1fr]">
           <p className="terminal-label pt-0.5">Important</p>
           <div>
-            <p className="max-w-4xl text-[10px] leading-relaxed text-muted">
+            <p className="max-w-4xl text-[11px] leading-relaxed text-muted">
               {DISCLAIMER}
             </p>
-            <p className="mt-1 max-w-4xl text-[10px] leading-relaxed text-faint">
+            <p className="mt-1 max-w-4xl text-[11px] leading-relaxed text-faint">
               Market data is delayed and may not reflect the current price.
               Nothing on this site is a solicitation or an offer to buy or sell
               any security.
@@ -93,7 +93,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-5 flex flex-col gap-1.5 border-t border-line pt-4 text-[10px] text-faint sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-5 flex flex-col gap-1.5 border-t border-line pt-4 text-[11px] text-faint sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {new Date().getFullYear()} {SITE.legalName}. Built for education.
           </p>

@@ -8,7 +8,7 @@ Use this before shipping any Stockmonk surface.
 - [ ] No random gradients, purple/blue AI backgrounds, blobs, glows or glass panels.
 - [ ] No shadows on flat data surfaces.
 - [ ] No rounded cards, rounded controls or pill containers; radius is 0.
-- [ ] No mixed typography without a role distinction; Instrument Sans only.
+- [ ] No mixed typography without a role distinction; Instrument Sans for UI, JetBrains Mono for data.
 - [ ] No emoji navigation.
 - [ ] No wall of uppercase labels; micro-labels are reserved for table headers and metadata.
 - [ ] No financial metric below 11px unless it is genuinely tertiary.

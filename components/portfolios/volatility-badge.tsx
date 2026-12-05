@@ -33,9 +33,7 @@ export function VolatilityBadge({
           />
         ))}
       </span>
-      {showLabel && (
-        <span className="text-[11px] font-semibold">{level}</span>
-      )}
+      {showLabel && <span className="text-[12px] font-semibold">{level}</span>}
     </span>
   );
 }

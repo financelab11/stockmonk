@@ -49,7 +49,7 @@ export function ResearchFocus({
               </h3>
               <WatchlistToggle ticker={company.ticker} />
             </div>
-            <p className="mt-0.5 text-[10px] text-muted">
+            <p className="mt-0.5 text-[11px] text-muted">
               {company.ticker} · {company.sector}
             </p>
           </div>
@@ -60,7 +60,7 @@ export function ResearchFocus({
             {formatCurrency(company.price)}
           </p>
           <span
-            className={`tabular inline-flex items-center px-1.5 py-1 text-[11px] font-semibold ${
+            className={`tabular inline-flex items-center px-1.5 py-1 text-[12px] font-semibold ${
               company.return1d == null
                 ? "bg-paper-deep text-muted"
                 : up
@@ -71,9 +71,7 @@ export function ResearchFocus({
             {formatSignedPercent(company.return1d)}
           </span>
         </div>
-        <p className="mt-1 text-[9.5px] text-faint">
-          Latest close · 1D change
-        </p>
+        <p className="mt-1 text-[11px] text-faint">Latest close · 1D change</p>
 
         <div className="mt-3 border-t border-line pt-3">
           {prices.length > 1 ? (
@@ -87,7 +85,7 @@ export function ResearchFocus({
           ) : (
             <div className="h-[58px] bg-paper-deep" />
           )}
-          <div className="mt-1 flex items-center justify-between text-[9px] text-faint">
+          <div className="mt-1 flex items-center justify-between text-[10.5px] text-faint">
             <span>1Y price</span>
             <span className="tabular font-medium text-ink-soft">
               {formatSignedPercent(company.return1y)}
@@ -98,14 +96,14 @@ export function ResearchFocus({
         <div className="mt-3 flex gap-1.5">
           <a
             href={company.href}
-            className="inline-flex h-8 flex-1 items-center justify-center gap-1 border border-ink bg-ink px-2 text-[10.5px] font-semibold text-white hover:bg-[#262626]"
+            className="inline-flex h-8 flex-1 items-center justify-center gap-1 border border-ink bg-ink px-2 text-[11.5px] font-semibold text-white hover:bg-[#262626]"
           >
             Read research
             <ArrowRight aria-hidden="true" className="size-3" />
           </a>
           <a
             href={`/stocks/${company.ticker}/scores`}
-            className="inline-flex h-8 items-center justify-center border border-line-strong bg-surface px-2.5 text-[10.5px] font-semibold text-ink hover:bg-paper-deep"
+            className="inline-flex h-8 items-center justify-center border border-line-strong bg-surface px-2.5 text-[11.5px] font-semibold text-ink hover:bg-paper-deep"
           >
             Scores
           </a>
@@ -115,7 +113,7 @@ export function ResearchFocus({
       <div className="border-b border-line p-4 lg:border-b-0 lg:border-r">
         <div className="flex items-baseline justify-between gap-2">
           <p className="terminal-label">Financial snapshot</p>
-          <span className="text-[9px] text-faint">TTM</span>
+          <span className="text-[10.5px] text-faint">TTM</span>
         </div>
         <dl className="mt-2 grid grid-cols-2 gap-x-5">
           {research.metrics.map((metric, index) => (
@@ -125,8 +123,8 @@ export function ResearchFocus({
                 index < 2 ? "" : "border-t border-line"
               } ${index % 2 === 1 ? "border-l border-line pl-5" : ""}`}
             >
-              <dt className="text-[10px] text-muted">{metric.label}</dt>
-              <dd className="tabular text-[12px] font-semibold text-ink">
+              <dt className="text-[11px] text-muted">{metric.label}</dt>
+              <dd className="tabular text-[12.5px] font-semibold text-ink">
                 {metric.kind === "multiple"
                   ? formatMultiple(metric.value)
                   : metric.kind === "currency"
@@ -140,7 +138,7 @@ export function ResearchFocus({
         <div className="mt-3 border-t border-line pt-3">
           <div className="flex items-baseline justify-between gap-2 pb-1">
             <p className="terminal-label">Revenue and operating margin</p>
-            <span className="text-[9px] text-faint">Annual</span>
+            <span className="text-[10.5px] text-faint">Annual</span>
           </div>
           <RevenueMarginChart points={research.chartPoints} />
         </div>
@@ -155,17 +153,14 @@ export function ResearchFocus({
             ["1Y return", formatSignedPercent(company.return1y)],
             ["P/E (TTM)", formatMultiple(company.pe)],
             ["EV/EBITDA", formatMultiple(company.evEbitda)],
-            [
-              "Revenue growth",
-              formatPercent(company.revenueGrowth),
-            ],
+            ["Revenue growth", formatPercent(company.revenueGrowth)],
           ].map(([label, value]) => (
             <div
               key={label}
               className="flex items-baseline justify-between gap-2 py-[7px]"
             >
-              <dt className="text-[10px] text-muted">{label}</dt>
-              <dd className="tabular text-[11px] font-semibold text-ink">
+              <dt className="text-[11px] text-muted">{label}</dt>
+              <dd className="tabular text-[12px] font-semibold text-ink">
                 {value}
               </dd>
             </div>
@@ -175,13 +170,15 @@ export function ResearchFocus({
         <div className="mt-4 border-t border-line pt-3">
           <div className="flex items-baseline justify-between gap-2">
             <p className="terminal-label">Stockmonk Score</p>
-            <p className={`tabular text-[26px] font-semibold leading-none ${scoreTone(scoreRecord.composite)}`}>
+            <p
+              className={`tabular text-[26px] font-semibold leading-none ${scoreTone(scoreRecord.composite)}`}
+            >
               {scoreRecord.composite == null
                 ? "N/A"
                 : Math.round(scoreRecord.composite)}
             </p>
           </div>
-          <p className="mt-0.5 text-right text-[9px] text-faint">
+          <p className="mt-0.5 text-right text-[10.5px] text-faint">
             {scoreRecord.classification}
           </p>
           <dl className="mt-2 grid grid-cols-2 gap-x-4 gap-y-1.5">
@@ -192,8 +189,10 @@ export function ResearchFocus({
                   key={key}
                   className="flex items-baseline justify-between gap-1"
                 >
-                  <dt className="text-[9.5px] text-muted">{label}</dt>
-                  <dd className={`tabular text-[10.5px] font-semibold ${scoreTone(value)}`}>
+                  <dt className="text-[11px] text-muted">{label}</dt>
+                  <dd
+                    className={`tabular text-[11.5px] font-semibold ${scoreTone(value)}`}
+                  >
                     {value == null ? "N/A" : Math.round(value)}
                   </dd>
                 </div>
@@ -201,7 +200,7 @@ export function ResearchFocus({
             })}
           </dl>
         </div>
-        <p className="mt-3 border-t border-line pt-2 text-[8.5px] leading-relaxed text-faint">
+        <p className="mt-3 border-t border-line pt-2 text-[10.5px] leading-relaxed text-faint">
           Descriptive score, not a rating or price target.
         </p>
       </div>

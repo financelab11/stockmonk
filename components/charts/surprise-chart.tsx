@@ -10,7 +10,7 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { axisProps, CHART, tooltipStyle } from "./chart-theme";
+import { axisProps, CHART, tooltipStyle, chartAnimation } from "./chart-theme";
 
 export type SurprisePoint = {
   label: string;
@@ -31,7 +31,7 @@ export default function SurpriseChart({
   );
   if (!data.length) {
     return (
-      <p className="p-4 text-[12px] text-muted">
+      <p className="p-4 text-[12.5px] text-muted">
         No EPS surprise history available.
       </p>
     );
@@ -71,6 +71,7 @@ export default function SurpriseChart({
             wrapperStyle={{ fontSize: 10, color: CHART.axis }}
           />
           <Bar
+            {...chartAnimation}
             dataKey="actual"
             name="EPS actual"
             fill={CHART.green}
@@ -78,6 +79,7 @@ export default function SurpriseChart({
             maxBarSize={22}
           />
           <Bar
+            {...chartAnimation}
             dataKey="estimate"
             name="EPS estimate"
             fill={CHART.violet}

@@ -10,7 +10,7 @@ import {
   YAxis,
 } from "recharts";
 import { formatMultiple } from "@/lib/format";
-import { axisProps, CHART, tooltipStyle } from "./chart-theme";
+import { axisProps, CHART, tooltipStyle, chartAnimation } from "./chart-theme";
 
 export type ValuationPoint = {
   label: string;
@@ -41,15 +41,31 @@ export default function ValuationChart({
     .filter((point) => point.value != null || point.secondary != null)
     .map((point) => ({ ...point, label: shortDate(point.label) }));
   if (!data.length) {
-    return <p className="p-4 text-[12px] text-muted">No multiple history available.</p>;
+    return (
+      <p className="p-4 text-[12.5px] text-muted">
+        No multiple history available.
+      </p>
+    );
   }
 
   return (
     <div className="h-full w-full px-2 pb-2 pt-3">
       <ResponsiveContainer width="100%" height="100%">
-        <LineChart data={data} margin={{ top: 8, right: 8, left: 0, bottom: 0 }}>
-          <CartesianGrid stroke={CHART.grid} strokeDasharray="3 5" vertical={false} />
-          <XAxis dataKey="label" {...axisProps} interval="preserveStartEnd" minTickGap={24} />
+        <LineChart
+          data={data}
+          margin={{ top: 8, right: 8, left: 0, bottom: 0 }}
+        >
+          <CartesianGrid
+            stroke={CHART.grid}
+            strokeDasharray="3 5"
+            vertical={false}
+          />
+          <XAxis
+            dataKey="label"
+            {...axisProps}
+            interval="preserveStartEnd"
+            minTickGap={24}
+          />
           <YAxis
             {...axisProps}
             width={42}
@@ -60,6 +76,7 @@ export default function ValuationChart({
             formatter={(value, name) => [formatMultiple(Number(value)), name]}
           />
           <Line
+            {...chartAnimation}
             type="monotone"
             dataKey="value"
             name={primaryLabel}
@@ -69,6 +86,7 @@ export default function ValuationChart({
             connectNulls
           />
           <Line
+            {...chartAnimation}
             type="monotone"
             dataKey="secondary"
             name={secondaryLabel}

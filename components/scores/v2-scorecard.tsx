@@ -35,7 +35,7 @@ export function V2Scorecard({
     >
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line px-4 py-3 sm:px-5">
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-          <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-muted">
+          <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-muted">
             Stockmonk Score
           </p>
           <p
@@ -48,18 +48,18 @@ export function V2Scorecard({
               : formatScore(composite.score)}
           </p>
           {composite.score != null && (
-            <span className="text-[12px] font-medium text-muted">
+            <span className="text-[12.5px] font-medium text-muted">
               {partial
                 ? `Partial · ${composite.factors.length}/4`
                 : composite.classification}
             </span>
           )}
-          <span className="text-[10.5px] text-muted">
+          <span className="text-[11.5px] text-muted">
             {composite.factors.length} of 4 factors ·{" "}
             {record.asOf ? formatDate(record.asOf) : "latest data"}
           </span>
         </div>
-        <div className="flex flex-wrap items-center gap-3 text-[11px] font-semibold">
+        <div className="flex flex-wrap items-center gap-3 text-[12px] font-semibold">
           {showEvidenceLink && (
             <Link
               href={`/stocks/${record.ticker}/scores`}
@@ -92,11 +92,11 @@ export function V2Scorecard({
               }
             >
               <div className="flex items-baseline justify-between gap-2">
-                <span className="text-[12px] font-semibold text-ink">
+                <span className="text-[12.5px] font-semibold text-ink">
                   {label}
                 </span>
                 <span
-                  className={`tabular text-[13px] font-semibold ${
+                  className={`tabular text-[13.5px] font-semibold ${
                     included ? "text-ink" : "text-muted line-through"
                   }`}
                 >
@@ -117,7 +117,7 @@ export function V2Scorecard({
                   />
                 </span>
                 <span
-                  className={`shrink-0 text-[10.5px] font-medium ${
+                  className={`shrink-0 text-[11.5px] font-medium ${
                     included ? style.text : "text-muted"
                   }`}
                 >
@@ -130,17 +130,17 @@ export function V2Scorecard({
       </div>
 
       {partial && (
-        <p className="border-t border-line px-4 py-2.5 text-[10.5px] leading-relaxed text-muted sm:px-5">
+        <p className="border-t border-line px-4 py-2.5 text-[11.5px] leading-relaxed text-muted sm:px-5">
           Partial composite: factors without enough coverage are struck and
           excluded from the score; weights are renormalised.
         </p>
       )}
-      <p className="border-t border-line px-4 py-2 text-[10px] text-muted sm:px-5">
+      <p className="border-t border-line px-4 py-2 text-[11px] text-muted sm:px-5">
         Descriptive score, not an investment recommendation.
       </p>
 
       {composite.status === "incomplete" && (
-        <p className="border-t border-line px-4 py-2.5 text-[11px] leading-relaxed text-score-weak sm:px-5">
+        <p className="border-t border-line px-4 py-2.5 text-[12px] leading-relaxed text-score-weak sm:px-5">
           {composite.reason ??
             "Fewer than two factors have enough data for a composite. Component scores remain visible."}
         </p>

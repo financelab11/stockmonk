@@ -23,11 +23,16 @@ import {
   formatPercent,
   formatPrice,
 } from "@/lib/format-financial";
-import { axisProps, chartTooltipStyle, LIGHT_CHART } from "./light-chart-theme";
+import {
+  axisProps,
+  chartTooltipStyle,
+  LIGHT_CHART,
+  chartAnimation,
+} from "./light-chart-theme";
 
 function ChartFallback({ message }: { message: string }) {
   return (
-    <div className="flex h-full items-center justify-center px-5 text-center text-[11px] leading-relaxed text-muted">
+    <div className="flex h-full items-center justify-center px-5 text-center text-[12px] leading-relaxed text-muted">
       {message}
     </div>
   );
@@ -94,6 +99,7 @@ function RevenueTrendChart({
           iconSize={6}
         />
         <Bar
+          {...chartAnimation}
           yAxisId="value"
           dataKey="revenue"
           name="Revenue"
@@ -103,6 +109,7 @@ function RevenueTrendChart({
         />
         {showGrowth && (
           <Line
+            {...chartAnimation}
             yAxisId="growth"
             type="monotone"
             dataKey="revenueGrowth"
@@ -176,6 +183,7 @@ function ProfitTrendChart({
           iconSize={6}
         />
         <Bar
+          {...chartAnimation}
           yAxisId="profit"
           dataKey="operatingIncome"
           name="Operating profit"
@@ -184,6 +192,7 @@ function ProfitTrendChart({
           maxBarSize={22}
         />
         <Bar
+          {...chartAnimation}
           yAxisId="profit"
           dataKey="netIncome"
           name="Net profit"
@@ -193,6 +202,7 @@ function ProfitTrendChart({
         />
         {showEpsGrowth && (
           <Line
+            {...chartAnimation}
             yAxisId="eps"
             type="monotone"
             dataKey="epsGrowth"
@@ -236,6 +246,7 @@ function MarginTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
           iconSize={6}
         />
         <Line
+          {...chartAnimation}
           type="monotone"
           dataKey="grossMargin"
           name="Gross"
@@ -245,6 +256,7 @@ function MarginTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
           connectNulls
         />
         <Line
+          {...chartAnimation}
           type="monotone"
           dataKey="operatingMargin"
           name="Operating"
@@ -254,6 +266,7 @@ function MarginTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
           connectNulls
         />
         <Line
+          {...chartAnimation}
           type="monotone"
           dataKey="ebitdaMargin"
           name="EBITDA"
@@ -263,6 +276,7 @@ function MarginTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
           connectNulls
         />
         <Line
+          {...chartAnimation}
           type="monotone"
           dataKey="netMargin"
           name="Net"
@@ -304,6 +318,7 @@ function ReturnTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
           iconSize={6}
         />
         <Line
+          {...chartAnimation}
           type="monotone"
           dataKey="roe"
           name="ROE"
@@ -313,6 +328,7 @@ function ReturnTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
           connectNulls
         />
         <Line
+          {...chartAnimation}
           type="monotone"
           dataKey="roa"
           name="ROA"
@@ -322,6 +338,7 @@ function ReturnTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
           connectNulls
         />
         <Line
+          {...chartAnimation}
           type="monotone"
           dataKey="roic"
           name="ROIC"
@@ -384,6 +401,7 @@ function CashFlowTrendChart({
           iconSize={6}
         />
         <Bar
+          {...chartAnimation}
           yAxisId="cash"
           dataKey="cfo"
           name="Operating cash flow"
@@ -392,6 +410,7 @@ function CashFlowTrendChart({
           maxBarSize={22}
         />
         <Bar
+          {...chartAnimation}
           yAxisId="cash"
           dataKey="fcf"
           name="Free cash flow"
@@ -400,6 +419,7 @@ function CashFlowTrendChart({
           maxBarSize={22}
         />
         <Line
+          {...chartAnimation}
           yAxisId="margin"
           type="monotone"
           dataKey="fcfMargin"
@@ -444,6 +464,7 @@ function LeverageTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
           iconSize={6}
         />
         <Line
+          {...chartAnimation}
           type="monotone"
           dataKey="debtToEquity"
           name="Debt / equity"
@@ -453,6 +474,7 @@ function LeverageTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
           connectNulls
         />
         <Line
+          {...chartAnimation}
           type="monotone"
           dataKey="debtToAssets"
           name="Debt / assets"
@@ -504,6 +526,7 @@ function GrowthTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
           iconSize={6}
         />
         <Bar
+          {...chartAnimation}
           dataKey="revenueGrowth"
           name="Revenue growth"
           fill={LIGHT_CHART.green}
@@ -511,6 +534,7 @@ function GrowthTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
           maxBarSize={18}
         />
         <Bar
+          {...chartAnimation}
           dataKey="epsGrowth"
           name="EPS growth"
           fill={LIGHT_CHART.blue}
@@ -518,6 +542,7 @@ function GrowthTrendChart({ data }: { data: FinancialAnnualPoint[] }) {
           maxBarSize={18}
         />
         <Bar
+          {...chartAnimation}
           dataKey="fcfGrowth"
           name="FCF growth"
           fill={LIGHT_CHART.amber}
@@ -573,7 +598,7 @@ function ValuationHistoryChart({
             type="button"
             onClick={() => setMetric(item.key)}
             aria-pressed={metric === item.key}
-            className={`min-h-7 rounded-md px-2 text-[9.5px] font-semibold ${
+            className={`min-h-7 rounded-md px-2 text-[11px] font-semibold ${
               metric === item.key
                 ? "bg-brand text-white"
                 : "text-muted hover:bg-paper-deep hover:text-ink"
@@ -617,6 +642,7 @@ function ValuationHistoryChart({
               />
             )}
             <Line
+              {...chartAnimation}
               type="monotone"
               dataKey="value"
               stroke={LIGHT_CHART.blue}
@@ -680,6 +706,7 @@ function TechnicalPriceChart({ points }: { points: ChartPoint[] }) {
           iconSize={8}
         />
         <Line
+          {...chartAnimation}
           type="monotone"
           dataKey="price"
           name="Price"
@@ -688,6 +715,7 @@ function TechnicalPriceChart({ points }: { points: ChartPoint[] }) {
           dot={false}
         />
         <Line
+          {...chartAnimation}
           type="monotone"
           dataKey="sma50"
           name="50D average"
@@ -697,6 +725,7 @@ function TechnicalPriceChart({ points }: { points: ChartPoint[] }) {
           connectNulls
         />
         <Line
+          {...chartAnimation}
           type="monotone"
           dataKey="sma200"
           name="200D average"

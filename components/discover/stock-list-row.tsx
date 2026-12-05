@@ -2,10 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 import { Sparkline } from "@/components/charts/sparkline";
 import { StockLogoStatic } from "@/components/stock-logo-static";
 import { getV2Score } from "@/lib/scores-v2-data";
-import {
-  formatCurrency,
-  formatSignedPercent,
-} from "@/lib/format";
+import { formatCurrency, formatSignedPercent } from "@/lib/format";
 import type { RangePricePoint, UniverseEntry } from "@/lib/schemas";
 
 function scoreTone(value: number | null | undefined) {
@@ -62,7 +59,7 @@ export function StockListRow({
       data-score={composite ?? ""}
       className="group block border-b border-line py-3 transition-colors hover:bg-paper-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-ink lg:grid lg:h-[52px] lg:grid-cols-[26px_minmax(0,1fr)_92px_68px_176px_54px_14px] lg:items-center lg:gap-x-3 lg:py-0 xl:grid-cols-[26px_minmax(0,1.25fr)_96px_70px_84px_176px_54px_14px]"
     >
-      <span className="hidden tabular text-[10px] text-faint lg:block">
+      <span className="hidden tabular text-[11px] text-faint lg:block">
         {String(rank).padStart(2, "0")}
       </span>
 
@@ -70,35 +67,35 @@ export function StockListRow({
         <StockLogoStatic ticker={entry.ticker} size={26} />
         <span className="min-w-0">
           <span className="flex items-baseline gap-2">
-            <span className="w-[52px] shrink-0 truncate text-[11.5px] font-semibold text-ink group-hover:underline">
+            <span className="w-[52px] shrink-0 truncate text-[12px] font-semibold text-ink group-hover:underline">
               {entry.ticker}
             </span>
             <span
-              className="min-w-0 truncate text-[11px] text-muted"
+              className="min-w-0 truncate text-[12px] text-muted"
               title={entry.name}
             >
               {entry.name}
             </span>
           </span>
-          <span className="mt-0.5 block truncate text-[9px] text-faint">
+          <span className="mt-0.5 block truncate text-[10.5px] text-faint">
             {entry.sector}
           </span>
         </span>
       </span>
 
       <span className="hidden text-right lg:block">
-        <span className="tabular block text-[11.5px] font-medium text-ink">
+        <span className="tabular block text-[12px] font-medium text-ink">
           {entry.price != null
             ? formatCurrency(entry.price, 2, currency)
             : "N/A"}
         </span>
-        <span className={`tabular block text-[9.5px] font-semibold ${dayTone}`}>
+        <span className={`tabular block text-[11px] font-semibold ${dayTone}`}>
           {formatSignedPercent(entry.changePct)} 1D
         </span>
       </span>
 
       <span
-        className={`tabular hidden text-right text-[10.5px] font-medium lg:block ${returnTone}`}
+        className={`tabular hidden text-right text-[11.5px] font-medium lg:block ${returnTone}`}
       >
         {formatSignedPercent(entry.return1y)}
       </span>
@@ -112,7 +109,7 @@ export function StockListRow({
             positive={entry.return1y != null ? entry.return1y >= 0 : undefined}
           />
         ) : (
-          <span className="text-[9px] text-faint">No history</span>
+          <span className="text-[10.5px] text-faint">No history</span>
         )}
       </span>
 
@@ -130,7 +127,7 @@ export function StockListRow({
               }
             >
               <span
-                className={`tabular block text-[11px] font-medium ${
+                className={`tabular block text-[12px] font-medium ${
                   included ? scoreTone(value) : "text-muted line-through"
                 }`}
               >
@@ -143,7 +140,7 @@ export function StockListRow({
 
       <span className="hidden text-right lg:block">
         <span
-          className={`tabular text-[13px] font-semibold ${scoreTone(composite)}`}
+          className={`tabular text-[13.5px] font-semibold ${scoreTone(composite)}`}
           title={
             incomplete
               ? (v2?.composite.reason ??
@@ -156,7 +153,7 @@ export function StockListRow({
           {composite == null ? "N/A" : Math.round(composite)}
         </span>
         {factorsUsed > 0 && factorsUsed < 4 && (
-          <span className="ml-0.5 text-[8px] text-faint">*</span>
+          <span className="ml-0.5 text-[10.5px] text-faint">*</span>
         )}
       </span>
 
@@ -171,27 +168,29 @@ export function StockListRow({
           <StockLogoStatic ticker={entry.ticker} size={32} />
           <span className="min-w-0 flex-1">
             <span className="flex items-baseline gap-1.5">
-              <span className="shrink-0 text-[12.5px] font-semibold text-ink">
+              <span className="shrink-0 text-[13px] font-semibold text-ink">
                 {entry.ticker}
               </span>
               <span
-                className="truncate text-[11px] text-muted"
+                className="truncate text-[12px] text-muted"
                 title={entry.name}
               >
                 {entry.name}
               </span>
             </span>
-            <span className="mt-0.5 block truncate text-[9.5px] text-faint">
+            <span className="mt-0.5 block truncate text-[11px] text-faint">
               {entry.sector}
             </span>
           </span>
           <span className="shrink-0 text-right">
-            <span className="tabular block text-[11.5px] font-medium text-ink">
+            <span className="tabular block text-[12px] font-medium text-ink">
               {entry.price != null
                 ? formatCurrency(entry.price, 2, currency)
                 : "N/A"}
             </span>
-            <span className={`tabular mt-0.5 block text-[9.5px] font-semibold ${dayTone}`}>
+            <span
+              className={`tabular mt-0.5 block text-[11px] font-semibold ${dayTone}`}
+            >
               {formatSignedPercent(entry.changePct)}{" "}
               <span className="font-normal text-muted">1D</span>
             </span>
@@ -200,7 +199,7 @@ export function StockListRow({
 
         <span className="mt-2 flex items-end gap-4 pl-[42px]">
           <span className="shrink-0">
-            <span className="block text-[8px] uppercase tracking-[0.06em] text-faint">
+            <span className="block text-[10.5px] uppercase tracking-[0.06em] text-faint">
               Score
             </span>
             <span
@@ -214,11 +213,11 @@ export function StockListRow({
               const included = includedKeys.has(key);
               return (
                 <span key={label} className="min-w-0">
-                  <span className="block text-[8px] uppercase tracking-[0.04em] text-faint">
+                  <span className="block text-[10.5px] uppercase tracking-[0.04em] text-faint">
                     {label}
                   </span>
                   <span
-                    className={`tabular mt-0.5 block text-[11px] font-semibold ${
+                    className={`tabular mt-0.5 block text-[12px] font-semibold ${
                       included ? scoreTone(value) : "text-muted line-through"
                     }`}
                   >

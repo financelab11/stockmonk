@@ -82,7 +82,7 @@ export function AppRail() {
         })}
       </nav>
 
-      <p className="mt-auto px-2 pb-3 text-center text-[8px] leading-tight text-faint">
+      <p className="mt-auto px-2 pb-3 text-center text-[10.5px] leading-tight text-faint">
         US equities
         <br />
         research desk

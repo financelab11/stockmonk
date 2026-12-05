@@ -8,7 +8,7 @@ export default function NotFound() {
       <h1 className="mt-1.5 text-[30px] font-semibold leading-tight tracking-[-0.03em] text-ink sm:text-[36px]">
         That page is not in the library.
       </h1>
-      <p className="mx-auto mt-2 max-w-md text-[13px] leading-relaxed text-muted">
+      <p className="mx-auto mt-2 max-w-md text-[13.5px] leading-relaxed text-muted">
         The ticker may not be covered, or the link may be outdated. Try the
         Discover page, the screener or search the covered universe.
       </p>

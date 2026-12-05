@@ -7,7 +7,7 @@ export function Toc({ ticker }: { ticker: string }) {
       aria-label="Table of contents"
       className="sticky top-24 hidden lg:block"
     >
-      <p className="display text-[13px] font-medium text-faint">
+      <p className="display text-[13.5px] font-medium text-faint">
         In this report
       </p>
       <ol className="mt-3 space-y-0.5 border-l border-line">
@@ -15,9 +15,9 @@ export function Toc({ ticker }: { ticker: string }) {
           <li key={section.id}>
             <a
               href={`#${section.id}`}
-              className="-ml-px flex gap-2 border-l-2 border-transparent py-1.5 pl-3 text-[11.5px] leading-snug text-muted transition-colors hover:border-coral hover:text-ink"
+              className="-ml-px flex gap-2 border-l-2 border-transparent py-1.5 pl-3 text-[12px] leading-snug text-muted transition-colors hover:border-coral hover:text-ink"
             >
-              <span className="tabular text-[9.5px] text-faint">
+              <span className="tabular text-[11px] text-faint">
                 {section.number}
               </span>
               {section.title}
@@ -25,7 +25,7 @@ export function Toc({ ticker }: { ticker: string }) {
           </li>
         ))}
       </ol>
-      <p className="mt-4 text-[10px] leading-relaxed text-faint">
+      <p className="mt-4 text-[11px] leading-relaxed text-faint">
         Ticker {ticker}. Data tables sit under each chart; sources are listed at
         the end.
       </p>
@@ -36,13 +36,13 @@ export function Toc({ ticker }: { ticker: string }) {
 export function MobileToc() {
   return (
     <details className="group rounded-lg border border-line bg-surface lg:hidden">
-      <summary className="flex cursor-pointer list-none items-center justify-between gap-2 px-3.5 py-2.5 text-[11.5px] font-semibold text-ink">
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-2 px-3.5 py-2.5 text-[12px] font-semibold text-ink">
         <span className="flex items-center gap-2">
           <List aria-hidden="true" className="size-4 text-brand" />
           Jump to section
         </span>
-        <span className="text-[10px] text-muted group-open:hidden">Open</span>
-        <span className="hidden text-[10px] text-muted group-open:inline">
+        <span className="text-[11px] text-muted group-open:hidden">Open</span>
+        <span className="hidden text-[11px] text-muted group-open:inline">
           Close
         </span>
       </summary>
@@ -51,7 +51,7 @@ export function MobileToc() {
           <li key={section.id}>
             <a
               href={`#${section.id}`}
-              className="block py-1 text-[11px] text-muted"
+              className="block py-1 text-[12px] text-muted"
             >
               {section.number} · {section.title}
             </a>
@@ -61,4 +61,3 @@ export function MobileToc() {
     </details>
   );
 }
-

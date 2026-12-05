@@ -17,62 +17,64 @@ rules. The visual system is shared by every route.
 
 Extracted from the live reference with computed styles at 1440px and 1920px.
 
-| Element | Reference |
-|---|---|
-| Body | Instrument Sans, 13.5px, 400 |
-| Page title | 32px / 40px / 600 |
-| Section heading | 20px / 24px / 600 |
-| Home heatmap title | 24px / 29px / 600 |
-| Header | 68px, white, 1px bottom rule |
-| Market tape | 36px, `#0b0b0b` |
-| Desktop rail | 80px, white, right rule |
-| Content width | 1320px |
-| Controls | 40px tall, square |
-| Card / control radius | 0 |
-| Primary action | Black; orange is the single signal action |
-| Borders | `#e6e6e6`, strong `#d9d9d9` |
-| Positive / negative | Green, red, with tinted change cells |
+| Element               | Reference                                 |
+| --------------------- | ----------------------------------------- |
+| Body                  | Instrument Sans, 13.5px, 400              |
+| Page title            | 32px / 40px / 600                         |
+| Section heading       | 20px / 24px / 600                         |
+| Home heatmap title    | 24px / 29px / 600                         |
+| Header                | 68px, white, 1px bottom rule              |
+| Market tape           | 36px, `#0b0b0b`                           |
+| Desktop rail          | 80px, white, right rule                   |
+| Content width         | 1320px                                    |
+| Controls              | 40px tall, square                         |
+| Card / control radius | 0                                         |
+| Primary action        | Black; orange is the single signal action |
+| Borders               | `#e6e6e6`, strong `#d9d9d9`               |
+| Positive / negative   | Green, red, with tinted change cells      |
 
 ## Typography
 
-| Role | Family | Treatment |
-|---|---|---|
-| Display / page titles | Instrument Sans | 28–36px, 600, -0.03em |
-| Section headings | Instrument Sans | 19–24px, 600, -0.02em |
-| UI / body | Instrument Sans | 11–14px, 400–600 |
-| Financial numbers | Instrument Sans tabular | `font-variant-numeric: tabular-nums` |
-| Labels / metadata | Instrument Sans | 8.5–10px, 600, 0.06–0.08em uppercase |
-| Tables | Instrument Sans tabular | 10.5–12px |
+| Role                  | Family                 | Treatment                               |
+| --------------------- | ---------------------- | --------------------------------------- |
+| Display / page titles | Instrument Sans        | 28–36px, 600, -0.03em                   |
+| Section headings      | Instrument Sans        | 19–24px, 600, -0.02em                   |
+| UI / body             | Instrument Sans        | 12.5–15px, 400–600                      |
+| Financial numbers     | JetBrains Mono tabular | 11.5–14px, 400–600                      |
+| Labels / metadata     | JetBrains Mono         | 10.5–11.5px, 500, 0.04–0.08em uppercase |
+| Tables                | JetBrains Mono tabular | 13–14px                                 |
 
-Instrument Sans is self-hosted from
-`app/fonts/InstrumentSans-Variable.woff2`. There is no serif role; editorial
-authority comes from hierarchy, rules and spacing rather than a second family.
+Instrument Sans (UI) and JetBrains Mono (labels, tickers, tables, numbers) are
+self-hosted from `app/fonts/`. There is no serif role; editorial authority comes
+from hierarchy, rules and spacing rather than a second family. The reference
+pairs the same two faces, with the mono carrying most data surfaces. Nothing in
+the interface is set below 10.5px except decorative mock-phone text.
 
 ## Colour tokens
 
-| Token | Value | Use |
-|---|---|---|
-| `paper` | `#ffffff` | Application background |
-| `paper-deep` | `#f7f7f7` | Quiet bands, hover, segmented controls |
-| `surface` | `#ffffff` | Cards, tables, panels |
-| `surface-soft` | `#fafafa` | Neutral blocks |
-| `ink` | `#0b0b0b` | Primary text, active controls, tape |
-| `ink-soft` | `#333333` | Secondary prose and table values |
-| `muted` | `#666666` | Labels and metadata |
-| `faint` | `#6f6f6f` | Tertiary metadata; AA on white and `#f7f7f7` |
-| `line` | `#e6e6e6` | Hairline rules |
-| `line-strong` | `#d9d9d9` | Inputs and controls |
-| `coral` | `#f09819` | Primary action, signal accent |
-| `coral-deep` | `#d9850f` | Orange hover |
-| `accent-soft` | `#fff8eb` | Selected filter / soft signal |
-| `positive` | `#1d652f` | Positive values, 5.9:1 on positive-soft |
-| `positive-soft` | `#e3ede6` | Change cells |
-| `danger` | `#b32630` | Negative values, 5.3:1 on danger-soft |
-| `danger-soft` | `#f5e5e7` | Change cells |
-| `chart-1` | `#1d652f` | Primary chart series |
-| `chart-2` | `#f09819` | Secondary / benchmark series |
-| `chart-3` | `#0891b2` | Third categorical series |
-| `chart-4` | `#b32630` | Fourth categorical series |
+| Token           | Value     | Use                                          |
+| --------------- | --------- | -------------------------------------------- |
+| `paper`         | `#ffffff` | Application background                       |
+| `paper-deep`    | `#f7f7f7` | Quiet bands, hover, segmented controls       |
+| `surface`       | `#ffffff` | Cards, tables, panels                        |
+| `surface-soft`  | `#fafafa` | Neutral blocks                               |
+| `ink`           | `#0b0b0b` | Primary text, active controls, tape          |
+| `ink-soft`      | `#333333` | Secondary prose and table values             |
+| `muted`         | `#666666` | Labels and metadata                          |
+| `faint`         | `#6f6f6f` | Tertiary metadata; AA on white and `#f7f7f7` |
+| `line`          | `#e6e6e6` | Hairline rules                               |
+| `line-strong`   | `#d9d9d9` | Inputs and controls                          |
+| `coral`         | `#f09819` | Primary action, signal accent                |
+| `coral-deep`    | `#d9850f` | Orange hover                                 |
+| `accent-soft`   | `#fff8eb` | Selected filter / soft signal                |
+| `positive`      | `#1d652f` | Positive values, 5.9:1 on positive-soft      |
+| `positive-soft` | `#e3ede6` | Change cells                                 |
+| `danger`        | `#b32630` | Negative values, 5.3:1 on danger-soft        |
+| `danger-soft`   | `#f5e5e7` | Change cells                                 |
+| `chart-1`       | `#1d652f` | Primary chart series                         |
+| `chart-2`       | `#f09819` | Secondary / benchmark series                 |
+| `chart-3`       | `#0891b2` | Third categorical series                     |
+| `chart-4`       | `#b32630` | Fourth categorical series                    |
 
 Orange is never used for a positive price change. Green and red carry direction;
 orange is reserved for primary actions, selection and the tape accent.

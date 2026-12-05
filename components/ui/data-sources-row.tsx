@@ -9,7 +9,13 @@ const SOURCES = [
 
 export function DataSourcesRow({ compact = false }: { compact?: boolean }) {
   return (
-    <div className={compact ? "grid grid-cols-2 gap-2 sm:grid-cols-4" : "grid grid-cols-2 gap-3 sm:grid-cols-4"}>
+    <div
+      className={
+        compact
+          ? "grid grid-cols-2 gap-2 sm:grid-cols-4"
+          : "grid grid-cols-2 gap-3 sm:grid-cols-4"
+      }
+    >
       {SOURCES.map((source) => {
         const Icon = source.icon;
         return (
@@ -21,10 +27,10 @@ export function DataSourcesRow({ compact = false }: { compact?: boolean }) {
               <Icon aria-hidden="true" className="size-4" />
             </span>
             <span className="min-w-0">
-              <span className="block truncate text-[12px] font-semibold text-ink">
+              <span className="block truncate text-[12.5px] font-semibold text-ink">
                 {source.name}
               </span>
-              <span className="block truncate text-[10px] text-muted">
+              <span className="block truncate text-[11px] text-muted">
                 {source.detail}
               </span>
             </span>
@@ -34,4 +40,3 @@ export function DataSourcesRow({ compact = false }: { compact?: boolean }) {
     </div>
   );
 }
-

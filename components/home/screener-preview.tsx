@@ -21,16 +21,18 @@ export function ScreenerPreview({
           <a
             key={screen.id}
             href={screen.href}
-            className="inline-flex h-7 shrink-0 items-center gap-1.5 border border-line bg-surface px-2.5 text-[10px] font-semibold text-ink-soft transition-colors hover:border-line-strong hover:text-ink"
+            className="inline-flex h-7 shrink-0 items-center gap-1.5 border border-line bg-surface px-2.5 text-[11px] font-semibold text-ink-soft transition-colors hover:border-line-strong hover:text-ink"
             title={screen.description}
           >
             {screen.title}
-            <span className="tabular text-[9px] text-faint">{screen.count}</span>
+            <span className="tabular text-[10.5px] text-faint">
+              {screen.count}
+            </span>
           </a>
         ))}
         <a
           href="/screener"
-          className="ml-auto inline-flex h-7 shrink-0 items-center border border-ink bg-ink px-2.5 text-[10px] font-semibold text-white hover:bg-[#262626]"
+          className="ml-auto inline-flex h-7 shrink-0 items-center border border-ink bg-ink px-2.5 text-[11px] font-semibold text-white hover:bg-[#262626]"
         >
           Open full screener
         </a>
@@ -55,7 +57,7 @@ export function ScreenerPreview({
               ].map(([label, align]) => (
                 <th
                   key={label}
-                  className={`px-2 py-2 text-[9px] font-semibold uppercase tracking-[0.06em] text-faint ${
+                  className={`px-2 py-2 text-[10.5px] font-semibold uppercase tracking-[0.06em] text-faint ${
                     align === "right" ? "text-right" : "text-left"
                   }`}
                 >
@@ -70,28 +72,32 @@ export function ScreenerPreview({
                 key={row.ticker}
                 className="group border-b border-line last:border-b-0 hover:bg-paper-deep"
               >
-                <td className="px-2 py-2 text-[10px] text-faint">
+                <td className="px-2 py-2 text-[11px] text-faint">
                   {index + 1}
                 </td>
                 <td className="px-2 py-2">
                   <a
-                    href={row.research ? `/stocks/${row.ticker}` : `/stocks/${row.ticker}/scores`}
+                    href={
+                      row.research
+                        ? `/stocks/${row.ticker}`
+                        : `/stocks/${row.ticker}/scores`
+                    }
                     className="flex items-baseline gap-2"
                   >
-                    <span className="w-14 shrink-0 text-[11.5px] font-semibold text-ink group-hover:underline">
+                    <span className="w-14 shrink-0 text-[12px] font-semibold text-ink group-hover:underline">
                       {row.ticker}
                     </span>
-                    <span className="truncate text-[10.5px] text-muted">
+                    <span className="truncate text-[11.5px] text-muted">
                       {row.name}
                     </span>
                   </a>
                 </td>
-                <td className="tabular px-2 py-2 text-right text-[11px] text-ink">
+                <td className="tabular px-2 py-2 text-right text-[12px] text-ink">
                   {formatCurrency(row.price)}
                 </td>
                 <td className="px-2 py-2 text-right">
                   <span
-                    className={`tabular inline-flex min-w-[58px] justify-end px-1 py-0.5 text-[10.5px] font-semibold ${
+                    className={`tabular inline-flex min-w-[58px] justify-end px-1 py-0.5 text-[11.5px] font-semibold ${
                       row.return1d == null
                         ? "text-muted"
                         : row.return1d >= 0
@@ -102,17 +108,17 @@ export function ScreenerPreview({
                     {formatSignedPercent(row.return1d)}
                   </span>
                 </td>
-                <td className="tabular px-2 py-2 text-right text-[10.5px] text-ink-soft">
+                <td className="tabular px-2 py-2 text-right text-[11.5px] text-ink-soft">
                   {formatPercent(row.revenueGrowth)}
                 </td>
-                <td className="tabular px-2 py-2 text-right text-[10.5px] text-ink-soft">
+                <td className="tabular px-2 py-2 text-right text-[11.5px] text-ink-soft">
                   {formatPercent(row.operatingMargin)}
                 </td>
-                <td className="tabular px-2 py-2 text-right text-[10.5px] text-ink-soft">
+                <td className="tabular px-2 py-2 text-right text-[11.5px] text-ink-soft">
                   {formatMultiple(row.pe)}
                 </td>
                 <td className="px-2 py-2 text-right">
-                  <span className="tabular text-[12px] font-semibold text-ink">
+                  <span className="tabular text-[12.5px] font-semibold text-ink">
                     {row.v2Composite == null
                       ? "N/A"
                       : Math.round(row.v2Composite)}
@@ -128,29 +134,33 @@ export function ScreenerPreview({
         {rows.slice(0, 8).map((row) => (
           <a
             key={row.ticker}
-            href={row.research ? `/stocks/${row.ticker}` : `/stocks/${row.ticker}/scores`}
+            href={
+              row.research
+                ? `/stocks/${row.ticker}`
+                : `/stocks/${row.ticker}/scores`
+            }
             className="flex items-center gap-2 border-b border-line py-2.5 last:border-b-0"
           >
             <span className="min-w-0 flex-1">
               <span className="flex items-baseline gap-1.5">
-                <span className="text-[11.5px] font-semibold text-ink">
+                <span className="text-[12px] font-semibold text-ink">
                   {row.ticker}
                 </span>
-                <span className="truncate text-[10px] text-muted">
+                <span className="truncate text-[11px] text-muted">
                   {row.name}
                 </span>
               </span>
-              <span className="mt-0.5 block text-[9px] text-faint">
+              <span className="mt-0.5 block text-[10.5px] text-faint">
                 Rev {formatPercent(row.revenueGrowth)} · Margin{" "}
                 {formatPercent(row.operatingMargin)}
               </span>
             </span>
             <span className="shrink-0 text-right">
-              <span className="tabular block text-[11px] font-semibold text-ink">
+              <span className="tabular block text-[12px] font-semibold text-ink">
                 {formatCurrency(row.price)}
               </span>
               <span
-                className={`tabular block text-[9.5px] ${
+                className={`tabular block text-[11px] ${
                   row.return1d != null && row.return1d >= 0
                     ? "text-positive"
                     : "text-danger"
@@ -159,7 +169,7 @@ export function ScreenerPreview({
                 {formatSignedPercent(row.return1d)}
               </span>
             </span>
-            <span className="tabular w-7 shrink-0 text-right text-[12px] font-semibold text-ink">
+            <span className="tabular w-7 shrink-0 text-right text-[12.5px] font-semibold text-ink">
               {row.v2Composite == null ? "–" : Math.round(row.v2Composite)}
             </span>
           </a>

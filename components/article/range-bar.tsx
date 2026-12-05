@@ -14,7 +14,7 @@ export function RangeBar({
   currency?: string;
 }) {
   if (low == null || high == null || current == null || position == null) {
-    return <p className="text-[11px] text-muted">52-week range unavailable.</p>;
+    return <p className="text-[12px] text-muted">52-week range unavailable.</p>;
   }
 
   return (
@@ -25,12 +25,16 @@ export function RangeBar({
           style={{ left: `${Math.min(100, Math.max(0, position * 100))}%` }}
         />
       </div>
-      <div className="mt-2 flex justify-between text-[10.5px] text-muted">
-        <span className="tabular">52w low {formatCurrency(low, 2, currency)}</span>
+      <div className="mt-2 flex justify-between text-[11.5px] text-muted">
+        <span className="tabular">
+          52w low {formatCurrency(low, 2, currency)}
+        </span>
         <span className="tabular font-semibold text-ink">
           Now {formatCurrency(current, 2, currency)}
         </span>
-        <span className="tabular">52w high {formatCurrency(high, 2, currency)}</span>
+        <span className="tabular">
+          52w high {formatCurrency(high, 2, currency)}
+        </span>
       </div>
     </div>
   );

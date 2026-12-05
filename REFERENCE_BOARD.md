@@ -22,22 +22,22 @@ properties from the production stylesheet.
 
 ## What the reference does
 
-| Reference trait | Stockmonk adaptation |
-|---|---|
-| Instrument Sans everywhere, 13.5px body | Self-hosted Instrument Sans; serif removed |
-| Market tape at 36px on `#0b0b0b` | Real Stockmonk quotes (SPY + large caps), no invented indices |
-| 68px white header with a rectangular search field | Same dimensions; StockMonk search palette |
-| 80px white icon rail with tiny labels | Home, Discover, Screener, Portfolios, Watchlist; reference links below |
-| 1320px content width | Same max width and 24px gutters |
-| Page title 32/600, section title 20/600 | Shared `.type-*` and page header rules |
-| Flat white cards, 1px `#e6e6e6`, radius 0 | `card`, `terminal-panel`, square controls |
-| Orange primary action, black secondary | Orange "Open screener"; black active segmented items |
-| Dense sortable tables with tinted change cells | Discover, screener, research board, portfolio tables |
-| Market heatmap: area = cap, colour = return | Real top-cap companies from the Stockmonk universe |
-| Right-side market summary panel | SPY quote + real sector medians, not fake indices |
-| Company page: price, chart, metric strip, tabs | Same hierarchy, with StockMonk's report title and evidence |
-| Street Grid filter panel with histogram ranges | Existing screener sidebar, restyled |
-| Quiet hover states, short transitions | 120–180ms colour/border transitions, reduced-motion support |
+| Reference trait                                                            | Stockmonk adaptation                                                   |
+| -------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| Instrument Sans for UI, JetBrains Mono for labels and numbers, 13.5px body | Both faces self-hosted; body 14px, no text below 10.5px                |
+| Market tape at 36px on `#0b0b0b`                                           | Real Stockmonk quotes (SPY + large caps), no invented indices          |
+| 68px white header with a rectangular search field                          | Same dimensions; StockMonk search palette                              |
+| 80px white icon rail with tiny labels                                      | Home, Discover, Screener, Portfolios, Watchlist; reference links below |
+| 1320px content width                                                       | Same max width and 24px gutters                                        |
+| Page title 32/600, section title 20/600                                    | Shared `.type-*` and page header rules                                 |
+| Flat white cards, 1px `#e6e6e6`, radius 0                                  | `card`, `terminal-panel`, square controls                              |
+| Orange primary action, black secondary                                     | Orange "Open screener"; black active segmented items                   |
+| Dense sortable tables with tinted change cells                             | Discover, screener, research board, portfolio tables                   |
+| Market heatmap: area = cap, colour = return                                | Real top-cap companies from the Stockmonk universe                     |
+| Right-side market summary panel                                            | SPY quote + real sector medians, not fake indices                      |
+| Company page: price, chart, metric strip, tabs                             | Same hierarchy, with StockMonk's report title and evidence             |
+| Street Grid filter panel with histogram ranges                             | Existing screener sidebar, restyled                                    |
+| Quiet hover states, short transitions                                      | 120–180ms colour/border transitions, reduced-motion support            |
 
 ## What was deliberately not copied
 

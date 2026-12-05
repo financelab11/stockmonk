@@ -10,7 +10,12 @@ import { StatTile } from "@/components/ui/stat-tile";
 import { TabNav } from "@/components/ui/tab-nav";
 import { StockCard } from "@/components/cards/stock-card";
 import { getResearchBundle, getUniverse } from "@/lib/data";
-import { formatCompactCurrency, formatCurrency, formatMultiple, formatPercent } from "@/lib/format";
+import {
+  formatCompactCurrency,
+  formatCurrency,
+  formatMultiple,
+  formatPercent,
+} from "@/lib/format";
 
 export const metadata: Metadata = {
   title: "Component gallery",
@@ -26,14 +31,20 @@ export default function ComponentGalleryPage() {
     <div className="container-page space-y-10 py-10">
       <div>
         <p className="kicker">Internal</p>
-        <h1 className="display mt-1 text-[38px] tracking-[-0.03em] text-ink">Component gallery</h1>
-        <p className="mt-1 text-[12.5px] text-muted">
+        <h1 className="display mt-1 text-[38px] tracking-[-0.03em] text-ink">
+          Component gallery
+        </h1>
+        <p className="mt-1 text-[13px] text-muted">
           Not linked from the public navigation. Used for visual QA.
         </p>
       </div>
 
       <section>
-        <SectionHeader eyebrow="Buttons" title="Actions and pills" description="Primary, brand, ghost and quiet variants." />
+        <SectionHeader
+          eyebrow="Buttons"
+          title="Actions and pills"
+          description="Primary, brand, ghost and quiet variants."
+        />
         <div className="mt-3 flex flex-wrap gap-2">
           <button className="btn btn-primary">Primary</button>
           <button className="btn btn-brand">Brand CTA</button>
@@ -55,7 +66,11 @@ export default function ComponentGalleryPage() {
             items={[
               { href: "/discover", label: "Featured Companies" },
               { href: "/discover?tab=screens", label: "Data-Quality Screens" },
-              { href: "/discover/all-stocks", label: "All Stocks", count: universe.length },
+              {
+                href: "/discover/all-stocks",
+                label: "All Stocks",
+                count: universe.length,
+              },
             ]}
           />
         </div>
@@ -64,12 +79,28 @@ export default function ComponentGalleryPage() {
       <section>
         <SectionHeader eyebrow="Tiles" title="Stat tiles and factors" />
         <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
-          <StatTile label="Revenue TTM" value={formatCompactCurrency(bundle?.data.metrics.revenueTtm)} hint={`${formatPercent(bundle?.data.metrics.revenueGrowthTtm)} YoY`} />
-          <StatTile label="Op margin" value={formatPercent(bundle?.data.metrics.operatingMargin)} />
-          <StatTile label="P/E" value={formatMultiple(bundle?.data.metrics.pe)} />
-          <StatTile label="Price" value={formatCurrency(bundle?.data.latestPrice.close)} tone="positive" />
+          <StatTile
+            label="Revenue TTM"
+            value={formatCompactCurrency(bundle?.data.metrics.revenueTtm)}
+            hint={`${formatPercent(bundle?.data.metrics.revenueGrowthTtm)} YoY`}
+          />
+          <StatTile
+            label="Op margin"
+            value={formatPercent(bundle?.data.metrics.operatingMargin)}
+          />
+          <StatTile
+            label="P/E"
+            value={formatMultiple(bundle?.data.metrics.pe)}
+          />
+          <StatTile
+            label="Price"
+            value={formatCurrency(bundle?.data.latestPrice.close)}
+            tone="positive"
+          />
         </div>
-        {entry && <FactorChips chips={entry.factorChips} limit={5} className="mt-3" />}
+        {entry && (
+          <FactorChips chips={entry.factorChips} limit={5} className="mt-3" />
+        )}
       </section>
 
       <section>
@@ -84,8 +115,15 @@ export default function ComponentGalleryPage() {
         <div className="mt-3 max-w-2xl">
           <Accordion
             items={[
-              { question: "What is a factor chip?", answer: "A descriptive percentile screen, not a rating." },
-              { question: "Where does the consensus come from?", answer: "Yahoo Finance, cross-checked with Nasdaq and shown with attribution." },
+              {
+                question: "What is a factor chip?",
+                answer: "A descriptive percentile screen, not a rating.",
+              },
+              {
+                question: "Where does the consensus come from?",
+                answer:
+                  "Yahoo Finance, cross-checked with Nasdaq and shown with attribution.",
+              },
             ]}
           />
         </div>

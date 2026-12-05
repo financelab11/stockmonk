@@ -81,7 +81,7 @@ export default async function ScoreEvidencePage({
       <div className="container-page max-w-[1180px] py-5 sm:py-7">
         <nav
           aria-label="Breadcrumb"
-          className="flex flex-wrap items-center gap-1.5 text-[10.5px] text-muted"
+          className="flex flex-wrap items-center gap-1.5 text-[11.5px] text-muted"
         >
           <Link href="/" className="hover:text-ink">
             Home

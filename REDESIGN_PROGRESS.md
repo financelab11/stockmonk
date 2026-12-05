@@ -3,7 +3,8 @@
 Last updated: 2026-12-05
 
 Direction: **Screw Street institutional research terminal** — white paper, ink,
-hairline rules, amber signal, Instrument Sans and dense financial data.
+hairline rules, amber signal, Instrument Sans and JetBrains Mono, and dense
+financial data.
 
 ## Phase 1 — Reference research
 
@@ -25,7 +26,8 @@ hairline rules, amber signal, Instrument Sans and dense financial data.
 
 ## Phase 3 — Design system
 
-- [x] Instrument Sans self-hosted and wired into `app/fonts.ts` and the root
+- [x] Instrument Sans and JetBrains Mono self-hosted and wired into
+      `app/fonts.ts` and the root
       layout.
 - [x] Screw Street colour, type, spacing, border and motion tokens in
       `app/globals.css`.
@@ -75,6 +77,22 @@ hairline rules, amber signal, Instrument Sans and dense financial data.
 - [x] Visual comparisons repeated at 1440px, 1920px and 390px.
 - [x] Vercel production deployment completed and production routes audited.
 - [x] Root-layout data tracing reduced so Vercel Hobby function limits are met.
+
+## Phase 7 - Legibility, type pairing, motion and brand
+
+- [x] Re-audited the reference font stack: Instrument Sans for UI, JetBrains
+      Mono for labels, tickers, tables and numbers. JetBrains Mono is now
+      self-hosted in `app/fonts/`.
+- [x] Raised the type scale across the app; body is 14px and no interface text
+      is below 10.5px (the phone mock illustration is the only exception).
+- [x] Restored the pre-redesign StockMonk mark in the header, footer, menu and
+      install prompt, and regenerated the PWA icons and OG image from the
+      original brand asset.
+- [x] Added a restrained interaction layer: table row hover, card and link
+      feedback, dropdown/tooltip entrances, expandable text, and 320ms
+      ease-out chart animations. All of it collapses under
+      `prefers-reduced-motion`.
+- [x] Verified no horizontal overflow at 1440px and 390px on the main routes.
 
 ## Known limits
 

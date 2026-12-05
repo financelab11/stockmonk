@@ -43,7 +43,7 @@ export function ReturnBars({
               );
         return (
           <div key={item.label} className="flex items-center gap-3">
-            <span className="w-8 text-[11px] text-muted">{item.label}</span>
+            <span className="w-8 text-[12px] text-muted">{item.label}</span>
             <div className="relative h-1.5 flex-1 bg-paper-deep">
               <div
                 className={`h-full ${
@@ -69,7 +69,7 @@ export function ReturnBars({
               )}
             </div>
             <span
-              className={`tabular w-16 text-right text-[12px] font-semibold ${
+              className={`tabular w-16 text-right text-[12.5px] font-semibold ${
                 value == null
                   ? "text-muted"
                   : positive
@@ -100,7 +100,7 @@ export function CagrStats({ financials }: { financials: CompanyFinancials }) {
           key={label}
           className="rounded-lg border border-line bg-surface px-3 py-2"
         >
-          <dt className="text-[10.5px] uppercase tracking-[0.04em] text-muted">
+          <dt className="text-[11.5px] uppercase tracking-[0.04em] text-muted">
             {label}
           </dt>
           <dd className="tabular mt-0.5 text-[15px] font-semibold text-ink">
@@ -125,10 +125,10 @@ export function ForwardGrowth({
   return (
     <div className="rounded-lg border border-line bg-paper-deep/60 px-4 py-3">
       <div className="flex items-center justify-between gap-2">
-        <p className="text-[11px] font-semibold uppercase tracking-[0.05em] text-muted">
+        <p className="text-[12px] font-semibold uppercase tracking-[0.05em] text-muted">
           Forward consensus
         </p>
-        <span className="text-[10.5px] text-muted">
+        <span className="text-[11.5px] text-muted">
           {financials.forward.period ?? "Estimate"}
           {financials.forward.endDate
             ? ` · ${financials.forward.endDate.slice(0, 10)}`
@@ -139,7 +139,7 @@ export function ForwardGrowth({
         <div className="mt-2 grid grid-cols-2 gap-3">
           {rows.map(([label, value]) => (
             <div key={label}>
-              <p className="text-[10.5px] text-muted">{label}</p>
+              <p className="text-[11.5px] text-muted">{label}</p>
               <p className="tabular mt-0.5 text-[16px] font-semibold text-ink">
                 {formatPercent(value, { signed: true })}
               </p>
@@ -147,7 +147,7 @@ export function ForwardGrowth({
           ))}
         </div>
       ) : (
-        <p className="mt-2 text-[11.5px] leading-relaxed text-muted">
+        <p className="mt-2 text-[12px] leading-relaxed text-muted">
           Consensus estimates are not available for this company.
         </p>
       )}
@@ -236,7 +236,7 @@ export function HealthSnapshot({
   return (
     <div className="rounded-lg border border-line bg-surface">
       <div className="border-b border-line px-4 py-2.5">
-        <p className="text-[11px] font-semibold uppercase tracking-[0.05em] text-muted">
+        <p className="text-[12px] font-semibold uppercase tracking-[0.05em] text-muted">
           Balance-sheet snapshot
         </p>
       </div>
@@ -247,15 +247,15 @@ export function HealthSnapshot({
             className="flex items-baseline justify-between gap-3 px-4 py-2"
           >
             <dt className="min-w-0">
-              <span className="block text-[11.5px] text-ink-soft">
+              <span className="block text-[12px] text-ink-soft">
                 {row.label}
               </span>
-              <span className="block text-[10.5px] leading-snug text-muted">
+              <span className="block text-[11.5px] leading-snug text-muted">
                 {row.hint}
               </span>
             </dt>
             <dd
-              className={`tabular shrink-0 text-[13px] font-semibold ${row.tone}`}
+              className={`tabular shrink-0 text-[13.5px] font-semibold ${row.tone}`}
             >
               {row.format(row.value)}
             </dd>
@@ -285,7 +285,7 @@ export function CurrentSnapshot({
           key={label}
           className="rounded-lg border border-line bg-surface px-3 py-2"
         >
-          <p className="text-[10px] uppercase tracking-[0.04em] text-muted">
+          <p className="text-[11px] uppercase tracking-[0.04em] text-muted">
             {label}
           </p>
           <p className="tabular mt-0.5 text-[14px] font-semibold text-ink">
@@ -299,7 +299,7 @@ export function CurrentSnapshot({
 
 export function ScorePill({ value }: { value: number | null }) {
   return (
-    <span className="tabular text-[13px] font-semibold text-ink">
+    <span className="tabular text-[13.5px] font-semibold text-ink">
       {formatScore(value)}
     </span>
   );

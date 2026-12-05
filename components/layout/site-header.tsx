@@ -17,10 +17,10 @@ export function SiteHeader() {
         <a href="/" className="flex shrink-0 items-center gap-2">
           <BrandMark size={27} />
           <span className="flex flex-col leading-none">
-            <span className="text-[13.5px] font-semibold tracking-[-0.03em] text-ink sm:text-[14.5px]">
+            <span className="text-[14px] font-semibold tracking-[-0.03em] text-ink sm:text-[14.5px]">
               STOCKMONK
             </span>
-            <span className="mt-1 hidden text-[8px] font-medium uppercase tracking-[0.16em] text-faint sm:block">
+            <span className="mt-1 hidden text-[10.5px] font-medium uppercase tracking-[0.16em] text-faint sm:block">
               Equity research
             </span>
           </span>
@@ -34,13 +34,13 @@ export function SiteHeader() {
         <div className="hidden items-center gap-2 lg:flex">
           <a
             href="/discover"
-            className="inline-flex h-10 items-center justify-center border border-line-strong bg-surface px-3 text-[11.5px] font-semibold text-ink transition-colors hover:bg-paper-deep"
+            className="inline-flex h-10 items-center justify-center border border-line-strong bg-surface px-3 text-[12px] font-semibold text-ink transition-colors hover:bg-paper-deep"
           >
             Discover
           </a>
           <a
             href="/screener"
-            className="inline-flex h-10 items-center justify-center border border-coral bg-coral px-3.5 text-[11.5px] font-semibold text-[#0b0b0b] transition-colors hover:border-coral-deep hover:bg-coral-deep"
+            className="inline-flex h-10 items-center justify-center border border-coral bg-coral px-3.5 text-[12px] font-semibold text-[#0b0b0b] transition-colors hover:border-coral-deep hover:bg-coral-deep"
           >
             Open screener
           </a>

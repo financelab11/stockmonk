@@ -91,11 +91,11 @@ function DataRow({
 }) {
   return (
     <div className="flex items-baseline justify-between gap-3 border-b border-line py-2 last:border-0">
-      <span className="text-[11.5px] text-muted">
+      <span className="text-[12px] text-muted">
         {label}
-        {hint && <span className="ml-1 text-[10px] text-faint">({hint})</span>}
+        {hint && <span className="ml-1 text-[11px] text-faint">({hint})</span>}
       </span>
-      <span className="tabular text-right text-[12px] font-semibold text-ink">
+      <span className="tabular text-right text-[12.5px] font-semibold text-ink">
         {value}
       </span>
     </div>
@@ -204,7 +204,7 @@ export function ResearchArticle({
         <div className="container-page py-4 sm:py-5">
           <nav
             aria-label="Breadcrumb"
-            className="flex flex-wrap items-center gap-1.5 text-[10.5px] text-muted"
+            className="flex flex-wrap items-center gap-1.5 text-[11.5px] text-muted"
           >
             <Link href="/" className="hover:text-ink">
               Home
@@ -222,7 +222,7 @@ export function ResearchArticle({
           </nav>
 
           {archived && (
-            <div className="mt-3 border border-line bg-paper-deep px-3 py-2 text-[11px] leading-relaxed text-muted">
+            <div className="mt-3 border border-line bg-paper-deep px-3 py-2 text-[12px] leading-relaxed text-muted">
               <span className="font-semibold text-ink">Archived coverage.</span>{" "}
               {archived.name} last traded on {formatDate(archived.lastTraded)}{" "}
               after the {archived.acquirer} transaction. Final consideration:{" "}
@@ -243,29 +243,29 @@ export function ResearchArticle({
                   <h1 className="text-[27px] font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-[32px]">
                     {data.name}
                   </h1>
-                  <span className="text-[11px] font-semibold text-muted">
+                  <span className="text-[12px] font-semibold text-muted">
                     {data.ticker}
                   </span>
                 </div>
                 <div className="mt-1.5 flex flex-wrap items-center gap-1">
-                  <span className="border border-line bg-surface px-1.5 py-0.5 text-[9px] font-medium text-muted">
+                  <span className="border border-line bg-surface px-1.5 py-0.5 text-[10.5px] font-medium text-muted">
                     {marketLabel}
                   </span>
-                  <span className="border border-line bg-surface px-1.5 py-0.5 text-[9px] font-medium text-muted">
+                  <span className="border border-line bg-surface px-1.5 py-0.5 text-[10.5px] font-medium text-muted">
                     {data.sector}
                   </span>
                   {data.industry && data.industry !== data.sector && (
-                    <span className="border border-line bg-surface px-1.5 py-0.5 text-[9px] font-medium text-muted">
+                    <span className="border border-line bg-surface px-1.5 py-0.5 text-[10.5px] font-medium text-muted">
                       {data.industry}
                     </span>
                   )}
                   {archived && (
-                    <span className="border border-line bg-paper-deep px-1.5 py-0.5 text-[9px] font-medium text-muted">
+                    <span className="border border-line bg-paper-deep px-1.5 py-0.5 text-[10.5px] font-medium text-muted">
                       Archived
                     </span>
                   )}
                 </div>
-                <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[9.5px] text-faint">
+                <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-faint">
                   <span className="inline-flex items-center gap-1">
                     <CalendarDays aria-hidden="true" className="size-3" />
                     Updated {formatDate(data.updatedAt.slice(0, 10))}
@@ -293,12 +293,11 @@ export function ResearchArticle({
                     </span>
                     <PriceChange
                       value={data.latestPrice.changePct}
-                      className="text-[11px]"
+                      className="text-[12px]"
                     />
                   </div>
-                  <p className="mt-1 text-[9px] text-faint">
-                    Close {formatDate(data.latestPrice.asOf)} ·{" "}
-                    {quoteCurrency}
+                  <p className="mt-1 text-[10.5px] text-faint">
+                    Close {formatDate(data.latestPrice.asOf)} · {quoteCurrency}
                   </p>
                 </div>
               )}
@@ -315,7 +314,7 @@ export function ResearchArticle({
             <h2 className="text-[19px] font-semibold leading-[1.25] tracking-[-0.02em] text-ink sm:text-[22px]">
               {story.title}
             </h2>
-            <p className="mt-1.5 max-w-3xl text-[11.5px] leading-relaxed text-muted">
+            <p className="mt-1.5 max-w-3xl text-[12px] leading-relaxed text-muted">
               {story.dek}
             </p>
             <div className="mt-2.5 hidden flex-wrap items-center gap-1.5 sm:flex">
@@ -395,7 +394,7 @@ export function ResearchArticle({
                       : ""
                   } ${item.hideOnMobile ? "hidden sm:block" : ""}`}
                 >
-                  <dt className="text-[8.5px] font-semibold uppercase tracking-[0.06em] text-faint">
+                  <dt className="text-[10.5px] font-semibold uppercase tracking-[0.06em] text-faint">
                     {item.label}
                   </dt>
                   <dd
@@ -406,7 +405,7 @@ export function ResearchArticle({
                     {item.value}
                   </dd>
                   {item.hint && (
-                    <dd className="mt-1 text-[10px] text-muted">{item.hint}</dd>
+                    <dd className="mt-1 text-[11px] text-muted">{item.hint}</dd>
                   )}
                 </div>
               ),
@@ -465,10 +464,10 @@ export function ResearchArticle({
               {keyStrengths.length > 0 && keyConcerns.length > 0 && (
                 <div className="mt-4 grid gap-3 sm:grid-cols-2">
                   <div className="rounded-lg border border-emerald-200 bg-emerald-50/60 p-3.5">
-                    <p className="display text-[13px] font-medium text-emerald-900">
+                    <p className="display text-[13.5px] font-medium text-emerald-900">
                       Key strengths
                     </p>
-                    <ul className="mt-2 space-y-1.5 text-[12px] text-ink-soft">
+                    <ul className="mt-2 space-y-1.5 text-[12.5px] text-ink-soft">
                       {keyStrengths.map((item) => (
                         <li key={item.id}>
                           <span className="font-medium text-ink">
@@ -481,10 +480,10 @@ export function ResearchArticle({
                     </ul>
                   </div>
                   <div className="rounded-lg border border-warning/25 bg-amber-soft p-3.5">
-                    <p className="display text-[13px] font-medium text-[#7a5415]">
+                    <p className="display text-[13.5px] font-medium text-[#7a5415]">
                       Key concerns
                     </p>
-                    <ul className="mt-2 space-y-1.5 text-[12px] text-ink-soft">
+                    <ul className="mt-2 space-y-1.5 text-[12.5px] text-ink-soft">
                       {keyConcerns.map((item) => (
                         <li key={item.id}>
                           <span className="font-medium text-ink">
@@ -499,7 +498,7 @@ export function ResearchArticle({
                 </div>
               )}
               {archived && (
-                <div className="mt-5 card-flat p-4 text-[12px] leading-relaxed text-muted">
+                <div className="mt-5 card-flat p-4 text-[12.5px] leading-relaxed text-muted">
                   Price history is not shown because {archived.name} stopped
                   trading on {formatDate(archived.lastTraded)}. The last
                   available close was{" "}
@@ -508,10 +507,10 @@ export function ResearchArticle({
               )}
               {archived ? (
                 <div className="mt-4 rounded-lg border border-line bg-surface p-4">
-                  <p className="mb-2 text-[10px] font-bold text-muted">
+                  <p className="mb-2 text-[11px] font-bold text-muted">
                     Final transaction
                   </p>
-                  <p className="text-[13px] leading-relaxed text-ink">
+                  <p className="text-[13.5px] leading-relaxed text-ink">
                     {archived.acquirer} completed the transaction on{" "}
                     {formatDate(archived.lastTraded)}. Consideration:{" "}
                     {archived.consideration}.
@@ -519,7 +518,7 @@ export function ResearchArticle({
                 </div>
               ) : (
                 <div className="mt-4 rounded-lg border border-line bg-surface p-4">
-                  <p className="mb-2 text-[10px] font-bold text-muted">
+                  <p className="mb-2 text-[11px] font-bold text-muted">
                     52-week position
                   </p>
                   <RangeBar
@@ -529,7 +528,7 @@ export function ResearchArticle({
                     position={bundle.rangePosition}
                     currency={quoteCurrency}
                   />
-                  <p className="mt-2 text-[10.5px] leading-relaxed text-muted">
+                  <p className="mt-2 text-[11.5px] leading-relaxed text-muted">
                     Trades at {Math.round(cyclePosition * 100)}% of the 52-week
                     range. This is a price observation, not a recommendation.
                   </p>
@@ -552,10 +551,10 @@ export function ResearchArticle({
                 <div className="mt-4 grid gap-2.5 sm:grid-cols-3">
                   {story.whatItDoes.bullets.map((bullet) => (
                     <div key={bullet.title} className="card-flat p-3">
-                      <p className="text-[11.5px] font-semibold text-ink">
+                      <p className="text-[12px] font-semibold text-ink">
                         {bullet.title}
                       </p>
-                      <p className="mt-1 text-[11px] leading-relaxed text-muted">
+                      <p className="mt-1 text-[12px] leading-relaxed text-muted">
                         {bullet.detail}
                       </p>
                     </div>
@@ -585,13 +584,13 @@ export function ResearchArticle({
               )}
               {segments && segmentSlices.length === 1 && (
                 <div className="mt-5 rounded-lg border border-line bg-surface p-4">
-                  <p className="text-[10px] font-bold text-muted">
+                  <p className="text-[11px] font-bold text-muted">
                     Reported revenue
                   </p>
                   <p className="tabular mt-2 text-[20px] font-semibold text-ink">
                     {compact(segmentSlices[0].revenue)}
                   </p>
-                  <p className="mt-1 text-[10.5px] leading-relaxed text-muted">
+                  <p className="mt-1 text-[11.5px] leading-relaxed text-muted">
                     Consolidated total from the latest annual disclosure dated{" "}
                     {formatDate(segments.asOf)}. This company does not disclose
                     a revenue split, so no segment mix is shown.
@@ -603,7 +602,7 @@ export function ResearchArticle({
                   <h3 className="display text-[19px] leading-tight text-ink">
                     Sector KPIs
                   </h3>
-                  <p className="mt-1 text-[11px] text-muted">
+                  <p className="mt-1 text-[12px] text-muted">
                     {v2Kpis.groupLabel}. Reported metrics only; unavailable
                     industry metrics are marked N/A in the score evidence.
                   </p>
@@ -613,14 +612,14 @@ export function ResearchArticle({
                       .slice(0, 6)
                       .map((kpi) => (
                         <div key={kpi.id} className="card-flat p-3">
-                          <dt className="text-[11px] text-muted">
+                          <dt className="text-[12px] text-muted">
                             {kpi.label}
                           </dt>
                           <dd className="tabular mt-0.5 text-[16px] font-semibold text-ink">
                             {kpi.value == null
                               ? "N/A"
                               : formatKpi(kpi.value, kpi.unit)}
-                            <span className="mt-0.5 block text-[10px] font-normal text-faint">
+                            <span className="mt-0.5 block text-[11px] font-normal text-faint">
                               {kpi.period}
                             </span>
                           </dd>
@@ -631,7 +630,7 @@ export function ResearchArticle({
               )}
 
               <div className="mt-4">
-                <p className="text-[10px] font-bold text-muted">
+                <p className="text-[11px] font-bold text-muted">
                   Two comparable companies
                 </p>
                 <div className="mt-2 grid gap-2 sm:grid-cols-2">
@@ -647,10 +646,10 @@ export function ResearchArticle({
                         >
                           <StockLogoStatic ticker={row.ticker} size={30} />
                           <span className="min-w-0 flex-1">
-                            <span className="block truncate text-[11.5px] font-semibold text-ink">
+                            <span className="block truncate text-[12px] font-semibold text-ink">
                               {row.name}
                             </span>
-                            <span className="block text-[10px] text-muted">
+                            <span className="block text-[11px] text-muted">
                               {row.ticker} · {quoteCompact(row.marketCap)}
                             </span>
                           </span>
@@ -673,7 +672,7 @@ export function ResearchArticle({
                 <h3 className="display text-[23px] leading-tight tracking-[-0.02em] text-ink">
                   How it makes money
                 </h3>
-                <p className="mt-1.5 text-[12px] text-muted">
+                <p className="mt-1.5 text-[12.5px] text-muted">
                   Segment economics, geography and what drives the consolidated
                   margin
                 </p>
@@ -703,7 +702,7 @@ export function ResearchArticle({
                 </div>
               )}
               <div className="mt-4 rounded-lg border border-line bg-surface p-4">
-                <p className="text-[10px] font-bold text-muted">
+                <p className="text-[11px] font-bold text-muted">
                   Revenue quality
                 </p>
                 <div className="mt-1">
@@ -780,10 +779,10 @@ export function ResearchArticle({
                 <div className="mt-4 grid gap-2.5 sm:grid-cols-3">
                   {story.growth.bullets.map((bullet) => (
                     <div key={bullet.title} className="card-flat p-3">
-                      <p className="text-[11.5px] font-semibold text-ink">
+                      <p className="text-[12px] font-semibold text-ink">
                         {bullet.title}
                       </p>
-                      <p className="mt-1 text-[11px] leading-relaxed text-muted">
+                      <p className="mt-1 text-[12px] leading-relaxed text-muted">
                         {bullet.detail}
                       </p>
                     </div>
@@ -800,7 +799,7 @@ export function ResearchArticle({
                   />
                 </div>
               ) : (
-                <p className="mt-5 rounded-lg border border-line bg-paper-deep p-4 text-[11.5px] leading-relaxed text-muted">
+                <p className="mt-5 rounded-lg border border-line bg-paper-deep p-4 text-[12px] leading-relaxed text-muted">
                   This issuer files annual reports with the SEC and does not
                   publish quarterly XBRL statements, so quarterly figures are
                   not shown. Annual statements and margins are shown in the
@@ -808,7 +807,7 @@ export function ResearchArticle({
                 </p>
               )}
               <div className="mt-4 rounded-lg border border-line bg-surface p-4">
-                <p className="text-[10px] font-bold text-muted">
+                <p className="text-[11px] font-bold text-muted">
                   Attributed forward estimates
                 </p>
                 <div className="mt-1">
@@ -825,12 +824,12 @@ export function ResearchArticle({
                     />
                   ))}
                   {!estimates.length && (
-                    <p className="py-2 text-[11.5px] text-muted">
+                    <p className="py-2 text-[12px] text-muted">
                       No consensus estimates available.
                     </p>
                   )}
                 </div>
-                <p className="mt-2 text-[10px] leading-relaxed text-muted">
+                <p className="mt-2 text-[11px] leading-relaxed text-muted">
                   Third-party consensus only. Stockmonk does not forecast prices
                   or issue recommendations.
                 </p>
@@ -851,14 +850,14 @@ export function ResearchArticle({
 
               {latest && (
                 <div className="mt-4 rounded-lg border border-line bg-brand-soft/60 p-4">
-                  <p className="flex items-center gap-1.5 text-[10px] font-bold text-brand-deep">
+                  <p className="flex items-center gap-1.5 text-[11px] font-bold text-brand-deep">
                     <MessageSquareText
                       aria-hidden="true"
                       className="size-3.5"
                     />
                     What the latest quarter showed
                   </p>
-                  <p className="mt-1 text-[12.5px] leading-relaxed text-ink-soft">
+                  <p className="mt-1 text-[13px] leading-relaxed text-ink-soft">
                     {formatFiscalQuarter(latest.period, latest.fyear)} revenue
                     was <strong>{compact(latest.revenue)}</strong>
                     {bundle.latestQYoY != null
@@ -871,7 +870,7 @@ export function ResearchArticle({
                       : ""}
                     .
                   </p>
-                  <ul className="mt-2 space-y-1 text-[11.5px] leading-relaxed text-ink-soft">
+                  <ul className="mt-2 space-y-1 text-[12px] leading-relaxed text-ink-soft">
                     <li>
                       • Revenue base: {compact(data.metrics.revenueTtm)} on a
                       trailing basis.
@@ -892,7 +891,7 @@ export function ResearchArticle({
                       free-cash-flow margin.
                     </li>
                   </ul>
-                  <p className="mt-2 text-[10px] leading-relaxed text-muted">
+                  <p className="mt-2 text-[11px] leading-relaxed text-muted">
                     These observations are derived from reported results and
                     statements. Stockmonk does not republish transcripts and
                     does not attribute quotes to management without a primary
@@ -1003,7 +1002,7 @@ export function ResearchArticle({
                   value={formatMultiple(data.metrics.netDebtToEbitda)}
                 />
               </div>
-              <p className="mt-2 text-[10.5px] leading-relaxed text-muted">
+              <p className="mt-2 text-[11.5px] leading-relaxed text-muted">
                 Free cash flow is operating cash flow less capital expenditure.
                 Net debt is total debt less cash and short-term investments. For
                 banks the usual free-cash-flow and net-debt measures are not
@@ -1032,7 +1031,7 @@ export function ResearchArticle({
 
               <div className="mt-4 grid gap-3 md:grid-cols-2">
                 <div className="rounded-lg border border-line bg-surface p-4">
-                  <p className="text-[10px] font-bold text-muted">
+                  <p className="text-[11px] font-bold text-muted">
                     Current multiples
                   </p>
                   <div className="mt-1">
@@ -1059,7 +1058,7 @@ export function ResearchArticle({
                   </div>
                 </div>
                 <div className="rounded-lg border border-line bg-surface p-4">
-                  <p className="text-[10px] font-bold text-muted">
+                  <p className="text-[11px] font-bold text-muted">
                     Own 5-year range
                   </p>
                   <div className="mt-1">
@@ -1096,10 +1095,10 @@ export function ResearchArticle({
               </div>
 
               <div className="mt-4 rounded-lg border border-line bg-surface p-4">
-                <p className="text-[10px] font-bold text-muted">
+                <p className="text-[11px] font-bold text-muted">
                   Peer comparison basis
                 </p>
-                <p className="mt-1 text-[12px] leading-relaxed text-ink-soft">
+                <p className="mt-1 text-[12.5px] leading-relaxed text-ink-soft">
                   {basis}.
                 </p>
                 <div className="mt-3">
@@ -1155,7 +1154,7 @@ export function ResearchArticle({
                 </div>
               </div>
 
-              <p className="mt-4 rounded-lg border border-line bg-paper-deep px-3.5 py-3 text-[12px] leading-relaxed text-ink-soft">
+              <p className="mt-4 rounded-lg border border-line bg-paper-deep px-3.5 py-3 text-[12.5px] leading-relaxed text-ink-soft">
                 {premiumDiscount != null
                   ? `${data.ticker} trades at a ${Math.abs(premiumDiscount * 100).toFixed(1)}% ${premiumDiscount >= 0 ? "premium" : "discount"} to the peer median on EV/EBITDA. `
                   : ""}
@@ -1192,7 +1191,7 @@ export function ResearchArticle({
                   currency={currency}
                 />
               </div>
-              <p className="mt-3 text-[10.5px] leading-relaxed text-muted">
+              <p className="mt-3 text-[11.5px] leading-relaxed text-muted">
                 Guidance is not machine-readable from the filings used here, so
                 this dataset shows consensus estimates instead of inventing a
                 company guidance range. The latest-quarter figures are reported
@@ -1225,7 +1224,7 @@ export function ResearchArticle({
                 <RiskList items={story.risks.items} />
               </div>
               <div className="mt-4 rounded-lg border border-line bg-surface p-4">
-                <p className="text-[10px] font-bold text-muted">
+                <p className="text-[11px] font-bold text-muted">
                   What to watch
                 </p>
                 <div className="mt-2 grid gap-2 sm:grid-cols-3">
@@ -1234,10 +1233,10 @@ export function ResearchArticle({
                       key={item.title}
                       className="rounded-lg bg-paper-deep p-2.5"
                     >
-                      <p className="text-[11px] font-semibold text-ink">
+                      <p className="text-[12px] font-semibold text-ink">
                         {item.title}
                       </p>
-                      <p className="mt-0.5 text-[10.5px] leading-relaxed text-muted">
+                      <p className="mt-0.5 text-[11.5px] leading-relaxed text-muted">
                         {item.detail}
                       </p>
                     </div>
@@ -1267,14 +1266,14 @@ export function ResearchArticle({
                   description="Percentile ranks within the 500-company coverage universe. 50 is the middle of the universe."
                 />
                 <div className="rounded-lg border border-line bg-surface p-4">
-                  <p className="text-[10px] font-bold text-muted">
+                  <p className="text-[11px] font-bold text-muted">
                     Questions to take away
                   </p>
                   <ul className="mt-2 space-y-1.5">
                     {story.bottomLine.questions.map((question) => (
                       <li
                         key={question}
-                        className="flex gap-2 text-[11.5px] leading-relaxed text-ink-soft"
+                        className="flex gap-2 text-[12px] leading-relaxed text-ink-soft"
                       >
                         <ArrowRight
                           aria-hidden="true"
@@ -1298,7 +1297,7 @@ export function ResearchArticle({
               >
                 Sources
               </h2>
-              <p className="mt-1 text-[10.5px] leading-relaxed text-muted">
+              <p className="mt-1 text-[11.5px] leading-relaxed text-muted">
                 Data as of {formatDate(data.latestPrice.asOf)}. Figures are
                 rounded. Third-party analyst estimates can change.
               </p>
@@ -1318,11 +1317,11 @@ export function ResearchArticle({
                           ? "noreferrer noopener"
                           : undefined
                       }
-                      className="text-[11.5px] font-semibold text-ink underline decoration-line-strong underline-offset-2 hover:text-brand"
+                      className="text-[12px] font-semibold text-ink underline decoration-line-strong underline-offset-2 hover:text-brand"
                     >
                       {source.name}
                     </a>
-                    <p className="mt-0.5 text-[10px] text-muted">
+                    <p className="mt-0.5 text-[11px] text-muted">
                       {source.publisher}
                       {source.date && source.date.toLowerCase() !== "n/a"
                         ? ` · ${formatDate(source.date)}`
@@ -1331,7 +1330,7 @@ export function ResearchArticle({
                   </li>
                 ))}
               </ul>
-              <p className="mt-3 text-[10.5px] leading-relaxed text-muted">
+              <p className="mt-3 text-[11.5px] leading-relaxed text-muted">
                 Stockmonk does not issue buy, sell or hold recommendations and
                 does not publish its own price targets.
               </p>
@@ -1360,14 +1359,14 @@ export function ResearchArticle({
                   >
                     <div className="flex items-center gap-2">
                       <StockLogoStatic ticker={item.data.ticker} size={28} />
-                      <span className="font-mono text-[10px] font-semibold text-muted">
+                      <span className="font-mono text-[11px] font-semibold text-muted">
                         {item.data.ticker}
                       </span>
                     </div>
-                    <p className="mt-2 line-clamp-2 text-[11.5px] font-semibold leading-snug text-ink">
+                    <p className="mt-2 line-clamp-2 text-[12px] font-semibold leading-snug text-ink">
                       {item.data.name}
                     </p>
-                    <p className="mt-1 text-[10px] text-muted">
+                    <p className="mt-1 text-[11px] text-muted">
                       {formatPercent(item.data.metrics.revenueGrowthTtm)} rev
                       growth · {formatMultiple(item.data.metrics.evEbitda)}{" "}
                       EV/EBITDA

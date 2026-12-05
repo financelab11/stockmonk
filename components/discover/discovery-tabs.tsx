@@ -34,7 +34,7 @@ export function DiscoveryTabs({
             href={item.href}
             prefetch={false}
             aria-current={isActive ? "page" : undefined}
-            className={`inline-flex h-8 shrink-0 items-center gap-1.5 px-3 text-[11px] font-semibold transition-colors ${
+            className={`inline-flex h-8 shrink-0 items-center gap-1.5 px-3 text-[12px] font-semibold transition-colors ${
               isActive
                 ? "bg-ink text-white"
                 : "text-muted hover:bg-surface hover:text-ink"
@@ -43,7 +43,7 @@ export function DiscoveryTabs({
             {item.label}
             {item.count != null && (
               <span
-                className={`tabular text-[9px] font-medium ${
+                className={`tabular text-[10.5px] font-medium ${
                   isActive ? "text-white/60" : "text-faint"
                 }`}
               >

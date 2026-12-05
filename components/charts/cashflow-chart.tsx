@@ -11,7 +11,7 @@ import {
   YAxis,
 } from "recharts";
 import { formatCompactCurrency } from "@/lib/format";
-import { axisProps, CHART, tooltipStyle } from "./chart-theme";
+import { axisProps, CHART, tooltipStyle, chartAnimation } from "./chart-theme";
 
 export type CashPoint = {
   label: string;
@@ -32,25 +32,42 @@ export default function CashFlowChart({
 }) {
   const data = points.filter((point) => point.value != null);
   if (!data.length) {
-    return <p className="p-4 text-[12px] text-muted">No cash-flow history available.</p>;
+    return (
+      <p className="p-4 text-[12.5px] text-muted">
+        No cash-flow history available.
+      </p>
+    );
   }
 
   return (
     <div className="h-full w-full px-2 pb-2 pt-3">
       <ResponsiveContainer width="100%" height="100%">
-        <ComposedChart data={data} margin={{ top: 8, right: 8, left: 0, bottom: 0 }}>
-          <CartesianGrid stroke={CHART.grid} strokeDasharray="3 5" vertical={false} />
+        <ComposedChart
+          data={data}
+          margin={{ top: 8, right: 8, left: 0, bottom: 0 }}
+        >
+          <CartesianGrid
+            stroke={CHART.grid}
+            strokeDasharray="3 5"
+            vertical={false}
+          />
           <XAxis dataKey="label" {...axisProps} interval="preserveStartEnd" />
           <YAxis
             {...axisProps}
             width={54}
-            tickFormatter={(value: number) => formatCompactCurrency(value, currency)}
+            tickFormatter={(value: number) =>
+              formatCompactCurrency(value, currency)
+            }
           />
           <Tooltip
             contentStyle={tooltipStyle}
-            formatter={(value, name) => [formatCompactCurrency(Number(value), currency), name]}
+            formatter={(value, name) => [
+              formatCompactCurrency(Number(value), currency),
+              name,
+            ]}
           />
           <Bar
+            {...chartAnimation}
             dataKey="value"
             name={primaryLabel}
             fill={CHART.green}
@@ -58,6 +75,7 @@ export default function CashFlowChart({
             maxBarSize={28}
           />
           <Line
+            {...chartAnimation}
             type="monotone"
             dataKey="secondary"
             name={secondaryLabel}

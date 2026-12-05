@@ -162,7 +162,7 @@ export default async function DiscoverPage({
       <header className="container-page pt-4 pb-4 sm:pt-5">
         <nav
           aria-label="Breadcrumb"
-          className="hidden items-center gap-1.5 text-[10.5px] text-muted sm:flex"
+          className="hidden items-center gap-1.5 text-[11.5px] text-muted sm:flex"
         >
           <a href="/" className="hover:text-ink">
             Home
@@ -177,13 +177,13 @@ export default async function DiscoverPage({
             <h1 className="text-[30px] font-semibold leading-[1.1] tracking-[-0.03em] text-ink sm:text-[32px]">
               Discover companies
             </h1>
-            <p className="mt-1 max-w-2xl text-[11.5px] leading-relaxed text-muted">
+            <p className="mt-1 max-w-2xl text-[12px] leading-relaxed text-muted">
               Sourced research, factor scores and financial context for the
               500-name research library.
             </p>
           </div>
           <div className="flex items-center gap-3">
-            <p className="shrink-0 whitespace-nowrap text-[10.5px] text-muted">
+            <p className="shrink-0 whitespace-nowrap text-[11.5px] text-muted">
               <span className="tabular font-semibold text-ink">
                 {universe.length}
               </span>{" "}
@@ -197,7 +197,7 @@ export default async function DiscoverPage({
             </p>
             <a
               href="/screener"
-              className="hidden h-8 items-center border border-line-strong bg-surface px-2.5 text-[10.5px] font-semibold text-ink hover:bg-paper-deep sm:inline-flex"
+              className="hidden h-8 items-center border border-line-strong bg-surface px-2.5 text-[11.5px] font-semibold text-ink hover:bg-paper-deep sm:inline-flex"
             >
               Screener
             </a>
@@ -256,28 +256,28 @@ export default async function DiscoverPage({
               total={allFiltered.length}
               shown={filtered.length}
             />
-            <p className="mt-1 text-[10px] text-muted">
+            <p className="mt-1 text-[11px] text-muted">
               Stockmonk Scores are descriptive, not investment recommendations.
             </p>
 
             {allFiltered.length === 0 ? (
               <div className="mt-4 border border-line bg-surface p-6 text-center">
-                <p className="text-[13px] font-semibold text-ink">
+                <p className="text-[13.5px] font-semibold text-ink">
                   No companies found.
                 </p>
-                <p className="mt-1 text-[12px] text-muted">
+                <p className="mt-1 text-[12.5px] text-muted">
                   Try a broader search or clear a filter.
                 </p>
                 <a
                   href="/discover"
-                  className="mt-3 inline-flex text-[12px] font-semibold text-brand hover:text-brand-deep"
+                  className="mt-3 inline-flex text-[12.5px] font-semibold text-brand hover:text-brand-deep"
                 >
                   Clear all filters
                 </a>
               </div>
             ) : (
               <>
-                <div className="hidden grid-cols-[26px_minmax(0,1fr)_92px_68px_176px_54px_14px] gap-x-3 border-b border-line pb-1.5 pt-2 text-[9px] font-semibold uppercase tracking-[0.06em] text-faint lg:grid xl:grid-cols-[26px_minmax(0,1.25fr)_96px_70px_84px_176px_54px_14px]">
+                <div className="hidden grid-cols-[26px_minmax(0,1fr)_92px_68px_176px_54px_14px] gap-x-3 border-b border-line pb-1.5 pt-2 text-[10.5px] font-semibold uppercase tracking-[0.06em] text-faint lg:grid xl:grid-cols-[26px_minmax(0,1.25fr)_96px_70px_84px_176px_54px_14px]">
                   <span />
                   <span>Company</span>
                   <span className="text-right">Price / 1D</span>

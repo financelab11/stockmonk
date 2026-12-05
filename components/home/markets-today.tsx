@@ -1,10 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import { Sparkline } from "@/components/charts/sparkline";
-import {
-  formatCurrency,
-  formatDate,
-  formatSignedPercent,
-} from "@/lib/format";
+import { formatCurrency, formatDate, formatSignedPercent } from "@/lib/format";
 import type { TapeQuote } from "@/lib/market-tape";
 import type { SectorMove } from "@/lib/market-summary";
 import type { RangePricePoint } from "@/lib/schemas";
@@ -21,7 +17,11 @@ function MoveBar({ value }: { value: number | null }) {
     >
       <span className="absolute inset-y-0 left-1/2 w-px -translate-x-1/2 bg-[#cfcfcf]" />
       <span
-        className={value >= 0 ? "absolute inset-y-0 bg-positive" : "absolute inset-y-0 bg-danger"}
+        className={
+          value >= 0
+            ? "absolute inset-y-0 bg-positive"
+            : "absolute inset-y-0 bg-danger"
+        }
         style={
           value >= 0
             ? { left: "50%", width: `${width}%` }
@@ -53,10 +53,10 @@ export function MarketsToday({
   return (
     <aside className="flex h-full min-h-0 flex-col border border-line bg-surface">
       <div className="flex h-9 shrink-0 items-center justify-between border-b border-line px-3">
-        <h2 className="text-[9.5px] font-semibold uppercase tracking-[0.08em] text-ink">
+        <h2 className="text-[11px] font-semibold uppercase tracking-[0.08em] text-ink">
           Markets today
         </h2>
-        <span className="text-[9px] text-faint">
+        <span className="text-[10.5px] text-faint">
           {asOf ? formatDate(asOf) : "Latest"}
         </span>
       </div>
@@ -67,10 +67,10 @@ export function MarketsToday({
           className="flex items-center gap-2 border-b border-line px-3 py-2 transition-colors hover:bg-paper-deep"
         >
           <span className="min-w-0 flex-1">
-            <span className="block text-[11.5px] font-semibold text-ink">
+            <span className="block text-[12px] font-semibold text-ink">
               {quote.ticker}
             </span>
-            <span className="block truncate text-[9.5px] text-muted">
+            <span className="block truncate text-[11px] text-muted">
               {quote.label}
             </span>
           </span>
@@ -84,10 +84,12 @@ export function MarketsToday({
             />
           )}
           <span className="w-[58px] shrink-0 text-right">
-            <span className="tabular block text-[11.5px] font-semibold text-ink">
+            <span className="tabular block text-[12px] font-semibold text-ink">
               {formatCurrency(quote.price)}
             </span>
-            <span className={`tabular block text-[9.5px] font-medium ${changeTone}`}>
+            <span
+              className={`tabular block text-[11px] font-medium ${changeTone}`}
+            >
               {formatSignedPercent(quote.change)}
             </span>
           </span>
@@ -102,16 +104,16 @@ export function MarketsToday({
             className="flex h-[34px] items-center gap-2 border-b border-line px-3 last:border-b-0 hover:bg-paper-deep"
           >
             <span className="min-w-0 flex-1">
-              <span className="block truncate text-[11px] font-medium text-ink">
+              <span className="block truncate text-[12px] font-medium text-ink">
                 {sector.sector}
               </span>
-              <span className="block text-[8.5px] text-faint">
+              <span className="block text-[10.5px] text-faint">
                 {sector.count.toLocaleString("en-US")} stocks
               </span>
             </span>
             <MoveBar value={sector.median} />
             <span
-              className={`tabular w-[46px] shrink-0 text-right text-[10px] font-semibold ${
+              className={`tabular w-[46px] shrink-0 text-right text-[11px] font-semibold ${
                 sector.median == null
                   ? "text-muted"
                   : sector.median >= 0
@@ -126,10 +128,10 @@ export function MarketsToday({
       </div>
 
       <div className="mt-auto flex shrink-0 items-center justify-between border-t border-line px-3 py-2">
-        <span className="text-[9px] text-faint">Median 1D move</span>
+        <span className="text-[10.5px] text-faint">Median 1D move</span>
         <a
           href="/discover/all-stocks"
-          className="inline-flex items-center gap-1 text-[10px] font-semibold text-ink hover:underline"
+          className="inline-flex items-center gap-1 text-[11px] font-semibold text-ink hover:underline"
         >
           All companies
           <ArrowUpRight aria-hidden="true" className="size-3" />

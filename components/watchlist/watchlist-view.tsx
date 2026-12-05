@@ -36,7 +36,7 @@ export function WatchlistView({ items }: { items: WatchlistItem[] }) {
             <h2 className="mt-3 text-[20px] font-semibold leading-tight tracking-[-0.025em] text-ink">
               No companies saved yet
             </h2>
-            <p className="mt-1.5 max-w-md text-[12.5px] leading-relaxed text-muted">
+            <p className="mt-1.5 max-w-md text-[13px] leading-relaxed text-muted">
               Add a company from any research page. Your list stays in this
               browser and works offline.
             </p>
@@ -47,7 +47,7 @@ export function WatchlistView({ items }: { items: WatchlistItem[] }) {
           </div>
 
           <div>
-            <p className="text-[10px] font-bold uppercase tracking-[0.1em] text-muted">
+            <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-muted">
               Start with
             </p>
             <ul className="mt-1 border-t border-line">
@@ -63,14 +63,14 @@ export function WatchlistView({ items }: { items: WatchlistItem[] }) {
                       className="border-0"
                     />
                     <span className="min-w-0 flex-1">
-                      <span className="block truncate text-[12.5px] font-semibold text-ink">
+                      <span className="block truncate text-[13px] font-semibold text-ink">
                         {item.entry.name}
                       </span>
-                      <span className="block text-[10px] text-muted">
+                      <span className="block text-[11px] text-muted">
                         {item.entry.ticker} · {item.entry.sector}
                       </span>
                     </span>
-                    <span className="tabular shrink-0 text-[10px] text-muted">
+                    <span className="tabular shrink-0 text-[11px] text-muted">
                       Rev growth {formatPercent(item.entry.revenueGrowthTtm)}
                     </span>
                   </Link>
@@ -88,14 +88,14 @@ export function WatchlistView({ items }: { items: WatchlistItem[] }) {
   return (
     <div>
       <div className="mb-3 flex items-center justify-between gap-3">
-        <p className="text-[11px] text-muted">
+        <p className="text-[12px] text-muted">
           {selected.length} {selected.length === 1 ? "company" : "companies"}{" "}
           saved in this browser.
         </p>
         <button
           type="button"
           onClick={clear}
-          className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-muted hover:text-danger"
+          className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-muted hover:text-danger"
         >
           <Trash2 aria-hidden="true" className="size-3.5" />
           Clear all

@@ -40,7 +40,7 @@ export function InstallPrompt({ compact = false }: { compact?: boolean }) {
     return (
       <button
         type="button"
-        className={`btn ${compact ? "btn-ghost" : "btn-brand"} text-[12px]`}
+        className={`btn ${compact ? "btn-ghost" : "btn-brand"} text-[12.5px]`}
         onClick={async () => {
           await deferred.prompt();
           await deferred.userChoice;
@@ -55,7 +55,11 @@ export function InstallPrompt({ compact = false }: { compact?: boolean }) {
 
   if (ios) {
     return (
-      <div className={compact ? "text-[12px] text-muted" : "text-[12px] text-white/70"}>
+      <div
+        className={
+          compact ? "text-[12.5px] text-muted" : "text-[12.5px] text-white/70"
+        }
+      >
         <button
           type="button"
           onClick={() => setShowHint((current) => !current)}

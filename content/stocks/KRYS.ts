@@ -122,7 +122,7 @@ export const KRYS: StockStory = {
       {
         "title": "Competition",
         "severity": "Medium",
-        "detail": "Other gene therapies and wound-care approaches target the same disease. A better or cheaper option would limit share.",
+        "detail": "Other gene therapies and wound-care approaches target the same disease. Krystal Biotech sells a gene therapy by the week: A better or cheaper option would limit share.",
         "watch": "Competitor trials, approvals and pricing."
       },
       {
@@ -161,5 +161,97 @@ export const KRYS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Krystal Biotech is 6 companies in Biotechnology. For Krystal Biotech, median peer revenue growth was 61.0%, operating margin -10.7% and return on invested capital -23.7%. Krystal Biotech grew 26.0% and earned 48.4%, a 59.1% margin gap to that peer median.",
+      "Krystal Biotech's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Krystal Biotech, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 26.7x trailing earnings and 21.5x EV/EBITDA; Krystal Biotech trades at 45.9x and 40.4x. For Krystal Biotech, the competitive test is whether patients, price and patent life can keep the 48.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "KRYS grew 26.0% against a 61.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "KRYS earned 48.4% against a -10.7% median peer margin and -23.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Krystal Biotech, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "177.0% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 177.0% from the first to the latest fiscal year. Krystal Biotech sells a gene therapy by the week: The current-year consensus expects 27.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "KRYS revenue CAGR: 177.0%.",
+        "KRYS latest quarter growth: +30.2%.",
+        "Current-year consensus growth: 27.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "48.4% operating margin is the test",
+      "thesis": "The operating margin is 48.4% against a -10.7% peer median. Return on invested capital was 13.8% versus -23.7% for peers. For Krystal Biotech, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "KRYS operating margin: 48.4%.",
+        "KRYS ROIC: 13.8%.",
+        "KRYS peer median operating margin: -10.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "66.0% free-cash-flow margin funds the debate",
+      "thesis": "For Krystal Biotech, free cash flow was $310.1M on $470M of revenue, a 66.0% margin. At 40.4x EV/EBITDA versus a five-year median of 71.8x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "KRYS free cash flow: $310.1M.",
+        "KRYS net debt / EBITDA: -3.9x.",
+        "Five-year P/E median: 58.8x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +62.3% over the past year and +41.4% year to date, ending at $349.03. That is 80.3% of the 52-week range. Krystal Biotech sells a gene therapy by the week: The largest peak-to-trough drawdown in the available year was -39.4%.",
+      "The price is 11.3% above its 50-day average and 68.6% above its 200-day average. For Krystal Biotech, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "KRYS 1Y +62.3%; YTD +41.4%; five-year cumulative +400.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $313.58; 200-day average $207.02."
+      },
+      {
+        "title": "Risk",
+        "detail": "KRYS maximum drawdown -39.4%; 52-week range $212.75 to $382.54; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Krystal Biotech's growth engine durable?",
+      "answer": "Revenue compounded at 177.0% from the first to the latest fiscal year, and the latest quarter grew 30.2%. The current-year consensus looks for 27.8% revenue growth and $8.01 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Krystal Biotech can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 48.4% operating margin hold?",
+      "answer": "The operating margin is 59.1% above the -10.7% peer median. Return on invested capital was 13.8%, against a -23.7% peer median. For Krystal Biotech, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 40.4x EV/EBITDA, versus a five-year median of 71.8x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Krystal Biotech, the FCF yield is 3.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

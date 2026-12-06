@@ -10,7 +10,7 @@ export const EOG: StockStory = {
     "A 41.9% operating margin on $8.5B of revenue in Q3 FY26 compares with 16.7% on $5.6B in Q4 FY25, a 25-point move on price.",
     "Trailing revenue is $29.7B, up 31.7%, and net margin is 27.5%, but the FY2027 consensus expects revenue to fall 10.4%.",
     "Free cash flow is not reported, so the cash case rests on $10.0B of FY2025 operating cash flow against $2.2B of net debt, or 0.1x EBITDA.",
-    "At {{pe}} earnings and {{evEbitda}} EV/EBITDA, EOG is the cheapest large producer in the peer set, below ConocoPhillips at 13.6x and 5.8x."
+    "At 9.6x earnings and 5.2x EV/EBITDA, EOG is the cheapest large producer in the peer set, below ConocoPhillips at 13.6x and 5.8x."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000821189&type=&dateb=&owner=include&count=40",
@@ -18,7 +18,7 @@ export const EOG: StockStory = {
     "paragraphs": [
       "Three quarters took EOG's operating margin from 16.7% to 41.9%. Revenue rose from $5.6B in Q4 FY25 to $8.5B in Q3 FY26, and EPS from $1.31 to $5.33, without any change in the well stock. Lease operating costs and corporate overhead are largely fixed, so the incremental revenue carried an unusually high contribution. The same mechanism will work in reverse when the price falls, and that symmetry is the whole investment case.",
       "The asset base is a collection of drilling locations rather than a set of long-lived fields. Shale wells decline steeply in their first two years, so production has to be replaced continually and the inventory of undrilled locations is the real asset. A 98.4% US revenue base keeps the cycle short and the execution visible, but it also concentrates the portfolio in one price marker and one regulatory regime, which is why US benchmark prices drive the result.",
-      "The valuation is a statement about mid-cycle earnings. EOG's {{marketCap}} market value at {{price}} is {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA, against 13.6x and 5.8x for ConocoPhillips and 15.9x and 7.8x for ExxonMobil. A 9.3x multiple on a 41.9% margin is not a vote of confidence in the margin; it is the market applying a discount to earnings it expects to fall. The 3.0% dividend is the cash return that survives that view, and the discount to the integrated majors is the price of having no downstream hedge."
+      "The valuation is a statement about mid-cycle earnings. EOG's $78.6B market value at $151.52 is 9.6x trailing earnings and 5.2x EV/EBITDA, against 13.6x and 5.8x for ConocoPhillips and 15.9x and 7.8x for ExxonMobil. A 9.3x multiple on a 41.9% margin is not a vote of confidence in the margin; it is the market applying a discount to earnings it expects to fall. The 3.0% dividend is the cash return that survives that view, and the discount to the integrated majors is the price of having no downstream hedge."
     ],
     "quote": "EOG's margin moved 25 points in three quarters without a single well changing, which is the whole case and the whole risk."
   },
@@ -84,7 +84,7 @@ export const EOG: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "EOG's {{marketCap}} market value at {{price}} is {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA. The peer medians are 15.4x and 7.0x, so the discount is about six turns on earnings and two on EBITDA, the widest in the group. P/FCF and the free-cash-flow yield are not available. On the FY2027 estimate of $16.99 the multiple is about 8.7x, still below every integrated peer.",
+      "EOG's $78.6B market value at $151.52 is 9.6x trailing earnings and 5.2x EV/EBITDA. The peer medians are 15.4x and 7.0x, so the discount is about six turns on earnings and two on EBITDA, the widest in the group. P/FCF and the free-cash-flow yield are not available. On the FY2027 estimate of $16.99 the multiple is about 8.7x, still below every integrated peer.",
       "The discount is a mid-cycle judgement, not a quality judgement. EOG's 35.8% operating margin and 20.2% return on capital are the highest in the peer set, above ConocoPhillips at 29.4% and 12.9% and ExxonMobil at 14.0% and 14.0%. A cheaper multiple on better margins only makes sense if the market expects those margins to normalise faster. That is exactly what the 2027 estimate of a 10.4% revenue decline implies.",
       "What would break the discount is evidence of a lower cost per barrel and a longer inventory life, which would raise the mid-cycle earnings base. What would justify it is a sustained fall in oil, which would hit EOG's margin harder than an integrated peer's because there is no downstream business to absorb it. The 3.0% dividend is the return that does not require a view on the price."
     ]
@@ -158,5 +158,97 @@ export const EOG: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for EOG Resources is 6 companies in Oil & Gas E&P. For EOG Resources, median peer revenue growth was 23.2%, operating margin 29.1% and return on invested capital 9.8%. EOG Resources grew 31.7% and earned 35.8%, a 6.8% margin gap to that peer median.",
+      "EOG Resources's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For EOG Resources, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 14.0x trailing earnings and 6.2x EV/EBITDA; EOG Resources trades at 9.6x and 5.2x. For EOG Resources, the competitive test is whether production, realised price and differentials can keep the 35.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "EOG grew 31.7% against a 23.2% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "EOG earned 35.8% against a 29.1% median peer margin and 9.8% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For EOG Resources, the industry is commodity prices, OPEC supply and global demand; the evidence is realised price and cash cost."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "United States Of America is the growth engine",
+      "thesis": "Revenue compounded at 3.9% from the first to the latest fiscal year, with United States Of America at 98.4% of revenue. The current-year consensus expects 43.6% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "EOG revenue CAGR: 3.9%.",
+        "EOG latest quarter growth: +46.2%.",
+        "Current-year consensus growth: 43.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "35.8% operating margin is the test",
+      "thesis": "The operating margin is 35.8% against a 29.1% peer median. Return on invested capital was 20.2% versus 9.8% for peers. For EOG Resources, the margin test is realised price and cash cost.",
+      "evidence": [
+        "EOG operating margin: 35.8%.",
+        "EOG ROIC: 20.2%.",
+        "EOG peer median operating margin: 29.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "26.6% free-cash-flow margin funds the debate",
+      "thesis": "For EOG Resources, free cash flow was $7.9B on $29.7B of revenue, a 26.6% margin. At 5.2x EV/EBITDA versus a five-year median of 4.7x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "evidence": [
+        "EOG free cash flow: $7.9B.",
+        "EOG net debt / EBITDA: 0.1x.",
+        "Five-year P/E median: 8.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +42.5% over the past year and +45.7% year to date, ending at $151.52. That is 77.6% of the 52-week range. EOG shows how fast shale operating leverage works both ways: The largest peak-to-trough drawdown in the available year was -75.0%.",
+      "The price is 19.5% above its 50-day average and 40.5% above its 200-day average. For EOG Resources, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "EOG 1Y +42.5%; YTD +45.7%; five-year cumulative +125.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $126.82; 200-day average $107.84."
+      },
+      {
+        "title": "Risk",
+        "detail": "EOG maximum drawdown -75.0%; 52-week range $101.59 to $165.93; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is EOG Resources's growth engine durable?",
+      "answer": "Revenue compounded at 3.9% from the first to the latest fiscal year, and the latest quarter grew 46.2%. The current-year consensus looks for 43.6% revenue growth and $18.84 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether EOG Resources can keep growing production, realised price and differentials after the latest reported period."
+    },
+    {
+      "question": "Can the 35.8% operating margin hold?",
+      "answer": "The operating margin is 6.8% above the 29.1% peer median. Return on invested capital was 20.2%, against a 9.8% peer median. For EOG Resources, the margin test is realised price and cash cost, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 5.2x EV/EBITDA, versus a five-year median of 4.7x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For EOG Resources, the FCF yield is 10.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

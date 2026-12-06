@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const EMN: StockStory = {
   "ticker": "EMN",
-  "kicker": "Materials & Mining · Specialty Chemicals",
-  "title": "Eastman Chemical: margins, cash conversion and the multiple",
-  "dek": "Eastman Chemical's revenue was flat at $9B, at a 7.2% operating margin. The key risk is industrial demand and feedstock.",
-  "readingMinutes": 10,
+  "kicker": "Specialty Chemicals",
+  "title": "Eastman Chemical: Volume — 0.3% growth at 7.2% margin",
+  "dek": "$9B of revenue, 0.3% growth, 7.2% operating margin. Eastman makes specialty chemicals, so volume, pricing and feedstock costs drive margins.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $9B, +0.3% year over year.",
-    "Profitability: 7.2% operating margin and 6.9% net margin.",
-    "Cash: $469M free cash flow, a 5.2% margin, against $5.2B of net debt.",
-    "Valuation: 11.3x trailing earnings and 10.4x EV/EBITDA."
+    "EMN growth: revenue +0.3% to $9B, with a -2.1% multi-year CAGR.",
+    "EMN profitability: operating margin 7.2%, 5.1% ROIC and 10.0% ROE.",
+    "EMN cash: $469M of free cash flow and $5.2B of net debt.",
+    "EMN valuation: P/E 11.3x and EV/EBITDA 10.4x against 23.4x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/915389/000091538926000013/emn-20251231.htm",
   "irUrl": "https://www.eastman.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Eastman Chemical's growth engine durable?",
+      "answer": "Revenue compounded at -2.1% from the first to the latest fiscal year, and the latest quarter grew 8.3%. The current-year consensus looks for 5.4% revenue growth and $6.11 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Pricing and volume."
+    },
+    {
+      "question": "Can the 7.2% operating margin hold?",
+      "answer": "The operating margin is -7.4% below the 14.6% peer median. Return on invested capital was 5.1%, against a 9.9% peer median. For Eastman Chemical, the margin test is price-cost spread, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 10.4x EV/EBITDA, versus a five-year median of 9.9x, the market is capitalising the current cash flow and a path to volume, price and cost position. Eastman Chemical: The FCF yield is 6.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Eastman Chemical is 6 companies in Specialty Chemicals. Median peer revenue growth was 8.0%, operating margin 14.6% and return on invested capital 9.9%. Eastman Chemical grew 0.3% and earned 7.2%, a -7.4% margin gap to that peer median.",
+      "Specialty chemicals and circular economy. For Eastman Chemical, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 33.6x trailing earnings and 23.4x EV/EBITDA; Eastman Chemical trades at 11.3x and 10.4x. The competitive test is whether volume, price and cost position can keep the 7.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "EMN grew 0.3% against a 8.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "EMN earned 7.2% against a 14.6% median peer margin and 9.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Specialty chemicals and circular economy."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Advanced Materials is the growth engine",
+      "thesis": "Revenue compounded at -2.1% from the first to the latest fiscal year, with Advanced Materials at 32.9% of revenue. The current-year consensus expects 5.4% growth, a third-party estimate that assumes Pricing and volume.",
+      "evidence": [
+        "EMN revenue CAGR: -2.1%.",
+        "EMN latest quarter growth: +8.3%.",
+        "Current-year consensus growth: 5.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "7.2% operating margin is the test",
+      "thesis": "The operating margin is 7.2% against a 14.6% peer median. Return on invested capital was 5.1% versus 9.9% for peers. Specialty chemicals and circular economy.",
+      "evidence": [
+        "EMN operating margin: 7.2%.",
+        "EMN ROIC: 5.1%.",
+        "EMN peer median operating margin: 14.6%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "5.2% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $469M on $9B of revenue, a 5.2% margin. At 10.4x EV/EBITDA versus a five-year median of 9.9x, the market is paying for the current cash profile and capex and working capital.",
+      "evidence": [
+        "EMN free cash flow: $469M.",
+        "EMN net debt / EBITDA: 4.4x.",
+        "Five-year P/E median: 10.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +5.0% over the past year and -0.2% year to date, ending at $61.93. That is 13.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -59.2%.",
+      "The price is -11.5% below its 50-day average and -29.8% below its 200-day average. For Eastman Chemical, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "EMN 1Y +5.0%; YTD -0.2%; five-year cumulative -26.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $69.95; 200-day average $88.18."
+      },
+      {
+        "title": "Risk",
+        "detail": "EMN maximum drawdown -59.2%; 52-week range $58.51 to $83.47; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Eastman Chemical's revenue was flat at $9B at a 7.2% operating margin, generating $469M of free cash flow. The latest quarter (Q3 FY26) grew 8.3%.",
-      "Advanced Materials is 32.9% of revenue and Chemical Intermediates is 22.0%. All Foreign Countries is the largest geography at 47.3% of revenue. The catalyst is pricing and volume. The exposure is industrial demand and feedstock.",
-      "At $61.93, the equity is worth $7.1B, or 11.3x trailing earnings and 10.4x EV/EBITDA. The earnings multiple is 58.4% below the 27.2x peer median. The stock is 14% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "Eastman makes specialty chemicals, so volume, pricing and feedstock costs drive margins. Revenue was $9B, +0.3% year over year, at a 7.2% operating margin and $469M of free cash flow. The latest quarter (Q3 FY26) grew 8.3%.",
+      "Advanced Materials at 32.9%, Chemical Intermediates at 22.0% and Fibers at 12.0%. All Foreign Countries is 47.3% of revenue. The operating margin is 7.2% against a 14.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $61.93, the equity is worth $7.1B. 11.3x trailing earnings and 10.4x EV/EBITDA compare with peer medians of 33.6x and 23.4x. The 10.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Eastman makes specialty chemicals, so volume, pricing and feedstock costs drive margins."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Eastman Chemical Company operates as a specialty materials company in the United States, China, and internationally.",
-      "Eastman Chemical earned a 20.6% gross margin, and energy, feedstock and maintenance absorbed 13.4% of revenue, leaving a 7.2% operating margin. That is 6.1 points below the peer median of 13.3%.",
-      "Capital spending runs at 6.0% of revenue, which is low relative to the revenue base. Net debt is $5.2B, or 4.4x EBITDA. Return on invested capital was 5.1%. That is 4.8 points below the peer median of 9.9%."
+      "Eastman Chemical Company operates as a specialty materials company in the United States, China, and internationally. The company's Additives & Functional Products segment offers amine derivative-based building blocks, intermediates for surfactants, metam-based soil fumigants, and organic acid-based solutions; specialty coalescent and solvents, paint additives, and specialty polymers; and heat transfer and aviation fluids. The reported mix is Advanced Materials at 32.9%, Chemical Intermediates at 22.0% and Fibers at 12.0%. On geography, All Foreign Countries is 47.3% and United States is 41.8%.",
+      "For Eastman Chemical, the revenue engine is commodity prices, shipment volumes and product mix. At EMN, energy, feedstock and maintenance determine how much of each revenue dollar reaches the operating line. Gross margin was 20.6% and operating margin 7.2%. Advanced Materials is the largest segment at 32.9% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Advanced Materials at 32.9%, Chemical Intermediates at 22.0% and Fibers at 12.0%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Advanced Materials at 32.9%, Chemical Intermediates at 22.0% and Fibers at 12.0%. The largest segment is 32.9% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 20.6%, operating margin 7.2%. Energy, feedstock and maintenance are the bridge between the two."
+        "detail": "EMN operating margin 7.2%; energy, feedstock and maintenance are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 6.0% of revenue; $5.2B of net debt; ROIC 5.1%."
+        "detail": "EMN capex was 6.0% of revenue; $5.2B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Commodity prices, volumes and input costs drive revenue and margin. The edge is specialty chemicals and circular economy.",
-      "The operating margin is 7.2%, 6.1 points below the peer median of 13.3%. The incremental margin on new revenue is the number to watch."
+      "The mix is Advanced Materials at 32.9%, Chemical Intermediates at 22.0% and Fibers at 12.0%. At EMN, commodity prices, shipment volumes and product mix drive the top line while energy, feedstock and maintenance decide how much reaches the operating line. Gross margin was 20.6%, leaving 7.2% at the operating line.",
+      "Specialty chemicals and circular economy. Eastman Chemical: Return on invested capital was 5.1%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at -2.1% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 8.3% year over year. The current-year consensus looks for $9.2B of revenue and $6.11 of EPS.",
-      "The next leg depends on pricing and volume. For Eastman Chemical, volume growth is only worth paying for if the price-cost spread holds. Growth is only valuable if the new revenue earns a similar return to the existing business."
+      "Revenue compounded at -2.1% from the first to the latest fiscal year for Eastman Chemical. The latest quarter (Q3 FY26) grew 8.3%. The current-year consensus looks for 5.4% revenue growth and $6.11 of EPS.",
+      "Advanced Materials is 32.9% of revenue and the largest source of incremental growth. Pricing and volume.",
+      "The next evidence is the reported revenue run rate of $9B against the -2.1% historical CAGR and the +5.0% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Volume",
-        "detail": "Shipments show underlying industrial demand. Revenue growth is 0.3%."
+        "title": "Base",
+        "detail": "Revenue $9B and 0.3% TTM growth."
       },
       {
-        "title": "Price and mix",
-        "detail": "Product mix and pricing determine margin per ton. The operating margin is 7.2%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +8.3%."
       },
       {
-        "title": "Cost position",
-        "detail": "Low-cost assets can earn through the cycle. Return on invested capital is 5.1%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 5.4%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 12.9% in FY2018 to 6.5% in FY2025. The trailing operating margin is 7.2%, the net margin is 6.9%, and diluted EPS is $5.43, down 12.1% year over year.",
-      "Return on equity of 10.0% and return on invested capital of 5.1% are close enough that operating performance explains most of the return. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $10.2B in FY2018 to $8.8B in FY2025. The operating margin contracted from 12.9% to 6.5%. The latest quarter (Q3 FY26) grew 8.3% and earned 10.4%.",
+      "Net margin was 6.9%, and diluted EPS was $5.43, -12.1% year over year. Eastman Chemical: Stock-based compensation was 0.5% of revenue, part of the gap between operating and free cash flow. EMN cash conversion was 1.2%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $9B and the latest quarter grew 8.3%; the operating margin of 7.2% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $9B and 0.3% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 20.6%, operating 7.2%, net 6.9%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 10.0% and ROIC 5.1%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was $469M, or 5.2% of revenue. Operating cash flow covered 204.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 6.0% of revenue, which is low relative to the revenue base.",
-      "Net debt is $5.2B, or 4.4x EBITDA. Interest cover is 3.0x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
+      "Eastman Chemical generated $469M, a 5.2% margin. Capital expenditure was $546M, or 6.2% of revenue. Operating cash flow covered 204.6% of net income, which is the first test of earnings quality.",
+      "Net debt is $5.2B, or 4.4x EBITDA. Interest cover was 3.0x. ",
+      "The cash test is capex and working capital: the 5.2% FCF margin and $5.2B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "EMN FCF $469M and FCF margin 5.2%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "EMN $5.2B of net debt; net debt/EBITDA 4.4x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "EMN capex $546M; buybacks not available; dividends $381M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $61.93, the shares trade at 11.3x trailing earnings and 10.4x EV/EBITDA, with a 6.6% free-cash-flow yield. The earnings yield is 8.8%. The earnings multiple is 58.4% below the 27.2x peer median.",
-      "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
+      "The shares trade at 11.3x trailing earnings and 10.4x EV/EBITDA, versus peer medians of 33.6x and 23.4x. The five-year P/E range is 6.6x to 17.0x, with a median of 10.9x. On EV/EBITDA the stock is 55.5% below the peer median.",
+      "On the current-year consensus EPS of $6.11, the shares trade at 10.1x, which is a third-party estimate rather than a company forecast. 10.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 6.6% and the earnings yield is 8.8%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "EMN P/E 11.3x; EV/EBITDA 10.4x; EV/Sales 1.4x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 10.9x; EV/EBITDA median 9.9x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 6.6%; forward P/E 10.1x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $74.94, 21.0% above the latest close. The range runs from $62.00 to $84.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $9.2B of revenue and $6.11 of EPS. EPS estimates are down 3.0% over 30 days and down 4.4% over 90 days. That implies 1.9% growth from the trailing base."
+      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $74.94, with a range of $62.00 to $84.00. That is the third-party view for Eastman Chemical dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $9.2B of revenue and $6.11 of EPS, implying 5.4% revenue growth. The next fiscal year is $9.4B and $6.52. EPS estimates are -3.0% over 30 days and -4.4% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 10.4x EV/EBITDA and 6.6% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "EMN target range $62.00 to $84.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "EMN 30-day EPS revision -3.0%; 90-day -4.4%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "16 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is pricing and volume versus industrial demand and feedstock.",
+    "intro": "Eastman Chemical's thesis is exposed to commodity cycles, construction activity and global supply. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Industrial demand and feedstock",
         "severity": "High",
-        "detail": "The main risk is industrial demand and feedstock.",
-        "watch": "Realised prices and inventory."
+        "detail": "Industrial demand and feedstock.",
+        "watch": "Pricing and volume."
       },
       {
-        "title": "Input costs",
+        "title": "Multiple compression",
+        "severity": "Medium",
+        "detail": "The 11.3x trailing earnings and 10.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 6.6% FCF yield and the peer multiple spread for EMN."
+      },
+      {
+        "title": "Margin and cost pressure",
+        "severity": "Medium",
+        "detail": "At EMN, energy, feedstock and maintenance can move faster than pricing; the current 7.2% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
+      },
+      {
+        "title": "Balance-sheet flexibility",
         "severity": "High",
-        "detail": "Energy and feedstock can compress spreads.",
-        "watch": "Unit cost and price-cost spread."
+        "detail": "Net debt is $5.2B, or 4.4x EBITDA. For Eastman Chemical, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
       },
       {
-        "title": "Environmental regulation",
+        "title": "Price-cost squeeze",
         "severity": "Medium",
-        "detail": "Permits and emissions rules can raise capital needs.",
-        "watch": "Permits and remediation liabilities."
-      },
-      {
-        "title": "Capital intensity",
-        "severity": "Medium",
-        "detail": "Maintenance and growth capex can absorb cash flow.",
-        "watch": "Capex and free cash flow."
-      },
-      {
-        "title": "Demand cyclicality",
-        "severity": "Medium",
-        "detail": "Construction and manufacturing demand are cyclical.",
-        "watch": "End-market volumes and order trends."
+        "detail": "For Eastman Chemical, A fall in selling prices with sticky input costs can compress the margin and cash flow. The current revenue base is $9B.",
+        "watch": "EMN: Realised price, unit cost and spread."
       }
     ],
     "watchlist": [
       {
-        "title": "Price-cost spread",
-        "detail": "The cleanest measure of cyclical profitability."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the -2.1% historical CAGR and the current consensus."
       },
       {
-        "title": "Volumes",
-        "detail": "Shipments show whether demand is holding."
+        "title": "Margin evidence",
+        "detail": "Track the 7.2% operating margin and price-cost spread."
       },
       {
-        "title": "Capex",
-        "detail": "Maintenance needs can limit free cash flow."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $469M and net debt/EBITDA of 4.4x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 7.2% margins. $5.2B of net debt is the weak link.",
-      "What would change the view is leverage falling below 3.9x EBITDA, not a single quarter. The key exposure is industrial demand and feedstock.",
-      "The composite of 33/100 blends a strong valuation reading with a weak balance sheet one; the gap is the story."
+      "Eastman Chemical combines 0.3% revenue growth, 7.2% operating margin and $469M of free cash flow. The evidence supports a profitable business at a 10.4x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
+      "The catalyst to watch is Pricing and volume. For Eastman Chemical, the view would improve if the capex and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "What is the mid-cycle margin?",
-      "How much of the cost base is fixed?",
-      "Does the dividend survive a downcycle?",
-      "What environmental liabilities are off the income statement?"
+      "EMN: does 0.3% growth persist after the latest quarter?",
+      "What happens to the 7.2% margin if energy, feedstock and maintenance rises?",
+      "EMN: what does the 10.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

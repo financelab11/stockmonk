@@ -161,5 +161,97 @@ export const RCL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Royal Caribbean Cruises is 4 companies in Travel Services. For Royal Caribbean Cruises, median peer revenue growth was 10.5%, operating margin 19.9% and return on invested capital 27.4%. Royal Caribbean Cruises grew 9.7% and earned 27.6%, a 7.7% margin gap to that peer median.",
+      "Royal Caribbean Cruises's position depends on users, engagement and take rate and the cost advantage implied by fulfilment, content and customer acquisition. For Royal Caribbean Cruises, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 14.4x trailing earnings and 10.1x EV/EBITDA; Royal Caribbean Cruises trades at 18.9x and 15.3x. For Royal Caribbean Cruises, the competitive test is whether users, engagement and take rate can keep the 27.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "RCL grew 9.7% against a 10.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "RCL earned 27.6% against a 19.9% median peer margin and 27.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Royal Caribbean Cruises, the industry is online penetration, advertising budgets and platform competition; the evidence is take rate and contribution margin."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "9.5% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 9.5% from the first to the latest fiscal year. Royal Caribbean sells berths, and the ship is the fixed cost: The current-year consensus expects 9.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "RCL revenue CAGR: 9.5%.",
+        "RCL latest quarter growth: +8.8%.",
+        "Current-year consensus growth: 9.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "27.6% operating margin is the test",
+      "thesis": "The operating margin is 27.6% against a 19.9% peer median. Return on invested capital was 14.3% versus 27.4% for peers. For Royal Caribbean Cruises, the margin test is take rate and contribution margin.",
+      "evidence": [
+        "RCL operating margin: 27.6%.",
+        "RCL ROIC: 14.3%.",
+        "RCL peer median operating margin: 19.9%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "7.9% free-cash-flow margin funds the debate",
+      "thesis": "For Royal Caribbean Cruises, free cash flow was $1.5B on $19.1B of revenue, a 7.9% margin. At 15.3x EV/EBITDA versus a five-year median of 19.3x, the market is paying for the current cash profile and working capital and capital intensity.",
+      "evidence": [
+        "RCL free cash flow: $1.5B.",
+        "RCL net debt / EBITDA: 3.3x.",
+        "Five-year P/E median: 27.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +22.8% over the past year and +15.2% year to date, ending at $320.93. That is 73.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -75.8%.",
+      "The price is 10.8% above its 50-day average and 119.7% above its 200-day average. For Royal Caribbean Cruises, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "RCL 1Y +22.8%; YTD +15.2%; five-year cumulative +416.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $289.73; 200-day average $146.06."
+      },
+      {
+        "title": "Risk",
+        "detail": "RCL maximum drawdown -75.8%; 52-week range $222.22 to $356.39; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Royal Caribbean Cruises's growth engine durable?",
+      "answer": "Revenue compounded at 9.5% from the first to the latest fiscal year, and the latest quarter grew 8.8%. The current-year consensus looks for 9.0% revenue growth and $17.94 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Royal Caribbean Cruises can keep growing users, engagement and take rate after the latest reported period."
+    },
+    {
+      "question": "Can the 27.6% operating margin hold?",
+      "answer": "The operating margin is 7.7% above the 19.9% peer median. Return on invested capital was 14.3%, against a 27.4% peer median. For Royal Caribbean Cruises, the margin test is take rate and contribution margin, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 15.3x EV/EBITDA, versus a five-year median of 19.3x, the market is capitalising the current cash flow and a path to users, engagement and take rate. For Royal Caribbean Cruises, the FCF yield is 1.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

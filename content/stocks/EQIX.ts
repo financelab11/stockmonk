@@ -84,7 +84,7 @@ export const EQIX: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Equinix's {{pe}} trailing multiple and {{evEbitda}} EBITDA multiple compare with Prologis at 31.7x and 21.0x and Welltower at 100.6x and 62.4x. The premium to Prologis reflects 11.1% revenue growth against 6.7% and a 22.5% operating margin against 52.4% — the margin comparison favours Prologis, so the premium is being paid for growth and for the interconnection franchise rather than for current profitability.",
+      "Equinix's 59.1x trailing multiple and 26.2x EBITDA multiple compare with Prologis at 31.7x and 21.0x and Welltower at 100.6x and 62.4x. The premium to Prologis reflects 11.1% revenue growth against 6.7% and a 22.5% operating margin against 52.4% — the margin comparison favours Prologis, so the premium is being paid for growth and for the interconnection franchise rather than for current profitability.",
       "The 2026 estimate of $18.74 implies about 53x, and $20.70 for 2027 about 48x. Those are not cheap numbers for a business earning 5.4% on invested capital; they are the price of a development pipeline that has not yet reached its earning years. The 90-day revision of +4.8% suggests the estimate set is moving up, and the 2.1% dividend is the only cash return while the build continues.",
       "The case rests on a completed building earning a yield above the cost of capital, which would turn negative free cash flow into a compounding asset. A leasing slowdown that leaves capacity empty while depreciation and interest continue, or a power constraint that delays openings, would break it. Yield on cost is not disclosed, so the multiple is a judgment about management's allocation rather than a measured return."
     ]
@@ -158,5 +158,97 @@ export const EQIX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for REIT - Specialty. For Equinix, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "Equinix's position depends on occupancy, rent and financing and the cost advantage implied by property operations and interest. For Equinix, the industry frame is property demand, rents and interest rates. The peer valuation set for Equinix does not have a meaningful earnings or EBITDA multiple. For Equinix, the competitive test is whether occupancy, rent and financing can keep the 22.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "EQIX grew 11.1% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "EQIX earned 22.5% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Equinix, the industry is property demand, rents and interest rates; the evidence is same-store NOI and cost of capital."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Americas is the growth engine",
+      "thesis": "Revenue compounded at 8.9% from the first to the latest fiscal year, with Americas at 44.6% of revenue. The current-year consensus expects 12.3% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "EQIX revenue CAGR: 8.9%.",
+        "EQIX latest quarter growth: +11.0%.",
+        "Current-year consensus growth: 12.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "22.5% operating margin is the test",
+      "thesis": "The operating margin is 22.5%. Return on invested capital was 5.4%. For Equinix, the margin test is same-store NOI and cost of capital.",
+      "evidence": [
+        "EQIX operating margin: 22.5%.",
+        "EQIX ROIC: 5.4%.",
+        "EQIX peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "13.6% free-cash-flow margin funds the debate",
+      "thesis": "For Equinix, free cash flow was $1.4B on $10.1B of revenue, a 13.6% margin. At 26.2x EV/EBITDA versus a five-year median of 29.0x, the market is paying for the current cash profile and development spend and refinancing.",
+      "evidence": [
+        "EQIX free cash flow: $1.4B.",
+        "EQIX net debt / EBITDA: 4.3x.",
+        "Five-year P/E median: 105.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +36.8% over the past year and +31.3% year to date, ending at $983.30. That is 64.4% of the 52-week range. Equinix builds the building two years before the tenant arrives: The largest peak-to-trough drawdown in the available year was -36.3%.",
+      "The price is 7.6% above its 50-day average and 23.6% above its 200-day average. For Equinix, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "EQIX 1Y +36.8%; YTD +31.3%; five-year cumulative +35.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $914.04; 200-day average $795.56."
+      },
+      {
+        "title": "Risk",
+        "detail": "EQIX maximum drawdown -36.3%; 52-week range $720.62 to $1,128.68; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Equinix's growth engine durable?",
+      "answer": "Revenue compounded at 8.9% from the first to the latest fiscal year, and the latest quarter grew 11.0%. The current-year consensus looks for 12.3% revenue growth and $18.74 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Equinix can keep growing occupancy, rent and financing after the latest reported period."
+    },
+    {
+      "question": "Can the 22.5% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for Equinix because the available peer set lacks a clean margin match. Return on invested capital was 5.4%. For Equinix, the margin test is same-store NOI and cost of capital, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 26.2x EV/EBITDA, versus a five-year median of 29.0x, the market is capitalising the current cash flow and a path to occupancy, rent and financing. For Equinix, the FCF yield is 1.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

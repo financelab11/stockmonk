@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const ASND: StockStory = {
   "ticker": "ASND",
-  "kicker": "Pharma & Biotech · Biotechnology",
-  "title": "Ascendis Pharma A/S: TransCon platform to make long-acting versions of existing drugs",
-  "dek": "Ascendis Pharma A/S's revenue rose 124.1% to $837.5M, at an -18.0% operating margin. The key risk is launch execution and label expansion.",
-  "readingMinutes": 10,
+  "kicker": "Biotechnology",
+  "title": "Ascendis Pharma A/S: Label expansion and launch execution are the value drivers",
+  "dek": "$837.5M of revenue, 124.1% growth, -18.0% operating margin. Ascendis uses its TransCon platform to make long-acting versions of existing drugs, so label expansion and launch execution are the value drivers.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $837.5M, +124.1% year over year.",
-    "Profitability: -18.0% operating margin and -31.0% net margin.",
-    "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
+    "ASND growth: revenue +124.1% to $837.5M, with a 83.4% multi-year CAGR.",
+    "ASND profitability: operating margin -18.0%, -15.6% ROIC and 135.6% ROE.",
+    "ASND cash: free cash flow not available and $233.3M of net debt.",
+    "ASND valuation: P/E not meaningful and EV/EBITDA not meaningful against 21.5x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1612042/000119312526046590/asnd-20251231.htm",
   "irUrl": "https://ascendispharma.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Ascendis Pharma A/S's growth engine durable?",
+      "answer": "Revenue compounded at 83.4% from the first to the latest fiscal year, and the latest quarter grew 74.3%. The current-year consensus looks for 91.5% revenue growth and $12.57 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is TransCon launch metrics and new indications."
+    },
+    {
+      "question": "Can the -18.0% operating margin hold?",
+      "answer": "The operating margin is -7.3% below the -10.7% peer median. Ascendis Pharma A/S: Return on invested capital was -15.6%, against a -23.7% peer median. For Ascendis Pharma A/S, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Ascendis Pharma A/S, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Ascendis Pharma A/S is 6 companies in Biotechnology. Ascendis Pharma A/S: Median peer revenue growth was 61.0%, operating margin -10.7% and return on invested capital -23.7%. Ascendis Pharma A/S grew 124.1% and earned -18.0%, a -7.3% margin gap to that peer median.",
+      "TransCon platform creates long-acting versions of validated drugs. For Ascendis Pharma A/S, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 26.7x trailing earnings and 21.5x EV/EBITDA; Ascendis Pharma A/S trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -18.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ASND grew 124.1% against a 61.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ASND earned -18.0% against a -10.7% median peer margin and -23.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "TransCon platform creates long-acting versions of validated drugs."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "83.4% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 83.4% from the first to the latest fiscal year. The current-year consensus expects 91.5% growth, a third-party estimate that assumes TransCon launch metrics and new indications.",
+      "evidence": [
+        "ASND revenue CAGR: 83.4%.",
+        "ASND latest quarter growth: +74.3%.",
+        "Current-year consensus growth: 91.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-18.0% operating margin is the test",
+      "thesis": "The operating margin is -18.0% against a -10.7% peer median. Ascendis Pharma A/S: Return on invested capital was -15.6% versus -23.7% for peers. TransCon platform creates long-acting versions of validated drugs.",
+      "evidence": [
+        "ASND operating margin: -18.0%.",
+        "ASND ROIC: -15.6%.",
+        "ASND peer median operating margin: -10.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "Ascendis Pharma A/S: Book value and returns are the valuation anchors",
+      "thesis": "Free cash flow was not available on $837.5M of revenue, a not meaningful margin. For Ascendis Pharma A/S, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "ASND free cash flow: not available.",
+        "ASND net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +31.6% over the past year and +30.1% year to date, ending at $277.41. That is 94.9% of the 52-week range. Ascendis Pharma A/S: The largest peak-to-trough drawdown in the available year was -49.9%.",
+      "The price is 16.9% above its 50-day average and 72.9% above its 200-day average. For Ascendis Pharma A/S, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ASND 1Y +31.6%; YTD +30.1%; five-year cumulative +95.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $237.36; 200-day average $160.44."
+      },
+      {
+        "title": "Risk",
+        "detail": "ASND maximum drawdown -49.9%; 52-week range $188.08 to $282.24; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Ascendis Pharma A/S's revenue rose 124.1% to $837.5M at an -18.0% operating margin. The latest quarter (Q4 FY25) grew 74.3%. The operating margin and cash conversion are the next things to test.",
-      "Revenue is reported as one consolidated line. The near-term driver is transCon launch metrics and new indications. The risk is launch execution and label expansion.",
-      "At $277.41, the equity is worth $18.2B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 95% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "Ascendis uses its TransCon platform to make long-acting versions of existing drugs, so label expansion and launch execution are the value drivers. Revenue was $837.5M, +124.1% year over year, at a -18.0% operating margin. The latest quarter (Q4 FY25) grew 74.3%.",
+      "Ascendis Pharma A/S reports a single consolidated revenue line. The operating margin is -18.0% against a -10.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $277.41, the equity is worth $18.2B. For Ascendis Pharma A/S, there is no meaningful earnings multiple on the current data. For Ascendis Pharma A/S, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Ascendis uses its TransCon platform to make long-acting versions of existing drugs, so label expansion and launch execution are the value drivers."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Ascendis Pharma A/S, operates as a biopharmaceutical company that focuses on developing TransCon-based therapies for unmet medical needs in Europe, the United States, and internationally.",
-      "Ascendis Pharma A/S earned an 86.9% gross margin, and R&D, manufacturing and commercial spend absorbed 104.9% of revenue, leaving an -18.0% operating margin. That is 36.4 points below the peer median of 18.4%.",
-      "Capex is not disclosed in the current data. Net debt is $233.3M. Return on invested capital was -15.6%. That is 30.5 points below the peer median of 15.0%."
+      "Ascendis Pharma A/S, operates as a biopharmaceutical company that focuses on developing TransCon-based therapies for unmet medical needs in Europe, the United States, and internationally. The company offers SKYTROFA for treating pediatric patients with growth hormone deficiency; and YORVIPATH, a once-daily subcutaneous injection for the treatment of adults with chronic hypoparathyroidism. Ascendis Pharma A/S reports one consolidated revenue line, so the group margin is the cleanest comparison. ",
+      "For Ascendis Pharma A/S, the revenue engine is launch uptake, price and patient access. At ASND, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. Gross margin was 86.9% and operating margin -18.0%. Without a segment split at Ascendis Pharma A/S, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "Ascendis Pharma A/S reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 86.9%, operating margin -18.0%. R&D, manufacturing and commercial spend are the bridge between the two."
+        "detail": "ASND operating margin -18.0%; R&D, manufacturing and commercial spend are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "$233.3M of net debt; ROIC -15.6%."
+        "detail": "ASND capex was not available of revenue; $233.3M of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Revenue depends on a small number of programmes, patent life and payer coverage. TransCon platform creates long-acting versions of validated drugs.",
-      "The operating margin is -18.0%, 36.4 points below the peer median of 18.4%. The incremental margin on new revenue is the number to watch."
+      "For Ascendis Pharma A/S, the mix is one consolidated revenue line. At ASND, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Gross margin was 86.9%, leaving -18.0% at the operating line.",
+      "TransCon platform creates long-acting versions of validated drugs. Ascendis Pharma A/S: Return on invested capital was -15.6%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 83.4% a year from FY2018 to FY2025. The latest quarter (Q4 FY25) grew 74.3% year over year. The current-year consensus looks for $1.4B of revenue and $12.57 of EPS.",
-      "The next leg depends on transCon launch metrics and new indications. The growth rate is doing the work; the margin has to catch up for the model to earn its cost of capital."
+      "Revenue compounded at 83.4% from the first to the latest fiscal year for Ascendis Pharma A/S. The latest quarter (Q4 FY25) grew 74.3%. The current-year consensus looks for 91.5% revenue growth and $12.57 of EPS.",
+      "Ascendis Pharma A/S reports one consolidated revenue line. TransCon launch metrics and new indications.",
+      "The next evidence is the reported revenue run rate of $837.5M against the 83.4% historical CAGR and the +31.6% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Launch execution",
-        "detail": "New therapies need payer coverage, prescriber adoption and manufacturing scale. Revenue growth is 124.1%."
+        "title": "Base",
+        "detail": "Revenue $837.5M and 124.1% TTM growth."
       },
       {
-        "title": "Pipeline readouts",
-        "detail": "Late-stage data can extend the growth runway or reset it. The operating margin is -18.0%."
+        "title": "Quarter",
+        "detail": "Q4 FY25 growth +74.3%."
       },
       {
-        "title": "Patent duration",
-        "detail": "The remaining exclusivity period determines how long the cash flow lasts. Return on invested capital is -15.6%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 91.5%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The reported margin history includes figures that are not comparable across years, so the trailing margin is the cleaner reference. The trailing operating margin is -18.0%, the net margin is -31.0%, and diluted EPS is -$1.71, down 74.3% year over year.",
-      "Return on equity of 135.6% is well above the -15.6% return on invested capital; leverage or acquisition goodwill explains most of the gap. Comparisons with peers are useful, but the company's own history is the better test."
+      "Revenue moved from $12.1M in FY2018 to $846M in FY2025. The operating margin expanded from -1462.6% to -18.9%. The latest quarter (Q4 FY25) grew 74.3% and earned 3.9%.",
+      "Net margin was -31.0%, and diluted EPS was -$1.71, -74.3% year over year. Stock-based compensation was 16.1% of revenue, part of the gap between operating and free cash flow. ",
+      "The reported revenue base is $837.5M and the latest quarter grew 74.3%; the operating margin of -18.0% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $837.5M and 124.1% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 86.9%, operating -18.0%, net -31.0%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 135.6% and ROIC -15.6%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Cash generation is not meaningful at this stage. Operating cash flow and the balance sheet are the better tests at this stage. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
-      "Net debt is $233.3M. Leverage is only a problem if the cash flow cannot service it through a downturn. The test is whether that cash is reinvested at a return above the cost of capital."
+      "Ascendis Pharma A/S generated no disclosed free cash flow. Ascendis Pharma A/S: Capital expenditure was not disclosed in the current extract, or 0.0% of revenue. Operating cash flow covered -23.6% of net income, which is the first test of earnings quality.",
+      "Net debt is $233.3M. Ascendis Pharma A/S bought back 0.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is cash runway and milestone payments: the not available FCF margin and $233.3M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "ASND FCF not available and FCF margin not meaningful."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "ASND $233.3M of net debt; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "ASND capex not available; buybacks $20.4M; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $277.41, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple. What matters is whether the current multiple is above or below the company's own history.",
-      "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
+      "Ascendis Pharma A/S: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 26.7x and 21.5x. For Ascendis Pharma A/S, there is not enough multiple history for a five-year range. ",
+      "On the current-year consensus EPS of $12.57, the shares trade at 22.1x, which is a third-party estimate rather than a company forecast. For Ascendis Pharma A/S, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Ascendis Pharma A/S: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "ASND P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 22.0x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median not available; EV/EBITDA median not available."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield not meaningful; forward P/E 22.1x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $312.55, 12.7% above the latest close. The range runs from $269.79 to $351.27. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $1.4B of revenue and $12.57 of EPS. EPS estimates are up 24.7% over 30 days and up 10.9% over 90 days. That implies 64.7% growth from the trailing base."
+      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $312.55, with a range of $269.79 to $351.27. That is the third-party view for Ascendis Pharma A/S dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $1.4B of revenue and $12.57 of EPS, implying 91.5% revenue growth. The next fiscal year is $2B and $11.36. EPS estimates are +24.7% over 30 days and +10.9% over 90 days.",
+      "Ascendis Pharma A/S: The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and not available FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "ASND target range $269.79 to $351.27."
+      },
+      {
+        "title": "Revisions",
+        "detail": "ASND 30-day EPS revision +24.7%; 90-day +10.9%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "21 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is transCon launch metrics and new indications versus launch execution and label expansion.",
+    "intro": "Ascendis Pharma A/S's thesis is exposed to clinical readouts, regulatory approval and payer access. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
-        "title": "Launch execution and label expansion",
+        "title": "Launch execution and label expansion may",
         "severity": "High",
         "detail": "Launch execution and label expansion may disappoint.",
-        "watch": "Trial endpoints and readout timing."
+        "watch": "TransCon launch metrics and new indications."
       },
       {
-        "title": "Patent cliff",
-        "severity": "High",
-        "detail": "Loss of exclusivity can reset revenue faster than a new launch replaces it.",
-        "watch": "Patent expiry schedule and generic entry."
-      },
-      {
-        "title": "Pricing and reimbursement",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Payer coverage and drug-pricing rules can cap revenue per patient.",
-        "watch": "Net price, payer mix and policy changes."
+        "detail": "For Ascendis Pharma A/S, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for ASND."
       },
       {
-        "title": "Competition",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "A better or cheaper therapy can take share quickly.",
-        "watch": "Competitor data and launch timing."
+        "detail": "At ASND, R&D, manufacturing and commercial spend can move faster than pricing; the current -18.0% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Manufacturing and safety",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $233.3M. For Ascendis Pharma A/S, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Clinical or regulatory failure",
         "severity": "Medium",
-        "detail": "Supply or safety issues can limit a launch.",
-        "watch": "Supply disclosures and adverse events."
+        "detail": "For Ascendis Pharma A/S, A trial miss or a regulatory delay can remove a large part of the pipeline value and the launch case. The current revenue base is $837.5M.",
+        "watch": "ASND: Trial endpoints, regulatory filings and label breadth."
       }
     ],
     "watchlist": [
       {
-        "title": "Launch metrics",
-        "detail": "Prescriptions, payer coverage and inventory reveal the real launch curve."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 83.4% historical CAGR and the current consensus."
       },
       {
-        "title": "Patent timing",
-        "detail": "The next loss-of-exclusivity date is the hard constraint on the cash flow."
+        "title": "Margin evidence",
+        "detail": "Track the -18.0% operating margin and launch curve versus R&D and SG&A."
       },
       {
-        "title": "Pipeline readouts",
-        "detail": "Late-stage data is the main driver of the out-year value."
+        "title": "Cash evidence",
+        "detail": "For ASND, track FCF of not available and net debt/EBITDA of not available."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of -18.0% margins. The weak link is profitability.",
-      "What would change the view is return on invested capital rising above -13.6%, not a single quarter. The key exposure is launch execution and label expansion.",
-      "On the scorecard, the composite is 47/100. The spread between valuation and profitability is the useful part; the average hides it."
+      "Ascendis Pharma A/S combines 124.1% revenue growth, -18.0% operating margin and free cash flow that is not available. For ASND, the evidence supports a pre-profit business with no meaningful EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "The catalyst to watch is TransCon launch metrics and new indications. For Ascendis Pharma A/S, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "When does the largest patent expire?",
-      "What does a negative trial leave behind?",
-      "How broad is the reimbursement label?",
-      "How much of the valuation is the pipeline?"
+      "ASND: does 124.1% growth persist after the latest quarter?",
+      "What happens to the -18.0% margin if R&D, manufacturing and commercial spend rises?",
+      "ASND: what does the not available EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

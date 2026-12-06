@@ -159,5 +159,97 @@ export const BWXT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for BWX Technologies is 6 companies in Aerospace & Defense. For BWX Technologies, median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. BWX Technologies grew 17.7% and earned 12.4%, a 0.6% margin gap to that peer median.",
+      "BWX Technologies's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For BWX Technologies, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.8x trailing earnings and 24.4x EV/EBITDA; BWX Technologies trades at 29.3x and 21.9x. For BWX Technologies, the competitive test is whether backlog, price and utilisation can keep the 12.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "BWXT grew 17.7% against a 19.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "BWXT earned 12.4% against a 11.8% median peer margin and 18.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For BWX Technologies, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Government Operations is the growth engine",
+      "thesis": "Revenue compounded at 8.6% from the first to the latest fiscal year, with Government Operations at 73.5% of revenue. BWX Technologies is paid to build reactors that cannot be built by anyone else: The current-year consensus expects 18.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "BWXT revenue CAGR: 8.6%.",
+        "BWXT latest quarter growth: +10.0%.",
+        "Current-year consensus growth: 18.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "12.4% operating margin is the test",
+      "thesis": "The operating margin is 12.4% against a 11.8% peer median. Return on invested capital was 10.7% versus 18.9% for peers. For BWX Technologies, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "BWXT operating margin: 12.4%.",
+        "BWXT ROIC: 10.7%.",
+        "BWXT peer median operating margin: 11.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "10.3% free-cash-flow margin funds the debate",
+      "thesis": "For BWX Technologies, free cash flow was $372.3M on $3.6B of revenue, a 10.3% margin. At 21.9x EV/EBITDA versus a five-year median of 24.5x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "BWXT free cash flow: $372.3M.",
+        "BWXT net debt / EBITDA: 2.6x.",
+        "Five-year P/E median: 32.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -31.0% over the past year and -33.6% year to date, ending at $119.88. That is 8.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -50.5%.",
+      "The price is -33.3% below its 50-day average and 16.4% above its 200-day average. For BWX Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "BWXT 1Y -31.0%; YTD -33.6%; five-year cumulative +170.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $179.81; 200-day average $103.02."
+      },
+      {
+        "title": "Risk",
+        "detail": "BWXT maximum drawdown -50.5%; 52-week range $108.17 to $241.82; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is BWX Technologies's growth engine durable?",
+      "answer": "Revenue compounded at 8.6% from the first to the latest fiscal year, and the latest quarter grew 10.0%. The current-year consensus looks for 18.5% revenue growth and $4.76 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether BWX Technologies can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 12.4% operating margin hold?",
+      "answer": "The operating margin is 0.6% above the 11.8% peer median. Return on invested capital was 10.7%, against a 18.9% peer median. For BWX Technologies, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 21.9x EV/EBITDA, versus a five-year median of 24.5x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For BWX Technologies, the FCF yield is 3.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

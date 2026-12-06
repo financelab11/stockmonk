@@ -147,5 +147,97 @@ export const VRTX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Vertex Pharmaceuticals is 6 companies in Biotechnology. For Vertex Pharmaceuticals, median peer revenue growth was 61.0%, operating margin -10.7% and return on invested capital -23.7%. Vertex Pharmaceuticals grew 10.5% and earned 33.2%, a 43.9% margin gap to that peer median.",
+      "Vertex Pharmaceuticals's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Vertex Pharmaceuticals, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 33.2x trailing earnings and 27.8x EV/EBITDA; Vertex Pharmaceuticals trades at 33.0x and 27.7x. For Vertex Pharmaceuticals, the competitive test is whether patients, price and patent life can keep the 33.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "VRTX grew 10.5% against a 61.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "VRTX earned 33.2% against a -10.7% median peer margin and -23.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Vertex Pharmaceuticals, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Pharmaceuticals is the growth engine",
+      "thesis": "Revenue compounded at 21.6% from the first to the latest fiscal year, with Pharmaceuticals at 100.0% of revenue. The current-year consensus expects 10.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "VRTX revenue CAGR: 21.6%.",
+        "VRTX latest quarter growth: +11.8%.",
+        "Current-year consensus growth: 10.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "33.2% operating margin is the test",
+      "thesis": "The operating margin is 33.2% against a -10.7% peer median. Return on invested capital was 14.2% versus -23.7% for peers. For Vertex Pharmaceuticals, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "VRTX operating margin: 33.2%.",
+        "VRTX ROIC: 14.2%.",
+        "VRTX peer median operating margin: -10.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "24.7% free-cash-flow margin funds the debate",
+      "thesis": "For Vertex Pharmaceuticals, free cash flow was $3.2B on $13B of revenue, a 24.7% margin. At 27.7x EV/EBITDA versus a five-year median of 25.3x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "VRTX free cash flow: $3.2B.",
+        "VRTX net debt / EBITDA: -1.2x.",
+        "Five-year P/E median: 33.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +21.6% over the past year and +14.5% year to date, ending at $517.73. That is 66.1% of the 52-week range. Vertex is a one-franchise company trying to buy a second act: The largest peak-to-trough drawdown in the available year was -39.8%.",
+      "The price is 11.8% above its 50-day average and 47.0% above its 200-day average. For Vertex Pharmaceuticals, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "VRTX 1Y +21.6%; YTD +14.5%; five-year cumulative +152.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $463.26; 200-day average $352.27."
+      },
+      {
+        "title": "Risk",
+        "detail": "VRTX maximum drawdown -39.8%; 52-week range $412.27 to $571.75; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Vertex Pharmaceuticals's growth engine durable?",
+      "answer": "Revenue compounded at 21.6% from the first to the latest fiscal year, and the latest quarter grew 11.8%. The current-year consensus looks for 10.4% revenue growth and $18.14 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Vertex Pharmaceuticals can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 33.2% operating margin hold?",
+      "answer": "The operating margin is 43.9% above the -10.7% peer median. Return on invested capital was 14.2%, against a -23.7% peer median. For Vertex Pharmaceuticals, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 27.7x EV/EBITDA, versus a five-year median of 25.3x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Vertex Pharmaceuticals, the FCF yield is 2.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

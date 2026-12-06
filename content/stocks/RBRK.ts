@@ -158,5 +158,97 @@ export const RBRK: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Rubrik is 6 companies in Software - Infrastructure. For Rubrik, median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. Rubrik grew 42.4% and earned -18.3%, a -38.6% margin gap to that peer median.",
+      "Rubrik's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Rubrik, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; Rubrik trades at not available and not available. For Rubrik, the competitive test is whether seats, usage and renewals can keep the -18.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "RBRK grew 42.4% against a 24.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "RBRK earned -18.3% against a 20.3% median peer margin and 13.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Rubrik, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "29.9% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 29.9% from the first to the latest fiscal year. The current-year consensus expects 31.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "RBRK revenue CAGR: 29.9%.",
+        "RBRK latest quarter growth: +37.9%.",
+        "Current-year consensus growth: 31.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-18.3% operating margin is the test",
+      "thesis": "The operating margin is -18.3% against a 20.3% peer median. Return on invested capital was not available versus 13.0% for peers. For Rubrik, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "RBRK operating margin: -18.3%.",
+        "RBRK ROIC: not available.",
+        "RBRK peer median operating margin: 20.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "19.7% free-cash-flow margin funds the debate",
+      "thesis": "For Rubrik, free cash flow was $303.9M on $1.5B of revenue, a 19.7% margin. For Rubrik, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "RBRK free cash flow: $303.9M.",
+        "RBRK net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +70.2% over the past year and +54.7% year to date, ending at $116.73. That is 76.3% of the 52-week range. Rubrik turned data backup into a security product, and the cash arrived first: The largest peak-to-trough drawdown in the available year was -51.3%.",
+      "The price is 1.0% above its 50-day average and 46.0% above its 200-day average. For Rubrik, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "RBRK 1Y +70.2%; YTD +54.7%; five-year cumulative +215.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $115.53; 200-day average $79.97."
+      },
+      {
+        "title": "Risk",
+        "detail": "RBRK maximum drawdown -51.3%; 52-week range $42.25 to $139.92; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Rubrik's growth engine durable?",
+      "answer": "Revenue compounded at 29.9% from the first to the latest fiscal year, and the latest quarter grew 37.9%. The current-year consensus looks for 31.7% revenue growth and $0.71 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Rubrik can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the -18.3% operating margin hold?",
+      "answer": "The operating margin is -38.6% below the 20.3% peer median. Return on invested capital was not available, against a 13.0% peer median. For Rubrik, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Rubrik, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

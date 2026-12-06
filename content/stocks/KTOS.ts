@@ -164,5 +164,97 @@ export const KTOS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Kratos Defense & Security Solutions is 6 companies in Aerospace & Defense. For Kratos Defense & Security Solutions, median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. Kratos Defense & Security Solutions grew 28.2% and earned 0.4%, a -11.4% margin gap to that peer median.",
+      "Kratos Defense & Security Solutions's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Kratos Defense & Security Solutions, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.8x trailing earnings and 24.4x EV/EBITDA; Kratos Defense & Security Solutions trades at 262.7x and 52.5x. For Kratos Defense & Security Solutions, the competitive test is whether backlog, price and utilisation can keep the 0.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "KTOS grew 28.2% against a 19.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "KTOS earned 0.4% against a 11.8% median peer margin and 18.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Kratos Defense & Security Solutions, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Government Solutions is the growth engine",
+      "thesis": "Revenue compounded at 11.8% from the first to the latest fiscal year, with Government Solutions at 78.3% of revenue. The current-year consensus expects 33.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "KTOS revenue CAGR: 11.8%.",
+        "KTOS latest quarter growth: +35.7%.",
+        "Current-year consensus growth: 33.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "0.4% operating margin is the test",
+      "thesis": "The operating margin is 0.4% against a 11.8% peer median. Return on invested capital was 0.1% versus 18.9% for peers. For Kratos Defense & Security Solutions, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "KTOS operating margin: 0.4%.",
+        "KTOS ROIC: 0.1%.",
+        "KTOS peer median operating margin: 11.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-7.5% free-cash-flow margin funds the debate",
+      "thesis": "For Kratos Defense & Security Solutions, free cash flow was -$123M on $1.6B of revenue, a -7.5% margin. At 52.5x EV/EBITDA versus a five-year median of 117.3x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "KTOS free cash flow: -$123M.",
+        "KTOS net debt / EBITDA: -16.9x.",
+        "Five-year P/E median: 507.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -58.1% over the past year and -61.3% year to date, ending at $30.70. That is 3.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -76.5%.",
+      "The price is -50.7% below its 50-day average and 1.8% above its 200-day average. For Kratos Defense & Security Solutions, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "KTOS 1Y -58.1%; YTD -61.3%; five-year cumulative +53.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $62.28; 200-day average $30.15."
+      },
+      {
+        "title": "Risk",
+        "detail": "KTOS maximum drawdown -76.5%; 52-week range $26.60 to $134.00; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Kratos Defense & Security Solutions's growth engine durable?",
+      "answer": "Revenue compounded at 11.8% from the first to the latest fiscal year, and the latest quarter grew 35.7%. The current-year consensus looks for 33.5% revenue growth and $0.84 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Kratos Defense & Security Solutions can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 0.4% operating margin hold?",
+      "answer": "The operating margin is -11.4% below the 11.8% peer median. Return on invested capital was 0.1%, against a 18.9% peer median. For Kratos Defense & Security Solutions, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 52.5x EV/EBITDA, versus a five-year median of 117.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Kratos Defense & Security Solutions, the FCF yield is -2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

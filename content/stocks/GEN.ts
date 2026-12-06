@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const GEN: StockStory = {
   "ticker": "GEN",
-  "kicker": "Enterprise Software · Software - Infrastructure",
-  "title": "Gen Digital: Consumer cyber-safety software",
-  "dek": "Gen Digital's revenue rose 16.9% to $5.2B, at a 41.8% operating margin. The key risk is subscriptions and bundling.",
-  "readingMinutes": 10,
+  "kicker": "Software - Infrastructure",
+  "title": "Gen Digital: Subscriptions — 16.9% growth at 41.8% margin",
+  "dek": "$5.2B of revenue, 16.9% growth, 41.8% operating margin. Gen Digital sells consumer cyber-safety software, so subscriptions, bundling and retention drive revenue.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $5.2B, +16.9% year over year.",
-    "Profitability: 41.8% operating margin and 23.1% net margin.",
-    "Cash: $1.8B free cash flow, a 33.7% margin, against $7.5B of net debt.",
-    "Valuation: 14.8x trailing earnings and 9.5x EV/EBITDA."
+    "GEN growth: revenue +16.9% to $5.2B, with a 10.7% multi-year CAGR.",
+    "GEN profitability: operating margin 41.8%, 14.4% ROIC and 44.0% ROE.",
+    "GEN cash: $1.8B of free cash flow and $7.5B of net debt.",
+    "GEN valuation: P/E 14.8x and EV/EBITDA 9.5x against 33.8x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/849399/000084939926000017/gen-20260403.htm",
   "irUrl": "https://www.gendigital.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Gen Digital's growth engine durable?",
+      "answer": "Revenue compounded at 10.7% from the first to the latest fiscal year, and the latest quarter grew 12.2%. The current-year consensus looks for 9.7% revenue growth and $2.96 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Bundling and retention."
+    },
+    {
+      "question": "Can the 41.8% operating margin hold?",
+      "answer": "The operating margin is 21.5% above the 20.3% peer median. Return on invested capital was 14.4%, against a 13.0% peer median. For Gen Digital, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 9.5x EV/EBITDA, versus a five-year median of 14.5x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Gen Digital: The FCF yield is 9.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Gen Digital is 6 companies in Software - Infrastructure. Gen Digital: Median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. Gen Digital grew 16.9% and earned 41.8%, a 21.5% margin gap to that peer median.",
+      "Consumer cyber-safety brands. For Gen Digital, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; Gen Digital trades at 14.8x and 9.5x. The competitive test is whether seats, usage and renewals can keep the 41.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "GEN grew 16.9% against a 24.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "GEN earned 41.8% against a 20.3% median peer margin and 13.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Consumer cyber-safety brands."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Cyber Safety Platform is the growth engine",
+      "thesis": "Revenue compounded at 10.7% from the first to the latest fiscal year, with Cyber Safety Platform at 66.8% of revenue. The current-year consensus expects 9.7% growth, a third-party estimate that assumes Bundling and retention.",
+      "evidence": [
+        "GEN revenue CAGR: 10.7%.",
+        "GEN latest quarter growth: +12.2%.",
+        "Current-year consensus growth: 9.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "41.8% operating margin is the test",
+      "thesis": "The operating margin is 41.8% against a 20.3% peer median. Return on invested capital was 14.4% versus 13.0% for peers. Consumer cyber-safety brands.",
+      "evidence": [
+        "GEN operating margin: 41.8%.",
+        "GEN ROIC: 14.4%.",
+        "GEN peer median operating margin: 20.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "33.7% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $1.8B on $5.2B of revenue, a 33.7% margin. At 9.5x EV/EBITDA versus a five-year median of 14.5x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "GEN free cash flow: $1.8B.",
+        "GEN net debt / EBITDA: 2.8x.",
+        "Five-year P/E median: 16.8x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +16.4% over the past year and +17.3% year to date, ending at $30.00. That is 88.1% of the 52-week range. Gen Digital: The largest peak-to-trough drawdown in the available year was -45.5%.",
+      "The price is 13.7% above its 50-day average and 25.6% above its 200-day average. For Gen Digital, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "GEN 1Y +16.4%; YTD +17.3%; five-year cumulative +39.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $26.38; 200-day average $23.88."
+      },
+      {
+        "title": "Risk",
+        "detail": "GEN maximum drawdown -45.5%; 52-week range $17.78 to $31.65; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Gen Digital's revenue rose 16.9% to $5.2B at a 41.8% operating margin, generating $1.8B of free cash flow. The latest quarter (Q2 FY27) grew 12.2%.",
-      "Cyber Safety Platform is 66.8% of revenue and Trust Based Solutions is 33.2%. Americas is the largest geography at 70.7% of revenue. The near-term driver is bundling and retention. The risk is subscriptions and bundling.",
-      "At $30.00, the equity is worth $17.8B, or 14.8x trailing earnings and 9.5x EV/EBITDA. The earnings multiple is 57.8% below the 35.0x peer median. The stock is 88% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "Gen Digital sells consumer cyber-safety software, so subscriptions, bundling and retention drive revenue. Revenue was $5.2B, +16.9% year over year, at a 41.8% operating margin and $1.8B of free cash flow. The latest quarter (Q2 FY27) grew 12.2%.",
+      "Cyber Safety Platform at 66.8% and Trust Based Solutions at 33.2%. Americas is 70.7% of revenue. The operating margin is 41.8% against a 20.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $30.00, the equity is worth $17.8B. 14.8x trailing earnings and 9.5x EV/EBITDA compare with peer medians of 91.0x and 33.8x. Gen Digital: The 9.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Gen Digital sells consumer cyber-safety software, so subscriptions, bundling and retention drive revenue."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Gen Digital Inc. engages in the provision of cyber safety and trust-based solutions for individuals, families, and small businesses.",
-      "Gen Digital earned a 77.4% gross margin, and R&D and sales and marketing absorbed 35.6% of revenue, leaving a 41.8% operating margin. That is 32.6 points above the peer median of 9.3%.",
-      "Capital spending runs at 0.4% of revenue, which is low relative to the revenue base. Net debt is $7.5B, or 2.8x EBITDA. Return on invested capital was 14.4%. That is 7.2 points above the peer median of 7.2%."
+      "Gen Digital Inc. engages in the provision of cyber safety and trust-based solutions for individuals, families, and small businesses. The reported mix is Cyber Safety Platform at 66.8% and Trust Based Solutions at 33.2%. On geography, Americas is 70.7% and EMEA is 21.2%.",
+      "For Gen Digital, the revenue engine is subscription renewals and expansion. At GEN, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. Gross margin was 77.4% and operating margin 41.8%. Cyber Safety Platform is the largest segment at 66.8% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Cyber Safety Platform at 66.8% and Trust Based Solutions at 33.2%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Cyber Safety Platform at 66.8% and Trust Based Solutions at 33.2%. The largest segment is 66.8% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 77.4%, operating margin 41.8%. R&D and sales and marketing are the bridge between the two."
+        "detail": "GEN operating margin 41.8%; R&D and sales efficiency are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 0.4% of revenue; $7.5B of net debt; ROIC 14.4%."
+        "detail": "GEN capex was 0.4% of revenue; $7.5B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is consumer cyber-safety brands.",
-      "The operating margin is 41.8%, 32.6 points above the peer median of 9.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The mix is Cyber Safety Platform at 66.8% and Trust Based Solutions at 33.2%. At GEN, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 77.4%, leaving 41.8% at the operating line.",
+      "Consumer cyber-safety brands. Return on invested capital was 14.4%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 10.7% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) grew 12.2% year over year. The current-year consensus looks for $5.5B of revenue and $2.96 of EPS.",
-      "The next leg depends on bundling and retention. For Gen Digital, subscription growth is only worth paying for if retention and sales efficiency hold. Growth is only valuable if the new revenue earns a similar return to the existing business."
+      "Revenue compounded at 10.7% from the first to the latest fiscal year for Gen Digital. The latest quarter (Q2 FY27) grew 12.2%. The current-year consensus looks for 9.7% revenue growth and $2.96 of EPS.",
+      "Cyber Safety Platform is 66.8% of revenue and the largest source of incremental growth. Bundling and retention.",
+      "The next evidence is the reported revenue run rate of $5.2B against the 10.7% historical CAGR and the +16.4% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Net revenue retention",
-        "detail": "Expansion within existing customers compounds revenue. Revenue growth is 16.9%."
+        "title": "Base",
+        "detail": "Revenue $5.2B and 16.9% TTM growth."
       },
       {
-        "title": "New customer adds",
-        "detail": "New logos broaden the base and fund future expansion. The operating margin is 41.8%."
+        "title": "Quarter",
+        "detail": "Q2 FY27 growth +12.2%."
       },
       {
-        "title": "Operating leverage",
-        "detail": "Scale should improve margins as sales and R&D mature. Return on invested capital is 14.4%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 9.7%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 6.4% in FY2019 to 42.4% in FY2026. The trailing operating margin is 41.8%, the net margin is 23.1%, and diluted EPS is $1.98, up 115.2% year over year.",
-      "Return on equity of 44.0% is well above the 14.4% return on invested capital; leverage or acquisition goodwill explains most of the gap. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $2.5B in FY2019 to $5B in FY2026. The operating margin expanded from 6.4% to 42.4%. The latest quarter (Q2 FY27) grew 12.2% and earned 37.0%.",
+      "Net margin was 23.1%, and diluted EPS was $1.98, +115.2% year over year. Stock-based compensation was 4.7% of revenue, part of the gap between operating and free cash flow. GEN cash conversion was 5.0%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $5.2B and the latest quarter grew 12.2%; the operating margin of 41.8% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $5.2B and 16.9% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 77.4%, operating 41.8%, net 23.1%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 44.0% and ROIC 14.4%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF was $1.8B, or 33.7% of revenue. Operating cash flow covered 158.8% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.4% of revenue, which is low relative to the revenue base.",
-      "Net debt is $7.5B, or 2.8x EBITDA. Interest cover is 4.3x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
+      "Gen Digital generated $1.8B, a 33.7% margin. Capital expenditure was $22M, or 0.4% of revenue. Operating cash flow covered 158.8% of net income, which is the first test of earnings quality.",
+      "Net debt is $7.5B, or 2.8x EBITDA. Interest cover was 4.3x. Gen Digital bought back 3.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is deferred revenue and cash conversion: the 33.7% FCF margin and $7.5B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "GEN FCF $1.8B and FCF margin 33.7%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "GEN $7.5B of net debt; net debt/EBITDA 2.8x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "GEN capex $22M; buybacks $634M; dividends $312M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $30.00, the shares trade at 14.8x trailing earnings and 9.5x EV/EBITDA, with a 9.9% free-cash-flow yield. The earnings yield is 6.8%. The earnings multiple is 57.8% below the 35.0x peer median.",
-      "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
+      "The shares trade at 14.8x trailing earnings and 9.5x EV/EBITDA, versus peer medians of 91.0x and 33.8x. The five-year P/E range is 10.1x to 31.1x, with a median of 16.8x. On EV/EBITDA the stock is 72.0% below the peer median.",
+      "On the current-year consensus EPS of $2.96, the shares trade at 10.1x, which is a third-party estimate rather than a company forecast. Gen Digital: 9.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 9.9% and the earnings yield is 6.8%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "GEN P/E 14.8x; EV/EBITDA 9.5x; EV/Sales 4.8x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 16.8x; EV/EBITDA median 14.5x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 9.9%; forward P/E 10.1x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "10 analysts in the third-party consensus carry a mean target of $32.28, 7.6% above the latest close. The range runs from $25.00 to $46.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $5.5B of revenue and $2.96 of EPS. EPS estimates are up 0.4% over 30 days and up 1.3% over 90 days. That implies 4.9% growth from the trailing base."
+      "10 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $32.28, with a range of $25.00 to $46.00. That is the third-party view for Gen Digital dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $5.5B of revenue and $2.96 of EPS, implying 9.7% revenue growth. The next fiscal year is $5.9B and $3.34. EPS estimates are +0.4% over 30 days and +1.3% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 9.5x EV/EBITDA and 9.9% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "GEN target range $25.00 to $46.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "GEN 30-day EPS revision +0.4%; 90-day +1.3%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "10 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is bundling and retention versus subscriptions and bundling.",
+    "intro": "Gen Digital's thesis is exposed to software budgets, cloud migration and platform consolidation. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Subscriptions and bundling",
         "severity": "High",
-        "detail": "The main risk is subscriptions and bundling.",
-        "watch": "Win rates and average contract value."
+        "detail": "Subscriptions and bundling.",
+        "watch": "Bundling and retention."
       },
       {
-        "title": "Retention",
+        "title": "Multiple compression",
+        "severity": "Medium",
+        "detail": "The 14.8x trailing earnings and 9.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 9.9% FCF yield and the peer multiple spread for GEN."
+      },
+      {
+        "title": "Margin and cost pressure",
+        "severity": "Medium",
+        "detail": "At GEN, R&D and sales efficiency can move faster than pricing; the current 41.8% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
+      },
+      {
+        "title": "Balance-sheet flexibility",
         "severity": "High",
-        "detail": "Churn or downselling can offset new sales.",
-        "watch": "Net revenue retention and renewal rates."
+        "detail": "Net debt is $7.5B, or 2.8x EBITDA. For Gen Digital, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
       },
       {
-        "title": "AI disruption",
+        "title": "Seat expansion stalls",
         "severity": "Medium",
-        "detail": "AI-native tools can change the software stack.",
-        "watch": "Product adoption and competitive launches."
-      },
-      {
-        "title": "Sales efficiency",
-        "severity": "Medium",
-        "detail": "Growth can become expensive if payback lengthens.",
-        "watch": "CAC payback and sales productivity."
-      },
-      {
-        "title": "Valuation",
-        "severity": "Medium",
-        "detail": "High multiples assume durable growth.",
-        "watch": "Forward ARR and margin estimates."
+        "detail": "For Gen Digital, A slowdown in seat or usage growth would leave the subscription model with less expansion revenue and a higher cost of acquisition. The current revenue base is $5.2B.",
+        "watch": "GEN: Net revenue retention, billings and customer count."
       }
     ],
     "watchlist": [
       {
-        "title": "Net retention",
-        "detail": "The single most important SaaS metric."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 10.7% historical CAGR and the current consensus."
       },
       {
-        "title": "Sales efficiency",
-        "detail": "Payback shows whether growth creates value."
+        "title": "Margin evidence",
+        "detail": "Track the 41.8% operating margin and retention and sales efficiency."
       },
       {
-        "title": "Free cash flow",
-        "detail": "The bridge from growth to profitability."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $1.8B and net debt/EBITDA of 2.8x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on cash generation and the durability of 41.8% margins. $7.5B of net debt is the weak link.",
-      "What would change the view is leverage falling below 2.3x EBITDA, not a single quarter. The key exposure is subscriptions and bundling.",
-      "On the scorecard, the composite is 68/100. The spread between cash generation and balance sheet is the useful part; the average hides it."
+      "Gen Digital combines 16.9% revenue growth, 41.8% operating margin and $1.8B of free cash flow. The evidence supports a profitable business at a 9.5x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "The catalyst to watch is Bundling and retention. For Gen Digital, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much growth comes from existing customers?",
-      "Is AI a tailwind or a substitute?",
-      "When does the business reach durable free cash flow?",
-      "How expensive is the next dollar of growth?"
+      "GEN: does 16.9% growth persist after the latest quarter?",
+      "What happens to the 41.8% margin if R&D and sales efficiency rises?",
+      "GEN: what does the 9.5x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

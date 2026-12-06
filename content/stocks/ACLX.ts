@@ -161,5 +161,93 @@ export const ACLX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Arcellx is 3 companies in Healthcare. For Arcellx, median peer revenue growth was 9.2%, operating margin 17.5% and return on invested capital 7.6%. Arcellx grew -79.4% and earned -1135.6%, a -1153.1% margin gap to that peer median.",
+      "Arcellx's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Arcellx, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 77.4x trailing earnings and 22.4x EV/EBITDA; Arcellx trades at not available and not available. For Arcellx, the competitive test is whether patients, price and patent life can keep the -1135.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ACLX grew -79.4% against a 9.2% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ACLX earned -1135.6% against a 17.5% median peer margin and 7.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Arcellx, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "-55.1% revenue CAGR is the base",
+      "thesis": "Revenue compounded at -55.1% from the first to the latest fiscal year. For ACLX, there is no current-year consensus estimate, so the reported run rate is the base case.",
+      "evidence": [
+        "ACLX revenue CAGR: -55.1%.",
+        "ACLX latest quarter growth: -89.2%.",
+        "Current-year consensus: not available."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-1135.6% operating margin is the test",
+      "thesis": "The operating margin is -1135.6% against a 17.5% peer median. Return on invested capital was -49.7% versus 7.6% for peers. For Arcellx, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "ACLX operating margin: -1135.6%.",
+        "ACLX ROIC: -49.7%.",
+        "ACLX peer median operating margin: 17.5%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-953.9% free-cash-flow margin funds the debate",
+      "thesis": "For Arcellx, free cash flow was -$212.6M on $22.3M of revenue, a -953.9% margin. For Arcellx, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "ACLX free cash flow: -$212.6M.",
+        "ACLX net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "Price history is unavailable for ACLX in the current extract. For Arcellx, the 52-week range and reported return are the only technical evidence.",
+      "For Arcellx, the technical section is a risk check rather than a timing signal; the score evidence page marks the missing price inputs explicitly."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ACLX 1Y not available; YTD not available."
+      },
+      {
+        "title": "History",
+        "detail": "No complete 50/200-day price history for ACLX."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Arcellx's growth engine durable?",
+      "answer": "Revenue compounded at -55.1% from the first to the latest fiscal year, and the latest quarter fell 89.2%. No current-year consensus estimate is available for ACLX in the dataset. The catalyst to watch is whether Arcellx can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the -1135.6% operating margin hold?",
+      "answer": "The operating margin is -1153.1% below the 17.5% peer median. Return on invested capital was -49.7%, against a 7.6% peer median. For Arcellx, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Arcellx, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -163,5 +163,97 @@ export const FORM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for FormFactor is 6 companies in Semiconductor Equipment & Materials. For FormFactor, median peer revenue growth was 15.6%, operating margin 27.7% and return on invested capital 18.4%. FormFactor grew 29.1% and earned 18.3%, a -9.4% margin gap to that peer median.",
+      "FormFactor's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For FormFactor, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 32.7x trailing earnings and 28.5x EV/EBITDA; FormFactor trades at 36.3x and 27.5x. For FormFactor, the competitive test is whether design wins and content per system can keep the 18.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "FORM grew 29.1% against a 15.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "FORM earned 18.3% against a 27.7% median peer margin and 18.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For FormFactor, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Probe Cards is the growth engine",
+      "thesis": "Revenue compounded at 5.8% from the first to the latest fiscal year, with Probe Cards at 81.3% of revenue. The current-year consensus expects 33.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "FORM revenue CAGR: 5.8%.",
+        "FORM latest quarter growth: +38.4%.",
+        "Current-year consensus growth: 33.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "18.3% operating margin is the test",
+      "thesis": "The operating margin is 18.3% against a 27.7% peer median. FormFactor sells a part that wears out every time a wafer is tested: Return on invested capital was 13.2% versus 18.4% for peers. For FormFactor, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "FORM operating margin: 18.3%.",
+        "FORM ROIC: 13.2%.",
+        "FORM peer median operating margin: 27.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "18.5% free-cash-flow margin funds the debate",
+      "thesis": "For FormFactor, free cash flow was $181.3M on $980.1M of revenue, a 18.5% margin. At 27.5x EV/EBITDA versus a five-year median of 43.4x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "FORM free cash flow: $181.3M.",
+        "FORM net debt / EBITDA: -1.8x.",
+        "Five-year P/E median: 67.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +46.9% over the past year and +36.1% year to date, ending at $80.57. That is 25.4% of the 52-week range. FormFactor sells a part that wears out every time a wafer is tested: The largest peak-to-trough drawdown in the available year was -61.9%.",
+      "The price is 3.8% above its 50-day average and 71.2% above its 200-day average. For FormFactor, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "FORM 1Y +46.9%; YTD +36.1%; five-year cumulative +90.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $77.64; 200-day average $47.05."
+      },
+      {
+        "title": "Risk",
+        "detail": "FORM maximum drawdown -61.9%; 52-week range $53.41 to $160.27; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is FormFactor's growth engine durable?",
+      "answer": "Revenue compounded at 5.8% from the first to the latest fiscal year, and the latest quarter grew 38.4%. The current-year consensus looks for 33.8% revenue growth and $3.39 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether FormFactor can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 18.3% operating margin hold?",
+      "answer": "The operating margin is -9.4% below the 27.7% peer median. FormFactor sells a part that wears out every time a wafer is tested: Return on invested capital was 13.2%, against a 18.4% peer median. For FormFactor, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 27.5x EV/EBITDA, versus a five-year median of 43.4x, the market is capitalising the current cash flow and a path to design wins and content per system. For FormFactor, the FCF yield is 2.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -161,5 +161,97 @@ export const ZTS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Zoetis is 4 companies in Drug Manufacturers - Specialty & Generic. For Zoetis, median peer revenue growth was 48.1%, operating margin 18.9% and return on invested capital 15.5%. Zoetis grew 0.9% and earned 33.1%, a 14.2% margin gap to that peer median.",
+      "Zoetis's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Zoetis, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 37.7x trailing earnings and 33.4x EV/EBITDA; Zoetis trades at 13.2x and 11.2x. For Zoetis, the competitive test is whether patients, price and patent life can keep the 33.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ZTS grew 0.9% against a 48.1% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ZTS earned 33.1% against a 18.9% median peer margin and 15.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Zoetis, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "United States is the growth engine",
+      "thesis": "Revenue compounded at 7.2% from the first to the latest fiscal year, with United States at 53.8% of revenue. The current-year consensus expects -1.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ZTS revenue CAGR: 7.2%.",
+        "ZTS latest quarter growth: -1.3%.",
+        "Current-year consensus growth: -1.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "33.1% operating margin is the test",
+      "thesis": "The operating margin is 33.1% against a 18.9% peer median. Return on invested capital was 20.3% versus 15.5% for peers. For Zoetis, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "ZTS operating margin: 33.1%.",
+        "ZTS ROIC: 20.3%.",
+        "ZTS peer median operating margin: 18.9%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "23.5% free-cash-flow margin funds the debate",
+      "thesis": "For Zoetis, free cash flow was $2.2B on $9.5B of revenue, a 23.5% margin. At 11.2x EV/EBITDA versus a five-year median of 21.1x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "ZTS free cash flow: $2.2B.",
+        "ZTS net debt / EBITDA: 2.1x.",
+        "Five-year P/E median: 28.8x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -34.6% over the past year and -33.9% year to date, ending at $81.35. That is 19.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -72.0%.",
+      "The price is -19.4% below its 50-day average and -46.6% below its 200-day average. For Zoetis, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ZTS 1Y -34.6%; YTD -33.9%; five-year cumulative -60.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $100.94; 200-day average $152.25."
+      },
+      {
+        "title": "Risk",
+        "detail": "ZTS maximum drawdown -72.0%; 52-week range $68.77 to $132.49; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Zoetis's growth engine durable?",
+      "answer": "Revenue compounded at 7.2% from the first to the latest fiscal year, and the latest quarter fell 1.3%. The current-year consensus looks for -1.9% revenue growth and $6.33 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Zoetis can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 33.1% operating margin hold?",
+      "answer": "The operating margin is 14.2% above the 18.9% peer median. Return on invested capital was 20.3%, against a 15.5% peer median. For Zoetis, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 11.2x EV/EBITDA, versus a five-year median of 21.1x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Zoetis, the FCF yield is 6.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

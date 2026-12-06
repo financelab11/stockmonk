@@ -107,7 +107,7 @@ export const KNSL: StockStory = {
       {
         "title": "Reinsurance availability and cost",
         "severity": "Medium",
-        "detail": "The company cedes a large share of its risk. A harder reinsurance market raises the cost of protecting the book.",
+        "detail": "Kinsale's premium growth stalled while its earnings multiple stayed at 87.4x: The company cedes a large share of its risk. A harder reinsurance market raises the cost of protecting the book.",
         "watch": "Cession ratios and the price of reinsurance at renewal."
       },
       {
@@ -120,7 +120,7 @@ export const KNSL: StockStory = {
         "title": "Valuation on depressed earnings",
         "severity": "Medium",
         "detail": "At 87.4x earnings, the multiple depends on the net line recovering. If the charge in Q4 FY2025 recurs, the multiple stays high.",
-        "watch": "The gap between operating income and net income each quarter."
+        "watch": "Kinsale's premium growth stalled while its earnings multiple stayed at 87.4x: The gap between operating income and net income each quarter."
       }
     ],
     "watchlist": [
@@ -156,5 +156,97 @@ export const KNSL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Kinsale Capital Group is 5 companies in Insurance - Property & Casualty. For Kinsale Capital Group, median peer revenue growth was 9.4%, operating margin 22.3% and return on invested capital 17.0%. Kinsale Capital Group grew 8.3% and earned 33.7%, a 11.4% margin gap to that peer median.",
+      "Kinsale Capital Group's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For Kinsale Capital Group, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 12.8x trailing earnings and 9.4x EV/EBITDA; Kinsale Capital Group trades at 17.5x and 14.5x. For Kinsale Capital Group, the competitive test is whether premiums, reserves and float can keep the 33.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "KNSL grew 8.3% against a 9.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "KNSL earned 33.7% against a 22.3% median peer margin and 17.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Kinsale Capital Group, the industry is pricing cycles, catastrophe activity and reserve adequacy; the evidence is underwriting margin and reserve development."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Excess & Surplus Lines is the growth engine",
+      "thesis": "Revenue compounded at 35.6% from the first to the latest fiscal year, with Excess & Surplus Lines at 100.0% of revenue. The current-year consensus expects 3.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "KNSL revenue CAGR: 35.6%.",
+        "KNSL latest quarter growth: -8.6%.",
+        "Current-year consensus growth: 3.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "33.7% operating margin is the test",
+      "thesis": "The operating margin is 33.7% against a 22.3% peer median. Return on invested capital was 24.5% versus 17.0% for peers. For Kinsale Capital Group, the margin test is underwriting margin and reserve development.",
+      "evidence": [
+        "KNSL operating margin: 33.7%.",
+        "KNSL ROIC: 24.5%.",
+        "KNSL peer median operating margin: 22.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "49.8% free-cash-flow margin funds the debate",
+      "thesis": "For Kinsale Capital Group, free cash flow was $973M on $2B of revenue, a 49.8% margin. For Kinsale Capital Group, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "KNSL free cash flow: $973M.",
+        "KNSL net debt / EBITDA: 0.1x.",
+        "Five-year P/E median: 42.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +8.8% over the past year and +4.5% year to date, ending at $409.31. That is 90.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -45.4%.",
+      "The price is 14.9% above its 50-day average and -0.4% below its 200-day average. For Kinsale Capital Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "KNSL 1Y +8.8%; YTD +4.5%; five-year cumulative +102.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $356.30; 200-day average $410.81."
+      },
+      {
+        "title": "Risk",
+        "detail": "KNSL maximum drawdown -45.4%; 52-week range $287.20 to $421.90; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Kinsale Capital Group's growth engine durable?",
+      "answer": "Revenue compounded at 35.6% from the first to the latest fiscal year, and the latest quarter fell 8.6%. The current-year consensus looks for 3.8% revenue growth and $22.06 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Kinsale Capital Group can keep growing premiums, reserves and float after the latest reported period."
+    },
+    {
+      "question": "Can the 33.7% operating margin hold?",
+      "answer": "The operating margin is 11.4% above the 22.3% peer median. Return on invested capital was 24.5%, against a 17.0% peer median. For Kinsale Capital Group, the margin test is underwriting margin and reserve development, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 14.5x EV/EBITDA, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Kinsale Capital Group, the FCF yield is 10.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

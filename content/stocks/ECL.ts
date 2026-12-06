@@ -84,7 +84,7 @@ export const ECL: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The market values Ecolab at {{pe}} trailing earnings and {{evEbitda}} EBITDA, against medians of 27.0x and 20.0x. The premium is the largest of the three specialty names on an EBITDA basis, above Sherwin-Williams's 25.2x and Linde's 20.3x, and it is being paid for a 9.9% return on invested capital that matches Linde's and trails Sherwin's 14.8%. The multiple is capitalising the contract, not the current return.",
+      "The market values Ecolab at 41.7x trailing earnings and 27.4x EBITDA, against medians of 27.0x and 20.0x. The premium is the largest of the three specialty names on an EBITDA basis, above Sherwin-Williams's 25.2x and Linde's 20.3x, and it is being paid for a 9.9% return on invested capital that matches Linde's and trails Sherwin's 14.8%. The multiple is capitalising the contract, not the current return.",
       "The 2026 estimate of $8.16 puts the shares at about 37x, and $9.41 for 2027 at about 32x. Free cash flow of $1.8B against $85.1B of market capitalisation is a 2.1% yield, or 47.4x cash flow. Those numbers require the operating margin to stay near 17% and revenue to keep growing at high single digits; a return to the 2022 margin would cut earnings by roughly a third and leave the multiple exposed.",
       "The trade-off becomes explicit beside the peers. Linde's 20.3x comes with a 25.3% operating margin, Sherwin's 25.2x with 14.0%, and Ecolab's 26.9x with 16.7% but only 10.3% conversion of revenue into free cash flow. The premium is therefore paying for contract duration rather than for current returns. Proof that those contracts are priced for retention rather than volume is what it needs to hold."
     ]
@@ -158,5 +158,97 @@ export const ECL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Ecolab is 6 companies in Specialty Chemicals. For Ecolab, median peer revenue growth was 7.5%, operating margin 12.0% and return on invested capital 7.5%. Ecolab grew 9.3% and earned 16.7%, a 4.7% margin gap to that peer median.",
+      "Ecolab's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For Ecolab, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 24.9x trailing earnings and 15.8x EV/EBITDA; Ecolab trades at 41.7x and 27.4x. For Ecolab, the competitive test is whether volume, price and cost position can keep the 16.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ECL grew 9.3% against a 7.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ECL earned 16.7% against a 12.0% median peer margin and 7.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Ecolab, the industry is commodity cycles, construction activity and global supply; the evidence is price-cost spread."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Water Services is the growth engine",
+      "thesis": "Revenue compounded at 4.0% from the first to the latest fiscal year, with Water Services at 49.6% of revenue. Ecolab rents out chemistry and gets paid per wash: The current-year consensus expects 11.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ECL revenue CAGR: 4.0%.",
+        "ECL latest quarter growth: +12.7%.",
+        "Current-year consensus growth: 11.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "16.7% operating margin is the test",
+      "thesis": "The operating margin is 16.7% against a 12.0% peer median. Ecolab rents out chemistry and gets paid per wash: Return on invested capital was 9.9% versus 7.5% for peers. For Ecolab, the margin test is price-cost spread.",
+      "evidence": [
+        "ECL operating margin: 16.7%.",
+        "ECL ROIC: 9.9%.",
+        "ECL peer median operating margin: 12.0%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "10.3% free-cash-flow margin funds the debate",
+      "thesis": "For Ecolab, free cash flow was $1.8B on $17.4B of revenue, a 10.3% margin. At 27.4x EV/EBITDA versus a five-year median of 27.2x, the market is paying for the current cash profile and capex and working capital.",
+      "evidence": [
+        "ECL free cash flow: $1.8B.",
+        "ECL net debt / EBITDA: 3.4x.",
+        "Five-year P/E median: 45.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +14.7% over the past year and +18.9% year to date, ending at $309.72. That is 87.8% of the 52-week range. Ecolab rents out chemistry and gets paid per wash: The largest peak-to-trough drawdown in the available year was -40.3%.",
+      "The price is 13.7% above its 50-day average and 41.5% above its 200-day average. For Ecolab, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ECL 1Y +14.7%; YTD +18.9%; five-year cumulative +48.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $272.43; 200-day average $218.90."
+      },
+      {
+        "title": "Risk",
+        "detail": "ECL maximum drawdown -40.3%; 52-week range $243.15 to $318.93; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Ecolab's growth engine durable?",
+      "answer": "Revenue compounded at 4.0% from the first to the latest fiscal year, and the latest quarter grew 12.7%. The current-year consensus looks for 11.4% revenue growth and $8.19 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Ecolab can keep growing volume, price and cost position after the latest reported period."
+    },
+    {
+      "question": "Can the 16.7% operating margin hold?",
+      "answer": "The operating margin is 4.7% above the 12.0% peer median. Ecolab rents out chemistry and gets paid per wash: Return on invested capital was 9.9%, against a 7.5% peer median. For Ecolab, the margin test is price-cost spread, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 27.4x EV/EBITDA, versus a five-year median of 27.2x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Ecolab, the FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

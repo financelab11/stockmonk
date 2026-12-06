@@ -26,7 +26,7 @@ export const TXN: StockStory = {
     "paragraphs": [
       "The analog portfolio covers amplifiers, data converters, power management, interface and motor-drive chips. These are designed into a customer's circuit board and then stay there for the life of the product, which can be a decade in industrial and automotive equipment. The embedded portfolio includes microcontrollers and processors that run the control logic in those same systems.",
       "Customers are industrial equipment makers, automotive suppliers, communications infrastructure providers and consumer device manufacturers. Industrial and automotive are the largest and most durable, because the design cycles are long and the qualification requirements are strict. A part that passes automotive qualification is difficult to replace.",
-      "The company employed 2,021 people at the last count. That number is small relative to revenue because manufacturing is capital-intensive rather than labour-intensive: the fabs do the work that headcount would do in a services business. The asset base, not the payroll, is the constraint on growth."
+      "Texas Instruments spent through the downturn and is now collecting: The company employed 2,021 people at the last count. That number is small relative to revenue because manufacturing is capital-intensive rather than labour-intensive: the fabs do the work that headcount would do in a services business. The asset base, not the payroll, is the constraint on growth."
     ]
   },
   "howItMakesMoney": {
@@ -147,5 +147,97 @@ export const TXN: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Texas Instruments is 6 companies in Semiconductors. For Texas Instruments, median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. Texas Instruments grew 20.3% and earned 40.8%, a -1.0% margin gap to that peer median.",
+      "Texas Instruments's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Texas Instruments, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Texas Instruments trades at 36.5x and 24.9x. For Texas Instruments, the competitive test is whether design wins and content per system can keep the 40.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "TXN grew 20.3% against a 45.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "TXN earned 40.8% against a 41.8% median peer margin and 17.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Texas Instruments, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Analog is the growth engine",
+      "thesis": "Revenue compounded at 1.6% from the first to the latest fiscal year, with Analog at 79.2% of revenue. Texas Instruments spent through the downturn and is now collecting: The current-year consensus expects 26.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "TXN revenue CAGR: 1.6%.",
+        "TXN latest quarter growth: +27.7%.",
+        "Current-year consensus growth: 26.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "40.8% operating margin is the test",
+      "thesis": "The operating margin is 40.8% against a 41.8% peer median. Return on invested capital was 22.6% versus 17.5% for peers. For Texas Instruments, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "TXN operating margin: 40.8%.",
+        "TXN ROIC: 22.6%.",
+        "TXN peer median operating margin: 41.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "35.2% free-cash-flow margin funds the debate",
+      "thesis": "For Texas Instruments, free cash flow was $7.3B on $20.8B of revenue, a 35.2% margin. At 24.9x EV/EBITDA versus a five-year median of 17.3x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "TXN free cash flow: $7.3B.",
+        "TXN net debt / EBITDA: 0.5x.",
+        "Five-year P/E median: 21.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +72.8% over the past year and +63.7% year to date, ending at $284.44. That is 70.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -28.5%.",
+      "The price is 26.2% above its 50-day average and 53.6% above its 200-day average. For Texas Instruments, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "TXN 1Y +72.8%; YTD +63.7%; five-year cumulative +70.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $225.40; 200-day average $185.17."
+      },
+      {
+        "title": "Risk",
+        "detail": "TXN maximum drawdown -28.5%; 52-week range $166.53 to $334.03; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Texas Instruments's growth engine durable?",
+      "answer": "Revenue compounded at 1.6% from the first to the latest fiscal year, and the latest quarter grew 27.7%. The current-year consensus looks for 26.8% revenue growth and $9.06 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Texas Instruments can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 40.8% operating margin hold?",
+      "answer": "The operating margin is -1.0% below the 41.8% peer median. Return on invested capital was 22.6%, against a 17.5% peer median. For Texas Instruments, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 24.9x EV/EBITDA, versus a five-year median of 17.3x, the market is capitalising the current cash flow and a path to design wins and content per system. For Texas Instruments, the FCF yield is 2.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

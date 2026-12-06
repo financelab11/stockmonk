@@ -165,5 +165,97 @@ export const UNH: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for UnitedHealth Group is 5 companies in Healthcare Plans. For UnitedHealth Group, median peer revenue growth was 6.8%, operating margin 2.7% and return on invested capital 5.9%. UnitedHealth Group grew 3.3% and earned 5.3%, a 2.6% margin gap to that peer median.",
+      "UnitedHealth Group's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For UnitedHealth Group, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 14.2x trailing earnings and 11.1x EV/EBITDA; UnitedHealth Group trades at 20.0x and 12.9x. For UnitedHealth Group, the competitive test is whether patients, price and patent life can keep the 5.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "UNH grew 3.3% against a 6.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "UNH earned 5.3% against a 2.7% median peer margin and 5.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For UnitedHealth Group, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Unitedhealthcare is the growth engine",
+      "thesis": "Revenue compounded at 10.2% from the first to the latest fiscal year, with Unitedhealthcare at 77.1% of revenue. The current-year consensus expects 0.3% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "UNH revenue CAGR: 10.2%.",
+        "UNH latest quarter growth: -0.4%.",
+        "Current-year consensus growth: 0.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "5.3% operating margin is the test",
+      "thesis": "The operating margin is 5.3% against a 2.7% peer median. Return on invested capital was 11.3% versus 5.9% for peers. For UnitedHealth Group, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "UNH operating margin: 5.3%.",
+        "UNH ROIC: 11.3%.",
+        "UNH peer median operating margin: 2.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "5.1% free-cash-flow margin funds the debate",
+      "thesis": "For UnitedHealth Group, free cash flow was $22.8B on $449.7B of revenue, a 5.1% margin. At 12.9x EV/EBITDA versus a five-year median of 13.8x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "UNH free cash flow: $22.8B.",
+        "UNH net debt / EBITDA: 1.6x.",
+        "Five-year P/E median: 21.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +12.8% over the past year and +7.7% year to date, ending at $355.13. That is 48.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -57.4%.",
+      "The price is 1.1% above its 50-day average and -18.1% below its 200-day average. For UnitedHealth Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "UNH 1Y +12.8%; YTD +7.7%; five-year cumulative -12.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $351.19; 200-day average $433.40."
+      },
+      {
+        "title": "Risk",
+        "detail": "UNH maximum drawdown -57.4%; 52-week range $255.97 to $461.62; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is UnitedHealth Group's growth engine durable?",
+      "answer": "Revenue compounded at 10.2% from the first to the latest fiscal year, and the latest quarter fell 0.4%. The current-year consensus looks for 0.3% revenue growth and $20.61 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether UnitedHealth Group can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 5.3% operating margin hold?",
+      "answer": "The operating margin is 2.6% above the 2.7% peer median. Return on invested capital was 11.3%, against a 5.9% peer median. For UnitedHealth Group, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 12.9x EV/EBITDA, versus a five-year median of 13.8x, the market is capitalising the current cash flow and a path to patients, price and patent life. For UnitedHealth Group, the FCF yield is 7.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

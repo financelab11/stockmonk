@@ -161,5 +161,97 @@ export const CDNS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Cadence Design Systems is 6 companies in Software - Application. For Cadence Design Systems, median peer revenue growth was 17.9%, operating margin 23.7% and return on invested capital 12.8%. Cadence Design Systems grew 17.6% and earned 28.9%, a 5.3% margin gap to that peer median.",
+      "Cadence Design Systems's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Cadence Design Systems, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; Cadence Design Systems trades at 61.0x and 39.5x. For Cadence Design Systems, the competitive test is whether seats, usage and renewals can keep the 28.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CDNS grew 17.6% against a 17.9% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CDNS earned 28.9% against a 23.7% median peer margin and 12.8% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Cadence Design Systems, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "13.8% revenue CAGR is the base",
+      "thesis": "Cadence rents out the software that chip designers cannot switch off: Revenue compounded at 13.8% from the first to the latest fiscal year. The current-year consensus expects 21.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CDNS revenue CAGR: 13.8%.",
+        "CDNS latest quarter growth: +22.0%.",
+        "Current-year consensus growth: 21.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "28.9% operating margin is the test",
+      "thesis": "The operating margin is 28.9% against a 23.7% peer median. Return on invested capital was 14.2% versus 12.8% for peers. For Cadence Design Systems, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "CDNS operating margin: 28.9%.",
+        "CDNS ROIC: 14.2%.",
+        "CDNS peer median operating margin: 23.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "28.8% free-cash-flow margin funds the debate",
+      "thesis": "For Cadence Design Systems, free cash flow was $1.8B on $6.1B of revenue, a 28.8% margin. At 39.5x EV/EBITDA versus a five-year median of 58.8x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "CDNS free cash flow: $1.8B.",
+        "CDNS net debt / EBITDA: 0.5x.",
+        "Five-year P/E median: 85.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -0.9% over the past year and -1.1% year to date, ending at $306.92. That is 28.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -31.7%.",
+      "The price is -5.0% below its 50-day average and 36.1% above its 200-day average. For Cadence Design Systems, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CDNS 1Y -0.9%; YTD -1.1%; five-year cumulative +75.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $322.99; 200-day average $225.54."
+      },
+      {
+        "title": "Risk",
+        "detail": "CDNS maximum drawdown -31.7%; 52-week range $262.75 to $416.69; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Cadence Design Systems's growth engine durable?",
+      "answer": "Revenue compounded at 13.8% from the first to the latest fiscal year, and the latest quarter grew 22.0%. The current-year consensus looks for 21.0% revenue growth and $4.85 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Cadence Design Systems can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 28.9% operating margin hold?",
+      "answer": "The operating margin is 5.3% above the 23.7% peer median. Return on invested capital was 14.2%, against a 12.8% peer median. For Cadence Design Systems, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 39.5x EV/EBITDA, versus a five-year median of 58.8x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Cadence Design Systems, the FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

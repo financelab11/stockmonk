@@ -105,7 +105,7 @@ export const CRNX: StockStory = {
         "title": "Launch execution",
         "severity": "High",
         "detail": "The company has to build a commercial organisation while revenue is still small. A slow start would leave the cost base without the sales to support it.",
-        "watch": "Quarterly revenue, prescription trends and the number of active prescribers."
+        "watch": "Crinetics wants to replace injections with a daily pill: Quarterly revenue, prescription trends and the number of active prescribers."
       },
       {
         "title": "Payer coverage",
@@ -161,5 +161,93 @@ export const CRNX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Crinetics Pharmaceuticals is 3 companies in Healthcare. For Crinetics Pharmaceuticals, median peer revenue growth was 2.2%, operating margin 17.5% and return on invested capital 7.6%. Crinetics Pharmaceuticals grew 2928.4% and earned -1302.5%, a -1320.0% margin gap to that peer median.",
+      "Crinetics Pharmaceuticals's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Crinetics Pharmaceuticals, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 77.4x trailing earnings and 22.4x EV/EBITDA; Crinetics Pharmaceuticals trades at not available and not available. For Crinetics Pharmaceuticals, the competitive test is whether patients, price and patent life can keep the -1302.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CRNX grew 2928.4% against a 2.2% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CRNX earned -1302.5% against a 17.5% median peer margin and 7.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Crinetics Pharmaceuticals, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "17.9% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 17.9% from the first to the latest fiscal year. The current-year consensus expects 2003.1% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CRNX revenue CAGR: 17.9%.",
+        "CRNX latest quarter growth: +2336.3%.",
+        "Current-year consensus growth: 2003.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-1302.5% operating margin is the test",
+      "thesis": "The operating margin is -1302.5% against a 17.5% peer median. Return on invested capital was -36.4% versus 7.6% for peers. For Crinetics Pharmaceuticals, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "CRNX operating margin: -1302.5%.",
+        "CRNX ROIC: -36.4%.",
+        "CRNX peer median operating margin: 17.5%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-1008.6% free-cash-flow margin funds the debate",
+      "thesis": "For Crinetics Pharmaceuticals, free cash flow was -$425.2M on $42.2M of revenue, a -1008.6% margin. For Crinetics Pharmaceuticals, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "CRNX free cash flow: -$425.2M.",
+        "CRNX net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "Price history is unavailable for CRNX in the current extract. For Crinetics Pharmaceuticals, the 52-week range and reported return are the only technical evidence.",
+      "For Crinetics Pharmaceuticals, the technical section is a risk check rather than a timing signal; the score evidence page marks the missing price inputs explicitly."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CRNX 1Y not available; YTD not available."
+      },
+      {
+        "title": "History",
+        "detail": "No complete 50/200-day price history for CRNX."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Crinetics Pharmaceuticals's growth engine durable?",
+      "answer": "Revenue compounded at 17.9% from the first to the latest fiscal year, and the latest quarter grew 2336.3%. The current-year consensus looks for 2003.1% revenue growth and -$4.54 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Crinetics Pharmaceuticals can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the -1302.5% operating margin hold?",
+      "answer": "The operating margin is -1320.0% below the 17.5% peer median. Return on invested capital was -36.4%, against a 7.6% peer median. For Crinetics Pharmaceuticals, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Crinetics Pharmaceuticals, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

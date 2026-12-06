@@ -161,5 +161,97 @@ export const ICE: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Intercontinental Exchange is 6 companies in Financial Data & Stock Exchanges. For Intercontinental Exchange, median peer revenue growth was 9.2%, operating margin 44.9% and return on invested capital 17.5%. Intercontinental Exchange grew 12.1% and earned 40.6%, a -4.3% margin gap to that peer median.",
+      "Intercontinental Exchange's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For Intercontinental Exchange, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 26.3x trailing earnings and 20.0x EV/EBITDA; Intercontinental Exchange trades at 23.9x and 17.2x. For Intercontinental Exchange, the competitive test is whether assets under management and fee rate can keep the 40.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ICE grew 12.1% against a 9.2% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ICE earned 40.6% against a 44.9% median peer margin and 17.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Intercontinental Exchange, the industry is asset flows, fundraising and capital-markets exits; the evidence is fee rate and compensation ratio."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Exchanges is the growth engine",
+      "thesis": "Revenue compounded at 10.5% from the first to the latest fiscal year, with Exchanges at 64.2% of revenue. The current-year consensus expects 12.1% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ICE revenue CAGR: 10.5%.",
+        "ICE latest quarter growth: +20.7%.",
+        "Current-year consensus growth: 12.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "40.6% operating margin is the test",
+      "thesis": "The operating margin is 40.6% against a 44.9% peer median. Return on invested capital was 7.8% versus 17.5% for peers. For Intercontinental Exchange, the margin test is fee rate and compensation ratio.",
+      "evidence": [
+        "ICE operating margin: 40.6%.",
+        "ICE ROIC: 7.8%.",
+        "ICE peer median operating margin: 44.9%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "37.6% free-cash-flow margin funds the debate",
+      "thesis": "For Intercontinental Exchange, free cash flow was $5.3B on $14B of revenue, a 37.6% margin. At 17.2x EV/EBITDA versus a five-year median of 18.6x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "evidence": [
+        "ICE free cash flow: $5.3B.",
+        "ICE net debt / EBITDA: 3.5x.",
+        "Five-year P/E median: 32.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +15.0% over the past year and +12.5% year to date, ending at $178.16. That is 94.6% of the 52-week range. ICE sells access to markets, and increasingly to the data those markets produce: The largest peak-to-trough drawdown in the available year was -34.2%.",
+      "The price is 9.7% above its 50-day average and 36.8% above its 200-day average. For Intercontinental Exchange, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ICE 1Y +15.0%; YTD +12.5%; five-year cumulative +47.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $162.35; 200-day average $130.28."
+      },
+      {
+        "title": "Risk",
+        "detail": "ICE maximum drawdown -34.2%; 52-week range $121.79 to $181.38; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Intercontinental Exchange's growth engine durable?",
+      "answer": "Revenue compounded at 10.5% from the first to the latest fiscal year, and the latest quarter grew 20.7%. The current-year consensus looks for 12.1% revenue growth and $8.20 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Intercontinental Exchange can keep growing assets under management and fee rate after the latest reported period."
+    },
+    {
+      "question": "Can the 40.6% operating margin hold?",
+      "answer": "The operating margin is -4.3% below the 44.9% peer median. Return on invested capital was 7.8%, against a 17.5% peer median. For Intercontinental Exchange, the margin test is fee rate and compensation ratio, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 17.2x EV/EBITDA, versus a five-year median of 18.6x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For Intercontinental Exchange, the FCF yield is 5.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

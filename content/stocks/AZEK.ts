@@ -2,158 +2,304 @@ import type { StockStory } from "./types";
 
 export const AZEK: StockStory = {
   "ticker": "AZEK",
-  "kicker": "Industrial Automation · Industrials",
-  "title": "The AZEK Company: the final record behind the James Hardie deal",
-  "dek": "The AZEK Company last traded on Jul 1, 2025 after the James Hardie transaction. The report keeps the final SEC record, the deal terms and the factors that explained the business while it was public.",
-  "readingMinutes": 10,
+  "kicker": "Industrials",
+  "title": "The AZEK: And the useful question is what its composite-decking franchise was worth to James Hardie",
+  "dek": "$1.5B of revenue, 5.9% growth, 15.4% operating margin. AZEK is an archived building-products company, and the useful question is what its composite-decking franchise was worth to James Hardie.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Status: last traded Jul 1, 2025; James Hardie completed the transaction at $26.45 in cash plus 1.0340 James Hardie shares per AZEK share.",
-    "Profitability: 15.4% operating margin and 9.9% net margin.",
-    "Cash: $207.9M free cash flow, a 13.7% margin, against $285.7M of net debt.",
-    "Valuation: final consideration $26.45 in cash plus 1.0340 James Hardie shares per AZEK share; no live multiple or consensus target."
+    "AZEK growth: revenue +5.9% to $1.5B, with a 13.3% multi-year CAGR.",
+    "AZEK profitability: operating margin 15.4%, 9.6% ROIC and 10.4% ROE.",
+    "AZEK cash: $207.9M of free cash flow and $285.7M of net debt.",
+    "AZEK valuation: P/E 52.3x and EV/EBITDA 22.4x against no peer multiple for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1782754/000162828024048629/azek-20240930.htm",
-  "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001782754&type=&dateb=&owner=include&count=40",
+  "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001782754",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is The AZEK's growth engine durable?",
+      "answer": "Revenue compounded at 13.3% from the first to the latest fiscal year, and the latest quarter grew 8.1%. No current-year consensus estimate is available for AZEK in the dataset. The catalyst to watch is whether The AZEK can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 15.4% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for The AZEK because the available peer set lacks a clean margin match. Return on invested capital was 9.6%. For The AZEK, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 22.4x EV/EBITDA, versus a five-year median of 22.4x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. The AZEK: The FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for Industrials. For The AZEK, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "The AZEK's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For The AZEK, the industry frame is industrial production, infrastructure spending and capex cycles. The peer valuation set for The AZEK does not have a meaningful earnings or EBITDA multiple. The AZEK: The competitive test is whether backlog, price and utilisation can keep the 15.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AZEK grew 5.9% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AZEK earned 15.4% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For The AZEK, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Residential is the growth engine",
+      "thesis": "Revenue compounded at 13.3% from the first to the latest fiscal year, with Residential at 95.0% of revenue. For AZEK, there is no current-year consensus estimate, so the reported run rate is the base case.",
+      "evidence": [
+        "AZEK revenue CAGR: 13.3%.",
+        "AZEK latest quarter growth: +8.1%.",
+        "Current-year consensus: not available."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "15.4% operating margin is the test",
+      "thesis": "The operating margin is 15.4%. Return on invested capital was 9.6%. For The AZEK, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "AZEK operating margin: 15.4%.",
+        "AZEK ROIC: 9.6%.",
+        "AZEK peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "13.7% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $207.9M on $1.5B of revenue, a 13.7% margin. At 22.4x EV/EBITDA versus a five-year median of 22.4x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "AZEK free cash flow: $207.9M.",
+        "AZEK net debt / EBITDA: 0.8x.",
+        "Five-year P/E median: 52.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "Price history is unavailable for AZEK in the current extract. The AZEK: The 52-week range and reported return are the only technical evidence.",
+      "For The AZEK, the technical section is a risk check rather than a timing signal; the score evidence page marks the missing price inputs explicitly."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AZEK 1Y not available; YTD not available."
+      },
+      {
+        "title": "History",
+        "detail": "No complete 50/200-day price history for AZEK."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "The AZEK Company last traded at $54.25 on Jul 1, 2025, when the James Hardie transaction closed. The final consideration was $26.45 in cash plus 1.0340 James Hardie shares per AZEK share. The figures below are the last reported record, not a live quote.",
-      "The final reported mix was Residential at 95.0% and Commercial at 5.0%. The business no longer sets its own capital allocation or pricing; it sits inside James Hardie.",
-      "The archived valuation is 52.3x trailing earnings and 22.4x EV/EBITDA, based on the final consideration and the last statements. It is a historical reference, not a current multiple."
+      "AZEK is an archived building-products company, and the useful question is what its composite-decking franchise was worth to James Hardie. Revenue was $1.5B, +5.9% year over year, at a 15.4% operating margin and $207.9M of free cash flow. The latest quarter (Q2 FY25) grew 8.1%.",
+      "Residential at 95.0% and Commercial at 5.0%. For The AZEK, the competitive comparison is limited by the available peer set.",
+      "At $54.25, the equity is worth $7.9B. 52.3x trailing earnings and 22.4x EV/EBITDA. The 22.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "The AZEK Company is no longer a live market; the useful question is what its final record says about the business James Hardie bought."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "The AZEK Company was an Industrials business. AZEK is an archived building-products company, and the useful question is what its composite-decking franchise was worth to James Hardie.",
-      "At the last report, the operating margin was 15.4% and the free-cash-flow margin was 13.7%. The record is closed; there is no current guidance.",
-      "The final balance sheet carried $285.7M of net debt, and the equity no longer trades independently."
+      "The AZEK Company was acquired by James Hardie. The final consideration was $26.45 in cash plus 1.0340 James Hardie shares per AZEK share. The reported mix is Residential at 95.0% and Commercial at 5.0%. ",
+      "For The AZEK, the revenue engine is orders, backlog conversion and pricing. At AZEK, materials, labour and capacity determine how much of each revenue dollar reaches the operating line. Gross margin was 37.2% and operating margin 15.4%. Residential is the largest segment at 95.0% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Residential at 95.0% and Commercial at 5.0%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Residential at 95.0% and Commercial at 5.0%. The largest segment is 95.0% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 37.2%, operating margin 15.4%. Materials, labor and capacity are the bridge between the two."
+        "detail": "AZEK operating margin 15.4%; materials, labour and capacity are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 5.1% of revenue; $285.7M of net debt; ROIC 9.6%."
+        "detail": "AZEK capex was 5.1% of revenue; $285.7M of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Industrial production, backlog and pricing drive revenue; utilization drives the margin. Orders already booked provide visibility into future revenue.",
-      "The operating margin is 15.4%. The incremental margin on new revenue is the number to watch."
+      "The mix is Residential at 95.0% and Commercial at 5.0%. At AZEK, orders, backlog conversion and pricing drive the top line while materials, labour and capacity decide how much reaches the operating line. Gross margin was 37.2%, leaving 15.4% at the operating line.",
+      "For The AZEK, the margin test is price-cost spread and factory utilisation. The AZEK: Return on invested capital was 9.6%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 13.3% a year across the reported fiscal years. The final year is FY2024 and there is no current guidance. The growth rate is only useful if the incremental margin holds.",
-      "The archive is a record of what the business earned before the deal, not a forecast. The final operating margin was 15.4%. Growth is only valuable if the new revenue earns a similar return to the existing business."
+      "Revenue compounded at 13.3% from the first to the latest fiscal year for The AZEK. The latest quarter (Q2 FY25) grew 8.1%. No current-year consensus estimate is available.",
+      "Residential is 95.0% of revenue and the largest source of incremental growth. The test is whether backlog, price and utilisation can grow without a proportional increase in materials, labour and capacity.",
+      "The next evidence is the reported revenue run rate of $1.5B against the 13.3% historical CAGR and the not available one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Backlog",
-        "detail": "Orders already booked provide visibility into future revenue. Revenue growth is 5.9%."
+        "title": "Base",
+        "detail": "Revenue $1.5B and 5.9% TTM growth."
       },
       {
-        "title": "Aftermarket and services",
-        "detail": "Recurring service revenue can be more profitable than equipment. The operating margin is 15.4%."
+        "title": "Quarter",
+        "detail": "Q2 FY25 growth +8.1%."
       },
       {
-        "title": "Price and productivity",
-        "detail": "Pricing actions and cost programmes protect margins through cycles. Return on invested capital is 9.6%."
+        "title": "Forward",
+        "detail": "Consensus not available."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The final operating margin was 15.4%, the net margin was 9.9%, and diluted EPS was $1.03. The record will not update. The trend in returns matters more than the level, especially for a business with cyclical end markets.",
-      "The archived returns are a historical description of the business at the time of the transaction. They are not a current measure of capital allocation."
+      "Revenue moved from $681.8M in FY2018 to $1.4B in FY2024. The operating margin expanded from 7.7% to 14.7%. The latest quarter (Q2 FY25) grew 8.1% and earned 17.6%.",
+      "Net margin was 9.9%, and diluted EPS was $1.03, +3.0% year over year. The AZEK: Stock-based compensation was 1.8% of revenue, part of the gap between operating and free cash flow. AZEK cash conversion was 2.6%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $1.5B and the latest quarter grew 8.1%; the operating margin of 15.4% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $1.5B and 5.9% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 37.2%, operating 15.4%, net 9.9%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 10.4% and ROIC 9.6%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The final reported free cash flow was $207.9M, a 13.7% margin. The balance sheet is the last reported one and will not update. Capex and working capital are the relevant cash variables here.",
-      "The final consideration was $26.45 in cash plus 1.0340 James Hardie shares per AZEK share; there is no current price, target or capital-return policy to assess."
+      "The AZEK generated $207.9M, a 13.7% margin. Capital expenditure was $77.1M, or 5.4% of revenue. Operating cash flow covered 146.4% of net income, which is the first test of earnings quality.",
+      "Net debt is $285.7M, or 0.8x EBITDA. Interest cover was 6.7x. The AZEK bought back 3.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is working capital and capex: the 13.7% FCF margin and $285.7M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "AZEK FCF $207.9M and FCF margin 13.7%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "AZEK $285.7M of net debt; net debt/EBITDA 0.8x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "AZEK capex $77.1M; buybacks $242.5M; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "The final consideration was $26.45 in cash plus 1.0340 James Hardie shares per AZEK share. The archived multiple is not a live valuation, and no current consensus target exists because the company no longer trades.",
-      "The final consideration is the only relevant reference. There is no live multiple to compare with the peer group. The multiple holds if the current economics persist and compresses if they fade."
+      "The shares trade at 52.3x trailing earnings and 22.4x EV/EBITDA. The five-year P/E range is 52.3x to 52.3x, with a median of 52.3x. ",
+      "For The AZEK, no positive current-year EPS estimate is available for a forward multiple. 22.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.6% and the earnings yield is 1.9%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "AZEK P/E 52.3x; EV/EBITDA 22.4x; EV/Sales 5.4x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 52.3x; EV/EBITDA median 22.4x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 2.6%; forward P/E not available."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "There is no current analyst consensus because The AZEK Company no longer trades. The final transaction value is the reference, and the archived estimates are shown only where they were retained.",
-      "There is no current-year estimate to compare with the final reported year. The last reported revenue was $1.5B and the last operating margin was 15.4%."
+      "The AZEK: No consensus target is available in the Nasdaq analyst consensus snapshot dated Nov 28, 2026.",
+      "No current fiscal-year estimate is available. ",
+      "The consensus is a third-party input dated Nov 28, 2026; the reported 22.4x EV/EBITDA and 2.6% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "AZEK target range not available to not available."
+      },
+      {
+        "title": "Revisions",
+        "detail": "AZEK 30-day EPS revision not available; 90-day not available."
+      },
+      {
+        "title": "Coverage",
+        "detail": "not available analysts; consensus dated Nov 28, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The risks below are the historical risks that mattered before the James Hardie transaction, plus the limitation that the record is closed.",
+    "intro": "The AZEK's thesis is exposed to industrial production, infrastructure spending and capex cycles. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
-        "title": "Archived coverage",
+        "title": "That price-cost spread and factory utilisation",
         "severity": "High",
-        "detail": "The AZEK Company no longer trades. The final consideration was $26.45 in cash plus 1.0340 James Hardie shares per AZEK share, and the statements will not be updated with new quarters.",
-        "watch": "Treat every figure as the final reported record, not as a current market snapshot."
+        "detail": "The central risk is that price-cost spread and factory utilisation deteriorates before the current multiple is supported by cash flow.",
+        "watch": "Track backlog, price and utilisation and the operating margin."
       },
       {
-        "title": "Transaction completion",
-        "severity": "High",
-        "detail": "The James Hardie transaction closed on Jul 1, 2025. The equity no longer has an independent market price.",
-        "watch": "The archived page is for research continuity; it is not a live quote."
-      },
-      {
-        "title": "Execution",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Project delays and cost overruns can hit margins.",
-        "watch": "Segment margins and project disclosures."
+        "detail": "The 52.3x trailing earnings and 22.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.6% FCF yield and the peer multiple spread for AZEK."
       },
       {
-        "title": "M&A integration",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Acquisitions can dilute returns if synergies disappoint.",
-        "watch": "Organic growth and acquired-margin trends."
+        "detail": "At AZEK, materials, labour and capacity can move faster than pricing; the current 15.4% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $285.7M, or 0.8x EBITDA. For The AZEK, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Backlog conversion",
         "severity": "Medium",
-        "detail": "Cyclical earnings can make trough multiples look cheap.",
-        "watch": "Mid-cycle margins and order momentum."
+        "detail": "For The AZEK, A large backlog is only valuable if it converts at the expected margin and does not sit in working capital. The current revenue base is $1.5B.",
+        "watch": "AZEK: Book-to-bill, backlog margin and lead times."
       }
     ],
     "watchlist": [
       {
-        "title": "Final reported figures",
-        "detail": "The statements are the last available SEC filings and will not refresh."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 13.3% historical CAGR and the current consensus."
       },
       {
-        "title": "Transaction terms",
-        "detail": "Final consideration: $26.45 in cash plus 1.0340 James Hardie shares per AZEK share."
+        "title": "Margin evidence",
+        "detail": "Track the 15.4% operating margin and price-cost spread and factory utilisation."
       },
       {
-        "title": "Successor exposure",
-        "detail": "The business now sits inside James Hardie; its results may be disclosed only at the parent level."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $207.9M and net debt/EBITDA of 0.8x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The AZEK Company is an archived Industrials company with $1.5B of final revenue, a 15.4% operating margin and a 13.7% free-cash-flow margin. The James Hardie transaction valued the equity at $26.45 in cash plus 1.0340 James Hardie shares per AZEK share.",
-      "There is no current price, target or rating to update. The archived factor scores are a historical description of the business at the point of the transaction.",
-      "The scorecard averages 40/100, but the dispersion matters more: cash generation is 50/100 and valuation is 25/100."
+      "The AZEK combines 5.9% revenue growth, 15.4% operating margin and $207.9M of free cash flow. The evidence supports a profitable business at a 22.4x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "For The AZEK, the next evidence is the next filing. For The AZEK, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "What did the final financial record show?",
-      "What did the acquirer pay for?",
-      "Which figures will never update?"
+      "AZEK: does 5.9% growth persist after the latest quarter?",
+      "The AZEK: What happens to the 15.4% margin if materials, labour and capacity rises?",
+      "AZEK: what does the 22.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

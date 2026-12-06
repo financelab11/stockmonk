@@ -161,5 +161,97 @@ export const TEM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Tempus AI is 1 company in Health Information Services. For Tempus AI, median peer revenue growth was 6.5%, operating margin 26.3% and return on invested capital 12.9%. Tempus AI grew 36.6% and earned -18.5%, a -44.8% margin gap to that peer median.",
+      "Tempus AI's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Tempus AI, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 26.4x trailing earnings and 18.2x EV/EBITDA; Tempus AI trades at not available and not available. For Tempus AI, the competitive test is whether patients, price and patent life can keep the -18.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "TEM grew 36.6% against a 6.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "TEM earned -18.5% against a 26.3% median peer margin and 12.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Tempus AI, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "58.3% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 58.3% from the first to the latest fiscal year. The current-year consensus expects 25.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "TEM revenue CAGR: 58.3%.",
+        "TEM latest quarter growth: +23.1%.",
+        "Current-year consensus growth: 25.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-18.5% operating margin is the test",
+      "thesis": "The operating margin is -18.5% against a 26.3% peer median. Return on invested capital was -44.0% versus 12.9% for peers. For Tempus AI, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "TEM operating margin: -18.5%.",
+        "TEM ROIC: -44.0%.",
+        "TEM peer median operating margin: 26.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-9.1% free-cash-flow margin funds the debate",
+      "thesis": "For Tempus AI, free cash flow was -$136.8M on $1.5B of revenue, a -9.1% margin. For Tempus AI, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "TEM free cash flow: -$136.8M.",
+        "TEM net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -19.2% over the past year and -4.0% year to date, ending at $59.87. That is 39.5% of the 52-week range. Tempus AI sells sequencing now and data later: The largest peak-to-trough drawdown in the available year was -46.7%.",
+      "The price is -16.0% below its 50-day average and 4.0% above its 200-day average. For Tempus AI, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "TEM 1Y -19.2%; YTD -4.0%; five-year cumulative +48.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $71.25; 200-day average $57.57."
+      },
+      {
+        "title": "Risk",
+        "detail": "TEM maximum drawdown -46.7%; 52-week range $40.77 to $89.09; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Tempus AI's growth engine durable?",
+      "answer": "Revenue compounded at 58.3% from the first to the latest fiscal year, and the latest quarter grew 23.1%. The current-year consensus looks for 25.9% revenue growth and -$0.10 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Tempus AI can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the -18.5% operating margin hold?",
+      "answer": "The operating margin is -44.8% below the 26.3% peer median. Return on invested capital was -44.0%, against a 12.9% peer median. For Tempus AI, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Tempus AI, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

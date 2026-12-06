@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const AJG: StockStory = {
   "ticker": "AJG",
-  "kicker": "Banks & Insurance · Insurance Brokers",
-  "title": "Arthur J. Gallagher &: An insurance broker that grows by acquiring agencies and retaining clients",
-  "dek": "Arthur J. Gallagher &'s revenue rose 25.6% to $16.4B, at a 13.1% operating margin. The key risk is a soft commercial-rate market.",
-  "readingMinutes": 10,
+  "kicker": "Insurance Brokers",
+  "title": "Arthur J. Gallagher: Organic growth and acquisition multiples matter together",
+  "dek": "$16.4B of revenue, 25.6% growth, 13.1% operating margin. Arthur J. Gallagher is an insurance broker that grows by acquiring agencies and retaining clients, so organic growth and acquisition multiples matter together.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $16.4B, +25.6% year over year.",
-    "Profitability: 13.1% operating margin and 10.4% net margin.",
-    "Cash: $2.9B free cash flow, a 17.6% margin, against $12.8B of net debt.",
-    "Valuation: 43.8x trailing earnings and 24.5x EV/EBITDA."
+    "AJG growth: revenue +25.6% to $16.4B, with a 10.5% multi-year CAGR.",
+    "AJG profitability: operating margin 13.1%, 4.5% ROIC and 7.1% ROE.",
+    "AJG cash: $2.9B of free cash flow and $12.8B of net debt.",
+    "AJG valuation: P/E 43.8x and EV/EBITDA 24.5x against 18.1x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/354190/000162828026008662/ajg-20251231.htm",
   "irUrl": "https://www.ajg.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Arthur J. Gallagher's growth engine durable?",
+      "answer": "Revenue compounded at 10.5% from the first to the latest fiscal year, and the latest quarter grew 18.2%. The current-year consensus looks for 20.6% revenue growth and $13.09 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is organic growth in brokerage and the margin contribution from recent acquisitions."
+    },
+    {
+      "question": "Can the 13.1% operating margin hold?",
+      "answer": "The operating margin is -8.2% below the 21.4% peer median. Return on invested capital was 4.5%, against a 10.3% peer median. For Arthur J. Gallagher, the margin test is underwriting margin and reserve development, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 24.5x EV/EBITDA, versus a five-year median of 35.1x, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Arthur J. Gallagher, the FCF yield is 3.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Arthur J. Gallagher is 5 companies in Insurance Brokers. For Arthur J. Gallagher, median peer revenue growth was 7.6%, operating margin 21.4% and return on invested capital 10.3%. Arthur J. Gallagher grew 25.6% and earned 13.1%, a -8.2% margin gap to that peer median.",
+      "The moat is client relationships, specialized expertise and a decentralized operating model that keeps producers close to customers. For Arthur J. Gallagher, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 22.2x trailing earnings and 18.1x EV/EBITDA; Arthur J. Gallagher trades at 43.8x and 24.5x. For Arthur J. Gallagher, the competitive test is whether premiums, reserves and float can keep the 13.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AJG grew 25.6% against a 7.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AJG earned 13.1% against a 21.4% median peer margin and 10.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "The moat is client relationships, specialized expertise and a decentralized operating model that keeps producers close to customers."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Brokerage is the growth engine",
+      "thesis": "Revenue compounded at 10.5% from the first to the latest fiscal year, with Brokerage at 87.4% of revenue. The current-year consensus expects 20.6% growth, a third-party estimate that assumes organic growth in brokerage and the margin contribution from recent acquisitions.",
+      "evidence": [
+        "AJG revenue CAGR: 10.5%.",
+        "AJG latest quarter growth: +18.2%.",
+        "Current-year consensus growth: 20.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "13.1% operating margin is the test",
+      "thesis": "The operating margin is 13.1% against a 21.4% peer median. Return on invested capital was 4.5% versus 10.3% for peers. The moat is client relationships, specialized expertise and a decentralized operating model that keeps producers close to customers.",
+      "evidence": [
+        "AJG operating margin: 13.1%.",
+        "AJG ROIC: 4.5%.",
+        "AJG peer median operating margin: 21.4%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "17.6% free-cash-flow margin funds the debate",
+      "thesis": "For Arthur J. Gallagher, free cash flow was $2.9B on $16.4B of revenue, a 17.6% margin. At 24.5x EV/EBITDA versus a five-year median of 35.1x, the market is paying for the current cash profile and reserves, float and capital.",
+      "evidence": [
+        "AJG free cash flow: $2.9B.",
+        "AJG net debt / EBITDA: 3.6x.",
+        "Five-year P/E median: 57.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +19.3% over the past year and +14.4% year to date, ending at $290.22. That is 95.8% of the 52-week range. Arthur J. Gallagher: The largest peak-to-trough drawdown in the available year was -42.5%.",
+      "The price is 9.4% above its 50-day average and 38.9% above its 200-day average. For Arthur J. Gallagher, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AJG 1Y +19.3%; YTD +14.4%; five-year cumulative +88.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $265.20; 200-day average $208.87."
+      },
+      {
+        "title": "Risk",
+        "detail": "AJG maximum drawdown -42.5%; 52-week range $190.75 to $294.62; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Arthur J. Gallagher &'s revenue rose 25.6% to $16.4B at a 13.1% operating margin, generating $2.9B of free cash flow. The latest quarter (Q3 FY26) grew 18.2%.",
-      "Brokerage is 87.4% of revenue and Risk Management is 12.5%. The US is the largest geography at 67.4% of revenue. The near-term driver is organic growth in brokerage and the margin contribution from recent acquisitions. The risk is a soft commercial-rate market.",
-      "At $290.22, the equity is worth $74.4B, or 43.8x trailing earnings and 24.5x EV/EBITDA. The earnings multiple is 96.9% above the 22.2x peer median. The stock is 96% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "Arthur J. Gallagher is an insurance broker that grows by acquiring agencies and retaining clients, so organic growth and acquisition multiples matter together. Revenue was $16.4B, +25.6% year over year, at a 13.1% operating margin and $2.9B of free cash flow. The latest quarter (Q3 FY26) grew 18.2%.",
+      "Brokerage at 87.4%, Risk Management at 12.5% and Corporate at 0.0%. The US is 67.4% of revenue. The operating margin is 13.1% against a 21.4% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $290.22, the equity is worth $74.4B. 43.8x trailing earnings and 24.5x EV/EBITDA compare with peer medians of 22.2x and 18.1x. The multiple assumes continued double-digit earnings growth from a mix of organic growth and acquisitions."
     ],
-    "quote": "Arthur J. Gallagher is an insurance broker that grows by acquiring agencies and retaining clients, so organic growth and acquisition multiples matter together."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Arthur J. Gallagher & operates in Insurance Brokers.",
-      "Arthur J. Gallagher & does not report a product gross margin; compensation and placement costs sit inside the operating line, leaving a 13.1% operating margin. That is 8.2 points below the peer median of 21.4%.",
-      "Capital spending runs at 0.9% of revenue, which is low relative to the revenue base. Net debt is $12.8B, or 3.6x EBITDA. Return on invested capital was 4.5%. That is 5.8 points below the peer median of 10.3%."
+      "Arthur J. Gallagher & Co. The reported mix is Brokerage at 87.4%, Risk Management at 12.5% and Corporate at 0.0%. On geography, United States is 67.4% and United Kingdom is 17.8%.",
+      "For Arthur J. Gallagher, the revenue engine is premium growth, retention and investment income. At AJG, claims, reserves and acquisition expenses determine how much of each revenue dollar reaches the operating line. The operating margin was 13.1%. Brokerage is the largest segment at 87.4% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Brokerage at 87.4%, Risk Management at 12.5% and Corporate at 0.0%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Brokerage at 87.4%, Risk Management at 12.5% and Corporate at 0.0%. The largest segment is 87.4% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Operating margin 13.1%. Compensation and placement costs are the main cost line, so the operating margin is the scorecard for cost discipline."
+        "detail": "AJG operating margin 13.1%; claims, reserves and acquisition expenses are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 0.9% of revenue; $12.8B of net debt; ROIC 4.5%."
+        "detail": "AJG capex was 0.9% of revenue; $12.8B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Fees are tied to placement volume and commercial rates; retention and organic growth matter more than exposure to any single carrier. The moat is client relationships, specialized expertise and a decentralized operating model that keeps producers close to customers.",
-      "Compensation is the largest cost, so operating leverage depends on revenue per producer and on integrating acquisitions without losing clients."
+      "For Arthur J. Gallagher, the mix is Brokerage at 87.4%, Risk Management at 12.5% and Corporate at 0.0%. At AJG, premium growth, retention and investment income drive the top line while claims, reserves and acquisition expenses decide how much reaches the operating line. Operating margin was 13.1%.",
+      "The moat is client relationships, specialized expertise and a decentralized operating model that keeps producers close to customers. Arthur J. Gallagher: Return on invested capital was 4.5%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 10.5% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 18.2% year over year. The current-year consensus looks for $16.6B of revenue and $13.09 of EPS.",
-      "The next leg depends on organic growth in brokerage and the margin contribution from recent acquisitions. For Arthur J. Gallagher &, growth is only worth paying for if retention holds and acquired revenue earns its price."
+      "Revenue compounded at 10.5% from the first to the latest fiscal year for Arthur J. Gallagher. The latest quarter (Q3 FY26) grew 18.2%. The current-year consensus looks for 20.6% revenue growth and $13.09 of EPS.",
+      "Brokerage is 87.4% of revenue and the largest source of incremental growth. The next catalyst is organic growth in brokerage and the margin contribution from recent acquisitions.",
+      "The next evidence is the reported revenue run rate of $16.4B against the 10.5% historical CAGR and the +19.3% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Organic growth",
-        "detail": "New clients and increased coverage at existing clients expand commissions without deal spending. Revenue growth is 25.6%."
+        "title": "Base",
+        "detail": "Revenue $16.4B and 25.6% TTM growth."
       },
       {
-        "title": "Retention and pricing",
-        "detail": "Client retention and commission rates determine how much of the base survives each renewal. The operating margin is 13.1%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +18.2%."
       },
       {
-        "title": "Acquired growth",
-        "detail": "Agency acquisitions add clients and specialty capabilities, but only create value if the price is sensible. Return on invested capital is 4.5%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 20.6%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 6.9% in FY2018 to 13.4% in FY2025. The trailing operating margin is 13.1%, the net margin is 10.4%, and diluted EPS is $6.54, up 4.5% year over year.",
-      "Return on equity of 7.1% and return on invested capital of 4.5% are close enough that operating performance explains most of the return. Comparisons with peers are useful, but the company's own history is the better test."
+      "Revenue moved from $6.9B in FY2018 to $13.9B in FY2025. The operating margin expanded from 6.9% to 13.4%. The latest quarter (Q3 FY26) grew 18.2% and earned 13.0%.",
+      "Net margin was 10.4%, and diluted EPS was $6.54, +4.5% year over year. Arthur J. Gallagher: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. AJG cash conversion was 0.6%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $16.4B and the latest quarter grew 18.2%; the operating margin of 13.1% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $16.4B and 25.6% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating 13.1%, net 10.4%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 7.1% and ROIC 4.5%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF was $2.9B, or 17.6% of revenue. Operating cash flow covered 129.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.9% of revenue, which is low relative to the revenue base.",
-      "Net debt is $12.8B, or 3.6x EBITDA. Interest cover is 3.3x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
+      "Arthur J. Gallagher generated $2.9B, a 17.6% margin. Capital expenditure was $145M, or 1.0% of revenue. Operating cash flow covered 129.2% of net income, which is the first test of earnings quality.",
+      "Net debt is $12.8B, or 3.6x EBITDA. Interest cover was 3.3x. ",
+      "The cash test is reserves, float and capital: the 17.6% FCF margin and $12.8B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "AJG FCF $2.9B and FCF margin 17.6%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "AJG $12.8B of net debt; net debt/EBITDA 3.6x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "AJG capex $145M; buybacks not available; dividends $667M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $290.22, the shares trade at 43.8x trailing earnings and 24.5x EV/EBITDA, with a 3.9% free-cash-flow yield. The earnings yield is 2.3%. The earnings multiple is 96.9% above the 22.2x peer median.",
-      "The multiple assumes continued double-digit earnings growth from a mix of organic growth and acquisitions. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 43.8x trailing earnings and 24.5x EV/EBITDA, versus peer medians of 22.2x and 18.1x. The five-year P/E range is 41.8x to 77.3x, with a median of 57.5x. On EV/EBITDA the stock is 35.6% above the peer median.",
+      "On the current-year consensus EPS of $13.09, the shares trade at 22.2x, which is a third-party estimate rather than a company forecast. The multiple assumes continued double-digit earnings growth from a mix of organic growth and acquisitions. The FCF yield is 3.9% and the earnings yield is 2.3%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "AJG P/E 43.8x; EV/EBITDA 24.5x; EV/Sales 5.3x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 57.5x; EV/EBITDA median 35.1x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 3.9%; forward P/E 22.2x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the third-party consensus carry a mean target of $301.50, 3.9% above the latest close. The range runs from $253.00 to $388.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $16.6B of revenue and $13.09 of EPS. EPS estimates are down 0.1% over 30 days and down 0.7% over 90 days. That implies 1.4% growth from the trailing base."
+      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $301.50, with a range of $253.00 to $388.00. That is the third-party view for Arthur J. Gallagher dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $16.6B of revenue and $13.09 of EPS, implying 20.6% revenue growth. The next fiscal year is $17.9B and $14.79. EPS estimates are -0.1% over 30 days and -0.7% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 24.5x EV/EBITDA and 3.9% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "AJG target range $253.00 to $388.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "AJG 30-day EPS revision -0.1%; 90-day -0.7%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "18 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is organic growth in brokerage and the margin contribution from recent acquisitions versus a soft commercial-rate market.",
+    "intro": "Arthur J. Gallagher's thesis is exposed to pricing cycles, catastrophe activity and reserve adequacy. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
-        "title": "A soft commercial-rate market",
+        "title": "A soft commercial-rate market reduces commission",
         "severity": "High",
         "detail": "A soft commercial-rate market reduces commission growth, and acquisition multiples can make deals less accretive.",
-        "watch": "Commercial rate change and organic growth."
+        "watch": "The next catalyst is organic growth in brokerage and the margin contribution from recent acquisitions."
       },
       {
-        "title": "Acquisition integration",
+        "title": "Multiple compression",
+        "severity": "Medium",
+        "detail": "For Arthur J. Gallagher, the 43.8x trailing earnings and 24.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.9% FCF yield and the peer multiple spread for AJG."
+      },
+      {
+        "title": "Margin and cost pressure",
+        "severity": "Medium",
+        "detail": "At AJG, claims, reserves and acquisition expenses can move faster than pricing; the current 13.1% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
+      },
+      {
+        "title": "Balance-sheet flexibility",
         "severity": "High",
-        "detail": "Deals can dilute margins if retention slips or synergy targets are missed.",
-        "watch": "Acquisition multiples, retention and margin."
+        "detail": "Net debt is $12.8B, or 3.6x EBITDA. For Arthur J. Gallagher, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
       },
       {
-        "title": "Disintermediation",
+        "title": "Reserve development",
         "severity": "Medium",
-        "detail": "Digital placement and direct models can take share in simpler risks.",
-        "watch": "Client retention and new-business mix."
-      },
-      {
-        "title": "Regulation",
-        "severity": "Medium",
-        "detail": "Commission disclosure and broker conduct rules can change the model.",
-        "watch": "Regulatory actions and client concentration."
-      },
-      {
-        "title": "Valuation",
-        "severity": "Medium",
-        "detail": "Brokers trade on organic growth and margin, so a slowdown compresses the multiple quickly.",
-        "watch": "Organic growth, margin and the acquisition pipeline."
+        "detail": "For Arthur J. Gallagher, Adverse reserve development can turn an apparently adequate underwriting margin into a capital event. The current revenue base is $16.4B.",
+        "watch": "AJG: Prior-year reserve development and loss trends."
       }
     ],
     "watchlist": [
       {
-        "title": "Organic growth",
-        "detail": "Excluding acquisitions and rate, organic growth shows whether the franchise is winning share."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 10.5% historical CAGR and the current consensus."
       },
       {
-        "title": "Retention",
-        "detail": "Client retention is the cleanest evidence that the advisory relationship is durable."
+        "title": "Margin evidence",
+        "detail": "Track the 13.1% operating margin and underwriting margin and reserve development."
       },
       {
-        "title": "Margin",
-        "detail": "Operating margin shows whether acquired revenue is being integrated efficiently."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $2.9B and net debt/EBITDA of 3.6x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on cash generation and the durability of 13.1% margins. $12.8B of net debt is the weak link.",
-      "What would change the view is leverage falling below 3.1x EBITDA, not a single quarter. The key exposure is a soft commercial-rate market.",
-      "On the scorecard, the composite is 38/100. The spread between cash generation and balance sheet is the useful part; the average hides it."
+      "Arthur J. Gallagher combines 25.6% revenue growth, 13.1% operating margin and $2.9B of free cash flow. The evidence supports a profitable business at a 24.5x EV/EBITDA multiple; the debate is whether underwriting margin and reserve development can hold through the next cycle.",
+      "The catalyst to watch is organic growth in brokerage and the margin contribution from recent acquisitions. The multiple assumes continued double-digit earnings growth from a mix of organic growth and acquisitions. For Arthur J. Gallagher, the view would improve if the reserves, float and capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much of growth is organic versus acquired?",
-      "What happens to commissions if commercial rates soften?",
-      "Are acquisitions adding margin or just revenue?",
-      "How much of the multiple depends on continued deal-making?"
+      "AJG: does 25.6% growth persist after the latest quarter?",
+      "What happens to the 13.1% margin if claims, reserves and acquisition expenses rises?",
+      "AJG: what does the 24.5x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

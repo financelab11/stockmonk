@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const AES: StockStory = {
   "ticker": "AES",
-  "kicker": "Power & Renewables · Utilities - Diversified",
-  "title": "The AES: Power generation and utilities across markets",
-  "dek": "The AES's revenue rose 12.2% to $13.6B, at a 6.8% operating margin. The key risk is construction delays, higher financing costs and volatile merchant power prices.",
-  "readingMinutes": 10,
+  "kicker": "Utilities - Diversified",
+  "title": "The AES: Its returns depend on contracts — 12.2% growth at 6.8% margin",
+  "dek": "$13.6B of revenue, 12.2% growth, 6.8% operating margin. AES owns and operates power generation and utilities across markets, so its returns depend on contracts, project execution and leverage.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $13.6B, +12.2% year over year.",
-    "Profitability: 6.8% operating margin and 13.2% net margin.",
-    "Cash: -$1.5B free cash flow, an -11.2% margin, against $2B of net cash.",
-    "Valuation: 6.0x trailing earnings and 3.3x EV/EBITDA."
+    "AES growth: revenue +12.2% to $13.6B, with a 1.9% multi-year CAGR.",
+    "AES profitability: operating margin 6.8%, 16.2% ROIC and 31.3% ROE.",
+    "AES cash: -$1.5B of free cash flow and $2B of net cash.",
+    "AES valuation: P/E 6.0x and EV/EBITDA 3.3x against no peer multiple for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000063/aes-20251231.htm",
   "irUrl": "https://www.aes.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is The AES's growth engine durable?",
+      "answer": "Revenue compounded at 1.9% from the first to the latest fiscal year, and the latest quarter grew 15.5%. The current-year consensus looks for 7.9% revenue growth and $2.30 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is renewable project completions and the repricing of legacy contracts."
+    },
+    {
+      "question": "Can the 6.8% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for The AES because the available peer set lacks a clean margin match. Return on invested capital was 16.2%. For The AES, the margin test is allowed return and cost recovery, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 3.3x EV/EBITDA, versus a five-year median of 4.9x, the market is capitalising the current cash flow and a path to rate base and allowed returns. The FCF yield is -14.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for Utilities - Diversified. For The AES, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "The moat is a diversified operating fleet and long-term power purchase agreements that reduce merchant price exposure. For The AES, the industry frame is rate cases, power demand and the cost of capital. The peer valuation set for The AES does not have a meaningful earnings or EBITDA multiple. The competitive test is whether rate base and allowed returns can keep the 6.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AES grew 12.2% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AES earned 6.8% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "The moat is a diversified operating fleet and long-term power purchase agreements that reduce merchant price exposure."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Energy Infrastructure is the growth engine",
+      "thesis": "Revenue compounded at 1.9% from the first to the latest fiscal year, with Energy Infrastructure at 44.2% of revenue. The current-year consensus expects 7.9% growth, a third-party estimate that assumes renewable project completions and the repricing of legacy contracts.",
+      "evidence": [
+        "AES revenue CAGR: 1.9%.",
+        "AES latest quarter growth: +15.5%.",
+        "Current-year consensus growth: 7.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "6.8% operating margin is the test",
+      "thesis": "The operating margin is 6.8%. Return on invested capital was 16.2%. The moat is a diversified operating fleet and long-term power purchase agreements that reduce merchant price exposure.",
+      "evidence": [
+        "AES operating margin: 6.8%.",
+        "AES ROIC: 16.2%.",
+        "AES peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-11.2% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was -$1.5B on $13.6B of revenue, a -11.2% margin. At 3.3x EV/EBITDA versus a five-year median of 4.9x, the market is paying for the current cash profile and capital programme and financing.",
+      "evidence": [
+        "AES free cash flow: -$1.5B.",
+        "AES net debt / EBITDA: -0.8x.",
+        "Five-year P/E median: 10.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +12.7% over the past year and +6.4% year to date, ending at $15.03. That is 38.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -65.1%.",
+      "The price is 8.9% above its 50-day average and -20.1% below its 200-day average. For The AES, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AES 1Y +12.7%; YTD +6.4%; five-year cumulative -21.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $13.80; 200-day average $18.82."
+      },
+      {
+        "title": "Risk",
+        "detail": "AES maximum drawdown -65.1%; 52-week range $13.36 to $17.65; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "The AES's revenue rose 12.2% to $13.6B at a 6.8% operating margin, burning $1.5B of cash. The latest quarter (Q3 FY26) grew 15.5%. The consensus estimate and the current multiple frame the near-term debate.",
-      "Energy Infrastructure is 44.2% of revenue and Utilities is 33.7%. Total Non Us is the largest geography at 58.7% of revenue. What could lift the return is renewable project completions and the repricing of legacy contracts. The thing to watch is construction delays, higher financing costs and volatile merchant power prices.",
-      "At $15.03, the equity is worth $10.7B, or 6.0x trailing earnings and 3.3x EV/EBITDA. The stock is 39% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "AES owns and operates power generation and utilities across markets, so its returns depend on contracts, project execution and leverage. Revenue was $13.6B, +12.2% year over year, at a 6.8% operating margin and $1.5B of cash burn. The latest quarter (Q3 FY26) grew 15.5%.",
+      "Energy Infrastructure at 44.2%, Utilities at 33.7% and Renewables at 23.8%. Total Non Us is 58.7% of revenue. For The AES, the competitive comparison is limited by the available peer set.",
+      "At $15.03, the equity is worth $10.7B. 6.0x trailing earnings and 3.3x EV/EBITDA. The shares trade at a discount to regulated utilities because the portfolio is more complex and more levered."
     ],
-    "quote": "AES owns and operates power generation and utilities across markets, so its returns depend on contracts, project execution and leverage."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "The AES Corporation, together with its subsidiaries, operates as a power generation and utility company.",
-      "The AES earned a 21.3% gross margin, and fuel, operations and capital absorbed 14.5% of revenue, leaving a 6.8% operating margin. ",
-      "Capex is 43.7% of revenue, so the business is capital-hungry. The balance sheet carries $2B of net cash. Return on invested capital was 16.2%. "
+      "The AES Corporation, together with its subsidiaries, operates as a power generation and utility company. It operates through four segments: Renewables, Utilities, Energy Infrastructure, and New Energy Technologies. The reported mix is Energy Infrastructure at 44.2%, Utilities at 33.7% and Renewables at 23.8%. On geography, Total Non Us is 58.7% and United States is 41.3%.",
+      "For The AES, the revenue engine is regulated rate base, volumes and allowed returns. At AES, fuel, operations and financing determine how much of each revenue dollar reaches the operating line. Gross margin was 21.3% and operating margin 6.8%. Energy Infrastructure is the largest segment at 44.2% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Energy Infrastructure at 44.2%, Utilities at 33.7% and Renewables at 23.8%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Energy Infrastructure at 44.2%, Utilities at 33.7% and Renewables at 23.8%. The largest segment is 44.2% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 21.3%, operating margin 6.8%. Fuel, operations and capital are the bridge between the two."
+        "detail": "AES operating margin 6.8%; fuel, operations and financing are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 43.7% of revenue; $2B of net cash; ROIC 16.2%."
+        "detail": "AES capex was 43.7% of revenue; $2B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Regulated rate base and allowed returns drive revenue; fuel and capital costs drive the margin. The moat is a diversified operating fleet and long-term power purchase agreements that reduce merchant price exposure.",
-      "The operating margin is 6.8%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "The mix is Energy Infrastructure at 44.2%, Utilities at 33.7% and Renewables at 23.8%. At AES, regulated rate base, volumes and allowed returns drive the top line while fuel, operations and financing decide how much reaches the operating line. Gross margin was 21.3%, leaving 6.8% at the operating line.",
+      "The moat is a diversified operating fleet and long-term power purchase agreements that reduce merchant price exposure. The AES: Return on invested capital was 16.2%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 1.9% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 15.5% year over year. The current-year consensus looks for $13.2B of revenue and $2.30 of EPS.",
-      "The next leg depends on renewable project completions and the repricing of legacy contracts. For The AES, rate-base growth is only worth paying for if allowed returns hold."
+      "Revenue compounded at 1.9% from the first to the latest fiscal year for The AES. The latest quarter (Q3 FY26) grew 15.5%. The current-year consensus looks for 7.9% revenue growth and $2.30 of EPS.",
+      "Energy Infrastructure is 44.2% of revenue and the largest source of incremental growth. The next catalyst is renewable project completions and the repricing of legacy contracts.",
+      "The next evidence is the reported revenue run rate of $13.6B against the 1.9% historical CAGR and the +12.7% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Rate base growth",
-        "detail": "Approved capital investment earns a regulated return over time. Revenue growth is 12.2%."
+        "title": "Base",
+        "detail": "Revenue $13.6B and 12.2% TTM growth."
       },
       {
-        "title": "Load growth",
-        "detail": "Data centers and electrification can raise long-run demand. The operating margin is 6.8%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +15.5%."
       },
       {
-        "title": "Cost recovery",
-        "detail": "Rate cases determine whether higher costs are passed through. Return on invested capital is 16.2%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 7.9%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from -4.7% in FY2018 to 0.6% in FY2025. The trailing operating margin is 6.8%, the net margin is 13.2%, and diluted EPS is $2.49, up 69.4% year over year.",
-      "The 15.0-point spread between return on equity and return on invested capital suggests some of the equity return comes from the balance sheet. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $10.7B in FY2018 to $12.2B in FY2025. The operating margin expanded from -4.7% to 0.6%. The latest quarter (Q3 FY26) grew 15.5% and earned 13.0%.",
+      "Net margin was 13.2%, and diluted EPS was $2.49, +69.4% year over year. The AES: Stock-based compensation was 0.1% of revenue, part of the gap between operating and free cash flow. AES cash conversion was -5.7%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $13.6B and the latest quarter grew 15.5%; the operating margin of 6.8% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $13.6B and 12.2% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 21.3%, operating 6.8%, net 13.2%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 31.3% and ROIC 16.2%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was -$1.5B, or -11.2% of revenue. Operating cash flow covered 473.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 43.7% of revenue, which is a meaningful claim on cash.",
-      "The balance sheet carries $2B of net cash. Interest cover is 0.6x. That gives management room to invest or return capital without leaning on the balance sheet."
+      "The AES generated -$1.5B, a -11.2% margin. Capital expenditure was $5.9B, or 48.5% of revenue. Operating cash flow covered 473.2% of net income, which is the first test of earnings quality.",
+      "Net debt is -$2B, or -0.8x EBITDA. Interest cover was 0.6x. ",
+      "The cash test is capital programme and financing: the -11.2% FCF margin and -$2B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "AES FCF -$1.5B and FCF margin -11.2%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "AES $2B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "AES capex $5.9B; buybacks not available; dividends $501M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $15.03, the shares trade at 6.0x trailing earnings and 3.3x EV/EBITDA, with a -14.1% free-cash-flow yield. The earnings yield is 16.7%. The valuation debate is about durability, not the next quarter.",
-      "The shares trade at a discount to regulated utilities because the portfolio is more complex and more levered. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "The shares trade at 6.0x trailing earnings and 3.3x EV/EBITDA. The five-year P/E range is 6.2x to 32.5x, with a median of 10.6x. ",
+      "On the current-year consensus EPS of $2.30, the shares trade at 6.5x, which is a third-party estimate rather than a company forecast. The shares trade at a discount to regulated utilities because the portfolio is more complex and more levered. The FCF yield is -14.1% and the earnings yield is 16.7%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "AES P/E 6.0x; EV/EBITDA 3.3x; EV/Sales 0.6x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 10.6x; EV/EBITDA median 4.9x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield -14.1%; forward P/E 6.5x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "8 analysts in the third-party consensus carry a mean target of $15.00, 0.2% below the latest close. The range runs from $15.00 to $15.00. The targets are tightly grouped, which reduces the information in the mean. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $13.2B of revenue and $2.30 of EPS. EPS estimates are down 0.1% over 30 days and n/a over 90 days. That implies a 2.7% decline from the trailing base."
+      "8 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $15.00, with a range of $15.00 to $15.00. That is the third-party view for The AES dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $13.2B of revenue and $2.30 of EPS, implying 7.9% revenue growth. The next fiscal year is $13.4B and $2.38. EPS estimates are -0.1% over 30 days and not available over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 3.3x EV/EBITDA and -14.1% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "AES target range $15.00 to $15.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "AES 30-day EPS revision -0.1%; 90-day not available."
+      },
+      {
+        "title": "Coverage",
+        "detail": "8 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is renewable project completions and the repricing of legacy contracts versus construction delays, higher financing costs and volatile merchant power prices.",
+    "intro": "The AES's thesis is exposed to rate cases, power demand and the cost of capital. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
-        "title": "Construction delays, higher financing costs and volatile merchant power prices",
+        "title": "Construction delays, higher financing costs and",
         "severity": "High",
         "detail": "Construction delays, higher financing costs and volatile merchant power prices can strain the balance sheet.",
-        "watch": "Rate-case filings and commission decisions."
+        "watch": "The next catalyst is renewable project completions and the repricing of legacy contracts."
       },
       {
-        "title": "Interest rates",
-        "severity": "High",
-        "detail": "Higher rates raise financing costs and pressure valuations.",
-        "watch": "Debt maturities and cost of new debt."
-      },
-      {
-        "title": "Capital execution",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Large projects can overshoot budgets or schedules.",
-        "watch": "Capex guidance and project milestones."
+        "detail": "The 6.0x trailing earnings and 3.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the -14.1% FCF yield and the peer multiple spread for AES."
       },
       {
-        "title": "Weather and demand",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Weather affects volumes and revenue.",
-        "watch": "Load growth and weather-normalised sales."
+        "detail": "At AES, fuel, operations and financing can move faster than pricing; the current 6.8% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Commodity exposure",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$2B, or -0.8x EBITDA. For The AES, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Regulatory outcome",
         "severity": "Medium",
-        "detail": "Fuel costs can be volatile before they are recovered.",
-        "watch": "Fuel-cost recovery and hedging."
+        "detail": "For The AES, An unfavourable rate case or a disallowed cost can lower the return on a large capital programme. The current revenue base is $13.6B.",
+        "watch": "AES: Rate-case orders, allowed ROE and cost recovery."
       }
     ],
     "watchlist": [
       {
-        "title": "Rate base",
-        "detail": "Approved capital investment is the earnings base."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 1.9% historical CAGR and the current consensus."
       },
       {
-        "title": "Rate-case outcomes",
-        "detail": "Allowed returns and cost recovery drive the model."
+        "title": "Margin evidence",
+        "detail": "Track the 6.8% operating margin and allowed return and cost recovery."
       },
       {
-        "title": "Financing costs",
-        "detail": "Higher rates can pressure both earnings and the multiple."
+        "title": "Cash evidence",
+        "detail": "Track FCF of -$1.5B and net debt/EBITDA of -0.8x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 6.8% margins. The weak link is cash generation.",
-      "What would change the view is the free-cash-flow margin rising above -8.2%, not a single quarter. The key exposure is construction delays, higher financing costs and volatile merchant power prices.",
-      "The scorecard puts the composite at 60/100. Focus on the valuation-to-cash generation spread rather than the average."
+      "The AES combines 12.2% revenue growth, 6.8% operating margin and -$1.5B of free cash flow. The evidence supports a profitable business at a 3.3x EV/EBITDA multiple; the debate is whether allowed return and cost recovery can hold through the next cycle.",
+      "The catalyst to watch is renewable project completions and the repricing of legacy contracts. The shares trade at a discount to regulated utilities because the portfolio is more complex and more levered. For The AES, the view would improve if the capital programme and financing test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much of the capex plan is already approved?",
-      "What happens if the next rate case disappoints?",
-      "How sensitive is the dividend to financing costs?",
-      "Is load growth real or a forecast?"
+      "AES: does 12.2% growth persist after the latest quarter?",
+      "What happens to the 6.8% margin if fuel, operations and financing rises?",
+      "AES: what does the 3.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

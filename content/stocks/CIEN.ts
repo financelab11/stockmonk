@@ -84,7 +84,7 @@ export const CIEN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Ciena's {{pe}} trailing earnings and {{evEbitda}} EBITDA compare with peer medians of 36.6x and 31.0x. The premium is being paid for a margin that has tripled in five quarters, and it is the same bet the whole optical complex is making: Coherent at 44.7x and 36.0x, Lumentum at 49.0x EBITDA, where no earnings multiple is reported. Ciena's 12.3% trailing operating margin is below Lumentum's 23.5% and above Coherent's 12.5%.",
+      "Ciena's 59.9x trailing earnings and 45.6x EBITDA compare with peer medians of 36.6x and 31.0x. The premium is being paid for a margin that has tripled in five quarters, and it is the same bet the whole optical complex is making: Coherent at 44.7x and 36.0x, Lumentum at 49.0x EBITDA, where no earnings multiple is reported. Ciena's 12.3% trailing operating margin is below Lumentum's 23.5% and above Coherent's 12.5%.",
       "The fiscal 2026 estimate of $7.17 implies about 37x, and $10.33 for 2027 about 26x. Those numbers require the 18.0% operating margin to hold through a year in which revenue is estimated to grow 31% to $8.4B. If the margin reverts to the FY2025 level of 4.1%, earnings would fall by roughly two-thirds and the forward multiple would be a trailing one again.",
       "A structural shift in the customer mix toward hyperscalers that buy on capability rather than tender would justify the multiple, because it would make the margin less cyclical. The historical pattern repeating would break it: a carrier capex pause that leaves the fixed cost base underused, as happened in FY2024 when revenue fell 8.5% and the operating margin fell to 4.1%. The 0.4x leverage protects the company; it does not protect the multiple."
     ]
@@ -158,5 +158,97 @@ export const CIEN: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Ciena is 3 companies in Communication Equipment. For Ciena, median peer revenue growth was 103.2%, operating margin 23.5% and return on invested capital 9.5%. Ciena grew 32.6% and earned 12.3%, a -11.2% margin gap to that peer median.",
+      "Ciena's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For Ciena, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 29.2x trailing earnings and 37.4x EV/EBITDA; Ciena trades at 59.9x and 45.6x. For Ciena, the competitive test is whether unit volumes and product mix can keep the 12.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CIEN grew 32.6% against a 103.2% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CIEN earned 12.3% against a 23.5% median peer margin and 9.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Ciena, the industry is product refresh cycles, component supply and enterprise demand; the evidence is gross margin and operating leverage."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Networking Platforms is the growth engine",
+      "thesis": "Revenue compounded at 6.4% from the first to the latest fiscal year, with Networking Platforms at 77.1% of revenue. The current-year consensus expects 34.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CIEN revenue CAGR: 6.4%.",
+        "CIEN latest quarter growth: +37.0%.",
+        "Current-year consensus growth: 34.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "12.3% operating margin is the test",
+      "thesis": "The operating margin is 12.3% against a 23.5% peer median. Return on invested capital was 10.6% versus 9.5% for peers. For Ciena, the margin test is gross margin and operating leverage.",
+      "evidence": [
+        "CIEN operating margin: 12.3%.",
+        "CIEN ROIC: 10.6%.",
+        "CIEN peer median operating margin: 23.5%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "13.5% free-cash-flow margin funds the debate",
+      "thesis": "For Ciena, free cash flow was $814.4M on $6B of revenue, a 13.5% margin. At 45.6x EV/EBITDA versus a five-year median of 23.4x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "CIEN free cash flow: $814.4M.",
+        "CIEN net debt / EBITDA: 0.4x.",
+        "Five-year P/E median: 47.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +37.6% over the past year and +12.3% year to date, ending at $276.41. That is 20.0% of the 52-week range. Ciena's margins tripled before its revenue did: The largest peak-to-trough drawdown in the available year was -54.1%.",
+      "The price is 3.2% above its 50-day average and 158.5% above its 200-day average. For Ciena, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CIEN 1Y +37.6%; YTD +12.3%; five-year cumulative +360.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $267.73; 200-day average $106.93."
+      },
+      {
+        "title": "Risk",
+        "detail": "CIEN maximum drawdown -54.1%; 52-week range $186.39 to $637.51; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Ciena's growth engine durable?",
+      "answer": "Revenue compounded at 6.4% from the first to the latest fiscal year, and the latest quarter grew 37.0%. The current-year consensus looks for 34.8% revenue growth and $7.17 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Ciena can keep growing unit volumes and product mix after the latest reported period."
+    },
+    {
+      "question": "Can the 12.3% operating margin hold?",
+      "answer": "The operating margin is -11.2% below the 23.5% peer median. Return on invested capital was 10.6%, against a 9.5% peer median. For Ciena, the margin test is gross margin and operating leverage, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 45.6x EV/EBITDA, versus a five-year median of 23.4x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For Ciena, the FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

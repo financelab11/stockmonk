@@ -84,7 +84,7 @@ export const DUK: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At {{price}} Duke trades on {{pe}} trailing earnings and {{evEbitda}} EBITDA, against peer medians of 23.2x and 13.3x. The discount is consistent with the lowest EV/EBITDA in the group and a 5.4% return on invested capital below the 5.6% median. On the fiscal 2026 estimate of $6.75 the multiple is about 19x, and on $7.17 for 2027 it is about 18x. Those are ordinary utility numbers, which is the point: the shares are priced as a regulated bond substitute, not as a growth stock.",
+      "At $130.88 Duke trades on 19.9x trailing earnings and 11.2x EBITDA, against peer medians of 23.2x and 13.3x. The discount is consistent with the lowest EV/EBITDA in the group and a 5.4% return on invested capital below the 5.6% median. On the fiscal 2026 estimate of $6.75 the multiple is about 19x, and on $7.17 for 2027 it is about 18x. Those are ordinary utility numbers, which is the point: the shares are priced as a regulated bond substitute, not as a growth stock.",
       "The multiple assumes the capital plan earns its authorised return and that financing costs stay below it. NextEra's 18.3x EBITDA and 21.5x earnings come with a 31.7% operating margin and 8.3% revenue growth; Southern's 13.1x EBITDA comes with 8.3% growth and a 24.2% margin. Duke's 5.8% trailing growth and 27.7% margin sit between them, yet it trades at the bottom of the range. The gap is a statement about rate-case risk and leverage, not about demand.",
       "A re-rating would need a run of rate orders that lift allowed returns above the cost of new debt while the $14.0B capital programme stays on budget. What would break the current price is the reverse: a commission disallowing spend, a construction overrun, or refinancing at a coupon above the authorised return. The 3.3% yield limits the downside for a holder who is paid to wait, but it does not protect the multiple if return on equity slips below 9%."
     ]
@@ -158,5 +158,97 @@ export const DUK: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Duke Energy is 3 companies in Utilities - Regulated Electric. For Duke Energy, median peer revenue growth was 8.3%, operating margin 24.3% and return on invested capital 5.7%. Duke Energy grew 5.8% and earned 27.7%, a 3.4% margin gap to that peer median.",
+      "Duke Energy's position depends on rate base and allowed returns and the cost advantage implied by fuel, operations and financing. For Duke Energy, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 21.8x trailing earnings and 13.9x EV/EBITDA; Duke Energy trades at 19.9x and 11.2x. For Duke Energy, the competitive test is whether rate base and allowed returns can keep the 27.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "DUK grew 5.8% against a 8.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "DUK earned 27.7% against a 24.3% median peer margin and 5.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Duke Energy, the industry is rate cases, power demand and the cost of capital; the evidence is allowed return and cost recovery."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Electric Utilitiesand Infrastructure is the growth engine",
+      "thesis": "Revenue compounded at 4.2% from the first to the latest fiscal year, with Electric Utilitiesand Infrastructure at 90.9% of revenue. Duke Energy's 6.9x trailing P/E is an artefact, not a bargain: The current-year consensus expects 5.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "DUK revenue CAGR: 4.2%.",
+        "DUK latest quarter growth: +9.5%.",
+        "Current-year consensus growth: 5.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "27.7% operating margin is the test",
+      "thesis": "The operating margin is 27.7% against a 24.3% peer median. Return on invested capital was 5.4% versus 5.7% for peers. For Duke Energy, the margin test is allowed return and cost recovery.",
+      "evidence": [
+        "DUK operating margin: 27.7%.",
+        "DUK ROIC: 5.4%.",
+        "DUK peer median operating margin: 24.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-10.1% free-cash-flow margin funds the debate",
+      "thesis": "For Duke Energy, free cash flow was -$3.3B on $32.5B of revenue, a -10.1% margin. At 11.2x EV/EBITDA versus a five-year median of 12.6x, the market is paying for the current cash profile and capital programme and financing.",
+      "evidence": [
+        "DUK free cash flow: -$3.3B.",
+        "DUK net debt / EBITDA: 5.2x.",
+        "Five-year P/E median: 21.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +12.2% over the past year and +15.3% year to date, ending at $130.88. That is 83.7% of the 52-week range. Duke Energy's 6.9x trailing P/E is an artefact, not a bargain: The largest peak-to-trough drawdown in the available year was -26.3%.",
+      "The price is 6.6% above its 50-day average and 24.5% above its 200-day average. For Duke Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "DUK 1Y +12.2%; YTD +15.3%; five-year cumulative +64.0%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $122.80; 200-day average $105.12."
+      },
+      {
+        "title": "Risk",
+        "detail": "DUK maximum drawdown -26.3%; 52-week range $112.40 to $134.49; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Duke Energy's growth engine durable?",
+      "answer": "Revenue compounded at 4.2% from the first to the latest fiscal year, and the latest quarter grew 9.5%. The current-year consensus looks for 5.0% revenue growth and $6.76 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Duke Energy can keep growing rate base and allowed returns after the latest reported period."
+    },
+    {
+      "question": "Can the 27.7% operating margin hold?",
+      "answer": "The operating margin is 3.4% above the 24.3% peer median. Return on invested capital was 5.4%, against a 5.7% peer median. For Duke Energy, the margin test is allowed return and cost recovery, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 11.2x EV/EBITDA, versus a five-year median of 12.6x, the market is capitalising the current cash flow and a path to rate base and allowed returns. For Duke Energy, the FCF yield is -3.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

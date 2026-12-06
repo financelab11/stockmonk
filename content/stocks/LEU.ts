@@ -161,5 +161,97 @@ export const LEU: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Centrus Energy is 3 companies in Uranium. For Centrus Energy, median peer revenue growth was 16.4%, operating margin -357.4% and return on invested capital -7.6%. Centrus Energy grew 0.1% and earned -1.3%, a 356.2% margin gap to that peer median.",
+      "Centrus Energy's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For Centrus Energy, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 66.4x trailing earnings and 42.8x EV/EBITDA; Centrus Energy trades at 23.1x and 170.8x. For Centrus Energy, the competitive test is whether production, realised price and differentials can keep the -1.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "LEU grew 0.1% against a 16.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "LEU earned -1.3% against a -357.4% median peer margin and -7.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Centrus Energy, the industry is commodity prices, OPEC supply and global demand; the evidence is realised price and cash cost."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "LEU & Technical Solutions is the growth engine",
+      "thesis": "Revenue compounded at 12.8% from the first to the latest fiscal year, with LEU & Technical Solutions at 100.0% of revenue. Centrus sells the scarcest step in the nuclear fuel chain: The current-year consensus expects 6.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "LEU revenue CAGR: 12.8%.",
+        "LEU latest quarter growth: -25.9%.",
+        "Current-year consensus growth: 6.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-1.3% operating margin is the test",
+      "thesis": "The operating margin is -1.3% against a -357.4% peer median. Return on invested capital was -0.2% versus -7.6% for peers. For Centrus Energy, the margin test is realised price and cash cost.",
+      "evidence": [
+        "LEU operating margin: -1.3%.",
+        "LEU ROIC: -0.2%.",
+        "LEU peer median operating margin: -357.4%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-65.0% free-cash-flow margin funds the debate",
+      "thesis": "For Centrus Energy, free cash flow was -$295.5M on $454.5M of revenue, a -65.0% margin. At 170.8x EV/EBITDA versus a five-year median of 22.6x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "evidence": [
+        "LEU free cash flow: -$295.5M.",
+        "LEU net debt / EBITDA: -257.9x.",
+        "Five-year P/E median: 28.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -64.9% over the past year and -67.6% year to date, ending at $88.33. That is 4.6% of the 52-week range. Centrus sells the scarcest step in the nuclear fuel chain: The largest peak-to-trough drawdown in the available year was -76.2%.",
+      "The price is -54.8% below its 50-day average and 13.5% above its 200-day average. For Centrus Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "LEU 1Y -64.9%; YTD -67.6%; five-year cumulative +64.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $195.63; 200-day average $77.83."
+      },
+      {
+        "title": "Risk",
+        "detail": "LEU maximum drawdown -76.2%; 52-week range $75.91 to $345.60; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Centrus Energy's growth engine durable?",
+      "answer": "Revenue compounded at 12.8% from the first to the latest fiscal year, and the latest quarter fell 25.9%. The current-year consensus looks for 6.2% revenue growth and $3.56 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Centrus Energy can keep growing production, realised price and differentials after the latest reported period."
+    },
+    {
+      "question": "Can the -1.3% operating margin hold?",
+      "answer": "The operating margin is 356.2% above the -357.4% peer median. Return on invested capital was -0.2%, against a -7.6% peer median. For Centrus Energy, the margin test is realised price and cash cost, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 170.8x EV/EBITDA, versus a five-year median of 22.6x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For Centrus Energy, the FCF yield is -16.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -70,7 +70,7 @@ export const UNP: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "A {{marketCap}} market value at {{price}} leaves Union Pacific on {{pe}} trailing earnings, {{evEbitda}} EV/EBITDA and 25.7x free cash flow, a 3.9% cash yield. Against medians of 29.6x and 20.4x, the shares trade at a discount on both. That is not a judgment on quality: the 40.1% operating margin is unmatched by the other names in the peer list. It is a judgment on growth, which has been 7.4% trailing after four flat years.",
+      "A $177.7B market value at $299.06 leaves Union Pacific on 23.3x trailing earnings, 15.6x EV/EBITDA and 25.7x free cash flow, a 3.9% cash yield. Against medians of 29.6x and 20.4x, the shares trade at a discount on both. That is not a judgment on quality: the 40.1% operating margin is unmatched by the other names in the peer list. It is a judgment on growth, which has been 7.4% trailing after four flat years.",
       "Forward estimates put FY2026 EPS of $13.17 on about 22x and FY2027 EPS of $14.39 on about 20x. Those multiples assume the operating ratio holds and the buyback continues. If volume growth persists, the operating leverage would make the estimates look conservative; if volume returns to flat, the EPS growth has to come from cost and buybacks, and the multiple has less support. The 2.0x leverage gives the company time to find out."
     ]
   },
@@ -143,5 +143,97 @@ export const UNP: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for Railroads. For Union Pacific, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "Union Pacific's position depends on traffic, yield and fuel and the cost advantage implied by fuel, labour and maintenance. For Union Pacific, the industry frame is travel demand, freight volumes and fuel prices. The peer valuation set for Union Pacific does not have a meaningful earnings or EBITDA multiple. For Union Pacific, the competitive test is whether traffic, yield and fuel can keep the 40.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "UNP grew 7.4% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "UNP earned 40.1% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Union Pacific, the industry is travel demand, freight volumes and fuel prices; the evidence is yield versus unit cost."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "1.0% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 1.0% from the first to the latest fiscal year. The current-year consensus expects 11.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "UNP revenue CAGR: 1.0%.",
+        "UNP latest quarter growth: +15.3%.",
+        "Current-year consensus growth: 11.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "40.1% operating margin is the test",
+      "thesis": "The operating margin is 40.1%. Return on invested capital was 15.9%. For Union Pacific, the margin test is yield versus unit cost.",
+      "evidence": [
+        "UNP operating margin: 40.1%.",
+        "UNP ROIC: 15.9%.",
+        "UNP peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "25.4% free-cash-flow margin funds the debate",
+      "thesis": "For Union Pacific, free cash flow was $6.7B on $26.4B of revenue, a 25.4% margin. At 15.6x EV/EBITDA versus a five-year median of 14.0x, the market is paying for the current cash profile and capex and leverage.",
+      "evidence": [
+        "UNP free cash flow: $6.7B.",
+        "UNP net debt / EBITDA: 2.0x.",
+        "Five-year P/E median: 20.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +32.0% over the past year and +30.9% year to date, ending at $299.06. That is 82.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -28.6%.",
+      "The price is 19.0% above its 50-day average and 31.7% above its 200-day average. For Union Pacific, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "UNP 1Y +32.0%; YTD +30.9%; five-year cumulative +43.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $251.40; 200-day average $227.03."
+      },
+      {
+        "title": "Risk",
+        "detail": "UNP maximum drawdown -28.6%; 52-week range $219.98 to $315.99; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Union Pacific's growth engine durable?",
+      "answer": "Revenue compounded at 1.0% from the first to the latest fiscal year, and the latest quarter grew 15.3%. The current-year consensus looks for 11.8% revenue growth and $13.17 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Union Pacific can keep growing traffic, yield and fuel after the latest reported period."
+    },
+    {
+      "question": "Can the 40.1% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for Union Pacific because the available peer set lacks a clean margin match. Return on invested capital was 15.9%. For Union Pacific, the margin test is yield versus unit cost, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 15.6x EV/EBITDA, versus a five-year median of 14.0x, the market is capitalising the current cash flow and a path to traffic, yield and fuel. For Union Pacific, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

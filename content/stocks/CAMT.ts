@@ -162,5 +162,97 @@ export const CAMT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Camtek is 6 companies in Semiconductor Equipment & Materials. For Camtek, median peer revenue growth was 15.8%, operating margin 24.0% and return on invested capital 18.4%. Camtek grew 15.6% and earned 25.8%, a 1.9% margin gap to that peer median.",
+      "Camtek's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Camtek, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 32.7x trailing earnings and 27.3x EV/EBITDA; Camtek trades at 94.2x and 34.7x. For Camtek, the competitive test is whether design wins and content per system can keep the 25.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CAMT grew 15.6% against a 15.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CAMT earned 25.8% against a 24.0% median peer margin and 18.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Camtek, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "22.0% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 22.0% from the first to the latest fiscal year. Camtek inspects the package, not the transistor: The current-year consensus expects 20.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CAMT revenue CAGR: 22.0%.",
+        "CAMT latest quarter growth: not available.",
+        "Current-year consensus growth: 20.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "25.8% operating margin is the test",
+      "thesis": "The operating margin is 25.8% against a 24.0% peer median. Camtek inspects the package, not the transistor: Return on invested capital was 13.2% versus 18.4% for peers. For Camtek, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "CAMT operating margin: 25.8%.",
+        "CAMT ROIC: 13.2%.",
+        "CAMT peer median operating margin: 24.0%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "25.7% free-cash-flow margin funds the debate",
+      "thesis": "For Camtek, free cash flow was $127.5M on $496.1M of revenue, a 25.7% margin. For Camtek, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "CAMT free cash flow: $127.5M.",
+        "CAMT net debt / EBITDA: 0.6x.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -3.0% over the past year and -11.4% year to date, ending at $102.29. That is 11.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -55.8%.",
+      "The price is -17.7% below its 50-day average and 58.2% above its 200-day average. For Camtek, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CAMT 1Y -3.0%; YTD -11.4%; five-year cumulative +126.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $124.33; 200-day average $64.66."
+      },
+      {
+        "title": "Risk",
+        "detail": "CAMT maximum drawdown -55.8%; 52-week range $87.52 to $215.99; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Camtek's growth engine durable?",
+      "answer": "Revenue compounded at 22.0% from the first to the latest fiscal year. The current-year consensus looks for 20.2% revenue growth and $3.61 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Camtek can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 25.8% operating margin hold?",
+      "answer": "The operating margin is 1.9% above the 24.0% peer median. Camtek inspects the package, not the transistor: Return on invested capital was 13.2%, against a 18.4% peer median. For Camtek, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 34.7x EV/EBITDA, the market is capitalising the current cash flow and a path to design wins and content per system. For Camtek, the FCF yield is 2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

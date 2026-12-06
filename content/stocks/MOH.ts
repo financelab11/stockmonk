@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const MOH: StockStory = {
   "ticker": "MOH",
-  "kicker": "Healthcare Services & Devices · Healthcare Plans",
-  "title": "Molina Healthcare: A managed-care company focused on Medicaid and Medicare",
-  "dek": "Molina Healthcare's revenue was flat at $44.1B, at a 0.4% operating margin. The key risk is acuity and rate updates.",
-  "readingMinutes": 10,
+  "kicker": "Healthcare Plans",
+  "title": "Molina Healthcare: Enrollment — -0.9% growth at 0.4% margin",
+  "dek": "$44.1B of revenue, -0.9% growth, 0.4% operating margin. Molina is a managed-care company focused on Medicaid and Medicare, so enrollment, acuity and state rate updates drive margins.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $44.1B, -0.9% year over year.",
-    "Profitability: 0.4% operating margin and -0.1% net margin.",
-    "Cash: $236M free cash flow, a 0.5% margin, against $4.8B of net cash.",
-    "Valuation: no meaningful earnings multiple and 18.2x EV/EBITDA."
+    "MOH growth: revenue -0.9% to $44.1B, with a 13.4% multi-year CAGR.",
+    "MOH profitability: operating margin 0.4%, 1.7% ROIC and -1.2% ROE.",
+    "MOH cash: $236M of free cash flow and $4.8B of net cash.",
+    "MOH valuation: P/E not meaningful and EV/EBITDA 18.2x against 11.1x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1179929/000117992926000005/moh-20251231.htm",
   "irUrl": "https://www.molinahealthcare.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Molina Healthcare's growth engine durable?",
+      "answer": "Revenue compounded at 13.4% from the first to the latest fiscal year, and the latest quarter fell 3.4%. The current-year consensus looks for -1.5% revenue growth and $5.27 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Membership and margin."
+    },
+    {
+      "question": "Can the 0.4% operating margin hold?",
+      "answer": "The operating margin is -3.0% below the 3.4% peer median. Return on invested capital was 1.7%, against a 10.7% peer median. For Molina Healthcare, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 18.2x EV/EBITDA, versus a five-year median of 5.9x, the market is capitalising the current cash flow and a path to patients, price and patent life. Molina Healthcare: The FCF yield is 2.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Molina Healthcare is 5 companies in Healthcare Plans. Molina Healthcare: Median peer revenue growth was 6.8%, operating margin 3.4% and return on invested capital 10.7%. Molina Healthcare grew -0.9% and earned 0.4%, a -3.0% margin gap to that peer median.",
+      "Medicaid managed-care footprint. For Molina Healthcare, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 16.5x trailing earnings and 11.1x EV/EBITDA; Molina Healthcare trades at not available and 18.2x. The competitive test is whether patients, price and patent life can keep the 0.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "MOH grew -0.9% against a 6.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "MOH earned 0.4% against a 3.4% median peer margin and 10.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Medicaid managed-care footprint."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Medicare is the growth engine",
+      "thesis": "Revenue compounded at 13.4% from the first to the latest fiscal year, with Medicare at 3.4% of revenue. The current-year consensus expects -1.5% growth, a third-party estimate that assumes Membership and margin.",
+      "evidence": [
+        "MOH revenue CAGR: 13.4%.",
+        "MOH latest quarter growth: -3.4%.",
+        "Current-year consensus growth: -1.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "0.4% operating margin is the test",
+      "thesis": "The operating margin is 0.4% against a 3.4% peer median. Return on invested capital was 1.7% versus 10.7% for peers. Medicaid managed-care footprint.",
+      "evidence": [
+        "MOH operating margin: 0.4%.",
+        "MOH ROIC: 1.7%.",
+        "MOH peer median operating margin: 3.4%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "0.5% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $236M on $44.1B of revenue, a 0.5% margin. At 18.2x EV/EBITDA versus a five-year median of 5.9x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "MOH free cash flow: $236M.",
+        "MOH net debt / EBITDA: -14.4x.",
+        "Five-year P/E median: 17.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +43.8% over the past year and +16.8% year to date, ending at $208.51. That is 70.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -70.0%.",
+      "The price is 3.5% above its 50-day average and -21.8% below its 200-day average. For Molina Healthcare, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "MOH 1Y +43.8%; YTD +16.8%; five-year cumulative -26.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $201.52; 200-day average $266.66."
+      },
+      {
+        "title": "Risk",
+        "detail": "MOH maximum drawdown -70.0%; 52-week range $121.06 to $244.89; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Molina Healthcare's revenue was flat at $44.1B at a 0.4% operating margin, generating $236M of free cash flow. The latest quarter (Q3 FY26) fell 3.4%.",
-      "Revenue is reported as one consolidated line. The catalyst is membership and margin. The exposure is acuity and rate updates. Without a segment split, the consolidated margin is the cleanest unit of analysis.",
-      "At $208.51, the equity is worth $10.9B, or no meaningful earnings multiple and 18.2x EV/EBITDA. The stock is 71% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "Molina is a managed-care company focused on Medicaid and Medicare, so enrollment, acuity and state rate updates drive margins. Revenue was $44.1B, -0.9% year over year, at a 0.4% operating margin and $236M of free cash flow. The latest quarter (Q3 FY26) fell 3.4%.",
+      "Medicare at 3.4%. The operating margin is 0.4% against a 3.4% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $208.51, the equity is worth $10.9B. Trailing earnings are not meaningful and 18.2x EV/EBITDA compare with peer medians of 16.5x and 11.1x. Molina Healthcare: The 18.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Molina is a managed-care company focused on Medicaid and Medicare, so enrollment, acuity and state rate updates drive margins."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Molina Healthcare, Inc. provides managed healthcare services to low-income families and individuals under the Medicaid and Medicare programs and through the state insurance marketplaces in the United States.",
-      "Medical claims absorb the bulk of premium revenue, leaving a 0.4% operating margin. That is 3.0 points below the peer median of 3.4%. A few points of medical-cost trend can wipe out the profit.",
-      "Capital is regulated and held against medical reserves, so the medical loss ratio and reserve development matter more than capex. Return on equity was -1.2%."
+      "Molina Healthcare, Inc. provides managed healthcare services to low-income families and individuals under the Medicaid and Medicare programs and through the state insurance marketplaces in the United States. The reported mix is Medicare at 3.4%. ",
+      "For Molina Healthcare, the revenue engine is launch uptake, price and patient access. At MOH, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. The operating margin was 0.4%. Medicare is the largest segment at 3.4% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "Medicare at 3.4%. The largest segment is 3.4% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Operating margin 0.4%. Medical claims are the main cost line, so the medical loss ratio or combined ratio is the bridge to profit."
+        "detail": "MOH operating margin 0.4%; R&D, manufacturing and commercial spend are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Reserves and the investment portfolio are the capital base; ROE -1.2%."
+        "detail": "MOH capex was 0.2% of revenue; $4.8B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Premium revenue is set at enrollment; medical claims decide the margin. The edge is medicaid managed-care footprint.",
-      "The insurer keeps the difference between premium revenue and medical claims. The margin is thin enough that a few points of medical-cost trend can wipe out the profit. Membership mix and rate filings are the other variables to watch."
+      "The mix is Medicare at 3.4%. At MOH, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Operating margin was 0.4%.",
+      "Medicaid managed-care footprint. Return on invested capital was 1.7%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 13.4% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) fell 3.4% year over year. The current-year consensus looks for $44.7B of revenue and $5.27 of EPS.",
-      "The next leg depends on membership and margin. The top line is shrinking, so the margin has to be defended on a smaller base. The next filing should show whether the pace came from demand, pricing or acquisitions."
+      "Revenue compounded at 13.4% from the first to the latest fiscal year for Molina Healthcare. The latest quarter (Q3 FY26) fell 3.4%. The current-year consensus looks for -1.5% revenue growth and $5.27 of EPS.",
+      "Medicare is 3.4% of revenue and the largest source of incremental growth. Membership and margin.",
+      "The next evidence is the reported revenue run rate of $44.1B against the 13.4% historical CAGR and the +43.8% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Enrollment",
-        "detail": "Membership growth expands the premium base, but only if the risk mix is priced correctly. Revenue growth is -0.9%."
+        "title": "Base",
+        "detail": "Revenue $44.1B and -0.9% TTM growth."
       },
       {
-        "title": "Premium rates",
-        "detail": "Rate filings and renewals determine revenue per member against expected medical cost. The operating margin is 0.4%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth -3.4%."
       },
       {
-        "title": "Medical cost management",
-        "detail": "Network, utilization and pharmacy programmes determine how much of the premium survives claims. Return on invested capital is 1.7%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth -1.5%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 6.0% in FY2018 to 1.7% in FY2025. The trailing operating margin is 0.4%, the net margin is -0.1%, and diluted EPS is -$0.68, down 104.2% year over year.",
-      "Return on equity is negative because the equity base is negative; the 1.7% return on invested capital is the operating measure that matters. For a managed-care insurer, the medical loss ratio and reserve development are the better tests of return quality."
+      "Revenue moved from $18.9B in FY2018 to $45.4B in FY2025. The operating margin contracted from 6.0% to 1.7%. The latest quarter (Q3 FY26) fell 3.4% and earned 1.0%.",
+      "Net margin was -0.1%, and diluted EPS was -$0.68, -104.2% year over year. Molina Healthcare: Stock-based compensation was 0.1% of revenue, part of the gap between operating and free cash flow. MOH cash conversion was -3.2%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $44.1B and the latest quarter fell 3.4%; the operating margin of 0.4% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $44.1B and -0.9% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating 0.4%, net -0.1%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE -1.2% and ROIC 1.7%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was $236M, or 0.5% of revenue. Operating cash flow covered -113.3% of net income; working capital is absorbing part of the reported profit. Capex absorbed 0.2% of revenue, which is low relative to the revenue base.",
-      "For a managed-care insurer, reserves and investment income matter more than net debt. The balance sheet is a source of flexibility rather than a constraint."
+      "Molina Healthcare generated $236M, a 0.5% margin. Capital expenditure was $101M, or 0.2% of revenue. Operating cash flow covered -113.3% of net income, which is the first test of earnings quality.",
+      "Net debt is -$4.8B, or -14.4x EBITDA. Interest cover was 0.8x. Molina Healthcare bought back 9.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is cash runway and milestone payments: the 0.5% FCF margin and -$4.8B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "MOH FCF $236M and FCF margin 0.5%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "MOH $4.8B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "MOH capex $101M; buybacks $1B; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $208.51, the shares trade at no meaningful earnings multiple and 18.2x EV/EBITDA, with a 2.2% free-cash-flow yield. What matters is whether the current multiple is above or below the company's own history.",
-      "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
+      "The shares trade at no meaningful trailing P/E and 18.2x EV/EBITDA, versus peer medians of 16.5x and 11.1x. The five-year P/E range is 6.5x to 29.4x, with a median of 17.4x. On EV/EBITDA the stock is 63.8% above the peer median.",
+      "On the current-year consensus EPS of $5.27, the shares trade at 39.5x, which is a third-party estimate rather than a company forecast. Molina Healthcare: 18.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.2% and the earnings yield is not meaningful."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "MOH P/E not meaningful; EV/EBITDA 18.2x; EV/Sales 0.1x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 17.4x; EV/EBITDA median 5.9x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 2.2%; forward P/E 39.5x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the third-party consensus carry a mean target of $219.53, 5.3% above the latest close. The range runs from $163.00 to $266.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $44.7B of revenue and $5.27 of EPS. EPS estimates are little changed over 30 days and up 0.6% over 90 days. That implies 1.4% growth from the trailing base."
+      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $219.53, with a range of $163.00 to $266.00. That is the third-party view for Molina Healthcare dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $44.7B of revenue and $5.27 of EPS, implying -1.5% revenue growth. The next fiscal year is $47.6B and $9.54. EPS estimates are -0.0% over 30 days and +0.6% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 18.2x EV/EBITDA and 2.2% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "MOH target range $163.00 to $266.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "MOH 30-day EPS revision -0.0%; 90-day +0.6%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "17 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is membership and margin versus acuity and rate updates.",
+    "intro": "Molina Healthcare's thesis is exposed to clinical readouts, regulatory approval and payer access. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Acuity and rate updates",
         "severity": "High",
-        "detail": "The main risk is acuity and rate updates.",
-        "watch": "Medical loss ratio, utilization and acuity."
+        "detail": "Acuity and rate updates.",
+        "watch": "Membership and margin."
       },
       {
-        "title": "Policy and reimbursement",
-        "severity": "High",
-        "detail": "ACA subsidies, Medicaid rates and Medicare rules can change membership and revenue per member.",
-        "watch": "Rate notices, subsidy policy and enrollment mix."
-      },
-      {
-        "title": "Risk mix",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "A sicker or older membership raises claims without a matching rate increase.",
-        "watch": "Risk scores, segment mix and renewals."
+        "detail": "The not available trailing earnings and 18.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.2% FCF yield and the peer multiple spread for MOH."
       },
       {
-        "title": "Competition",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Benefit design and provider networks can win or lose members at renewal.",
-        "watch": "Retention, membership and bid pricing."
+        "detail": "At MOH, R&D, manufacturing and commercial spend can move faster than pricing; the current 0.4% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$4.8B, or -14.4x EBITDA. For Molina Healthcare, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Clinical or regulatory failure",
         "severity": "Medium",
-        "detail": "Managed-care multiples move with medical cost trend and policy risk.",
-        "watch": "Medical loss ratio and forward guidance."
+        "detail": "For Molina Healthcare, A trial miss or a regulatory delay can remove a large part of the pipeline value and the launch case. The current revenue base is $44.1B.",
+        "watch": "MOH: Trial endpoints, regulatory filings and label breadth."
       }
     ],
     "watchlist": [
       {
-        "title": "Medical loss ratio",
-        "detail": "The share of premium paid out in claims is the cleanest margin signal."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 13.4% historical CAGR and the current consensus."
       },
       {
-        "title": "Membership",
-        "detail": "Growth only helps if the new members are priced for their risk."
+        "title": "Margin evidence",
+        "detail": "Track the 0.4% operating margin and launch curve versus R&D and SG&A."
       },
       {
-        "title": "Rate filings",
-        "detail": "Approved rates versus cost trend determine next year's margin."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $236M and net debt/EBITDA of -14.4x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on balance sheet and the durability of 0.4% margins. The weak link is growth.",
-      "What would change the view is organic growth returning above 3.0%, not a single quarter. The key exposure is acuity and rate updates.",
-      "The composite of 42/100 blends a strong balance sheet reading with a weak growth one; the gap is the story."
+      "Molina Healthcare combines -0.9% revenue growth, 0.4% operating margin and $236M of free cash flow. Molina Healthcare: The evidence supports a profitable business at a 18.2x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "The catalyst to watch is Membership and margin. For Molina Healthcare, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "Is medical cost trend running above or below premium rates?",
-      "How much of membership growth is lower-margin business?",
-      "What happens if ACA subsidies change?",
-      "How much of the multiple depends on policy stability?"
+      "MOH: does -0.9% growth persist after the latest quarter?",
+      "What happens to the 0.4% margin if R&D, manufacturing and commercial spend rises?",
+      "MOH: what does the 18.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

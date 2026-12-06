@@ -71,7 +71,7 @@ export const HWM: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "{{marketCap}} is what the market pays for Howmet at {{price}}: {{pe}} trailing earnings, {{evEbitda}} EV/EBITDA and 45.0x free cash flow, a 2.2% cash yield. Peer medians are 29.6x and 19.3x. GE Aerospace, at 36.6x and 29.8x with a 20.3% operating margin, is the closest large comparison; Howmet is more expensive on earnings and roughly level on EBITDA despite a higher margin. The earnings premium is therefore about the durability of the sole-source position rather than about faster growth.",
+      "$88B is what the market pays for Howmet at $221.29: 42.9x trailing earnings, 30.2x EV/EBITDA and 45.0x free cash flow, a 2.2% cash yield. Peer medians are 29.6x and 19.3x. GE Aerospace, at 36.6x and 29.8x with a 20.3% operating margin, is the closest large comparison; Howmet is more expensive on earnings and roughly level on EBITDA despite a higher margin. The earnings premium is therefore about the durability of the sole-source position rather than about faster growth.",
       "Forward estimates put FY2026 EPS of $5.50 on about 40x and FY2027 EPS of $6.65 on about 33x. Those multiples require the margin to hold and the build rate to keep rising. The shares have returned 9.4% over a year in which revenue grew 22.0%, which is the signature of multiple compression: the earnings rose and the multiple fell. At 33x forward earnings, the multiple has further to fall if growth slows."
     ]
   },
@@ -144,5 +144,97 @@ export const HWM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Howmet Aerospace is 6 companies in Aerospace & Defense. For Howmet Aerospace, median peer revenue growth was 19.9%, operating margin 11.0% and return on invested capital 12.9%. Howmet Aerospace grew 22.0% and earned 28.1%, a 17.0% margin gap to that peer median.",
+      "Howmet Aerospace's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Howmet Aerospace, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.0x trailing earnings and 18.5x EV/EBITDA; Howmet Aerospace trades at 42.9x and 30.2x. For Howmet Aerospace, the competitive test is whether backlog, price and utilisation can keep the 28.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "HWM grew 22.0% against a 19.9% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "HWM earned 28.1% against a 11.0% median peer margin and 12.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Howmet Aerospace, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Engine Products is the growth engine",
+      "thesis": "Revenue compounded at 2.9% from the first to the latest fiscal year, with Engine Products at 52.4% of revenue. The current-year consensus expects 24.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "HWM revenue CAGR: 2.9%.",
+        "HWM latest quarter growth: +29.4%.",
+        "Current-year consensus growth: 24.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "28.1% operating margin is the test",
+      "thesis": "The operating margin is 28.1% against a 11.0% peer median. Return on invested capital was 21.1% versus 12.9% for peers. For Howmet Aerospace, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "HWM operating margin: 28.1%.",
+        "HWM ROIC: 21.1%.",
+        "HWM peer median operating margin: 11.0%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "19.8% free-cash-flow margin funds the debate",
+      "thesis": "For Howmet Aerospace, free cash flow was $1.9B on $9.7B of revenue, a 19.8% margin. At 30.2x EV/EBITDA versus a five-year median of 34.3x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "HWM free cash flow: $1.9B.",
+        "HWM net debt / EBITDA: 1.4x.",
+        "Five-year P/E median: 66.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +11.6% over the past year and +4.8% year to date, ending at $221.29. That is 29.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -36.5%.",
+      "The price is -10.4% below its 50-day average and 49.9% above its 200-day average. For Howmet Aerospace, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "HWM 1Y +11.6%; YTD +4.8%; five-year cumulative +719.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $247.00; 200-day average $147.60."
+      },
+      {
+        "title": "Risk",
+        "detail": "HWM maximum drawdown -36.5%; 52-week range $183.52 to $310.00; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Howmet Aerospace's growth engine durable?",
+      "answer": "Revenue compounded at 2.9% from the first to the latest fiscal year, and the latest quarter grew 29.4%. The current-year consensus looks for 24.9% revenue growth and $5.50 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Howmet Aerospace can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 28.1% operating margin hold?",
+      "answer": "The operating margin is 17.0% above the 11.0% peer median. Return on invested capital was 21.1%, against a 12.9% peer median. For Howmet Aerospace, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 30.2x EV/EBITDA, versus a five-year median of 34.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Howmet Aerospace, the FCF yield is 2.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

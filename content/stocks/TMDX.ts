@@ -161,5 +161,97 @@ export const TMDX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for TransMedics Group is 6 companies in Medical Devices. For TransMedics Group, median peer revenue growth was 9.4%, operating margin 16.1% and return on invested capital 9.5%. TransMedics Group grew 28.5% and earned 11.9%, a -4.2% margin gap to that peer median.",
+      "TransMedics Group's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For TransMedics Group, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 28.3x trailing earnings and 22.5x EV/EBITDA; TransMedics Group trades at 23.1x and 25.8x. For TransMedics Group, the competitive test is whether patients, price and patent life can keep the 11.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "TMDX grew 28.5% against a 9.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "TMDX earned 11.9% against a 16.1% median peer margin and 9.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For TransMedics Group, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Ocs Transplant Revenue is the growth engine",
+      "thesis": "Revenue compounded at 70.2% from the first to the latest fiscal year, with Ocs Transplant Revenue at 99.3% of revenue. The current-year consensus expects 26.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "TMDX revenue CAGR: 70.2%.",
+        "TMDX latest quarter growth: +41.1%.",
+        "Current-year consensus growth: 26.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "11.9% operating margin is the test",
+      "thesis": "The operating margin is 11.9% against a 16.1% peer median. Return on invested capital was 8.6% versus 9.5% for peers. For TransMedics Group, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "TMDX operating margin: 11.9%.",
+        "TMDX ROIC: 8.6%.",
+        "TMDX peer median operating margin: 16.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "6.1% free-cash-flow margin funds the debate",
+      "thesis": "For TransMedics Group, free cash flow was $44.7M on $727.7M of revenue, a 6.1% margin. At 25.8x EV/EBITDA versus a five-year median of 49.6x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "TMDX free cash flow: $44.7M.",
+        "TMDX net debt / EBITDA: -0.4x.",
+        "Five-year P/E median: 27.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -36.2% over the past year and -21.8% year to date, ending at $95.97. That is 37.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -67.5%.",
+      "The price is 19.1% above its 50-day average and -10.3% below its 200-day average. For TransMedics Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "TMDX 1Y -36.2%; YTD -21.8%; five-year cumulative +325.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $80.55; 200-day average $107.00."
+      },
+      {
+        "title": "Risk",
+        "detail": "TMDX maximum drawdown -67.5%; 52-week range $60.10 to $156.00; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is TransMedics Group's growth engine durable?",
+      "answer": "Revenue compounded at 70.2% from the first to the latest fiscal year, and the latest quarter grew 41.1%. The current-year consensus looks for 26.7% revenue growth and $1.67 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether TransMedics Group can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 11.9% operating margin hold?",
+      "answer": "The operating margin is -4.2% below the 16.1% peer median. Return on invested capital was 8.6%, against a 9.5% peer median. For TransMedics Group, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 25.8x EV/EBITDA, versus a five-year median of 49.6x, the market is capitalising the current cash flow and a path to patients, price and patent life. For TransMedics Group, the FCF yield is 1.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

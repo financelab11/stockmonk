@@ -153,5 +153,97 @@ export const UPST: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Upstart Holdings is 6 companies in Credit Services. For Upstart Holdings, median peer revenue growth was 11.8%, operating margin 47.1% and return on invested capital 12.9%. Upstart Holdings grew 38.6% and earned 4.6%, a -42.5% margin gap to that peer median.",
+      "Upstart Holdings's position depends on payment volume and take rate and the cost advantage implied by processing, credit losses and sales. For Upstart Holdings, the industry frame is consumer spending, digital payments and credit conditions. Peers trade at 20.5x trailing earnings and 20.5x EV/EBITDA; Upstart Holdings trades at 26.5x and 37.6x. For Upstart Holdings, the competitive test is whether payment volume and take rate can keep the 4.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "UPST grew 38.6% against a 11.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "UPST earned 4.6% against a 47.1% median peer margin and 12.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Upstart Holdings, the industry is consumer spending, digital payments and credit conditions; the evidence is take rate and credit normalisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "36.7% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 36.7% from the first to the latest fiscal year. The current-year consensus expects 29.6% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "UPST revenue CAGR: 36.7%.",
+        "UPST latest quarter growth: +33.7%.",
+        "Current-year consensus growth: 29.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "4.6% operating margin is the test",
+      "thesis": "The operating margin is 4.6% against a 47.1% peer median. Return on invested capital was 1.7% versus 12.9% for peers. For Upstart Holdings, the margin test is take rate and credit normalisation.",
+      "evidence": [
+        "UPST operating margin: 4.6%.",
+        "UPST ROIC: 1.7%.",
+        "UPST peer median operating margin: 47.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-14.0% free-cash-flow margin funds the debate",
+      "thesis": "For Upstart Holdings, free cash flow was -$187M on $1.3B of revenue, a -14.0% margin. At 37.6x EV/EBITDA versus a five-year median of 60.7x, the market is paying for the current cash profile and settlement balances and credit losses.",
+      "evidence": [
+        "UPST free cash flow: -$187M.",
+        "UPST net debt / EBITDA: 17.9x.",
+        "Five-year P/E median: 63.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -60.6% over the past year and -62.0% year to date, ending at $17.44. That is 5.2% of the 52-week range. Upstart's marketplace only works while its bank partners keep buying loans: The largest peak-to-trough drawdown in the available year was -82.4%.",
+      "The price is -34.6% below its 50-day average and -61.2% below its 200-day average. For Upstart Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "UPST 1Y -60.6%; YTD -62.0%; five-year cumulative -90.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $26.66; 200-day average $44.98."
+      },
+      {
+        "title": "Risk",
+        "detail": "UPST maximum drawdown -82.4%; 52-week range $15.54 to $52.10; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Upstart Holdings's growth engine durable?",
+      "answer": "Revenue compounded at 36.7% from the first to the latest fiscal year, and the latest quarter grew 33.7%. The current-year consensus looks for 29.6% revenue growth and $1.84 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Upstart Holdings can keep growing payment volume and take rate after the latest reported period."
+    },
+    {
+      "question": "Can the 4.6% operating margin hold?",
+      "answer": "The operating margin is -42.5% below the 47.1% peer median. Return on invested capital was 1.7%, against a 12.9% peer median. For Upstart Holdings, the margin test is take rate and credit normalisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 37.6x EV/EBITDA, versus a five-year median of 60.7x, the market is capitalising the current cash flow and a path to payment volume and take rate. For Upstart Holdings, the FCF yield is -10.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

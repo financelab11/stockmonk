@@ -105,7 +105,7 @@ export const INSM: StockStory = {
         "title": "Launch execution",
         "severity": "High",
         "detail": "Brensocatib has to reach a much larger prescriber base than Arikayce. A slow launch leaves the expanded cost base without the revenue to support it.",
-        "watch": "Quarterly revenue, prescription trends and the number of active prescribers."
+        "watch": "Insmed is spending a launch-sized budget to become a two-drug company: Quarterly revenue, prescription trends and the number of active prescribers."
       },
       {
         "title": "Payer coverage",
@@ -122,7 +122,7 @@ export const INSM: StockStory = {
       {
         "title": "Competition",
         "severity": "Medium",
-        "detail": "Other companies are developing treatments for bronchiectasis and MAC lung disease. A competitor with a better profile or a lower price would limit share.",
+        "detail": "Other companies are developing treatments for bronchiectasis and MAC lung disease. Insmed is spending a launch-sized budget to become a two-drug company: A competitor with a better profile or a lower price would limit share.",
         "watch": "Competitor data, approvals and pricing."
       },
       {
@@ -161,5 +161,97 @@ export const INSM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-25"
+  "narrativeUpdatedAt": "2026-11-25",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Insmed is 6 companies in Biotechnology. For Insmed, median peer revenue growth was 26.0%, operating margin 28.8% and return on invested capital -0.4%. Insmed grew 240.0% and earned -37.1%, a -65.9% margin gap to that peer median.",
+      "Insmed's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Insmed, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 33.0x trailing earnings and 27.7x EV/EBITDA; Insmed trades at not available and not available. For Insmed, the competitive test is whether patients, price and patent life can keep the -37.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "INSM grew 240.0% against a 26.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "INSM earned -37.1% against a 28.8% median peer margin and -0.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Insmed, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "80.2% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 80.2% from the first to the latest fiscal year. The current-year consensus expects 206.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "INSM revenue CAGR: 80.2%.",
+        "INSM latest quarter growth: +268.4%.",
+        "Current-year consensus growth: 206.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-37.1% operating margin is the test",
+      "thesis": "The operating margin is -37.1% against a 28.8% peer median. Return on invested capital was -35.0% versus -0.4% for peers. For Insmed, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "INSM operating margin: -37.1%.",
+        "INSM ROIC: -35.0%.",
+        "INSM peer median operating margin: 28.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-41.3% free-cash-flow margin funds the debate",
+      "thesis": "For Insmed, free cash flow was -$627.6M on $1.5B of revenue, a -41.3% margin. For Insmed, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "INSM free cash flow: -$627.6M.",
+        "INSM net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -19.3% over the past year and -3.7% year to date, ending at $170.55. That is 65.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -61.4%.",
+      "The price is 32.7% above its 50-day average and 197.2% above its 200-day average. For Insmed, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "INSM 1Y -19.3%; YTD -3.7%; five-year cumulative +539.0%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $128.48; 200-day average $57.38."
+      },
+      {
+        "title": "Risk",
+        "detail": "INSM maximum drawdown -61.4%; 52-week range $90.39 to $212.75; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Insmed's growth engine durable?",
+      "answer": "Revenue compounded at 80.2% from the first to the latest fiscal year, and the latest quarter grew 268.4%. The current-year consensus looks for 206.9% revenue growth and -$1.64 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Insmed can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the -37.1% operating margin hold?",
+      "answer": "The operating margin is -65.9% below the 28.8% peer median. Return on invested capital was -35.0%, against a -0.4% peer median. For Insmed, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Insmed, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

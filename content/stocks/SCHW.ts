@@ -160,5 +160,97 @@ export const SCHW: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for The Charles Schwab is 6 companies in Capital Markets. For The Charles Schwab, median peer revenue growth was 28.8%, operating margin 36.6% and return on invested capital 6.3%. The Charles Schwab grew 18.1% and earned 51.0%, a 14.4% margin gap to that peer median.",
+      "The Charles Schwab's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For The Charles Schwab, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 14.8x trailing earnings and 16.9x EV/EBITDA; The Charles Schwab trades at 15.2x and not available. For The Charles Schwab, the competitive test is whether assets under management and fee rate can keep the 51.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "SCHW grew 18.1% against a 28.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "SCHW earned 51.0% against a 36.6% median peer margin and 6.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For The Charles Schwab, the industry is asset flows, fundraising and capital-markets exits; the evidence is fee rate and compensation ratio."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Investor Services is the growth engine",
+      "thesis": "Revenue compounded at 13.1% from the first to the latest fiscal year, with Investor Services at 79.4% of revenue. The current-year consensus expects 17.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "SCHW revenue CAGR: 13.1%.",
+        "SCHW latest quarter growth: +16.9%.",
+        "Current-year consensus growth: 17.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "51.0% operating margin is the test",
+      "thesis": "The operating margin is 51.0% against a 36.6% peer median. Return on invested capital was 11.9% versus 6.3% for peers. For The Charles Schwab, the margin test is fee rate and compensation ratio.",
+      "evidence": [
+        "SCHW operating margin: 51.0%.",
+        "SCHW ROIC: 11.9%.",
+        "SCHW peer median operating margin: 36.6%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "43.2% free-cash-flow margin funds the debate",
+      "thesis": "For The Charles Schwab, free cash flow was $11.7B on $27.1B of revenue, a 43.2% margin. For The Charles Schwab, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "SCHW free cash flow: $11.7B.",
+        "SCHW net debt / EBITDA: not available.",
+        "Five-year P/E median: 18.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +2.6% over the past year and -6.4% year to date, ending at $93.82. That is 32.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -46.6%.",
+      "The price is -1.2% below its 50-day average and 29.2% above its 200-day average. For The Charles Schwab, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "SCHW 1Y +2.6%; YTD -6.4%; five-year cumulative +31.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $94.96; 200-day average $72.60."
+      },
+      {
+        "title": "Risk",
+        "detail": "SCHW maximum drawdown -46.6%; 52-week range $83.96 to $114.53; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is The Charles Schwab's growth engine durable?",
+      "answer": "Revenue compounded at 13.1% from the first to the latest fiscal year, and the latest quarter grew 16.9%. The current-year consensus looks for 17.5% revenue growth and $6.44 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Charles Schwab can keep growing assets under management and fee rate after the latest reported period."
+    },
+    {
+      "question": "Can the 51.0% operating margin hold?",
+      "answer": "The operating margin is 14.4% above the 36.6% peer median. Return on invested capital was 11.9%, against a 6.3% peer median. For The Charles Schwab, the margin test is fee rate and compensation ratio, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For The Charles Schwab, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

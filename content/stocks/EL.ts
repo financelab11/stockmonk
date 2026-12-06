@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const EL: StockStory = {
   "ticker": "EL",
-  "kicker": "Consumer Retail & Leisure · Household & Personal Products",
-  "title": "The Estée Lauder Companies: 6.7% margins and the price being paid",
-  "dek": "The Estée Lauder Companies' revenue rose 5.8% to $15.3B, at a 6.7% operating margin. The key risk is travel retail and China.",
-  "readingMinutes": 10,
+  "kicker": "Household & Personal Products",
+  "title": "The Estée Lauder Companies: Travel retail — 5.8% growth at 6.7% margin",
+  "dek": "$15.3B of revenue, 5.8% growth, 6.7% operating margin. Estee Lauder sells prestige beauty, so travel retail, China and brand innovation drive growth.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $15.3B, +5.8% year over year.",
-    "Profitability: 6.7% operating margin and 2.4% net margin.",
-    "Cash: $1.5B free cash flow, a 9.9% margin, against $3.6B of net debt.",
-    "Valuation: 77.4x trailing earnings and 17.7x EV/EBITDA."
+    "EL growth: revenue +5.8% to $15.3B, with a 0.2% multi-year CAGR.",
+    "EL profitability: operating margin 6.7%, 4.7% ROIC and 9.1% ROE.",
+    "EL cash: $1.5B of free cash flow and $3.6B of net debt.",
+    "EL valuation: P/E 77.4x and EV/EBITDA 17.7x against 20.0x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1001250/000100125026000041/el-20260630.htm",
   "irUrl": "https://www.elcompanies.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is The Estée Lauder Companies's growth engine durable?",
+      "answer": "Revenue compounded at 0.2% from the first to the latest fiscal year, and the latest quarter grew 6.7%. The current-year consensus looks for 5.5% revenue growth and $3.43 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Brand innovation and margin."
+    },
+    {
+      "question": "Can the 6.7% operating margin hold?",
+      "answer": "The operating margin is -6.6% below the 13.3% peer median. Return on invested capital was 4.7%, against a 12.5% peer median. For The Estée Lauder Companies, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 17.7x EV/EBITDA, versus a five-year median of 10.5x, the market is capitalising the current cash flow and a path to traffic, basket and price. The Estée Lauder Companies: The FCF yield is 5.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for The Estée Lauder Companies is 6 companies in Household & Personal Products. Median peer revenue growth was 2.6%, operating margin 13.3% and return on invested capital 12.5%. The Estée Lauder Companies grew 5.8% and earned 6.7%, a -6.6% margin gap to that peer median.",
+      "Prestige beauty brands. For The Estée Lauder Companies, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 33.9x trailing earnings and 20.0x EV/EBITDA; The Estée Lauder Companies trades at 77.4x and 17.7x. The competitive test is whether traffic, basket and price can keep the 6.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "EL grew 5.8% against a 2.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "EL earned 6.7% against a 13.3% median peer margin and 12.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Prestige beauty brands."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "0.2% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 0.2% from the first to the latest fiscal year. The current-year consensus expects 5.5% growth, a third-party estimate that assumes Brand innovation and margin.",
+      "evidence": [
+        "EL revenue CAGR: 0.2%.",
+        "EL latest quarter growth: +6.7%.",
+        "Current-year consensus growth: 5.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "6.7% operating margin is the test",
+      "thesis": "The operating margin is 6.7% against a 13.3% peer median. Return on invested capital was 4.7% versus 12.5% for peers. Prestige beauty brands.",
+      "evidence": [
+        "EL operating margin: 6.7%.",
+        "EL ROIC: 4.7%.",
+        "EL peer median operating margin: 13.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "9.9% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $1.5B on $15.3B of revenue, a 9.9% margin. At 17.7x EV/EBITDA versus a five-year median of 10.5x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "EL free cash flow: $1.5B.",
+        "EL net debt / EBITDA: 2.0x.",
+        "Five-year P/E median: 18.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +22.6% over the past year and +8.8% year to date, ending at $114.94. That is 87.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -84.7%.",
+      "The price is 28.0% above its 50-day average and -35.9% below its 200-day average. For The Estée Lauder Companies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "EL 1Y +22.6%; YTD +8.8%; five-year cumulative -61.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $89.79; 200-day average $179.45."
+      },
+      {
+        "title": "Risk",
+        "detail": "EL maximum drawdown -84.7%; 52-week range $66.22 to $121.64; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "The Estée Lauder Companies' revenue rose 5.8% to $15.3B at a 6.7% operating margin, generating $1.5B of free cash flow. The latest quarter (Q1 FY27) grew 6.7%.",
-      "Revenue is reported as one consolidated line. Other Countries is the largest geography at 49.0% of revenue. What could lift the return is brand innovation and margin. The thing to watch is travel retail and China.",
-      "At $114.94, the equity is worth $28.5B, or 77.4x trailing earnings and 17.7x EV/EBITDA. The earnings multiple is 128.0% above the 33.9x peer median. The stock is 88% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "Estee Lauder sells prestige beauty, so travel retail, China and brand innovation drive growth. Revenue was $15.3B, +5.8% year over year, at a 6.7% operating margin and $1.5B of free cash flow. The latest quarter (Q1 FY27) grew 6.7%.",
+      "The Estée Lauder Companies reports a single consolidated revenue line. Other Countries is 49.0% of revenue. The operating margin is 6.7% against a 13.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $114.94, the equity is worth $28.5B. 77.4x trailing earnings and 17.7x EV/EBITDA compare with peer medians of 33.9x and 20.0x. The Estée Lauder Companies: The 17.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Estee Lauder sells prestige beauty, so travel retail, China and brand innovation drive growth."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "The Estée Lauder Companies Inc. manufactures, markets, and sells skin care, makeup, fragrance, and hair care products worldwide.",
-      "The Estée Lauder Companies earned a 76.0% gross margin, and cost of goods, occupancy and labor absorbed 69.4% of revenue, leaving a 6.7% operating margin. That is 6.6 points below the peer median of 13.3%.",
-      "Capex is 3.0% of revenue, so the business is asset-light. Net debt is $3.6B, or 2.0x EBITDA. Return on invested capital was 4.7%. That is 7.8 points below the peer median of 12.5%."
+      "The Estée Lauder Companies Inc. manufactures, markets, and sells skin care, makeup, fragrance, and hair care products worldwide. The Estée Lauder Companies reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, Other Countries is 49.0% and China is 26.1%.",
+      "For The Estée Lauder Companies, the revenue engine is traffic, basket size and pricing. At EL, cost of goods, occupancy and marketing determine how much of each revenue dollar reaches the operating line. Gross margin was 76.0% and operating margin 6.7%. Without a segment split at The Estée Lauder Companies, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "The Estée Lauder Companies reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 76.0%, operating margin 6.7%. Cost of goods, occupancy and labor are the bridge between the two."
+        "detail": "EL operating margin 6.7%; cost of goods, occupancy and marketing are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 3.0% of revenue; $3.6B of net debt; ROIC 4.7%."
+        "detail": "EL capex was 3.0% of revenue; $3.6B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Traffic, basket size and inventory turns drive revenue; markdowns and occupancy drive the margin. The edge is prestige beauty brands.",
-      "The operating margin is 6.7%, 6.6 points below the peer median of 13.3%. Inventory turns and markdown discipline decide whether volume growth reaches the operating line."
+      "For The Estée Lauder Companies, the mix is one consolidated revenue line. At EL, traffic, basket size and pricing drive the top line while cost of goods, occupancy and marketing decide how much reaches the operating line. Gross margin was 76.0%, leaving 6.7% at the operating line.",
+      "Prestige beauty brands. The Estée Lauder Companies: Return on invested capital was 4.7%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 0.2% a year from FY2019 to FY2026. The latest quarter (Q1 FY27) grew 6.7% year over year. The current-year consensus looks for $15.9B of revenue and $3.43 of EPS.",
-      "The next leg depends on brand innovation and margin. For The Estée Lauder Companies, sales growth is only worth paying for if inventory turns and markdowns stay under control."
+      "Revenue compounded at 0.2% from the first to the latest fiscal year for The Estée Lauder Companies. The latest quarter (Q1 FY27) grew 6.7%. The current-year consensus looks for 5.5% revenue growth and $3.43 of EPS.",
+      "The Estée Lauder Companies reports one consolidated revenue line. Brand innovation and margin.",
+      "The next evidence is the reported revenue run rate of $15.3B against the 0.2% historical CAGR and the +22.6% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Comparable sales",
-        "detail": "Same-store growth shows demand without new square footage. Revenue growth is 5.8%."
+        "title": "Base",
+        "detail": "Revenue $15.3B and 5.8% TTM growth."
       },
       {
-        "title": "Unit growth",
-        "detail": "New stores and markets expand the revenue base but carry fixed costs. The operating margin is 6.7%."
+        "title": "Quarter",
+        "detail": "Q1 FY27 growth +6.7%."
       },
       {
-        "title": "Merchandise margin",
-        "detail": "Private label, sourcing and markdown discipline determine gross margin. Return on invested capital is 4.7%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 5.5%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 15.6% in FY2019 to 5.2% in FY2026. The trailing operating margin is 6.7%, the net margin is 2.4%, and diluted EPS is $1.00, down 138.6% year over year.",
-      "Return on equity of 9.1% and return on invested capital of 4.7% are close enough that operating performance explains most of the return. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $14.9B in FY2019 to $15B in FY2026. The operating margin contracted from 15.6% to 5.2%. The latest quarter (Q1 FY27) grew 6.7% and earned 11.0%.",
+      "Net margin was 2.4%, and diluted EPS was $1.00, -138.6% year over year. The Estée Lauder Companies: Stock-based compensation was 2.1% of revenue, part of the gap between operating and free cash flow. EL cash conversion was 5.3%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $15.3B and the latest quarter grew 6.7%; the operating margin of 6.7% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $15.3B and 5.8% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 76.0%, operating 6.7%, net 2.4%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 9.1% and ROIC 4.7%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The cash statement was $1.5B, or 9.9% of revenue. Operating cash flow covered 974.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.0% of revenue, which is low relative to the revenue base.",
-      "Net debt is $3.6B, or 2.0x EBITDA. Interest cover is 3.1x. The test is whether that cash is reinvested at a return above the cost of capital."
+      "The Estée Lauder Companies generated $1.5B, a 9.9% margin. Capital expenditure was $457M, or 3.0% of revenue. Operating cash flow covered 974.2% of net income, which is the first test of earnings quality.",
+      "Net debt is $3.6B, or 2.0x EBITDA. Interest cover was 3.1x. The Estée Lauder Companies bought back 0.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is inventory and working capital: the 9.9% FCF margin and $3.6B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "EL FCF $1.5B and FCF margin 9.9%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "EL $3.6B of net debt; net debt/EBITDA 2.0x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "EL capex $457M; buybacks $70M; dividends $508M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $114.94, the shares trade at 77.4x trailing earnings and 17.7x EV/EBITDA, with a 5.3% free-cash-flow yield. The earnings yield is 1.3%. The earnings multiple is 128.0% above the 33.9x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 77.4x trailing earnings and 17.7x EV/EBITDA, versus peer medians of 33.9x and 20.0x. The five-year P/E range is 8.6x to 70.6x, with a median of 18.3x. On EV/EBITDA the stock is 11.5% below the peer median.",
+      "On the current-year consensus EPS of $3.43, the shares trade at 33.5x, which is a third-party estimate rather than a company forecast. The Estée Lauder Companies: 17.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.3% and the earnings yield is 1.3%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "EL P/E 77.4x; EV/EBITDA 17.7x; EV/Sales 2.1x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 18.3x; EV/EBITDA median 10.5x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 5.3%; forward P/E 33.5x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "28 analysts in the third-party consensus carry a mean target of $116.49, 1.4% above the latest close. The range runs from $70.00 to $132.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $15.9B of revenue and $3.43 of EPS. EPS estimates are up 3.2% over 30 days and up 7.6% over 90 days. That implies 3.9% growth from the trailing base."
+      "28 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $116.49, with a range of $70.00 to $132.00. That is the third-party view for The Estée Lauder Companies dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $15.9B of revenue and $3.43 of EPS, implying 5.5% revenue growth. The next fiscal year is $16.6B and $4.06. EPS estimates are +3.2% over 30 days and +7.6% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 17.7x EV/EBITDA and 5.3% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "EL target range $70.00 to $132.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "EL 30-day EPS revision +3.2%; 90-day +7.6%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "28 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is brand innovation and margin versus travel retail and China.",
+    "intro": "The Estée Lauder Companies's thesis is exposed to consumer spending, channel shift and promotional intensity. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Travel retail and China",
         "severity": "High",
-        "detail": "The main risk is travel retail and China.",
-        "watch": "Comparable sales and transaction counts."
+        "detail": "Travel retail and China.",
+        "watch": "Brand innovation and margin."
       },
       {
-        "title": "Inventory",
-        "severity": "High",
-        "detail": "Fashion, seasonal and perishable inventory can become markdowns.",
-        "watch": "Inventory days and markdown cadence."
-      },
-      {
-        "title": "Input and labour costs",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Freight, wages and rent can compress margins.",
-        "watch": "Gross margin and cost per transaction."
+        "detail": "The 77.4x trailing earnings and 17.7x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.3% FCF yield and the peer multiple spread for EL."
       },
       {
-        "title": "Competition",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Price, convenience and assortment competition can erode traffic.",
-        "watch": "Market share and promotional intensity."
+        "detail": "At EL, cost of goods, occupancy and marketing can move faster than pricing; the current 6.7% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Expansion execution",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $3.6B, or 2.0x EBITDA. For The Estée Lauder Companies, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Consumer trade-down",
         "severity": "Medium",
-        "detail": "New units may not earn the same return as the base.",
-        "watch": "New-store productivity and payback."
+        "detail": "For The Estée Lauder Companies, A weaker consumer can shift spending to lower-price alternatives and force higher promotion. The current revenue base is $15.3B.",
+        "watch": "EL: Traffic, average basket and promotional penetration."
       }
     ],
     "watchlist": [
       {
-        "title": "Comparable sales",
-        "detail": "Split traffic from ticket size to see whether demand is real."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 0.2% historical CAGR and the current consensus."
       },
       {
-        "title": "Inventory",
-        "detail": "Inventory growth faster than sales usually precedes markdowns."
+        "title": "Margin evidence",
+        "detail": "Track the 6.7% operating margin and gross margin and markdown discipline."
       },
       {
-        "title": "New-unit returns",
-        "detail": "Growth only creates value if new stores earn their capital."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $1.5B and net debt/EBITDA of 2.0x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on cash generation and the durability of 6.7% margins. The weak link is growth.",
-      "What would change the view is organic growth returning above 8.8%, not a single quarter. The key exposure is travel retail and China.",
-      "The scorecard puts the composite at 27/100. Focus on the cash generation-to-growth spread rather than the average."
+      "The Estée Lauder Companies combines 5.8% revenue growth, 6.7% operating margin and $1.5B of free cash flow. The evidence supports a profitable business at a 17.7x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "The catalyst to watch is Brand innovation and margin. For The Estée Lauder Companies, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "Is growth coming from traffic or price?",
-      "How much of the margin is protected by sourcing scale?",
-      "What happens to inventory if demand slows?",
-      "Do new units earn the same returns as the base?"
+      "EL: does 5.8% growth persist after the latest quarter?",
+      "What happens to the 6.7% margin if cost of goods, occupancy and marketing rises?",
+      "EL: what does the 17.7x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

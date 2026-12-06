@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const LYV: StockStory = {
   "ticker": "LYV",
-  "kicker": "Internet Platforms · Entertainment",
-  "title": "Live Nation Entertainment: growth of 13.5% and a 286.7x earnings multiple",
-  "dek": "Live Nation Entertainment's revenue rose 13.5% to $27.9B, at a 3.2% operating margin. The key risk is event attendance and regulation.",
-  "readingMinutes": 10,
+  "kicker": "Entertainment",
+  "title": "Live Nation Entertainment: Event attendance — 13.5% growth at 3.2% margin",
+  "dek": "$27.9B of revenue, 13.5% growth, 3.2% operating margin. Live Nation runs concerts, ticketing and sponsorship, a scale business where event attendance, ticket pricing and venue economics drive profit.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $27.9B, +13.5% year over year.",
-    "Profitability: 3.2% operating margin and 0.5% net margin.",
-    "Cash: $893M free cash flow, a 3.2% margin, against $1.5B of net debt.",
-    "Valuation: 286.7x trailing earnings and 27.9x EV/EBITDA."
+    "LYV growth: revenue +13.5% to $27.9B, with a 12.9% multi-year CAGR.",
+    "LYV profitability: operating margin 3.2%, 5.4% ROIC and 33.1% ROE.",
+    "LYV cash: $893M of free cash flow and $1.5B of net debt.",
+    "LYV valuation: P/E 286.7x and EV/EBITDA 27.9x against 12.7x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1335258/000133525826000009/lyv-20251231.htm",
   "irUrl": "https://www.livenationentertainment.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Live Nation Entertainment's growth engine durable?",
+      "answer": "Revenue compounded at 12.9% from the first to the latest fiscal year, and the latest quarter grew 18.9%. The current-year consensus looks for 13.1% revenue growth and -$0.44 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Ticket pricing and venue growth."
+    },
+    {
+      "question": "Can the 3.2% operating margin hold?",
+      "answer": "The operating margin is -21.6% below the 24.9% peer median. Return on invested capital was 5.4%, against a 20.6% peer median. For Live Nation Entertainment, the margin test is gross margin and operating leverage, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 27.9x EV/EBITDA, versus a five-year median of 20.3x, the market is capitalising the current cash flow and a path to volume, price and mix. Live Nation Entertainment: The FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Live Nation Entertainment is 2 companies in Entertainment. Median peer revenue growth was 9.6%, operating margin 24.9% and return on invested capital 20.6%. Live Nation Entertainment grew 13.5% and earned 3.2%, a -21.6% margin gap to that peer median.",
+      "Concert promotion and ticketing scale. For Live Nation Entertainment, the industry frame is end-market demand, competition and input costs. Peers trade at 21.3x trailing earnings and 12.7x EV/EBITDA; Live Nation Entertainment trades at 286.7x and 27.9x. The competitive test is whether volume, price and mix can keep the 3.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "LYV grew 13.5% against a 9.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "LYV earned 3.2% against a 24.9% median peer margin and 20.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Concert promotion and ticketing scale."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Concerts is the growth engine",
+      "thesis": "Revenue compounded at 12.9% from the first to the latest fiscal year, with Concerts at 82.8% of revenue. The current-year consensus expects 13.1% growth, a third-party estimate that assumes Ticket pricing and venue growth.",
+      "evidence": [
+        "LYV revenue CAGR: 12.9%.",
+        "LYV latest quarter growth: +18.9%.",
+        "Current-year consensus growth: 13.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "3.2% operating margin is the test",
+      "thesis": "The operating margin is 3.2% against a 24.9% peer median. Return on invested capital was 5.4% versus 20.6% for peers. Concert promotion and ticketing scale.",
+      "evidence": [
+        "LYV operating margin: 3.2%.",
+        "LYV ROIC: 5.4%.",
+        "LYV peer median operating margin: 24.9%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "3.2% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $893M on $27.9B of revenue, a 3.2% margin. At 27.9x EV/EBITDA versus a five-year median of 20.3x, the market is paying for the current cash profile and working capital and capital expenditure.",
+      "evidence": [
+        "LYV free cash flow: $893M.",
+        "LYV net debt / EBITDA: 0.9x.",
+        "Five-year P/E median: 52.1x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +40.2% over the past year and +26.5% year to date, ending at $183.79. That is 91.0% of the 52-week range. Live Nation Entertainment: The largest peak-to-trough drawdown in the available year was -53.6%.",
+      "The price is 15.9% above its 50-day average and 73.9% above its 200-day average. For Live Nation Entertainment, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "LYV 1Y +40.2%; YTD +26.5%; five-year cumulative +78.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $158.58; 200-day average $105.71."
+      },
+      {
+        "title": "Risk",
+        "detail": "LYV maximum drawdown -53.6%; 52-week range $128.50 to $189.25; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Live Nation Entertainment's revenue rose 13.5% to $27.9B at a 3.2% operating margin, generating $893M of free cash flow. The latest quarter (Q3 FY26) grew 18.9%.",
-      "Concerts is 82.8% of revenue and Ticketing is 12.2%. Total Domestic Operations is the largest geography at 56.9% of revenue. The upside is ticket pricing and venue growth. What would break it is event attendance and regulation.",
-      "At $183.79, the equity is worth $43.3B, or 286.7x trailing earnings and 27.9x EV/EBITDA. The earnings multiple is 1244.2% above the 21.3x peer median. The stock is 91% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "Live Nation runs concerts, ticketing and sponsorship, a scale business where event attendance, ticket pricing and venue economics drive profit. Revenue was $27.9B, +13.5% year over year, at a 3.2% operating margin and $893M of free cash flow. The latest quarter (Q3 FY26) grew 18.9%.",
+      "Concerts at 82.8%, Ticketing at 12.2% and Sponsorship & Advertising at 5.3%. Total Domestic Operations is 56.9% of revenue. The operating margin is 3.2% against a 24.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $183.79, the equity is worth $43.3B. 286.7x trailing earnings and 27.9x EV/EBITDA compare with peer medians of 21.3x and 12.7x. The 27.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Live Nation runs concerts, ticketing and sponsorship, a scale business where event attendance, ticket pricing and venue economics drive profit."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Live Nation Entertainment, Inc. operates as a live entertainment company worldwide.",
-      "Live Nation Entertainment does not report a product gross margin; fulfillment, incentives and technology sit inside the operating line, leaving a 3.2% operating margin. That is 21.6 points below the peer median of 24.9%.",
-      "Capex is 3.8% of revenue, so the business is asset-light. Net debt is $1.5B, or 0.9x EBITDA. Return on invested capital was 5.4%. That is 15.3 points below the peer median of 20.6%."
+      "Live Nation Entertainment, Inc. operates as a live entertainment company worldwide. The reported mix is Concerts at 82.8%, Ticketing at 12.2% and Sponsorship & Advertising at 5.3%. On geography, Total Domestic Operations is 56.9% and Total Foreign Operations is 43.1%.",
+      "For Live Nation Entertainment, the revenue engine is volume, price and mix. At LYV, input costs and operating expenses determine how much of each revenue dollar reaches the operating line. The operating margin was 3.2%. Concerts is the largest segment at 82.8% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Concerts at 82.8%, Ticketing at 12.2% and Sponsorship & Advertising at 5.3%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Concerts at 82.8%, Ticketing at 12.2% and Sponsorship & Advertising at 5.3%. The largest segment is 82.8% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Operating margin 3.2%. Fulfillment, incentives and technology are the main cost line, so incremental revenue matters more than product mix."
+        "detail": "LYV operating margin 3.2%; input costs and operating expenses are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 3.8% of revenue; $1.5B of net debt; ROIC 5.4%."
+        "detail": "LYV capex was 3.8% of revenue; $1.5B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "User growth, transaction volume and take rate drive revenue. The edge is concert promotion and ticketing scale.",
-      "The operating margin is 3.2%, 21.6 points below the peer median of 24.9%. The shape of the incremental margin will decide whether growth creates value."
+      "The mix is Concerts at 82.8%, Ticketing at 12.2% and Sponsorship & Advertising at 5.3%. At LYV, volume, price and mix drive the top line while input costs and operating expenses decide how much reaches the operating line. Operating margin was 3.2%.",
+      "Concert promotion and ticketing scale. Return on invested capital was 5.4%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 12.9% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 18.9% year over year. The current-year consensus looks for $28.5B of revenue and -$0.44 of EPS.",
-      "The next leg depends on ticket pricing and venue growth. For Live Nation Entertainment, user growth is only worth paying for if take rate and contribution margin hold."
+      "Revenue compounded at 12.9% from the first to the latest fiscal year for Live Nation Entertainment. The latest quarter (Q3 FY26) grew 18.9%. The current-year consensus looks for 13.1% revenue growth and -$0.44 of EPS.",
+      "Concerts is 82.8% of revenue and the largest source of incremental growth. Ticket pricing and venue growth.",
+      "The next evidence is the reported revenue run rate of $27.9B against the 12.9% historical CAGR and the +40.2% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "User and engagement growth",
-        "detail": "More active users and frequency expand the inventory available to monetise. Revenue growth is 13.5%."
+        "title": "Base",
+        "detail": "Revenue $27.9B and 13.5% TTM growth."
       },
       {
-        "title": "Take rate",
-        "detail": "The share of transaction value retained determines revenue per unit of GMV. The operating margin is 3.2%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +18.9%."
       },
       {
-        "title": "Adjacent services",
-        "detail": "Advertising, logistics, payments and subscriptions can lift revenue per user. Return on invested capital is 5.4%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 13.1%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 2.5% in FY2018 to 5.0% in FY2025. The trailing operating margin is 3.2%, the net margin is 0.5%, and diluted EPS is -$0.17, down 112.3% year over year.",
-      "Return on equity of 33.1% is well above the 5.4% return on invested capital; leverage or acquisition goodwill explains most of the gap. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $10.8B in FY2018 to $25.2B in FY2025. The operating margin expanded from 2.5% to 5.0%. The latest quarter (Q3 FY26) grew 18.9% and earned 8.8%.",
+      "Net margin was 0.5%, and diluted EPS was -$0.17, -112.3% year over year. Live Nation Entertainment: Stock-based compensation was 0.6% of revenue, part of the gap between operating and free cash flow. LYV cash conversion was -12.1%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $27.9B and the latest quarter grew 18.9%; the operating margin of 3.2% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $27.9B and 13.5% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating 3.2%, net 0.5%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 33.1% and ROIC 5.4%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was $893M, or 3.2% of revenue. Operating cash flow covered 281.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.8% of revenue, which is low relative to the revenue base.",
-      "Net debt is $1.5B, or 0.9x EBITDA. Interest cover is 2.4x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
+      "Live Nation Entertainment generated $893M, a 3.2% margin. Capital expenditure was $1.1B, or 4.2% of revenue. Operating cash flow covered 281.3% of net income, which is the first test of earnings quality.",
+      "Net debt is $1.5B, or 0.9x EBITDA. Interest cover was 2.4x. Live Nation Entertainment bought back 0.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is working capital and capital expenditure: the 3.2% FCF margin and $1.5B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "LYV FCF $893M and FCF margin 3.2%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "LYV $1.5B of net debt; net debt/EBITDA 0.9x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "LYV capex $1.1B; buybacks $23.5M; dividends $251M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $183.79, the shares trade at 286.7x trailing earnings and 27.9x EV/EBITDA, with a 2.1% free-cash-flow yield. The earnings yield is 0.3%. The earnings multiple is 1244.2% above the 21.3x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 286.7x trailing earnings and 27.9x EV/EBITDA, versus peer medians of 21.3x and 12.7x. The five-year P/E range is 28.5x to 90.8x, with a median of 52.1x. On EV/EBITDA the stock is 120.5% above the peer median.",
+      "For Live Nation Entertainment, no positive current-year EPS estimate is available for a forward multiple. 27.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.1% and the earnings yield is 0.3%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "LYV P/E 286.7x; EV/EBITDA 27.9x; EV/Sales 1.6x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 52.1x; EV/EBITDA median 20.3x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 2.1%; forward P/E not available."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the third-party consensus carry a mean target of $203.96, 11.0% above the latest close. The range runs from $145.00 to $221.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $28.5B of revenue and -$0.44 of EPS. EPS estimates are down 4.2% over 30 days and down 1.5% over 90 days. That implies 2.3% growth from the trailing base."
+      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $203.96, with a range of $145.00 to $221.00. That is the third-party view for Live Nation Entertainment dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $28.5B of revenue and -$0.44 of EPS, implying 13.1% revenue growth. The next fiscal year is $31.1B and $1.89. EPS estimates are -4.2% over 30 days and -1.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 27.9x EV/EBITDA and 2.1% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "LYV target range $145.00 to $221.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "LYV 30-day EPS revision -4.2%; 90-day -1.5%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "24 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is ticket pricing and venue growth versus event attendance and regulation.",
+    "intro": "Live Nation Entertainment's thesis is exposed to end-market demand, competition and input costs. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Event attendance and regulation",
         "severity": "High",
-        "detail": "The main risk is event attendance and regulation.",
-        "watch": "Monthly users, engagement and churn."
+        "detail": "Event attendance and regulation.",
+        "watch": "Ticket pricing and venue growth."
       },
       {
-        "title": "Take-rate pressure",
-        "severity": "High",
-        "detail": "Merchants and users can push back on fees.",
-        "watch": "Take rate and merchant retention."
-      },
-      {
-        "title": "Regulation",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Platform, privacy and gig-labour rules can change the model.",
-        "watch": "Regulatory actions and market-by-market rules."
+        "detail": "The 286.7x trailing earnings and 27.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.1% FCF yield and the peer multiple spread for LYV."
       },
       {
-        "title": "Profitability",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Growth can be bought with incentives that disappear when spending slows.",
-        "watch": "Contribution margin and sales efficiency."
+        "detail": "At LYV, input costs and operating expenses can move faster than pricing; the current 3.2% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $1.5B, or 0.9x EBITDA. For Live Nation Entertainment, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "End-market slowdown",
         "severity": "Medium",
-        "detail": "High multiples assume durable user growth and take rate.",
-        "watch": "Forward revenue and margin guidance."
+        "detail": "For Live Nation Entertainment, A weaker end market can reduce volume and pricing while the fixed cost base remains. The current revenue base is $27.9B.",
+        "watch": "LYV: Order trends, volume and pricing."
       }
     ],
     "watchlist": [
       {
-        "title": "GMV and take rate",
-        "detail": "Separate transaction growth from the share retained."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 12.9% historical CAGR and the current consensus."
       },
       {
-        "title": "User growth",
-        "detail": "Net adds and engagement show whether the audience is durable."
+        "title": "Margin evidence",
+        "detail": "Track the 3.2% operating margin and gross margin and operating leverage."
       },
       {
-        "title": "Contribution margin",
-        "detail": "Unit economics reveal whether growth creates value."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $893M and net debt/EBITDA of 0.9x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on balance sheet and the durability of 3.2% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 229.4x earnings, not a single quarter. The key exposure is event attendance and regulation.",
-      "The scorecard averages 27/100, but the dispersion matters more: balance sheet is 46/100 and valuation is 13/100."
+      "Live Nation Entertainment combines 13.5% revenue growth, 3.2% operating margin and $893M of free cash flow. The evidence supports a profitable business at a 27.9x EV/EBITDA multiple; the debate is whether gross margin and operating leverage can hold through the next cycle.",
+      "The catalyst to watch is Ticket pricing and venue growth. For Live Nation Entertainment, the view would improve if the working capital and capital expenditure test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much growth is users versus take rate?",
-      "What does a slowdown in incentives do to volume?",
-      "How defensible is the audience?",
-      "When does the platform reach durable profit?"
+      "LYV: does 13.5% growth persist after the latest quarter?",
+      "What happens to the 3.2% margin if input costs and operating expenses rises?",
+      "LYV: what does the 27.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

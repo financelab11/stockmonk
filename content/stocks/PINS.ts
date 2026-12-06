@@ -160,5 +160,97 @@ export const PINS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Pinterest is 6 companies in Internet Content & Information. For Pinterest, median peer revenue growth was 25.7%, operating margin 21.1% and return on invested capital 18.6%. Pinterest grew 15.4% and earned 4.2%, a -16.9% margin gap to that peer median.",
+      "Pinterest's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Pinterest, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 20.4x trailing earnings and 12.7x EV/EBITDA; Pinterest trades at 56.3x and 41.4x. For Pinterest, the competitive test is whether seats, usage and renewals can keep the 4.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "PINS grew 15.4% against a 25.7% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "PINS earned 4.2% against a 21.1% median peer margin and 18.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Pinterest, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "27.9% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 27.9% from the first to the latest fiscal year. Pinterest has a 79% gross margin and almost no operating margin: The current-year consensus expects 14.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "PINS revenue CAGR: 27.9%.",
+        "PINS latest quarter growth: +11.9%.",
+        "Current-year consensus growth: 14.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "4.2% operating margin is the test",
+      "thesis": "The operating margin is 4.2% against a 21.1% peer median. Return on invested capital was 3.4% versus 18.6% for peers. For Pinterest, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "PINS operating margin: 4.2%.",
+        "PINS ROIC: 3.4%.",
+        "PINS peer median operating margin: 21.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "27.0% free-cash-flow margin funds the debate",
+      "thesis": "For Pinterest, free cash flow was $1.3B on $4.7B of revenue, a 27.0% margin. At 41.4x EV/EBITDA versus a five-year median of 53.3x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "PINS free cash flow: $1.3B.",
+        "PINS net debt / EBITDA: -2.1x.",
+        "Five-year P/E median: 69.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -25.2% over the past year and -24.4% year to date, ending at $20.07. That is 44.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -65.5%.",
+      "The price is -4.4% below its 50-day average and -30.2% below its 200-day average. For Pinterest, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "PINS 1Y -25.2%; YTD -24.4%; five-year cumulative -46.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $20.99; 200-day average $28.76."
+      },
+      {
+        "title": "Risk",
+        "detail": "PINS maximum drawdown -65.5%; 52-week range $13.84 to $27.96; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Pinterest's growth engine durable?",
+      "answer": "Revenue compounded at 27.9% from the first to the latest fiscal year, and the latest quarter grew 11.9%. The current-year consensus looks for 14.4% revenue growth and $1.95 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Pinterest can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 4.2% operating margin hold?",
+      "answer": "The operating margin is -16.9% below the 21.1% peer median. Return on invested capital was 3.4%, against a 18.6% peer median. For Pinterest, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 41.4x EV/EBITDA, versus a five-year median of 53.3x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Pinterest, the FCF yield is 12.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -10,7 +10,7 @@ export const AVGO: StockStory = {
     "Third-quarter fiscal 2026 revenue was $29.6B, up 85.5%, with a 53.9% operating margin and EPS of $2.68.",
     "Trailing revenue is $89.1B, up 48.7%, and free cash flow is $39.4B, a 44.2% margin.",
     "Semiconductor Solutions is 57.7% of revenue and Infrastructure Software 42.3%; custom AI silicon is the growth engine.",
-    "{{pe}} trailing earnings sit above the 31.0x peer median on a business with a 48.0% operating margin."
+    "40.5x trailing earnings sit above the 31.0x peer median on a business with a 48.0% operating margin."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
   "irUrl": "https://investors.broadcom.com/",
@@ -19,7 +19,7 @@ export const AVGO: StockStory = {
     "paragraphs": [
       "Custom AI silicon turned the September quarter into a step change. Revenue reached $29.6B, up 85.5%, with an operating margin of 53.9%, a net margin of 44.2% and EPS of $2.68. The sequential path has been $19.3B, $22.2B and $29.6B over three quarters. That is not a normal ramp; it is a product cycle moving from design wins to volume. The step-up is large enough to change the annual base.",
       "The business is two franchises with different economics. Semiconductor Solutions is 57.7% of revenue and includes networking, custom accelerators, broadband and storage; Infrastructure Software is 42.3% and includes VMware, CA and Symantec. Software supplies recurring, high-margin cash, while custom AI silicon supplies growth and customer concentration. Asia Pacific is 56.2% of revenue, so supply chain and export rules matter. The software half is what keeps the consolidated margin above a pure chip company's.",
-      "The {{pe}} trailing multiple and {{evEbitda}} EV/EBITDA are above peer medians of 31.0x and 24.8x, even though the 48.0% trailing operating margin is below Nvidia's 65.2%. The price embeds both the software annuity and the custom-ASIC growth. Software cushions the cyclicality of the chip business without removing it, and that combination is rare in semiconductors. That is the reason the multiple survives a chip downturn. That is the valuation case."
+      "The 40.5x trailing multiple and 36.5x EV/EBITDA are above peer medians of 31.0x and 24.8x, even though the 48.0% trailing operating margin is below Nvidia's 65.2%. The price embeds both the software annuity and the custom-ASIC growth. Software cushions the cyclicality of the chip business without removing it, and that combination is rare in semiconductors. That is the reason the multiple survives a chip downturn. That is the valuation case."
     ],
     "quote": "Broadcom's software franchise funds the dividend; its custom AI silicon sets the multiple, and the customer list is short."
   },
@@ -86,7 +86,7 @@ export const AVGO: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Seventeen times EV/Sales is a premium for a semiconductor company, and it is the multiple that best captures the software mix. The {{pe}} trailing multiple is 38.6x and {{evEbitda}} is 34.9x, both above peer medians of 31.0x and 24.8x. The shares have returned {{return1y}} over the past year and sit {{rangePosition}} of the way up a 52-week range of {{range52}}.",
+      "Seventeen times EV/Sales is a premium for a semiconductor company, and it is the multiple that best captures the software mix. The 40.5x trailing multiple is 38.6x and 36.5x is 34.9x, both above peer medians of 31.0x and 24.8x. The shares have returned -15.4% over the past year and sit 21% of the way up a 52-week range of $278.00 to $495.00.",
       "Forward earnings tell a different story. Fiscal 2026 EPS of $11.66 implies about 27x; fiscal 2027 EPS of $19.41 implies about 16x. The de-rating is steep, and it depends on AI custom-silicon revenue more than doubling. Delivering those estimates would leave the multiple below the peer median; missing them would expose the trailing premium. The 2027 estimate is the one that matters for the equity.",
       "The peer gap is about durability. Nvidia trades at 20.9x with a 65.2% operating margin and no meaningful leverage; AMD at 99.9x with a 17.7% margin; Microsoft at 26.0x with 47.1%. Broadcom at 38.6x is priced between the platform premium and the cyclical discount. The custom-ASIC concentration is what separates it from a diversified chip company. A single customer decision can reset the growth rate."
     ]
@@ -160,5 +160,97 @@ export const AVGO: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Broadcom is 6 companies in Semiconductors. For Broadcom, median peer revenue growth was 37.8%, operating margin 27.8% and return on invested capital 14.2%. Broadcom grew 48.7% and earned 48.0%, a 20.2% margin gap to that peer median.",
+      "Broadcom's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Broadcom, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 19.1x trailing earnings and 20.9x EV/EBITDA; Broadcom trades at 40.5x and 36.5x. For Broadcom, the competitive test is whether design wins and content per system can keep the 48.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AVGO grew 48.7% against a 37.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AVGO earned 48.0% against a 27.8% median peer margin and 14.2% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Broadcom, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Semiconductor Solutions is the growth engine",
+      "thesis": "Revenue compounded at 17.3% from the first to the latest fiscal year, with Semiconductor Solutions at 57.7% of revenue. The current-year consensus expects 65.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "AVGO revenue CAGR: 17.3%.",
+        "AVGO latest quarter growth: +85.5%.",
+        "Current-year consensus growth: 65.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "48.0% operating margin is the test",
+      "thesis": "The operating margin is 48.0% against a 27.8% peer median. Return on invested capital was 24.8% versus 14.2% for peers. For Broadcom, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "AVGO operating margin: 48.0%.",
+        "AVGO ROIC: 24.8%.",
+        "AVGO peer median operating margin: 27.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "44.2% free-cash-flow margin funds the debate",
+      "thesis": "For Broadcom, free cash flow was $39.4B on $89.1B of revenue, a 44.2% margin. At 36.5x EV/EBITDA versus a five-year median of 55.7x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "AVGO free cash flow: $39.4B.",
+        "AVGO net debt / EBITDA: 0.9x.",
+        "Five-year P/E median: 66.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -15.4% over the past year and -6.2% year to date, ending at $324.30. That is 21.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -38.7%.",
+      "The price is -7.9% below its 50-day average and 100.5% above its 200-day average. For Broadcom, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AVGO 1Y -15.4%; YTD -6.2%; five-year cumulative +538.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $352.00; 200-day average $161.78."
+      },
+      {
+        "title": "Risk",
+        "detail": "AVGO maximum drawdown -38.7%; 52-week range $278.00 to $495.00; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Broadcom's growth engine durable?",
+      "answer": "Revenue compounded at 17.3% from the first to the latest fiscal year, and the latest quarter grew 85.5%. The current-year consensus looks for 65.9% revenue growth and $11.65 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Broadcom can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 48.0% operating margin hold?",
+      "answer": "The operating margin is 20.2% above the 27.8% peer median. Return on invested capital was 24.8%, against a 14.2% peer median. For Broadcom, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 36.5x EV/EBITDA, versus a five-year median of 55.7x, the market is capitalising the current cash flow and a path to design wins and content per system. For Broadcom, the FCF yield is 2.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

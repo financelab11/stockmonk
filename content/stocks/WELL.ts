@@ -84,7 +84,7 @@ export const WELL: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At {{pe}} trailing earnings and {{evEbitda}} EBITDA, Welltower is priced above Prologis at 31.7x and 21.0x and Equinix at 61.1x and 27.0x. The comparison is not like for like: consolidated operating revenue inflates the top line and depresses the margin, so EBITDA is small relative to the asset base compared with a net-lease landlord's. On revenue the shares are at 16.8x sales, which for a business with an 8.8% operating margin is a demanding starting point.",
+      "At 103.0x trailing earnings and 63.8x EBITDA, Welltower is priced above Prologis at 31.7x and 21.0x and Equinix at 61.1x and 27.0x. The comparison is not like for like: consolidated operating revenue inflates the top line and depresses the margin, so EBITDA is small relative to the asset base compared with a net-lease landlord's. On revenue the shares are at 16.8x sales, which for a business with an 8.8% operating margin is a demanding starting point.",
       "Funds from operations would be the right measure and it is not disclosed. On earnings, the 2026 estimate of $2.74 puts the shares at about 88x, and the 2027 estimate of $2.98 at about 81x. Those multiples only make sense if the earnings base grows into them as newly consolidated buildings reach stabilised occupancy. The 1.4% dividend does not compensate a holder for the wait.",
       "The multiple works only if same-store occupancy and rent growth convert into operating leverage, because the cost base is fixed per building. A labour-cost cycle that raises wages faster than resident fees, or an operator failure that puts a block of buildings back on the market, would break it. Neither is visible in the reported figures, which is the central problem with valuing this structure from the outside."
     ]
@@ -158,5 +158,97 @@ export const WELL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for REIT - Healthcare Facilities. For Welltower, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "Welltower's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Welltower, the industry frame is clinical readouts, regulatory approval and payer access. The peer valuation set for Welltower does not have a meaningful earnings or EBITDA multiple. For Welltower, the competitive test is whether patients, price and patent life can keep the 8.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "WELL grew 49.4% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "WELL earned 8.8% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Welltower, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Senior Housing Operating is the growth engine",
+      "thesis": "Revenue compounded at 8.7% from the first to the latest fiscal year, with Senior Housing Operating at 100.0% of revenue. The current-year consensus expects 33.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "WELL revenue CAGR: 8.7%.",
+        "WELL latest quarter growth: +51.4%.",
+        "Current-year consensus growth: 33.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "8.8% operating margin is the test",
+      "thesis": "The operating margin is 8.8%. Return on invested capital was 1.5%. For Welltower, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "WELL operating margin: 8.8%.",
+        "WELL ROIC: 1.5%.",
+        "WELL peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-58.4% free-cash-flow margin funds the debate",
+      "thesis": "For Welltower, free cash flow was -$6.7B on $11.4B of revenue, a -58.4% margin. At 63.8x EV/EBITDA versus a five-year median of 64.4x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "WELL free cash flow: -$6.7B.",
+        "WELL net debt / EBITDA: 5.2x.",
+        "Five-year P/E median: 175.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +22.0% over the past year and +33.1% year to date, ending at $245.35. That is 86.6% of the 52-week range. Welltower's revenue is resident fees, not rent: The largest peak-to-trough drawdown in the available year was -58.5%.",
+      "The price is 24.8% above its 50-day average and 117.6% above its 200-day average. For Welltower, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "WELL 1Y +22.0%; YTD +33.1%; five-year cumulative +247.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $196.57; 200-day average $112.74."
+      },
+      {
+        "title": "Risk",
+        "detail": "WELL maximum drawdown -58.5%; 52-week range $181.47 to $255.20; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Welltower's growth engine durable?",
+      "answer": "Revenue compounded at 8.7% from the first to the latest fiscal year, and the latest quarter grew 51.4%. The current-year consensus looks for 33.7% revenue growth and $2.74 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Welltower can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 8.8% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for Welltower because the available peer set lacks a clean margin match. Return on invested capital was 1.5%. For Welltower, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 63.8x EV/EBITDA, versus a five-year median of 64.4x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Welltower, the FCF yield is -3.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

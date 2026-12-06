@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const OXY: StockStory = {
   "ticker": "OXY",
-  "kicker": "Energy · Oil & Gas E&P",
-  "title": "Occidental Petroleum: An oil and gas producer with a large Permian position and a chemicals arm",
-  "dek": "Occidental Petroleum's revenue rose 32.1% to $24.7B, at a 28.8% operating margin. The key risk is oil prices and debt.",
-  "readingMinutes": 10,
+  "kicker": "Oil & Gas E&P",
+  "title": "Occidental Petroleum: Oil and gas producer with a large Permian position and a chemicals arm with a large",
+  "dek": "$24.7B of revenue, 32.1% growth, 28.8% operating margin. Occidental is an oil and gas producer with a large Permian position and a chemicals arm, so oil prices, production and debt reduction drive the equity.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $24.7B, +32.1% year over year.",
-    "Profitability: 28.8% operating margin and 33.5% net margin.",
-    "Cash: $5.9B free cash flow, a 23.7% margin, against $7B of net debt.",
-    "Valuation: 6.6x trailing earnings and 4.3x EV/EBITDA."
+    "OXY growth: revenue +32.1% to $24.7B, with a 2.8% multi-year CAGR.",
+    "OXY profitability: operating margin 28.8%, 9.8% ROIC and 19.2% ROE.",
+    "OXY cash: $5.9B of free cash flow and $7B of net debt.",
+    "OXY valuation: P/E 6.6x and EV/EBITDA 4.3x against 6.2x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/797468/000162828026009059/oxy-20251231.htm",
   "irUrl": "https://www.oxy.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Occidental Petroleum's growth engine durable?",
+      "answer": "Revenue compounded at 2.8% from the first to the latest fiscal year, and the latest quarter grew 26.9%. The current-year consensus looks for 26.4% revenue growth and $7.32 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Debt reduction and production."
+    },
+    {
+      "question": "Can the 28.8% operating margin hold?",
+      "answer": "The operating margin is -3.9% below the 32.6% peer median. Return on invested capital was 9.8%, against a 11.4% peer median. For Occidental Petroleum, the margin test is realised price and cash cost, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 4.3x EV/EBITDA, versus a five-year median of 4.7x, the market is capitalising the current cash flow and a path to production, realised price and differentials. Occidental Petroleum: The FCF yield is 10.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Occidental Petroleum is 6 companies in Oil & Gas E&P. Occidental Petroleum: Median peer revenue growth was 23.2%, operating margin 32.6% and return on invested capital 11.4%. Occidental Petroleum grew 32.1% and earned 28.8%, a -3.9% margin gap to that peer median.",
+      "Permian inventory and chemicals. For Occidental Petroleum, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 14.0x trailing earnings and 6.2x EV/EBITDA; Occidental Petroleum trades at 6.6x and 4.3x. The competitive test is whether production, realised price and differentials can keep the 28.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "OXY grew 32.1% against a 23.2% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "OXY earned 28.8% against a 32.6% median peer margin and 11.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Permian inventory and chemicals."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Oil & Gas is the growth engine",
+      "thesis": "Revenue compounded at 2.8% from the first to the latest fiscal year, with Oil & Gas at 96.9% of revenue. The current-year consensus expects 26.4% growth, a third-party estimate that assumes Debt reduction and production.",
+      "evidence": [
+        "OXY revenue CAGR: 2.8%.",
+        "OXY latest quarter growth: +26.9%.",
+        "Current-year consensus growth: 26.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "28.8% operating margin is the test",
+      "thesis": "The operating margin is 28.8% against a 32.6% peer median. Return on invested capital was 9.8% versus 11.4% for peers. Permian inventory and chemicals.",
+      "evidence": [
+        "OXY operating margin: 28.8%.",
+        "OXY ROIC: 9.8%.",
+        "OXY peer median operating margin: 32.6%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "23.7% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $5.9B on $24.7B of revenue, a 23.7% margin. At 4.3x EV/EBITDA versus a five-year median of 4.7x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "evidence": [
+        "OXY free cash flow: $5.9B.",
+        "OXY net debt / EBITDA: 0.5x.",
+        "Five-year P/E median: 8.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +32.8% over the past year and +31.9% year to date, ending at $55.13. That is 57.0% of the 52-week range. Occidental Petroleum: The largest peak-to-trough drawdown in the available year was -89.0%.",
+      "The price is 10.2% above its 50-day average and 18.0% above its 200-day average. For Occidental Petroleum, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "OXY 1Y +32.8%; YTD +31.9%; five-year cumulative +104.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $50.03; 200-day average $46.73."
+      },
+      {
+        "title": "Risk",
+        "detail": "OXY maximum drawdown -89.0%; 52-week range $38.80 to $67.45; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Occidental Petroleum's revenue rose 32.1% to $24.7B at a 28.8% operating margin, generating $5.9B of free cash flow. The latest quarter (Q3 FY26) grew 26.9%.",
-      "Oil & Gas is 96.9% of revenue and Midstream & Marketing is 5.9%. The US is the largest geography at 83.6% of revenue. The catalyst is debt reduction and production. The exposure is oil prices and debt.",
-      "At $55.13, the equity is worth $55.1B, or 6.6x trailing earnings and 4.3x EV/EBITDA. The earnings multiple is 49.2% below the 13.1x peer median. The stock is 57% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "Occidental is an oil and gas producer with a large Permian position and a chemicals arm, so oil prices, production and debt reduction drive the equity. Revenue was $24.7B, +32.1% year over year, at a 28.8% operating margin and $5.9B of free cash flow. The latest quarter (Q3 FY26) grew 26.9%.",
+      "Oil & Gas at 96.9% and Midstream & Marketing at 5.9%. The US is 83.6% of revenue. The operating margin is 28.8% against a 32.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $55.13, the equity is worth $55.1B. 6.6x trailing earnings and 4.3x EV/EBITDA compare with peer medians of 14.0x and 6.2x. The 4.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Occidental is an oil and gas producer with a large Permian position and a chemicals arm, so oil prices, production and debt reduction drive the equity."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Occidental Petroleum Corporation, together with its subsidiaries, engages in the acquisition, exploration, and development of oil and gas properties in the United States and internationally.",
-      "Occidental Petroleum does not report a product gross margin; lifting costs, royalties and maintenance sit inside the operating line, leaving a 28.8% operating margin. That is roughly in line with the peer median of 29.4%.",
-      "Capital spending runs at 26.0% of revenue, which is a meaningful claim on cash flow. Net debt is $7B, or 0.5x EBITDA. Return on invested capital was 9.8%. That is 1.6 points below the peer median of 11.4%."
+      "Occidental Petroleum Corporation, together with its subsidiaries, engages in the acquisition, exploration, and development of oil and gas properties in the United States and internationally. It operates through Oil and Gas and Midstream and Marketing. The reported mix is Oil & Gas at 96.9% and Midstream & Marketing at 5.9%. On geography, United States is 83.6% and Non-US is 19.2%.",
+      "For Occidental Petroleum, the revenue engine is commodity prices, volumes and hedging. At OXY, lifting costs, royalties and maintenance determine how much of each revenue dollar reaches the operating line. The operating margin was 28.8%. Oil & Gas is the largest segment at 96.9% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Oil & Gas at 96.9% and Midstream & Marketing at 5.9%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Oil & Gas at 96.9% and Midstream & Marketing at 5.9%. The largest segment is 96.9% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Operating margin 28.8%. Lifting costs, royalties and maintenance are the main cost line, so the margin depends on spreading the cost base over more revenue."
+        "detail": "OXY operating margin 28.8%; lifting costs, royalties and maintenance are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 26.0% of revenue; $7B of net debt; ROIC 9.8%."
+        "detail": "OXY capex was 26.0% of revenue; $7B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Commodity prices, production volumes and differentials drive revenue and cash flow. The edge is permian inventory and chemicals.",
-      "The operating margin is 28.8%, roughly in line with the peer median of 29.4%. The shape of the incremental margin will decide whether growth creates value."
+      "The mix is Oil & Gas at 96.9% and Midstream & Marketing at 5.9%. At OXY, commodity prices, volumes and hedging drive the top line while lifting costs, royalties and maintenance decide how much reaches the operating line. Operating margin was 28.8%.",
+      "Permian inventory and chemicals. Occidental Petroleum: Return on invested capital was 9.8%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 2.8% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 26.9% year over year. The current-year consensus looks for $27.9B of revenue and $7.32 of EPS.",
-      "The next leg depends on debt reduction and production. For Occidental Petroleum, production growth is only worth paying for if the reinvestment return clears the cost of capital."
+      "Revenue compounded at 2.8% from the first to the latest fiscal year for Occidental Petroleum. The latest quarter (Q3 FY26) grew 26.9%. The current-year consensus looks for 26.4% revenue growth and $7.32 of EPS.",
+      "Oil & Gas is 96.9% of revenue and the largest source of incremental growth. Debt reduction and production.",
+      "The next evidence is the reported revenue run rate of $24.7B against the 2.8% historical CAGR and the +32.8% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Commodity prices",
-        "detail": "Oil, gas and power prices flow quickly into revenue and cash flow. Revenue growth is 32.1%."
+        "title": "Base",
+        "detail": "Revenue $24.7B and 32.1% TTM growth."
       },
       {
-        "title": "Production growth",
-        "detail": "Volumes from existing and new projects determine the revenue base. The operating margin is 28.8%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +26.9%."
       },
       {
-        "title": "Capital discipline",
-        "detail": "Lower reinvestment can lift free cash flow and returns. Return on invested capital is 9.8%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 26.4%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 31.5% in FY2018 to 14.5% in FY2025. The trailing operating margin is 28.8%, the net margin is 33.5%, and diluted EPS is $7.42.",
-      "The 9.4-point spread between return on equity and return on invested capital suggests some of the equity return comes from the balance sheet. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $17.8B in FY2018 to $21.6B in FY2025. The operating margin contracted from 31.5% to 14.5%. The latest quarter (Q3 FY26) grew 26.9% and earned 33.8%.",
+      "Net margin was 33.5%, and diluted EPS was $7.42, +449.6% year over year. Occidental Petroleum: Stock-based compensation was 1.1% of revenue, part of the gap between operating and free cash flow. OXY cash conversion was 1.4%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $24.7B and the latest quarter grew 26.9%; the operating margin of 28.8% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $24.7B and 32.1% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating 28.8%, net 33.5%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 19.2% and ROIC 9.8%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The cash statement was $5.9B, or 23.7% of revenue. Operating cash flow covered 444.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 26.0% of revenue, which is a meaningful claim on cash.",
-      "Net debt is $7B, or 0.5x EBITDA. Interest cover is 8.4x. The test is whether that cash is reinvested at a return above the cost of capital."
+      "Occidental Petroleum generated $5.9B, a 23.7% margin. Capital expenditure was $6.4B, or 29.8% of revenue. Operating cash flow covered 444.6% of net income, which is the first test of earnings quality.",
+      "Net debt is $7B, or 0.5x EBITDA. Interest cover was 8.4x. Occidental Petroleum bought back 0.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is reinvestment and distributions: the 23.7% FCF margin and $7B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "OXY FCF $5.9B and FCF margin 23.7%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "OXY $7B of net debt; net debt/EBITDA 0.5x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "OXY capex $6.4B; buybacks $0; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $55.13, the shares trade at 6.6x trailing earnings and 4.3x EV/EBITDA, with a 10.6% free-cash-flow yield. The earnings yield is 15.0%. The earnings multiple is 49.2% below the 13.1x peer median.",
-      "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
+      "The shares trade at 6.6x trailing earnings and 4.3x EV/EBITDA, versus peer medians of 14.0x and 6.2x. The five-year P/E range is 4.5x to 26.8x, with a median of 8.7x. On EV/EBITDA the stock is 31.2% below the peer median.",
+      "On the current-year consensus EPS of $7.32, the shares trade at 7.5x, which is a third-party estimate rather than a company forecast. 4.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 10.6% and the earnings yield is 15.0%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "OXY P/E 6.6x; EV/EBITDA 4.3x; EV/Sales 2.5x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 8.7x; EV/EBITDA median 4.7x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 10.6%; forward P/E 7.5x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts in the third-party consensus carry a mean target of $70.63, 28.1% above the latest close. The range runs from $60.00 to $80.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $27.9B of revenue and $7.32 of EPS. EPS estimates are up 6.7% over 30 days and up 25.5% over 90 days. That implies 12.9% growth from the trailing base."
+      "27 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $70.63, with a range of $60.00 to $80.00. That is the third-party view for Occidental Petroleum dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $27.9B of revenue and $7.32 of EPS, implying 26.4% revenue growth. The next fiscal year is $26.5B and $5.27. EPS estimates are +6.7% over 30 days and +25.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 4.3x EV/EBITDA and 10.6% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "OXY target range $60.00 to $80.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "OXY 30-day EPS revision +6.7%; 90-day +25.5%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "27 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is debt reduction and production versus oil prices and debt.",
+    "intro": "Occidental Petroleum's thesis is exposed to commodity prices, OPEC supply and global demand. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Oil prices and debt",
         "severity": "High",
-        "detail": "The main risk is oil prices and debt.",
-        "watch": "Realised prices and hedging."
+        "detail": "Oil prices and debt.",
+        "watch": "Debt reduction and production."
       },
       {
-        "title": "Reserve and project risk",
-        "severity": "High",
-        "detail": "Drilling and project returns depend on geology and execution.",
-        "watch": "Production guidance and project updates."
-      },
-      {
-        "title": "Regulation",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Environmental and permitting rules can raise costs or block projects.",
-        "watch": "Permits, emissions rules and litigation."
+        "detail": "The 6.6x trailing earnings and 4.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 10.6% FCF yield and the peer multiple spread for OXY."
       },
       {
-        "title": "Leverage",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Debt can become a problem when prices fall.",
-        "watch": "Net debt/EBITDA and maturity schedule."
+        "detail": "At OXY, lifting costs, royalties and maintenance can move faster than pricing; the current 28.8% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Energy transition",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $7B, or 0.5x EBITDA. For Occidental Petroleum, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Commodity-price reversal",
         "severity": "Medium",
-        "detail": "Long-run demand can shift away from hydrocarbons.",
-        "watch": "Capital allocation and low-carbon investment."
+        "detail": "For Occidental Petroleum, A lower oil or gas price would reduce cash flow and could force a cut in reinvestment or distributions. The current revenue base is $24.7B.",
+        "watch": "OXY: Realised price, hedge book and breakeven cost."
       }
     ],
     "watchlist": [
       {
-        "title": "Realised prices",
-        "detail": "The gap to benchmark prices shows hedging and mix effects."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 2.8% historical CAGR and the current consensus."
       },
       {
-        "title": "Production",
-        "detail": "Volume delivery is the base for cash flow."
+        "title": "Margin evidence",
+        "detail": "Track the 28.8% operating margin and realised price and cash cost."
       },
       {
-        "title": "Capex discipline",
-        "detail": "Reinvestment and buybacks compete for the same cash."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $5.9B and net debt/EBITDA of 0.5x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 28.8% margins. $7B of net debt is the weak link.",
-      "What would change the view is leverage falling below 1.0x EBITDA, not a single quarter. The key exposure is oil prices and debt.",
-      "The composite of 76/100 blends a strong valuation reading with a weak balance sheet one; the gap is the story."
+      "Occidental Petroleum combines 32.1% revenue growth, 28.8% operating margin and $5.9B of free cash flow. The evidence supports a profitable business at a 4.3x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
+      "The catalyst to watch is Debt reduction and production. For Occidental Petroleum, the view would improve if the reinvestment and distributions test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "What price is needed to cover capex and the dividend?",
-      "How much production is hedged?",
-      "What does a 20% commodity decline do to cash flow?",
-      "Is growth being funded with debt or internal cash?"
+      "OXY: does 32.1% growth persist after the latest quarter?",
+      "What happens to the 28.8% margin if lifting costs, royalties and maintenance rises?",
+      "OXY: what does the 4.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

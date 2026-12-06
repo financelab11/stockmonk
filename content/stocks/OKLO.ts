@@ -161,5 +161,97 @@ export const OKLO: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Oklo is 3 companies in Utilities - Independent Power Producers. For Oklo, median peer revenue growth was 18.6%, operating margin 18.5% and return on invested capital 8.2%. ",
+      "Oklo's position depends on rate base and allowed returns and the cost advantage implied by fuel, operations and financing. For Oklo, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 19.4x trailing earnings and 10.8x EV/EBITDA; Oklo trades at not available and not available. For Oklo, the competitive test is whether rate base and allowed returns can keep the -8223.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "OKLO grew not available against a 18.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "OKLO earned -8223.8% against a 18.5% median peer margin and 8.2% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Oklo, the industry is rate cases, power demand and the cost of capital; the evidence is allowed return and cost recovery."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "not available revenue CAGR is the base",
+      "thesis": "Oklo's first power plant is the entire investment case: Revenue compounded at not available from the first to the latest fiscal year. Oklo's first power plant is the entire investment case: The current-year consensus expects 0.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "OKLO revenue CAGR: not available.",
+        "OKLO latest quarter growth: not available.",
+        "Current-year consensus growth: 0.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-8223.8% operating margin is the test",
+      "thesis": "The operating margin is -8223.8% against a 18.5% peer median. Return on invested capital was -5.5% versus 8.2% for peers. For Oklo, the margin test is allowed return and cost recovery.",
+      "evidence": [
+        "OKLO operating margin: -8223.8%.",
+        "OKLO ROIC: -5.5%.",
+        "OKLO peer median operating margin: 18.5%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-14724.6% free-cash-flow margin funds the debate",
+      "thesis": "For Oklo, free cash flow was -$452.2M on $3.1M of revenue, a -14724.6% margin. For Oklo, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "OKLO free cash flow: -$452.2M.",
+        "OKLO net debt / EBITDA: not available.",
+        "Five-year P/E median: 693.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -75.2% over the past year and -72.2% year to date, ending at $21.64. That is 4.4% of the 52-week range. Oklo's first power plant is the entire investment case: The largest peak-to-trough drawdown in the available year was -89.0%.",
+      "The price is -41.3% below its 50-day average and -64.6% below its 200-day average. For Oklo, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "OKLO 1Y -75.2%; YTD -72.2%; five-year cumulative +119.0%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $36.87; 200-day average $61.10."
+      },
+      {
+        "title": "Risk",
+        "detail": "OKLO maximum drawdown -89.0%; 52-week range $17.28 to $115.72; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Oklo's growth engine durable?",
+      "answer": "Oklo's first power plant is the entire investment case: Revenue compounded at not available from the first to the latest fiscal year, and the latest quarter was flat. The current-year consensus looks for 0.0% revenue growth and -$0.93 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Oklo can keep growing rate base and allowed returns after the latest reported period."
+    },
+    {
+      "question": "Can the -8223.8% operating margin hold?",
+      "answer": "The operating margin is -8242.3% below the 18.5% peer median. Return on invested capital was -5.5%, against a 8.2% peer median. For Oklo, the margin test is allowed return and cost recovery, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Oklo, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -62,7 +62,7 @@ export const VRT: StockStory = {
       },
       {
         "title": "Liquid cooling",
-        "detail": "Higher rack density moves spend from air to liquid systems. That is a share opportunity, but it also brings new competitors and new manufacturing, so the margin on the transition is not guaranteed."
+        "detail": "Higher rack density moves spend from air to liquid systems. That is a share opportunity, but it also brings new competitors and new manufacturing, so the margin on the transition is not assured."
       },
       {
         "title": "Service annuity",
@@ -85,7 +85,7 @@ export const VRT: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At {{price}} Vertiv carries a {{marketCap}} market value and trades at {{pe}} trailing earnings, {{evEbitda}} EV/EBITDA and 23.2x free cash flow, a 4.3% cash yield. Peer medians are 29.6x earnings and 19.3x EBITDA, so the premium is about five turns on earnings and four on EBITDA. The shares are 12.4% higher over a year, but that masks a round trip: they reached $380 and have given back half of it.",
+      "At $187.74 Vertiv carries a $72.3B market value and trades at 34.5x trailing earnings, 23.4x EV/EBITDA and 23.2x free cash flow, a 4.3% cash yield. Peer medians are 29.6x earnings and 19.3x EBITDA, so the premium is about five turns on earnings and four on EBITDA. The shares are 12.4% higher over a year, but that masks a round trip: they reached $380 and have given back half of it.",
       "Forward estimates make the price look less extreme. FY2026 EPS of $7.19 puts the shares on about 26x and FY2027 EPS of $9.87 on about 19x, which is close to the peer median. The catch is that those numbers require 43.9% and 32.7% revenue growth, and the free cash flow that supports the 23.2x P/FCF depends on customer prepayments continuing. If growth slows to 10%, both the earnings base and the cash conversion fall at once."
     ]
   },
@@ -158,5 +158,97 @@ export const VRT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Vertiv Holdings is 6 companies in Electrical Equipment & Parts. For Vertiv Holdings, median peer revenue growth was 23.8%, operating margin 16.9% and return on invested capital 11.4%. Vertiv Holdings grew 35.3% and earned 20.1%, a 3.2% margin gap to that peer median.",
+      "Vertiv Holdings's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Vertiv Holdings, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 30.6x trailing earnings and 20.3x EV/EBITDA; Vertiv Holdings trades at 34.5x and 23.4x. For Vertiv Holdings, the competitive test is whether backlog, price and utilisation can keep the 20.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "VRT grew 35.3% against a 23.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "VRT earned 20.1% against a 16.9% median peer margin and 11.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Vertiv Holdings, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Americas is the growth engine",
+      "thesis": "Revenue compounded at 13.2% from the first to the latest fiscal year, with Americas at 62.8% of revenue. The current-year consensus expects 43.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "VRT revenue CAGR: 13.2%.",
+        "VRT latest quarter growth: +61.2%.",
+        "Current-year consensus growth: 43.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "20.1% operating margin is the test",
+      "thesis": "The operating margin is 20.1% against a 16.9% peer median. Return on invested capital was 25.1% versus 11.4% for peers. For Vertiv Holdings, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "VRT operating margin: 20.1%.",
+        "VRT ROIC: 25.1%.",
+        "VRT peer median operating margin: 16.9%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "24.0% free-cash-flow margin funds the debate",
+      "thesis": "For Vertiv Holdings, free cash flow was $3.1B on $13.1B of revenue, a 24.0% margin. At 23.4x EV/EBITDA versus a five-year median of 58.8x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "VRT free cash flow: $3.1B.",
+        "VRT net debt / EBITDA: -0.2x.",
+        "Five-year P/E median: 155.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +4.9% over the past year and +7.0% year to date, ending at $187.74. That is 17.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -56.0%.",
+      "The price is -31.1% below its 50-day average and 16.7% above its 200-day average. For Vertiv Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "VRT 1Y +4.9%; YTD +7.0%; five-year cumulative +664.0%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $272.57; 200-day average $160.83."
+      },
+      {
+        "title": "Risk",
+        "detail": "VRT maximum drawdown -56.0%; 52-week range $147.82 to $379.93; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Vertiv Holdings's growth engine durable?",
+      "answer": "Revenue compounded at 13.2% from the first to the latest fiscal year, and the latest quarter grew 61.2%. The current-year consensus looks for 43.9% revenue growth and $7.19 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Vertiv Holdings can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 20.1% operating margin hold?",
+      "answer": "The operating margin is 3.2% above the 16.9% peer median. Return on invested capital was 25.1%, against a 11.4% peer median. For Vertiv Holdings, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 23.4x EV/EBITDA, versus a five-year median of 58.8x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Vertiv Holdings, the FCF yield is 4.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

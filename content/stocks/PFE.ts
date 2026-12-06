@@ -147,5 +147,97 @@ export const PFE: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Pfizer is 6 companies in Drug Manufacturers - General. For Pfizer, median peer revenue growth was 7.2%, operating margin 12.5% and return on invested capital 7.6%. Pfizer grew 1.3% and earned 6.7%, a -5.8% margin gap to that peer median.",
+      "Pfizer's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Pfizer, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 49.8x trailing earnings and 33.6x EV/EBITDA; Pfizer trades at 40.4x and 20.0x. For Pfizer, the competitive test is whether patients, price and patent life can keep the 6.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "PFE grew 1.3% against a 7.2% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "PFE earned 6.7% against a 12.5% median peer margin and 7.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Pfizer, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Biopharma is the growth engine",
+      "thesis": "Revenue compounded at 6.3% from the first to the latest fiscal year, with Biopharma at 97.8% of revenue. The current-year consensus expects 0.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "PFE revenue CAGR: 6.3%.",
+        "PFE latest quarter growth: -0.4%.",
+        "Current-year consensus growth: 0.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "6.7% operating margin is the test",
+      "thesis": "The operating margin is 6.7% against a 12.5% peer median. Return on invested capital was 2.7% versus 7.6% for peers. For Pfizer, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "PFE operating margin: 6.7%.",
+        "PFE ROIC: 2.7%.",
+        "PFE peer median operating margin: 12.5%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "18.5% free-cash-flow margin funds the debate",
+      "thesis": "For Pfizer, free cash flow was $11.8B on $63.6B of revenue, a 18.5% margin. At 20.0x EV/EBITDA versus a five-year median of 14.3x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "PFE free cash flow: $11.8B.",
+        "PFE net debt / EBITDA: 4.8x.",
+        "Five-year P/E median: 9.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +20.7% over the past year and +21.1% year to date, ending at $28.59. That is 63.6% of the 52-week range. Pfizer's revenue halved once, and the market has not forgotten: The largest peak-to-trough drawdown in the available year was -64.8%.",
+      "The price is 10.7% above its 50-day average and -18.0% below its 200-day average. For Pfizer, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "PFE 1Y +20.7%; YTD +21.1%; five-year cumulative -31.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $25.82; 200-day average $34.89."
+      },
+      {
+        "title": "Risk",
+        "detail": "PFE maximum drawdown -64.8%; 52-week range $23.62 to $31.44; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Pfizer's growth engine durable?",
+      "answer": "Revenue compounded at 6.3% from the first to the latest fiscal year, and the latest quarter fell 0.4%. The current-year consensus looks for 0.9% revenue growth and $3.05 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Pfizer can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 6.7% operating margin hold?",
+      "answer": "The operating margin is -5.8% below the 12.5% peer median. Return on invested capital was 2.7%, against a 7.6% peer median. For Pfizer, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 20.0x EV/EBITDA, versus a five-year median of 14.3x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Pfizer, the FCF yield is 7.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

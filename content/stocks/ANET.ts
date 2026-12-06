@@ -161,5 +161,97 @@ export const ANET: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Arista Networks is 6 companies in Computer Hardware. For Arista Networks, median peer revenue growth was 38.1%, operating margin -164.3% and return on invested capital 0.6%. Arista Networks grew 40.7% and earned 43.8%, a 208.2% margin gap to that peer median.",
+      "Arista Networks's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For Arista Networks, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 29.5x trailing earnings and 8.2x EV/EBITDA; Arista Networks trades at 48.4x and 40.7x. For Arista Networks, the competitive test is whether unit volumes and product mix can keep the 43.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ANET grew 40.7% against a 38.1% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ANET earned 43.8% against a -164.3% median peer margin and 0.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Arista Networks, the industry is product refresh cycles, component supply and enterprise demand; the evidence is gross margin and operating leverage."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "22.7% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 22.7% from the first to the latest fiscal year. The current-year consensus expects 48.6% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ANET revenue CAGR: 22.7%.",
+        "ANET latest quarter growth: +58.5%.",
+        "Current-year consensus growth: 48.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "43.8% operating margin is the test",
+      "thesis": "The operating margin is 43.8% against a -164.3% peer median. Return on invested capital was 25.8% versus 0.6% for peers. For Arista Networks, the margin test is gross margin and operating leverage.",
+      "evidence": [
+        "ANET operating margin: 43.8%.",
+        "ANET ROIC: 25.8%.",
+        "ANET peer median operating margin: -164.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "31.9% free-cash-flow margin funds the debate",
+      "thesis": "For Arista Networks, free cash flow was $3.8B on $11.9B of revenue, a 31.9% margin. At 40.7x EV/EBITDA versus a five-year median of 53.3x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "ANET free cash flow: $3.8B.",
+        "ANET net debt / EBITDA: -2.7x.",
+        "Five-year P/E median: 64.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +42.2% over the past year and +36.3% year to date, ending at $182.13. That is 65.4% of the 52-week range. Arista's switches carry software margins on hardware revenue: The largest peak-to-trough drawdown in the available year was -47.5%.",
+      "The price is 13.4% above its 50-day average and 90.7% above its 200-day average. For Arista Networks, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ANET 1Y +42.2%; YTD +36.3%; five-year cumulative +500.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $160.66; 200-day average $95.51."
+      },
+      {
+        "title": "Risk",
+        "detail": "ANET maximum drawdown -47.5%; 52-week range $115.42 to $217.41; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Arista Networks's growth engine durable?",
+      "answer": "Revenue compounded at 22.7% from the first to the latest fiscal year, and the latest quarter grew 58.5%. The current-year consensus looks for 48.6% revenue growth and $4.38 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Arista Networks can keep growing unit volumes and product mix after the latest reported period."
+    },
+    {
+      "question": "Can the 43.8% operating margin hold?",
+      "answer": "The operating margin is 208.2% above the -164.3% peer median. Return on invested capital was 25.8%, against a 0.6% peer median. For Arista Networks, the margin test is gross margin and operating leverage, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 40.7x EV/EBITDA, versus a five-year median of 53.3x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For Arista Networks, the FCF yield is 1.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

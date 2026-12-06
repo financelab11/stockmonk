@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const DXCM: StockStory = {
   "ticker": "DXCM",
-  "kicker": "Healthcare Services & Devices · Medical Devices",
-  "title": "DexCom: Continuous glucose monitors",
-  "dek": "DexCom's revenue rose 13.0% to $5.1B, at a 24.0% operating margin. The key risk is reimbursement and competition.",
-  "readingMinutes": 10,
+  "kicker": "Medical Devices",
+  "title": "DexCom: CGM adoption — 13.0% growth at 24.0% margin",
+  "dek": "$5.1B of revenue, 13.0% growth, 24.0% operating margin. DexCom sells continuous glucose monitors, so CGM adoption, reimbursement and competition drive growth.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $5.1B, +13.0% year over year.",
-    "Profitability: 24.0% operating margin and 19.4% net margin.",
-    "Cash: $1.1B free cash flow, a 21.5% margin, against $961.4M of net cash.",
-    "Valuation: 31.1x trailing earnings and 19.9x EV/EBITDA."
+    "DXCM growth: revenue +13.0% to $5.1B, with a 24.0% multi-year CAGR.",
+    "DXCM profitability: operating margin 24.0%, 37.9% ROIC and 39.1% ROE.",
+    "DXCM cash: $1.1B of free cash flow and $961.4M of net cash.",
+    "DXCM valuation: P/E 31.1x and EV/EBITDA 19.9x against 22.5x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000027/dxcm-20251231.htm",
   "irUrl": "https://www.dexcom.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is DexCom's growth engine durable?",
+      "answer": "Revenue compounded at 24.0% from the first to the latest fiscal year, and the latest quarter grew 11.2%. The current-year consensus looks for 12.1% revenue growth and $2.70 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is CGM adoption and new markets."
+    },
+    {
+      "question": "Can the 24.0% operating margin hold?",
+      "answer": "The operating margin is 7.9% above the 16.1% peer median. Return on invested capital was 37.9%, against a 9.3% peer median. For DexCom, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 19.9x EV/EBITDA, versus a five-year median of 39.8x, the market is capitalising the current cash flow and a path to patients, price and patent life. DexCom: The FCF yield is 3.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for DexCom is 6 companies in Medical Devices. DexCom: Median peer revenue growth was 9.4%, operating margin 16.1% and return on invested capital 9.3%. DexCom grew 13.0% and earned 24.0%, a 7.9% margin gap to that peer median.",
+      "CGM technology and installed base. For DexCom, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.7x trailing earnings and 22.5x EV/EBITDA; DexCom trades at 31.1x and 19.9x. DexCom: The competitive test is whether patients, price and patent life can keep the 24.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "DXCM grew 13.0% against a 9.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "DXCM earned 24.0% against a 16.1% median peer margin and 9.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "CGM technology and installed base."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "24.0% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 24.0% from the first to the latest fiscal year. The current-year consensus expects 12.1% growth, a third-party estimate that assumes CGM adoption and new markets.",
+      "evidence": [
+        "DXCM revenue CAGR: 24.0%.",
+        "DXCM latest quarter growth: +11.2%.",
+        "Current-year consensus growth: 12.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "24.0% operating margin is the test",
+      "thesis": "The operating margin is 24.0% against a 16.1% peer median. Return on invested capital was 37.9% versus 9.3% for peers. CGM technology and installed base.",
+      "evidence": [
+        "DXCM operating margin: 24.0%.",
+        "DXCM ROIC: 37.9%.",
+        "DXCM peer median operating margin: 16.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "21.5% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $1.1B on $5.1B of revenue, a 21.5% margin. At 19.9x EV/EBITDA versus a five-year median of 39.8x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "DXCM free cash flow: $1.1B.",
+        "DXCM net debt / EBITDA: -0.6x.",
+        "Five-year P/E median: 73.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +29.9% over the past year and +24.0% year to date, ending at $82.51. That is 71.9% of the 52-week range. DexCom: The largest peak-to-trough drawdown in the available year was -63.8%.",
+      "The price is 9.6% above its 50-day average and -14.4% below its 200-day average. For DexCom, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "DXCM 1Y +29.9%; YTD +24.0%; five-year cumulative -39.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $75.28; 200-day average $96.34."
+      },
+      {
+        "title": "Risk",
+        "detail": "DXCM maximum drawdown -63.8%; 52-week range $56.72 to $92.59; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "DexCom's revenue rose 13.0% to $5.1B at a 24.0% operating margin, generating $1.1B of free cash flow. The latest quarter (Q3 FY26) grew 11.2%. The operating margin and cash conversion are the next things to test.",
-      "Revenue is reported as one consolidated line. The US is the largest geography at 71.5% of revenue. The catalyst is CGM adoption and new markets. The exposure is reimbursement and competition.",
-      "At $82.51, the equity is worth $30.8B, or 31.1x trailing earnings and 19.9x EV/EBITDA. The earnings multiple is 7.6% above the 28.9x peer median. The stock is 72% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "DexCom sells continuous glucose monitors, so CGM adoption, reimbursement and competition drive growth. Revenue was $5.1B, +13.0% year over year, at a 24.0% operating margin and $1.1B of free cash flow. The latest quarter (Q3 FY26) grew 11.2%.",
+      "DexCom reports a single consolidated revenue line. The US is 71.5% of revenue. The operating margin is 24.0% against a 16.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $82.51, the equity is worth $30.8B. 31.1x trailing earnings and 19.9x EV/EBITDA compare with peer medians of 22.7x and 22.5x. The 19.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "DexCom sells continuous glucose monitors, so CGM adoption, reimbursement and competition drive growth."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "DexCom, Inc., a medical device company, focuses on the design, development, and commercialization of continuous glucose monitoring (CGM) systems for the management of diabetes and metabolic health in the United States and internationally.",
-      "DexCom earned a 63.4% gross margin, and manufacturing, R&D and hospital selling absorbed 39.4% of revenue, leaving a 24.0% operating margin. That is 7.8 points above the peer median of 16.2%.",
-      "Capital spending runs at 7.1% of revenue, which is low relative to the revenue base. The balance sheet carries $961.4M of net cash. Return on invested capital was 37.9%. That is 30.7 points above the peer median of 7.2%."
+      "DexCom, Inc. , a medical device company, focuses on the design, development, and commercialization of continuous glucose monitoring (CGM) systems for the management of diabetes and metabolic health in the United States and internationally. DexCom reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, United States is 71.5% and Non-US is 28.5%.",
+      "For DexCom, the revenue engine is launch uptake, price and patient access. At DXCM, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. Gross margin was 63.4% and operating margin 24.0%. Without a segment split at DexCom, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "DexCom reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 63.4%, operating margin 24.0%. Manufacturing, R&D and hospital selling are the bridge between the two."
+        "detail": "DXCM operating margin 24.0%; R&D, manufacturing and commercial spend are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 7.1% of revenue; $961.4M of net cash; ROIC 37.9%."
+        "detail": "DXCM capex was 7.1% of revenue; $961.4M of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Procedure volumes and the installed base drive consumable and device revenue. The edge is CGM technology and installed base.",
-      "The operating margin is 24.0%, 7.8 points above the peer median of 16.2%. The next dollar of revenue matters less than the margin it carries."
+      "For DexCom, the mix is one consolidated revenue line. At DXCM, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Gross margin was 63.4%, leaving 24.0% at the operating line.",
+      "CGM technology and installed base. Return on invested capital was 37.9%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 24.0% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 11.2% year over year. The current-year consensus looks for $5.2B of revenue and $2.70 of EPS.",
-      "The next leg depends on CGM adoption and new markets. For DexCom, procedure growth is only worth paying for if the installed base and reimbursement hold."
+      "Revenue compounded at 24.0% from the first to the latest fiscal year for DexCom. The latest quarter (Q3 FY26) grew 11.2%. The current-year consensus looks for 12.1% revenue growth and $2.70 of EPS.",
+      "DexCom reports one consolidated revenue line. CGM adoption and new markets.",
+      "The next evidence is the reported revenue run rate of $5.1B against the 24.0% historical CAGR and the +29.9% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Procedure growth",
-        "detail": "More procedures expand the consumable and device opportunity. Revenue growth is 13.0%."
+        "title": "Base",
+        "detail": "Revenue $5.1B and 13.0% TTM growth."
       },
       {
-        "title": "Installed base",
-        "detail": "Placed devices create recurring consumable and service revenue. The operating margin is 24.0%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +11.2%."
       },
       {
-        "title": "New indications",
-        "detail": "Label expansions and clinical data widen the addressable market. Return on invested capital is 37.9%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 12.1%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from -18.1% in FY2018 to 19.6% in FY2025. The trailing operating margin is 24.0%, the net margin is 19.4%, and diluted EPS is $2.54, up 41.1% year over year.",
-      "Return on equity of 39.1% and return on invested capital of 37.9% are close enough that operating performance explains most of the return. Comparisons with peers are useful, but the company's own history is the better test."
+      "Revenue moved from $1B in FY2018 to $4.7B in FY2025. The operating margin expanded from -18.1% to 19.6%. The latest quarter (Q3 FY26) grew 11.2% and earned 24.3%.",
+      "Net margin was 19.4%, and diluted EPS was $2.54, +41.1% year over year. DexCom: Stock-based compensation was 3.4% of revenue, part of the gap between operating and free cash flow. DXCM cash conversion was 1.4%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $5.1B and the latest quarter grew 11.2%; the operating margin of 24.0% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $5.1B and 13.0% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 63.4%, operating 24.0%, net 19.4%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 39.1% and ROIC 37.9%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF was $1.1B, or 21.5% of revenue. Operating cash flow covered 172.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 7.1% of revenue, which is low relative to the revenue base.",
-      "The balance sheet carries $961.4M of net cash. Interest cover is 128.8x. The balance sheet is a source of flexibility rather than a constraint. Leverage is only a problem if the cash flow cannot service it through a downturn."
+      "DexCom generated $1.1B, a 21.5% margin. Capital expenditure was $363.5M, or 7.8% of revenue. Operating cash flow covered 172.3% of net income, which is the first test of earnings quality.",
+      "Net debt is -$961.4M, or -0.6x EBITDA. Interest cover was 128.8x. DexCom bought back 1.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is cash runway and milestone payments: the 21.5% FCF margin and -$961.4M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "DXCM FCF $1.1B and FCF margin 21.5%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "DXCM $961.4M of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "DXCM capex $363.5M; buybacks $500M; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $82.51, the shares trade at 31.1x trailing earnings and 19.9x EV/EBITDA, with a 3.6% free-cash-flow yield. The earnings yield is 3.2%. The earnings multiple is 7.6% above the 28.9x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is in line with the peer median, so the debate is company-specific."
+      "The shares trade at 31.1x trailing earnings and 19.9x EV/EBITDA, versus peer medians of 22.7x and 22.5x. The five-year P/E range is 31.6x to 210.8x, with a median of 73.9x. On EV/EBITDA the stock is 11.6% below the peer median.",
+      "On the current-year consensus EPS of $2.70, the shares trade at 30.6x, which is a third-party estimate rather than a company forecast. 19.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.6% and the earnings yield is 3.2%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "DXCM P/E 31.1x; EV/EBITDA 19.9x; EV/Sales 5.8x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 73.9x; EV/EBITDA median 39.8x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 3.6%; forward P/E 30.6x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "26 analysts in the third-party consensus carry a mean target of $99.15, 20.2% above the latest close. The range runs from $79.00 to $120.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $5.2B of revenue and $2.70 of EPS. EPS estimates are little changed over 30 days and up 1.4% over 90 days. That implies 2.4% growth from the trailing base."
+      "26 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $99.15, with a range of $79.00 to $120.00. That is the third-party view for DexCom dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $5.2B of revenue and $2.70 of EPS, implying 12.1% revenue growth. The next fiscal year is $5.8B and $3.14. EPS estimates are +0.0% over 30 days and +1.4% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 19.9x EV/EBITDA and 3.6% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "DXCM target range $79.00 to $120.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "DXCM 30-day EPS revision +0.0%; 90-day +1.4%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "26 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is CGM adoption and new markets versus reimbursement and competition.",
+    "intro": "DexCom's thesis is exposed to clinical readouts, regulatory approval and payer access. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Reimbursement and competition",
         "severity": "High",
-        "detail": "The main risk is reimbursement and competition.",
-        "watch": "Payer decisions and coding updates."
+        "detail": "Reimbursement and competition.",
+        "watch": "CGM adoption and new markets."
       },
       {
-        "title": "Clinical and regulatory",
-        "severity": "High",
-        "detail": "Trial data, approvals and recalls can change the franchise.",
-        "watch": "Trial readouts, approvals and quality events."
-      },
-      {
-        "title": "Competition",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "A better device or a cheaper alternative can take share.",
-        "watch": "Procedure share and competitor launches."
+        "detail": "The 31.1x trailing earnings and 19.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.6% FCF yield and the peer multiple spread for DXCM."
       },
       {
-        "title": "Hospital capital budgets",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Capex cuts can delay device purchases.",
-        "watch": "Hospital capex and order trends."
+        "detail": "At DXCM, R&D, manufacturing and commercial spend can move faster than pricing; the current 24.0% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$961.4M, or -0.6x EBITDA. For DexCom, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Clinical or regulatory failure",
         "severity": "Medium",
-        "detail": "Medtech multiples assume durable procedure growth.",
-        "watch": "Forward revenue and margin."
+        "detail": "For DexCom, A trial miss or a regulatory delay can remove a large part of the pipeline value and the launch case. The current revenue base is $5.1B.",
+        "watch": "DXCM: Trial endpoints, regulatory filings and label breadth."
       }
     ],
     "watchlist": [
       {
-        "title": "Procedure volumes",
-        "detail": "The leading indicator for device and consumable demand."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 24.0% historical CAGR and the current consensus."
       },
       {
-        "title": "Installed base",
-        "detail": "Placed units determine the recurring revenue stream."
+        "title": "Margin evidence",
+        "detail": "Track the 24.0% operating margin and launch curve versus R&D and SG&A."
       },
       {
-        "title": "Reimbursement",
-        "detail": "Coverage decisions can accelerate or cap adoption."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $1.1B and net debt/EBITDA of -0.6x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on profitability and the durability of 24.0% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 24.8x earnings, not a single quarter. The key exposure is reimbursement and competition.",
-      "The composite of 66/100 blends a strong profitability reading with a weak valuation one; the gap is the story."
+      "DexCom combines 13.0% revenue growth, 24.0% operating margin and $1.1B of free cash flow. The evidence supports a profitable business at a 19.9x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "The catalyst to watch is CGM adoption and new markets. For DexCom, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much revenue is recurring versus capital equipment?",
-      "What does a reimbursement change do to volume?",
-      "How concentrated is the installed base?",
-      "What clinical evidence would expand the label?"
+      "DXCM: does 13.0% growth persist after the latest quarter?",
+      "DexCom: What happens to the 24.0% margin if R&D, manufacturing and commercial spend rises?",
+      "DXCM: what does the 19.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

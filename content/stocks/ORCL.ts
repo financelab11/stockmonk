@@ -10,7 +10,7 @@ export const ORCL: StockStory = {
     "First-quarter fiscal 2027 revenue was $19.3B, up 29.6%, with a 34.8% operating margin and EPS of $1.56.",
     "Trailing revenue is $71.8B, up 21.6%, but free cash flow is negative $28.7B as capex reached $55.7B in fiscal 2026.",
     "Net debt is $88.3B, about 2.7x EBITDA, and interest cover is 4.5x; the balance sheet is the constraint.",
-    "{{pe}} trailing earnings and {{evEbitda}} EV/EBITDA are discounts to peer medians of 32.0x and 25.5x."
+    "18.2x trailing earnings and 9.7x EV/EBITDA are discounts to peer medians of 32.0x and 25.5x."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001341439&type=&dateb=&owner=include&count=40",
@@ -18,7 +18,7 @@ export const ORCL: StockStory = {
     "paragraphs": [
       "Cloud infrastructure demand is accelerating the top line, but it is also changing the balance sheet. Revenue reached $19.3B in the first fiscal quarter, up 29.6%, with an operating margin of 34.8%, a net margin of 24.6% and EPS of $1.56. Growth has accelerated from 8.4% in fiscal 2025 to 17.3% in fiscal 2026 and 21.6% trailing. The growth is concentrated in cloud infrastructure, and the multiple is trying to resolve that tension.",
       "The business is a high-margin annuity with a capital-intensive rental arm attached. Database support and applications generate recurring revenue at low incremental cost; cloud infrastructure requires Oracle to buy servers, networking and data-center capacity before a customer pays. Cloud & Software is 86.9% of revenue, Services 8.5% and Hardware 4.6%. The question is whether support revenue can fund the transition while the rental arm scales. The support base is the funding source for the build.",
-      "The {{pe}} trailing multiple and {{evEbitda}} EV/EBITDA are discounts to peer medians of 32.0x and 25.5x. The discount is not a hidden bargain; it reflects negative free cash flow, $88.3B of net debt and a 4.5x interest cover. The market is asking whether the new capacity is contracted before it is built, and no backlog figure is disclosed. The balance sheet is the constraint on the answer. That is the central test."
+      "The 18.2x trailing multiple and 9.7x EV/EBITDA are discounts to peer medians of 32.0x and 25.5x. The discount is not a hidden bargain; it reflects negative free cash flow, $88.3B of net debt and a 4.5x interest cover. The market is asking whether the new capacity is contracted before it is built, and no backlog figure is disclosed. The balance sheet is the constraint on the answer. That is the central test."
     ],
     "quote": "Oracle's software annuity still funds the dividend; the data-center build is a leveraged wager that the capacity will be rented at a return."
   },
@@ -85,7 +85,7 @@ export const ORCL: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Fourteen times fiscal 2027 EPS of $8.15 is the forward anchor, and it is cheap against the 32.0x technology peer median. The {{pe}} trailing multiple is 18.8x and {{evEbitda}} is 10.0x; EV/Sales is 4.5x. P/FCF is not meaningful because free cash flow is negative, and the -8.1% free-cash-flow yield is the more honest signal. The shares have ranged from {{range52}}, sit {{rangePosition}} of the way up that band and have returned {{return1y}}.",
+      "Fourteen times fiscal 2027 EPS of $8.15 is the forward anchor, and it is cheap against the 32.0x technology peer median. The 18.2x trailing multiple is 18.8x and 9.7x is 10.0x; EV/Sales is 4.5x. P/FCF is not meaningful because free cash flow is negative, and the -8.1% free-cash-flow yield is the more honest signal. The shares have ranged from $99.34 to $250.25, sit 7% of the way up that band and have returned -44.3%.",
       "The forward multiple assumes the depreciation cycle is manageable. Fiscal 2028 EPS of $11.06 implies about 10x, but both years are calculated before the full depreciation of the new capacity. EV/EBITDA of 10.0x flatters the business for the same reason: capex is not in EBITDA. A low P/E is not cheap when the capital base is still being built. The 2028 estimate is the first clean year.",
       "The peer gap is a leverage discount. Microsoft trades at 26.0x with a 47.1% operating margin and positive free cash flow; Nvidia at 20.9x with 65.2%; Broadcom at 38.6x with 48.0% and manageable leverage. Oracle at 18.8x is the cheapest, but it is the only one with negative free cash flow and a 2.7x net debt load. The discount is earned."
     ]
@@ -109,7 +109,7 @@ export const ORCL: StockStory = {
         "title": "Leverage",
         "severity": "High",
         "detail": "Net debt of $88.26B is 2.7x EBITDA. Refinancing costs and covenants matter more when operating cash flow is under pressure.",
-        "watch": "Net debt to EBITDA, interest expense and the maturity schedule."
+        "watch": "Oracle is trading a software multiple for a data-center balance sheet: Net debt to EBITDA, interest expense and the maturity schedule."
       },
       {
         "title": "Customer concentration",
@@ -159,5 +159,97 @@ export const ORCL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Oracle is 6 companies in Software - Infrastructure. For Oracle, median peer revenue growth was 35.4%, operating margin 7.3% and return on invested capital 1.5%. Oracle grew 21.6% and earned 32.1%, a 24.8% margin gap to that peer median.",
+      "Oracle's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Oracle, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 105.9x trailing earnings and 33.8x EV/EBITDA; Oracle trades at 18.2x and 9.7x. For Oracle, the competitive test is whether seats, usage and renewals can keep the 32.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ORCL grew 21.6% against a 35.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ORCL earned 32.1% against a 7.3% median peer margin and 1.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Oracle, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Cloud & Software Business is the growth engine",
+      "thesis": "Revenue compounded at 7.9% from the first to the latest fiscal year, with Cloud & Software Business at 86.9% of revenue. The current-year consensus expects 34.3% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ORCL revenue CAGR: 7.9%.",
+        "ORCL latest quarter growth: +29.6%.",
+        "Current-year consensus growth: 34.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "32.1% operating margin is the test",
+      "thesis": "The operating margin is 32.1% against a 7.3% peer median. Return on invested capital was 24.5% versus 1.5% for peers. For Oracle, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "ORCL operating margin: 32.1%.",
+        "ORCL ROIC: 24.5%.",
+        "ORCL peer median operating margin: 7.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-40.0% free-cash-flow margin funds the debate",
+      "thesis": "For Oracle, free cash flow was -$28.7B on $71.8B of revenue, a -40.0% margin. At 9.7x EV/EBITDA versus a five-year median of 27.0x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "ORCL free cash flow: -$28.7B.",
+        "ORCL net debt / EBITDA: -0.9x.",
+        "Five-year P/E median: 48.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -44.3% over the past year and -42.8% year to date, ending at $110.44. That is 7.4% of the 52-week range. Oracle is trading a software multiple for a data-center balance sheet: The largest peak-to-trough drawdown in the available year was -63.4%.",
+      "The price is -39.9% below its 50-day average and -6.9% below its 200-day average. For Oracle, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ORCL 1Y -44.3%; YTD -42.8%; five-year cumulative +31.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $183.75; 200-day average $118.58."
+      },
+      {
+        "title": "Risk",
+        "detail": "ORCL maximum drawdown -63.4%; 52-week range $99.34 to $250.25; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Oracle's growth engine durable?",
+      "answer": "Revenue compounded at 7.9% from the first to the latest fiscal year, and the latest quarter grew 29.6%. The current-year consensus looks for 34.3% revenue growth and $8.15 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Oracle can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 32.1% operating margin hold?",
+      "answer": "The operating margin is 24.8% above the 7.3% peer median. Return on invested capital was 24.5%, against a 1.5% peer median. For Oracle, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 9.7x EV/EBITDA, versus a five-year median of 27.0x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Oracle, the FCF yield is -8.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

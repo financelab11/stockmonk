@@ -161,5 +161,97 @@ export const GS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for The Goldman Sachs Group is 6 companies in Capital Markets. For The Goldman Sachs Group, median peer revenue growth was 28.8%, operating margin 40.3% and return on invested capital 10.3%. The Goldman Sachs Group grew 18.7% and earned 40.0%, a -0.2% margin gap to that peer median.",
+      "The Goldman Sachs Group's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For The Goldman Sachs Group, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 15.2x trailing earnings and 18.8x EV/EBITDA; The Goldman Sachs Group trades at 10.8x and 16.9x. For The Goldman Sachs Group, the competitive test is whether assets under management and fee rate can keep the 40.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "GS grew 18.7% against a 28.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "GS earned 40.0% against a 40.3% median peer margin and 10.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For The Goldman Sachs Group, the industry is asset flows, fundraising and capital-markets exits; the evidence is fee rate and compensation ratio."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Global Banking & Markets is the growth engine",
+      "thesis": "Revenue compounded at 6.9% from the first to the latest fiscal year, with Global Banking & Markets at 71.1% of revenue. The current-year consensus expects 26.3% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "GS revenue CAGR: 6.9%.",
+        "GS latest quarter growth: +23.0%.",
+        "Current-year consensus growth: 26.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "40.0% operating margin is the test",
+      "thesis": "The operating margin is 40.0% against a 40.3% peer median. Return on invested capital was 3.9% versus 10.3% for peers. For The Goldman Sachs Group, the margin test is fee rate and compensation ratio.",
+      "evidence": [
+        "GS operating margin: 40.0%.",
+        "GS ROIC: 3.9%.",
+        "GS peer median operating margin: 40.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-57.4% free-cash-flow margin funds the debate",
+      "thesis": "For The Goldman Sachs Group, free cash flow was -$40B on $69.7B of revenue, a -57.4% margin. At 16.9x EV/EBITDA versus a five-year median of 13.1x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "evidence": [
+        "GS free cash flow: -$40B.",
+        "GS net debt / EBITDA: 8.9x.",
+        "Five-year P/E median: 13.8x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +4.4% over the past year and -7.8% year to date, ending at $830.53. That is 15.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -36.7%.",
+      "The price is -1.8% below its 50-day average and 72.3% above its 200-day average. For The Goldman Sachs Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "GS 1Y +4.4%; YTD -7.8%; five-year cumulative +147.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $846.07; 200-day average $482.07."
+      },
+      {
+        "title": "Risk",
+        "detail": "GS maximum drawdown -36.7%; 52-week range $772.74 to $1,153.99; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is The Goldman Sachs Group's growth engine durable?",
+      "answer": "Revenue compounded at 6.9% from the first to the latest fiscal year, and the latest quarter grew 23.0%. The current-year consensus looks for 26.3% revenue growth and $71.58 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Goldman Sachs Group can keep growing assets under management and fee rate after the latest reported period."
+    },
+    {
+      "question": "Can the 40.0% operating margin hold?",
+      "answer": "The operating margin is -0.2% below the 40.3% peer median. Return on invested capital was 3.9%, against a 10.3% peer median. For The Goldman Sachs Group, the margin test is fee rate and compensation ratio, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 16.9x EV/EBITDA, versus a five-year median of 13.1x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For The Goldman Sachs Group, the FCF yield is -16.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

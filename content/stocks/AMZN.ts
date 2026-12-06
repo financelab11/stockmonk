@@ -10,7 +10,7 @@ export const AMZN: StockStory = {
     "Third-quarter 2026 revenue was $201.9B, up 12.1%, with an operating margin of 13.9% and EPS of $1.89.",
     "Trailing revenue is $797.5B, up 15.4%, and the operating margin has risen from 11.2% in fiscal 2025 to 13.1%.",
     "Free cash flow is negative $46.9B, a -5.9% margin, as capex absorbs operating cash flow; net debt is $67.0B.",
-    "The {{pe}} multiple is below the 25.4x peer median, and the discount is explained by negative free cash flow."
+    "The 20.8x multiple is below the 25.4x peer median, and the discount is explained by negative free cash flow."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
   "irUrl": "https://ir.aboutamazon.com/",
@@ -19,7 +19,7 @@ export const AMZN: StockStory = {
     "paragraphs": [
       "A 13.9% operating margin in the September quarter was the highest of the year, and it came on $201.9B of revenue, up 12.1%. EPS was $1.89. The trailing operating margin is 13.1%, up from 11.2% in fiscal 2025, 10.8% in fiscal 2024 and 6.4% in fiscal 2023. The improvement is the result that matters: revenue growth is steady, but profit conversion has changed materially. The direction is clear even if the pace is not.",
       "The segment mix explains the margin. North America is 59.5% of revenue, International 22.6% and AWS 18.0%. AWS carries a much higher operating margin, and advertising sits inside the retail segments with high incremental economics. Retail is the scale and the moat; the profit pool is the shift toward cloud and advertising, not the headline retail margin. The segment split understates the profit concentration because advertising is not a separate line.",
-      "The {{pe}} trailing multiple and {{evEbitda}} EV/EBITDA are below peer medians of 25.4x and 17.2x. The discount is explained by the cash statement: free cash flow is negative $46.9B and capex was $131.8B in fiscal 2025. The market is willing to fund the build, but it is not paying a premium while the cash flow is negative. The multiple is a bet that the capex cycle turns before the consumer does."
+      "The 20.8x trailing multiple and 15.6x EV/EBITDA are below peer medians of 25.4x and 17.2x. The discount is explained by the cash statement: free cash flow is negative $46.9B and capex was $131.8B in fiscal 2025. The market is willing to fund the build, but it is not paying a premium while the cash flow is negative. The multiple is a bet that the capex cycle turns before the consumer does."
     ],
     "quote": "Amazon's retail scale is the moat; AWS and advertising are the profit pool, and the capex line decides when that pool reaches the equity."
   },
@@ -86,7 +86,7 @@ export const AMZN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "A 3.6x EV/Sales multiple is low for a business growing 15%, and it is the cleanest way to value a company with negative free cash flow. The {{pe}} trailing multiple is 20.7x and EV/EBITDA is {{evEbitda}}, below the 25.4x and 17.2x peer medians. The shares have traded within {{range52}} over the past year, sit {{rangePosition}} of the way up that band and have returned {{return1y}}.",
+      "A 3.6x EV/Sales multiple is low for a business growing 15%, and it is the cleanest way to value a company with negative free cash flow. The 20.8x trailing multiple is 20.7x and EV/EBITDA is 15.6x, below the 25.4x and 17.2x peer medians. The shares have traded within $196.00 to $287.20 over the past year, sit 69% of the way up that band and have returned +10.6%.",
       "The P/E is distorted by a one-off. 2026 EPS of $12.80 implies about 20x, while 2027 EPS of $10.66 implies about 24x because the second quarter of 2026 had a 31.2% net margin. EV/EBITDA at 15.6x is the better measure and sits below the 17.2x peer median. That multiple is a cycle average for Amazon rather than a point estimate.",
       "The peer gap is about capital intensity. Home Depot trades at 24.3x with a 12.4% operating margin, McDonald's at 21.6x with 46.9% and Uber at 38.2x with 12.4%. Amazon at 20.7x is cheap for 15% growth, but the negative free cash flow explains why. A capex peak would do more for the multiple than another point of retail margin. The discount closes when the cash flow turns."
     ]
@@ -109,7 +109,7 @@ export const AMZN: StockStory = {
       {
         "title": "AWS competition",
         "severity": "High",
-        "detail": "Microsoft and Google are aggressive in AI cloud. AWS's growth premium and pricing power are not guaranteed.",
+        "detail": "Microsoft and Google are aggressive in AI cloud. AWS's growth premium and pricing power are not assured.",
         "watch": "AWS growth relative to Azure and Google Cloud, and segment operating margin."
       },
       {
@@ -160,5 +160,97 @@ export const AMZN: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Amazon.com is 6 companies in Internet Retail. For Amazon.com, median peer revenue growth was 11.2%, operating margin 5.1% and return on invested capital 9.8%. Amazon.com grew 15.4% and earned 13.1%, a 8.0% margin gap to that peer median.",
+      "Amazon.com's position depends on users, engagement and take rate and the cost advantage implied by fulfilment, content and customer acquisition. For Amazon.com, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 22.9x trailing earnings and 17.2x EV/EBITDA; Amazon.com trades at 20.8x and 15.6x. For Amazon.com, the competitive test is whether users, engagement and take rate can keep the 13.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AMZN grew 15.4% against a 11.2% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AMZN earned 13.1% against a 5.1% median peer margin and 9.8% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Amazon.com, the industry is online penetration, advertising budgets and platform competition; the evidence is take rate and contribution margin."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "North America is the growth engine",
+      "thesis": "Revenue compounded at 17.4% from the first to the latest fiscal year, with North America at 59.5% of revenue. The current-year consensus expects 15.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "AMZN revenue CAGR: 17.4%.",
+        "AMZN latest quarter growth: +12.1%.",
+        "Current-year consensus growth: 15.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "13.1% operating margin is the test",
+      "thesis": "The operating margin is 13.1% against a 5.1% peer median. Return on invested capital was 10.2% versus 9.8% for peers. For Amazon.com, the margin test is take rate and contribution margin.",
+      "evidence": [
+        "AMZN operating margin: 13.1%.",
+        "AMZN ROIC: 10.2%.",
+        "AMZN peer median operating margin: 5.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-5.9% free-cash-flow margin funds the debate",
+      "thesis": "For Amazon.com, free cash flow was -$46.9B on $797.5B of revenue, a -5.9% margin. At 15.6x EV/EBITDA versus a five-year median of 25.3x, the market is paying for the current cash profile and working capital and capital intensity.",
+      "evidence": [
+        "AMZN free cash flow: -$46.9B.",
+        "AMZN net debt / EBITDA: 0.4x.",
+        "Five-year P/E median: 92.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +10.6% over the past year and +14.2% year to date, ending at $258.74. That is 68.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -54.5%.",
+      "The price is 10.6% above its 50-day average and 49.8% above its 200-day average. For Amazon.com, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AMZN 1Y +10.6%; YTD +14.2%; five-year cumulative +50.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $233.88; 200-day average $172.70."
+      },
+      {
+        "title": "Risk",
+        "detail": "AMZN maximum drawdown -54.5%; 52-week range $196.00 to $287.20; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Amazon.com's growth engine durable?",
+      "answer": "Revenue compounded at 17.4% from the first to the latest fiscal year, and the latest quarter grew 12.1%. The current-year consensus looks for 15.7% revenue growth and $12.80 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Amazon.com can keep growing users, engagement and take rate after the latest reported period."
+    },
+    {
+      "question": "Can the 13.1% operating margin hold?",
+      "answer": "The operating margin is 8.0% above the 5.1% peer median. Return on invested capital was 10.2%, against a 9.8% peer median. For Amazon.com, the margin test is take rate and contribution margin, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 15.6x EV/EBITDA, versus a five-year median of 25.3x, the market is capitalising the current cash flow and a path to users, engagement and take rate. For Amazon.com, the FCF yield is -1.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

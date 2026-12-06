@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const BAX: StockStory = {
   "ticker": "BAX",
-  "kicker": "Healthcare Services & Devices · Medical Instruments & Supplies",
-  "title": "Baxter International: Hospital equipment and supplies",
-  "dek": "Baxter International's revenue rose 5.3% to $11.6B, at a -1.9% operating margin. The key risk is margin recovery and integration execution.",
-  "readingMinutes": 10,
+  "kicker": "Medical Instruments & Supplies",
+  "title": "Baxter International: Medtech business rebuilding margins after portfolio changes and operational setbacks",
+  "dek": "$11.6B of revenue, 5.3% growth, -1.9% operating margin. Baxter sells hospital equipment and supplies, a medtech business rebuilding margins after portfolio changes and operational setbacks.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $11.6B, +5.3% year over year.",
-    "Profitability: -1.9% operating margin and -6.2% net margin.",
-    "Cash: $558M free cash flow, a 4.8% margin, against $1.1B of net cash.",
-    "Valuation: no meaningful earnings multiple and 17.2x EV/EBITDA."
+    "BAX growth: revenue +5.3% to $11.6B, with a 0.2% multi-year CAGR.",
+    "BAX profitability: operating margin -1.9%, -2.4% ROIC and -11.1% ROE.",
+    "BAX cash: $558M of free cash flow and $1.1B of net cash.",
+    "BAX valuation: P/E not meaningful and EV/EBITDA 17.2x against 28.1x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/10456/000162828026007733/bax-20251231.htm",
   "irUrl": "https://www.baxter.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Baxter International's growth engine durable?",
+      "answer": "Revenue compounded at 0.2% from the first to the latest fiscal year, and the latest quarter grew 5.0%. The current-year consensus looks for 4.3% revenue growth and $2.11 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Portfolio simplification and margin programme."
+    },
+    {
+      "question": "Can the -1.9% operating margin hold?",
+      "answer": "The operating margin is -21.9% below the 20.0% peer median. Return on invested capital was -2.4%, against a 10.7% peer median. For Baxter International, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 17.2x EV/EBITDA, versus a five-year median of 13.3x, the market is capitalising the current cash flow and a path to patients, price and patent life. Baxter International: The FCF yield is 4.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Baxter International is 2 companies in Medical Instruments & Supplies. Median peer revenue growth was 12.4%, operating margin 20.0% and return on invested capital 10.7%. Baxter International grew 5.3% and earned -1.9%, a -21.9% margin gap to that peer median.",
+      "Hospital relationships and a broad medical-products portfolio. For Baxter International, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 50.8x trailing earnings and 28.1x EV/EBITDA; Baxter International trades at not available and 17.2x. The competitive test is whether patients, price and patent life can keep the -1.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "BAX grew 5.3% against a 12.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "BAX earned -1.9% against a 20.0% median peer margin and 10.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Hospital relationships and a broad medical-products portfolio."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Medical Products & Therapies is the growth engine",
+      "thesis": "Revenue compounded at 0.2% from the first to the latest fiscal year, with Medical Products & Therapies at 47.1% of revenue. The current-year consensus expects 4.3% growth, a third-party estimate that assumes Portfolio simplification and margin programme.",
+      "evidence": [
+        "BAX revenue CAGR: 0.2%.",
+        "BAX latest quarter growth: +5.0%.",
+        "Current-year consensus growth: 4.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-1.9% operating margin is the test",
+      "thesis": "The operating margin is -1.9% against a 20.0% peer median. Return on invested capital was -2.4% versus 10.7% for peers. Hospital relationships and a broad medical-products portfolio.",
+      "evidence": [
+        "BAX operating margin: -1.9%.",
+        "BAX ROIC: -2.4%.",
+        "BAX peer median operating margin: 20.0%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "4.8% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $558M on $11.6B of revenue, a 4.8% margin. At 17.2x EV/EBITDA versus a five-year median of 13.3x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "BAX free cash flow: $558M.",
+        "BAX net debt / EBITDA: -1.5x.",
+        "Five-year P/E median: 10.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +39.9% over the past year and +36.9% year to date, ending at $26.65. That is 76.5% of the 52-week range. Baxter International: The largest peak-to-trough drawdown in the available year was -82.1%.",
+      "The price is 14.2% above its 50-day average and -47.1% below its 200-day average. For Baxter International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "BAX 1Y +39.9%; YTD +36.9%; five-year cumulative -60.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $23.33; 200-day average $50.34."
+      },
+      {
+        "title": "Risk",
+        "detail": "BAX maximum drawdown -82.1%; 52-week range $15.73 to $30.00; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Baxter International's revenue rose 5.3% to $11.6B at a -1.9% operating margin, generating $558M of free cash flow. The latest quarter (Q3 FY26) grew 5.0%.",
-      "Medical Products & Therapies is 47.1% of revenue and Healthcare Systems & Technologies is 27.3%. The US is the largest geography at 54.4% of revenue. The upside is portfolio simplification and margin programme. What would break it is margin recovery and integration execution.",
-      "At $26.65, the equity is worth $13.8B, or no meaningful earnings multiple and 17.2x EV/EBITDA. The stock is 77% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "Baxter sells hospital equipment and supplies, a medtech business rebuilding margins after portfolio changes and operational setbacks. Revenue was $11.6B, +5.3% year over year, at a -1.9% operating margin and $558M of free cash flow. The latest quarter (Q3 FY26) grew 5.0%.",
+      "Medical Products & Therapies at 47.1%, Healthcare Systems & Technologies at 27.3% and Pharmaceuticals at 22.2%. The US is 54.4% of revenue. The operating margin is -1.9% against a 20.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $26.65, the equity is worth $13.8B. Trailing earnings are not meaningful and 17.2x EV/EBITDA compare with peer medians of 50.8x and 28.1x. Baxter International: The 17.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Baxter sells hospital equipment and supplies, a medtech business rebuilding margins after portfolio changes and operational setbacks."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Baxter International Inc., through its subsidiaries, provides a portfolio of healthcare products in the United States.",
-      "Baxter International earned a 30.1% gross margin, and manufacturing, R&D and hospital selling absorbed 32.0% of revenue, leaving a -1.9% operating margin. That is 21.9 points below the peer median of 20.0%.",
-      "Capex is 4.4% of revenue, so the business is asset-light. The balance sheet carries $1.1B of net cash. Return on invested capital was -2.4%. That is 13.1 points below the peer median of 10.7%."
+      "Baxter International Inc. , through its subsidiaries, provides a portfolio of healthcare products in the United States. The reported mix is Medical Products & Therapies at 47.1%, Healthcare Systems & Technologies at 27.3% and Pharmaceuticals at 22.2%. On geography, United States is 54.4% and Non-US is 45.6%.",
+      "For Baxter International, the revenue engine is launch uptake, price and patient access. At BAX, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. Gross margin was 30.1% and operating margin -1.9%. Medical Products & Therapies is the largest segment at 47.1% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Medical Products & Therapies at 47.1%, Healthcare Systems & Technologies at 27.3% and Pharmaceuticals at 22.2%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Medical Products & Therapies at 47.1%, Healthcare Systems & Technologies at 27.3% and Pharmaceuticals at 22.2%. The largest segment is 47.1% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 30.1%, operating margin -1.9%. Manufacturing, R&D and hospital selling are the bridge between the two."
+        "detail": "BAX operating margin -1.9%; R&D, manufacturing and commercial spend are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 4.4% of revenue; $1.1B of net cash; ROIC -2.4%."
+        "detail": "BAX capex was 4.4% of revenue; $1.1B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Procedure volumes and the installed base drive consumable and device revenue. The edge is hospital relationships and a broad medical-products portfolio.",
-      "The operating margin is -1.9%, 21.9 points below the peer median of 20.0%. The incremental margin on new revenue is the number to watch."
+      "The mix is Medical Products & Therapies at 47.1%, Healthcare Systems & Technologies at 27.3% and Pharmaceuticals at 22.2%. At BAX, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Gross margin was 30.1%, leaving -1.9% at the operating line.",
+      "Hospital relationships and a broad medical-products portfolio. Baxter International: Return on invested capital was -2.4%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 0.2% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 5.0% year over year. The current-year consensus looks for $11.7B of revenue and $2.11 of EPS.",
-      "The next leg depends on portfolio simplification and margin programme. For Baxter International, procedure growth is only worth paying for if the installed base and reimbursement hold."
+      "Revenue compounded at 0.2% from the first to the latest fiscal year for Baxter International. The latest quarter (Q3 FY26) grew 5.0%. The current-year consensus looks for 4.3% revenue growth and $2.11 of EPS.",
+      "Medical Products & Therapies is 47.1% of revenue and the largest source of incremental growth. Portfolio simplification and margin programme.",
+      "The next evidence is the reported revenue run rate of $11.6B against the 0.2% historical CAGR and the +39.9% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Procedure growth",
-        "detail": "More procedures expand the consumable and device opportunity. Revenue growth is 5.3%."
+        "title": "Base",
+        "detail": "Revenue $11.6B and 5.3% TTM growth."
       },
       {
-        "title": "Installed base",
-        "detail": "Placed devices create recurring consumable and service revenue. The operating margin is -1.9%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +5.0%."
       },
       {
-        "title": "New indications",
-        "detail": "Label expansions and clinical data widen the addressable market. Return on invested capital is -2.4%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 4.3%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 14.3% in FY2018 to -2.7% in FY2025. The trailing operating margin is -1.9%, the net margin is -6.2%, and diluted EPS is -$1.42, up 115.2% year over year.",
-      "With both returns below zero, the thesis depends on reaching profitability, not on financial engineering. Comparisons with peers are useful, but the company's own history is the better test."
+      "Revenue moved from $11.1B in FY2018 to $11.2B in FY2025. The operating margin contracted from 14.3% to -2.7%. The latest quarter (Q3 FY26) grew 5.0% and earned 7.6%.",
+      "Net margin was -6.2%, and diluted EPS was -$1.42, +115.2% year over year. Baxter International: Stock-based compensation was 1.0% of revenue, part of the gap between operating and free cash flow. BAX cash conversion was -2.9%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $11.6B and the latest quarter grew 5.0%; the operating margin of -1.9% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $11.6B and 5.3% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 30.1%, operating -1.9%, net -6.2%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE -11.1% and ROIC -2.4%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was $558M, or 4.8% of revenue. Capex absorbed 4.4% of revenue, which is low relative to the revenue base. Operating cash flow and the balance sheet are the better tests at this stage.",
-      "The balance sheet carries $1.1B of net cash. Interest cover is -5.8x. Management can fund the next phase without needing the capital markets. Leverage is only a problem if the cash flow cannot service it through a downturn."
+      "Baxter International generated $558M, a 4.8% margin. Capital expenditure was $513M, or 4.6% of revenue. Operating cash flow covered -88.3% of net income, which is the first test of earnings quality.",
+      "Net debt is -$1.1B, or -1.5x EBITDA. Interest cover was -5.8x. ",
+      "The cash test is cash runway and milestone payments: the 4.8% FCF margin and -$1.1B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "BAX FCF $558M and FCF margin 4.8%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "BAX $1.1B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "BAX capex $513M; buybacks not available; dividends $348M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $26.65, the shares trade at no meaningful earnings multiple and 17.2x EV/EBITDA, with a 4.0% free-cash-flow yield. A multiple only means something relative to growth, returns and the cost of capital.",
-      "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
+      "The shares trade at no meaningful trailing P/E and 17.2x EV/EBITDA, versus peer medians of 50.8x and 28.1x. The five-year P/E range is 4.2x to 18.8x, with a median of 10.0x. Baxter International: On EV/EBITDA the stock is 38.5% below the peer median.",
+      "On the current-year consensus EPS of $2.11, the shares trade at 12.7x, which is a third-party estimate rather than a company forecast. Baxter International: 17.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.0% and the earnings yield is not meaningful."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "BAX P/E not meaningful; EV/EBITDA 17.2x; EV/Sales 1.1x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 10.0x; EV/EBITDA median 13.3x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 4.0%; forward P/E 12.7x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the third-party consensus carry a mean target of $27.25, 2.3% above the latest close. The range runs from $23.00 to $40.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $11.7B of revenue and $2.11 of EPS. EPS estimates are up 2.9% over 30 days and up 2.8% over 90 days. That implies 1.0% growth from the trailing base."
+      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $27.25, with a range of $23.00 to $40.00. That is the third-party view for Baxter International dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $11.7B of revenue and $2.11 of EPS, implying 4.3% revenue growth. The next fiscal year is $12B and $2.05. EPS estimates are +2.9% over 30 days and +2.8% over 90 days.",
+      "Baxter International: The consensus is a third-party input dated Dec 1, 2026; the reported 17.2x EV/EBITDA and 4.0% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "BAX target range $23.00 to $40.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "BAX 30-day EPS revision +2.9%; 90-day +2.8%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "12 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is portfolio simplification and margin programme versus margin recovery and integration execution.",
+    "intro": "Baxter International's thesis is exposed to clinical readouts, regulatory approval and payer access. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Margin recovery and integration execution",
         "severity": "High",
-        "detail": "The main risk is margin recovery and integration execution.",
-        "watch": "Payer decisions and coding updates."
+        "detail": "Margin recovery and integration execution.",
+        "watch": "Portfolio simplification and margin programme."
       },
       {
-        "title": "Clinical and regulatory",
-        "severity": "High",
-        "detail": "Trial data, approvals and recalls can change the franchise.",
-        "watch": "Trial readouts, approvals and quality events."
-      },
-      {
-        "title": "Competition",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "A better device or a cheaper alternative can take share.",
-        "watch": "Procedure share and competitor launches."
+        "detail": "The not available trailing earnings and 17.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.0% FCF yield and the peer multiple spread for BAX."
       },
       {
-        "title": "Hospital capital budgets",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Capex cuts can delay device purchases.",
-        "watch": "Hospital capex and order trends."
+        "detail": "At BAX, R&D, manufacturing and commercial spend can move faster than pricing; the current -1.9% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$1.1B, or -1.5x EBITDA. For Baxter International, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Clinical or regulatory failure",
         "severity": "Medium",
-        "detail": "Medtech multiples assume durable procedure growth.",
-        "watch": "Forward revenue and margin."
+        "detail": "For Baxter International, A trial miss or a regulatory delay can remove a large part of the pipeline value and the launch case. The current revenue base is $11.6B.",
+        "watch": "BAX: Trial endpoints, regulatory filings and label breadth."
       }
     ],
     "watchlist": [
       {
-        "title": "Procedure volumes",
-        "detail": "The leading indicator for device and consumable demand."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 0.2% historical CAGR and the current consensus."
       },
       {
-        "title": "Installed base",
-        "detail": "Placed units determine the recurring revenue stream."
+        "title": "Margin evidence",
+        "detail": "Track the -1.9% operating margin and launch curve versus R&D and SG&A."
       },
       {
-        "title": "Reimbursement",
-        "detail": "Coverage decisions can accelerate or cap adoption."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $558M and net debt/EBITDA of -1.5x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on balance sheet and the durability of -1.9% margins. The weak link is profitability.",
-      "What would change the view is return on invested capital rising above -0.4%, not a single quarter. The key exposure is margin recovery and integration execution.",
-      "The scorecard averages 50/100, but the dispersion matters more: balance sheet is 82/100 and profitability is 14/100."
+      "Baxter International combines 5.3% revenue growth, -1.9% operating margin and $558M of free cash flow. The evidence supports a pre-profit business at a 17.2x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "The catalyst to watch is Portfolio simplification and margin programme. For Baxter International, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much revenue is recurring versus capital equipment?",
-      "What does a reimbursement change do to volume?",
-      "How concentrated is the installed base?",
-      "What clinical evidence would expand the label?"
+      "BAX: does 5.3% growth persist after the latest quarter?",
+      "What happens to the -1.9% margin if R&D, manufacturing and commercial spend rises?",
+      "BAX: what does the 17.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

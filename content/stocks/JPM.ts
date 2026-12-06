@@ -10,7 +10,7 @@ export const JPM: StockStory = {
     "Third-quarter 2026 revenue was $50.2B, up 8.1%, with a 40.1% operating margin and EPS of $5.57.",
     "Trailing revenue is $203.2B, up 13.2%, with a 32.5% net margin and a 17.7% return on equity.",
     "Free cash flow and EV/EBITDA are not meaningful for a bank; net interest income, credit costs and ROE are the relevant measures.",
-    "{{pe}} trailing earnings are below the 14.2x peer median, with a 2.1% annual dividend yield."
+    "13.0x trailing earnings are below the 14.2x peer median, with a 2.1% annual dividend yield."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm",
   "irUrl": "https://www.jpmorganchase.com/ir",
@@ -19,7 +19,7 @@ export const JPM: StockStory = {
     "paragraphs": [
       "A 17.7% return on equity is the franchise, but the third quarter showed how quickly the mix can change. Revenue was $50.2B, up 8.1%, with an operating margin of 40.1%, a net margin of 30.5% and EPS of $5.57. The second quarter was stronger at $57.3B, a 48.0% operating margin and $7.70 EPS, so the sequential decline looks like capital-markets normalization rather than a deterioration in the core bank. That is the normal shape of a universal bank.",
       "Commercial & Investment Bank is 43.0% of revenue, Consumer & Community Banking 41.7%, Asset & Wealth Management 13.2% and corporate/other 2.1%. The CIB is cyclical, the consumer bank is rate-sensitive, and asset management is fee-based. That diversification smooths earnings, but it also means the consolidated result is never far from a capital-markets swing. A money-centre bank with this much consumer deposit funding has a stable base that capital-markets peers lack.",
-      "The {{pe}} trailing multiple is below the 14.2x peer median, and the dividend yield is 2.1%. The discount is not a statement about asset quality; it is the market's normal haircut for a bank with capital-markets exposure and credit-cycle risk. The question is how much of the current return is rate-driven rather than franchise-driven. A structural answer would justify a higher multiple; a cyclical one would not. The multiple is where that debate settles."
+      "The 13.0x trailing multiple is below the 14.2x peer median, and the dividend yield is 2.1%. The discount is not a statement about asset quality; it is the market's normal haircut for a bank with capital-markets exposure and credit-cycle risk. The question is how much of the current return is rate-driven rather than franchise-driven. A structural answer would justify a higher multiple; a cyclical one would not. The multiple is where that debate settles."
     ],
     "quote": "JPMorgan's 17.7% ROE is the franchise; the 12.8x multiple is the market's reminder that banks earn that return through a cycle, not in a straight line."
   },
@@ -86,7 +86,7 @@ export const JPM: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Twelve-point-eight times trailing earnings is a discount to the 14.2x peer median, and the 2.1% dividend yield is a large part of the return. EV/EBITDA is not comparable across banks because debt is the operating raw material. The 52-week range is {{range52}}; the shares are {{rangePosition}} of the way up it and have returned {{return1y}}. Book value would be the next measure, but it is not disclosed.",
+      "Twelve-point-eight times trailing earnings is a discount to the 14.2x peer median, and the 2.1% dividend yield is a large part of the return. EV/EBITDA is not comparable across banks because debt is the operating raw material. The 52-week range is $279.10 to $366.50; the shares are 49% of the way up it and have returned +6.3%. Book value would be the next measure, but it is not disclosed.",
       "Forward multiples assume the return holds. 2026 EPS of $23.91 implies about 13x and 2027 EPS of $25.57 about 12x. Those are below the peer median, the market's standard discount for a money-centre bank with capital-markets exposure. The multiple assumes ROE stays near 17.7% and credit costs do not normalize sharply. A provision build would change the denominator quickly. A benign 2027 is already in the price.",
       "The peer gap is about mix. Bank of America trades at 10.4x, Wells Fargo at 10.5x, Morgan Stanley at 13.2x and Berkshire Hathaway at 14.2x. JPMorgan at 12.8x sits above the pure retail banks and below Berkshire. The gap to Berkshire is the cost of cyclicality; the premium to Wells Fargo is the value of diversification. The premium is for the deposit base, not the trading book."
     ]
@@ -148,7 +148,7 @@ export const JPM: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "JPMorgan is a diversified, well-capitalized bank with a strong deposit franchise and a leading investment bank. The current ROE is high, but banks are cyclical and the return is not guaranteed.",
+      "JPMorgan is a diversified, well-capitalized bank with a strong deposit franchise and a leading investment bank. The current ROE is high, but banks are cyclical and the return is not assured.",
       "The educational point is that bank analysis uses different tools. Free cash flow and ROIC are not the right measures; ROE, tangible book value, net interest income and credit costs are.",
       "The key questions are how much of the current ROE is rate-driven, how credit costs evolve, and what regulation does to capital returns."
     ],
@@ -160,5 +160,97 @@ export const JPM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for JPMorgan Chase is 3 companies in Banks - Diversified. For JPMorgan Chase, median peer revenue growth was 5.4%, operating margin 31.7% and return on invested capital 4.8%. JPMorgan Chase grew 13.2% and earned 42.0%, a 10.3% margin gap to that peer median.",
+      "JPMorgan Chase's position depends on spreads, fees and credit costs and the cost advantage implied by funding costs, credit losses and compensation. For JPMorgan Chase, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 10.6x trailing earnings and 8.8x EV/EBITDA; JPMorgan Chase trades at 13.0x and 6.3x. For JPMorgan Chase, the competitive test is whether spreads, fees and credit costs can keep the 42.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "JPM grew 13.2% against a 5.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "JPM earned 42.0% against a 31.7% median peer margin and 4.8% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For JPMorgan Chase, the industry is interest rates, credit conditions and capital-markets activity; the evidence is net interest margin and credit costs."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Commercial & Investment Bank is the growth engine",
+      "thesis": "Revenue compounded at 7.7% from the first to the latest fiscal year, with Commercial & Investment Bank at 43.0% of revenue. The current-year consensus expects 13.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "JPM revenue CAGR: 7.7%.",
+        "JPM latest quarter growth: +8.1%.",
+        "Current-year consensus growth: 13.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "42.0% operating margin is the test",
+      "thesis": "The operating margin is 42.0% against a 31.7% peer median. Return on invested capital was 14.9% versus 4.8% for peers. For JPMorgan Chase, the margin test is net interest margin and credit costs.",
+      "evidence": [
+        "JPM operating margin: 42.0%.",
+        "JPM ROIC: 14.9%.",
+        "JPM peer median operating margin: 31.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "Net cash of $254.9B is the buffer",
+      "thesis": "For JPMorgan Chase, free cash flow was not available on $203.2B of revenue, a not meaningful margin. At 6.3x EV/EBITDA versus a five-year median of 3.4x, the market is paying for the current cash profile and deposits, capital and book value.",
+      "evidence": [
+        "JPM free cash flow: not available.",
+        "JPM net debt / EBITDA: -2.7x.",
+        "Five-year P/E median: 13.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +6.3% over the past year and +0.9% year to date, ending at $322.31. That is 49.4% of the 52-week range. JPMorgan is a scale bank with a markets business attached: The largest peak-to-trough drawdown in the available year was -39.4%.",
+      "The price is 4.5% above its 50-day average and 67.0% above its 200-day average. For JPMorgan Chase, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "JPM 1Y +6.3%; YTD +0.9%; five-year cumulative +131.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $308.41; 200-day average $192.95."
+      },
+      {
+        "title": "Risk",
+        "detail": "JPM maximum drawdown -39.4%; 52-week range $279.10 to $366.50; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is JPMorgan Chase's growth engine durable?",
+      "answer": "Revenue compounded at 7.7% from the first to the latest fiscal year, and the latest quarter grew 8.1%. The current-year consensus looks for 13.7% revenue growth and $23.91 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether JPMorgan Chase can keep growing spreads, fees and credit costs after the latest reported period."
+    },
+    {
+      "question": "Can the 42.0% operating margin hold?",
+      "answer": "The operating margin is 10.3% above the 31.7% peer median. Return on invested capital was 14.9%, against a 4.8% peer median. For JPMorgan Chase, the margin test is net interest margin and credit costs, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 6.3x EV/EBITDA, versus a five-year median of 3.4x, the market is capitalising the current cash flow and a path to spreads, fees and credit costs. For JPMorgan Chase, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

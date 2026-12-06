@@ -161,5 +161,97 @@ export const DELL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-25"
+  "narrativeUpdatedAt": "2026-11-25",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Dell Technologies is 6 companies in Computer Hardware. For Dell Technologies, median peer revenue growth was 34.0%, operating margin -164.3% and return on invested capital 0.6%. Dell Technologies grew 49.0% and earned 9.4%, a 173.8% margin gap to that peer median.",
+      "Dell Technologies's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For Dell Technologies, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 48.0x trailing earnings and 40.7x EV/EBITDA; Dell Technologies trades at 9.1x and 7.8x. For Dell Technologies, the competitive test is whether unit volumes and product mix can keep the 9.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "DELL grew 49.0% against a 34.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "DELL earned 9.4% against a -164.3% median peer margin and 0.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Dell Technologies, the industry is product refresh cycles, component supply and enterprise demand; the evidence is gross margin and operating leverage."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Infrastructure Solutions Group is the growth engine",
+      "thesis": "Revenue compounded at 3.3% from the first to the latest fiscal year, with Infrastructure Solutions Group at 53.6% of revenue. The current-year consensus expects 78.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "DELL revenue CAGR: 3.3%.",
+        "DELL latest quarter growth: +57.7%.",
+        "Current-year consensus growth: 78.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "9.4% operating margin is the test",
+      "thesis": "The operating margin is 9.4% against a -164.3% peer median. Return on invested capital was 28.3% versus 0.6% for peers. For Dell Technologies, the margin test is gross margin and operating leverage.",
+      "evidence": [
+        "DELL operating margin: 9.4%.",
+        "DELL ROIC: 28.3%.",
+        "DELL peer median operating margin: -164.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "5.7% free-cash-flow margin funds the debate",
+      "thesis": "For Dell Technologies, free cash flow was $8.6B on $151.2B of revenue, a 5.7% margin. At 7.8x EV/EBITDA versus a five-year median of 7.0x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "DELL free cash flow: $8.6B.",
+        "DELL net debt / EBITDA: 1.8x.",
+        "Five-year P/E median: 11.8x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +151.2% over the past year and +159.7% year to date, ending at $328.40. That is 45.0% of the 52-week range. Dell's revenue nearly doubled and the margin is still thin: The largest peak-to-trough drawdown in the available year was -53.2%.",
+      "The price is -2.5% below its 50-day average and 99.0% above its 200-day average. For Dell Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "DELL 1Y +151.2%; YTD +159.7%; five-year cumulative +549.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $336.85; 200-day average $165.01."
+      },
+      {
+        "title": "Risk",
+        "detail": "DELL maximum drawdown -53.2%; 52-week range $110.22 to $595.51; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Dell Technologies's growth engine durable?",
+      "answer": "Revenue compounded at 3.3% from the first to the latest fiscal year, and the latest quarter grew 57.7%. The current-year consensus looks for 78.7% revenue growth and $29.86 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Dell Technologies can keep growing unit volumes and product mix after the latest reported period."
+    },
+    {
+      "question": "Can the 9.4% operating margin hold?",
+      "answer": "The operating margin is 173.8% above the -164.3% peer median. Return on invested capital was 28.3%, against a 0.6% peer median. For Dell Technologies, the margin test is gross margin and operating leverage, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 7.8x EV/EBITDA, versus a five-year median of 7.0x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For Dell Technologies, the FCF yield is 8.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

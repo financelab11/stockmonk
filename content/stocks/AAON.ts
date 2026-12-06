@@ -159,5 +159,97 @@ export const AAON: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for AAON is 4 companies in Building Products & Equipment. Median peer revenue growth was 6.1%, operating margin 7.7% and return on invested capital 8.1%. AAON grew 53.5% and earned 11.0%, a 3.3% margin gap to that peer median.",
+      "AAON's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For AAON, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 29.4x trailing earnings and 21.6x EV/EBITDA; AAON trades at 41.3x and 23.5x. The competitive test is whether backlog, price and utilisation can keep the 11.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AAON grew 53.5% against a 6.1% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AAON earned 11.0% against a 7.7% median peer margin and 8.1% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For AAON, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "AAON Oklahoma is the growth engine",
+      "thesis": "Revenue compounded at 18.7% from the first to the latest fiscal year, with AAON Oklahoma at 55.6% of revenue. The current-year consensus expects 74.1% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "AAON revenue CAGR: 18.7%.",
+        "AAON latest quarter growth: +101.2%.",
+        "Current-year consensus growth: 74.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "11.0% operating margin is the test",
+      "thesis": "The operating margin is 11.0% against a 7.7% peer median. Return on invested capital was 12.3% versus 8.1% for peers. For AAON, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "AAON operating margin: 11.0%.",
+        "AAON ROIC: 12.3%.",
+        "AAON peer median operating margin: 7.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-6.1% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was -$118.8M on $1.9B of revenue, a -6.1% margin. At 23.5x EV/EBITDA versus a five-year median of 37.8x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "AAON free cash flow: -$118.8M.",
+        "AAON net debt / EBITDA: 1.5x.",
+        "Five-year P/E median: 60.2x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -12.5% over the past year and +1.3% year to date, ending at $79.85. That is 27.5% of the 52-week range. AAON is growing revenue fast and earning less on it: The largest peak-to-trough drawdown in the available year was -58.0%.",
+      "The price is -11.6% below its 50-day average and 19.4% above its 200-day average. For AAON, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AAON 1Y -12.5%; YTD +1.3%; five-year cumulative +58.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $90.34; 200-day average $66.89."
+      },
+      {
+        "title": "Risk",
+        "detail": "AAON maximum drawdown -58.0%; 52-week range $53.13 to $150.46; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is AAON's growth engine durable?",
+      "answer": "Revenue compounded at 18.7% from the first to the latest fiscal year, and the latest quarter grew 101.2%. The current-year consensus looks for 74.1% revenue growth and $2.88 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether AAON can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 11.0% operating margin hold?",
+      "answer": "The operating margin is 3.3% above the 7.7% peer median. Return on invested capital was 12.3%, against a 8.1% peer median. For AAON, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 23.5x EV/EBITDA, versus a five-year median of 37.8x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. AAON is growing revenue fast and earning less on it: The FCF yield is -1.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

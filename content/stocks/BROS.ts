@@ -26,7 +26,7 @@ export const BROS: StockStory = {
     "paragraphs": [
       "There are two kinds of Dutch Bros location. Company-operated stands sell drinks directly to customers and book the full retail price as revenue. Franchised stands sell through an operator who pays royalties and initial fees, which produces high-margin revenue with little capital. The brief does not split the two, so the consolidated number blends retail sales with royalty income.",
       "The customer base skews young and the order mix skews cold, sweet and large. That matters for unit economics: a $7 iced drink with flavouring and milk has a different cost structure than a plain drip coffee, and the labour per order is higher because drinks are hand-built. The menu also drives add-on food and merchandise sales, which lift the average ticket.",
-      "The company employed 2,021 people at the last count. That figure covers corporate and support staff rather than the hourly workers inside each stand, so it understates the true headcount. The footprint is concentrated in the West, with expansion into newer markets still being tested."
+      "Dutch Bros is a drive-through coffee build-out that just turned cash-positive: The company employed 2,021 people at the last count. That figure covers corporate and support staff rather than the hourly workers inside each stand, so it understates the true headcount. The footprint is concentrated in the West, with expansion into newer markets still being tested."
     ],
     "bullets": [
       {
@@ -157,5 +157,97 @@ export const BROS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Dutch Bros is 6 companies in Restaurants. For Dutch Bros, median peer revenue growth was 6.3%, operating margin 16.9% and return on invested capital 26.1%. Dutch Bros grew 30.7% and earned 9.5%, a -7.4% margin gap to that peer median.",
+      "Dutch Bros's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Dutch Bros, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 35.9x trailing earnings and 21.1x EV/EBITDA; Dutch Bros trades at 49.9x and 15.2x. For Dutch Bros, the competitive test is whether traffic, basket and price can keep the 9.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "BROS grew 30.7% against a 6.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "BROS earned 9.5% against a 16.9% median peer margin and 26.1% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Dutch Bros, the industry is consumer spending, channel shift and promotional intensity; the evidence is gross margin and markdown discipline."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Company Operated Shops is the growth engine",
+      "thesis": "Revenue compounded at 37.9% from the first to the latest fiscal year, with Company Operated Shops at 92.1% of revenue. The current-year consensus expects 29.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "BROS revenue CAGR: 37.9%.",
+        "BROS latest quarter growth: +29.8%.",
+        "Current-year consensus growth: 29.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "9.5% operating margin is the test",
+      "thesis": "The operating margin is 9.5% against a 16.9% peer median. Return on invested capital was 14.7% versus 26.1% for peers. For Dutch Bros, the margin test is gross margin and markdown discipline.",
+      "evidence": [
+        "BROS operating margin: 9.5%.",
+        "BROS ROIC: 14.7%.",
+        "BROS peer median operating margin: 16.9%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "4.5% free-cash-flow margin funds the debate",
+      "thesis": "For Dutch Bros, free cash flow was $90.9M on $2B of revenue, a 4.5% margin. At 15.2x EV/EBITDA versus a five-year median of 55.8x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "BROS free cash flow: $90.9M.",
+        "BROS net debt / EBITDA: 0.0x.",
+        "Five-year P/E median: 256.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -37.8% over the past year and -40.6% year to date, ending at $36.94. That is 10.4% of the 52-week range. Dutch Bros is a drive-through coffee build-out that just turned cash-positive: The largest peak-to-trough drawdown in the available year was -60.3%.",
+      "The price is -23.8% below its 50-day average and -34.9% below its 200-day average. For Dutch Bros, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "BROS 1Y -37.8%; YTD -40.6%; five-year cumulative -23.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $48.50; 200-day average $56.78."
+      },
+      {
+        "title": "Risk",
+        "detail": "BROS maximum drawdown -60.3%; 52-week range $32.63 to $74.02; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Dutch Bros's growth engine durable?",
+      "answer": "Revenue compounded at 37.9% from the first to the latest fiscal year, and the latest quarter grew 29.8%. The current-year consensus looks for 29.7% revenue growth and $0.92 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Dutch Bros can keep growing traffic, basket and price after the latest reported period."
+    },
+    {
+      "question": "Can the 9.5% operating margin hold?",
+      "answer": "The operating margin is -7.4% below the 16.9% peer median. Return on invested capital was 14.7%, against a 26.1% peer median. For Dutch Bros, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 15.2x EV/EBITDA, versus a five-year median of 55.8x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Dutch Bros, the FCF yield is 1.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

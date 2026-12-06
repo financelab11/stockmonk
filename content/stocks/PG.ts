@@ -122,7 +122,7 @@ export const PG: StockStory = {
       {
         "title": "Currency and international markets",
         "severity": "Medium",
-        "detail": "A large share of revenue is earned outside the United States. A stronger dollar reduces reported revenue and earnings without any change in the underlying business.",
+        "detail": "Procter & Gamble sells the same products every month, and that is the point: A large share of revenue is earned outside the United States. A stronger dollar reduces reported revenue and earnings without any change in the underlying business.",
         "watch": "Organic growth versus reported growth and the currency impact disclosed each quarter."
       },
       {
@@ -161,5 +161,97 @@ export const PG: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for The Procter & Gamble is 6 companies in Household & Personal Products. For The Procter & Gamble, median peer revenue growth was 3.7%, operating margin 10.3% and return on invested capital 8.7%. The Procter & Gamble grew 3.5% and earned 22.6%, a 12.2% margin gap to that peer median.",
+      "The Procter & Gamble's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For The Procter & Gamble, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 38.2x trailing earnings and 19.8x EV/EBITDA; The Procter & Gamble trades at 25.0x and 18.4x. For The Procter & Gamble, the competitive test is whether traffic, basket and price can keep the 22.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "PG grew 3.5% against a 3.7% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "PG earned 22.6% against a 10.3% median peer margin and 8.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For The Procter & Gamble, the industry is consumer spending, channel shift and promotional intensity; the evidence is gross margin and markdown discipline."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Fabric Home Care is the growth engine",
+      "thesis": "Revenue compounded at 3.7% from the first to the latest fiscal year, with Fabric Home Care at 34.8% of revenue. Procter & Gamble sells the same products every month, and that is the point: The current-year consensus expects 3.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "PG revenue CAGR: 3.7%.",
+        "PG latest quarter growth: +4.0%.",
+        "Current-year consensus growth: 3.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "22.6% operating margin is the test",
+      "thesis": "The operating margin is 22.6% against a 10.3% peer median. Return on invested capital was 16.6% versus 8.7% for peers. For The Procter & Gamble, the margin test is gross margin and markdown discipline.",
+      "evidence": [
+        "PG operating margin: 22.6%.",
+        "PG ROIC: 16.6%.",
+        "PG peer median operating margin: 10.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "17.4% free-cash-flow margin funds the debate",
+      "thesis": "For The Procter & Gamble, free cash flow was $15.3B on $87.9B of revenue, a 17.4% margin. At 18.4x EV/EBITDA versus a five-year median of 17.2x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "PG free cash flow: $15.3B.",
+        "PG net debt / EBITDA: 1.0x.",
+        "Five-year P/E median: 22.2x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +20.7% over the past year and +25.5% year to date, ending at $172.96. That is 95.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -21.8%.",
+      "The price is 13.2% above its 50-day average and 15.9% above its 200-day average. For The Procter & Gamble, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "PG 1Y +20.7%; YTD +25.5%; five-year cumulative +34.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $152.85; 200-day average $149.18."
+      },
+      {
+        "title": "Risk",
+        "detail": "PG maximum drawdown -21.8%; 52-week range $137.62 to $174.56; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is The Procter & Gamble's growth engine durable?",
+      "answer": "Revenue compounded at 3.7% from the first to the latest fiscal year, and the latest quarter grew 4.0%. The current-year consensus looks for 3.2% revenue growth and $6.98 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Procter & Gamble can keep growing traffic, basket and price after the latest reported period."
+    },
+    {
+      "question": "Can the 22.6% operating margin hold?",
+      "answer": "The operating margin is 12.2% above the 10.3% peer median. Return on invested capital was 16.6%, against a 8.7% peer median. For The Procter & Gamble, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 18.4x EV/EBITDA, versus a five-year median of 17.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. For The Procter & Gamble, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

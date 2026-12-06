@@ -147,5 +147,97 @@ export const GEV: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for GE Vernova is 6 companies in Specialty Industrial Machinery. For GE Vernova, median peer revenue growth was 19.4%, operating margin 10.3% and return on invested capital 6.3%. GE Vernova grew 16.9% and earned 6.4%, a -3.8% margin gap to that peer median.",
+      "GE Vernova's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For GE Vernova, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.5x trailing earnings and 23.7x EV/EBITDA; GE Vernova trades at 19.8x and 54.0x. For GE Vernova, the competitive test is whether backlog, price and utilisation can keep the 6.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "GEV grew 16.9% against a 19.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "GEV earned 6.4% against a 10.3% median peer margin and 6.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For GE Vernova, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Power is the growth engine",
+      "thesis": "Revenue compounded at 8.7% from the first to the latest fiscal year, with Power at 51.9% of revenue. The current-year consensus expects 23.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "GEV revenue CAGR: 8.7%.",
+        "GEV latest quarter growth: +26.8%.",
+        "Current-year consensus growth: 23.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "6.4% operating margin is the test",
+      "thesis": "The operating margin is 6.4% against a 10.3% peer median. Return on invested capital was 19.9% versus 6.3% for peers. For GE Vernova, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "GEV operating margin: 6.4%.",
+        "GEV ROIC: 19.9%.",
+        "GEV peer median operating margin: 10.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "38.9% free-cash-flow margin funds the debate",
+      "thesis": "For GE Vernova, free cash flow was $17.1B on $44B of revenue, a 38.9% margin. At 54.0x EV/EBITDA versus a five-year median of 124.4x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "GEV free cash flow: $17.1B.",
+        "GEV net debt / EBITDA: -3.9x.",
+        "Five-year P/E median: 40.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +34.9% over the past year and +14.5% year to date, ending at $776.26. That is 32.4% of the 52-week range. GE Vernova sells equipment for a grid that has to be rebuilt: The largest peak-to-trough drawdown in the available year was -39.1%.",
+      "The price is -11.9% below its 50-day average and -16.1% below its 200-day average. For GE Vernova, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "GEV 1Y +34.9%; YTD +14.5%; five-year cumulative +494.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $880.86; 200-day average $925.23."
+      },
+      {
+        "title": "Risk",
+        "detail": "GEV maximum drawdown -39.1%; 52-week range $574.80 to $1,195.94; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is GE Vernova's growth engine durable?",
+      "answer": "Revenue compounded at 8.7% from the first to the latest fiscal year, and the latest quarter grew 26.8%. The current-year consensus looks for 23.7% revenue growth and $31.80 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether GE Vernova can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 6.4% operating margin hold?",
+      "answer": "The operating margin is -3.8% below the 10.3% peer median. Return on invested capital was 19.9%, against a 6.3% peer median. For GE Vernova, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 54.0x EV/EBITDA, versus a five-year median of 124.4x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For GE Vernova, the FCF yield is 8.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

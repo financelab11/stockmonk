@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const AME: StockStory = {
   "ticker": "AME",
-  "kicker": "Industrial Automation · Specialty Industrial Machinery",
-  "title": "AMETEK: A serial acquirer of niche electronic and electromechanical instruments",
-  "dek": "AMETEK's revenue rose 14.3% to $8.2B, at a 26.0% operating margin. The key risk is industrial capex weakness and acquisition multiples.",
-  "readingMinutes": 10,
+  "kicker": "Specialty Industrial Machinery",
+  "title": "AMETEK: The quality of acquisitions and pricing power drive returns",
+  "dek": "$8.2B of revenue, 14.3% growth, 26.0% operating margin. AMETEK is a serial acquirer of niche electronic and electromechanical instruments, so the quality of acquisitions and pricing power drive returns.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $8.2B, +14.3% year over year.",
-    "Profitability: 26.0% operating margin and 19.9% net margin.",
-    "Cash: $1.9B free cash flow, a 23.6% margin, against $6B of net debt.",
-    "Valuation: 33.2x trailing earnings and 23.4x EV/EBITDA."
+    "AME growth: revenue +14.3% to $8.2B, with a 6.2% multi-year CAGR.",
+    "AME profitability: operating margin 26.0%, 9.6% ROIC and 13.9% ROE.",
+    "AME cash: $1.9B of free cash flow and $6B of net debt.",
+    "AME valuation: P/E 33.2x and EV/EBITDA 23.4x against 36.1x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231.htm",
   "irUrl": "https://www.ametek.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is AMETEK's growth engine durable?",
+      "answer": "Revenue compounded at 6.2% from the first to the latest fiscal year, and the latest quarter grew 17.3%. The current-year consensus looks for 16.6% revenue growth and $8.57 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is order growth in aerospace and automation, plus the margin contribution from recent deals."
+    },
+    {
+      "question": "Can the 26.0% operating margin hold?",
+      "answer": "The operating margin is 20.3% above the 5.8% peer median. Return on invested capital was 9.6%, against a 6.3% peer median. For AMETEK, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 23.4x EV/EBITDA, versus a five-year median of 22.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. AMETEK: The FCF yield is 3.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for AMETEK is 6 companies in Specialty Industrial Machinery. AMETEK: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 6.3%. AMETEK grew 14.3% and earned 26.0%, a 20.3% margin gap to that peer median.",
+      "The moat is brand specification and application engineering in niches where the instrument is a small part of the customer's total cost. For AMETEK, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.5x trailing earnings and 36.1x EV/EBITDA; AMETEK trades at 33.2x and 23.4x. The competitive test is whether backlog, price and utilisation can keep the 26.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AME grew 14.3% against a 18.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AME earned 26.0% against a 5.8% median peer margin and 6.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "The moat is brand specification and application engineering in niches where the instrument is a small part of the customer's total cost."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Electronic Instruments Group is the growth engine",
+      "thesis": "Revenue compounded at 6.2% from the first to the latest fiscal year, with Electronic Instruments Group at 66.5% of revenue. The current-year consensus expects 16.6% growth, a third-party estimate that assumes order growth in aerospace and automation, plus the margin contribution from recent deals.",
+      "evidence": [
+        "AME revenue CAGR: 6.2%.",
+        "AME latest quarter growth: +17.3%.",
+        "Current-year consensus growth: 16.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "26.0% operating margin is the test",
+      "thesis": "The operating margin is 26.0% against a 5.8% peer median. Return on invested capital was 9.6% versus 6.3% for peers. The moat is brand specification and application engineering in niches where the instrument is a small part of the customer's total cost.",
+      "evidence": [
+        "AME operating margin: 26.0%.",
+        "AME ROIC: 9.6%.",
+        "AME peer median operating margin: 5.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "23.6% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $1.9B on $8.2B of revenue, a 23.6% margin. At 23.4x EV/EBITDA versus a five-year median of 22.2x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "AME free cash flow: $1.9B.",
+        "AME net debt / EBITDA: 2.3x.",
+        "Five-year P/E median: 33.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +21.4% over the past year and +13.4% year to date, ending at $236.09. That is 61.9% of the 52-week range. AMETEK: The largest peak-to-trough drawdown in the available year was -33.0%.",
+      "The price is 11.7% above its 50-day average and 49.6% above its 200-day average. For AMETEK, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AME 1Y +21.4%; YTD +13.4%; five-year cumulative +79.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $211.33; 200-day average $157.77."
+      },
+      {
+        "title": "Risk",
+        "detail": "AME maximum drawdown -33.0%; 52-week range $195.30 to $261.16; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "AMETEK's revenue rose 14.3% to $8.2B at a 26.0% operating margin, generating $1.9B of free cash flow. The latest quarter (Q3 FY26) grew 17.3%. The consensus estimate and the current multiple frame the near-term debate.",
-      "Electronic Instruments Group is 66.5% of revenue and Electromechanical Group is 33.5%. The US is the largest geography at 51.8% of revenue. The upside is order growth in aerospace and automation, plus the margin contribution from recent deals. What would break it is industrial capex weakness and acquisition multiples.",
-      "At $236.09, the equity is worth $54.1B, or 33.2x trailing earnings and 23.4x EV/EBITDA. The earnings multiple is 17.9% above the 28.2x peer median. The stock is 62% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "AMETEK is a serial acquirer of niche electronic and electromechanical instruments, so the quality of acquisitions and pricing power drive returns. Revenue was $8.2B, +14.3% year over year, at a 26.0% operating margin and $1.9B of free cash flow. The latest quarter (Q3 FY26) grew 17.3%.",
+      "Electronic Instruments Group at 66.5% and Electromechanical Group at 33.5%. The US is 51.8% of revenue. The operating margin is 26.0% against a 5.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $236.09, the equity is worth $54.1B. 33.2x trailing earnings and 23.4x EV/EBITDA compare with peer medians of 31.5x and 36.1x. The multiple is a premium industrial multiple; it assumes the acquisition engine keeps compounding."
     ],
-    "quote": "AMETEK is a serial acquirer of niche electronic and electromechanical instruments, so the quality of acquisitions and pricing power drive returns."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "AMETEK, Inc. manufactures and sells electronic instruments (EIG) and electromechanical (EMG) devices in the United States and internationally.",
-      "AMETEK earned a 36.4% gross margin, and materials, labor and capacity absorbed 10.4% of revenue, leaving a 26.0% operating margin. That is 9.8 points above the peer median of 16.2%.",
-      "Capex is 1.6% of revenue, so the business is asset-light. Net debt is $6B, or 2.3x EBITDA. Return on invested capital was 9.6%. That is roughly in line with the peer median of 9.7%."
+      "AMETEK, Inc. manufactures and sells electronic instruments (EIG) and electromechanical (EMG) devices in the United States and internationally. The reported mix is Electronic Instruments Group at 66.5% and Electromechanical Group at 33.5%. On geography, United States is 51.8% and International is 48.2%.",
+      "For AMETEK, the revenue engine is orders, backlog conversion and pricing. At AME, materials, labour and capacity determine how much of each revenue dollar reaches the operating line. Gross margin was 36.4% and operating margin 26.0%. Electronic Instruments Group is the largest segment at 66.5% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Electronic Instruments Group at 66.5% and Electromechanical Group at 33.5%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Electronic Instruments Group at 66.5% and Electromechanical Group at 33.5%. AMETEK: The largest segment is 66.5% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 36.4%, operating margin 26.0%. Materials, labor and capacity are the bridge between the two."
+        "detail": "AME operating margin 26.0%; materials, labour and capacity are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 1.6% of revenue; $6B of net debt; ROIC 9.6%."
+        "detail": "AME capex was 1.6% of revenue; $6B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The moat is brand specification and application engineering in niches where the instrument is a small part of the customer's total cost.",
-      "The operating margin is 26.0%, 9.8 points above the peer median of 16.2%. The shape of the incremental margin will decide whether growth creates value."
+      "The mix is Electronic Instruments Group at 66.5% and Electromechanical Group at 33.5%. At AME, orders, backlog conversion and pricing drive the top line while materials, labour and capacity decide how much reaches the operating line. Gross margin was 36.4%, leaving 26.0% at the operating line.",
+      "The moat is brand specification and application engineering in niches where the instrument is a small part of the customer's total cost. AMETEK: Return on invested capital was 9.6%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 6.2% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 17.3% year over year. The current-year consensus looks for $8.6B of revenue and $8.57 of EPS.",
-      "The next leg depends on order growth in aerospace and automation, plus the margin contribution from recent deals. For AMETEK, volume growth is only worth paying for if pricing covers input costs."
+      "Revenue compounded at 6.2% from the first to the latest fiscal year for AMETEK. The latest quarter (Q3 FY26) grew 17.3%. The current-year consensus looks for 16.6% revenue growth and $8.57 of EPS.",
+      "Electronic Instruments Group is 66.5% of revenue and the largest source of incremental growth. The next catalyst is order growth in aerospace and automation, plus the margin contribution from recent deals.",
+      "The next evidence is the reported revenue run rate of $8.2B against the 6.2% historical CAGR and the +21.4% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Backlog",
-        "detail": "Orders already booked provide visibility into future revenue. Revenue growth is 14.3%."
+        "title": "Base",
+        "detail": "Revenue $8.2B and 14.3% TTM growth."
       },
       {
-        "title": "Aftermarket and services",
-        "detail": "Recurring service revenue can be more profitable than equipment. The operating margin is 26.0%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +17.3%."
       },
       {
-        "title": "Price and productivity",
-        "detail": "Pricing actions and cost programmes protect margins through cycles. Return on invested capital is 9.6%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 16.6%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 22.2% in FY2018 to 25.8% in FY2025. The trailing operating margin is 26.0%, the net margin is 19.9%, and diluted EPS is $7.09, up 11.8% year over year.",
-      "Return on equity of 13.9% and return on invested capital of 9.6% are close enough that operating performance explains most of the return. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $4.8B in FY2018 to $7.4B in FY2025. The operating margin expanded from 22.2% to 25.8%. The latest quarter (Q3 FY26) grew 17.3% and earned 26.3%.",
+      "Net margin was 19.9%, and diluted EPS was $7.09, +11.8% year over year. AMETEK: Stock-based compensation was 0.6% of revenue, part of the gap between operating and free cash flow. AME cash conversion was 0.5%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $8.2B and the latest quarter grew 17.3%; the operating margin of 26.0% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $8.2B and 14.3% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 36.4%, operating 26.0%, net 19.9%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 13.9% and ROIC 9.6%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Cash generation was $1.9B, or 23.6% of revenue. Operating cash flow covered 121.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.6% of revenue, which is low relative to the revenue base.",
-      "Net debt is $6B, or 2.3x EBITDA. Interest cover is 18.8x. The test is whether that cash is reinvested at a return above the cost of capital."
+      "AMETEK generated $1.9B, a 23.6% margin. Capital expenditure was $130.2M, or 1.8% of revenue. Operating cash flow covered 121.7% of net income, which is the first test of earnings quality.",
+      "Net debt is $6B, or 2.3x EBITDA. Interest cover was 18.8x. AMETEK bought back 0.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is working capital and capex: the 23.6% FCF margin and $6B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "AME FCF $1.9B and FCF margin 23.6%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "AME $6B of net debt; net debt/EBITDA 2.3x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "AME capex $130.2M; buybacks $434M; dividends $285.3M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $236.09, the shares trade at 33.2x trailing earnings and 23.4x EV/EBITDA, with a 3.6% free-cash-flow yield. The earnings yield is 3.0%. The earnings multiple is 17.9% above the 28.2x peer median.",
-      "The multiple is a premium industrial multiple; it assumes the acquisition engine keeps compounding. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 33.2x trailing earnings and 23.4x EV/EBITDA, versus peer medians of 31.5x and 36.1x. The five-year P/E range is 28.9x to 39.1x, with a median of 33.6x. On EV/EBITDA the stock is 35.0% below the peer median.",
+      "On the current-year consensus EPS of $8.57, the shares trade at 27.5x, which is a third-party estimate rather than a company forecast. The multiple is a premium industrial multiple; it assumes the acquisition engine keeps compounding. The FCF yield is 3.6% and the earnings yield is 3.0%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "AME P/E 33.2x; EV/EBITDA 23.4x; EV/Sales 7.3x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 33.6x; EV/EBITDA median 22.2x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 3.6%; forward P/E 27.5x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the third-party consensus carry a mean target of $288.83, 22.3% above the latest close. The range runs from $217.00 to $329.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $8.6B of revenue and $8.57 of EPS. EPS estimates are up 2.3% over 30 days and up 2.9% over 90 days. That implies 5.4% growth from the trailing base."
+      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $288.83, with a range of $217.00 to $329.00. That is the third-party view for AMETEK dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $8.6B of revenue and $8.57 of EPS, implying 16.6% revenue growth. The next fiscal year is $9.9B and $9.67. EPS estimates are +2.3% over 30 days and +2.9% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 23.4x EV/EBITDA and 3.6% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "AME target range $217.00 to $329.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "AME 30-day EPS revision +2.3%; 90-day +2.9%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "18 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is order growth in aerospace and automation, plus the margin contribution from recent deals versus industrial capex weakness and acquisition multiples.",
+    "intro": "AMETEK's thesis is exposed to industrial production, infrastructure spending and capex cycles. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Industrial capex weakness and acquisition multiples",
         "severity": "High",
         "detail": "Industrial capex weakness and acquisition multiples can slow growth and dilute returns.",
-        "watch": "Order trends and backlog conversion."
+        "watch": "The next catalyst is order growth in aerospace and automation, plus the margin contribution from recent deals."
       },
       {
-        "title": "Input costs",
+        "title": "Multiple compression",
+        "severity": "Medium",
+        "detail": "The 33.2x trailing earnings and 23.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.6% FCF yield and the peer multiple spread for AME."
+      },
+      {
+        "title": "Margin and cost pressure",
+        "severity": "Medium",
+        "detail": "At AME, materials, labour and capacity can move faster than pricing; the current 26.0% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
+      },
+      {
+        "title": "Balance-sheet flexibility",
         "severity": "High",
-        "detail": "Steel, freight and labour can outrun price increases.",
-        "watch": "Gross margin and price-cost spread."
+        "detail": "Net debt is $6B, or 2.3x EBITDA. For AMETEK, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
       },
       {
-        "title": "Execution",
+        "title": "Backlog conversion",
         "severity": "Medium",
-        "detail": "Project delays and cost overruns can hit margins.",
-        "watch": "Segment margins and project disclosures."
-      },
-      {
-        "title": "M&A integration",
-        "severity": "Medium",
-        "detail": "Acquisitions can dilute returns if synergies disappoint.",
-        "watch": "Organic growth and acquired-margin trends."
-      },
-      {
-        "title": "Valuation",
-        "severity": "Medium",
-        "detail": "Cyclical earnings can make trough multiples look cheap.",
-        "watch": "Mid-cycle margins and order momentum."
+        "detail": "For AMETEK, A large backlog is only valuable if it converts at the expected margin and does not sit in working capital. The current revenue base is $8.2B.",
+        "watch": "AME: Book-to-bill, backlog margin and lead times."
       }
     ],
     "watchlist": [
       {
-        "title": "Backlog",
-        "detail": "Bookings and conversion show whether demand is holding."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 6.2% historical CAGR and the current consensus."
       },
       {
-        "title": "Price-cost spread",
-        "detail": "Watch whether pricing keeps up with inputs."
+        "title": "Margin evidence",
+        "detail": "Track the 26.0% operating margin and price-cost spread and factory utilisation."
       },
       {
-        "title": "Segment margin",
-        "detail": "Mix and execution can move margins before revenue does."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $1.9B and net debt/EBITDA of 2.3x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on cash generation and the durability of 26.0% margins. $6B of net debt is the weak link.",
-      "What would change the view is leverage falling below 1.8x EBITDA, not a single quarter. The key exposure is industrial capex weakness and acquisition multiples.",
-      "The scorecard averages 48/100, but the dispersion matters more: cash generation is 74/100 and balance sheet is 23/100."
+      "AMETEK combines 14.3% revenue growth, 26.0% operating margin and $1.9B of free cash flow. The evidence supports a profitable business at a 23.4x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "The catalyst to watch is order growth in aerospace and automation, plus the margin contribution from recent deals. The multiple is a premium industrial multiple; it assumes the acquisition engine keeps compounding. For AMETEK, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much revenue is recurring versus project-based?",
-      "Is the backlog growing or being consumed?",
-      "Can pricing hold if input costs rise?",
-      "What does a trough-cycle margin look like?"
+      "AME: does 14.3% growth persist after the latest quarter?",
+      "What happens to the 26.0% margin if materials, labour and capacity rises?",
+      "AME: what does the 23.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -160,5 +160,97 @@ export const MLI: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Mueller Industries is 1 company in Metal Fabrication. For Mueller Industries, median peer revenue growth was 9.4%, operating margin 16.5% and return on invested capital 17.4%. Mueller Industries grew 20.8% and earned 21.5%, a 5.0% margin gap to that peer median.",
+      "Mueller Industries's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Mueller Industries, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 45.5x trailing earnings and 26.6x EV/EBITDA; Mueller Industries trades at 13.7x and 9.0x. For Mueller Industries, the competitive test is whether backlog, price and utilisation can keep the 21.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "MLI grew 20.8% against a 9.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "MLI earned 21.5% against a 16.5% median peer margin and 17.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Mueller Industries, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Piping Systems is the growth engine",
+      "thesis": "Revenue compounded at 7.6% from the first to the latest fiscal year, with Piping Systems at 64.8% of revenue. The current-year consensus expects 24.6% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "MLI revenue CAGR: 7.6%.",
+        "MLI latest quarter growth: +31.6%.",
+        "Current-year consensus growth: 24.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "21.5% operating margin is the test",
+      "thesis": "The operating margin is 21.5% against a 16.5% peer median. Return on invested capital was 23.0% versus 17.4% for peers. For Mueller Industries, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "MLI operating margin: 21.5%.",
+        "MLI ROIC: 23.0%.",
+        "MLI peer median operating margin: 16.5%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "13.8% free-cash-flow margin funds the debate",
+      "thesis": "For Mueller Industries, free cash flow was $689.6M on $5B of revenue, a 13.8% margin. At 9.0x EV/EBITDA versus a five-year median of 8.7x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "MLI free cash flow: $689.6M.",
+        "MLI net debt / EBITDA: -1.3x.",
+        "Five-year P/E median: 13.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -0.2% over the past year and -6.5% year to date, ending at $54.16. That is 20.5% of the 52-week range. Mueller Industries earns a manufacturing spread on a copper price it does not set: The largest peak-to-trough drawdown in the available year was -35.4%.",
+      "The price is -1.0% below its 50-day average and 97.1% above its 200-day average. For Mueller Industries, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "MLI 1Y -0.2%; YTD -6.5%; five-year cumulative +322.0%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $54.70; 200-day average $27.48."
+      },
+      {
+        "title": "Risk",
+        "detail": "MLI maximum drawdown -35.4%; 52-week range $49.80 to $71.12; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Mueller Industries's growth engine durable?",
+      "answer": "Revenue compounded at 7.6% from the first to the latest fiscal year, and the latest quarter grew 31.6%. The current-year consensus looks for 24.6% revenue growth and $4.15 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Mueller Industries can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 21.5% operating margin hold?",
+      "answer": "The operating margin is 5.0% above the 16.5% peer median. Return on invested capital was 23.0%, against a 17.4% peer median. For Mueller Industries, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 9.0x EV/EBITDA, versus a five-year median of 8.7x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Mueller Industries, the FCF yield is 5.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

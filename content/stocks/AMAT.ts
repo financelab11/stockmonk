@@ -161,5 +161,97 @@ export const AMAT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Applied Materials is 6 companies in Semiconductor Equipment & Materials. For Applied Materials, median peer revenue growth was 15.8%, operating margin 22.1% and return on invested capital 13.2%. Applied Materials grew 7.8% and earned 29.6%, a 7.6% margin gap to that peer median.",
+      "Applied Materials's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Applied Materials, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 36.2x trailing earnings and 28.6x EV/EBITDA; Applied Materials trades at 28.4x and 27.1x. For Applied Materials, the competitive test is whether design wins and content per system can keep the 29.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AMAT grew 7.8% against a 15.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AMAT earned 29.6% against a 22.1% median peer margin and 13.2% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Applied Materials, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Semiconductor Systems is the growth engine",
+      "thesis": "Revenue compounded at 7.9% from the first to the latest fiscal year, with Semiconductor Systems at 73.3% of revenue. The current-year consensus expects 39.3% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "AMAT revenue CAGR: 7.9%.",
+        "AMAT latest quarter growth: +24.8%.",
+        "Current-year consensus growth: 39.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "29.6% operating margin is the test",
+      "thesis": "The operating margin is 29.6% against a 22.1% peer median. Return on invested capital was 23.7% versus 13.2% for peers. For Applied Materials, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "AMAT operating margin: 29.6%.",
+        "AMAT ROIC: 23.7%.",
+        "AMAT peer median operating margin: 22.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "18.2% free-cash-flow margin funds the debate",
+      "thesis": "For Applied Materials, free cash flow was $5.6B on $30.8B of revenue, a 18.2% margin. At 27.1x EV/EBITDA versus a five-year median of 17.5x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "AMAT free cash flow: $5.6B.",
+        "AMAT net debt / EBITDA: -0.2x.",
+        "Five-year P/E median: 22.1x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +30.8% over the past year and +24.0% year to date, ending at $331.63. That is 17.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -53.3%.",
+      "The price is 1.8% above its 50-day average and 84.3% above its 200-day average. For Applied Materials, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AMAT 1Y +30.8%; YTD +24.0%; five-year cumulative +127.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $325.67; 200-day average $179.94."
+      },
+      {
+        "title": "Risk",
+        "detail": "AMAT maximum drawdown -53.3%; 52-week range $246.92 to $739.67; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Applied Materials's growth engine durable?",
+      "answer": "Revenue compounded at 7.9% from the first to the latest fiscal year, and the latest quarter grew 24.8%. The current-year consensus looks for 39.3% revenue growth and $19.28 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Applied Materials can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 29.6% operating margin hold?",
+      "answer": "The operating margin is 7.6% above the 22.1% peer median. Return on invested capital was 23.7%, against a 13.2% peer median. For Applied Materials, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 27.1x EV/EBITDA, versus a five-year median of 17.5x, the market is capitalising the current cash flow and a path to design wins and content per system. For Applied Materials, the FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

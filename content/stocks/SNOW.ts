@@ -142,10 +142,102 @@ export const SNOW: StockStory = {
     "questions": [
       "How much of revenue growth comes from existing customers consuming more?",
       "What would a 20% reduction in customer consumption do to the operating loss?",
-      "How large is share-based compensation relative to revenue?",
+      "Snowflake sells compute by the second and still loses money on paper: How large is share-based compensation relative to revenue?",
       "How many quarters of operating expenses does $673.1M of net cash cover if growth slows?"
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Snowflake is 6 companies in Software - Application. For Snowflake, median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. Snowflake grew 32.0% and earned -22.8%, a -50.9% margin gap to that peer median.",
+      "Snowflake's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Snowflake, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; Snowflake trades at not available and not available. For Snowflake, the competitive test is whether seats, usage and renewals can keep the -22.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "SNOW grew 32.0% against a 15.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "SNOW earned -22.8% against a 28.2% median peer margin and 15.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Snowflake, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "74.1% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 74.1% from the first to the latest fiscal year. The current-year consensus expects 35.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "SNOW revenue CAGR: 74.1%.",
+        "SNOW latest quarter growth: +35.1%.",
+        "Current-year consensus growth: 35.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-22.8% operating margin is the test",
+      "thesis": "The operating margin is -22.8% against a 28.2% peer median. Return on invested capital was -22.0% versus 15.5% for peers. For Snowflake, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "SNOW operating margin: -22.8%.",
+        "SNOW ROIC: -22.0%.",
+        "SNOW peer median operating margin: 28.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "22.0% free-cash-flow margin funds the debate",
+      "thesis": "For Snowflake, free cash flow was $1.2B on $5.4B of revenue, a 22.0% margin. For Snowflake, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "SNOW free cash flow: $1.2B.",
+        "SNOW net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +15.6% over the past year and +34.4% year to date, ending at $291.21. That is 64.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -55.4%.",
+      "The price is -1.9% below its 50-day average and 34.4% above its 200-day average. For Snowflake, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "SNOW 1Y +15.6%; YTD +34.4%; five-year cumulative -6.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $296.80; 200-day average $216.74."
+      },
+      {
+        "title": "Risk",
+        "detail": "SNOW maximum drawdown -55.4%; 52-week range $118.30 to $384.56; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Snowflake's growth engine durable?",
+      "answer": "Revenue compounded at 74.1% from the first to the latest fiscal year, and the latest quarter grew 35.1%. The current-year consensus looks for 35.0% revenue growth and $2.23 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Snowflake can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the -22.8% operating margin hold?",
+      "answer": "The operating margin is -50.9% below the 28.2% peer median. Return on invested capital was -22.0%, against a 15.5% peer median. For Snowflake, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Snowflake, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

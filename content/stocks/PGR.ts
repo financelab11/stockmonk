@@ -161,5 +161,97 @@ export const PGR: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for The Progressive is 5 companies in Insurance - Property & Casualty. For The Progressive, median peer revenue growth was 9.4%, operating margin 22.8% and return on invested capital 17.0%. The Progressive grew 7.7% and earned 16.0%, a -6.7% margin gap to that peer median.",
+      "The Progressive's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For The Progressive, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 14.8x trailing earnings and 12.0x EV/EBITDA; The Progressive trades at 11.5x and 9.3x. For The Progressive, the competitive test is whether premiums, reserves and float can keep the 16.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "PGR grew 7.7% against a 9.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "PGR earned 16.0% against a 22.8% median peer margin and 17.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For The Progressive, the industry is pricing cycles, catastrophe activity and reserve adequacy; the evidence is underwriting margin and reserve development."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "15.5% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 15.5% from the first to the latest fiscal year. The current-year consensus expects 4.6% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "PGR revenue CAGR: 15.5%.",
+        "PGR latest quarter growth: +3.0%.",
+        "Current-year consensus growth: 4.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "16.0% operating margin is the test",
+      "thesis": "The operating margin is 16.0% against a 22.8% peer median. Return on invested capital was 27.1% versus 17.0% for peers. For The Progressive, the margin test is underwriting margin and reserve development.",
+      "evidence": [
+        "PGR operating margin: 16.0%.",
+        "PGR ROIC: 27.1%.",
+        "PGR peer median operating margin: 22.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "16.6% free-cash-flow margin funds the debate",
+      "thesis": "For The Progressive, free cash flow was $15.2B on $91.7B of revenue, a 16.6% margin. At 9.3x EV/EBITDA versus a five-year median of 28.8x, the market is paying for the current cash profile and reserves, float and capital.",
+      "evidence": [
+        "PGR free cash flow: $15.2B.",
+        "PGR net debt / EBITDA: 0.4x.",
+        "Five-year P/E median: 36.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +8.3% over the past year and +9.4% year to date, ending at $231.66. That is 81.9% of the 52-week range. Progressive's growth came from repricing auto risk, and that cycle is maturing: The largest peak-to-trough drawdown in the available year was -32.6%.",
+      "The price is 1.8% above its 50-day average and 42.6% above its 200-day average. For The Progressive, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "PGR 1Y +8.3%; YTD +9.4%; five-year cumulative +177.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $227.61; 200-day average $162.47."
+      },
+      {
+        "title": "Risk",
+        "detail": "PGR maximum drawdown -32.6%; 52-week range $189.20 to $241.02; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is The Progressive's growth engine durable?",
+      "answer": "Progressive's growth came from repricing auto risk, and that cycle is maturing: Revenue compounded at 15.5% from the first to the latest fiscal year, and the latest quarter grew 3.0%. The current-year consensus looks for 4.6% revenue growth and $18.45 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Progressive can keep growing premiums, reserves and float after the latest reported period."
+    },
+    {
+      "question": "Can the 16.0% operating margin hold?",
+      "answer": "The operating margin is -6.7% below the 22.8% peer median. Return on invested capital was 27.1%, against a 17.0% peer median. For The Progressive, the margin test is underwriting margin and reserve development, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 9.3x EV/EBITDA, versus a five-year median of 28.8x, the market is capitalising the current cash flow and a path to premiums, reserves and float. For The Progressive, the FCF yield is 11.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -10,7 +10,7 @@ export const META: StockStory = {
     "Third-quarter 2026 revenue was $64.6B, up 26.1%, but the operating margin fell to 20.1% from 40.1% a year earlier.",
     "Trailing revenue is $241.6B, up 27.5%, while free cash flow is $28.6B, an 11.9% margin, and the third quarter burned $1.2B.",
     "Family of Apps is 98.9% of revenue; Reality Labs is 1.1% and remains the segment drag on consolidated margins.",
-    "{{pe}} trailing earnings sit above the 16.0x peer median, and the 90-day EPS revision is -8.6%."
+    "18.6x trailing earnings sit above the 16.0x peer median, and the 90-day EPS revision is -8.6%."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
   "irUrl": "https://investor.atmeta.com/",
@@ -18,7 +18,7 @@ export const META: StockStory = {
     "paragraphs": [
       "Ad revenue carried the September quarter, but the cost of the AI build took a visible bite. Revenue reached $64.6B, up 26.1%, while the operating margin fell to 20.1% from 40.1% a year earlier. Net margin was 15.3% and EPS $3.83. The revenue line is still compounding at a rate most advertisers would envy; the profit line is being reshaped by infrastructure spending and depreciation. The gap between revenue and profit is the quarter's real story.",
       "Family of Apps is 98.9% of revenue and carries the advertising franchise; Reality Labs is 1.1% and has been losing money for years. The AI build serves both: recommendation models improve ad targeting, while generative tools support advertiser creative and the longer-dated metaverse effort. The same infrastructure supports the ad model and the platform bet, which is why the consolidated margin is the wrong lens for either. That is a strategic choice with a measurable cost.",
-      "The {{pe}} trailing multiple and {{evEbitda}} EV/EBITDA compare with peer medians of 16.0x and 12.8x, a premium of about four turns on earnings and two on EBITDA. The premium is for ad growth, but P/FCF of {{pfcf}} shows how much cash the capex is absorbing. A sum-of-the-parts view would value the ad engine separately from Reality Labs, and the consolidated multiple hides both. The gap is a financing choice, not a valuation anomaly."
+      "The 18.6x trailing multiple and 13.5x EV/EBITDA compare with peer medians of 16.0x and 12.8x, a premium of about four turns on earnings and two on EBITDA. The premium is for ad growth, but P/FCF of 49.0x shows how much cash the capex is absorbing. A sum-of-the-parts view would value the ad engine separately from Reality Labs, and the consolidated multiple hides both. The gap is a financing choice, not a valuation anomaly."
     ],
     "quote": "Meta's ad auction still funds the company; the question is how much of that cash the AI build consumes before it produces a return."
   },
@@ -85,7 +85,7 @@ export const META: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Fifty-three times free cash flow is the number that captures the current phase. The {{pe}} trailing multiple of 20.3x and {{evEbitda}} EV/EBITDA sit above peer medians of 16.0x and 12.8x, but the cash multiple shows what the capex is doing. The shares are {{rangePosition}} of the way up a 52-week range of {{range52}} and have returned {{return1y}} over the past year.",
+      "Fifty-three times free cash flow is the number that captures the current phase. The 18.6x trailing multiple of 20.3x and 13.5x EV/EBITDA sit above peer medians of 16.0x and 12.8x, but the cash multiple shows what the capex is doing. The shares are 44% of the way up a 52-week range of $520.26 to $779.82 and have returned -0.8% over the past year.",
       "Forward earnings depend on the cost curve. 2026 EPS of $29.07 implies about 21x and 2027 EPS of $33.90 about 18x. Those multiples are not demanding for 27.8% revenue growth, but they assume the margin compression is temporary. If depreciation keeps rising faster than revenue, the estimates will fall and the multiple will look higher in hindsight. The 2027 estimate is the one that carries the de-rating.",
       "The peer gap is a platform premium. Alphabet trades at 14.8x with a 33.3% operating margin, Netflix at 16.0x with 31.3% and Disney at 23.7x with 18.4%. Meta's 20.3x sits between Alphabet and Disney, reasonable if the ad franchise holds. The risk is that the market starts valuing it on free cash flow, where the multiple is 53.2x. That is the gap between the earnings and cash multiples."
     ]
@@ -159,5 +159,97 @@ export const META: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Meta Platforms is 6 companies in Internet Content & Information. For Meta Platforms, median peer revenue growth was 23.0%, operating margin 8.5% and return on invested capital 9.7%. Meta Platforms grew 27.5% and earned 32.9%, a 24.4% margin gap to that peer median.",
+      "Meta Platforms's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Meta Platforms, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 35.7x trailing earnings and 24.2x EV/EBITDA; Meta Platforms trades at 18.6x and 13.5x. For Meta Platforms, the competitive test is whether seats, usage and renewals can keep the 32.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "META grew 27.5% against a 23.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "META earned 32.9% against a 8.5% median peer margin and 9.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Meta Platforms, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Family of Apps is the growth engine",
+      "thesis": "Revenue compounded at 20.1% from the first to the latest fiscal year, with Family of Apps at 98.9% of revenue. Meta's ad machine is funding an expensive bet on the next computing platform: The current-year consensus expects 27.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "META revenue CAGR: 20.1%.",
+        "META latest quarter growth: +26.1%.",
+        "Current-year consensus growth: 27.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "32.9% operating margin is the test",
+      "thesis": "The operating margin is 32.9% against a 8.5% peer median. Return on invested capital was 21.3% versus 9.7% for peers. For Meta Platforms, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "META operating margin: 32.9%.",
+        "META ROIC: 21.3%.",
+        "META peer median operating margin: 8.5%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "11.9% free-cash-flow margin funds the debate",
+      "thesis": "For Meta Platforms, free cash flow was $28.6B on $241.6B of revenue, a 11.9% margin. At 13.5x EV/EBITDA versus a five-year median of 24.1x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "META free cash flow: $28.6B.",
+        "META net debt / EBITDA: 0.0x.",
+        "Five-year P/E median: 37.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -0.8% over the past year and -2.4% year to date, ending at $633.47. That is 43.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -74.5%.",
+      "The price is -1.1% below its 50-day average and 41.1% above its 200-day average. For Meta Platforms, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "META 1Y -0.8%; YTD -2.4%; five-year cumulative +105.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $640.69; 200-day average $448.80."
+      },
+      {
+        "title": "Risk",
+        "detail": "META maximum drawdown -74.5%; 52-week range $520.26 to $779.82; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Meta Platforms's growth engine durable?",
+      "answer": "Revenue compounded at 20.1% from the first to the latest fiscal year, and the latest quarter grew 26.1%. The current-year consensus looks for 27.8% revenue growth and $29.01 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Meta Platforms can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 32.9% operating margin hold?",
+      "answer": "The operating margin is 24.4% above the 8.5% peer median. Return on invested capital was 21.3%, against a 9.7% peer median. For Meta Platforms, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 13.5x EV/EBITDA, versus a five-year median of 24.1x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Meta Platforms, the FCF yield is 2.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

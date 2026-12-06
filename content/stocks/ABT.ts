@@ -165,5 +165,97 @@ export const ABT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Abbott Laboratories is 6 companies in Medical Devices. For Abbott Laboratories, median peer revenue growth was 12.9%, operating margin 15.3% and return on invested capital 9.5%. Abbott Laboratories grew 10.0% and earned 13.8%, a -1.5% margin gap to that peer median.",
+      "Abbott Laboratories's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Abbott Laboratories, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.7x trailing earnings and 22.6x EV/EBITDA; Abbott Laboratories trades at 39.1x and 25.7x. For Abbott Laboratories, the competitive test is whether patients, price and patent life can keep the 13.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ABT grew 10.0% against a 12.9% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ABT earned 13.8% against a 15.3% median peer margin and 9.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Abbott Laboratories, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Medical Devices is the growth engine",
+      "thesis": "Revenue compounded at 5.4% from the first to the latest fiscal year, with Medical Devices at 48.2% of revenue. Abbott's revenue is accelerating while its margin falls: The current-year consensus expects 12.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ABT revenue CAGR: 5.4%.",
+        "ABT latest quarter growth: +14.5%.",
+        "Current-year consensus growth: 12.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "13.8% operating margin is the test",
+      "thesis": "The operating margin is 13.8% against a 15.3% peer median. Return on invested capital was 5.8% versus 9.5% for peers. For Abbott Laboratories, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "ABT operating margin: 13.8%.",
+        "ABT ROIC: 5.8%.",
+        "ABT peer median operating margin: 15.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "14.0% free-cash-flow margin funds the debate",
+      "thesis": "For Abbott Laboratories, free cash flow was $6.8B on $48.2B of revenue, a 14.0% margin. At 25.7x EV/EBITDA versus a five-year median of 21.9x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "ABT free cash flow: $6.8B.",
+        "ABT net debt / EBITDA: 3.3x.",
+        "Five-year P/E median: 29.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -15.0% over the past year and -12.3% year to date, ending at $106.23. That is 50.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -38.9%.",
+      "The price is -8.1% below its 50-day average and -5.4% below its 200-day average. For Abbott Laboratories, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ABT 1Y -15.0%; YTD -12.3%; five-year cumulative -7.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $115.56; 200-day average $112.29."
+      },
+      {
+        "title": "Risk",
+        "detail": "ABT maximum drawdown -38.9%; 52-week range $81.97 to $129.85; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Abbott Laboratories's growth engine durable?",
+      "answer": "Revenue compounded at 5.4% from the first to the latest fiscal year, and the latest quarter grew 14.5%. The current-year consensus looks for 12.4% revenue growth and $5.52 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Abbott Laboratories can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 13.8% operating margin hold?",
+      "answer": "The operating margin is -1.5% below the 15.3% peer median. Return on invested capital was 5.8%, against a 9.5% peer median. For Abbott Laboratories, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 25.7x EV/EBITDA, versus a five-year median of 21.9x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Abbott Laboratories, the FCF yield is 3.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

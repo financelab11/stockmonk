@@ -162,5 +162,97 @@ export const SPGI: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for S&P Global is 6 companies in Financial Data & Stock Exchanges. For S&P Global, median peer revenue growth was 9.2%, operating margin 42.6% and return on invested capital 17.5%. S&P Global grew 18.2% and earned 45.1%, a 2.6% margin gap to that peer median.",
+      "S&P Global's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For S&P Global, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 24.8x trailing earnings and 19.3x EV/EBITDA; S&P Global trades at 26.9x and 18.6x. For S&P Global, the competitive test is whether assets under management and fee rate can keep the 45.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "SPGI grew 18.2% against a 9.2% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "SPGI earned 45.1% against a 42.6% median peer margin and 17.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For S&P Global, the industry is asset flows, fundraising and capital-markets exits; the evidence is fee rate and compensation ratio."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Market Intelligence is the growth engine",
+      "thesis": "Revenue compounded at 13.7% from the first to the latest fiscal year, with Market Intelligence at 32.1% of revenue. S&P Global sells the benchmarks other people's money is measured against: The current-year consensus expects -4.1% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "SPGI revenue CAGR: 13.7%.",
+        "SPGI latest quarter growth: +6.8%.",
+        "Current-year consensus growth: -4.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "45.1% operating margin is the test",
+      "thesis": "The operating margin is 45.1% against a 42.6% peer median. Return on invested capital was 16.8% versus 17.5% for peers. For S&P Global, the margin test is fee rate and compensation ratio.",
+      "evidence": [
+        "SPGI operating margin: 45.1%.",
+        "SPGI ROIC: 16.8%.",
+        "SPGI peer median operating margin: 42.6%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "23.8% free-cash-flow margin funds the debate",
+      "thesis": "For S&P Global, free cash flow was $4.1B on $17.2B of revenue, a 23.8% margin. At 18.6x EV/EBITDA versus a five-year median of 24.7x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "evidence": [
+        "SPGI free cash flow: $4.1B.",
+        "SPGI net debt / EBITDA: 1.7x.",
+        "Five-year P/E median: 35.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -0.5% over the past year and -3.9% year to date, ending at $462.05. That is 62.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -36.9%.",
+      "The price is 2.4% above its 50-day average and 17.3% above its 200-day average. For S&P Global, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "SPGI 1Y -0.5%; YTD -3.9%; five-year cumulative +13.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $451.11; 200-day average $393.85."
+      },
+      {
+        "title": "Risk",
+        "detail": "SPGI maximum drawdown -36.9%; 52-week range $361.03 to $522.47; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is S&P Global's growth engine durable?",
+      "answer": "Revenue compounded at 13.7% from the first to the latest fiscal year, and the latest quarter grew 6.8%. The current-year consensus looks for -4.1% revenue growth and $17.93 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether S&P Global can keep growing assets under management and fee rate after the latest reported period."
+    },
+    {
+      "question": "Can the 45.1% operating margin hold?",
+      "answer": "The operating margin is 2.6% above the 42.6% peer median. Return on invested capital was 16.8%, against a 17.5% peer median. For S&P Global, the margin test is fee rate and compensation ratio, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 18.6x EV/EBITDA, versus a five-year median of 24.7x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For S&P Global, the FCF yield is 3.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

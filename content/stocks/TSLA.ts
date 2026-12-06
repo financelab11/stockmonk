@@ -10,7 +10,7 @@ export const TSLA: StockStory = {
     "Third-quarter 2026 revenue was $28.0B, roughly flat year over year, with a 2.6% operating margin and EPS of $0.22.",
     "Trailing revenue is $103.6B, up 8.3%, but the operating margin is 3.3% and return on invested capital 2.7%.",
     "Free cash flow is $3.3B, a 3.2% margin, and net cash is $36.2B; the balance sheet funds the autonomy option.",
-    "{{pe}} trailing earnings and {{evEbitda}} EV/EBITDA are far above peer medians of 24.3x and 16.1x."
+    "508.2x trailing earnings and 175.0x EV/EBITDA are far above peer medians of 24.3x and 16.1x."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
   "irUrl": "https://ir.tesla.com/",
@@ -18,7 +18,7 @@ export const TSLA: StockStory = {
     "paragraphs": [
       "Vehicle revenue stalled in the September quarter. Total revenue was $28.0B, roughly flat against $28.1B a year earlier, and the operating margin was 2.6%. Net margin was 2.8% and EPS $0.22. Fiscal 2025 revenue fell 2.9%, so the car business has stalled at a level that would be unremarkable for a mass-market automaker. The company is priced as a technology platform, not an automaker. Volume is the missing variable in the current story.",
       "Automotive is 86.5% of revenue and includes vehicle sales, regulatory credits, leasing and services; Energy is 13.5% and includes Megapack and Powerwall. The United States is 50.2% of revenue, China 22.1% and other countries 27.7%. China is both a large market and a manufacturing base, and it is the most competitive part of the portfolio. The geographic exposure is as important as the segment mix. A pricing change in China would reach the consolidated margin quickly.",
-      "The {{pe}} trailing multiple and {{evEbitda}} EV/EBITDA compare with peer medians of 24.3x and 16.1x, a gap that is not a premium but a different asset class. The 52-week range is {{range52}}, with the shares {{rangePosition}} of the way up it and {{return1y}} over the year. The price is an option on robotaxi, FSD and Optimus, none of which is a material revenue line today. The cash pile gives that option time."
+      "The 508.2x trailing multiple and 175.0x EV/EBITDA compare with peer medians of 24.3x and 16.1x, a gap that is not a premium but a different asset class. The 52-week range is $297.38 to $498.83, with the shares 58% of the way up it and -3.8% over the year. The price is an option on robotaxi, FSD and Optimus, none of which is a material revenue line today. The cash pile gives that option time."
     ],
     "quote": "Tesla's car business earns a thin margin; the share price is a wager on autonomy arriving before the cash pile runs down."
   },
@@ -85,7 +85,7 @@ export const TSLA: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The 52-week range is {{range52}}, with the shares {{rangePosition}} of the way up it and a one-year return of {{return1y}}. The {{pe}} trailing multiple and {{evEbitda}} EV/EBITDA are far above peer medians of 24.3x and 16.1x. On 2026 EPS of $1.72 the shares trade at about 227x, and on 2027 EPS of $2.16 about 181x. The earnings base is almost irrelevant to the price.",
+      "The 52-week range is $297.38 to $498.83, with the shares 58% of the way up it and a one-year return of -3.8%. The 508.2x trailing multiple and 175.0x EV/EBITDA are far above peer medians of 24.3x and 16.1x. On 2026 EPS of $1.72 the shares trade at about 227x, and on 2027 EPS of $2.16 about 181x. The earnings base is almost irrelevant to the price.",
       "The peer gap is so wide that comparison breaks down. Amazon trades at 20.7x, Home Depot at 24.3x and McDonald's at 21.6x, all with operating margins between 12.4% and 46.9%. Tesla at 478.9x is priced outside the group. A normal auto multiple on $103.6B of revenue would leave most of the market capitalisation unexplained by the current business. The equity value sits almost entirely outside the car business.",
       "The option value is doing the work. Robotaxi, FSD and Optimus are not material revenue today, and the market is assigning a large value to a revenue line that does not yet exist. The cash pile gives that option time to mature, but it does not reduce the execution risk. A slip in the autonomy timeline would compress the multiple before it changed the car business."
     ]
@@ -159,5 +159,97 @@ export const TSLA: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for Auto Manufacturers. For Tesla, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "Tesla's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Tesla, the industry frame is consumer spending, channel shift and promotional intensity. The peer valuation set for Tesla does not have a meaningful earnings or EBITDA multiple. For Tesla, the competitive test is whether traffic, basket and price can keep the 3.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "TSLA grew 8.3% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "TSLA earned 3.3% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Tesla, the industry is consumer spending, channel shift and promotional intensity; the evidence is gross margin and markdown discipline."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Automotive is the growth engine",
+      "thesis": "Revenue compounded at 23.6% from the first to the latest fiscal year, with Automotive at 86.5% of revenue. The current-year consensus expects 13.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "TSLA revenue CAGR: 23.6%.",
+        "TSLA latest quarter growth: -0.2%.",
+        "Current-year consensus growth: 13.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "3.3% operating margin is the test",
+      "thesis": "The operating margin is 3.3%. Return on invested capital was 2.7%. For Tesla, the margin test is gross margin and markdown discipline.",
+      "evidence": [
+        "TSLA operating margin: 3.3%.",
+        "TSLA ROIC: 2.7%.",
+        "TSLA peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "3.2% free-cash-flow margin funds the debate",
+      "thesis": "For Tesla, free cash flow was $3.3B on $103.6B of revenue, a 3.2% margin. At 175.0x EV/EBITDA versus a five-year median of 105.3x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "TSLA free cash flow: $3.3B.",
+        "TSLA net debt / EBITDA: -4.0x.",
+        "Five-year P/E median: 140.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -3.8% over the past year and -5.6% year to date, ending at $413.73. That is 57.8% of the 52-week range. Tesla's valuation is a bet on autonomy, not the car business: The largest peak-to-trough drawdown in the available year was -70.7%.",
+      "The price is 4.6% above its 50-day average and 43.3% above its 200-day average. For Tesla, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "TSLA 1Y -3.8%; YTD -5.6%; five-year cumulative +13.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $395.52; 200-day average $288.67."
+      },
+      {
+        "title": "Risk",
+        "detail": "TSLA maximum drawdown -70.7%; 52-week range $297.38 to $498.83; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Tesla's growth engine durable?",
+      "answer": "Revenue compounded at 23.6% from the first to the latest fiscal year, and the latest quarter fell 0.2%. The current-year consensus looks for 13.0% revenue growth and $1.73 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Tesla can keep growing traffic, basket and price after the latest reported period."
+    },
+    {
+      "question": "Can the 3.3% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for Tesla because the available peer set lacks a clean margin match. Return on invested capital was 2.7%. For Tesla, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 175.0x EV/EBITDA, versus a five-year median of 105.3x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Tesla, the FCF yield is 0.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -147,5 +147,97 @@ export const CL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Colgate-Palmolive is 6 companies in Household & Personal Products. For Colgate-Palmolive, median peer revenue growth was 2.6%, operating margin 10.3% and return on invested capital 8.7%. Colgate-Palmolive grew 5.9% and earned 14.8%, a 4.5% margin gap to that peer median.",
+      "Colgate-Palmolive's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Colgate-Palmolive, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 33.9x trailing earnings and 18.2x EV/EBITDA; Colgate-Palmolive trades at 38.2x and 22.1x. For Colgate-Palmolive, the competitive test is whether traffic, basket and price can keep the 14.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CL grew 5.9% against a 2.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CL earned 14.8% against a 10.3% median peer margin and 8.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Colgate-Palmolive, the industry is consumer spending, channel shift and promotional intensity; the evidence is gross margin and markdown discipline."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Oral Personal & Home Care is the growth engine",
+      "thesis": "Revenue compounded at 3.9% from the first to the latest fiscal year, with Oral Personal & Home Care at 77.4% of revenue. The current-year consensus expects 4.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CL revenue CAGR: 3.9%.",
+        "CL latest quarter growth: +4.6%.",
+        "Current-year consensus growth: 4.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "14.8% operating margin is the test",
+      "thesis": "The operating margin is 14.8% against a 10.3% peer median. Return on invested capital was 31.0% versus 8.7% for peers. For Colgate-Palmolive, the margin test is gross margin and markdown discipline.",
+      "evidence": [
+        "CL operating margin: 14.8%.",
+        "CL ROIC: 31.0%.",
+        "CL peer median operating margin: 10.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "17.8% free-cash-flow margin funds the debate",
+      "thesis": "For Colgate-Palmolive, free cash flow was $3.8B on $21.3B of revenue, a 17.8% margin. At 22.1x EV/EBITDA versus a five-year median of 17.2x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "CL free cash flow: $3.8B.",
+        "CL net debt / EBITDA: 1.5x.",
+        "Five-year P/E median: 31.1x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +26.4% over the past year and +30.1% year to date, ending at $98.70. That is 88.0% of the 52-week range. Colgate buys shelf space with advertising, and the receipt is a 14.8% margin: The largest peak-to-trough drawdown in the available year was -30.4%.",
+      "The price is 12.4% above its 50-day average and 19.0% above its 200-day average. For Colgate-Palmolive, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CL 1Y +26.4%; YTD +30.1%; five-year cumulative +47.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $87.85; 200-day average $82.94."
+      },
+      {
+        "title": "Risk",
+        "detail": "CL maximum drawdown -30.4%; 52-week range $75.96 to $101.81; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Colgate-Palmolive's growth engine durable?",
+      "answer": "Revenue compounded at 3.9% from the first to the latest fiscal year, and the latest quarter grew 4.6%. The current-year consensus looks for 4.9% revenue growth and $3.92 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Colgate-Palmolive can keep growing traffic, basket and price after the latest reported period."
+    },
+    {
+      "question": "Can the 14.8% operating margin hold?",
+      "answer": "The operating margin is 4.5% above the 10.3% peer median. Return on invested capital was 31.0%, against a 8.7% peer median. For Colgate-Palmolive, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 22.1x EV/EBITDA, versus a five-year median of 17.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Colgate-Palmolive, the FCF yield is 4.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const AIT: StockStory = {
   "ticker": "AIT",
-  "kicker": "Industrial Automation · Industrial Distribution",
-  "title": "Applied Industrial Technologies: the balance sheet behind $5.1B of revenue",
-  "dek": "Applied Industrial Technologies' revenue rose 8.5% to $5.1B, at an 11.2% operating margin. The key risk is an industrial slowdown.",
-  "readingMinutes": 10,
+  "kicker": "Industrial Distribution",
+  "title": "Applied Industrial Technologies: Distributes motion with industrial maintenance and small-project spending",
+  "dek": "$5.1B of revenue, 8.5% growth, 11.2% operating margin. Applied Industrial distributes motion, fluid-power and automation components, a business that grows with industrial maintenance and small-project spending.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $5.1B, +8.5% year over year.",
-    "Profitability: 11.2% operating margin and 8.4% net margin.",
-    "Cash: $421.9M free cash flow, an 8.3% margin, against $18.2M of net cash.",
-    "Valuation: 25.2x trailing earnings and 18.1x EV/EBITDA."
+    "AIT growth: revenue +8.5% to $5.1B, with a 5.2% multi-year CAGR.",
+    "AIT profitability: operating margin 11.2%, 21.7% ROIC and 22.5% ROE.",
+    "AIT cash: $421.9M of free cash flow and $18.2M of net cash.",
+    "AIT valuation: P/E 25.2x and EV/EBITDA 18.1x against 25.1x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/109563/000010956326000033/ait-20260630.htm",
   "irUrl": "https://www.applied.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Applied Industrial Technologies's growth engine durable?",
+      "answer": "Revenue compounded at 5.2% from the first to the latest fiscal year, and the latest quarter grew 7.6%. The current-year consensus looks for 6.1% revenue growth and $12.13 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is organic growth in automation and the margin contribution from acquired businesses."
+    },
+    {
+      "question": "Can the 11.2% operating margin hold?",
+      "answer": "The operating margin is -7.0% below the 18.2% peer median. Return on invested capital was 21.7%, against a 32.7% peer median. For Applied Industrial Technologies, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 18.1x EV/EBITDA, versus a five-year median of 18.7x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Applied Industrial Technologies: The FCF yield is 3.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Applied Industrial Technologies is 2 companies in Industrial Distribution. Median peer revenue growth was 11.3%, operating margin 18.2% and return on invested capital 32.7%. Applied Industrial Technologies grew 8.5% and earned 11.2%, a -7.0% margin gap to that peer median.",
+      "The moat is local technical sales and same-day availability; customers rely on distributors to keep lines running. For Applied Industrial Technologies, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 36.5x trailing earnings and 25.1x EV/EBITDA; Applied Industrial Technologies trades at 25.2x and 18.1x. The competitive test is whether backlog, price and utilisation can keep the 11.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AIT grew 8.5% against a 11.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AIT earned 11.2% against a 18.2% median peer margin and 32.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "The moat is local technical sales and same-day availability; customers rely on distributors to keep lines running."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Service Center Based Distribution is the growth engine",
+      "thesis": "Revenue compounded at 5.2% from the first to the latest fiscal year, with Service Center Based Distribution at 64.2% of revenue. The current-year consensus expects 6.1% growth, a third-party estimate that assumes organic growth in automation and the margin contribution from acquired businesses.",
+      "evidence": [
+        "AIT revenue CAGR: 5.2%.",
+        "AIT latest quarter growth: +7.6%.",
+        "Current-year consensus growth: 6.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "11.2% operating margin is the test",
+      "thesis": "The operating margin is 11.2% against a 18.2% peer median. Return on invested capital was 21.7% versus 32.7% for peers. The moat is local technical sales and same-day availability; customers rely on distributors to keep lines running.",
+      "evidence": [
+        "AIT operating margin: 11.2%.",
+        "AIT ROIC: 21.7%.",
+        "AIT peer median operating margin: 18.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "8.3% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $421.9M on $5.1B of revenue, a 8.3% margin. At 18.1x EV/EBITDA versus a five-year median of 18.7x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "AIT free cash flow: $421.9M.",
+        "AIT net debt / EBITDA: -0.0x.",
+        "Five-year P/E median: 25.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +14.9% over the past year and +13.5% year to date, ending at $292.64. That is 33.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -51.1%.",
+      "The price is 4.3% above its 50-day average and 73.5% above its 200-day average. For Applied Industrial Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AIT 1Y +14.9%; YTD +13.5%; five-year cumulative +226.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $280.54; 200-day average $168.66."
+      },
+      {
+        "title": "Risk",
+        "detail": "AIT maximum drawdown -51.1%; 52-week range $250.90 to $374.80; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Applied Industrial Technologies' revenue rose 8.5% to $5.1B at an 11.2% operating margin, generating $421.9M of free cash flow. The latest quarter (Q1 FY27) grew 7.6%.",
-      "Service Center Based Distribution is 64.2% of revenue and Engineered Solutions is 37.3%. The US is the largest geography at 88.3% of revenue. The near-term driver is organic growth in automation and the margin contribution from acquired businesses. The risk is an industrial slowdown.",
-      "At $292.64, the equity is worth $10.7B, or 25.2x trailing earnings and 18.1x EV/EBITDA. The earnings multiple is 31.0% below the 36.5x peer median. The stock is 34% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "Applied Industrial distributes motion, fluid-power and automation components, a business that grows with industrial maintenance and small-project spending. Revenue was $5.1B, +8.5% year over year, at a 11.2% operating margin and $421.9M of free cash flow. The latest quarter (Q1 FY27) grew 7.6%.",
+      "Service Center Based Distribution at 64.2% and Engineered Solutions at 37.3%. The US is 88.3% of revenue. The operating margin is 11.2% against a 18.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $292.64, the equity is worth $10.7B. 25.2x trailing earnings and 18.1x EV/EBITDA compare with peer medians of 36.5x and 25.1x. The multiple is a distributor multiple; it assumes steady industrial demand and modest operating leverage."
     ],
-    "quote": "Applied Industrial distributes motion, fluid-power and automation components, a business that grows with industrial maintenance and small-project spending."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Applied Industrial Technologies, Inc. distributes industrial motion, fluid power, flow control, automation technologies, and related maintenance supplies in the United States, Canada, Mexico, Australia, New Zealand, Singapore, and Costa Rica.",
-      "Applied Industrial Technologies earned a 30.4% gross margin, and materials, labor and capacity absorbed 19.2% of revenue, leaving an 11.2% operating margin. That is 7.0 points below the peer median of 18.2%.",
-      "Capital spending runs at 0.5% of revenue, which is low relative to the revenue base. The balance sheet carries $18.2M of net cash. Return on invested capital was 21.7%. That is 10.9 points below the peer median of 32.7%."
+      "Applied Industrial Technologies, Inc. distributes industrial motion, fluid power, flow control, automation technologies, and related maintenance supplies in the United States, Canada, Mexico, Australia, New Zealand, Singapore, and Costa Rica. The reported mix is Service Center Based Distribution at 64.2% and Engineered Solutions at 37.3%. On geography, United States is 88.3% and CA is 6.1%.",
+      "For Applied Industrial Technologies, the revenue engine is orders, backlog conversion and pricing. At AIT, materials, labour and capacity determine how much of each revenue dollar reaches the operating line. Gross margin was 30.4% and operating margin 11.2%. Service Center Based Distribution is the largest segment at 64.2% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Service Center Based Distribution at 64.2% and Engineered Solutions at 37.3%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Service Center Based Distribution at 64.2% and Engineered Solutions at 37.3%. The largest segment is 64.2% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 30.4%, operating margin 11.2%. Materials, labor and capacity are the bridge between the two."
+        "detail": "AIT operating margin 11.2%; materials, labour and capacity are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 0.5% of revenue; $18.2M of net cash; ROIC 21.7%."
+        "detail": "AIT capex was 0.5% of revenue; $18.2M of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The moat is local technical sales and same-day availability; customers rely on distributors to keep lines running.",
-      "The operating margin is 11.2%, 7.0 points below the peer median of 18.2%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "The mix is Service Center Based Distribution at 64.2% and Engineered Solutions at 37.3%. At AIT, orders, backlog conversion and pricing drive the top line while materials, labour and capacity decide how much reaches the operating line. Gross margin was 30.4%, leaving 11.2% at the operating line.",
+      "The moat is local technical sales and same-day availability; customers rely on distributors to keep lines running. Return on invested capital was 21.7%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 5.2% a year from FY2019 to FY2026. The latest quarter (Q1 FY27) grew 7.6% year over year. The current-year consensus looks for $5.3B of revenue and $12.13 of EPS.",
-      "The next leg depends on organic growth in automation and the margin contribution from acquired businesses. For Applied Industrial Technologies, volume growth is only worth paying for if pricing covers input costs."
+      "Revenue compounded at 5.2% from the first to the latest fiscal year for Applied Industrial Technologies. The latest quarter (Q1 FY27) grew 7.6%. The current-year consensus looks for 6.1% revenue growth and $12.13 of EPS.",
+      "Service Center Based Distribution is 64.2% of revenue and the largest source of incremental growth. The next catalyst is organic growth in automation and the margin contribution from acquired businesses.",
+      "The next evidence is the reported revenue run rate of $5.1B against the 5.2% historical CAGR and the +14.9% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Backlog",
-        "detail": "Orders already booked provide visibility into future revenue. Revenue growth is 8.5%."
+        "title": "Base",
+        "detail": "Revenue $5.1B and 8.5% TTM growth."
       },
       {
-        "title": "Aftermarket and services",
-        "detail": "Recurring service revenue can be more profitable than equipment. The operating margin is 11.2%."
+        "title": "Quarter",
+        "detail": "Q1 FY27 growth +7.6%."
       },
       {
-        "title": "Price and productivity",
-        "detail": "Pricing actions and cost programmes protect margins through cycles. Return on invested capital is 21.7%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 6.1%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 6.7% in FY2019 to 11.1% in FY2026. The trailing operating margin is 11.2%, the net margin is 8.4%, and diluted EPS is $11.29, up 8.8% year over year.",
-      "Return on equity of 22.5% and return on invested capital of 21.7% are close enough that operating performance explains most of the return. Comparisons with peers are useful, but the company's own history is the better test."
+      "Revenue moved from $3.5B in FY2019 to $5B in FY2026. The operating margin expanded from 6.7% to 11.1%. The latest quarter (Q1 FY27) grew 7.6% and earned 11.1%.",
+      "Net margin was 8.4%, and diluted EPS was $11.29, +8.8% year over year. Applied Industrial Technologies: Stock-based compensation was 0.3% of revenue, part of the gap between operating and free cash flow. AIT cash conversion was 0.3%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $5.1B and the latest quarter grew 7.6%; the operating margin of 11.2% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $5.1B and 8.5% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 30.4%, operating 11.2%, net 8.4%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 22.5% and ROIC 21.7%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Cash generation was $421.9M, or 8.3% of revenue. Operating cash flow covered 116.8% of net income; reported profit is converting into cash cleanly. Capex absorbed 0.5% of revenue, which is low relative to the revenue base.",
-      "The balance sheet carries $18.2M of net cash. Interest cover is 81.2x. The net cash position is optionality: it can fund investment, acquisitions or returns."
+      "Applied Industrial Technologies generated $421.9M, a 8.3% margin. Capital expenditure was $23.6M, or 0.5% of revenue. Operating cash flow covered 116.8% of net income, which is the first test of earnings quality.",
+      "Net debt is -$18.2M, or -0.0x EBITDA. Interest cover was 81.2x. Applied Industrial Technologies bought back 3.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is working capital and capex: the 8.3% FCF margin and -$18.2M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "AIT FCF $421.9M and FCF margin 8.3%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "AIT $18.2M of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "AIT capex $23.6M; buybacks $317.2M; dividends $72.6M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $292.64, the shares trade at 25.2x trailing earnings and 18.1x EV/EBITDA, with a 3.9% free-cash-flow yield. The earnings yield is 4.0%. The earnings multiple is 31.0% below the 36.5x peer median.",
-      "The multiple is a distributor multiple; it assumes steady industrial demand and modest operating leverage. The multiple is below the peer median, so some of the risk is already in the price."
+      "The shares trade at 25.2x trailing earnings and 18.1x EV/EBITDA, versus peer medians of 36.5x and 25.1x. The five-year P/E range is 18.8x to 33.0x, with a median of 25.0x. Applied Industrial Technologies: On EV/EBITDA the stock is 27.9% below the peer median.",
+      "On the current-year consensus EPS of $12.13, the shares trade at 24.1x, which is a third-party estimate rather than a company forecast. The multiple is a distributor multiple; it assumes steady industrial demand and modest operating leverage. Applied Industrial Technologies: The FCF yield is 3.9% and the earnings yield is 4.0%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "AIT P/E 25.2x; EV/EBITDA 18.1x; EV/Sales 2.1x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 25.0x; EV/EBITDA median 18.7x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 3.9%; forward P/E 24.1x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "6 analysts in the third-party consensus carry a mean target of $380.00, 29.9% above the latest close. The range runs from $350.00 to $400.00. The range is tight, so the debate is about timing rather than direction. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $5.3B of revenue and $12.13 of EPS. EPS estimates are up 0.8% over 30 days and up 2.6% over 90 days. That implies 4.2% growth from the trailing base."
+      "6 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $380.00, with a range of $350.00 to $400.00. That is the third-party view for Applied Industrial Technologies dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $5.3B of revenue and $12.13 of EPS, implying 6.1% revenue growth. The next fiscal year is $5.6B and $13.24. EPS estimates are +0.8% over 30 days and +2.6% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 18.1x EV/EBITDA and 3.9% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "AIT target range $350.00 to $400.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "AIT 30-day EPS revision +0.8%; 90-day +2.6%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "6 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is organic growth in automation and the margin contribution from acquired businesses versus an industrial slowdown.",
+    "intro": "Applied Industrial Technologies's thesis is exposed to industrial production, infrastructure spending and capex cycles. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
-        "title": "An industrial slowdown",
+        "title": "An industrial slowdown can reduce maintenance",
         "severity": "High",
         "detail": "An industrial slowdown can reduce maintenance and project demand, and acquired growth can mask weaker organic sales.",
-        "watch": "Order trends and backlog conversion."
+        "watch": "The next catalyst is organic growth in automation and the margin contribution from acquired businesses."
       },
       {
-        "title": "Input costs",
-        "severity": "High",
-        "detail": "Steel, freight and labour can outrun price increases.",
-        "watch": "Gross margin and price-cost spread."
-      },
-      {
-        "title": "Execution",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Project delays and cost overruns can hit margins.",
-        "watch": "Segment margins and project disclosures."
+        "detail": "The 25.2x trailing earnings and 18.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.9% FCF yield and the peer multiple spread for AIT."
       },
       {
-        "title": "M&A integration",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Acquisitions can dilute returns if synergies disappoint.",
-        "watch": "Organic growth and acquired-margin trends."
+        "detail": "At AIT, materials, labour and capacity can move faster than pricing; the current 11.2% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$18.2M, or -0.0x EBITDA. For Applied Industrial Technologies, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Backlog conversion",
         "severity": "Medium",
-        "detail": "Cyclical earnings can make trough multiples look cheap.",
-        "watch": "Mid-cycle margins and order momentum."
+        "detail": "For Applied Industrial Technologies, A large backlog is only valuable if it converts at the expected margin and does not sit in working capital. The current revenue base is $5.1B.",
+        "watch": "AIT: Book-to-bill, backlog margin and lead times."
       }
     ],
     "watchlist": [
       {
-        "title": "Backlog",
-        "detail": "Bookings and conversion show whether demand is holding."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 5.2% historical CAGR and the current consensus."
       },
       {
-        "title": "Price-cost spread",
-        "detail": "Watch whether pricing keeps up with inputs."
+        "title": "Margin evidence",
+        "detail": "Track the 11.2% operating margin and price-cost spread and factory utilisation."
       },
       {
-        "title": "Segment margin",
-        "detail": "Mix and execution can move margins before revenue does."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $421.9M and net debt/EBITDA of -0.0x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on balance sheet and the durability of 11.2% margins. The weak link is cash generation.",
-      "What would change the view is the free-cash-flow margin rising above 11.3%, not a single quarter. The key exposure is an industrial slowdown.",
-      "On the scorecard, the composite is 49/100. The spread between balance sheet and cash generation is the useful part; the average hides it."
+      "Applied Industrial Technologies combines 8.5% revenue growth, 11.2% operating margin and $421.9M of free cash flow. The evidence supports a profitable business at a 18.1x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "The catalyst to watch is organic growth in automation and the margin contribution from acquired businesses. The multiple is a distributor multiple; it assumes steady industrial demand and modest operating leverage. For Applied Industrial Technologies, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much revenue is recurring versus project-based?",
-      "Is the backlog growing or being consumed?",
-      "Can pricing hold if input costs rise?",
-      "What does a trough-cycle margin look like?"
+      "AIT: does 8.5% growth persist after the latest quarter?",
+      "What happens to the 11.2% margin if materials, labour and capacity rises?",
+      "AIT: what does the 18.1x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

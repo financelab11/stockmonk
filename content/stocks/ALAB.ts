@@ -83,7 +83,7 @@ export const ALAB: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The {{evEbitda}} EBITDA multiple is roughly three times the 31.0x peer median, and a 111.0x price to free cash flow leaves little room for a miss on the next ramp. Coherent at 36.0x grows 30.8% with a 12.5% operating margin; Ciena at 44.1x grows 32.6% with 12.3%. Astera's 115.2% growth and 25.5% margin are better, and the multiple already assumes they persist.",
+      "The 89.5x EBITDA multiple is roughly three times the 31.0x peer median, and a 111.0x price to free cash flow leaves little room for a miss on the next ramp. Coherent at 36.0x grows 30.8% with a 12.5% operating margin; Ciena at 44.1x grows 32.6% with 12.3%. Astera's 115.2% growth and 25.5% margin are better, and the multiple already assumes they persist.",
       "The fiscal 2026 estimate of $4.38 implies about 50x, and $7.15 for 2027 about 31x. The compression from 83x trailing to 31x forward is the entire bull case: earnings are expected to more than triple while the price stays still. That requires revenue of $3.4B in 2027, four times the 2025 figure, and a gross margin near 74% through a mix shift toward switches and cables.",
       "Architectural persistence is the condition: each accelerator generation needing more discrete connectivity parts, and Astera holding the socket. Integration would break it, with the retimer or switch function moving into the accelerator package or the switch ASIC and the standalone part disappearing. The seven neutral views among twenty-five and the $225 low target are the market's way of pricing that possibility without rejecting the growth."
     ]
@@ -157,5 +157,97 @@ export const ALAB: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Astera Labs is 6 companies in Semiconductors. For Astera Labs, median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. Astera Labs grew 115.2% and earned 25.5%, a -16.3% margin gap to that peer median.",
+      "Astera Labs's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Astera Labs, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Astera Labs trades at 83.1x and 89.5x. For Astera Labs, the competitive test is whether design wins and content per system can keep the 25.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ALAB grew 115.2% against a 45.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ALAB earned 25.5% against a 41.8% median peer margin and 17.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Astera Labs, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "120.2% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 120.2% from the first to the latest fiscal year. The current-year consensus expects 137.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ALAB revenue CAGR: 120.2%.",
+        "ALAB latest quarter growth: +153.7%.",
+        "Current-year consensus growth: 137.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "25.5% operating margin is the test",
+      "thesis": "The operating margin is 25.5% against a 41.8% peer median. Return on invested capital was 19.9% versus 17.5% for peers. For Astera Labs, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "ALAB operating margin: 25.5%.",
+        "ALAB ROIC: 19.9%.",
+        "ALAB peer median operating margin: 41.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "22.1% free-cash-flow margin funds the debate",
+      "thesis": "For Astera Labs, free cash flow was $344.7M on $1.6B of revenue, a 22.1% margin. At 89.5x EV/EBITDA versus a five-year median of 369.0x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "ALAB free cash flow: $344.7M.",
+        "ALAB net debt / EBITDA: -3.3x.",
+        "Five-year P/E median: 308.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +32.7% over the past year and +22.1% year to date, ending at $219.25. That is 30.2% of the 52-week range. Astera Labs sells the wiring diagram of an AI server: The largest peak-to-trough drawdown in the available year was -62.8%.",
+      "The price is -20.7% below its 50-day average and -11.9% below its 200-day average. For Astera Labs, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ALAB 1Y +32.7%; YTD +22.1%; five-year cumulative +253.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $276.60; 200-day average $248.98."
+      },
+      {
+        "title": "Risk",
+        "detail": "ALAB maximum drawdown -62.8%; 52-week range $97.89 to $499.48; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Astera Labs's growth engine durable?",
+      "answer": "Revenue compounded at 120.2% from the first to the latest fiscal year, and the latest quarter grew 153.7%. The current-year consensus looks for 137.9% revenue growth and $4.38 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Astera Labs can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 25.5% operating margin hold?",
+      "answer": "The operating margin is -16.3% below the 41.8% peer median. Return on invested capital was 19.9%, against a 17.5% peer median. For Astera Labs, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 89.5x EV/EBITDA, versus a five-year median of 369.0x, the market is capitalising the current cash flow and a path to design wins and content per system. For Astera Labs, the FCF yield is 0.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

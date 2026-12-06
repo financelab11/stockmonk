@@ -161,5 +161,97 @@ export const FICO: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Fair Isaac is 6 companies in Software - Application. For Fair Isaac, median peer revenue growth was 15.8%, operating margin 23.7% and return on invested capital 11.5%. Fair Isaac grew 27.3% and earned 49.9%, a 26.3% margin gap to that peer median.",
+      "Fair Isaac's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Fair Isaac, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 38.7x trailing earnings and 24.5x EV/EBITDA; Fair Isaac trades at 18.1x and 15.7x. For Fair Isaac, the competitive test is whether seats, usage and renewals can keep the 49.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "FICO grew 27.3% against a 15.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "FICO earned 49.9% against a 23.7% median peer margin and 11.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Fair Isaac, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Scores is the growth engine",
+      "thesis": "Revenue compounded at 11.8% from the first to the latest fiscal year, with Scores at 65.2% of revenue. The current-year consensus expects 2.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "FICO revenue CAGR: 11.8%.",
+        "FICO latest quarter growth: +27.4%.",
+        "Current-year consensus growth: 2.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "49.9% operating margin is the test",
+      "thesis": "The operating margin is 49.9% against a 23.7% peer median. Return on invested capital was 69.3% versus 11.5% for peers. For Fair Isaac, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "FICO operating margin: 49.9%.",
+        "FICO ROIC: 69.3%.",
+        "FICO peer median operating margin: 23.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "42.2% free-cash-flow margin funds the debate",
+      "thesis": "For Fair Isaac, free cash flow was $1.1B on $2.5B of revenue, a 42.2% margin. At 15.7x EV/EBITDA versus a five-year median of 47.0x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "FICO free cash flow: $1.1B.",
+        "FICO net debt / EBITDA: 3.9x.",
+        "Five-year P/E median: 63.8x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -60.0% over the past year and -57.0% year to date, ending at $707.19. That is 9.5% of the 52-week range. Fair Isaac earns a royalty on the number that decides who gets credit: The largest peak-to-trough drawdown in the available year was -75.0%.",
+      "The price is -48.3% below its 50-day average and -26.3% below its 200-day average. For Fair Isaac, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "FICO 1Y -60.0%; YTD -57.0%; five-year cumulative +94.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $1,368.58; 200-day average $959.42."
+      },
+      {
+        "title": "Risk",
+        "detail": "FICO maximum drawdown -75.0%; 52-week range $586.05 to $1,858.91; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Fair Isaac's growth engine durable?",
+      "answer": "Revenue compounded at 11.8% from the first to the latest fiscal year, and the latest quarter grew 27.4%. The current-year consensus looks for 2.2% revenue growth and $44.36 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Fair Isaac can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 49.9% operating margin hold?",
+      "answer": "The operating margin is 26.3% above the 23.7% peer median. Return on invested capital was 69.3%, against a 11.5% peer median. For Fair Isaac, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 15.7x EV/EBITDA, versus a five-year median of 47.0x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Fair Isaac, the FCF yield is 7.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

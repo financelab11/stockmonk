@@ -160,5 +160,97 @@ export const KNF: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Knife River is 2 companies in Building Materials. For Knife River, median peer revenue growth was 10.6%, operating margin 20.8% and return on invested capital 8.8%. Knife River grew 10.9% and earned 8.1%, a -12.7% margin gap to that peer median.",
+      "Knife River's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For Knife River, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 15.9x trailing earnings and 16.1x EV/EBITDA; Knife River trades at 22.6x and 9.1x. For Knife River, the competitive test is whether volume, price and cost position can keep the 8.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "KNF grew 10.9% against a 10.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "KNF earned 8.1% against a 20.8% median peer margin and 8.8% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Knife River, the industry is commodity cycles, construction activity and global supply; the evidence is price-cost spread."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "West is the growth engine",
+      "thesis": "Revenue compounded at 9.0% from the first to the latest fiscal year, with West at 38.5% of revenue. The current-year consensus expects 8.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "KNF revenue CAGR: 9.0%.",
+        "KNF latest quarter growth: +6.0%.",
+        "Current-year consensus growth: 8.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "8.1% operating margin is the test",
+      "thesis": "The operating margin is 8.1% against a 20.8% peer median. Return on invested capital was 6.0% versus 8.8% for peers. For Knife River, the margin test is price-cost spread.",
+      "evidence": [
+        "KNF operating margin: 8.1%.",
+        "KNF ROIC: 6.0%.",
+        "KNF peer median operating margin: 20.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-0.3% free-cash-flow margin funds the debate",
+      "thesis": "For Knife River, free cash flow was -$9.5M on $3.4B of revenue, a -0.3% margin. At 9.1x EV/EBITDA versus a five-year median of 10.6x, the market is paying for the current cash profile and capex and working capital.",
+      "evidence": [
+        "KNF free cash flow: -$9.5M.",
+        "KNF net debt / EBITDA: 2.9x.",
+        "Five-year P/E median: 19.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -27.3% over the past year and -26.2% year to date, ending at $53.65. That is 12.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -48.9%.",
+      "The price is -4.0% below its 50-day average and -25.7% below its 200-day average. For Knife River, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "KNF 1Y -27.3%; YTD -26.2%; five-year cumulative +45.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $55.91; 200-day average $72.17."
+      },
+      {
+        "title": "Risk",
+        "detail": "KNF maximum drawdown -48.9%; 52-week range $47.79 to $96.28; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Knife River's growth engine durable?",
+      "answer": "Revenue compounded at 9.0% from the first to the latest fiscal year, and the latest quarter grew 6.0%. The current-year consensus looks for 8.0% revenue growth and $2.16 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Knife River can keep growing volume, price and cost position after the latest reported period."
+    },
+    {
+      "question": "Can the 8.1% operating margin hold?",
+      "answer": "The operating margin is -12.7% below the 20.8% peer median. Return on invested capital was 6.0%, against a 8.8% peer median. For Knife River, the margin test is price-cost spread, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 9.1x EV/EBITDA, versus a five-year median of 10.6x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Knife River, the FCF yield is -0.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -22,11 +22,11 @@ describe("research content", () => {
       "big-picture",
       "business",
       "industry",
-      "growth-drivers",
+      "thesis",
       "financial-performance",
       "cash-and-balance-sheet",
       "valuation",
-      "analysts",
+      "technical",
       "risks",
       "bottom-line",
     ]);

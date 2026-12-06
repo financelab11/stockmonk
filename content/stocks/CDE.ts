@@ -157,5 +157,97 @@ export const CDE: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Coeur Mining is 4 companies in Gold. For Coeur Mining, median peer revenue growth was 45.3%, operating margin 52.8% and return on invested capital 13.3%. Coeur Mining grew 111.7% and earned 29.7%, a -23.1% margin gap to that peer median.",
+      "Coeur Mining's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For Coeur Mining, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 11.9x trailing earnings and 12.0x EV/EBITDA; Coeur Mining trades at 18.9x and 6.8x. For Coeur Mining, the competitive test is whether volume, price and cost position can keep the 29.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CDE grew 111.7% against a 45.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CDE earned 29.7% against a 52.8% median peer margin and 13.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Coeur Mining, the industry is commodity cycles, construction activity and global supply; the evidence is price-cost spread."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Palmarejo is the growth engine",
+      "thesis": "Revenue compounded at 18.6% from the first to the latest fiscal year, with Palmarejo at 22.9% of revenue. The current-year consensus expects 102.3% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CDE revenue CAGR: 18.6%.",
+        "CDE latest quarter growth: +77.4%.",
+        "Current-year consensus growth: 102.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "29.7% operating margin is the test",
+      "thesis": "The operating margin is 29.7% against a 52.8% peer median. Return on invested capital was 6.7% versus 13.3% for peers. For Coeur Mining, the margin test is price-cost spread.",
+      "evidence": [
+        "CDE operating margin: 29.7%.",
+        "CDE ROIC: 6.7%.",
+        "CDE peer median operating margin: 52.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "33.5% free-cash-flow margin funds the debate",
+      "thesis": "For Coeur Mining, free cash flow was $1.2B on $3.6B of revenue, a 33.5% margin. At 6.8x EV/EBITDA versus a five-year median of 28.6x, the market is paying for the current cash profile and capex and working capital.",
+      "evidence": [
+        "CDE free cash flow: $1.2B.",
+        "CDE net debt / EBITDA: -0.7x.",
+        "Five-year P/E median: 59.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -24.3% over the past year and -26.8% year to date, ending at $12.83. That is 14.0% of the 52-week range. Coeur Mining's profit depends on two prices it does not set: The largest peak-to-trough drawdown in the available year was -79.4%.",
+      "The price is -18.4% below its 50-day average and 62.0% above its 200-day average. For Coeur Mining, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CDE 1Y -24.3%; YTD -26.8%; five-year cumulative +143.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $15.71; 200-day average $7.92."
+      },
+      {
+        "title": "Risk",
+        "detail": "CDE maximum drawdown -79.4%; 52-week range $10.39 to $27.77; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Coeur Mining's growth engine durable?",
+      "answer": "Revenue compounded at 18.6% from the first to the latest fiscal year, and the latest quarter grew 77.4%. The current-year consensus looks for 102.3% revenue growth and $0.86 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Coeur Mining can keep growing volume, price and cost position after the latest reported period."
+    },
+    {
+      "question": "Can the 29.7% operating margin hold?",
+      "answer": "The operating margin is -23.1% below the 52.8% peer median. Return on invested capital was 6.7%, against a 13.3% peer median. For Coeur Mining, the margin test is price-cost spread, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 6.8x EV/EBITDA, versus a five-year median of 28.6x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Coeur Mining, the FCF yield is 9.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const SN: StockStory = {
   "ticker": "SN",
-  "kicker": "Consumer Retail & Leisure · Furnishings, Fixtures & Appliances",
-  "title": "SharkNinja: Small appliances and cleaning products",
-  "dek": "SharkNinja's revenue rose 15.7% to $7.3B, at a 15.6% operating margin. The key risk is consumer demand and tariffs.",
-  "readingMinutes": 10,
+  "kicker": "Furnishings, Fixtures & Appliances",
+  "title": "SharkNinja: New launches — 15.7% growth at 15.6% margin",
+  "dek": "$7.3B of revenue, 15.7% growth, 15.6% operating margin. SharkNinja sells small appliances and cleaning products, a product-innovation business where new launches, retail distribution and international growth drive revenue.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $7.3B, +15.7% year over year.",
-    "Profitability: 15.6% operating margin and 11.6% net margin.",
-    "Cash: $508.7M free cash flow, a 7.0% margin, against $218.8M of net debt.",
-    "Valuation: 39.3x trailing earnings and 25.9x EV/EBITDA."
+    "SN growth: revenue +15.7% to $7.3B, with a 14.5% multi-year CAGR.",
+    "SN profitability: operating margin 15.6%, 22.8% ROIC and 26.7% ROE.",
+    "SN cash: $508.7M of free cash flow and $218.8M of net debt.",
+    "SN valuation: P/E 39.3x and EV/EBITDA 25.9x against no peer multiple for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm",
   "irUrl": "https://www.sharkninja.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is SharkNinja's growth engine durable?",
+      "answer": "Revenue compounded at 14.5% from the first to the latest fiscal year, and the latest quarter grew 21.2%. The current-year consensus looks for 19.4% revenue growth and $6.77 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is New launches and international."
+    },
+    {
+      "question": "Can the 15.6% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for SharkNinja because the available peer set lacks a clean margin match. Return on invested capital was 22.8%. For SharkNinja, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 25.9x EV/EBITDA, versus a five-year median of 25.0x, the market is capitalising the current cash flow and a path to traffic, basket and price. SharkNinja: The FCF yield is 1.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for Furnishings, Fixtures & Appliances. For SharkNinja, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "Product innovation and retail distribution. For SharkNinja, the industry frame is consumer spending, channel shift and promotional intensity. The peer valuation set for SharkNinja does not have a meaningful earnings or EBITDA multiple. The competitive test is whether traffic, basket and price can keep the 15.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "SN grew 15.7% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "SN earned 15.6% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Product innovation and retail distribution."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "14.5% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 14.5% from the first to the latest fiscal year. The current-year consensus expects 19.4% growth, a third-party estimate that assumes New launches and international.",
+      "evidence": [
+        "SN revenue CAGR: 14.5%.",
+        "SN latest quarter growth: +21.2%.",
+        "Current-year consensus growth: 19.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "15.6% operating margin is the test",
+      "thesis": "The operating margin is 15.6%. Return on invested capital was 22.8%. Product innovation and retail distribution.",
+      "evidence": [
+        "SN operating margin: 15.6%.",
+        "SN ROIC: 22.8%.",
+        "SN peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "7.0% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $508.7M on $7.3B of revenue, a 7.0% margin. At 25.9x EV/EBITDA versus a five-year median of 25.0x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "SN free cash flow: $508.7M.",
+        "SN net debt / EBITDA: 0.2x.",
+        "Five-year P/E median: 39.2x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +132.5% over the past year and +107.0% year to date, ending at $235.70. That is 97.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -30.0%.",
+      "The price is 20.8% above its 50-day average and 68.1% above its 200-day average. For SharkNinja, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "SN 1Y +132.5%; YTD +107.0%; five-year cumulative +470.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $195.07; 200-day average $140.19."
+      },
+      {
+        "title": "Risk",
+        "detail": "SN maximum drawdown -30.0%; 52-week range $94.94 to $238.99; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "SharkNinja's revenue rose 15.7% to $7.3B at a 15.6% operating margin, generating $508.7M of free cash flow. The latest quarter (Q3 FY26) grew 21.2%. The market is already paying for a view; the financials are the check.",
-      "Revenue is reported as one consolidated line. North America is the largest geography at 67.3% of revenue. What could lift the return is new launches and international. The thing to watch is consumer demand and tariffs.",
-      "At $235.70, the equity is worth $33.2B, or 39.3x trailing earnings and 25.9x EV/EBITDA. The stock is 98% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "SharkNinja sells small appliances and cleaning products, a product-innovation business where new launches, retail distribution and international growth drive revenue. Revenue was $7.3B, +15.7% year over year, at a 15.6% operating margin and $508.7M of free cash flow. The latest quarter (Q3 FY26) grew 21.2%.",
+      "SharkNinja reports a single consolidated revenue line. North America is 67.3% of revenue. For SharkNinja, the competitive comparison is limited by the available peer set.",
+      "At $235.70, the equity is worth $33.2B. 39.3x trailing earnings and 25.9x EV/EBITDA. The 25.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "SharkNinja sells small appliances and cleaning products, a product-innovation business where new launches, retail distribution and international growth drive revenue."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "SharkNinja, Inc., a product design and technology company, engages in the provision of various solutions for consumers in the United States, China, and internationally.",
-      "SharkNinja earned a 51.4% gross margin, and cost of goods, occupancy and labor absorbed 35.9% of revenue, leaving a 15.6% operating margin. ",
-      "Capex is 2.0% of revenue, so the business is asset-light. Net debt is $218.8M, or 0.2x EBITDA. Return on invested capital was 22.8%. "
+      "SharkNinja, Inc. , a product design and technology company, engages in the provision of various solutions for consumers in the United States, China, and internationally. SharkNinja reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, North America is 67.3% and Europe is 32.7%.",
+      "For SharkNinja, the revenue engine is traffic, basket size and pricing. At SN, cost of goods, occupancy and marketing determine how much of each revenue dollar reaches the operating line. Gross margin was 51.4% and operating margin 15.6%. Without a segment split at SharkNinja, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "SharkNinja reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 51.4%, operating margin 15.6%. Cost of goods, occupancy and labor are the bridge between the two."
+        "detail": "SN operating margin 15.6%; cost of goods, occupancy and marketing are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 2.0% of revenue; $218.8M of net debt; ROIC 22.8%."
+        "detail": "SN capex was 2.0% of revenue; $218.8M of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Traffic, basket size and inventory turns drive revenue; markdowns and occupancy drive the margin. The edge is product innovation and retail distribution.",
-      "The operating margin is 15.6%. Inventory turns and markdown discipline decide whether volume growth reaches the operating line."
+      "For SharkNinja, the mix is one consolidated revenue line. At SN, traffic, basket size and pricing drive the top line while cost of goods, occupancy and marketing decide how much reaches the operating line. Gross margin was 51.4%, leaving 15.6% at the operating line.",
+      "Product innovation and retail distribution. Return on invested capital was 22.8%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 14.5% a year from FY2021 to FY2025. The latest quarter (Q3 FY26) grew 21.2% year over year. The current-year consensus looks for $7.6B of revenue and $6.77 of EPS.",
-      "The next leg depends on new launches and international. For SharkNinja, sales growth is only worth paying for if inventory turns and markdowns stay under control."
+      "Revenue compounded at 14.5% from the first to the latest fiscal year for SharkNinja. The latest quarter (Q3 FY26) grew 21.2%. The current-year consensus looks for 19.4% revenue growth and $6.77 of EPS.",
+      "SharkNinja reports one consolidated revenue line. New launches and international.",
+      "The next evidence is the reported revenue run rate of $7.3B against the 14.5% historical CAGR and the +132.5% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Comparable sales",
-        "detail": "Same-store growth shows demand without new square footage. Revenue growth is 15.7%."
+        "title": "Base",
+        "detail": "Revenue $7.3B and 15.7% TTM growth."
       },
       {
-        "title": "Unit growth",
-        "detail": "New stores and markets expand the revenue base but carry fixed costs. The operating margin is 15.6%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +21.2%."
       },
       {
-        "title": "Merchandise margin",
-        "detail": "Private label, sourcing and markdown discipline determine gross margin. Return on invested capital is 22.8%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 19.4%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 11.8% in FY2021 to 14.4% in FY2025. The trailing operating margin is 15.6%, the net margin is 11.6%, and diluted EPS is $5.96, up 58.8% year over year.",
-      "Return on equity of 26.7% and return on invested capital of 22.8% are close enough that operating performance explains most of the return. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $3.7B in FY2021 to $6.4B in FY2025. The operating margin expanded from 11.8% to 14.4%. The latest quarter (Q3 FY26) grew 21.2% and earned 22.4%.",
+      "Net margin was 11.6%, and diluted EPS was $5.96, +58.8% year over year. SharkNinja: Stock-based compensation was 0.7% of revenue, part of the gap between operating and free cash flow. SN cash conversion was 0.3%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $7.3B and the latest quarter grew 21.2%; the operating margin of 15.6% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $7.3B and 15.7% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 51.4%, operating 15.6%, net 11.6%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 26.7% and ROIC 22.8%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was $508.7M, or 7.0% of revenue. Operating cash flow covered 90.4% of net income; reported profit is converting into cash cleanly. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
-      "Net debt is $218.8M, or 0.2x EBITDA. The maturity profile and interest cover determine how much flexibility the balance sheet leaves. Leverage is only a problem if the cash flow cannot service it through a downturn."
+      "SharkNinja generated $508.7M, a 7.0% margin. Capital expenditure was $146.1M, or 2.3% of revenue. Operating cash flow covered 90.4% of net income, which is the first test of earnings quality.",
+      "Net debt is $218.8M, or 0.2x EBITDA. ",
+      "The cash test is inventory and working capital: the 7.0% FCF margin and $218.8M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "SN FCF $508.7M and FCF margin 7.0%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "SN $218.8M of net debt; net debt/EBITDA 0.2x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "SN capex $146.1M; buybacks not available; dividends $0."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $235.70, the shares trade at 39.3x trailing earnings and 25.9x EV/EBITDA, with a 1.5% free-cash-flow yield. The earnings yield is 2.5%. The multiple is a summary of expectations, not an independent estimate of value.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple holds if the current economics persist and compresses if they fade."
+      "The shares trade at 39.3x trailing earnings and 25.9x EV/EBITDA. The five-year P/E range is 38.1x to 46.5x, with a median of 39.2x. ",
+      "On the current-year consensus EPS of $6.77, the shares trade at 34.8x, which is a third-party estimate rather than a company forecast. 25.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 1.5% and the earnings yield is 2.5%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "SN P/E 39.3x; EV/EBITDA 25.9x; EV/Sales 4.6x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 39.2x; EV/EBITDA median 25.0x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 1.5%; forward P/E 34.8x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $249.58, 5.9% above the latest close. The range runs from $214.00 to $300.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $7.6B of revenue and $6.77 of EPS. EPS estimates are up 2.6% over 30 days and up 2.6% over 90 days. That implies 5.3% growth from the trailing base."
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $249.58, with a range of $214.00 to $300.00. That is the third-party view for SharkNinja dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $7.6B of revenue and $6.77 of EPS, implying 19.4% revenue growth. The next fiscal year is $8.7B and $7.90. EPS estimates are +2.6% over 30 days and +2.6% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 25.9x EV/EBITDA and 1.5% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "SN target range $214.00 to $300.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "SN 30-day EPS revision +2.6%; 90-day +2.6%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "14 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is new launches and international versus consumer demand and tariffs.",
+    "intro": "SharkNinja's thesis is exposed to consumer spending, channel shift and promotional intensity. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Consumer demand and tariffs",
         "severity": "High",
-        "detail": "The main risk is consumer demand and tariffs.",
-        "watch": "Comparable sales and transaction counts."
+        "detail": "Consumer demand and tariffs.",
+        "watch": "New launches and international."
       },
       {
-        "title": "Inventory",
-        "severity": "High",
-        "detail": "Fashion, seasonal and perishable inventory can become markdowns.",
-        "watch": "Inventory days and markdown cadence."
-      },
-      {
-        "title": "Input and labour costs",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Freight, wages and rent can compress margins.",
-        "watch": "Gross margin and cost per transaction."
+        "detail": "The 39.3x trailing earnings and 25.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 1.5% FCF yield and the peer multiple spread for SN."
       },
       {
-        "title": "Competition",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Price, convenience and assortment competition can erode traffic.",
-        "watch": "Market share and promotional intensity."
+        "detail": "At SN, cost of goods, occupancy and marketing can move faster than pricing; the current 15.6% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Expansion execution",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $218.8M, or 0.2x EBITDA. For SharkNinja, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Consumer trade-down",
         "severity": "Medium",
-        "detail": "New units may not earn the same return as the base.",
-        "watch": "New-store productivity and payback."
+        "detail": "For SharkNinja, A weaker consumer can shift spending to lower-price alternatives and force higher promotion. The current revenue base is $7.3B.",
+        "watch": "SN: Traffic, average basket and promotional penetration."
       }
     ],
     "watchlist": [
       {
-        "title": "Comparable sales",
-        "detail": "Split traffic from ticket size to see whether demand is real."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 14.5% historical CAGR and the current consensus."
       },
       {
-        "title": "Inventory",
-        "detail": "Inventory growth faster than sales usually precedes markdowns."
+        "title": "Margin evidence",
+        "detail": "Track the 15.6% operating margin and gross margin and markdown discipline."
       },
       {
-        "title": "New-unit returns",
-        "detail": "Growth only creates value if new stores earn their capital."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $508.7M and net debt/EBITDA of 0.2x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on growth and the durability of 15.6% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 31.4x earnings, not a single quarter. The key exposure is consumer demand and tariffs.",
-      "The scorecard puts the composite at 50/100. Focus on the growth-to-valuation spread rather than the average."
+      "SharkNinja combines 15.7% revenue growth, 15.6% operating margin and $508.7M of free cash flow. The evidence supports a profitable business at a 25.9x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "The catalyst to watch is New launches and international. For SharkNinja, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "Is growth coming from traffic or price?",
-      "How much of the margin is protected by sourcing scale?",
-      "What happens to inventory if demand slows?",
-      "Do new units earn the same returns as the base?"
+      "SN: does 15.7% growth persist after the latest quarter?",
+      "What happens to the 15.6% margin if cost of goods, occupancy and marketing rises?",
+      "SN: what does the 25.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

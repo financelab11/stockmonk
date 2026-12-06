@@ -19,7 +19,7 @@ import {
   latestQuarterYoY,
   rangePosition,
 } from "../lib/analytics";
-import { generateAnalystStory } from "../lib/analyst-story";
+import { generateInstitutionalStory } from "../lib/institutional-story";
 
 const STOCKS = path.join(process.cwd(), "content", "stocks");
 const PROCESSED = path.join(process.cwd(), "data", "processed");
@@ -56,7 +56,7 @@ function main() {
     const segments = segmentMixSchema.safeParse(
       readJson(path.join(process.cwd(), "data", "segments", `${ticker}.json`)),
     );
-    const story = generateAnalystStory({
+    const story = generateInstitutionalStory({
       data,
       consensus: consensus.success ? consensus.data : null,
       segments: segments.success ? segments.data : null,

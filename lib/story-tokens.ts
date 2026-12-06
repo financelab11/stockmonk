@@ -218,6 +218,18 @@ export function resolveStory(
     ...story,
     dek: resolve(story.dek, tokens),
     takeaways: story.takeaways.map((item) => resolve(item, tokens)),
+    industry: story.industry
+      ? resolveBlock(story.industry, tokens)
+      : story.industry,
+    pillars: story.pillars?.map((pillar) => ({
+      ...pillar,
+      title: resolve(pillar.title, tokens),
+      thesis: resolve(pillar.thesis, tokens),
+      evidence: pillar.evidence.map((item) => resolve(item, tokens)),
+    })),
+    technical: story.technical
+      ? resolveBlock(story.technical, tokens)
+      : story.technical,
     bigPicture: resolveBlock(story.bigPicture, tokens),
     whatItDoes: resolveBlock(story.whatItDoes, tokens),
     howItMakesMoney: resolveBlock(story.howItMakesMoney, tokens),
@@ -248,5 +260,9 @@ export function resolveStory(
         resolve(question, tokens),
       ),
     },
+    executiveQuestions: story.executiveQuestions?.map((item) => ({
+      question: resolve(item.question, tokens),
+      answer: resolve(item.answer, tokens),
+    })),
   };
 }

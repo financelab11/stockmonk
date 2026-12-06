@@ -104,7 +104,7 @@ export const AXP: StockStory = {
         "title": "Consumer credit losses",
         "severity": "High",
         "detail": "Cardmember loans are unsecured. Rising unemployment or a fall in asset prices can push charge-offs above the level implied by current provisions.",
-        "watch": "Net charge-off rate, delinquency and the allowance for credit losses."
+        "watch": "American Express is a bank and a network in the same wrapper: Net charge-off rate, delinquency and the allowance for credit losses."
       },
       {
         "title": "Premium spending slowdown",
@@ -160,5 +160,97 @@ export const AXP: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for American Express is 6 companies in Credit Services. For American Express, median peer revenue growth was 15.0%, operating margin 47.1% and return on invested capital 8.9%. American Express grew 8.9% and earned 35.2%, a -11.9% margin gap to that peer median.",
+      "American Express's position depends on payment volume and take rate and the cost advantage implied by processing, credit losses and sales. For American Express, the industry frame is consumer spending, digital payments and credit conditions. Peers trade at 25.1x trailing earnings and 25.7x EV/EBITDA; American Express trades at 17.3x and 13.1x. For American Express, the competitive test is whether payment volume and take rate can keep the 35.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AXP grew 8.9% against a 15.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AXP earned 35.2% against a 47.1% median peer margin and 8.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For American Express, the industry is consumer spending, digital payments and credit conditions; the evidence is take rate and credit normalisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "US Consumer Services is the growth engine",
+      "thesis": "Revenue compounded at 6.5% from the first to the latest fiscal year, with US Consumer Services at 37.8% of revenue. The current-year consensus expects 9.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "AXP revenue CAGR: 6.5%.",
+        "AXP latest quarter growth: +7.8%.",
+        "Current-year consensus growth: 9.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "35.2% operating margin is the test",
+      "thesis": "The operating margin is 35.2% against a 47.1% peer median. Return on invested capital was 12.8% versus 8.9% for peers. For American Express, the margin test is take rate and credit normalisation.",
+      "evidence": [
+        "AXP operating margin: 35.2%.",
+        "AXP ROIC: 12.8%.",
+        "AXP peer median operating margin: 47.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "31.7% free-cash-flow margin funds the debate",
+      "thesis": "For American Express, free cash flow was $13.9B on $43.9B of revenue, a 31.7% margin. At 13.1x EV/EBITDA versus a five-year median of 14.4x, the market is paying for the current cash profile and settlement balances and credit losses.",
+      "evidence": [
+        "AXP free cash flow: $13.9B.",
+        "AXP net debt / EBITDA: 0.9x.",
+        "Five-year P/E median: 20.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -11.4% over the past year and -14.5% year to date, ending at $315.85. That is 25.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -43.0%.",
+      "The price is -2.6% below its 50-day average and 49.0% above its 200-day average. For American Express, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AXP 1Y -11.4%; YTD -14.5%; five-year cumulative +123.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $324.35; 200-day average $211.94."
+      },
+      {
+        "title": "Risk",
+        "detail": "AXP maximum drawdown -43.0%; 52-week range $290.97 to $387.49; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is American Express's growth engine durable?",
+      "answer": "Revenue compounded at 6.5% from the first to the latest fiscal year, and the latest quarter grew 7.8%. The current-year consensus looks for 9.9% revenue growth and $18.36 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether American Express can keep growing payment volume and take rate after the latest reported period."
+    },
+    {
+      "question": "Can the 35.2% operating margin hold?",
+      "answer": "The operating margin is -11.9% below the 47.1% peer median. Return on invested capital was 12.8%, against a 8.9% peer median. For American Express, the margin test is take rate and credit normalisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 13.1x EV/EBITDA, versus a five-year median of 14.4x, the market is capitalising the current cash flow and a path to payment volume and take rate. For American Express, the FCF yield is 6.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

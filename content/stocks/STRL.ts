@@ -161,5 +161,97 @@ export const STRL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Sterling Infrastructure is 5 companies in Engineering & Construction. For Sterling Infrastructure, median peer revenue growth was 37.8%, operating margin 6.1% and return on invested capital 7.9%. Sterling Infrastructure grew 93.1% and earned 18.2%, a 12.1% margin gap to that peer median.",
+      "Sterling Infrastructure's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Sterling Infrastructure, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 25.3x trailing earnings and 14.4x EV/EBITDA; Sterling Infrastructure trades at 15.0x and 9.6x. For Sterling Infrastructure, the competitive test is whether backlog, price and utilisation can keep the 18.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "STRL grew 93.1% against a 37.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "STRL earned 18.2% against a 6.1% median peer margin and 7.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Sterling Infrastructure, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "E Infrastructure Solutions is the growth engine",
+      "thesis": "Revenue compounded at 13.3% from the first to the latest fiscal year, with E Infrastructure Solutions at 58.9% of revenue. The current-year consensus expects 88.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "STRL revenue CAGR: 13.3%.",
+        "STRL latest quarter growth: +127.0%.",
+        "Current-year consensus growth: 88.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "18.2% operating margin is the test",
+      "thesis": "The operating margin is 18.2% against a 6.1% peer median. Return on invested capital was 38.6% versus 7.9% for peers. For Sterling Infrastructure, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "STRL operating margin: 18.2%.",
+        "STRL ROIC: 38.6%.",
+        "STRL peer median operating margin: 6.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "10.9% free-cash-flow margin funds the debate",
+      "thesis": "For Sterling Infrastructure, free cash flow was $471.3M on $4.3B of revenue, a 10.9% margin. At 9.6x EV/EBITDA versus a five-year median of 19.9x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "STRL free cash flow: $471.3M.",
+        "STRL net debt / EBITDA: -0.1x.",
+        "Five-year P/E median: 40.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -12.1% over the past year and -11.7% year to date, ending at $281.88. That is 6.0% of the 52-week range. Sterling does the site work before the servers arrive: The largest peak-to-trough drawdown in the available year was -68.9%.",
+      "The price is -31.0% below its 50-day average and 96.9% above its 200-day average. For Sterling Infrastructure, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "STRL 1Y -12.1%; YTD -11.7%; five-year cumulative +1012.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $408.63; 200-day average $143.18."
+      },
+      {
+        "title": "Risk",
+        "detail": "STRL maximum drawdown -68.9%; 52-week range $236.00 to $1,005.68; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Sterling Infrastructure's growth engine durable?",
+      "answer": "Revenue compounded at 13.3% from the first to the latest fiscal year, and the latest quarter grew 127.0%. The current-year consensus looks for 88.4% revenue growth and $21.83 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Sterling Infrastructure can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 18.2% operating margin hold?",
+      "answer": "The operating margin is 12.1% above the 6.1% peer median. Return on invested capital was 38.6%, against a 7.9% peer median. For Sterling Infrastructure, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 9.6x EV/EBITDA, versus a five-year median of 19.9x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Sterling Infrastructure, the FCF yield is 5.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

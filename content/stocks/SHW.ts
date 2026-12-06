@@ -84,7 +84,7 @@ export const SHW: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares change hands at {{price}} on {{pe}} trailing earnings and {{evEbitda}} EBITDA, a 16% premium to the 27.0x earnings median and a 26% premium to the 20.0x EBITDA median. Linde, with a 25.3% operating margin, trades at 20.3x EBITDA; Sherwin-Williams, at 14.0%, trades at 25.2x. The market is paying more per dollar of operating profit for the paint retailer than for the gas producer, which only makes sense if the store network's returns are more durable.",
+      "The shares change hands at $359.56 on 32.5x trailing earnings and 25.9x EBITDA, a 16% premium to the 27.0x earnings median and a 26% premium to the 20.0x EBITDA median. Linde, with a 25.3% operating margin, trades at 20.3x EBITDA; Sherwin-Williams, at 14.0%, trades at 25.2x. The market is paying more per dollar of operating profit for the paint retailer than for the gas producer, which only makes sense if the store network's returns are more durable.",
       "The fiscal 2026 estimate of $12.03 puts the shares at about 29x, and $13.18 for 2027 at about 26x. Free cash flow of $3.1B against $84.0B of market capitalisation is a 3.7% yield, the highest of the three specialty names and the reason the shares have held up while earnings estimates drifted lower. The multiple assumes the operating margin stays near 14% and that repaint demand offsets a weaker new-build cycle.",
       "The premium holds only if the store network converts volume into margin without adding cost, which FY2023 and FY2024 partly showed. A repeat of FY2022, when revenue rose 11.1% and operating income fell, or a housing cycle deep enough to leave stores underused, would break it. At 26x forward earnings there is no room for a year in which price lags cost by two quarters."
     ]
@@ -158,5 +158,97 @@ export const SHW: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for The Sherwin-Williams is 6 companies in Specialty Chemicals. For The Sherwin-Williams, median peer revenue growth was 8.0%, operating margin 12.6% and return on invested capital 7.5%. The Sherwin-Williams grew 7.0% and earned 14.0%, a 1.4% margin gap to that peer median.",
+      "The Sherwin-Williams's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For The Sherwin-Williams, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 26.1x trailing earnings and 15.8x EV/EBITDA; The Sherwin-Williams trades at 32.5x and 25.9x. For The Sherwin-Williams, the competitive test is whether volume, price and cost position can keep the 14.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "SHW grew 7.0% against a 8.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "SHW earned 14.0% against a 12.6% median peer margin and 7.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For The Sherwin-Williams, the industry is commodity cycles, construction activity and global supply; the evidence is price-cost spread."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Paint Stores Group is the growth engine",
+      "thesis": "Revenue compounded at 4.3% from the first to the latest fiscal year, with Paint Stores Group at 57.7% of revenue. The current-year consensus expects 6.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "SHW revenue CAGR: 4.3%.",
+        "SHW latest quarter growth: +7.9%.",
+        "Current-year consensus growth: 6.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "14.0% operating margin is the test",
+      "thesis": "The operating margin is 14.0% against a 12.6% peer median. Return on invested capital was 14.8% versus 7.5% for peers. For The Sherwin-Williams, the margin test is price-cost spread.",
+      "evidence": [
+        "SHW operating margin: 14.0%.",
+        "SHW ROIC: 14.8%.",
+        "SHW peer median operating margin: 12.6%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "12.4% free-cash-flow margin funds the debate",
+      "thesis": "For The Sherwin-Williams, free cash flow was $3.1B on $24.9B of revenue, a 12.4% margin. At 25.9x EV/EBITDA versus a five-year median of 22.2x, the market is paying for the current cash profile and capex and working capital.",
+      "evidence": [
+        "SHW free cash flow: $3.1B.",
+        "SHW net debt / EBITDA: 3.6x.",
+        "Five-year P/E median: 32.1x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +6.3% over the past year and +10.7% year to date, ending at $359.56. That is 79.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -39.9%.",
+      "The price is 5.9% above its 50-day average and 23.9% above its 200-day average. For The Sherwin-Williams, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "SHW 1Y +6.3%; YTD +10.7%; five-year cumulative +13.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $339.48; 200-day average $290.13."
+      },
+      {
+        "title": "Risk",
+        "detail": "SHW maximum drawdown -39.9%; 52-week range $289.86 to $377.77; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is The Sherwin-Williams's growth engine durable?",
+      "answer": "Revenue compounded at 4.3% from the first to the latest fiscal year, and the latest quarter grew 7.9%. The current-year consensus looks for 6.9% revenue growth and $12.02 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Sherwin-Williams can keep growing volume, price and cost position after the latest reported period."
+    },
+    {
+      "question": "Can the 14.0% operating margin hold?",
+      "answer": "The operating margin is 1.4% above the 12.6% peer median. Return on invested capital was 14.8%, against a 7.5% peer median. For The Sherwin-Williams, the margin test is price-cost spread, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 25.9x EV/EBITDA, versus a five-year median of 22.2x, the market is capitalising the current cash flow and a path to volume, price and cost position. For The Sherwin-Williams, the FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

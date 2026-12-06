@@ -165,5 +165,97 @@ export const TMO: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Thermo Fisher Scientific is 6 companies in Diagnostics & Research. For Thermo Fisher Scientific, median peer revenue growth was 5.9%, operating margin 20.8% and return on invested capital 9.1%. Thermo Fisher Scientific grew 8.3% and earned 17.9%, a -2.9% margin gap to that peer median.",
+      "Thermo Fisher Scientific's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Thermo Fisher Scientific, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 33.0x trailing earnings and 22.0x EV/EBITDA; Thermo Fisher Scientific trades at 36.0x and 30.1x. For Thermo Fisher Scientific, the competitive test is whether patients, price and patent life can keep the 17.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "TMO grew 8.3% against a 5.9% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "TMO earned 17.9% against a 20.8% median peer margin and 9.1% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Thermo Fisher Scientific, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Laboratory Products & Biopharma Services is the growth engine",
+      "thesis": "Revenue compounded at 9.0% from the first to the latest fiscal year, with Laboratory Products & Biopharma Services at 53.8% of revenue. The current-year consensus expects 7.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "TMO revenue CAGR: 9.0%.",
+        "TMO latest quarter growth: +9.1%.",
+        "Current-year consensus growth: 7.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "17.9% operating margin is the test",
+      "thesis": "The operating margin is 17.9% against a 20.8% peer median. Thermo Fisher sells the tools other companies discover drugs with: Return on invested capital was 7.8% versus 9.1% for peers. For Thermo Fisher Scientific, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "TMO operating margin: 17.9%.",
+        "TMO ROIC: 7.8%.",
+        "TMO peer median operating margin: 20.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "16.0% free-cash-flow margin funds the debate",
+      "thesis": "For Thermo Fisher Scientific, free cash flow was $7.6B on $47.4B of revenue, a 16.0% margin. At 30.1x EV/EBITDA versus a five-year median of 25.2x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "TMO free cash flow: $7.6B.",
+        "TMO net debt / EBITDA: 3.8x.",
+        "Five-year P/E median: 30.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +18.0% over the past year and +16.4% year to date, ending at $687.90. That is 86.4% of the 52-week range. Thermo Fisher sells the tools other companies discover drugs with: The largest peak-to-trough drawdown in the available year was -39.1%.",
+      "The price is 29.7% above its 50-day average and 30.9% above its 200-day average. For Thermo Fisher Scientific, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "TMO 1Y +18.0%; YTD +16.4%; five-year cumulative +11.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $530.51; 200-day average $525.50."
+      },
+      {
+        "title": "Risk",
+        "detail": "TMO maximum drawdown -39.1%; 52-week range $435.27 to $727.56; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Thermo Fisher Scientific's growth engine durable?",
+      "answer": "Revenue compounded at 9.0% from the first to the latest fiscal year, and the latest quarter grew 9.1%. The current-year consensus looks for 7.7% revenue growth and $25.28 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Thermo Fisher Scientific can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 17.9% operating margin hold?",
+      "answer": "The operating margin is -2.9% below the 20.8% peer median. Thermo Fisher sells the tools other companies discover drugs with: Return on invested capital was 7.8%, against a 9.1% peer median. For Thermo Fisher Scientific, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 30.1x EV/EBITDA, versus a five-year median of 25.2x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Thermo Fisher Scientific, the FCF yield is 3.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

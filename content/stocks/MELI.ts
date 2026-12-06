@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const MELI: StockStory = {
   "ticker": "MELI",
-  "kicker": "Internet Platforms · Internet Retail",
-  "title": "MercadoLibre: E-commerce and fintech in Latin America",
-  "dek": "MercadoLibre's revenue rose 43.6% to $26.8B, at a 10.7% operating margin. The key risk is credit and competition.",
-  "readingMinutes": 10,
+  "kicker": "Internet Retail",
+  "title": "MercadoLibre: GMV — 43.6% growth at 10.7% margin",
+  "dek": "$26.8B of revenue, 43.6% growth, 10.7% operating margin. MercadoLibre runs e-commerce and fintech in Latin America, so GMV, take rate, credit growth and logistics density drive the earnings.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $26.8B, +43.6% year over year.",
-    "Profitability: 10.7% operating margin and 7.1% net margin.",
-    "Cash: $12.3B free cash flow, a 45.8% margin, against $5.8B of net debt.",
-    "Valuation: 41.4x trailing earnings and 21.3x EV/EBITDA."
+    "MELI growth: revenue +43.6% to $26.8B, with a 46.0% multi-year CAGR.",
+    "MELI profitability: operating margin 10.7%, 9.8% ROIC and 23.0% ROE.",
+    "MELI cash: $12.3B of free cash flow and $5.8B of net debt.",
+    "MELI valuation: P/E 41.4x and EV/EBITDA 21.3x against 15.6x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/meli-20251231.htm",
   "irUrl": "https://www.mercadolibre.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is MercadoLibre's growth engine durable?",
+      "answer": "Revenue compounded at 46.0% from the first to the latest fiscal year, and the latest quarter grew 44.2%. The current-year consensus looks for 44.7% revenue growth and $36.60 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is GMV and fintech growth."
+    },
+    {
+      "question": "Can the 10.7% operating margin hold?",
+      "answer": "The operating margin is 5.6% above the 5.1% peer median. Return on invested capital was 9.8%, against a 9.1% peer median. For MercadoLibre, the margin test is take rate and contribution margin, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 21.3x EV/EBITDA, versus a five-year median of 36.9x, the market is capitalising the current cash flow and a path to users, engagement and take rate. The FCF yield is 15.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for MercadoLibre is 6 companies in Internet Retail. MercadoLibre: Median peer revenue growth was 11.2%, operating margin 5.1% and return on invested capital 9.1%. MercadoLibre grew 43.6% and earned 10.7%, a 5.6% margin gap to that peer median.",
+      "Latin America e-commerce and fintech network. For MercadoLibre, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 20.8x trailing earnings and 15.6x EV/EBITDA; MercadoLibre trades at 41.4x and 21.3x. The competitive test is whether users, engagement and take rate can keep the 10.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "MELI grew 43.6% against a 11.2% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "MELI earned 10.7% against a 5.1% median peer margin and 9.1% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Latin America e-commerce and fintech network."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Brazil is the growth engine",
+      "thesis": "Revenue compounded at 46.0% from the first to the latest fiscal year, with Brazil at 74.8% of revenue. The current-year consensus expects 44.7% growth, a third-party estimate that assumes GMV and fintech growth.",
+      "evidence": [
+        "MELI revenue CAGR: 46.0%.",
+        "MELI latest quarter growth: +44.2%.",
+        "Current-year consensus growth: 44.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "10.7% operating margin is the test",
+      "thesis": "The operating margin is 10.7% against a 5.1% peer median. Return on invested capital was 9.8% versus 9.1% for peers. Latin America e-commerce and fintech network.",
+      "evidence": [
+        "MELI operating margin: 10.7%.",
+        "MELI ROIC: 9.8%.",
+        "MELI peer median operating margin: 5.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "45.8% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $12.3B on $26.8B of revenue, a 45.8% margin. At 21.3x EV/EBITDA versus a five-year median of 36.9x, the market is paying for the current cash profile and working capital and capital intensity.",
+      "evidence": [
+        "MELI free cash flow: $12.3B.",
+        "MELI net debt / EBITDA: 1.5x.",
+        "Five-year P/E median: 104.1x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -25.3% over the past year and -21.9% year to date, ending at $1,542.00. That is 20.7% of the 52-week range. MercadoLibre: The largest peak-to-trough drawdown in the available year was -68.5%.",
+      "The price is -23.4% below its 50-day average and -1.1% below its 200-day average. For MercadoLibre, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "MELI 1Y -25.3%; YTD -21.9%; five-year cumulative +39.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $2,013.70; 200-day average $1,559.65."
+      },
+      {
+        "title": "Risk",
+        "detail": "MELI maximum drawdown -68.5%; 52-week range $1,333.54 to $2,342.00; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "MercadoLibre's revenue rose 43.6% to $26.8B at a 10.7% operating margin, generating $12.3B of free cash flow. The latest quarter (Q3 FY26) grew 44.2%. The consensus estimate and the current multiple frame the near-term debate.",
-      "Brazil is 74.8% of revenue and Argentina is 29.3%. The US is the largest geography at 0.3% of revenue. The upside is GMV and fintech growth. What would break it is credit and competition.",
-      "At $1,542.00, the equity is worth $78.2B, or 41.4x trailing earnings and 21.3x EV/EBITDA. The earnings multiple is 99.3% above the 20.8x peer median. The stock is 21% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "MercadoLibre runs e-commerce and fintech in Latin America, so GMV, take rate, credit growth and logistics density drive the earnings. Revenue was $26.8B, +43.6% year over year, at a 10.7% operating margin and $12.3B of free cash flow. The latest quarter (Q3 FY26) grew 44.2%.",
+      "Brazil at 74.8% and Argentina at 29.3%. The US is 0.3% of revenue. The operating margin is 10.7% against a 5.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $1,542.00, the equity is worth $78.2B. 41.4x trailing earnings and 21.3x EV/EBITDA compare with peer medians of 20.8x and 15.6x. The 21.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "MercadoLibre runs e-commerce and fintech in Latin America, so GMV, take rate, credit growth and logistics density drive the earnings."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "MercadoLibre, Inc. operates online commerce platforms in Brazil, Mexico, Argentina, and internationally.",
-      "MercadoLibre earned a 60.5% gross margin, and fulfillment, incentives and technology absorbed 49.8% of revenue, leaving a 10.7% operating margin. That is 5.6 points above the peer median of 5.1%.",
-      "Capex is 5.0% of revenue, so the business is asset-light. Net debt is $5.8B, or 1.5x EBITDA. Return on invested capital was 9.8%. That is roughly in line with the peer median of 9.1%."
+      "MercadoLibre, Inc. operates online commerce platforms in Brazil, Mexico, Argentina, and internationally. The reported mix is Brazil at 74.8% and Argentina at 29.3%. On geography, United States is 0.3%.",
+      "For MercadoLibre, the revenue engine is user growth, transaction volume and monetisation. At MELI, fulfilment, content and customer acquisition determine how much of each revenue dollar reaches the operating line. Gross margin was 60.5% and operating margin 10.7%. Brazil is the largest segment at 74.8% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Brazil at 74.8% and Argentina at 29.3%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Brazil at 74.8% and Argentina at 29.3%. The largest segment is 74.8% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 60.5%, operating margin 10.7%. Fulfillment, incentives and technology are the bridge between the two."
+        "detail": "MELI operating margin 10.7%; fulfilment, content and customer acquisition are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 5.0% of revenue; $5.8B of net debt; ROIC 9.8%."
+        "detail": "MELI capex was 5.0% of revenue; $5.8B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "User growth, transaction volume and take rate drive revenue. The edge is Latin America e-commerce and fintech network.",
-      "The operating margin is 10.7%, 5.6 points above the peer median of 5.1%. The next dollar of revenue matters less than the margin it carries."
+      "The mix is Brazil at 74.8% and Argentina at 29.3%. At MELI, user growth, transaction volume and monetisation drive the top line while fulfilment, content and customer acquisition decide how much reaches the operating line. Gross margin was 60.5%, leaving 10.7% at the operating line.",
+      "Latin America e-commerce and fintech network. MercadoLibre: Return on invested capital was 9.8%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 46.0% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 44.2% year over year. The current-year consensus looks for $41.8B of revenue and $36.60 of EPS.",
-      "The next leg depends on GMV and fintech growth. For MercadoLibre, user growth is only worth paying for if take rate and contribution margin hold."
+      "Revenue compounded at 46.0% from the first to the latest fiscal year for MercadoLibre. The latest quarter (Q3 FY26) grew 44.2%. The current-year consensus looks for 44.7% revenue growth and $36.60 of EPS.",
+      "Brazil is 74.8% of revenue and the largest source of incremental growth. GMV and fintech growth.",
+      "The next evidence is the reported revenue run rate of $26.8B against the 46.0% historical CAGR and the -25.3% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "User and engagement growth",
-        "detail": "More active users and frequency expand the inventory available to monetise. Revenue growth is 43.6%."
+        "title": "Base",
+        "detail": "Revenue $26.8B and 43.6% TTM growth."
       },
       {
-        "title": "Take rate",
-        "detail": "The share of transaction value retained determines revenue per unit of GMV. The operating margin is 10.7%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +44.2%."
       },
       {
-        "title": "Adjacent services",
-        "detail": "Advertising, logistics, payments and subscriptions can lift revenue per user. Return on invested capital is 9.8%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 44.7%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from -4.8% in FY2018 to 15.7% in FY2025. The trailing operating margin is 10.7%, the net margin is 7.1%, and diluted EPS is $37.28, down 9.0% year over year.",
-      "The 13.2-point spread between return on equity and return on invested capital suggests some of the equity return comes from the balance sheet. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $1.4B in FY2018 to $20.3B in FY2025. The operating margin expanded from -4.8% to 15.7%. The latest quarter (Q3 FY26) grew 44.2% and earned 9.0%.",
+      "Net margin was 7.1%, and diluted EPS was $37.28, -9.0% year over year. MELI cash conversion was 0.4%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $26.8B and the latest quarter grew 44.2%; the operating margin of 10.7% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $26.8B and 43.6% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 60.5%, operating 10.7%, net 7.1%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 23.0% and ROIC 9.8%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was $12.3B, or 45.8% of revenue. Operating cash flow covered 606.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.0% of revenue, which is low relative to the revenue base.",
-      "Net debt is $5.8B, or 1.5x EBITDA. The test is whether that cash is reinvested at a return above the cost of capital. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
+      "MercadoLibre generated $12.3B, a 45.8% margin. Capital expenditure was $1.3B, or 6.6% of revenue. Operating cash flow covered 606.7% of net income, which is the first test of earnings quality.",
+      "Net debt is $5.8B, or 1.5x EBITDA. MercadoLibre bought back 0.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is working capital and capital intensity: the 45.8% FCF margin and $5.8B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "MELI FCF $12.3B and FCF margin 45.8%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "MELI $5.8B of net debt; net debt/EBITDA 1.5x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "MELI capex $1.3B; buybacks $1M; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $1,542.00, the shares trade at 41.4x trailing earnings and 21.3x EV/EBITDA, with a 15.7% free-cash-flow yield. The earnings yield is 2.4%. The earnings multiple is 99.3% above the 20.8x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 41.4x trailing earnings and 21.3x EV/EBITDA, versus peer medians of 20.8x and 15.6x. The five-year P/E range is 40.0x to 386.5x, with a median of 104.1x. On EV/EBITDA the stock is 36.7% above the peer median.",
+      "On the current-year consensus EPS of $36.60, the shares trade at 42.1x, which is a third-party estimate rather than a company forecast. 21.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 15.7% and the earnings yield is 2.4%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "MELI P/E 41.4x; EV/EBITDA 21.3x; EV/Sales 3.1x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 104.1x; EV/EBITDA median 36.9x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 15.7%; forward P/E 42.1x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "26 analysts in the third-party consensus carry a mean target of $2,148.91, 39.4% above the latest close. The range runs from $1,600.00 to $2,700.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $41.8B of revenue and $36.60 of EPS. EPS estimates are down 4.1% over 30 days and down 4.4% over 90 days. That implies 56.2% growth from the trailing base."
+      "26 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $2,148.91, with a range of $1,600.00 to $2,700.00. That is the third-party view for MercadoLibre dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $41.8B of revenue and $36.60 of EPS, implying 44.7% revenue growth. The next fiscal year is $53.8B and $51.68. MercadoLibre: EPS estimates are -4.1% over 30 days and -4.4% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 21.3x EV/EBITDA and 15.7% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "MELI target range $1,600.00 to $2,700.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "MELI 30-day EPS revision -4.1%; 90-day -4.4%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "26 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is GMV and fintech growth versus credit and competition.",
+    "intro": "MercadoLibre's thesis is exposed to online penetration, advertising budgets and platform competition. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Credit and competition",
         "severity": "High",
-        "detail": "The main risk is credit and competition.",
-        "watch": "Monthly users, engagement and churn."
+        "detail": "Credit and competition.",
+        "watch": "GMV and fintech growth."
       },
       {
-        "title": "Take-rate pressure",
-        "severity": "High",
-        "detail": "Merchants and users can push back on fees.",
-        "watch": "Take rate and merchant retention."
-      },
-      {
-        "title": "Regulation",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Platform, privacy and gig-labour rules can change the model.",
-        "watch": "Regulatory actions and market-by-market rules."
+        "detail": "The 41.4x trailing earnings and 21.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 15.7% FCF yield and the peer multiple spread for MELI."
       },
       {
-        "title": "Profitability",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Growth can be bought with incentives that disappear when spending slows.",
-        "watch": "Contribution margin and sales efficiency."
+        "detail": "At MELI, fulfilment, content and customer acquisition can move faster than pricing; the current 10.7% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $5.8B, or 1.5x EBITDA. For MercadoLibre, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Engagement and monetisation diverge",
         "severity": "Medium",
-        "detail": "High multiples assume durable user growth and take rate.",
-        "watch": "Forward revenue and margin guidance."
+        "detail": "For MercadoLibre, User growth without matching monetisation can raise content or acquisition costs faster than revenue. The current revenue base is $26.8B.",
+        "watch": "MELI: Engagement, ad load, take rate and paid penetration."
       }
     ],
     "watchlist": [
       {
-        "title": "GMV and take rate",
-        "detail": "Separate transaction growth from the share retained."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 46.0% historical CAGR and the current consensus."
       },
       {
-        "title": "User growth",
-        "detail": "Net adds and engagement show whether the audience is durable."
+        "title": "Margin evidence",
+        "detail": "Track the 10.7% operating margin and take rate and contribution margin."
       },
       {
-        "title": "Contribution margin",
-        "detail": "Unit economics reveal whether growth creates value."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $12.3B and net debt/EBITDA of 1.5x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on cash generation and the durability of 10.7% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 33.1x earnings, not a single quarter. The key exposure is credit and competition.",
-      "The scorecard averages 52/100, but the dispersion matters more: cash generation is 96/100 and valuation is 30/100."
+      "MercadoLibre combines 43.6% revenue growth, 10.7% operating margin and $12.3B of free cash flow. The evidence supports a profitable business at a 21.3x EV/EBITDA multiple; the debate is whether take rate and contribution margin can hold through the next cycle.",
+      "The catalyst to watch is GMV and fintech growth. For MercadoLibre, the view would improve if the working capital and capital intensity test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much growth is users versus take rate?",
-      "What does a slowdown in incentives do to volume?",
-      "How defensible is the audience?",
-      "When does the platform reach durable profit?"
+      "MELI: does 43.6% growth persist after the latest quarter?",
+      "What happens to the 10.7% margin if fulfilment, content and customer acquisition rises?",
+      "MELI: what does the 21.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

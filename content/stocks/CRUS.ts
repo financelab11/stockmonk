@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const CRUS: StockStory = {
   "ticker": "CRUS",
-  "kicker": "Semiconductors & Hardware · Semiconductors",
-  "title": "Cirrus Logic: Audio and mixed-signal chips",
-  "dek": "Cirrus Logic's revenue rose 5.1% to $2B, at a 22.5% operating margin. The key risk is customer concentration and smartphone cycles.",
-  "readingMinutes": 10,
+  "kicker": "Semiconductors",
+  "title": "Cirrus Logic: Content per device and smartphone cycles drive revenue",
+  "dek": "$2B of revenue, 5.1% growth, 22.5% operating margin. Cirrus Logic sells audio and mixed-signal chips, a concentrated customer base where content per device and smartphone cycles drive revenue.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $2B, +5.1% year over year.",
-    "Profitability: 22.5% operating margin and 20.2% net margin.",
-    "Cash: $526.2M free cash flow, a 25.7% margin, against $720.1M of net cash.",
-    "Valuation: 14.1x trailing earnings and 9.9x EV/EBITDA."
+    "CRUS growth: revenue +5.1% to $2B, with a 7.7% multi-year CAGR.",
+    "CRUS profitability: operating margin 22.5%, 17.4% ROIC and 18.9% ROE.",
+    "CRUS cash: $526.2M of free cash flow and $720.1M of net cash.",
+    "CRUS valuation: P/E 14.1x and EV/EBITDA 9.9x against 28.0x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm",
   "irUrl": "https://www.cirrus.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Cirrus Logic's growth engine durable?",
+      "answer": "Revenue compounded at 7.7% from the first to the latest fiscal year, and the latest quarter fell 0.3%. The current-year consensus looks for -1.8% revenue growth and $7.83 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Content per device and Android diversification."
+    },
+    {
+      "question": "Can the 22.5% operating margin hold?",
+      "answer": "The operating margin is -19.3% below the 41.8% peer median. Return on invested capital was 17.4%, against a 17.5% peer median. For Cirrus Logic, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 9.9x EV/EBITDA, versus a five-year median of 11.0x, the market is capitalising the current cash flow and a path to design wins and content per system. Cirrus Logic: The FCF yield is 9.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Cirrus Logic is 6 companies in Semiconductors. Cirrus Logic: Median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. Cirrus Logic grew 5.1% and earned 22.5%, a -19.3% margin gap to that peer median.",
+      "Audio and mixed-signal design wins with Apple. For Cirrus Logic, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Cirrus Logic trades at 14.1x and 9.9x. The competitive test is whether design wins and content per system can keep the 22.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CRUS grew 5.1% against a 45.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CRUS earned 22.5% against a 41.8% median peer margin and 17.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Audio and mixed-signal design wins with Apple."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "7.7% revenue CAGR is the base",
+      "thesis": "Cirrus Logic: Revenue compounded at 7.7% from the first to the latest fiscal year. The current-year consensus expects -1.8% growth, a third-party estimate that assumes Content per device and Android diversification.",
+      "evidence": [
+        "CRUS revenue CAGR: 7.7%.",
+        "CRUS latest quarter growth: -0.3%.",
+        "Current-year consensus growth: -1.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "22.5% operating margin is the test",
+      "thesis": "The operating margin is 22.5% against a 41.8% peer median. Return on invested capital was 17.4% versus 17.5% for peers. Audio and mixed-signal design wins with Apple.",
+      "evidence": [
+        "CRUS operating margin: 22.5%.",
+        "CRUS ROIC: 17.4%.",
+        "CRUS peer median operating margin: 41.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "25.7% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $526.2M on $2B of revenue, a 25.7% margin. At 9.9x EV/EBITDA versus a five-year median of 11.0x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "CRUS free cash flow: $526.2M.",
+        "CRUS net debt / EBITDA: -1.4x.",
+        "Five-year P/E median: 16.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -1.5% over the past year and -2.5% year to date, ending at $116.62. That is 15.3% of the 52-week range. Cirrus Logic: The largest peak-to-trough drawdown in the available year was -39.1%.",
+      "The price is -6.7% below its 50-day average and 21.7% above its 200-day average. For Cirrus Logic, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CRUS 1Y -1.5%; YTD -2.5%; five-year cumulative +44.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $124.94; 200-day average $95.83."
+      },
+      {
+        "title": "Risk",
+        "detail": "CRUS maximum drawdown -39.1%; 52-week range $105.10 to $180.42; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Cirrus Logic's revenue rose 5.1% to $2B at a 22.5% operating margin, generating $526.2M of free cash flow. The latest quarter (Q2 FY27) was flat.",
-      "Revenue is reported as one consolidated line. China is the largest geography at 53.4% of revenue. What could lift the return is content per device and Android diversification. The thing to watch is customer concentration and smartphone cycles.",
-      "At $116.62, the equity is worth $5.8B, or 14.1x trailing earnings and 9.9x EV/EBITDA. The earnings multiple is 84.0% below the 88.0x peer median. The stock is 15% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "Cirrus Logic sells audio and mixed-signal chips, a concentrated customer base where content per device and smartphone cycles drive revenue. Revenue was $2B, +5.1% year over year, at a 22.5% operating margin and $526.2M of free cash flow. The latest quarter (Q2 FY27) fell 0.3%.",
+      "Cirrus Logic reports a single consolidated revenue line. China is 53.4% of revenue. The operating margin is 22.5% against a 41.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $116.62, the equity is worth $5.8B. 14.1x trailing earnings and 9.9x EV/EBITDA compare with peer medians of 40.5x and 28.0x. The 9.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Cirrus Logic sells audio and mixed-signal chips, a concentrated customer base where content per device and smartphone cycles drive revenue."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Cirrus Logic, Inc., a fabless semiconductor company, develops mixed-signal processing solutions and audio products in China, the United States, and internationally.",
-      "Cirrus Logic earned a 53.1% gross margin, and materials, manufacturing and design absorbed 30.7% of revenue, leaving a 22.5% operating margin. That is 5.2 points above the peer median of 17.2%.",
-      "Capex is 0.7% of revenue, so the business is asset-light. The balance sheet carries $720.1M of net cash. Return on invested capital was 17.4%. That is 8.3 points above the peer median of 9.1%."
+      "Cirrus Logic, Inc. , a fabless semiconductor company, develops mixed-signal processing solutions and audio products in China, the United States, and internationally. Cirrus Logic reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, China is 53.4% and Other Countries is 45.8%.",
+      "For Cirrus Logic, the revenue engine is unit volumes, content per device and utilisation. At CRUS, materials, fabrication and design spending determine how much of each revenue dollar reaches the operating line. Gross margin was 53.1% and operating margin 22.5%. Without a segment split at Cirrus Logic, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "Cirrus Logic reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 53.1%, operating margin 22.5%. Materials, manufacturing and design are the bridge between the two."
+        "detail": "CRUS operating margin 22.5%; materials, fabrication and design spending are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 0.7% of revenue; $720.1M of net cash; ROIC 17.4%."
+        "detail": "CRUS capex was 0.7% of revenue; $720.1M of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Unit volumes, content per device and utilization drive revenue and margin. The edge is audio and mixed-signal design wins with Apple.",
-      "The operating margin is 22.5%, 5.2 points above the peer median of 17.2%. Utilization and mix decide whether volume growth reaches the operating line."
+      "For Cirrus Logic, the mix is one consolidated revenue line. At CRUS, unit volumes, content per device and utilisation drive the top line while materials, fabrication and design spending decide how much reaches the operating line. Gross margin was 53.1%, leaving 22.5% at the operating line.",
+      "Audio and mixed-signal design wins with Apple. Return on invested capital was 17.4%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 7.7% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) was flat year over year. The current-year consensus looks for $2B of revenue and $7.83 of EPS.",
-      "The next leg depends on content per device and Android diversification. For Cirrus Logic, volume growth is only worth paying for if utilization and mix hold."
+      "Revenue compounded at 7.7% from the first to the latest fiscal year for Cirrus Logic. The latest quarter (Q2 FY27) fell 0.3%. The current-year consensus looks for -1.8% revenue growth and $7.83 of EPS.",
+      "Cirrus Logic reports one consolidated revenue line. Content per device and Android diversification.",
+      "The next evidence is the reported revenue run rate of $2B against the 7.7% historical CAGR and the -1.5% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Inventory cycle",
-        "detail": "Inventory restocking and digestion drive near-term orders. Revenue growth is 5.1%."
+        "title": "Base",
+        "detail": "Revenue $2B and 5.1% TTM growth."
       },
       {
-        "title": "Node and packaging transitions",
-        "detail": "New technology raises content per system. The operating margin is 22.5%."
+        "title": "Quarter",
+        "detail": "Q2 FY27 growth -0.3%."
       },
       {
-        "title": "Customer design wins",
-        "detail": "Design wins lock in revenue for multiple product generations. Return on invested capital is 17.4%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth -1.8%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 8.5% in FY2019 to 23.0% in FY2026. The trailing operating margin is 22.5%, the net margin is 20.2%, and diluted EPS is $7.94, up 12.8% year over year.",
-      "Return on equity of 18.9% and return on invested capital of 17.4% are close enough that operating performance explains most of the return. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $1.2B in FY2019 to $2B in FY2026. The operating margin expanded from 8.5% to 23.0%. The latest quarter (Q2 FY27) fell 0.3% and earned 23.7%.",
+      "Net margin was 20.2%, and diluted EPS was $7.94, +12.8% year over year. Stock-based compensation was 4.1% of revenue, part of the gap between operating and free cash flow. CRUS cash conversion was 1.1%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $2B and the latest quarter fell 0.3%; the operating margin of 22.5% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $2B and 5.1% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 53.1%, operating 22.5%, net 20.2%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 18.9% and ROIC 17.4%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was $526.2M, or 25.7% of revenue. Operating cash flow covered 157.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.7% of revenue, which is low relative to the revenue base.",
-      "The balance sheet carries $720.1M of net cash. Interest cover is 452.3x. That gives management room to invest or return capital without leaning on the balance sheet."
+      "Cirrus Logic generated $526.2M, a 25.7% margin. Capital expenditure was $14M, or 0.7% of revenue. Cirrus Logic: Operating cash flow covered 157.0% of net income, which is the first test of earnings quality.",
+      "Net debt is -$720.1M, or -1.4x EBITDA. Interest cover was 452.3x. Cirrus Logic bought back 4.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is inventory, receivables and capex: the 25.7% FCF margin and -$720.1M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "CRUS FCF $526.2M and FCF margin 25.7%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "CRUS $720.1M of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "CRUS capex $14M; buybacks $280M; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $116.62, the shares trade at 14.1x trailing earnings and 9.9x EV/EBITDA, with a 9.0% free-cash-flow yield. The earnings yield is 7.1%. The earnings multiple is 84.0% below the 88.0x peer median.",
-      "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
+      "The shares trade at 14.1x trailing earnings and 9.9x EV/EBITDA, versus peer medians of 40.5x and 28.0x. The five-year P/E range is 11.2x to 30.9x, with a median of 16.7x. On EV/EBITDA the stock is 64.5% below the peer median.",
+      "On the current-year consensus EPS of $7.83, the shares trade at 14.9x, which is a third-party estimate rather than a company forecast. 9.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 9.0% and the earnings yield is 7.1%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "CRUS P/E 14.1x; EV/EBITDA 9.9x; EV/Sales 2.5x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 16.7x; EV/EBITDA median 11.0x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 9.0%; forward P/E 14.9x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "3 analysts in the third-party consensus carry a mean target of $136.67, 17.2% above the latest close. The range runs from $95.00 to $170.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $2B of revenue and $7.83 of EPS. EPS estimates are down 7.2% over 30 days and down 7.2% over 90 days. That implies a 4.2% decline from the trailing base."
+      "3 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $136.67, with a range of $95.00 to $170.00. That is the third-party view for Cirrus Logic dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $2B of revenue and $7.83 of EPS, implying -1.8% revenue growth. The next fiscal year is $2B and $7.82. EPS estimates are -7.2% over 30 days and -7.2% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 9.9x EV/EBITDA and 9.0% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "CRUS target range $95.00 to $170.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "CRUS 30-day EPS revision -7.2%; 90-day -7.2%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "3 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is content per device and Android diversification versus customer concentration and smartphone cycles.",
+    "intro": "Cirrus Logic's thesis is exposed to semiconductor capital spending, inventory and end-market demand. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Customer concentration and smartphone cycles",
         "severity": "High",
-        "detail": "The main risk is customer concentration and smartphone cycles.",
-        "watch": "Inventory days and utilisation."
+        "detail": "Customer concentration and smartphone cycles.",
+        "watch": "Content per device and Android diversification."
       },
       {
-        "title": "Customer concentration",
-        "severity": "High",
-        "detail": "A few customers can dominate revenue.",
-        "watch": "Top-customer disclosures."
-      },
-      {
-        "title": "Export controls",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Cross-border rules can remove market access.",
-        "watch": "Geographic mix and licence changes."
+        "detail": "The 14.1x trailing earnings and 9.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 9.0% FCF yield and the peer multiple spread for CRUS."
       },
       {
-        "title": "Capital intensity",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "New capacity can pressure returns if demand slows.",
-        "watch": "Capex and depreciation."
+        "detail": "At CRUS, materials, fabrication and design spending can move faster than pricing; the current 22.5% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Pricing",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$720.1M, or -1.4x EBITDA. For Cirrus Logic, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Inventory correction",
         "severity": "Medium",
-        "detail": "Capacity additions can turn scarcity into oversupply.",
-        "watch": "Average selling prices and gross margin."
+        "detail": "For Cirrus Logic, Channel and customer inventory can amplify a demand pause, compressing utilisation before end demand actually recovers. The current revenue base is $2B.",
+        "watch": "CRUS: Inventory days, lead times and order cancellations."
       }
     ],
     "watchlist": [
       {
-        "title": "Inventory",
-        "detail": "The cycle turns before reported revenue does."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 7.7% historical CAGR and the current consensus."
       },
       {
-        "title": "Utilisation",
-        "detail": "Utilisation drives incremental margins."
+        "title": "Margin evidence",
+        "detail": "Track the 22.5% operating margin and utilisation, mix and pricing."
       },
       {
-        "title": "Design wins",
-        "detail": "The pipeline determines the next upcycle."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $526.2M and net debt/EBITDA of -1.4x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on balance sheet and the durability of 22.5% margins. The weak link is growth.",
-      "What would change the view is organic growth returning above 8.1%, not a single quarter. The key exposure is customer concentration and smartphone cycles.",
-      "The scorecard puts the composite at 69/100. Focus on the balance sheet-to-growth spread rather than the average."
+      "Cirrus Logic combines 5.1% revenue growth, 22.5% operating margin and $526.2M of free cash flow. The evidence supports a profitable business at a 9.9x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
+      "The catalyst to watch is Content per device and Android diversification. For Cirrus Logic, the view would improve if the inventory, receivables and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "Where are we in the inventory cycle?",
-      "How concentrated is revenue by customer?",
-      "What does the next node add to content per system?",
-      "How much capex is committed?"
+      "CRUS: does 5.1% growth persist after the latest quarter?",
+      "What happens to the 22.5% margin if materials, fabrication and design spending rises?",
+      "CRUS: what does the 9.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

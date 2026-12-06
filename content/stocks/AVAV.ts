@@ -163,5 +163,97 @@ export const AVAV: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for AeroVironment is 6 companies in Aerospace & Defense. For AeroVironment, median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. AeroVironment grew 84.4% and earned -12.6%, a -24.4% margin gap to that peer median.",
+      "AeroVironment's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For AeroVironment, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.8x trailing earnings and 24.4x EV/EBITDA; AeroVironment trades at not available and not available. For AeroVironment, the competitive test is whether backlog, price and utilisation can keep the -12.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AVAV grew 84.4% against a 19.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AVAV earned -12.6% against a 11.8% median peer margin and 18.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For AeroVironment, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Autonomous Systems is the growth engine",
+      "thesis": "Revenue compounded at 30.0% from the first to the latest fiscal year, with Autonomous Systems at 68.7% of revenue. AeroVironment doubled its revenue and lost money doing it: The current-year consensus expects 11.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "AVAV revenue CAGR: 30.0%.",
+        "AVAV latest quarter growth: +5.7%.",
+        "Current-year consensus growth: 11.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-12.6% operating margin is the test",
+      "thesis": "The operating margin is -12.6% against a 11.8% peer median. Return on invested capital was -3.9% versus 18.9% for peers. For AeroVironment, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "AVAV operating margin: -12.6%.",
+        "AVAV ROIC: -3.9%.",
+        "AVAV peer median operating margin: 11.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-1.2% free-cash-flow margin funds the debate",
+      "thesis": "For AeroVironment, free cash flow was -$25M on $2B of revenue, a -1.2% margin. At not available EV/EBITDA versus a five-year median of 146.0x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "AVAV free cash flow: -$25M.",
+        "AVAV net debt / EBITDA: not available.",
+        "Five-year P/E median: 250.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -61.1% over the past year and -60.9% year to date, ending at $100.26. That is 4.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -75.5%.",
+      "The price is -53.0% below its 50-day average and -26.7% below its 200-day average. For AeroVironment, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AVAV 1Y -61.1%; YTD -60.9%; five-year cumulative +27.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $213.12; 200-day average $136.72."
+      },
+      {
+        "title": "Risk",
+        "detail": "AVAV maximum drawdown -75.5%; 52-week range $84.27 to $408.25; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is AeroVironment's growth engine durable?",
+      "answer": "Revenue compounded at 30.0% from the first to the latest fiscal year, and the latest quarter grew 5.7%. The current-year consensus looks for 11.4% revenue growth and $3.25 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether AeroVironment can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the -12.6% operating margin hold?",
+      "answer": "The operating margin is -24.4% below the 11.8% peer median. Return on invested capital was -3.9%, against a 18.9% peer median. For AeroVironment, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For AeroVironment, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

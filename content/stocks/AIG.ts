@@ -104,13 +104,13 @@ export const AIG: StockStory = {
         "title": "Catastrophe losses",
         "severity": "High",
         "detail": "A global property book is exposed to hurricanes, wildfires, floods and earthquakes. A single event can erase a quarter of underwriting profit.",
-        "watch": "Catastrophe loss ratios, reinsurance coverage and modelled peak exposures."
+        "watch": "AIG is smaller than it used to be, and that is deliberate: Catastrophe loss ratios, reinsurance coverage and modelled peak exposures."
       },
       {
         "title": "Reserve adequacy",
         "severity": "High",
         "detail": "Long-tail casualty claims can develop for years. If reserves are short, the company must strengthen them, which hits earnings and credibility.",
-        "watch": "Prior-year reserve development and the ratio of reserves to paid claims."
+        "watch": "AIG is smaller than it used to be, and that is deliberate: Prior-year reserve development and the ratio of reserves to paid claims."
       },
       {
         "title": "Expense ratio and turnaround execution",
@@ -128,7 +128,7 @@ export const AIG: StockStory = {
         "title": "Investment portfolio and rates",
         "severity": "Medium",
         "detail": "The float is invested in bonds. Rising rates reduce market value; falling rates reduce reinvestment income.",
-        "watch": "Portfolio duration, book yield and unrealised gains or losses."
+        "watch": "AIG is smaller than it used to be, and that is deliberate: Portfolio duration, book yield and unrealised gains or losses."
       }
     ],
     "watchlist": [
@@ -160,5 +160,97 @@ export const AIG: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for American International Group is 2 companies in Insurance - Diversified. For American International Group, median peer revenue growth was 0.9%, operating margin 33.5% and return on invested capital 15.5%. American International Group grew 1.2% and earned 14.5%, a -19.0% margin gap to that peer median.",
+      "American International Group's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For American International Group, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 8.8x trailing earnings and 6.3x EV/EBITDA; American International Group trades at 12.9x and 4.0x. For American International Group, the competitive test is whether premiums, reserves and float can keep the 14.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AIG grew 1.2% against a 0.9% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AIG earned 14.5% against a 33.5% median peer margin and 15.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For American International Group, the industry is pricing cycles, catastrophe activity and reserve adequacy; the evidence is underwriting margin and reserve development."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "-7.8% revenue CAGR is the base",
+      "thesis": "AIG is smaller than it used to be, and that is deliberate: Revenue compounded at -7.8% from the first to the latest fiscal year. AIG is smaller than it used to be, and that is deliberate: The current-year consensus expects 7.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "AIG revenue CAGR: -7.8%.",
+        "AIG latest quarter growth: +17.2%.",
+        "Current-year consensus growth: 7.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "14.5% operating margin is the test",
+      "thesis": "The operating margin is 14.5% against a 33.5% peer median. Return on invested capital was 8.5% versus 15.5% for peers. For American International Group, the margin test is underwriting margin and reserve development.",
+      "evidence": [
+        "AIG operating margin: 14.5%.",
+        "AIG ROIC: 8.5%.",
+        "AIG peer median operating margin: 33.5%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "Net cash of $12B is the buffer",
+      "thesis": "For American International Group, free cash flow was not available on $27.7B of revenue, a not meaningful margin. At 4.0x EV/EBITDA versus a five-year median of 1.0x, the market is paying for the current cash profile and reserves, float and capital.",
+      "evidence": [
+        "AIG free cash flow: not available.",
+        "AIG net debt / EBITDA: -1.6x.",
+        "Five-year P/E median: 3.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +9.6% over the past year and -0.9% year to date, ending at $81.94. That is 66.6% of the 52-week range. AIG is smaller than it used to be, and that is deliberate: The largest peak-to-trough drawdown in the available year was -59.3%.",
+      "The price is 3.6% above its 50-day average and 31.6% above its 200-day average. For American International Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AIG 1Y +9.6%; YTD -0.9%; five-year cumulative +77.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $79.08; 200-day average $62.29."
+      },
+      {
+        "title": "Risk",
+        "detail": "AIG maximum drawdown -59.3%; 52-week range $71.25 to $87.29; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is American International Group's growth engine durable?",
+      "answer": "Revenue compounded at -7.8% from the first to the latest fiscal year, and the latest quarter grew 17.2%. The current-year consensus looks for 7.8% revenue growth and $8.23 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether American International Group can keep growing premiums, reserves and float after the latest reported period."
+    },
+    {
+      "question": "Can the 14.5% operating margin hold?",
+      "answer": "The operating margin is -19.0% below the 33.5% peer median. Return on invested capital was 8.5%, against a 15.5% peer median. For American International Group, the margin test is underwriting margin and reserve development, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 4.0x EV/EBITDA, versus a five-year median of 1.0x, the market is capitalising the current cash flow and a path to premiums, reserves and float. For American International Group, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

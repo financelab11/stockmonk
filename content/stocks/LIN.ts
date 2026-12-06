@@ -84,7 +84,7 @@ export const LIN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Linde's {{pe}} trailing earnings multiple and {{evEbitda}} EBITDA multiple compare with peer medians of 27.0x and 20.0x; the share price is {{price}}. The EBITDA multiple is at the median while the earnings multiple is a 25% premium, a gap that usually means depreciation or interest is doing more work in one company than the other. Free cash flow of $5.1B against a $236.0B market capitalisation is a 2.2% yield, or 46.5x cash flow, which is the price of a contract book rather than a chemical company.",
+      "Linde's 34.7x trailing earnings multiple and 20.9x EBITDA multiple compare with peer medians of 27.0x and 20.0x; the share price is $530.34. The EBITDA multiple is at the median while the earnings multiple is a 25% premium, a gap that usually means depreciation or interest is doing more work in one company than the other. Free cash flow of $5.1B against a $236.0B market capitalisation is a 2.2% yield, or 46.5x cash flow, which is the price of a contract book rather than a chemical company.",
       "The fiscal 2026 estimate of $17.90 puts the shares at about 29x, and $18.17 for 2027 at about 28x. A flat forward curve for earnings is unusual for a company that has compounded EPS at a double-digit rate, and it reflects an estimate set that already assumes the margin holds at 25–26%. The multiple therefore assumes the contract escalators keep pace with power costs and that no large on-site renewal reprices downward. Either assumption failing moves earnings and the multiple together.",
       "The peer comparison is the strongest support. Ecolab trades at 26.9x EBITDA for a 16.7% operating margin, Sherwin-Williams at 25.2x for 14.0%, and Freeport at 8.2x for 28.2%. Linde's 20.3x for 25.3% is cheaper per point of margin than either specialty chemical name and far more expensive than the miner, which is the right ordering for businesses with different revenue durability. What would break it is a sustained rise in electricity costs that escalators do not recover within a year."
     ]
@@ -158,5 +158,97 @@ export const LIN: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Linde is 6 companies in Specialty Chemicals. For Linde, median peer revenue growth was 7.5%, operating margin 12.0% and return on invested capital 7.5%. Linde grew 8.2% and earned 25.3%, a 13.3% margin gap to that peer median.",
+      "Linde's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For Linde, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 24.9x trailing earnings and 18.3x EV/EBITDA; Linde trades at 34.7x and 20.9x. For Linde, the competitive test is whether volume, price and cost position can keep the 25.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "LIN grew 8.2% against a 7.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "LIN earned 25.3% against a 12.0% median peer margin and 7.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Linde, the industry is commodity cycles, construction activity and global supply; the evidence is price-cost spread."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Americas is the growth engine",
+      "thesis": "Revenue compounded at 12.6% from the first to the latest fiscal year, with Americas at 44.7% of revenue. Linde sells air, and the contract is what makes it valuable: The current-year consensus expects 7.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "LIN revenue CAGR: 12.6%.",
+        "LIN latest quarter growth: +9.2%.",
+        "Current-year consensus growth: 7.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "25.3% operating margin is the test",
+      "thesis": "The operating margin is 25.3% against a 12.0% peer median. Linde sells air, and the contract is what makes it valuable: Return on invested capital was 9.9% versus 7.5% for peers. For Linde, the margin test is price-cost spread.",
+      "evidence": [
+        "LIN operating margin: 25.3%.",
+        "LIN ROIC: 9.9%.",
+        "LIN peer median operating margin: 12.0%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "14.0% free-cash-flow margin funds the debate",
+      "thesis": "For Linde, free cash flow was $5.1B on $36.2B of revenue, a 14.0% margin. At 20.9x EV/EBITDA versus a five-year median of 19.5x, the market is paying for the current cash profile and capex and working capital.",
+      "evidence": [
+        "LIN free cash flow: $5.1B.",
+        "LIN net debt / EBITDA: 2.1x.",
+        "Five-year P/E median: 35.1x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +32.0% over the past year and +24.8% year to date, ending at $530.34. That is 88.9% of the 52-week range. Linde sells air, and the contract is what makes it valuable: The largest peak-to-trough drawdown in the available year was -25.7%.",
+      "The price is 11.8% above its 50-day average and 42.1% above its 200-day average. For Linde, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "LIN 1Y +32.0%; YTD +24.8%; five-year cumulative +78.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $474.25; 200-day average $373.16."
+      },
+      {
+        "title": "Risk",
+        "detail": "LIN maximum drawdown -25.7%; 52-week range $387.78 to $548.20; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Linde's growth engine durable?",
+      "answer": "Revenue compounded at 12.6% from the first to the latest fiscal year, and the latest quarter grew 9.2%. The current-year consensus looks for 7.8% revenue growth and $17.91 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Linde can keep growing volume, price and cost position after the latest reported period."
+    },
+    {
+      "question": "Can the 25.3% operating margin hold?",
+      "answer": "The operating margin is 13.3% above the 12.0% peer median. Linde sells air, and the contract is what makes it valuable: Return on invested capital was 9.9%, against a 7.5% peer median. For Linde, the margin test is price-cost spread, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 20.9x EV/EBITDA, versus a five-year median of 19.5x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Linde, the FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const CW: StockStory = {
   "ticker": "CW",
-  "kicker": "Industrial Automation · Aerospace & Defense",
-  "title": "Curtiss-Wright: Engineered products to aerospace",
-  "dek": "Curtiss-Wright's revenue rose 10.7% to $3.7B, at an 18.9% operating margin. The key risk is defense budgets and programme timing.",
-  "readingMinutes": 10,
+  "kicker": "Aerospace & Defense",
+  "title": "Curtiss-Wright: Backlog and programme execution drive returns",
+  "dek": "$3.7B of revenue, 10.7% growth, 18.9% operating margin. Curtiss-Wright sells engineered products to aerospace, defense and nuclear markets, so backlog and programme execution drive returns.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $3.7B, +10.7% year over year.",
-    "Profitability: 18.9% operating margin and 14.9% net margin.",
-    "Cash: $589.7M free cash flow, a 15.8% margin, against $876M of net debt.",
-    "Valuation: 30.2x trailing earnings and 21.4x EV/EBITDA."
+    "CW growth: revenue +10.7% to $3.7B, with a 5.5% multi-year CAGR.",
+    "CW profitability: operating margin 18.9%, 15.0% ROIC and 21.7% ROE.",
+    "CW cash: $589.7M of free cash flow and $876M of net debt.",
+    "CW valuation: P/E 30.2x and EV/EBITDA 21.4x against 24.4x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/26324/000162828026007587/cw-20251231.htm",
   "irUrl": "https://www.curtisswright.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Curtiss-Wright's growth engine durable?",
+      "answer": "Revenue compounded at 5.5% from the first to the latest fiscal year, and the latest quarter grew 9.6%. The current-year consensus looks for 9.5% revenue growth and $15.54 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Backlog conversion and nuclear."
+    },
+    {
+      "question": "Can the 18.9% operating margin hold?",
+      "answer": "The operating margin is 7.2% above the 11.8% peer median. Return on invested capital was 15.0%, against a 18.9% peer median. For Curtiss-Wright, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 21.4x EV/EBITDA, versus a five-year median of 24.6x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Curtiss-Wright: The FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Curtiss-Wright is 6 companies in Aerospace & Defense. Curtiss-Wright: Median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. Curtiss-Wright grew 10.7% and earned 18.9%, a 7.2% margin gap to that peer median.",
+      "Defense and nuclear engineering niches. For Curtiss-Wright, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.8x trailing earnings and 24.4x EV/EBITDA; Curtiss-Wright trades at 30.2x and 21.4x. The competitive test is whether backlog, price and utilisation can keep the 18.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CW grew 10.7% against a 19.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CW earned 18.9% against a 11.8% median peer margin and 18.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Defense and nuclear engineering niches."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Naval Power is the growth engine",
+      "thesis": "Revenue compounded at 5.5% from the first to the latest fiscal year, with Naval Power at 43.0% of revenue. The current-year consensus expects 9.5% growth, a third-party estimate that assumes Backlog conversion and nuclear.",
+      "evidence": [
+        "CW revenue CAGR: 5.5%.",
+        "CW latest quarter growth: +9.6%.",
+        "Current-year consensus growth: 9.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "18.9% operating margin is the test",
+      "thesis": "The operating margin is 18.9% against a 11.8% peer median. Return on invested capital was 15.0% versus 18.9% for peers. Defense and nuclear engineering niches.",
+      "evidence": [
+        "CW operating margin: 18.9%.",
+        "CW ROIC: 15.0%.",
+        "CW peer median operating margin: 11.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "15.8% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $589.7M on $3.7B of revenue, a 15.8% margin. At 21.4x EV/EBITDA versus a five-year median of 24.6x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "CW free cash flow: $589.7M.",
+        "CW net debt / EBITDA: 1.1x.",
+        "Five-year P/E median: 40.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -15.2% over the past year and -19.1% year to date, ending at $462.29. That is 7.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -43.4%.",
+      "The price is -19.4% below its 50-day average and 65.5% above its 200-day average. For Curtiss-Wright, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CW 1Y -15.2%; YTD -19.1%; five-year cumulative +279.0%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $573.84; 200-day average $279.37."
+      },
+      {
+        "title": "Risk",
+        "detail": "CW maximum drawdown -43.4%; 52-week range $432.70 to $808.16; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Curtiss-Wright's revenue rose 10.7% to $3.7B at an 18.9% operating margin, generating $589.7M of free cash flow. The latest quarter (Q3 FY26) grew 9.6%. The next test is whether the current profitability can be sustained.",
-      "Naval Power is 43.0% of revenue and Defense Electronics is 29.2%. The US is the largest geography at 72.8% of revenue. The near-term driver is backlog conversion and nuclear. The risk is defense budgets and programme timing.",
-      "At $462.29, the equity is worth $16.8B, or 30.2x trailing earnings and 21.4x EV/EBITDA. The earnings multiple is 11.3% above the 27.1x peer median. The stock is 8% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "Curtiss-Wright sells engineered products to aerospace, defense and nuclear markets, so backlog and programme execution drive returns. Revenue was $3.7B, +10.7% year over year, at a 18.9% operating margin and $589.7M of free cash flow. The latest quarter (Q3 FY26) grew 9.6%.",
+      "Naval Power at 43.0%, Defense Electronics at 29.2% and Aerospace Industrial at 27.9%. The US is 72.8% of revenue. The operating margin is 18.9% against a 11.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $462.29, the equity is worth $16.8B. 30.2x trailing earnings and 21.4x EV/EBITDA compare with peer medians of 34.8x and 24.4x. Curtiss-Wright: The 21.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Curtiss-Wright sells engineered products to aerospace, defense and nuclear markets, so backlog and programme execution drive returns."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Curtiss-Wright Corporation, together with its subsidiaries, provides engineered products, solutions, and services mainly to aerospace and defense, commercial nuclear power, process, and industrial markets worldwide.",
-      "Curtiss-Wright earned a 38.1% gross margin, and materials, labor and capacity absorbed 19.1% of revenue, leaving an 18.9% operating margin. That is 12.8 points above the peer median of 6.1%.",
-      "Capital spending runs at 2.4% of revenue, which is low relative to the revenue base. Net debt is $876M, or 1.1x EBITDA. Return on invested capital was 15.0%. That is 9.1 points above the peer median of 5.9%."
+      "Curtiss-Wright Corporation, together with its subsidiaries, provides engineered products, solutions, and services mainly to aerospace and defense, commercial nuclear power, process, and industrial markets worldwide. It operates through three segments: Aerospace & Industrial, Defense Electronics, and Naval & Power. The reported mix is Naval Power at 43.0%, Defense Electronics at 29.2% and Aerospace Industrial at 27.9%. On geography, United States is 72.8% and Other Foreign Countries is 21.5%.",
+      "For Curtiss-Wright, the revenue engine is orders, backlog conversion and pricing. At CW, materials, labour and capacity determine how much of each revenue dollar reaches the operating line. Gross margin was 38.1% and operating margin 18.9%. Naval Power is the largest segment at 43.0% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Naval Power at 43.0%, Defense Electronics at 29.2% and Aerospace Industrial at 27.9%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Naval Power at 43.0%, Defense Electronics at 29.2% and Aerospace Industrial at 27.9%. The largest segment is 43.0% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 38.1%, operating margin 18.9%. Materials, labor and capacity are the bridge between the two."
+        "detail": "CW operating margin 18.9%; materials, labour and capacity are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 2.4% of revenue; $876M of net debt; ROIC 15.0%."
+        "detail": "CW capex was 2.4% of revenue; $876M of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The edge is defense and nuclear engineering niches.",
-      "The operating margin is 18.9%, 12.8 points above the peer median of 6.1%. The incremental margin on new revenue is the number to watch."
+      "The mix is Naval Power at 43.0%, Defense Electronics at 29.2% and Aerospace Industrial at 27.9%. At CW, orders, backlog conversion and pricing drive the top line while materials, labour and capacity decide how much reaches the operating line. Gross margin was 38.1%, leaving 18.9% at the operating line.",
+      "Defense and nuclear engineering niches. Curtiss-Wright: Return on invested capital was 15.0%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 5.5% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 9.6% year over year. The current-year consensus looks for $3.8B of revenue and $15.54 of EPS.",
-      "The next leg depends on backlog conversion and nuclear. For Curtiss-Wright, volume growth is only worth paying for if pricing covers input costs. The consensus estimate is the first test; the second is whether incremental revenue carries the same margin as the base."
+      "Revenue compounded at 5.5% from the first to the latest fiscal year for Curtiss-Wright. The latest quarter (Q3 FY26) grew 9.6%. The current-year consensus looks for 9.5% revenue growth and $15.54 of EPS.",
+      "Naval Power is 43.0% of revenue and the largest source of incremental growth. Backlog conversion and nuclear.",
+      "The next evidence is the reported revenue run rate of $3.7B against the 5.5% historical CAGR and the -15.2% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Backlog",
-        "detail": "Orders already booked provide visibility into future revenue. Revenue growth is 10.7%."
+        "title": "Base",
+        "detail": "Revenue $3.7B and 10.7% TTM growth."
       },
       {
-        "title": "Aftermarket and services",
-        "detail": "Recurring service revenue can be more profitable than equipment. The operating margin is 18.9%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +9.6%."
       },
       {
-        "title": "Price and productivity",
-        "detail": "Pricing actions and cost programmes protect margins through cycles. Return on invested capital is 15.0%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 9.5%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 15.5% in FY2018 to 18.1% in FY2025. The trailing operating margin is 18.9%, the net margin is 14.9%, and diluted EPS is $14.98, up 22.2% year over year.",
-      "Return on equity of 21.7% and return on invested capital of 15.0% are close enough that operating performance explains most of the return. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $2.4B in FY2018 to $3.5B in FY2025. The operating margin expanded from 15.5% to 18.1%. The latest quarter (Q3 FY26) grew 9.6% and earned 19.7%.",
+      "Net margin was 14.9%, and diluted EPS was $14.98, +22.2% year over year. Curtiss-Wright: Stock-based compensation was 0.6% of revenue, part of the gap between operating and free cash flow. CW cash conversion was 0.2%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $3.7B and the latest quarter grew 9.6%; the operating margin of 18.9% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $3.7B and 10.7% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 38.1%, operating 18.9%, net 14.9%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 21.7% and ROIC 15.0%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was $589.7M, or 15.8% of revenue. Operating cash flow covered 132.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.4% of revenue, which is low relative to the revenue base.",
-      "Net debt is $876M, or 1.1x EBITDA. Interest cover is 16.8x. The test is whether that cash is reinvested at a return above the cost of capital."
+      "Curtiss-Wright generated $589.7M, a 15.8% margin. Capital expenditure was $89.7M, or 2.6% of revenue. Curtiss-Wright: Operating cash flow covered 132.9% of net income, which is the first test of earnings quality.",
+      "Net debt is $876M, or 1.1x EBITDA. Interest cover was 16.8x. Curtiss-Wright bought back 2.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is working capital and capex: the 15.8% FCF margin and $876M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "CW FCF $589.7M and FCF margin 15.8%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "CW $876M of net debt; net debt/EBITDA 1.1x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "CW capex $89.7M; buybacks $465M; dividends $34.7M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $462.29, the shares trade at 30.2x trailing earnings and 21.4x EV/EBITDA, with a 3.5% free-cash-flow yield. The earnings yield is 3.3%. The earnings multiple is 11.3% above the 27.1x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 30.2x trailing earnings and 21.4x EV/EBITDA, versus peer medians of 34.8x and 24.4x. The five-year P/E range is 25.2x to 62.6x, with a median of 40.4x. On EV/EBITDA the stock is 12.2% below the peer median.",
+      "On the current-year consensus EPS of $15.54, the shares trade at 29.7x, which is a third-party estimate rather than a company forecast. Curtiss-Wright: 21.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.5% and the earnings yield is 3.3%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "CW P/E 30.2x; EV/EBITDA 21.4x; EV/Sales 4.7x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 40.4x; EV/EBITDA median 24.6x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 3.5%; forward P/E 29.7x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "8 analysts in the third-party consensus carry a mean target of $616.25, 33.3% above the latest close. The range runs from $472.00 to $870.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $3.8B of revenue and $15.54 of EPS. EPS estimates are up 1.3% over 30 days and up 1.6% over 90 days. That implies 2.5% growth from the trailing base."
+      "8 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $616.25, with a range of $472.00 to $870.00. That is the third-party view for Curtiss-Wright dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $3.8B of revenue and $15.54 of EPS, implying 9.5% revenue growth. The next fiscal year is $4.2B and $17.50. EPS estimates are +1.3% over 30 days and +1.6% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 21.4x EV/EBITDA and 3.5% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "CW target range $472.00 to $870.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "CW 30-day EPS revision +1.3%; 90-day +1.6%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "8 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is backlog conversion and nuclear versus defense budgets and programme timing.",
+    "intro": "Curtiss-Wright's thesis is exposed to industrial production, infrastructure spending and capex cycles. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Defense budgets and programme timing",
         "severity": "High",
-        "detail": "The main risk is defense budgets and programme timing.",
-        "watch": "Order trends and backlog conversion."
+        "detail": "Defense budgets and programme timing.",
+        "watch": "Backlog conversion and nuclear."
       },
       {
-        "title": "Input costs",
-        "severity": "High",
-        "detail": "Steel, freight and labour can outrun price increases.",
-        "watch": "Gross margin and price-cost spread."
-      },
-      {
-        "title": "Execution",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Project delays and cost overruns can hit margins.",
-        "watch": "Segment margins and project disclosures."
+        "detail": "The 30.2x trailing earnings and 21.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.5% FCF yield and the peer multiple spread for CW."
       },
       {
-        "title": "M&A integration",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Acquisitions can dilute returns if synergies disappoint.",
-        "watch": "Organic growth and acquired-margin trends."
+        "detail": "At CW, materials, labour and capacity can move faster than pricing; the current 18.9% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $876M, or 1.1x EBITDA. For Curtiss-Wright, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Backlog conversion",
         "severity": "Medium",
-        "detail": "Cyclical earnings can make trough multiples look cheap.",
-        "watch": "Mid-cycle margins and order momentum."
+        "detail": "For Curtiss-Wright, A large backlog is only valuable if it converts at the expected margin and does not sit in working capital. The current revenue base is $3.7B.",
+        "watch": "CW: Book-to-bill, backlog margin and lead times."
       }
     ],
     "watchlist": [
       {
-        "title": "Backlog",
-        "detail": "Bookings and conversion show whether demand is holding."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 5.5% historical CAGR and the current consensus."
       },
       {
-        "title": "Price-cost spread",
-        "detail": "Watch whether pricing keeps up with inputs."
+        "title": "Margin evidence",
+        "detail": "Track the 18.9% operating margin and price-cost spread and factory utilisation."
       },
       {
-        "title": "Segment margin",
-        "detail": "Mix and execution can move margins before revenue does."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $589.7M and net debt/EBITDA of 1.1x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on profitability and the durability of 18.9% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 24.2x earnings, not a single quarter. The key exposure is defense budgets and programme timing.",
-      "On the scorecard, the composite is 50/100. The spread between profitability and valuation is the useful part; the average hides it."
+      "Curtiss-Wright combines 10.7% revenue growth, 18.9% operating margin and $589.7M of free cash flow. The evidence supports a profitable business at a 21.4x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "The catalyst to watch is Backlog conversion and nuclear. For Curtiss-Wright, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much revenue is recurring versus project-based?",
-      "Is the backlog growing or being consumed?",
-      "Can pricing hold if input costs rise?",
-      "What does a trough-cycle margin look like?"
+      "CW: does 10.7% growth persist after the latest quarter?",
+      "What happens to the 18.9% margin if materials, labour and capacity rises?",
+      "CW: what does the 21.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

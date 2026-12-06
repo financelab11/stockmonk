@@ -10,7 +10,7 @@ export const GOOGL: StockStory = {
     "Third-quarter 2026 revenue was $127.6B, up 25%; Google Services rose 11% to $96.3B and Google Cloud rose 103% to $30.7B.",
     "Operating margin was 31.8% and EPS was $2.12, but the trailing net margin of 50.0% is inflated by one-off gains earlier in the year.",
     "Trailing free cash flow is $19.7B, a 4.2% margin, as capex absorbs cash; net cash is $139.0B.",
-    "Headline {{pe}} earnings flatter the stock; {{evEbitda}} EV/EBITDA is still above the 12.5x peer median."
+    "Headline 7.4x earnings flatter the stock; 8.6x EV/EBITDA is still above the 12.5x peer median."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
   "irUrl": "https://abc.xyz/investor/",
@@ -18,7 +18,7 @@ export const GOOGL: StockStory = {
     "paragraphs": [
       "Search and Cloud both accelerated in the September quarter. Revenue reached $127.6B, up 25%, the thirteenth consecutive quarter of double-digit growth. Google Services rose 11% to $96.3B, with Search & other up 12% on the highest query growth in five years, and Google Cloud rose 103% to $30.7B, helped by TPU systems sales. Operating margin was 31.8% and EPS $2.12. The quarter was strong across both advertising and cloud, not just one.",
       "The capex required to serve Cloud is now the central fact. Fiscal 2025 capex was $91.4B against $52.5B in fiscal 2024, and trailing free cash flow fell to $19.7B. Cloud is 14.6% of annual revenue against 85.1% for Services, so the mix shift is still early. Net cash of $139.0B means the build is internally funded, unlike Oracle's debt-funded expansion. That is a funding advantage rather than a certain return.",
-      "The headline P/E is misleading. A {{pe}} trailing multiple looks cheap, but the 2026 base includes large one-off gains; the second quarter alone had a 93.7% net margin. EV/EBITDA of {{evEbitda}} is above the 12.5x communication peer median, which is the more honest comparison. The debate is whether the capex or the franchise deserves the higher weight. The market is pricing the capex cycle rather than the search franchise today."
+      "The headline P/E is misleading. A 7.4x trailing multiple looks cheap, but the 2026 base includes large one-off gains; the second quarter alone had a 93.7% net margin. EV/EBITDA of 8.6x is above the 12.5x communication peer median, which is the more honest comparison. The debate is whether the capex or the franchise deserves the higher weight. The market is pricing the capex cycle rather than the search franchise today."
     ],
     "quote": "Alphabet can fund the AI build from its own cash flow; the question is whether the capacity earns a return once the depreciation arrives."
   },
@@ -85,7 +85,7 @@ export const GOOGL: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "A 176.9x P/FCF multiple is the price of the build, not a valuation anchor. The {{pe}} trailing multiple is flattered by one-offs, and EV/EBITDA of {{evEbitda}} is above the 12.5x peer median. The shares have ranged within {{range52}} in the past year, sit {{rangePosition}} of the way up that band and have returned {{return1y}}. The EV/EBITDA comparison is the one that matters.",
+      "A 176.9x P/FCF multiple is the price of the build, not a valuation anchor. The 7.4x trailing multiple is flattered by one-offs, and EV/EBITDA of 8.6x is above the 12.5x peer median. The shares have ranged within $262.73 to $408.61 in the past year, sit 22% of the way up that band and have returned -6.0%. The EV/EBITDA comparison is the one that matters.",
       "Forward earnings are more informative. On 2027 EPS of $14.92 the shares trade at about 19x, in line with the 20.3x communication peer median but above Netflix's 16.0x. The 2026 EPS of $19.56 is not comparable because it includes the one-off gains. That is a normal multiple for 25% revenue growth, provided the capex earns a return. The capex is the variable that decides the multiple.",
       "The peer gap depends on how the market treats capital intensity. Meta trades at 20.3x with a 32.9% operating margin, Netflix at 16.0x with 31.3% and Disney at 23.7x with 18.4%. Alphabet's 14.8x headline P/E is the lowest, but its 18.1x EV/EBITDA is above Meta's 14.6x because of the capex. The discount is for the build, not the franchise. The market is waiting for the capex line to peak."
     ]
@@ -126,7 +126,7 @@ export const GOOGL: StockStory = {
       {
         "title": "Cloud competition",
         "severity": "Medium",
-        "detail": "AWS and Azure are larger and aggressive on AI pricing. Google Cloud's growth premium is not guaranteed.",
+        "detail": "AWS and Azure are larger and aggressive on AI pricing. Google Cloud's growth premium is not assured.",
         "watch": "Cloud growth relative to peers and segment margin."
       }
     ],
@@ -148,7 +148,7 @@ export const GOOGL: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "Alphabet is growing faster than at any point in the last five years, with Search accelerating and Cloud compounding at triple digits. The quarter's operating margin of 31.8% and $140B of net cash give it room to fund the build-out without financial strain.",
-      "The educational point is that free cash flow can mislead during a capex cycle. At {{pfcf}} trailing free cash flow the shares look expensive; at {{evEbitda}} EV/EBITDA against 25% revenue growth they do not. The difference is whether the capital being spent today earns a return tomorrow.",
+      "The educational point is that free cash flow can mislead during a capex cycle. At 88.0x trailing free cash flow the shares look expensive; at 8.6x EV/EBITDA against 25% revenue growth they do not. The difference is whether the capital being spent today earns a return tomorrow.",
       "A reader should leave with three questions: what return the AI infrastructure earns once utilised; whether Search growth holds as AI answers replace links; and how much of Cloud's 103% growth is TPU hardware rather than recurring services."
     ],
     "questions": [
@@ -160,5 +160,97 @@ export const GOOGL: StockStory = {
   },
   "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Alphabet is 6 companies in Internet Content & Information. For Alphabet, median peer revenue growth was 25.7%, operating margin 8.5% and return on invested capital 12.3%. Alphabet grew 22.2% and earned 33.3%, a 24.8% margin gap to that peer median.",
+      "Alphabet's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Alphabet, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 35.7x trailing earnings and 25.0x EV/EBITDA; Alphabet trades at 7.4x and 8.6x. For Alphabet, the competitive test is whether seats, usage and renewals can keep the 33.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "GOOGL grew 22.2% against a 25.7% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "GOOGL earned 33.3% against a 8.5% median peer margin and 12.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Alphabet, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Google Services is the growth engine",
+      "thesis": "Revenue compounded at 16.7% from the first to the latest fiscal year, with Google Services at 85.1% of revenue. The current-year consensus expects 24.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "GOOGL revenue CAGR: 16.7%.",
+        "GOOGL latest quarter growth: +24.7%.",
+        "Current-year consensus growth: 24.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "33.3% operating margin is the test",
+      "thesis": "The operating margin is 33.3% against a 8.5% peer median. Return on invested capital was 16.0% versus 12.3% for peers. For Alphabet, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "GOOGL operating margin: 33.3%.",
+        "GOOGL ROIC: 16.0%.",
+        "GOOGL peer median operating margin: 8.5%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "4.2% free-cash-flow margin funds the debate",
+      "thesis": "For Alphabet, free cash flow was $19.7B on $471.1B of revenue, a 4.2% margin. At 8.6x EV/EBITDA versus a five-year median of 12.9x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "GOOGL free cash flow: $19.7B.",
+        "GOOGL net debt / EBITDA: -0.8x.",
+        "Five-year P/E median: 13.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -6.0% over the past year and -6.2% year to date, ending at $295.16. That is 22.2% of the 52-week range. Alphabet's cash machine is funding a second act in cloud and AI: The largest peak-to-trough drawdown in the available year was -40.5%.",
+      "The price is 3.8% above its 50-day average and 79.5% above its 200-day average. For Alphabet, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "GOOGL 1Y -6.0%; YTD -6.2%; five-year cumulative +111.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $284.25; 200-day average $164.39."
+      },
+      {
+        "title": "Risk",
+        "detail": "GOOGL maximum drawdown -40.5%; 52-week range $262.73 to $408.61; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Alphabet's growth engine durable?",
+      "answer": "Revenue compounded at 16.7% from the first to the latest fiscal year, and the latest quarter grew 24.7%. The current-year consensus looks for 24.0% revenue growth and $19.54 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Alphabet can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 33.3% operating margin hold?",
+      "answer": "The operating margin is 24.8% above the 8.5% peer median. Return on invested capital was 16.0%, against a 12.3% peer median. For Alphabet, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 8.6x EV/EBITDA, versus a five-year median of 12.9x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Alphabet, the FCF yield is 1.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

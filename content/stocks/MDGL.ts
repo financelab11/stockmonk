@@ -116,7 +116,7 @@ export const MDGL: StockStory = {
       {
         "title": "Competition",
         "severity": "High",
-        "detail": "Other MASH therapies and GLP-1 drugs compete for the same patients. A competitor with a better profile or a lower price would limit share.",
+        "detail": "Other MASH therapies and GLP-1 drugs compete for the same patients. Madrigal turned a liver disease into a launch story: A competitor with a better profile or a lower price would limit share.",
         "watch": "Competitor approvals, clinical data and formulary placement."
       },
       {
@@ -161,5 +161,97 @@ export const MDGL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Madrigal Pharmaceuticals is 6 companies in Biotechnology. For Madrigal Pharmaceuticals, median peer revenue growth was 26.0%, operating margin 28.8% and return on invested capital -11.7%. Madrigal Pharmaceuticals grew 92.8% and earned -10.7%, a -39.5% margin gap to that peer median.",
+      "Madrigal Pharmaceuticals's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Madrigal Pharmaceuticals, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 33.0x trailing earnings and 27.7x EV/EBITDA; Madrigal Pharmaceuticals trades at not available and not available. For Madrigal Pharmaceuticals, the competitive test is whether patients, price and patent life can keep the -10.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "MDGL grew 92.8% against a 26.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "MDGL earned -10.7% against a 28.8% median peer margin and -11.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Madrigal Pharmaceuticals, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "432.1% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 432.1% from the first to the latest fiscal year. The current-year consensus expects 65.3% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "MDGL revenue CAGR: 432.1%.",
+        "MDGL latest quarter growth: +50.1%.",
+        "Current-year consensus growth: 65.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-10.7% operating margin is the test",
+      "thesis": "The operating margin is -10.7% against a 28.8% peer median. Return on invested capital was -12.5% versus -11.7% for peers. For Madrigal Pharmaceuticals, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "MDGL operating margin: -10.7%.",
+        "MDGL ROIC: -12.5%.",
+        "MDGL peer median operating margin: 28.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-11.9% free-cash-flow margin funds the debate",
+      "thesis": "For Madrigal Pharmaceuticals, free cash flow was -$169.4M on $1.4B of revenue, a -11.9% margin. For Madrigal Pharmaceuticals, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "MDGL free cash flow: -$169.4M.",
+        "MDGL net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -25.1% over the past year and -26.9% year to date, ending at $433.86. That is 30.7% of the 52-week range. Madrigal turned a liver disease into a launch story: The largest peak-to-trough drawdown in the available year was -75.3%.",
+      "The price is -3.8% below its 50-day average and 82.3% above its 200-day average. For Madrigal Pharmaceuticals, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "MDGL 1Y -25.1%; YTD -26.9%; five-year cumulative +440.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $450.89; 200-day average $237.99."
+      },
+      {
+        "title": "Risk",
+        "detail": "MDGL maximum drawdown -75.3%; 52-week range $353.54 to $615.00; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Madrigal Pharmaceuticals's growth engine durable?",
+      "answer": "Revenue compounded at 432.1% from the first to the latest fiscal year, and the latest quarter grew 50.1%. The current-year consensus looks for 65.3% revenue growth and -$2.18 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Madrigal Pharmaceuticals can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the -10.7% operating margin hold?",
+      "answer": "The operating margin is -39.5% below the 28.8% peer median. Return on invested capital was -12.5%, against a -11.7% peer median. For Madrigal Pharmaceuticals, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Madrigal Pharmaceuticals, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

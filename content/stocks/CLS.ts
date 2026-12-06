@@ -84,7 +84,7 @@ export const CLS: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Trailing earnings of {{pe}} and {{evEbitda}} EBITDA sit below peer medians of 43.5x and 36.0x, and the 1.3x sales multiple is the lowest in the group. That is the right way to look at a business with an 11.5% gross margin: revenue is mostly pass-through material, so a sales multiple understates the economics less than it would for a software company and more than for a chip designer.",
+      "Trailing earnings of 22.3x and 14.6x EBITDA sit below peer medians of 43.5x and 36.0x, and the 1.3x sales multiple is the lowest in the group. That is the right way to look at a business with an 11.5% gross margin: revenue is mostly pass-through material, so a sales multiple understates the economics less than it would for a software company and more than for a chip designer.",
       "The 2026 estimate of $11.57 implies about 19x, and $21.77 for 2027 about 10x. That is a steep derating inside two years, and it depends entirely on the $40.3B revenue estimate. The 22.2x trailing earnings multiple and the 50.7x price to free cash flow tell different stories: the earnings multiple says the market expects margin normalisation, and the cash multiple says working capital is consuming the profit.",
       "A higher multiple needs evidence that 8.3% is a new baseline rather than a peak, which would require the ramping programmes to reach mature utilisation without a pricing concession. A hyperscaler that insources assembly, or a quarter in which revenue grows and margin falls again, would break it. At 1.3x sales the market is not paying for perfection, but it is not paying for a compounder either."
     ]
@@ -158,5 +158,97 @@ export const CLS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Celestica is 5 companies in Electronic Components. For Celestica, median peer revenue growth was 20.6%, operating margin 10.0% and return on invested capital 16.4%. Celestica grew 61.6% and earned 8.3%, a -1.8% margin gap to that peer median.",
+      "Celestica's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Celestica, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 26.8x trailing earnings and 18.6x EV/EBITDA; Celestica trades at 22.3x and 14.6x. For Celestica, the competitive test is whether design wins and content per system can keep the 8.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CLS grew 61.6% against a 20.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CLS earned 8.3% against a 10.0% median peer margin and 16.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Celestica, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "CCS is the growth engine",
+      "thesis": "Revenue compounded at 19.6% from the first to the latest fiscal year, with CCS at 74.2% of revenue. The current-year consensus expects 69.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CLS revenue CAGR: 19.6%.",
+        "CLS latest quarter growth: +82.5%.",
+        "Current-year consensus growth: 69.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "8.3% operating margin is the test",
+      "thesis": "The operating margin is 8.3% against a 10.0% peer median. Return on invested capital was 18.4% versus 16.4% for peers. For Celestica, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "CLS operating margin: 8.3%.",
+        "CLS ROIC: 18.4%.",
+        "CLS peer median operating margin: 10.0%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "3.0% free-cash-flow margin funds the debate",
+      "thesis": "For Celestica, free cash flow was $545.4M on $18.2B of revenue, a 3.0% margin. At 14.6x EV/EBITDA versus a five-year median of 35.4x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "CLS free cash flow: $545.4M.",
+        "CLS net debt / EBITDA: -1.9x.",
+        "Five-year P/E median: 55.8x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -30.8% over the past year and -27.1% year to date, ending at $220.35. That is 16.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -74.1%.",
+      "The price is -18.8% below its 50-day average and 155.5% above its 200-day average. For Celestica, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CLS 1Y -30.8%; YTD -27.1%; five-year cumulative +2137.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $271.51; 200-day average $86.23."
+      },
+      {
+        "title": "Risk",
+        "detail": "CLS maximum drawdown -74.1%; 52-week range $169.54 to $474.03; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Celestica's growth engine durable?",
+      "answer": "Revenue compounded at 19.6% from the first to the latest fiscal year, and the latest quarter grew 82.5%. The current-year consensus looks for 69.8% revenue growth and $11.57 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Celestica can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 8.3% operating margin hold?",
+      "answer": "The operating margin is -1.8% below the 10.0% peer median. Return on invested capital was 18.4%, against a 16.4% peer median. For Celestica, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 14.6x EV/EBITDA, versus a five-year median of 35.4x, the market is capitalising the current cash flow and a path to design wins and content per system. For Celestica, the FCF yield is 2.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

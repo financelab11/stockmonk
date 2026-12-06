@@ -10,7 +10,7 @@ export const CVX: StockStory = {
     "Refining carried the third quarter: $65.2B of revenue at a 20.9% operating margin, after 8.3% in Q1 and 24.8% in Q2.",
     "Refining, at about two million barrels a day, is why the consolidated margin can double while upstream volumes are roughly flat.",
     "Trailing free cash flow is $34.1B, 15.1% of revenue, and net debt is negative $13.2B, so the 3.4% dividend is funded from cash rather than borrowings.",
-    "At {{pe}} earnings and {{evEbitda}} EV/EBITDA the shares trade close to the 14.3x and 6.0x peer medians despite an 8.4% free-cash-flow yield."
+    "At 15.3x earnings and 6.4x EV/EBITDA the shares trade close to the 14.3x and 6.0x peer medians despite an 8.4% free-cash-flow yield."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000093410&type=&dateb=&owner=include&count=40",
@@ -18,7 +18,7 @@ export const CVX: StockStory = {
     "paragraphs": [
       "Two quarters of refining margin did more for Chevron's earnings than any upstream project: operating margin was 8.3% in Q1 FY26, 24.8% in Q2 and 20.9% in Q3, on revenue of $47.6B, $67.2B and $65.2B. EPS followed from $1.11 to $6.11 and $5.06. Upstream output was broadly unchanged across that sequence. The crack spread moving through a system of about two million barrels a day is the single most important fact about these results.",
       "The integrated structure is two spreads with a common balance sheet. Upstream earns the difference between benchmark-linked crude and the cost of lifting it; downstream earns the difference between crude and the products it sells, minus the energy used to run the plant. When crude is cheap relative to product, refining carries the group; when it is expensive, upstream does. The two halves trade with each other constantly, which is why the consolidated margin is a poor guide to either.",
-      "The valuation question is what a normal spread is worth. Chevron carries a {{marketCap}} market value at {{price}}, or {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA, against peer medians of 14.3x and 6.0x. P/FCF is {{pfcf}} and the free-cash-flow yield is {{fcfYield}}, the highest in the peer group. On the FY2027 estimate of $16.56 the multiple is about 12.5x, below the trailing number because consensus expects the spread to narrow. That is the central uncertainty in the equity case."
+      "The valuation question is what a normal spread is worth. Chevron carries a $413.6B market value at $211.99, or 15.3x trailing earnings and 6.4x EV/EBITDA, against peer medians of 14.3x and 6.0x. P/FCF is 12.1x and the free-cash-flow yield is 8.2%, the highest in the peer group. On the FY2027 estimate of $16.56 the multiple is about 12.5x, below the trailing number because consensus expects the spread to narrow. That is the central uncertainty in the equity case."
     ],
     "quote": "Chevron's refining system turns the crack spread into earnings, which is why a flat upstream can still produce a doubling of margin."
   },
@@ -83,7 +83,7 @@ export const CVX: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Chevron carries a {{marketCap}} market value at {{price}}, or {{pe}} trailing earnings, {{evEbitda}} EV/EBITDA and {{pfcf}} trailing free cash flow, a {{fcfYield}} free-cash-flow yield. The peer medians are 14.3x and 6.0x, so the shares trade within a few percent of them on earnings and EBITDA. On the FY2027 estimate of $16.56 the multiple is about 12.5x, which is where the market usually prices a normalising spread.",
+      "Chevron carries a $413.6B market value at $211.99, or 15.3x trailing earnings, 6.4x EV/EBITDA and 12.1x trailing free cash flow, a 8.2% free-cash-flow yield. The peer medians are 14.3x and 6.0x, so the shares trade within a few percent of them on earnings and EBITDA. On the FY2027 estimate of $16.56 the multiple is about 12.5x, which is where the market usually prices a normalising spread.",
       "The free-cash-flow yield is the outlier. At 8.4% it is the highest in the peer group, and it is backed by a net cash balance rather than by leverage. ExxonMobil yields 6.7% and ConocoPhillips does not report a comparable figure. A high yield on a cyclical usually means the market does not believe the cash flow is sustainable; here it also reflects lower multiples than ExxonMobil's 15.9x and 7.8x.",
       "What would justify a higher multiple is evidence that the refining margin is structurally higher after the closures of the last five years. What would break the current one is a return to the FY2025 operating margin of 10.7%, which would leave EPS closer to $6.63 than the $18.32 consensus for 2026. The 3.4% dividend and the net cash position mean the downside is a lower multiple rather than a funding problem."
     ]
@@ -157,5 +157,97 @@ export const CVX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Chevron is 1 company in Oil & Gas Integrated. For Chevron, median peer revenue growth was 19.0%, operating margin 14.0% and return on invested capital 14.0%. Chevron grew 20.8% and earned 17.2%, a 3.2% margin gap to that peer median.",
+      "Chevron's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For Chevron, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 16.2x trailing earnings and 8.0x EV/EBITDA; Chevron trades at 15.3x and 6.4x. For Chevron, the competitive test is whether production, realised price and differentials can keep the 17.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CVX grew 20.8% against a 19.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CVX earned 17.2% against a 14.0% median peer margin and 14.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Chevron, the industry is commodity prices, OPEC supply and global demand; the evidence is realised price and cash cost."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Other Bets is the growth engine",
+      "thesis": "Revenue compounded at 2.2% from the first to the latest fiscal year, with Other Bets at 0.3% of revenue. The current-year consensus expects 32.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CVX revenue CAGR: 2.2%.",
+        "CVX latest quarter growth: +35.4%.",
+        "Current-year consensus growth: 32.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "17.2% operating margin is the test",
+      "thesis": "The operating margin is 17.2% against a 14.0% peer median. Chevron's earnings move with crack spreads, not only crude: Return on invested capital was 14.0% versus 14.0% for peers. For Chevron, the margin test is realised price and cash cost.",
+      "evidence": [
+        "CVX operating margin: 17.2%.",
+        "CVX ROIC: 14.0%.",
+        "CVX peer median operating margin: 14.0%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "15.1% free-cash-flow margin funds the debate",
+      "thesis": "For Chevron, free cash flow was $34.1B on $225.8B of revenue, a 15.1% margin. At 6.4x EV/EBITDA versus a five-year median of 5.5x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "evidence": [
+        "CVX free cash flow: $34.1B.",
+        "CVX net debt / EBITDA: -0.2x.",
+        "Five-year P/E median: 11.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +44.0% over the past year and +40.9% year to date, ending at $211.99. That is 72.8% of the 52-week range. Chevron's earnings move with crack spreads, not only crude: The largest peak-to-trough drawdown in the available year was -47.2%.",
+      "The price is 21.5% above its 50-day average and 46.0% above its 200-day average. For Chevron, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CVX 1Y +44.0%; YTD +40.9%; five-year cumulative +130.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $174.50; 200-day average $145.20."
+      },
+      {
+        "title": "Risk",
+        "detail": "CVX maximum drawdown -47.2%; 52-week range $146.49 to $236.48; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Chevron's growth engine durable?",
+      "answer": "Revenue compounded at 2.2% from the first to the latest fiscal year, and the latest quarter grew 35.4%. The current-year consensus looks for 32.4% revenue growth and $18.32 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Chevron can keep growing production, realised price and differentials after the latest reported period."
+    },
+    {
+      "question": "Can the 17.2% operating margin hold?",
+      "answer": "The operating margin is 3.2% above the 14.0% peer median. Chevron's earnings move with crack spreads, not only crude: Return on invested capital was 14.0%, against a 14.0% peer median. For Chevron, the margin test is realised price and cash cost, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 6.4x EV/EBITDA, versus a five-year median of 5.5x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For Chevron, the FCF yield is 8.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

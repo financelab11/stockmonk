@@ -161,5 +161,97 @@ export const CMG: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Chipotle Mexican Grill is 6 companies in Restaurants. For Chipotle Mexican Grill, median peer revenue growth was 6.3%, operating margin 14.6% and return on invested capital 14.7%. Chipotle Mexican Grill grew 7.9% and earned 14.1%, a -0.5% margin gap to that peer median.",
+      "Chipotle Mexican Grill's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Chipotle Mexican Grill, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 43.8x trailing earnings and 17.4x EV/EBITDA; Chipotle Mexican Grill trades at 34.2x and 21.1x. For Chipotle Mexican Grill, the competitive test is whether traffic, basket and price can keep the 14.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CMG grew 7.9% against a 6.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CMG earned 14.1% against a 14.6% median peer margin and 14.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Chipotle Mexican Grill, the industry is consumer spending, channel shift and promotional intensity; the evidence is gross margin and markdown discipline."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "U.S. is the growth engine",
+      "thesis": "Revenue compounded at 13.7% from the first to the latest fiscal year, with U.S. at 97.9% of revenue. Chipotle owns its restaurants, so every burrito carries the rent: The current-year consensus expects 9.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CMG revenue CAGR: 13.7%.",
+        "CMG latest quarter growth: +9.6%.",
+        "Current-year consensus growth: 9.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "14.1% operating margin is the test",
+      "thesis": "The operating margin is 14.1% against a 14.6% peer median. Return on invested capital was 55.0% versus 14.7% for peers. For Chipotle Mexican Grill, the margin test is gross margin and markdown discipline.",
+      "evidence": [
+        "CMG operating margin: 14.1%.",
+        "CMG ROIC: 55.0%.",
+        "CMG peer median operating margin: 14.6%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "11.9% free-cash-flow margin funds the debate",
+      "thesis": "For Chipotle Mexican Grill, free cash flow was $1.5B on $12.7B of revenue, a 11.9% margin. At 21.1x EV/EBITDA versus a five-year median of 39.2x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "CMG free cash flow: $1.5B.",
+        "CMG net debt / EBITDA: -0.4x.",
+        "Five-year P/E median: 61.2x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +8.7% over the past year and -0.7% year to date, ending at $37.22. That is 70.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -57.9%.",
+      "The price is -3.6% below its 50-day average and -1.5% below its 200-day average. For Chipotle Mexican Grill, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CMG 1Y +8.7%; YTD -0.7%; five-year cumulative +16.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $38.63; 200-day average $37.79."
+      },
+      {
+        "title": "Risk",
+        "detail": "CMG maximum drawdown -57.9%; 52-week range $27.31 to $41.42; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Chipotle Mexican Grill's growth engine durable?",
+      "answer": "Revenue compounded at 13.7% from the first to the latest fiscal year, and the latest quarter grew 9.6%. The current-year consensus looks for 9.0% revenue growth and $1.09 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Chipotle Mexican Grill can keep growing traffic, basket and price after the latest reported period."
+    },
+    {
+      "question": "Can the 14.1% operating margin hold?",
+      "answer": "The operating margin is -0.5% below the 14.6% peer median. Return on invested capital was 55.0%, against a 14.7% peer median. For Chipotle Mexican Grill, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 21.1x EV/EBITDA, versus a five-year median of 39.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Chipotle Mexican Grill, the FCF yield is 3.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

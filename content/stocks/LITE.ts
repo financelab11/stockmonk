@@ -159,5 +159,97 @@ export const LITE: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Lumentum Holdings is 3 companies in Communication Equipment. For Lumentum Holdings, median peer revenue growth was 32.6%, operating margin 12.3% and return on invested capital 10.6%. Lumentum Holdings grew 103.2% and earned 23.5%, a 11.2% margin gap to that peer median.",
+      "Lumentum Holdings's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For Lumentum Holdings, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 44.5x trailing earnings and 35.4x EV/EBITDA; Lumentum Holdings trades at not available and 49.6x. For Lumentum Holdings, the competitive test is whether unit volumes and product mix can keep the 23.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "LITE grew 103.2% against a 32.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "LITE earned 23.5% against a 12.3% median peer margin and 10.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Lumentum Holdings, the industry is product refresh cycles, component supply and enterprise demand; the evidence is gross margin and operating leverage."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Systems is the growth engine",
+      "thesis": "Revenue compounded at 9.8% from the first to the latest fiscal year, with Systems at 66.5% of revenue. The current-year consensus expects 120.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "LITE revenue CAGR: 9.8%.",
+        "LITE latest quarter growth: +136.5%.",
+        "Current-year consensus growth: 120.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "23.5% operating margin is the test",
+      "thesis": "The operating margin is 23.5% against a 12.3% peer median. Return on invested capital was 9.5% versus 10.6% for peers. For Lumentum Holdings, the margin test is gross margin and operating leverage.",
+      "evidence": [
+        "LITE operating margin: 23.5%.",
+        "LITE ROIC: 9.5%.",
+        "LITE peer median operating margin: 12.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "9.5% free-cash-flow margin funds the debate",
+      "thesis": "For Lumentum Holdings, free cash flow was $356.3M on $3.7B of revenue, a 9.5% margin. At 49.6x EV/EBITDA versus a five-year median of 66.1x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "LITE free cash flow: $356.3M.",
+        "LITE net debt / EBITDA: 0.8x.",
+        "Five-year P/E median: 23.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +73.2% over the past year and +42.6% year to date, ending at $550.74. That is 30.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -60.4%.",
+      "The price is -26.6% below its 50-day average and 123.9% above its 200-day average. For Lumentum Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "LITE 1Y +73.2%; YTD +42.6%; five-year cumulative +544.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $750.08; 200-day average $245.98."
+      },
+      {
+        "title": "Risk",
+        "detail": "LITE maximum drawdown -60.4%; 52-week range $288.50 to $1,143.00; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Lumentum Holdings's growth engine durable?",
+      "answer": "Revenue compounded at 9.8% from the first to the latest fiscal year, and the latest quarter grew 136.5%. The current-year consensus looks for 120.4% revenue growth and $25.04 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Lumentum Holdings can keep growing unit volumes and product mix after the latest reported period."
+    },
+    {
+      "question": "Can the 23.5% operating margin hold?",
+      "answer": "The operating margin is 11.2% above the 12.3% peer median. Return on invested capital was 9.5%, against a 10.6% peer median. For Lumentum Holdings, the margin test is gross margin and operating leverage, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 49.6x EV/EBITDA, versus a five-year median of 66.1x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For Lumentum Holdings, the FCF yield is 0.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

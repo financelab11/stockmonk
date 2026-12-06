@@ -122,7 +122,7 @@ export const CMCSA: StockStory = {
         "title": "Leverage",
         "severity": "Medium",
         "detail": "$79.8B of net debt at 2.4x EBITDA makes the equity sensitive to refinancing costs and to any fall in cash flow.",
-        "watch": "Net debt to EBITDA, interest expense and the maturity schedule."
+        "watch": "Comcast is priced for decline and still produces a great deal of cash: Net debt to EBITDA, interest expense and the maturity schedule."
       },
       {
         "title": "Park cyclicality",
@@ -160,5 +160,97 @@ export const CMCSA: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Comcast is 2 companies in Telecom Services. For Comcast, median peer revenue growth was 6.4%, operating margin 19.8% and return on invested capital 14.1%. Comcast grew -0.2% and earned 14.7%, a -5.1% margin gap to that peer median.",
+      "Comcast's position depends on volume, price and mix and the cost advantage implied by input costs and operating expenses. For Comcast, the industry frame is end-market demand, competition and input costs. Peers trade at 22.5x trailing earnings and 11.2x EV/EBITDA; Comcast trades at 8.0x and 5.1x. For Comcast, the competitive test is whether volume, price and mix can keep the 14.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CMCSA grew -0.2% against a 6.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CMCSA earned 14.7% against a 19.8% median peer margin and 14.1% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Comcast, the industry is end-market demand, competition and input costs; the evidence is gross margin and operating leverage."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Residential Connectivity & Platforms is the growth engine",
+      "thesis": "Revenue compounded at 3.9% from the first to the latest fiscal year, with Residential Connectivity & Platforms at 57.2% of revenue. Comcast is priced for decline and still produces a great deal of cash: The current-year consensus expects -3.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CMCSA revenue CAGR: 3.9%.",
+        "CMCSA latest quarter growth: -6.1%.",
+        "Current-year consensus growth: -3.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "14.7% operating margin is the test",
+      "thesis": "The operating margin is 14.7% against a 19.8% peer median. Return on invested capital was 7.8% versus 14.1% for peers. For Comcast, the margin test is gross margin and operating leverage.",
+      "evidence": [
+        "CMCSA operating margin: 14.7%.",
+        "CMCSA ROIC: 7.8%.",
+        "CMCSA peer median operating margin: 19.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "16.0% free-cash-flow margin funds the debate",
+      "thesis": "For Comcast, free cash flow was $19.7B on $123B of revenue, a 16.0% margin. At 5.1x EV/EBITDA versus a five-year median of 5.6x, the market is paying for the current cash profile and working capital and capital expenditure.",
+      "evidence": [
+        "CMCSA free cash flow: $19.7B.",
+        "CMCSA net debt / EBITDA: 2.4x.",
+        "Five-year P/E median: 7.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +8.3% over the past year and -2.6% year to date, ending at $25.60. That is 41.4% of the 52-week range. Comcast is priced for decline and still produces a great deal of cash: The largest peak-to-trough drawdown in the available year was -63.2%.",
+      "The price is -8.1% below its 50-day average and -32.2% below its 200-day average. For Comcast, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CMCSA 1Y +8.3%; YTD -2.6%; five-year cumulative -33.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $27.86; 200-day average $37.74."
+      },
+      {
+        "title": "Risk",
+        "detail": "CMCSA maximum drawdown -63.2%; 52-week range $20.48 to $32.86; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Comcast's growth engine durable?",
+      "answer": "Revenue compounded at 3.9% from the first to the latest fiscal year, and the latest quarter fell 6.1%. The current-year consensus looks for -3.2% revenue growth and $3.50 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Comcast can keep growing volume, price and mix after the latest reported period."
+    },
+    {
+      "question": "Can the 14.7% operating margin hold?",
+      "answer": "The operating margin is -5.1% below the 19.8% peer median. Return on invested capital was 7.8%, against a 14.1% peer median. For Comcast, the margin test is gross margin and operating leverage, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 5.1x EV/EBITDA, versus a five-year median of 5.6x, the market is capitalising the current cash flow and a path to volume, price and mix. For Comcast, the FCF yield is 21.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

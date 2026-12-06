@@ -157,5 +157,97 @@ export const CELH: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Celsius Holdings is 2 companies in Beverages - Non-Alcoholic. For Celsius Holdings, median peer revenue growth was 6.7%, operating margin 22.7% and return on invested capital 16.7%. Celsius Holdings grew 49.1% and earned 13.0%, a -9.7% margin gap to that peer median.",
+      "Celsius Holdings's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Celsius Holdings, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 23.0x trailing earnings and 19.6x EV/EBITDA; Celsius Holdings trades at 25.4x and 17.8x. For Celsius Holdings, the competitive test is whether traffic, basket and price can keep the 13.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CELH grew 49.1% against a 6.7% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CELH earned 13.0% against a 22.7% median peer margin and 16.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Celsius Holdings, the industry is consumer spending, channel shift and promotional intensity; the evidence is gross margin and markdown discipline."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "73.8% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 73.8% from the first to the latest fiscal year. Celsius sells energy drinks through other people's trucks: The current-year consensus expects 26.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CELH revenue CAGR: 73.8%.",
+        "CELH latest quarter growth: +16.8%.",
+        "Current-year consensus growth: 26.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "13.0% operating margin is the test",
+      "thesis": "The operating margin is 13.0% against a 22.7% peer median. Return on invested capital was 17.1% versus 16.7% for peers. For Celsius Holdings, the margin test is gross margin and markdown discipline.",
+      "evidence": [
+        "CELH operating margin: 13.0%.",
+        "CELH ROIC: 17.1%.",
+        "CELH peer median operating margin: 22.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "8.5% free-cash-flow margin funds the debate",
+      "thesis": "For Celsius Holdings, free cash flow was $269M on $3.2B of revenue, a 8.5% margin. At 17.8x EV/EBITDA versus a five-year median of 69.4x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "CELH free cash flow: $269M.",
+        "CELH net debt / EBITDA: -0.1x.",
+        "Five-year P/E median: 76.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -24.5% over the past year and -32.6% year to date, ending at $32.16. That is 24.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -76.4%.",
+      "The price is -20.8% below its 50-day average and -5.6% below its 200-day average. For Celsius Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CELH 1Y -24.5%; YTD -32.6%; five-year cumulative +53.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $40.60; 200-day average $34.08."
+      },
+      {
+        "title": "Risk",
+        "detail": "CELH maximum drawdown -76.4%; 52-week range $23.56 to $59.31; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Celsius Holdings's growth engine durable?",
+      "answer": "Revenue compounded at 73.8% from the first to the latest fiscal year, and the latest quarter grew 16.8%. The current-year consensus looks for 26.8% revenue growth and $1.45 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Celsius Holdings can keep growing traffic, basket and price after the latest reported period."
+    },
+    {
+      "question": "Can the 13.0% operating margin hold?",
+      "answer": "The operating margin is -9.7% below the 22.7% peer median. Return on invested capital was 17.1%, against a 16.7% peer median. For Celsius Holdings, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 17.8x EV/EBITDA, versus a five-year median of 69.4x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Celsius Holdings, the FCF yield is 3.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

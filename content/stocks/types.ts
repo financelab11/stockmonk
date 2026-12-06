@@ -11,6 +11,25 @@ export type RiskItem = {
   watch: string;
 };
 
+export type ExecutiveQuestion = {
+  question: string;
+  answer: string;
+};
+
+export type ThesisPillar = {
+  title: string;
+  thesis: string;
+  evidence: string[];
+  scoreKey: "growth" | "quality" | "valuation";
+};
+
+export type ResearchMeta = {
+  version: string;
+  generatedAt: string;
+  model: "institutional-v2" | "curated-v2";
+  source: string;
+};
+
 export type StockStory = {
   ticker: string;
   kicker: string;
@@ -24,6 +43,11 @@ export type StockStory = {
   /** How the narrative was produced and when it was last written by hand. */
   narrativeSource?: "handwritten" | "curated" | "auto-curated" | "generated";
   narrativeUpdatedAt?: string;
+  researchMeta?: ResearchMeta;
+  executiveQuestions?: ExecutiveQuestion[];
+  industry?: StoryBlock;
+  pillars?: ThesisPillar[];
+  technical?: StoryBlock;
   bigPicture: StoryBlock;
   whatItDoes: StoryBlock;
   howItMakesMoney: StoryBlock;

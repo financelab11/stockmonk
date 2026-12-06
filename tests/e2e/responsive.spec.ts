@@ -54,8 +54,10 @@ test.describe("responsive layout", () => {
     const width = page.viewportSize()?.width ?? 1280;
     test.skip(width >= 1024, "mobile TOC is hidden on desktop");
     await page.goto("/stocks/NVDA", { waitUntil: "networkidle" });
-    await expect(page.getByText("Jump to section").first()).toBeVisible();
-    await page.getByText("Jump to section").first().click();
+    await expect(
+      page.getByRole("button", { name: "Sections" }).first(),
+    ).toBeVisible();
+    await page.getByRole("button", { name: "Sections" }).first().click();
     await expect(
       page.getByRole("link", { name: /Risks and thesis breakers/i }).first(),
     ).toBeVisible();

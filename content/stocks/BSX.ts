@@ -165,5 +165,97 @@ export const BSX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Boston Scientific is 6 companies in Medical Devices. For Boston Scientific, median peer revenue growth was 13.5%, operating margin 13.0% and return on invested capital 8.8%. Boston Scientific grew 8.9% and earned 18.7%, a 5.7% margin gap to that peer median.",
+      "Boston Scientific's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Boston Scientific, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 28.7x trailing earnings and 25.7x EV/EBITDA; Boston Scientific trades at 18.6x and 14.2x. For Boston Scientific, the competitive test is whether patients, price and patent life can keep the 18.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "BSX grew 8.9% against a 13.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "BSX earned 18.7% against a 13.0% median peer margin and 8.8% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Boston Scientific, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Cardiovascular is the growth engine",
+      "thesis": "Revenue compounded at 10.7% from the first to the latest fiscal year, with Cardiovascular at 66.0% of revenue. The current-year consensus expects 4.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "BSX revenue CAGR: 10.7%.",
+        "BSX latest quarter growth: +1.4%.",
+        "Current-year consensus growth: 4.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "18.7% operating margin is the test",
+      "thesis": "The operating margin is 18.7% against a 13.0% peer median. Boston Scientific is priced for a slowdown it is already reporting: Return on invested capital was 10.0% versus 8.8% for peers. For Boston Scientific, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "BSX operating margin: 18.7%.",
+        "BSX ROIC: 10.0%.",
+        "BSX peer median operating margin: 13.0%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "15.8% free-cash-flow margin funds the debate",
+      "thesis": "For Boston Scientific, free cash flow was $3.3B on $21.1B of revenue, a 15.8% margin. At 14.2x EV/EBITDA versus a five-year median of 38.7x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "BSX free cash flow: $3.3B.",
+        "BSX net debt / EBITDA: 2.1x.",
+        "Five-year P/E median: 83.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -55.6% over the past year and -52.7% year to date, ending at $44.80. That is 8.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -59.9%.",
+      "The price is -41.5% below its 50-day average and -23.6% below its 200-day average. For Boston Scientific, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "BSX 1Y -55.6%; YTD -52.7%; five-year cumulative +17.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $76.54; 200-day average $58.65."
+      },
+      {
+        "title": "Risk",
+        "detail": "BSX maximum drawdown -59.9%; 52-week range $39.57 to $101.91; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Boston Scientific's growth engine durable?",
+      "answer": "Revenue compounded at 10.7% from the first to the latest fiscal year, and the latest quarter grew 1.4%. The current-year consensus looks for 4.4% revenue growth and $3.17 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Boston Scientific can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 18.7% operating margin hold?",
+      "answer": "The operating margin is 5.7% above the 13.0% peer median. Boston Scientific is priced for a slowdown it is already reporting: Return on invested capital was 10.0%, against a 8.8% peer median. For Boston Scientific, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 14.2x EV/EBITDA, versus a five-year median of 38.7x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Boston Scientific, the FCF yield is 5.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

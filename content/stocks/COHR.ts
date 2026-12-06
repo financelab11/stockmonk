@@ -161,5 +161,97 @@ export const COHR: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Coherent is 1 company in Scientific & Technical Instruments. For Coherent, median peer revenue growth was 24.6%, operating margin 18.2% and return on invested capital 10.7%. Coherent grew 30.8% and earned 12.5%, a -5.7% margin gap to that peer median.",
+      "Coherent's position depends on volume, price and mix and the cost advantage implied by input costs and operating expenses. For Coherent, the industry frame is end-market demand, competition and input costs. Peers trade at 22.3x trailing earnings and 13.8x EV/EBITDA; Coherent trades at 49.8x and 39.8x. For Coherent, the competitive test is whether volume, price and mix can keep the 12.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "COHR grew 30.8% against a 24.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "COHR earned 12.5% against a 18.2% median peer margin and 10.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Coherent, the industry is end-market demand, competition and input costs; the evidence is gross margin and operating leverage."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Datacenter & Communications is the growth engine",
+      "thesis": "Revenue compounded at 26.6% from the first to the latest fiscal year, with Datacenter & Communications at 74.1% of revenue. The current-year consensus expects 57.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "COHR revenue CAGR: 26.6%.",
+        "COHR latest quarter growth: +49.9%.",
+        "Current-year consensus growth: 57.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "12.5% operating margin is the test",
+      "thesis": "The operating margin is 12.5% against a 18.2% peer median. Return on invested capital was 6.2% versus 10.7% for peers. For Coherent, the margin test is gross margin and operating leverage.",
+      "evidence": [
+        "COHR operating margin: 12.5%.",
+        "COHR ROIC: 6.2%.",
+        "COHR peer median operating margin: 18.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-23.2% free-cash-flow margin funds the debate",
+      "thesis": "For Coherent, free cash flow was -$1.8B on $7.9B of revenue, a -23.2% margin. At 39.8x EV/EBITDA versus a five-year median of 19.2x, the market is paying for the current cash profile and working capital and capital expenditure.",
+      "evidence": [
+        "COHR free cash flow: -$1.8B.",
+        "COHR net debt / EBITDA: 1.8x.",
+        "Five-year P/E median: 38.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +48.4% over the past year and +24.9% year to date, ending at $242.64. That is 30.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -69.6%.",
+      "The price is 18.6% above its 50-day average and 156.3% above its 200-day average. For Coherent, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "COHR 1Y +48.4%; YTD +24.9%; five-year cumulative +300.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $204.63; 200-day average $94.68."
+      },
+      {
+        "title": "Risk",
+        "detail": "COHR maximum drawdown -69.6%; 52-week range $158.21 to $440.00; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Coherent's growth engine durable?",
+      "answer": "Revenue compounded at 26.6% from the first to the latest fiscal year, and the latest quarter grew 49.9%. The current-year consensus looks for 57.4% revenue growth and $10.37 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Coherent can keep growing volume, price and mix after the latest reported period."
+    },
+    {
+      "question": "Can the 12.5% operating margin hold?",
+      "answer": "The operating margin is -5.7% below the 18.2% peer median. Return on invested capital was 6.2%, against a 10.7% peer median. For Coherent, the margin test is gross margin and operating leverage, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 39.8x EV/EBITDA, versus a five-year median of 19.2x, the market is capitalising the current cash flow and a path to volume, price and mix. For Coherent, the FCF yield is -3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

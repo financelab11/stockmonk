@@ -2,158 +2,304 @@ import type { StockStory } from "./types";
 
 export const CYBR: StockStory = {
   "ticker": "CYBR",
-  "kicker": "Enterprise Software · Software",
-  "title": "CyberArk Software: the final record behind the Palo Alto Networks deal",
-  "dek": "CyberArk Software last traded on Feb 11, 2026 after the Palo Alto Networks transaction. The report keeps the final SEC record, the deal terms and the factors that explained the business while it was public.",
-  "readingMinutes": 10,
+  "kicker": "Software",
+  "title": "CyberArk Software: And the useful question is what its privileged-access franchise was worth to Palo Alto",
+  "dek": "$1B of revenue, 33.1% growth, -7.3% operating margin. CyberArk is an archived identity-security company, and the useful question is what its privileged-access franchise was worth to Palo Alto Networks.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Status: last traded Feb 11, 2026; Palo Alto Networks completed the transaction at $45.00 in cash plus 2.2005 PANW shares per CYBR share.",
-    "Profitability: -7.3% operating margin and -9.3% net margin.",
-    "Cash: $220.8M free cash flow, a 22.1% margin, against $584.2M of net cash.",
-    "Valuation: final consideration $45.00 in cash plus 2.2005 PANW shares per CYBR share; no live multiple or consensus target."
+    "CYBR growth: revenue +33.1% to $1B, with a 21.1% multi-year CAGR.",
+    "CYBR profitability: operating margin -7.3%, -3.6% ROIC and -3.9% ROE.",
+    "CYBR cash: $220.8M of free cash flow and $584.2M of net cash.",
+    "CYBR valuation: P/E not meaningful and EV/EBITDA not meaningful against 90.8x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1598110/000117891325000811/zk2532806.htm",
-  "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001598110&type=&dateb=&owner=include&count=40",
+  "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001598110",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is CyberArk Software's growth engine durable?",
+      "answer": "Revenue compounded at 21.1% from the first to the latest fiscal year. No current-year consensus estimate is available for CYBR in the dataset. The catalyst to watch is whether CyberArk Software can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the -7.3% operating margin hold?",
+      "answer": "The operating margin is -1.5% below the -5.8% peer median. Return on invested capital was -3.6%, against a -6.1% peer median. For CyberArk Software, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For CyberArk Software, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for CyberArk Software is 4 companies in Software. Median peer revenue growth was 11.1%, operating margin -5.8% and return on invested capital -6.1%. CyberArk Software grew 33.1% and earned -7.3%, a -1.5% margin gap to that peer median.",
+      "CyberArk Software's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For CyberArk Software, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 368.3x trailing earnings and 90.8x EV/EBITDA; CyberArk Software trades at not available and not available. The competitive test is whether seats, usage and renewals can keep the -7.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CYBR grew 33.1% against a 11.1% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CYBR earned -7.3% against a -5.8% median peer margin and -6.1% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For CyberArk Software, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "21.1% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 21.1% from the first to the latest fiscal year. For CYBR, there is no current-year consensus estimate, so the reported run rate is the base case.",
+      "evidence": [
+        "CYBR revenue CAGR: 21.1%.",
+        "CYBR latest quarter growth: not available.",
+        "Current-year consensus: not available."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-7.3% operating margin is the test",
+      "thesis": "The operating margin is -7.3% against a -5.8% peer median. Return on invested capital was -3.6% versus -6.1% for peers. For CyberArk Software, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "CYBR operating margin: -7.3%.",
+        "CYBR ROIC: -3.6%.",
+        "CYBR peer median operating margin: -5.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "22.1% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $220.8M on $1B of revenue, a 22.1% margin. For CyberArk Software, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "CYBR free cash flow: $220.8M.",
+        "CYBR net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "Price history is unavailable for CYBR in the current extract. CyberArk Software: The 52-week range and reported return are the only technical evidence.",
+      "For CyberArk Software, the technical section is a risk check rather than a timing signal; the score evidence page marks the missing price inputs explicitly."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CYBR 1Y not available; YTD not available."
+      },
+      {
+        "title": "History",
+        "detail": "No complete 50/200-day price history for CYBR."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "CyberArk Software last traded at $409.20 on Feb 11, 2026, when the Palo Alto Networks transaction closed. The final consideration was $45.00 in cash plus 2.2005 PANW shares per CYBR share. The figures below are the last reported record, not a live quote.",
-      "The final reported mix was a single consolidated revenue line, with the US the largest geography at 50.3%. The business no longer sets its own capital allocation or pricing; it sits inside Palo Alto Networks.",
-      "The archived valuation is n/a trailing earnings and no meaningful EV/EBITDA multiple, based on the final consideration and the last statements. It is a historical reference, not a current multiple."
+      "CyberArk is an archived identity-security company, and the useful question is what its privileged-access franchise was worth to Palo Alto Networks. Revenue was $1B, +33.1% year over year, at a -7.3% operating margin and $220.8M of free cash flow.",
+      "CyberArk Software reports a single consolidated revenue line. The US is 50.3% of revenue. The operating margin is -7.3% against a -5.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $409.20, the equity is worth $20.2B. For CyberArk Software, there is no meaningful earnings multiple on the current data. For CyberArk Software, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "CyberArk Software is no longer a live market; the useful question is what its final record says about the business Palo Alto Networks bought."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "CyberArk Software was a Software business. CyberArk is an archived identity-security company, and the useful question is what its privileged-access franchise was worth to Palo Alto Networks.",
-      "At the last report, the operating margin was -7.3% and the free-cash-flow margin was 22.1%. The record is closed; there is no current guidance.",
-      "The final balance sheet carried -$584.2M of net debt, and the equity no longer trades independently."
+      "CyberArk Software was acquired by Palo Alto Networks. The final consideration was $45.00 in cash plus 2.2005 PANW shares per CYBR share. CyberArk Software reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, United States is 50.3% and EMEA is 24.3%.",
+      "For CyberArk Software, the revenue engine is subscription renewals and expansion. At CYBR, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. Gross margin was 79.2% and operating margin -7.3%. Without a segment split at CyberArk Software, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "CyberArk Software reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 79.2%, operating margin -7.3%. R&D and sales and marketing are the bridge between the two."
+        "detail": "CYBR operating margin -7.3%; R&D and sales efficiency are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 1.1% of revenue; $584.2M of net cash; ROIC -3.6%."
+        "detail": "CYBR capex was 1.1% of revenue; $584.2M of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. Expansion within existing customers compounds revenue.",
-      "The operating margin is -7.3%, 1.5 points below the peer median of -5.8%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "For CyberArk Software, the mix is one consolidated revenue line. At CYBR, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 79.2%, leaving -7.3% at the operating line.",
+      "For CyberArk Software, the margin test is retention and sales efficiency. CyberArk Software: Return on invested capital was -3.6%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 21.1% a year across the reported fiscal years. The final year is FY2024 and there is no current guidance. The next data point is the quarterly growth rate against the consensus.",
-      "The archive is a record of what the business earned before the deal, not a forecast. The final operating margin was -7.3%. The consensus estimate is the first test; the second is whether incremental revenue carries the same margin as the base."
+      "Revenue compounded at 21.1% from the first to the latest fiscal year for CyberArk Software. No quarterly statement is available for CYBR. No current-year consensus estimate is available.",
+      "CyberArk Software reports one consolidated revenue line. CyberArk Software: The test is whether seats, usage and renewals can grow without a proportional increase in R&D and sales efficiency.",
+      "The next evidence is the reported revenue run rate of $1B against the 21.1% historical CAGR and the not available one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Net revenue retention",
-        "detail": "Expansion within existing customers compounds revenue. Revenue growth is 33.1%."
+        "title": "Base",
+        "detail": "Revenue $1B and 33.1% TTM growth."
       },
       {
-        "title": "New customer adds",
-        "detail": "New logos broaden the base and fund future expansion. The operating margin is -7.3%."
+        "title": "Quarter",
+        "detail": "latest quarter growth not available."
       },
       {
-        "title": "Operating leverage",
-        "detail": "Scale should improve margins as sales and R&D mature. Return on invested capital is -3.6%."
+        "title": "Forward",
+        "detail": "Consensus not available."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The final operating margin was -7.3%, the net margin was -9.3%, and diluted EPS was -$2.12. The record will not update. A single year of returns is less informative than the direction of margins and capital intensity.",
-      "The archived returns are a historical description of the business at the time of the transaction. They are not a current measure of capital allocation."
+      "Revenue moved from $261.7M in FY2017 to $1B in FY2024. The operating margin contracted from 7.8% to -7.3%. No quarterly statement is available for CYBR in the current extract.",
+      "Net margin was -9.3%, and diluted EPS was -$2.12, +32.5% year over year. CyberArk Software: Stock-based compensation was 16.9% of revenue, part of the gap between operating and free cash flow. CYBR cash conversion was -0.5%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $1B and the latest quarter is not available; the operating margin of -7.3% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $1B and 33.1% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 79.2%, operating -7.3%, net -9.3%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE -3.9% and ROIC -3.6%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The final reported free cash flow was $220.8M, a 22.1% margin. The balance sheet is the last reported one and will not update. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
-      "The final consideration was $45.00 in cash plus 2.2005 PANW shares per CYBR share; there is no current price, target or capital-return policy to assess."
+      "CyberArk Software generated $220.8M, a 22.1% margin. Capital expenditure was $11.1M, or 1.1% of revenue. Operating cash flow covered -248.1% of net income, which is the first test of earnings quality.",
+      "Net debt is -$584.2M. ",
+      "The cash test is deferred revenue and cash conversion: the 22.1% FCF margin and -$584.2M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "CYBR FCF $220.8M and FCF margin 22.1%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "CYBR $584.2M of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "CYBR capex $11.1M; buybacks not available; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "The final consideration was $45.00 in cash plus 2.2005 PANW shares per CYBR share. The archived multiple is not a live valuation, and no current consensus target exists because the company no longer trades.",
-      "The final consideration is the only relevant reference. There is no live multiple to compare with the peer group. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "CyberArk Software: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 368.3x and 90.8x. For CyberArk Software, there is not enough multiple history for a five-year range. ",
+      "For CyberArk Software, no positive current-year EPS estimate is available for a forward multiple. For CyberArk Software, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. CyberArk Software: The FCF yield is 1.1% and the earnings yield is not meaningful."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "CYBR P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 19.6x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median not available; EV/EBITDA median not available."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 1.1%; forward P/E not available."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "There is no current analyst consensus because CyberArk Software no longer trades. The final transaction value is the reference, and the archived estimates are shown only where they were retained.",
-      "There is no current-year estimate to compare with the final reported year. The last reported revenue was $1B and the last operating margin was -7.3%."
+      "CyberArk Software: No consensus target is available in the Nasdaq analyst consensus snapshot dated Nov 28, 2026.",
+      "No current fiscal-year estimate is available. ",
+      "The consensus is a third-party input dated Nov 28, 2026; the reported not available EV/EBITDA and 1.1% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "CYBR target range not available to not available."
+      },
+      {
+        "title": "Revisions",
+        "detail": "CYBR 30-day EPS revision not available; 90-day not available."
+      },
+      {
+        "title": "Coverage",
+        "detail": "not available analysts; consensus dated Nov 28, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The risks below are the historical risks that mattered before the Palo Alto Networks transaction, plus the limitation that the record is closed.",
+    "intro": "CyberArk Software's thesis is exposed to software budgets, cloud migration and platform consolidation. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
-        "title": "Archived coverage",
+        "title": "That retention and sales efficiency deteriorates",
         "severity": "High",
-        "detail": "CyberArk Software no longer trades. The final consideration was $45.00 in cash plus 2.2005 PANW shares per CYBR share, and the statements will not be updated with new quarters.",
-        "watch": "Treat every figure as the final reported record, not as a current market snapshot."
+        "detail": "CyberArk Software: The central risk is that retention and sales efficiency deteriorates before the current multiple is supported by cash flow.",
+        "watch": "CyberArk Software: Track seats, usage and renewals and the operating margin."
       },
       {
-        "title": "Transaction completion",
-        "severity": "High",
-        "detail": "The Palo Alto Networks transaction closed on Feb 11, 2026. The equity no longer has an independent market price.",
-        "watch": "The archived page is for research continuity; it is not a live quote."
-      },
-      {
-        "title": "AI disruption",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "AI-native tools can change the software stack.",
-        "watch": "Product adoption and competitive launches."
+        "detail": "For CyberArk Software, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 1.1% FCF yield and the peer multiple spread for CYBR."
       },
       {
-        "title": "Sales efficiency",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Growth can become expensive if payback lengthens.",
-        "watch": "CAC payback and sales productivity."
+        "detail": "At CYBR, R&D and sales efficiency can move faster than pricing; the current -7.3% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$584.2M. For CyberArk Software, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Seat expansion stalls",
         "severity": "Medium",
-        "detail": "High multiples assume durable growth.",
-        "watch": "Forward ARR and margin estimates."
+        "detail": "For CyberArk Software, A slowdown in seat or usage growth would leave the subscription model with less expansion revenue and a higher cost of acquisition. The current revenue base is $1B.",
+        "watch": "CYBR: Net revenue retention, billings and customer count."
       }
     ],
     "watchlist": [
       {
-        "title": "Final reported figures",
-        "detail": "The statements are the last available SEC filings and will not refresh."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 21.1% historical CAGR and the current consensus."
       },
       {
-        "title": "Transaction terms",
-        "detail": "Final consideration: $45.00 in cash plus 2.2005 PANW shares per CYBR share."
+        "title": "Margin evidence",
+        "detail": "Track the -7.3% operating margin and retention and sales efficiency."
       },
       {
-        "title": "Successor exposure",
-        "detail": "The business now sits inside Palo Alto Networks; its results may be disclosed only at the parent level."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $220.8M and net debt/EBITDA of not available."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "CyberArk Software is an archived Software company with $1B of final revenue, a -7.3% operating margin and a 22.1% free-cash-flow margin. The Palo Alto Networks transaction valued the equity at $45.00 in cash plus 2.2005 PANW shares per CYBR share.",
-      "There is no current price, target or rating to update. The archived factor scores are a historical description of the business at the point of the transaction.",
-      "The composite of 64/100 blends a strong valuation reading with a weak profitability one; the gap is the story."
+      "CyberArk Software combines 33.1% revenue growth, -7.3% operating margin and $220.8M of free cash flow. For CYBR, the evidence supports a pre-profit business with no meaningful EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "For CyberArk Software, the next evidence is the next filing. For CyberArk Software, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "What did the final financial record show?",
-      "What did the acquirer pay for?",
-      "Which figures will never update?"
+      "CYBR: does 33.1% growth persist after the latest quarter?",
+      "What happens to the -7.3% margin if R&D and sales efficiency rises?",
+      "CYBR: what does the not available EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const BNTX: StockStory = {
   "ticker": "BNTX",
-  "kicker": "Pharma & Biotech · Biotechnology",
-  "title": "BioNTech SE: growth of 17.8%",
-  "dek": "BioNTech SE's revenue rose 17.8% to $3.4B, at a -49.0% operating margin. The key risk is post-Covid revenue collapse and clinical failure.",
-  "readingMinutes": 10,
+  "kicker": "Biotechnology",
+  "title": "BioNTech SE: Post-Covid value depends on oncology pipelines and partnership economics",
+  "dek": "$3.4B of revenue, 17.8% growth, -49.0% operating margin. BioNTech is an mRNA platform company whose post-Covid value depends on oncology pipelines and partnership economics.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $3.4B, +17.8% year over year.",
-    "Profitability: -49.0% operating margin and -39.6% net margin.",
-    "Cash: $330M free cash flow, a 9.8% margin, against $8.7B of net cash.",
-    "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
+    "BNTX growth: revenue +17.8% to $3.4B, with a 56.6% multi-year CAGR.",
+    "BNTX profitability: operating margin -49.0%, -6.0% ROIC and -5.9% ROE.",
+    "BNTX cash: $330M of free cash flow and $8.7B of net cash.",
+    "BNTX valuation: P/E not meaningful and EV/EBITDA not meaningful against 21.5x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000017/bntx-20251231.htm",
   "irUrl": "https://www.biontech.de",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is BioNTech SE's growth engine durable?",
+      "answer": "Revenue compounded at 56.6% from the first to the latest fiscal year. The current-year consensus looks for -35.4% revenue growth and -$5.09 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Oncology readouts and partnership economics."
+    },
+    {
+      "question": "Can the -49.0% operating margin hold?",
+      "answer": "The operating margin is -38.3% below the -10.7% peer median. Return on invested capital was -6.0%, against a -23.7% peer median. For BioNTech SE, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For BioNTech SE, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for BioNTech SE is 6 companies in Biotechnology. BioNTech SE: Median peer revenue growth was 61.0%, operating margin -10.7% and return on invested capital -23.7%. BioNTech SE grew 17.8% and earned -49.0%, a -38.3% margin gap to that peer median.",
+      "mRNA platform and oncology pipeline. For BioNTech SE, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 26.7x trailing earnings and 21.5x EV/EBITDA; BioNTech SE trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -49.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "BNTX grew 17.8% against a 61.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "BNTX earned -49.0% against a -10.7% median peer margin and -23.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "mRNA platform and oncology pipeline."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "56.6% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 56.6% from the first to the latest fiscal year. The current-year consensus expects -35.4% growth, a third-party estimate that assumes Oncology readouts and partnership economics.",
+      "evidence": [
+        "BNTX revenue CAGR: 56.6%.",
+        "BNTX latest quarter growth: not available.",
+        "Current-year consensus growth: -35.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-49.0% operating margin is the test",
+      "thesis": "The operating margin is -49.0% against a -10.7% peer median. Return on invested capital was -6.0% versus -23.7% for peers. mRNA platform and oncology pipeline.",
+      "evidence": [
+        "BNTX operating margin: -49.0%.",
+        "BNTX ROIC: -6.0%.",
+        "BNTX peer median operating margin: -10.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "9.8% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $330M on $3.4B of revenue, a 9.8% margin. For BioNTech SE, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "BNTX free cash flow: $330M.",
+        "BNTX net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -5.9% over the past year and -5.2% year to date, ending at $91.69. That is 27.4% of the 52-week range. BioNTech SE: The largest peak-to-trough drawdown in the available year was -34.1%.",
+      "The price is -1.8% below its 50-day average and -9.6% below its 200-day average. For BioNTech SE, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "BNTX 1Y -5.9%; YTD -5.2%; five-year cumulative -72.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $93.39; 200-day average $101.48."
+      },
+      {
+        "title": "Risk",
+        "detail": "BNTX maximum drawdown -34.1%; 52-week range $79.52 to $124.00; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "BioNTech SE's revenue rose 17.8% to $3.4B at a -49.0% operating margin, generating $330M of free cash flow. The next test is whether the current profitability can be sustained.",
-      "Revenue is reported as one consolidated line. The catalyst is oncology readouts and partnership economics. The exposure is post-Covid revenue collapse and clinical failure. The absence of a segment split puts more weight on the group margin and cash conversion.",
-      "At $91.69, the equity is worth $22.7B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 27% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "BioNTech is an mRNA platform company whose post-Covid value depends on oncology pipelines and partnership economics. Revenue was $3.4B, +17.8% year over year, at a -49.0% operating margin and $330M of free cash flow.",
+      "BioNTech SE reports a single consolidated revenue line. The operating margin is -49.0% against a -10.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $91.69, the equity is worth $22.7B. For BioNTech SE, there is no meaningful earnings multiple on the current data. For BioNTech SE, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "BioNTech is an mRNA platform company whose post-Covid value depends on oncology pipelines and partnership economics."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "BioNTech SE, together with its subsidiaries, engages in the development and commercialization of immunotherapies in Germany.",
-      "BioNTech SE does not report a product gross margin; R&D, manufacturing and commercial spend sit inside the operating line, leaving a -49.0% operating margin. That is 67.4 points below the peer median of 18.4%.",
-      "Capital spending runs at 6.1% of revenue, which is low relative to the revenue base. The balance sheet carries $8.7B of net cash. Return on invested capital was -6.0%. That is 21.0 points below the peer median of 15.0%."
+      "BioNTech SE, together with its subsidiaries, engages in the development and commercialization of immunotherapies in Germany. The company offers BNT162, an mRNA vaccine for the treatment of SARS-CoV-2 virus. BioNTech SE reports one consolidated revenue line, so the group margin is the cleanest comparison. ",
+      "For BioNTech SE, the revenue engine is launch uptake, price and patient access. At BNTX, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. The operating margin was -49.0%. Without a segment split at BioNTech SE, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "BioNTech SE reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Operating margin -49.0%. R&D, manufacturing and commercial spend are the main cost line, so the margin depends on spreading the cost base over more revenue."
+        "detail": "BNTX operating margin -49.0%; R&D, manufacturing and commercial spend are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 6.1% of revenue; $8.7B of net cash; ROIC -6.0%."
+        "detail": "BNTX capex was 6.1% of revenue; $8.7B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Revenue depends on a small number of programmes, patent life and payer coverage. The edge is mRNA platform and oncology pipeline.",
-      "The operating margin is -49.0%, 67.4 points below the peer median of 18.4%. The shape of the incremental margin will decide whether growth creates value."
+      "For BioNTech SE, the mix is one consolidated revenue line. At BNTX, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Operating margin was -49.0%.",
+      "mRNA platform and oncology pipeline. BioNTech SE: Return on invested capital was -6.0%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 56.6% a year from FY2018 to FY2025. The current-year consensus looks for $1.9B of revenue and -$5.09 of EPS. The next data point is the quarterly growth rate against the consensus.",
-      "The next leg depends on oncology readouts and partnership economics. The top line is growing faster than profit, so operating leverage is the thing to prove."
+      "Revenue compounded at 56.6% from the first to the latest fiscal year for BioNTech SE. No quarterly statement is available for BNTX. The current-year consensus looks for -35.4% revenue growth and -$5.09 of EPS.",
+      "BioNTech SE reports one consolidated revenue line. Oncology readouts and partnership economics.",
+      "The next evidence is the reported revenue run rate of $3.4B against the 56.6% historical CAGR and the -5.9% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Launch execution",
-        "detail": "New therapies need payer coverage, prescriber adoption and manufacturing scale. Revenue growth is 17.8%."
+        "title": "Base",
+        "detail": "Revenue $3.4B and 17.8% TTM growth."
       },
       {
-        "title": "Pipeline readouts",
-        "detail": "Late-stage data can extend the growth runway or reset it. The operating margin is -49.0%."
+        "title": "Quarter",
+        "detail": "latest quarter growth not available."
       },
       {
-        "title": "Patent duration",
-        "detail": "The remaining exclusivity period determines how long the cash flow lasts. Return on invested capital is -6.0%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth -35.4%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from -42.2% in FY2018 to -49.0% in FY2025. The trailing operating margin is -49.0%, the net margin is -39.6%, and diluted EPS is -$5.52, up 91.5% year over year.",
-      "Both returns are negative. The question is whether the losses are a scale problem or a structural one. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $145.9M in FY2018 to $3.4B in FY2025. The operating margin contracted from -42.2% to -49.0%. No quarterly statement is available for BNTX in the current extract.",
+      "Net margin was -39.6%, and diluted EPS was -$5.52, +91.5% year over year. BioNTech SE: Stock-based compensation was 3.7% of revenue, part of the gap between operating and free cash flow. BNTX cash conversion was -0.3%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $3.4B and the latest quarter is not available; the operating margin of -49.0% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $3.4B and 17.8% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating -49.0%, net -39.6%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE -5.9% and ROIC -6.0%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Cash generation was $330M, or 9.8% of revenue. Capex absorbed 6.1% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
-      "The balance sheet carries $8.7B of net cash. The balance sheet is a source of flexibility rather than a constraint. The test is whether that cash is reinvested at a return above the cost of capital."
+      "BioNTech SE generated $330M, a 9.8% margin. Capital expenditure was $205.7M, or 6.1% of revenue. Operating cash flow covered -40.1% of net income, which is the first test of earnings quality.",
+      "Net debt is -$8.7B. ",
+      "The cash test is cash runway and milestone payments: the 9.8% FCF margin and -$8.7B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "BNTX FCF $330M and FCF margin 9.8%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "BNTX $8.7B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "BNTX capex $205.7M; buybacks not available; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $91.69, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 1.5% free-cash-flow yield. The market's expectation is embedded in the price; the question is whether it is too high or too low.",
-      "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "BioNTech SE: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 26.7x and 21.5x. For BioNTech SE, there is not enough multiple history for a five-year range. ",
+      "For BioNTech SE, no positive current-year EPS estimate is available for a forward multiple. For BioNTech SE, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. BioNTech SE: The FCF yield is 1.5% and the earnings yield is not meaningful."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "BNTX P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 4.1x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median not available; EV/EBITDA median not available."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 1.5%; forward P/E not available."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the third-party consensus carry a mean target of $112.59, 22.8% above the latest close. The range runs from $73.74 to $156.22. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $1.9B of revenue and -$5.09 of EPS. EPS estimates are up 6.5% over 30 days and up 2.5% over 90 days. That implies a 45.0% decline from the trailing base."
+      "20 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $112.59, with a range of $73.74 to $156.22. That is the third-party view for BioNTech SE dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $1.9B of revenue and -$5.09 of EPS, implying -35.4% revenue growth. The next fiscal year is $1.8B and -$4.73. EPS estimates are +6.5% over 30 days and +2.5% over 90 days.",
+      "BioNTech SE: The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 1.5% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "BNTX target range $73.74 to $156.22."
+      },
+      {
+        "title": "Revisions",
+        "detail": "BNTX 30-day EPS revision +6.5%; 90-day +2.5%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "20 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is oncology readouts and partnership economics versus post-Covid revenue collapse and clinical failure.",
+    "intro": "BioNTech SE's thesis is exposed to clinical readouts, regulatory approval and payer access. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Post-Covid revenue collapse and clinical failure",
         "severity": "High",
-        "detail": "The main risk is post-Covid revenue collapse and clinical failure.",
-        "watch": "Trial endpoints and readout timing."
+        "detail": "Post-Covid revenue collapse and clinical failure.",
+        "watch": "Oncology readouts and partnership economics."
       },
       {
-        "title": "Patent cliff",
-        "severity": "High",
-        "detail": "Loss of exclusivity can reset revenue faster than a new launch replaces it.",
-        "watch": "Patent expiry schedule and generic entry."
-      },
-      {
-        "title": "Pricing and reimbursement",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Payer coverage and drug-pricing rules can cap revenue per patient.",
-        "watch": "Net price, payer mix and policy changes."
+        "detail": "For BioNTech SE, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 1.5% FCF yield and the peer multiple spread for BNTX."
       },
       {
-        "title": "Competition",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "A better or cheaper therapy can take share quickly.",
-        "watch": "Competitor data and launch timing."
+        "detail": "At BNTX, R&D, manufacturing and commercial spend can move faster than pricing; the current -49.0% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Manufacturing and safety",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$8.7B. For BioNTech SE, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Clinical or regulatory failure",
         "severity": "Medium",
-        "detail": "Supply or safety issues can limit a launch.",
-        "watch": "Supply disclosures and adverse events."
+        "detail": "For BioNTech SE, A trial miss or a regulatory delay can remove a large part of the pipeline value and the launch case. The current revenue base is $3.4B.",
+        "watch": "BNTX: Trial endpoints, regulatory filings and label breadth."
       }
     ],
     "watchlist": [
       {
-        "title": "Launch metrics",
-        "detail": "Prescriptions, payer coverage and inventory reveal the real launch curve."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 56.6% historical CAGR and the current consensus."
       },
       {
-        "title": "Patent timing",
-        "detail": "The next loss-of-exclusivity date is the hard constraint on the cash flow."
+        "title": "Margin evidence",
+        "detail": "Track the -49.0% operating margin and launch curve versus R&D and SG&A."
       },
       {
-        "title": "Pipeline readouts",
-        "detail": "Late-stage data is the main driver of the out-year value."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $330M and net debt/EBITDA of not available."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of -49.0% margins. The weak link is profitability.",
-      "What would change the view is return on invested capital rising above -4.0%, not a single quarter. The key exposure is post-Covid revenue collapse and clinical failure.",
-      "The composite of 56/100 blends a strong valuation reading with a weak profitability one; the gap is the story."
+      "BioNTech SE combines 17.8% revenue growth, -49.0% operating margin and $330M of free cash flow. For BNTX, the evidence supports a pre-profit business with no meaningful EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "The catalyst to watch is Oncology readouts and partnership economics. For BioNTech SE, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "When does the largest patent expire?",
-      "What does a negative trial leave behind?",
-      "How broad is the reimbursement label?",
-      "How much of the valuation is the pipeline?"
+      "BNTX: does 17.8% growth persist after the latest quarter?",
+      "What happens to the -49.0% margin if R&D, manufacturing and commercial spend rises?",
+      "BNTX: what does the not available EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

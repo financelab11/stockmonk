@@ -161,5 +161,97 @@ export const VKTX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Viking Therapeutics is 6 companies in Biotechnology. For Viking Therapeutics, median peer revenue growth was 43.5%, operating margin 9.1% and return on invested capital -0.4%. ",
+      "Viking Therapeutics's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Viking Therapeutics, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 33.0x trailing earnings and 27.7x EV/EBITDA; Viking Therapeutics trades at not available and not available. For Viking Therapeutics, the competitive test is whether patients, price and patent life can keep the not available operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "VKTX grew not available against a 43.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "VKTX earned not available against a 9.1% median peer margin and -0.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Viking Therapeutics, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "not available revenue CAGR is the base",
+      "thesis": "Viking Therapeutics is a bet on one obesity molecule: Revenue compounded at not available from the first to the latest fiscal year. Viking Therapeutics is a bet on one obesity molecule: The current-year consensus expects 0.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "VKTX revenue CAGR: not available.",
+        "VKTX latest quarter growth: not available.",
+        "Current-year consensus growth: 0.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "Viking Therapeutics is a bet on one obesity molecule: The path to a positive operating margin is the test",
+      "thesis": "The operating margin is not available against a 9.1% peer median. Return on invested capital was -87.0% versus -0.4% for peers. For Viking Therapeutics, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "VKTX operating margin: not available.",
+        "VKTX ROIC: -87.0%.",
+        "VKTX peer median operating margin: 9.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "Net cash of $959.8M is the buffer",
+      "thesis": "For Viking Therapeutics, free cash flow was not available on $0 of revenue, a not meaningful margin. For Viking Therapeutics, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "VKTX free cash flow: not available.",
+        "VKTX net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -5.7% over the past year and -8.0% year to date, ending at $32.59. That is 45.5% of the 52-week range. Viking Therapeutics is a bet on one obesity molecule: The largest peak-to-trough drawdown in the available year was -77.5%.",
+      "The price is 1.6% above its 50-day average and -3.8% below its 200-day average. For Viking Therapeutics, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "VKTX 1Y -5.7%; YTD -8.0%; five-year cumulative +549.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $32.07; 200-day average $33.89."
+      },
+      {
+        "title": "Risk",
+        "detail": "VKTX maximum drawdown -77.5%; 52-week range $23.82 to $43.10; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Viking Therapeutics's growth engine durable?",
+      "answer": "Viking Therapeutics is a bet on one obesity molecule: Revenue compounded at not available from the first to the latest fiscal year, and the latest quarter was flat. The current-year consensus looks for 0.0% revenue growth and -$5.31 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Viking Therapeutics can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the not available operating margin hold?",
+      "answer": "The operating margin is -9.1% below the 9.1% peer median. Return on invested capital was -87.0%, against a -0.4% peer median. For Viking Therapeutics, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Viking Therapeutics, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

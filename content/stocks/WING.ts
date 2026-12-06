@@ -158,5 +158,97 @@ export const WING: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Wingstop is 6 companies in Restaurants. For Wingstop, median peer revenue growth was 6.8%, operating margin 11.8% and return on invested capital 14.7%. Wingstop grew 6.9% and earned 27.7%, a 15.9% margin gap to that peer median.",
+      "Wingstop's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Wingstop, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 42.1x trailing earnings and 17.4x EV/EBITDA; Wingstop trades at 37.7x and 23.8x. For Wingstop, the competitive test is whether traffic, basket and price can keep the 27.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "WING grew 6.9% against a 6.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "WING earned 27.7% against a 11.8% median peer margin and 14.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Wingstop, the industry is consumer spending, channel shift and promotional intensity; the evidence is gross margin and markdown discipline."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Restaurants is the growth engine",
+      "thesis": "Revenue compounded at 24.2% from the first to the latest fiscal year, with Restaurants at 100.0% of revenue. Wingstop collects royalties on other people's restaurants: The current-year consensus expects 7.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "WING revenue CAGR: 24.2%.",
+        "WING latest quarter growth: +5.3%.",
+        "Current-year consensus growth: 7.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "27.7% operating margin is the test",
+      "thesis": "The operating margin is 27.7% against a 11.8% peer median. Return on invested capital was 33.2% versus 14.7% for peers. For Wingstop, the margin test is gross margin and markdown discipline.",
+      "evidence": [
+        "WING operating margin: 27.7%.",
+        "WING ROIC: 33.2%.",
+        "WING peer median operating margin: 11.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "16.0% free-cash-flow margin funds the debate",
+      "thesis": "For Wingstop, free cash flow was $116.6M on $730.1M of revenue, a 16.0% margin. At 23.8x EV/EBITDA versus a five-year median of 70.0x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "WING free cash flow: $116.6M.",
+        "WING net debt / EBITDA: 4.8x.",
+        "Five-year P/E median: 130.2x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -38.9% over the past year and -36.0% year to date, ending at $162.94. That is 32.4% of the 52-week range. Wingstop collects royalties on other people's restaurants: The largest peak-to-trough drawdown in the available year was -76.3%.",
+      "The price is -4.9% below its 50-day average and -35.1% below its 200-day average. For Wingstop, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "WING 1Y -38.9%; YTD -36.0%; five-year cumulative +9.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $171.36; 200-day average $250.98."
+      },
+      {
+        "title": "Risk",
+        "detail": "WING maximum drawdown -76.3%; 52-week range $95.82 to $302.80; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Wingstop's growth engine durable?",
+      "answer": "Revenue compounded at 24.2% from the first to the latest fiscal year, and the latest quarter grew 5.3%. The current-year consensus looks for 7.2% revenue growth and $4.14 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Wingstop can keep growing traffic, basket and price after the latest reported period."
+    },
+    {
+      "question": "Can the 27.7% operating margin hold?",
+      "answer": "The operating margin is 15.9% above the 11.8% peer median. Return on invested capital was 33.2%, against a 14.7% peer median. For Wingstop, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 23.8x EV/EBITDA, versus a five-year median of 70.0x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Wingstop, the FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

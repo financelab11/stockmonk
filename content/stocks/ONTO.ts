@@ -162,5 +162,97 @@ export const ONTO: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Onto Innovation is 6 companies in Semiconductor Equipment & Materials. For Onto Innovation, median peer revenue growth was 15.8%, operating margin 27.7% and return on invested capital 18.4%. Onto Innovation grew 8.1% and earned 12.0%, a -15.7% margin gap to that peer median.",
+      "Onto Innovation's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Onto Innovation, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 32.7x trailing earnings and 27.3x EV/EBITDA; Onto Innovation trades at 70.1x and 47.4x. For Onto Innovation, the competitive test is whether design wins and content per system can keep the 12.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ONTO grew 8.1% against a 15.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ONTO earned 12.0% against a 27.7% median peer margin and 18.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Onto Innovation, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Single Reportable is the growth engine",
+      "thesis": "Revenue compounded at 15.2% from the first to the latest fiscal year, with Single Reportable at 100.0% of revenue. The current-year consensus expects 47.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ONTO revenue CAGR: 15.2%.",
+        "ONTO latest quarter growth: +35.3%.",
+        "Current-year consensus growth: 47.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "12.0% operating margin is the test",
+      "thesis": "The operating margin is 12.0% against a 27.7% peer median. Return on invested capital was 5.9% versus 18.4% for peers. For Onto Innovation, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "ONTO operating margin: 12.0%.",
+        "ONTO ROIC: 5.9%.",
+        "ONTO peer median operating margin: 27.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "22.5% free-cash-flow margin funds the debate",
+      "thesis": "For Onto Innovation, free cash flow was $252.5M on $1.1B of revenue, a 22.5% margin. At 47.4x EV/EBITDA versus a five-year median of 47.3x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "ONTO free cash flow: $252.5M.",
+        "ONTO net debt / EBITDA: -12.0x.",
+        "Five-year P/E median: 46.1x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +28.9% over the past year and +14.2% year to date, ending at $189.46. That is 19.5% of the 52-week range. Onto Innovation sells the inspection step that decides whether a chip can ship: The largest peak-to-trough drawdown in the available year was -60.7%.",
+      "The price is -29.2% below its 50-day average and 1.0% above its 200-day average. For Onto Innovation, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ONTO 1Y +28.9%; YTD +14.2%; five-year cumulative +101.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $267.45; 200-day average $187.64."
+      },
+      {
+        "title": "Risk",
+        "detail": "ONTO maximum drawdown -60.7%; 52-week range $141.65 to $386.46; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Onto Innovation's growth engine durable?",
+      "answer": "Revenue compounded at 15.2% from the first to the latest fiscal year, and the latest quarter grew 35.3%. The current-year consensus looks for 47.9% revenue growth and $8.48 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Onto Innovation can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 12.0% operating margin hold?",
+      "answer": "The operating margin is -15.7% below the 27.7% peer median. Return on invested capital was 5.9%, against a 18.4% peer median. For Onto Innovation, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 47.4x EV/EBITDA, versus a five-year median of 47.3x, the market is capitalising the current cash flow and a path to design wins and content per system. For Onto Innovation, the FCF yield is 2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

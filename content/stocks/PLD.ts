@@ -84,7 +84,7 @@ export const PLD: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Prologis changes hands at {{pe}} trailing earnings and {{evEbitda}} EBITDA, below Equinix at 61.1x and 27.0x and far below Welltower at 100.6x and 62.4x. The gap is not a mispricing: those two carry operating businesses inside the REIT structure or a development pipeline priced for growth, while Prologis is a rent roll with a development arm. The 17.3x EV/Sales looks high until you remember that revenue is net rent rather than gross property income.",
+      "Prologis changes hands at 31.5x trailing earnings and 20.9x EBITDA, below Equinix at 61.1x and 27.0x and far below Welltower at 100.6x and 62.4x. The gap is not a mispricing: those two carry operating businesses inside the REIT structure or a development pipeline priced for growth, while Prologis is a rent roll with a development arm. The 17.3x EV/Sales looks high until you remember that revenue is net rent rather than gross property income.",
       "Funds from operations would be the right denominator, and it is not disclosed. On earnings, the 2026 estimate of $3.96 puts the shares at about 32x, and the 2027 estimate of $3.60 at about 35x — a rising multiple on falling earnings, the signature of a year with fewer gains. The 3.5% dividend yield is the return that does not depend on transactions, and it is the reason the shares have held a $122 to $153 range.",
       "Two variables decide the next few years. For the multiple to hold, market rents must rise faster than the cost of capital, which would make each new building accretive. A cap-rate expansion that lowers asset values while debt costs stay high would break it. The 4.6x leverage turns that into an equity problem quickly, and the 3.5% yield does not cover the gap."
     ]
@@ -158,5 +158,97 @@ export const PLD: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for REIT - Industrial. For Prologis, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "Prologis's position depends on occupancy, rent and financing and the cost advantage implied by property operations and interest. For Prologis, the industry frame is property demand, rents and interest rates. The peer valuation set for Prologis does not have a meaningful earnings or EBITDA multiple. For Prologis, the competitive test is whether occupancy, rent and financing can keep the 52.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "PLD grew 6.7% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "PLD earned 52.4% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Prologis, the industry is property demand, rents and interest rates; the evidence is same-store NOI and cost of capital."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Real Estate Operations is the growth engine",
+      "thesis": "Revenue compounded at 17.7% from the first to the latest fiscal year, with Real Estate Operations at 93.3% of revenue. Prologis is a landlord with a development business bolted on: The current-year consensus expects 7.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "PLD revenue CAGR: 17.7%.",
+        "PLD latest quarter growth: +7.4%.",
+        "Current-year consensus growth: 7.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "52.4% operating margin is the test",
+      "thesis": "The operating margin is 52.4%. Return on invested capital was 5.1%. For Prologis, the margin test is same-store NOI and cost of capital.",
+      "evidence": [
+        "PLD operating margin: 52.4%.",
+        "PLD ROIC: 5.1%.",
+        "PLD peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "43.5% free-cash-flow margin funds the debate",
+      "thesis": "For Prologis, free cash flow was $3.9B on $8.9B of revenue, a 43.5% margin. At 20.9x EV/EBITDA versus a five-year median of 22.9x, the market is paying for the current cash profile and development spend and refinancing.",
+      "evidence": [
+        "PLD free cash flow: $3.9B.",
+        "PLD net debt / EBITDA: 4.6x.",
+        "Five-year P/E median: 33.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +1.3% over the past year and +0.5% year to date, ending at $126.68. That is 14.4% of the 52-week range. Prologis is a landlord with a development business bolted on: The largest peak-to-trough drawdown in the available year was -44.0%.",
+      "The price is 0.3% above its 50-day average and 4.6% above its 200-day average. For Prologis, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "PLD 1Y +1.3%; YTD +0.5%; five-year cumulative -3.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $126.30; 200-day average $121.12."
+      },
+      {
+        "title": "Risk",
+        "detail": "PLD maximum drawdown -44.0%; 52-week range $122.18 to $153.35; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Prologis's growth engine durable?",
+      "answer": "Revenue compounded at 17.7% from the first to the latest fiscal year, and the latest quarter grew 7.4%. The current-year consensus looks for 7.2% revenue growth and $3.97 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Prologis can keep growing occupancy, rent and financing after the latest reported period."
+    },
+    {
+      "question": "Can the 52.4% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for Prologis because the available peer set lacks a clean margin match. Return on invested capital was 5.1%. For Prologis, the margin test is same-store NOI and cost of capital, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 20.9x EV/EBITDA, versus a five-year median of 22.9x, the market is capitalising the current cash flow and a path to occupancy, rent and financing. For Prologis, the FCF yield is 3.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

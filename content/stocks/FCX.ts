@@ -84,7 +84,7 @@ export const FCX: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Freeport's {{pe}} earnings multiple and {{evEbitda}} EBITDA multiple sit against peer medians of 27.3x and 20.3x. The discount is not a mispricing to be arbitraged; it is what the market pays for earnings set by a metal price. Linde at 20.3x EBITDA earns a 25.3% operating margin on contracted gas, and Sherwin-Williams at 25.2x earns 14.0% on paint. Freeport's 28.2% margin is higher than both and worth less, because it can disappear with the copper price.",
+      "Freeport's 17.7x earnings multiple and 8.3x EBITDA multiple sit against peer medians of 27.3x and 20.3x. The discount is not a mispricing to be arbitraged; it is what the market pays for earnings set by a metal price. Linde at 20.3x EBITDA earns a 25.3% operating margin on contracted gas, and Sherwin-Williams at 25.2x earns 14.0% on paint. Freeport's 28.2% margin is higher than both and worth less, because it can disappear with the copper price.",
       "The 2026 estimate of $3.14 implies about 16x, and $4.22 for 2027 about 12x. Those numbers are only as good as the copper assumption inside them, and the 2027 estimate is 41% above trailing revenue on 16 analysts. A 15% fall in copper would take a large share of operating income with it, which is why the shares have returned 23.2% over a year in which they are down 3.3% year to date.",
       "A higher multiple would need evidence that grade decline has stopped and that the capital programme is sustaining rather than expanding the asset base. A Grasberg disruption, a change in Indonesian fiscal terms, or a copper price that falls faster than diesel and labour costs would take the current one apart. The 8.2x EBITDA is a reasonable price for the risk; it is not a discount to it."
     ]
@@ -158,5 +158,97 @@ export const FCX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for Copper. For Freeport-McMoRan, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "Freeport-McMoRan's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For Freeport-McMoRan, the industry frame is commodity cycles, construction activity and global supply. The peer valuation set for Freeport-McMoRan does not have a meaningful earnings or EBITDA multiple. For Freeport-McMoRan, the competitive test is whether volume, price and cost position can keep the 28.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "FCX grew 0.2% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "FCX earned 28.2% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Freeport-McMoRan, the industry is commodity cycles, construction activity and global supply; the evidence is price-cost spread."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Grasberg is the growth engine",
+      "thesis": "Revenue compounded at 4.2% from the first to the latest fiscal year, with Grasberg at 34.2% of revenue. The current-year consensus expects 15.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "FCX revenue CAGR: 4.2%.",
+        "FCX latest quarter growth: +8.9%.",
+        "Current-year consensus growth: 15.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "28.2% operating margin is the test",
+      "thesis": "The operating margin is 28.2%. Return on invested capital was 17.2%. For Freeport-McMoRan, the margin test is price-cost spread.",
+      "evidence": [
+        "FCX operating margin: 28.2%.",
+        "FCX ROIC: 17.2%.",
+        "FCX peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "0.8% free-cash-flow margin funds the debate",
+      "thesis": "For Freeport-McMoRan, free cash flow was $210M on $25.9B of revenue, a 0.8% margin. At 8.3x EV/EBITDA versus a five-year median of 7.3x, the market is paying for the current cash profile and capex and working capital.",
+      "evidence": [
+        "FCX free cash flow: $210M.",
+        "FCX net debt / EBITDA: 0.5x.",
+        "Five-year P/E median: 14.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +18.8% over the past year and -1.4% year to date, ending at $50.71. That is 22.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -58.1%.",
+      "The price is -5.8% below its 50-day average and 26.5% above its 200-day average. For Freeport-McMoRan, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "FCX 1Y +18.8%; YTD -1.4%; five-year cumulative +50.0%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $53.81; 200-day average $40.09."
+      },
+      {
+        "title": "Risk",
+        "detail": "FCX maximum drawdown -58.1%; 52-week range $42.31 to $80.24; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Freeport-McMoRan's growth engine durable?",
+      "answer": "Revenue compounded at 4.2% from the first to the latest fiscal year, and the latest quarter grew 8.9%. The current-year consensus looks for 15.4% revenue growth and $3.14 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Freeport-McMoRan can keep growing volume, price and cost position after the latest reported period."
+    },
+    {
+      "question": "Can the 28.2% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for Freeport-McMoRan because the available peer set lacks a clean margin match. Return on invested capital was 17.2%. For Freeport-McMoRan, the margin test is price-cost spread, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 8.3x EV/EBITDA, versus a five-year median of 7.3x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Freeport-McMoRan, the FCF yield is 0.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

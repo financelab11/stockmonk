@@ -155,5 +155,97 @@ export const AFRM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Affirm Holdings is 6 companies in Credit Services. For Affirm Holdings, median peer revenue growth was 11.8%, operating margin 46.9% and return on invested capital 12.9%. Affirm Holdings grew 26.1% and earned 35.6%, a -11.3% margin gap to that peer median.",
+      "Affirm Holdings's position depends on payment volume and take rate and the cost advantage implied by processing, credit losses and sales. For Affirm Holdings, the industry frame is consumer spending, digital payments and credit conditions. Peers trade at 25.1x trailing earnings and 20.5x EV/EBITDA; Affirm Holdings trades at 9.3x and 31.2x. For Affirm Holdings, the competitive test is whether payment volume and take rate can keep the 35.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AFRM grew 26.1% against a 11.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AFRM earned 35.6% against a 46.9% median peer margin and 12.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Affirm Holdings, the industry is consumer spending, digital payments and credit conditions; the evidence is take rate and credit normalisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "39.5% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 39.5% from the first to the latest fiscal year. The current-year consensus expects 31.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "AFRM revenue CAGR: 39.5%.",
+        "AFRM latest quarter growth: +22.8%.",
+        "Current-year consensus growth: 31.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "35.6% operating margin is the test",
+      "thesis": "The operating margin is 35.6% against a 46.9% peer median. Return on invested capital was 3.4% versus 12.9% for peers. For Affirm Holdings, the margin test is take rate and credit normalisation.",
+      "evidence": [
+        "AFRM operating margin: 35.6%.",
+        "AFRM ROIC: 3.4%.",
+        "AFRM peer median operating margin: 46.9%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "53.9% free-cash-flow margin funds the debate",
+      "thesis": "For Affirm Holdings, free cash flow was $817M on $1.5B of revenue, a 53.9% margin. At 31.2x EV/EBITDA versus a five-year median of 52.7x, the market is paying for the current cash profile and settlement balances and credit losses.",
+      "evidence": [
+        "AFRM free cash flow: $817M.",
+        "AFRM net debt / EBITDA: 9.5x.",
+        "Five-year P/E median: 40.2x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -8.8% over the past year and -14.9% year to date, ending at $63.02. That is 43.3% of the 52-week range. Affirm takes a merchant fee, then decides whether to keep the loan: The largest peak-to-trough drawdown in the available year was -53.6%.",
+      "The price is -13.1% below its 50-day average and -4.3% below its 200-day average. For Affirm Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AFRM 1Y -8.8%; YTD -14.9%; five-year cumulative -45.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $72.56; 200-day average $65.83."
+      },
+      {
+        "title": "Risk",
+        "detail": "AFRM maximum drawdown -53.6%; 52-week range $42.10 to $90.44; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Affirm Holdings's growth engine durable?",
+      "answer": "Revenue compounded at 39.5% from the first to the latest fiscal year, and the latest quarter grew 22.8%. The current-year consensus looks for 31.4% revenue growth and $3.80 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Affirm Holdings can keep growing payment volume and take rate after the latest reported period."
+    },
+    {
+      "question": "Can the 35.6% operating margin hold?",
+      "answer": "The operating margin is -11.3% below the 46.9% peer median. Return on invested capital was 3.4%, against a 12.9% peer median. For Affirm Holdings, the margin test is take rate and credit normalisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 31.2x EV/EBITDA, versus a five-year median of 52.7x, the market is capitalising the current cash flow and a path to payment volume and take rate. For Affirm Holdings, the FCF yield is 4.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

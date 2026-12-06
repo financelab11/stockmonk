@@ -161,5 +161,97 @@ export const ISRG: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Intuitive Surgical is 2 companies in Medical Instruments & Supplies. For Intuitive Surgical, median peer revenue growth was 4.8%, operating margin 4.8% and return on invested capital 1.1%. Intuitive Surgical grew 20.5% and earned 28.4%, a 23.5% margin gap to that peer median.",
+      "Intuitive Surgical's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Intuitive Surgical, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 51.4x trailing earnings and 16.7x EV/EBITDA; Intuitive Surgical trades at 50.3x and 40.0x. For Intuitive Surgical, the competitive test is whether patients, price and patent life can keep the 28.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ISRG grew 20.5% against a 4.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ISRG earned 28.4% against a 4.8% median peer margin and 1.1% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Intuitive Surgical, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "15.3% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 15.3% from the first to the latest fiscal year. Intuitive Surgical gets paid every time a surgeon uses da Vinci: The current-year consensus expects 18.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ISRG revenue CAGR: 15.3%.",
+        "ISRG latest quarter growth: +21.7%.",
+        "Current-year consensus growth: 18.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "28.4% operating margin is the test",
+      "thesis": "The operating margin is 28.4% against a 4.8% peer median. Return on invested capital was 16.9% versus 1.1% for peers. For Intuitive Surgical, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "ISRG operating margin: 28.4%.",
+        "ISRG ROIC: 16.9%.",
+        "ISRG peer median operating margin: 4.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "31.1% free-cash-flow margin funds the debate",
+      "thesis": "For Intuitive Surgical, free cash flow was $3.6B on $11.6B of revenue, a 31.1% margin. At 40.0x EV/EBITDA versus a five-year median of 92.7x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "ISRG free cash flow: $3.6B.",
+        "ISRG net debt / EBITDA: -2.5x.",
+        "Five-year P/E median: 85.2x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -24.4% over the past year and -23.7% year to date, ending at $428.83. That is 36.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -47.8%.",
+      "The price is -9.3% below its 50-day average and 20.7% above its 200-day average. For Intuitive Surgical, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ISRG 1Y -24.4%; YTD -23.7%; five-year cumulative +34.0%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $472.95; 200-day average $355.24."
+      },
+      {
+        "title": "Risk",
+        "detail": "ISRG maximum drawdown -47.8%; 52-week range $328.57 to $603.88; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Intuitive Surgical's growth engine durable?",
+      "answer": "Revenue compounded at 15.3% from the first to the latest fiscal year, and the latest quarter grew 21.7%. The current-year consensus looks for 18.5% revenue growth and $11.25 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Intuitive Surgical can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 28.4% operating margin hold?",
+      "answer": "The operating margin is 23.5% above the 4.8% peer median. Return on invested capital was 16.9%, against a 1.1% peer median. For Intuitive Surgical, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 40.0x EV/EBITDA, versus a five-year median of 92.7x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Intuitive Surgical, the FCF yield is 2.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

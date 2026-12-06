@@ -163,5 +163,97 @@ export const POWI: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Power Integrations is 6 companies in Semiconductors. For Power Integrations, median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. Power Integrations grew 2.3% and earned 8.4%, a -33.4% margin gap to that peer median.",
+      "Power Integrations's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Power Integrations, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Power Integrations trades at 54.3x and 33.7x. For Power Integrations, the competitive test is whether design wins and content per system can keep the 8.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "POWI grew 2.3% against a 45.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "POWI earned 8.4% against a 41.8% median peer margin and 17.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Power Integrations, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Single Reportable is the growth engine",
+      "thesis": "Revenue compounded at 0.9% from the first to the latest fiscal year, with Single Reportable at 100.0% of revenue. The current-year consensus expects 7.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "POWI revenue CAGR: 0.9%.",
+        "POWI latest quarter growth: +5.5%.",
+        "Current-year consensus growth: 7.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "8.4% operating margin is the test",
+      "thesis": "The operating margin is 8.4% against a 41.8% peer median. Return on invested capital was 5.2% versus 17.5% for peers. For Power Integrations, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "POWI operating margin: 8.4%.",
+        "POWI ROIC: 5.2%.",
+        "POWI peer median operating margin: 41.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "20.0% free-cash-flow margin funds the debate",
+      "thesis": "For Power Integrations, free cash flow was $91.4M on $455.9M of revenue, a 20.0% margin. At 33.7x EV/EBITDA versus a five-year median of 24.4x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "POWI free cash flow: $91.4M.",
+        "POWI net debt / EBITDA: -4.5x.",
+        "Five-year P/E median: 37.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +30.5% over the past year and +17.8% year to date, ending at $43.47. That is 18.3% of the 52-week range. Power Integrations sells one chip where a power supply used to need a shelf of parts: The largest peak-to-trough drawdown in the available year was -68.9%.",
+      "The price is -16.1% below its 50-day average and -37.7% below its 200-day average. For Power Integrations, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "POWI 1Y +30.5%; YTD +17.8%; five-year cumulative -53.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $51.81; 200-day average $69.80."
+      },
+      {
+        "title": "Risk",
+        "detail": "POWI maximum drawdown -68.9%; 52-week range $32.81 to $91.18; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Power Integrations's growth engine durable?",
+      "answer": "Revenue compounded at 0.9% from the first to the latest fiscal year, and the latest quarter grew 5.5%. The current-year consensus looks for 7.0% revenue growth and $1.49 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Power Integrations can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 8.4% operating margin hold?",
+      "answer": "The operating margin is -33.4% below the 41.8% peer median. Return on invested capital was 5.2%, against a 17.5% peer median. For Power Integrations, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 33.7x EV/EBITDA, versus a five-year median of 24.4x, the market is capitalising the current cash flow and a path to design wins and content per system. For Power Integrations, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

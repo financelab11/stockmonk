@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const AZN: StockStory = {
   "ticker": "AZN",
-  "kicker": "Pharma & Biotech · Drug Manufacturers - General",
-  "title": "AstraZeneca: A global pharma with oncology",
-  "dek": "AstraZeneca's revenue rose 70.9% to $49.6B, at an 18.7% operating margin. The key risk is patent cliff and pipeline readouts.",
-  "readingMinutes": 10,
+  "kicker": "Drug Manufacturers - General",
+  "title": "AstraZeneca: Global pharma with oncology with oncology",
+  "dek": "$49.6B of revenue, 70.9% growth, 18.7% operating margin. AstraZeneca is a global pharma with oncology, respiratory and rare-disease franchises, so patent timing and pipeline readouts matter more than the quarter.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $49.6B, +70.9% year over year.",
-    "Profitability: 18.7% operating margin and 13.2% net margin.",
-    "Cash: $11.8B free cash flow, a 20.0% margin, against $24.1B of net debt.",
-    "Valuation: 43.1x trailing earnings and no meaningful EV/EBITDA multiple."
+    "AZN growth: revenue +70.9% to $49.6B, with a 15.0% multi-year CAGR.",
+    "AZN profitability: operating margin 18.7%, 10.1% ROIC and 14.6% ROE.",
+    "AZN cash: $11.8B of free cash flow and $24.1B of net debt.",
+    "AZN valuation: P/E 43.1x and EV/EBITDA not meaningful against 29.9x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/901832/000110465926019130/azn-20251231x20f.htm",
   "irUrl": "https://www.astrazeneca.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is AstraZeneca's growth engine durable?",
+      "answer": "Revenue compounded at 15.0% from the first to the latest fiscal year, and the latest quarter grew 11.7%. The current-year consensus looks for 8.0% revenue growth and $10.14 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Oncology launches and pipeline data."
+    },
+    {
+      "question": "Can the 18.7% operating margin hold?",
+      "answer": "The operating margin is 6.2% above the 12.5% peer median. Return on invested capital was 10.1%, against a 7.7% peer median. For AstraZeneca, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For AstraZeneca, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for AstraZeneca is 6 companies in Drug Manufacturers - General. AstraZeneca: Median peer revenue growth was 6.3%, operating margin 12.5% and return on invested capital 7.7%. AstraZeneca grew 70.9% and earned 18.7%, a 6.2% margin gap to that peer median.",
+      "Oncology, respiratory and rare-disease franchises with global scale. For AstraZeneca, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 47.4x trailing earnings and 29.9x EV/EBITDA; AstraZeneca trades at 43.1x and not available. The competitive test is whether patients, price and patent life can keep the 18.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AZN grew 70.9% against a 6.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AZN earned 18.7% against a 12.5% median peer margin and 7.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Oncology, respiratory and rare-disease franchises with global scale."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "15.0% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 15.0% from the first to the latest fiscal year. The current-year consensus expects 8.0% growth, a third-party estimate that assumes Oncology launches and pipeline data.",
+      "evidence": [
+        "AZN revenue CAGR: 15.0%.",
+        "AZN latest quarter growth: +11.7%.",
+        "Current-year consensus growth: 8.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "18.7% operating margin is the test",
+      "thesis": "The operating margin is 18.7% against a 12.5% peer median. Return on invested capital was 10.1% versus 7.7% for peers. Oncology, respiratory and rare-disease franchises with global scale.",
+      "evidence": [
+        "AZN operating margin: 18.7%.",
+        "AZN ROIC: 10.1%.",
+        "AZN peer median operating margin: 12.5%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "20.0% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $11.8B on $49.6B of revenue, a 20.0% margin. For AstraZeneca, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "AZN free cash flow: $11.8B.",
+        "AZN net debt / EBITDA: not available.",
+        "Five-year P/E median: 209.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +1.7% over the past year and +0.5% year to date, ending at $182.13. That is 48.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -26.2%.",
+      "The price is 7.2% above its 50-day average and 32.1% above its 200-day average. For AstraZeneca, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AZN 1Y +1.7%; YTD +0.5%; five-year cumulative +82.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $169.88; 200-day average $137.86."
+      },
+      {
+        "title": "Risk",
+        "detail": "AZN maximum drawdown -26.2%; 52-week range $153.41 to $212.71; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "AstraZeneca's revenue rose 70.9% to $49.6B at an 18.7% operating margin, generating $11.8B of free cash flow. The latest quarter (Q2 FY25) grew 11.7%. The market is already paying for a view; the financials are the check.",
-      "Revenue is reported as one consolidated line. What could lift the return is oncology launches and pipeline data. The thing to watch is patent cliff and pipeline readouts.",
-      "At $182.13, the equity is worth $282.5B, or 43.1x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 60.3% above the 26.9x peer median. The stock is 48% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "AstraZeneca is a global pharma with oncology, respiratory and rare-disease franchises, so patent timing and pipeline readouts matter more than the quarter. Revenue was $49.6B, +70.9% year over year, at a 18.7% operating margin and $11.8B of free cash flow. The latest quarter (Q2 FY25) grew 11.7%.",
+      "AstraZeneca reports a single consolidated revenue line. The operating margin is 18.7% against a 12.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $182.13, the equity is worth $282.5B. 43.1x trailing earnings compare with peer medians of 47.4x and 29.9x. For AstraZeneca, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "AstraZeneca is a global pharma with oncology, respiratory and rare-disease franchises, so patent timing and pipeline readouts matter more than the quarter."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "AstraZeneca PLC, a biopharmaceutical company, focuses on the discovery, development, manufacture, and commercialization of prescription medicines.",
-      "AstraZeneca earned an 80.6% gross margin, and R&D, manufacturing and commercial spend absorbed 62.0% of revenue, leaving an 18.7% operating margin. That is 4.8 points below the peer median of 23.5%.",
-      "Capex is 5.7% of revenue, so the business is asset-light. Net debt is $24.1B. Return on invested capital was 10.1%. That is 4.6 points below the peer median of 14.7%."
+      "AstraZeneca PLC, a biopharmaceutical company, focuses on the discovery, development, manufacture, and commercialization of prescription medicines. The company offers Imjudo, Datroway, Iressa, Tagrisso, Imfinzi, Lynparza, Calquence, Enhertu, Orpathys, Truqap, Zoladex, Faslodex, Crestor, Andexxa, Onglyza, Symlin, XIGDUO XR, Atacand, Atacand HCT, Atacand Plus, Farxiga/Forxiga, Plendil, Modip, Splendil, Munobal, Flodil, Tenormin, Tenormine, Prenormine, Atenol, Zestril, Brilinta/Brilique, Komboglyze, Qtern, Wainua, Byetta, Lokelma, Seloken ZOK, Toprol-XL, Betaloc ZOK, XIGDUO, Accolate, Accoleit, Vanticon, Bricanyl Respules, Eklira Genuair/Tudorza/Bretaris, Pulmicort Turbuhaler, Symbicort Turbuhaler, Airsupra, Bricanyl Turbuhaler, Fasenra, Rhinocort, Tezspire, Bevespi Aerosphere, Daliresp/Daxas, Oxis Turbuhaler, Saphnelo, Breztri Aerosphere, Duaklir Genuair, Pulmicort Respules, and Symbicort pMDI. AstraZeneca reports one consolidated revenue line, so the group margin is the cleanest comparison. ",
+      "For AstraZeneca, the revenue engine is launch uptake, price and patient access. At AZN, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. Gross margin was 80.6% and operating margin 18.7%. Without a segment split at AstraZeneca, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "AstraZeneca reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 80.6%, operating margin 18.7%. R&D, manufacturing and commercial spend are the bridge between the two."
+        "detail": "AZN operating margin 18.7%; R&D, manufacturing and commercial spend are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 5.7% of revenue; $24.1B of net debt; ROIC 10.1%."
+        "detail": "AZN capex was 5.7% of revenue; $24.1B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Revenue depends on a small number of programmes, patent life and payer coverage. The edge is oncology, respiratory and rare-disease franchises with global scale.",
-      "The operating margin is 18.7%, 4.8 points below the peer median of 23.5%. What matters is whether new revenue carries the same margin as the base."
+      "For AstraZeneca, the mix is one consolidated revenue line. At AZN, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Gross margin was 80.6%, leaving 18.7% at the operating line.",
+      "Oncology, respiratory and rare-disease franchises with global scale. AstraZeneca: Return on invested capital was 10.1%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 15.0% a year from FY2018 to FY2025. The latest quarter (Q2 FY25) grew 11.7% year over year. The current-year consensus looks for $63.4B of revenue and $10.14 of EPS.",
-      "The next leg depends on oncology launches and pipeline data. For AstraZeneca, revenue growth is only worth paying for if the patent runway and launch curve support it."
+      "Revenue compounded at 15.0% from the first to the latest fiscal year for AstraZeneca. The latest quarter (Q2 FY25) grew 11.7%. The current-year consensus looks for 8.0% revenue growth and $10.14 of EPS.",
+      "AstraZeneca reports one consolidated revenue line. Oncology launches and pipeline data.",
+      "The next evidence is the reported revenue run rate of $49.6B against the 15.0% historical CAGR and the +1.7% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Launch execution",
-        "detail": "New therapies need payer coverage, prescriber adoption and manufacturing scale. Revenue growth is 70.9%."
+        "title": "Base",
+        "detail": "Revenue $49.6B and 70.9% TTM growth."
       },
       {
-        "title": "Pipeline readouts",
-        "detail": "Late-stage data can extend the growth runway or reset it. The operating margin is 18.7%."
+        "title": "Quarter",
+        "detail": "Q2 FY25 growth +11.7%."
       },
       {
-        "title": "Patent duration",
-        "detail": "The remaining exclusivity period determines how long the cash flow lasts. Return on invested capital is 10.1%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 8.0%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 15.3% in FY2018 to 23.4% in FY2025. The trailing operating margin is 18.7%, the net margin is 13.2%, and diluted EPS is $4.21.",
-      "Return on equity of 14.6% and return on invested capital of 10.1% are close enough that operating performance explains most of the return. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $22.1B in FY2018 to $58.7B in FY2025. The operating margin expanded from 15.3% to 23.4%. The latest quarter (Q2 FY25) grew 11.7% and earned 24.3%.",
+      "Net margin was 13.2%, and diluted EPS was $4.21, +902.4% year over year. AstraZeneca: Stock-based compensation was 1.2% of revenue, part of the gap between operating and free cash flow. AZN cash conversion was 1.0%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $49.6B and the latest quarter grew 11.7%; the operating margin of 18.7% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $49.6B and 70.9% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 80.6%, operating 18.7%, net 13.2%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 14.6% and ROIC 10.1%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The cash statement was $11.8B, or 20.0% of revenue. Operating cash flow covered 142.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 5.7% of revenue, which is low relative to the revenue base.",
-      "Net debt is $24.1B. The maturity profile and interest cover determine how much flexibility the balance sheet leaves. Leverage is only a problem if the cash flow cannot service it through a downturn."
+      "AstraZeneca generated $11.8B, a 20.0% margin. Capital expenditure was $2.8B, or 4.8% of revenue. AstraZeneca: Operating cash flow covered 142.4% of net income, which is the first test of earnings quality.",
+      "Net debt is $24.1B. AstraZeneca bought back 0.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is cash runway and milestone payments: the 20.0% FCF margin and $24.1B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "AZN FCF $11.8B and FCF margin 20.0%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "AZN $24.1B of net debt; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "AZN capex $2.8B; buybacks $521M; dividends $5B."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $182.13, the shares trade at 43.1x trailing earnings and no meaningful EV/EBITDA multiple, with a 4.2% free-cash-flow yield. The earnings yield is 2.3%. The earnings multiple is 60.3% above the 26.9x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 43.1x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 47.4x and 29.9x. The five-year P/E range is 34.4x to 390.6x, with a median of 209.4x. ",
+      "On the current-year consensus EPS of $10.14, the shares trade at 18.0x, which is a third-party estimate rather than a company forecast. For AstraZeneca, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.2% and the earnings yield is 2.3%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "AZN P/E 43.1x; EV/EBITDA not meaningful; EV/Sales 6.2x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 209.4x; EV/EBITDA median not available."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 4.2%; forward P/E 18.0x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the third-party consensus carry a mean target of $209.34, 14.9% above the latest close. The range runs from $158.00 to $240.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $63.4B of revenue and $10.14 of EPS. EPS estimates are down 0.2% over 30 days and up 0.8% over 90 days. That implies 27.9% growth from the trailing base."
+      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $209.34, with a range of $158.00 to $240.00. That is the third-party view for AstraZeneca dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $63.4B of revenue and $10.14 of EPS, implying 8.0% revenue growth. The next fiscal year is $67.4B and $11.26. EPS estimates are -0.2% over 30 days and +0.8% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 4.2% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "AZN target range $158.00 to $240.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "AZN 30-day EPS revision -0.2%; 90-day +0.8%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "12 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is oncology launches and pipeline data versus patent cliff and pipeline readouts.",
+    "intro": "AstraZeneca's thesis is exposed to clinical readouts, regulatory approval and payer access. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Patent cliff and pipeline readouts",
         "severity": "High",
-        "detail": "The main risk is patent cliff and pipeline readouts.",
-        "watch": "Trial endpoints and readout timing."
+        "detail": "Patent cliff and pipeline readouts.",
+        "watch": "Oncology launches and pipeline data."
       },
       {
-        "title": "Patent cliff",
-        "severity": "High",
-        "detail": "Loss of exclusivity can reset revenue faster than a new launch replaces it.",
-        "watch": "Patent expiry schedule and generic entry."
-      },
-      {
-        "title": "Pricing and reimbursement",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Payer coverage and drug-pricing rules can cap revenue per patient.",
-        "watch": "Net price, payer mix and policy changes."
+        "detail": "The 43.1x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.2% FCF yield and the peer multiple spread for AZN."
       },
       {
-        "title": "Competition",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "A better or cheaper therapy can take share quickly.",
-        "watch": "Competitor data and launch timing."
+        "detail": "At AZN, R&D, manufacturing and commercial spend can move faster than pricing; the current 18.7% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Manufacturing and safety",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $24.1B. For AstraZeneca, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Clinical or regulatory failure",
         "severity": "Medium",
-        "detail": "Supply or safety issues can limit a launch.",
-        "watch": "Supply disclosures and adverse events."
+        "detail": "For AstraZeneca, A trial miss or a regulatory delay can remove a large part of the pipeline value and the launch case. The current revenue base is $49.6B.",
+        "watch": "AZN: Trial endpoints, regulatory filings and label breadth."
       }
     ],
     "watchlist": [
       {
-        "title": "Launch metrics",
-        "detail": "Prescriptions, payer coverage and inventory reveal the real launch curve."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 15.0% historical CAGR and the current consensus."
       },
       {
-        "title": "Patent timing",
-        "detail": "The next loss-of-exclusivity date is the hard constraint on the cash flow."
+        "title": "Margin evidence",
+        "detail": "Track the 18.7% operating margin and launch curve versus R&D and SG&A."
       },
       {
-        "title": "Pipeline readouts",
-        "detail": "Late-stage data is the main driver of the out-year value."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $11.8B and net debt/EBITDA of not available."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on growth and the durability of 18.7% margins. The weak link is profitability.",
-      "What would change the view is return on invested capital rising above 12.1%, not a single quarter. The key exposure is patent cliff and pipeline readouts.",
-      "The scorecard puts the composite at 68/100. Focus on the growth-to-profitability spread rather than the average."
+      "AstraZeneca combines 70.9% revenue growth, 18.7% operating margin and $11.8B of free cash flow. For AZN, the evidence supports a profitable business with no meaningful EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "The catalyst to watch is Oncology launches and pipeline data. For AstraZeneca, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "When does the largest patent expire?",
-      "What does a negative trial leave behind?",
-      "How broad is the reimbursement label?",
-      "How much of the valuation is the pipeline?"
+      "AZN: does 70.9% growth persist after the latest quarter?",
+      "What happens to the 18.7% margin if R&D, manufacturing and commercial spend rises?",
+      "AZN: what does the not available EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

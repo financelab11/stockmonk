@@ -150,6 +150,22 @@ orange is reserved for primary actions, selection and the tape accent.
   URL-backed so filtered views can be shared.
 - Archived coverage stays in the library and is labelled.
 
+### Research report
+
+- The article is a report, not a feed: a company header, executive summary,
+  business economics, industry position, three thesis pillars, financial
+  performance, cash flow, valuation/expectations, technical positioning, risks
+  and conclusion.
+- Desktop uses a sticky 190px section rail with scrollspy active state; mobile
+  uses a sticky section strip under the header plus an expandable index.
+- Charts sit beside the discussion they support: segment mix in business,
+  quarterly revenue and margins in financial performance, cash flow in cash,
+  multiple history and peer tables in valuation, drawdown and return evidence
+  in technical.
+- Every factor evidence panel names the score, coverage, inputs, period, value
+  and points, and links to the full `/stocks/{ticker}/scores` page. Scores are
+  descriptive and never presented as a rating.
+
 ### Markets
 
 - Heatmap tiles carry company logos where the tile has room, ticker and return;

@@ -73,3 +73,7 @@ resolves `--font-mono` to Instrument Sans; Stockmonk mirrors that stack.
    screener instead of competing with the editorial surface.
 7. **No fabricated market data.** The Stockmonk universe is the source for every
    quote, sector median and heatmap tile.
+8. **Research is evidence-led, not a template.** The playbook's macro-to-micro
+   sequencing, three-pillar thesis, chart-per-claim and risk taxonomy are
+   adapted without its ratings or price targets: Stockmonk stays descriptive
+   and attributes all consensus.

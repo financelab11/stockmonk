@@ -10,7 +10,7 @@ export const COP: StockStory = {
     "The third quarter earned $3.34 per share at a 34.8% operating margin on $17.2B of revenue, far above Q4 FY25's 19.7%.",
     "FY2025 revenue was roughly 50% above FY2021 but net income was about unchanged, because the net margin fell from 23.4% to 15.4%.",
     "Free cash flow and capex are not reported for recent years, so cash conversion has to be read from $19.8B of operating cash flow and $13.3B of net debt.",
-    "At {{pe}} earnings and {{evEbitda}} EV/EBITDA the shares are cheaper than ExxonMobil and Chevron despite a 29.4% operating margin that beats both."
+    "At 14.2x earnings and 6.0x EV/EBITDA the shares are cheaper than ExxonMobil and Chevron despite a 29.4% operating margin that beats both."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001163165&type=&dateb=&owner=include&count=40",
@@ -18,7 +18,7 @@ export const COP: StockStory = {
     "paragraphs": [
       "ConocoPhillips earned $3.34 per share in the third quarter of 2026 at a 34.8% operating margin, almost double the $1.78 of the first quarter. Revenue was $17.2B, down from $18.1B in Q2 but well above the $11.4B of Q4 FY25, when the margin was 19.7%. The move is the oil price applied to a fixed cost base: once the wells and platforms exist, the cash cost of another barrel is small, so a modest revenue move produces a large margin move. Nothing about the asset base changed across those quarters.",
       "The portfolio is 79.9% Lower 48, 10.9% Alaska and 10.8% Canada by segment revenue, which makes it a US shale and conventional producer with a small international overlay. Each field has a decline curve, so a large part of the capital budget replaces produced barrels before it adds any. The quality of the rock sets the cost per barrel, and the cost per barrel sets how much of a price move reaches the shareholder.",
-      "The valuation is a mid-cycle argument. The market values ConocoPhillips at {{marketCap}}, or {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA, against 15.9x and 7.8x for ExxonMobil and 15.0x and 6.2x for Chevron. The discount is not a comment on asset quality; it is the market's view that a pure upstream has no downstream hedge when the price falls. The 2.7% dividend is the only part of the return that does not depend on the oil price."
+      "The valuation is a mid-cycle argument. The market values ConocoPhillips at $163.7B, or 14.2x trailing earnings and 6.0x EV/EBITDA, against 15.9x and 7.8x for ExxonMobil and 15.0x and 6.2x for Chevron. The discount is not a comment on asset quality; it is the market's view that a pure upstream has no downstream hedge when the price falls. The 2.7% dividend is the only part of the return that does not depend on the oil price."
     ],
     "quote": "ConocoPhillips sells the same barrel at the market price and keeps whatever the rock costs less, so the oil price is the whole story."
   },
@@ -84,7 +84,7 @@ export const COP: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The market values ConocoPhillips at {{marketCap}}, or {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA. The peer medians are 15.4x and 7.0x, so the discount is about 1.8 turns on earnings and 1.2 on EBITDA. Free cash flow is not reported, so there is no P/FCF multiple or free-cash-flow yield to compare. On the FY2027 estimate of $11.50 the multiple is about 11.6x, which is where a price-taker usually trades mid-cycle.",
+      "The market values ConocoPhillips at $163.7B, or 14.2x trailing earnings and 6.0x EV/EBITDA. The peer medians are 15.4x and 7.0x, so the discount is about 1.8 turns on earnings and 1.2 on EBITDA. Free cash flow is not reported, so there is no P/FCF multiple or free-cash-flow yield to compare. On the FY2027 estimate of $11.50 the multiple is about 11.6x, which is where a price-taker usually trades mid-cycle.",
       "The discount to ExxonMobil and Chevron is the market's price for purity. ConocoPhillips has a 29.4% operating margin and a 12.9% return on capital, both better than ExxonMobil's 14.0% margin and 14.0% return, yet it trades at 13.6x against 15.9x. The difference is that a pure upstream has no refining spread to cushion a fall in crude, so the earnings are more volatile and deserve a lower multiple.",
       "What would justify a higher multiple is a lower cost per barrel and a longer inventory of high-return drilling locations, which would make the mid-cycle earnings base higher. What would break the current one is a sustained fall in crude: with no downstream hedge, a 20% decline in realisations flows almost directly into operating income. The 2.7% dividend and 0.5x leverage provide time, not protection."
     ]
@@ -158,5 +158,97 @@ export const COP: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for ConocoPhillips is 6 companies in Oil & Gas E&P. Median peer revenue growth was 28.5%, operating margin 32.3% and return on invested capital 9.8%. ConocoPhillips grew 13.1% and earned 29.4%, a -2.9% margin gap to that peer median.",
+      "ConocoPhillips's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For ConocoPhillips, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 13.1x trailing earnings and 6.1x EV/EBITDA; ConocoPhillips trades at 14.2x and 6.0x. The competitive test is whether production, realised price and differentials can keep the 29.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "COP grew 13.1% against a 28.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "COP earned 29.4% against a 32.3% median peer margin and 9.8% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For ConocoPhillips, the industry is commodity prices, OPEC supply and global demand; the evidence is realised price and cash cost."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Lower Forty Eight is the growth engine",
+      "thesis": "Revenue compounded at 5.2% from the first to the latest fiscal year, with Lower Forty Eight at 79.9% of revenue. The current-year consensus expects 23.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "COP revenue CAGR: 5.2%.",
+        "COP latest quarter growth: +29.0%.",
+        "Current-year consensus growth: 23.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "29.4% operating margin is the test",
+      "thesis": "The operating margin is 29.4% against a 32.3% peer median. Return on invested capital was 12.9% versus 9.8% for peers. For ConocoPhillips, the margin test is realised price and cash cost.",
+      "evidence": [
+        "COP operating margin: 29.4%.",
+        "COP ROIC: 12.9%.",
+        "COP peer median operating margin: 32.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "ConocoPhillips: Book value and returns are the valuation anchors",
+      "thesis": "Free cash flow was not available on $60.2B of revenue, a not meaningful margin. At 6.0x EV/EBITDA versus a five-year median of 7.1x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "evidence": [
+        "COP free cash flow: not available.",
+        "COP net debt / EBITDA: 0.5x.",
+        "Five-year P/E median: 9.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +57.8% over the past year and +47.3% year to date, ending at $138.48. That is 76.0% of the 52-week range. ConocoPhillips: The largest peak-to-trough drawdown in the available year was -63.2%.",
+      "The price is 27.4% above its 50-day average and 48.9% above its 200-day average. For ConocoPhillips, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "COP 1Y +57.8%; YTD +47.3%; five-year cumulative +139.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $108.66; 200-day average $93.03."
+      },
+      {
+        "title": "Risk",
+        "detail": "COP maximum drawdown -63.2%; 52-week range $88.58 to $154.28; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is ConocoPhillips's growth engine durable?",
+      "answer": "Revenue compounded at 5.2% from the first to the latest fiscal year, and the latest quarter grew 29.0%. The current-year consensus looks for 23.4% revenue growth and $11.98 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether ConocoPhillips can keep growing production, realised price and differentials after the latest reported period."
+    },
+    {
+      "question": "Can the 29.4% operating margin hold?",
+      "answer": "The operating margin is -2.9% below the 32.3% peer median. Return on invested capital was 12.9%, against a 9.8% peer median. For ConocoPhillips, the margin test is realised price and cash cost, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 6.0x EV/EBITDA, versus a five-year median of 7.1x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For ConocoPhillips, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

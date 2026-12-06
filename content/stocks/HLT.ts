@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const HLT: StockStory = {
   "ticker": "HLT",
-  "kicker": "Consumer Retail & Leisure · Lodging",
-  "title": "Hilton Worldwide Holdings: An asset-light hotel franchisor",
-  "dek": "Hilton Worldwide Holdings' revenue rose 8.1% to $12.7B, at a 24.0% operating margin. The key risk is revPAR and unit growth.",
-  "readingMinutes": 10,
+  "kicker": "Lodging",
+  "title": "Hilton Worldwide Holdings: System growth — 8.1% growth at 24.0% margin",
+  "dek": "$12.7B of revenue, 8.1% growth, 24.0% operating margin. Hilton is an asset-light hotel franchisor, so system growth, revenue per available room and unit economics drive fee income.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $12.7B, +8.1% year over year.",
-    "Profitability: 24.0% operating margin and 13.4% net margin.",
-    "Cash: $1.9B free cash flow, a 15.2% margin, against $12B of net debt.",
-    "Valuation: 48.3x trailing earnings and 29.0x EV/EBITDA."
+    "HLT growth: revenue +8.1% to $12.7B, with a 4.4% multi-year CAGR.",
+    "HLT profitability: operating margin 24.0%, 35.9% ROIC and -25.8% ROE.",
+    "HLT cash: $1.9B of free cash flow and $12B of net debt.",
+    "HLT valuation: P/E 48.3x and EV/EBITDA 29.0x against 25.2x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000007/hlt-20251231.htm",
   "irUrl": "https://www.hilton.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Hilton Worldwide Holdings's growth engine durable?",
+      "answer": "Revenue compounded at 4.4% from the first to the latest fiscal year, and the latest quarter grew 6.6%. The current-year consensus looks for 7.8% revenue growth and $9.14 of EPS, which is a third-party estimate rather than company guidance. Hilton Worldwide Holdings: The catalyst to watch is System growth and loyalty."
+    },
+    {
+      "question": "Can the 24.0% operating margin hold?",
+      "answer": "The operating margin is 8.2% above the 15.8% peer median. Return on invested capital was 35.9%. For Hilton Worldwide Holdings, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 29.0x EV/EBITDA, versus a five-year median of 25.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. Hilton Worldwide Holdings: The FCF yield is 2.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Hilton Worldwide Holdings is 1 company in Lodging. Median peer revenue growth was 5.8%, operating margin 15.8% and return on invested capital not available. Hilton Worldwide Holdings grew 8.1% and earned 24.0%, a 8.2% margin gap to that peer median.",
+      "Hilton brand and loyalty. For Hilton Worldwide Holdings, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 40.9x trailing earnings and 25.2x EV/EBITDA; Hilton Worldwide Holdings trades at 48.3x and 29.0x. The competitive test is whether traffic, basket and price can keep the 24.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "HLT grew 8.1% against a 5.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "HLT earned 24.0% against a 15.8% median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Hilton brand and loyalty."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Corporate / other is the growth engine",
+      "thesis": "Revenue compounded at 4.4% from the first to the latest fiscal year, with Corporate / other at 60.1% of revenue. The current-year consensus expects 7.8% growth, a third-party estimate that assumes System growth and loyalty.",
+      "evidence": [
+        "HLT revenue CAGR: 4.4%.",
+        "HLT latest quarter growth: +6.6%.",
+        "Current-year consensus growth: 7.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "24.0% operating margin is the test",
+      "thesis": "The operating margin is 24.0% against a 15.8% peer median. Return on invested capital was 35.9%. Hilton brand and loyalty.",
+      "evidence": [
+        "HLT operating margin: 24.0%.",
+        "HLT ROIC: 35.9%.",
+        "HLT peer median operating margin: 15.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "15.2% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $1.9B on $12.7B of revenue, a 15.2% margin. At 29.0x EV/EBITDA versus a five-year median of 25.2x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "HLT free cash flow: $1.9B.",
+        "HLT net debt / EBITDA: 3.7x.",
+        "Five-year P/E median: 42.2x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +30.5% over the past year and +26.1% year to date, ending at $368.85. That is 89.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -27.6%.",
+      "The price is 16.2% above its 50-day average and 63.7% above its 200-day average. For Hilton Worldwide Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "HLT 1Y +30.5%; YTD +26.1%; five-year cumulative +187.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $317.30; 200-day average $225.25."
+      },
+      {
+        "title": "Risk",
+        "detail": "HLT maximum drawdown -27.6%; 52-week range $267.19 to $381.34; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Hilton Worldwide Holdings' revenue rose 8.1% to $12.7B at a 24.0% operating margin, generating $1.9B of free cash flow. The latest quarter (Q3 FY26) grew 6.6%.",
-      "Corporate / other is 60.1% of revenue and Managementand Franchise is 29.7%. The US is the largest geography at 79.1% of revenue. The catalyst is system growth and loyalty. The exposure is revPAR and unit growth.",
-      "At $368.85, the equity is worth $82.1B, or 48.3x trailing earnings and 29.0x EV/EBITDA. The earnings multiple is 18.2% above the 40.9x peer median. The stock is 89% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "Hilton is an asset-light hotel franchisor, so system growth, revenue per available room and unit economics drive fee income. Revenue was $12.7B, +8.1% year over year, at a 24.0% operating margin and $1.9B of free cash flow. The latest quarter (Q3 FY26) grew 6.6%.",
+      "Corporate / other at 60.1%, Managementand Franchise at 29.7% and Ownership at 10.2%. The US is 79.1% of revenue. The operating margin is 24.0% against a 15.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $368.85, the equity is worth $82.1B. 48.3x trailing earnings and 29.0x EV/EBITDA compare with peer medians of 40.9x and 25.2x. The 29.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Hilton is an asset-light hotel franchisor, so system growth, revenue per available room and unit economics drive fee income."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Hilton Worldwide Holdings Inc., a hospitality company, engages in managing, franchising, and leasing hotels and resorts.",
-      "Hilton Worldwide Holdings does not report a product gross margin; labor, food, fuel and property costs sit inside the operating line, leaving a 24.0% operating margin. That is 8.2 points above the peer median of 15.8%.",
-      "Capital spending runs at 0.8% of revenue, which is low relative to the revenue base. Net debt is $12B, or 3.7x EBITDA. Return on invested capital was 35.9%. "
+      "Hilton Worldwide Holdings Inc. , a hospitality company, engages in managing, franchising, and leasing hotels and resorts. The reported mix is Corporate / other at 60.1%, Managementand Franchise at 29.7% and Ownership at 10.2%. On geography, United States is 79.1% and Non-US is 20.9%.",
+      "For Hilton Worldwide Holdings, the revenue engine is traffic, basket size and pricing. At HLT, cost of goods, occupancy and marketing determine how much of each revenue dollar reaches the operating line. The operating margin was 24.0%. Corporate / other is the largest segment at 60.1% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Corporate / other at 60.1%, Managementand Franchise at 29.7% and Ownership at 10.2%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Corporate / other at 60.1%, Managementand Franchise at 29.7% and Ownership at 10.2%. The largest segment is 60.1% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Operating margin 24.0%. Labor, food, fuel and property costs are the main cost line, so the margin depends on spreading the cost base over more revenue."
+        "detail": "HLT operating margin 24.0%; cost of goods, occupancy and marketing are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 0.8% of revenue; $12B of net debt; ROIC 35.9%."
+        "detail": "HLT capex was 0.8% of revenue; $12B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Occupancy, ticket pricing and capacity drive revenue; labor and fuel drive the cost. The edge is hilton brand and loyalty.",
-      "The operating margin is 24.0%, 8.2 points above the peer median of 15.8%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "The mix is Corporate / other at 60.1%, Managementand Franchise at 29.7% and Ownership at 10.2%. At HLT, traffic, basket size and pricing drive the top line while cost of goods, occupancy and marketing decide how much reaches the operating line. Operating margin was 24.0%.",
+      "Hilton brand and loyalty. Return on invested capital was 35.9%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 4.4% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 6.6% year over year. The current-year consensus looks for $13B of revenue and $9.14 of EPS.",
-      "The next leg depends on system growth and loyalty. For Hilton Worldwide Holdings, demand growth is only worth paying for if pricing covers labor and capacity costs."
+      "Revenue compounded at 4.4% from the first to the latest fiscal year for Hilton Worldwide Holdings. The latest quarter (Q3 FY26) grew 6.6%. The current-year consensus looks for 7.8% revenue growth and $9.14 of EPS.",
+      "Corporate / other is 60.1% of revenue and the largest source of incremental growth. System growth and loyalty.",
+      "The next evidence is the reported revenue run rate of $12.7B against the 4.4% historical CAGR and the +30.5% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Demand and occupancy",
-        "detail": "Bookings, passenger counts or room nights determine how much capacity is used. Revenue growth is 8.1%."
+        "title": "Base",
+        "detail": "Revenue $12.7B and 8.1% TTM growth."
       },
       {
-        "title": "Pricing and yield",
-        "detail": "Ticket, room or menu pricing determines revenue per unit of capacity. The operating margin is 24.0%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +6.6%."
       },
       {
-        "title": "Unit and capacity growth",
-        "detail": "New ships, rooms or restaurants expand the base but carry fixed costs and execution risk. Return on invested capital is 35.9%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 7.8%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 16.1% in FY2018 to 22.4% in FY2025. The trailing operating margin is 24.0%, the net margin is 13.4%, and diluted EPS is $7.41, up 7.4% year over year.",
-      "Return on equity is negative because the equity base is negative; the 35.9% return on invested capital is the operating measure that matters. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $8.9B in FY2018 to $12B in FY2025. The operating margin expanded from 16.1% to 22.4%. The latest quarter (Q3 FY26) grew 6.6% and earned 27.3%.",
+      "Net margin was 13.4%, and diluted EPS was $7.41, +7.4% year over year. Hilton Worldwide Holdings: Stock-based compensation was 1.4% of revenue, part of the gap between operating and free cash flow. HLT cash conversion was 0.3%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $12.7B and the latest quarter grew 6.6%; the operating margin of 24.0% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $12.7B and 8.1% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating 24.0%, net 13.4%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE -25.8% and ROIC 35.9%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was $1.9B, or 15.2% of revenue. Operating cash flow covered 146.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.8% of revenue, which is low relative to the revenue base.",
-      "Net debt is $12B, or 3.7x EBITDA. Interest cover is 4.4x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
+      "Hilton Worldwide Holdings generated $1.9B, a 15.2% margin. Capital expenditure was $101M, or 0.8% of revenue. Hilton Worldwide Holdings: Operating cash flow covered 146.1% of net income, which is the first test of earnings quality.",
+      "Net debt is $12B, or 3.7x EBITDA. Interest cover was 4.4x. Hilton Worldwide Holdings bought back 3.9% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is inventory and working capital: the 15.2% FCF margin and $12B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "HLT FCF $1.9B and FCF margin 15.2%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "HLT $12B of net debt; net debt/EBITDA 3.7x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "HLT capex $101M; buybacks $3.2B; dividends $143M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $368.85, the shares trade at 48.3x trailing earnings and 29.0x EV/EBITDA, with a 2.4% free-cash-flow yield. The earnings yield is 2.1%. The earnings multiple is 18.2% above the 40.9x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 48.3x trailing earnings and 29.0x EV/EBITDA, versus peer medians of 40.9x and 25.2x. The five-year P/E range is 28.6x to 822.3x, with a median of 42.2x. On EV/EBITDA the stock is 15.0% above the peer median.",
+      "On the current-year consensus EPS of $9.14, the shares trade at 40.3x, which is a third-party estimate rather than a company forecast. 29.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.4% and the earnings yield is 2.1%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "HLT P/E 48.3x; EV/EBITDA 29.0x; EV/Sales 7.4x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 42.2x; EV/EBITDA median 25.2x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 2.4%; forward P/E 40.3x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts in the third-party consensus carry a mean target of $375.48, 1.8% above the latest close. The range runs from $275.00 to $425.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $13B of revenue and $9.14 of EPS. EPS estimates are up 1.0% over 30 days and up 1.1% over 90 days. That implies 2.2% growth from the trailing base."
+      "27 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $375.48, with a range of $275.00 to $425.00. That is the third-party view for Hilton Worldwide Holdings dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $13B of revenue and $9.14 of EPS, implying 7.8% revenue growth. The next fiscal year is $14.1B and $10.45. EPS estimates are +1.0% over 30 days and +1.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 29.0x EV/EBITDA and 2.4% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "HLT target range $275.00 to $425.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "HLT 30-day EPS revision +1.0%; 90-day +1.1%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "27 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is system growth and loyalty versus revPAR and unit growth.",
+    "intro": "Hilton Worldwide Holdings's thesis is exposed to consumer spending, channel shift and promotional intensity. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "RevPAR and unit growth",
         "severity": "High",
-        "detail": "The main risk is revPAR and unit growth.",
-        "watch": "Bookings, occupancy and average spend."
+        "detail": "RevPAR and unit growth.",
+        "watch": "System growth and loyalty."
       },
       {
-        "title": "Cost inflation",
+        "title": "Multiple compression",
+        "severity": "Medium",
+        "detail": "The 48.3x trailing earnings and 29.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.4% FCF yield and the peer multiple spread for HLT."
+      },
+      {
+        "title": "Margin and cost pressure",
+        "severity": "Medium",
+        "detail": "At HLT, cost of goods, occupancy and marketing can move faster than pricing; the current 24.0% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
+      },
+      {
+        "title": "Balance-sheet flexibility",
         "severity": "High",
-        "detail": "Labor, fuel and food costs can rise faster than pricing.",
-        "watch": "Unit cost, fuel hedges and wage rates."
+        "detail": "Net debt is $12B, or 3.7x EBITDA. For Hilton Worldwide Holdings, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
       },
       {
-        "title": "Capacity",
+        "title": "Consumer trade-down",
         "severity": "Medium",
-        "detail": "New supply can weaken pricing if demand does not keep up.",
-        "watch": "Capacity growth and occupancy."
-      },
-      {
-        "title": "Competition",
-        "severity": "Medium",
-        "detail": "New entrants and alternative destinations or formats can take share.",
-        "watch": "Market share and pricing trends."
-      },
-      {
-        "title": "Valuation",
-        "severity": "Medium",
-        "detail": "Leisure multiples assume demand holds through the cycle.",
-        "watch": "Forward bookings and margin guidance."
+        "detail": "For Hilton Worldwide Holdings, A weaker consumer can shift spending to lower-price alternatives and force higher promotion. The current revenue base is $12.7B.",
+        "watch": "HLT: Traffic, average basket and promotional penetration."
       }
     ],
     "watchlist": [
       {
-        "title": "Occupancy",
-        "detail": "Utilisation shows whether capacity is being absorbed."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 4.4% historical CAGR and the current consensus."
       },
       {
-        "title": "Pricing",
-        "detail": "Revenue per room, passenger or cover is the cleanest demand signal."
+        "title": "Margin evidence",
+        "detail": "Track the 24.0% operating margin and gross margin and markdown discipline."
       },
       {
-        "title": "Unit growth",
-        "detail": "New capacity only creates value if it earns its cost of capital."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $1.9B and net debt/EBITDA of 3.7x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on profitability and the durability of 24.0% margins. $12B of net debt is the weak link.",
-      "What would change the view is leverage falling below 3.2x EBITDA, not a single quarter. The key exposure is revPAR and unit growth.",
-      "The composite of 41/100 blends a strong profitability reading with a weak balance sheet one; the gap is the story."
+      "Hilton Worldwide Holdings combines 8.1% revenue growth, 24.0% operating margin and $1.9B of free cash flow. The evidence supports a profitable business at a 29.0x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "Hilton Worldwide Holdings: The catalyst to watch is System growth and loyalty. (2) For Hilton Worldwide Holdings, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "Is demand growing or is capacity being added?",
-      "How much pricing power remains if the consumer slows?",
-      "What does a higher labor or fuel cost do to the margin?",
-      "Do new units earn the same returns as the base?"
+      "HLT: does 8.1% growth persist after the latest quarter?",
+      "What happens to the 24.0% margin if cost of goods, occupancy and marketing rises?",
+      "HLT: what does the 29.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -161,5 +161,97 @@ export const UBER: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Uber Technologies is 6 companies in Software - Application. For Uber Technologies, median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. Uber Technologies grew 13.9% and earned 12.4%, a -15.7% margin gap to that peer median.",
+      "Uber Technologies's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Uber Technologies, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; Uber Technologies trades at 38.8x and 17.9x. For Uber Technologies, the competitive test is whether seats, usage and renewals can keep the 12.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "UBER grew 13.9% against a 15.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "UBER earned 12.4% against a 28.2% median peer margin and 15.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Uber Technologies, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Mobility is the growth engine",
+      "thesis": "Revenue compounded at 25.8% from the first to the latest fiscal year, with Mobility at 57.0% of revenue. The current-year consensus expects 11.1% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "UBER revenue CAGR: 25.8%.",
+        "UBER latest quarter growth: +9.6%.",
+        "Current-year consensus growth: 11.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "12.4% operating margin is the test",
+      "thesis": "Uber keeps a slice of every trip, and the slice is getting thinner: The operating margin is 12.4% against a 28.2% peer median. Return on invested capital was 12.1% versus 15.5% for peers. For Uber Technologies, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "UBER operating margin: 12.4%.",
+        "UBER ROIC: 12.1%.",
+        "UBER peer median operating margin: 28.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "18.4% free-cash-flow margin funds the debate",
+      "thesis": "For Uber Technologies, free cash flow was $10.4B on $56.5B of revenue, a 18.4% margin. At 17.9x EV/EBITDA versus a five-year median of 78.2x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "UBER free cash flow: $10.4B.",
+        "UBER net debt / EBITDA: 0.7x.",
+        "Five-year P/E median: 43.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -23.9% over the past year and -20.5% year to date, ending at $65.84. That is 8.6% of the 52-week range. Uber keeps a slice of every trip, and the slice is getting thinner: The largest peak-to-trough drawdown in the available year was -35.1%.",
+      "The price is -8.3% below its 50-day average and -14.7% below its 200-day average. For Uber Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "UBER 1Y -23.9%; YTD -20.5%; five-year cumulative +82.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $71.79; 200-day average $77.15."
+      },
+      {
+        "title": "Risk",
+        "detail": "UBER maximum drawdown -35.1%; 52-week range $63.29 to $92.78; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Uber Technologies's growth engine durable?",
+      "answer": "Revenue compounded at 25.8% from the first to the latest fiscal year, and the latest quarter grew 9.6%. The current-year consensus looks for 11.1% revenue growth and $2.57 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Uber Technologies can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 12.4% operating margin hold?",
+      "answer": "The operating margin is -15.7% below the 28.2% peer median. Return on invested capital was 12.1%, against a 15.5% peer median. For Uber Technologies, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 17.9x EV/EBITDA, versus a five-year median of 78.2x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Uber Technologies, the FCF yield is 7.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

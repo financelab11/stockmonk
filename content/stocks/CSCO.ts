@@ -161,5 +161,97 @@ export const CSCO: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Cisco Systems is 3 companies in Communication Equipment. For Cisco Systems, median peer revenue growth was 103.2%, operating margin 12.3% and return on invested capital 9.5%. Cisco Systems grew 11.8% and earned 24.3%, a 12.0% margin gap to that peer median.",
+      "Cisco Systems's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For Cisco Systems, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 59.9x trailing earnings and 47.6x EV/EBITDA; Cisco Systems trades at 29.2x and 25.1x. For Cisco Systems, the competitive test is whether unit volumes and product mix can keep the 24.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CSCO grew 11.8% against a 103.2% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CSCO earned 24.3% against a 12.3% median peer margin and 9.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Cisco Systems, the industry is product refresh cycles, component supply and enterprise demand; the evidence is gross margin and operating leverage."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Americas is the growth engine",
+      "thesis": "Revenue compounded at 2.9% from the first to the latest fiscal year, with Americas at 59.7% of revenue. Cisco sells the network first and the subscription afterwards: The current-year consensus expects 18.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CSCO revenue CAGR: 2.9%.",
+        "CSCO latest quarter growth: +17.6%.",
+        "Current-year consensus growth: 18.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "24.3% operating margin is the test",
+      "thesis": "The operating margin is 24.3% against a 12.3% peer median. Return on invested capital was 15.3% versus 9.5% for peers. For Cisco Systems, the margin test is gross margin and operating leverage.",
+      "evidence": [
+        "CSCO operating margin: 24.3%.",
+        "CSCO ROIC: 15.3%.",
+        "CSCO peer median operating margin: 12.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "20.2% free-cash-flow margin funds the debate",
+      "thesis": "For Cisco Systems, free cash flow was $12.8B on $63.3B of revenue, a 20.2% margin. For Cisco Systems, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "CSCO free cash flow: $12.8B.",
+        "CSCO net debt / EBITDA: 1.1x.",
+        "Five-year P/E median: 18.1x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +31.4% over the past year and +30.7% year to date, ending at $98.13. That is 44.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -38.5%.",
+      "The price is 14.3% above its 50-day average and 66.1% above its 200-day average. For Cisco Systems, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CSCO 1Y +31.4%; YTD +30.7%; five-year cumulative +104.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $85.87; 200-day average $59.09."
+      },
+      {
+        "title": "Risk",
+        "detail": "CSCO maximum drawdown -38.5%; 52-week range $72.80 to $130.37; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Cisco Systems's growth engine durable?",
+      "answer": "Revenue compounded at 2.9% from the first to the latest fiscal year, and the latest quarter grew 17.6%. The current-year consensus looks for 18.8% revenue growth and $5.48 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Cisco Systems can keep growing unit volumes and product mix after the latest reported period."
+    },
+    {
+      "question": "Can the 24.3% operating margin hold?",
+      "answer": "The operating margin is 12.0% above the 12.3% peer median. Return on invested capital was 15.3%, against a 9.5% peer median. For Cisco Systems, the margin test is gross margin and operating leverage, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 25.1x EV/EBITDA, the market is capitalising the current cash flow and a path to unit volumes and product mix. For Cisco Systems, the FCF yield is 3.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

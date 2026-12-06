@@ -10,7 +10,7 @@ export const XOM: StockStory = {
     "Q3 FY26 revenue was $113.2B at an 18.8% operating margin and $3.72 of EPS, a sharp turn from the 8.2% margin and $1.00 in Q1.",
     "Trailing revenue is $396.6B, up 19.0%, but the operating margin is 14.0% against 18.8% at the FY2022 peak.",
     "Free cash flow is $43.0B, 10.8% of revenue, and capex reached $28.4B in FY2025, while net debt is only 0.3x EBITDA.",
-    "At {{pe}} earnings and {{evEbitda}} EV/EBITDA, ExxonMobil carries a premium to Chevron at 15.0x and 6.2x without a higher return on capital."
+    "At 16.2x earnings and 8.0x EV/EBITDA, ExxonMobil carries a premium to Chevron at 15.0x and 6.2x without a higher return on capital."
   ],
   "filingUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002115436&type=10-K&dateb=&owner=include&count=40",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002115436&type=&dateb=&owner=include&count=40",
@@ -18,7 +18,7 @@ export const XOM: StockStory = {
     "paragraphs": [
       "The swing in ExxonMobil's margin is the story of 2026: $1.00 of EPS at an 8.2% operating margin in the first quarter, then $3.72 at 18.8% in the third. Revenue was $85.1B in the first quarter and $113.2B in the third, so the move is price and spread rather than cost. The earnings power of an integrated major is decided by the gap between raw material and product, and that gap widened through the summer. The shares have returned 40.0% over a year on that turn.",
       "The integrated model is three spreads sharing a treasury. Upstream earns the difference between the realised crude price and the cost of lifting a barrel; refining earns the crack spread; chemicals earns the gap between gas-based feedstock and the resin it sells. The consolidated revenue line mixes pass-through crude with value-added product, which is why a 14.0% operating margin and a 14.0% return on capital can describe the same year. The segments do not move together, and that is the point of owning all three.",
-      "The valuation debate is whether diversification deserves a premium. ExxonMobil's {{marketCap}} market value at {{price}} equals {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA, against peer medians of 14.3x and 6.0x, Chevron at 15.0x and 6.2x and ConocoPhillips at 13.6x and 5.8x. ExxonMobil's return on capital matches Chevron's, so the higher multiple is being paid for scale and balance sheet rather than for superior returns. The premium has to be earned by cash flow, not by size."
+      "The valuation debate is whether diversification deserves a premium. ExxonMobil's $658.8B market value at $161.50 equals 16.2x trailing earnings and 8.0x EV/EBITDA, against peer medians of 14.3x and 6.0x, Chevron at 15.0x and 6.2x and ConocoPhillips at 13.6x and 5.8x. ExxonMobil's return on capital matches Chevron's, so the higher multiple is being paid for scale and balance sheet rather than for superior returns. The premium has to be earned by cash flow, not by size."
     ],
     "quote": "ExxonMobil's earnings are three spreads in one income statement, and the consolidated margin hides which one is carrying the year."
   },
@@ -82,7 +82,7 @@ export const XOM: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "ExxonMobil's {{marketCap}} market value at {{price}} equals {{pe}} trailing earnings, {{evEbitda}} EV/EBITDA and {{pfcf}} trailing free cash flow; the free-cash-flow yield is {{fcfYield}}. Peer medians are 14.3x and 6.0x, so the premium is roughly 1.6 turns on earnings and 1.8 on EBITDA. On the FY2027 estimate of $12.54 the multiple is about 12.6x, below the trailing figure because consensus expects earnings to fall.",
+      "ExxonMobil's $658.8B market value at $161.50 equals 16.2x trailing earnings, 8.0x EV/EBITDA and 15.3x trailing free cash flow; the free-cash-flow yield is 6.5%. Peer medians are 14.3x and 6.0x, so the premium is roughly 1.6 turns on earnings and 1.8 on EBITDA. On the FY2027 estimate of $12.54 the multiple is about 12.6x, below the trailing figure because consensus expects earnings to fall.",
       "The premium to Chevron and ConocoPhillips is the interesting part. Chevron trades at 15.0x and 6.2x with the same 14.0% return on capital and a net cash position; ConocoPhillips trades at 13.6x and 5.8x with a 29.4% operating margin. ExxonMobil's advantage is scale and the integrated model, which smooths cash flow across the cycle. That bet has to be earned through the cycle rather than by size: the FY2025 margin of 12.4% did not demonstrate it.",
       "What would justify the multiple is a refining and chemicals contribution that holds through a softer crude price, plus project returns above the cost of capital. What would break it is a repeat of FY2025, when the operating margin fell to 12.4% and free cash flow halved from the FY2022 peak. At 7.8x EBITDA the market is already assuming the current spread is closer to normal than to peak."
     ]
@@ -156,5 +156,97 @@ export const XOM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for ExxonMobil Holdings is 1 company in Oil & Gas Integrated. For ExxonMobil Holdings, median peer revenue growth was 20.8%, operating margin 17.2% and return on invested capital 14.0%. ExxonMobil Holdings grew 19.0% and earned 14.0%, a -3.2% margin gap to that peer median.",
+      "ExxonMobil Holdings's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For ExxonMobil Holdings, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 15.3x trailing earnings and 6.4x EV/EBITDA; ExxonMobil Holdings trades at 16.2x and 8.0x. For ExxonMobil Holdings, the competitive test is whether production, realised price and differentials can keep the 14.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "XOM grew 19.0% against a 20.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "XOM earned 14.0% against a 17.2% median peer margin and 14.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For ExxonMobil Holdings, the industry is commodity prices, OPEC supply and global demand; the evidence is realised price and cash cost."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "2.5% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 2.5% from the first to the latest fiscal year. The current-year consensus expects 31.3% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "XOM revenue CAGR: 2.5%.",
+        "XOM latest quarter growth: +32.7%.",
+        "Current-year consensus growth: 31.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "14.0% operating margin is the test",
+      "thesis": "The operating margin is 14.0% against a 17.2% peer median. ExxonMobil earns the same barrel three times: Return on invested capital was 14.0% versus 14.0% for peers. For ExxonMobil Holdings, the margin test is realised price and cash cost.",
+      "evidence": [
+        "XOM operating margin: 14.0%.",
+        "XOM ROIC: 14.0%.",
+        "XOM peer median operating margin: 17.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "10.8% free-cash-flow margin funds the debate",
+      "thesis": "For ExxonMobil Holdings, free cash flow was $43B on $396.6B of revenue, a 10.8% margin. At 8.0x EV/EBITDA versus a five-year median of 6.0x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "evidence": [
+        "XOM free cash flow: $43B.",
+        "XOM net debt / EBITDA: 0.3x.",
+        "Five-year P/E median: 11.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +42.1% over the past year and +35.2% year to date, ending at $161.50. That is 63.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -63.1%.",
+      "The price is 19.3% above its 50-day average and 64.5% above its 200-day average. For ExxonMobil Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "XOM 1Y +42.1%; YTD +35.2%; five-year cumulative +219.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $135.41; 200-day average $98.16."
+      },
+      {
+        "title": "Risk",
+        "detail": "XOM maximum drawdown -63.1%; 52-week range $114.61 to $188.50; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is ExxonMobil Holdings's growth engine durable?",
+      "answer": "Revenue compounded at 2.5% from the first to the latest fiscal year, and the latest quarter grew 32.7%. The current-year consensus looks for 31.3% revenue growth and $13.70 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether ExxonMobil Holdings can keep growing production, realised price and differentials after the latest reported period."
+    },
+    {
+      "question": "Can the 14.0% operating margin hold?",
+      "answer": "The operating margin is -3.2% below the 17.2% peer median. ExxonMobil earns the same barrel three times: Return on invested capital was 14.0%, against a 14.0% peer median. For ExxonMobil Holdings, the margin test is realised price and cash cost, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 8.0x EV/EBITDA, versus a five-year median of 6.0x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For ExxonMobil Holdings, the FCF yield is 6.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

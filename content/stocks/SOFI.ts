@@ -169,5 +169,97 @@ export const SOFI: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for SoFi Technologies is 6 companies in Credit Services. For SoFi Technologies, median peer revenue growth was 15.0%, operating margin 35.4% and return on invested capital 12.9%. SoFi Technologies grew 5.5% and earned 147.1%, a 111.6% margin gap to that peer median.",
+      "SoFi Technologies's position depends on payment volume and take rate and the cost advantage implied by processing, credit losses and sales. For SoFi Technologies, the industry frame is consumer spending, digital payments and credit conditions. Peers trade at 21.9x trailing earnings and 25.7x EV/EBITDA; SoFi Technologies trades at 23.7x and 15.6x. For SoFi Technologies, the competitive test is whether payment volume and take rate can keep the 147.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "SOFI grew 5.5% against a 15.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "SOFI earned 147.1% against a 35.4% median peer margin and 12.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For SoFi Technologies, the industry is consumer spending, digital payments and credit conditions; the evidence is take rate and credit normalisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Financial Services is the growth engine",
+      "thesis": "Revenue compounded at 127.1% from the first to the latest fiscal year, with Financial Services at 249.0% of revenue. The current-year consensus expects 40.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "SOFI revenue CAGR: 127.1%.",
+        "SOFI latest quarter growth: +4.2%.",
+        "Current-year consensus growth: 40.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "147.1% operating margin is the test",
+      "thesis": "The operating margin is 147.1% against a 35.4% peer median. Return on invested capital was 4.9% versus 12.9% for peers. For SoFi Technologies, the margin test is take rate and credit normalisation.",
+      "evidence": [
+        "SOFI operating margin: 147.1%.",
+        "SOFI ROIC: 4.9%.",
+        "SOFI peer median operating margin: 35.4%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-1204.2% free-cash-flow margin funds the debate",
+      "thesis": "For SoFi Technologies, free cash flow was -$7.4B on $616.8M of revenue, a -1204.2% margin. At 15.6x EV/EBITDA versus a five-year median of 30.6x, the market is paying for the current cash profile and settlement balances and credit losses.",
+      "evidence": [
+        "SOFI free cash flow: -$7.4B.",
+        "SOFI net debt / EBITDA: 0.9x.",
+        "Five-year P/E median: 34.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -53.6% over the past year and -50.9% year to date, ending at $13.48. That is 8.3% of the 52-week range. SoFi turned a $484M loss into a $481M profit by lending its own balance sheet: The largest peak-to-trough drawdown in the available year was -61.3%.",
+      "The price is -19.3% below its 50-day average and -28.4% below its 200-day average. For SoFi Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "SOFI 1Y -53.6%; YTD -50.9%; five-year cumulative -17.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $16.70; 200-day average $18.84."
+      },
+      {
+        "title": "Risk",
+        "detail": "SOFI maximum drawdown -61.3%; 52-week range $11.95 to $30.42; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is SoFi Technologies's growth engine durable?",
+      "answer": "Revenue compounded at 127.1% from the first to the latest fiscal year, and the latest quarter grew 4.2%. The current-year consensus looks for 40.8% revenue growth and $0.62 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether SoFi Technologies can keep growing payment volume and take rate after the latest reported period."
+    },
+    {
+      "question": "Can the 147.1% operating margin hold?",
+      "answer": "The operating margin is 111.6% above the 35.4% peer median. Return on invested capital was 4.9%, against a 12.9% peer median. For SoFi Technologies, the margin test is take rate and credit normalisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 15.6x EV/EBITDA, versus a five-year median of 30.6x, the market is capitalising the current cash flow and a path to payment volume and take rate. For SoFi Technologies, the FCF yield is -42.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

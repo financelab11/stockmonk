@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const NU: StockStory = {
   "ticker": "NU",
-  "kicker": "Internet Platforms · Banks - Regional",
-  "title": "Nu Holdings: A Latin American digital bank",
-  "dek": "Nu Holdings' revenue rose 43.4% to $11.5B. The key risk is credit losses or a funding-cost shock.",
-  "readingMinutes": 10,
+  "kicker": "Banks - Regional",
+  "title": "Nu Holdings: Customer growth — 43.4% growth at an unquantified margin",
+  "dek": "$11.5B of revenue, 43.4% growth, operating margin unavailable. Nu Holdings is a Latin American digital bank, so customer growth, deposit funding and credit quality drive the earnings model.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $11.5B, +43.4% year over year.",
-    "Profitability: operating margin not meaningful; net margin 17.1%; gross margin 45.6%.",
-    "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 25.1x trailing earnings and no meaningful EV/EBITDA multiple."
+    "NU growth: revenue +43.4% to $11.5B, with a 79.8% multi-year CAGR.",
+    "NU profitability: operating margin unavailable, not available ROIC and 25.8% ROE.",
+    "NU cash: free cash flow not available and $7.5B of net cash.",
+    "NU valuation: P/E 25.1x and EV/EBITDA not meaningful against 9.5x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1691493/000129281426002166/nuform20f_2025.htm",
   "irUrl": "https://nubank.com.br",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Nu Holdings's growth engine durable?",
+      "answer": "Revenue compounded at 79.8% from the first to the latest fiscal year. The current-year consensus looks for 42.2% revenue growth and $0.85 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Customer growth and deposit funding."
+    },
+    {
+      "question": "Can the not available operating margin hold?",
+      "answer": "The operating margin is -142.1% below the 142.1% peer median. Return on invested capital was not available, against a 5.3% peer median. For Nu Holdings, the margin test is net interest margin and credit costs, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Nu Holdings, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Nu Holdings is 5 companies in Banks - Regional. Median peer revenue growth was 10.3%, operating margin 142.1% and return on invested capital 5.3%. Nu Holdings grew 43.4% and earned not available, a -142.1% margin gap to that peer median.",
+      "Latin America digital-banking scale. For Nu Holdings, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 11.5x trailing earnings and 9.5x EV/EBITDA; Nu Holdings trades at 25.1x and not available. For Nu Holdings, the competitive test is whether spreads, fees and credit costs can keep the not available operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "NU grew 43.4% against a 10.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "NU earned not available against a 142.1% median peer margin and 5.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Latin America digital-banking scale."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "79.8% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 79.8% from the first to the latest fiscal year. The current-year consensus expects 42.2% growth, a third-party estimate that assumes Customer growth and deposit funding.",
+      "evidence": [
+        "NU revenue CAGR: 79.8%.",
+        "NU latest quarter growth: not available.",
+        "Current-year consensus growth: 42.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "Nu Holdings: The path to a positive operating margin is the test",
+      "thesis": "The operating margin is not available against a 142.1% peer median. Return on invested capital was not available versus 5.3% for peers. Latin America digital-banking scale.",
+      "evidence": [
+        "NU operating margin: not available.",
+        "NU ROIC: not available.",
+        "NU peer median operating margin: 142.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "Net cash of $7.5B is the buffer",
+      "thesis": "Free cash flow was not available on $11.5B of revenue, a not meaningful margin. For Nu Holdings, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "NU free cash flow: not available.",
+        "NU net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -25.8% over the past year and -23.8% year to date, ending at $12.97. That is 22.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -38.6%.",
+      "The price is -6.4% below its 50-day average and -8.9% below its 200-day average. For Nu Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "NU 1Y -25.8%; YTD -23.8%; five-year cumulative +25.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $13.85; 200-day average $14.24."
+      },
+      {
+        "title": "Risk",
+        "detail": "NU maximum drawdown -38.6%; 52-week range $11.20 to $18.98; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Nu Holdings' revenue rose 43.4% to $11.5B, with a 25.8% return on equity. The spread between asset yields and funding costs is the core variable.",
-      "Revenue is reported as one consolidated line. The upside is customer growth and deposit funding. What would break it is credit losses or a funding-cost shock.",
-      "At $12.97, the equity is worth $49.5B, or 25.1x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 118.7% above the 11.5x peer median. The stock is 23% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "Nu Holdings is a Latin American digital bank, so customer growth, deposit funding and credit quality drive the earnings model. Revenue was $11.5B, +43.4% year over year, at an unavailable operating margin.",
+      "Nu Holdings reports a single consolidated revenue line. The operating margin is not meaningful against a 142.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $12.97, the equity is worth $49.5B. 25.1x trailing earnings compare with peer medians of 11.5x and 9.5x. For Nu Holdings, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Nu Holdings is a Latin American digital bank, so customer growth, deposit funding and credit quality drive the earnings model."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Nu Holdings Ltd. provides digital banking platform in Brazil, Mexico, Colombia, the Cayman Islands, and the United States.",
-      "The operating margin is not meaningful on the current data, although the gross margin is 45.6%. Funding costs and credit losses remain the main cost line, so the margin trend is the number to watch.",
-      "Capital is regulatory rather than physical: CET1, deposit funding and book value matter more than capex. Return on equity was 25.8%, and the relevant comparison is with other regional banks."
+      "Nu Holdings Ltd. provides digital banking platform in Brazil, Mexico, Colombia, the Cayman Islands, and the United States. Nu Holdings reports one consolidated revenue line, so the group margin is the cleanest comparison. ",
+      "For Nu Holdings, the revenue engine is net interest income, fees and balance-sheet growth. At NU, funding costs, credit losses and compensation determine how much of each revenue dollar reaches the operating line. Gross margin was 45.6% and operating margin not available. Without a segment split at Nu Holdings, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "Nu Holdings reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "The operating margin is not meaningful on the current data, although the gross margin is 45.6%. Funding costs and credit losses are the cost line to watch."
+        "detail": "NU operating margin not available; funding costs, credit losses and compensation are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Deposits and CET1 are the capital base; ROE 25.8%."
+        "detail": "NU capex was not available of revenue; $7.5B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Net interest income, fees and credit costs drive revenue and margin. The edge is Latin America digital-banking scale.",
-      "The bank earns a spread between asset yields and deposit costs. For a bank, deposits and regulatory capital matter more than a conventional net-debt figure. Return on equity was 25.8%; the key variables are net interest margin, credit costs and capital returns."
+      "For Nu Holdings, the mix is one consolidated revenue line. At NU, net interest income, fees and balance-sheet growth drive the top line while funding costs, credit losses and compensation decide how much reaches the operating line. Gross margin was 45.6%, leaving not available at the operating line.",
+      "Latin America digital-banking scale. Nu Holdings: Return on invested capital is not available in the current extract."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Reported revenue growth is not a clean like-for-like measure for a bank because the revenue line moves with rates and balance-sheet mix. The current-year consensus looks for $22.4B of revenue and $0.85 of EPS.",
-      "The next leg depends on customer growth and deposit funding. For Nu Holdings, top-line growth only matters if it is priced above funding costs and credit losses."
+      "Revenue compounded at 79.8% from the first to the latest fiscal year for Nu Holdings. No quarterly statement is available for NU. The current-year consensus looks for 42.2% revenue growth and $0.85 of EPS.",
+      "Nu Holdings reports one consolidated revenue line. Customer growth and deposit funding.",
+      "The next evidence is the reported revenue run rate of $11.5B against the 79.8% historical CAGR and the -25.8% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Net interest income",
-        "detail": "Loan and securities yields less funding costs are the core revenue line. Revenue growth is 43.4%."
+        "title": "Base",
+        "detail": "Revenue $11.5B and 43.4% TTM growth."
       },
       {
-        "title": "Fee income",
-        "detail": "Advisory, asset management and trading diversify the revenue base. Net interest margin and credit costs are the key variables; revenue growth is 43.4%."
+        "title": "Quarter",
+        "detail": "latest quarter growth not available."
       },
       {
-        "title": "Capital returns",
-        "detail": "Buybacks and dividends can grow per-share value when capital is abundant. Return on equity is 25.8%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 42.2%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "For a bank, the operating margin is a spread measure and the reported history is not comparable across rate cycles. Return on equity was 25.8%, and diluted EPS was $0.40.",
-      "Return on equity was 25.8%. For a bank, return on invested capital is distorted by deposit funding; net interest margin, credit costs and capital ratios are the more useful comparisons."
+      "Revenue moved from $612.1M in FY2019 to $11.5B in FY2024. The operating margin is not comparable across the available years for Nu Holdings. No quarterly statement is available for NU in the current extract.",
+      "Net margin was 17.1%, and diluted EPS was $0.40, +90.2% year over year. Nu Holdings: Stock-based compensation was 3.2% of revenue, part of the gap between operating and free cash flow. ",
+      "The reported revenue base is $11.5B and the latest quarter is not available; the operating margin of not available is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $11.5B and 43.4% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 45.6%, operating not available, net 17.1%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 25.8% and ROIC not available; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF is not meaningful for a bank; operating cash flow and balance-sheet movements are the better indicators. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
-      "For a bank, deposits and regulatory capital matter more than a conventional net-debt figure. Cash flow is shaped by balance-sheet movements, so the free-cash-flow margin is less comparable than it is for an industrial."
+      "Nu Holdings generated no disclosed free cash flow. Nu Holdings: Capital expenditure was not disclosed in the current extract, or 0.0% of revenue. Nu Holdings: Operating cash flow covered 121.6% of net income, which is the first test of earnings quality.",
+      "Net debt is -$7.5B. ",
+      "The cash test is deposits, capital and book value: the not available FCF margin and -$7.5B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "NU FCF not available and FCF margin not meaningful."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "NU $7.5B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "NU capex not available; buybacks not available; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $12.97, the shares trade at 25.1x trailing earnings and no meaningful EV/EBITDA multiple. The earnings yield is 4.0%. The earnings multiple is 118.7% above the 11.5x peer median.",
-      "The multiple is above the peer median, leaving less room for disappointment. For a bank, price-to-book and P/E are more relevant than EV/EBITDA. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "The shares trade at 25.1x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 11.5x and 9.5x. For Nu Holdings, there is not enough multiple history for a five-year range. ",
+      "On the current-year consensus EPS of $0.85, the shares trade at 15.2x, which is a third-party estimate rather than a company forecast. For Nu Holdings, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Nu Holdings: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "NU P/E 25.1x; EV/EBITDA not meaningful; EV/Sales 3.6x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median not available; EV/EBITDA median not available."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield not meaningful; forward P/E 15.2x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "23 analysts in the third-party consensus carry a mean target of $17.19, 32.5% above the latest close. The range runs from $11.00 to $23.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $22.4B of revenue and $0.85 of EPS. EPS estimates are down 0.1% over 30 days and up 0.8% over 90 days. That implies 94.8% growth from the trailing base."
+      "23 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $17.19, with a range of $11.00 to $23.00. That is the third-party view for Nu Holdings dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $22.4B of revenue and $0.85 of EPS, implying 42.2% revenue growth. The next fiscal year is $27.4B and $1.05. EPS estimates are -0.1% over 30 days and +0.8% over 90 days.",
+      "Nu Holdings: The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and not available FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "NU target range $11.00 to $23.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "NU 30-day EPS revision -0.1%; 90-day +0.8%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "23 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is customer growth and deposit funding versus credit losses or a funding-cost shock.",
+    "intro": "Nu Holdings's thesis is exposed to interest rates, credit conditions and capital-markets activity. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Credit losses or a funding-cost shock",
         "severity": "High",
         "detail": "Credit losses or a funding-cost shock would hit earnings while the deposit base is still being built.",
-        "watch": "Provisions, charge-offs and non-performing loans."
+        "watch": "Customer growth and deposit funding."
       },
       {
-        "title": "Interest rates",
-        "severity": "High",
-        "detail": "Rate changes affect net interest income and deposit repricing.",
-        "watch": "Net interest income guidance and deposit betas."
-      },
-      {
-        "title": "Regulation",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Capital and liquidity rules influence returns and buybacks.",
-        "watch": "Stress tests and CET1 requirements."
+        "detail": "The 25.1x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for NU."
       },
       {
-        "title": "Capital markets cyclicality",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Advisory and trading revenue can fall quickly.",
-        "watch": "Investment banking fees and trading revenue."
+        "detail": "At NU, funding costs, credit losses and compensation can move faster than pricing; the current not available operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Competition",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$7.5B. For Nu Holdings, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Credit deterioration",
         "severity": "Medium",
-        "detail": "Deposit and loan pricing competition can compress spreads.",
-        "watch": "Loan and deposit growth relative to peers."
+        "detail": "For Nu Holdings, A rise in unemployment or commercial-real-estate stress can lift provisions and consume capital. The current revenue base is $11.5B.",
+        "watch": "NU: Non-performing loans, charge-offs and reserve coverage."
       }
     ],
     "watchlist": [
       {
-        "title": "Net interest income",
-        "detail": "The largest revenue line and the most rate-sensitive."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 79.8% historical CAGR and the current consensus."
       },
       {
-        "title": "Credit costs",
-        "detail": "Provisioning is the main swing factor in a downturn."
+        "title": "Margin evidence",
+        "detail": "For NU, track the not available operating margin and net interest margin and credit costs."
       },
       {
-        "title": "Capital returns",
-        "detail": "Buybacks depend on capital ratios and stress-test results."
+        "title": "Cash evidence",
+        "detail": "For NU, track FCF of not available and net debt/EBITDA of not available."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on growth and the durability of 25.8% returns on equity. The weak link is cash generation.",
-      "What would change the view is cash conversion improving, not a single quarter. The key exposure is credit losses or a funding-cost shock.",
-      "The scorecard averages 50/100, but the dispersion matters more: growth is 86/100 and cash generation is 14/100."
+      "Nu Holdings combines 43.4% revenue growth, an unavailable operating margin and free cash flow that is not available. For NU, the evidence supports a business with incomplete margin data with no meaningful EV/EBITDA multiple; the debate is whether net interest margin and credit costs can hold through the next cycle.",
+      "The catalyst to watch is Customer growth and deposit funding. For Nu Holdings, the view would improve if the deposits, capital and book value test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much of net interest income is rate-sensitive?",
-      "Is credit provisioning normalising or deteriorating?",
-      "What does regulation do to buybacks?",
-      "How sustainable is the current return on equity?"
+      "NU: does 43.4% growth persist after the latest quarter?",
+      "What happens to the not available margin if funding costs, credit losses and compensation rises?",
+      "NU: what does the not available EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

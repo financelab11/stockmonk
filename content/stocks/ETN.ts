@@ -71,7 +71,7 @@ export const ETN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Eaton's {{marketCap}} market capitalisation at {{price}} equates to {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA; free cash flow is 34.4x and the cash yield 2.9%. The peer medians of 29.6x and 19.3x leave a premium of roughly four turns on earnings and four and a half on EBITDA. That is not an extreme multiple for an electrification franchise, but it is a full one for a business with a 9.5% return on invested capital.",
+      "Eaton's $128.4B market capitalisation at $330.46 equates to 32.9x trailing earnings and 23.4x EV/EBITDA; free cash flow is 34.4x and the cash yield 2.9%. The peer medians of 29.6x and 19.3x leave a premium of roughly four turns on earnings and four and a half on EBITDA. That is not an extreme multiple for an electrification franchise, but it is a full one for a business with a 9.5% return on invested capital.",
       "The forward numbers depend on the margin. FY2026 EPS of $13.79 puts the shares on about 24x and FY2027 EPS of $16.47 on about 20x, so the premium shrinks quickly if the estimates are met. That is the same pattern as the trailing multiple: the market is not paying 33.5x for the current year, it is paying for the recovery. If operating margin stays near 15%, the forward earnings will not arrive and the multiple will look expensive again.",
       "The closest comparison is RTX, which trades at 31.2x earnings and 18.1x EBITDA with a 9.1% return on capital. Eaton is slightly more expensive on earnings, more expensive on EBITDA and earns a similar return. Caterpillar, at 21.2x and 14.3x, earns a much higher operating margin. Eaton's premium therefore rests on the durability of electrical demand, not on its current profitability, and that is the assumption to test."
     ]
@@ -145,5 +145,97 @@ export const ETN: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Eaton Corporation is 6 companies in Specialty Industrial Machinery. For Eaton Corporation, median peer revenue growth was 17.8%, operating margin 5.8% and return on invested capital 7.9%. Eaton Corporation grew 20.1% and earned 15.4%, a 9.6% margin gap to that peer median.",
+      "Eaton Corporation's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Eaton Corporation, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 22.0x trailing earnings and 36.1x EV/EBITDA; Eaton Corporation trades at 32.9x and 23.4x. For Eaton Corporation, the competitive test is whether backlog, price and utilisation can keep the 15.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ETN grew 20.1% against a 17.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ETN earned 15.4% against a 5.8% median peer margin and 7.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Eaton Corporation, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Electrical Americas is the growth engine",
+      "thesis": "Revenue compounded at 3.5% from the first to the latest fiscal year, with Electrical Americas at 48.4% of revenue. The current-year consensus expects 23.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ETN revenue CAGR: 3.5%.",
+        "ETN latest quarter growth: +28.0%.",
+        "Current-year consensus growth: 23.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "15.4% operating margin is the test",
+      "thesis": "Eaton is selling the switchgear that electrification needs: The operating margin is 15.4% against a 5.8% peer median. Return on invested capital was 9.5% versus 7.9% for peers. For Eaton Corporation, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "ETN operating margin: 15.4%.",
+        "ETN ROIC: 9.5%.",
+        "ETN peer median operating margin: 5.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "11.9% free-cash-flow margin funds the debate",
+      "thesis": "For Eaton Corporation, free cash flow was $3.8B on $32B of revenue, a 11.9% margin. At 23.4x EV/EBITDA versus a five-year median of 28.2x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "ETN free cash flow: $3.8B.",
+        "ETN net debt / EBITDA: 3.1x.",
+        "Five-year P/E median: 39.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -1.6% over the past year and +2.1% year to date, ending at $330.46. That is 16.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -29.2%.",
+      "The price is -10.3% below its 50-day average and 40.6% above its 200-day average. For Eaton Corporation, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ETN 1Y -1.6%; YTD +2.1%; five-year cumulative +120.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $368.48; 200-day average $235.07."
+      },
+      {
+        "title": "Risk",
+        "detail": "ETN maximum drawdown -29.2%; 52-week range $301.43 to $478.00; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Eaton Corporation's growth engine durable?",
+      "answer": "Revenue compounded at 3.5% from the first to the latest fiscal year, and the latest quarter grew 28.0%. The current-year consensus looks for 23.0% revenue growth and $13.79 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Eaton Corporation can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 15.4% operating margin hold?",
+      "answer": "Eaton is selling the switchgear that electrification needs: The operating margin is 9.6% above the 5.8% peer median. Return on invested capital was 9.5%, against a 7.9% peer median. For Eaton Corporation, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 23.4x EV/EBITDA, versus a five-year median of 28.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Eaton Corporation, the FCF yield is 3.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

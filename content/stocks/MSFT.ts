@@ -10,7 +10,7 @@ export const MSFT: StockStory = {
     "First-quarter fiscal 2027 revenue was $92.3B, up 19%, with operating income of $45.9B and GAAP EPS of $4.92.",
     "Microsoft Cloud revenue reached $63.9B, up 30%, Azure grew 48%, and commercial remaining performance obligation rose 73% to $677B.",
     "Trailing revenue is $346.4B at a 47.1% operating margin, but free cash flow is $60.0B, a 17.3% margin, as capex reached $115.9B in fiscal 2026.",
-    "A {{pe}} multiple is a discount to the 32.0x peer median for a business with a 47.1% operating margin."
+    "A 25.4x multiple is a discount to the 32.0x peer median for a business with a 47.1% operating margin."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
   "irUrl": "https://www.microsoft.com/en-us/investor",
@@ -19,7 +19,7 @@ export const MSFT: StockStory = {
     "paragraphs": [
       "Azure's 48% growth did the heavy lifting in the September quarter, but the consolidated numbers were just as strong. Revenue reached $92.3B, up 19%, operating income $45.9B, up 21%, and GAAP EPS $4.92. Net income rose 32% to $36.6B, helped by the OpenAI investment treatment; non-GAAP EPS of $4.89, up 18%, is the cleaner operating comparison. The composition matters more than the headline, because the cloud mix sets the margin.",
       "Microsoft Cloud revenue was $63.9B, up 30%, and commercial remaining performance obligation rose 73% to $677B. That backlog is contracted work, not a pipeline, and it supports the case that AI demand is becoming multi-year enterprise commitments. The cost is visible in capex: $115.9B in fiscal 2026 against $64.6B a year earlier, with depreciation still ahead. The backlog is the strongest forward indicator in the release, and it is growing faster than revenue.",
-      "The shares carry a {{pe}} trailing multiple and {{evEbitda}} EV/EBITDA, below peer medians of 32.0x and 25.5x, despite a 47.1% operating margin. The discount is not about Azure's growth; it is about the gap between a 47.1% operating margin and a 17.3% free-cash-flow margin. Whether the data-centre spend earns its cost of capital is the question that sets the multiple. The market is charging for the capex, not doubting the franchise."
+      "The shares carry a 25.4x trailing multiple and 17.8x EV/EBITDA, below peer medians of 32.0x and 25.5x, despite a 47.1% operating margin. The discount is not about Azure's growth; it is about the gap between a 47.1% operating margin and a 17.3% free-cash-flow margin. Whether the data-centre spend earns its cost of capital is the question that sets the multiple. The market is charging for the capex, not doubting the franchise."
     ],
     "quote": "Microsoft's $677B backlog turns AI demand into contracted revenue; the capex line decides whether that revenue is profitable."
   },
@@ -81,12 +81,12 @@ export const MSFT: StockStory = {
   "cash": {
     "paragraphs": [
       "Capex of $115.9B absorbed 63% of the $182.9B of operating cash flow in fiscal 2026, which is the shape of a cloud build rather than a software-only business. Trailing free cash flow was $60.0B, a 17.3% margin. Net cash is $29.0B and interest cover is 50.6x, so the balance sheet is not the constraint. The gap is the cost of capacity that has not yet been billed.",
-      "Capital allocation has a clear order. The dividend and buyback are funded, but capex has first claim. Commercial RPO gives visibility on the revenue side, yet AI workloads carry a lower margin than traditional licences while the infrastructure is depreciated. At {{pfcf}} trailing free cash flow and a {{fcfYield}} yield, the shares are priced for a successful conversion; a capex peak without an Azure slowdown would be the bullish resolution."
+      "Capital allocation has a clear order. The dividend and buyback are funded, but capex has first claim. Commercial RPO gives visibility on the revenue side, yet AI workloads carry a lower margin than traditional licences while the infrastructure is depreciated. At 60.3x trailing free cash flow and a 1.7% yield, the shares are priced for a successful conversion; a capex peak without an Azure slowdown would be the bullish resolution."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "A 26.0x trailing multiple is a discount to the 32.0x peer median for a business with a 47.1% operating margin. EV/EBITDA of 18.2x compares with 25.5x, and P/FCF of 61.7x shows the cash penalty from the build. The shares sit {{rangePosition}} of the way up a 52-week range of {{range52}} and have returned {{return1y}} over the year. The gap is about cash conversion, not demand.",
+      "A 26.0x trailing multiple is a discount to the 32.0x peer median for a business with a 47.1% operating margin. EV/EBITDA of 18.2x compares with 25.5x, and P/FCF of 61.7x shows the cash penalty from the build. The shares sit 66% of the way up a 52-week range of $349.20 to $559.15 and have returned +0.9% over the year. The gap is about cash conversion, not demand.",
       "Forward multiples depend on the capex cycle. Fiscal 2027 EPS of $20.01 implies about 25x and fiscal 2028 EPS of $24.20 about 21x. Those are below the peer median despite the margin, which is unusual for a franchise with this much recurring revenue. A dollar of Azure revenue is worth less than a dollar of software revenue until the capex turns.",
       "The peer set shows the trade-off. Nvidia trades at 20.9x with a 65.2% operating margin and a 41.9% free-cash-flow margin; Apple at 38.4x with 33.0%; Broadcom at 38.6x with 48.0% but more leverage. Microsoft at 26.0x sits in the middle, reasonable if Azure stays near 40% and capex peaks. A slowdown to 25% would make the multiple look full. The shares price a successful conversion, not a capex-led margin shock."
     ]
@@ -115,7 +115,7 @@ export const MSFT: StockStory = {
       {
         "title": "Cloud competition",
         "severity": "Medium",
-        "detail": "AWS and Google Cloud are aggressive on price and AI services. Azure's growth premium is not guaranteed.",
+        "detail": "AWS and Google Cloud are aggressive on price and AI services. Azure's growth premium is not assured.",
         "watch": "Azure growth relative to AWS and Google Cloud, and gross-margin trends."
       },
       {
@@ -149,7 +149,7 @@ export const MSFT: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "Microsoft is one of the few companies that can distribute AI through software enterprises already pay for. The latest quarter supports that: revenue up 19%, Azure up 48%, cloud revenue up 30% and a commercial backlog of $677B that grew 73%.",
-      "The educational point is that growth and cash conversion have diverged. Operating margin is 47.1% but the free-cash-flow margin is 17.3%, because the AI build-out consumes capital before it produces revenue. The shares at {{pe}} trailing earnings are not expensive against that growth, but the multiple depends on Azure sustaining its rate and on the capex earning a return.",
+      "The educational point is that growth and cash conversion have diverged. Operating margin is 47.1% but the free-cash-flow margin is 17.3%, because the AI build-out consumes capital before it produces revenue. The shares at 25.4x trailing earnings are not expensive against that growth, but the multiple depends on Azure sustaining its rate and on the capex earning a return.",
       "A reader should leave with three questions: how much of Azure's growth is AI consumption versus migration; when the capex cycle peaks relative to revenue; and what the margin looks like once the new capacity is fully depreciated."
     ],
     "questions": [
@@ -160,5 +160,97 @@ export const MSFT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Microsoft is 6 companies in Software - Infrastructure. For Microsoft, median peer revenue growth was 35.4%, operating margin 7.3% and return on invested capital 1.5%. Microsoft grew 17.9% and earned 47.1%, a 39.8% margin gap to that peer median.",
+      "Microsoft's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Microsoft, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 105.9x trailing earnings and 33.8x EV/EBITDA; Microsoft trades at 25.4x and 17.8x. For Microsoft, the competitive test is whether seats, usage and renewals can keep the 47.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "MSFT grew 17.9% against a 35.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "MSFT earned 47.1% against a 7.3% median peer margin and 1.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Microsoft, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Productivity & Business Processes is the growth engine",
+      "thesis": "Revenue compounded at 14.9% from the first to the latest fiscal year, with Productivity & Business Processes at 42.2% of revenue. The current-year consensus expects 19.3% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "MSFT revenue CAGR: 14.9%.",
+        "MSFT latest quarter growth: +18.8%.",
+        "Current-year consensus growth: 19.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "47.1% operating margin is the test",
+      "thesis": "The operating margin is 47.1% against a 7.3% peer median. Return on invested capital was 25.9% versus 1.5% for peers. For Microsoft, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "MSFT operating margin: 47.1%.",
+        "MSFT ROIC: 25.9%.",
+        "MSFT peer median operating margin: 7.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "17.3% free-cash-flow margin funds the debate",
+      "thesis": "For Microsoft, free cash flow was $60B on $346.4B of revenue, a 17.3% margin. At 17.8x EV/EBITDA versus a five-year median of 20.3x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "MSFT free cash flow: $60B.",
+        "MSFT net debt / EBITDA: -0.1x.",
+        "Five-year P/E median: 36.8x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +0.9% over the past year and +3.9% year to date, ending at $487.20. That is 65.7% of the 52-week range. Microsoft is selling AI through the software enterprises already own: The largest peak-to-trough drawdown in the available year was -34.3%.",
+      "The price is 5.0% above its 50-day average and 41.0% above its 200-day average. For Microsoft, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "MSFT 1Y +0.9%; YTD +3.9%; five-year cumulative +53.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $463.94; 200-day average $345.54."
+      },
+      {
+        "title": "Risk",
+        "detail": "MSFT maximum drawdown -34.3%; 52-week range $349.20 to $559.15; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Microsoft's growth engine durable?",
+      "answer": "Revenue compounded at 14.9% from the first to the latest fiscal year, and the latest quarter grew 18.8%. The current-year consensus looks for 19.3% revenue growth and $20.09 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Microsoft can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 47.1% operating margin hold?",
+      "answer": "The operating margin is 39.8% above the 7.3% peer median. Return on invested capital was 25.9%, against a 1.5% peer median. For Microsoft, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 17.8x EV/EBITDA, versus a five-year median of 20.3x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Microsoft, the FCF yield is 1.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

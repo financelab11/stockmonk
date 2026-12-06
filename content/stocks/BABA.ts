@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const BABA: StockStory = {
   "ticker": "BABA",
-  "kicker": "Internet Platforms · Internet Retail",
-  "title": "Alibaba Group Holding: A Chinese e-commerce and cloud group whose value depends on GMV",
-  "dek": "Alibaba Group Holding's revenue rose 8.1% to $148.5B, at a 4.9% operating margin. The key risk is regulation, competition and consumer weakness.",
-  "readingMinutes": 10,
+  "kicker": "Internet Retail",
+  "title": "Alibaba Group Holding: Value depends on GMV — 8.1% growth at 4.9% margin",
+  "dek": "$148.5B of revenue, 8.1% growth, 4.9% operating margin. Alibaba is a Chinese e-commerce and cloud group whose value depends on GMV, take rate, cloud growth and the regulatory environment.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $148.5B, +8.1% year over year.",
-    "Profitability: 4.9% operating margin and 10.1% net margin.",
-    "Cash: $10.9B free cash flow, a 7.4% margin, against $33.5B of net cash.",
-    "Valuation: 14.6x trailing earnings and 15.0x EV/EBITDA."
+    "BABA growth: revenue +8.1% to $148.5B, with a 14.9% multi-year CAGR.",
+    "BABA profitability: operating margin 4.9%, 3.6% ROIC and 9.8% ROE.",
+    "BABA cash: $10.9B of free cash flow and $33.5B of net cash.",
+    "BABA valuation: P/E 14.6x and EV/EBITDA 15.0x against 17.2x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/baba-20260331.htm",
   "irUrl": "https://www.alibabagroup.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Alibaba Group Holding's growth engine durable?",
+      "answer": "Alibaba Group Holding: Revenue compounded at 14.9% from the first to the latest fiscal year. The current-year consensus looks for 8.9% revenue growth and $43.69 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Cloud growth and take-rate recovery."
+    },
+    {
+      "question": "Can the 4.9% operating margin hold?",
+      "answer": "The operating margin is -4.3% below the 9.2% peer median. Return on invested capital was 3.6%, against a 10.9% peer median. For Alibaba Group Holding, the margin test is take rate and contribution margin, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 15.0x EV/EBITDA, the market is capitalising the current cash flow and a path to users, engagement and take rate. Alibaba Group Holding: The FCF yield is 5.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Alibaba Group Holding is 6 companies in Internet Retail. Alibaba Group Holding: Median peer revenue growth was 14.8%, operating margin 9.2% and return on invested capital 10.9%. Alibaba Group Holding grew 8.1% and earned 4.9%, a -4.3% margin gap to that peer median.",
+      "China e-commerce network effects and cloud scale. For Alibaba Group Holding, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 22.9x trailing earnings and 17.2x EV/EBITDA; Alibaba Group Holding trades at 14.6x and 15.0x. The competitive test is whether users, engagement and take rate can keep the 4.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "BABA grew 8.1% against a 14.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "BABA earned 4.9% against a 9.2% median peer margin and 10.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "China e-commerce network effects and cloud scale."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "International Digital Commerce Group is the growth engine",
+      "thesis": "Revenue compounded at 14.9% from the first to the latest fiscal year, with International Digital Commerce Group at 97.1% of revenue. The current-year consensus expects 8.9% growth, a third-party estimate that assumes Cloud growth and take-rate recovery.",
+      "evidence": [
+        "BABA revenue CAGR: 14.9%.",
+        "BABA latest quarter growth: not available.",
+        "Current-year consensus growth: 8.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "4.9% operating margin is the test",
+      "thesis": "The operating margin is 4.9% against a 9.2% peer median. Return on invested capital was 3.6% versus 10.9% for peers. China e-commerce network effects and cloud scale.",
+      "evidence": [
+        "BABA operating margin: 4.9%.",
+        "BABA ROIC: 3.6%.",
+        "BABA peer median operating margin: 9.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "7.4% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $10.9B on $148.5B of revenue, a 7.4% margin. For Alibaba Group Holding, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "BABA free cash flow: $10.9B.",
+        "BABA net debt / EBITDA: -2.7x.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -45.9% over the past year and -43.0% year to date, ending at $88.03. That is 7.1% of the 52-week range. Alibaba Group Holding: The largest peak-to-trough drawdown in the available year was -64.1%.",
+      "The price is -30.8% below its 50-day average and -16.7% below its 200-day average. For Alibaba Group Holding, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "BABA 1Y -45.9%; YTD -43.0%; five-year cumulative -23.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $127.19; 200-day average $105.71."
+      },
+      {
+        "title": "Risk",
+        "detail": "BABA maximum drawdown -64.1%; 52-week range $80.96 to $181.10; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Alibaba Group Holding's revenue rose 8.1% to $148.5B at a 4.9% operating margin, generating $10.9B of free cash flow. The next test is whether the current profitability can be sustained.",
-      "International Digital Commerce Group is the whole revenue base. The near-term driver is cloud growth and take-rate recovery. The risk is regulation, competition and consumer weakness.",
-      "At $88.03, the equity is worth $219B, or 14.6x trailing earnings and 15.0x EV/EBITDA. The earnings multiple is 36.3% below the 22.9x peer median. The stock is 7% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "Alibaba is a Chinese e-commerce and cloud group whose value depends on GMV, take rate, cloud growth and the regulatory environment. Revenue was $148.5B, +8.1% year over year, at a 4.9% operating margin and $10.9B of free cash flow.",
+      "International Digital Commerce Group at 97.1%. The operating margin is 4.9% against a 9.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $88.03, the equity is worth $219B. 14.6x trailing earnings and 15.0x EV/EBITDA compare with peer medians of 22.9x and 17.2x. Alibaba Group Holding: The 15.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Alibaba is a Chinese e-commerce and cloud group whose value depends on GMV, take rate, cloud growth and the regulatory environment."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Alibaba Group Holding Limited, through its subsidiaries, provides technology infrastructure and marketing reach to help merchants, brands, retailers, and other businesses in the People's Republic of China and internationally.",
-      "Alibaba Group Holding earned a 39.8% gross margin, and fulfillment, incentives and technology absorbed 34.9% of revenue, leaving a 4.9% operating margin. That is 4.3 points below the peer median of 9.2%.",
-      "Capital spending runs at 0.1% of revenue, which is low relative to the revenue base. The balance sheet carries $33.5B of net cash. Return on invested capital was 3.6%. That is 7.3 points below the peer median of 10.9%."
+      "Alibaba Group Holding Limited, through its subsidiaries, provides technology infrastructure and marketing reach to help merchants, brands, retailers, and other businesses in the People's Republic of China and internationally. It operates through the Alibaba China E-Commerce Group, Alibaba International Digital Commerce Group, Cloud Intelligence Group, and All Others segments. The reported mix is International Digital Commerce Group at 97.1%. ",
+      "For Alibaba Group Holding, the revenue engine is user growth, transaction volume and monetisation. At BABA, fulfilment, content and customer acquisition determine how much of each revenue dollar reaches the operating line. Gross margin was 39.8% and operating margin 4.9%. International Digital Commerce Group is the largest segment at 97.1% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "International Digital Commerce Group is the consolidated business at 97.1% of revenue."
+        "detail": "International Digital Commerce Group at 97.1%. The largest segment is 97.1% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 39.8%, operating margin 4.9%. Fulfillment, incentives and technology are the bridge between the two."
+        "detail": "BABA operating margin 4.9%; fulfilment, content and customer acquisition are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 0.1% of revenue; $33.5B of net cash; ROIC 3.6%."
+        "detail": "BABA capex was 0.1% of revenue; $33.5B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "User growth, transaction volume and take rate drive revenue. The edge is China e-commerce network effects and cloud scale.",
-      "The operating margin is 4.9%, 4.3 points below the peer median of 9.2%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "The mix is International Digital Commerce Group at 97.1%. At BABA, user growth, transaction volume and monetisation drive the top line while fulfilment, content and customer acquisition decide how much reaches the operating line. Gross margin was 39.8%, leaving 4.9% at the operating line.",
+      "China e-commerce network effects and cloud scale. Alibaba Group Holding: Return on invested capital was 3.6%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 14.9% a year from FY2019 to FY2026. The current-year consensus looks for 8.9% revenue growth, with EPS of 43.69 in the reporting currency.",
-      "The next leg depends on cloud growth and take-rate recovery. For Alibaba Group Holding, user growth is only worth paying for if take rate and contribution margin hold."
+      "Revenue compounded at 14.9% from the first to the latest fiscal year for Alibaba Group Holding. No quarterly statement is available for BABA. The current-year consensus looks for 8.9% revenue growth and $43.69 of EPS.",
+      "International Digital Commerce Group is 97.1% of revenue and the largest source of incremental growth. Cloud growth and take-rate recovery.",
+      "The next evidence is the reported revenue run rate of $148.5B against the 14.9% historical CAGR and the -45.9% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "User and engagement growth",
-        "detail": "More active users and frequency expand the inventory available to monetise. Revenue growth is 8.1%."
+        "title": "Base",
+        "detail": "Revenue $148.5B and 8.1% TTM growth."
       },
       {
-        "title": "Take rate",
-        "detail": "The share of transaction value retained determines revenue per unit of GMV. The operating margin is 4.9%."
+        "title": "Quarter",
+        "detail": "latest quarter growth not available."
       },
       {
-        "title": "Adjacent services",
-        "detail": "Advertising, logistics, payments and subscriptions can lift revenue per user. Return on invested capital is 3.6%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 8.9%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 15.1% in FY2019 to 4.9% in FY2026. The trailing operating margin is 4.9%, the net margin is 10.1%, and diluted EPS is $0.80, down 13.6% year over year.",
-      "Return on equity of 9.8% and return on invested capital of 3.6% are close enough that operating performance explains most of the return. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $56.2B in FY2019 to $148.5B in FY2026. The operating margin contracted from 15.1% to 4.9%. No quarterly statement is available for BABA in the current extract.",
+      "Net margin was 10.1%, and diluted EPS was $0.80, -13.6% year over year. Alibaba Group Holding: Stock-based compensation was 1.1% of revenue, part of the gap between operating and free cash flow. BABA cash conversion was 6.3%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $148.5B and the latest quarter is not available; the operating margin of 4.9% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $148.5B and 8.1% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 39.8%, operating 4.9%, net 10.1%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 9.8% and ROIC 3.6%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF was $10.9B, or 7.4% of revenue. Operating cash flow covered 73.6% of net income; working capital is absorbing part of the reported profit. Capex absorbed 0.1% of revenue, which is low relative to the revenue base.",
-      "The balance sheet carries $33.5B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. The test is whether that cash is reinvested at a return above the cost of capital."
+      "Alibaba Group Holding generated $10.9B, a 7.4% margin. Capital expenditure was $126.8M, or 0.1% of revenue. Operating cash flow covered 73.6% of net income, which is the first test of earnings quality.",
+      "Net debt is -$33.5B, or -2.7x EBITDA. Alibaba Group Holding bought back 0.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is working capital and capital intensity: the 7.4% FCF margin and -$33.5B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "BABA FCF $10.9B and FCF margin 7.4%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "BABA $33.5B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "BABA capex $126.8M; buybacks $1.1B; dividends $4.9B."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $88.03, the shares trade at 14.6x trailing earnings and 15.0x EV/EBITDA, with a 5.0% free-cash-flow yield. The earnings yield is 6.9%. The earnings multiple is 36.3% below the 22.9x peer median.",
-      "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "The shares trade at 14.6x trailing earnings and 15.0x EV/EBITDA, versus peer medians of 22.9x and 17.2x. For Alibaba Group Holding, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 12.5% below the peer median.",
+      "On the current-year consensus EPS of $43.69, the shares trade at 2.0x, which is a third-party estimate rather than a company forecast. Alibaba Group Holding: 15.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.0% and the earnings yield is 6.9%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "BABA P/E 14.6x; EV/EBITDA 15.0x; EV/Sales 1.2x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median not available; EV/EBITDA median not available."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 5.0%; forward P/E 2.0x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "40 analysts in the third-party consensus carry a mean target of $157.57, 79.0% above the latest close. The range runs from $78.03 to $205.34. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 8.9% revenue growth, with EPS of 43.69 in the reporting currency. EPS estimates are down 1.9% over 30 days and down 1.8% over 90 days."
+      "40 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $157.57, with a range of $78.03 to $205.34. That is the third-party view for Alibaba Group Holding dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $1.11T of revenue and $43.69 of EPS, implying 8.9% revenue growth. The next fiscal year is $1.24T and $61.08. EPS estimates are -1.9% over 30 days and -1.8% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 15.0x EV/EBITDA and 5.0% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "BABA target range $78.03 to $205.34."
+      },
+      {
+        "title": "Revisions",
+        "detail": "BABA 30-day EPS revision -1.9%; 90-day -1.8%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "40 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is cloud growth and take-rate recovery versus regulation, competition and consumer weakness.",
+    "intro": "Alibaba Group Holding's thesis is exposed to online penetration, advertising budgets and platform competition. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Regulation, competition and consumer weakness",
         "severity": "High",
-        "detail": "The main risk is regulation, competition and consumer weakness.",
-        "watch": "Monthly users, engagement and churn."
+        "detail": "Regulation, competition and consumer weakness.",
+        "watch": "Cloud growth and take-rate recovery."
       },
       {
-        "title": "Take-rate pressure",
-        "severity": "High",
-        "detail": "Merchants and users can push back on fees.",
-        "watch": "Take rate and merchant retention."
-      },
-      {
-        "title": "Regulation",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Platform, privacy and gig-labour rules can change the model.",
-        "watch": "Regulatory actions and market-by-market rules."
+        "detail": "The 14.6x trailing earnings and 15.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.0% FCF yield and the peer multiple spread for BABA."
       },
       {
-        "title": "Profitability",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Growth can be bought with incentives that disappear when spending slows.",
-        "watch": "Contribution margin and sales efficiency."
+        "detail": "At BABA, fulfilment, content and customer acquisition can move faster than pricing; the current 4.9% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$33.5B, or -2.7x EBITDA. For Alibaba Group Holding, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Engagement and monetisation diverge",
         "severity": "Medium",
-        "detail": "High multiples assume durable user growth and take rate.",
-        "watch": "Forward revenue and margin guidance."
+        "detail": "For Alibaba Group Holding, User growth without matching monetisation can raise content or acquisition costs faster than revenue. The current revenue base is $148.5B.",
+        "watch": "BABA: Engagement, ad load, take rate and paid penetration."
       }
     ],
     "watchlist": [
       {
-        "title": "GMV and take rate",
-        "detail": "Separate transaction growth from the share retained."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 14.9% historical CAGR and the current consensus."
       },
       {
-        "title": "User growth",
-        "detail": "Net adds and engagement show whether the audience is durable."
+        "title": "Margin evidence",
+        "detail": "Track the 4.9% operating margin and take rate and contribution margin."
       },
       {
-        "title": "Contribution margin",
-        "detail": "Unit economics reveal whether growth creates value."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $10.9B and net debt/EBITDA of -2.7x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on balance sheet and the durability of 4.9% margins. The weak link is profitability.",
-      "What would change the view is return on invested capital rising above 5.6%, not a single quarter. The key exposure is regulation, competition and consumer weakness.",
-      "On the scorecard, the composite is 49/100. The spread between balance sheet and profitability is the useful part; the average hides it."
+      "Alibaba Group Holding combines 8.1% revenue growth, 4.9% operating margin and $10.9B of free cash flow. The evidence supports a profitable business at a 15.0x EV/EBITDA multiple; the debate is whether take rate and contribution margin can hold through the next cycle.",
+      "The catalyst to watch is Cloud growth and take-rate recovery. For Alibaba Group Holding, the view would improve if the working capital and capital intensity test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much growth is users versus take rate?",
-      "What does a slowdown in incentives do to volume?",
-      "How defensible is the audience?",
-      "When does the platform reach durable profit?"
+      "BABA: does 8.1% growth persist after the latest quarter?",
+      "What happens to the 4.9% margin if fulfilment, content and customer acquisition rises?",
+      "BABA: what does the 15.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

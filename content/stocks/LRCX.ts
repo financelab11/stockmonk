@@ -161,5 +161,97 @@ export const LRCX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Lam Research is 6 companies in Semiconductor Equipment & Materials. For Lam Research, median peer revenue growth was 15.6%, operating margin 22.1% and return on invested capital 13.2%. Lam Research grew 33.4% and earned 37.0%, a 14.9% margin gap to that peer median.",
+      "Lam Research's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Lam Research, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 36.2x trailing earnings and 28.6x EV/EBITDA; Lam Research trades at 29.3x and 24.1x. For Lam Research, the competitive test is whether design wins and content per system can keep the 37.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "LRCX grew 33.4% against a 15.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "LRCX earned 37.0% against a 22.1% median peer margin and 13.2% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Lam Research, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "13.4% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 13.4% from the first to the latest fiscal year. The current-year consensus expects 52.3% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "LRCX revenue CAGR: 13.4%.",
+        "LRCX latest quarter growth: +54.4%.",
+        "Current-year consensus growth: 52.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "37.0% operating margin is the test",
+      "thesis": "The operating margin is 37.0% against a 22.1% peer median. Return on invested capital was 47.6% versus 13.2% for peers. For Lam Research, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "LRCX operating margin: 37.0%.",
+        "LRCX ROIC: 47.6%.",
+        "LRCX peer median operating margin: 22.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "25.0% free-cash-flow margin funds the debate",
+      "thesis": "For Lam Research, free cash flow was $6.5B on $26.1B of revenue, a 25.0% margin. At 24.1x EV/EBITDA versus a five-year median of 19.3x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "LRCX free cash flow: $6.5B.",
+        "LRCX net debt / EBITDA: -0.4x.",
+        "Five-year P/E median: 23.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +28.6% over the past year and +7.4% year to date, ending at $198.08. That is 15.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -55.7%.",
+      "The price is -2.6% below its 50-day average and 106.8% above its 200-day average. For Lam Research, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "LRCX 1Y +28.6%; YTD +7.4%; five-year cumulative +200.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $203.34; 200-day average $95.79."
+      },
+      {
+        "title": "Risk",
+        "detail": "LRCX maximum drawdown -55.7%; 52-week range $153.15 to $438.50; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Lam Research's growth engine durable?",
+      "answer": "Revenue compounded at 13.4% from the first to the latest fiscal year, and the latest quarter grew 54.4%. The current-year consensus looks for 52.3% revenue growth and $9.66 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Lam Research can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 37.0% operating margin hold?",
+      "answer": "The operating margin is 14.9% above the 22.1% peer median. Return on invested capital was 47.6%, against a 13.2% peer median. For Lam Research, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 24.1x EV/EBITDA, versus a five-year median of 19.3x, the market is capitalising the current cash flow and a path to design wins and content per system. For Lam Research, the FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

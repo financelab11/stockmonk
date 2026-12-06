@@ -118,8 +118,8 @@ export const RMBS: StockStory = {
       {
         "title": "Net income distortion",
         "severity": "Medium",
-        "detail": "Non-operating items have produced a loss in a profitable year and a net figure far above operating income in another. Valuations built on the earnings multiple inherit that noise.",
-        "watch": "The gap between operating income and net income each quarter."
+        "detail": "Non-operating items have produced a loss in a profitable year and a net figure far above operating income in another. Rambus earns royalties on memory interfaces and sells the chips that use them: Valuations built on the earnings multiple inherit that noise.",
+        "watch": "Rambus earns royalties on memory interfaces and sells the chips that use them: The gap between operating income and net income each quarter."
       },
       {
         "title": "Concentration in a few customers",
@@ -158,10 +158,102 @@ export const RMBS: StockStory = {
     "questions": [
       "What share of revenue is royalty-based, and when do the largest agreements renew?",
       "How much of the product revenue depends on a single memory generation?",
-      "Why has net income diverged so far from operating income in both directions?",
+      "Rambus earns royalties on memory interfaces and sells the chips that use them: Why has net income diverged so far from operating income in both directions?",
       "Is the 79.1% gross margin rising or falling as product revenue grows?"
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Rambus is 6 companies in Semiconductors. For Rambus, median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. Rambus grew 17.3% and earned 36.3%, a -5.5% margin gap to that peer median.",
+      "Rambus's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Rambus, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Rambus trades at 30.7x and 24.5x. For Rambus, the competitive test is whether design wins and content per system can keep the 36.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "RMBS grew 17.3% against a 45.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "RMBS earned 36.3% against a 41.8% median peer margin and 17.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Rambus, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "17.3% revenue CAGR is the base",
+      "thesis": "Rambus earns royalties on memory interfaces and sells the chips that use them: Revenue compounded at 17.3% from the first to the latest fiscal year. Rambus earns royalties on memory interfaces and sells the chips that use them: The current-year consensus expects 18.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "RMBS revenue CAGR: 17.3%.",
+        "RMBS latest quarter growth: +22.3%.",
+        "Current-year consensus growth: 18.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "36.3% operating margin is the test",
+      "thesis": "The operating margin is 36.3% against a 41.8% peer median. Return on invested capital was 17.2% versus 17.5% for peers. For Rambus, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "RMBS operating margin: 36.3%.",
+        "RMBS ROIC: 17.2%.",
+        "RMBS peer median operating margin: 41.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "39.3% free-cash-flow margin funds the debate",
+      "thesis": "For Rambus, free cash flow was $312.9M on $796.1M of revenue, a 39.3% margin. At 24.5x EV/EBITDA versus a five-year median of 44.4x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "RMBS free cash flow: $312.9M.",
+        "RMBS net debt / EBITDA: -2.6x.",
+        "Five-year P/E median: 33.8x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -19.2% over the past year and -23.3% year to date, ending at $76.15. That is 12.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -51.9%.",
+      "The price is -17.9% below its 50-day average and 49.9% above its 200-day average. For Rambus, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "RMBS 1Y -19.2%; YTD -23.3%; five-year cumulative +179.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $92.74; 200-day average $50.80."
+      },
+      {
+        "title": "Risk",
+        "detail": "RMBS maximum drawdown -51.9%; 52-week range $62.26 to $174.10; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Rambus's growth engine durable?",
+      "answer": "Revenue compounded at 17.3% from the first to the latest fiscal year, and the latest quarter grew 22.3%. The current-year consensus looks for 18.8% revenue growth and $3.11 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Rambus can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 36.3% operating margin hold?",
+      "answer": "The operating margin is -5.5% below the 41.8% peer median. Return on invested capital was 17.2%, against a 17.5% peer median. For Rambus, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 24.5x EV/EBITDA, versus a five-year median of 44.4x, the market is capitalising the current cash flow and a path to design wins and content per system. For Rambus, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

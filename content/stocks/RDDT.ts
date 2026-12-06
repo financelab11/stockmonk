@@ -159,5 +159,97 @@ export const RDDT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Reddit is 6 companies in Internet Content & Information. For Reddit, median peer revenue growth was 23.0%, operating margin 8.5% and return on invested capital 9.7%. Reddit grew 62.2% and earned 29.4%, a 20.9% margin gap to that peer median.",
+      "Reddit's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Reddit, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 35.7x trailing earnings and 25.0x EV/EBITDA; Reddit trades at 14.2x and 11.9x. For Reddit, the competitive test is whether seats, usage and renewals can keep the 29.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "RDDT grew 62.2% against a 23.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "RDDT earned 29.4% against a 8.5% median peer margin and 9.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Reddit, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "48.9% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 48.9% from the first to the latest fiscal year. The current-year consensus expects 53.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "RDDT revenue CAGR: 48.9%.",
+        "RDDT latest quarter growth: +53.0%.",
+        "Current-year consensus growth: 53.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "29.4% operating margin is the test",
+      "thesis": "The operating margin is 29.4% against a 8.5% peer median. Return on invested capital was 25.0% versus 9.7% for peers. For Reddit, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "RDDT operating margin: 29.4%.",
+        "RDDT ROIC: 25.0%.",
+        "RDDT peer median operating margin: 8.5%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "38.8% free-cash-flow margin funds the debate",
+      "thesis": "For Reddit, free cash flow was $1.2B on $3.1B of revenue, a 38.8% margin. At 11.9x EV/EBITDA versus a five-year median of 44.5x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "RDDT free cash flow: $1.2B.",
+        "RDDT net debt / EBITDA: -3.3x.",
+        "Five-year P/E median: 44.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -57.2% over the past year and -60.5% year to date, ending at $95.60. That is 6.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -67.0%.",
+      "The price is -26.3% below its 50-day average and -38.7% below its 200-day average. For Reddit, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "RDDT 1Y -57.2%; YTD -60.5%; five-year cumulative +89.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $129.70; 200-day average $155.86."
+      },
+      {
+        "title": "Risk",
+        "detail": "RDDT maximum drawdown -67.0%; 52-week range $84.60 to $263.50; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Reddit's growth engine durable?",
+      "answer": "Revenue compounded at 48.9% from the first to the latest fiscal year, and the latest quarter grew 53.0%. The current-year consensus looks for 53.7% revenue growth and $5.50 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Reddit can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 29.4% operating margin hold?",
+      "answer": "The operating margin is 20.9% above the 8.5% peer median. Return on invested capital was 25.0%, against a 9.7% peer median. For Reddit, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 11.9x EV/EBITDA, versus a five-year median of 44.5x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Reddit, the FCF yield is 8.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

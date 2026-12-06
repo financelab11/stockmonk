@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const BIDU: StockStory = {
   "ticker": "BIDU",
-  "kicker": "Internet Platforms · Internet Content & Information",
-  "title": "Baidu: the balance sheet behind $18.5B of revenue",
-  "dek": "Baidu's revenue was flat at $18.5B, at a -4.5% operating margin. The key risk is advertising weakness and AI monetisation.",
-  "readingMinutes": 10,
+  "kicker": "Internet Content & Information",
+  "title": "Baidu: Advertising business funds an uncertain but option-rich AI cloud and autonomous-driving portfolio",
+  "dek": "$18.5B of revenue, 1.1% growth, -4.5% operating margin. Baidu is a Chinese search and AI company whose advertising business funds an uncertain but option-rich AI cloud and autonomous-driving portfolio.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $18.5B, +1.1% year over year.",
-    "Profitability: -4.5% operating margin and 4.3% net margin.",
-    "Cash: -$2.2B free cash flow, an -11.7% margin, against $9.5B of net cash.",
-    "Valuation: 22.2x trailing earnings and 36.5x EV/EBITDA."
+    "BIDU growth: revenue +1.1% to $18.5B, with a 3.1% multi-year CAGR.",
+    "BIDU profitability: operating margin -4.5%, -1.5% ROIC and 2.1% ROE.",
+    "BIDU cash: -$2.2B of free cash flow and $9.5B of net cash.",
+    "BIDU valuation: P/E 22.2x and EV/EBITDA 36.5x against 12.7x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm",
   "irUrl": "https://ir.baidu.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Baidu's growth engine durable?",
+      "answer": "Revenue compounded at 3.1% from the first to the latest fiscal year. The current-year consensus looks for -1.8% revenue growth and $32.96 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is ERNIE adoption and robotaxi progress."
+    },
+    {
+      "question": "Can the -4.5% operating margin hold?",
+      "answer": "The operating margin is -25.6% below the 21.1% peer median. Return on invested capital was -1.5%, against a 18.6% peer median. For Baidu, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 36.5x EV/EBITDA, the market is capitalising the current cash flow and a path to seats, usage and renewals. Baidu: The FCF yield is -12.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Baidu is 6 companies in Internet Content & Information. Baidu: Median peer revenue growth was 25.7%, operating margin 21.1% and return on invested capital 18.6%. Baidu grew 1.1% and earned -4.5%, a -25.6% margin gap to that peer median.",
+      "Search data and AI capability in China. For Baidu, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 33.9x trailing earnings and 12.7x EV/EBITDA; Baidu trades at 22.2x and 36.5x. The competitive test is whether seats, usage and renewals can keep the -4.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "BIDU grew 1.1% against a 25.7% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "BIDU earned -4.5% against a 21.1% median peer margin and 18.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Search data and AI capability in China."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Baidu Core Business is the growth engine",
+      "thesis": "Revenue compounded at 3.1% from the first to the latest fiscal year, with Baidu Core Business at 555.5% of revenue. The current-year consensus expects -1.8% growth, a third-party estimate that assumes ERNIE adoption and robotaxi progress.",
+      "evidence": [
+        "BIDU revenue CAGR: 3.1%.",
+        "BIDU latest quarter growth: not available.",
+        "Current-year consensus growth: -1.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-4.5% operating margin is the test",
+      "thesis": "The operating margin is -4.5% against a 21.1% peer median. Return on invested capital was -1.5% versus 18.6% for peers. Search data and AI capability in China.",
+      "evidence": [
+        "BIDU operating margin: -4.5%.",
+        "BIDU ROIC: -1.5%.",
+        "BIDU peer median operating margin: 21.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-11.7% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was -$2.2B on $18.5B of revenue, a -11.7% margin. For Baidu, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "BIDU free cash flow: -$2.2B.",
+        "BIDU net debt / EBITDA: -42.1x.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -46.1% over the past year and -57.1% year to date, ending at $64.54. That is 4.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -79.1%.",
+      "The price is -40.4% below its 50-day average and -49.4% below its 200-day average. For Baidu, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "BIDU 1Y -46.1%; YTD -57.1%; five-year cumulative -56.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $108.32; 200-day average $127.50."
+      },
+      {
+        "title": "Risk",
+        "detail": "BIDU maximum drawdown -79.1%; 52-week range $60.12 to $165.30; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Baidu's revenue was flat at $18.5B at a -4.5% operating margin, burning $2.2B of cash. The next test is whether the current profitability can be sustained.",
-      "Baidu Core Business is 555.5% of revenue and i QIYI is 147.9%. The catalyst is ERNIE adoption and robotaxi progress. The exposure is advertising weakness and AI monetisation.",
-      "At $64.54, the equity is worth $17.7B, or 22.2x trailing earnings and 36.5x EV/EBITDA. The earnings multiple is 19.0% above the 18.6x peer median. The stock is 4% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "Baidu is a Chinese search and AI company whose advertising business funds an uncertain but option-rich AI cloud and autonomous-driving portfolio. Revenue was $18.5B, +1.1% year over year, at a -4.5% operating margin and $2.2B of cash burn.",
+      "Baidu Core Business at 555.5% and i QIYI at 147.9%. The operating margin is -4.5% against a 21.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $64.54, the equity is worth $17.7B. 22.2x trailing earnings and 36.5x EV/EBITDA compare with peer medians of 33.9x and 12.7x. The 36.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Baidu is a Chinese search and AI company whose advertising business funds an uncertain but option-rich AI cloud and autonomous-driving portfolio."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Baidu, Inc. provides internet content, value-added telecommunication-based, internet map, and online audio and video services in the People's Republic of China.",
-      "Baidu earned a 43.9% gross margin, and fulfillment, incentives and technology absorbed 48.4% of revenue, leaving a -4.5% operating margin. That is 21.5 points below the peer median of 16.9%.",
-      "Capital spending runs at 9.4% of revenue, which is a meaningful claim on cash flow. The balance sheet carries $9.5B of net cash. Return on invested capital was -1.5%. That is 11.3 points below the peer median of 9.7%."
+      "Baidu, Inc. provides internet content, value-added telecommunication-based, internet map, and online audio and video services in the People's Republic of China. The reported mix is Baidu Core Business at 555.5% and i QIYI at 147.9%. ",
+      "For Baidu, the revenue engine is subscription renewals and expansion. At BIDU, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. Gross margin was 43.9% and operating margin -4.5%. Baidu Core Business is the largest segment at 555.5% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Baidu Core Business at 555.5% and i QIYI at 147.9%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Baidu Core Business at 555.5% and i QIYI at 147.9%. The largest segment is 555.5% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 43.9%, operating margin -4.5%. Fulfillment, incentives and technology are the bridge between the two."
+        "detail": "BIDU operating margin -4.5%; R&D and sales efficiency are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 9.4% of revenue; $9.5B of net cash; ROIC -1.5%."
+        "detail": "BIDU capex was 9.4% of revenue; $9.5B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "User growth, transaction volume and take rate drive revenue. The edge is search data and AI capability in China.",
-      "The operating margin is -4.5%, 21.5 points below the peer median of 16.9%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "The mix is Baidu Core Business at 555.5% and i QIYI at 147.9%. At BIDU, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 43.9%, leaving -4.5% at the operating line.",
+      "Search data and AI capability in China. Return on invested capital was -1.5%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 3.1% a year from FY2018 to FY2025. The current-year consensus looks for -1.8% revenue growth, with EPS of 32.96 in the reporting currency.",
-      "The next leg depends on ERNIE adoption and robotaxi progress. For Baidu, user growth is only worth paying for if take rate and contribution margin hold."
+      "Revenue compounded at 3.1% from the first to the latest fiscal year for Baidu. No quarterly statement is available for BIDU. The current-year consensus looks for -1.8% revenue growth and $32.96 of EPS.",
+      "Baidu Core Business is 555.5% of revenue and the largest source of incremental growth. ERNIE adoption and robotaxi progress.",
+      "The next evidence is the reported revenue run rate of $18.5B against the 3.1% historical CAGR and the -46.1% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "User and engagement growth",
-        "detail": "More active users and frequency expand the inventory available to monetise. Revenue growth is 1.1%."
+        "title": "Base",
+        "detail": "Revenue $18.5B and 1.1% TTM growth."
       },
       {
-        "title": "Take rate",
-        "detail": "The share of transaction value retained determines revenue per unit of GMV. The operating margin is -4.5%."
+        "title": "Quarter",
+        "detail": "latest quarter growth not available."
       },
       {
-        "title": "Adjacent services",
-        "detail": "Advertising, logistics, payments and subscriptions can lift revenue per user. Return on invested capital is -1.5%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth -1.8%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 15.2% in FY2018 to -4.5% in FY2025. The trailing operating margin is -4.5%, the net margin is 4.3%, and diluted EPS is not meaningful on the current data.",
-      "Return on equity of 2.1% and return on invested capital of -1.5% are close enough that operating performance explains most of the return. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $14.9B in FY2018 to $18.5B in FY2025. The operating margin contracted from 15.2% to -4.5%. No quarterly statement is available for BIDU in the current extract.",
+      "Net margin was 4.3%, and diluted EPS was not meaningful. Stock-based compensation was 2.8% of revenue, part of the gap between operating and free cash flow. ",
+      "The reported revenue base is $18.5B and the latest quarter is not available; the operating margin of -4.5% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $18.5B and 1.1% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 43.9%, operating -4.5%, net 4.3%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 2.1% and ROIC -1.5%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The cash statement was -$2.2B, or -11.7% of revenue. Operating cash flow covered -53.9% of net income; working capital is absorbing part of the reported profit. Capex absorbed 9.4% of revenue, which is a meaningful claim on cash.",
-      "The balance sheet carries $9.5B of net cash. The balance sheet is a source of flexibility rather than a constraint. The test is whether that cash is reinvested at a return above the cost of capital."
+      "Baidu generated -$2.2B, a -11.7% margin. Capital expenditure was $1.7B, or 9.4% of revenue. Operating cash flow covered -53.9% of net income, which is the first test of earnings quality.",
+      "Net debt is -$9.5B, or -42.1x EBITDA. Baidu bought back 4.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is deferred revenue and cash conversion: the -11.7% FCF margin and -$9.5B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "BIDU FCF -$2.2B and FCF margin -11.7%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "BIDU $9.5B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "BIDU capex $1.7B; buybacks $791.3M; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $64.54, the shares trade at 22.2x trailing earnings and 36.5x EV/EBITDA, with a -12.2% free-cash-flow yield. The earnings yield is 4.5%. The earnings multiple is 19.0% above the 18.6x peer median.",
-      "The multiple is above the peer median, leaving less room for disappointment. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "The shares trade at 22.2x trailing earnings and 36.5x EV/EBITDA, versus peer medians of 33.9x and 12.7x. For Baidu, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 188.1% above the peer median.",
+      "On the current-year consensus EPS of $32.96, the shares trade at 2.0x, which is a third-party estimate rather than a company forecast. 36.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -12.2% and the earnings yield is 4.5%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "BIDU P/E 22.2x; EV/EBITDA 36.5x; EV/Sales 0.4x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median not available; EV/EBITDA median not available."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield -12.2%; forward P/E 2.0x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "31 analysts in the third-party consensus carry a mean target of $117.31, 81.8% above the latest close. The range runs from $70.07 to $208.08. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for -1.8% revenue growth, with EPS of 32.96 in the reporting currency. EPS estimates are down 9.7% over 30 days and down 17.5% over 90 days."
+      "31 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $117.31, with a range of $70.07 to $208.08. That is the third-party view for Baidu dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $126.8B of revenue and $32.96 of EPS, implying -1.8% revenue growth. The next fiscal year is $133.9B and $38.39. EPS estimates are -9.7% over 30 days and -17.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 36.5x EV/EBITDA and -12.2% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "BIDU target range $70.07 to $208.08."
+      },
+      {
+        "title": "Revisions",
+        "detail": "BIDU 30-day EPS revision -9.7%; 90-day -17.5%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "31 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is ERNIE adoption and robotaxi progress versus advertising weakness and AI monetisation.",
+    "intro": "Baidu's thesis is exposed to software budgets, cloud migration and platform consolidation. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Advertising weakness and AI monetisation",
         "severity": "High",
-        "detail": "The main risk is advertising weakness and AI monetisation.",
-        "watch": "Monthly users, engagement and churn."
+        "detail": "Advertising weakness and AI monetisation.",
+        "watch": "ERNIE adoption and robotaxi progress."
       },
       {
-        "title": "Take-rate pressure",
-        "severity": "High",
-        "detail": "Merchants and users can push back on fees.",
-        "watch": "Take rate and merchant retention."
-      },
-      {
-        "title": "Regulation",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Platform, privacy and gig-labour rules can change the model.",
-        "watch": "Regulatory actions and market-by-market rules."
+        "detail": "The 22.2x trailing earnings and 36.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the -12.2% FCF yield and the peer multiple spread for BIDU."
       },
       {
-        "title": "Profitability",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Growth can be bought with incentives that disappear when spending slows.",
-        "watch": "Contribution margin and sales efficiency."
+        "detail": "At BIDU, R&D and sales efficiency can move faster than pricing; the current -4.5% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$9.5B, or -42.1x EBITDA. For Baidu, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Seat expansion stalls",
         "severity": "Medium",
-        "detail": "High multiples assume durable user growth and take rate.",
-        "watch": "Forward revenue and margin guidance."
+        "detail": "For Baidu, A slowdown in seat or usage growth would leave the subscription model with less expansion revenue and a higher cost of acquisition. The current revenue base is $18.5B.",
+        "watch": "BIDU: Net revenue retention, billings and customer count."
       }
     ],
     "watchlist": [
       {
-        "title": "GMV and take rate",
-        "detail": "Separate transaction growth from the share retained."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 3.1% historical CAGR and the current consensus."
       },
       {
-        "title": "User growth",
-        "detail": "Net adds and engagement show whether the audience is durable."
+        "title": "Margin evidence",
+        "detail": "Track the -4.5% operating margin and retention and sales efficiency."
       },
       {
-        "title": "Contribution margin",
-        "detail": "Unit economics reveal whether growth creates value."
+        "title": "Cash evidence",
+        "detail": "Track FCF of -$2.2B and net debt/EBITDA of -42.1x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on balance sheet and the durability of -4.5% margins. The weak link is cash generation.",
-      "What would change the view is the free-cash-flow margin rising above -8.7%, not a single quarter. The key exposure is advertising weakness and AI monetisation.",
-      "The composite of 36/100 blends a strong balance sheet reading with a weak cash generation one; the gap is the story."
+      "Baidu combines 1.1% revenue growth, -4.5% operating margin and -$2.2B of free cash flow. The evidence supports a pre-profit business at a 36.5x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "The catalyst to watch is ERNIE adoption and robotaxi progress. For Baidu, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much growth is users versus take rate?",
-      "What does a slowdown in incentives do to volume?",
-      "How defensible is the audience?",
-      "When does the platform reach durable profit?"
+      "BIDU: does 1.1% growth persist after the latest quarter?",
+      "What happens to the -4.5% margin if R&D and sales efficiency rises?",
+      "BIDU: what does the 36.5x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

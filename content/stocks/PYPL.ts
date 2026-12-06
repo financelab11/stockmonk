@@ -171,5 +171,97 @@ export const PYPL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for PayPal Holdings is 6 companies in Credit Services. For PayPal Holdings, median peer revenue growth was 15.0%, operating margin 47.1% and return on invested capital 8.8%. PayPal Holdings grew 4.4% and earned 17.0%, a -30.1% margin gap to that peer median.",
+      "PayPal Holdings's position depends on payment volume and take rate and the cost advantage implied by processing, credit losses and sales. For PayPal Holdings, the industry frame is consumer spending, digital payments and credit conditions. Peers trade at 25.1x trailing earnings and 25.7x EV/EBITDA; PayPal Holdings trades at 10.4x and 8.1x. For PayPal Holdings, the competitive test is whether payment volume and take rate can keep the 17.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "PYPL grew 4.4% against a 15.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "PYPL earned 17.0% against a 47.1% median peer margin and 8.8% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For PayPal Holdings, the industry is consumer spending, digital payments and credit conditions; the evidence is take rate and credit normalisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "11.5% revenue CAGR is the base",
+      "thesis": "PayPal is a mature network growing 4.4% while its margin drifts down: Revenue compounded at 11.5% from the first to the latest fiscal year. PayPal is a mature network growing 4.4% while its margin drifts down: The current-year consensus expects 4.1% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "PYPL revenue CAGR: 11.5%.",
+        "PYPL latest quarter growth: +2.0%.",
+        "Current-year consensus growth: 4.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "17.0% operating margin is the test",
+      "thesis": "The operating margin is 17.0% against a 47.1% peer median. Return on invested capital was 13.0% versus 8.8% for peers. For PayPal Holdings, the margin test is take rate and credit normalisation.",
+      "evidence": [
+        "PYPL operating margin: 17.0%.",
+        "PYPL ROIC: 13.0%.",
+        "PYPL peer median operating margin: 47.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "18.4% free-cash-flow margin funds the debate",
+      "thesis": "For PayPal Holdings, free cash flow was $6.3B on $34.3B of revenue, a 18.4% margin. At 8.1x EV/EBITDA versus a five-year median of 9.4x, the market is paying for the current cash profile and settlement balances and credit losses.",
+      "evidence": [
+        "PYPL free cash flow: $6.3B.",
+        "PYPL net debt / EBITDA: 0.8x.",
+        "Five-year P/E median: 14.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -4.6% over the past year and +2.7% year to date, ending at $59.16. That is 81.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -66.8%.",
+      "The price is 15.2% above its 50-day average and -7.9% below its 200-day average. For PayPal Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "PYPL 1Y -4.6%; YTD +2.7%; five-year cumulative -66.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $51.33; 200-day average $64.24."
+      },
+      {
+        "title": "Risk",
+        "detail": "PYPL maximum drawdown -66.8%; 52-week range $38.46 to $63.93; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is PayPal Holdings's growth engine durable?",
+      "answer": "Revenue compounded at 11.5% from the first to the latest fiscal year, and the latest quarter grew 2.0%. The current-year consensus looks for 4.1% revenue growth and $5.59 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether PayPal Holdings can keep growing payment volume and take rate after the latest reported period."
+    },
+    {
+      "question": "Can the 17.0% operating margin hold?",
+      "answer": "The operating margin is -30.1% below the 47.1% peer median. Return on invested capital was 13.0%, against a 8.8% peer median. For PayPal Holdings, the margin test is take rate and credit normalisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 8.1x EV/EBITDA, versus a five-year median of 9.4x, the market is capitalising the current cash flow and a path to payment volume and take rate. For PayPal Holdings, the FCF yield is 12.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

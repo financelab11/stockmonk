@@ -175,5 +175,97 @@ export const UEC: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Uranium Energy is 3 companies in Uranium. For Uranium Energy, median peer revenue growth was 16.4%, operating margin -1.3% and return on invested capital -0.2%. Uranium Energy grew -44.3% and earned -357.4%, a -356.2% margin gap to that peer median.",
+      "Uranium Energy's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For Uranium Energy, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 44.7x trailing earnings and 106.8x EV/EBITDA; Uranium Energy trades at not available and not available. For Uranium Energy, the competitive test is whether production, realised price and differentials can keep the -357.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "UEC grew -44.3% against a 16.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "UEC earned -357.4% against a -1.3% median peer margin and -0.2% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Uranium Energy, the industry is commodity prices, OPEC supply and global demand; the evidence is realised price and cash cost."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "12.6% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 12.6% from the first to the latest fiscal year. The current-year consensus expects 52.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "UEC revenue CAGR: 12.6%.",
+        "UEC latest quarter growth: not available.",
+        "Current-year consensus growth: 52.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-357.4% operating margin is the test",
+      "thesis": "The operating margin is -357.4% against a -1.3% peer median. Return on invested capital was -7.6% versus -0.2% for peers. For Uranium Energy, the margin test is realised price and cash cost.",
+      "evidence": [
+        "UEC operating margin: -357.4%.",
+        "UEC ROIC: -7.6%.",
+        "UEC peer median operating margin: -1.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-288.2% free-cash-flow margin funds the debate",
+      "thesis": "For Uranium Energy, free cash flow was -$107.3M on $37.3M of revenue, a -288.2% margin. At not available EV/EBITDA versus a five-year median of 747.6x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "evidence": [
+        "UEC free cash flow: -$107.3M.",
+        "UEC net debt / EBITDA: not available.",
+        "Five-year P/E median: 1600.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -47.4% over the past year and -52.9% year to date, ending at $6.18. That is 6.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -73.2%.",
+      "The price is -44.6% below its 50-day average and 6.0% above its 200-day average. For Uranium Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "UEC 1Y -47.4%; YTD -52.9%; five-year cumulative +74.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $11.16; 200-day average $5.83."
+      },
+      {
+        "title": "Risk",
+        "detail": "UEC maximum drawdown -73.2%; 52-week range $5.16 to $20.34; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Uranium Energy's growth engine durable?",
+      "answer": "Revenue compounded at 12.6% from the first to the latest fiscal year, and the latest quarter was flat. The current-year consensus looks for 52.0% revenue growth and -$0.24 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Uranium Energy can keep growing production, realised price and differentials after the latest reported period."
+    },
+    {
+      "question": "Can the -357.4% operating margin hold?",
+      "answer": "The operating margin is -356.2% below the -1.3% peer median. Return on invested capital was -7.6%, against a -0.2% peer median. For Uranium Energy, the margin test is realised price and cash cost, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Uranium Energy, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

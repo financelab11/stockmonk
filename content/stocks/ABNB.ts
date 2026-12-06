@@ -40,7 +40,7 @@ export const ABNB: StockStory = {
     "paragraphs": [
       "Bookings recovered from the pandemic base to $9.9B in fiscal 2023, then $11.1B, $12.2B and a trailing $13.9B, with the latest quarter at $4.9B. Consensus, from the Yahoo Finance snapshot of 18 November 2026, looks for $14.4B in fiscal 2026 and $16.2B in fiscal 2027, growth of 17.8% and 12.3%. The acceleration from 10.3% in fiscal 2025 is notable, and the company does not split it between nights booked and average daily rates.",
       "Geographically the revenue is broad but operationally concentrated. Non-U.S. revenue is 60.7% and the U.S. 39.3%, so currency and local travel demand both matter. The platform also sells experiences and services, which increase revenue per booking without adding a night of accommodation, but their contribution is not disclosed. The core variable remains supply: more listings improve the odds of a match, and more bookings attract more hosts.",
-      "Analysts model EPS of $5.58 in fiscal 2026, up 38.5%, then $6.39 in fiscal 2027, up 14.5%. EPS growing faster than revenue in 2026 implies margin expansion, which is plausible from the 22.5% trailing operating margin but not guaranteed given the fixed cost base. The 30-day EPS revision is +5.1%, so estimates are moving up. The durability question is regulation: a cap on nights in a large city reduces bookable supply faster than it reduces demand."
+      "Analysts model EPS of $5.58 in fiscal 2026, up 38.5%, then $6.39 in fiscal 2027, up 14.5%. EPS growing faster than revenue in 2026 implies margin expansion, which is plausible from the 22.5% trailing operating margin but not assured given the fixed cost base. The 30-day EPS revision is +5.1%, so estimates are moving up. The durability question is regulation: a cap on nights in a large city reduces bookable supply faster than it reduces demand."
     ],
     "bullets": [
       {
@@ -147,5 +147,97 @@ export const ABNB: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Airbnb is 4 companies in Travel Services. For Airbnb, median peer revenue growth was 8.9%, operating margin 22.4% and return on invested capital 23.1%. Airbnb grew 16.7% and earned 22.5%, a 0.1% margin gap to that peer median.",
+      "Airbnb's position depends on users, engagement and take rate and the cost advantage implied by fulfilment, content and customer acquisition. For Airbnb, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 14.4x trailing earnings and 10.1x EV/EBITDA; Airbnb trades at 23.6x and 25.5x. For Airbnb, the competitive test is whether users, engagement and take rate can keep the 22.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ABNB grew 16.7% against a 8.9% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ABNB earned 22.5% against a 22.4% median peer margin and 23.1% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Airbnb, the industry is online penetration, advertising budgets and platform competition; the evidence is take rate and contribution margin."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "16.9% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 16.9% from the first to the latest fiscal year. Airbnb is a two-sided marketplace with a summer-shaped year: The current-year consensus expects 17.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ABNB revenue CAGR: 16.9%.",
+        "ABNB latest quarter growth: +18.9%.",
+        "Current-year consensus growth: 17.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "22.5% operating margin is the test",
+      "thesis": "The operating margin is 22.5% against a 22.4% peer median. Return on invested capital was 23.0% versus 23.1% for peers. For Airbnb, the margin test is take rate and contribution margin.",
+      "evidence": [
+        "ABNB operating margin: 22.5%.",
+        "ABNB ROIC: 23.0%.",
+        "ABNB peer median operating margin: 22.4%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "Net cash of $10.2B is the buffer",
+      "thesis": "For Airbnb, free cash flow was not available on $13.9B of revenue, a not meaningful margin. For Airbnb, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "ABNB free cash flow: not available.",
+        "ABNB net debt / EBITDA: -3.5x.",
+        "Five-year P/E median: 21.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +49.9% over the past year and +33.9% year to date, ending at $178.11. That is 76.0% of the 52-week range. Airbnb is a two-sided marketplace with a summer-shaped year: The largest peak-to-trough drawdown in the available year was -34.2%.",
+      "The price is 9.1% above its 50-day average and 28.9% above its 200-day average. For Airbnb, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ABNB 1Y +49.9%; YTD +33.9%; five-year cumulative +9.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $163.31; 200-day average $138.20."
+      },
+      {
+        "title": "Risk",
+        "detail": "ABNB maximum drawdown -34.2%; 52-week range $115.53 to $197.87; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Airbnb's growth engine durable?",
+      "answer": "Revenue compounded at 16.9% from the first to the latest fiscal year, and the latest quarter grew 18.9%. The current-year consensus looks for 17.8% revenue growth and $5.58 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Airbnb can keep growing users, engagement and take rate after the latest reported period."
+    },
+    {
+      "question": "Can the 22.5% operating margin hold?",
+      "answer": "The operating margin is 0.1% above the 22.4% peer median. Return on invested capital was 23.0%, against a 23.1% peer median. For Airbnb, the margin test is take rate and contribution margin, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 25.5x EV/EBITDA, the market is capitalising the current cash flow and a path to users, engagement and take rate. For Airbnb, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

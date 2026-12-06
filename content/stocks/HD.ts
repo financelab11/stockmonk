@@ -160,5 +160,97 @@ export const HD: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for The Home Depot is 2 companies in Home Improvement Retail. For The Home Depot, median peer revenue growth was 5.0%, operating margin 8.9% and return on invested capital 18.5%. The Home Depot grew 2.5% and earned 12.4%, a 3.5% margin gap to that peer median.",
+      "The Home Depot's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For The Home Depot, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 21.2x trailing earnings and 11.1x EV/EBITDA; The Home Depot trades at 24.9x and 16.2x. For The Home Depot, the competitive test is whether traffic, basket and price can keep the 12.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "HD grew 2.5% against a 5.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "HD earned 12.4% against a 8.9% median peer margin and 18.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For The Home Depot, the industry is consumer spending, channel shift and promotional intensity; the evidence is gross margin and markdown discipline."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Primary is the growth engine",
+      "thesis": "Revenue compounded at 6.2% from the first to the latest fiscal year, with Primary at 92.3% of revenue. Home Depot sells the repairs people cannot postpone: The current-year consensus expects 4.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "HD revenue CAGR: 6.2%.",
+        "HD latest quarter growth: +5.7%.",
+        "Current-year consensus growth: 4.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "12.4% operating margin is the test",
+      "thesis": "The operating margin is 12.4% against a 8.9% peer median. Return on invested capital was 24.6% versus 18.5% for peers. For The Home Depot, the margin test is gross margin and markdown discipline.",
+      "evidence": [
+        "HD operating margin: 12.4%.",
+        "HD ROIC: 24.6%.",
+        "HD peer median operating margin: 8.9%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "8.9% free-cash-flow margin funds the debate",
+      "thesis": "For The Home Depot, free cash flow was $15.1B on $169.2B of revenue, a 8.9% margin. At 16.2x EV/EBITDA versus a five-year median of 14.6x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "HD free cash flow: $15.1B.",
+        "HD net debt / EBITDA: 1.9x.",
+        "Five-year P/E median: 21.1x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +2.2% over the past year and +5.0% year to date, ending at $355.29. That is 64.9% of the 52-week range. Home Depot sells the repairs people cannot postpone: The largest peak-to-trough drawdown in the available year was -34.1%.",
+      "The price is 0.6% above its 50-day average and 7.9% above its 200-day average. For The Home Depot, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "HD 1Y +2.2%; YTD +5.0%; five-year cumulative +0.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $353.25; 200-day average $329.26."
+      },
+      {
+        "title": "Risk",
+        "detail": "HD maximum drawdown -34.1%; 52-week range $277.15 to $397.63; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is The Home Depot's growth engine durable?",
+      "answer": "Revenue compounded at 6.2% from the first to the latest fiscal year, and the latest quarter grew 5.7%. The current-year consensus looks for 4.5% revenue growth and $14.97 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Home Depot can keep growing traffic, basket and price after the latest reported period."
+    },
+    {
+      "question": "Can the 12.4% operating margin hold?",
+      "answer": "The operating margin is 3.5% above the 8.9% peer median. Return on invested capital was 24.6%, against a 18.5% peer median. For The Home Depot, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 16.2x EV/EBITDA, versus a five-year median of 14.6x, the market is capitalising the current cash flow and a path to traffic, basket and price. For The Home Depot, the FCF yield is 4.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

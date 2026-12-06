@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const COUR: StockStory = {
   "ticker": "COUR",
-  "kicker": "Enterprise Software · Education & Training Services",
-  "title": "Coursera: An online learning platform",
-  "dek": "Coursera's revenue rose 44.3% to $1.1B, at a -16.0% operating margin. The key risk is learner growth and AI disruption.",
-  "readingMinutes": 10,
+  "kicker": "Education & Training Services",
+  "title": "Coursera: Learner growth — 44.3% growth at -16.0% margin",
+  "dek": "$1.1B of revenue, 44.3% growth, -16.0% operating margin. Coursera is an online learning platform, so learner growth, enterprise contracts and content costs drive the path to profit.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $1.1B, +44.3% year over year.",
-    "Profitability: -16.0% operating margin and -14.4% net margin.",
-    "Cash: $14.9M free cash flow, a 1.4% margin, against $775.5M of net cash.",
-    "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
+    "COUR growth: revenue +44.3% to $1.1B, with a 26.6% multi-year CAGR.",
+    "COUR profitability: operating margin -16.0%, -12.8% ROIC and -14.5% ROE.",
+    "COUR cash: $14.9M of free cash flow and $775.5M of net cash.",
+    "COUR valuation: P/E not meaningful and EV/EBITDA not meaningful against no peer multiple for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1651562/000165156226000015/cour-20251231.htm",
   "irUrl": "https://www.coursera.org",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Coursera's growth engine durable?",
+      "answer": "Revenue compounded at 26.6% from the first to the latest fiscal year, and the latest quarter grew 94.0%. The current-year consensus looks for 62.8% revenue growth and $0.63 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Enterprise contracts and AI credentials."
+    },
+    {
+      "question": "Can the -16.0% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for Coursera because the available peer set lacks a clean margin match. Return on invested capital was -12.8%. For Coursera, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Coursera, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for Education & Training Services. For Coursera, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "Content library and university partnerships. For Coursera, the industry frame is consumer spending, channel shift and promotional intensity. The peer valuation set for Coursera does not have a meaningful earnings or EBITDA multiple. The competitive test is whether traffic, basket and price can keep the -16.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "COUR grew 44.3% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "COUR earned -16.0% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Content library and university partnerships."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Consumer is the growth engine",
+      "thesis": "Revenue compounded at 26.6% from the first to the latest fiscal year, with Consumer at 66.3% of revenue. The current-year consensus expects 62.8% growth, a third-party estimate that assumes Enterprise contracts and AI credentials.",
+      "evidence": [
+        "COUR revenue CAGR: 26.6%.",
+        "COUR latest quarter growth: +94.0%.",
+        "Current-year consensus growth: 62.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-16.0% operating margin is the test",
+      "thesis": "The operating margin is -16.0%. Return on invested capital was -12.8%. Content library and university partnerships.",
+      "evidence": [
+        "COUR operating margin: -16.0%.",
+        "COUR ROIC: -12.8%.",
+        "COUR peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "1.4% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $14.9M on $1.1B of revenue, a 1.4% margin. For Coursera, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "COUR free cash flow: $14.9M.",
+        "COUR net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -54.0% over the past year and -47.5% year to date, ending at $3.72. That is 5.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -72.9%.",
+      "The price is -27.9% below its 50-day average and -49.1% below its 200-day average. For Coursera, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "COUR 1Y -54.0%; YTD -47.5%; five-year cumulative -87.0%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $5.16; 200-day average $7.31."
+      },
+      {
+        "title": "Risk",
+        "detail": "COUR maximum drawdown -72.9%; 52-week range $3.39 to $8.89; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Coursera's revenue rose 44.3% to $1.1B at a -16.0% operating margin, generating $14.9M of free cash flow. The latest quarter (Q3 FY26) grew 94.0%. The consensus estimate and the current multiple frame the near-term debate.",
-      "Consumer is 66.3% of revenue and Enterprise is 33.7%. The US is the largest geography at 50.8% of revenue. What could lift the return is enterprise contracts and AI credentials. The thing to watch is learner growth and AI disruption.",
-      "At $3.72, the equity is worth $942.3M, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 6% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "Coursera is an online learning platform, so learner growth, enterprise contracts and content costs drive the path to profit. Revenue was $1.1B, +44.3% year over year, at a -16.0% operating margin and $14.9M of free cash flow. The latest quarter (Q3 FY26) grew 94.0%.",
+      "Consumer at 66.3% and Enterprise at 33.7%. The US is 50.8% of revenue. For Coursera, the competitive comparison is limited by the available peer set.",
+      "At $3.72, the equity is worth $942.3M. For Coursera, there is no meaningful earnings multiple on the current data. For Coursera, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Coursera is an online learning platform, so learner growth, enterprise contracts and content costs drive the path to profit."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Coursera, Inc. operates an online learning platform that provides education and skills training in the United States, Europe, the Middle East, Africa, the Asia Pacific, and internationally.",
-      "Coursera earned a 57.0% gross margin, and R&D and sales and marketing absorbed 73.0% of revenue, leaving a -16.0% operating margin. ",
-      "Capex is 0.1% of revenue, so the business is asset-light. The balance sheet carries $775.5M of net cash. Return on invested capital was -12.8%. "
+      "Coursera, Inc. operates an online learning platform that provides education and skills training in the United States, Europe, the Middle East, Africa, the Asia Pacific, and internationally. The reported mix is Consumer at 66.3% and Enterprise at 33.7%. On geography, United States is 50.8% and EMEA is 24.5%.",
+      "For Coursera, the revenue engine is traffic, basket size and pricing. At COUR, cost of goods, occupancy and marketing determine how much of each revenue dollar reaches the operating line. Gross margin was 57.0% and operating margin -16.0%. Consumer is the largest segment at 66.3% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Consumer at 66.3% and Enterprise at 33.7%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Consumer at 66.3% and Enterprise at 33.7%. The largest segment is 66.3% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 57.0%, operating margin -16.0%. R&D and sales and marketing are the bridge between the two."
+        "detail": "COUR operating margin -16.0%; cost of goods, occupancy and marketing are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 0.1% of revenue; $775.5M of net cash; ROIC -12.8%."
+        "detail": "COUR capex was 0.1% of revenue; $775.5M of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is content library and university partnerships.",
-      "The operating margin is -16.0%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The mix is Consumer at 66.3% and Enterprise at 33.7%. At COUR, traffic, basket size and pricing drive the top line while cost of goods, occupancy and marketing decide how much reaches the operating line. Gross margin was 57.0%, leaving -16.0% at the operating line.",
+      "Content library and university partnerships. Return on invested capital was -12.8%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 26.6% a year from FY2019 to FY2025. The latest quarter (Q3 FY26) grew 94.0% year over year. The current-year consensus looks for 62.8% revenue growth, with EPS of 0.63 in the reporting currency.",
-      "The next leg depends on enterprise contracts and AI credentials. Revenue is scaling ahead of the margin, which makes cost discipline the next test. The consensus estimate is the first test; the second is whether incremental revenue carries the same margin as the base."
+      "Revenue compounded at 26.6% from the first to the latest fiscal year for Coursera. The latest quarter (Q3 FY26) grew 94.0%. The current-year consensus looks for 62.8% revenue growth and $0.63 of EPS.",
+      "Consumer is 66.3% of revenue and the largest source of incremental growth. Enterprise contracts and AI credentials.",
+      "The next evidence is the reported revenue run rate of $1.1B against the 26.6% historical CAGR and the -54.0% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Net revenue retention",
-        "detail": "Expansion within existing customers compounds revenue. Revenue growth is 44.3%."
+        "title": "Base",
+        "detail": "Revenue $1.1B and 44.3% TTM growth."
       },
       {
-        "title": "New customer adds",
-        "detail": "New logos broaden the base and fund future expansion. The operating margin is -16.0%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +94.0%."
       },
       {
-        "title": "Operating leverage",
-        "detail": "Scale should improve margins as sales and R&D mature. Return on invested capital is -12.8%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 62.8%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from -26.2% in FY2019 to -10.2% in FY2025. The trailing operating margin is -16.0%, the net margin is -14.4%, and diluted EPS is -$0.72, up 148.3% year over year.",
-      "Negative returns on both equity and invested capital point to the operating model, not leverage. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $184.4M in FY2019 to $757.5M in FY2025. The operating margin expanded from -26.2% to -10.2%. The latest quarter (Q3 FY26) grew 94.0% and earned -7.7%.",
+      "Net margin was -14.4%, and diluted EPS was -$0.72, +148.3% year over year. Stock-based compensation was 12.6% of revenue, part of the gap between operating and free cash flow. COUR cash conversion was -2.2%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $1.1B and the latest quarter grew 94.0%; the operating margin of -16.0% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $1.1B and 44.3% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 57.0%, operating -16.0%, net -14.4%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE -14.5% and ROIC -12.8%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The cash statement was $14.9M, or 1.4% of revenue. Capex absorbed 0.1% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
-      "The balance sheet carries $775.5M of net cash. That gives management room to invest or return capital without leaning on the balance sheet. The test is whether that cash is reinvested at a return above the cost of capital."
+      "Coursera generated $14.9M, a 1.4% margin. Capital expenditure was $1.5M, or 0.2% of revenue. Operating cash flow covered -213.1% of net income, which is the first test of earnings quality.",
+      "Net debt is -$775.5M. Coursera bought back 0.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is inventory and working capital: the 1.4% FCF margin and -$775.5M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "COUR FCF $14.9M and FCF margin 1.4%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "COUR $775.5M of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "COUR capex $1.5M; buybacks $0; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $3.72, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 1.6% free-cash-flow yield. The valuation debate is about durability, not the next quarter.",
-      "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA. For Coursera, there is not enough multiple history for a five-year range. ",
+      "On the current-year consensus EPS of $0.63, the shares trade at 5.9x, which is a third-party estimate rather than a company forecast. For Coursera, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 1.6% and the earnings yield is not meaningful."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "COUR P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 0.2x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median not available; EV/EBITDA median not available."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 1.6%; forward P/E 5.9x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "8 analysts in the third-party consensus carry a mean target of $5.56, 49.5% above the latest close. The range runs from $4.50 to $7.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 62.8% revenue growth, with EPS of 0.63 in the reporting currency. EPS estimates are down 0.4% over 30 days and down 0.4% over 90 days."
+      "8 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $5.56, with a range of $4.50 to $7.00. That is the third-party view for Coursera dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $1.2B of revenue and $0.63 of EPS, implying 62.8% revenue growth. The next fiscal year is $1.4B and $0.56. EPS estimates are -0.4% over 30 days and -0.4% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 1.6% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "COUR target range $4.50 to $7.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "COUR 30-day EPS revision -0.4%; 90-day -0.4%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "8 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is enterprise contracts and AI credentials versus learner growth and AI disruption.",
+    "intro": "Coursera's thesis is exposed to consumer spending, channel shift and promotional intensity. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Learner growth and AI disruption",
         "severity": "High",
-        "detail": "The main risk is learner growth and AI disruption.",
-        "watch": "Win rates and average contract value."
+        "detail": "Learner growth and AI disruption.",
+        "watch": "Enterprise contracts and AI credentials."
       },
       {
-        "title": "Retention",
-        "severity": "High",
-        "detail": "Churn or downselling can offset new sales.",
-        "watch": "Net revenue retention and renewal rates."
-      },
-      {
-        "title": "AI disruption",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "AI-native tools can change the software stack.",
-        "watch": "Product adoption and competitive launches."
+        "detail": "For Coursera, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 1.6% FCF yield and the peer multiple spread for COUR."
       },
       {
-        "title": "Sales efficiency",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Growth can become expensive if payback lengthens.",
-        "watch": "CAC payback and sales productivity."
+        "detail": "At COUR, cost of goods, occupancy and marketing can move faster than pricing; the current -16.0% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$775.5M. For Coursera, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Consumer trade-down",
         "severity": "Medium",
-        "detail": "High multiples assume durable growth.",
-        "watch": "Forward ARR and margin estimates."
+        "detail": "For Coursera, A weaker consumer can shift spending to lower-price alternatives and force higher promotion. The current revenue base is $1.1B.",
+        "watch": "COUR: Traffic, average basket and promotional penetration."
       }
     ],
     "watchlist": [
       {
-        "title": "Net retention",
-        "detail": "The single most important SaaS metric."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 26.6% historical CAGR and the current consensus."
       },
       {
-        "title": "Sales efficiency",
-        "detail": "Payback shows whether growth creates value."
+        "title": "Margin evidence",
+        "detail": "Track the -16.0% operating margin and gross margin and markdown discipline."
       },
       {
-        "title": "Free cash flow",
-        "detail": "The bridge from growth to profitability."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $14.9M and net debt/EBITDA of not available."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of -16.0% margins. The weak link is profitability.",
-      "What would change the view is return on invested capital rising above -10.8%, not a single quarter. The key exposure is learner growth and AI disruption.",
-      "The scorecard puts the composite at 55/100. Focus on the valuation-to-profitability spread rather than the average."
+      "Coursera combines 44.3% revenue growth, -16.0% operating margin and $14.9M of free cash flow. For COUR, the evidence supports a pre-profit business with no meaningful EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "The catalyst to watch is Enterprise contracts and AI credentials. For Coursera, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much growth comes from existing customers?",
-      "Is AI a tailwind or a substitute?",
-      "When does the business reach durable free cash flow?",
-      "How expensive is the next dollar of growth?"
+      "COUR: does 44.3% growth persist after the latest quarter?",
+      "What happens to the -16.0% margin if cost of goods, occupancy and marketing rises?",
+      "COUR: what does the not available EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

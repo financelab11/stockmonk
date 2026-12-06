@@ -161,5 +161,97 @@ export const BRK_B: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Berkshire Hathaway is 2 companies in Insurance - Diversified. For Berkshire Hathaway, median peer revenue growth was -1.4%, operating margin 20.2% and return on invested capital 14.0%. Berkshire Hathaway grew 5.7% and earned 41.2%, a 21.0% margin gap to that peer median.",
+      "Berkshire Hathaway's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For Berkshire Hathaway, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 10.5x trailing earnings and 4.0x EV/EBITDA; Berkshire Hathaway trades at 9.4x and 6.3x. For Berkshire Hathaway, the competitive test is whether premiums, reserves and float can keep the 41.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "BRK.B grew 5.7% against a -1.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "BRK.B earned 41.2% against a 20.2% median peer margin and 14.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Berkshire Hathaway, the industry is pricing cycles, catastrophe activity and reserve adequacy; the evidence is underwriting margin and reserve development."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Berkshire Hathaway Insurance Group is the growth engine",
+      "thesis": "Revenue compounded at 5.0% from the first to the latest fiscal year, with Berkshire Hathaway Insurance Group at 42.1% of revenue. For BRK.B, there is no current-year consensus estimate, so the reported run rate is the base case.",
+      "evidence": [
+        "BRK.B revenue CAGR: 5.0%.",
+        "BRK.B latest quarter growth: +14.2%.",
+        "Current-year consensus: not available."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "41.2% operating margin is the test",
+      "thesis": "The operating margin is 41.2% against a 20.2% peer median. Return on invested capital was 11.5% versus 14.0% for peers. For Berkshire Hathaway, the margin test is underwriting margin and reserve development.",
+      "evidence": [
+        "BRK.B operating margin: 41.2%.",
+        "BRK.B ROIC: 11.5%.",
+        "BRK.B peer median operating margin: 20.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "9.3% free-cash-flow margin funds the debate",
+      "thesis": "For Berkshire Hathaway, free cash flow was $24.2B on $259.7B of revenue, a 9.3% margin. At 6.3x EV/EBITDA versus a five-year median of 5.5x, the market is paying for the current cash profile and reserves, float and capital.",
+      "evidence": [
+        "BRK.B free cash flow: $24.2B.",
+        "BRK.B net debt / EBITDA: -0.3x.",
+        "Five-year P/E median: 7.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +12.9% over the past year and +15.6% year to date, ending at $574.12. That is 82.8% of the 52-week range. Berkshire Hathaway is a portfolio, not a single business: The largest peak-to-trough drawdown in the available year was -25.7%.",
+      "The price is 14.8% above its 50-day average and 56.5% above its 200-day average. For Berkshire Hathaway, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "BRK.B 1Y +12.9%; YTD +15.6%; five-year cumulative +108.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $499.95; 200-day average $366.81."
+      },
+      {
+        "title": "Risk",
+        "detail": "BRK.B maximum drawdown -25.7%; 52-week range $464.01 to $596.92; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Berkshire Hathaway's growth engine durable?",
+      "answer": "Revenue compounded at 5.0% from the first to the latest fiscal year, and the latest quarter grew 14.2%. No current-year consensus estimate is available for BRK.B in the dataset. The catalyst to watch is whether Berkshire Hathaway can keep growing premiums, reserves and float after the latest reported period."
+    },
+    {
+      "question": "Can the 41.2% operating margin hold?",
+      "answer": "The operating margin is 21.0% above the 20.2% peer median. Return on invested capital was 11.5%, against a 14.0% peer median. For Berkshire Hathaway, the margin test is underwriting margin and reserve development, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 6.3x EV/EBITDA, versus a five-year median of 5.5x, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Berkshire Hathaway, the FCF yield is 3.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

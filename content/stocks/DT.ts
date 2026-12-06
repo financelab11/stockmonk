@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const DT: StockStory = {
   "ticker": "DT",
-  "kicker": "Enterprise Software · Software - Application",
-  "title": "Dynatrace: the balance sheet behind $2.2B of revenue",
-  "dek": "Dynatrace's revenue rose 17.8% to $2.2B, at a 12.7% operating margin. The key risk is consumption growth and competition.",
-  "readingMinutes": 10,
+  "kicker": "Software - Application",
+  "title": "Dynatrace: Cloud migration — 17.8% growth at 12.7% margin",
+  "dek": "$2.2B of revenue, 17.8% growth, 12.7% operating margin. Dynatrace sells observability software, so cloud migration, consumption and retention drive revenue.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $2.2B, +17.8% year over year.",
-    "Profitability: 12.7% operating margin and 7.4% net margin.",
-    "Cash: $578.7M free cash flow, a 26.5% margin, against $770M of net cash.",
-    "Valuation: 82.3x trailing earnings and 42.4x EV/EBITDA."
+    "DT growth: revenue +17.8% to $2.2B, with a 24.7% multi-year CAGR.",
+    "DT profitability: operating margin 12.7%, 3.8% ROIC and 7.1% ROE.",
+    "DT cash: $578.7M of free cash flow and $770M of net cash.",
+    "DT valuation: P/E 82.3x and EV/EBITDA 42.4x against 15.2x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1773383/000177338326000019/dt-20260331.htm",
   "irUrl": "https://www.dynatrace.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Dynatrace's growth engine durable?",
+      "answer": "Revenue compounded at 24.7% from the first to the latest fiscal year, and the latest quarter grew 17.4%. The current-year consensus looks for 15.8% revenue growth and $1.89 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Cloud migration and AI."
+    },
+    {
+      "question": "Can the 12.7% operating margin hold?",
+      "answer": "The operating margin is -15.5% below the 28.2% peer median. Return on invested capital was 3.8%, against a 15.5% peer median. For Dynatrace, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 42.4x EV/EBITDA, versus a five-year median of 110.1x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Dynatrace: The FCF yield is 4.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Dynatrace is 6 companies in Software - Application. Dynatrace: Median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. Dynatrace grew 17.8% and earned 12.7%, a -15.5% margin gap to that peer median.",
+      "Observability platform. For Dynatrace, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; Dynatrace trades at 82.3x and 42.4x. The competitive test is whether seats, usage and renewals can keep the 12.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "DT grew 17.8% against a 15.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "DT earned 12.7% against a 28.2% median peer margin and 15.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Observability platform."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "24.7% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 24.7% from the first to the latest fiscal year. The current-year consensus expects 15.8% growth, a third-party estimate that assumes Cloud migration and AI.",
+      "evidence": [
+        "DT revenue CAGR: 24.7%.",
+        "DT latest quarter growth: +17.4%.",
+        "Current-year consensus growth: 15.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "12.7% operating margin is the test",
+      "thesis": "The operating margin is 12.7% against a 28.2% peer median. Return on invested capital was 3.8% versus 15.5% for peers. Observability platform.",
+      "evidence": [
+        "DT operating margin: 12.7%.",
+        "DT ROIC: 3.8%.",
+        "DT peer median operating margin: 28.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "26.5% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $578.7M on $2.2B of revenue, a 26.5% margin. At 42.4x EV/EBITDA versus a five-year median of 110.1x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "DT free cash flow: $578.7M.",
+        "DT net debt / EBITDA: -2.6x.",
+        "Five-year P/E median: 159.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +4.0% over the past year and +9.6% year to date, ending at $46.41. That is 42.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -45.2%.",
+      "The price is -2.8% below its 50-day average and -3.8% below its 200-day average. For Dynatrace, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "DT 1Y +4.0%; YTD +9.6%; five-year cumulative -20.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $47.74; 200-day average $48.24."
+      },
+      {
+        "title": "Risk",
+        "detail": "DT maximum drawdown -45.2%; 52-week range $31.64 to $66.30; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Dynatrace's revenue rose 17.8% to $2.2B at a 12.7% operating margin, generating $578.7M of free cash flow. The latest quarter (Q2 FY27) grew 17.4%. The scale of the revenue base matters less than the margin it earns.",
-      "Revenue is reported as one consolidated line. North America is the largest geography at 50.4% of revenue. The catalyst is cloud migration and AI. The exposure is consumption growth and competition.",
-      "At $46.41, the equity is worth $13.3B, or 82.3x trailing earnings and 42.4x EV/EBITDA. The earnings multiple is 172.9% above the 30.1x peer median. The stock is 43% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "Dynatrace sells observability software, so cloud migration, consumption and retention drive revenue. Revenue was $2.2B, +17.8% year over year, at a 12.7% operating margin and $578.7M of free cash flow. The latest quarter (Q2 FY27) grew 17.4%.",
+      "Dynatrace reports a single consolidated revenue line. North America is 50.4% of revenue. The operating margin is 12.7% against a 28.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $46.41, the equity is worth $13.3B. 82.3x trailing earnings and 42.4x EV/EBITDA compare with peer medians of 17.3x and 15.2x. The 42.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Dynatrace sells observability software, so cloud migration, consumption and retention drive revenue."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Dynatrace, Inc. engages in the advancement of observability for digital businesses, which transforms the complexity of modern digital ecosystems in North America, Europe, the Middle East, Africa, the Asia Pacific, and Latin America.",
-      "Dynatrace earned an 81.0% gross margin, and R&D and sales and marketing absorbed 68.3% of revenue, leaving a 12.7% operating margin. That is 13.6 points below the peer median of 26.3%.",
-      "Capital spending runs at 1.5% of revenue, which is low relative to the revenue base. The balance sheet carries $770M of net cash. Return on invested capital was 3.8%. That is 21.8 points below the peer median of 25.6%."
+      "Dynatrace, Inc. engages in the advancement of observability for digital businesses, which transforms the complexity of modern digital ecosystems in North America, Europe, the Middle East, Africa, the Asia Pacific, and Latin America. Dynatrace reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, North America is 50.4% and EMEA is 32.2%.",
+      "For Dynatrace, the revenue engine is subscription renewals and expansion. At DT, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. Gross margin was 81.0% and operating margin 12.7%. Without a segment split at Dynatrace, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "Dynatrace reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 81.0%, operating margin 12.7%. R&D and sales and marketing are the bridge between the two."
+        "detail": "DT operating margin 12.7%; R&D and sales efficiency are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 1.5% of revenue; $770M of net cash; ROIC 3.8%."
+        "detail": "DT capex was 1.5% of revenue; $770M of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is observability platform.",
-      "The operating margin is 12.7%, 13.6 points below the peer median of 26.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "For Dynatrace, the mix is one consolidated revenue line. At DT, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 81.0%, leaving 12.7% at the operating line.",
+      "Observability platform. Dynatrace: Return on invested capital was 3.8%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 24.7% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) grew 17.4% year over year. The current-year consensus looks for $2.3B of revenue and $1.89 of EPS.",
-      "The next leg depends on cloud migration and AI. For Dynatrace, subscription growth is only worth paying for if retention and sales efficiency hold. Growth is only valuable if the new revenue earns a similar return to the existing business."
+      "Revenue compounded at 24.7% from the first to the latest fiscal year for Dynatrace. The latest quarter (Q2 FY27) grew 17.4%. The current-year consensus looks for 15.8% revenue growth and $1.89 of EPS.",
+      "Dynatrace reports one consolidated revenue line. Cloud migration and AI.",
+      "The next evidence is the reported revenue run rate of $2.2B against the 24.7% historical CAGR and the +4.0% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Net revenue retention",
-        "detail": "Expansion within existing customers compounds revenue. Revenue growth is 17.8%."
+        "title": "Base",
+        "detail": "Revenue $2.2B and 17.8% TTM growth."
       },
       {
-        "title": "New customer adds",
-        "detail": "New logos broaden the base and fund future expansion. The operating margin is 12.7%."
+        "title": "Quarter",
+        "detail": "Q2 FY27 growth +17.4%."
       },
       {
-        "title": "Operating leverage",
-        "detail": "Scale should improve margins as sales and R&D mature. Return on invested capital is 3.8%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 15.8%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from -16.9% in FY2019 to 12.2% in FY2026. The trailing operating margin is 12.7%, the net margin is 7.4%, and diluted EPS is $0.54, down 67.5% year over year.",
-      "Return on equity of 7.1% and return on invested capital of 3.8% are close enough that operating performance explains most of the return. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $431M in FY2019 to $2B in FY2026. The operating margin expanded from -16.9% to 12.2%. The latest quarter (Q2 FY27) grew 17.4% and earned 16.5%.",
+      "Net margin was 7.4%, and diluted EPS was $0.54, -67.5% year over year. Stock-based compensation was 14.8% of revenue, part of the gap between operating and free cash flow. DT cash conversion was 8.0%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $2.2B and the latest quarter grew 17.4%; the operating margin of 12.7% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $2.2B and 17.8% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 81.0%, operating 12.7%, net 7.4%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 7.1% and ROIC 3.8%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Cash generation was $578.7M, or 26.5% of revenue. Operating cash flow covered 345.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.5% of revenue, which is low relative to the revenue base.",
-      "The balance sheet carries $770M of net cash. Interest cover is 252.0x. The balance sheet is a source of flexibility rather than a constraint. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
+      "Dynatrace generated $578.7M, a 26.5% margin. Capital expenditure was $32.2M, or 1.6% of revenue. Operating cash flow covered 345.4% of net income, which is the first test of earnings quality.",
+      "Net debt is -$770M, or -2.6x EBITDA. Interest cover was 252.0x. Dynatrace bought back 3.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is deferred revenue and cash conversion: the 26.5% FCF margin and -$770M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "DT FCF $578.7M and FCF margin 26.5%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "DT $770M of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "DT capex $32.2M; buybacks $478.7M; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $46.41, the shares trade at 82.3x trailing earnings and 42.4x EV/EBITDA, with a 4.3% free-cash-flow yield. The earnings yield is 1.2%. The earnings multiple is 172.9% above the 30.1x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 82.3x trailing earnings and 42.4x EV/EBITDA, versus peer medians of 17.3x and 15.2x. The five-year P/E range is 21.7x to 456.3x, with a median of 159.6x. On EV/EBITDA the stock is 178.4% above the peer median.",
+      "On the current-year consensus EPS of $1.89, the shares trade at 24.5x, which is a third-party estimate rather than a company forecast. 42.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.3% and the earnings yield is 1.2%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "DT P/E 82.3x; EV/EBITDA 42.4x; EV/Sales 5.8x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 159.6x; EV/EBITDA median 110.1x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 4.3%; forward P/E 24.5x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "35 analysts in the third-party consensus carry a mean target of $61.37, 32.2% above the latest close. The range runs from $42.00 to $75.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $2.3B of revenue and $1.89 of EPS. EPS estimates are down 1.2% over 30 days and down 4.3% over 90 days. That implies 7.1% growth from the trailing base."
+      "35 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $61.37, with a range of $42.00 to $75.00. That is the third-party view for Dynatrace dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $2.3B of revenue and $1.89 of EPS, implying 15.8% revenue growth. The next fiscal year is $2.7B and $2.14. EPS estimates are -1.2% over 30 days and -4.3% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 42.4x EV/EBITDA and 4.3% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "DT target range $42.00 to $75.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "DT 30-day EPS revision -1.2%; 90-day -4.3%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "35 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is cloud migration and AI versus consumption growth and competition.",
+    "intro": "Dynatrace's thesis is exposed to software budgets, cloud migration and platform consolidation. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Consumption growth and competition",
         "severity": "High",
-        "detail": "The main risk is consumption growth and competition.",
-        "watch": "Win rates and average contract value."
+        "detail": "Consumption growth and competition.",
+        "watch": "Cloud migration and AI."
       },
       {
-        "title": "Retention",
-        "severity": "High",
-        "detail": "Churn or downselling can offset new sales.",
-        "watch": "Net revenue retention and renewal rates."
-      },
-      {
-        "title": "AI disruption",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "AI-native tools can change the software stack.",
-        "watch": "Product adoption and competitive launches."
+        "detail": "The 82.3x trailing earnings and 42.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.3% FCF yield and the peer multiple spread for DT."
       },
       {
-        "title": "Sales efficiency",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Growth can become expensive if payback lengthens.",
-        "watch": "CAC payback and sales productivity."
+        "detail": "At DT, R&D and sales efficiency can move faster than pricing; the current 12.7% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$770M, or -2.6x EBITDA. For Dynatrace, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Seat expansion stalls",
         "severity": "Medium",
-        "detail": "High multiples assume durable growth.",
-        "watch": "Forward ARR and margin estimates."
+        "detail": "For Dynatrace, A slowdown in seat or usage growth would leave the subscription model with less expansion revenue and a higher cost of acquisition. The current revenue base is $2.2B.",
+        "watch": "DT: Net revenue retention, billings and customer count."
       }
     ],
     "watchlist": [
       {
-        "title": "Net retention",
-        "detail": "The single most important SaaS metric."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 24.7% historical CAGR and the current consensus."
       },
       {
-        "title": "Sales efficiency",
-        "detail": "Payback shows whether growth creates value."
+        "title": "Margin evidence",
+        "detail": "Track the 12.7% operating margin and retention and sales efficiency."
       },
       {
-        "title": "Free cash flow",
-        "detail": "The bridge from growth to profitability."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $578.7M and net debt/EBITDA of -2.6x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on balance sheet and the durability of 12.7% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 65.8x earnings, not a single quarter. The key exposure is consumption growth and competition.",
-      "The composite of 50/100 blends a strong balance sheet reading with a weak valuation one; the gap is the story."
+      "Dynatrace combines 17.8% revenue growth, 12.7% operating margin and $578.7M of free cash flow. The evidence supports a profitable business at a 42.4x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "The catalyst to watch is Cloud migration and AI. For Dynatrace, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much growth comes from existing customers?",
-      "Is AI a tailwind or a substitute?",
-      "When does the business reach durable free cash flow?",
-      "How expensive is the next dollar of growth?"
+      "DT: does 17.8% growth persist after the latest quarter?",
+      "What happens to the 12.7% margin if R&D and sales efficiency rises?",
+      "DT: what does the 42.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

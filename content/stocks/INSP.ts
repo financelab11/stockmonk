@@ -161,5 +161,97 @@ export const INSP: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Inspire Medical Systems is 6 companies in Medical Devices. For Inspire Medical Systems, median peer revenue growth was 13.5%, operating margin 16.1% and return on invested capital 9.5%. Inspire Medical Systems grew -0.2% and earned 1.8%, a -14.3% margin gap to that peer median.",
+      "Inspire Medical Systems's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Inspire Medical Systems, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 28.7x trailing earnings and 22.5x EV/EBITDA; Inspire Medical Systems trades at 15.6x and 32.4x. For Inspire Medical Systems, the competitive test is whether patients, price and patent life can keep the 1.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "INSP grew -0.2% against a 13.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "INSP earned 1.8% against a 16.1% median peer margin and 9.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Inspire Medical Systems, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Operating is the growth engine",
+      "thesis": "Revenue compounded at 51.2% from the first to the latest fiscal year, with Operating at 100.0% of revenue. Inspire's implant works; the referral funnel is the problem: The current-year consensus expects -6.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "INSP revenue CAGR: 51.2%.",
+        "INSP latest quarter growth: -7.9%.",
+        "Current-year consensus growth: -6.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "1.8% operating margin is the test",
+      "thesis": "The operating margin is 1.8% against a 16.1% peer median. Return on invested capital was 1.9% versus 9.5% for peers. For Inspire Medical Systems, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "INSP operating margin: 1.8%.",
+        "INSP ROIC: 1.9%.",
+        "INSP peer median operating margin: 16.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "11.1% free-cash-flow margin funds the debate",
+      "thesis": "For Inspire Medical Systems, free cash flow was $97.9M on $880.9M of revenue, a 11.1% margin. At 32.4x EV/EBITDA versus a five-year median of 11.6x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "INSP free cash flow: $97.9M.",
+        "INSP net debt / EBITDA: -13.2x.",
+        "Five-year P/E median: 9.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -57.2% over the past year and -41.3% year to date, ending at $54.13. That is 14.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -87.4%.",
+      "The price is -3.4% below its 50-day average and -57.3% below its 200-day average. For Inspire Medical Systems, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "INSP 1Y -57.2%; YTD -41.3%; five-year cumulative -76.0%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $56.04; 200-day average $126.85."
+      },
+      {
+        "title": "Risk",
+        "detail": "INSP maximum drawdown -87.4%; 52-week range $38.91 to $147.03; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Inspire Medical Systems's growth engine durable?",
+      "answer": "Revenue compounded at 51.2% from the first to the latest fiscal year, and the latest quarter fell 7.9%. The current-year consensus looks for -6.2% revenue growth and $1.30 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Inspire Medical Systems can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 1.8% operating margin hold?",
+      "answer": "The operating margin is -14.3% below the 16.1% peer median. Return on invested capital was 1.9%, against a 9.5% peer median. For Inspire Medical Systems, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 32.4x EV/EBITDA, versus a five-year median of 11.6x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Inspire Medical Systems, the FCF yield is 6.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

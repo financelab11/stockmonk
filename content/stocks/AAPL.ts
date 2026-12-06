@@ -4,13 +4,13 @@ export const AAPL: StockStory = {
   "ticker": "AAPL",
   "kicker": "Computer hardware · Consumer ecosystem",
   "title": "Apple turns a hardware installed base into a recurring services business",
-  "dek": "The September quarter set records across iPhone and Services, and the installed base is larger than ever. At {{pe}} earnings, the premium is the question.",
+  "dek": "The September quarter set records across iPhone and Services, and the installed base is larger than ever. At 38.9x earnings, the premium is the question.",
   "readingMinutes": 11,
   "takeaways": [
     "Fourth-quarter fiscal 2026 revenue was $114.5B, up 12%, with iPhone at $57.6B and Greater China at $17.5B against $14.5B.",
     "Gross margin was 47.9%, including about one point from tariff refunds, and EPS was $2.10, up 14% with a $0.05 refund benefit.",
     "Fiscal 2026 revenue was $478.8B; trailing free cash flow is $136.1B, a 28.4% margin, and net cash is $56.8B.",
-    "The premium is real: {{pe}} trailing earnings against a 31.0x peer median and 15.1% revenue growth."
+    "The premium is real: 38.9x trailing earnings against a 31.0x peer median and 15.1% revenue growth."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
   "irUrl": "https://investor.apple.com/",
@@ -19,7 +19,7 @@ export const AAPL: StockStory = {
     "paragraphs": [
       "IPhone revenue of $57.6B against $49.0B a year earlier carried the September quarter, and Services reached an all-time high. Total revenue was $114.5B, up 12%, with Greater China rising to $17.5B from $14.5B. Gross margin was 47.9%, about a point of which came from tariff refunds, and diluted EPS was $2.10, up 14% with a $0.05 benefit from the same refunds. The quarter also closed the fiscal year at $478.8B of revenue.",
       "The installed base is the asset. IPhone is 53.1% of revenue, Services 25.8%, Mac 7.9%, Wearables 7.4% and iPad 5.8%. Services grows with the base rather than with unit shipments, which makes it the more durable line and the main support for a 48.8% gross margin. China is 17.2% of revenue and remains both a demand market and a manufacturing base. That is the recurring part of the model. The base is durable.",
-      "A {{pe}} trailing multiple and {{evEbitda}} EV/EBITDA compare with peer medians of 31.0x and 24.8x, a premium of roughly seven turns on earnings and four on EBITDA. The shares are {{rangePosition}} of the way up a 52-week range of {{range52}} and have returned {{return1y}} over the year. The premium is a wager on Services durability and buybacks rather than on the next iPhone cycle. The debate is about the price, not the franchise."
+      "A 38.9x trailing multiple and 29.7x EV/EBITDA compare with peer medians of 31.0x and 24.8x, a premium of roughly seven turns on earnings and four on EBITDA. The shares are 94% of the way up a 52-week range of $243.42 to $360.83 and have returned +25.5% over the year. The premium is a wager on Services durability and buybacks rather than on the next iPhone cycle. The debate is about the price, not the franchise."
     ],
     "quote": "Apple's installed base is a genuine annuity; the question is whether a 38x multiple leaves anything for the next upgrade cycle."
   },
@@ -86,7 +86,7 @@ export const AAPL: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Seven turns on earnings and four on EBITDA is the premium Apple pays. The {{pe}} trailing multiple and {{evEbitda}} EV/EBITDA compare with 31.0x and 24.8x for peers, while P/FCF is {{pfcf}} and the free-cash-flow yield {{fcfYield}}. The stock has traded within {{range52}} over the past year, sits {{rangePosition}} of the way up that band and has returned {{return1y}}. The premium is broad rather than concentrated in one metric.",
+      "Seven turns on earnings and four on EBITDA is the premium Apple pays. The 38.9x trailing multiple and 29.7x EV/EBITDA compare with 31.0x and 24.8x for peers, while P/FCF is 37.8x and the free-cash-flow yield 2.6%. The stock has traded within $243.42 to $360.83 over the past year, sits 94% of the way up that band and has returned +25.5%. The premium is broad rather than concentrated in one metric.",
       "Forward multiples are high for the growth. Fiscal 2027 EPS of $9.43 implies about 37x and fiscal 2028 EPS of $10.60 about 33x. Those multiples rely on Services and buybacks to keep the per-share line moving, because 5.0% EPS growth in fiscal 2027 does not justify them on its own. The price is treating the cash flow as a bond-like annuity.",
       "The peer gap is a quality premium, not a growth premium. Microsoft trades at 26.0x with a 47.1% operating margin and faster revenue growth, while Nvidia at 20.9x has a 65.2% margin. Apple's 38.4x is a price for certainty and capital return. A Services regulatory ruling or a weaker China recovery would test it faster than a hardware miss. The multiple would compress before the earnings base changed."
     ]
@@ -149,7 +149,7 @@ export const AAPL: StockStory = {
   "bottomLine": {
     "paragraphs": [
       "Apple's September quarter was the strongest in its history: revenue up 12%, iPhone at a September record, Services at an all-time high, Greater China recovering and an installed base at a record. The cash engine remains exceptional at $136.1B of trailing free cash flow.",
-      "The educational point is that a great business can still be a demanding investment at a given price. At {{pe}} trailing earnings the multiple already assumes the product cycle holds and Services keeps compounding. The shares are {{return1y}} over a year, so the market has paid for the improvement in advance.",
+      "The educational point is that a great business can still be a demanding investment at a given price. At 38.9x trailing earnings the multiple already assumes the product cycle holds and Services keeps compounding. The shares are +25.5% over a year, so the market has paid for the improvement in advance.",
       "A reader should leave with three questions: how durable the China recovery is; how much of the gross margin is product cycle versus tariff effects; and what growth rate justifies a mid-30s forward multiple."
     ],
     "questions": [
@@ -160,5 +160,97 @@ export const AAPL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for Consumer Electronics. For Apple, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "Apple's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Apple, the industry frame is consumer spending, channel shift and promotional intensity. The peer valuation set for Apple does not have a meaningful earnings or EBITDA multiple. For Apple, the competitive test is whether traffic, basket and price can keep the 33.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AAPL grew 15.1% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AAPL earned 33.0% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Apple, the industry is consumer spending, channel shift and promotional intensity; the evidence is gross margin and markdown discipline."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "iPhone is the growth engine",
+      "thesis": "Revenue compounded at 9.1% from the first to the latest fiscal year, with iPhone at 53.1% of revenue. The current-year consensus expects 10.3% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "AAPL revenue CAGR: 9.1%.",
+        "AAPL latest quarter growth: +11.7%.",
+        "Current-year consensus growth: 10.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "33.0% operating margin is the test",
+      "thesis": "The operating margin is 33.0%. Return on invested capital was 68.3%. For Apple, the margin test is gross margin and markdown discipline.",
+      "evidence": [
+        "AAPL operating margin: 33.0%.",
+        "AAPL ROIC: 68.3%.",
+        "AAPL peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "28.4% free-cash-flow margin funds the debate",
+      "thesis": "For Apple, free cash flow was $136.1B on $478.8B of revenue, a 28.4% margin. At 29.7x EV/EBITDA versus a five-year median of 23.1x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "AAPL free cash flow: $136.1B.",
+        "AAPL net debt / EBITDA: -0.3x.",
+        "Five-year P/E median: 30.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +25.5% over the past year and +31.1% year to date, ending at $354.00. That is 94.2% of the 52-week range. Apple turns a hardware installed base into a recurring services business: The largest peak-to-trough drawdown in the available year was -33.2%.",
+      "The price is 31.4% above its 50-day average and 87.7% above its 200-day average. For Apple, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AAPL 1Y +25.5%; YTD +31.1%; five-year cumulative +120.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $269.51; 200-day average $188.61."
+      },
+      {
+        "title": "Risk",
+        "detail": "AAPL maximum drawdown -33.2%; 52-week range $243.42 to $360.83; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Apple's growth engine durable?",
+      "answer": "Revenue compounded at 9.1% from the first to the latest fiscal year, and the latest quarter grew 11.7%. The current-year consensus looks for 10.3% revenue growth and $9.43 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Apple can keep growing traffic, basket and price after the latest reported period."
+    },
+    {
+      "question": "Can the 33.0% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for Apple because the available peer set lacks a clean margin match. Return on invested capital was 68.3%. For Apple, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 29.7x EV/EBITDA, versus a five-year median of 23.1x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Apple, the FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

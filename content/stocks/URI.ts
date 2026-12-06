@@ -144,5 +144,97 @@ export const URI: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for Rental & Leasing Services. For United Rentals, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "United Rentals's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For United Rentals, the industry frame is industrial production, infrastructure spending and capex cycles. The peer valuation set for United Rentals does not have a meaningful earnings or EBITDA multiple. For United Rentals, the competitive test is whether backlog, price and utilisation can keep the 108.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "URI grew -60.1% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "URI earned 108.7% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For United Rentals, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "General Rentals is the growth engine",
+      "thesis": "Revenue compounded at -10.5% from the first to the latest fiscal year, with General Rentals at 297.7% of revenue. United Rentals rents the fleet so contractors do not have to own it: The current-year consensus expects 12.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "URI revenue CAGR: -10.5%.",
+        "URI latest quarter growth: +13.9%.",
+        "Current-year consensus growth: 12.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "108.7% operating margin is the test",
+      "thesis": "The operating margin is 108.7%. Return on invested capital was 13.1%. For United Rentals, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "URI operating margin: 108.7%.",
+        "URI ROIC: 13.1%.",
+        "URI peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "United Rentals rents the fleet so contractors do not have to own it: Book value and returns are the valuation anchors",
+      "thesis": "For United Rentals, free cash flow was not available on $3.9B of revenue, a not meaningful margin. At 17.3x EV/EBITDA versus a five-year median of 16.0x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "URI free cash flow: not available.",
+        "URI net debt / EBITDA: 3.1x.",
+        "Five-year P/E median: 22.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +35.1% over the past year and +28.8% year to date, ending at $1,079.76. That is 75.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -46.2%.",
+      "The price is 19.3% above its 50-day average and 101.2% above its 200-day average. For United Rentals, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "URI 1Y +35.1%; YTD +28.8%; five-year cumulative +237.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $904.92; 200-day average $536.63."
+      },
+      {
+        "title": "Risk",
+        "detail": "URI maximum drawdown -46.2%; 52-week range $701.59 to $1,202.12; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is United Rentals's growth engine durable?",
+      "answer": "Revenue compounded at -10.5% from the first to the latest fiscal year, and the latest quarter grew 13.9%. The current-year consensus looks for 12.4% revenue growth and $52.28 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether United Rentals can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 108.7% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for United Rentals because the available peer set lacks a clean margin match. Return on invested capital was 13.1%. For United Rentals, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 17.3x EV/EBITDA, versus a five-year median of 16.0x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For United Rentals, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

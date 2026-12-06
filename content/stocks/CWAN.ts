@@ -2,158 +2,304 @@ import type { StockStory } from "./types";
 
 export const CWAN: StockStory = {
   "ticker": "CWAN",
-  "kicker": "Payments & Financial Software · Payments",
-  "title": "Clearwater Analytics: the final record behind the Permira and Warburg Pincus deal",
-  "dek": "Clearwater Analytics last traded on Jun 25, 2026 after the Permira and Warburg Pincus transaction. The report keeps the final SEC record, the deal terms and the factors that explained the business while it was public.",
-  "readingMinutes": 10,
+  "kicker": "Payments",
+  "title": "Clearwater Analytics: And the useful question is what its recurring data franchise was worth to Permira",
+  "dek": "$825.7M of revenue, 73.5% growth, -0.7% operating margin. Clearwater is an archived investment-accounting platform, and the useful question is what its recurring data franchise was worth to Permira and Warburg Pincus.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Status: last traded Jun 25, 2026; Permira and Warburg Pincus completed the transaction at $24.55 per share in cash.",
-    "Profitability: -0.7% operating margin and -6.0% net margin.",
-    "Cash: $152.5M free cash flow, an 18.5% margin, against $732.9M of net debt.",
-    "Valuation: final consideration $24.55 per share in cash; no live multiple or consensus target."
+    "CWAN growth: revenue +73.5% to $825.7M, with a 27.8% multi-year CAGR.",
+    "CWAN profitability: operating margin -0.7%, -0.2% ROIC and -2.4% ROE.",
+    "CWAN cash: $152.5M of free cash flow and $732.9M of net debt.",
+    "CWAN valuation: P/E not meaningful and EV/EBITDA 75.1x against 9.1x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1866368/000186636826000011/cwan-20251231.htm",
-  "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001866368&type=&dateb=&owner=include&count=40",
+  "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001866368",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Clearwater Analytics's growth engine durable?",
+      "answer": "Revenue compounded at 27.8% from the first to the latest fiscal year, and the latest quarter grew 74.4%. The current-year consensus looks for 28.9% revenue growth and $0.70 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Clearwater Analytics can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the -0.7% operating margin hold?",
+      "answer": "The operating margin is 10.2% above the -10.9% peer median. Return on invested capital was -0.2%, against a -3.7% peer median. For Clearwater Analytics, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 75.1x EV/EBITDA, versus a five-year median of 75.1x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Clearwater Analytics: The FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Clearwater Analytics is 1 company in Payments. Median peer revenue growth was -1.7%, operating margin -10.9% and return on invested capital -3.7%. Clearwater Analytics grew 73.5% and earned -0.7%, a 10.2% margin gap to that peer median.",
+      "Clearwater Analytics's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Clearwater Analytics, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at not available trailing earnings and 9.1x EV/EBITDA; Clearwater Analytics trades at not available and 75.1x. The competitive test is whether seats, usage and renewals can keep the -0.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CWAN grew 73.5% against a -1.7% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CWAN earned -0.7% against a -10.9% median peer margin and -3.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Clearwater Analytics, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "27.8% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 27.8% from the first to the latest fiscal year. The current-year consensus expects 28.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CWAN revenue CAGR: 27.8%.",
+        "CWAN latest quarter growth: +74.4%.",
+        "Current-year consensus growth: 28.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-0.7% operating margin is the test",
+      "thesis": "The operating margin is -0.7% against a -10.9% peer median. Return on invested capital was -0.2% versus -3.7% for peers. For Clearwater Analytics, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "CWAN operating margin: -0.7%.",
+        "CWAN ROIC: -0.2%.",
+        "CWAN peer median operating margin: -10.9%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "18.5% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $152.5M on $825.7M of revenue, a 18.5% margin. At 75.1x EV/EBITDA versus a five-year median of 75.1x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "CWAN free cash flow: $152.5M.",
+        "CWAN net debt / EBITDA: 6.9x.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "Price history is unavailable for CWAN in the current extract. Clearwater Analytics: The 52-week range and reported return are the only technical evidence.",
+      "For Clearwater Analytics, the technical section is a risk check rather than a timing signal; the score evidence page marks the missing price inputs explicitly."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CWAN 1Y not available; YTD not available."
+      },
+      {
+        "title": "History",
+        "detail": "No complete 50/200-day price history for CWAN."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Clearwater Analytics last traded at $24.55 on Jun 25, 2026, when the Permira and Warburg Pincus transaction closed. The final consideration was $24.55 per share in cash. The figures below are the last reported record, not a live quote.",
-      "The final reported mix was a single consolidated revenue line, with the US the largest geography at 74.6%. The business no longer sets its own capital allocation or pricing; it sits inside Permira and Warburg Pincus.",
-      "The archived valuation is n/a trailing earnings and 75.1x EV/EBITDA, based on the final consideration and the last statements. It is a historical reference, not a current multiple."
+      "Clearwater is an archived investment-accounting platform, and the useful question is what its recurring data franchise was worth to Permira and Warburg Pincus. Revenue was $825.7M, +73.5% year over year, at a -0.7% operating margin and $152.5M of free cash flow. The latest quarter (Q1 FY26) grew 74.4%.",
+      "Clearwater Analytics reports a single consolidated revenue line. The US is 74.6% of revenue. The operating margin is -0.7% against a -10.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $24.55, the equity is worth $7.2B. Trailing earnings are not meaningful and 75.1x EV/EBITDA compare with peer medians of not available and 9.1x. The 75.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Clearwater Analytics is no longer a live market; the useful question is what its final record says about the business Permira and Warburg Pincus bought."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Clearwater Analytics was a Payments business. Clearwater is an archived investment-accounting platform, and the useful question is what its recurring data franchise was worth to Permira and Warburg Pincus.",
-      "At the last report, the operating margin was -0.7% and the free-cash-flow margin was 18.5%. The record is closed; there is no current guidance.",
-      "The final balance sheet carried $732.9M of net debt, and the equity no longer trades independently."
+      "Clearwater Analytics was taken private by Permira and Warburg Pincus. The final consideration was $24.55 per share in cash. Clearwater Analytics reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, United States is 74.6% and Non-US is 25.4%.",
+      "For Clearwater Analytics, the revenue engine is subscription renewals and expansion. At CWAN, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. Gross margin was 66.0% and operating margin -0.7%. Without a segment split at Clearwater Analytics, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "Clearwater Analytics reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 66.0%, operating margin -0.7%. Processing, credit and funding costs are the bridge between the two."
+        "detail": "CWAN operating margin -0.7%; R&D and sales efficiency are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 1.4% of revenue; $732.9M of net debt; ROIC -0.2%."
+        "detail": "CWAN capex was 1.4% of revenue; $732.9M of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Payment volume and take rate drive revenue; credit losses and funding costs drive the margin. Consumer and commercial spending drives transaction revenue.",
-      "The operating margin is -0.7%, 10.2 points above the peer median of -10.9%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "For Clearwater Analytics, the mix is one consolidated revenue line. At CWAN, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 66.0%, leaving -0.7% at the operating line.",
+      "For Clearwater Analytics, the margin test is retention and sales efficiency. Clearwater Analytics: Return on invested capital was -0.2%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 27.8% a year across the reported fiscal years. The final year is FY2025 and there is no current guidance. The pace of growth matters less than whether it carries the same margin as the base.",
-      "The archive is a record of what the business earned before the deal, not a forecast. The final operating margin was -0.7%. The next filing should show whether the pace came from demand, pricing or acquisitions."
+      "Revenue compounded at 27.8% from the first to the latest fiscal year for Clearwater Analytics. The latest quarter (Q1 FY26) grew 74.4%. The current-year consensus looks for 28.9% revenue growth and $0.70 of EPS.",
+      "Clearwater Analytics reports one consolidated revenue line. Clearwater Analytics: The test is whether seats, usage and renewals can grow without a proportional increase in R&D and sales efficiency.",
+      "The next evidence is the reported revenue run rate of $825.7M against the 27.8% historical CAGR and the not available one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Payment volume",
-        "detail": "Consumer and commercial spending drives transaction revenue. Revenue growth is 73.5%."
+        "title": "Base",
+        "detail": "Revenue $825.7M and 73.5% TTM growth."
       },
       {
-        "title": "Take rate and mix",
-        "detail": "Pricing per transaction and the mix of value-added services determine revenue per dollar processed. The operating margin is -0.7%."
+        "title": "Quarter",
+        "detail": "Q1 FY26 growth +74.4%."
       },
       {
-        "title": "Credit and funding",
-        "detail": "Stable credit and cheaper funding expand the spread on lending products. Return on invested capital is -0.2%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 28.9%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The final operating margin was -0.7%, the net margin was -6.0%, and diluted EPS was -$0.18. The record will not update. Comparisons with peers are useful, but the company's own history is the better test.",
-      "The archived returns are a historical description of the business at the time of the transaction. They are not a current measure of capital allocation."
+      "Revenue moved from $168M in FY2019 to $731.4M in FY2025. The operating margin contracted from 15.3% to -1.1%. The latest quarter (Q1 FY26) grew 74.4% and earned 4.1%.",
+      "Net margin was -6.0%, and diluted EPS was -$0.18, -110.5% year over year. Clearwater Analytics: Stock-based compensation was 17.5% of revenue, part of the gap between operating and free cash flow. CWAN cash conversion was -11.7%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $825.7M and the latest quarter grew 74.4%; the operating margin of -0.7% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $825.7M and 73.5% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 66.0%, operating -0.7%, net -6.0%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE -2.4% and ROIC -0.2%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The final reported free cash flow was $152.5M, an 18.5% margin. The balance sheet is the last reported one and will not update. Operating cash flow and the balance sheet are the better tests at this stage.",
-      "The final consideration was $24.55 per share in cash; there is no current price, target or capital-return policy to assess. Leverage is only a problem if the cash flow cannot service it through a downturn."
+      "Clearwater Analytics generated $152.5M, a 18.5% margin. Capital expenditure was $11.6M, or 1.6% of revenue. Operating cash flow covered -453.3% of net income, which is the first test of earnings quality.",
+      "Net debt is $732.9M, or 6.9x EBITDA. Clearwater Analytics bought back 0.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is deferred revenue and cash conversion: the 18.5% FCF margin and $732.9M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "CWAN FCF $152.5M and FCF margin 18.5%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "CWAN $732.9M of net debt; net debt/EBITDA 6.9x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "CWAN capex $11.6M; buybacks $18.1M; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "The final consideration was $24.55 per share in cash. The archived multiple is not a live valuation, and no current consensus target exists because the company no longer trades.",
-      "The final consideration is the only relevant reference. There is no live multiple to compare with the peer group. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
+      "The shares trade at no meaningful trailing P/E and 75.1x EV/EBITDA, versus peer medians of no meaningful P/E and 9.1x. For Clearwater Analytics, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 722.6% above the peer median.",
+      "On the current-year consensus EPS of $0.70, the shares trade at 34.9x, which is a third-party estimate rather than a company forecast. 75.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Clearwater Analytics: The FCF yield is 2.1% and the earnings yield is not meaningful."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "CWAN P/E not meaningful; EV/EBITDA 75.1x; EV/Sales 9.7x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median not available; EV/EBITDA median 75.1x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 2.1%; forward P/E 34.9x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "There is no current analyst consensus because Clearwater Analytics no longer trades. The final transaction value is the reference, and the archived estimates are shown only where they were retained.",
-      "There is no current-year estimate to compare with the final reported year. The last reported revenue was $825.7M and the last operating margin was -0.7%."
+      "5 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $24.44, with a range of $24.00 to $24.55. That is the third-party view for Clearwater Analytics dated Nov 28, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $942.8M of revenue and $0.70 of EPS, implying 28.9% revenue growth. The next fiscal year is $1.1B and $0.26. EPS estimates are +4.1% over 30 days and +1.3% over 90 days.",
+      "The consensus is a third-party input dated Nov 28, 2026; the reported 75.1x EV/EBITDA and 2.1% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "CWAN target range $24.00 to $24.55."
+      },
+      {
+        "title": "Revisions",
+        "detail": "CWAN 30-day EPS revision +4.1%; 90-day +1.3%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "5 analysts; consensus dated Nov 28, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The risks below are the historical risks that mattered before the Permira and Warburg Pincus transaction, plus the limitation that the record is closed.",
+    "intro": "Clearwater Analytics's thesis is exposed to software budgets, cloud migration and platform consolidation. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
-        "title": "Archived coverage",
+        "title": "That retention and sales efficiency deteriorates",
         "severity": "High",
-        "detail": "Clearwater Analytics no longer trades. The final consideration was $24.55 per share in cash, and the statements will not be updated with new quarters.",
-        "watch": "Treat every figure as the final reported record, not as a current market snapshot."
+        "detail": "Clearwater Analytics: The central risk is that retention and sales efficiency deteriorates before the current multiple is supported by cash flow.",
+        "watch": "Clearwater Analytics: Track seats, usage and renewals and the operating margin."
       },
       {
-        "title": "Transaction completion",
+        "title": "Multiple compression",
+        "severity": "Medium",
+        "detail": "The not available trailing earnings and 75.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.1% FCF yield and the peer multiple spread for CWAN."
+      },
+      {
+        "title": "Margin and cost pressure",
+        "severity": "Medium",
+        "detail": "At CWAN, R&D and sales efficiency can move faster than pricing; the current -0.7% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
+      },
+      {
+        "title": "Balance-sheet flexibility",
         "severity": "High",
-        "detail": "The Permira and Warburg Pincus transaction closed on Jun 25, 2026. The equity no longer has an independent market price.",
-        "watch": "The archived page is for research continuity; it is not a live quote."
+        "detail": "Net debt is $732.9M, or 6.9x EBITDA. For Clearwater Analytics, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
       },
       {
-        "title": "Regulation",
+        "title": "Seat expansion stalls",
         "severity": "Medium",
-        "detail": "Interchange, crypto and consumer-lending rules can change the model.",
-        "watch": "Regulatory actions and licensing."
-      },
-      {
-        "title": "Funding costs",
-        "severity": "Medium",
-        "detail": "Higher rates can compress spreads on lending and BNPL products.",
-        "watch": "Cost of funds and deposit mix."
-      },
-      {
-        "title": "Valuation",
-        "severity": "Medium",
-        "detail": "Growth multiples can compress if credit normalises.",
-        "watch": "Forward revenue and credit guidance."
+        "detail": "For Clearwater Analytics, A slowdown in seat or usage growth would leave the subscription model with less expansion revenue and a higher cost of acquisition. The current revenue base is $825.7M.",
+        "watch": "CWAN: Net revenue retention, billings and customer count."
       }
     ],
     "watchlist": [
       {
-        "title": "Final reported figures",
-        "detail": "The statements are the last available SEC filings and will not refresh."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 27.8% historical CAGR and the current consensus."
       },
       {
-        "title": "Transaction terms",
-        "detail": "Final consideration: $24.55 per share in cash."
+        "title": "Margin evidence",
+        "detail": "Track the -0.7% operating margin and retention and sales efficiency."
       },
       {
-        "title": "Successor exposure",
-        "detail": "The business now sits inside Permira and Warburg Pincus; its results may be disclosed only at the parent level."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $152.5M and net debt/EBITDA of 6.9x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "Clearwater Analytics is an archived Payments company with $825.7M of final revenue, a -0.7% operating margin and an 18.5% free-cash-flow margin. The Permira and Warburg Pincus transaction valued the equity at $24.55 per share in cash.",
-      "There is no current price, target or rating to update. The archived factor scores are a historical description of the business at the point of the transaction.",
-      "The scorecard puts the composite at 38/100. Focus on the cash generation-to-balance sheet spread rather than the average."
+      "Clearwater Analytics combines 73.5% revenue growth, -0.7% operating margin and $152.5M of free cash flow. The evidence supports a pre-profit business at a 75.1x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "For Clearwater Analytics, the next evidence is the next filing. For Clearwater Analytics, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "What did the final financial record show?",
-      "What did the acquirer pay for?",
-      "Which figures will never update?"
+      "CWAN: does 73.5% growth persist after the latest quarter?",
+      "What happens to the -0.7% margin if R&D and sales efficiency rises?",
+      "CWAN: what does the 75.1x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

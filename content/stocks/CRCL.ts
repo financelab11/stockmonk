@@ -171,5 +171,97 @@ export const CRCL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Circle Internet Group is 6 companies in Capital Markets. For Circle Internet Group, median peer revenue growth was 19.8%, operating margin 36.6% and return on invested capital 8.0%. Circle Internet Group grew 323.6% and earned 107.4%, a 70.8% margin gap to that peer median.",
+      "Circle Internet Group's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For Circle Internet Group, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 14.8x trailing earnings and 16.9x EV/EBITDA; Circle Internet Group trades at 24.8x and 21.3x. For Circle Internet Group, the competitive test is whether assets under management and fee rate can keep the 107.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CRCL grew 323.6% against a 19.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CRCL earned 107.4% against a 36.6% median peer margin and 8.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Circle Internet Group, the industry is asset flows, fundraising and capital-markets exits; the evidence is fee rate and compensation ratio."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "135.2% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 135.2% from the first to the latest fiscal year. The current-year consensus expects 8.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CRCL revenue CAGR: 135.2%.",
+        "CRCL latest quarter growth: +626.8%.",
+        "Current-year consensus growth: 8.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "107.4% operating margin is the test",
+      "thesis": "The operating margin is 107.4% against a 36.6% peer median. Return on invested capital was 8.6% versus 8.0% for peers. For Circle Internet Group, the margin test is fee rate and compensation ratio.",
+      "evidence": [
+        "CRCL operating margin: 107.4%.",
+        "CRCL ROIC: 8.6%.",
+        "CRCL peer median operating margin: 36.6%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "232.0% free-cash-flow margin funds the debate",
+      "thesis": "For Circle Internet Group, free cash flow was $740.7M on $319.3M of revenue, a 232.0% margin. At 21.3x EV/EBITDA versus a five-year median of 80.7x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "evidence": [
+        "CRCL free cash flow: $740.7M.",
+        "CRCL net debt / EBITDA: -3.7x.",
+        "Five-year P/E median: 85.1x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -36.3% over the past year and -42.1% year to date, ending at $48.35. That is 5.4% of the 52-week range. Circle earns the interest on the cash behind its stablecoin: The largest peak-to-trough drawdown in the available year was -64.2%.",
+      "The price is -35.2% below its 50-day average and -43.5% below its 200-day average. For Circle Internet Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CRCL 1Y -36.3%; YTD -42.1%; five-year cumulative -41.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $74.61; 200-day average $85.54."
+      },
+      {
+        "title": "Risk",
+        "detail": "CRCL maximum drawdown -64.2%; 52-week range $43.11 to $140.00; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Circle Internet Group's growth engine durable?",
+      "answer": "Revenue compounded at 135.2% from the first to the latest fiscal year, and the latest quarter grew 626.8%. The current-year consensus looks for 8.9% revenue growth and $1.25 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Circle Internet Group can keep growing assets under management and fee rate after the latest reported period."
+    },
+    {
+      "question": "Can the 107.4% operating margin hold?",
+      "answer": "The operating margin is 70.8% above the 36.6% peer median. Return on invested capital was 8.6%, against a 8.0% peer median. For Circle Internet Group, the margin test is fee rate and compensation ratio, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 21.3x EV/EBITDA, versus a five-year median of 80.7x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For Circle Internet Group, the FCF yield is 6.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

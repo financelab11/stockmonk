@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const FANG: StockStory = {
   "ticker": "FANG",
-  "kicker": "Energy · Oil & Gas E&P",
-  "title": "Diamondback Energy: A Permian oil producer",
-  "dek": "Diamondback Energy's revenue rose 21.1% to $18.6B, at a 12.6% operating margin. The key risk is oil prices.",
-  "readingMinutes": 10,
+  "kicker": "Oil & Gas E&P",
+  "title": "Diamondback Energy: Oil prices — 21.1% growth at 12.6% margin",
+  "dek": "$18.6B of revenue, 21.1% growth, 12.6% operating margin. Diamondback is a Permian oil producer, so oil prices, inventory and capital returns drive cash flow.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $18.6B, +21.1% year over year.",
-    "Profitability: 12.6% operating margin and 12.6% net margin.",
-    "Cash: $7.9B free cash flow, a 42.6% margin, against $14.2B of net debt.",
-    "Valuation: 21.8x trailing earnings and 8.6x EV/EBITDA."
+    "FANG growth: revenue +21.1% to $18.6B, with a 32.2% multi-year CAGR.",
+    "FANG profitability: operating margin 12.6%, 3.5% ROIC and 6.0% ROE.",
+    "FANG cash: $7.9B of free cash flow and $14.2B of net debt.",
+    "FANG valuation: P/E 21.8x and EV/EBITDA 8.6x against 5.9x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1539838/000153983826000010/fang-20251231.htm",
   "irUrl": "https://www.diamondbackenergy.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Diamondback Energy's growth engine durable?",
+      "answer": "Revenue compounded at 32.2% from the first to the latest fiscal year, and the latest quarter grew 38.4%. The current-year consensus looks for 34.4% revenue growth and $23.23 of EPS, which is a third-party estimate rather than company guidance. Diamondback Energy: The catalyst to watch is Production and capital returns."
+    },
+    {
+      "question": "Can the 12.6% operating margin hold?",
+      "answer": "The operating margin is -20.0% below the 32.6% peer median. Return on invested capital was 3.5%, against a 11.4% peer median. For Diamondback Energy, the margin test is realised price and cash cost, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 8.6x EV/EBITDA, versus a five-year median of 7.7x, the market is capitalising the current cash flow and a path to production, realised price and differentials. The FCF yield is 15.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Diamondback Energy is 6 companies in Oil & Gas E&P. Median peer revenue growth was 28.5%, operating margin 32.6% and return on invested capital 11.4%. Diamondback Energy grew 21.1% and earned 12.6%, a -20.0% margin gap to that peer median.",
+      "Permian inventory. For Diamondback Energy, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 13.1x trailing earnings and 5.9x EV/EBITDA; Diamondback Energy trades at 21.8x and 8.6x. Diamondback Energy: The competitive test is whether production, realised price and differentials can keep the 12.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "FANG grew 21.1% against a 28.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "FANG earned 12.6% against a 32.6% median peer margin and 11.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Permian inventory."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "32.2% revenue CAGR is the base",
+      "thesis": "Diamondback Energy: Revenue compounded at 32.2% from the first to the latest fiscal year. The current-year consensus expects 34.4% growth, a third-party estimate that assumes Production and capital returns.",
+      "evidence": [
+        "FANG revenue CAGR: 32.2%.",
+        "FANG latest quarter growth: +38.4%.",
+        "Current-year consensus growth: 34.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "12.6% operating margin is the test",
+      "thesis": "The operating margin is 12.6% against a 32.6% peer median. Return on invested capital was 3.5% versus 11.4% for peers. Permian inventory.",
+      "evidence": [
+        "FANG operating margin: 12.6%.",
+        "FANG ROIC: 3.5%.",
+        "FANG peer median operating margin: 32.6%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "42.6% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $7.9B on $18.6B of revenue, a 42.6% margin. At 8.6x EV/EBITDA versus a five-year median of 7.7x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "evidence": [
+        "FANG free cash flow: $7.9B.",
+        "FANG net debt / EBITDA: 1.9x.",
+        "Five-year P/E median: 12.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +19.9% over the past year and +22.9% year to date, ending at $182.88. That is 56.1% of the 52-week range. Diamondback Energy: The largest peak-to-trough drawdown in the available year was -40.4%.",
+      "The price is 2.2% above its 50-day average and 14.0% above its 200-day average. For Diamondback Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "FANG 1Y +19.9%; YTD +22.9%; five-year cumulative +119.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $178.88; 200-day average $160.41."
+      },
+      {
+        "title": "Risk",
+        "detail": "FANG maximum drawdown -40.4%; 52-week range $139.41 to $216.90; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Diamondback Energy's revenue rose 21.1% to $18.6B at a 12.6% operating margin, generating $7.9B of free cash flow. The latest quarter (Q3 FY26) grew 38.4%.",
-      "Revenue is reported as one consolidated line. The catalyst is production and capital returns. The exposure is oil prices. The business is judged on whether the consolidated margin and returns can improve from here.",
-      "At $182.88, the equity is worth $51.1B, or 21.8x trailing earnings and 8.6x EV/EBITDA. The earnings multiple is 99.4% above the 10.9x peer median. The stock is 56% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "Diamondback is a Permian oil producer, so oil prices, inventory and capital returns drive cash flow. Revenue was $18.6B, +21.1% year over year, at a 12.6% operating margin and $7.9B of free cash flow. The latest quarter (Q3 FY26) grew 38.4%.",
+      "Diamondback Energy reports a single consolidated revenue line. The operating margin is 12.6% against a 32.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $182.88, the equity is worth $51.1B. 21.8x trailing earnings and 8.6x EV/EBITDA compare with peer medians of 13.1x and 5.9x. The 8.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Diamondback is a Permian oil producer, so oil prices, inventory and capital returns drive cash flow."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Diamondback Energy, Inc., an independent oil and natural gas company, acquires, develops, explores, and exploits unconventional, onshore oil and natural gas reserves in the Permian Basin in West Texas, the United States.",
-      "Diamondback Energy does not report a product gross margin; lifting costs, royalties and maintenance sit inside the operating line, leaving a 12.6% operating margin. That is 16.8 points below the peer median of 29.4%.",
-      "Capital spending runs at 31.9% of revenue, which is a meaningful claim on cash flow. Net debt is $14.2B, or 1.9x EBITDA. Return on invested capital was 3.5%. That is 7.9 points below the peer median of 11.4%."
+      "Diamondback Energy, Inc. , an independent oil and natural gas company, acquires, develops, explores, and exploits unconventional, onshore oil and natural gas reserves in the Permian Basin in West Texas, the United States. Diamondback Energy reports one consolidated revenue line, so the group margin is the cleanest comparison. ",
+      "For Diamondback Energy, the revenue engine is commodity prices, volumes and hedging. At FANG, lifting costs, royalties and maintenance determine how much of each revenue dollar reaches the operating line. The operating margin was 12.6%. Without a segment split at Diamondback Energy, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "Diamondback Energy reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Operating margin 12.6%. Lifting costs, royalties and maintenance are the main cost line, so incremental revenue matters more than product mix."
+        "detail": "FANG operating margin 12.6%; lifting costs, royalties and maintenance are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 31.9% of revenue; $14.2B of net debt; ROIC 3.5%."
+        "detail": "FANG capex was 31.9% of revenue; $14.2B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Commodity prices, production volumes and differentials drive revenue and cash flow. The edge is permian inventory.",
-      "The operating margin is 12.6%, 16.8 points below the peer median of 29.4%. The incremental margin on new revenue is the number to watch."
+      "For Diamondback Energy, the mix is one consolidated revenue line. At FANG, commodity prices, volumes and hedging drive the top line while lifting costs, royalties and maintenance decide how much reaches the operating line. Operating margin was 12.6%.",
+      "Permian inventory. Diamondback Energy: Return on invested capital was 3.5%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 32.2% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 38.4% year over year. The current-year consensus looks for $20.2B of revenue and $23.23 of EPS.",
-      "The next leg depends on production and capital returns. For Diamondback Energy, production growth is only worth paying for if the reinvestment return clears the cost of capital."
+      "Revenue compounded at 32.2% from the first to the latest fiscal year for Diamondback Energy. The latest quarter (Q3 FY26) grew 38.4%. The current-year consensus looks for 34.4% revenue growth and $23.23 of EPS.",
+      "Diamondback Energy reports one consolidated revenue line. Production and capital returns.",
+      "The next evidence is the reported revenue run rate of $18.6B against the 32.2% historical CAGR and the +19.9% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Commodity prices",
-        "detail": "Oil, gas and power prices flow quickly into revenue and cash flow. Revenue growth is 21.1%."
+        "title": "Base",
+        "detail": "Revenue $18.6B and 21.1% TTM growth."
       },
       {
-        "title": "Production growth",
-        "detail": "Volumes from existing and new projects determine the revenue base. The operating margin is 12.6%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +38.4%."
       },
       {
-        "title": "Capital discipline",
-        "detail": "Lower reinvestment can lift free cash flow and returns. Return on invested capital is 3.5%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 34.4%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 47.5% in FY2018 to 8.4% in FY2025. The trailing operating margin is 12.6%, the net margin is 12.6%, and diluted EPS is $7.44, down 47.8% year over year.",
-      "Return on equity of 6.0% and return on invested capital of 3.5% are close enough that operating performance explains most of the return. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $2.1B in FY2018 to $15B in FY2025. The operating margin contracted from 47.5% to 8.4%. The latest quarter (Q3 FY26) grew 38.4% and earned 46.0%.",
+      "Net margin was 12.6%, and diluted EPS was $7.44, -47.8% year over year. FANG cash conversion was 2.1%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $18.6B and the latest quarter grew 38.4%; the operating margin of 12.6% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $18.6B and 21.1% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating 12.6%, net 12.6%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 6.0% and ROIC 3.5%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The cash statement was $7.9B, or 42.6% of revenue. Operating cash flow covered 526.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 31.9% of revenue, which is a meaningful claim on cash.",
-      "Net debt is $14.2B, or 1.9x EBITDA. The maturity profile and interest cover determine how much flexibility the balance sheet leaves. Leverage is only a problem if the cash flow cannot service it through a downturn."
+      "Diamondback Energy generated $7.9B, a 42.6% margin. Capital expenditure was $5.9B, or 39.5% of revenue. Operating cash flow covered 526.3% of net income, which is the first test of earnings quality.",
+      "Net debt is $14.2B, or 1.9x EBITDA. ",
+      "The cash test is reinvestment and distributions: the 42.6% FCF margin and $14.2B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "FANG FCF $7.9B and FCF margin 42.6%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "FANG $14.2B of net debt; net debt/EBITDA 1.9x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "FANG capex $5.9B; buybacks not available; dividends $1.2B."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $182.88, the shares trade at 21.8x trailing earnings and 8.6x EV/EBITDA, with a 15.5% free-cash-flow yield. The earnings yield is 4.6%. The earnings multiple is 99.4% above the 10.9x peer median.",
-      "The multiple is above the peer median, leaving less room for disappointment. The multiple holds if the current economics persist and compresses if they fade."
+      "The shares trade at 21.8x trailing earnings and 8.6x EV/EBITDA, versus peer medians of 13.1x and 5.9x. The five-year P/E range is 9.5x to 85.9x, with a median of 12.9x. On EV/EBITDA the stock is 45.4% above the peer median.",
+      "On the current-year consensus EPS of $23.23, the shares trade at 7.9x, which is a third-party estimate rather than a company forecast. 8.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 15.5% and the earnings yield is 4.6%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "FANG P/E 21.8x; EV/EBITDA 8.6x; EV/Sales 3.5x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 12.9x; EV/EBITDA median 7.7x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 15.5%; forward P/E 7.9x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "29 analysts in the third-party consensus carry a mean target of $237.38, 29.8% above the latest close. The range runs from $185.00 to $266.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $20.2B of revenue and $23.23 of EPS. EPS estimates are up 3.0% over 30 days and up 13.5% over 90 days. That implies 8.5% growth from the trailing base."
+      "29 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $237.38, with a range of $185.00 to $266.00. That is the third-party view for Diamondback Energy dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $20.2B of revenue and $23.23 of EPS, implying 34.4% revenue growth. The next fiscal year is $19.3B and $21.24. EPS estimates are +3.0% over 30 days and +13.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 8.6x EV/EBITDA and 15.5% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "FANG target range $185.00 to $266.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "FANG 30-day EPS revision +3.0%; 90-day +13.5%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "29 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is production and capital returns versus oil prices.",
+    "intro": "Diamondback Energy's thesis is exposed to commodity prices, OPEC supply and global demand. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Oil prices",
         "severity": "High",
-        "detail": "The main risk is oil prices.",
-        "watch": "Realised prices and hedging."
+        "detail": "Oil prices.",
+        "watch": "Production and capital returns."
       },
       {
-        "title": "Reserve and project risk",
-        "severity": "High",
-        "detail": "Drilling and project returns depend on geology and execution.",
-        "watch": "Production guidance and project updates."
-      },
-      {
-        "title": "Regulation",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Environmental and permitting rules can raise costs or block projects.",
-        "watch": "Permits, emissions rules and litigation."
+        "detail": "The 21.8x trailing earnings and 8.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 15.5% FCF yield and the peer multiple spread for FANG."
       },
       {
-        "title": "Leverage",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Debt can become a problem when prices fall.",
-        "watch": "Net debt/EBITDA and maturity schedule."
+        "detail": "At FANG, lifting costs, royalties and maintenance can move faster than pricing; the current 12.6% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Energy transition",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $14.2B, or 1.9x EBITDA. For Diamondback Energy, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Commodity-price reversal",
         "severity": "Medium",
-        "detail": "Long-run demand can shift away from hydrocarbons.",
-        "watch": "Capital allocation and low-carbon investment."
+        "detail": "For Diamondback Energy, A lower oil or gas price would reduce cash flow and could force a cut in reinvestment or distributions. The current revenue base is $18.6B.",
+        "watch": "FANG: Realised price, hedge book and breakeven cost."
       }
     ],
     "watchlist": [
       {
-        "title": "Realised prices",
-        "detail": "The gap to benchmark prices shows hedging and mix effects."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 32.2% historical CAGR and the current consensus."
       },
       {
-        "title": "Production",
-        "detail": "Volume delivery is the base for cash flow."
+        "title": "Margin evidence",
+        "detail": "Track the 12.6% operating margin and realised price and cash cost."
       },
       {
-        "title": "Capex discipline",
-        "detail": "Reinvestment and buybacks compete for the same cash."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $7.9B and net debt/EBITDA of 1.9x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on cash generation and the durability of 12.6% margins. $14.2B of net debt is the weak link.",
-      "What would change the view is leverage falling below 1.4x EBITDA, not a single quarter. The key exposure is oil prices.",
-      "The composite of 55/100 blends a strong cash generation reading with a weak balance sheet one; the gap is the story."
+      "Diamondback Energy combines 21.1% revenue growth, 12.6% operating margin and $7.9B of free cash flow. The evidence supports a profitable business at a 8.6x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
+      "Diamondback Energy: The catalyst to watch is Production and capital returns. (2) For Diamondback Energy, the view would improve if the reinvestment and distributions test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "What price is needed to cover capex and the dividend?",
-      "How much production is hedged?",
-      "What does a 20% commodity decline do to cash flow?",
-      "Is growth being funded with debt or internal cash?"
+      "FANG: does 21.1% growth persist after the latest quarter?",
+      "Diamondback Energy: What happens to the 12.6% margin if lifting costs, royalties and maintenance rises?",
+      "FANG: what does the 8.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

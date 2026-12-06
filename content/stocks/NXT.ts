@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const NXT: StockStory = {
   "ticker": "NXT",
-  "kicker": "Power & Renewables · Solar",
-  "title": "Nextpower: Solar trackers and energy technology for utility-scale projects",
-  "dek": "Nextpower's revenue rose 13.7% to $3.8B, at a 19.0% operating margin. The key risk is utility demand and steel costs.",
-  "readingMinutes": 10,
+  "kicker": "Solar",
+  "title": "Nextpower: Installations — 13.7% growth at 19.0% margin",
+  "dek": "$3.8B of revenue, 13.7% growth, 19.0% operating margin. Nextpower makes solar trackers and energy technology for utility-scale projects, a project business where installations, steel costs and backlog drive revenue.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $3.8B, +13.7% year over year.",
-    "Profitability: 19.0% operating margin and 16.0% net margin.",
-    "Cash: $512.3M free cash flow, a 13.4% margin, against $1B of net cash.",
-    "Valuation: 18.0x trailing earnings and 13.0x EV/EBITDA."
+    "NXT growth: revenue +13.7% to $3.8B, with a 24.4% multi-year CAGR.",
+    "NXT profitability: operating margin 19.0%, 22.4% ROIC and 23.2% ROE.",
+    "NXT cash: $512.3M of free cash flow and $1B of net cash.",
+    "NXT valuation: P/E 18.0x and EV/EBITDA 13.0x against 12.5x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1852131/000185213126000017/nxt-20260331.htm",
   "irUrl": "https://www.nextpower.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Nextpower's growth engine durable?",
+      "answer": "Revenue compounded at 24.4% from the first to the latest fiscal year, and the latest quarter grew 22.5%. The current-year consensus looks for not available revenue growth and $4.77 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Backlog and international growth."
+    },
+    {
+      "question": "Can the 19.0% operating margin hold?",
+      "answer": "The operating margin is 14.8% above the 4.2% peer median. Return on invested capital was 22.4%, against a 2.8% peer median. For Nextpower, the margin test is allowed return and cost recovery, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 13.0x EV/EBITDA, versus a five-year median of 23.3x, the market is capitalising the current cash flow and a path to rate base and allowed returns. Nextpower: The FCF yield is 4.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Nextpower is 3 companies in Solar. Nextpower: Median peer revenue growth was -15.9%, operating margin 4.2% and return on invested capital 2.8%. Nextpower grew 13.7% and earned 19.0%, a 14.8% margin gap to that peer median.",
+      "Solar tracker and energy technology. For Nextpower, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 20.2x trailing earnings and 12.5x EV/EBITDA; Nextpower trades at 18.0x and 13.0x. The competitive test is whether rate base and allowed returns can keep the 19.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "NXT grew 13.7% against a -15.9% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "NXT earned 19.0% against a 4.2% median peer margin and 2.8% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Solar tracker and energy technology."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "24.4% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 24.4% from the first to the latest fiscal year. The current-year consensus expects not available growth, a third-party estimate that assumes Backlog and international growth.",
+      "evidence": [
+        "NXT revenue CAGR: 24.4%.",
+        "NXT latest quarter growth: +22.5%.",
+        "Current-year consensus growth: not available."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "19.0% operating margin is the test",
+      "thesis": "The operating margin is 19.0% against a 4.2% peer median. Return on invested capital was 22.4% versus 2.8% for peers. Solar tracker and energy technology.",
+      "evidence": [
+        "NXT operating margin: 19.0%.",
+        "NXT ROIC: 22.4%.",
+        "NXT peer median operating margin: 4.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "13.4% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $512.3M on $3.8B of revenue, a 13.4% margin. At 13.0x EV/EBITDA versus a five-year median of 23.3x, the market is paying for the current cash profile and capital programme and financing.",
+      "evidence": [
+        "NXT free cash flow: $512.3M.",
+        "NXT net debt / EBITDA: -1.3x.",
+        "Five-year P/E median: 49.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -16.2% over the past year and -21.1% year to date, ending at $73.24. That is 10.1% of the 52-week range. Nextpower: The largest peak-to-trough drawdown in the available year was -58.0%.",
+      "The price is -14.1% below its 50-day average and -25.9% below its 200-day average. For Nextpower, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "NXT 1Y -16.2%; YTD -21.1%; five-year cumulative +140.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $85.26; 200-day average $98.84."
+      },
+      {
+        "title": "Risk",
+        "detail": "NXT maximum drawdown -58.0%; 52-week range $63.16 to $163.13; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Nextpower's revenue rose 13.7% to $3.8B at a 19.0% operating margin, generating $512.3M of free cash flow. The latest quarter (Q2 FY27) grew 22.5%. The next test is whether the current profitability can be sustained.",
-      "Revenue is reported as one consolidated line. The US is the largest geography at 76.7% of revenue. The near-term driver is backlog and international growth. The risk is utility demand and steel costs.",
-      "At $73.24, the equity is worth $11B, or 18.0x trailing earnings and 13.0x EV/EBITDA. The earnings multiple is 11.0% below the 20.2x peer median. The stock is 10% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "Nextpower makes solar trackers and energy technology for utility-scale projects, a project business where installations, steel costs and backlog drive revenue. Revenue was $3.8B, +13.7% year over year, at a 19.0% operating margin and $512.3M of free cash flow. The latest quarter (Q2 FY27) grew 22.5%.",
+      "Nextpower reports a single consolidated revenue line. The US is 76.7% of revenue. The operating margin is 19.0% against a 4.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $73.24, the equity is worth $11B. 18.0x trailing earnings and 13.0x EV/EBITDA compare with peer medians of 20.2x and 12.5x. Nextpower: The 13.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Nextpower makes solar trackers and energy technology for utility-scale projects, a project business where installations, steel costs and backlog drive revenue."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Nextpower Inc. provides solar and energy technology solutions for utility-scale power plants in the United States and internationally.",
-      "Nextpower earned a 33.0% gross margin, and fuel, operations and capital absorbed 14.0% of revenue, leaving a 19.0% operating margin. That is 14.8 points above the peer median of 4.2%.",
-      "Capital spending runs at 1.3% of revenue, which is low relative to the revenue base. The balance sheet carries $1B of net cash. Return on invested capital was 22.4%. That is 19.6 points above the peer median of 2.8%."
+      "Nextpower Inc. provides solar and energy technology solutions for utility-scale power plants in the United States and internationally. Nextpower reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, United States is 76.7% and Non-US is 23.3%.",
+      "For Nextpower, the revenue engine is regulated rate base, volumes and allowed returns. At NXT, fuel, operations and financing determine how much of each revenue dollar reaches the operating line. Gross margin was 33.0% and operating margin 19.0%. Without a segment split at Nextpower, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "Nextpower reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 33.0%, operating margin 19.0%. Fuel, operations and capital are the bridge between the two."
+        "detail": "NXT operating margin 19.0%; fuel, operations and financing are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 1.3% of revenue; $1B of net cash; ROIC 22.4%."
+        "detail": "NXT capex was 1.3% of revenue; $1B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Regulated rate base and allowed returns drive revenue; fuel and capital costs drive the margin. The edge is solar tracker and energy technology.",
-      "The operating margin is 19.0%, 14.8 points above the peer median of 4.2%. The next dollar of revenue matters less than the margin it carries."
+      "For Nextpower, the mix is one consolidated revenue line. At NXT, regulated rate base, volumes and allowed returns drive the top line while fuel, operations and financing decide how much reaches the operating line. Gross margin was 33.0%, leaving 19.0% at the operating line.",
+      "Solar tracker and energy technology. Return on invested capital was 22.4%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 24.4% a year from FY2021 to FY2026. The latest quarter (Q2 FY27) grew 22.5% year over year. The current-year consensus looks for $4.4B of revenue and $4.77 of EPS.",
-      "The next leg depends on backlog and international growth. For Nextpower, rate-base growth is only worth paying for if allowed returns hold. The consensus estimate is the first test; the second is whether incremental revenue carries the same margin as the base."
+      "Revenue compounded at 24.4% from the first to the latest fiscal year for Nextpower. The latest quarter (Q2 FY27) grew 22.5%. The current-year consensus looks for not available revenue growth and $4.77 of EPS.",
+      "Nextpower reports one consolidated revenue line. Backlog and international growth.",
+      "The next evidence is the reported revenue run rate of $3.8B against the 24.4% historical CAGR and the -16.2% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Rate base growth",
-        "detail": "Approved capital investment earns a regulated return over time. Revenue growth is 13.7%."
+        "title": "Base",
+        "detail": "Revenue $3.8B and 13.7% TTM growth."
       },
       {
-        "title": "Load growth",
-        "detail": "Data centers and electrification can raise long-run demand. The operating margin is 19.0%."
+        "title": "Quarter",
+        "detail": "Q2 FY27 growth +22.5%."
       },
       {
-        "title": "Cost recovery",
-        "detail": "Rate cases determine whether higher costs are passed through. Return on invested capital is 22.4%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth not available."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 13.3% in FY2021 to 19.6% in FY2026. The trailing operating margin is 19.0%, the net margin is 16.0%, and diluted EPS is $3.98, up 3.1% year over year.",
-      "Return on equity of 23.2% and return on invested capital of 22.4% are close enough that operating performance explains most of the return. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $1.2B in FY2021 to $3.6B in FY2026. The operating margin expanded from 13.3% to 19.6%. The latest quarter (Q2 FY27) grew 22.5% and earned 18.7%.",
+      "Net margin was 16.0%, and diluted EPS was $3.98, +3.1% year over year. Nextpower: Stock-based compensation was 3.4% of revenue, part of the gap between operating and free cash flow. NXT cash conversion was 1.2%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $3.8B and the latest quarter grew 22.5%; the operating margin of 19.0% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $3.8B and 13.7% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 33.0%, operating 19.0%, net 16.0%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 23.2% and ROIC 22.4%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was $512.3M, or 13.4% of revenue. Operating cash flow covered 96.1% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.3% of revenue, which is low relative to the revenue base.",
-      "The balance sheet carries $1B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. The test is whether that cash is reinvested at a return above the cost of capital."
+      "Nextpower generated $512.3M, a 13.4% margin. Capital expenditure was $49.3M, or 1.4% of revenue. Operating cash flow covered 96.1% of net income, which is the first test of earnings quality.",
+      "Net debt is -$1B, or -1.3x EBITDA. Nextpower bought back 0.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is capital programme and financing: the 13.4% FCF margin and -$1B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "NXT FCF $512.3M and FCF margin 13.4%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "NXT $1B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "NXT capex $49.3M; buybacks $395K; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $73.24, the shares trade at 18.0x trailing earnings and 13.0x EV/EBITDA, with a 4.6% free-cash-flow yield. The earnings yield is 5.6%. The earnings multiple is 11.0% below the 20.2x peer median.",
-      "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "The shares trade at 18.0x trailing earnings and 13.0x EV/EBITDA, versus peer medians of 20.2x and 12.5x. The five-year P/E range is 19.8x to 688.9x, with a median of 49.6x. On EV/EBITDA the stock is 3.9% above the peer median.",
+      "On the current-year consensus EPS of $4.77, the shares trade at 15.3x, which is a third-party estimate rather than a company forecast. Nextpower: 13.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.6% and the earnings yield is 5.6%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "NXT P/E 18.0x; EV/EBITDA 13.0x; EV/Sales 2.6x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 49.6x; EV/EBITDA median 23.3x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 4.6%; forward P/E 15.3x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "29 analysts in the third-party consensus carry a mean target of $126.31, 72.5% above the latest close. The range runs from $70.00 to $164.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $4.4B of revenue and $4.77 of EPS. EPS estimates are down 0.3% over 30 days and up 2.5% over 90 days. That implies 14.1% growth from the trailing base."
+      "29 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $126.31, with a range of $70.00 to $164.00. That is the third-party view for Nextpower dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $4.4B of revenue and $4.77 of EPS, implying not available revenue growth. The next fiscal year is $5.3B and $5.51. EPS estimates are -0.3% over 30 days and +2.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 13.0x EV/EBITDA and 4.6% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "NXT target range $70.00 to $164.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "NXT 30-day EPS revision -0.3%; 90-day +2.5%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "29 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is backlog and international growth versus utility demand and steel costs.",
+    "intro": "Nextpower's thesis is exposed to rate cases, power demand and the cost of capital. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Utility demand and steel costs",
         "severity": "High",
-        "detail": "The main risk is utility demand and steel costs.",
-        "watch": "Rate-case filings and commission decisions."
+        "detail": "Utility demand and steel costs.",
+        "watch": "Backlog and international growth."
       },
       {
-        "title": "Interest rates",
-        "severity": "High",
-        "detail": "Higher rates raise financing costs and pressure valuations.",
-        "watch": "Debt maturities and cost of new debt."
-      },
-      {
-        "title": "Capital execution",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Large projects can overshoot budgets or schedules.",
-        "watch": "Capex guidance and project milestones."
+        "detail": "The 18.0x trailing earnings and 13.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.6% FCF yield and the peer multiple spread for NXT."
       },
       {
-        "title": "Weather and demand",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Weather affects volumes and revenue.",
-        "watch": "Load growth and weather-normalised sales."
+        "detail": "At NXT, fuel, operations and financing can move faster than pricing; the current 19.0% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Commodity exposure",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$1B, or -1.3x EBITDA. For Nextpower, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Regulatory outcome",
         "severity": "Medium",
-        "detail": "Fuel costs can be volatile before they are recovered.",
-        "watch": "Fuel-cost recovery and hedging."
+        "detail": "For Nextpower, An unfavourable rate case or a disallowed cost can lower the return on a large capital programme. The current revenue base is $3.8B.",
+        "watch": "NXT: Rate-case orders, allowed ROE and cost recovery."
       }
     ],
     "watchlist": [
       {
-        "title": "Rate base",
-        "detail": "Approved capital investment is the earnings base."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 24.4% historical CAGR and the current consensus."
       },
       {
-        "title": "Rate-case outcomes",
-        "detail": "Allowed returns and cost recovery drive the model."
+        "title": "Margin evidence",
+        "detail": "Track the 19.0% operating margin and allowed return and cost recovery."
       },
       {
-        "title": "Financing costs",
-        "detail": "Higher rates can pressure both earnings and the multiple."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $512.3M and net debt/EBITDA of -1.3x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on balance sheet and the durability of 19.0% margins. The weak link is growth.",
-      "What would change the view is organic growth returning above 16.7%, not a single quarter. The key exposure is utility demand and steel costs.",
-      "On the scorecard, the composite is 63/100. The spread between balance sheet and growth is the useful part; the average hides it."
+      "Nextpower combines 13.7% revenue growth, 19.0% operating margin and $512.3M of free cash flow. The evidence supports a profitable business at a 13.0x EV/EBITDA multiple; the debate is whether allowed return and cost recovery can hold through the next cycle.",
+      "The catalyst to watch is Backlog and international growth. For Nextpower, the view would improve if the capital programme and financing test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much of the capex plan is already approved?",
-      "What happens if the next rate case disappoints?",
-      "How sensitive is the dividend to financing costs?",
-      "Is load growth real or a forecast?"
+      "NXT: does 13.7% growth persist after the latest quarter?",
+      "What happens to the 19.0% margin if fuel, operations and financing rises?",
+      "NXT: what does the 13.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

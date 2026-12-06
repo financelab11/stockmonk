@@ -114,7 +114,7 @@ export const AMSC: StockStory = {
         "title": "Reported earnings quality",
         "severity": "High",
         "detail": "Net margin of 38.6% against an operating margin of 5.2% means reported profit is dominated by a one-off item. The P/E is not comparable across periods.",
-        "watch": "The reconciliation between operating income and net income in each filing."
+        "watch": "AMSC's 8.4x earnings multiple is a one-off in disguise: The reconciliation between operating income and net income in each filing."
       },
       {
         "title": "Wind licence dependence",
@@ -158,5 +158,97 @@ export const AMSC: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for American Superconductor is 6 companies in Specialty Industrial Machinery. For American Superconductor, median peer revenue growth was 17.8%, operating margin 10.9% and return on invested capital 11.1%. American Superconductor grew 31.1% and earned 5.2%, a -5.7% margin gap to that peer median.",
+      "American Superconductor's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For American Superconductor, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.5x trailing earnings and 23.7x EV/EBITDA; American Superconductor trades at 8.6x and 36.1x. For American Superconductor, the competitive test is whether backlog, price and utilisation can keep the 5.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AMSC grew 31.1% against a 17.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AMSC earned 5.2% against a 10.9% median peer margin and 11.1% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For American Superconductor, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Grid is the growth engine",
+      "thesis": "Revenue compounded at 27.0% from the first to the latest fiscal year, with Grid at 84.0% of revenue. The current-year consensus expects 22.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "AMSC revenue CAGR: 27.0%.",
+        "AMSC latest quarter growth: +42.8%.",
+        "Current-year consensus growth: 22.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "5.2% operating margin is the test",
+      "thesis": "The operating margin is 5.2% against a 10.9% peer median. Return on invested capital was 3.1% versus 11.1% for peers. For American Superconductor, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "AMSC operating margin: 5.2%.",
+        "AMSC ROIC: 3.1%.",
+        "AMSC peer median operating margin: 10.9%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "4.4% free-cash-flow margin funds the debate",
+      "thesis": "For American Superconductor, free cash flow was $15.4M on $349M of revenue, a 4.4% margin. At 36.1x EV/EBITDA versus a five-year median of 260.0x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "AMSC free cash flow: $15.4M.",
+        "AMSC net debt / EBITDA: -6.2x.",
+        "Five-year P/E median: 98.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -20.1% over the past year and -24.2% year to date, ending at $23.94. That is 12.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -87.9%.",
+      "The price is -34.8% below its 50-day average and 27.1% above its 200-day average. For American Superconductor, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AMSC 1Y -20.1%; YTD -24.2%; five-year cumulative +96.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $36.71; 200-day average $18.83."
+      },
+      {
+        "title": "Risk",
+        "detail": "AMSC maximum drawdown -87.9%; 52-week range $18.70 to $60.18; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is American Superconductor's growth engine durable?",
+      "answer": "Revenue compounded at 27.0% from the first to the latest fiscal year, and the latest quarter grew 42.8%. The current-year consensus looks for 22.9% revenue growth and $0.79 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether American Superconductor can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 5.2% operating margin hold?",
+      "answer": "The operating margin is -5.7% below the 10.9% peer median. Return on invested capital was 3.1%, against a 11.1% peer median. For American Superconductor, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 36.1x EV/EBITDA, versus a five-year median of 260.0x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For American Superconductor, the FCF yield is 1.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

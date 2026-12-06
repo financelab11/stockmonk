@@ -160,5 +160,97 @@ export const JNJ: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Johnson & Johnson is 6 companies in Drug Manufacturers - General. For Johnson & Johnson, median peer revenue growth was 5.7%, operating margin 6.9% and return on invested capital 2.5%. Johnson & Johnson grew 7.8% and earned 17.9%, a 11.0% margin gap to that peer median.",
+      "Johnson & Johnson's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Johnson & Johnson, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 49.8x trailing earnings and 33.6x EV/EBITDA; Johnson & Johnson trades at 40.5x and 26.3x. For Johnson & Johnson, the competitive test is whether patients, price and patent life can keep the 17.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "JNJ grew 7.8% against a 5.7% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "JNJ earned 17.9% against a 6.9% median peer margin and 2.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Johnson & Johnson, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Innovative Medicine is the growth engine",
+      "thesis": "Revenue compounded at 2.1% from the first to the latest fiscal year, with Innovative Medicine at 64.1% of revenue. J&J is a patent-protected drug business with a device business attached: The current-year consensus expects 7.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "JNJ revenue CAGR: 2.1%.",
+        "JNJ latest quarter growth: +5.9%.",
+        "Current-year consensus growth: 7.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "17.9% operating margin is the test",
+      "thesis": "The operating margin is 17.9% against a 6.9% peer median. Return on invested capital was 12.8% versus 2.5% for peers. For Johnson & Johnson, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "JNJ operating margin: 17.9%.",
+        "JNJ ROIC: 12.8%.",
+        "JNJ peer median operating margin: 6.9%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "20.7% free-cash-flow margin funds the debate",
+      "thesis": "For Johnson & Johnson, free cash flow was $20.6B on $99.3B of revenue, a 20.7% margin. At 26.3x EV/EBITDA versus a five-year median of 16.3x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "JNJ free cash flow: $20.6B.",
+        "JNJ net debt / EBITDA: 1.1x.",
+        "Five-year P/E median: 19.1x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +34.7% over the past year and +33.4% year to date, ending at $270.96. That is 78.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -22.2%.",
+      "The price is 25.5% above its 50-day average and 55.3% above its 200-day average. For Johnson & Johnson, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "JNJ 1Y +34.7%; YTD +33.4%; five-year cumulative +96.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $215.82; 200-day average $174.46."
+      },
+      {
+        "title": "Risk",
+        "detail": "JNJ maximum drawdown -22.2%; 52-week range $199.91 to $290.25; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Johnson & Johnson's growth engine durable?",
+      "answer": "Revenue compounded at 2.1% from the first to the latest fiscal year, and the latest quarter grew 5.9%. The current-year consensus looks for 7.4% revenue growth and $11.12 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Johnson & Johnson can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 17.9% operating margin hold?",
+      "answer": "The operating margin is 11.0% above the 6.9% peer median. Return on invested capital was 12.8%, against a 2.5% peer median. For Johnson & Johnson, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 26.3x EV/EBITDA, versus a five-year median of 16.3x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Johnson & Johnson, the FCF yield is 3.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

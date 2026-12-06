@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const BILL: StockStory = {
   "ticker": "BILL",
-  "kicker": "Enterprise Software · Software - Application",
-  "title": "BILL Holdings: Accounts-payable and spend-management software to small businesses",
-  "dek": "BILL Holdings' revenue rose 13.6% to $1.6B, at a -0.1% operating margin. The key risk is small-business spending and take rate.",
-  "readingMinutes": 10,
+  "kicker": "Software - Application",
+  "title": "BILL Holdings: Payment volume and take rate matter as much as subscriptions",
+  "dek": "$1.6B of revenue, 13.6% growth, -0.1% operating margin. BILL sells accounts-payable and spend-management software to small businesses, so payment volume and take rate matter as much as subscriptions.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $1.6B, +13.6% year over year.",
-    "Profitability: -0.1% operating margin and 3.2% net margin.",
-    "Cash: $413.7M free cash flow, a 25.7% margin, against $243.9M of net debt.",
-    "Valuation: 102.7x trailing earnings and 175.6x EV/EBITDA."
+    "BILL growth: revenue +13.6% to $1.6B, with a 47.6% multi-year CAGR.",
+    "BILL profitability: operating margin -0.1%, -0.0% ROIC and 1.6% ROE.",
+    "BILL cash: $413.7M of free cash flow and $243.9M of net debt.",
+    "BILL valuation: P/E 102.7x and EV/EBITDA 175.6x against 15.2x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1786352/000162828026058238/bill-20260630.htm",
   "irUrl": "https://www.bill.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is BILL Holdings's growth engine durable?",
+      "answer": "Revenue compounded at 47.6% from the first to the latest fiscal year, and the latest quarter grew 12.5%. The current-year consensus looks for -12.4% revenue growth and $4.11 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Payment volume growth and margin discipline."
+    },
+    {
+      "question": "Can the -0.1% operating margin hold?",
+      "answer": "BILL Holdings: The operating margin is -28.3% below the 28.2% peer median. Return on invested capital was -0.0%, against a 15.5% peer median. For BILL Holdings, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 175.6x EV/EBITDA, the market is capitalising the current cash flow and a path to seats, usage and renewals. BILL Holdings: The FCF yield is 7.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for BILL Holdings is 6 companies in Software - Application. BILL Holdings: Median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. BILL Holdings grew 13.6% and earned -0.1%, a -28.3% margin gap to that peer median.",
+      "Embedded payments and accounts-payable workflow for small businesses. For BILL Holdings, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; BILL Holdings trades at 102.7x and 175.6x. BILL Holdings: The competitive test is whether seats, usage and renewals can keep the -0.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "BILL grew 13.6% against a 15.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "BILL earned -0.1% against a 28.2% median peer margin and 15.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Embedded payments and accounts-payable workflow for small businesses."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "47.6% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 47.6% from the first to the latest fiscal year. The current-year consensus expects -12.4% growth, a third-party estimate that assumes Payment volume growth and margin discipline.",
+      "evidence": [
+        "BILL revenue CAGR: 47.6%.",
+        "BILL latest quarter growth: +12.5%.",
+        "Current-year consensus growth: -12.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-0.1% operating margin is the test",
+      "thesis": "BILL Holdings: The operating margin is -0.1% against a 28.2% peer median. Return on invested capital was -0.0% versus 15.5% for peers. Embedded payments and accounts-payable workflow for small businesses.",
+      "evidence": [
+        "BILL operating margin: -0.1%.",
+        "BILL ROIC: -0.0%.",
+        "BILL peer median operating margin: 28.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "25.7% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $413.7M on $1.6B of revenue, a 25.7% margin. For BILL Holdings, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "BILL free cash flow: $413.7M.",
+        "BILL net debt / EBITDA: 7.7x.",
+        "Five-year P/E median: 105.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +22.5% over the past year and +22.7% year to date, ending at $62.05. That is 87.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -66.6%.",
+      "The price is 37.7% above its 50-day average and 20.3% above its 200-day average. For BILL Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "BILL 1Y +22.5%; YTD +22.7%; five-year cumulative -75.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $45.06; 200-day average $51.57."
+      },
+      {
+        "title": "Risk",
+        "detail": "BILL maximum drawdown -66.6%; 52-week range $31.41 to $66.58; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "BILL Holdings' revenue rose 13.6% to $1.6B at a -0.1% operating margin, generating $413.7M of free cash flow. The latest quarter (Q1 FY27) grew 12.5%.",
-      "Revenue is reported as one consolidated line. The upside is payment volume growth and margin discipline. What would break it is small-business spending and take rate.",
-      "At $62.05, the equity is worth $5.3B, or 102.7x trailing earnings and 175.6x EV/EBITDA. The earnings multiple is 259.4% above the 28.6x peer median. The stock is 87% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "BILL sells accounts-payable and spend-management software to small businesses, so payment volume and take rate matter as much as subscriptions. Revenue was $1.6B, +13.6% year over year, at a -0.1% operating margin and $413.7M of free cash flow. The latest quarter (Q1 FY27) grew 12.5%.",
+      "BILL Holdings reports a single consolidated revenue line. BILL Holdings: The operating margin is -0.1% against a 28.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $62.05, the equity is worth $5.3B. 102.7x trailing earnings and 175.6x EV/EBITDA compare with peer medians of 17.3x and 15.2x. The 175.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "BILL sells accounts-payable and spend-management software to small businesses, so payment volume and take rate matter as much as subscriptions."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "BILL Holdings, Inc. provides financial operations platform for small and midsize businesses worldwide.",
-      "BILL Holdings earned an 80.1% gross margin, and R&D and sales and marketing absorbed 80.2% of revenue, leaving a -0.1% operating margin. That is 26.4 points below the peer median of 26.3%.",
-      "Capex is 0.2% of revenue, so the business is asset-light. Net debt is $243.9M, or 7.7x EBITDA. Return on invested capital was -0.0%. That is 25.6 points below the peer median of 25.6%."
+      "BILL Holdings, Inc. provides financial operations platform for small and midsize businesses worldwide. BILL Holdings reports one consolidated revenue line, so the group margin is the cleanest comparison. ",
+      "For BILL Holdings, the revenue engine is subscription renewals and expansion. At BILL, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. Gross margin was 80.1% and operating margin -0.1%. Without a segment split at BILL Holdings, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "BILL Holdings reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 80.1%, operating margin -0.1%. R&D and sales and marketing are the bridge between the two."
+        "detail": "BILL operating margin -0.1%; R&D and sales efficiency are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 0.2% of revenue; $243.9M of net debt; ROIC -0.0%."
+        "detail": "BILL capex was 0.2% of revenue; $243.9M of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is embedded payments and accounts-payable workflow for small businesses.",
-      "The operating margin is -0.1%, 26.4 points below the peer median of 26.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "For BILL Holdings, the mix is one consolidated revenue line. At BILL, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 80.1%, leaving -0.1% at the operating line.",
+      "Embedded payments and accounts-payable workflow for small businesses. BILL Holdings: Return on invested capital was -0.0%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 47.6% a year from FY2019 to FY2026. The latest quarter (Q1 FY27) grew 12.5% year over year. The current-year consensus looks for $1.4B of revenue and $4.11 of EPS.",
-      "The next leg depends on payment volume growth and margin discipline. For BILL Holdings, subscription growth is only worth paying for if retention and sales efficiency hold."
+      "Revenue compounded at 47.6% from the first to the latest fiscal year for BILL Holdings. The latest quarter (Q1 FY27) grew 12.5%. The current-year consensus looks for -12.4% revenue growth and $4.11 of EPS.",
+      "BILL Holdings reports one consolidated revenue line. Payment volume growth and margin discipline.",
+      "The next evidence is the reported revenue run rate of $1.6B against the 47.6% historical CAGR and the +22.5% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Net revenue retention",
-        "detail": "Expansion within existing customers compounds revenue. Revenue growth is 13.6%."
+        "title": "Base",
+        "detail": "Revenue $1.6B and 13.6% TTM growth."
       },
       {
-        "title": "New customer adds",
-        "detail": "New logos broaden the base and fund future expansion. The operating margin is -0.1%."
+        "title": "Quarter",
+        "detail": "Q1 FY27 growth +12.5%."
       },
       {
-        "title": "Operating leverage",
-        "detail": "Scale should improve margins as sales and R&D mature. Return on invested capital is -0.0%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth -12.4%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from -9.0% in FY2019 to -4.4% in FY2026. The trailing operating margin is -0.1%, the net margin is 3.2%, and diluted EPS is $0.52.",
-      "Return on equity of 1.6% and return on invested capital of -0.0% are close enough that operating performance explains most of the return. Comparisons with peers are useful, but the company's own history is the better test."
+      "Revenue moved from $108.4M in FY2019 to $1.7B in FY2026. The operating margin expanded from -9.0% to -4.4%. The latest quarter (Q1 FY27) grew 12.5% and earned 14.5%.",
+      "Net margin was 3.2%, and diluted EPS was $0.52, -388.9% year over year. Stock-based compensation was 13.9% of revenue, part of the gap between operating and free cash flow. BILL cash conversion was 14.9%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $1.6B and the latest quarter grew 12.5%; the operating margin of -0.1% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $1.6B and 13.6% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 80.1%, operating -0.1%, net 3.2%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 1.6% and ROIC -0.0%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was $413.7M, or 25.7% of revenue. Capex absorbed 0.2% of revenue, which is low relative to the revenue base. Operating cash flow and the balance sheet are the better tests at this stage.",
-      "Net debt is $243.9M, or 7.7x EBITDA. Interest cover is -0.1x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
+      "BILL Holdings generated $413.7M, a 25.7% margin. Capital expenditure was $3.3M, or 0.2% of revenue. Operating cash flow covered -3699.2% of net income, which is the first test of earnings quality.",
+      "Net debt is $243.9M, or 7.7x EBITDA. Interest cover was -0.1x. BILL Holdings bought back 10.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is deferred revenue and cash conversion: the 25.7% FCF margin and $243.9M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "BILL FCF $413.7M and FCF margin 25.7%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "BILL $243.9M of net debt; net debt/EBITDA 7.7x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "BILL capex $3.3M; buybacks $560.5M; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $62.05, the shares trade at 102.7x trailing earnings and 175.6x EV/EBITDA, with a 7.7% free-cash-flow yield. The earnings yield is 1.0%. The earnings multiple is 259.4% above the 28.6x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 102.7x trailing earnings and 175.6x EV/EBITDA, versus peer medians of 17.3x and 15.2x. The five-year P/E range is 103.8x to 126.4x, with a median of 105.7x. On EV/EBITDA the stock is 1052.3% above the peer median.",
+      "On the current-year consensus EPS of $4.11, the shares trade at 15.1x, which is a third-party estimate rather than a company forecast. 175.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.7% and the earnings yield is 1.0%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "BILL P/E 102.7x; EV/EBITDA 175.6x; EV/Sales 3.5x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 105.7x; EV/EBITDA median not available."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 7.7%; forward P/E 15.1x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the third-party consensus carry a mean target of $63.90, 3.0% above the latest close. The range runs from $58.00 to $73.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $1.4B of revenue and $4.11 of EPS. EPS estimates are up 10.1% over 30 days and up 10.0% over 90 days. That implies a 10.1% decline from the trailing base."
+      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $63.90, with a range of $58.00 to $73.00. That is the third-party view for BILL Holdings dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $1.4B of revenue and $4.11 of EPS, implying -12.4% revenue growth. The next fiscal year is $1.6B and $4.64. EPS estimates are +10.1% over 30 days and +10.0% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 175.6x EV/EBITDA and 7.7% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "BILL target range $58.00 to $73.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "BILL 30-day EPS revision +10.1%; 90-day +10.0%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "13 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is payment volume growth and margin discipline versus small-business spending and take rate.",
+    "intro": "BILL Holdings's thesis is exposed to software budgets, cloud migration and platform consolidation. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Small-business spending and take rate",
         "severity": "High",
-        "detail": "The main risk is small-business spending and take rate.",
-        "watch": "Win rates and average contract value."
+        "detail": "Small-business spending and take rate.",
+        "watch": "Payment volume growth and margin discipline."
       },
       {
-        "title": "Retention",
+        "title": "Multiple compression",
+        "severity": "Medium",
+        "detail": "The 102.7x trailing earnings and 175.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 7.7% FCF yield and the peer multiple spread for BILL."
+      },
+      {
+        "title": "Margin and cost pressure",
+        "severity": "Medium",
+        "detail": "At BILL, R&D and sales efficiency can move faster than pricing; the current -0.1% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
+      },
+      {
+        "title": "Balance-sheet flexibility",
         "severity": "High",
-        "detail": "Churn or downselling can offset new sales.",
-        "watch": "Net revenue retention and renewal rates."
+        "detail": "Net debt is $243.9M, or 7.7x EBITDA. For BILL Holdings, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
       },
       {
-        "title": "AI disruption",
+        "title": "Seat expansion stalls",
         "severity": "Medium",
-        "detail": "AI-native tools can change the software stack.",
-        "watch": "Product adoption and competitive launches."
-      },
-      {
-        "title": "Sales efficiency",
-        "severity": "Medium",
-        "detail": "Growth can become expensive if payback lengthens.",
-        "watch": "CAC payback and sales productivity."
-      },
-      {
-        "title": "Valuation",
-        "severity": "Medium",
-        "detail": "High multiples assume durable growth.",
-        "watch": "Forward ARR and margin estimates."
+        "detail": "For BILL Holdings, A slowdown in seat or usage growth would leave the subscription model with less expansion revenue and a higher cost of acquisition. The current revenue base is $1.6B.",
+        "watch": "BILL: Net revenue retention, billings and customer count."
       }
     ],
     "watchlist": [
       {
-        "title": "Net retention",
-        "detail": "The single most important SaaS metric."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 47.6% historical CAGR and the current consensus."
       },
       {
-        "title": "Sales efficiency",
-        "detail": "Payback shows whether growth creates value."
+        "title": "Margin evidence",
+        "detail": "Track the -0.1% operating margin and retention and sales efficiency."
       },
       {
-        "title": "Free cash flow",
-        "detail": "The bridge from growth to profitability."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $413.7M and net debt/EBITDA of 7.7x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on cash generation and the durability of -0.1% margins. $243.9M of net debt is the weak link.",
-      "What would change the view is leverage falling below 7.2x EBITDA, not a single quarter. The key exposure is small-business spending and take rate.",
-      "The scorecard averages 26/100, but the dispersion matters more: cash generation is 79/100 and balance sheet is 2/100."
+      "BILL Holdings combines 13.6% revenue growth, -0.1% operating margin and $413.7M of free cash flow. The evidence supports a pre-profit business at a 175.6x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "The catalyst to watch is Payment volume growth and margin discipline. For BILL Holdings, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much growth comes from existing customers?",
-      "Is AI a tailwind or a substitute?",
-      "When does the business reach durable free cash flow?",
-      "How expensive is the next dollar of growth?"
+      "BILL: does 13.6% growth persist after the latest quarter?",
+      "BILL Holdings: What happens to the -0.1% margin if R&D and sales efficiency rises?",
+      "BILL: what does the 175.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

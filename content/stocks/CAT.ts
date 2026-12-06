@@ -89,7 +89,7 @@ export const CAT: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Caterpillar trades at {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA, with a 4.5% free-cash-flow yield at 22.3x cash flow. The peer medians are 31.0x and 20.4x, so the shares sit at a clear discount even though the trailing operating margin is 18.8%, comfortably above Deere's 13.4%. That gap is the market's cyclical discount, and it has widened as the earnings base grew.",
+      "Caterpillar trades at 22.1x trailing earnings and 14.9x EV/EBITDA, with a 4.5% free-cash-flow yield at 22.3x cash flow. The peer medians are 31.0x and 20.4x, so the shares sit at a clear discount even though the trailing operating margin is 18.8%, comfortably above Deere's 13.4%. That gap is the market's cyclical discount, and it has widened as the earnings base grew.",
       "On consensus, FY2026 EPS of $27.03 puts the shares on about 20x and FY2027 EPS of $32.18 on about 17x. Those multiples are not demanding if the margin holds, and they are expensive if 18.8% is a peak. The distinction matters because the peer median of 31.0x is flattered by GE and Deere, both on more than 35x, while Deere earns a 13.4% operating margin. Caterpillar is cheaper than Deere on both earnings and EBITDA.",
       "Normalised earnings are the right lens. If mid-cycle operating margin is in the high teens, the current 18.8% leaves little headroom and the discount is deserved. If data-centre and grid demand have lifted Energy & Transportation to a structurally higher level, the same multiple is cheap. The 52-week range of $508 to $1,100 and a one-year return of -1.1% show that the market has already marked the shares down once."
     ]
@@ -163,5 +163,97 @@ export const CAT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Caterpillar is 1 company in Farm & Heavy Construction Machinery. For Caterpillar, median peer revenue growth was 8.0%, operating margin 13.4% and return on invested capital 10.7%. Caterpillar grew 20.3% and earned 18.8%, a 5.4% margin gap to that peer median.",
+      "Caterpillar's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Caterpillar, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 36.5x trailing earnings and 21.2x EV/EBITDA; Caterpillar trades at 22.1x and 14.9x. For Caterpillar, the competitive test is whether backlog, price and utilisation can keep the 18.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CAT grew 20.3% against a 8.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CAT earned 18.8% against a 13.4% median peer margin and 10.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Caterpillar, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Power Energy is the growth engine",
+      "thesis": "Revenue compounded at 3.1% from the first to the latest fiscal year, with Power Energy at 47.6% of revenue. The current-year consensus expects 17.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CAT revenue CAGR: 3.1%.",
+        "CAT latest quarter growth: +17.3%.",
+        "Current-year consensus growth: 17.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "18.8% operating margin is the test",
+      "thesis": "The operating margin is 18.8% against a 13.4% peer median. Return on invested capital was 52.6% versus 10.7% for peers. For Caterpillar, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "CAT operating margin: 18.8%.",
+        "CAT ROIC: 52.6%.",
+        "CAT peer median operating margin: 13.4%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "14.5% free-cash-flow margin funds the debate",
+      "thesis": "For Caterpillar, free cash flow was $11.3B on $77.8B of revenue, a 14.5% margin. At 14.9x EV/EBITDA versus a five-year median of 12.6x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "CAT free cash flow: $11.3B.",
+        "CAT net debt / EBITDA: -0.5x.",
+        "Five-year P/E median: 20.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +1.6% over the past year and -3.6% year to date, ending at $572.28. That is 11.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -46.0%.",
+      "The price is -9.0% below its 50-day average and 69.0% above its 200-day average. For Caterpillar, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CAT 1Y +1.6%; YTD -3.6%; five-year cumulative +224.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $628.74; 200-day average $338.63."
+      },
+      {
+        "title": "Risk",
+        "detail": "CAT maximum drawdown -46.0%; 52-week range $508.11 to $1,073.46; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Caterpillar's growth engine durable?",
+      "answer": "Revenue compounded at 3.1% from the first to the latest fiscal year, and the latest quarter grew 17.3%. The current-year consensus looks for 17.4% revenue growth and $27.03 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Caterpillar can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 18.8% operating margin hold?",
+      "answer": "The operating margin is 5.4% above the 13.4% peer median. Return on invested capital was 52.6%, against a 10.7% peer median. For Caterpillar, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 14.9x EV/EBITDA, versus a five-year median of 12.6x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Caterpillar, the FCF yield is 4.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

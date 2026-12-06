@@ -10,7 +10,7 @@ export const NEE: StockStory = {
     "First-quarter FY26 revenue of $6.1B came with a 36.2% operating margin and $1.04 of EPS; trailing revenue is $26.0B, up 8.3%.",
     "Net debt is $101.1B, or 6.7x EBITDA, which is normal for a regulated utility funding a capital programme rather than a warning sign.",
     "Free cash flow and capex are not reported, so the $12.5B of FY2025 operating cash flow is the only cash measure available.",
-    "At {{pe}} earnings and {{evEbitda}} EV/EBITDA, the shares carry a premium to Duke at 19.6x and 11.2x despite a lower 5.2% return on invested capital."
+    "At 21.8x earnings and 18.5x EV/EBITDA, the shares carry a premium to Duke at 19.6x and 11.2x despite a lower 5.2% return on invested capital."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000753308&type=&dateb=&owner=include&count=40",
@@ -18,7 +18,7 @@ export const NEE: StockStory = {
     "paragraphs": [
       "NextEra's regulated utility and its renewables arm share one balance sheet, and the first quarter of 2026 shows how that arrangement earns: $6.1B of revenue, a 36.2% operating margin and $1.04 of EPS. Trailing revenue is $26.0B, 8.3% above a year earlier, and the net margin is 31.5%. The result matters less for its size than for its composition, because a regulated utility earns a return on the capital it has invested rather than on the volume it sells.",
       "The group combines a regulated utility with a competitive renewables arm and a smaller gas infrastructure book. The regulated utility has a legal monopoly on distribution in its territory and earns whatever return the state commission allows; the renewables arm builds wind, solar and storage under long-term power purchase agreements, earning the difference between the contracted price and the cost of construction. The regulated balance sheet lowers the cost of capital for the developer, and the developer supplies the utility with projects. Gas pipelines and storage earn a regulated or contracted return and add a third, smaller leg. That is the logic of the combination.",
-      "The valuation is a spread argument. NextEra's {{marketCap}} market value at {{price}} is {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA, against 22.3x and 12.2x for the utility peer group. Duke trades at 19.6x and 11.2x, Southern at 25.0x and 13.1x. The premium to Duke is being paid for growth and for the renewables pipeline, but the return on invested capital of 5.2% is below Duke's 5.4% and Southern's 5.7%. The gap between the two is the market's estimate of what the renewables pipeline is worth."
+      "The valuation is a spread argument. NextEra's $178.3B market value at $85.00 is 21.8x trailing earnings and 18.5x EV/EBITDA, against 22.3x and 12.2x for the utility peer group. Duke trades at 19.6x and 11.2x, Southern at 25.0x and 13.1x. The premium to Duke is being paid for growth and for the renewables pipeline, but the return on invested capital of 5.2% is below Duke's 5.4% and Southern's 5.7%. The gap between the two is the market's estimate of what the renewables pipeline is worth."
     ],
     "quote": "NextEra grows by putting more capital into a regulated rate base, so the allowed return matters more than the demand forecast."
   },
@@ -84,7 +84,7 @@ export const NEE: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "NextEra's {{marketCap}} market value at {{price}} is {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA. The utility peer medians are 22.3x and 12.2x, so the earnings multiple is roughly in line while the EBITDA multiple carries a six-turn premium. P/FCF and the free-cash-flow yield are not available because free cash flow is not reported. On the FY2027 estimate of $4.38 the multiple is about 19.2x.",
+      "NextEra's $178.3B market value at $85.00 is 21.8x trailing earnings and 18.5x EV/EBITDA. The utility peer medians are 22.3x and 12.2x, so the earnings multiple is roughly in line while the EBITDA multiple carries a six-turn premium. P/FCF and the free-cash-flow yield are not available because free cash flow is not reported. On the FY2027 estimate of $4.38 the multiple is about 19.2x.",
       "The EBITDA premium is the market's price for growth. NextEra's trailing revenue growth of 8.3% is in line with Southern's, but the consensus expects $34.2B by 2027 against $26.0B trailing, which is a faster capital deployment story than Duke's or Southern's. The offset is a 5.2% return on invested capital, the lowest in the peer group, which means the growth is being bought with capital rather than earned on it.",
       "What would justify the multiple is a regulatory spread that stays positive as the asset base grows, plus renewables projects that earn their contracted return. What would break it is a rate case that lowers the allowed return or a rise in the cost of new debt that compresses the spread before rates adjust. The 3.0% dividend is the part of the return that does not depend on that spread."
     ]
@@ -158,5 +158,97 @@ export const NEE: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for NextEra Energy is 3 companies in Utilities - Regulated Electric. For NextEra Energy, median peer revenue growth was 8.2%, operating margin 24.3% and return on invested capital 5.7%. NextEra Energy grew 8.3% and earned 31.7%, a 7.4% margin gap to that peer median.",
+      "NextEra Energy's position depends on rate base and allowed returns and the cost advantage implied by fuel, operations and financing. For NextEra Energy, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 19.9x trailing earnings and 13.2x EV/EBITDA; NextEra Energy trades at 21.8x and 18.5x. For NextEra Energy, the competitive test is whether rate base and allowed returns can keep the 31.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "NEE grew 8.3% against a 8.2% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "NEE earned 31.7% against a 24.3% median peer margin and 5.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For NextEra Energy, the industry is rate cases, power demand and the cost of capital; the evidence is allowed return and cost recovery."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "7.7% revenue CAGR is the base",
+      "thesis": "NextEra is a rate base that grows, paid for with other people's money: Revenue compounded at 7.7% from the first to the latest fiscal year. NextEra is a rate base that grows, paid for with other people's money: The current-year consensus expects 11.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "NEE revenue CAGR: 7.7%.",
+        "NEE latest quarter growth: +1.7%.",
+        "Current-year consensus growth: 11.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "31.7% operating margin is the test",
+      "thesis": "The operating margin is 31.7% against a 24.3% peer median. Return on invested capital was 5.2% versus 5.7% for peers. For NextEra Energy, the margin test is allowed return and cost recovery.",
+      "evidence": [
+        "NEE operating margin: 31.7%.",
+        "NEE ROIC: 5.2%.",
+        "NEE peer median operating margin: 24.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "NextEra is a rate base that grows, paid for with other people's money: Book value and returns are the valuation anchors",
+      "thesis": "For NextEra Energy, free cash flow was not available on $26B of revenue, a not meaningful margin. At 18.5x EV/EBITDA versus a five-year median of 20.1x, the market is paying for the current cash profile and capital programme and financing.",
+      "evidence": [
+        "NEE free cash flow: not available.",
+        "NEE net debt / EBITDA: 6.7x.",
+        "Five-year P/E median: 25.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +3.4% over the past year and +8.1% year to date, ending at $85.00. That is 43.5% of the 52-week range. NextEra is a rate base that grows, paid for with other people's money: The largest peak-to-trough drawdown in the available year was -45.5%.",
+      "The price is 3.9% above its 50-day average and 11.8% above its 200-day average. For NextEra Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "NEE 1Y +3.4%; YTD +8.1%; five-year cumulative +11.0%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $81.79; 200-day average $76.01."
+      },
+      {
+        "title": "Risk",
+        "detail": "NEE maximum drawdown -45.5%; 52-week range $74.41 to $98.75; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is NextEra Energy's growth engine durable?",
+      "answer": "Revenue compounded at 7.7% from the first to the latest fiscal year, and the latest quarter grew 1.7%. The current-year consensus looks for 11.4% revenue growth and $4.02 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether NextEra Energy can keep growing rate base and allowed returns after the latest reported period."
+    },
+    {
+      "question": "Can the 31.7% operating margin hold?",
+      "answer": "The operating margin is 7.4% above the 24.3% peer median. Return on invested capital was 5.2%, against a 5.7% peer median. For NextEra Energy, the margin test is allowed return and cost recovery, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 18.5x EV/EBITDA, versus a five-year median of 20.1x, the market is capitalising the current cash flow and a path to rate base and allowed returns. For NextEra Energy, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

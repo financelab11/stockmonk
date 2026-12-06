@@ -10,7 +10,7 @@ export const LLY: StockStory = {
     "Third-quarter 2026 revenue was $24.4B, up 38.6%, with a 34.5% operating margin and EPS of $7.22.",
     "Trailing revenue is $86.5B, up 45.5%, at an 83.6% gross margin and a 40.2% operating margin.",
     "Free cash flow is not reported; net debt is $44.6B, or 1.2x EBITDA, with interest cover of 156.2x.",
-    "{{pe}} trailing earnings sit above the 37.0x peer median on a 40.2% trailing operating margin."
+    "45.0x trailing earnings sit above the 37.0x peer median on a 40.2% trailing operating margin."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm",
   "irUrl": "https://investor.lilly.com/",
@@ -18,7 +18,7 @@ export const LLY: StockStory = {
     "paragraphs": [
       "Cardiometabolic revenue of $24.4B carried the September quarter, up 38.6%, but the operating margin slipped to 34.5% from 40.2% in the second quarter and 41.1% a year earlier. EPS was $7.22. The margin decline points to manufacturing and launch costs rising faster than the top line, which is the tension in an otherwise exceptional growth story. The top line is not the issue; the cost line is. That is the first margin decline in the sequence.",
       "Cardiometabolic Health is 74.0% of revenue, Oncology 14.4%, Immunology 8.1% and Neuroscience 2.1%. That concentration is unusual for a large pharmaceutical company and explains both the growth rate and the risk. The United States is 66.7% of revenue, so US pricing policy and Medicare negotiation matter more than international reference pricing. A $1.2T market value rests on one therapeutic area. The remaining areas are too small to offset a setback in the core.",
-      "The {{pe}} trailing multiple and {{evEbitda}} EV/EBITDA compare with peer medians of 37.0x and 25.4x. The stock has ranged from {{range52}}, sits {{rangePosition}} of the way up that band and has returned {{return1y}}. The multiple assumes the obesity franchise keeps growing through the decade, not just through the next four quarters. A shorter runway would compress it faster than a slower quarter. The market is paying for time as much as for growth."
+      "The 45.0x trailing multiple and 34.8x EV/EBITDA compare with peer medians of 37.0x and 25.4x. The stock has ranged from $850.51 to $1,475.25, sits 87% of the way up that band and has returned +32.6%. The multiple assumes the obesity franchise keeps growing through the decade, not just through the next four quarters. A shorter runway would compress it faster than a slower quarter. The market is paying for time as much as for growth."
     ],
     "quote": "Lilly's cardiometabolic franchise is 74% of revenue; the multiple is a bet that the next decade looks like the last two years."
   },
@@ -85,7 +85,7 @@ export const LLY: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "No free-cash-flow yield is available for Lilly because free cash flow is not reported. The {{pe}} trailing multiple is 44.1x and {{evEbitda}} is 34.1x; EV/Sales is 14.6x, against peer medians of 37.0x and 25.4x. The shares sit {{rangePosition}} of the way up a 52-week range of {{range52}} and have returned {{return1y}}. The multiple is a duration bet, not a cash-flow multiple.",
+      "No free-cash-flow yield is available for Lilly because free cash flow is not reported. The 45.0x trailing multiple is 44.1x and 34.8x is 34.1x; EV/Sales is 14.6x, against peer medians of 37.0x and 25.4x. The shares sit 87% of the way up a 52-week range of $850.51 to $1,475.25 and have returned +32.6%. The multiple is a duration bet, not a cash-flow multiple.",
       "The multiple depends on 2027 margin expansion. 2027 EPS of $50.80 implies about 28x, versus about 39x on 2026 EPS of $35.47. Revenue growth slows to 16.2% in 2027 while EPS growth is 43.2%, so the de-rating requires operating leverage rather than faster sales. That is a demanding combination, and it is why the stock is sensitive to pricing pressure.",
       "The peer gap is supportive but not conclusive. Johnson & Johnson trades at 40.5x with a 17.9% operating margin, AbbVie at 49.1x with 32.2% and Merck at 135.8x on depressed earnings. Lilly at 44.1x is in line with AbbVie despite much faster growth. The bear case is that the obesity market's duration is shorter than the multiple assumes. That is the risk the premium is underwriting."
     ]
@@ -159,5 +159,97 @@ export const LLY: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Eli Lilly is 6 companies in Drug Manufacturers - General. For Eli Lilly, median peer revenue growth was 5.7%, operating margin 6.9% and return on invested capital 2.5%. Eli Lilly grew 45.5% and earned 40.2%, a 33.3% margin gap to that peer median.",
+      "Eli Lilly's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Eli Lilly, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 49.8x trailing earnings and 26.3x EV/EBITDA; Eli Lilly trades at 45.0x and 34.8x. For Eli Lilly, the competitive test is whether patients, price and patent life can keep the 40.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "LLY grew 45.5% against a 5.7% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "LLY earned 40.2% against a 6.9% median peer margin and 2.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Eli Lilly, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Cardiometabolic Health is the growth engine",
+      "thesis": "Revenue compounded at 17.2% from the first to the latest fiscal year, with Cardiometabolic Health at 74.0% of revenue. The current-year consensus expects 40.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "LLY revenue CAGR: 17.2%.",
+        "LLY latest quarter growth: +38.6%.",
+        "Current-year consensus growth: 40.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "40.2% operating margin is the test",
+      "thesis": "The operating margin is 40.2% against a 6.9% peer median. Return on invested capital was 30.7% versus 2.5% for peers. For Eli Lilly, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "LLY operating margin: 40.2%.",
+        "LLY ROIC: 30.7%.",
+        "LLY peer median operating margin: 6.9%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "22.7% free-cash-flow margin funds the debate",
+      "thesis": "For Eli Lilly, free cash flow was $19.7B on $86.5B of revenue, a 22.7% margin. At 34.8x EV/EBITDA versus a five-year median of 78.8x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "LLY free cash flow: $19.7B.",
+        "LLY net debt / EBITDA: 1.2x.",
+        "Five-year P/E median: 106.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +32.6% over the past year and +29.8% year to date, ending at $1,394.32. That is 87.0% of the 52-week range. Eli Lilly's obesity franchise is a once-in-a-generation growth engine: The largest peak-to-trough drawdown in the available year was -33.2%.",
+      "The price is 41.2% above its 50-day average and 146.1% above its 200-day average. For Eli Lilly, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "LLY 1Y +32.6%; YTD +29.8%; five-year cumulative +484.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $987.56; 200-day average $566.55."
+      },
+      {
+        "title": "Risk",
+        "detail": "LLY maximum drawdown -33.2%; 52-week range $850.51 to $1,475.25; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Eli Lilly's growth engine durable?",
+      "answer": "Revenue compounded at 17.2% from the first to the latest fiscal year, and the latest quarter grew 38.6%. The current-year consensus looks for 40.7% revenue growth and $35.48 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Eli Lilly can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 40.2% operating margin hold?",
+      "answer": "The operating margin is 33.3% above the 6.9% peer median. Return on invested capital was 30.7%, against a 2.5% peer median. For Eli Lilly, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 34.8x EV/EBITDA, versus a five-year median of 78.8x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Eli Lilly, the FCF yield is 1.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const CPRT: StockStory = {
   "ticker": "CPRT",
-  "kicker": "Industrial Automation · Specialty Business Services",
-  "title": "Copart: Online vehicle auctions",
-  "dek": "Copart's revenue was flat at $4.7B, at a 35.4% operating margin. The key risk is vehicle volumes and international growth.",
-  "readingMinutes": 10,
+  "kicker": "Specialty Business Services",
+  "title": "Copart: Salvage volumes — 0.4% growth at 35.4% margin",
+  "dek": "$4.7B of revenue, 0.4% growth, 35.4% operating margin. Copart runs online vehicle auctions, a high-margin marketplace where salvage volumes, international growth and fee per unit drive returns.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $4.7B, +0.4% year over year.",
-    "Profitability: 35.4% operating margin and 31.8% net margin.",
-    "Cash: $1.3B free cash flow, a 27.2% margin, against $1.9B of net cash.",
-    "Valuation: 19.9x trailing earnings and 15.1x EV/EBITDA."
+    "CPRT growth: revenue +0.4% to $4.7B, with a 12.5% multi-year CAGR.",
+    "CPRT profitability: operating margin 35.4%, 14.7% ROIC and 16.3% ROE.",
+    "CPRT cash: $1.3B of free cash flow and $1.9B of net cash.",
+    "CPRT valuation: P/E 19.9x and EV/EBITDA 15.1x against 19.9x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/900075/000119312526405731/cprt-20260731.htm",
   "irUrl": "https://www.copart.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Copart's growth engine durable?",
+      "answer": "Revenue compounded at 12.5% from the first to the latest fiscal year, and the latest quarter grew 2.4%. The current-year consensus looks for 17.8% revenue growth and $1.60 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is International expansion and fee per unit."
+    },
+    {
+      "question": "Can the 35.4% operating margin hold?",
+      "answer": "The operating margin is 20.3% above the 15.1% peer median. Return on invested capital was 14.7%, against a 14.7% peer median. For Copart, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 15.1x EV/EBITDA, versus a five-year median of 26.6x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Copart: The FCF yield is 4.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Copart is 2 companies in Specialty Business Services. Median peer revenue growth was 29.0%, operating margin 15.1% and return on invested capital 14.7%. Copart grew 0.4% and earned 35.4%, a 20.3% margin gap to that peer median.",
+      "Salvage auction network and yard density. For Copart, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 43.5x trailing earnings and 19.9x EV/EBITDA; Copart trades at 19.9x and 15.1x. The competitive test is whether backlog, price and utilisation can keep the 35.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CPRT grew 0.4% against a 29.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CPRT earned 35.4% against a 15.1% median peer margin and 14.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Salvage auction network and yard density."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "US is the growth engine",
+      "thesis": "Revenue compounded at 12.5% from the first to the latest fiscal year, with US at 81.6% of revenue. The current-year consensus expects 17.8% growth, a third-party estimate that assumes International expansion and fee per unit.",
+      "evidence": [
+        "CPRT revenue CAGR: 12.5%.",
+        "CPRT latest quarter growth: +2.4%.",
+        "Current-year consensus growth: 17.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "35.4% operating margin is the test",
+      "thesis": "The operating margin is 35.4% against a 15.1% peer median. Return on invested capital was 14.7% versus 14.7% for peers. Salvage auction network and yard density.",
+      "evidence": [
+        "CPRT operating margin: 35.4%.",
+        "CPRT ROIC: 14.7%.",
+        "CPRT peer median operating margin: 15.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "27.2% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $1.3B on $4.7B of revenue, a 27.2% margin. At 15.1x EV/EBITDA versus a five-year median of 26.6x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "CPRT free cash flow: $1.3B.",
+        "CPRT net debt / EBITDA: -1.0x.",
+        "Five-year P/E median: 37.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -18.4% over the past year and -15.4% year to date, ending at $31.95. That is 38.8% of the 52-week range. Copart: The largest peak-to-trough drawdown in the available year was -58.5%.",
+      "The price is -19.2% below its 50-day average and -17.0% below its 200-day average. For Copart, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CPRT 1Y -18.4%; YTD -15.4%; five-year cumulative -10.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $39.53; 200-day average $38.49."
+      },
+      {
+        "title": "Risk",
+        "detail": "CPRT maximum drawdown -58.5%; 52-week range $25.72 to $41.79; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Copart's revenue was flat at $4.7B at a 35.4% operating margin, generating $1.3B of free cash flow. The latest quarter (Q4 FY26) grew 2.4%. The consensus estimate and the current multiple frame the near-term debate.",
-      "US is 81.6% of revenue and International is 18.4%. The US is the largest geography at 81.6% of revenue. What could lift the return is international expansion and fee per unit. The thing to watch is vehicle volumes and international growth.",
-      "At $31.95, the equity is worth $29.6B, or 19.9x trailing earnings and 15.1x EV/EBITDA. The earnings multiple is 54.2% below the 43.5x peer median. The stock is 39% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "Copart runs online vehicle auctions, a high-margin marketplace where salvage volumes, international growth and fee per unit drive returns. Revenue was $4.7B, +0.4% year over year, at a 35.4% operating margin and $1.3B of free cash flow. The latest quarter (Q4 FY26) grew 2.4%.",
+      "US at 81.6% and International at 18.4%. The US is 81.6% of revenue. The operating margin is 35.4% against a 15.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $31.95, the equity is worth $29.6B. 19.9x trailing earnings and 15.1x EV/EBITDA compare with peer medians of 43.5x and 19.9x. The 15.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Copart runs online vehicle auctions, a high-margin marketplace where salvage volumes, international growth and fee per unit drive returns."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Copart, Inc. provides online auctions and vehicle remarketing services in the United States, the United Kingdom, Germany, Brazil, Canada, the United Arab Emirates, Spain, Finland, Oman, the Republic of Ireland, and Bahrain.",
-      "Copart does not report a product gross margin; materials, labor and capacity sit inside the operating line, leaving a 35.4% operating margin. That is 20.3 points above the peer median of 15.1%.",
-      "Capex is 7.2% of revenue, so the business is asset-light. The balance sheet carries $1.9B of net cash. Return on invested capital was 14.7%. That is roughly in line with the peer median of 14.7%."
+      "Copart, Inc. provides online auctions and vehicle remarketing services in the United States, the United Kingdom, Germany, Brazil, Canada, the United Arab Emirates, Spain, Finland, Oman, the Republic of Ireland, and Bahrain. The reported mix is US at 81.6% and International at 18.4%. On geography, United States is 81.6% and Non-US is 18.4%.",
+      "For Copart, the revenue engine is orders, backlog conversion and pricing. At CPRT, materials, labour and capacity determine how much of each revenue dollar reaches the operating line. The operating margin was 35.4%. US is the largest segment at 81.6% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "US at 81.6% and International at 18.4%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "US at 81.6% and International at 18.4%. The largest segment is 81.6% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Operating margin 35.4%. Materials, labor and capacity are the main cost line, so the margin depends on spreading the cost base over more revenue."
+        "detail": "CPRT operating margin 35.4%; materials, labour and capacity are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 7.2% of revenue; $1.9B of net cash; ROIC 14.7%."
+        "detail": "CPRT capex was 7.2% of revenue; $1.9B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The edge is salvage auction network and yard density.",
-      "The operating margin is 35.4%, 20.3 points above the peer median of 15.1%. What matters is whether new revenue carries the same margin as the base."
+      "The mix is US at 81.6% and International at 18.4%. At CPRT, orders, backlog conversion and pricing drive the top line while materials, labour and capacity decide how much reaches the operating line. Operating margin was 35.4%.",
+      "Salvage auction network and yard density. Return on invested capital was 14.7%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 12.5% a year from FY2019 to FY2026. The latest quarter (Q4 FY26) grew 2.4% year over year. The current-year consensus looks for $5.5B of revenue and $1.60 of EPS.",
-      "The next leg depends on international expansion and fee per unit. For Copart, volume growth is only worth paying for if pricing covers input costs."
+      "Revenue compounded at 12.5% from the first to the latest fiscal year for Copart. The latest quarter (Q4 FY26) grew 2.4%. The current-year consensus looks for 17.8% revenue growth and $1.60 of EPS.",
+      "US is 81.6% of revenue and the largest source of incremental growth. International expansion and fee per unit.",
+      "The next evidence is the reported revenue run rate of $4.7B against the 12.5% historical CAGR and the -18.4% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Backlog",
-        "detail": "Orders already booked provide visibility into future revenue. Revenue growth is 0.4%."
+        "title": "Base",
+        "detail": "Revenue $4.7B and 0.4% TTM growth."
       },
       {
-        "title": "Aftermarket and services",
-        "detail": "Recurring service revenue can be more profitable than equipment. The operating margin is 35.4%."
+        "title": "Quarter",
+        "detail": "Q4 FY26 growth +2.4%."
       },
       {
-        "title": "Price and productivity",
-        "detail": "Pricing actions and cost programmes protect margins through cycles. Return on invested capital is 14.7%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 17.8%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 35.1% in FY2019 to 35.4% in FY2026. The trailing operating margin is 35.4%, the net margin is 31.8%, and diluted EPS is $1.55, down 3.1% year over year.",
-      "Return on equity of 16.3% and return on invested capital of 14.7% are close enough that operating performance explains most of the return. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $2B in FY2019 to $4.7B in FY2026. The operating margin expanded from 35.1% to 35.4%. The latest quarter (Q4 FY26) grew 2.4% and earned 32.0%.",
+      "Net margin was 31.8%, and diluted EPS was $1.55, -3.1% year over year. Copart: Stock-based compensation was 0.8% of revenue, part of the gap between operating and free cash flow. CPRT cash conversion was 2.8%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $4.7B and the latest quarter grew 2.4%; the operating margin of 35.4% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $4.7B and 0.4% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating 35.4%, net 31.8%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 16.3% and ROIC 14.7%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF was $1.3B, or 27.2% of revenue. Operating cash flow covered 108.1% of net income; reported profit is converting into cash cleanly. Capex absorbed 7.2% of revenue, which is low relative to the revenue base.",
-      "The balance sheet carries $1.9B of net cash. That gives management room to invest or return capital without leaning on the balance sheet. The test is whether that cash is reinvested at a return above the cost of capital."
+      "Copart generated $1.3B, a 27.2% margin. Capital expenditure was $337.4M, or 7.2% of revenue. Operating cash flow covered 108.1% of net income, which is the first test of earnings quality.",
+      "Net debt is -$1.9B, or -1.0x EBITDA. Copart bought back 5.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is working capital and capex: the 27.2% FCF margin and -$1.9B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "CPRT FCF $1.3B and FCF margin 27.2%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "CPRT $1.9B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "CPRT capex $337.4M; buybacks $1.6B; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $31.95, the shares trade at 19.9x trailing earnings and 15.1x EV/EBITDA, with a 4.3% free-cash-flow yield. The earnings yield is 5.0%. The earnings multiple is 54.2% below the 43.5x peer median.",
-      "The multiple is below the peer median, so some of the risk is already in the price. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "The shares trade at 19.9x trailing earnings and 15.1x EV/EBITDA, versus peer medians of 43.5x and 19.9x. The five-year P/E range is 17.0x to 48.7x, with a median of 37.4x. On EV/EBITDA the stock is 24.2% below the peer median.",
+      "On the current-year consensus EPS of $1.60, the shares trade at 19.9x, which is a third-party estimate rather than a company forecast. 15.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.3% and the earnings yield is 5.0%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "CPRT P/E 19.9x; EV/EBITDA 15.1x; EV/Sales 5.9x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 37.4x; EV/EBITDA median 26.6x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 4.3%; forward P/E 19.9x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the third-party consensus carry a mean target of $38.73, 21.2% above the latest close. The range runs from $25.00 to $55.00. The wide range shows how divided the published views are. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $5.5B of revenue and $1.60 of EPS. EPS estimates are down 1.4% over 30 days and down 4.3% over 90 days. That implies 17.8% growth from the trailing base."
+      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $38.73, with a range of $25.00 to $55.00. That is the third-party view for Copart dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $5.5B of revenue and $1.60 of EPS, implying 17.8% revenue growth. The next fiscal year is $6.1B and $1.76. EPS estimates are -1.4% over 30 days and -4.3% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 15.1x EV/EBITDA and 4.3% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "CPRT target range $25.00 to $55.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "CPRT 30-day EPS revision -1.4%; 90-day -4.3%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "11 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is international expansion and fee per unit versus vehicle volumes and international growth.",
+    "intro": "Copart's thesis is exposed to industrial production, infrastructure spending and capex cycles. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Vehicle volumes and international growth",
         "severity": "High",
-        "detail": "The main risk is vehicle volumes and international growth.",
-        "watch": "Order trends and backlog conversion."
+        "detail": "Vehicle volumes and international growth.",
+        "watch": "International expansion and fee per unit."
       },
       {
-        "title": "Input costs",
-        "severity": "High",
-        "detail": "Steel, freight and labour can outrun price increases.",
-        "watch": "Gross margin and price-cost spread."
-      },
-      {
-        "title": "Execution",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Project delays and cost overruns can hit margins.",
-        "watch": "Segment margins and project disclosures."
+        "detail": "The 19.9x trailing earnings and 15.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.3% FCF yield and the peer multiple spread for CPRT."
       },
       {
-        "title": "M&A integration",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Acquisitions can dilute returns if synergies disappoint.",
-        "watch": "Organic growth and acquired-margin trends."
+        "detail": "At CPRT, materials, labour and capacity can move faster than pricing; the current 35.4% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$1.9B, or -1.0x EBITDA. For Copart, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Backlog conversion",
         "severity": "Medium",
-        "detail": "Cyclical earnings can make trough multiples look cheap.",
-        "watch": "Mid-cycle margins and order momentum."
+        "detail": "For Copart, A large backlog is only valuable if it converts at the expected margin and does not sit in working capital. The current revenue base is $4.7B.",
+        "watch": "CPRT: Book-to-bill, backlog margin and lead times."
       }
     ],
     "watchlist": [
       {
-        "title": "Backlog",
-        "detail": "Bookings and conversion show whether demand is holding."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 12.5% historical CAGR and the current consensus."
       },
       {
-        "title": "Price-cost spread",
-        "detail": "Watch whether pricing keeps up with inputs."
+        "title": "Margin evidence",
+        "detail": "Track the 35.4% operating margin and price-cost spread and factory utilisation."
       },
       {
-        "title": "Segment margin",
-        "detail": "Mix and execution can move margins before revenue does."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $1.3B and net debt/EBITDA of -1.0x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on cash generation and the durability of 35.4% margins. The weak link is growth.",
-      "What would change the view is organic growth returning above 3.4%, not a single quarter. The key exposure is vehicle volumes and international growth.",
-      "The scorecard puts the composite at 64/100. Focus on the cash generation-to-growth spread rather than the average."
+      "Copart combines 0.4% revenue growth, 35.4% operating margin and $1.3B of free cash flow. The evidence supports a profitable business at a 15.1x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "The catalyst to watch is International expansion and fee per unit. For Copart, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much revenue is recurring versus project-based?",
-      "Is the backlog growing or being consumed?",
-      "Can pricing hold if input costs rise?",
-      "What does a trough-cycle margin look like?"
+      "CPRT: does 0.4% growth persist after the latest quarter?",
+      "What happens to the 35.4% margin if materials, labour and capacity rises?",
+      "CPRT: what does the 15.1x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

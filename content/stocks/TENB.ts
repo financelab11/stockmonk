@@ -144,5 +144,97 @@ export const TENB: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Tenable Holdings is 6 companies in Software - Infrastructure. For Tenable Holdings, median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. Tenable Holdings grew 9.5% and earned 4.4%, a -15.9% margin gap to that peer median.",
+      "Tenable Holdings's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Tenable Holdings, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; Tenable Holdings trades at 323.8x and 61.3x. For Tenable Holdings, the competitive test is whether seats, usage and renewals can keep the 4.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "TENB grew 9.5% against a 24.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "TENB earned 4.4% against a 20.3% median peer margin and 13.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Tenable Holdings, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "20.7% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 20.7% from the first to the latest fiscal year. The current-year consensus expects 8.6% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "TENB revenue CAGR: 20.7%.",
+        "TENB latest quarter growth: +9.5%.",
+        "Current-year consensus growth: 8.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "4.4% operating margin is the test",
+      "thesis": "Tenable's scanner franchise has matured; its cash flow has not: The operating margin is 4.4% against a 20.3% peer median. Return on invested capital was 4.9% versus 13.0% for peers. For Tenable Holdings, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "TENB operating margin: 4.4%.",
+        "TENB ROIC: 4.9%.",
+        "TENB peer median operating margin: 20.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "26.3% free-cash-flow margin funds the debate",
+      "thesis": "For Tenable Holdings, free cash flow was $280.4M on $1.1B of revenue, a 26.3% margin. At 61.3x EV/EBITDA versus a five-year median of 58.9x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "TENB free cash flow: $280.4M.",
+        "TENB net debt / EBITDA: 3.2x.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +86.1% over the past year and +115.1% year to date, ending at $48.89. That is 88.5% of the 52-week range. Tenable's scanner franchise has matured; its cash flow has not: The largest peak-to-trough drawdown in the available year was -68.4%.",
+      "The price is 49.0% above its 50-day average and 39.5% above its 200-day average. For Tenable Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "TENB 1Y +86.1%; YTD +115.1%; five-year cumulative +4.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $32.82; 200-day average $35.04."
+      },
+      {
+        "title": "Risk",
+        "detail": "TENB maximum drawdown -68.4%; 52-week range $15.73 to $53.22; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Tenable Holdings's growth engine durable?",
+      "answer": "Revenue compounded at 20.7% from the first to the latest fiscal year, and the latest quarter grew 9.5%. The current-year consensus looks for 8.6% revenue growth and $2.18 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Tenable Holdings can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 4.4% operating margin hold?",
+      "answer": "Tenable's scanner franchise has matured; its cash flow has not: The operating margin is -15.9% below the 20.3% peer median. Return on invested capital was 4.9%, against a 13.0% peer median. For Tenable Holdings, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 61.3x EV/EBITDA, versus a five-year median of 58.9x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Tenable Holdings, the FCF yield is 5.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

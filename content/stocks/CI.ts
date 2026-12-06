@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const CI: StockStory = {
   "ticker": "CI",
-  "kicker": "Healthcare Services & Devices · Healthcare Plans",
-  "title": "The Cigna Group: A managed-care and pharmacy-benefits company",
-  "dek": "The Cigna Group's revenue rose 6.8% to $286.3B, at a 3.4% operating margin. The key risk is medical cost trend and client retention.",
-  "readingMinutes": 10,
+  "kicker": "Healthcare Plans",
+  "title": "The Cigna Group: Medical costs — 6.8% growth at 3.4% margin",
+  "dek": "$286.3B of revenue, 6.8% growth, 3.4% operating margin. Cigna is a managed-care and pharmacy-benefits company, so medical costs, client retention and Evernorth margins drive earnings.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $286.3B, +6.8% year over year.",
-    "Profitability: 3.4% operating margin and 2.1% net margin.",
-    "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 11.9x trailing earnings and 7.4x EV/EBITDA."
+    "CI growth: revenue +6.8% to $286.3B, with a 28.1% multi-year CAGR.",
+    "CI profitability: operating margin 3.4%, 10.7% ROIC and 13.8% ROE.",
+    "CI cash: free cash flow not available and $22.1B of net debt.",
+    "CI valuation: P/E 11.9x and EV/EBITDA 7.4x against 11.3x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000006/ci-20251231.htm",
   "irUrl": "https://www.thecignagroup.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is The Cigna Group's growth engine durable?",
+      "answer": "Revenue compounded at 28.1% from the first to the latest fiscal year, and the latest quarter grew 5.6%. The current-year consensus looks for 5.0% revenue growth and $30.66 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Evernorth growth and specialty-pharmacy economics."
+    },
+    {
+      "question": "Can the 3.4% operating margin hold?",
+      "answer": "The operating margin is 0.7% above the 2.7% peer median. Return on invested capital was 10.7%, against a 5.9% peer median. For The Cigna Group, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 7.4x EV/EBITDA, versus a five-year median of 8.3x, the market is capitalising the current cash flow and a path to patients, price and patent life. For The Cigna Group, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for The Cigna Group is 5 companies in Healthcare Plans. The Cigna Group: Median peer revenue growth was 3.6%, operating margin 2.7% and return on invested capital 5.9%. The Cigna Group grew 6.8% and earned 3.4%, a 0.7% margin gap to that peer median.",
+      "Evernorth pharmacy and benefits scale, plus the Cigna healthcare network. For The Cigna Group, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 18.2x trailing earnings and 11.3x EV/EBITDA; The Cigna Group trades at 11.9x and 7.4x. The competitive test is whether patients, price and patent life can keep the 3.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CI grew 6.8% against a 3.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CI earned 3.4% against a 2.7% median peer margin and 5.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Evernorth pharmacy and benefits scale, plus the Cigna healthcare network."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Evernorth is the growth engine",
+      "thesis": "Revenue compounded at 28.1% from the first to the latest fiscal year, with Evernorth at 85.5% of revenue. The current-year consensus expects 5.0% growth, a third-party estimate that assumes Evernorth growth and specialty-pharmacy economics.",
+      "evidence": [
+        "CI revenue CAGR: 28.1%.",
+        "CI latest quarter growth: +5.6%.",
+        "Current-year consensus growth: 5.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "3.4% operating margin is the test",
+      "thesis": "The operating margin is 3.4% against a 2.7% peer median. Return on invested capital was 10.7% versus 5.9% for peers. Evernorth pharmacy and benefits scale, plus the Cigna healthcare network.",
+      "evidence": [
+        "CI operating margin: 3.4%.",
+        "CI ROIC: 10.7%.",
+        "CI peer median operating margin: 2.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "The Cigna Group: Book value and returns are the valuation anchors",
+      "thesis": "Free cash flow was not available on $286.3B of revenue, a not meaningful margin. At 7.4x EV/EBITDA versus a five-year median of 8.3x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "CI free cash flow: not available.",
+        "CI net debt / EBITDA: 1.7x.",
+        "Five-year P/E median: 12.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +1.4% over the past year and -1.2% year to date, ending at $271.29. That is 22.3% of the 52-week range. The Cigna Group: The largest peak-to-trough drawdown in the available year was -35.3%.",
+      "The price is -6.2% below its 50-day average and -0.1% below its 200-day average. For The Cigna Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CI 1Y +1.4%; YTD -1.2%; five-year cumulative +52.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $289.37; 200-day average $271.67."
+      },
+      {
+        "title": "Risk",
+        "detail": "CI maximum drawdown -35.3%; 52-week range $257.85 to $318.05; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "The Cigna Group's revenue rose 6.8% to $286.3B at a 3.4% operating margin. The latest quarter (Q3 FY26) grew 5.6%. The scale of the revenue base matters less than the margin it earns.",
-      "Evernorth is 85.5% of revenue and Cigna Healthcare is 17.2%. The catalyst is evernorth growth and specialty-pharmacy economics. The exposure is medical cost trend and client retention.",
-      "At $271.29, the equity is worth $71.5B, or 11.9x trailing earnings and 7.4x EV/EBITDA. The earnings multiple is 34.6% below the 18.2x peer median. The stock is 22% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "Cigna is a managed-care and pharmacy-benefits company, so medical costs, client retention and Evernorth margins drive earnings. Revenue was $286.3B, +6.8% year over year, at a 3.4% operating margin. The latest quarter (Q3 FY26) grew 5.6%.",
+      "Evernorth at 85.5% and Cigna Healthcare at 17.2%. The operating margin is 3.4% against a 2.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $271.29, the equity is worth $71.5B. 11.9x trailing earnings and 7.4x EV/EBITDA compare with peer medians of 18.2x and 11.3x. The 7.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Cigna is a managed-care and pharmacy-benefits company, so medical costs, client retention and Evernorth margins drive earnings."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "The Cigna Group, together with its subsidiaries, provides insurance and related products and services in the United States.",
-      "Medical claims absorb the bulk of premium revenue, leaving a 3.4% operating margin. That is roughly in line with the peer median of 2.7%. A few points of medical-cost trend can wipe out the profit.",
-      "Capital is regulated and held against medical reserves, so the medical loss ratio and reserve development matter more than capex. Return on equity was 13.8%."
+      "The Cigna Group, together with its subsidiaries, provides insurance and related products and services in the United States. It operates through two segments: Evernorth Health Services and Cigna Healthcare. The reported mix is Evernorth at 85.5% and Cigna Healthcare at 17.2%. ",
+      "For The Cigna Group, the revenue engine is launch uptake, price and patient access. At CI, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. Gross margin was 20.7% and operating margin 3.4%. Evernorth is the largest segment at 85.5% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Evernorth at 85.5% and Cigna Healthcare at 17.2%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Evernorth at 85.5% and Cigna Healthcare at 17.2%. The largest segment is 85.5% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Operating margin 3.4%. Medical claims are the main cost line, so the medical loss ratio or combined ratio is the bridge to profit."
+        "detail": "CI operating margin 3.4%; R&D, manufacturing and commercial spend are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Reserves and the investment portfolio are the capital base; ROE 13.8%."
+        "detail": "CI capex was not available of revenue; $22.1B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Premium revenue is set at enrollment; medical claims decide the margin. The edge is evernorth pharmacy and benefits scale, plus the Cigna healthcare network.",
-      "The insurer keeps the difference between premium revenue and medical claims. The margin is thin enough that a few points of medical-cost trend can wipe out the profit. Membership mix and rate filings are the other variables to watch."
+      "The mix is Evernorth at 85.5% and Cigna Healthcare at 17.2%. At CI, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Gross margin was 20.7%, leaving 3.4% at the operating line.",
+      "Evernorth pharmacy and benefits scale, plus the Cigna healthcare network. The Cigna Group: Return on invested capital was 10.7%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 28.1% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 5.6% year over year. The current-year consensus looks for $288.6B of revenue and $30.66 of EPS.",
-      "The next leg depends on evernorth growth and specialty-pharmacy economics. For The Cigna Group, growth is only worth paying for if new members are priced above their medical cost trend."
+      "Revenue compounded at 28.1% from the first to the latest fiscal year for The Cigna Group. The latest quarter (Q3 FY26) grew 5.6%. The current-year consensus looks for 5.0% revenue growth and $30.66 of EPS.",
+      "Evernorth is 85.5% of revenue and the largest source of incremental growth. Evernorth growth and specialty-pharmacy economics.",
+      "The next evidence is the reported revenue run rate of $286.3B against the 28.1% historical CAGR and the +1.4% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Enrollment",
-        "detail": "Membership growth expands the premium base, but only if the risk mix is priced correctly. Revenue growth is 6.8%."
+        "title": "Base",
+        "detail": "Revenue $286.3B and 6.8% TTM growth."
       },
       {
-        "title": "Premium rates",
-        "detail": "Rate filings and renewals determine revenue per member against expected medical cost. The operating margin is 3.4%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +5.6%."
       },
       {
-        "title": "Medical cost management",
-        "detail": "Network, utilization and pharmacy programmes determine how much of the premium survives claims. Return on invested capital is 10.7%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 5.0%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 8.6% in FY2018 to 3.3% in FY2025. The trailing operating margin is 3.4%, the net margin is 2.1%, and diluted EPS is $22.68, up 0.3% year over year.",
-      "Return on equity of 13.8% and return on invested capital of 10.7% are close enough that operating performance explains most of the return. For a managed-care insurer, the medical loss ratio and reserve development are the better tests of return quality."
+      "Revenue moved from $48.7B in FY2018 to $274.9B in FY2025. The operating margin contracted from 8.6% to 3.3%. The latest quarter (Q3 FY26) grew 5.6% and earned 3.3%.",
+      "Net margin was 2.1%, and diluted EPS was $22.68, +0.3% year over year. The Cigna Group: Stock-based compensation was 0.1% of revenue, part of the gap between operating and free cash flow. ",
+      "The reported revenue base is $286.3B and the latest quarter grew 5.6%; the operating margin of 3.4% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $286.3B and 6.8% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 20.7%, operating 3.4%, net 2.1%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 13.8% and ROIC 10.7%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Cash generation is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
-      "For a managed-care insurer, reserves and investment income matter more than net debt. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
+      "The Cigna Group generated no disclosed free cash flow. The Cigna Group: Capital expenditure was not disclosed in the current extract, or 0.0% of revenue. Operating cash flow covered 161.2% of net income, which is the first test of earnings quality.",
+      "Net debt is $22.1B, or 1.7x EBITDA. Interest cover was 7.1x. The Cigna Group bought back 5.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is cash runway and milestone payments: the not available FCF margin and $22.1B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "CI FCF not available and FCF margin not meaningful."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "CI $22.1B of net debt; net debt/EBITDA 1.7x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "CI capex not available; buybacks $3.6B; dividends $1.6B."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $271.29, the shares trade at 11.9x trailing earnings and 7.4x EV/EBITDA. The earnings yield is 8.4%. The earnings multiple is 34.6% below the 18.2x peer median.",
-      "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
+      "The shares trade at 11.9x trailing earnings and 7.4x EV/EBITDA, versus peer medians of 18.2x and 11.3x. The five-year P/E range is 7.5x to 21.2x, with a median of 12.6x. On EV/EBITDA the stock is 34.7% below the peer median.",
+      "On the current-year consensus EPS of $30.66, the shares trade at 8.8x, which is a third-party estimate rather than a company forecast. 7.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The Cigna Group: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "CI P/E 11.9x; EV/EBITDA 7.4x; EV/Sales 0.3x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 12.6x; EV/EBITDA median 8.3x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield not meaningful; forward P/E 8.8x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "25 analysts in the third-party consensus carry a mean target of $344.40, 26.9% above the latest close. The range runs from $304.00 to $400.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $288.6B of revenue and $30.66 of EPS. EPS estimates are up 0.5% over 30 days and up 0.5% over 90 days. That implies 0.8% growth from the trailing base."
+      "25 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $344.40, with a range of $304.00 to $400.00. That is the third-party view for The Cigna Group dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $288.6B of revenue and $30.66 of EPS, implying 5.0% revenue growth. The next fiscal year is $299.6B and $33.28. The Cigna Group: EPS estimates are +0.5% over 30 days and +0.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 7.4x EV/EBITDA and not available FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "CI target range $304.00 to $400.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "CI 30-day EPS revision +0.5%; 90-day +0.5%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "25 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is evernorth growth and specialty-pharmacy economics versus medical cost trend and client retention.",
+    "intro": "The Cigna Group's thesis is exposed to clinical readouts, regulatory approval and payer access. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Medical cost trend and client retention",
         "severity": "High",
-        "detail": "The main risk is medical cost trend and client retention.",
-        "watch": "Medical loss ratio, utilization and acuity."
+        "detail": "Medical cost trend and client retention.",
+        "watch": "Evernorth growth and specialty-pharmacy economics."
       },
       {
-        "title": "Policy and reimbursement",
-        "severity": "High",
-        "detail": "ACA subsidies, Medicaid rates and Medicare rules can change membership and revenue per member.",
-        "watch": "Rate notices, subsidy policy and enrollment mix."
-      },
-      {
-        "title": "Risk mix",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "A sicker or older membership raises claims without a matching rate increase.",
-        "watch": "Risk scores, segment mix and renewals."
+        "detail": "The 11.9x trailing earnings and 7.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for CI."
       },
       {
-        "title": "Competition",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Benefit design and provider networks can win or lose members at renewal.",
-        "watch": "Retention, membership and bid pricing."
+        "detail": "At CI, R&D, manufacturing and commercial spend can move faster than pricing; the current 3.4% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $22.1B, or 1.7x EBITDA. For The Cigna Group, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Clinical or regulatory failure",
         "severity": "Medium",
-        "detail": "Managed-care multiples move with medical cost trend and policy risk.",
-        "watch": "Medical loss ratio and forward guidance."
+        "detail": "For The Cigna Group, A trial miss or a regulatory delay can remove a large part of the pipeline value and the launch case. The current revenue base is $286.3B.",
+        "watch": "CI: Trial endpoints, regulatory filings and label breadth."
       }
     ],
     "watchlist": [
       {
-        "title": "Medical loss ratio",
-        "detail": "The share of premium paid out in claims is the cleanest margin signal."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 28.1% historical CAGR and the current consensus."
       },
       {
-        "title": "Membership",
-        "detail": "Growth only helps if the new members are priced for their risk."
+        "title": "Margin evidence",
+        "detail": "Track the 3.4% operating margin and launch curve versus R&D and SG&A."
       },
       {
-        "title": "Rate filings",
-        "detail": "Approved rates versus cost trend determine next year's margin."
+        "title": "Cash evidence",
+        "detail": "Track FCF of not available and net debt/EBITDA of 1.7x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 3.4% margins. The weak link is cash generation.",
-      "What would change the view is return on invested capital rising above 12.7%, not a single quarter. The key exposure is medical cost trend and client retention.",
-      "The composite of 40/100 blends a strong valuation reading with a weak cash generation one; the gap is the story."
+      "The Cigna Group combines 6.8% revenue growth, 3.4% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 7.4x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "The catalyst to watch is Evernorth growth and specialty-pharmacy economics. For The Cigna Group, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "Is medical cost trend running above or below premium rates?",
-      "How much of membership growth is lower-margin business?",
-      "What happens if ACA subsidies change?",
-      "How much of the multiple depends on policy stability?"
+      "CI: does 6.8% growth persist after the latest quarter?",
+      "What happens to the 3.4% margin if R&D, manufacturing and commercial spend rises?",
+      "CI: what does the 7.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

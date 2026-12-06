@@ -161,5 +161,97 @@ export const PEN: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Penumbra is 6 companies in Medical Devices. For Penumbra, median peer revenue growth was 9.4%, operating margin 16.1% and return on invested capital 9.3%. Penumbra grew 17.0% and earned 12.1%, a -4.0% margin gap to that peer median.",
+      "Penumbra's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Penumbra, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.7x trailing earnings and 22.5x EV/EBITDA; Penumbra trades at 81.0x and 57.5x. For Penumbra, the competitive test is whether patients, price and patent life can keep the 12.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "PEN grew 17.0% against a 9.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "PEN earned 12.1% against a 16.1% median peer margin and 9.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Penumbra, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "17.8% revenue CAGR is the base",
+      "thesis": "Penumbra sells consumables into every clot procedure: Revenue compounded at 17.8% from the first to the latest fiscal year. Penumbra sells consumables into every clot procedure: The current-year consensus expects 14.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "PEN revenue CAGR: 17.8%.",
+        "PEN latest quarter growth: +15.6%.",
+        "Current-year consensus growth: 14.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "12.1% operating margin is the test",
+      "thesis": "The operating margin is 12.1% against a 16.1% peer median. Return on invested capital was 9.0% versus 9.3% for peers. For Penumbra, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "PEN operating margin: 12.1%.",
+        "PEN ROIC: 9.0%.",
+        "PEN peer median operating margin: 16.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "12.8% free-cash-flow margin funds the debate",
+      "thesis": "For Penumbra, free cash flow was $200.3M on $1.6B of revenue, a 12.8% margin. At 57.5x EV/EBITDA versus a five-year median of 158.7x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "PEN free cash flow: $200.3M.",
+        "PEN net debt / EBITDA: -3.2x.",
+        "Five-year P/E median: 274.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +10.7% over the past year and +4.3% year to date, ending at $322.75. That is 48.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -49.7%.",
+      "The price is -0.9% below its 50-day average and 20.4% above its 200-day average. For Penumbra, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "PEN 1Y +10.7%; YTD +4.3%; five-year cumulative +32.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $325.79; 200-day average $268.17."
+      },
+      {
+        "title": "Risk",
+        "detail": "PEN maximum drawdown -49.7%; 52-week range $284.95 to $362.41; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Penumbra's growth engine durable?",
+      "answer": "Revenue compounded at 17.8% from the first to the latest fiscal year, and the latest quarter grew 15.6%. The current-year consensus looks for 14.4% revenue growth and $4.76 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Penumbra can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 12.1% operating margin hold?",
+      "answer": "The operating margin is -4.0% below the 16.1% peer median. Return on invested capital was 9.0%, against a 9.3% peer median. For Penumbra, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 57.5x EV/EBITDA, versus a five-year median of 158.7x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Penumbra, the FCF yield is 1.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

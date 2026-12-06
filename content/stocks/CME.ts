@@ -46,7 +46,7 @@ export const CME: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "The core fee is charged per contract, with different rates for members and non-members and for different product groups. Revenue therefore depends on three things: the number of contracts traded, the mix between high-fee and low-fee products, and the rate per contract. A surge in volatility can lift volume sharply; a quiet market can leave the platform idle.",
-      "The cost structure is the source of the margin. The matching engine, the clearing systems, the data centres and the regulatory staff are largely fixed. Adding a million contracts does not require a million dollars of new cost, so incremental revenue drops through to profit. That is why operating margin is 65.7% and why it can move by several points when volume changes.",
+      "CME Group runs the market where interest-rate risk gets priced: The cost structure is the source of the margin. The matching engine, the clearing systems, the data centres and the regulatory staff are largely fixed. Adding a million contracts does not require a million dollars of new cost, so incremental revenue drops through to profit. That is why operating margin is 65.7% and why it can move by several points when volume changes.",
       "The competitive position is liquidity and clearing. A trader goes where the liquidity is, and liquidity attracts more liquidity. Competing exchanges can list similar contracts, but building the same depth and the same clearing membership takes years. The moat is strongest in interest-rate futures, where CME is the benchmark venue."
     ]
   },
@@ -160,5 +160,97 @@ export const CME: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for CME Group is 6 companies in Financial Data & Stock Exchanges. For CME Group, median peer revenue growth was 10.8%, operating margin 42.6% and return on invested capital 17.5%. CME Group grew 9.0% and earned 65.7%, a 23.1% margin gap to that peer median.",
+      "CME Group's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For CME Group, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 25.4x trailing earnings and 17.9x EV/EBITDA; CME Group trades at 25.7x and 30.5x. For CME Group, the competitive test is whether assets under management and fee rate can keep the 65.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CME grew 9.0% against a 10.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CME earned 65.7% against a 42.6% median peer margin and 17.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For CME Group, the industry is asset flows, fundraising and capital-markets exits; the evidence is fee rate and compensation ratio."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "6.1% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 6.1% from the first to the latest fiscal year. The current-year consensus expects 8.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CME revenue CAGR: 6.1%.",
+        "CME latest quarter growth: +13.0%.",
+        "Current-year consensus growth: 8.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "65.7% operating margin is the test",
+      "thesis": "The operating margin is 65.7% against a 42.6% peer median. Return on invested capital was 13.2% versus 17.5% for peers. For CME Group, the margin test is fee rate and compensation ratio.",
+      "evidence": [
+        "CME operating margin: 65.7%.",
+        "CME ROIC: 13.2%.",
+        "CME peer median operating margin: 42.6%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "62.1% free-cash-flow margin funds the debate",
+      "thesis": "For CME Group, free cash flow was $4.3B on $7B of revenue, a 62.1% margin. At 30.5x EV/EBITDA versus a five-year median of 23.4x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "evidence": [
+        "CME free cash flow: $4.3B.",
+        "CME net debt / EBITDA: -0.6x.",
+        "Five-year P/E median: 23.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +18.1% over the past year and +21.6% year to date, ending at $317.17. That is 89.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -31.2%.",
+      "The price is 13.8% above its 50-day average and 43.3% above its 200-day average. For CME Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CME 1Y +18.1%; YTD +21.6%; five-year cumulative +77.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $278.61; 200-day average $221.41."
+      },
+      {
+        "title": "Risk",
+        "detail": "CME maximum drawdown -31.2%; 52-week range $218.31 to $329.16; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is CME Group's growth engine durable?",
+      "answer": "Revenue compounded at 6.1% from the first to the latest fiscal year, and the latest quarter grew 13.0%. The current-year consensus looks for 8.7% revenue growth and $12.40 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether CME Group can keep growing assets under management and fee rate after the latest reported period."
+    },
+    {
+      "question": "Can the 65.7% operating margin hold?",
+      "answer": "The operating margin is 23.1% above the 42.6% peer median. Return on invested capital was 13.2%, against a 17.5% peer median. For CME Group, the margin test is fee rate and compensation ratio, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 30.5x EV/EBITDA, versus a five-year median of 23.4x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For CME Group, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -158,5 +158,97 @@ export const NBIS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Nebius Group N.V is 6 companies in Internet Content & Information. For Nebius Group N.V, median peer revenue growth was 23.0%, operating margin 21.1% and return on invested capital 18.6%. Nebius Group N.V grew 479.0% and earned -115.5%, a -136.6% margin gap to that peer median.",
+      "Nebius Group N.V's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Nebius Group N.V, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 20.4x trailing earnings and 13.5x EV/EBITDA; Nebius Group N.V trades at 300.0x and not available. For Nebius Group N.V, the competitive test is whether seats, usage and renewals can keep the -115.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "NBIS grew 479.0% against a 23.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "NBIS earned -115.5% against a 21.1% median peer margin and 18.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Nebius Group N.V, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Nebius is the growth engine",
+      "thesis": "Revenue compounded at -16.3% from the first to the latest fiscal year, with Nebius at 90.7% of revenue. The current-year consensus expects 495.1% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "NBIS revenue CAGR: -16.3%.",
+        "NBIS latest quarter growth: not available.",
+        "Current-year consensus growth: 495.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-115.5% operating margin is the test",
+      "thesis": "The operating margin is -115.5% against a 21.1% peer median. Return on invested capital was -7.3% versus 18.6% for peers. For Nebius Group N.V, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "NBIS operating margin: -115.5%.",
+        "NBIS ROIC: -7.3%.",
+        "NBIS peer median operating margin: 21.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-694.8% free-cash-flow margin funds the debate",
+      "thesis": "For Nebius Group N.V, free cash flow was -$3.7B on $529.8M of revenue, a -694.8% margin. For Nebius Group N.V, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "NBIS free cash flow: -$3.7B.",
+        "NBIS net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -4.8% over the past year and +6.0% year to date, ending at $95.33. That is 9.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -71.6%.",
+      "The price is -43.6% below its 50-day average and -47.0% below its 200-day average. For Nebius Group N.V, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "NBIS 1Y -4.8%; YTD +6.0%; five-year cumulative +376.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $168.99; 200-day average $179.78."
+      },
+      {
+        "title": "Risk",
+        "detail": "NBIS maximum drawdown -71.6%; 52-week range $73.52 to $299.86; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Nebius Group N.V's growth engine durable?",
+      "answer": "Revenue compounded at -16.3% from the first to the latest fiscal year. The current-year consensus looks for 495.1% revenue growth and -$0.13 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Nebius Group N.V can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the -115.5% operating margin hold?",
+      "answer": "The operating margin is -136.6% below the 21.1% peer median. Return on invested capital was -7.3%, against a 18.6% peer median. For Nebius Group N.V, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Nebius Group N.V, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

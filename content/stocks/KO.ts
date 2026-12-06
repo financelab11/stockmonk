@@ -161,5 +161,97 @@ export const KO: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for The Coca-Cola is 2 companies in Beverages - Non-Alcoholic. For The Coca-Cola, median peer revenue growth was 27.7%, operating margin 14.2% and return on invested capital 16.6%. The Coca-Cola grew 7.1% and earned 30.0%, a 15.9% margin gap to that peer median.",
+      "The Coca-Cola's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For The Coca-Cola, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 21.6x trailing earnings and 15.2x EV/EBITDA; The Coca-Cola trades at 28.2x and 26.6x. For The Coca-Cola, the competitive test is whether traffic, basket and price can keep the 30.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "KO grew 7.1% against a 27.7% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "KO earned 30.0% against a 14.2% median peer margin and 16.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For The Coca-Cola, the industry is consumer spending, channel shift and promotional intensity; the evidence is gross margin and markdown discipline."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "North America is the growth engine",
+      "thesis": "Revenue compounded at 4.9% from the first to the latest fiscal year, with North America at 40.9% of revenue. Coca-Cola sells syrup, not bottles, and that changes everything: The current-year consensus expects 5.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "KO revenue CAGR: 4.9%.",
+        "KO latest quarter growth: +7.4%.",
+        "Current-year consensus growth: 5.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "30.0% operating margin is the test",
+      "thesis": "The operating margin is 30.0% against a 14.2% peer median. Return on invested capital was 17.1% versus 16.6% for peers. For The Coca-Cola, the margin test is gross margin and markdown discipline.",
+      "evidence": [
+        "KO operating margin: 30.0%.",
+        "KO ROIC: 17.1%.",
+        "KO peer median operating margin: 14.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "28.0% free-cash-flow margin funds the debate",
+      "thesis": "For The Coca-Cola, free cash flow was $14.3B on $51.1B of revenue, a 28.0% margin. At 26.6x EV/EBITDA versus a five-year median of 24.3x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "KO free cash flow: $14.3B.",
+        "KO net debt / EBITDA: 1.4x.",
+        "Five-year P/E median: 25.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +35.9% over the past year and +41.5% year to date, ending at $95.94. That is 86.1% of the 52-week range. Coca-Cola sells syrup, not bottles, and that changes everything: The largest peak-to-trough drawdown in the available year was -30.4%.",
+      "The price is 24.1% above its 50-day average and 51.6% above its 200-day average. For The Coca-Cola, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "KO 1Y +35.9%; YTD +41.5%; five-year cumulative +110.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $77.31; 200-day average $63.28."
+      },
+      {
+        "title": "Risk",
+        "detail": "KO maximum drawdown -30.4%; 52-week range $67.27 to $100.56; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is The Coca-Cola's growth engine durable?",
+      "answer": "Revenue compounded at 4.9% from the first to the latest fiscal year, and the latest quarter grew 7.4%. The current-year consensus looks for 5.0% revenue growth and $3.35 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Coca-Cola can keep growing traffic, basket and price after the latest reported period."
+    },
+    {
+      "question": "Can the 30.0% operating margin hold?",
+      "answer": "The operating margin is 15.9% above the 14.2% peer median. Return on invested capital was 17.1%, against a 16.6% peer median. For The Coca-Cola, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 26.6x EV/EBITDA, versus a five-year median of 24.3x, the market is capitalising the current cash flow and a path to traffic, basket and price. For The Coca-Cola, the FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

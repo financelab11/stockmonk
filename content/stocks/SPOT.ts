@@ -160,5 +160,97 @@ export const SPOT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Spotify Technology S.A is 6 companies in Internet Content & Information. For Spotify Technology S.A, median peer revenue growth was 24.9%, operating margin 16.8% and return on invested capital 9.7%. Spotify Technology S.A grew 23.8% and earned 12.8%, a -4.0% margin gap to that peer median.",
+      "Spotify Technology S.A's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Spotify Technology S.A, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 20.4x trailing earnings and 13.5x EV/EBITDA; Spotify Technology S.A trades at 49.2x and not available. For Spotify Technology S.A, the competitive test is whether seats, usage and renewals can keep the 12.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "SPOT grew 23.8% against a 24.9% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "SPOT earned 12.8% against a 16.8% median peer margin and 9.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Spotify Technology S.A, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "18.9% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 18.9% from the first to the latest fiscal year. The current-year consensus expects 13.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "SPOT revenue CAGR: 18.9%.",
+        "SPOT latest quarter growth: not available.",
+        "Current-year consensus growth: 13.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "12.8% operating margin is the test",
+      "thesis": "The operating margin is 12.8% against a 16.8% peer median. Return on invested capital was 27.3% versus 9.7% for peers. For Spotify Technology S.A, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "SPOT operating margin: 12.8%.",
+        "SPOT ROIC: 27.3%.",
+        "SPOT peer median operating margin: 16.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "16.7% free-cash-flow margin funds the debate",
+      "thesis": "For Spotify Technology S.A, free cash flow was $3.4B on $20.2B of revenue, a 16.7% margin. For Spotify Technology S.A, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "SPOT free cash flow: $3.4B.",
+        "SPOT net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +7.5% over the past year and +8.3% year to date, ending at $622.55. That is 94.6% of the 52-week range. Spotify keeps a third of each euro and is finally keeping some profit: The largest peak-to-trough drawdown in the available year was -42.6%.",
+      "The price is 22.4% above its 50-day average and 27.2% above its 200-day average. For Spotify Technology S.A, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "SPOT 1Y +7.5%; YTD +8.3%; five-year cumulative +176.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $508.46; 200-day average $489.42."
+      },
+      {
+        "title": "Risk",
+        "detail": "SPOT maximum drawdown -42.6%; 52-week range $405.00 to $635.00; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Spotify Technology S.A's growth engine durable?",
+      "answer": "Revenue compounded at 18.9% from the first to the latest fiscal year. The current-year consensus looks for 13.5% revenue growth and $11.86 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Spotify Technology S.A can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 12.8% operating margin hold?",
+      "answer": "The operating margin is -4.0% below the 16.8% peer median. Return on invested capital was 27.3%, against a 9.7% peer median. For Spotify Technology S.A, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Spotify Technology S.A, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

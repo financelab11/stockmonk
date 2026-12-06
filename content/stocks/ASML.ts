@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const ASML: StockStory = {
   "ticker": "ASML",
-  "kicker": "Semiconductors & Hardware · Semiconductor Equipment & Materials",
-  "title": "ASML Holding N.V: The monopoly supplier of EUV lithography",
-  "dek": "ASML Holding N.V's revenue rose 30.5% to $38.4B, at a 34.6% operating margin. The key risk is leading-edge fab capex and export controls.",
-  "readingMinutes": 10,
+  "kicker": "Semiconductor Equipment & Materials",
+  "title": "ASML Holding N.V: The monopoly supplier of EUV lithography tied to leading-edge fab capex and the pace",
+  "dek": "$38.4B of revenue, 30.5% growth, 34.6% operating margin. ASML is the monopoly supplier of EUV lithography, so revenue is tied to leading-edge fab capex and the pace of the next node transition.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $38.4B, +30.5% year over year.",
-    "Profitability: 34.6% operating margin and 29.4% net margin.",
-    "Cash: $13B free cash flow, a 33.9% margin, against $12.5B of net cash.",
-    "Valuation: 44.9x trailing earnings and 34.2x EV/EBITDA."
+    "ASML growth: revenue +30.5% to $38.4B, with a 17.4% multi-year CAGR.",
+    "ASML profitability: operating margin 34.6%, 44.4% ROIC and 49.0% ROE.",
+    "ASML cash: $13B of free cash flow and $12.5B of net cash.",
+    "ASML valuation: P/E 44.9x and EV/EBITDA 34.2x against 28.6x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
   "irUrl": "https://www.asml.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is ASML Holding N.V's growth engine durable?",
+      "answer": "Revenue compounded at 17.4% from the first to the latest fiscal year. The current-year consensus looks for 36.2% revenue growth and $41.37 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is High-NA EUV adoption and memory capex recovery."
+    },
+    {
+      "question": "Can the 34.6% operating margin hold?",
+      "answer": "The operating margin is 6.9% above the 27.7% peer median. Return on invested capital was 44.4%, against a 18.4% peer median. For ASML Holding N.V, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 34.2x EV/EBITDA, the market is capitalising the current cash flow and a path to design wins and content per system. ASML Holding N.V: The FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for ASML Holding N.V is 6 companies in Semiconductor Equipment & Materials. ASML Holding N.V: Median peer revenue growth was 15.7%, operating margin 27.7% and return on invested capital 18.4%. ASML Holding N.V grew 30.5% and earned 34.6%, a 6.9% margin gap to that peer median.",
+      "Monopoly in EUV lithography with decades of process know-how. For ASML Holding N.V, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 36.2x trailing earnings and 28.6x EV/EBITDA; ASML Holding N.V trades at 44.9x and 34.2x. The competitive test is whether design wins and content per system can keep the 34.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ASML grew 30.5% against a 15.7% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ASML earned 34.6% against a 27.7% median peer margin and 18.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Monopoly in EUV lithography with decades of process know-how."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "New Systems is the growth engine",
+      "thesis": "Revenue compounded at 17.4% from the first to the latest fiscal year, with New Systems at 62.3% of revenue. The current-year consensus expects 36.2% growth, a third-party estimate that assumes High-NA EUV adoption and memory capex recovery.",
+      "evidence": [
+        "ASML revenue CAGR: 17.4%.",
+        "ASML latest quarter growth: not available.",
+        "Current-year consensus growth: 36.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "34.6% operating margin is the test",
+      "thesis": "The operating margin is 34.6% against a 27.7% peer median. Return on invested capital was 44.4% versus 18.4% for peers. Monopoly in EUV lithography with decades of process know-how.",
+      "evidence": [
+        "ASML operating margin: 34.6%.",
+        "ASML ROIC: 44.4%.",
+        "ASML peer median operating margin: 27.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "33.9% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $13B on $38.4B of revenue, a 33.9% margin. For ASML Holding N.V, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "ASML free cash flow: $13B.",
+        "ASML net debt / EBITDA: -0.9x.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +21.7% over the past year and +13.8% year to date, ending at $1,316.13. That is 30.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -54.6%.",
+      "The price is 5.4% above its 50-day average and 64.7% above its 200-day average. For ASML Holding N.V, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ASML 1Y +21.7%; YTD +13.8%; five-year cumulative +71.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $1,248.90; 200-day average $799.01."
+      },
+      {
+        "title": "Risk",
+        "detail": "ASML maximum drawdown -54.6%; 52-week range $1,010.01 to $1,999.96; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "ASML Holding N.V's revenue rose 30.5% to $38.4B at a 34.6% operating margin, generating $13B of free cash flow. The consensus estimate and the current multiple frame the near-term debate.",
-      "New Systems is 62.3% of revenue and Corporate / other is 36.2%. China is the largest geography at 24.8% of revenue. What could lift the return is high-NA EUV adoption and memory capex recovery. The thing to watch is leading-edge fab capex and export controls.",
-      "At $1,316.13, the equity is worth $507.3B, or 44.9x trailing earnings and 34.2x EV/EBITDA. The earnings multiple is 32.5% above the 33.9x peer median. The stock is 31% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "ASML is the monopoly supplier of EUV lithography, so revenue is tied to leading-edge fab capex and the pace of the next node transition. Revenue was $38.4B, +30.5% year over year, at a 34.6% operating margin and $13B of free cash flow.",
+      "New Systems at 62.3%, Corporate / other at 36.2% and Used Systems at 1.5%. China is 24.8% of revenue. The operating margin is 34.6% against a 27.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $1,316.13, the equity is worth $507.3B. 44.9x trailing earnings and 34.2x EV/EBITDA compare with peer medians of 36.2x and 28.6x. The 34.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "ASML is the monopoly supplier of EUV lithography, so revenue is tied to leading-edge fab capex and the pace of the next node transition."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "ASML Holding N.V operates in Semiconductor Equipment & Materials.",
-      "ASML Holding N.V earned a 52.8% gross margin, and materials, manufacturing and design absorbed 18.2% of revenue, leaving a 34.6% operating margin. That is 16.3 points above the peer median of 18.3%.",
-      "Capex is 4.8% of revenue, so the business is asset-light. The balance sheet carries $12.5B of net cash. Return on invested capital was 44.4%. That is 33.6 points above the peer median of 10.8%."
+      "ASML Holding N. V. The reported mix is New Systems at 62.3%, Corporate / other at 36.2% and Used Systems at 1.5%. On geography, China is 24.8% and Taiwan is 21.7%.",
+      "For ASML Holding N.V, the revenue engine is unit volumes, content per device and utilisation. At ASML, materials, fabrication and design spending determine how much of each revenue dollar reaches the operating line. Gross margin was 52.8% and operating margin 34.6%. New Systems is the largest segment at 62.3% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "New Systems at 62.3%, Corporate / other at 36.2% and Used Systems at 1.5%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "New Systems at 62.3%, Corporate / other at 36.2% and Used Systems at 1.5%. ASML Holding N.V: The largest segment is 62.3% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 52.8%, operating margin 34.6%. Materials, manufacturing and design are the bridge between the two."
+        "detail": "ASML operating margin 34.6%; materials, fabrication and design spending are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 4.8% of revenue; $12.5B of net cash; ROIC 44.4%."
+        "detail": "ASML capex was 4.8% of revenue; $12.5B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Unit volumes, content per device and utilization drive revenue and margin. The edge is monopoly in EUV lithography with decades of process know-how.",
-      "The operating margin is 34.6%, 16.3 points above the peer median of 18.3%. Utilization and mix decide whether volume growth reaches the operating line."
+      "The mix is New Systems at 62.3%, Corporate / other at 36.2% and Used Systems at 1.5%. At ASML, unit volumes, content per device and utilisation drive the top line while materials, fabrication and design spending decide how much reaches the operating line. Gross margin was 52.8%, leaving 34.6% at the operating line.",
+      "Monopoly in EUV lithography with decades of process know-how. Return on invested capital was 44.4%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 17.4% a year from FY2018 to FY2025. The current-year consensus looks for $44.5B of revenue and $41.37 of EPS. The market already has a growth expectation; the filings are the test.",
-      "The next leg depends on high-NA EUV adoption and memory capex recovery. For ASML Holding N.V, volume growth is only worth paying for if utilization and mix hold."
+      "Revenue compounded at 17.4% from the first to the latest fiscal year for ASML Holding N.V. No quarterly statement is available for ASML. The current-year consensus looks for 36.2% revenue growth and $41.37 of EPS.",
+      "New Systems is 62.3% of revenue and the largest source of incremental growth. High-NA EUV adoption and memory capex recovery.",
+      "The next evidence is the reported revenue run rate of $38.4B against the 17.4% historical CAGR and the +21.7% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Inventory cycle",
-        "detail": "Inventory restocking and digestion drive near-term orders. Revenue growth is 30.5%."
+        "title": "Base",
+        "detail": "Revenue $38.4B and 30.5% TTM growth."
       },
       {
-        "title": "Node and packaging transitions",
-        "detail": "New technology raises content per system. The operating margin is 34.6%."
+        "title": "Quarter",
+        "detail": "latest quarter growth not available."
       },
       {
-        "title": "Customer design wins",
-        "detail": "Design wins lock in revenue for multiple product generations. Return on invested capital is 44.4%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 36.2%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 27.1% in FY2018 to 34.6% in FY2025. The trailing operating margin is 34.6%, the net margin is 29.4%, and diluted EPS is $29.03, up 45.0% year over year.",
-      "Return on equity of 49.0% and return on invested capital of 44.4% are close enough that operating performance explains most of the return. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $12.5B in FY2018 to $38.4B in FY2025. The operating margin expanded from 27.1% to 34.6%. No quarterly statement is available for ASML in the current extract.",
+      "Net margin was 29.4%, and diluted EPS was $29.03, +45.0% year over year. ASML Holding N.V: Stock-based compensation was 0.6% of revenue, part of the gap between operating and free cash flow. ASML cash conversion was 0.1%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $38.4B and the latest quarter is not available; the operating margin of 34.6% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $38.4B and 30.5% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 52.8%, operating 34.6%, net 29.4%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 49.0% and ROIC 44.4%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF was $13B, or 33.9% of revenue. Operating cash flow covered 131.7% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.8% of revenue, which is low relative to the revenue base.",
-      "The balance sheet carries $12.5B of net cash. That gives management room to invest or return capital without leaning on the balance sheet. The test is whether that cash is reinvested at a return above the cost of capital."
+      "ASML Holding N.V generated $13B, a 33.9% margin. Capital expenditure was $1.8B, or 4.8% of revenue. ASML Holding N.V: Operating cash flow covered 131.7% of net income, which is the first test of earnings quality.",
+      "Net debt is -$12.5B, or -0.9x EBITDA. ASML Holding N.V bought back 1.4% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is inventory, receivables and capex: the 33.9% FCF margin and -$12.5B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "ASML FCF $13B and FCF margin 33.9%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "ASML $12.5B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "ASML capex $1.8B; buybacks $7B; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $1,316.13, the shares trade at 44.9x trailing earnings and 34.2x EV/EBITDA, with a 2.6% free-cash-flow yield. The earnings yield is 2.2%. The earnings multiple is 32.5% above the 33.9x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 44.9x trailing earnings and 34.2x EV/EBITDA, versus peer medians of 36.2x and 28.6x. For ASML Holding N.V, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 19.3% above the peer median.",
+      "On the current-year consensus EPS of $41.37, the shares trade at 31.8x, which is a third-party estimate rather than a company forecast. 34.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.6% and the earnings yield is 2.2%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "ASML P/E 44.9x; EV/EBITDA 34.2x; EV/Sales 12.9x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median not available; EV/EBITDA median not available."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 2.6%; forward P/E 31.8x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $2,078.06, 57.9% above the latest close. The range runs from $842.38 to $2,863.05. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $44.5B of revenue and $41.37 of EPS. EPS estimates are up 0.5% over 30 days and up 8.3% over 90 days. That implies 15.9% growth from the trailing base."
+      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $2,078.06, with a range of $842.38 to $2,863.05. That is the third-party view for ASML Holding N.V dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $44.5B of revenue and $41.37 of EPS, implying 36.2% revenue growth. The next fiscal year is $57.7B and $56.98. EPS estimates are +0.5% over 30 days and +8.3% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 34.2x EV/EBITDA and 2.6% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "ASML target range $842.38 to $2,863.05."
+      },
+      {
+        "title": "Revisions",
+        "detail": "ASML 30-day EPS revision +0.5%; 90-day +8.3%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "16 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is high-NA EUV adoption and memory capex recovery versus leading-edge fab capex and export controls.",
+    "intro": "ASML Holding N.V's thesis is exposed to semiconductor capital spending, inventory and end-market demand. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Leading-edge fab capex and export controls",
         "severity": "High",
         "detail": "Leading-edge fab capex and export controls drive the cycle.",
-        "watch": "Inventory days and utilisation."
+        "watch": "High-NA EUV adoption and memory capex recovery."
       },
       {
-        "title": "Customer concentration",
-        "severity": "High",
-        "detail": "A few customers can dominate revenue.",
-        "watch": "Top-customer disclosures."
-      },
-      {
-        "title": "Export controls",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Cross-border rules can remove market access.",
-        "watch": "Geographic mix and licence changes."
+        "detail": "The 44.9x trailing earnings and 34.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.6% FCF yield and the peer multiple spread for ASML."
       },
       {
-        "title": "Capital intensity",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "New capacity can pressure returns if demand slows.",
-        "watch": "Capex and depreciation."
+        "detail": "At ASML, materials, fabrication and design spending can move faster than pricing; the current 34.6% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Pricing",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$12.5B, or -0.9x EBITDA. For ASML Holding N.V, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Inventory correction",
         "severity": "Medium",
-        "detail": "Capacity additions can turn scarcity into oversupply.",
-        "watch": "Average selling prices and gross margin."
+        "detail": "For ASML Holding N.V, Channel and customer inventory can amplify a demand pause, compressing utilisation before end demand actually recovers. The current revenue base is $38.4B.",
+        "watch": "ASML: Inventory days, lead times and order cancellations."
       }
     ],
     "watchlist": [
       {
-        "title": "Inventory",
-        "detail": "The cycle turns before reported revenue does."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 17.4% historical CAGR and the current consensus."
       },
       {
-        "title": "Utilisation",
-        "detail": "Utilisation drives incremental margins."
+        "title": "Margin evidence",
+        "detail": "Track the 34.6% operating margin and utilisation, mix and pricing."
       },
       {
-        "title": "Design wins",
-        "detail": "The pipeline determines the next upcycle."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $13B and net debt/EBITDA of -0.9x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on profitability and the durability of 34.6% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 35.9x earnings, not a single quarter. The key exposure is leading-edge fab capex and export controls.",
-      "The scorecard puts the composite at 70/100. Focus on the profitability-to-valuation spread rather than the average."
+      "ASML Holding N.V combines 30.5% revenue growth, 34.6% operating margin and $13B of free cash flow. The evidence supports a profitable business at a 34.2x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
+      "The catalyst to watch is High-NA EUV adoption and memory capex recovery. For ASML Holding N.V, the view would improve if the inventory, receivables and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "Where are we in the inventory cycle?",
-      "How concentrated is revenue by customer?",
-      "What does the next node add to content per system?",
-      "How much capex is committed?"
+      "ASML: does 30.5% growth persist after the latest quarter?",
+      "What happens to the 34.6% margin if materials, fabrication and design spending rises?",
+      "ASML: what does the 34.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

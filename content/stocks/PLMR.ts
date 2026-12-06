@@ -109,7 +109,7 @@ export const PLMR: StockStory = {
       {
         "title": "Reinsurance dependence",
         "severity": "High",
-        "detail": "The company cedes a large share of its risk. A harder reinsurance market raises the cost of protection or reduces the capacity available.",
+        "detail": "Palomar insures the earthquake cover most carriers will not write: The company cedes a large share of its risk. A harder reinsurance market raises the cost of protection or reduces the capacity available.",
         "watch": "Cession ratios, reinsurance pricing at renewal and counterparty credit quality."
       },
       {
@@ -134,7 +134,7 @@ export const PLMR: StockStory = {
         "title": "One-off items in reported earnings",
         "severity": "Medium",
         "detail": "A quarter in which net income exceeded revenue distorts both the P/E and the EPS comparison.",
-        "watch": "The reconciliation between operating income and net income each quarter."
+        "watch": "Palomar insures the earthquake cover most carriers will not write: The reconciliation between operating income and net income each quarter."
       }
     ],
     "watchlist": [
@@ -170,5 +170,97 @@ export const PLMR: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Palomar Holdings is 5 companies in Insurance - Property & Casualty. For Palomar Holdings, median peer revenue growth was 8.3%, operating margin 22.3% and return on invested capital 17.9%. Palomar Holdings grew 58.4% and earned 22.8%, a 0.5% margin gap to that peer median.",
+      "Palomar Holdings's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For Palomar Holdings, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 12.8x trailing earnings and 9.4x EV/EBITDA; Palomar Holdings trades at 19.9x and 17.3x. For Palomar Holdings, the competitive test is whether premiums, reserves and float can keep the 22.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "PLMR grew 58.4% against a 8.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "PLMR earned 22.8% against a 22.3% median peer margin and 17.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Palomar Holdings, the industry is pricing cycles, catastrophe activity and reserve adequacy; the evidence is underwriting margin and reserve development."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "42.6% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 42.6% from the first to the latest fiscal year. The current-year consensus expects 53.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "PLMR revenue CAGR: 42.6%.",
+        "PLMR latest quarter growth: +58.0%.",
+        "Current-year consensus growth: 53.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "22.8% operating margin is the test",
+      "thesis": "The operating margin is 22.8% against a 22.3% peer median. Return on invested capital was 17.0% versus 17.9% for peers. For Palomar Holdings, the margin test is underwriting margin and reserve development.",
+      "evidence": [
+        "PLMR operating margin: 22.8%.",
+        "PLMR ROIC: 17.0%.",
+        "PLMR peer median operating margin: 22.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "36.6% free-cash-flow margin funds the debate",
+      "thesis": "For Palomar Holdings, free cash flow was $451.7M on $1.2B of revenue, a 36.6% margin. For Palomar Holdings, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "PLMR free cash flow: $451.7M.",
+        "PLMR net debt / EBITDA: -0.4x.",
+        "Five-year P/E median: 42.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +34.8% over the past year and +25.2% year to date, ending at $163.96. That is 92.2% of the 52-week range. Palomar insures the earthquake cover most carriers will not write: The largest peak-to-trough drawdown in the available year was -39.1%.",
+      "The price is 24.8% above its 50-day average and 35.5% above its 200-day average. For Palomar Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "PLMR 1Y +34.8%; YTD +25.2%; five-year cumulative +131.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $131.38; 200-day average $121.01."
+      },
+      {
+        "title": "Risk",
+        "detail": "PLMR maximum drawdown -39.1%; 52-week range $100.81 to $169.32; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Palomar Holdings's growth engine durable?",
+      "answer": "Revenue compounded at 42.6% from the first to the latest fiscal year, and the latest quarter grew 58.0%. The current-year consensus looks for 53.5% revenue growth and $10.41 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Palomar Holdings can keep growing premiums, reserves and float after the latest reported period."
+    },
+    {
+      "question": "Can the 22.8% operating margin hold?",
+      "answer": "The operating margin is 0.5% above the 22.3% peer median. Return on invested capital was 17.0%, against a 17.9% peer median. For Palomar Holdings, the margin test is underwriting margin and reserve development, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 17.3x EV/EBITDA, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Palomar Holdings, the FCF yield is 10.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

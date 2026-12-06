@@ -9,7 +9,7 @@ export const DE: StockStory = {
   "takeaways": [
     "Q3 FY26 revenue was $12.6B with a 14.9% operating margin, and consensus puts the current fiscal year at $44.7B, down from $61.3B in FY2023.",
     "Trailing free cash flow of $6.0B is 12.5% of revenue, held up by inventory release rather than by equipment demand.",
-    "At {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA, the shares cost more than Caterpillar at 21.2x and 14.3x despite a 13.4% operating margin against CAT's 18.8%.",
+    "At 36.5x trailing earnings and 21.2x EV/EBITDA, the shares cost more than Caterpillar at 21.2x and 14.3x despite a 13.4% operating margin against CAT's 18.8%.",
     "Precision agriculture and parts are the recurring layer, but neither has yet offset the 15.6% and 11.7% revenue declines of FY2024 and FY2025."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm",
@@ -18,7 +18,7 @@ export const DE: StockStory = {
     "paragraphs": [
       "Deere's third fiscal quarter, ended 2 August 2026, produced $12.6B of revenue, a 14.9% operating margin and $5.10 of diluted EPS. Revenue was up from $12.0B a year earlier, but the margin was 13.3% then, so the improvement is modest against a farm economy that has not recovered. The quarter matters because it comes after a first quarter at an 8.7% operating margin, when seasonal volume and a fixed factory base collided. The numbers show a business stabilising at a lower level, not one returning to the FY2023 peak.",
       "The shape of the cycle is set by farm cash receipts and used-equipment values, not by Deere's order book alone. Large tractors and combines are bought when the previous harvest has paid for them, and a trade-in is part of the transaction. When used values fall, the dealer absorbs a loss and the net cost of a new machine rises even if the list price is unchanged. That is why revenue fell 15.6% in FY2024 and 11.7% in FY2025 while the installed fleet kept working.",
-      "The valuation is the argument. The shares change hands at {{price}}, which values Deere at {{marketCap}} and {{pe}} trailing earnings, or {{evEbitda}} EV/EBITDA against peer medians of 29.6x and 19.3x. On the FY2027 consensus EPS of $28.64 the multiple falls to about 22x, just above Caterpillar at 21.2x. The price therefore assumes both a volume recovery and a mix shift toward precision agriculture. Capital returns are modest at a 1.1% yield, so the return depends on the multiple holding while earnings recover."
+      "The valuation is the argument. The shares change hands at $658.96, which values Deere at $177.7B and 36.5x trailing earnings, or 21.2x EV/EBITDA against peer medians of 29.6x and 19.3x. On the FY2027 consensus EPS of $28.64 the multiple falls to about 22x, just above Caterpillar at 21.2x. The price therefore assumes both a volume recovery and a mix shift toward precision agriculture. Capital returns are modest at a 1.1% yield, so the return depends on the multiple holding while earnings recover."
     ],
     "quote": "A farmer replaces a combine when the harvest pays for it, so Deere's premium multiple is a bet on farm income as much as on precision software."
   },
@@ -84,7 +84,7 @@ export const DE: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares change hands at {{price}}, which values Deere at {{marketCap}}, or {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA. The peer medians are 29.6x and 19.3x, so the premium is about 5.5 turns on earnings and one on EBITDA. P/FCF is {{pfcf}} and the free-cash-flow yield is {{fcfYield}}. The earnings multiple is measured on a trough: FY2025 EPS was $18.50, down from $34.63 in FY2023.",
+      "The shares change hands at $658.96, which values Deere at $177.7B, or 36.5x trailing earnings and 21.2x EV/EBITDA. The peer medians are 29.6x and 19.3x, so the premium is about 5.5 turns on earnings and one on EBITDA. P/FCF is 29.5x and the free-cash-flow yield is 3.4%. The earnings multiple is measured on a trough: FY2025 EPS was $18.50, down from $34.63 in FY2023.",
       "On the FY2027 estimate of $28.64 the multiple is roughly 22x, just above Caterpillar's 21.2x. That is the crux. Caterpillar earned an 18.8% operating margin and a 52.6% return on invested capital on $77.8B of revenue; Deere earned 13.4% and 10.7% on $48.0B. A premium for the dealer network and precision stack is defensible, but it has to survive a year in which EPS is expected to rise 23.8%.",
       "What would break the multiple is a delayed recovery rather than a weaker franchise. If FY2027 EPS arrives at the FY2025 level, the shares would trade at 34x and the EV/EBITDA would stay above 20x with no volume growth. What would justify it is evidence that precision-agriculture revenue and parts grow through the downturn, which the segment disclosure does not yet isolate. That is the test for the next two quarters, and the burden of proof sits with the quarterly segment revenue."
     ]
@@ -158,5 +158,97 @@ export const DE: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-25"
+  "narrativeUpdatedAt": "2026-11-25",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Deere is 1 company in Farm & Heavy Construction Machinery. For Deere, median peer revenue growth was 20.3%, operating margin 18.8% and return on invested capital 52.6%. Deere grew 8.0% and earned 13.4%, a -5.4% margin gap to that peer median.",
+      "Deere's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Deere, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 22.1x trailing earnings and 14.9x EV/EBITDA; Deere trades at 36.5x and 21.2x. For Deere, the competitive test is whether backlog, price and utilisation can keep the 13.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "DE grew 8.0% against a 20.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "DE earned 13.4% against a 18.8% median peer margin and 52.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Deere, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Production & Precision Agriculture is the growth engine",
+      "thesis": "Revenue compounded at 2.9% from the first to the latest fiscal year, with Production & Precision Agriculture at 38.9% of revenue. The current-year consensus expects 6.6% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "DE revenue CAGR: 2.9%.",
+        "DE latest quarter growth: +4.9%.",
+        "Current-year consensus growth: 6.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "13.4% operating margin is the test",
+      "thesis": "The operating margin is 13.4% against a 18.8% peer median. Return on invested capital was 10.7% versus 52.6% for peers. For Deere, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "DE operating margin: 13.4%.",
+        "DE ROIC: 10.7%.",
+        "DE peer median operating margin: 18.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "12.5% free-cash-flow margin funds the debate",
+      "thesis": "For Deere, free cash flow was $6B on $48B of revenue, a 12.5% margin. At 21.2x EV/EBITDA versus a five-year median of 10.1x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "DE free cash flow: $6B.",
+        "DE net debt / EBITDA: 0.9x.",
+        "Five-year P/E median: 14.8x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +42.4% over the past year and +42.3% year to date, ending at $658.96. That is 76.5% of the 52-week range. Deere's multiple is doing the heavy lifting while volumes fall: The largest peak-to-trough drawdown in the available year was -32.2%.",
+      "The price is 19.8% above its 50-day average and 63.3% above its 200-day average. For Deere, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "DE 1Y +42.4%; YTD +42.3%; five-year cumulative +105.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $550.27; 200-day average $403.42."
+      },
+      {
+        "title": "Risk",
+        "detail": "DE maximum drawdown -32.2%; 52-week range $455.91 to $721.22; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Deere's growth engine durable?",
+      "answer": "Revenue compounded at 2.9% from the first to the latest fiscal year, and the latest quarter grew 4.9%. The current-year consensus looks for 6.6% revenue growth and $19.57 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Deere can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 13.4% operating margin hold?",
+      "answer": "The operating margin is -5.4% below the 18.8% peer median. Return on invested capital was 10.7%, against a 52.6% peer median. For Deere, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 21.2x EV/EBITDA, versus a five-year median of 10.1x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Deere, the FCF yield is 3.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -10,7 +10,7 @@ export const AMD: StockStory = {
     "Third-quarter 2026 revenue was $13.4B, up 44.7%, with a 21.2% operating margin and EPS of $1.46.",
     "Trailing revenue is $45.4B, up 41.9%, at a 53.7% gross margin and a 17.7% operating margin.",
     "Free cash flow is $7.1B, a 15.5% margin, and net cash is $8.7B; return on invested capital is 10.2%.",
-    "{{pe}} trailing earnings and {{evEbitda}} EV/EBITDA compare with sector peer medians of 31.0x and 24.8x."
+    "92.9x trailing earnings and 165.9x EV/EBITDA compare with sector peer medians of 31.0x and 24.8x."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000002488&type=&dateb=&owner=include&count=40",
@@ -18,7 +18,7 @@ export const AMD: StockStory = {
     "paragraphs": [
       "Data-center revenue reached 48.0% of the total, and the operating margin followed. Third-quarter revenue was $13.4B, up 44.7%, with an operating margin of 21.2%, a net margin of 18.2% and EPS of $1.46. Revenue has risen from $10.3B in the fourth quarter of fiscal 2025, and the operating margin has climbed from -1.7% in the second quarter of fiscal 2025. The operating leverage is the result that matters. The income statement has turned, and the margin is still rising.",
       "Datacenter is 48.0% of revenue, Client & Gaming 42.0% and Embedded 10.0%. Data-center processors and accelerators carry better margins than client chips, so the shift toward data center lifts gross margin. AMD is fabless, which keeps capex low, but the design roadmap is funded from a smaller revenue base than Nvidia's or Intel's. The data-center share is the variable to watch. The client business is the drag on the blended margin.",
-      "The {{pe}} trailing multiple and {{evEbitda}} EV/EBITDA compare with peer medians of 31.0x and 24.8x. The premium is not subtle: AMD is the most expensive semiconductor in this group on trailing earnings. The price embeds data-center share gains and a successful entry into AI accelerators. The trailing business alone does not support it. The premium is a statement about the next product cycle, not the last one. The 2027 estimate is doing the work."
+      "The 92.9x trailing multiple and 165.9x EV/EBITDA compare with peer medians of 31.0x and 24.8x. The premium is not subtle: AMD is the most expensive semiconductor in this group on trailing earnings. The price embeds data-center share gains and a successful entry into AI accelerators. The trailing business alone does not support it. The premium is a statement about the next product cycle, not the last one. The 2027 estimate is doing the work."
     ],
     "quote": "AMD has proved it can win server designs; the multiple now asks whether it can win accelerators without giving away the margin."
   },
@@ -85,7 +85,7 @@ export const AMD: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "A 2027 EPS estimate of $17.64 is the number that makes the price coherent. On that estimate the shares trade near 26x, close to the peer median of 31.0x; on 2026 EPS of $8.08 they trade at about 57x. The {{pe}} trailing multiple of 99.9x and {{evEbitda}} EV/EBITDA of 178.5x are far above peer medians of 31.0x and 24.8x. The one-year return is {{return1y}}, and the shares sit {{rangePosition}} of the way up a 52-week range of {{range52}}.",
+      "A 2027 EPS estimate of $17.64 is the number that makes the price coherent. On that estimate the shares trade near 26x, close to the peer median of 31.0x; on 2026 EPS of $8.08 they trade at about 57x. The 92.9x trailing multiple of 99.9x and 165.9x EV/EBITDA of 178.5x are far above peer medians of 31.0x and 24.8x. The one-year return is +94.7%, and the shares sit 51% of the way up a 52-week range of $188.22 to $658.52.",
       "The forward multiple is the only way to make the price coherent. 2026 EPS of $8.08 implies about 57x; 2027 EPS of $17.64 implies about 26x. The 2027 multiple is close to the peer median, but only if EPS more than doubles. That is the bet: the price today discounts an accelerator ramp that has not yet shown its full margin.",
       "The peer gap is a bet on the 2027 estimate. Nvidia trades at 20.9x with a 65.2% operating margin, Broadcom at 38.6x with 48.0% and Micron at 9.5x with 74.6% but far more cyclical earnings. AMD at 99.9x is priced as the fastest grower, not the most profitable. A design loss or a margin-dilutive systems mix would compress the multiple faster than revenue."
     ]
@@ -165,5 +165,97 @@ export const AMD: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Advanced Micro Devices is 6 companies in Semiconductors. For Advanced Micro Devices, median peer revenue growth was 41.2%, operating margin 41.8% and return on invested capital 21.5%. Advanced Micro Devices grew 41.9% and earned 17.7%, a -24.1% margin gap to that peer median.",
+      "Advanced Micro Devices's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Advanced Micro Devices, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 19.1x trailing earnings and 20.9x EV/EBITDA; Advanced Micro Devices trades at 92.9x and 165.9x. For Advanced Micro Devices, the competitive test is whether design wins and content per system can keep the 17.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AMD grew 41.9% against a 41.2% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AMD earned 17.7% against a 41.8% median peer margin and 21.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Advanced Micro Devices, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Datacenter is the growth engine",
+      "thesis": "Revenue compounded at 27.1% from the first to the latest fiscal year, with Datacenter at 48.0% of revenue. AMD's growth is real; the margin is the part still under construction: The current-year consensus expects 50.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "AMD revenue CAGR: 27.1%.",
+        "AMD latest quarter growth: +44.7%.",
+        "Current-year consensus growth: 50.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "17.7% operating margin is the test",
+      "thesis": "The operating margin is 17.7% against a 41.8% peer median. AMD's growth is real; the margin is the part still under construction: Return on invested capital was 10.2% versus 21.5% for peers. For Advanced Micro Devices, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "AMD operating margin: 17.7%.",
+        "AMD ROIC: 10.2%.",
+        "AMD peer median operating margin: 41.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "15.5% free-cash-flow margin funds the debate",
+      "thesis": "For Advanced Micro Devices, free cash flow was $7.1B on $45.4B of revenue, a 15.5% margin. For Advanced Micro Devices, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "AMD free cash flow: $7.1B.",
+        "AMD net debt / EBITDA: -1.5x.",
+        "Five-year P/E median: 206.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +94.7% over the past year and +91.4% year to date, ending at $427.78. That is 50.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -62.0%.",
+      "The price is 42.1% above its 50-day average and 176.0% above its 200-day average. For Advanced Micro Devices, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AMD 1Y +94.7%; YTD +91.4%; five-year cumulative +186.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $301.03; 200-day average $154.99."
+      },
+      {
+        "title": "Risk",
+        "detail": "AMD maximum drawdown -62.0%; 52-week range $188.22 to $658.52; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Advanced Micro Devices's growth engine durable?",
+      "answer": "Revenue compounded at 27.1% from the first to the latest fiscal year, and the latest quarter grew 44.7%. The current-year consensus looks for 50.8% revenue growth and $8.09 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Advanced Micro Devices can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 17.7% operating margin hold?",
+      "answer": "The operating margin is -24.1% below the 41.8% peer median. AMD's growth is real; the margin is the part still under construction: Return on invested capital was 10.2%, against a 21.5% peer median. For Advanced Micro Devices, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 165.9x EV/EBITDA, the market is capitalising the current cash flow and a path to design wins and content per system. For Advanced Micro Devices, the FCF yield is 1.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const CRWV: StockStory = {
   "ticker": "CRWV",
-  "kicker": "AI cloud · GPU infrastructure",
-  "title": "CoreWeave: the balance sheet behind $7.6B of revenue",
-  "dek": "CoreWeave's revenue rose 115.3% to $7.6B, at a -3.0% operating margin. The key risk is customer concentration.",
-  "readingMinutes": 9,
+  "kicker": "Software - Infrastructure",
+  "title": "CoreWeave: GPU capacity is easy to buy, contracts are the moat",
+  "dek": "$7.6B of revenue, 115.3% growth, -3.0% operating margin. CoreWeave rents GPU capacity to AI customers, so the model depends on contract duration, customer concentration and the cost of debt used to fund the fleet.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $7.6B, +115.3% year over year.",
-    "Profitability: -3.0% operating margin and -25.4% net margin.",
-    "Cash: -$13.7B free cash flow, against $5.5B of net cash.",
-    "Valuation: no meaningful earnings multiple and 4.5x EV/EBITDA."
+    "CRWV growth: revenue +115.3% to $7.6B, with a 373.4% multi-year CAGR.",
+    "CRWV profitability: operating margin -3.0%, -3.6% ROIC and -38.4% ROE.",
+    "CRWV cash: -$13.7B of free cash flow and $5.5B of net cash.",
+    "CRWV valuation: P/E not meaningful and EV/EBITDA 4.5x against 33.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm",
   "irUrl": "https://www.coreweave.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is CoreWeave's growth engine durable?",
+      "answer": "Revenue compounded at 373.4% from the first to the latest fiscal year, and the latest quarter grew 112.5%. The current-year consensus looks for 155.6% revenue growth and -$4.71 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is contract backlog and the weighted average cost of new debt."
+    },
+    {
+      "question": "Can the -3.0% operating margin hold?",
+      "answer": "The operating margin is -23.4% below the 20.3% peer median. Return on invested capital was -3.6%, against a 13.0% peer median. For CoreWeave, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 4.5x EV/EBITDA, versus a five-year median of 25.7x, the market is capitalising the current cash flow and a path to seats, usage and renewals. The FCF yield is -61.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for CoreWeave is 6 companies in Software - Infrastructure. CoreWeave: Median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. CoreWeave grew 115.3% and earned -3.0%, a -23.4% margin gap to that peer median.",
+      "Software, cluster scale and early access to new GPUs help, but the structural moat is the customer contract and the financing package. For CoreWeave, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; CoreWeave trades at not available and 4.5x. The competitive test is whether seats, usage and renewals can keep the -3.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CRWV grew 115.3% against a 24.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CRWV earned -3.0% against a 20.3% median peer margin and 13.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Software, cluster scale and early access to new GPUs help, but the structural moat is the customer contract and the financing package."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "373.4% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 373.4% from the first to the latest fiscal year. The current-year consensus expects 155.6% growth, a third-party estimate that assumes contract backlog and the weighted average cost of new debt.",
+      "evidence": [
+        "CRWV revenue CAGR: 373.4%.",
+        "CRWV latest quarter growth: +112.5%.",
+        "Current-year consensus growth: 155.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-3.0% operating margin is the test",
+      "thesis": "The operating margin is -3.0% against a 20.3% peer median. Return on invested capital was -3.6% versus 13.0% for peers. Software, cluster scale and early access to new GPUs help, but the structural moat is the customer contract and the financing package.",
+      "evidence": [
+        "CRWV operating margin: -3.0%.",
+        "CRWV ROIC: -3.6%.",
+        "CRWV peer median operating margin: 20.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-179.9% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was -$13.7B on $7.6B of revenue, a -179.9% margin. At 4.5x EV/EBITDA versus a five-year median of 25.7x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "CRWV free cash flow: -$13.7B.",
+        "CRWV net debt / EBITDA: -1.5x.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -37.8% over the past year and -39.5% year to date, ending at $47.96. That is 10.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -71.4%.",
+      "The price is -25.5% below its 50-day average and -44.7% below its 200-day average. For CoreWeave, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CRWV 1Y -37.8%; YTD -39.5%; five-year cumulative +19.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $64.33; 200-day average $86.77."
+      },
+      {
+        "title": "Risk",
+        "detail": "CRWV maximum drawdown -71.4%; 52-week range $37.40 to $138.25; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "CoreWeave's revenue rose 115.3% to $7.6B at a -3.0% operating margin, burning $13.7B of cash. The latest quarter (Q2 FY26) grew 112.5%. The next test is whether the current profitability can be sustained.",
-      "Revenue is reported as one consolidated line. The US is the largest geography at 93.6% of revenue. The risk is customer concentration. The absence of a segment split puts more weight on the group margin and cash conversion.",
-      "At $47.96, the equity is worth $22.3B, or no meaningful earnings multiple and 4.5x EV/EBITDA. The stock is 10% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "CoreWeave rents GPU capacity to AI customers, so the model depends on contract duration, customer concentration and the cost of debt used to fund the fleet. Revenue was $7.6B, +115.3% year over year, at a -3.0% operating margin and $13.7B of cash burn. The latest quarter (Q2 FY26) grew 112.5%.",
+      "CoreWeave reports a single consolidated revenue line. The US is 93.6% of revenue. The operating margin is -3.0% against a 20.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $47.96, the equity is worth $22.3B. Trailing earnings are not meaningful and 4.5x EV/EBITDA compare with peer medians of 91.0x and 33.8x. The equity trades on forward capacity rather than current earnings; the debate is the durability of AI rental pricing."
     ],
-    "quote": "CoreWeave's revenue rose 115.3% to $7.6B, and the investment case depends on whether the current margin and growth are repeatable."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific.",
-      "CoreWeave earned a 67.4% gross margin, and compute, power and hardware absorbed 70.5% of revenue, leaving a -3.0% operating margin. That is 15.2 points below the peer median of 12.2%.",
-      "Capital spending runs at 135.8% of revenue, which is a meaningful claim on cash flow. The balance sheet carries $5.5B of net cash. Return on invested capital was -3.6%. That is 22.4 points below the peer median of 18.8%."
+      "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific. CoreWeave reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, United States is 93.6% and Non-US is 6.4%.",
+      "For CoreWeave, the revenue engine is subscription renewals and expansion. At CRWV, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. Gross margin was 67.4% and operating margin -3.0%. Without a segment split at CoreWeave, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "CoreWeave reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 67.4%, operating margin -3.0%. Compute, power and hardware are the bridge between the two."
+        "detail": "CRWV operating margin -3.0%; R&D and sales efficiency are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 135.8% of revenue; $5.5B of net cash; ROIC -3.6%."
+        "detail": "CRWV capex was 135.8% of revenue; $5.5B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Compute demand, utilization and pricing drive revenue; power and hardware drive the cost. Compute, networking, optics and power equipment all scale with cluster size.",
-      "The operating margin is -3.0%, 15.2 points below the peer median of 12.2%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "For CoreWeave, the mix is one consolidated revenue line. At CRWV, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 67.4%, leaving -3.0% at the operating line.",
+      "Software, cluster scale and early access to new GPUs help, but the structural moat is the customer contract and the financing package. CoreWeave: Return on invested capital was -3.6%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 373.4% a year from FY2023 to FY2025. The latest quarter (Q2 FY26) grew 112.5% year over year. The current-year consensus looks for 155.6% revenue growth, with EPS of -4.71 in the reporting currency.",
-      "The growth rate is doing the work; the margin has to catch up for the model to earn its cost of capital. The consensus estimate is the first test; the second is whether incremental revenue carries the same margin as the base."
+      "Revenue compounded at 373.4% from the first to the latest fiscal year for CoreWeave. The latest quarter (Q2 FY26) grew 112.5%. The current-year consensus looks for 155.6% revenue growth and -$4.71 of EPS.",
+      "CoreWeave reports one consolidated revenue line. The next catalyst is contract backlog and the weighted average cost of new debt.",
+      "The next evidence is the reported revenue run rate of $7.6B against the 373.4% historical CAGR and the -37.8% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "AI cluster build-out",
-        "detail": "Compute, networking, optics and power equipment all scale with cluster size. Revenue growth is 115.3%."
+        "title": "Base",
+        "detail": "Revenue $7.6B and 115.3% TTM growth."
       },
       {
-        "title": "Customer expansion",
-        "detail": "Hyperscalers and neoclouds are adding capacity faster than traditional IT budgets. The operating margin is -3.0%."
+        "title": "Quarter",
+        "detail": "Q2 FY26 growth +112.5%."
       },
       {
-        "title": "Product content",
-        "detail": "More content per system can grow revenue faster than the underlying unit market. Return on invested capital is -3.6%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 155.6%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from -6.1% in FY2023 to -0.9% in FY2025. The trailing operating margin is -3.0%, the net margin is -25.4%, and diluted EPS is -$3.70, down 10.8% year over year.",
-      "The business is consuming capital rather than earning on it; scale has to change that. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $229M in FY2023 to $5.1B in FY2025. The operating margin expanded from -6.1% to -0.9%. The latest quarter (Q2 FY26) grew 112.5% and earned -1.9%.",
+      "Net margin was -25.4%, and diluted EPS was -$3.70, -10.8% year over year. CoreWeave: Stock-based compensation was 12.3% of revenue, part of the gap between operating and free cash flow. CRWV cash conversion was 16.5%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $7.6B and the latest quarter grew 112.5%; the operating margin of -3.0% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $7.6B and 115.3% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 67.4%, operating -3.0%, net -25.4%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE -38.4% and ROIC -3.6%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF was -$13.7B. Capex absorbed 135.8% of revenue, which is a meaningful claim on cash. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
-      "The balance sheet carries $5.5B of net cash. Interest cover is -0.1x. The net cash position is optionality: it can fund investment, acquisitions or returns."
+      "CoreWeave generated -$13.7B, a -179.9% margin. Capital expenditure was $10.3B, or 200.9% of revenue. Operating cash flow covered -262.0% of net income, which is the first test of earnings quality.",
+      "Net debt is -$5.5B, or -1.5x EBITDA. Interest cover was -0.1x. ",
+      "The cash test is deferred revenue and cash conversion: the -179.9% FCF margin and -$5.5B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "CRWV FCF -$13.7B and FCF margin -179.9%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "CRWV $5.5B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "CRWV capex $10.3B; buybacks not available; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $47.96, the shares trade at no meaningful earnings multiple and 4.5x EV/EBITDA, with a -61.1% free-cash-flow yield. The market's expectation is embedded in the price; the question is whether it is too high or too low.",
-      "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "The shares trade at no meaningful trailing P/E and 4.5x EV/EBITDA, versus peer medians of 91.0x and 33.8x. For CoreWeave, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 86.8% below the peer median.",
+      "For CoreWeave, no positive current-year EPS estimate is available for a forward multiple. The equity trades on forward capacity rather than current earnings; the debate is the durability of AI rental pricing. The FCF yield is -61.1% and the earnings yield is not meaningful."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "CRWV P/E not meaningful; EV/EBITDA 4.5x; EV/Sales 2.2x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median not available; EV/EBITDA median 25.7x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield -61.1%; forward P/E not available."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "39 analysts in the third-party consensus carry a mean target of $112.67, 134.9% above the latest close. The range runs from $39.00 to $268.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 155.6% revenue growth, with EPS of -4.71 in the reporting currency. EPS estimates are down 9.2% over 30 days and down 9.1% over 90 days."
+      "39 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $112.67, with a range of $39.00 to $268.00. That is the third-party view for CoreWeave dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $13.1B of revenue and -$4.71 of EPS, implying 155.6% revenue growth. The next fiscal year is $27.1B and -$3.53. EPS estimates are -9.2% over 30 days and -9.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 4.5x EV/EBITDA and -61.1% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "CRWV target range $39.00 to $268.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "CRWV 30-day EPS revision -9.2%; 90-day -9.1%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "39 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central risk is customer concentration.",
+    "intro": "CoreWeave's thesis is exposed to software budgets, cloud migration and platform consolidation. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
-        "title": "Operating losses",
+        "title": "Customer concentration, GPU depreciation and refinancing",
         "severity": "High",
-        "detail": "The trailing operating margin is -3.0%, which means the current cost base is not covered by revenue.",
-        "watch": "Path to operating breakeven and cash runway."
+        "detail": "Customer concentration, GPU depreciation and refinancing risk can compress returns if AI demand pauses.",
+        "watch": "The next catalyst is contract backlog and the weighted average cost of new debt."
       },
       {
-        "title": "Capex cycle",
-        "severity": "High",
-        "detail": "AI spending can pause if returns disappoint.",
-        "watch": "Hyperscaler capex guidance and backlog."
-      },
-      {
-        "title": "Supply chain",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Optics, power and advanced packaging can be constrained.",
-        "watch": "Lead times and supplier concentration."
+        "detail": "The not available trailing earnings and 4.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the -61.1% FCF yield and the peer multiple spread for CRWV."
       },
       {
-        "title": "Competition",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "New entrants can pressure pricing as capacity catches up.",
-        "watch": "Design wins and gross margin."
+        "detail": "At CRWV, R&D and sales efficiency can move faster than pricing; the current -3.0% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Financing and dilution",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$5.5B, or -1.5x EBITDA. For CoreWeave, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Seat expansion stalls",
         "severity": "Medium",
-        "detail": "Growth may require capital in a rising-rate environment.",
-        "watch": "Cash burn, debt and share count."
+        "detail": "For CoreWeave, A slowdown in seat or usage growth would leave the subscription model with less expansion revenue and a higher cost of acquisition. The current revenue base is $7.6B.",
+        "watch": "CRWV: Net revenue retention, billings and customer count."
       }
     ],
     "watchlist": [
       {
-        "title": "AI order momentum",
-        "detail": "Bookings and backlog are the leading indicator."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 373.4% historical CAGR and the current consensus."
       },
       {
-        "title": "Gross margin",
-        "detail": "Mix and pricing determine whether growth creates value."
+        "title": "Margin evidence",
+        "detail": "Track the -3.0% operating margin and retention and sales efficiency."
       },
       {
-        "title": "Cash burn",
-        "detail": "Growth companies must eventually fund themselves."
+        "title": "Cash evidence",
+        "detail": "Track FCF of -$13.7B and net debt/EBITDA of -1.5x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of -3.0% margins. The weak link is cash generation.",
-      "What would change the view is the free-cash-flow margin rising above -176.9%, not a single quarter. The key exposure is customer concentration.",
-      "On the scorecard, the composite is 52/100. The spread between valuation and cash generation is the useful part; the average hides it."
+      "CoreWeave combines 115.3% revenue growth, -3.0% operating margin and -$13.7B of free cash flow. The evidence supports a pre-profit business at a 4.5x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "The catalyst to watch is contract backlog and the weighted average cost of new debt. The equity trades on forward capacity rather than current earnings; the debate is the durability of AI rental pricing. For CoreWeave, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How concentrated is revenue among AI customers?",
-      "What happens if hyperscaler capex growth slows?",
-      "Is the product differentiated or capacity-constrained?",
-      "How much dilution is priced into the model?"
+      "CRWV: does 115.3% growth persist after the latest quarter?",
+      "What happens to the -3.0% margin if R&D and sales efficiency rises?",
+      "CRWV: what does the 4.5x EV/EBITDA multiple require from free cash flow?"
     ]
-  },
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02"
+  }
 };

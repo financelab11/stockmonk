@@ -99,7 +99,7 @@ export const WM: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "At {{price}} Waste Management is worth {{marketCap}}, equal to {{pe}} trailing earnings, {{evEbitda}} EV/EBITDA and 25.4x free cash flow, a 3.9% cash yield. The earnings multiple is slightly above the 29.7x peer median; the EBITDA multiple is well below the 20.4x median. The gap is the $23.1B of net debt. On an enterprise basis the shares are cheaper than the group, and on an equity basis they are not.",
+      "At $245.10 Waste Management is worth $97.5B, equal to 31.7x trailing earnings, 15.5x EV/EBITDA and 25.4x free cash flow, a 3.9% cash yield. The earnings multiple is slightly above the 29.7x peer median; the EBITDA multiple is well below the 20.4x median. The gap is the $23.1B of net debt. On an enterprise basis the shares are cheaper than the group, and on an equity basis they are not.",
       "Forward estimates put FY2026 EPS of $8.10 on about 29x and FY2027 EPS of $8.94 on about 27x. Those multiples assume the margin holds at 18.7% and that the acquired revenue is integrated without further dilution. The free-cash-flow yield of 3.9% is the support: it is higher than the earnings yield, which is unusual and reflects the difference between depreciation and capex. The 11.4% return on capital is the limit on how much the multiple can expand."
     ]
   },
@@ -172,5 +172,97 @@ export const WM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Waste Management is 1 company in Waste Management. For Waste Management, median peer revenue growth was 12.9%, operating margin not available and return on invested capital not available. Waste Management grew 5.2% and earned 18.4%, a 18.4% margin gap to that peer median.",
+      "Waste Management's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Waste Management, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 6.6x trailing earnings and not available EV/EBITDA; Waste Management trades at 31.7x and 15.5x. For Waste Management, the competitive test is whether backlog, price and utilisation can keep the 18.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "WM grew 5.2% against a 12.9% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "WM earned 18.4% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Waste Management, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "East Tier Region Areas is the growth engine",
+      "thesis": "Revenue compounded at 7.8% from the first to the latest fiscal year, with East Tier Region Areas at 45.6% of revenue. Waste Management's moat is a landfill permit and a dense route: The current-year consensus expects 5.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "WM revenue CAGR: 7.8%.",
+        "WM latest quarter growth: +6.3%.",
+        "Current-year consensus growth: 5.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "18.4% operating margin is the test",
+      "thesis": "The operating margin is 18.4%. Return on invested capital was 11.4%. For Waste Management, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "WM operating margin: 18.4%.",
+        "WM ROIC: 11.4%.",
+        "WM peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "14.3% free-cash-flow margin funds the debate",
+      "thesis": "For Waste Management, free cash flow was $3.7B on $26.1B of revenue, a 14.3% margin. At 15.5x EV/EBITDA versus a five-year median of 16.3x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "WM free cash flow: $3.7B.",
+        "WM net debt / EBITDA: 3.0x.",
+        "Five-year P/E median: 33.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +15.4% over the past year and +13.7% year to date, ending at $245.10. That is 90.2% of the 52-week range. Waste Management's moat is a landfill permit and a dense route: The largest peak-to-trough drawdown in the available year was -27.4%.",
+      "The price is 8.8% above its 50-day average and 38.3% above its 200-day average. For Waste Management, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "WM 1Y +15.4%; YTD +13.7%; five-year cumulative +65.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $225.30; 200-day average $177.25."
+      },
+      {
+        "title": "Risk",
+        "detail": "WM maximum drawdown -27.4%; 52-week range $200.58 to $249.92; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Waste Management's growth engine durable?",
+      "answer": "Revenue compounded at 7.8% from the first to the latest fiscal year, and the latest quarter grew 6.3%. The current-year consensus looks for 5.0% revenue growth and $8.10 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Waste Management can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 18.4% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for Waste Management because the available peer set lacks a clean margin match. Return on invested capital was 11.4%. For Waste Management, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 15.5x EV/EBITDA, versus a five-year median of 16.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Waste Management, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

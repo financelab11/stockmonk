@@ -71,7 +71,7 @@ export const RTX: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The {{marketCap}} equity value at {{price}} puts RTX on {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA, at 27.6x free cash flow and a 3.6% cash yield. The peer medians of 29.6x and 20.4x put the stock slightly above the group on earnings and below it on EBITDA. The combination reflects a capital structure with more debt than the median peer and an asset base that is already built.",
+      "The $268.6B equity value at $199.02 puts RTX on 32.0x trailing earnings and 18.5x EV/EBITDA, at 27.6x free cash flow and a 3.6% cash yield. The peer medians of 29.6x and 20.4x put the stock slightly above the group on earnings and below it on EBITDA. The combination reflects a capital structure with more debt than the median peer and an asset base that is already built.",
       "Forward estimates narrow the earnings multiple. FY2026 EPS of $7.70 implies about 25x and FY2027 EPS of $8.09 about 24x, so the stock is not relying on a single year's jump. The EBITDA comparison is more revealing: 18.1x sits between Lockheed's 13.3x and GE Aerospace's 29.8x, which is roughly where a business with an 11.8% operating margin and a 9.1% return on capital belongs.",
       "A sum-of-the-parts view explains the price better than a group multiple. Defence work at Lockheed's 13.3x EBITDA would be worth less than the group average, while the commercial aftermarket at GE's 29.8x would be worth more. The blend is 18.1x. What would break it is a programme charge or a flight-hour shock; what would justify a higher multiple is evidence that 13.4% is the new baseline rather than a good quarter."
     ]
@@ -145,5 +145,97 @@ export const RTX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for RTX is 6 companies in Aerospace & Defense. Median peer revenue growth was 22.1%, operating margin 11.0% and return on invested capital 18.9%. RTX grew 11.6% and earned 11.8%, a 0.8% margin gap to that peer median.",
+      "RTX's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For RTX, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 37.7x trailing earnings and 30.2x EV/EBITDA; RTX trades at 32.0x and 18.5x. The competitive test is whether backlog, price and utilisation can keep the 11.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "RTX grew 11.6% against a 22.1% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "RTX earned 11.8% against a 11.0% median peer margin and 18.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For RTX, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Pratt & Whitney is the growth engine",
+      "thesis": "Revenue compounded at 14.3% from the first to the latest fiscal year, with Pratt & Whitney at 37.1% of revenue. The current-year consensus expects 10.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "RTX revenue CAGR: 14.3%.",
+        "RTX latest quarter growth: +11.1%.",
+        "Current-year consensus growth: 10.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "11.8% operating margin is the test",
+      "thesis": "RTX is three businesses with three different clocks: The operating margin is 11.8% against a 11.0% peer median. Return on invested capital was 9.1% versus 18.9% for peers. For RTX, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "RTX operating margin: 11.8%.",
+        "RTX ROIC: 9.1%.",
+        "RTX peer median operating margin: 11.0%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "9.9% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $9.5B on $96B of revenue, a 9.9% margin. At 18.5x EV/EBITDA versus a five-year median of 18.8x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "RTX free cash flow: $9.5B.",
+        "RTX net debt / EBITDA: 1.4x.",
+        "Five-year P/E median: 36.2x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +20.2% over the past year and +7.8% year to date, ending at $199.02. That is 53.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -46.8%.",
+      "The price is 12.4% above its 50-day average and 77.3% above its 200-day average. For RTX, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "RTX 1Y +20.2%; YTD +7.8%; five-year cumulative +179.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $177.05; 200-day average $112.22."
+      },
+      {
+        "title": "Risk",
+        "detail": "RTX maximum drawdown -46.8%; 52-week range $166.74 to $226.88; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is RTX's growth engine durable?",
+      "answer": "Revenue compounded at 14.3% from the first to the latest fiscal year, and the latest quarter grew 11.1%. The current-year consensus looks for 10.0% revenue growth and $7.72 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether RTX can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 11.8% operating margin hold?",
+      "answer": "RTX is three businesses with three different clocks: The operating margin is 0.8% above the 11.0% peer median. Return on invested capital was 9.1%, against a 18.9% peer median. For RTX, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 18.5x EV/EBITDA, versus a five-year median of 18.8x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. RTX is three businesses with three different clocks: The FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

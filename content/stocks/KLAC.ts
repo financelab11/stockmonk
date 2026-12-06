@@ -161,5 +161,97 @@ export const KLAC: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for KLA is 6 companies in Semiconductor Equipment & Materials. For KLA, median peer revenue growth was 15.6%, operating margin 22.1% and return on invested capital 13.2%. KLA grew 15.8% and earned 42.2%, a 20.1% margin gap to that peer median.",
+      "KLA's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For KLA, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 32.8x trailing earnings and 27.3x EV/EBITDA; KLA trades at 36.2x and 29.8x. For KLA, the competitive test is whether design wins and content per system can keep the 42.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "KLAC grew 15.8% against a 15.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "KLAC earned 42.2% against a 22.1% median peer margin and 13.2% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For KLA, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Semiconductor Process Control is the growth engine",
+      "thesis": "Revenue compounded at 16.8% from the first to the latest fiscal year, with Semiconductor Process Control at 90.2% of revenue. The current-year consensus expects 39.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "KLAC revenue CAGR: 16.8%.",
+        "KLAC latest quarter growth: +28.9%.",
+        "Current-year consensus growth: 39.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "42.2% operating margin is the test",
+      "thesis": "The operating margin is 42.2% against a 22.1% peer median. Return on invested capital was 42.9% versus 13.2% for peers. For KLA, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "KLAC operating margin: 42.2%.",
+        "KLAC ROIC: 42.9%.",
+        "KLAC peer median operating margin: 22.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "27.8% free-cash-flow margin funds the debate",
+      "thesis": "For KLA, free cash flow was $4B on $14.5B of revenue, a 27.8% margin. At 29.8x EV/EBITDA versus a five-year median of 25.9x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "KLAC free cash flow: $4B.",
+        "KLAC net debt / EBITDA: 0.6x.",
+        "Five-year P/E median: 28.8x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +26.8% over the past year and +15.1% year to date, ending at $145.97. That is 16.0% of the 52-week range. KLA sells the measurement that decides whether a wafer is worth keeping: The largest peak-to-trough drawdown in the available year was -44.1%.",
+      "The price is 3.4% above its 50-day average and 115.1% above its 200-day average. For KLA, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "KLAC 1Y +26.8%; YTD +15.1%; five-year cumulative +271.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $141.13; 200-day average $67.85."
+      },
+      {
+        "title": "Risk",
+        "detail": "KLAC maximum drawdown -44.1%; 52-week range $115.12 to $307.37; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is KLA's growth engine durable?",
+      "answer": "Revenue compounded at 16.8% from the first to the latest fiscal year, and the latest quarter grew 28.9%. The current-year consensus looks for 39.0% revenue growth and $5.77 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether KLA can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 42.2% operating margin hold?",
+      "answer": "The operating margin is 20.1% above the 22.1% peer median. Return on invested capital was 42.9%, against a 13.2% peer median. For KLA, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 29.8x EV/EBITDA, versus a five-year median of 25.9x, the market is capitalising the current cash flow and a path to design wins and content per system. For KLA, the FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -1,0 +1,18 @@
+{
+  "version": "2026.12.06-institutional-v2.1",
+  "engine": "institutional-v2.1",
+  "generatedAt": "2026-12-06T09:51:44.061Z",
+  "stories": 500,
+  "averageWords": 2073,
+  "contentHash": "3b857e4f09e289bded2f968abf8ac9c17d0c67affc8a1d8522484c6797d9a68b",
+  "duplicateSentences": 0,
+  "duplicateTitles": 0,
+  "structuralIssues": 0,
+  "backup": "data\\research\\backups\\2026.12.06-institutional-v2.1.json.gz",
+  "source": {
+    "statements": "SEC XBRL company facts",
+    "market": "Yahoo Finance market snapshot",
+    "consensus": "Yahoo Finance analyst consensus",
+    "scores": "Stockmonk v2 scores"
+  }
+}

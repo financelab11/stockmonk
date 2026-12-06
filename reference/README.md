@@ -4,6 +4,11 @@ The task brief included screenshots of the reference site's home, discover,
 all-stocks, framework and two research-article layouts, plus the brand
 asset. The brand asset is stored here as `stockmonk-logo.png`; the derived app
 icons, header mark and hero image live in `public/brand/` and `public/icons/`.
+The initiating-coverage workbook is stored as
+`Morgan_Stanley_Initiating_Coverage_Playbook.xlsx`; its sixteen worksheets are
+the editorial reference for section structure, thesis architecture, chart
+design, financial presentation, valuation writing and risk analysis. Stockmonk
+adapts those principles without ratings or price targets.
 
 The screenshots were studied for information architecture, section order,
 spacing, card anatomy, article density and responsive behaviour. No third-party

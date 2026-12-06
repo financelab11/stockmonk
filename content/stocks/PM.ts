@@ -147,5 +147,97 @@ export const PM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for Tobacco. For Philip Morris International, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "Philip Morris International's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Philip Morris International, the industry frame is consumer spending, channel shift and promotional intensity. The peer valuation set for Philip Morris International does not have a meaningful earnings or EBITDA multiple. For Philip Morris International, the competitive test is whether traffic, basket and price can keep the 38.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "PM grew 7.9% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "PM earned 38.6% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Philip Morris International, the industry is consumer spending, channel shift and promotional intensity; the evidence is gross margin and markdown discipline."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Europe is the growth engine",
+      "thesis": "Revenue compounded at 4.6% from the first to the latest fiscal year, with Europe at 42.1% of revenue. The current-year consensus expects 7.3% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "PM revenue CAGR: 4.6%.",
+        "PM latest quarter growth: +5.5%.",
+        "Current-year consensus growth: 7.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "38.6% operating margin is the test",
+      "thesis": "The operating margin is 38.6%. Return on invested capital was 36.3%. For Philip Morris International, the margin test is gross margin and markdown discipline.",
+      "evidence": [
+        "PM operating margin: 38.6%.",
+        "PM ROIC: 36.3%.",
+        "PM peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "31.5% free-cash-flow margin funds the debate",
+      "thesis": "For Philip Morris International, free cash flow was $13.6B on $43.1B of revenue, a 31.5% margin. At 17.2x EV/EBITDA versus a five-year median of 19.2x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "PM free cash flow: $13.6B.",
+        "PM net debt / EBITDA: 2.0x.",
+        "Five-year P/E median: 24.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +21.3% over the past year and +17.1% year to date, ending at $182.96. That is 53.8% of the 52-week range. Philip Morris sells a shrinking product at a rising price: The largest peak-to-trough drawdown in the available year was -34.2%.",
+      "The price is 4.1% above its 50-day average and 52.5% above its 200-day average. For Philip Morris International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "PM 1Y +21.3%; YTD +17.1%; five-year cumulative +165.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $175.75; 200-day average $119.95."
+      },
+      {
+        "title": "Risk",
+        "detail": "PM maximum drawdown -34.2%; 52-week range $146.35 to $214.35; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Philip Morris International's growth engine durable?",
+      "answer": "Revenue compounded at 4.6% from the first to the latest fiscal year, and the latest quarter grew 5.5%. The current-year consensus looks for 7.3% revenue growth and $8.35 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Philip Morris International can keep growing traffic, basket and price after the latest reported period."
+    },
+    {
+      "question": "Can the 38.6% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for Philip Morris International because the available peer set lacks a clean margin match. Return on invested capital was 36.3%. For Philip Morris International, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 17.2x EV/EBITDA, versus a five-year median of 19.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Philip Morris International, the FCF yield is 4.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

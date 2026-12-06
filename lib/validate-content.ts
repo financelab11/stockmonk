@@ -28,6 +28,25 @@ function allText(story: StockStory): string {
       item.detail,
     ]),
     ...story.howItMakesMoney.paragraphs,
+    ...(story.industry?.paragraphs ?? []),
+    ...(story.industry?.bullets ?? []).flatMap((item) => [
+      item.title,
+      item.detail,
+    ]),
+    ...(story.pillars ?? []).flatMap((pillar) => [
+      pillar.title,
+      pillar.thesis,
+      ...pillar.evidence,
+    ]),
+    ...(story.technical?.paragraphs ?? []),
+    ...(story.technical?.bullets ?? []).flatMap((item) => [
+      item.title,
+      item.detail,
+    ]),
+    ...(story.executiveQuestions ?? []).flatMap((item) => [
+      item.question,
+      item.answer,
+    ]),
     ...story.growth.paragraphs,
     ...(story.growth.bullets ?? []).flatMap((item) => [
       item.title,
@@ -62,6 +81,8 @@ export function validateStory(story: StockStory): string[] {
 
   if (!story.title || story.title.length < 20)
     errors.push(`${story.ticker}: title is too short`);
+  if (story.title.length > 128)
+    errors.push(`${story.ticker}: title is too long`);
   if (!story.dek || story.dek.length < 60)
     errors.push(`${story.ticker}: dek is too short`);
   if (story.takeaways.length < 3)
@@ -72,11 +93,27 @@ export function validateStory(story: StockStory): string[] {
     errors.push(`${story.ticker}: needs at least 3 watch items`);
   if (story.bottomLine.questions.length < 3)
     errors.push(`${story.ticker}: needs at least 3 questions`);
+  if (!story.researchMeta)
+    errors.push(`${story.ticker}: missing research metadata`);
+  if (!story.executiveQuestions || story.executiveQuestions.length < 3)
+    errors.push(`${story.ticker}: needs 3 executive questions`);
+  if (!story.industry || story.industry.paragraphs.length < 2)
+    errors.push(`${story.ticker}: needs an industry section`);
+  if (!story.technical || story.technical.paragraphs.length < 2)
+    errors.push(`${story.ticker}: needs a technical section`);
+  if (!story.pillars || story.pillars.length !== 3)
+    errors.push(`${story.ticker}: needs exactly 3 thesis pillars`);
+  for (const pillar of story.pillars ?? []) {
+    if (!pillar.title || !pillar.thesis || pillar.evidence.length < 2)
+      errors.push(`${story.ticker}: incomplete thesis pillar`);
+  }
 
   const requiredBlocks: Array<[string, StoryBlock]> = [
     ["bigPicture", story.bigPicture],
     ["whatItDoes", story.whatItDoes],
     ["howItMakesMoney", story.howItMakesMoney],
+    ["industry", story.industry ?? { paragraphs: [] }],
+    ["technical", story.technical ?? { paragraphs: [] }],
     ["growth", story.growth],
     ["performance", story.performance],
     ["cash", story.cash],
@@ -95,6 +132,8 @@ export function validateStory(story: StockStory): string[] {
   }
 
   const text = allText(story);
+  if (/\bN\/A\b/.test(text))
+    errors.push(`${story.ticker}: narrative contains N/A`);
   for (const banned of BANNED) {
     const matches = [...text.matchAll(new RegExp(banned.pattern.source, "gi"))];
     for (const match of matches) {

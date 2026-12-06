@@ -163,5 +163,97 @@ export const AEIS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Advanced Energy Industries is 6 companies in Electrical Equipment & Parts. For Advanced Energy Industries, median peer revenue growth was 25.6%, operating margin 18.7% and return on invested capital 12.2%. Advanced Energy Industries grew 31.7% and earned 16.0%, a -2.7% margin gap to that peer median.",
+      "Advanced Energy Industries's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Advanced Energy Industries, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.4x trailing earnings and 22.7x EV/EBITDA; Advanced Energy Industries trades at 30.6x and 20.3x. For Advanced Energy Industries, the competitive test is whether backlog, price and utilisation can keep the 16.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AEIS grew 31.7% against a 25.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AEIS earned 16.0% against a 18.7% median peer margin and 12.2% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Advanced Energy Industries, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "14.0% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 14.0% from the first to the latest fiscal year. The current-year consensus expects 40.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "AEIS revenue CAGR: 14.0%.",
+        "AEIS latest quarter growth: +50.3%.",
+        "Current-year consensus growth: 40.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "16.0% operating margin is the test",
+      "thesis": "The operating margin is 16.0% against a 18.7% peer median. Return on invested capital was 10.7% versus 12.2% for peers. For Advanced Energy Industries, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "AEIS operating margin: 16.0%.",
+        "AEIS ROIC: 10.7%.",
+        "AEIS peer median operating margin: 18.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "3.1% free-cash-flow margin funds the debate",
+      "thesis": "For Advanced Energy Industries, free cash flow was $69.9M on $2.3B of revenue, a 3.1% margin. At 20.3x EV/EBITDA versus a five-year median of 19.2x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "AEIS free cash flow: $69.9M.",
+        "AEIS net debt / EBITDA: -0.4x.",
+        "Five-year P/E median: 30.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +5.4% over the past year and -1.4% year to date, ending at $218.61. That is 18.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -45.6%.",
+      "The price is -6.0% below its 50-day average and 70.0% above its 200-day average. For Advanced Energy Industries, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AEIS 1Y +5.4%; YTD -1.4%; five-year cumulative +150.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $232.66; 200-day average $128.61."
+      },
+      {
+        "title": "Risk",
+        "detail": "AEIS maximum drawdown -45.6%; 52-week range $178.37 to $397.44; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Advanced Energy Industries's growth engine durable?",
+      "answer": "Revenue compounded at 14.0% from the first to the latest fiscal year, and the latest quarter grew 50.3%. The current-year consensus looks for 40.2% revenue growth and $12.42 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Advanced Energy Industries can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 16.0% operating margin hold?",
+      "answer": "The operating margin is -2.7% below the 18.7% peer median. Return on invested capital was 10.7%, against a 12.2% peer median. For Advanced Energy Industries, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 20.3x EV/EBITDA, versus a five-year median of 19.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Advanced Energy Industries, the FCF yield is 0.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

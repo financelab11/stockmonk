@@ -161,5 +161,97 @@ export const BAC: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Bank of America is 3 companies in Banks - Diversified. For Bank of America, median peer revenue growth was 5.6%, operating margin 31.7% and return on invested capital 5.9%. Bank of America grew 5.4% and earned 33.8%, a 2.1% margin gap to that peer median.",
+      "Bank of America's position depends on spreads, fees and credit costs and the cost advantage implied by funding costs, credit losses and compensation. For Bank of America, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 13.0x trailing earnings and 8.1x EV/EBITDA; Bank of America trades at 10.4x and 10.9x. For Bank of America, the competitive test is whether spreads, fees and credit costs can keep the 33.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "BAC grew 5.4% against a 5.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "BAC earned 33.8% against a 31.7% median peer margin and 5.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Bank of America, the industry is interest rates, credit conditions and capital-markets activity; the evidence is net interest margin and credit costs."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "3.2% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 3.2% from the first to the latest fiscal year. Bank of America earns its living on deposits, not on deal fees: The current-year consensus expects 8.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "BAC revenue CAGR: 3.2%.",
+        "BAC latest quarter growth: +3.2%.",
+        "Current-year consensus growth: 8.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "33.8% operating margin is the test",
+      "thesis": "The operating margin is 33.8% against a 31.7% peer median. Return on invested capital was 4.8% versus 5.9% for peers. For Bank of America, the margin test is net interest margin and credit costs.",
+      "evidence": [
+        "BAC operating margin: 33.8%.",
+        "BAC ROIC: 4.8%.",
+        "BAC peer median operating margin: 31.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "Bank of America earns its living on deposits, not on deal fees: Book value and returns are the valuation anchors",
+      "thesis": "For Bank of America, free cash flow was not available on $120.2B of revenue, a not meaningful margin. At 10.9x EV/EBITDA versus a five-year median of 8.9x, the market is paying for the current cash profile and deposits, capital and book value.",
+      "evidence": [
+        "BAC free cash flow: not available.",
+        "BAC net debt / EBITDA: 3.1x.",
+        "Five-year P/E median: 9.2x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -6.7% over the past year and -11.7% year to date, ending at $48.64. That is 13.2% of the 52-week range. Bank of America earns its living on deposits, not on deal fees: The largest peak-to-trough drawdown in the available year was -46.7%.",
+      "Bank of America earns its living on deposits, not on deal fees: The price is -5.9% below its 50-day average and 23.4% above its 200-day average. For Bank of America, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "BAC 1Y -6.7%; YTD -11.7%; five-year cumulative +25.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $51.70; 200-day average $39.43."
+      },
+      {
+        "title": "Risk",
+        "detail": "BAC maximum drawdown -46.7%; 52-week range $46.12 to $65.23; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Bank of America's growth engine durable?",
+      "answer": "Revenue compounded at 3.2% from the first to the latest fiscal year, and the latest quarter grew 3.2%. The current-year consensus looks for 8.4% revenue growth and $4.37 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Bank of America can keep growing spreads, fees and credit costs after the latest reported period."
+    },
+    {
+      "question": "Can the 33.8% operating margin hold?",
+      "answer": "The operating margin is 2.1% above the 31.7% peer median. Return on invested capital was 4.8%, against a 5.9% peer median. For Bank of America, the margin test is net interest margin and credit costs, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 10.9x EV/EBITDA, versus a five-year median of 8.9x, the market is capitalising the current cash flow and a path to spreads, fees and credit costs. For Bank of America, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

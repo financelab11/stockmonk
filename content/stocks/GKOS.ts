@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const GKOS: StockStory = {
   "ticker": "GKOS",
-  "kicker": "Healthcare Services & Devices · Medical Devices",
-  "title": "Glaukos: cash generation and the multiple",
-  "dek": "Glaukos' revenue rose 46.9% to $690.3M, at a -25.5% operating margin. The key risk is reimbursement and adoption.",
-  "readingMinutes": 10,
+  "kicker": "Medical Devices",
+  "title": "Glaukos: Procedure adoption and reimbursement drive growth",
+  "dek": "$690.3M of revenue, 46.9% growth, -25.5% operating margin. Glaukos sells ophthalmic devices, so procedure adoption and reimbursement drive growth.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $690.3M, +46.9% year over year.",
-    "Profitability: -25.5% operating margin and -24.6% net margin.",
-    "Cash: $36M free cash flow, a 5.2% margin, against $162.3M of net cash.",
-    "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
+    "GKOS growth: revenue +46.9% to $690.3M, with a 15.8% multi-year CAGR.",
+    "GKOS profitability: operating margin -25.5%, -19.4% ROIC and -23.7% ROE.",
+    "GKOS cash: $36M of free cash flow and $162.3M of net cash.",
+    "GKOS valuation: P/E not meaningful and EV/EBITDA not meaningful against 22.5x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1192448/000119312526061944/gkos-20251231.htm",
   "irUrl": "https://www.glaukos.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Glaukos's growth engine durable?",
+      "answer": "Revenue compounded at 15.8% from the first to the latest fiscal year, and the latest quarter grew 58.0%. The current-year consensus looks for 53.8% revenue growth and $0.64 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Procedure growth and new products."
+    },
+    {
+      "question": "Can the -25.5% operating margin hold?",
+      "answer": "The operating margin is -41.6% below the 16.1% peer median. Return on invested capital was -19.4%, against a 9.3% peer median. For Glaukos, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Glaukos, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Glaukos is 6 companies in Medical Devices. Glaukos: Median peer revenue growth was 9.4%, operating margin 16.1% and return on invested capital 9.3%. Glaukos grew 46.9% and earned -25.5%, a -41.6% margin gap to that peer median.",
+      "Ophthalmic devices and procedures. For Glaukos, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.7x trailing earnings and 22.5x EV/EBITDA; Glaukos trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -25.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "GKOS grew 46.9% against a 9.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "GKOS earned -25.5% against a 16.1% median peer margin and 9.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Ophthalmic devices and procedures."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Development & Commercialization Of Ophthalmic Therapies is the growth engine",
+      "thesis": "Revenue compounded at 15.8% from the first to the latest fiscal year, with Development & Commercialization Of Ophthalmic Therapies at 100.0% of revenue. The current-year consensus expects 53.8% growth, a third-party estimate that assumes Procedure growth and new products.",
+      "evidence": [
+        "GKOS revenue CAGR: 15.8%.",
+        "GKOS latest quarter growth: +58.0%.",
+        "Current-year consensus growth: 53.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-25.5% operating margin is the test",
+      "thesis": "The operating margin is -25.5% against a 16.1% peer median. Return on invested capital was -19.4% versus 9.3% for peers. Ophthalmic devices and procedures.",
+      "evidence": [
+        "GKOS operating margin: -25.5%.",
+        "GKOS ROIC: -19.4%.",
+        "GKOS peer median operating margin: 16.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "5.2% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $36M on $690.3M of revenue, a 5.2% margin. At not available EV/EBITDA versus a five-year median of 5550.2x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "GKOS free cash flow: $36M.",
+        "GKOS net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +147.1% over the past year and +136.8% year to date, ending at $262.21. That is 97.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -52.9%.",
+      "The price is 76.1% above its 50-day average and 142.1% above its 200-day average. For Glaukos, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "GKOS 1Y +147.1%; YTD +136.8%; five-year cumulative +528.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $148.91; 200-day average $108.32."
+      },
+      {
+        "title": "Risk",
+        "detail": "GKOS maximum drawdown -52.9%; 52-week range $93.96 to $266.82; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Glaukos' revenue rose 46.9% to $690.3M at a -25.5% operating margin, generating $36M of free cash flow. The latest quarter (Q3 FY26) grew 58.0%. The scale of the revenue base matters less than the margin it earns.",
-      "Development & Commercialization Of Ophthalmic Therapies is the whole revenue base. The US is the largest geography at 73.9% of revenue. The catalyst is procedure growth and new products. The exposure is reimbursement and adoption.",
-      "At $262.21, the equity is worth $15.5B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 97% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "Glaukos sells ophthalmic devices, so procedure adoption and reimbursement drive growth. Revenue was $690.3M, +46.9% year over year, at a -25.5% operating margin and $36M of free cash flow. The latest quarter (Q3 FY26) grew 58.0%.",
+      "Development & Commercialization Of Ophthalmic Therapies at 100.0%. The US is 73.9% of revenue. The operating margin is -25.5% against a 16.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $262.21, the equity is worth $15.5B. For Glaukos, there is no meaningful earnings multiple on the current data. For Glaukos, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Glaukos sells ophthalmic devices, so procedure adoption and reimbursement drive growth."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Glaukos Corporation, an ophthalmic pharmaceutical and medical technology company, develops therapies for the treatment of glaucoma, corneal disorders, and retinal diseases in the United States and internationally.",
-      "Glaukos earned a 64.8% gross margin, and manufacturing, R&D and hospital selling absorbed 90.3% of revenue, leaving a -25.5% operating margin. That is 45.6 points below the peer median of 20.1%.",
-      "Capital spending runs at 1.1% of revenue, which is low relative to the revenue base. The balance sheet carries $162.3M of net cash. Return on invested capital was -19.4%. That is 28.7 points below the peer median of 9.3%."
+      "Glaukos Corporation, an ophthalmic pharmaceutical and medical technology company, develops therapies for the treatment of glaucoma, corneal disorders, and retinal diseases in the United States and internationally. It offers iStent and iStent inject W micro-bypass stents designed to treat mild-to-moderate open-angle glaucoma through the restoration of the natural physiologic outflow pathways for aqueous humor. The reported mix is Development & Commercialization Of Ophthalmic Therapies at 100.0%. On geography, United States is 73.9% and Non-US is 26.1%.",
+      "For Glaukos, the revenue engine is launch uptake, price and patient access. At GKOS, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. Gross margin was 64.8% and operating margin -25.5%. Development & Commercialization Of Ophthalmic Therapies is the largest segment at 100.0% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Development & Commercialization Of Ophthalmic Therapies is the consolidated business at 100.0% of revenue."
+        "detail": "Development & Commercialization Of Ophthalmic Therapies at 100.0%. Glaukos: The largest segment is 100.0% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 64.8%, operating margin -25.5%. Manufacturing, R&D and hospital selling are the bridge between the two."
+        "detail": "GKOS operating margin -25.5%; R&D, manufacturing and commercial spend are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 1.1% of revenue; $162.3M of net cash; ROIC -19.4%."
+        "detail": "GKOS capex was 1.1% of revenue; $162.3M of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Procedure volumes and the installed base drive consumable and device revenue. The edge is ophthalmic devices and procedures.",
-      "The operating margin is -25.5%, 45.6 points below the peer median of 20.1%. What matters is whether new revenue carries the same margin as the base."
+      "The mix is Development & Commercialization Of Ophthalmic Therapies at 100.0%. At GKOS, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Gross margin was 64.8%, leaving -25.5% at the operating line.",
+      "Ophthalmic devices and procedures. Return on invested capital was -19.4%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 15.8% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 58.0% year over year. The current-year consensus looks for $780.5M of revenue and $0.64 of EPS.",
-      "The next leg depends on procedure growth and new products. The top line is growing faster than profit, so operating leverage is the thing to prove."
+      "Revenue compounded at 15.8% from the first to the latest fiscal year for Glaukos. The latest quarter (Q3 FY26) grew 58.0%. The current-year consensus looks for 53.8% revenue growth and $0.64 of EPS.",
+      "Development & Commercialization Of Ophthalmic Therapies is 100.0% of revenue and the largest source of incremental growth. Procedure growth and new products.",
+      "The next evidence is the reported revenue run rate of $690.3M against the 15.8% historical CAGR and the +147.1% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Procedure growth",
-        "detail": "More procedures expand the consumable and device opportunity. Revenue growth is 46.9%."
+        "title": "Base",
+        "detail": "Revenue $690.3M and 46.9% TTM growth."
       },
       {
-        "title": "Installed base",
-        "detail": "Placed devices create recurring consumable and service revenue. The operating margin is -25.5%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +58.0%."
       },
       {
-        "title": "New indications",
-        "detail": "Label expansions and clinical data widen the addressable market. Return on invested capital is -19.4%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 53.8%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from -7.2% in FY2018 to -39.3% in FY2025. The trailing operating margin is -25.5%, the net margin is -24.6%, and diluted EPS is -$2.95, up 92.8% year over year.",
-      "Both returns are negative. The question is whether the losses are a scale problem or a structural one. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $181.3M in FY2018 to $507.4M in FY2025. The operating margin contracted from -7.2% to -39.3%. The latest quarter (Q3 FY26) grew 58.0% and earned 0.4%.",
+      "Net margin was -24.6%, and diluted EPS was -$2.95, +92.8% year over year. Stock-based compensation was 12.5% of revenue, part of the gap between operating and free cash flow. GKOS cash conversion was -0.1%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $690.3M and the latest quarter grew 58.0%; the operating margin of -25.5% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $690.3M and 46.9% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 64.8%, operating -25.5%, net -24.6%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE -23.7% and ROIC -19.4%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Cash generation was $36M, or 5.2% of revenue. Capex absorbed 1.1% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
-      "The balance sheet carries $162.3M of net cash. Interest cover is -36.6x. The balance sheet is a source of flexibility rather than a constraint. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
+      "Glaukos generated $36M, a 5.2% margin. Capital expenditure was $7.7M, or 1.5% of revenue. Operating cash flow covered 7.9% of net income, which is the first test of earnings quality.",
+      "Net debt is -$162.3M. Interest cover was -36.6x. ",
+      "The cash test is cash runway and milestone payments: the 5.2% FCF margin and -$162.3M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "GKOS FCF $36M and FCF margin 5.2%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "GKOS $162.3M of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "GKOS capex $7.7M; buybacks not available; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $262.21, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 0.2% free-cash-flow yield. The peer comparison is a starting point; the company's own history is the second reference.",
-      "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. The multiple holds if the current economics persist and compresses if they fade."
+      "Glaukos: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 22.7x and 22.5x. For Glaukos, there is not enough multiple history for a five-year range. ",
+      "On the current-year consensus EPS of $0.64, the shares trade at 410.5x, which is a third-party estimate rather than a company forecast. For Glaukos, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 0.2% and the earnings yield is not meaningful."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "GKOS P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 22.2x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median not available; EV/EBITDA median 5550.2x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 0.2%; forward P/E 410.5x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the third-party consensus carry a mean target of $248.08, 5.4% below the latest close. The range runs from $225.00 to $280.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $780.5M of revenue and $0.64 of EPS. EPS estimates are down 314.7% over 30 days and down 319.8% over 90 days. That implies 13.1% growth from the trailing base."
+      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $248.08, with a range of $225.00 to $280.00. That is the third-party view for Glaukos dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $780.5M of revenue and $0.64 of EPS, implying 53.8% revenue growth. The next fiscal year is $1B and $1.41. EPS estimates are -314.7% over 30 days and -319.8% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 0.2% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "GKOS target range $225.00 to $280.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "GKOS 30-day EPS revision -314.7%; 90-day -319.8%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "13 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is procedure growth and new products versus reimbursement and adoption.",
+    "intro": "Glaukos's thesis is exposed to clinical readouts, regulatory approval and payer access. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Reimbursement and adoption",
         "severity": "High",
-        "detail": "The main risk is reimbursement and adoption.",
-        "watch": "Payer decisions and coding updates."
+        "detail": "Reimbursement and adoption.",
+        "watch": "Procedure growth and new products."
       },
       {
-        "title": "Clinical and regulatory",
-        "severity": "High",
-        "detail": "Trial data, approvals and recalls can change the franchise.",
-        "watch": "Trial readouts, approvals and quality events."
-      },
-      {
-        "title": "Competition",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "A better device or a cheaper alternative can take share.",
-        "watch": "Procedure share and competitor launches."
+        "detail": "For Glaukos, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 0.2% FCF yield and the peer multiple spread for GKOS."
       },
       {
-        "title": "Hospital capital budgets",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Capex cuts can delay device purchases.",
-        "watch": "Hospital capex and order trends."
+        "detail": "At GKOS, R&D, manufacturing and commercial spend can move faster than pricing; the current -25.5% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$162.3M. For Glaukos, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Clinical or regulatory failure",
         "severity": "Medium",
-        "detail": "Medtech multiples assume durable procedure growth.",
-        "watch": "Forward revenue and margin."
+        "detail": "For Glaukos, A trial miss or a regulatory delay can remove a large part of the pipeline value and the launch case. The current revenue base is $690.3M.",
+        "watch": "GKOS: Trial endpoints, regulatory filings and label breadth."
       }
     ],
     "watchlist": [
       {
-        "title": "Procedure volumes",
-        "detail": "The leading indicator for device and consumable demand."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 15.8% historical CAGR and the current consensus."
       },
       {
-        "title": "Installed base",
-        "detail": "Placed units determine the recurring revenue stream."
+        "title": "Margin evidence",
+        "detail": "Track the -25.5% operating margin and launch curve versus R&D and SG&A."
       },
       {
-        "title": "Reimbursement",
-        "detail": "Coverage decisions can accelerate or cap adoption."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $36M and net debt/EBITDA of not available."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of -25.5% margins. The weak link is profitability.",
-      "What would change the view is return on invested capital rising above -17.4%, not a single quarter. The key exposure is reimbursement and adoption.",
-      "The composite of 56/100 blends a strong valuation reading with a weak profitability one; the gap is the story."
+      "Glaukos combines 46.9% revenue growth, -25.5% operating margin and $36M of free cash flow. For GKOS, the evidence supports a pre-profit business with no meaningful EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "The catalyst to watch is Procedure growth and new products. For Glaukos, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much revenue is recurring versus capital equipment?",
-      "What does a reimbursement change do to volume?",
-      "How concentrated is the installed base?",
-      "What clinical evidence would expand the label?"
+      "GKOS: does 46.9% growth persist after the latest quarter?",
+      "What happens to the -25.5% margin if R&D, manufacturing and commercial spend rises?",
+      "GKOS: what does the not available EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

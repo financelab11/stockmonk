@@ -157,5 +157,97 @@ export const DUOL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Duolingo is 6 companies in Software - Application. For Duolingo, median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. Duolingo grew 22.6% and earned 12.4%, a -15.8% margin gap to that peer median.",
+      "Duolingo's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Duolingo, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; Duolingo trades at 42.5x and 30.4x. For Duolingo, the competitive test is whether seats, usage and renewals can keep the 12.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "DUOL grew 22.6% against a 15.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "DUOL earned 12.4% against a 28.2% median peer margin and 15.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Duolingo, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "45.0% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 45.0% from the first to the latest fiscal year. Duolingo's free users are the product and the paying ones are the business: The current-year consensus expects 17.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "DUOL revenue CAGR: 45.0%.",
+        "DUOL latest quarter growth: +13.7%.",
+        "Current-year consensus growth: 17.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "12.4% operating margin is the test",
+      "thesis": "Duolingo's free users are the product and the paying ones are the business: The operating margin is 12.4% against a 28.2% peer median. Return on invested capital was 7.5% versus 15.5% for peers. For Duolingo, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "DUOL operating margin: 12.4%.",
+        "DUOL ROIC: 7.5%.",
+        "DUOL peer median operating margin: 28.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "34.4% free-cash-flow margin funds the debate",
+      "thesis": "For Duolingo, free cash flow was $407M on $1.2B of revenue, a 34.4% margin. At 30.4x EV/EBITDA versus a five-year median of 59.9x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "DUOL free cash flow: $407M.",
+        "DUOL net debt / EBITDA: -7.6x.",
+        "Five-year P/E median: 56.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -18.2% over the past year and -14.0% year to date, ending at $151.73. That is 50.9% of the 52-week range. Duolingo's free users are the product and the paying ones are the business: The largest peak-to-trough drawdown in the available year was -83.0%.",
+      "The price is 7.2% above its 50-day average and -33.5% below its 200-day average. For Duolingo, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "DUOL 1Y -18.2%; YTD -14.0%; five-year cumulative +45.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $141.50; 200-day average $228.03."
+      },
+      {
+        "title": "Risk",
+        "detail": "DUOL maximum drawdown -83.0%; 52-week range $87.89 to $213.37; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Duolingo's growth engine durable?",
+      "answer": "Revenue compounded at 45.0% from the first to the latest fiscal year, and the latest quarter grew 13.7%. The current-year consensus looks for 17.8% revenue growth and $6.63 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Duolingo can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 12.4% operating margin hold?",
+      "answer": "The operating margin is -15.8% below the 28.2% peer median. Return on invested capital was 7.5%, against a 15.5% peer median. For Duolingo, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 30.4x EV/EBITDA, versus a five-year median of 59.9x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Duolingo, the FCF yield is 6.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

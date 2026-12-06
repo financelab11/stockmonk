@@ -161,5 +161,97 @@ export const MU: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Micron Technology is 6 companies in Semiconductors. For Micron Technology, median peer revenue growth was 37.8%, operating margin 27.8% and return on invested capital 14.2%. Micron Technology grew 256.3% and earned 74.6%, a 46.8% margin gap to that peer median.",
+      "Micron Technology's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Micron Technology, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Micron Technology trades at 9.2x and 6.6x. For Micron Technology, the competitive test is whether design wins and content per system can keep the 74.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "MU grew 256.3% against a 37.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "MU earned 74.6% against a 27.8% median peer margin and 14.2% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Micron Technology, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "CMBU is the growth engine",
+      "thesis": "Revenue compounded at 28.2% from the first to the latest fiscal year, with CMBU at 32.3% of revenue. The current-year consensus expects 106.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "MU revenue CAGR: 28.2%.",
+        "MU latest quarter growth: +379.3%.",
+        "Current-year consensus growth: 106.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "74.6% operating margin is the test",
+      "thesis": "The operating margin is 74.6% against a 27.8% peer median. Return on invested capital was 59.7% versus 14.2% for peers. For Micron Technology, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "MU operating margin: 74.6%.",
+        "MU ROIC: 59.7%.",
+        "MU peer median operating margin: 27.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "44.3% free-cash-flow margin funds the debate",
+      "thesis": "For Micron Technology, free cash flow was $59B on $133.2B of revenue, a 44.3% margin. At 6.6x EV/EBITDA versus a five-year median of 18.0x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "MU free cash flow: $59B.",
+        "MU net debt / EBITDA: -0.6x.",
+        "Five-year P/E median: 14.1x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +187.5% over the past year and +119.1% year to date, ending at $690.46. That is 45.4% of the 52-week range. Micron's 80% gross margin is a price, not a permanent feature: The largest peak-to-trough drawdown in the available year was -51.4%.",
+      "The price is 45.4% above its 50-day average and 292.7% above its 200-day average. For Micron Technology, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "MU 1Y +187.5%; YTD +119.1%; five-year cumulative +730.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $475.00; 200-day average $175.80."
+      },
+      {
+        "title": "Risk",
+        "detail": "MU maximum drawdown -51.4%; 52-week range $221.69 to $1,255.00; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Micron Technology's growth engine durable?",
+      "answer": "Revenue compounded at 28.2% from the first to the latest fiscal year, and the latest quarter grew 379.3%. The current-year consensus looks for 106.5% revenue growth and $174.84 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Micron Technology can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 74.6% operating margin hold?",
+      "answer": "The operating margin is 46.8% above the 27.8% peer median. Return on invested capital was 59.7%, against a 14.2% peer median. For Micron Technology, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 6.6x EV/EBITDA, versus a five-year median of 18.0x, the market is capitalising the current cash flow and a path to design wins and content per system. For Micron Technology, the FCF yield is 7.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

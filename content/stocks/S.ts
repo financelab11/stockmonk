@@ -156,5 +156,97 @@ export const S: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for SentinelOne is 6 companies in Software - Infrastructure. For SentinelOne, median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. SentinelOne grew 21.1% and earned -29.5%, a -49.8% margin gap to that peer median.",
+      "SentinelOne's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For SentinelOne, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; SentinelOne trades at not available and not available. For SentinelOne, the competitive test is whether seats, usage and renewals can keep the -29.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "S grew 21.1% against a 24.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "S earned -29.5% against a 20.3% median peer margin and 13.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For SentinelOne, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "66.8% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 66.8% from the first to the latest fiscal year. The current-year consensus expects 20.3% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "S revenue CAGR: 66.8%.",
+        "S latest quarter growth: +20.6%.",
+        "Current-year consensus growth: 20.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-29.5% operating margin is the test",
+      "thesis": "The operating margin is -29.5% against a 20.3% peer median. Return on invested capital was -17.7% versus 13.0% for peers. For SentinelOne, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "S operating margin: -29.5%.",
+        "S ROIC: -17.7%.",
+        "S peer median operating margin: 20.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "5.1% free-cash-flow margin funds the debate",
+      "thesis": "For SentinelOne, free cash flow was $56.5M on $1.1B of revenue, a 5.1% margin. For SentinelOne, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "S free cash flow: $56.5M.",
+        "S net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +61.0% over the past year and +76.8% year to date, ending at $25.89. That is 95.2% of the 52-week range. SentinelOne's agents are sticky, but its income statement is still catching up: The largest peak-to-trough drawdown in the available year was -58.4%.",
+      "The price is 20.3% above its 50-day average and 44.0% above its 200-day average. For SentinelOne, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "S 1Y +61.0%; YTD +76.8%; five-year cumulative -46.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $21.51; 200-day average $17.97."
+      },
+      {
+        "title": "Risk",
+        "detail": "S maximum drawdown -58.4%; 52-week range $11.81 to $26.60; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is SentinelOne's growth engine durable?",
+      "answer": "Revenue compounded at 66.8% from the first to the latest fiscal year, and the latest quarter grew 20.6%. The current-year consensus looks for 20.3% revenue growth and $0.32 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether SentinelOne can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the -29.5% operating margin hold?",
+      "answer": "The operating margin is -49.8% below the 20.3% peer median. Return on invested capital was -17.7%, against a 13.0% peer median. For SentinelOne, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For SentinelOne, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

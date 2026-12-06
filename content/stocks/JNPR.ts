@@ -2,158 +2,304 @@ import type { StockStory } from "./types";
 
 export const JNPR: StockStory = {
   "ticker": "JNPR",
-  "kicker": "Enterprise Software · Software",
-  "title": "Juniper Networks: the final record behind the Hewlett Packard Enterprise deal",
-  "dek": "Juniper Networks last traded on Jul 2, 2025 after the Hewlett Packard Enterprise transaction. The report keeps the final SEC record, the deal terms and the factors that explained the business while it was public.",
-  "readingMinutes": 10,
+  "kicker": "Software",
+  "title": "Juniper Networks: And the useful question is what its enterprise and service-provider franchise was worth",
+  "dek": "$5.2B of revenue, -2.6% growth, 7.6% operating margin. Juniper is an archived networking company, and the useful question is what its enterprise and service-provider franchise was worth to Hewlett Packard Enterprise.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Status: last traded Jul 2, 2025; Hewlett Packard Enterprise completed the transaction at $40.00 per share in cash.",
-    "Profitability: 7.6% operating margin and 6.8% net margin.",
-    "Cash: $674.6M free cash flow, a 13.0% margin, against $470M of net debt.",
-    "Valuation: final consideration $40.00 per share in cash; no live multiple or consensus target."
+    "JNPR growth: revenue -2.6% to $5.2B, with a 0.1% multi-year CAGR.",
+    "JNPR profitability: operating margin 7.6%, 5.1% ROIC and 7.3% ROE.",
+    "JNPR cash: $674.6M of free cash flow and $470M of net debt.",
+    "JNPR valuation: P/E 37.9x and EV/EBITDA 25.4x against 156.1x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1043604/000104360425000025/jnpr-20241231.htm",
-  "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001043604&type=&dateb=&owner=include&count=40",
+  "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001043604",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Juniper Networks's growth engine durable?",
+      "answer": "Revenue compounded at 0.1% from the first to the latest fiscal year, and the latest quarter grew 11.4%. No current-year consensus estimate is available for JNPR in the dataset. The catalyst to watch is whether Juniper Networks can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 7.6% operating margin hold?",
+      "answer": "The operating margin is 18.4% above the -10.8% peer median. Return on invested capital was 5.1%, against a -8.4% peer median. For Juniper Networks, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 25.4x EV/EBITDA, versus a five-year median of 25.4x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Juniper Networks: The FCF yield is 5.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Juniper Networks is 4 companies in Software. Juniper Networks: Median peer revenue growth was 17.3%, operating margin -10.8% and return on invested capital -8.4%. Juniper Networks grew -2.6% and earned 7.6%, a 18.4% margin gap to that peer median.",
+      "Juniper Networks's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Juniper Networks, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 698.8x trailing earnings and 156.1x EV/EBITDA; Juniper Networks trades at 37.9x and 25.4x. The competitive test is whether seats, usage and renewals can keep the 7.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "JNPR grew -2.6% against a 17.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "JNPR earned 7.6% against a -10.8% median peer margin and -8.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Juniper Networks, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "0.1% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 0.1% from the first to the latest fiscal year. For JNPR, there is no current-year consensus estimate, so the reported run rate is the base case.",
+      "evidence": [
+        "JNPR revenue CAGR: 0.1%.",
+        "JNPR latest quarter growth: +11.4%.",
+        "Current-year consensus: not available."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "7.6% operating margin is the test",
+      "thesis": "The operating margin is 7.6% against a -10.8% peer median. Return on invested capital was 5.1% versus -8.4% for peers. For Juniper Networks, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "JNPR operating margin: 7.6%.",
+        "JNPR ROIC: 5.1%.",
+        "JNPR peer median operating margin: -10.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "13.0% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $674.6M on $5.2B of revenue, a 13.0% margin. At 25.4x EV/EBITDA versus a five-year median of 25.4x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "JNPR free cash flow: $674.6M.",
+        "JNPR net debt / EBITDA: 0.9x.",
+        "Five-year P/E median: 37.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "Price history is unavailable for JNPR in the current extract. Juniper Networks: The 52-week range and reported return are the only technical evidence.",
+      "For Juniper Networks, the technical section is a risk check rather than a timing signal; the score evidence page marks the missing price inputs explicitly."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "JNPR 1Y not available; YTD not available."
+      },
+      {
+        "title": "History",
+        "detail": "No complete 50/200-day price history for JNPR."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Juniper Networks last traded at $40.00 on Jul 2, 2025, when the Hewlett Packard Enterprise transaction closed. The final consideration was $40.00 per share in cash. The figures below are the last reported record, not a live quote.",
-      "The final reported mix was a single consolidated revenue line, with Americas the largest geography at 61.3%. The business no longer sets its own capital allocation or pricing; it sits inside Hewlett Packard Enterprise.",
-      "The archived valuation is 37.9x trailing earnings and 25.4x EV/EBITDA, based on the final consideration and the last statements. It is a historical reference, not a current multiple."
+      "Juniper is an archived networking company, and the useful question is what its enterprise and service-provider franchise was worth to Hewlett Packard Enterprise. Revenue was $5.2B, -2.6% year over year, at a 7.6% operating margin and $674.6M of free cash flow. The latest quarter (Q1 FY25) grew 11.4%.",
+      "Juniper Networks reports a single consolidated revenue line. Americas is 61.3% of revenue. The operating margin is 7.6% against a -10.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $40.00, the equity is worth $13.4B. 37.9x trailing earnings and 25.4x EV/EBITDA compare with peer medians of 698.8x and 156.1x. Juniper Networks: The 25.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Juniper Networks is no longer a live market; the useful question is what its final record says about the business Hewlett Packard Enterprise bought."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Juniper Networks was a Software business. Juniper is an archived networking company, and the useful question is what its enterprise and service-provider franchise was worth to Hewlett Packard Enterprise.",
-      "At the last report, the operating margin was 7.6% and the free-cash-flow margin was 13.0%. The record is closed; there is no current guidance.",
-      "The final balance sheet carried $470M of net debt, and the equity no longer trades independently."
+      "Juniper Networks was acquired by Hewlett Packard Enterprise. The final consideration was $40.00 per share in cash. Juniper Networks reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, Americas is 61.3% and EMEA is 24.3%.",
+      "For Juniper Networks, the revenue engine is subscription renewals and expansion. At JNPR, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. Gross margin was 58.7% and operating margin 7.6%. Without a segment split at Juniper Networks, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "Juniper Networks reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 58.7%, operating margin 7.6%. R&D and sales and marketing are the bridge between the two."
+        "detail": "JNPR operating margin 7.6%; R&D and sales efficiency are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 2.2% of revenue; $470M of net debt; ROIC 5.1%."
+        "detail": "JNPR capex was 2.2% of revenue; $470M of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. Expansion within existing customers compounds revenue.",
-      "The operating margin is 7.6%, 18.4 points above the peer median of -10.8%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "For Juniper Networks, the mix is one consolidated revenue line. At JNPR, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 58.7%, leaving 7.6% at the operating line.",
+      "For Juniper Networks, the margin test is retention and sales efficiency. Juniper Networks: Return on invested capital was 5.1%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 0.1% a year across the reported fiscal years. The final year is FY2024 and there is no current guidance. The consensus estimate is the next data point to test.",
-      "The archive is a record of what the business earned before the deal, not a forecast. The final operating margin was 7.6%. Growth is only valuable if the new revenue earns a similar return to the existing business."
+      "Revenue compounded at 0.1% from the first to the latest fiscal year for Juniper Networks. The latest quarter (Q1 FY25) grew 11.4%. No current-year consensus estimate is available.",
+      "Juniper Networks reports one consolidated revenue line. Juniper Networks: The test is whether seats, usage and renewals can grow without a proportional increase in R&D and sales efficiency.",
+      "The next evidence is the reported revenue run rate of $5.2B against the 0.1% historical CAGR and the not available one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Net revenue retention",
-        "detail": "Expansion within existing customers compounds revenue. Revenue growth is -2.6%."
+        "title": "Base",
+        "detail": "Revenue $5.2B and -2.6% TTM growth."
       },
       {
-        "title": "New customer adds",
-        "detail": "New logos broaden the base and fund future expansion. The operating margin is 7.6%."
+        "title": "Quarter",
+        "detail": "Q1 FY25 growth +11.4%."
       },
       {
-        "title": "Operating leverage",
-        "detail": "Scale should improve margins as sales and R&D mature. Return on invested capital is 5.1%."
+        "title": "Forward",
+        "detail": "Consensus not available."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The final operating margin was 7.6%, the net margin was 6.8%, and diluted EPS was $1.05. The record will not update. The trend in returns matters more than the level, especially for a business with cyclical end markets.",
-      "The archived returns are a historical description of the business at the time of the transaction. They are not a current measure of capital allocation."
+      "Revenue moved from $5B in FY2017 to $5.1B in FY2024. The operating margin contracted from 16.9% to 5.8%. The latest quarter (Q1 FY25) grew 11.4% and earned 7.0%.",
+      "Net margin was 6.8%, and diluted EPS was $1.05, +52.2% year over year. Stock-based compensation was 5.7% of revenue, part of the gap between operating and free cash flow. JNPR cash conversion was 4.8%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $5.2B and the latest quarter grew 11.4%; the operating margin of 7.6% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $5.2B and -2.6% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 58.7%, operating 7.6%, net 6.8%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 7.3% and ROIC 5.1%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The final reported free cash flow was $674.6M, a 13.0% margin. The balance sheet is the last reported one and will not update. Capex and working capital are the relevant cash variables here.",
-      "The final consideration was $40.00 per share in cash; there is no current price, target or capital-return policy to assess. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
+      "Juniper Networks generated $674.6M, a 13.0% margin. Capital expenditure was $115.5M, or 2.3% of revenue. Operating cash flow covered 273.7% of net income, which is the first test of earnings quality.",
+      "Net debt is $470M, or 0.9x EBITDA. Interest cover was 5.0x. Juniper Networks bought back 0.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is deferred revenue and cash conversion: the 13.0% FCF margin and $470M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "JNPR FCF $674.6M and FCF margin 13.0%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "JNPR $470M of net debt; net debt/EBITDA 0.9x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "JNPR capex $115.5M; buybacks $0; dividends $288.6M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "The final consideration was $40.00 per share in cash. The archived multiple is not a live valuation, and no current consensus target exists because the company no longer trades.",
-      "The final consideration is the only relevant reference. There is no live multiple to compare with the peer group. The multiple holds if the current economics persist and compresses if they fade."
+      "The shares trade at 37.9x trailing earnings and 25.4x EV/EBITDA, versus peer medians of 698.8x and 156.1x. The five-year P/E range is 37.9x to 37.9x, with a median of 37.9x. On EV/EBITDA the stock is 83.7% below the peer median.",
+      "For Juniper Networks, no positive current-year EPS estimate is available for a forward multiple. Juniper Networks: 25.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.0% and the earnings yield is 2.6%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "JNPR P/E 37.9x; EV/EBITDA 25.4x; EV/Sales 2.7x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 37.9x; EV/EBITDA median 25.4x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 5.0%; forward P/E not available."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "There is no current analyst consensus because Juniper Networks no longer trades. The final transaction value is the reference, and the archived estimates are shown only where they were retained.",
-      "There is no current-year estimate to compare with the final reported year. The last reported revenue was $5.2B and the last operating margin was 7.6%."
+      "Juniper Networks: No consensus target is available in the Nasdaq analyst consensus snapshot dated Nov 28, 2026.",
+      "No current fiscal-year estimate is available. ",
+      "The consensus is a third-party input dated Nov 28, 2026; the reported 25.4x EV/EBITDA and 5.0% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "JNPR target range not available to not available."
+      },
+      {
+        "title": "Revisions",
+        "detail": "JNPR 30-day EPS revision not available; 90-day not available."
+      },
+      {
+        "title": "Coverage",
+        "detail": "not available analysts; consensus dated Nov 28, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The risks below are the historical risks that mattered before the Hewlett Packard Enterprise transaction, plus the limitation that the record is closed.",
+    "intro": "Juniper Networks's thesis is exposed to software budgets, cloud migration and platform consolidation. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
-        "title": "Archived coverage",
+        "title": "That retention and sales efficiency deteriorates",
         "severity": "High",
-        "detail": "Juniper Networks no longer trades. The final consideration was $40.00 per share in cash, and the statements will not be updated with new quarters.",
-        "watch": "Treat every figure as the final reported record, not as a current market snapshot."
+        "detail": "Juniper Networks: The central risk is that retention and sales efficiency deteriorates before the current multiple is supported by cash flow.",
+        "watch": "Juniper Networks: Track seats, usage and renewals and the operating margin."
       },
       {
-        "title": "Transaction completion",
-        "severity": "High",
-        "detail": "The Hewlett Packard Enterprise transaction closed on Jul 2, 2025. The equity no longer has an independent market price.",
-        "watch": "The archived page is for research continuity; it is not a live quote."
-      },
-      {
-        "title": "AI disruption",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "AI-native tools can change the software stack.",
-        "watch": "Product adoption and competitive launches."
+        "detail": "The 37.9x trailing earnings and 25.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.0% FCF yield and the peer multiple spread for JNPR."
       },
       {
-        "title": "Sales efficiency",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Growth can become expensive if payback lengthens.",
-        "watch": "CAC payback and sales productivity."
+        "detail": "At JNPR, R&D and sales efficiency can move faster than pricing; the current 7.6% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $470M, or 0.9x EBITDA. For Juniper Networks, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Seat expansion stalls",
         "severity": "Medium",
-        "detail": "High multiples assume durable growth.",
-        "watch": "Forward ARR and margin estimates."
+        "detail": "For Juniper Networks, A slowdown in seat or usage growth would leave the subscription model with less expansion revenue and a higher cost of acquisition. The current revenue base is $5.2B.",
+        "watch": "JNPR: Net revenue retention, billings and customer count."
       }
     ],
     "watchlist": [
       {
-        "title": "Final reported figures",
-        "detail": "The statements are the last available SEC filings and will not refresh."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 0.1% historical CAGR and the current consensus."
       },
       {
-        "title": "Transaction terms",
-        "detail": "Final consideration: $40.00 per share in cash."
+        "title": "Margin evidence",
+        "detail": "Track the 7.6% operating margin and retention and sales efficiency."
       },
       {
-        "title": "Successor exposure",
-        "detail": "The business now sits inside Hewlett Packard Enterprise; its results may be disclosed only at the parent level."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $674.6M and net debt/EBITDA of 0.9x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "Juniper Networks is an archived Software company with $5.2B of final revenue, a 7.6% operating margin and a 13.0% free-cash-flow margin. The Hewlett Packard Enterprise transaction valued the equity at $40.00 per share in cash.",
-      "There is no current price, target or rating to update. The archived factor scores are a historical description of the business at the point of the transaction.",
-      "On the scorecard, the composite is 38/100. The spread between cash generation and valuation is the useful part; the average hides it."
+      "Juniper Networks combines -2.6% revenue growth, 7.6% operating margin and $674.6M of free cash flow. Juniper Networks: The evidence supports a profitable business at a 25.4x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "For Juniper Networks, the next evidence is the next filing. For Juniper Networks, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "What did the final financial record show?",
-      "What did the acquirer pay for?",
-      "Which figures will never update?"
+      "JNPR: does -2.6% growth persist after the latest quarter?",
+      "What happens to the 7.6% margin if R&D and sales efficiency rises?",
+      "JNPR: what does the 25.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

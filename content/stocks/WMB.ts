@@ -10,7 +10,7 @@ export const WMB: StockStory = {
     "Q2 FY26 revenue was $3.4B at a 35.0% operating margin, up from 28.0% a year earlier even as the top line was flat.",
     "The Transmission Power Gulf segment was 36.3% of FY2025 revenue and the marketing business 40.6%, so fee-based and commodity-exposed revenue sit side by side.",
     "Trailing free cash flow is negative $108M; capex rose to $4.9B in FY2025, and net debt is $28.4B, or 4.1x EBITDA.",
-    "At {{pe}} earnings and {{evEbitda}} EV/EBITDA, the shares carry the highest multiple in the energy peer group on a 30.2% operating margin."
+    "At 27.5x earnings and 16.2x EV/EBITDA, the shares carry the highest multiple in the energy peer group on a 30.2% operating margin."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000006/wmb-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000107263&type=&dateb=&owner=include&count=40",
@@ -18,7 +18,7 @@ export const WMB: StockStory = {
     "paragraphs": [
       "Williams collected $3.4B of revenue in the second quarter of fiscal 2026 and turned 35.0% of it into operating profit, with $0.68 of EPS. Revenue was flat against the same quarter a year earlier, but the margin was seven points higher, which is the signature of a midstream business: the fee-based pipeline profit did not move, while the commodity-exposed marketing revenue shrank. The quarter shows the toll model working through a softer commodity price.",
       "The core asset is a contracted pipeline network. A shipper pays a reservation charge for capacity whether or not it moves a molecule, and the pipeline's cost base is mostly fixed steel, compression and maintenance. Gathering and processing add a fee per unit of gas handled; the NGL and marketing businesses take ownership of the commodity and are the reason revenue and margin can move in opposite directions. Contract length and counterparty credit decide how much of the EBITDA is bond-like.",
-      "The valuation is a duration bet. Williams trades at {{price}}, a {{marketCap}} market value, or {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA, against 14.3x and 6.0x for the energy peer group and 15.9x for ExxonMobil. The premium is not irrational for a contracted cash flow, but it depends on how much of the EBITDA is fee-based and for how long. The 3.3% dividend and 4.1x leverage make the answer the main risk."
+      "The valuation is a duration bet. Williams trades at $67.66, a $84.6B market value, or 27.5x trailing earnings and 16.2x EV/EBITDA, against 14.3x and 6.0x for the energy peer group and 15.9x for ExxonMobil. The premium is not irrational for a contracted cash flow, but it depends on how much of the EBITDA is fee-based and for how long. The 3.3% dividend and 4.1x leverage make the answer the main risk."
     ],
     "quote": "A pipeline reservation charge is a toll on a molecule, and Williams is paid whether the molecule moves or not."
   },
@@ -85,7 +85,7 @@ export const WMB: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Williams trades at {{price}}, a {{marketCap}} market value, or {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA. The energy peer medians are 14.3x and 6.0x, so the premium is about 13 turns on earnings and ten on EBITDA. EV/Sales is 7.2x. P/FCF is not meaningful because free cash flow is negative, and the free-cash-flow yield of -0.1% is a capex artefact rather than a valuation signal.",
+      "Williams trades at $67.66, a $84.6B market value, or 27.5x trailing earnings and 16.2x EV/EBITDA. The energy peer medians are 14.3x and 6.0x, so the premium is about 13 turns on earnings and ten on EBITDA. EV/Sales is 7.2x. P/FCF is not meaningful because free cash flow is negative, and the free-cash-flow yield of -0.1% is a capex artefact rather than a valuation signal.",
       "The premium is a claim about contract duration. A pipeline with ten-year reservation charges deserves a higher multiple than an upstream producer selling at spot, because its cash flow is less sensitive to the commodity. The problem is that the market is applying that multiple to a group where 40.6% of FY2025 revenue came from gas and NGL marketing, the most commodity-exposed segment. ExxonMobil trades at 7.8x EBITDA and EOG at 5.0x, both exposed to the same hydrocarbon prices. The consolidated number therefore overstates the contracted share.",
       "What would justify the multiple is disclosure that most EBITDA is fee-based and contracted for a decade, plus project returns above the cost of capital. What would break it is a rate case that lowers the allowed return, a large contract renewal at a weaker rate, or a leverage ratio that stays above 4x while capex keeps rising. The 3.3% dividend is covered by operating cash flow but not by free cash flow."
     ]
@@ -159,5 +159,97 @@ export const WMB: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for The Williams Companies is 3 companies in Oil & Gas Midstream. For The Williams Companies, median peer revenue growth was 27.9%, operating margin 27.5% and return on invested capital 9.9%. The Williams Companies grew 10.1% and earned 30.2%, a 2.7% margin gap to that peer median.",
+      "The Williams Companies's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For The Williams Companies, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 19.8x trailing earnings and 10.9x EV/EBITDA; The Williams Companies trades at 27.5x and 16.2x. For The Williams Companies, the competitive test is whether production, realised price and differentials can keep the 30.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "WMB grew 10.1% against a 27.9% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "WMB earned 30.2% against a 27.5% median peer margin and 9.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For The Williams Companies, the industry is commodity prices, OPEC supply and global demand; the evidence is realised price and cash cost."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Gas NGL Marketing Services is the growth engine",
+      "thesis": "Revenue compounded at 8.2% from the first to the latest fiscal year, with Gas NGL Marketing Services at 40.6% of revenue. The current-year consensus expects 4.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "WMB revenue CAGR: 8.2%.",
+        "WMB latest quarter growth: +0.0%.",
+        "Current-year consensus growth: 4.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "30.2% operating margin is the test",
+      "thesis": "The operating margin is 30.2% against a 27.5% peer median. Return on invested capital was 8.5% versus 9.9% for peers. For The Williams Companies, the margin test is realised price and cash cost.",
+      "evidence": [
+        "WMB operating margin: 30.2%.",
+        "WMB ROIC: 8.5%.",
+        "WMB peer median operating margin: 27.5%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-0.7% free-cash-flow margin funds the debate",
+      "thesis": "For The Williams Companies, free cash flow was -$108M on $15.4B of revenue, a -0.7% margin. At 16.2x EV/EBITDA versus a five-year median of 14.3x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "evidence": [
+        "WMB free cash flow: -$108M.",
+        "WMB net debt / EBITDA: 4.1x.",
+        "Five-year P/E median: 28.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +13.5% over the past year and +13.6% year to date, ending at $67.66. That is 43.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -57.3%.",
+      "The price is 2.2% above its 50-day average and 65.2% above its 200-day average. For The Williams Companies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "WMB 1Y +13.5%; YTD +13.6%; five-year cumulative +216.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $66.20; 200-day average $40.96."
+      },
+      {
+        "title": "Risk",
+        "detail": "WMB maximum drawdown -57.3%; 52-week range $58.09 to $80.08; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is The Williams Companies's growth engine durable?",
+      "answer": "Revenue compounded at 8.2% from the first to the latest fiscal year, and the latest quarter grew 0.0%. The current-year consensus looks for 4.7% revenue growth and $2.40 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Williams Companies can keep growing production, realised price and differentials after the latest reported period."
+    },
+    {
+      "question": "Can the 30.2% operating margin hold?",
+      "answer": "The operating margin is 2.7% above the 27.5% peer median. Return on invested capital was 8.5%, against a 9.9% peer median. For The Williams Companies, the margin test is realised price and cash cost, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 16.2x EV/EBITDA, versus a five-year median of 14.3x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For The Williams Companies, the FCF yield is -0.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -86,7 +86,7 @@ export const AXON: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The {{marketCap}} market value at {{price}} puts Axon on {{pe}} trailing earnings, {{evEbitda}} EV/EBITDA and 307.6x free cash flow, a 0.3% cash yield. The peer median is 29.6x earnings, so the premium is more than three times the median. On sales the multiple is 7.6x, which is high for a hardware business but not for one with a 43.3% software mix. The shares are 41.7% lower over a year and still carry that multiple, which tells you how high the starting point was.",
+      "The $29.8B market value at $366.46 puts Axon on 115.4x trailing earnings, 162.7x EV/EBITDA and 307.6x free cash flow, a 0.3% cash yield. The peer median is 29.6x earnings, so the premium is more than three times the median. On sales the multiple is 7.6x, which is high for a hardware business but not for one with a 43.3% software mix. The shares are 41.7% lower over a year and still carry that multiple, which tells you how high the starting point was.",
       "Forward estimates put FY2026 EPS of $7.11 on about 43x and FY2027 EPS of $9.44 on about 32x. The multiple compresses quickly if the estimates are met, but it never reaches the peer median. That is appropriate only if the operating margin expands materially. A 2.0% operating margin on 33.6% revenue growth is not a software economics story yet; it is a hardware and services business with a software valuation.",
       "The 52-week range of $290 to $665 shows how far the multiple has fallen. The case for the multiple rests on evidence that the operating margin can reach the high single digits without slower revenue growth. What would break it is another year of 2% margin and negative quarterly free cash flow. The analyst target range of $380 to $700 shows the market has not given up on the first outcome."
     ]
@@ -160,5 +160,97 @@ export const AXON: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Axon Enterprise is 6 companies in Aerospace & Defense. For Axon Enterprise, median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. Axon Enterprise grew 33.6% and earned 2.0%, a -9.8% margin gap to that peer median.",
+      "Axon Enterprise's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Axon Enterprise, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.0x trailing earnings and 18.5x EV/EBITDA; Axon Enterprise trades at 115.4x and 162.7x. For Axon Enterprise, the competitive test is whether backlog, price and utilisation can keep the 2.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AXON grew 33.6% against a 19.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AXON earned 2.0% against a 11.8% median peer margin and 18.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Axon Enterprise, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Connected Devices is the growth engine",
+      "thesis": "Revenue compounded at 31.0% from the first to the latest fiscal year, with Connected Devices at 56.7% of revenue. The current-year consensus expects 30.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "AXON revenue CAGR: 31.0%.",
+        "AXON latest quarter growth: +27.8%.",
+        "Current-year consensus growth: 30.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "2.0% operating margin is the test",
+      "thesis": "The operating margin is 2.0% against a 11.8% peer median. Return on invested capital was 1.0% versus 18.9% for peers. For Axon Enterprise, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "AXON operating margin: 2.0%.",
+        "AXON ROIC: 1.0%.",
+        "AXON peer median operating margin: 11.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "2.4% free-cash-flow margin funds the debate",
+      "thesis": "For Axon Enterprise, free cash flow was $80.9M on $3.4B of revenue, a 2.4% margin. At 162.7x EV/EBITDA versus a five-year median of 385.5x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "AXON free cash flow: $80.9M.",
+        "AXON net debt / EBITDA: 6.4x.",
+        "Five-year P/E median: 233.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -31.3% over the past year and -35.0% year to date, ending at $366.46. That is 20.5% of the 52-week range. Axon sells a device once and a subscription for years: The largest peak-to-trough drawdown in the available year was -62.8%.",
+      "The price is -35.5% below its 50-day average and 20.4% above its 200-day average. For Axon Enterprise, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AXON 1Y -31.3%; YTD -35.0%; five-year cumulative +122.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $568.20; 200-day average $304.38."
+      },
+      {
+        "title": "Risk",
+        "detail": "AXON maximum drawdown -62.8%; 52-week range $289.69 to $665.07; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Axon Enterprise's growth engine durable?",
+      "answer": "Revenue compounded at 31.0% from the first to the latest fiscal year, and the latest quarter grew 27.8%. The current-year consensus looks for 30.4% revenue growth and $7.11 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Axon Enterprise can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 2.0% operating margin hold?",
+      "answer": "The operating margin is -9.8% below the 11.8% peer median. Return on invested capital was 1.0%, against a 18.9% peer median. For Axon Enterprise, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 162.7x EV/EBITDA, versus a five-year median of 385.5x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Axon Enterprise, the FCF yield is 0.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const ACHC: StockStory = {
   "ticker": "ACHC",
-  "kicker": "Healthcare Services & Devices · Medical Care Facilities",
-  "title": "Acadia Healthcare Company: A behavioral-health operator whose growth comes from beds",
-  "dek": "Acadia Healthcare Company's revenue rose 4.5% to $3.4B, at a -31.7% operating margin. The key risk is labor shortages and reimbursement pressure.",
-  "readingMinutes": 10,
+  "kicker": "Medical Care Facilities",
+  "title": "Acadia Healthcare Company: Growth comes from beds",
+  "dek": "$3.4B of revenue, 4.5% growth, -31.7% operating margin. Acadia is a behavioral-health operator whose growth comes from beds, acquisitions and payer mix rather than from a single blockbuster product.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $3.4B, +4.5% year over year.",
-    "Profitability: -31.7% operating margin and -33.1% net margin.",
-    "Cash: -$23.9M free cash flow, a -0.7% margin, against $2.2B of net debt.",
-    "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
+    "ACHC growth: revenue +4.5% to $3.4B, with a 8.2% multi-year CAGR.",
+    "ACHC profitability: operating margin -31.7%, -19.5% ROIC and -55.8% ROE.",
+    "ACHC cash: -$23.9M of free cash flow and $2.2B of net debt.",
+    "ACHC valuation: P/E not meaningful and EV/EBITDA not meaningful against 11.1x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1520697/000119312526078266/achc-20251231.htm",
   "irUrl": "https://www.acadiahealthcare.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Acadia Healthcare Company's growth engine durable?",
+      "answer": "Revenue compounded at 8.2% from the first to the latest fiscal year, and the latest quarter grew 5.1%. The current-year consensus looks for 4.2% revenue growth and $1.74 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is occupancy and rate improvement at acquired facilities, plus evidence that labor cost per patient is stabilizing."
+    },
+    {
+      "question": "Can the -31.7% operating margin hold?",
+      "answer": "The operating margin is -46.6% below the 15.0% peer median. Return on invested capital was -19.5%, against a 16.2% peer median. For Acadia Healthcare Company, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Acadia Healthcare Company, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Acadia Healthcare Company is 3 companies in Medical Care Facilities. Acadia Healthcare Company: Median peer revenue growth was 6.4%, operating margin 15.0% and return on invested capital 16.2%. Acadia Healthcare Company grew 4.5% and earned -31.7%, a -46.6% margin gap to that peer median.",
+      "The moat is local facility density and referral relationships; behavioral health is hard to replicate because licensure, staffing and community trust take years. For Acadia Healthcare Company, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 15.1x trailing earnings and 11.1x EV/EBITDA; Acadia Healthcare Company trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -31.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ACHC grew 4.5% against a 6.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ACHC earned -31.7% against a 15.0% median peer margin and 16.2% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "The moat is local facility density and referral relationships; behavioral health is hard to replicate because licensure, staffing and community trust take years."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "United States Facilities is the growth engine",
+      "thesis": "Revenue compounded at 8.2% from the first to the latest fiscal year, with United States Facilities at 100.0% of revenue. The current-year consensus expects 4.2% growth, a third-party estimate that assumes occupancy and rate improvement at acquired facilities, plus evidence that labor cost per patient is stabilizing.",
+      "evidence": [
+        "ACHC revenue CAGR: 8.2%.",
+        "ACHC latest quarter growth: +5.1%.",
+        "Current-year consensus growth: 4.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-31.7% operating margin is the test",
+      "thesis": "The operating margin is -31.7% against a 15.0% peer median. Return on invested capital was -19.5% versus 16.2% for peers. The moat is local facility density and referral relationships; behavioral health is hard to replicate because licensure, staffing and community trust take years.",
+      "evidence": [
+        "ACHC operating margin: -31.7%.",
+        "ACHC ROIC: -19.5%.",
+        "ACHC peer median operating margin: 15.0%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-0.7% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was -$23.9M on $3.4B of revenue, a -0.7% margin. At not available EV/EBITDA versus a five-year median of 21.0x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "ACHC free cash flow: -$23.9M.",
+        "ACHC net debt / EBITDA: not available.",
+        "Five-year P/E median: 22.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +109.3% over the past year and +146.7% year to date, ending at $35.25. That is 84.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -86.5%.",
+      "The price is 46.1% above its 50-day average and -32.3% below its 200-day average. For Acadia Healthcare Company, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ACHC 1Y +109.3%; YTD +146.7%; five-year cumulative -34.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $24.12; 200-day average $52.05."
+      },
+      {
+        "title": "Risk",
+        "detail": "ACHC maximum drawdown -86.5%; 52-week range $11.43 to $39.70; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Acadia Healthcare Company's revenue rose 4.5% to $3.4B at a -31.7% operating margin, burning $23.9M of cash. The latest quarter (Q3 FY26) grew 5.1%. The consensus estimate and the current multiple frame the near-term debate.",
-      "United States Facilities is the whole revenue base. The upside is occupancy and rate improvement at acquired facilities, plus evidence that labor cost per patient is stabilizing. What would break it is labor shortages and reimbursement pressure.",
-      "At $35.25, the equity is worth $3.3B, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 84% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "Acadia is a behavioral-health operator whose growth comes from beds, acquisitions and payer mix rather than from a single blockbuster product. Revenue was $3.4B, +4.5% year over year, at a -31.7% operating margin and $23.9M of cash burn. The latest quarter (Q3 FY26) grew 5.1%.",
+      "United States Facilities at 100.0%. The operating margin is -31.7% against a 15.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $35.25, the equity is worth $3.3B. For Acadia Healthcare Company, there is no meaningful earnings multiple on the current data. The EBITDA multiple assumes the acquisition pipeline keeps adding beds at similar returns while leverage comes down."
     ],
-    "quote": "Acadia is a behavioral-health operator whose growth comes from beds, acquisitions and payer mix rather than from a single blockbuster product."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Acadia Healthcare Company, Inc. provides behavioral healthcare services in the United States and Puerto Rico.",
-      "Acadia Healthcare Company does not report a product gross margin; operating costs sit inside the operating line, leaving a -31.7% operating margin. That is 46.6 points below the peer median of 15.0%.",
-      "Capex is 16.8% of revenue, so the business is capital-hungry. Net debt is $2.2B. Return on invested capital was -19.5%. That is 35.7 points below the peer median of 16.2%."
+      "Acadia Healthcare Company, Inc. provides behavioral healthcare services in the United States and Puerto Rico. The reported mix is United States Facilities at 100.0%. ",
+      "For Acadia Healthcare Company, the revenue engine is launch uptake, price and patient access. At ACHC, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. The operating margin was -31.7%. United States Facilities is the largest segment at 100.0% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "United States Facilities is the consolidated business at 100.0% of revenue."
+        "detail": "United States Facilities at 100.0%. Acadia Healthcare Company: The largest segment is 100.0% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Operating margin -31.7%. Operating costs are the main cost line, so the margin depends on spreading the cost base over more revenue."
+        "detail": "ACHC operating margin -31.7%; R&D, manufacturing and commercial spend are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 16.8% of revenue; $2.2B of net debt; ROIC -19.5%."
+        "detail": "ACHC capex was 16.8% of revenue; $2.2B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Revenue is converted into profit after operating costs; the mix between recurring and transactional revenue decides how much of the margin is repeatable. The moat is local facility density and referral relationships; behavioral health is hard to replicate because licensure, staffing and community trust take years.",
-      "The operating margin is -31.7%, 46.6 points below the peer median of 15.0%. The shape of the incremental margin will decide whether growth creates value."
+      "The mix is United States Facilities at 100.0%. At ACHC, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Operating margin was -31.7%.",
+      "The moat is local facility density and referral relationships; behavioral health is hard to replicate because licensure, staffing and community trust take years. Acadia Healthcare Company: Return on invested capital was -19.5%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 8.2% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 5.1% year over year. The current-year consensus looks for $3.5B of revenue and $1.74 of EPS.",
-      "The next leg depends on occupancy and rate improvement at acquired facilities, plus evidence that labor cost per patient is stabilizing. For Acadia Healthcare Company, the quality of growth depends on how much comes from volume, price and acquisitions rather than from buying revenue."
+      "Revenue compounded at 8.2% from the first to the latest fiscal year for Acadia Healthcare Company. The latest quarter (Q3 FY26) grew 5.1%. The current-year consensus looks for 4.2% revenue growth and $1.74 of EPS.",
+      "United States Facilities is 100.0% of revenue and the largest source of incremental growth. The next catalyst is occupancy and rate improvement at acquired facilities, plus evidence that labor cost per patient is stabilizing.",
+      "The next evidence is the reported revenue run rate of $3.4B against the 8.2% historical CAGR and the +109.3% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Utilization",
-        "detail": "Patient volumes and procedures drive revenue before price. Revenue growth is 4.5%."
+        "title": "Base",
+        "detail": "Revenue $3.4B and 4.5% TTM growth."
       },
       {
-        "title": "Reimbursement",
-        "detail": "Coverage and rate updates determine revenue per patient. The operating margin is -31.7%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +5.1%."
       },
       {
-        "title": "Capacity and mix",
-        "detail": "Beds, clinicians and service mix determine how much volume can be converted into margin. Return on invested capital is -19.5%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 4.2%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 3.5% in FY2018 to -32.2% in FY2025. The trailing operating margin is -31.7%, the net margin is -33.1%, and diluted EPS is -$12.43.",
-      "With both returns below zero, the thesis depends on reaching profitability, not on financial engineering. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $1.9B in FY2018 to $3.3B in FY2025. The operating margin contracted from 3.5% to -32.2%. The latest quarter (Q3 FY26) grew 5.1% and earned 6.3%.",
+      "Net margin was -33.1%, and diluted EPS was -$12.43, -1153.4% year over year. Acadia Healthcare Company: Stock-based compensation was 1.0% of revenue, part of the gap between operating and free cash flow. ACHC cash conversion was 0.1%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $3.4B and the latest quarter grew 5.1%; the operating margin of -31.7% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $3.4B and 4.5% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating -31.7%, net -33.1%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE -55.8% and ROIC -19.5%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF was -$23.9M, or -0.7% of revenue. Capex absorbed 16.8% of revenue, which is a meaningful claim on cash. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
-      "Net debt is $2.2B. Interest cover is -7.1x. The test is whether that cash is reinvested at a return above the cost of capital. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
+      "Acadia Healthcare Company generated -$23.9M, a -0.7% margin. Capital expenditure was $571.8M, or 17.3% of revenue. Operating cash flow covered -12.0% of net income, which is the first test of earnings quality.",
+      "Net debt is $2.2B. Interest cover was -7.1x. Acadia Healthcare Company bought back 1.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is cash runway and milestone payments: the -0.7% FCF margin and $2.2B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "ACHC FCF -$23.9M and FCF margin -0.7%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "ACHC $2.2B of net debt; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "ACHC capex $571.8M; buybacks $50M; dividends $3.9M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $35.25, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a -0.7% free-cash-flow yield. The valuation debate is about durability, not the next quarter.",
-      "The EBITDA multiple assumes the acquisition pipeline keeps adding beds at similar returns while leverage comes down. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 15.1x and 11.1x. The five-year P/E range is 8.4x to 296.1x, with a median of 22.5x. ",
+      "On the current-year consensus EPS of $1.74, the shares trade at 20.2x, which is a third-party estimate rather than a company forecast. The EBITDA multiple assumes the acquisition pipeline keeps adding beds at similar returns while leverage comes down. Acadia Healthcare Company: The FCF yield is -0.7% and the earnings yield is not meaningful."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "ACHC P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 1.6x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 22.5x; EV/EBITDA median 21.0x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield -0.7%; forward P/E 20.2x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $39.07, 10.8% above the latest close. The range runs from $19.00 to $46.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $3.5B of revenue and $1.74 of EPS. EPS estimates are up 12.2% over 30 days and up 12.2% over 90 days. That implies 1.2% growth from the trailing base."
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $39.07, with a range of $19.00 to $46.00. That is the third-party view for Acadia Healthcare Company dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $3.5B of revenue and $1.74 of EPS, implying 4.2% revenue growth. The next fiscal year is $3.7B and $2.03. EPS estimates are +12.2% over 30 days and +12.2% over 90 days.",
+      "Acadia Healthcare Company: The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and -0.7% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "ACHC target range $19.00 to $46.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "ACHC 30-day EPS revision +12.2%; 90-day +12.2%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "14 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is occupancy and rate improvement at acquired facilities, plus evidence that labor cost per patient is stabilizing versus labor shortages and reimbursement pressure.",
+    "intro": "Acadia Healthcare Company's thesis is exposed to clinical readouts, regulatory approval and payer access. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
-        "title": "Labor shortages and reimbursement pressure",
+        "title": "Labor shortages and reimbursement pressure can",
         "severity": "High",
         "detail": "Labor shortages and reimbursement pressure can leave new beds understaffed and underpaid.",
-        "watch": "Payer mix and rate updates."
+        "watch": "The next catalyst is occupancy and rate improvement at acquired facilities, plus evidence that labor cost per patient is stabilizing."
       },
       {
-        "title": "Labor costs",
-        "severity": "High",
-        "detail": "Nursing and clinician shortages can raise wages and contract labor.",
-        "watch": "Salaries, benefits and contract labor."
-      },
-      {
-        "title": "Regulation",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Coverage rules, licensure and billing audits can change the model.",
-        "watch": "Regulatory and compliance actions."
+        "detail": "For Acadia Healthcare Company, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the -0.7% FCF yield and the peer multiple spread for ACHC."
       },
       {
-        "title": "Volume and capacity",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Capacity constraints can cap growth even when demand is strong.",
-        "watch": "Admissions, occupancy and bed additions."
+        "detail": "At ACHC, R&D, manufacturing and commercial spend can move faster than pricing; the current -31.7% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $2.2B. For Acadia Healthcare Company, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Clinical or regulatory failure",
         "severity": "Medium",
-        "detail": "Multiples can compress when reimbursement or labor trends worsen.",
-        "watch": "EBITDA margin and forward guidance."
+        "detail": "For Acadia Healthcare Company, A trial miss or a regulatory delay can remove a large part of the pipeline value and the launch case. The current revenue base is $3.4B.",
+        "watch": "ACHC: Trial endpoints, regulatory filings and label breadth."
       }
     ],
     "watchlist": [
       {
-        "title": "Payer mix",
-        "detail": "A shift toward lower-paying payers changes revenue per patient."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 8.2% historical CAGR and the current consensus."
       },
       {
-        "title": "Labor cost per visit",
-        "detail": "Wage inflation is the largest controllable margin variable."
+        "title": "Margin evidence",
+        "detail": "Track the -31.7% operating margin and launch curve versus R&D and SG&A."
       },
       {
-        "title": "Volume growth",
-        "detail": "Admissions and procedures show whether demand is translating into revenue."
+        "title": "Cash evidence",
+        "detail": "Track FCF of -$23.9M and net debt/EBITDA of not available."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of -31.7% margins. The weak link is profitability.",
-      "What would change the view is return on invested capital rising above -17.5%, not a single quarter. The key exposure is labor shortages and reimbursement pressure.",
-      "The scorecard averages 38/100, but the dispersion matters more: valuation is 100/100 and profitability is 6/100."
+      "Acadia Healthcare Company combines 4.5% revenue growth, -31.7% operating margin and -$23.9M of free cash flow. For ACHC, the evidence supports a pre-profit business with no meaningful EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "The catalyst to watch is occupancy and rate improvement at acquired facilities, plus evidence that labor cost per patient is stabilizing. The EBITDA multiple assumes the acquisition pipeline keeps adding beds at similar returns while leverage comes down. For Acadia Healthcare Company, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much of growth is volume versus rate?",
-      "What happens if reimbursement is cut?",
-      "How dependent is the model on labor supply?",
-      "What does a higher-acuity mix do to margins?"
+      "ACHC: does 4.5% growth persist after the latest quarter?",
+      "What happens to the -31.7% margin if R&D, manufacturing and commercial spend rises?",
+      "ACHC: what does the not available EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

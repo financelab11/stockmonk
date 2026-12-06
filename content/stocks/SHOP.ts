@@ -161,5 +161,97 @@ export const SHOP: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Shopify is 6 companies in Software - Application. For Shopify, median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. Shopify grew 32.5% and earned 14.6%, a -13.6% margin gap to that peer median.",
+      "Shopify's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Shopify, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; Shopify trades at 77.8x and 76.4x. For Shopify, the competitive test is whether seats, usage and renewals can keep the 14.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "SHOP grew 32.5% against a 15.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "SHOP earned 14.6% against a 28.2% median peer margin and 15.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Shopify, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "40.4% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 40.4% from the first to the latest fiscal year. The current-year consensus expects 32.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "SHOP revenue CAGR: 40.4%.",
+        "SHOP latest quarter growth: +31.6%.",
+        "Current-year consensus growth: 32.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "14.6% operating margin is the test",
+      "thesis": "The operating margin is 14.6% against a 28.2% peer median. Return on invested capital was 12.8% versus 15.5% for peers. For Shopify, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "SHOP operating margin: 14.6%.",
+        "SHOP ROIC: 12.8%.",
+        "SHOP peer median operating margin: 28.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "18.8% free-cash-flow margin funds the debate",
+      "thesis": "For Shopify, free cash flow was $2.7B on $14.2B of revenue, a 18.8% margin. At 76.4x EV/EBITDA versus a five-year median of 83.9x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "SHOP free cash flow: $2.7B.",
+        "SHOP net debt / EBITDA: -2.5x.",
+        "Five-year P/E median: 70.1x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -8.3% over the past year and -12.9% year to date, ending at $136.86. That is 49.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -71.9%.",
+      "The price is 1.8% above its 50-day average and 38.8% above its 200-day average. For Shopify, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "SHOP 1Y -8.3%; YTD -12.9%; five-year cumulative -6.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $134.39; 200-day average $98.63."
+      },
+      {
+        "title": "Risk",
+        "detail": "SHOP maximum drawdown -71.9%; 52-week range $94.00 to $180.88; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Shopify's growth engine durable?",
+      "answer": "Revenue compounded at 40.4% from the first to the latest fiscal year, and the latest quarter grew 31.6%. The current-year consensus looks for 32.5% revenue growth and $1.90 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Shopify can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 14.6% operating margin hold?",
+      "answer": "The operating margin is -13.6% below the 28.2% peer median. Return on invested capital was 12.8%, against a 15.5% peer median. For Shopify, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 76.4x EV/EBITDA, versus a five-year median of 83.9x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Shopify, the FCF yield is 1.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

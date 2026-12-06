@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const AKAM: StockStory = {
   "ticker": "AKAM",
-  "kicker": "Internet Platforms · Software - Infrastructure",
-  "title": "Akamai Technologies: Evolving from a content-delivery network into security and cloud computing",
-  "dek": "Akamai Technologies' revenue rose 6.2% to $4.4B, at a 9.1% operating margin. The key risk is cloudflare and hyperscaler edge offerings.",
-  "readingMinutes": 10,
+  "kicker": "Software - Infrastructure",
+  "title": "Akamai Technologies: The mix shift matters more than the legacy CDN business",
+  "dek": "$4.4B of revenue, 6.2% growth, 9.1% operating margin. Akamai is evolving from a content-delivery network into security and cloud computing, so the mix shift matters more than the legacy CDN business.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $4.4B, +6.2% year over year.",
-    "Profitability: 9.1% operating margin and 8.8% net margin.",
-    "Cash: $545.2M free cash flow, a 12.4% margin, against $4.2B of net cash.",
-    "Valuation: 35.0x trailing earnings and 8.2x EV/EBITDA."
+    "AKAM growth: revenue +6.2% to $4.4B, with a 6.5% multi-year CAGR.",
+    "AKAM profitability: operating margin 9.1%, 6.1% ROIC and 7.5% ROE.",
+    "AKAM cash: $545.2M of free cash flow and $4.2B of net cash.",
+    "AKAM valuation: P/E 35.0x and EV/EBITDA 8.2x against 33.8x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1086222/000108622226000022/akam-20251231.htm",
   "irUrl": "https://www.akamai.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Akamai Technologies's growth engine durable?",
+      "answer": "Revenue compounded at 6.5% from the first to the latest fiscal year, and the latest quarter grew 6.4%. The current-year consensus looks for 5.9% revenue growth and $6.55 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is security and compute revenue growth as a share of the total."
+    },
+    {
+      "question": "Can the 9.1% operating margin hold?",
+      "answer": "The operating margin is -11.2% below the 20.3% peer median. Return on invested capital was 6.1%, against a 13.0% peer median. For Akamai Technologies, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 8.2x EV/EBITDA, versus a five-year median of 9.9x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Akamai Technologies: The FCF yield is 4.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Akamai Technologies is 6 companies in Software - Infrastructure. Akamai Technologies: Median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. Akamai Technologies grew 6.2% and earned 9.1%, a -11.2% margin gap to that peer median.",
+      "The moat is a globally distributed edge network and long-standing relationships with large content and enterprise customers. For Akamai Technologies, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; Akamai Technologies trades at 35.0x and 8.2x. The competitive test is whether seats, usage and renewals can keep the 9.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "AKAM grew 6.2% against a 24.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "AKAM earned 9.1% against a 20.3% median peer margin and 13.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "The moat is a globally distributed edge network and long-standing relationships with large content and enterprise customers."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "6.5% revenue CAGR is the base",
+      "thesis": "Akamai Technologies: Revenue compounded at 6.5% from the first to the latest fiscal year. The current-year consensus expects 5.9% growth, a third-party estimate that assumes security and compute revenue growth as a share of the total.",
+      "evidence": [
+        "AKAM revenue CAGR: 6.5%.",
+        "AKAM latest quarter growth: +6.4%.",
+        "Current-year consensus growth: 5.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "9.1% operating margin is the test",
+      "thesis": "The operating margin is 9.1% against a 20.3% peer median. Return on invested capital was 6.1% versus 13.0% for peers. The moat is a globally distributed edge network and long-standing relationships with large content and enterprise customers.",
+      "evidence": [
+        "AKAM operating margin: 9.1%.",
+        "AKAM ROIC: 6.1%.",
+        "AKAM peer median operating margin: 20.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "12.4% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $545.2M on $4.4B of revenue, a 12.4% margin. At 8.2x EV/EBITDA versus a five-year median of 9.9x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "AKAM free cash flow: $545.2M.",
+        "AKAM net debt / EBITDA: -3.7x.",
+        "Five-year P/E median: 26.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +7.3% over the past year and +10.6% year to date, ending at $94.10. That is 19.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -45.0%.",
+      "The price is -1.2% below its 50-day average and -5.5% below its 200-day average. For Akamai Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "AKAM 1Y +7.3%; YTD +10.6%; five-year cumulative -13.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $95.20; 200-day average $99.55."
+      },
+      {
+        "title": "Risk",
+        "detail": "AKAM maximum drawdown -45.0%; 52-week range $77.37 to $165.45; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Akamai Technologies' revenue rose 6.2% to $4.4B at a 9.1% operating margin, generating $545.2M of free cash flow. The latest quarter (Q3 FY26) grew 6.4%.",
-      "Revenue is reported as one consolidated line. The US is the largest geography at 50.8% of revenue. The near-term driver is security and compute revenue growth as a share of the total. The risk is cloudflare and hyperscaler edge offerings.",
-      "At $94.10, the equity is worth $13.6B, or 35.0x trailing earnings and 8.2x EV/EBITDA. The earnings multiple is 14.6% above the 30.5x peer median. The stock is 19% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "Akamai is evolving from a content-delivery network into security and cloud computing, so the mix shift matters more than the legacy CDN business. Revenue was $4.4B, +6.2% year over year, at a 9.1% operating margin and $545.2M of free cash flow. The latest quarter (Q3 FY26) grew 6.4%.",
+      "Akamai Technologies reports a single consolidated revenue line. The US is 50.8% of revenue. The operating margin is 9.1% against a 20.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $94.10, the equity is worth $13.6B. 35.0x trailing earnings and 8.2x EV/EBITDA compare with peer medians of 91.0x and 33.8x. The multiple is a low-growth infrastructure multiple; a faster security mix would justify a higher one."
     ],
-    "quote": "Akamai is evolving from a content-delivery network into security and cloud computing, so the mix shift matters more than the legacy CDN business."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Akamai Technologies, Inc. engages in the provision of security, delivery, and cloud computing solutions in the United States and internationally.",
-      "Akamai Technologies earned a 56.4% gross margin, and fulfillment, incentives and technology absorbed 47.3% of revenue, leaving a 9.1% operating margin. That is 3.1 points below the peer median of 12.2%.",
-      "Capital spending runs at 11.6% of revenue, which is a meaningful claim on cash flow. The balance sheet carries $4.2B of net cash. Return on invested capital was 6.1%. That is 12.7 points below the peer median of 18.8%."
+      "Akamai Technologies, Inc. engages in the provision of security, delivery, and cloud computing solutions in the United States and internationally. Akamai Technologies reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, United States is 50.8% and Non-US is 49.2%.",
+      "For Akamai Technologies, the revenue engine is subscription renewals and expansion. At AKAM, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. Gross margin was 56.4% and operating margin 9.1%. Without a segment split at Akamai Technologies, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "Akamai Technologies reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 56.4%, operating margin 9.1%. Fulfillment, incentives and technology are the bridge between the two."
+        "detail": "AKAM operating margin 9.1%; R&D and sales efficiency are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 11.6% of revenue; $4.2B of net cash; ROIC 6.1%."
+        "detail": "AKAM capex was 11.6% of revenue; $4.2B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "User growth, transaction volume and take rate drive revenue. The moat is a globally distributed edge network and long-standing relationships with large content and enterprise customers.",
-      "The operating margin is 9.1%, 3.1 points below the peer median of 12.2%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "For Akamai Technologies, the mix is one consolidated revenue line. At AKAM, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 56.4%, leaving 9.1% at the operating line.",
+      "The moat is a globally distributed edge network and long-standing relationships with large content and enterprise customers. Akamai Technologies: Return on invested capital was 6.1%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 6.5% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 6.4% year over year. The current-year consensus looks for $4.5B of revenue and $6.55 of EPS.",
-      "The next leg depends on security and compute revenue growth as a share of the total. For Akamai Technologies, user growth is only worth paying for if take rate and contribution margin hold."
+      "Revenue compounded at 6.5% from the first to the latest fiscal year for Akamai Technologies. The latest quarter (Q3 FY26) grew 6.4%. The current-year consensus looks for 5.9% revenue growth and $6.55 of EPS.",
+      "Akamai Technologies reports one consolidated revenue line. The next catalyst is security and compute revenue growth as a share of the total.",
+      "The next evidence is the reported revenue run rate of $4.4B against the 6.5% historical CAGR and the +7.3% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "User and engagement growth",
-        "detail": "More active users and frequency expand the inventory available to monetise. Revenue growth is 6.2%."
+        "title": "Base",
+        "detail": "Revenue $4.4B and 6.2% TTM growth."
       },
       {
-        "title": "Take rate",
-        "detail": "The share of transaction value retained determines revenue per unit of GMV. The operating margin is 9.1%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +6.4%."
       },
       {
-        "title": "Adjacent services",
-        "detail": "Advertising, logistics, payments and subscriptions can lift revenue per user. Return on invested capital is 6.1%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 5.9%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 13.4% in FY2018 to 13.5% in FY2025. The trailing operating margin is 9.1%, the net margin is 8.8%, and diluted EPS is $2.57, down 24.6% year over year.",
-      "Return on equity of 7.5% and return on invested capital of 6.1% are close enough that operating performance explains most of the return. Comparisons with peers are useful, but the company's own history is the better test."
+      "Revenue moved from $2.7B in FY2018 to $4.2B in FY2025. The operating margin expanded from 13.4% to 13.5%. The latest quarter (Q3 FY26) grew 6.4% and earned 9.7%.",
+      "Net margin was 8.8%, and diluted EPS was $2.57, -24.6% year over year. Akamai Technologies: Stock-based compensation was 10.9% of revenue, part of the gap between operating and free cash flow. AKAM cash conversion was 1.6%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $4.4B and the latest quarter grew 6.4%; the operating margin of 9.1% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $4.4B and 6.2% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 56.4%, operating 9.1%, net 8.8%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 7.5% and ROIC 6.1%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was $545.2M, or 12.4% of revenue. Operating cash flow covered 336.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 11.6% of revenue, which is a meaningful claim on cash.",
-      "The balance sheet carries $4.2B of net cash. Interest cover is 11.1x. The net cash position is optionality: it can fund investment, acquisitions or returns."
+      "Akamai Technologies generated $545.2M, a 12.4% margin. Capital expenditure was $507.8M, or 12.1% of revenue. Operating cash flow covered 336.0% of net income, which is the first test of earnings quality.",
+      "Net debt is -$4.2B, or -3.7x EBITDA. Interest cover was 11.1x. Akamai Technologies bought back 5.9% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is deferred revenue and cash conversion: the 12.4% FCF margin and -$4.2B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "AKAM FCF $545.2M and FCF margin 12.4%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "AKAM $4.2B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "AKAM capex $507.8M; buybacks $800M; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $94.10, the shares trade at 35.0x trailing earnings and 8.2x EV/EBITDA, with a 4.0% free-cash-flow yield. The earnings yield is 2.9%. The earnings multiple is 14.6% above the 30.5x peer median.",
-      "The multiple is a low-growth infrastructure multiple; a faster security mix would justify a higher one. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 35.0x trailing earnings and 8.2x EV/EBITDA, versus peer medians of 91.0x and 33.8x. The five-year P/E range is 17.4x to 48.9x, with a median of 26.5x. On EV/EBITDA the stock is 75.8% below the peer median.",
+      "On the current-year consensus EPS of $6.55, the shares trade at 14.4x, which is a third-party estimate rather than a company forecast. The multiple is a low-growth infrastructure multiple; a faster security mix would justify a higher one. Akamai Technologies: The FCF yield is 4.0% and the earnings yield is 2.9%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "AKAM P/E 35.0x; EV/EBITDA 8.2x; EV/Sales 2.1x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 26.5x; EV/EBITDA median 9.9x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 4.0%; forward P/E 14.4x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the third-party consensus carry a mean target of $128.60, 36.7% above the latest close. The range runs from $73.00 to $225.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $4.5B of revenue and $6.55 of EPS. EPS estimates are down 1.4% over 30 days and down 2.2% over 90 days. That implies 1.5% growth from the trailing base."
+      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $128.60, with a range of $73.00 to $225.00. That is the third-party view for Akamai Technologies dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $4.5B of revenue and $6.55 of EPS, implying 5.9% revenue growth. The next fiscal year is $5.3B and $6.91. EPS estimates are -1.4% over 30 days and -2.2% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 8.2x EV/EBITDA and 4.0% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "AKAM target range $73.00 to $225.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "AKAM 30-day EPS revision -1.4%; 90-day -2.2%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "22 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is security and compute revenue growth as a share of the total versus cloudflare and hyperscaler edge offerings.",
+    "intro": "Akamai Technologies's thesis is exposed to software budgets, cloud migration and platform consolidation. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
-        "title": "Cloudflare and hyperscaler edge offerings",
+        "title": "Cloudflare and hyperscaler edge offerings can",
         "severity": "High",
         "detail": "Cloudflare and hyperscaler edge offerings can take security and delivery share, while CDN pricing keeps falling.",
-        "watch": "Monthly users, engagement and churn."
+        "watch": "The next catalyst is security and compute revenue growth as a share of the total."
       },
       {
-        "title": "Take-rate pressure",
-        "severity": "High",
-        "detail": "Merchants and users can push back on fees.",
-        "watch": "Take rate and merchant retention."
-      },
-      {
-        "title": "Regulation",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Platform, privacy and gig-labour rules can change the model.",
-        "watch": "Regulatory actions and market-by-market rules."
+        "detail": "The 35.0x trailing earnings and 8.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.0% FCF yield and the peer multiple spread for AKAM."
       },
       {
-        "title": "Profitability",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Growth can be bought with incentives that disappear when spending slows.",
-        "watch": "Contribution margin and sales efficiency."
+        "detail": "At AKAM, R&D and sales efficiency can move faster than pricing; the current 9.1% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$4.2B, or -3.7x EBITDA. For Akamai Technologies, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Seat expansion stalls",
         "severity": "Medium",
-        "detail": "High multiples assume durable user growth and take rate.",
-        "watch": "Forward revenue and margin guidance."
+        "detail": "For Akamai Technologies, A slowdown in seat or usage growth would leave the subscription model with less expansion revenue and a higher cost of acquisition. The current revenue base is $4.4B.",
+        "watch": "AKAM: Net revenue retention, billings and customer count."
       }
     ],
     "watchlist": [
       {
-        "title": "GMV and take rate",
-        "detail": "Separate transaction growth from the share retained."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 6.5% historical CAGR and the current consensus."
       },
       {
-        "title": "User growth",
-        "detail": "Net adds and engagement show whether the audience is durable."
+        "title": "Margin evidence",
+        "detail": "Track the 9.1% operating margin and retention and sales efficiency."
       },
       {
-        "title": "Contribution margin",
-        "detail": "Unit economics reveal whether growth creates value."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $545.2M and net debt/EBITDA of -3.7x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on balance sheet and the durability of 9.1% margins. The weak link is growth.",
-      "What would change the view is organic growth returning above 9.2%, not a single quarter. The key exposure is cloudflare and hyperscaler edge offerings.",
-      "On the scorecard, the composite is 50/100. The spread between balance sheet and growth is the useful part; the average hides it."
+      "Akamai Technologies combines 6.2% revenue growth, 9.1% operating margin and $545.2M of free cash flow. The evidence supports a profitable business at a 8.2x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "The catalyst to watch is security and compute revenue growth as a share of the total. The multiple is a low-growth infrastructure multiple; a faster security mix would justify a higher one. For Akamai Technologies, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much growth is users versus take rate?",
-      "What does a slowdown in incentives do to volume?",
-      "How defensible is the audience?",
-      "When does the platform reach durable profit?"
+      "AKAM: does 6.2% growth persist after the latest quarter?",
+      "What happens to the 9.1% margin if R&D and sales efficiency rises?",
+      "AKAM: what does the 8.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const FSLR: StockStory = {
   "ticker": "FSLR",
-  "kicker": "Power & Renewables · Solar",
-  "title": "First Solar: Thin-film solar modules",
-  "dek": "First Solar's revenue was flat at $5B, at a 37.7% operating margin. The key risk is policy credits and bookings.",
-  "readingMinutes": 10,
+  "kicker": "Solar",
+  "title": "First Solar: Bookings — -0.7% growth at 37.7% margin",
+  "dek": "$5B of revenue, -0.7% growth, 37.7% operating margin. First Solar makes thin-film solar modules, so bookings, manufacturing capacity and policy credits drive margins.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $5B, -0.7% year over year.",
-    "Profitability: 37.7% operating margin and 37.1% net margin.",
-    "Cash: $232.8M free cash flow, a 4.6% margin, against $1.4B of net cash.",
-    "Valuation: 8.5x trailing earnings and 5.8x EV/EBITDA."
+    "FSLR growth: revenue -0.7% to $5B, with a 12.8% multi-year CAGR.",
+    "FSLR profitability: operating margin 37.7%, 16.4% ROIC and 17.1% ROE.",
+    "FSLR cash: $232.8M of free cash flow and $1.4B of net cash.",
+    "FSLR valuation: P/E 8.5x and EV/EBITDA 5.8x against 16.1x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000021/fslr-20251231.htm",
   "irUrl": "https://www.firstsolar.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is First Solar's growth engine durable?",
+      "answer": "Revenue compounded at 12.8% from the first to the latest fiscal year, and the latest quarter fell 22.8%. The current-year consensus looks for -8.2% revenue growth and $17.59 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Bookings and capacity."
+    },
+    {
+      "question": "Can the 37.7% operating margin hold?",
+      "answer": "The operating margin is 33.5% above the 4.2% peer median. Return on invested capital was 16.4%, against a 2.8% peer median. For First Solar, the margin test is allowed return and cost recovery, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 5.8x EV/EBITDA, versus a five-year median of 26.7x, the market is capitalising the current cash flow and a path to rate base and allowed returns. First Solar: The FCF yield is 1.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for First Solar is 3 companies in Solar. First Solar: Median peer revenue growth was -15.9%, operating margin 4.2% and return on invested capital 2.8%. First Solar grew -0.7% and earned 37.7%, a 33.5% margin gap to that peer median.",
+      "Thin-film module technology and capacity. For First Solar, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 25.0x trailing earnings and 16.1x EV/EBITDA; First Solar trades at 8.5x and 5.8x. The competitive test is whether rate base and allowed returns can keep the 37.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "FSLR grew -0.7% against a -15.9% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "FSLR earned 37.7% against a 4.2% median peer margin and 2.8% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Thin-film module technology and capacity."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "12.8% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 12.8% from the first to the latest fiscal year. The current-year consensus expects -8.2% growth, a third-party estimate that assumes Bookings and capacity.",
+      "evidence": [
+        "FSLR revenue CAGR: 12.8%.",
+        "FSLR latest quarter growth: -22.8%.",
+        "Current-year consensus growth: -8.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "37.7% operating margin is the test",
+      "thesis": "The operating margin is 37.7% against a 4.2% peer median. Return on invested capital was 16.4% versus 2.8% for peers. Thin-film module technology and capacity.",
+      "evidence": [
+        "FSLR operating margin: 37.7%.",
+        "FSLR ROIC: 16.4%.",
+        "FSLR peer median operating margin: 4.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "4.6% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $232.8M on $5B of revenue, a 4.6% margin. At 5.8x EV/EBITDA versus a five-year median of 26.7x, the market is paying for the current cash profile and capital programme and financing.",
+      "evidence": [
+        "FSLR free cash flow: $232.8M.",
+        "FSLR net debt / EBITDA: -0.6x.",
+        "Five-year P/E median: 46.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -43.9% over the past year and -46.1% year to date, ending at $147.97. That is 6.1% of the 52-week range. First Solar: The largest peak-to-trough drawdown in the available year was -54.1%.",
+      "The price is -28.4% below its 50-day average and -1.4% below its 200-day average. For First Solar, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "FSLR 1Y -43.9%; YTD -46.1%; five-year cumulative +45.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $206.54; 200-day average $150.06."
+      },
+      {
+        "title": "Risk",
+        "detail": "FSLR maximum drawdown -54.1%; 52-week range $136.71 to $320.95; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "First Solar's revenue was flat at $5B at a 37.7% operating margin, generating $232.8M of free cash flow. The latest quarter (Q3 FY26) fell 22.8%.",
-      "Revenue is reported as one consolidated line. The US is the largest geography at 95.7% of revenue. The upside is bookings and capacity. What would break it is policy credits and bookings.",
-      "At $147.97, the equity is worth $15.9B, or 8.5x trailing earnings and 5.8x EV/EBITDA. The earnings multiple is 65.8% below the 25.0x peer median. The stock is 6% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "First Solar makes thin-film solar modules, so bookings, manufacturing capacity and policy credits drive margins. Revenue was $5B, -0.7% year over year, at a 37.7% operating margin and $232.8M of free cash flow. The latest quarter (Q3 FY26) fell 22.8%.",
+      "First Solar reports a single consolidated revenue line. The US is 95.7% of revenue. The operating margin is 37.7% against a 4.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $147.97, the equity is worth $15.9B. 8.5x trailing earnings and 5.8x EV/EBITDA compare with peer medians of 25.0x and 16.1x. First Solar: The 5.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "First Solar makes thin-film solar modules, so bookings, manufacturing capacity and policy credits drive margins."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "First Solar, Inc., a solar technology company, provides photovoltaic (PV) solar energy solutions in the United States, France, India, Chile, and internationally.",
-      "First Solar earned a 49.3% gross margin, and fuel, operations and capital absorbed 11.6% of revenue, leaving a 37.7% operating margin. That is 33.5 points above the peer median of 4.2%.",
-      "Capex is 17.3% of revenue, so the business is capital-hungry. The balance sheet carries $1.4B of net cash. Return on invested capital was 16.4%. That is 13.6 points above the peer median of 2.8%."
+      "First Solar, Inc. , a solar technology company, provides photovoltaic (PV) solar energy solutions in the United States, France, India, Chile, and internationally. First Solar reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, United States is 95.7% and IN is 3.7%.",
+      "For First Solar, the revenue engine is regulated rate base, volumes and allowed returns. At FSLR, fuel, operations and financing determine how much of each revenue dollar reaches the operating line. Gross margin was 49.3% and operating margin 37.7%. Without a segment split at First Solar, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "First Solar reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 49.3%, operating margin 37.7%. Fuel, operations and capital are the bridge between the two."
+        "detail": "FSLR operating margin 37.7%; fuel, operations and financing are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 17.3% of revenue; $1.4B of net cash; ROIC 16.4%."
+        "detail": "FSLR capex was 17.3% of revenue; $1.4B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Regulated rate base and allowed returns drive revenue; fuel and capital costs drive the margin. The edge is thin-film module technology and capacity.",
-      "The operating margin is 37.7%, 33.5 points above the peer median of 4.2%. The shape of the incremental margin will decide whether growth creates value."
+      "For First Solar, the mix is one consolidated revenue line. At FSLR, regulated rate base, volumes and allowed returns drive the top line while fuel, operations and financing decide how much reaches the operating line. Gross margin was 49.3%, leaving 37.7% at the operating line.",
+      "Thin-film module technology and capacity. First Solar: Return on invested capital was 16.4%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 12.8% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) fell 22.8% year over year. The current-year consensus looks for $4.8B of revenue and $17.59 of EPS.",
-      "The next leg depends on bookings and capacity. The top line is shrinking, so the margin has to be defended on a smaller base. Growth is only valuable if the new revenue earns a similar return to the existing business."
+      "Revenue compounded at 12.8% from the first to the latest fiscal year for First Solar. The latest quarter (Q3 FY26) fell 22.8%. The current-year consensus looks for -8.2% revenue growth and $17.59 of EPS.",
+      "First Solar reports one consolidated revenue line. Bookings and capacity.",
+      "The next evidence is the reported revenue run rate of $5B against the 12.8% historical CAGR and the -43.9% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Rate base growth",
-        "detail": "Approved capital investment earns a regulated return over time. Revenue growth is -0.7%."
+        "title": "Base",
+        "detail": "Revenue $5B and -0.7% TTM growth."
       },
       {
-        "title": "Load growth",
-        "detail": "Data centers and electrification can raise long-run demand. The operating margin is 37.7%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth -22.8%."
       },
       {
-        "title": "Cost recovery",
-        "detail": "Rate cases determine whether higher costs are passed through. Return on invested capital is 16.4%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth -8.2%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 1.8% in FY2018 to 30.6% in FY2025. The trailing operating margin is 37.7%, the net margin is 37.1%, and diluted EPS is $17.28, up 32.6% year over year.",
-      "Return on equity of 17.1% and return on invested capital of 16.4% are close enough that operating performance explains most of the return. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $2.2B in FY2018 to $5.2B in FY2025. The operating margin expanded from 1.8% to 30.6%. The latest quarter (Q3 FY26) fell 22.8% and earned 44.4%.",
+      "Net margin was 37.1%, and diluted EPS was $17.28, +32.6% year over year. First Solar: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. FSLR cash conversion was 0.1%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $5B and the latest quarter fell 22.8%; the operating margin of 37.7% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $5B and -0.7% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 49.3%, operating 37.7%, net 37.1%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 17.1% and ROIC 16.4%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF was $232.8M, or 4.6% of revenue. Operating cash flow covered 134.6% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 17.3% of revenue, which is a meaningful claim on cash.",
-      "The balance sheet carries $1.4B of net cash. Interest cover is 70.3x. Management can fund the next phase without needing the capital markets. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
+      "First Solar generated $232.8M, a 4.6% margin. Capital expenditure was $869.9M, or 16.7% of revenue. Operating cash flow covered 134.6% of net income, which is the first test of earnings quality.",
+      "Net debt is -$1.4B, or -0.6x EBITDA. Interest cover was 70.3x. ",
+      "The cash test is capital programme and financing: the 4.6% FCF margin and -$1.4B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "FSLR FCF $232.8M and FCF margin 4.6%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "FSLR $1.4B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "FSLR capex $869.9M; buybacks not available; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $147.97, the shares trade at 8.5x trailing earnings and 5.8x EV/EBITDA, with a 1.5% free-cash-flow yield. The earnings yield is 11.7%. The earnings multiple is 65.8% below the 25.0x peer median.",
-      "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
+      "The shares trade at 8.5x trailing earnings and 5.8x EV/EBITDA, versus peer medians of 25.0x and 16.1x. The five-year P/E range is 10.5x to 4932.2x, with a median of 46.4x. On EV/EBITDA the stock is 63.7% below the peer median.",
+      "On the current-year consensus EPS of $17.59, the shares trade at 8.4x, which is a third-party estimate rather than a company forecast. First Solar: 5.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 1.5% and the earnings yield is 11.7%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "FSLR P/E 8.5x; EV/EBITDA 5.8x; EV/Sales 2.9x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 46.4x; EV/EBITDA median 26.7x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 1.5%; forward P/E 8.4x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "30 analysts in the third-party consensus carry a mean target of $250.67, 69.4% above the latest close. The range runs from $169.00 to $328.00. The target range is wide enough that the mean should be read with caution. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $4.8B of revenue and $17.59 of EPS. EPS estimates are down 0.2% over 30 days and up 0.6% over 90 days. That implies a 4.4% decline from the trailing base."
+      "30 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $250.67, with a range of $169.00 to $328.00. That is the third-party view for First Solar dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $4.8B of revenue and $17.59 of EPS, implying -8.2% revenue growth. The next fiscal year is $5.8B and $23.09. EPS estimates are -0.2% over 30 days and +0.6% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 5.8x EV/EBITDA and 1.5% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "FSLR target range $169.00 to $328.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "FSLR 30-day EPS revision -0.2%; 90-day +0.6%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "30 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is bookings and capacity versus policy credits and bookings.",
+    "intro": "First Solar's thesis is exposed to rate cases, power demand and the cost of capital. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Policy credits and bookings",
         "severity": "High",
-        "detail": "The main risk is policy credits and bookings.",
-        "watch": "Rate-case filings and commission decisions."
+        "detail": "Policy credits and bookings.",
+        "watch": "Bookings and capacity."
       },
       {
-        "title": "Interest rates",
-        "severity": "High",
-        "detail": "Higher rates raise financing costs and pressure valuations.",
-        "watch": "Debt maturities and cost of new debt."
-      },
-      {
-        "title": "Capital execution",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Large projects can overshoot budgets or schedules.",
-        "watch": "Capex guidance and project milestones."
+        "detail": "The 8.5x trailing earnings and 5.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 1.5% FCF yield and the peer multiple spread for FSLR."
       },
       {
-        "title": "Weather and demand",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Weather affects volumes and revenue.",
-        "watch": "Load growth and weather-normalised sales."
+        "detail": "At FSLR, fuel, operations and financing can move faster than pricing; the current 37.7% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Commodity exposure",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$1.4B, or -0.6x EBITDA. For First Solar, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Regulatory outcome",
         "severity": "Medium",
-        "detail": "Fuel costs can be volatile before they are recovered.",
-        "watch": "Fuel-cost recovery and hedging."
+        "detail": "For First Solar, An unfavourable rate case or a disallowed cost can lower the return on a large capital programme. The current revenue base is $5B.",
+        "watch": "FSLR: Rate-case orders, allowed ROE and cost recovery."
       }
     ],
     "watchlist": [
       {
-        "title": "Rate base",
-        "detail": "Approved capital investment is the earnings base."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 12.8% historical CAGR and the current consensus."
       },
       {
-        "title": "Rate-case outcomes",
-        "detail": "Allowed returns and cost recovery drive the model."
+        "title": "Margin evidence",
+        "detail": "Track the 37.7% operating margin and allowed return and cost recovery."
       },
       {
-        "title": "Financing costs",
-        "detail": "Higher rates can pressure both earnings and the multiple."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $232.8M and net debt/EBITDA of -0.6x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 37.7% margins. The weak link is cash generation.",
-      "What would change the view is the free-cash-flow margin rising above 7.6%, not a single quarter. The key exposure is policy credits and bookings.",
-      "The scorecard averages 61/100, but the dispersion matters more: valuation is 95/100 and cash generation is 23/100."
+      "First Solar combines -0.7% revenue growth, 37.7% operating margin and $232.8M of free cash flow. The evidence supports a profitable business at a 5.8x EV/EBITDA multiple; the debate is whether allowed return and cost recovery can hold through the next cycle.",
+      "The catalyst to watch is Bookings and capacity. For First Solar, the view would improve if the capital programme and financing test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much of the capex plan is already approved?",
-      "What happens if the next rate case disappoints?",
-      "How sensitive is the dividend to financing costs?",
-      "Is load growth real or a forecast?"
+      "FSLR: does -0.7% growth persist after the latest quarter?",
+      "What happens to the 37.7% margin if fuel, operations and financing rises?",
+      "FSLR: what does the 5.8x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -132,7 +132,7 @@ export const PL: StockStory = {
         "title": "Net income volatility",
         "severity": "Low",
         "detail": "Non-operating items have moved net income by more than $100M between quarters, which distorts per-share measures.",
-        "watch": "The reconciliation between operating income and net income each quarter."
+        "watch": "Planet Labs sells pictures of the Earth by subscription: The reconciliation between operating income and net income each quarter."
       }
     ],
     "watchlist": [
@@ -164,5 +164,97 @@ export const PL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Planet Labs PBC is 6 companies in Aerospace & Defense. For Planet Labs PBC, median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. Planet Labs PBC grew 44.1% and earned -27.2%, a -38.9% margin gap to that peer median.",
+      "Planet Labs PBC's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Planet Labs PBC, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.8x trailing earnings and 24.4x EV/EBITDA; Planet Labs PBC trades at not available and not available. For Planet Labs PBC, the competitive test is whether backlog, price and utilisation can keep the -27.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "PL grew 44.1% against a 19.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "PL earned -27.2% against a 11.8% median peer margin and 18.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Planet Labs PBC, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "21.5% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 21.5% from the first to the latest fiscal year. The current-year consensus expects 42.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "PL revenue CAGR: 21.5%.",
+        "PL latest quarter growth: +58.1%.",
+        "Current-year consensus growth: 42.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-27.2% operating margin is the test",
+      "thesis": "The operating margin is -27.2% against a 11.8% peer median. Return on invested capital was -8.0% versus 18.9% for peers. For Planet Labs PBC, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "PL operating margin: -27.2%.",
+        "PL ROIC: -8.0%.",
+        "PL peer median operating margin: 11.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "6.5% free-cash-flow margin funds the debate",
+      "thesis": "For Planet Labs PBC, free cash flow was $24.7M on $378.3M of revenue, a 6.5% margin. For Planet Labs PBC, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "PL free cash flow: $24.7M.",
+        "PL net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +0.4% over the past year and -42.4% year to date, ending at $11.75. That is 4.9% of the 52-week range. Planet Labs sells pictures of the Earth by subscription: The largest peak-to-trough drawdown in the available year was -79.4%.",
+      "The price is -39.2% below its 50-day average and -28.4% below its 200-day average. For Planet Labs PBC, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "PL 1Y +0.4%; YTD -42.4%; five-year cumulative +14.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $19.31; 200-day average $16.42."
+      },
+      {
+        "title": "Risk",
+        "detail": "PL maximum drawdown -79.4%; 52-week range $9.71 to $51.76; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Planet Labs PBC's growth engine durable?",
+      "answer": "Revenue compounded at 21.5% from the first to the latest fiscal year, and the latest quarter grew 58.1%. The current-year consensus looks for 42.2% revenue growth and -$0.06 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Planet Labs PBC can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the -27.2% operating margin hold?",
+      "answer": "The operating margin is -38.9% below the 11.8% peer median. Return on invested capital was -8.0%, against a 18.9% peer median. For Planet Labs PBC, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Planet Labs PBC, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

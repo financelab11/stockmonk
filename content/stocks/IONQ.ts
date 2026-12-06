@@ -168,5 +168,97 @@ export const IONQ: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for IonQ is 6 companies in Computer Hardware. For IonQ, median peer revenue growth was 34.0%, operating margin 5.4% and return on invested capital 19.5%. IonQ grew 376.5% and earned -333.9%, a -339.3% margin gap to that peer median.",
+      "IonQ's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For IonQ, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 29.9x trailing earnings and 24.4x EV/EBITDA; IonQ trades at 47.6x and not available. For IonQ, the competitive test is whether unit volumes and product mix can keep the -333.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "IONQ grew 376.5% against a 34.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "IONQ earned -333.9% against a 5.4% median peer margin and 19.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For IonQ, the industry is product refresh cycles, component supply and enterprise demand; the evidence is gross margin and operating leverage."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "180.5% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 180.5% from the first to the latest fiscal year. The current-year consensus expects 292.6% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "IONQ revenue CAGR: 180.5%.",
+        "IONQ latest quarter growth: +336.0%.",
+        "Current-year consensus growth: 292.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-333.9% operating margin is the test",
+      "thesis": "The operating margin is -333.9% against a 5.4% peer median. Return on invested capital was -25.1% versus 19.5% for peers. For IonQ, the margin test is gross margin and operating leverage.",
+      "evidence": [
+        "IONQ operating margin: -333.9%.",
+        "IONQ ROIC: -25.1%.",
+        "IONQ peer median operating margin: 5.4%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-181.0% free-cash-flow margin funds the debate",
+      "thesis": "For IonQ, free cash flow was -$688.5M on $380.4M of revenue, a -181.0% margin. For IonQ, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "IONQ free cash flow: -$688.5M.",
+        "IONQ net debt / EBITDA: not available.",
+        "Five-year P/E median: 26.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -44.3% over the past year and -43.9% year to date, ending at $26.26. That is 11.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -72.1%.",
+      "The price is -33.9% below its 50-day average and -37.1% below its 200-day average. For IonQ, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "IONQ 1Y -44.3%; YTD -43.9%; five-year cumulative +26.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $39.73; 200-day average $41.72."
+      },
+      {
+        "title": "Risk",
+        "detail": "IONQ maximum drawdown -72.1%; 52-week range $20.28 to $73.65; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is IonQ's growth engine durable?",
+      "answer": "Revenue compounded at 180.5% from the first to the latest fiscal year, and the latest quarter grew 336.0%. The current-year consensus looks for 292.6% revenue growth and -$2.23 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether IonQ can keep growing unit volumes and product mix after the latest reported period."
+    },
+    {
+      "question": "Can the -333.9% operating margin hold?",
+      "answer": "The operating margin is -339.3% below the 5.4% peer median. Return on invested capital was -25.1%, against a 19.5% peer median. For IonQ, the margin test is gross margin and operating leverage, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For IonQ, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

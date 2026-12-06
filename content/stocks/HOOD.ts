@@ -166,5 +166,97 @@ export const HOOD: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Robinhood Markets is 6 companies in Capital Markets. For Robinhood Markets, median peer revenue growth was 27.8%, operating margin 36.6% and return on invested capital 6.3%. Robinhood Markets grew 20.9% and earned 47.3%, a 10.7% margin gap to that peer median.",
+      "Robinhood Markets's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For Robinhood Markets, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 14.8x trailing earnings and 16.9x EV/EBITDA; Robinhood Markets trades at 27.7x and 20.7x. For Robinhood Markets, the competitive test is whether assets under management and fee rate can keep the 47.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "HOOD grew 20.9% against a 27.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "HOOD earned 47.3% against a 36.6% median peer margin and 6.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Robinhood Markets, the industry is asset flows, fundraising and capital-markets exits; the evidence is fee rate and compensation ratio."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "58.9% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 58.9% from the first to the latest fiscal year. The current-year consensus expects 18.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "HOOD revenue CAGR: 58.9%.",
+        "HOOD latest quarter growth: +11.8%.",
+        "Current-year consensus growth: 18.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "47.3% operating margin is the test",
+      "thesis": "The operating margin is 47.3% against a 36.6% peer median. Return on invested capital was 15.7% versus 6.3% for peers. For Robinhood Markets, the margin test is fee rate and compensation ratio.",
+      "evidence": [
+        "HOOD operating margin: 47.3%.",
+        "HOOD ROIC: 15.7%.",
+        "HOOD peer median operating margin: 36.6%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "Net cash of $3.2B is the buffer",
+      "thesis": "For Robinhood Markets, free cash flow was not available on $5.1B of revenue, a not meaningful margin. At 20.7x EV/EBITDA versus a five-year median of 37.8x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "evidence": [
+        "HOOD free cash flow: not available.",
+        "HOOD net debt / EBITDA: -1.3x.",
+        "Five-year P/E median: 44.8x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -43.8% over the past year and -39.8% year to date, ending at $69.31. That is 10.3% of the 52-week range. Robinhood's revenue rises and falls with whatever retail traders are doing: The largest peak-to-trough drawdown in the available year was -56.9%.",
+      "The price is -30.5% below its 50-day average and -24.9% below its 200-day average. For Robinhood Markets, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "HOOD 1Y -43.8%; YTD -39.8%; five-year cumulative +189.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $99.71; 200-day average $92.35."
+      },
+      {
+        "title": "Risk",
+        "detail": "HOOD maximum drawdown -56.9%; 52-week range $61.26 to $139.75; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Robinhood Markets's growth engine durable?",
+      "answer": "Revenue compounded at 58.9% from the first to the latest fiscal year, and the latest quarter grew 11.8%. The current-year consensus looks for 18.9% revenue growth and $2.09 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Robinhood Markets can keep growing assets under management and fee rate after the latest reported period."
+    },
+    {
+      "question": "Can the 47.3% operating margin hold?",
+      "answer": "The operating margin is 10.7% above the 36.6% peer median. Return on invested capital was 15.7%, against a 6.3% peer median. For Robinhood Markets, the margin test is fee rate and compensation ratio, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 20.7x EV/EBITDA, versus a five-year median of 37.8x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For Robinhood Markets, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

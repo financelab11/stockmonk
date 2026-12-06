@@ -157,5 +157,97 @@ export const PEGA: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Pegasystems is 6 companies in Software - Application. For Pegasystems, median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. Pegasystems grew 0.9% and earned 9.9%, a -18.3% margin gap to that peer median.",
+      "Pegasystems's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Pegasystems, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; Pegasystems trades at 16.3x and 24.1x. For Pegasystems, the competitive test is whether seats, usage and renewals can keep the 9.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "PEGA grew 0.9% against a 15.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "PEGA earned 9.9% against a 28.2% median peer margin and 15.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Pegasystems, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "10.1% revenue CAGR is the base",
+      "thesis": "Pegasystems earns its cash from systems that are hard to remove: Revenue compounded at 10.1% from the first to the latest fiscal year. The current-year consensus expects 2.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "PEGA revenue CAGR: 10.1%.",
+        "PEGA latest quarter growth: +3.1%.",
+        "Current-year consensus growth: 2.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "9.9% operating margin is the test",
+      "thesis": "The operating margin is 9.9% against a 28.2% peer median. Return on invested capital was 31.5% versus 15.5% for peers. For Pegasystems, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "PEGA operating margin: 9.9%.",
+        "PEGA ROIC: 31.5%.",
+        "PEGA peer median operating margin: 28.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "25.3% free-cash-flow margin funds the debate",
+      "thesis": "For Pegasystems, free cash flow was $442.2M on $1.7B of revenue, a 25.3% margin. At 24.1x EV/EBITDA versus a five-year median of 20.9x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "PEGA free cash flow: $442.2M.",
+        "PEGA net debt / EBITDA: -1.7x.",
+        "Five-year P/E median: 17.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -46.2% over the past year and -47.4% year to date, ending at $29.33. That is 11.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -78.1%.",
+      "The price is -34.5% below its 50-day average and -29.1% below its 200-day average. For Pegasystems, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "PEGA 1Y -46.2%; YTD -47.4%; five-year cumulative -45.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $44.77; 200-day average $41.34."
+      },
+      {
+        "title": "Risk",
+        "detail": "PEGA maximum drawdown -78.1%; 52-week range $25.10 to $63.26; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Pegasystems's growth engine durable?",
+      "answer": "Revenue compounded at 10.1% from the first to the latest fiscal year, and the latest quarter grew 3.1%. The current-year consensus looks for 2.4% revenue growth and $2.11 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Pegasystems can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 9.9% operating margin hold?",
+      "answer": "The operating margin is -18.3% below the 28.2% peer median. Return on invested capital was 31.5%, against a 15.5% peer median. For Pegasystems, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 24.1x EV/EBITDA, versus a five-year median of 20.9x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Pegasystems, the FCF yield is 9.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const DOV: StockStory = {
   "ticker": "DOV",
-  "kicker": "Industrial Automation · Specialty Industrial Machinery",
-  "title": "Dover: Industrial equipment and clean-energy fueling",
-  "dek": "Dover's revenue rose 8.2% to $8.6B, at a 17.0% operating margin. The key risk is industrial demand.",
-  "readingMinutes": 10,
+  "kicker": "Specialty Industrial Machinery",
+  "title": "Dover: Segment mix and acquisitions drive margins",
+  "dek": "$8.6B of revenue, 8.2% growth, 17.0% operating margin. Dover sells industrial equipment and clean-energy fueling, a diversified industrial where segment mix and acquisitions drive margins.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $8.6B, +8.2% year over year.",
-    "Profitability: 17.0% operating margin and 13.6% net margin.",
-    "Cash: $1.2B free cash flow, a 13.9% margin, against $2.3B of net debt.",
-    "Valuation: 23.4x trailing earnings and 15.9x EV/EBITDA."
+    "DOV growth: revenue +8.2% to $8.6B, with a 2.1% multi-year CAGR.",
+    "DOV profitability: operating margin 17.0%, 10.0% ROIC and 15.3% ROE.",
+    "DOV cash: $1.2B of free cash flow and $2.3B of net debt.",
+    "DOV valuation: P/E 23.4x and EV/EBITDA 15.9x against 36.1x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/29905/000002990526000009/dov-20251231.htm",
   "irUrl": "https://www.dovercorporation.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Dover's growth engine durable?",
+      "answer": "Revenue compounded at 2.1% from the first to the latest fiscal year, and the latest quarter grew 7.5%. The current-year consensus looks for 7.6% revenue growth and $10.69 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Segment margin and acquisitions."
+    },
+    {
+      "question": "Can the 17.0% operating margin hold?",
+      "answer": "The operating margin is 11.3% above the 5.8% peer median. Return on invested capital was 10.0%, against a 6.3% peer median. For Dover, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 15.9x EV/EBITDA, versus a five-year median of 16.4x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Dover: The FCF yield is 4.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Dover is 6 companies in Specialty Industrial Machinery. Dover: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 6.3%. Dover grew 8.2% and earned 17.0%, a 11.3% margin gap to that peer median.",
+      "Diversified industrial niches. For Dover, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.5x trailing earnings and 36.1x EV/EBITDA; Dover trades at 23.4x and 15.9x. The competitive test is whether backlog, price and utilisation can keep the 17.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "DOV grew 8.2% against a 18.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "DOV earned 17.0% against a 5.8% median peer margin and 6.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Diversified industrial niches."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Pumps Process Solutions is the growth engine",
+      "thesis": "Revenue compounded at 2.1% from the first to the latest fiscal year, with Pumps Process Solutions at 26.6% of revenue. The current-year consensus expects 7.6% growth, a third-party estimate that assumes Segment margin and acquisitions.",
+      "evidence": [
+        "DOV revenue CAGR: 2.1%.",
+        "DOV latest quarter growth: +7.5%.",
+        "Current-year consensus growth: 7.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "17.0% operating margin is the test",
+      "thesis": "The operating margin is 17.0% against a 5.8% peer median. Return on invested capital was 10.0% versus 6.3% for peers. Diversified industrial niches.",
+      "evidence": [
+        "DOV operating margin: 17.0%.",
+        "DOV ROIC: 10.0%.",
+        "DOV peer median operating margin: 5.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "13.9% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $1.2B on $8.6B of revenue, a 13.9% margin. At 15.9x EV/EBITDA versus a five-year median of 16.4x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "DOV free cash flow: $1.2B.",
+        "DOV net debt / EBITDA: 1.2x.",
+        "Five-year P/E median: 18.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +11.7% over the past year and +5.5% year to date, ending at $205.09. That is 40.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -37.7%.",
+      "The price is 4.8% above its 50-day average and 28.0% above its 200-day average. For Dover, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "DOV 1Y +11.7%; YTD +5.5%; five-year cumulative +33.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $195.69; 200-day average $160.28."
+      },
+      {
+        "title": "Risk",
+        "detail": "DOV maximum drawdown -37.7%; 52-week range $183.19 to $237.54; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Dover's revenue rose 8.2% to $8.6B at a 17.0% operating margin, generating $1.2B of free cash flow. The latest quarter (Q3 FY26) grew 7.5%. The market is already paying for a view; the financials are the check.",
-      "Pumps Process Solutions is 26.6% of revenue and Clean Energy Fueling is 26.3%. The US is the largest geography at 54.4% of revenue. What could lift the return is segment margin and acquisitions. The thing to watch is industrial demand.",
-      "At $205.09, the equity is worth $27.3B, or 23.4x trailing earnings and 15.9x EV/EBITDA. The earnings multiple is 29.2% below the 33.0x peer median. The stock is 40% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "Dover sells industrial equipment and clean-energy fueling, a diversified industrial where segment mix and acquisitions drive margins. Revenue was $8.6B, +8.2% year over year, at a 17.0% operating margin and $1.2B of free cash flow. The latest quarter (Q3 FY26) grew 7.5%.",
+      "Pumps Process Solutions at 26.6%, Clean Energy Fueling at 26.3% and Climate Sustainability Technologies at 19.3%. The US is 54.4% of revenue. The operating margin is 17.0% against a 5.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $205.09, the equity is worth $27.3B. 23.4x trailing earnings and 15.9x EV/EBITDA compare with peer medians of 31.5x and 36.1x. The 15.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Dover sells industrial equipment and clean-energy fueling, a diversified industrial where segment mix and acquisitions drive margins."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Dover Corporation provides equipment and components, consumable supplies, aftermarket parts, software and digital solutions, and support services worldwide.",
-      "Dover earned a 39.7% gross margin, and materials, labor and capacity absorbed 22.6% of revenue, leaving a 17.0% operating margin. That is roughly in line with the peer median of 16.5%.",
-      "Capex is 2.6% of revenue, so the business is asset-light. Net debt is $2.3B, or 1.2x EBITDA. Return on invested capital was 10.0%. That is roughly in line with the peer median of 9.5%."
+      "Dover Corporation provides equipment and components, consumable supplies, aftermarket parts, software and digital solutions, and support services worldwide. The company's Engineered Products segment provides various equipment, component, software, solution, and services that are used in vehicle aftermarket, aerospace and defense, industrial winch and hoist, and fluid dispensing end-market. The reported mix is Pumps Process Solutions at 26.6%, Clean Energy Fueling at 26.3% and Climate Sustainability Technologies at 19.3%. On geography, United States is 54.4% and Europe is 21.9%.",
+      "For Dover, the revenue engine is orders, backlog conversion and pricing. At DOV, materials, labour and capacity determine how much of each revenue dollar reaches the operating line. Gross margin was 39.7% and operating margin 17.0%. Pumps Process Solutions is the largest segment at 26.6% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Pumps Process Solutions at 26.6%, Clean Energy Fueling at 26.3% and Climate Sustainability Technologies at 19.3%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Pumps Process Solutions at 26.6%, Clean Energy Fueling at 26.3% and Climate Sustainability Technologies at 19.3%. The largest segment is 26.6% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 39.7%, operating margin 17.0%. Materials, labor and capacity are the bridge between the two."
+        "detail": "DOV operating margin 17.0%; materials, labour and capacity are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 2.6% of revenue; $2.3B of net debt; ROIC 10.0%."
+        "detail": "DOV capex was 2.6% of revenue; $2.3B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The edge is diversified industrial niches.",
-      "The operating margin is 17.0%, roughly in line with the peer median of 16.5%. What matters is whether new revenue carries the same margin as the base."
+      "The mix is Pumps Process Solutions at 26.6%, Clean Energy Fueling at 26.3% and Climate Sustainability Technologies at 19.3%. At DOV, orders, backlog conversion and pricing drive the top line while materials, labour and capacity decide how much reaches the operating line. Gross margin was 39.7%, leaving 17.0% at the operating line.",
+      "Diversified industrial niches. Return on invested capital was 10.0%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 2.1% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 7.5% year over year. The current-year consensus looks for $8.7B of revenue and $10.69 of EPS.",
-      "The next leg depends on segment margin and acquisitions. For Dover, volume growth is only worth paying for if pricing covers input costs. Growth is only valuable if the new revenue earns a similar return to the existing business."
+      "Revenue compounded at 2.1% from the first to the latest fiscal year for Dover. The latest quarter (Q3 FY26) grew 7.5%. The current-year consensus looks for 7.6% revenue growth and $10.69 of EPS.",
+      "Pumps Process Solutions is 26.6% of revenue and the largest source of incremental growth. Segment margin and acquisitions.",
+      "The next evidence is the reported revenue run rate of $8.6B against the 2.1% historical CAGR and the +11.7% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Backlog",
-        "detail": "Orders already booked provide visibility into future revenue. Revenue growth is 8.2%."
+        "title": "Base",
+        "detail": "Revenue $8.6B and 8.2% TTM growth."
       },
       {
-        "title": "Aftermarket and services",
-        "detail": "Recurring service revenue can be more profitable than equipment. The operating margin is 17.0%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +7.5%."
       },
       {
-        "title": "Price and productivity",
-        "detail": "Pricing actions and cost programmes protect margins through cycles. Return on invested capital is 10.0%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 7.6%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 12.1% in FY2018 to 17.0% in FY2025. The trailing operating margin is 17.0%, the net margin is 13.6%, and diluted EPS is $8.58, down 47.2% year over year.",
-      "Return on equity of 15.3% and return on invested capital of 10.0% are close enough that operating performance explains most of the return. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $7B in FY2018 to $8.1B in FY2025. The operating margin expanded from 12.1% to 17.0%. The latest quarter (Q3 FY26) grew 7.5% and earned 18.8%.",
+      "Net margin was 13.6%, and diluted EPS was $8.58, -47.2% year over year. Dover: Stock-based compensation was 0.5% of revenue, part of the gap between operating and free cash flow. DOV cash conversion was 0.5%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $8.6B and the latest quarter grew 7.5%; the operating margin of 17.0% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $8.6B and 8.2% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 39.7%, operating 17.0%, net 13.6%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 15.3% and ROIC 10.0%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF was $1.2B, or 13.9% of revenue. Operating cash flow covered 122.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.6% of revenue, which is low relative to the revenue base.",
-      "Net debt is $2.3B, or 1.2x EBITDA. Interest cover is 12.7x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
+      "Dover generated $1.2B, a 13.9% margin. Capital expenditure was $220.3M, or 2.7% of revenue. Operating cash flow covered 122.3% of net income, which is the first test of earnings quality.",
+      "Net debt is $2.3B, or 1.2x EBITDA. Interest cover was 12.7x. Dover bought back 2.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is working capital and capex: the 13.9% FCF margin and $2.3B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "DOV FCF $1.2B and FCF margin 13.9%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "DOV $2.3B of net debt; net debt/EBITDA 1.2x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "DOV capex $220.3M; buybacks $540.7M; dividends $283M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $205.09, the shares trade at 23.4x trailing earnings and 15.9x EV/EBITDA, with a 4.4% free-cash-flow yield. The earnings yield is 4.3%. The earnings multiple is 29.2% below the 33.0x peer median.",
-      "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
+      "The shares trade at 23.4x trailing earnings and 15.9x EV/EBITDA, versus peer medians of 31.5x and 36.1x. The five-year P/E range is 11.7x to 25.5x, with a median of 18.6x. On EV/EBITDA the stock is 55.8% below the peer median.",
+      "On the current-year consensus EPS of $10.69, the shares trade at 19.2x, which is a third-party estimate rather than a company forecast. 15.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.4% and the earnings yield is 4.3%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "DOV P/E 23.4x; EV/EBITDA 15.9x; EV/Sales 3.4x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 18.6x; EV/EBITDA median 16.4x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 4.4%; forward P/E 19.2x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the third-party consensus carry a mean target of $238.00, 16.0% above the latest close. The range runs from $178.00 to $284.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $8.7B of revenue and $10.69 of EPS. EPS estimates are up 0.3% over 30 days and up 0.1% over 90 days. That implies 1.5% growth from the trailing base."
+      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $238.00, with a range of $178.00 to $284.00. That is the third-party view for Dover dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $8.7B of revenue and $10.69 of EPS, implying 7.6% revenue growth. The next fiscal year is $9.2B and $11.81. EPS estimates are +0.3% over 30 days and +0.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 15.9x EV/EBITDA and 4.4% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "DOV target range $178.00 to $284.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "DOV 30-day EPS revision +0.3%; 90-day +0.1%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "19 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is segment margin and acquisitions versus industrial demand.",
+    "intro": "Dover's thesis is exposed to industrial production, infrastructure spending and capex cycles. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Industrial demand",
         "severity": "High",
-        "detail": "The main risk is industrial demand.",
-        "watch": "Order trends and backlog conversion."
+        "detail": "Industrial demand.",
+        "watch": "Segment margin and acquisitions."
       },
       {
-        "title": "Input costs",
-        "severity": "High",
-        "detail": "Steel, freight and labour can outrun price increases.",
-        "watch": "Gross margin and price-cost spread."
-      },
-      {
-        "title": "Execution",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Project delays and cost overruns can hit margins.",
-        "watch": "Segment margins and project disclosures."
+        "detail": "The 23.4x trailing earnings and 15.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.4% FCF yield and the peer multiple spread for DOV."
       },
       {
-        "title": "M&A integration",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Acquisitions can dilute returns if synergies disappoint.",
-        "watch": "Organic growth and acquired-margin trends."
+        "detail": "At DOV, materials, labour and capacity can move faster than pricing; the current 17.0% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $2.3B, or 1.2x EBITDA. For Dover, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Backlog conversion",
         "severity": "Medium",
-        "detail": "Cyclical earnings can make trough multiples look cheap.",
-        "watch": "Mid-cycle margins and order momentum."
+        "detail": "For Dover, A large backlog is only valuable if it converts at the expected margin and does not sit in working capital. The current revenue base is $8.6B.",
+        "watch": "DOV: Book-to-bill, backlog margin and lead times."
       }
     ],
     "watchlist": [
       {
-        "title": "Backlog",
-        "detail": "Bookings and conversion show whether demand is holding."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 2.1% historical CAGR and the current consensus."
       },
       {
-        "title": "Price-cost spread",
-        "detail": "Watch whether pricing keeps up with inputs."
+        "title": "Margin evidence",
+        "detail": "Track the 17.0% operating margin and price-cost spread and factory utilisation."
       },
       {
-        "title": "Segment margin",
-        "detail": "Mix and execution can move margins before revenue does."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $1.2B and net debt/EBITDA of 1.2x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 17.0% margins. The weak link is growth.",
-      "What would change the view is organic growth returning above 11.2%, not a single quarter. The key exposure is industrial demand.",
-      "The scorecard puts the composite at 45/100. Focus on the valuation-to-growth spread rather than the average."
+      "Dover combines 8.2% revenue growth, 17.0% operating margin and $1.2B of free cash flow. The evidence supports a profitable business at a 15.9x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "The catalyst to watch is Segment margin and acquisitions. For Dover, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much revenue is recurring versus project-based?",
-      "Is the backlog growing or being consumed?",
-      "Can pricing hold if input costs rise?",
-      "What does a trough-cycle margin look like?"
+      "DOV: does 8.2% growth persist after the latest quarter?",
+      "What happens to the 17.0% margin if materials, labour and capacity rises?",
+      "DOV: what does the 15.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

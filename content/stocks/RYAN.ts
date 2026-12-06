@@ -170,5 +170,97 @@ export const RYAN: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Ryan Specialty Holdings is 5 companies in Insurance Brokers. For Ryan Specialty Holdings, median peer revenue growth was 7.6%, operating margin 21.4% and return on invested capital 9.5%. Ryan Specialty Holdings grew 10.1% and earned 15.9%, a -5.5% margin gap to that peer median.",
+      "Ryan Specialty Holdings's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For Ryan Specialty Holdings, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 22.2x trailing earnings and 18.7x EV/EBITDA; Ryan Specialty Holdings trades at 30.5x and 18.1x. For Ryan Specialty Holdings, the competitive test is whether premiums, reserves and float can keep the 15.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "RYAN grew 10.1% against a 7.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "RYAN earned 15.9% against a 21.4% median peer margin and 9.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Ryan Specialty Holdings, the industry is pricing cycles, catastrophe activity and reserve adequacy; the evidence is underwriting margin and reserve development."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Reporting is the growth engine",
+      "thesis": "Revenue compounded at 25.5% from the first to the latest fiscal year, with Reporting at 100.0% of revenue. The current-year consensus expects 7.6% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "RYAN revenue CAGR: 25.5%.",
+        "RYAN latest quarter growth: +4.8%.",
+        "Current-year consensus growth: 7.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "15.9% operating margin is the test",
+      "thesis": "The operating margin is 15.9% against a 21.4% peer median. Return on invested capital was 10.3% versus 9.5% for peers. For Ryan Specialty Holdings, the margin test is underwriting margin and reserve development.",
+      "evidence": [
+        "RYAN operating margin: 15.9%.",
+        "RYAN ROIC: 10.3%.",
+        "RYAN peer median operating margin: 21.4%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "17.8% free-cash-flow margin funds the debate",
+      "thesis": "For Ryan Specialty Holdings, free cash flow was $568.6M on $3.2B of revenue, a 17.8% margin. At 18.1x EV/EBITDA versus a five-year median of 22.1x, the market is paying for the current cash profile and reserves, float and capital.",
+      "evidence": [
+        "RYAN free cash flow: $568.6M.",
+        "RYAN net debt / EBITDA: 6.8x.",
+        "Five-year P/E median: 57.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -14.3% over the past year and -1.1% year to date, ending at $49.39. That is 68.3% of the 52-week range. Ryan Specialty sells access to insurers and keeps a commission: The largest peak-to-trough drawdown in the available year was -59.3%.",
+      "The price is 17.3% above its 50-day average and -3.1% below its 200-day average. For Ryan Specialty Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "RYAN 1Y -14.3%; YTD -1.1%; five-year cumulative +32.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $42.09; 200-day average $50.96."
+      },
+      {
+        "title": "Risk",
+        "detail": "RYAN maximum drawdown -59.3%; 52-week range $29.28 to $58.71; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Ryan Specialty Holdings's growth engine durable?",
+      "answer": "Revenue compounded at 25.5% from the first to the latest fiscal year, and the latest quarter grew 4.8%. The current-year consensus looks for 7.6% revenue growth and $2.18 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Ryan Specialty Holdings can keep growing premiums, reserves and float after the latest reported period."
+    },
+    {
+      "question": "Can the 15.9% operating margin hold?",
+      "answer": "The operating margin is -5.5% below the 21.4% peer median. Return on invested capital was 10.3%, against a 9.5% peer median. For Ryan Specialty Holdings, the margin test is underwriting margin and reserve development, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 18.1x EV/EBITDA, versus a five-year median of 22.1x, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Ryan Specialty Holdings, the FCF yield is 9.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

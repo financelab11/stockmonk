@@ -163,5 +163,97 @@ export const LSCC: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Lattice Semiconductor is 6 companies in Semiconductors. For Lattice Semiconductor, median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. Lattice Semiconductor grew 63.4% and earned 9.1%, a -32.7% margin gap to that peer median.",
+      "Lattice Semiconductor's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Lattice Semiconductor, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Lattice Semiconductor trades at 363.7x and 546.5x. For Lattice Semiconductor, the competitive test is whether design wins and content per system can keep the 9.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "LSCC grew 63.4% against a 45.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "LSCC earned 9.1% against a 41.8% median peer margin and 17.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Lattice Semiconductor, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "3.5% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 3.5% from the first to the latest fiscal year. The current-year consensus expects 90.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "LSCC revenue CAGR: 3.5%.",
+        "LSCC latest quarter growth: +118.3%.",
+        "Current-year consensus growth: 90.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "9.1% operating margin is the test",
+      "thesis": "The operating margin is 9.1% against a 41.8% peer median. Return on invested capital was 2.4% versus 17.5% for peers. For Lattice Semiconductor, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "LSCC operating margin: 9.1%.",
+        "LSCC ROIC: 2.4%.",
+        "LSCC peer median operating margin: 41.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "30.0% free-cash-flow margin funds the debate",
+      "thesis": "For Lattice Semiconductor, free cash flow was $242.6M on $808.8M of revenue, a 30.0% margin. For Lattice Semiconductor, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "LSCC free cash flow: $242.6M.",
+        "LSCC net debt / EBITDA: -4.3x.",
+        "Five-year P/E median: 71.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +66.8% over the past year and +45.5% year to date, ending at $114.41. That is 51.9% of the 52-week range. Lattice sells programmable logic into sockets that outlive the product around them: The largest peak-to-trough drawdown in the available year was -56.5%.",
+      "The price is 27.3% above its 50-day average and 72.3% above its 200-day average. For Lattice Semiconductor, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "LSCC 1Y +66.8%; YTD +45.5%; five-year cumulative +53.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $89.90; 200-day average $66.42."
+      },
+      {
+        "title": "Risk",
+        "detail": "LSCC maximum drawdown -56.5%; 52-week range $68.52 to $157.01; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Lattice Semiconductor's growth engine durable?",
+      "answer": "Revenue compounded at 3.5% from the first to the latest fiscal year, and the latest quarter grew 118.3%. The current-year consensus looks for 90.8% revenue growth and $2.51 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Lattice Semiconductor can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 9.1% operating margin hold?",
+      "answer": "The operating margin is -32.7% below the 41.8% peer median. Return on invested capital was 2.4%, against a 17.5% peer median. For Lattice Semiconductor, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 546.5x EV/EBITDA, the market is capitalising the current cash flow and a path to design wins and content per system. For Lattice Semiconductor, the FCF yield is 1.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

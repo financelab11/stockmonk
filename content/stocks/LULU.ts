@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const LULU: StockStory = {
   "ticker": "LULU",
-  "kicker": "Consumer Retail & Leisure · Apparel Retail",
-  "title": "lululemon athletica: Technical athletic apparel",
-  "dek": "Lululemon athletica's revenue was flat at $11.1B, at a 17.8% operating margin. The key risk is product innovation and consumer demand.",
-  "readingMinutes": 10,
+  "kicker": "Apparel Retail",
+  "title": "lululemon athletica: Product innovation — 1.7% growth at 17.8% margin",
+  "dek": "$11.1B of revenue, 1.7% growth, 17.8% operating margin. Lululemon sells technical athletic apparel, a brand-led business where product innovation, international growth and full-price sell-through drive margins.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $11.1B, +1.7% year over year.",
-    "Profitability: 17.8% operating margin and 12.8% net margin.",
-    "Cash: $1.4B free cash flow, a 12.2% margin, against $1.4B of net cash.",
-    "Valuation: 7.5x trailing earnings and 3.7x EV/EBITDA."
+    "LULU growth: revenue +1.7% to $11.1B, with a 19.0% multi-year CAGR.",
+    "LULU profitability: operating margin 17.8%, 29.2% ROIC and 29.6% ROE.",
+    "LULU cash: $1.4B of free cash flow and $1.4B of net cash.",
+    "LULU valuation: P/E 7.5x and EV/EBITDA 3.7x against 11.7x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000020/lulu-20260201.htm",
   "irUrl": "https://corporate.lululemon.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is lululemon athletica's growth engine durable?",
+      "answer": "Revenue compounded at 19.0% from the first to the latest fiscal year, and the latest quarter fell 4.3%. The current-year consensus looks for -5.8% revenue growth and $9.67 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is International growth and menswear."
+    },
+    {
+      "question": "Can the 17.8% operating margin hold?",
+      "answer": "The operating margin is 4.9% above the 12.9% peer median. Return on invested capital was 29.2%, against a 38.8% peer median. For lululemon athletica, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 3.7x EV/EBITDA, versus a five-year median of 17.0x, the market is capitalising the current cash flow and a path to traffic, basket and price. The FCF yield is 12.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for lululemon athletica is 3 companies in Apparel Retail. Median peer revenue growth was 7.7%, operating margin 12.9% and return on invested capital 38.8%. lululemon athletica grew 1.7% and earned 17.8%, a 4.9% margin gap to that peer median.",
+      "Brand and technical apparel. For lululemon athletica, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 21.0x trailing earnings and 11.7x EV/EBITDA; lululemon athletica trades at 7.5x and 3.7x. The competitive test is whether traffic, basket and price can keep the 17.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "LULU grew 1.7% against a 7.7% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "LULU earned 17.8% against a 12.9% median peer margin and 38.8% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Brand and technical apparel."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Americas is the growth engine",
+      "thesis": "Revenue compounded at 19.0% from the first to the latest fiscal year, with Americas at 70.7% of revenue. The current-year consensus expects -5.8% growth, a third-party estimate that assumes International growth and menswear.",
+      "evidence": [
+        "LULU revenue CAGR: 19.0%.",
+        "LULU latest quarter growth: -4.3%.",
+        "Current-year consensus growth: -5.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "17.8% operating margin is the test",
+      "thesis": "The operating margin is 17.8% against a 12.9% peer median. Return on invested capital was 29.2% versus 38.8% for peers. Brand and technical apparel.",
+      "evidence": [
+        "LULU operating margin: 17.8%.",
+        "LULU ROIC: 29.2%.",
+        "LULU peer median operating margin: 12.9%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "12.2% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $1.4B on $11.1B of revenue, a 12.2% margin. At 3.7x EV/EBITDA versus a five-year median of 17.0x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "LULU free cash flow: $1.4B.",
+        "LULU net debt / EBITDA: -0.6x.",
+        "Five-year P/E median: 29.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -44.6% over the past year and -52.1% year to date, ending at $101.06. That is 7.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -81.6%.",
+      "The price is -40.1% below its 50-day average and -66.9% below its 200-day average. For lululemon athletica, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "LULU 1Y -44.6%; YTD -52.1%; five-year cumulative -77.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $168.62; 200-day average $305.17."
+      },
+      {
+        "title": "Risk",
+        "detail": "LULU maximum drawdown -81.6%; 52-week range $90.38 to $225.98; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Lululemon athletica's revenue was flat at $11.1B at a 17.8% operating margin, generating $1.4B of free cash flow. The latest quarter (Q2 FY27) fell 4.3%.",
-      "Americas is 70.7% of revenue and China Mainland is 15.8%. Americas is the largest geography at 70.7% of revenue. The near-term driver is international growth and menswear. The risk is product innovation and consumer demand.",
-      "At $101.06, the equity is worth $10.7B, or 7.5x trailing earnings and 3.7x EV/EBITDA. The earnings multiple is 64.2% below the 21.0x peer median. The stock is 8% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "Lululemon sells technical athletic apparel, a brand-led business where product innovation, international growth and full-price sell-through drive margins. Revenue was $11.1B, +1.7% year over year, at a 17.8% operating margin and $1.4B of free cash flow. The latest quarter (Q2 FY27) fell 4.3%.",
+      "Americas at 70.7%, China Mainland at 15.8% and Other Country at 13.5%. Americas is 70.7% of revenue. The operating margin is 17.8% against a 12.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $101.06, the equity is worth $10.7B. 7.5x trailing earnings and 3.7x EV/EBITDA compare with peer medians of 21.0x and 11.7x. The 3.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Lululemon sells technical athletic apparel, a brand-led business where product innovation, international growth and full-price sell-through drive margins."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "lululemon athletica inc., together with its subsidiaries, designs, distributes, and retails technical athletic apparel, footwear, and accessories for women and men under the lululemon brand in the United States, Canada, Mexico, China, Hong Kong, Taiwan, Macau, Greece, and internationally.",
-      "lululemon athletica earned a 56.1% gross margin, and cost of goods, occupancy and labor absorbed 38.3% of revenue, leaving a 17.8% operating margin. That is 4.9 points above the peer median of 12.9%.",
-      "Capital spending runs at 6.1% of revenue, which is low relative to the revenue base. The balance sheet carries $1.4B of net cash. Return on invested capital was 29.2%. That is 9.6 points below the peer median of 38.8%."
+      "lululemon athletica inc. , together with its subsidiaries, designs, distributes, and retails technical athletic apparel, footwear, and accessories for women and men under the lululemon brand in the United States, Canada, Mexico, China, Hong Kong, Taiwan, Macau, Greece, and internationally. The reported mix is Americas at 70.7%, China Mainland at 15.8% and Other Country at 13.5%. On geography, Americas is 70.7% and China is 17.6%.",
+      "For lululemon athletica, the revenue engine is traffic, basket size and pricing. At LULU, cost of goods, occupancy and marketing determine how much of each revenue dollar reaches the operating line. Gross margin was 56.1% and operating margin 17.8%. Americas is the largest segment at 70.7% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Americas at 70.7%, China Mainland at 15.8% and Other Country at 13.5%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Americas at 70.7%, China Mainland at 15.8% and Other Country at 13.5%. The largest segment is 70.7% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 56.1%, operating margin 17.8%. Cost of goods, occupancy and labor are the bridge between the two."
+        "detail": "LULU operating margin 17.8%; cost of goods, occupancy and marketing are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 6.1% of revenue; $1.4B of net cash; ROIC 29.2%."
+        "detail": "LULU capex was 6.1% of revenue; $1.4B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Traffic, basket size and inventory turns drive revenue; markdowns and occupancy drive the margin. The edge is brand and technical apparel.",
-      "The operating margin is 17.8%, 4.9 points above the peer median of 12.9%. Inventory turns and markdown discipline decide whether volume growth reaches the operating line."
+      "The mix is Americas at 70.7%, China Mainland at 15.8% and Other Country at 13.5%. At LULU, traffic, basket size and pricing drive the top line while cost of goods, occupancy and marketing decide how much reaches the operating line. Gross margin was 56.1%, leaving 17.8% at the operating line.",
+      "Brand and technical apparel. Return on invested capital was 29.2%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 19.0% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) fell 4.3% year over year. The current-year consensus looks for $10.5B of revenue and $9.67 of EPS.",
-      "The next leg depends on international growth and menswear. For lululemon athletica, sales growth is only worth paying for if inventory turns and markdowns stay under control."
+      "Revenue compounded at 19.0% from the first to the latest fiscal year for lululemon athletica. The latest quarter (Q2 FY27) fell 4.3%. The current-year consensus looks for -5.8% revenue growth and $9.67 of EPS.",
+      "Americas is 70.7% of revenue and the largest source of incremental growth. International growth and menswear.",
+      "The next evidence is the reported revenue run rate of $11.1B against the 19.0% historical CAGR and the -44.6% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Comparable sales",
-        "detail": "Same-store growth shows demand without new square footage. Revenue growth is 1.7%."
+        "title": "Base",
+        "detail": "Revenue $11.1B and 1.7% TTM growth."
       },
       {
-        "title": "Unit growth",
-        "detail": "New stores and markets expand the revenue base but carry fixed costs. The operating margin is 17.8%."
+        "title": "Quarter",
+        "detail": "Q2 FY27 growth -4.3%."
       },
       {
-        "title": "Merchandise margin",
-        "detail": "Private label, sourcing and markdown discipline determine gross margin. Return on invested capital is 29.2%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth -5.8%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 21.5% in FY2019 to 19.9% in FY2026. The trailing operating margin is 17.8%, the net margin is 12.8%, and diluted EPS is $12.17, down 17.0% year over year.",
-      "Return on equity of 29.6% and return on invested capital of 29.2% are close enough that operating performance explains most of the return. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $3.3B in FY2019 to $11.1B in FY2026. The operating margin contracted from 21.5% to 19.9%. The latest quarter (Q2 FY27) fell 4.3% and earned 18.8%.",
+      "Net margin was 12.8%, and diluted EPS was $12.17, -17.0% year over year. lululemon athletica: Stock-based compensation was 0.6% of revenue, part of the gap between operating and free cash flow. LULU cash conversion was 1.0%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $11.1B and the latest quarter fell 4.3%; the operating margin of 17.8% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $11.1B and 1.7% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 56.1%, operating 17.8%, net 12.8%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 29.6% and ROIC 29.2%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Cash generation was $1.4B, or 12.2% of revenue. Operating cash flow covered 101.5% of net income; reported profit is converting into cash cleanly. Capex absorbed 6.1% of revenue, which is low relative to the revenue base.",
-      "The balance sheet carries $1.4B of net cash. The net cash position is optionality: it can fund investment, acquisitions or returns. The test is whether that cash is reinvested at a return above the cost of capital."
+      "lululemon athletica generated $1.4B, a 12.2% margin. Capital expenditure was $680.8M, or 6.1% of revenue. Operating cash flow covered 101.5% of net income, which is the first test of earnings quality.",
+      "Net debt is -$1.4B, or -0.6x EBITDA. lululemon athletica bought back 11.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is inventory and working capital: the 12.2% FCF margin and -$1.4B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "LULU FCF $1.4B and FCF margin 12.2%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "LULU $1.4B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "LULU capex $680.8M; buybacks $1.2B; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $101.06, the shares trade at 7.5x trailing earnings and 3.7x EV/EBITDA, with a 12.7% free-cash-flow yield. The earnings yield is 13.3%. The earnings multiple is 64.2% below the 21.0x peer median.",
-      "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
+      "The shares trade at 7.5x trailing earnings and 3.7x EV/EBITDA, versus peer medians of 21.0x and 11.7x. The five-year P/E range is 7.0x to 57.8x, with a median of 29.5x. On EV/EBITDA the stock is 68.4% below the peer median.",
+      "On the current-year consensus EPS of $9.67, the shares trade at 10.4x, which is a third-party estimate rather than a company forecast. 3.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 12.7% and the earnings yield is 13.3%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "LULU P/E 7.5x; EV/EBITDA 3.7x; EV/Sales 0.8x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 29.5x; EV/EBITDA median 17.0x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 12.7%; forward P/E 10.4x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "29 analysts in the third-party consensus carry a mean target of $104.23, 3.1% above the latest close. The range runs from $44.00 to $255.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $10.5B of revenue and $9.67 of EPS. EPS estimates are down 0.4% over 30 days and down 12.5% over 90 days. That implies a 5.7% decline from the trailing base."
+      "29 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $104.23, with a range of $44.00 to $255.00. That is the third-party view for lululemon athletica dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $10.5B of revenue and $9.67 of EPS, implying -5.8% revenue growth. The next fiscal year is $10.3B and $8.47. EPS estimates are -0.4% over 30 days and -12.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 3.7x EV/EBITDA and 12.7% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "LULU target range $44.00 to $255.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "LULU 30-day EPS revision -0.4%; 90-day -12.5%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "29 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is international growth and menswear versus product innovation and consumer demand.",
+    "intro": "lululemon athletica's thesis is exposed to consumer spending, channel shift and promotional intensity. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Product innovation and consumer demand",
         "severity": "High",
-        "detail": "The main risk is product innovation and consumer demand.",
-        "watch": "Comparable sales and transaction counts."
+        "detail": "Product innovation and consumer demand.",
+        "watch": "International growth and menswear."
       },
       {
-        "title": "Inventory",
-        "severity": "High",
-        "detail": "Fashion, seasonal and perishable inventory can become markdowns.",
-        "watch": "Inventory days and markdown cadence."
-      },
-      {
-        "title": "Input and labour costs",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Freight, wages and rent can compress margins.",
-        "watch": "Gross margin and cost per transaction."
+        "detail": "The 7.5x trailing earnings and 3.7x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 12.7% FCF yield and the peer multiple spread for LULU."
       },
       {
-        "title": "Competition",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Price, convenience and assortment competition can erode traffic.",
-        "watch": "Market share and promotional intensity."
+        "detail": "At LULU, cost of goods, occupancy and marketing can move faster than pricing; the current 17.8% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Expansion execution",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$1.4B, or -0.6x EBITDA. For lululemon athletica, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Consumer trade-down",
         "severity": "Medium",
-        "detail": "New units may not earn the same return as the base.",
-        "watch": "New-store productivity and payback."
+        "detail": "For lululemon athletica, A weaker consumer can shift spending to lower-price alternatives and force higher promotion. The current revenue base is $11.1B.",
+        "watch": "LULU: Traffic, average basket and promotional penetration."
       }
     ],
     "watchlist": [
       {
-        "title": "Comparable sales",
-        "detail": "Split traffic from ticket size to see whether demand is real."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 19.0% historical CAGR and the current consensus."
       },
       {
-        "title": "Inventory",
-        "detail": "Inventory growth faster than sales usually precedes markdowns."
+        "title": "Margin evidence",
+        "detail": "Track the 17.8% operating margin and gross margin and markdown discipline."
       },
       {
-        "title": "New-unit returns",
-        "detail": "Growth only creates value if new stores earn their capital."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $1.4B and net debt/EBITDA of -0.6x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 17.8% margins. The weak link is growth.",
-      "What would change the view is organic growth returning above 4.7%, not a single quarter. The key exposure is product innovation and consumer demand.",
-      "On the scorecard, the composite is 62/100. The spread between valuation and growth is the useful part; the average hides it."
+      "lululemon athletica combines 1.7% revenue growth, 17.8% operating margin and $1.4B of free cash flow. The evidence supports a profitable business at a 3.7x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "The catalyst to watch is International growth and menswear. For lululemon athletica, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "Is growth coming from traffic or price?",
-      "How much of the margin is protected by sourcing scale?",
-      "What happens to inventory if demand slows?",
-      "Do new units earn the same returns as the base?"
+      "LULU: does 1.7% growth persist after the latest quarter?",
+      "What happens to the 17.8% margin if cost of goods, occupancy and marketing rises?",
+      "LULU: what does the 3.7x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

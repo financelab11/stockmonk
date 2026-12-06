@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const ILMN: StockStory = {
   "ticker": "ILMN",
-  "kicker": "Healthcare Services & Devices · Diagnostics & Research",
-  "title": "Illumina: Gene-sequencing instruments and consumables",
-  "dek": "Illumina's revenue rose 5.8% to $4.5B, at a 21.2% operating margin. The key risk is China and biotech funding.",
-  "readingMinutes": 10,
+  "kicker": "Diagnostics & Research",
+  "title": "Illumina: Installed-base growth and consumable pull-through drive revenue",
+  "dek": "$4.5B of revenue, 5.8% growth, 21.2% operating margin. Illumina sells gene-sequencing instruments and consumables, a platform business where installed-base growth and consumable pull-through drive revenue.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $4.5B, +5.8% year over year.",
-    "Profitability: 21.2% operating margin and 19.7% net margin.",
-    "Cash: $1.1B free cash flow, a 23.3% margin, against $452M of net debt.",
-    "Valuation: 36.0x trailing earnings and 27.7x EV/EBITDA."
+    "ILMN growth: revenue +5.8% to $4.5B, with a 3.9% multi-year CAGR.",
+    "ILMN profitability: operating margin 21.2%, 16.5% ROIC and 28.5% ROE.",
+    "ILMN cash: $1.1B of free cash flow and $452M of net debt.",
+    "ILMN valuation: P/E 36.0x and EV/EBITDA 27.7x against 23.2x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1110803/000111080326000024/ilmn-20251228.htm",
   "irUrl": "https://www.illumina.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Illumina's growth engine durable?",
+      "answer": "Revenue compounded at 3.9% from the first to the latest fiscal year, and the latest quarter grew 4.2%. The current-year consensus looks for 6.6% revenue growth and $5.48 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is NovaSeq X adoption and consumables."
+    },
+    {
+      "question": "Can the 21.2% operating margin hold?",
+      "answer": "The operating margin is 2.0% above the 19.1% peer median. Return on invested capital was 16.5%, against a 7.9% peer median. For Illumina, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 27.7x EV/EBITDA, versus a five-year median of 186.2x, the market is capitalising the current cash flow and a path to patients, price and patent life. The FCF yield is 3.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Illumina is 6 companies in Diagnostics & Research. Median peer revenue growth was 7.1%, operating margin 19.1% and return on invested capital 7.9%. Illumina grew 5.8% and earned 21.2%, a 2.0% margin gap to that peer median.",
+      "Sequencing installed base and consumables. For Illumina, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 33.0x trailing earnings and 23.2x EV/EBITDA; Illumina trades at 36.0x and 27.7x. The competitive test is whether patients, price and patent life can keep the 21.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ILMN grew 5.8% against a 7.1% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ILMN earned 21.2% against a 19.1% median peer margin and 7.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Sequencing installed base and consumables."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Sequencing is the growth engine",
+      "thesis": "Revenue compounded at 3.9% from the first to the latest fiscal year, with Sequencing at 91.8% of revenue. The current-year consensus expects 6.6% growth, a third-party estimate that assumes NovaSeq X adoption and consumables.",
+      "evidence": [
+        "ILMN revenue CAGR: 3.9%.",
+        "ILMN latest quarter growth: +4.2%.",
+        "Current-year consensus growth: 6.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "21.2% operating margin is the test",
+      "thesis": "The operating margin is 21.2% against a 19.1% peer median. Return on invested capital was 16.5% versus 7.9% for peers. Sequencing installed base and consumables.",
+      "evidence": [
+        "ILMN operating margin: 21.2%.",
+        "ILMN ROIC: 16.5%.",
+        "ILMN peer median operating margin: 19.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "23.3% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $1.1B on $4.5B of revenue, a 23.3% margin. At 27.7x EV/EBITDA versus a five-year median of 186.2x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "ILMN free cash flow: $1.1B.",
+        "ILMN net debt / EBITDA: 0.4x.",
+        "Five-year P/E median: 31.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +65.5% over the past year and +58.5% year to date, ending at $212.99. That is 51.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -85.0%.",
+      "The price is 47.5% above its 50-day average and -3.9% below its 200-day average. For Illumina, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ILMN 1Y +65.5%; YTD +58.5%; five-year cumulative -38.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $144.38; 200-day average $221.72."
+      },
+      {
+        "title": "Risk",
+        "detail": "ILMN maximum drawdown -85.0%; 52-week range $112.65 to $309.35; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Illumina's revenue rose 5.8% to $4.5B at a 21.2% operating margin, generating $1.1B of free cash flow. The latest quarter (Q3 FY26) grew 4.2%. The next test is whether the current profitability can be sustained.",
-      "Sequencing is 91.8% of revenue and Microarray is 8.2%. Americas is the largest geography at 55.4% of revenue. The catalyst is novaSeq X adoption and consumables. The exposure is China and biotech funding.",
-      "At $212.99, the equity is worth $32.2B, or 36.0x trailing earnings and 27.7x EV/EBITDA. The earnings multiple is 10.9% above the 32.4x peer median. The stock is 51% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "Illumina sells gene-sequencing instruments and consumables, a platform business where installed-base growth and consumable pull-through drive revenue. Revenue was $4.5B, +5.8% year over year, at a 21.2% operating margin and $1.1B of free cash flow. The latest quarter (Q3 FY26) grew 4.2%.",
+      "Sequencing at 91.8% and Microarray at 8.2%. Americas is 55.4% of revenue. The operating margin is 21.2% against a 19.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $212.99, the equity is worth $32.2B. 36.0x trailing earnings and 27.7x EV/EBITDA compare with peer medians of 33.0x and 23.2x. The 27.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Illumina sells gene-sequencing instruments and consumables, a platform business where installed-base growth and consumable pull-through drive revenue."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Illumina, Inc. provides sequencing- and array-based solutions for genetic and genomic analysis in the Americas, Europe, Greater China, the Asia Pacific, the Middle East, and Africa.",
-      "Illumina earned a 67.9% gross margin, and manufacturing, R&D and hospital selling absorbed 46.7% of revenue, leaving a 21.2% operating margin. That is roughly in line with the peer median of 21.3%.",
-      "Capital spending runs at 3.3% of revenue, which is low relative to the revenue base. Net debt is $452M, or 0.4x EBITDA. Return on invested capital was 16.5%. That is 7.4 points above the peer median of 9.1%."
+      "Illumina, Inc. provides sequencing- and array-based solutions for genetic and genomic analysis in the Americas, Europe, Greater China, the Asia Pacific, the Middle East, and Africa. The reported mix is Sequencing at 91.8% and Microarray at 8.2%. On geography, Americas is 55.4% and Europe is 29.1%.",
+      "For Illumina, the revenue engine is launch uptake, price and patient access. At ILMN, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. Gross margin was 67.9% and operating margin 21.2%. Sequencing is the largest segment at 91.8% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Sequencing at 91.8% and Microarray at 8.2%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Sequencing at 91.8% and Microarray at 8.2%. The largest segment is 91.8% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 67.9%, operating margin 21.2%. Manufacturing, R&D and hospital selling are the bridge between the two."
+        "detail": "ILMN operating margin 21.2%; R&D, manufacturing and commercial spend are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 3.3% of revenue; $452M of net debt; ROIC 16.5%."
+        "detail": "ILMN capex was 3.3% of revenue; $452M of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Procedure volumes and the installed base drive consumable and device revenue. The edge is sequencing installed base and consumables.",
-      "The operating margin is 21.2%, roughly in line with the peer median of 21.3%. The incremental margin on new revenue is the number to watch."
+      "The mix is Sequencing at 91.8% and Microarray at 8.2%. At ILMN, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Gross margin was 67.9%, leaving 21.2% at the operating line.",
+      "Sequencing installed base and consumables. Illumina: Return on invested capital was 16.5%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 3.9% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 4.2% year over year. The current-year consensus looks for $4.6B of revenue and $5.48 of EPS.",
-      "The next leg depends on novaSeq X adoption and consumables. For Illumina, procedure growth is only worth paying for if the installed base and reimbursement hold."
+      "Revenue compounded at 3.9% from the first to the latest fiscal year for Illumina. The latest quarter (Q3 FY26) grew 4.2%. The current-year consensus looks for 6.6% revenue growth and $5.48 of EPS.",
+      "Sequencing is 91.8% of revenue and the largest source of incremental growth. NovaSeq X adoption and consumables.",
+      "The next evidence is the reported revenue run rate of $4.5B against the 3.9% historical CAGR and the +65.5% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Procedure growth",
-        "detail": "More procedures expand the consumable and device opportunity. Revenue growth is 5.8%."
+        "title": "Base",
+        "detail": "Revenue $4.5B and 5.8% TTM growth."
       },
       {
-        "title": "Installed base",
-        "detail": "Placed devices create recurring consumable and service revenue. The operating margin is 21.2%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +4.2%."
       },
       {
-        "title": "New indications",
-        "detail": "Label expansions and clinical data widen the addressable market. Return on invested capital is 16.5%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 6.6%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 26.5% in FY2018 to 18.6% in FY2025. The trailing operating margin is 21.2%, the net margin is 19.7%, and diluted EPS is $5.81, up 30.3% year over year.",
-      "The 12.0-point spread between return on equity and return on invested capital suggests some of the equity return comes from the balance sheet. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $3.3B in FY2018 to $4.3B in FY2025. The operating margin contracted from 26.5% to 18.6%. The latest quarter (Q3 FY26) grew 4.2% and earned 27.0%.",
+      "Net margin was 19.7%, and diluted EPS was $5.81, +30.3% year over year. Stock-based compensation was 6.3% of revenue, part of the gap between operating and free cash flow. ILMN cash conversion was 0.6%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $4.5B and the latest quarter grew 4.2%; the operating margin of 21.2% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $4.5B and 5.8% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 67.9%, operating 21.2%, net 19.7%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 28.5% and ROIC 16.5%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The cash statement was $1.1B, or 23.3% of revenue. Operating cash flow covered 126.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 3.3% of revenue, which is low relative to the revenue base.",
-      "Net debt is $452M, or 0.4x EBITDA. Interest cover is 9.8x. The test is whether that cash is reinvested at a return above the cost of capital."
+      "Illumina generated $1.1B, a 23.3% margin. Capital expenditure was $148M, or 3.4% of revenue. Operating cash flow covered 126.9% of net income, which is the first test of earnings quality.",
+      "Net debt is $452M, or 0.4x EBITDA. Interest cover was 9.8x. Illumina bought back 2.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is cash runway and milestone payments: the 23.3% FCF margin and $452M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "ILMN FCF $1.1B and FCF margin 23.3%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "ILMN $452M of net debt; net debt/EBITDA 0.4x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "ILMN capex $148M; buybacks $742M; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $212.99, the shares trade at 36.0x trailing earnings and 27.7x EV/EBITDA, with a 3.3% free-cash-flow yield. The earnings yield is 2.8%. The earnings multiple is 10.9% above the 32.4x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 36.0x trailing earnings and 27.7x EV/EBITDA, versus peer medians of 33.0x and 23.2x. The five-year P/E range is 17.3x to 38.3x, with a median of 31.5x. On EV/EBITDA the stock is 19.4% above the peer median.",
+      "On the current-year consensus EPS of $5.48, the shares trade at 38.9x, which is a third-party estimate rather than a company forecast. 27.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.3% and the earnings yield is 2.8%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "ILMN P/E 36.0x; EV/EBITDA 27.7x; EV/Sales 7.2x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 31.5x; EV/EBITDA median 186.2x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 3.3%; forward P/E 38.9x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the third-party consensus carry a mean target of $257.45, 20.9% above the latest close. The range runs from $165.00 to $365.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $4.6B of revenue and $5.48 of EPS. EPS estimates are up 2.3% over 30 days and up 2.3% over 90 days. That implies 2.0% growth from the trailing base."
+      "20 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $257.45, with a range of $165.00 to $365.00. That is the third-party view for Illumina dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $4.6B of revenue and $5.48 of EPS, implying 6.6% revenue growth. The next fiscal year is $5B and $6.18. EPS estimates are +2.3% over 30 days and +2.3% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 27.7x EV/EBITDA and 3.3% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "ILMN target range $165.00 to $365.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "ILMN 30-day EPS revision +2.3%; 90-day +2.3%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "20 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is novaSeq X adoption and consumables versus China and biotech funding.",
+    "intro": "Illumina's thesis is exposed to clinical readouts, regulatory approval and payer access. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "China and biotech funding",
         "severity": "High",
-        "detail": "The main risk is China and biotech funding.",
-        "watch": "Payer decisions and coding updates."
+        "detail": "China and biotech funding.",
+        "watch": "NovaSeq X adoption and consumables."
       },
       {
-        "title": "Clinical and regulatory",
-        "severity": "High",
-        "detail": "Trial data, approvals and recalls can change the franchise.",
-        "watch": "Trial readouts, approvals and quality events."
-      },
-      {
-        "title": "Competition",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "A better device or a cheaper alternative can take share.",
-        "watch": "Procedure share and competitor launches."
+        "detail": "The 36.0x trailing earnings and 27.7x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.3% FCF yield and the peer multiple spread for ILMN."
       },
       {
-        "title": "Hospital capital budgets",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Capex cuts can delay device purchases.",
-        "watch": "Hospital capex and order trends."
+        "detail": "At ILMN, R&D, manufacturing and commercial spend can move faster than pricing; the current 21.2% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $452M, or 0.4x EBITDA. For Illumina, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Clinical or regulatory failure",
         "severity": "Medium",
-        "detail": "Medtech multiples assume durable procedure growth.",
-        "watch": "Forward revenue and margin."
+        "detail": "For Illumina, A trial miss or a regulatory delay can remove a large part of the pipeline value and the launch case. The current revenue base is $4.5B.",
+        "watch": "ILMN: Trial endpoints, regulatory filings and label breadth."
       }
     ],
     "watchlist": [
       {
-        "title": "Procedure volumes",
-        "detail": "The leading indicator for device and consumable demand."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 3.9% historical CAGR and the current consensus."
       },
       {
-        "title": "Installed base",
-        "detail": "Placed units determine the recurring revenue stream."
+        "title": "Margin evidence",
+        "detail": "Track the 21.2% operating margin and launch curve versus R&D and SG&A."
       },
       {
-        "title": "Reimbursement",
-        "detail": "Coverage decisions can accelerate or cap adoption."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $1.1B and net debt/EBITDA of 0.4x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on cash generation and the durability of 21.2% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 28.8x earnings, not a single quarter. The key exposure is China and biotech funding.",
-      "The composite of 54/100 blends a strong cash generation reading with a weak valuation one; the gap is the story."
+      "Illumina combines 5.8% revenue growth, 21.2% operating margin and $1.1B of free cash flow. The evidence supports a profitable business at a 27.7x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "The catalyst to watch is NovaSeq X adoption and consumables. For Illumina, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much revenue is recurring versus capital equipment?",
-      "What does a reimbursement change do to volume?",
-      "How concentrated is the installed base?",
-      "What clinical evidence would expand the label?"
+      "ILMN: does 5.8% growth persist after the latest quarter?",
+      "What happens to the 21.2% margin if R&D, manufacturing and commercial spend rises?",
+      "ILMN: what does the 27.7x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

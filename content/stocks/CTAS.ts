@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const CTAS: StockStory = {
   "ticker": "CTAS",
-  "kicker": "Industrial Automation · Specialty Business Services",
-  "title": "Cintas: margins, cash conversion and the multiple",
-  "dek": "Cintas' revenue rose 9.5% to $11.6B, at a 23.4% operating margin. The key risk is labor costs and retention.",
-  "readingMinutes": 10,
+  "kicker": "Specialty Business Services",
+  "title": "Cintas: Retention — 9.5% growth at 23.4% margin",
+  "dek": "$11.6B of revenue, 9.5% growth, 23.4% operating margin. Cintas rents uniforms and provides facility services, a route-based business where retention, route density and cross-sell drive margins.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $11.6B, +9.5% year over year.",
-    "Profitability: 23.4% operating margin and 17.8% net margin.",
-    "Cash: $2B free cash flow, a 17.6% margin, against $2.2B of net debt.",
-    "Valuation: 43.5x trailing earnings and 28.6x EV/EBITDA."
+    "CTAS growth: revenue +9.5% to $11.6B, with a 7.3% multi-year CAGR.",
+    "CTAS profitability: operating margin 23.4%, 28.0% ROIC and 39.6% ROE.",
+    "CTAS cash: $2B of free cash flow and $2.2B of net debt.",
+    "CTAS valuation: P/E 43.5x and EV/EBITDA 28.6x against 13.2x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000028/ctas-20260531.htm",
   "irUrl": "https://www.cintas.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Cintas's growth engine durable?",
+      "answer": "Revenue compounded at 7.3% from the first to the latest fiscal year, and the latest quarter grew 10.9%. The current-year consensus looks for 8.7% revenue growth and $5.54 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Cross-sell and margin."
+    },
+    {
+      "question": "Can the 23.4% operating margin hold?",
+      "answer": "The operating margin is 2.2% above the 21.1% peer median. Return on invested capital was 28.0%, against a 8.0% peer median. For Cintas, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 28.6x EV/EBITDA, versus a five-year median of 34.0x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Cintas: The FCF yield is 2.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Cintas is 2 companies in Specialty Business Services. Median peer revenue growth was 24.4%, operating margin 21.1% and return on invested capital 8.0%. Cintas grew 9.5% and earned 23.4%, a 2.2% margin gap to that peer median.",
+      "Route density and uniform-rental retention. For Cintas, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 19.9x trailing earnings and 13.2x EV/EBITDA; Cintas trades at 43.5x and 28.6x. The competitive test is whether backlog, price and utilisation can keep the 23.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CTAS grew 9.5% against a 24.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CTAS earned 23.4% against a 21.1% median peer margin and 8.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Route density and uniform-rental retention."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Uniform Rental & Facility Services is the growth engine",
+      "thesis": "Revenue compounded at 7.3% from the first to the latest fiscal year, with Uniform Rental & Facility Services at 76.5% of revenue. The current-year consensus expects 8.7% growth, a third-party estimate that assumes Cross-sell and margin.",
+      "evidence": [
+        "CTAS revenue CAGR: 7.3%.",
+        "CTAS latest quarter growth: +10.9%.",
+        "Current-year consensus growth: 8.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "23.4% operating margin is the test",
+      "thesis": "The operating margin is 23.4% against a 21.1% peer median. Return on invested capital was 28.0% versus 8.0% for peers. Route density and uniform-rental retention.",
+      "evidence": [
+        "CTAS operating margin: 23.4%.",
+        "CTAS ROIC: 28.0%.",
+        "CTAS peer median operating margin: 21.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "17.6% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $2B on $11.6B of revenue, a 17.6% margin. At 28.6x EV/EBITDA versus a five-year median of 34.0x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "CTAS free cash flow: $2B.",
+        "CTAS net debt / EBITDA: 0.7x.",
+        "Five-year P/E median: 49.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +23.0% over the past year and +23.3% year to date, ending at $225.80. That is 89.4% of the 52-week range. Cintas: The largest peak-to-trough drawdown in the available year was -42.5%.",
+      "The price is 13.2% above its 50-day average and 60.5% above its 200-day average. For Cintas, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CTAS 1Y +23.0%; YTD +23.3%; five-year cumulative +126.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $199.48; 200-day average $140.67."
+      },
+      {
+        "title": "Risk",
+        "detail": "CTAS maximum drawdown -42.5%; 52-week range $161.16 to $233.46; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Cintas' revenue rose 9.5% to $11.6B at a 23.4% operating margin, generating $2B of free cash flow. The latest quarter (Q1 FY27) grew 10.9%. The market is already paying for a view; the financials are the check.",
-      "Uniform Rental & Facility Services is 76.5% of revenue and First Aid & Safety Services is 12.4%. The upside is cross-sell and margin. What would break it is labor costs and retention.",
-      "At $225.80, the equity is worth $89.7B, or 43.5x trailing earnings and 28.6x EV/EBITDA. The earnings multiple is 118.2% above the 19.9x peer median. The stock is 89% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "Cintas rents uniforms and provides facility services, a route-based business where retention, route density and cross-sell drive margins. Revenue was $11.6B, +9.5% year over year, at a 23.4% operating margin and $2B of free cash flow. The latest quarter (Q1 FY27) grew 10.9%.",
+      "Uniform Rental & Facility Services at 76.5%, First Aid & Safety Services at 12.4% and Other Bets at 11.1%. The operating margin is 23.4% against a 21.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $225.80, the equity is worth $89.7B. 43.5x trailing earnings and 28.6x EV/EBITDA compare with peer medians of 19.9x and 13.2x. The 28.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Cintas rents uniforms and provides facility services, a route-based business where retention, route density and cross-sell drive margins."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Cintas Corporation provides corporate identity uniforms and other garments in the United States, Canada, and Latin America.",
-      "Cintas earned a 51.0% gross margin, and materials, labor and capacity absorbed 27.6% of revenue, leaving a 23.4% operating margin. That is 2.2 points above the peer median of 21.1%.",
-      "Capex is 3.4% of revenue, so the business is asset-light. Net debt is $2.2B, or 0.7x EBITDA. Return on invested capital was 28.0%. That is 20.0 points above the peer median of 8.0%."
+      "Cintas Corporation provides corporate identity uniforms and other garments in the United States, Canada, and Latin America. It operates through Uniform Rental and Facility Services, First Aid and Safety Services, and All Other segments. The reported mix is Uniform Rental & Facility Services at 76.5%, First Aid & Safety Services at 12.4% and Other Bets at 11.1%. ",
+      "For Cintas, the revenue engine is orders, backlog conversion and pricing. At CTAS, materials, labour and capacity determine how much of each revenue dollar reaches the operating line. Gross margin was 51.0% and operating margin 23.4%. Uniform Rental & Facility Services is the largest segment at 76.5% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Uniform Rental & Facility Services at 76.5%, First Aid & Safety Services at 12.4% and Other Bets at 11.1%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Uniform Rental & Facility Services at 76.5%, First Aid & Safety Services at 12.4% and Other Bets at 11.1%. The largest segment is 76.5% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 51.0%, operating margin 23.4%. Materials, labor and capacity are the bridge between the two."
+        "detail": "CTAS operating margin 23.4%; materials, labour and capacity are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 3.4% of revenue; $2.2B of net debt; ROIC 28.0%."
+        "detail": "CTAS capex was 3.4% of revenue; $2.2B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Industrial production, backlog and pricing drive revenue; utilization drives the margin. The edge is route density and uniform-rental retention.",
-      "The operating margin is 23.4%, 2.2 points above the peer median of 21.1%. The incremental margin on new revenue is the number to watch."
+      "The mix is Uniform Rental & Facility Services at 76.5%, First Aid & Safety Services at 12.4% and Other Bets at 11.1%. At CTAS, orders, backlog conversion and pricing drive the top line while materials, labour and capacity decide how much reaches the operating line. Gross margin was 51.0%, leaving 23.4% at the operating line.",
+      "Route density and uniform-rental retention. Cintas: Return on invested capital was 28.0%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 7.3% a year from FY2019 to FY2026. The latest quarter (Q1 FY27) grew 10.9% year over year. The current-year consensus looks for $12.2B of revenue and $5.54 of EPS.",
-      "The next leg depends on cross-sell and margin. For Cintas, volume growth is only worth paying for if pricing covers input costs. Growth is only valuable if the new revenue earns a similar return to the existing business."
+      "Revenue compounded at 7.3% from the first to the latest fiscal year for Cintas. The latest quarter (Q1 FY27) grew 10.9%. The current-year consensus looks for 8.7% revenue growth and $5.54 of EPS.",
+      "Uniform Rental & Facility Services is 76.5% of revenue and the largest source of incremental growth. Cross-sell and margin.",
+      "The next evidence is the reported revenue run rate of $11.6B against the 7.3% historical CAGR and the +23.0% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Backlog",
-        "detail": "Orders already booked provide visibility into future revenue. Revenue growth is 9.5%."
+        "title": "Base",
+        "detail": "Revenue $11.6B and 9.5% TTM growth."
       },
       {
-        "title": "Aftermarket and services",
-        "detail": "Recurring service revenue can be more profitable than equipment. The operating margin is 23.4%."
+        "title": "Quarter",
+        "detail": "Q1 FY27 growth +10.9%."
       },
       {
-        "title": "Price and productivity",
-        "detail": "Pricing actions and cost programmes protect margins through cycles. Return on invested capital is 28.0%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 8.7%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 16.4% in FY2019 to 23.1% in FY2026. The trailing operating margin is 23.4%, the net margin is 17.8%, and diluted EPS is $5.07, up 12.4% year over year.",
-      "The 11.6-point spread between return on equity and return on invested capital suggests some of the equity return comes from the balance sheet. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $6.9B in FY2019 to $11.3B in FY2026. The operating margin expanded from 16.4% to 23.1%. The latest quarter (Q1 FY27) grew 10.9% and earned 23.6%.",
+      "Net margin was 17.8%, and diluted EPS was $5.07, +12.4% year over year. Cintas: Stock-based compensation was 1.1% of revenue, part of the gap between operating and free cash flow. CTAS cash conversion was 0.4%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $11.6B and the latest quarter grew 10.9%; the operating margin of 23.4% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $11.6B and 9.5% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 51.0%, operating 23.4%, net 17.8%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 39.6% and ROIC 28.0%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The cash statement was $2B, or 17.6% of revenue. Operating cash flow covered 113.8% of net income; reported profit is converting into cash cleanly. Capex absorbed 3.4% of revenue, which is low relative to the revenue base.",
-      "Net debt is $2.2B, or 0.7x EBITDA. Interest cover is 25.3x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
+      "Cintas generated $2B, a 17.6% margin. Capital expenditure was $395.1M, or 3.5% of revenue. Operating cash flow covered 113.8% of net income, which is the first test of earnings quality.",
+      "Net debt is $2.2B, or 0.7x EBITDA. Interest cover was 25.3x. Cintas bought back 1.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is working capital and capex: the 17.6% FCF margin and $2.2B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "CTAS FCF $2B and FCF margin 17.6%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "CTAS $2.2B of net debt; net debt/EBITDA 0.7x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "CTAS capex $395.1M; buybacks $952.1M; dividends $701.5M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $225.80, the shares trade at 43.5x trailing earnings and 28.6x EV/EBITDA, with a 2.3% free-cash-flow yield. The earnings yield is 2.3%. The earnings multiple is 118.2% above the 19.9x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 43.5x trailing earnings and 28.6x EV/EBITDA, versus peer medians of 19.9x and 13.2x. The five-year P/E range is 35.0x to 67.0x, with a median of 49.4x. On EV/EBITDA the stock is 117.2% above the peer median.",
+      "On the current-year consensus EPS of $5.54, the shares trade at 40.8x, which is a third-party estimate rather than a company forecast. 28.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.3% and the earnings yield is 2.3%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "CTAS P/E 43.5x; EV/EBITDA 28.6x; EV/Sales 7.9x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 49.4x; EV/EBITDA median 34.0x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 2.3%; forward P/E 40.8x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the third-party consensus carry a mean target of $218.44, 3.3% below the latest close. The range runs from $181.00 to $250.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $12.2B of revenue and $5.54 of EPS. EPS estimates are little changed over 30 days and up 0.9% over 90 days. That implies 5.9% growth from the trailing base."
+      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $218.44, with a range of $181.00 to $250.00. That is the third-party view for Cintas dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $12.2B of revenue and $5.54 of EPS, implying 8.7% revenue growth. The next fiscal year is $13.2B and $6.16. Cintas: EPS estimates are +0.0% over 30 days and +0.9% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 28.6x EV/EBITDA and 2.3% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "CTAS target range $181.00 to $250.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "CTAS 30-day EPS revision +0.0%; 90-day +0.9%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "16 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is cross-sell and margin versus labor costs and retention.",
+    "intro": "Cintas's thesis is exposed to industrial production, infrastructure spending and capex cycles. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Labor costs and retention",
         "severity": "High",
-        "detail": "The main risk is labor costs and retention.",
-        "watch": "Order trends and backlog conversion."
+        "detail": "Labor costs and retention.",
+        "watch": "Cross-sell and margin."
       },
       {
-        "title": "Input costs",
-        "severity": "High",
-        "detail": "Steel, freight and labour can outrun price increases.",
-        "watch": "Gross margin and price-cost spread."
-      },
-      {
-        "title": "Execution",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Project delays and cost overruns can hit margins.",
-        "watch": "Segment margins and project disclosures."
+        "detail": "The 43.5x trailing earnings and 28.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.3% FCF yield and the peer multiple spread for CTAS."
       },
       {
-        "title": "M&A integration",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Acquisitions can dilute returns if synergies disappoint.",
-        "watch": "Organic growth and acquired-margin trends."
+        "detail": "At CTAS, materials, labour and capacity can move faster than pricing; the current 23.4% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $2.2B, or 0.7x EBITDA. For Cintas, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Backlog conversion",
         "severity": "Medium",
-        "detail": "Cyclical earnings can make trough multiples look cheap.",
-        "watch": "Mid-cycle margins and order momentum."
+        "detail": "For Cintas, A large backlog is only valuable if it converts at the expected margin and does not sit in working capital. The current revenue base is $11.6B.",
+        "watch": "CTAS: Book-to-bill, backlog margin and lead times."
       }
     ],
     "watchlist": [
       {
-        "title": "Backlog",
-        "detail": "Bookings and conversion show whether demand is holding."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 7.3% historical CAGR and the current consensus."
       },
       {
-        "title": "Price-cost spread",
-        "detail": "Watch whether pricing keeps up with inputs."
+        "title": "Margin evidence",
+        "detail": "Track the 23.4% operating margin and price-cost spread and factory utilisation."
       },
       {
-        "title": "Segment margin",
-        "detail": "Mix and execution can move margins before revenue does."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $2B and net debt/EBITDA of 0.7x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on profitability and the durability of 23.4% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 34.8x earnings, not a single quarter. The key exposure is labor costs and retention.",
-      "The scorecard averages 51/100, but the dispersion matters more: profitability is 80/100 and valuation is 21/100."
+      "Cintas combines 9.5% revenue growth, 23.4% operating margin and $2B of free cash flow. The evidence supports a profitable business at a 28.6x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "The catalyst to watch is Cross-sell and margin. For Cintas, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much revenue is recurring versus project-based?",
-      "Is the backlog growing or being consumed?",
-      "Can pricing hold if input costs rise?",
-      "What does a trough-cycle margin look like?"
+      "CTAS: does 9.5% growth persist after the latest quarter?",
+      "What happens to the 23.4% margin if materials, labour and capacity rises?",
+      "CTAS: what does the 28.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

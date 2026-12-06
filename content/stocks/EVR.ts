@@ -155,5 +155,97 @@ export const EVR: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Evercore is 6 companies in Capital Markets. For Evercore, median peer revenue growth was 19.8%, operating margin 43.7% and return on invested capital 6.3%. Evercore grew 36.8% and earned 21.3%, a -22.4% margin gap to that peer median.",
+      "Evercore's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For Evercore, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 15.2x trailing earnings and 18.8x EV/EBITDA; Evercore trades at 14.8x and 8.2x. For Evercore, the competitive test is whether assets under management and fee rate can keep the 21.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "EVR grew 36.8% against a 19.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "EVR earned 21.3% against a 43.7% median peer margin and 6.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Evercore, the industry is asset flows, fundraising and capital-markets exits; the evidence is fee rate and compensation ratio."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Investment Banking & Equities is the growth engine",
+      "thesis": "Revenue compounded at 9.3% from the first to the latest fiscal year, with Investment Banking & Equities at 95.1% of revenue. The current-year consensus expects 26.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "EVR revenue CAGR: 9.3%.",
+        "EVR latest quarter growth: +12.5%.",
+        "Current-year consensus growth: 26.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "21.3% operating margin is the test",
+      "thesis": "The operating margin is 21.3% against a 43.7% peer median. Return on invested capital was 33.4% versus 6.3% for peers. For Evercore, the margin test is fee rate and compensation ratio.",
+      "evidence": [
+        "EVR operating margin: 21.3%.",
+        "EVR ROIC: 33.4%.",
+        "EVR peer median operating margin: 43.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "35.4% free-cash-flow margin funds the debate",
+      "thesis": "For Evercore, free cash flow was $1.7B on $4.9B of revenue, a 35.4% margin. At 8.2x EV/EBITDA versus a five-year median of 11.3x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "evidence": [
+        "EVR free cash flow: $1.7B.",
+        "EVR net debt / EBITDA: -2.1x.",
+        "Five-year P/E median: 18.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -5.5% over the past year and -14.7% year to date, ending at $296.25. That is 35.5% of the 52-week range. Evercore gets paid when a deal closes, and deals arrive in waves: The largest peak-to-trough drawdown in the available year was -61.8%.",
+      "The price is -2.5% below its 50-day average and 62.3% above its 200-day average. For Evercore, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "EVR 1Y -5.5%; YTD -14.7%; five-year cumulative +138.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $303.93; 200-day average $182.53."
+      },
+      {
+        "title": "Risk",
+        "detail": "EVR maximum drawdown -61.8%; 52-week range $245.47 to $388.71; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Evercore's growth engine durable?",
+      "answer": "Revenue compounded at 9.3% from the first to the latest fiscal year, and the latest quarter grew 12.5%. The current-year consensus looks for 26.2% revenue growth and $19.91 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Evercore can keep growing assets under management and fee rate after the latest reported period."
+    },
+    {
+      "question": "Can the 21.3% operating margin hold?",
+      "answer": "The operating margin is -22.4% below the 43.7% peer median. Return on invested capital was 33.4%, against a 6.3% peer median. For Evercore, the margin test is fee rate and compensation ratio, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 8.2x EV/EBITDA, versus a five-year median of 11.3x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For Evercore, the FCF yield is 15.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

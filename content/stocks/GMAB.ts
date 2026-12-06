@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const GMAB: StockStory = {
   "ticker": "GMAB",
-  "kicker": "Pharma & Biotech · Biotechnology",
-  "title": "Genmab A/S: margins, cash conversion and the multiple",
-  "dek": "Genmab A/S's revenue rose 106.9% to $2.8B, at a 35.7% operating margin. The key risk is clinical failure and patent timing.",
-  "readingMinutes": 10,
+  "kicker": "Biotechnology",
+  "title": "Genmab A/S: Royalty streams and pipeline readouts drive value",
+  "dek": "$2.8B of revenue, 106.9% growth, 35.7% operating margin. Genmab develops antibody therapeutics, so royalty streams and pipeline readouts drive value.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $2.8B, +106.9% year over year.",
-    "Profitability: 35.7% operating margin and 36.3% net margin.",
-    "Cash: $1.1B free cash flow, a 30.9% margin, against $1.1B of net cash.",
-    "Valuation: 35.7x trailing earnings and no meaningful EV/EBITDA multiple."
+    "GMAB growth: revenue +106.9% to $2.8B, with a 34.7% multi-year CAGR.",
+    "GMAB profitability: operating margin 35.7%, 13.6% ROIC and 18.9% ROE.",
+    "GMAB cash: $1.1B of free cash flow and $1.1B of net cash.",
+    "GMAB valuation: P/E 35.7x and EV/EBITDA not meaningful against 21.5x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000014/gmab-20251231_d2.htm",
   "irUrl": "https://www.genmab.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Genmab A/S's growth engine durable?",
+      "answer": "Revenue compounded at 34.7% from the first to the latest fiscal year, and the latest quarter grew 18.7%. The current-year consensus looks for 28.2% revenue growth and $1.26 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Pipeline readouts and royalties."
+    },
+    {
+      "question": "Can the 35.7% operating margin hold?",
+      "answer": "The operating margin is 46.4% above the -10.7% peer median. Return on invested capital was 13.6%, against a -23.7% peer median. For Genmab A/S, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Genmab A/S, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Genmab A/S is 6 companies in Biotechnology. Genmab A/S: Median peer revenue growth was 61.0%, operating margin -10.7% and return on invested capital -23.7%. Genmab A/S grew 106.9% and earned 35.7%, a 46.4% margin gap to that peer median.",
+      "Antibody platform and royalties. For Genmab A/S, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 26.7x trailing earnings and 21.5x EV/EBITDA; Genmab A/S trades at 35.7x and not available. The competitive test is whether patients, price and patent life can keep the 35.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "GMAB grew 106.9% against a 61.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "GMAB earned 35.7% against a -10.7% median peer margin and -23.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Antibody platform and royalties."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "34.7% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 34.7% from the first to the latest fiscal year. The current-year consensus expects 28.2% growth, a third-party estimate that assumes Pipeline readouts and royalties.",
+      "evidence": [
+        "GMAB revenue CAGR: 34.7%.",
+        "GMAB latest quarter growth: +18.7%.",
+        "Current-year consensus growth: 28.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "35.7% operating margin is the test",
+      "thesis": "The operating margin is 35.7% against a -10.7% peer median. Return on invested capital was 13.6% versus -23.7% for peers. Antibody platform and royalties.",
+      "evidence": [
+        "GMAB operating margin: 35.7%.",
+        "GMAB ROIC: 13.6%.",
+        "GMAB peer median operating margin: -10.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "30.9% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $1.1B on $2.8B of revenue, a 30.9% margin. For Genmab A/S, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "GMAB free cash flow: $1.1B.",
+        "GMAB net debt / EBITDA: not available.",
+        "Five-year P/E median: 20.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +84.4% over the past year and +81.9% year to date, ending at $57.89. That is 94.3% of the 52-week range. Genmab A/S: The largest peak-to-trough drawdown in the available year was -61.3%.",
+      "The price is 86.9% above its 50-day average and 76.2% above its 200-day average. For Genmab A/S, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "GMAB 1Y +84.4%; YTD +81.9%; five-year cumulative +52.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $30.97; 200-day average $32.85."
+      },
+      {
+        "title": "Risk",
+        "detail": "GMAB maximum drawdown -61.3%; 52-week range $23.62 to $59.97; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Genmab A/S's revenue rose 106.9% to $2.8B at a 35.7% operating margin, generating $1.1B of free cash flow. The latest quarter (Q2 FY25) grew 18.7%.",
-      "Revenue is reported as one consolidated line. The upside is pipeline readouts and royalties. What would break it is clinical failure and patent timing. Without a segment split, the consolidated margin is the cleanest unit of analysis.",
-      "At $57.89, the equity is worth $35.7B, or 35.7x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 92.2% above the 18.6x peer median. The stock is 94% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "Genmab develops antibody therapeutics, so royalty streams and pipeline readouts drive value. Revenue was $2.8B, +106.9% year over year, at a 35.7% operating margin and $1.1B of free cash flow. The latest quarter (Q2 FY25) grew 18.7%.",
+      "Genmab A/S reports a single consolidated revenue line. The operating margin is 35.7% against a -10.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $57.89, the equity is worth $35.7B. 35.7x trailing earnings compare with peer medians of 26.7x and 21.5x. For Genmab A/S, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Genmab develops antibody therapeutics, so royalty streams and pipeline readouts drive value."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Genmab A/S, a biotechnology company, develops antibody-based products and product candidates for the treatment of cancer and other diseases in Denmark.",
-      "Genmab A/S earned an 80.7% gross margin, and R&D, manufacturing and commercial spend absorbed 44.9% of revenue, leaving a 35.7% operating margin. That is 53.8 points above the peer median of -18.0%.",
-      "Capex is 1.3% of revenue, so the business is asset-light. The balance sheet carries $1.1B of net cash. Return on invested capital was 13.6%. That is 8.5 points above the peer median of 5.2%."
+      "Genmab A/S, a biotechnology company, develops antibody-based products and product candidates for the treatment of cancer and other diseases in Denmark. The company markets EPKINLY and TEPKINLY for adult patients with relapsed or refractory (R/R) diffuse large b-cell lymphoma (DLBCL), large B-cell lymphoma, and follicular lymphoma (FL); and Tivdak for adult patients with recurrent/metastatic cervical cancer with disease progression on or after chemotherapy. Genmab A/S reports one consolidated revenue line, so the group margin is the cleanest comparison. ",
+      "For Genmab A/S, the revenue engine is launch uptake, price and patient access. At GMAB, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. Gross margin was 80.7% and operating margin 35.7%. Without a segment split at Genmab A/S, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "Genmab A/S reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 80.7%, operating margin 35.7%. R&D, manufacturing and commercial spend are the bridge between the two."
+        "detail": "GMAB operating margin 35.7%; R&D, manufacturing and commercial spend are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 1.3% of revenue; $1.1B of net cash; ROIC 13.6%."
+        "detail": "GMAB capex was 1.3% of revenue; $1.1B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Revenue depends on a small number of programmes, patent life and payer coverage. The edge is antibody platform and royalties.",
-      "The operating margin is 35.7%, 53.8 points above the peer median of -18.0%. The incremental margin on new revenue is the number to watch."
+      "For Genmab A/S, the mix is one consolidated revenue line. At GMAB, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Gross margin was 80.7%, leaving 35.7% at the operating line.",
+      "Antibody platform and royalties. Genmab A/S: Return on invested capital was 13.6%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 34.7% a year from FY2018 to FY2025. The latest quarter (Q2 FY25) grew 18.7% year over year. The current-year consensus looks for 28.2% revenue growth, with EPS of 1.26 in the reporting currency.",
-      "The next leg depends on pipeline readouts and royalties. For Genmab A/S, revenue growth is only worth paying for if the patent runway and launch curve support it."
+      "Revenue compounded at 34.7% from the first to the latest fiscal year for Genmab A/S. The latest quarter (Q2 FY25) grew 18.7%. The current-year consensus looks for 28.2% revenue growth and $1.26 of EPS.",
+      "Genmab A/S reports one consolidated revenue line. Pipeline readouts and royalties.",
+      "The next evidence is the reported revenue run rate of $2.8B against the 34.7% historical CAGR and the +84.4% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Launch execution",
-        "detail": "New therapies need payer coverage, prescriber adoption and manufacturing scale. Revenue growth is 106.9%."
+        "title": "Base",
+        "detail": "Revenue $2.8B and 106.9% TTM growth."
       },
       {
-        "title": "Pipeline readouts",
-        "detail": "Late-stage data can extend the growth runway or reset it. The operating margin is 35.7%."
+        "title": "Quarter",
+        "detail": "Q2 FY25 growth +18.7%."
       },
       {
-        "title": "Patent duration",
-        "detail": "The remaining exclusivity period determines how long the cash flow lasts. Return on invested capital is 13.6%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 28.2%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 45.6% in FY2018 to 28.6% in FY2025. The trailing operating margin is 35.7%, the net margin is 36.3%, and diluted EPS is $15.54, up 66.4% year over year.",
-      "Return on equity of 18.9% and return on invested capital of 13.6% are close enough that operating performance explains most of the return. Comparisons with peers are useful, but the company's own history is the better test."
+      "Revenue moved from $463.5M in FY2018 to $3.7B in FY2025. The operating margin contracted from 45.6% to 28.6%. The latest quarter (Q2 FY25) grew 18.7% and earned 38.9%.",
+      "Net margin was 36.3%, and diluted EPS was $15.54, +66.4% year over year. Genmab A/S: Stock-based compensation was 3.4% of revenue, part of the gap between operating and free cash flow. GMAB cash conversion was 0.2%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $2.8B and the latest quarter grew 18.7%; the operating margin of 35.7% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $2.8B and 106.9% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 80.7%, operating 35.7%, net 36.3%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 18.9% and ROIC 13.6%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was $1.1B, or 30.9% of revenue. Operating cash flow covered 123.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 1.3% of revenue, which is low relative to the revenue base.",
-      "The balance sheet carries $1.1B of net cash. Management can fund the next phase without needing the capital markets. Leverage is only a problem if the cash flow cannot service it through a downturn."
+      "Genmab A/S generated $1.1B, a 30.9% margin. Capital expenditure was $37M, or 1.0% of revenue. Genmab A/S: Operating cash flow covered 123.2% of net income, which is the first test of earnings quality.",
+      "Net debt is -$1.1B. Genmab A/S bought back 1.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is cash runway and milestone payments: the 30.9% FCF margin and -$1.1B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "GMAB FCF $1.1B and FCF margin 30.9%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "GMAB $1.1B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "GMAB capex $37M; buybacks $430M; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $57.89, the shares trade at 35.7x trailing earnings and no meaningful EV/EBITDA multiple, with a 3.2% free-cash-flow yield. The earnings yield is 2.8%. The earnings multiple is 92.2% above the 18.6x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 35.7x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 26.7x and 21.5x. The five-year P/E range is 11.3x to 46.8x, with a median of 20.5x. ",
+      "On the current-year consensus EPS of $1.26, the shares trade at 46.0x, which is a third-party estimate rather than a company forecast. For Genmab A/S, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.2% and the earnings yield is 2.8%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "GMAB P/E 35.7x; EV/EBITDA not meaningful; EV/Sales 12.5x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 20.5x; EV/EBITDA median not available."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 3.2%; forward P/E 46.0x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the third-party consensus carry a mean target of $66.15, 14.3% above the latest close. The range runs from $56.00 to $80.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 28.2% revenue growth, with EPS of 1.26 in the reporting currency. EPS estimates are up 11.4% over 30 days and up 9.3% over 90 days."
+      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $66.15, with a range of $56.00 to $80.00. That is the third-party view for Genmab A/S dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $30.1B of revenue and $1.26 of EPS, implying 28.2% revenue growth. The next fiscal year is $36.6B and $1.69. EPS estimates are +11.4% over 30 days and +9.3% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 3.2% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "GMAB target range $56.00 to $80.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "GMAB 30-day EPS revision +11.4%; 90-day +9.3%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "11 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is pipeline readouts and royalties versus clinical failure and patent timing.",
+    "intro": "Genmab A/S's thesis is exposed to clinical readouts, regulatory approval and payer access. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Clinical failure and patent timing",
         "severity": "High",
-        "detail": "The main risk is clinical failure and patent timing.",
-        "watch": "Trial endpoints and readout timing."
+        "detail": "Clinical failure and patent timing.",
+        "watch": "Pipeline readouts and royalties."
       },
       {
-        "title": "Patent cliff",
-        "severity": "High",
-        "detail": "Loss of exclusivity can reset revenue faster than a new launch replaces it.",
-        "watch": "Patent expiry schedule and generic entry."
-      },
-      {
-        "title": "Pricing and reimbursement",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Payer coverage and drug-pricing rules can cap revenue per patient.",
-        "watch": "Net price, payer mix and policy changes."
+        "detail": "The 35.7x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.2% FCF yield and the peer multiple spread for GMAB."
       },
       {
-        "title": "Competition",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "A better or cheaper therapy can take share quickly.",
-        "watch": "Competitor data and launch timing."
+        "detail": "At GMAB, R&D, manufacturing and commercial spend can move faster than pricing; the current 35.7% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Manufacturing and safety",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$1.1B. For Genmab A/S, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Clinical or regulatory failure",
         "severity": "Medium",
-        "detail": "Supply or safety issues can limit a launch.",
-        "watch": "Supply disclosures and adverse events."
+        "detail": "For Genmab A/S, A trial miss or a regulatory delay can remove a large part of the pipeline value and the launch case. The current revenue base is $2.8B.",
+        "watch": "GMAB: Trial endpoints, regulatory filings and label breadth."
       }
     ],
     "watchlist": [
       {
-        "title": "Launch metrics",
-        "detail": "Prescriptions, payer coverage and inventory reveal the real launch curve."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 34.7% historical CAGR and the current consensus."
       },
       {
-        "title": "Patent timing",
-        "detail": "The next loss-of-exclusivity date is the hard constraint on the cash flow."
+        "title": "Margin evidence",
+        "detail": "Track the 35.7% operating margin and launch curve versus R&D and SG&A."
       },
       {
-        "title": "Pipeline readouts",
-        "detail": "Late-stage data is the main driver of the out-year value."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $1.1B and net debt/EBITDA of not available."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on growth and the durability of 35.7% margins. $1.1B of net cash is the weak link.",
-      "What would change the view is return on invested capital rising above 15.6%, not a single quarter. The key exposure is clinical failure and patent timing.",
-      "The scorecard averages 75/100, but the dispersion matters more: growth is 88/100 and balance sheet is 61/100."
+      "Genmab A/S combines 106.9% revenue growth, 35.7% operating margin and $1.1B of free cash flow. For GMAB, the evidence supports a profitable business with no meaningful EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "The catalyst to watch is Pipeline readouts and royalties. For Genmab A/S, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "When does the largest patent expire?",
-      "What does a negative trial leave behind?",
-      "How broad is the reimbursement label?",
-      "How much of the valuation is the pipeline?"
+      "GMAB: does 106.9% growth persist after the latest quarter?",
+      "What happens to the 35.7% margin if R&D, manufacturing and commercial spend rises?",
+      "GMAB: what does the not available EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

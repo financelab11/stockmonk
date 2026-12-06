@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const CCL: StockStory = {
   "ticker": "CCL",
-  "kicker": "Consumer Retail & Leisure · Travel Services",
-  "title": "Carnival Corporation: A cruise operator",
-  "dek": "Carnival Corporation's revenue rose 5.2% to $27.6B, at a 16.0% operating margin. The key risk is fuel, labor and consumer demand.",
-  "readingMinutes": 10,
+  "kicker": "Travel Services",
+  "title": "Carnival Corporation: Occupancy — 5.2% growth at 16.0% margin",
+  "dek": "$27.6B of revenue, 5.2% growth, 16.0% operating margin. Carnival is a cruise operator, so occupancy, ticket pricing and fuel costs determine the earnings recovery.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $27.6B, +5.2% year over year.",
-    "Profitability: 16.0% operating margin and 11.4% net margin.",
-    "Cash: $3.2B free cash flow, an 11.5% margin, against $23.3B of net debt.",
-    "Valuation: 12.3x trailing earnings and 8.5x EV/EBITDA."
+    "CCL growth: revenue +5.2% to $27.6B, with a 5.0% multi-year CAGR.",
+    "CCL profitability: operating margin 16.0%, 11.3% ROIC and 22.1% ROE.",
+    "CCL cash: $3.2B of free cash flow and $23.3B of net debt.",
+    "CCL valuation: P/E 12.3x and EV/EBITDA 8.5x against 13.6x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000007/ccl-20251130.htm",
   "irUrl": "https://www.carnivalcorp.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Carnival Corporation's growth engine durable?",
+      "answer": "Revenue compounded at 5.0% from the first to the latest fiscal year, and the latest quarter grew 3.5%. The current-year consensus looks for 4.1% revenue growth and $2.26 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Occupancy and pricing recovery."
+    },
+    {
+      "question": "Can the 16.0% operating margin hold?",
+      "answer": "The operating margin is -9.0% below the 25.0% peer median. Return on invested capital was 11.3%, against a 27.4% peer median. For Carnival Corporation, the margin test is take rate and contribution margin, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 8.5x EV/EBITDA, versus a five-year median of 12.7x, the market is capitalising the current cash flow and a path to users, engagement and take rate. Carnival Corporation: The FCF yield is 8.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Carnival Corporation is 4 companies in Travel Services. Median peer revenue growth was 11.3%, operating margin 25.0% and return on invested capital 27.4%. Carnival Corporation grew 5.2% and earned 16.0%, a -9.0% margin gap to that peer median.",
+      "Cruise capacity and loyalty. For Carnival Corporation, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 17.2x trailing earnings and 13.6x EV/EBITDA; Carnival Corporation trades at 12.3x and 8.5x. The competitive test is whether users, engagement and take rate can keep the 16.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CCL grew 5.2% against a 11.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CCL earned 16.0% against a 25.0% median peer margin and 27.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Cruise capacity and loyalty."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "North America is the growth engine",
+      "thesis": "Revenue compounded at 5.0% from the first to the latest fiscal year, with North America at 66.1% of revenue. The current-year consensus expects 4.1% growth, a third-party estimate that assumes Occupancy and pricing recovery.",
+      "evidence": [
+        "CCL revenue CAGR: 5.0%.",
+        "CCL latest quarter growth: +3.5%.",
+        "Current-year consensus growth: 4.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "16.0% operating margin is the test",
+      "thesis": "The operating margin is 16.0% against a 25.0% peer median. Return on invested capital was 11.3% versus 27.4% for peers. Cruise capacity and loyalty.",
+      "evidence": [
+        "CCL operating margin: 16.0%.",
+        "CCL ROIC: 11.3%.",
+        "CCL peer median operating margin: 25.0%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "11.5% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $3.2B on $27.6B of revenue, a 11.5% margin. At 8.5x EV/EBITDA versus a five-year median of 12.7x, the market is paying for the current cash profile and working capital and capital intensity.",
+      "evidence": [
+        "CCL free cash flow: $3.2B.",
+        "CCL net debt / EBITDA: 3.2x.",
+        "Five-year P/E median: 17.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +12.8% over the past year and -5.4% year to date, ending at $28.64. That is 57.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -89.1%.",
+      "The price is 5.3% above its 50-day average and 44.9% above its 200-day average. For Carnival Corporation, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CCL 1Y +12.8%; YTD -5.4%; five-year cumulative +78.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $27.19; 200-day average $19.77."
+      },
+      {
+        "title": "Risk",
+        "detail": "CCL maximum drawdown -89.1%; 52-week range $21.45 to $34.03; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Carnival Corporation's revenue rose 5.2% to $27.6B at a 16.0% operating margin, generating $3.2B of free cash flow. The latest quarter (Q3 FY26) grew 3.5%.",
-      "North America is 66.1% of revenue and Europe is 31.8%. The US is the largest geography at 55.8% of revenue. The near-term driver is occupancy and pricing recovery. The risk is fuel, labor and consumer demand.",
-      "At $28.64, the equity is worth $38.5B, or 12.3x trailing earnings and 8.5x EV/EBITDA. The earnings multiple is 28.6% below the 17.2x peer median. The stock is 57% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "Carnival is a cruise operator, so occupancy, ticket pricing and fuel costs determine the earnings recovery. Revenue was $27.6B, +5.2% year over year, at a 16.0% operating margin and $3.2B of free cash flow. The latest quarter (Q3 FY26) grew 3.5%.",
+      "North America at 66.1%, Europe at 31.8% and Cruise at 1.2%. The US is 55.8% of revenue. The operating margin is 16.0% against a 25.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $28.64, the equity is worth $38.5B. 12.3x trailing earnings and 8.5x EV/EBITDA compare with peer medians of 17.2x and 13.6x. The 8.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Carnival is a cruise operator, so occupancy, ticket pricing and fuel costs determine the earnings recovery."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Carnival Corporation Ltd., a cruise company, provides leisure travel services.",
-      "Carnival Corporation does not report a product gross margin; labor, food, fuel and property costs sit inside the operating line, leaving a 16.0% operating margin. That is 9.0 points below the peer median of 25.0%.",
-      "Capital spending runs at 13.1% of revenue, which is a meaningful claim on cash flow. Net debt is $23.3B, or 3.2x EBITDA. Return on invested capital was 11.3%. That is 16.1 points below the peer median of 27.4%."
+      "Carnival Corporation Ltd. , a cruise company, provides leisure travel services. The reported mix is North America at 66.1%, Europe at 31.8% and Cruise at 1.2%. On geography, United States is 55.8% and All Other Geographic Areas is 20.2%.",
+      "For Carnival Corporation, the revenue engine is user growth, transaction volume and monetisation. At CCL, fulfilment, content and customer acquisition determine how much of each revenue dollar reaches the operating line. The operating margin was 16.0%. North America is the largest segment at 66.1% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "North America at 66.1%, Europe at 31.8% and Cruise at 1.2%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "North America at 66.1%, Europe at 31.8% and Cruise at 1.2%. The largest segment is 66.1% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Operating margin 16.0%. Labor, food, fuel and property costs are the main cost line, so the operating margin is the scorecard for cost discipline."
+        "detail": "CCL operating margin 16.0%; fulfilment, content and customer acquisition are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 13.1% of revenue; $23.3B of net debt; ROIC 11.3%."
+        "detail": "CCL capex was 13.1% of revenue; $23.3B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Occupancy, ticket pricing and capacity drive revenue; labor and fuel drive the cost. The edge is cruise capacity and loyalty.",
-      "The operating margin is 16.0%, 9.0 points below the peer median of 25.0%. The next dollar of revenue matters less than the margin it carries."
+      "The mix is North America at 66.1%, Europe at 31.8% and Cruise at 1.2%. At CCL, user growth, transaction volume and monetisation drive the top line while fulfilment, content and customer acquisition decide how much reaches the operating line. Operating margin was 16.0%.",
+      "Cruise capacity and loyalty. Carnival Corporation: Return on invested capital was 11.3%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 5.0% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 3.5% year over year. The current-year consensus looks for $27.7B of revenue and $2.26 of EPS.",
-      "The next leg depends on occupancy and pricing recovery. For Carnival Corporation, demand growth is only worth paying for if pricing covers labor and capacity costs."
+      "Revenue compounded at 5.0% from the first to the latest fiscal year for Carnival Corporation. The latest quarter (Q3 FY26) grew 3.5%. The current-year consensus looks for 4.1% revenue growth and $2.26 of EPS.",
+      "North America is 66.1% of revenue and the largest source of incremental growth. Occupancy and pricing recovery.",
+      "The next evidence is the reported revenue run rate of $27.6B against the 5.0% historical CAGR and the +12.8% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Demand and occupancy",
-        "detail": "Bookings, passenger counts or room nights determine how much capacity is used. Revenue growth is 5.2%."
+        "title": "Base",
+        "detail": "Revenue $27.6B and 5.2% TTM growth."
       },
       {
-        "title": "Pricing and yield",
-        "detail": "Ticket, room or menu pricing determines revenue per unit of capacity. The operating margin is 16.0%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +3.5%."
       },
       {
-        "title": "Unit and capacity growth",
-        "detail": "New ships, rooms or restaurants expand the base but carry fixed costs and execution risk. Return on invested capital is 11.3%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 4.1%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 17.6% in FY2018 to 16.8% in FY2025. The trailing operating margin is 16.0%, the net margin is 11.4%, and diluted EPS is $2.29, up 19.3% year over year.",
-      "The 10.8-point spread between return on equity and return on invested capital suggests some of the equity return comes from the balance sheet. Comparisons with peers are useful, but the company's own history is the better test."
+      "Revenue moved from $18.9B in FY2018 to $26.6B in FY2025. The operating margin contracted from 17.6% to 16.8%. The latest quarter (Q3 FY26) grew 3.5% and earned 26.3%.",
+      "Net margin was 11.4%, and diluted EPS was $2.29, +19.3% year over year. Carnival Corporation: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. CCL cash conversion was 3.6%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $27.6B and the latest quarter grew 3.5%; the operating margin of 16.0% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $27.6B and 5.2% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating 16.0%, net 11.4%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 22.1% and ROIC 11.3%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The cash statement was $3.2B, or 11.5% of revenue. Operating cash flow covered 225.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 13.1% of revenue, which is a meaningful claim on cash.",
-      "Net debt is $23.3B, or 3.2x EBITDA. Interest cover is 3.8x. The balance sheet is manageable but not a source of upside; debt reduction competes with reinvestment for the cash flow."
+      "Carnival Corporation generated $3.2B, a 11.5% margin. Capital expenditure was $3.6B, or 13.6% of revenue. Operating cash flow covered 225.3% of net income, which is the first test of earnings quality.",
+      "Net debt is $23.3B, or 3.2x EBITDA. Interest cover was 3.8x. ",
+      "The cash test is working capital and capital intensity: the 11.5% FCF margin and $23.3B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "CCL FCF $3.2B and FCF margin 11.5%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "CCL $23.3B of net debt; net debt/EBITDA 3.2x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "CCL capex $3.6B; buybacks not available; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $28.64, the shares trade at 12.3x trailing earnings and 8.5x EV/EBITDA, with an 8.2% free-cash-flow yield. The earnings yield is 8.1%. The earnings multiple is 28.6% below the 17.2x peer median.",
-      "The multiple is below the peer median, so some of the risk is already in the price. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
+      "The shares trade at 12.3x trailing earnings and 8.5x EV/EBITDA, versus peer medians of 17.2x and 13.6x. The five-year P/E range is 10.7x to 75.3x, with a median of 17.4x. On EV/EBITDA the stock is 37.7% below the peer median.",
+      "On the current-year consensus EPS of $2.26, the shares trade at 12.7x, which is a third-party estimate rather than a company forecast. 8.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 8.2% and the earnings yield is 8.1%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "CCL P/E 12.3x; EV/EBITDA 8.5x; EV/Sales 2.2x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 17.4x; EV/EBITDA median 12.7x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 8.2%; forward P/E 12.7x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts in the third-party consensus carry a mean target of $33.56, 17.2% above the latest close. The range runs from $23.00 to $43.00. The spread between the high and low target is unusually wide. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $27.7B of revenue and $2.26 of EPS. EPS estimates are little changed over 30 days and up 0.9% over 90 days. That implies 0.5% growth from the trailing base."
+      "27 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $33.56, with a range of $23.00 to $43.00. That is the third-party view for Carnival Corporation dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $27.7B of revenue and $2.26 of EPS, implying 4.1% revenue growth. The next fiscal year is $28.6B and $2.58. Carnival Corporation: EPS estimates are -0.0% over 30 days and +0.9% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 8.5x EV/EBITDA and 8.2% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "CCL target range $23.00 to $43.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "CCL 30-day EPS revision -0.0%; 90-day +0.9%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "27 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is occupancy and pricing recovery versus fuel, labor and consumer demand.",
+    "intro": "Carnival Corporation's thesis is exposed to online penetration, advertising budgets and platform competition. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
-        "title": "Fuel, labor and consumer demand",
+        "title": "Fuel, labor and consumer demand can",
         "severity": "High",
         "detail": "Fuel, labor and consumer demand can compress margins even when occupancy holds.",
-        "watch": "Bookings, occupancy and average spend."
+        "watch": "Occupancy and pricing recovery."
       },
       {
-        "title": "Cost inflation",
+        "title": "Multiple compression",
+        "severity": "Medium",
+        "detail": "The 12.3x trailing earnings and 8.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 8.2% FCF yield and the peer multiple spread for CCL."
+      },
+      {
+        "title": "Margin and cost pressure",
+        "severity": "Medium",
+        "detail": "At CCL, fulfilment, content and customer acquisition can move faster than pricing; the current 16.0% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
+      },
+      {
+        "title": "Balance-sheet flexibility",
         "severity": "High",
-        "detail": "Labor, fuel and food costs can rise faster than pricing.",
-        "watch": "Unit cost, fuel hedges and wage rates."
+        "detail": "Net debt is $23.3B, or 3.2x EBITDA. For Carnival Corporation, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
       },
       {
-        "title": "Capacity",
+        "title": "Engagement and monetisation diverge",
         "severity": "Medium",
-        "detail": "New supply can weaken pricing if demand does not keep up.",
-        "watch": "Capacity growth and occupancy."
-      },
-      {
-        "title": "Competition",
-        "severity": "Medium",
-        "detail": "New entrants and alternative destinations or formats can take share.",
-        "watch": "Market share and pricing trends."
-      },
-      {
-        "title": "Valuation",
-        "severity": "Medium",
-        "detail": "Leisure multiples assume demand holds through the cycle.",
-        "watch": "Forward bookings and margin guidance."
+        "detail": "For Carnival Corporation, User growth without matching monetisation can raise content or acquisition costs faster than revenue. The current revenue base is $27.6B.",
+        "watch": "CCL: Engagement, ad load, take rate and paid penetration."
       }
     ],
     "watchlist": [
       {
-        "title": "Occupancy",
-        "detail": "Utilisation shows whether capacity is being absorbed."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 5.0% historical CAGR and the current consensus."
       },
       {
-        "title": "Pricing",
-        "detail": "Revenue per room, passenger or cover is the cleanest demand signal."
+        "title": "Margin evidence",
+        "detail": "Track the 16.0% operating margin and take rate and contribution margin."
       },
       {
-        "title": "Unit growth",
-        "detail": "New capacity only creates value if it earns its cost of capital."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $3.2B and net debt/EBITDA of 3.2x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 16.0% margins. $23.3B of net debt is the weak link.",
-      "What would change the view is leverage falling below 2.7x EBITDA, not a single quarter. The key exposure is fuel, labor and consumer demand.",
-      "On the scorecard, the composite is 47/100. The spread between valuation and balance sheet is the useful part; the average hides it."
+      "Carnival Corporation combines 5.2% revenue growth, 16.0% operating margin and $3.2B of free cash flow. The evidence supports a profitable business at a 8.5x EV/EBITDA multiple; the debate is whether take rate and contribution margin can hold through the next cycle.",
+      "The catalyst to watch is Occupancy and pricing recovery. For Carnival Corporation, the view would improve if the working capital and capital intensity test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "Is demand growing or is capacity being added?",
-      "How much pricing power remains if the consumer slows?",
-      "What does a higher labor or fuel cost do to the margin?",
-      "Do new units earn the same returns as the base?"
+      "CCL: does 5.2% growth persist after the latest quarter?",
+      "What happens to the 16.0% margin if fulfilment, content and customer acquisition rises?",
+      "CCL: what does the 8.5x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

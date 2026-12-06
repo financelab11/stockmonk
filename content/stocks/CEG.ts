@@ -8,9 +8,9 @@ export const CEG: StockStory = {
   "readingMinutes": 9,
   "takeaways": [
     "The first quarter of FY26 produced $7.5B of revenue at a 30.9% operating margin; Q2 fell to $5.8B and 9.9% as realised power prices moved.",
-    "Trailing free cash flow is $309M, 1.2% of revenue, and P/FCF is {{pfcf}}, so the cash multiple is not a useful anchor for this fleet.",
+    "Trailing free cash flow is $309M, 1.2% of revenue, and P/FCF is 272.8x, so the cash multiple is not a useful anchor for this fleet.",
     "Net debt is $24.0B, or 2.9x EBITDA, with interest cover of 5.9x, which leaves the equity sensitive to refinancing costs.",
-    "At {{pe}} earnings and {{evEbitda}} EV/EBITDA, the shares trade above Vistra at 19.1x and 11.4x on a 5.5% return on invested capital."
+    "At 24.2x earnings and 10.8x EV/EBITDA, the shares trade above Vistra at 19.1x and 11.4x on a 5.5% return on invested capital."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000032/ceg-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001868275&type=&dateb=&owner=include&count=40",
@@ -18,7 +18,7 @@ export const CEG: StockStory = {
     "paragraphs": [
       "Constellation's first quarter of 2026 was the strong one: $7.5B of revenue, a 30.9% operating margin and $4.49 of diluted EPS. The second quarter produced $5.8B, 9.9% and $1.42. The gap is not an operating failure but the nature of a merchant generator: output is sold partly forward and partly at spot, so the realised price in any quarter is a blend of contracts signed months earlier and whatever the grid paid at the time.",
       "The fleet earns an infra-marginal rent. Nuclear fuel is cheap, the plant is expensive to build and maintain, and the clearing price is usually set by a gas plant with a higher marginal cost. The difference between that price and the nuclear unit's own cost is the margin. Because the cost base is fixed, a 10% move in the realised power price is worth far more than 10% of operating income. Regional market design decides how much of that rent each reactor captures.",
-      "The valuation is a scarcity argument. At {{price}} the market capitalises Constellation at {{marketCap}}, or {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA, against 20.5x and 12.2x for the utility peer group. Vistra trades at 19.1x and 11.4x with an 11.2% return on capital, while Constellation's return is 5.5%. The premium is being paid for the nuclear fleet's longevity and for the option on power prices, not for current returns. The 0.7% dividend confirms that the equity case is capital appreciation."
+      "The valuation is a scarcity argument. At $239.70 the market capitalises Constellation at $84.3B, or 24.2x trailing earnings and 10.8x EV/EBITDA, against 20.5x and 12.2x for the utility peer group. Vistra trades at 19.1x and 11.4x with an 11.2% return on capital, while Constellation's return is 5.5%. The premium is being paid for the nuclear fleet's longevity and for the option on power prices, not for current returns. The 0.7% dividend confirms that the equity case is capital appreciation."
     ],
     "quote": "Constellation's reactors earn the gap between the clearing price and a fuel cost that is close to zero, and that gap is the whole equity story."
   },
@@ -79,13 +79,13 @@ export const CEG: StockStory = {
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex is $309M trailing, a 1.2% margin, and the P/FCF multiple of {{pfcf}} is not a useful valuation anchor. FY2025 operating cash flow was $4.2B against $2.9B of capex, leaving $1.3B; the quarterly path is negative in three of the five periods shown, including -$850M in Q1 FY26. Working capital, margin calls and outage timing move the number by more than the underlying earnings do.",
+      "Free cash flow after capex is $309M trailing, a 1.2% margin, and the P/FCF multiple of 272.8x is not a useful valuation anchor. FY2025 operating cash flow was $4.2B against $2.9B of capex, leaving $1.3B; the quarterly path is negative in three of the five periods shown, including -$850M in Q1 FY26. Working capital, margin calls and outage timing move the number by more than the underlying earnings do.",
       "Net debt is $24.0B, 2.9x EBITDA, and interest cover is 5.9x, so the capital structure is manageable but not loose. The 0.7% dividend is small enough to be funded from operating cash flow. The relevant question is not whether free cash flow covers the dividend but whether the fleet can refinance at a cost that leaves a spread for equity. That is a function of power prices and credit ratings, not of the cash conversion ratio."
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At {{price}} the market capitalises Constellation at {{marketCap}}, or {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA. The utility peer medians are 20.5x and 12.2x, so the premium is about five turns on earnings and 1.4 on EBITDA. P/FCF is {{pfcf}} and the free-cash-flow yield is {{fcfYield}}, both distorted by a near-zero free cash flow. On the FY2027 estimate of $13.40 the multiple is about 18.7x.",
+      "At $239.70 the market capitalises Constellation at $84.3B, or 24.2x trailing earnings and 10.8x EV/EBITDA. The utility peer medians are 20.5x and 12.2x, so the premium is about five turns on earnings and 1.4 on EBITDA. P/FCF is 272.8x and the free-cash-flow yield is 0.4%, both distorted by a near-zero free cash flow. On the FY2027 estimate of $13.40 the multiple is about 18.7x.",
       "The comparison with Vistra is the useful one. Vistra trades at 19.1x and 11.4x with an 11.2% return on capital and 3.5x leverage; Constellation trades at 25.4x and 13.6x with a 5.5% return and 2.9x leverage. The market is paying more for lower current returns because the nuclear fleet is long-lived, low-carbon and expensive to replace. That is a scarcity premium, and it depends on policy support for firm clean generation.",
       "What would justify the multiple is a power price curve that keeps rising and a capacity market that pays for availability. What would break it is a sustained fall in clearing prices, which would hit the infra-marginal rent directly, or a policy change that removes the support the fleet currently receives. The 0.7% dividend offers almost no income cushion while that argument is settled, and the shares have fallen 28.7% over a year."
     ]
@@ -159,5 +159,97 @@ export const CEG: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Constellation Energy is 3 companies in Utilities - Independent Power Producers. For Constellation Energy, median peer revenue growth was 17.9%, operating margin 7.8% and return on invested capital 7.5%. Constellation Energy grew 20.5% and earned 18.5%, a 10.8% margin gap to that peer median.",
+      "Constellation Energy's position depends on rate base and allowed returns and the cost advantage implied by fuel, operations and financing. For Constellation Energy, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 17.7x trailing earnings and 10.5x EV/EBITDA; Constellation Energy trades at 24.2x and 10.8x. For Constellation Energy, the competitive test is whether rate base and allowed returns can keep the 18.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CEG grew 20.5% against a 17.9% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CEG earned 18.5% against a 7.8% median peer margin and 7.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Constellation Energy, the industry is rate cases, power demand and the cost of capital; the evidence is allowed return and cost recovery."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Constellation Mid Atlantic is the growth engine",
+      "thesis": "Revenue compounded at 5.2% from the first to the latest fiscal year, with Constellation Mid Atlantic at 28.5% of revenue. The current-year consensus expects 40.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CEG revenue CAGR: 5.2%.",
+        "CEG latest quarter growth: +13.2%.",
+        "Current-year consensus growth: 40.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "18.5% operating margin is the test",
+      "thesis": "The operating margin is 18.5% against a 7.8% peer median. Return on invested capital was 8.2% versus 7.5% for peers. For Constellation Energy, the margin test is allowed return and cost recovery.",
+      "evidence": [
+        "CEG operating margin: 18.5%.",
+        "CEG ROIC: 8.2%.",
+        "CEG peer median operating margin: 7.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "1.2% free-cash-flow margin funds the debate",
+      "thesis": "For Constellation Energy, free cash flow was $309M on $24.8B of revenue, a 1.2% margin. At 10.8x EV/EBITDA versus a five-year median of 17.8x, the market is paying for the current cash profile and capital programme and financing.",
+      "evidence": [
+        "CEG free cash flow: $309M.",
+        "CEG net debt / EBITDA: 0.6x.",
+        "Five-year P/E median: 47.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -32.8% over the past year and -34.2% year to date, ending at $239.70. That is 7.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -50.8%.",
+      "The price is -10.6% below its 50-day average and -20.1% below its 200-day average. For Constellation Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CEG 1Y -32.8%; YTD -34.2%; five-year cumulative +493.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $268.23; 200-day average $299.90."
+      },
+      {
+        "title": "Risk",
+        "detail": "CEG maximum drawdown -50.8%; 52-week range $228.63 to $380.78; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Constellation Energy's growth engine durable?",
+      "answer": "Revenue compounded at 5.2% from the first to the latest fiscal year, and the latest quarter grew 13.2%. The current-year consensus looks for 40.4% revenue growth and $12.60 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Constellation Energy can keep growing rate base and allowed returns after the latest reported period."
+    },
+    {
+      "question": "Can the 18.5% operating margin hold?",
+      "answer": "The operating margin is 10.8% above the 7.8% peer median. Return on invested capital was 8.2%, against a 7.5% peer median. For Constellation Energy, the margin test is allowed return and cost recovery, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 10.8x EV/EBITDA, versus a five-year median of 17.8x, the market is capitalising the current cash flow and a path to rate base and allowed returns. For Constellation Energy, the FCF yield is 0.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const MPC: StockStory = {
   "ticker": "MPC",
-  "kicker": "Energy · Oil & Gas Refining & Marketing",
-  "title": "Marathon Petroleum: Marathon Petroleum refines and markets fuel",
-  "dek": "Marathon Petroleum's revenue rose 31.2% to $174.8B, at a 12.5% operating margin. The key risk is crack spreads and crude differentials.",
-  "readingMinutes": 10,
+  "kicker": "Oil & Gas Refining & Marketing",
+  "title": "Marathon Petroleum: Utilisation — 31.2% growth at 12.5% margin",
+  "dek": "$174.8B of revenue, 31.2% growth, 12.5% operating margin. Marathon Petroleum refines and markets fuel, a crack-spread business where utilisation, crude differentials and midstream integration drive cash flow.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $174.8B, +31.2% year over year.",
-    "Profitability: 12.5% operating margin and 8.4% net margin.",
-    "Cash: $20.8B free cash flow, an 11.9% margin, against $19.4B of net debt.",
-    "Valuation: 6.9x trailing earnings and 4.8x EV/EBITDA."
+    "MPC growth: revenue +31.2% to $174.8B, with a 6.4% multi-year CAGR.",
+    "MPC profitability: operating margin 12.5%, 30.8% ROIC and 63.0% ROE.",
+    "MPC cash: $20.8B of free cash flow and $19.4B of net debt.",
+    "MPC valuation: P/E 6.9x and EV/EBITDA 4.8x against no peer multiple for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm",
   "irUrl": "https://www.marathonpetroleum.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Marathon Petroleum's growth engine durable?",
+      "answer": "Revenue compounded at 6.4% from the first to the latest fiscal year, and the latest quarter grew 61.0%. The current-year consensus looks for 36.3% revenue growth and $67.53 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Utilization and capital returns."
+    },
+    {
+      "question": "Can the 12.5% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for Marathon Petroleum because the available peer set lacks a clean margin match. Return on invested capital was 30.8%. For Marathon Petroleum, the margin test is realised price and cash cost, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 4.8x EV/EBITDA, versus a five-year median of 3.6x, the market is capitalising the current cash flow and a path to production, realised price and differentials. The FCF yield is 20.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for Oil & Gas Refining & Marketing. For Marathon Petroleum, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "Refining scale and midstream integration. For Marathon Petroleum, the industry frame is commodity prices, OPEC supply and global demand. The peer valuation set for Marathon Petroleum does not have a meaningful earnings or EBITDA multiple. The competitive test is whether production, realised price and differentials can keep the 12.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "MPC grew 31.2% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "MPC earned 12.5% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Refining scale and midstream integration."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Refining & Marketing is the growth engine",
+      "thesis": "Revenue compounded at 6.4% from the first to the latest fiscal year, with Refining & Marketing at 93.7% of revenue. The current-year consensus expects 36.3% growth, a third-party estimate that assumes Utilization and capital returns.",
+      "evidence": [
+        "MPC revenue CAGR: 6.4%.",
+        "MPC latest quarter growth: +61.0%.",
+        "Current-year consensus growth: 36.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "12.5% operating margin is the test",
+      "thesis": "The operating margin is 12.5%. Return on invested capital was 30.8%. Refining scale and midstream integration.",
+      "evidence": [
+        "MPC operating margin: 12.5%.",
+        "MPC ROIC: 30.8%.",
+        "MPC peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "11.9% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $20.8B on $174.8B of revenue, a 11.9% margin. At 4.8x EV/EBITDA versus a five-year median of 3.6x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "evidence": [
+        "MPC free cash flow: $20.8B.",
+        "MPC net debt / EBITDA: 0.8x.",
+        "Five-year P/E median: 3.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +92.2% over the past year and +128.3% year to date, ending at $371.64. That is 63.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -43.7%.",
+      "The price is 40.5% above its 50-day average and 125.6% above its 200-day average. For Marathon Petroleum, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "MPC 1Y +92.2%; YTD +128.3%; five-year cumulative +577.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $264.47; 200-day average $164.71."
+      },
+      {
+        "title": "Risk",
+        "detail": "MPC maximum drawdown -43.7%; 52-week range $161.93 to $493.98; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Marathon Petroleum's revenue rose 31.2% to $174.8B at a 12.5% operating margin, generating $20.8B of free cash flow. The latest quarter (Q3 FY26) grew 61.0%.",
-      "Refining & Marketing is 93.7% of revenue and Midstream is 8.7%. The catalyst is utilization and capital returns. The exposure is crack spreads and crude differentials.",
-      "At $371.64, the equity is worth $101.2B, or 6.9x trailing earnings and 4.8x EV/EBITDA. The stock is 63% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "Marathon Petroleum refines and markets fuel, a crack-spread business where utilisation, crude differentials and midstream integration drive cash flow. Revenue was $174.8B, +31.2% year over year, at a 12.5% operating margin and $20.8B of free cash flow. The latest quarter (Q3 FY26) grew 61.0%.",
+      "Refining & Marketing at 93.7% and Midstream at 8.7%. For Marathon Petroleum, the competitive comparison is limited by the available peer set.",
+      "At $371.64, the equity is worth $101.2B. 6.9x trailing earnings and 4.8x EV/EBITDA. The 4.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Marathon Petroleum refines and markets fuel, a crack-spread business where utilisation, crude differentials and midstream integration drive cash flow."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Marathon Petroleum Corporation, together with its subsidiaries, operates as an integrated downstream energy company in the United States.",
-      "Marathon Petroleum earned a 15.9% gross margin, and lifting costs, royalties and maintenance absorbed 3.4% of revenue, leaving a 12.5% operating margin. ",
-      "Capital spending runs at 2.0% of revenue, which is low relative to the revenue base. Net debt is $19.4B, or 0.8x EBITDA. Return on invested capital was 30.8%. "
+      "Marathon Petroleum Corporation, together with its subsidiaries, operates as an integrated downstream energy company in the United States. The company operates through three segments: Refining & Marketing; Midstream; and Renewable Diesel. The reported mix is Refining & Marketing at 93.7% and Midstream at 8.7%. ",
+      "For Marathon Petroleum, the revenue engine is commodity prices, volumes and hedging. At MPC, lifting costs, royalties and maintenance determine how much of each revenue dollar reaches the operating line. Gross margin was 15.9% and operating margin 12.5%. Refining & Marketing is the largest segment at 93.7% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Refining & Marketing at 93.7% and Midstream at 8.7%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Refining & Marketing at 93.7% and Midstream at 8.7%. The largest segment is 93.7% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 15.9%, operating margin 12.5%. Lifting costs, royalties and maintenance are the bridge between the two."
+        "detail": "MPC operating margin 12.5%; lifting costs, royalties and maintenance are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 2.0% of revenue; $19.4B of net debt; ROIC 30.8%."
+        "detail": "MPC capex was 2.0% of revenue; $19.4B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Commodity prices, production volumes and differentials drive revenue and cash flow. The edge is refining scale and midstream integration.",
-      "The operating margin is 12.5%. The incremental margin on new revenue is the number to watch."
+      "The mix is Refining & Marketing at 93.7% and Midstream at 8.7%. At MPC, commodity prices, volumes and hedging drive the top line while lifting costs, royalties and maintenance decide how much reaches the operating line. Gross margin was 15.9%, leaving 12.5% at the operating line.",
+      "Refining scale and midstream integration. Return on invested capital was 30.8%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 6.4% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 61.0% year over year. The current-year consensus looks for $184.3B of revenue and $67.53 of EPS.",
-      "The next leg depends on utilization and capital returns. For Marathon Petroleum, production growth is only worth paying for if the reinvestment return clears the cost of capital."
+      "Revenue compounded at 6.4% from the first to the latest fiscal year for Marathon Petroleum. The latest quarter (Q3 FY26) grew 61.0%. The current-year consensus looks for 36.3% revenue growth and $67.53 of EPS.",
+      "Refining & Marketing is 93.7% of revenue and the largest source of incremental growth. Utilization and capital returns.",
+      "The next evidence is the reported revenue run rate of $174.8B against the 6.4% historical CAGR and the +92.2% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Commodity prices",
-        "detail": "Oil, gas and power prices flow quickly into revenue and cash flow. Revenue growth is 31.2%."
+        "title": "Base",
+        "detail": "Revenue $174.8B and 31.2% TTM growth."
       },
       {
-        "title": "Production growth",
-        "detail": "Volumes from existing and new projects determine the revenue base. The operating margin is 12.5%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +61.0%."
       },
       {
-        "title": "Capital discipline",
-        "detail": "Lower reinvestment can lift free cash flow and returns. Return on invested capital is 30.8%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 36.3%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 5.4% in FY2018 to 6.2% in FY2025. The trailing operating margin is 12.5%, the net margin is 8.4%, and diluted EPS is $51.12.",
-      "Return on equity of 63.0% is well above the 30.8% return on invested capital; leverage or acquisition goodwill explains most of the gap. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $86.1B in FY2018 to $132.7B in FY2025. The operating margin expanded from 5.4% to 6.2%. The latest quarter (Q3 FY26) grew 61.0% and earned 18.7%.",
+      "Net margin was 8.4%, and diluted EPS was $51.12, +439.2% year over year. Marathon Petroleum: Stock-based compensation was 0.1% of revenue, part of the gap between operating and free cash flow. MPC cash conversion was 0.4%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $174.8B and the latest quarter grew 61.0%; the operating margin of 12.5% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $174.8B and 31.2% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 15.9%, operating 12.5%, net 8.4%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 63.0% and ROIC 30.8%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Cash generation was $20.8B, or 11.9% of revenue. Operating cash flow covered 203.9% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.0% of revenue, which is low relative to the revenue base.",
-      "Net debt is $19.4B, or 0.8x EBITDA. Interest cover is 12.9x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
+      "Marathon Petroleum generated $20.8B, a 11.9% margin. Capital expenditure was $3.5B, or 2.6% of revenue. Operating cash flow covered 203.9% of net income, which is the first test of earnings quality.",
+      "Net debt is $19.4B, or 0.8x EBITDA. Interest cover was 12.9x. Marathon Petroleum bought back 3.4% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is reinvestment and distributions: the 11.9% FCF margin and $19.4B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "MPC FCF $20.8B and FCF margin 11.9%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "MPC $19.4B of net debt; net debt/EBITDA 0.8x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "MPC capex $3.5B; buybacks $3.5B; dividends $1.1B."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $371.64, the shares trade at 6.9x trailing earnings and 4.8x EV/EBITDA, with a 20.6% free-cash-flow yield. The earnings yield is 14.5%. The peer comparison is a starting point; the company's own history is the second reference.",
-      "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple holds if the current economics persist and compresses if they fade."
+      "The shares trade at 6.9x trailing earnings and 4.8x EV/EBITDA. The five-year P/E range is 2.2x to 35.5x, with a median of 3.5x. ",
+      "On the current-year consensus EPS of $67.53, the shares trade at 5.5x, which is a third-party estimate rather than a company forecast. 4.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 20.6% and the earnings yield is 14.5%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "MPC P/E 6.9x; EV/EBITDA 4.8x; EV/Sales 0.7x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 3.5x; EV/EBITDA median 3.6x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 20.6%; forward P/E 5.5x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the third-party consensus carry a mean target of $447.18, 20.3% above the latest close. The range runs from $236.00 to $564.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $184.3B of revenue and $67.53 of EPS. EPS estimates are up 1.6% over 30 days and up 33.0% over 90 days. That implies 5.5% growth from the trailing base."
+      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $447.18, with a range of $236.00 to $564.00. That is the third-party view for Marathon Petroleum dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $184.3B of revenue and $67.53 of EPS, implying 36.3% revenue growth. The next fiscal year is $154.1B and $57.64. EPS estimates are +1.6% over 30 days and +33.0% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 4.8x EV/EBITDA and 20.6% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "MPC target range $236.00 to $564.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "MPC 30-day EPS revision +1.6%; 90-day +33.0%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "17 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is utilization and capital returns versus crack spreads and crude differentials.",
+    "intro": "Marathon Petroleum's thesis is exposed to commodity prices, OPEC supply and global demand. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Crack spreads and crude differentials",
         "severity": "High",
-        "detail": "The main risk is crack spreads and crude differentials.",
-        "watch": "Realised prices and hedging."
+        "detail": "Crack spreads and crude differentials.",
+        "watch": "Utilization and capital returns."
       },
       {
-        "title": "Reserve and project risk",
-        "severity": "High",
-        "detail": "Drilling and project returns depend on geology and execution.",
-        "watch": "Production guidance and project updates."
-      },
-      {
-        "title": "Regulation",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Environmental and permitting rules can raise costs or block projects.",
-        "watch": "Permits, emissions rules and litigation."
+        "detail": "The 6.9x trailing earnings and 4.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 20.6% FCF yield and the peer multiple spread for MPC."
       },
       {
-        "title": "Leverage",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Debt can become a problem when prices fall.",
-        "watch": "Net debt/EBITDA and maturity schedule."
+        "detail": "At MPC, lifting costs, royalties and maintenance can move faster than pricing; the current 12.5% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Energy transition",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $19.4B, or 0.8x EBITDA. For Marathon Petroleum, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Commodity-price reversal",
         "severity": "Medium",
-        "detail": "Long-run demand can shift away from hydrocarbons.",
-        "watch": "Capital allocation and low-carbon investment."
+        "detail": "For Marathon Petroleum, A lower oil or gas price would reduce cash flow and could force a cut in reinvestment or distributions. The current revenue base is $174.8B.",
+        "watch": "MPC: Realised price, hedge book and breakeven cost."
       }
     ],
     "watchlist": [
       {
-        "title": "Realised prices",
-        "detail": "The gap to benchmark prices shows hedging and mix effects."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 6.4% historical CAGR and the current consensus."
       },
       {
-        "title": "Production",
-        "detail": "Volume delivery is the base for cash flow."
+        "title": "Margin evidence",
+        "detail": "Track the 12.5% operating margin and realised price and cash cost."
       },
       {
-        "title": "Capex discipline",
-        "detail": "Reinvestment and buybacks compete for the same cash."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $20.8B and net debt/EBITDA of 0.8x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 12.5% margins. The weak link is cash generation.",
-      "What would change the view is the free-cash-flow margin rising above 14.9%, not a single quarter. The key exposure is crack spreads and crude differentials.",
-      "The composite of 70/100 blends a strong valuation reading with a weak cash generation one; the gap is the story."
+      "Marathon Petroleum combines 31.2% revenue growth, 12.5% operating margin and $20.8B of free cash flow. The evidence supports a profitable business at a 4.8x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
+      "The catalyst to watch is Utilization and capital returns. For Marathon Petroleum, the view would improve if the reinvestment and distributions test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "What price is needed to cover capex and the dividend?",
-      "How much production is hedged?",
-      "What does a 20% commodity decline do to cash flow?",
-      "Is growth being funded with debt or internal cash?"
+      "MPC: does 31.2% growth persist after the latest quarter?",
+      "What happens to the 12.5% margin if lifting costs, royalties and maintenance rises?",
+      "MPC: what does the 4.8x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

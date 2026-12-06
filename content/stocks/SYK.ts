@@ -161,5 +161,97 @@ export const SYK: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Stryker is 6 companies in Medical Devices. For Stryker, median peer revenue growth was 13.5%, operating margin 13.0% and return on invested capital 8.8%. Stryker grew 7.9% and earned 20.7%, a 7.7% margin gap to that peer median.",
+      "Stryker's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Stryker, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.7x trailing earnings and 25.7x EV/EBITDA; Stryker trades at 34.3x and 19.3x. For Stryker, the competitive test is whether patients, price and patent life can keep the 20.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "SYK grew 7.9% against a 13.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "SYK earned 20.7% against a 13.0% median peer margin and 8.8% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Stryker, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Med Surg & Neurotechnology is the growth engine",
+      "thesis": "Revenue compounded at 9.2% from the first to the latest fiscal year, with Med Surg & Neurotechnology at 62.3% of revenue. The current-year consensus expects 6.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "SYK revenue CAGR: 9.2%.",
+        "SYK latest quarter growth: +7.6%.",
+        "Current-year consensus growth: 6.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "20.7% operating margin is the test",
+      "thesis": "The operating margin is 20.7% against a 13.0% peer median. Stryker compounds revenue at 10% behind a lumpy margin line: Return on invested capital was 10.0% versus 8.8% for peers. For Stryker, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "SYK operating margin: 20.7%.",
+        "SYK ROIC: 10.0%.",
+        "SYK peer median operating margin: 13.0%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "17.4% free-cash-flow margin funds the debate",
+      "thesis": "For Stryker, free cash flow was $4.6B on $26.3B of revenue, a 17.4% margin. At 19.3x EV/EBITDA versus a five-year median of 42.7x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "SYK free cash flow: $4.6B.",
+        "SYK net debt / EBITDA: 1.7x.",
+        "Five-year P/E median: 53.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -11.3% over the past year and -5.3% year to date, ending at $326.80. That is 48.9% of the 52-week range. Stryker compounds revenue at 10% behind a lumpy margin line: The largest peak-to-trough drawdown in the available year was -32.0%.",
+      "The price is -6.1% below its 50-day average and 12.2% above its 200-day average. For Stryker, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "SYK 1Y -11.3%; YTD -5.3%; five-year cumulative +44.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $348.06; 200-day average $291.14."
+      },
+      {
+        "title": "Risk",
+        "detail": "SYK maximum drawdown -32.0%; 52-week range $267.00 to $389.33; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Stryker's growth engine durable?",
+      "answer": "Revenue compounded at 9.2% from the first to the latest fiscal year, and the latest quarter grew 7.6%. The current-year consensus looks for 6.8% revenue growth and $14.83 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Stryker can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 20.7% operating margin hold?",
+      "answer": "The operating margin is 7.7% above the 13.0% peer median. Stryker compounds revenue at 10% behind a lumpy margin line: Return on invested capital was 10.0%, against a 8.8% peer median. For Stryker, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 19.3x EV/EBITDA, versus a five-year median of 42.7x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Stryker, the FCF yield is 3.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

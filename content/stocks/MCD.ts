@@ -146,5 +146,97 @@ export const MCD: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for McDonald's is 6 companies in Restaurants. For McDonald's, median peer revenue growth was 7.4%, operating margin 11.8% and return on invested capital 14.7%. McDonald's grew 5.8% and earned 46.9%, a 35.1% margin gap to that peer median.",
+      "McDonald's's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For McDonald's, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 43.8x trailing earnings and 21.1x EV/EBITDA; McDonald's trades at 21.8x and 17.4x. For McDonald's, the competitive test is whether traffic, basket and price can keep the 46.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "MCD grew 5.8% against a 7.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "MCD earned 46.9% against a 11.8% median peer margin and 14.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For McDonald's, the industry is consumer spending, channel shift and promotional intensity; the evidence is gross margin and markdown discipline."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "International Operated Markets is the growth engine",
+      "thesis": "Revenue compounded at 3.4% from the first to the latest fiscal year, with International Operated Markets at 50.7% of revenue. The current-year consensus expects 3.6% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "MCD revenue CAGR: 3.4%.",
+        "MCD latest quarter growth: +1.1%.",
+        "Current-year consensus growth: 3.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "46.9% operating margin is the test",
+      "thesis": "The operating margin is 46.9% against a 11.8% peer median. Return on invested capital was 26.1% versus 14.7% for peers. For McDonald's, the margin test is gross margin and markdown discipline.",
+      "evidence": [
+        "MCD operating margin: 46.9%.",
+        "MCD ROIC: 26.1%.",
+        "MCD peer median operating margin: 11.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "27.0% free-cash-flow margin funds the debate",
+      "thesis": "For McDonald's, free cash flow was $7.5B on $27.8B of revenue, a 27.0% margin. At 17.4x EV/EBITDA versus a five-year median of 20.4x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "MCD free cash flow: $7.5B.",
+        "MCD net debt / EBITDA: 2.9x.",
+        "Five-year P/E median: 25.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -6.5% over the past year and -6.4% year to date, ending at $278.42. That is 43.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -30.7%.",
+      "The price is -5.2% below its 50-day average and 5.1% above its 200-day average. For McDonald's, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "MCD 1Y -6.5%; YTD -6.4%; five-year cumulative +27.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $293.59; 200-day average $264.89."
+      },
+      {
+        "title": "Risk",
+        "detail": "MCD maximum drawdown -30.7%; 52-week range $229.20 to $341.75; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is McDonald's's growth engine durable?",
+      "answer": "Revenue compounded at 3.4% from the first to the latest fiscal year, and the latest quarter grew 1.1%. The current-year consensus looks for 3.6% revenue growth and $12.94 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether McDonald's can keep growing traffic, basket and price after the latest reported period."
+    },
+    {
+      "question": "Can the 46.9% operating margin hold?",
+      "answer": "The operating margin is 35.1% above the 11.8% peer median. Return on invested capital was 26.1%, against a 14.7% peer median. For McDonald's, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 17.4x EV/EBITDA, versus a five-year median of 20.4x, the market is capitalising the current cash flow and a path to traffic, basket and price. For McDonald's, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

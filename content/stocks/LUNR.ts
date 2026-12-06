@@ -164,5 +164,97 @@ export const LUNR: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Intuitive Machines is 6 companies in Aerospace & Defense. For Intuitive Machines, median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. Intuitive Machines grew 113.0% and earned -28.0%, a -39.8% margin gap to that peer median.",
+      "Intuitive Machines's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Intuitive Machines, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.8x trailing earnings and 24.4x EV/EBITDA; Intuitive Machines trades at not available and not available. For Intuitive Machines, the competitive test is whether backlog, price and utilisation can keep the -28.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "LUNR grew 113.0% against a 19.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "LUNR earned -28.0% against a 11.8% median peer margin and 18.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Intuitive Machines, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "34.1% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 34.1% from the first to the latest fiscal year. The current-year consensus expects 345.1% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "LUNR revenue CAGR: 34.1%.",
+        "LUNR latest quarter growth: +304.3%.",
+        "Current-year consensus growth: 345.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-28.0% operating margin is the test",
+      "thesis": "The operating margin is -28.0% against a 11.8% peer median. Return on invested capital was -233.1% versus 18.9% for peers. For Intuitive Machines, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "LUNR operating margin: -28.0%.",
+        "LUNR ROIC: -233.1%.",
+        "LUNR peer median operating margin: 11.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-39.0% free-cash-flow margin funds the debate",
+      "thesis": "For Intuitive Machines, free cash flow was -$187.8M on $481.3M of revenue, a -39.0% margin. For Intuitive Machines, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "LUNR free cash flow: -$187.8M.",
+        "LUNR net debt / EBITDA: not available.",
+        "Five-year P/E median: 23.1x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +18.4% over the past year and -38.7% year to date, ending at $10.96. That is 7.6% of the 52-week range. Intuitive Machines is cheapest on sales, and the margin explains why: The largest peak-to-trough drawdown in the available year was -77.3%.",
+      "The price is -20.5% below its 50-day average and -27.0% below its 200-day average. For Intuitive Machines, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "LUNR 1Y +18.4%; YTD -38.7%; five-year cumulative +12.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $13.78; 200-day average $15.01."
+      },
+      {
+        "title": "Risk",
+        "detail": "LUNR maximum drawdown -77.3%; 52-week range $8.01 to $46.75; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Intuitive Machines's growth engine durable?",
+      "answer": "Revenue compounded at 34.1% from the first to the latest fiscal year, and the latest quarter grew 304.3%. The current-year consensus looks for 345.1% revenue growth and -$0.34 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Intuitive Machines can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the -28.0% operating margin hold?",
+      "answer": "The operating margin is -39.8% below the 11.8% peer median. Return on invested capital was -233.1%, against a 18.9% peer median. For Intuitive Machines, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Intuitive Machines, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

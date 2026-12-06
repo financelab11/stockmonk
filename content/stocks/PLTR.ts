@@ -119,7 +119,7 @@ export const PLTR: StockStory = {
       {
         "title": "Stock-based compensation",
         "severity": "Medium",
-        "detail": "Free cash flow adds back share-based pay. If dilution runs ahead of revenue, per-share value grows more slowly than the business.",
+        "detail": "Free cash flow adds back share-based pay. Palantir turns other organisations' data into working software: If dilution runs ahead of revenue, per-share value grows more slowly than the business.",
         "watch": "Diluted share count and the stock-compensation line as a share of revenue."
       },
       {
@@ -158,5 +158,97 @@ export const PLTR: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Palantir Technologies is 6 companies in Software - Infrastructure. For Palantir Technologies, median peer revenue growth was 24.4%, operating margin 7.3% and return on invested capital 1.5%. Palantir Technologies grew 87.1% and earned 45.6%, a 38.4% margin gap to that peer median.",
+      "Palantir Technologies's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Palantir Technologies, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 76.1x trailing earnings and 17.8x EV/EBITDA; Palantir Technologies trades at 105.9x and 112.6x. For Palantir Technologies, the competitive test is whether seats, usage and renewals can keep the 45.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "PLTR grew 87.1% against a 24.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "PLTR earned 45.6% against a 7.3% median peer margin and 1.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Palantir Technologies, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Government Operating is the growth engine",
+      "thesis": "Revenue compounded at 33.4% from the first to the latest fiscal year, with Government Operating at 53.7% of revenue. The current-year consensus expects 91.1% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "PLTR revenue CAGR: 33.4%.",
+        "PLTR latest quarter growth: +95.9%.",
+        "Current-year consensus growth: 91.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "45.6% operating margin is the test",
+      "thesis": "The operating margin is 45.6% against a 7.3% peer median. Return on invested capital was 29.2% versus 1.5% for peers. For Palantir Technologies, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "PLTR operating margin: 45.6%.",
+        "PLTR ROIC: 29.2%.",
+        "PLTR peer median operating margin: 7.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "55.6% free-cash-flow margin funds the debate",
+      "thesis": "For Palantir Technologies, free cash flow was $4.1B on $7.3B of revenue, a 55.6% margin. At 112.6x EV/EBITDA versus a five-year median of 1177.5x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "PLTR free cash flow: $4.1B.",
+        "PLTR net debt / EBITDA: -3.1x.",
+        "Five-year P/E median: 849.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +0.5% over the past year and +0.3% year to date, ending at $168.39. That is 58.2% of the 52-week range. Palantir turns other organisations' data into working software: The largest peak-to-trough drawdown in the available year was -48.2%.",
+      "The price is 4.5% above its 50-day average and 19.4% above its 200-day average. For Palantir Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "PLTR 1Y +0.5%; YTD +0.3%; five-year cumulative +768.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $161.08; 200-day average $141.04."
+      },
+      {
+        "title": "Risk",
+        "detail": "PLTR maximum drawdown -48.2%; 52-week range $106.37 to $212.94; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Palantir Technologies's growth engine durable?",
+      "answer": "Revenue compounded at 33.4% from the first to the latest fiscal year, and the latest quarter grew 95.9%. The current-year consensus looks for 91.1% revenue growth and $1.71 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Palantir Technologies can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 45.6% operating margin hold?",
+      "answer": "The operating margin is 38.4% above the 7.3% peer median. Return on invested capital was 29.2%, against a 1.5% peer median. For Palantir Technologies, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 112.6x EV/EBITDA, versus a five-year median of 1177.5x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Palantir Technologies, the FCF yield is 1.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

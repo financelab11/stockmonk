@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const FISV: StockStory = {
   "ticker": "FISV",
-  "kicker": "Payments & Financial Software · Payments",
-  "title": "Fiserv: Merchant acquiring and banking software",
-  "dek": "Fiserv's revenue was flat at $20.8B, at a -10.9% operating margin. The key risk is take rate and integration.",
-  "readingMinutes": 10,
+  "kicker": "Payments",
+  "title": "Fiserv: Volume — -1.7% growth at -10.9% margin",
+  "dek": "$20.8B of revenue, -1.7% growth, -10.9% operating margin. Fiserv sells merchant acquiring and banking software, so volume, take rate and integration drive margins.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $20.8B, -1.7% year over year.",
-    "Profitability: -10.9% operating margin and -18.9% net margin.",
-    "Cash: $3.2B free cash flow, a 15.2% margin, against $26.5B of net debt.",
-    "Valuation: no meaningful earnings multiple and 9.1x EV/EBITDA."
+    "FISV growth: revenue -1.7% to $20.8B, with a 20.3% multi-year CAGR.",
+    "FISV profitability: operating margin -10.9%, -3.7% ROIC and -18.7% ROE.",
+    "FISV cash: $3.2B of free cash flow and $26.5B of net debt.",
+    "FISV valuation: P/E not meaningful and EV/EBITDA 9.1x against 75.1x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/798354/000079835426000009/fi-20251231.htm",
-  "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000798354&type=&dateb=&owner=include&count=40",
+  "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000798354",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Fiserv's growth engine durable?",
+      "answer": "Revenue compounded at 20.3% from the first to the latest fiscal year, and the latest quarter fell 1.3%. The current-year consensus looks for -1.4% revenue growth and $7.28 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Clover and margin."
+    },
+    {
+      "question": "Can the -10.9% operating margin hold?",
+      "answer": "The operating margin is -10.2% below the -0.7% peer median. Return on invested capital was -3.7%, against a -0.2% peer median. For Fiserv, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 9.1x EV/EBITDA, the market is capitalising the current cash flow and a path to seats, usage and renewals. Fiserv: The FCF yield is 9.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Fiserv is 1 company in Payments. Median peer revenue growth was 73.5%, operating margin -0.7% and return on invested capital -0.2%. Fiserv grew -1.7% and earned -10.9%, a -10.2% margin gap to that peer median.",
+      "Merchant acquiring and banking software. For Fiserv, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at not available trailing earnings and 75.1x EV/EBITDA; Fiserv trades at not available and 9.1x. The competitive test is whether seats, usage and renewals can keep the -10.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "FISV grew -1.7% against a 73.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "FISV earned -10.9% against a -0.7% median peer margin and -0.2% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Merchant acquiring and banking software."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Merchant Solutions is the growth engine",
+      "thesis": "Revenue compounded at 20.3% from the first to the latest fiscal year, with Merchant Solutions at 47.8% of revenue. The current-year consensus expects -1.4% growth, a third-party estimate that assumes Clover and margin.",
+      "evidence": [
+        "FISV revenue CAGR: 20.3%.",
+        "FISV latest quarter growth: -1.3%.",
+        "Current-year consensus growth: -1.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-10.9% operating margin is the test",
+      "thesis": "The operating margin is -10.9% against a -0.7% peer median. Return on invested capital was -3.7% versus -0.2% for peers. Merchant acquiring and banking software.",
+      "evidence": [
+        "FISV operating margin: -10.9%.",
+        "FISV ROIC: -3.7%.",
+        "FISV peer median operating margin: -0.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "15.2% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $3.2B on $20.8B of revenue, a 15.2% margin. For Fiserv, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "FISV free cash flow: $3.2B.",
+        "FISV net debt / EBITDA: 4.3x.",
+        "Five-year P/E median: 34.8x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -6.5% over the past year and -10.7% year to date, ending at $58.59. That is 55.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -80.6%.",
+      "The price is -36.0% below its 50-day average and -50.0% below its 200-day average. For Fiserv, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "FISV 1Y -6.5%; YTD -10.7%; five-year cumulative -38.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $91.56; 200-day average $117.07."
+      },
+      {
+        "title": "Risk",
+        "detail": "FISV maximum drawdown -80.6%; 52-week range $43.87 to $70.41; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Fiserv's revenue was flat at $20.8B at a -10.9% operating margin, generating $3.2B of free cash flow. The latest quarter (Q3 FY26) fell 1.3%. The operating margin and cash conversion are the next things to test.",
-      "Merchant Solutions is 47.8% of revenue and Financial Solutions is 45.6%. The catalyst is clover and margin. The exposure is take rate and integration. That mix is the first thing to understand: it drives both the consolidated margin and the risk.",
-      "At $58.59, the equity is worth $32.7B, or no meaningful earnings multiple and 9.1x EV/EBITDA. The stock is 55% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "Fiserv sells merchant acquiring and banking software, so volume, take rate and integration drive margins. Revenue was $20.8B, -1.7% year over year, at a -10.9% operating margin and $3.2B of free cash flow. The latest quarter (Q3 FY26) fell 1.3%.",
+      "Merchant Solutions at 47.8%, Financial Solutions at 45.6% and Corporate / other at 6.6%. The operating margin is -10.9% against a -0.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $58.59, the equity is worth $32.7B. Trailing earnings are not meaningful and 9.1x EV/EBITDA compare with peer medians of not available and 75.1x. The 9.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Fiserv sells merchant acquiring and banking software, so volume, take rate and integration drive margins."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Fiserv, Inc. is a US-listed company in the Payments & Financial Software coverage group.",
-      "Fiserv does not report a product gross margin; processing, credit and funding costs sit inside the operating line, leaving a -10.9% operating margin. That is 10.2 points below the peer median of -0.7%.",
-      "Capital spending runs at 8.5% of revenue, which is a meaningful claim on cash flow. Net debt is $26.5B, or 4.3x EBITDA. Return on invested capital was -3.7%. That is 3.6 points below the peer median of -0.2%."
+      "Fiserv, Inc. is a US-listed company in the Payments & Financial Software coverage group. Its statements below come from SEC filings. The reported mix is Merchant Solutions at 47.8%, Financial Solutions at 45.6% and Corporate / other at 6.6%. ",
+      "For Fiserv, the revenue engine is subscription renewals and expansion. At FISV, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. The operating margin was -10.9%. Merchant Solutions is the largest segment at 47.8% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Merchant Solutions at 47.8%, Financial Solutions at 45.6% and Corporate / other at 6.6%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Merchant Solutions at 47.8%, Financial Solutions at 45.6% and Corporate / other at 6.6%. Fiserv: The largest segment is 47.8% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Operating margin -10.9%. Processing, credit and funding costs are the main cost line, so the operating margin is the scorecard for cost discipline."
+        "detail": "FISV operating margin -10.9%; R&D and sales efficiency are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 8.5% of revenue; $26.5B of net debt; ROIC -3.7%."
+        "detail": "FISV capex was 8.5% of revenue; $26.5B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Payment volume and take rate drive revenue; credit losses and funding costs drive the margin. The edge is merchant acquiring and banking software.",
-      "The operating margin is -10.9%, 10.2 points below the peer median of -0.7%. Operating leverage, not the absolute growth rate, is the swing factor."
+      "The mix is Merchant Solutions at 47.8%, Financial Solutions at 45.6% and Corporate / other at 6.6%. At FISV, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Operating margin was -10.9%.",
+      "Merchant acquiring and banking software. Fiserv: Return on invested capital was -3.7%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 20.3% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) fell 1.3% year over year. The current-year consensus looks for $19.5B of revenue and $7.28 of EPS.",
-      "The next leg depends on clover and margin. The top line is shrinking, so the margin has to be defended on a smaller base. The next filing should show whether the pace came from demand, pricing or acquisitions."
+      "Revenue compounded at 20.3% from the first to the latest fiscal year for Fiserv. The latest quarter (Q3 FY26) fell 1.3%. The current-year consensus looks for -1.4% revenue growth and $7.28 of EPS.",
+      "Merchant Solutions is 47.8% of revenue and the largest source of incremental growth. Clover and margin.",
+      "The next evidence is the reported revenue run rate of $20.8B against the 20.3% historical CAGR and the -6.5% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Payment volume",
-        "detail": "Consumer and commercial spending drives transaction revenue. Revenue growth is -1.7%."
+        "title": "Base",
+        "detail": "Revenue $20.8B and -1.7% TTM growth."
       },
       {
-        "title": "Take rate and mix",
-        "detail": "Pricing per transaction and the mix of value-added services determine revenue per dollar processed. The operating margin is -10.9%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth -1.3%."
       },
       {
-        "title": "Credit and funding",
-        "detail": "Stable credit and cheaper funding expand the spread on lending products. Return on invested capital is -3.7%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth -1.4%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 30.1% in FY2018 to 27.5% in FY2025. The trailing operating margin is -10.9%, the net margin is -18.9%, and diluted EPS is -$7.42.",
-      "Both returns are negative. The question is whether the losses are a scale problem or a structural one. Comparisons with peers are useful, but the company's own history is the better test."
+      "Revenue moved from $5.8B in FY2018 to $21.2B in FY2025. The operating margin contracted from 30.1% to 27.5%. The latest quarter (Q3 FY26) fell 1.3% and earned -105.7%.",
+      "Net margin was -18.9%, and diluted EPS was -$7.42, -214.7% year over year. Fiserv: Stock-based compensation was 1.7% of revenue, part of the gap between operating and free cash flow. FISV cash conversion was -1.3%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $20.8B and the latest quarter fell 1.3%; the operating margin of -10.9% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $20.8B and -1.7% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating -10.9%, net -18.9%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE -18.7% and ROIC -3.7%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Cash generation was $3.2B, or 15.2% of revenue. Operating cash flow covered 174.2% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 8.5% of revenue, which is a meaningful claim on cash.",
-      "Net debt is $26.5B, or 4.3x EBITDA. Interest cover is -1.5x. Leverage is the constraint: the equity is sensitive to refinancing costs and a slower cash flow."
+      "Fiserv generated $3.2B, a 15.2% margin. Capital expenditure was $1.8B, or 8.3% of revenue. Operating cash flow covered 174.2% of net income, which is the first test of earnings quality.",
+      "Net debt is $26.5B, or 4.3x EBITDA. Interest cover was -1.5x. ",
+      "The cash test is deferred revenue and cash conversion: the 15.2% FCF margin and $26.5B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "FISV FCF $3.2B and FCF margin 15.2%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "FISV $26.5B of net debt; net debt/EBITDA 4.3x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "FISV capex $1.8B; buybacks not available; dividends $10M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $58.59, the shares trade at no meaningful earnings multiple and 9.1x EV/EBITDA, with a 9.7% free-cash-flow yield. What matters is whether the current multiple is above or below the company's own history.",
-      "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. What would justify a higher multiple is durable growth and returns; what would break it is the reverse."
+      "The shares trade at no meaningful trailing P/E and 9.1x EV/EBITDA, versus peer medians of no meaningful P/E and 75.1x. The five-year P/E range is 8.3x to 49.2x, with a median of 34.8x. On EV/EBITDA the stock is 87.8% below the peer median.",
+      "On the current-year consensus EPS of $7.28, the shares trade at 8.1x, which is a third-party estimate rather than a company forecast. 9.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 9.7% and the earnings yield is not meaningful."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "FISV P/E not meaningful; EV/EBITDA 9.1x; EV/Sales 2.8x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 34.8x; EV/EBITDA median not available."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 9.7%; forward P/E 8.1x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "28 analysts in the third-party consensus carry a mean target of $66.00, 12.7% above the latest close. The range runs from $43.00 to $106.00. The range is unusually wide, which signals genuine disagreement about the cycle. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $19.5B of revenue and $7.28 of EPS. EPS estimates are up 0.5% over 30 days and up 0.2% over 90 days. That implies a 6.1% decline from the trailing base."
+      "28 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $66.00, with a range of $43.00 to $106.00. That is the third-party view for Fiserv dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $19.5B of revenue and $7.28 of EPS, implying -1.4% revenue growth. The next fiscal year is $20.2B and $7.97. Fiserv: EPS estimates are +0.5% over 30 days and +0.2% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 9.1x EV/EBITDA and 9.7% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "FISV target range $43.00 to $106.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "FISV 30-day EPS revision +0.5%; 90-day +0.2%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "28 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is clover and margin versus take rate and integration.",
+    "intro": "Fiserv's thesis is exposed to software budgets, cloud migration and platform consolidation. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Take rate and integration",
         "severity": "High",
-        "detail": "The main risk is take rate and integration.",
-        "watch": "Delinquencies, charge-offs and provision guidance."
+        "detail": "Take rate and integration.",
+        "watch": "Clover and margin."
       },
       {
-        "title": "Competition and take rate",
+        "title": "Multiple compression",
+        "severity": "Medium",
+        "detail": "The not available trailing earnings and 9.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 9.7% FCF yield and the peer multiple spread for FISV."
+      },
+      {
+        "title": "Margin and cost pressure",
+        "severity": "Medium",
+        "detail": "At FISV, R&D and sales efficiency can move faster than pricing; the current -10.9% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
+      },
+      {
+        "title": "Balance-sheet flexibility",
         "severity": "High",
-        "detail": "Banks, processors and fintechs can compress pricing.",
-        "watch": "Take rate and volume growth."
+        "detail": "Net debt is $26.5B, or 4.3x EBITDA. For Fiserv, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
       },
       {
-        "title": "Regulation",
+        "title": "Seat expansion stalls",
         "severity": "Medium",
-        "detail": "Interchange, crypto and consumer-lending rules can change the model.",
-        "watch": "Regulatory actions and licensing."
-      },
-      {
-        "title": "Funding costs",
-        "severity": "Medium",
-        "detail": "Higher rates can compress spreads on lending and BNPL products.",
-        "watch": "Cost of funds and deposit mix."
-      },
-      {
-        "title": "Valuation",
-        "severity": "Medium",
-        "detail": "Growth multiples can compress if credit normalises.",
-        "watch": "Forward revenue and credit guidance."
+        "detail": "For Fiserv, A slowdown in seat or usage growth would leave the subscription model with less expansion revenue and a higher cost of acquisition. The current revenue base is $20.8B.",
+        "watch": "FISV: Net revenue retention, billings and customer count."
       }
     ],
     "watchlist": [
       {
-        "title": "Volume and take rate",
-        "detail": "Separate unit growth from pricing to see the quality of revenue."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 20.3% historical CAGR and the current consensus."
       },
       {
-        "title": "Credit quality",
-        "detail": "Delinquencies lead charge-offs by several quarters."
+        "title": "Margin evidence",
+        "detail": "Track the -10.9% operating margin and retention and sales efficiency."
       },
       {
-        "title": "Funding",
-        "detail": "The cost and stability of funding drive lending margins."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $3.2B and net debt/EBITDA of 4.3x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of -10.9% margins. The weak link is growth.",
-      "What would change the view is organic growth returning above 3.0%, not a single quarter. The key exposure is take rate and integration.",
-      "The composite of 34/100 blends a strong valuation reading with a weak growth one; the gap is the story."
+      "Fiserv combines -1.7% revenue growth, -10.9% operating margin and $3.2B of free cash flow. The evidence supports a pre-profit business at a 9.1x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "The catalyst to watch is Clover and margin. For Fiserv, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much revenue is credit-sensitive?",
-      "What happens to losses in a recession?",
-      "Is the take rate holding as volume grows?",
-      "How much growth is bought with incentives?"
+      "FISV: does -1.7% growth persist after the latest quarter?",
+      "What happens to the -10.9% margin if R&D and sales efficiency rises?",
+      "FISV: what does the 9.1x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

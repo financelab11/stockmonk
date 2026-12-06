@@ -165,5 +165,97 @@ export const MRK: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Merck & Co. is 6 companies in Drug Manufacturers - General. For Merck & Co., median peer revenue growth was 7.2%, operating margin 12.3% and return on invested capital 7.7%. Merck & Co. grew 4.9% and earned 7.1%, a -5.2% margin gap to that peer median.",
+      "Merck & Co.'s position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Merck & Co., the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 45.0x trailing earnings and 26.3x EV/EBITDA; Merck & Co. trades at 142.9x and 48.7x. For Merck & Co., the competitive test is whether patients, price and patent life can keep the 7.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "MRK grew 4.9% against a 7.2% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "MRK earned 7.1% against a 12.3% median peer margin and 7.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Merck & Co., the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Pharmaceuticalsegment is the growth engine",
+      "thesis": "Revenue compounded at 6.3% from the first to the latest fiscal year, with Pharmaceuticalsegment at 89.4% of revenue. Merck's reported earnings are an artefact; its cash flow is the fact: The current-year consensus expects 3.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "MRK revenue CAGR: 6.3%.",
+        "MRK latest quarter growth: +4.7%.",
+        "Current-year consensus growth: 3.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "7.1% operating margin is the test",
+      "thesis": "The operating margin is 7.1% against a 12.3% peer median. Return on invested capital was 2.4% versus 7.7% for peers. For Merck & Co., the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "MRK operating margin: 7.1%.",
+        "MRK ROIC: 2.4%.",
+        "MRK peer median operating margin: 12.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "21.9% free-cash-flow margin funds the debate",
+      "thesis": "For Merck & Co., free cash flow was $14.7B on $67.4B of revenue, a 21.9% margin. At 48.7x EV/EBITDA versus a five-year median of 17.1x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "MRK free cash flow: $14.7B.",
+        "MRK net debt / EBITDA: 5.7x.",
+        "Five-year P/E median: 22.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +43.7% over the past year and +36.3% year to date, ending at $142.16. That is 75.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -41.8%.",
+      "The price is 30.6% above its 50-day average and 44.9% above its 200-day average. For Merck & Co., the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "MRK 1Y +43.7%; YTD +36.3%; five-year cumulative +122.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $108.85; 200-day average $98.11."
+      },
+      {
+        "title": "Risk",
+        "detail": "MRK maximum drawdown -41.8%; 52-week range $96.06 to $156.92; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Merck & Co.'s growth engine durable?",
+      "answer": "Revenue compounded at 6.3% from the first to the latest fiscal year, and the latest quarter grew 4.7%. The current-year consensus looks for 3.4% revenue growth and $2.79 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Merck & Co. can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 7.1% operating margin hold?",
+      "answer": "The operating margin is -5.2% below the 12.3% peer median. Return on invested capital was 2.4%, against a 7.7% peer median. For Merck & Co., the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 48.7x EV/EBITDA, versus a five-year median of 17.1x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Merck & Co., the FCF yield is 4.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

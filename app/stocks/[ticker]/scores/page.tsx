@@ -63,13 +63,13 @@ export default async function ScoreEvidencePage({
   const crumbs = hasResearch
     ? [
         { name: "Home", path: "/" },
-        { name: "Discover", path: "/discover" },
+        { name: "Research", path: "/discover" },
         { name: record.name, path: `/stocks/${record.ticker}` },
         { name: "Score evidence", path: `/stocks/${record.ticker}/scores` },
       ]
     : [
         { name: "Home", path: "/" },
-        { name: "Discover", path: "/discover" },
+        { name: "Research", path: "/discover" },
         { name: "Score evidence", path: `/stocks/${record.ticker}/scores` },
       ];
 
@@ -88,7 +88,7 @@ export default async function ScoreEvidencePage({
           </Link>
           <span aria-hidden="true">/</span>
           <Link href="/discover" className="hover:text-ink">
-            Discover
+            Research
           </Link>
           <span aria-hidden="true">/</span>
           {hasResearch ? (

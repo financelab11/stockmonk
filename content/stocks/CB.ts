@@ -104,13 +104,13 @@ export const CB: StockStory = {
         "title": "Catastrophe losses",
         "severity": "High",
         "detail": "Hurricanes, wildfires, floods and earthquakes can produce claims that overwhelm a quarter of underwriting profit. Climate patterns may be making the tail thicker.",
-        "watch": "Catastrophe loss ratios, reinsurance coverage and modelled peak exposures."
+        "watch": "Chubb gets paid to underwrite risk, then earns a return on the float: Catastrophe loss ratios, reinsurance coverage and modelled peak exposures."
       },
       {
         "title": "Reserve adequacy",
         "severity": "High",
         "detail": "Claims reserves are estimates. If prior-year reserves prove too low, the insurer must strengthen them, which hits earnings and credibility.",
-        "watch": "Prior-year reserve development and the ratio of reserves to paid claims."
+        "watch": "Chubb gets paid to underwrite risk, then earns a return on the float: Prior-year reserve development and the ratio of reserves to paid claims."
       },
       {
         "title": "Soft pricing cycle",
@@ -122,7 +122,7 @@ export const CB: StockStory = {
         "title": "Investment portfolio and rates",
         "severity": "Medium",
         "detail": "The float is invested in bonds. Rising rates reduce the market value of the portfolio; falling rates reduce reinvestment income.",
-        "watch": "Portfolio duration, book yield and unrealised gains or losses."
+        "watch": "Chubb gets paid to underwrite risk, then earns a return on the float: Portfolio duration, book yield and unrealised gains or losses."
       },
       {
         "title": "Regulation and tax",
@@ -160,5 +160,97 @@ export const CB: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Chubb is 5 companies in Insurance - Property & Casualty. For Chubb, median peer revenue growth was 9.4%, operating margin 22.8% and return on invested capital 17.9%. Chubb grew 5.7% and earned 22.3%, a -0.5% margin gap to that peer median.",
+      "Chubb's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For Chubb, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 14.8x trailing earnings and 9.5x EV/EBITDA; Chubb trades at 12.8x and not available. For Chubb, the competitive test is whether premiums, reserves and float can keep the 22.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CB grew 5.7% against a 9.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CB earned 22.3% against a 22.8% median peer margin and 17.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Chubb, the industry is pricing cycles, catastrophe activity and reserve adequacy; the evidence is underwriting margin and reserve development."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "8.9% revenue CAGR is the base",
+      "thesis": "Chubb gets paid to underwrite risk, then earns a return on the float: Revenue compounded at 8.9% from the first to the latest fiscal year. Chubb gets paid to underwrite risk, then earns a return on the float: The current-year consensus expects 3.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CB revenue CAGR: 8.9%.",
+        "CB latest quarter growth: +0.3%.",
+        "Current-year consensus growth: 3.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "22.3% operating margin is the test",
+      "thesis": "The operating margin is 22.3% against a 22.8% peer median. Return on invested capital was 12.1% versus 17.9% for peers. For Chubb, the margin test is underwriting margin and reserve development.",
+      "evidence": [
+        "CB operating margin: 22.3%.",
+        "CB ROIC: 12.1%.",
+        "CB peer median operating margin: 22.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "Chubb gets paid to underwrite risk, then earns a return on the float: Book value and returns are the valuation anchors",
+      "thesis": "For Chubb, free cash flow was not available on $61.8B of revenue, a not meaningful margin. For Chubb, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "CB free cash flow: not available.",
+        "CB net debt / EBITDA: not available.",
+        "Five-year P/E median: 13.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +29.5% over the past year and +22.8% year to date, ending at $377.24. That is 92.5% of the 52-week range. Chubb gets paid to underwrite risk, then earns a return on the float: The largest peak-to-trough drawdown in the available year was -40.0%.",
+      "The price is 20.3% above its 50-day average and 63.9% above its 200-day average. For Chubb, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CB 1Y +29.5%; YTD +22.8%; five-year cumulative +130.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $313.47; 200-day average $230.19."
+      },
+      {
+        "title": "Risk",
+        "detail": "CB maximum drawdown -40.0%; 52-week range $291.03 to $384.26; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Chubb's growth engine durable?",
+      "answer": "Revenue compounded at 8.9% from the first to the latest fiscal year, and the latest quarter grew 0.3%. The current-year consensus looks for 3.4% revenue growth and $29.11 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Chubb can keep growing premiums, reserves and float after the latest reported period."
+    },
+    {
+      "question": "Can the 22.3% operating margin hold?",
+      "answer": "The operating margin is -0.5% below the 22.8% peer median. Return on invested capital was 12.1%, against a 17.9% peer median. For Chubb, the margin test is underwriting margin and reserve development, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Chubb, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

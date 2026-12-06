@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const DGX: StockStory = {
   "ticker": "DGX",
-  "kicker": "Healthcare Services & Devices · Diagnostics & Research",
-  "title": "Quest Diagnostics: the balance sheet behind $11.8B of revenue",
-  "dek": "Quest Diagnostics' revenue rose 9.1% to $11.8B, at a 14.6% operating margin. The key risk is reimbursement and volume.",
-  "readingMinutes": 10,
+  "kicker": "Diagnostics & Research",
+  "title": "Quest Diagnostics: Reimbursement — 9.1% growth at 14.6% margin",
+  "dek": "$11.8B of revenue, 9.1% growth, 14.6% operating margin. Quest Diagnostics runs diagnostic labs, a volume business where reimbursement, test mix and lab efficiency drive margins.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $11.8B, +9.1% year over year.",
-    "Profitability: 14.6% operating margin and 9.5% net margin.",
-    "Cash: $1.4B free cash flow, an 11.6% margin, against $4.8B of net debt.",
-    "Valuation: 25.6x trailing earnings and 14.6x EV/EBITDA."
+    "DGX growth: revenue +9.1% to $11.8B, with a 5.6% multi-year CAGR.",
+    "DGX profitability: operating margin 14.6%, 10.1% ROIC and 14.8% ROE.",
+    "DGX cash: $1.4B of free cash flow and $4.8B of net debt.",
+    "DGX valuation: P/E 25.6x and EV/EBITDA 14.6x against 28.9x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1022079/000102207926000015/dgx-20251231.htm",
   "irUrl": "https://www.questdiagnostics.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Quest Diagnostics's growth engine durable?",
+      "answer": "Revenue compounded at 5.6% from the first to the latest fiscal year, and the latest quarter grew 10.0%. The current-year consensus looks for 9.5% revenue growth and $11.32 of EPS, which is a third-party estimate rather than company guidance. Quest Diagnostics: The catalyst to watch is Margin and esoteric mix."
+    },
+    {
+      "question": "Can the 14.6% operating margin hold?",
+      "answer": "The operating margin is -6.2% below the 20.8% peer median. Return on invested capital was 10.1%, against a 7.9% peer median. For Quest Diagnostics, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 14.6x EV/EBITDA, versus a five-year median of 11.5x, the market is capitalising the current cash flow and a path to patients, price and patent life. Quest Diagnostics: The FCF yield is 4.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Quest Diagnostics is 6 companies in Diagnostics & Research. Median peer revenue growth was 5.9%, operating margin 20.8% and return on invested capital 7.9%. Quest Diagnostics grew 9.1% and earned 14.6%, a -6.2% margin gap to that peer median.",
+      "Lab network and test menu. For Quest Diagnostics, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 36.0x trailing earnings and 28.9x EV/EBITDA; Quest Diagnostics trades at 25.6x and 14.6x. The competitive test is whether patients, price and patent life can keep the 14.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "DGX grew 9.1% against a 5.9% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "DGX earned 14.6% against a 20.8% median peer margin and 7.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Lab network and test menu."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Diagnostic Information Services Business is the growth engine",
+      "thesis": "Revenue compounded at 5.6% from the first to the latest fiscal year, with Diagnostic Information Services Business at 97.7% of revenue. The current-year consensus expects 9.5% growth, a third-party estimate that assumes Margin and esoteric mix.",
+      "evidence": [
+        "DGX revenue CAGR: 5.6%.",
+        "DGX latest quarter growth: +10.0%.",
+        "Current-year consensus growth: 9.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "14.6% operating margin is the test",
+      "thesis": "The operating margin is 14.6% against a 20.8% peer median. Return on invested capital was 10.1% versus 7.9% for peers. Lab network and test menu.",
+      "evidence": [
+        "DGX operating margin: 14.6%.",
+        "DGX ROIC: 10.1%.",
+        "DGX peer median operating margin: 20.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "11.6% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $1.4B on $11.8B of revenue, a 11.6% margin. At 14.6x EV/EBITDA versus a five-year median of 11.5x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "DGX free cash flow: $1.4B.",
+        "DGX net debt / EBITDA: 2.1x.",
+        "Five-year P/E median: 18.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +45.5% over the past year and +53.9% year to date, ending at $262.99. That is 94.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -31.5%.",
+      "The price is 32.4% above its 50-day average and 73.2% above its 200-day average. For Quest Diagnostics, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "DGX 1Y +45.5%; YTD +53.9%; five-year cumulative +91.5%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $198.66; 200-day average $151.88."
+      },
+      {
+        "title": "Risk",
+        "detail": "DGX maximum drawdown -31.5%; 52-week range $171.18 to $268.37; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Quest Diagnostics' revenue rose 9.1% to $11.8B at a 14.6% operating margin, generating $1.4B of free cash flow. The latest quarter (Q3 FY26) grew 10.0%.",
-      "Diagnostic Information Services Business is 97.7% of revenue and Other Bets is 2.3%. The upside is margin and esoteric mix. What would break it is reimbursement and volume.",
-      "At $262.99, the equity is worth $28.9B, or 25.6x trailing earnings and 14.6x EV/EBITDA. The earnings multiple is 27.7% below the 35.5x peer median. The stock is 94% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "Quest Diagnostics runs diagnostic labs, a volume business where reimbursement, test mix and lab efficiency drive margins. Revenue was $11.8B, +9.1% year over year, at a 14.6% operating margin and $1.4B of free cash flow. The latest quarter (Q3 FY26) grew 10.0%.",
+      "Diagnostic Information Services Business at 97.7% and Other Bets at 2.3%. The operating margin is 14.6% against a 20.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $262.99, the equity is worth $28.9B. 25.6x trailing earnings and 14.6x EV/EBITDA compare with peer medians of 36.0x and 28.9x. Quest Diagnostics: The 14.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Quest Diagnostics runs diagnostic labs, a volume business where reimbursement, test mix and lab efficiency drive margins."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Quest Diagnostics Incorporated provides diagnostic testing and services in the United States.",
-      "Quest Diagnostics does not report a product gross margin; lab supplies, labor and logistics sit inside the operating line, leaving a 14.6% operating margin. That is 7.1 points below the peer median of 21.7%.",
-      "Capex is 4.5% of revenue, so the business is asset-light. Net debt is $4.8B, or 2.1x EBITDA. Return on invested capital was 10.1%. That is roughly in line with the peer median of 10.3%."
+      "Quest Diagnostics Incorporated provides diagnostic testing and services in the United States. The company develops and delivers diagnostic information services, such as routine, non-routine and advanced clinical testing, anatomic pathology testing, and other diagnostic information services. The reported mix is Diagnostic Information Services Business at 97.7% and Other Bets at 2.3%. ",
+      "For Quest Diagnostics, the revenue engine is launch uptake, price and patient access. At DGX, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. The operating margin was 14.6%. Diagnostic Information Services Business is the largest segment at 97.7% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Diagnostic Information Services Business at 97.7% and Other Bets at 2.3%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Diagnostic Information Services Business at 97.7% and Other Bets at 2.3%. The largest segment is 97.7% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Operating margin 14.6%. Lab supplies, labor and logistics are the main cost line, so incremental revenue matters more than product mix."
+        "detail": "DGX operating margin 14.6%; R&D, manufacturing and commercial spend are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 4.5% of revenue; $4.8B of net debt; ROIC 10.1%."
+        "detail": "DGX capex was 4.5% of revenue; $4.8B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Test volume and reimbursement per test drive revenue; mix toward esoteric testing lifts price. The edge is lab network and test menu.",
-      "Volume and reimbursement per test drive revenue, while lab supplies and labor drive the cost base. Esoteric testing carries higher prices than routine panels, so mix matters as much as volume."
+      "The mix is Diagnostic Information Services Business at 97.7% and Other Bets at 2.3%. At DGX, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Operating margin was 14.6%.",
+      "Lab network and test menu. Quest Diagnostics: Return on invested capital was 10.1%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 5.6% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 10.0% year over year. The current-year consensus looks for $12.1B of revenue and $11.32 of EPS.",
-      "The next leg depends on margin and esoteric mix. For Quest Diagnostics, volume growth is only worth paying for if reimbursement per test holds. Growth is only valuable if the new revenue earns a similar return to the existing business."
+      "Revenue compounded at 5.6% from the first to the latest fiscal year for Quest Diagnostics. The latest quarter (Q3 FY26) grew 10.0%. The current-year consensus looks for 9.5% revenue growth and $11.32 of EPS.",
+      "Diagnostic Information Services Business is 97.7% of revenue and the largest source of incremental growth. Margin and esoteric mix.",
+      "The next evidence is the reported revenue run rate of $11.8B against the 5.6% historical CAGR and the +45.5% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Test volumes",
-        "detail": "Order volumes from hospitals, physicians and patients drive revenue before price. Revenue growth is 9.1%."
+        "title": "Base",
+        "detail": "Revenue $11.8B and 9.1% TTM growth."
       },
       {
-        "title": "Reimbursement",
-        "detail": "Medicare, Medicaid and commercial rates determine revenue per test. The operating margin is 14.6%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +10.0%."
       },
       {
-        "title": "Test mix",
-        "detail": "Esoteric and specialty tests carry higher prices and margins than routine panels. Return on invested capital is 10.1%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 9.5%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 14.6% in FY2018 to 14.1% in FY2025. The trailing operating margin is 14.6%, the net margin is 9.5%, and diluted EPS is $10.04, up 17.8% year over year.",
-      "Return on equity of 14.8% and return on invested capital of 10.1% are close enough that operating performance explains most of the return. For a lab operator, volume growth and reimbursement per test explain more than a capital-return measure."
+      "Revenue moved from $7.5B in FY2018 to $11B in FY2025. The operating margin contracted from 14.6% to 14.1%. The latest quarter (Q3 FY26) grew 10.0% and earned 15.5%.",
+      "Net margin was 9.5%, and diluted EPS was $10.04, +17.8% year over year. Quest Diagnostics: Stock-based compensation was 0.8% of revenue, part of the gap between operating and free cash flow. DGX cash conversion was 0.5%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $11.8B and the latest quarter grew 10.0%; the operating margin of 14.6% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $11.8B and 9.1% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating 14.6%, net 9.5%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 14.8% and ROIC 10.1%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Cash generation was $1.4B, or 11.6% of revenue. Operating cash flow covered 190.1% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 4.5% of revenue, which is low relative to the revenue base.",
-      "Net debt is $4.8B, or 2.1x EBITDA. Interest cover is 6.9x. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
+      "Quest Diagnostics generated $1.4B, a 11.6% margin. Capital expenditure was $527M, or 4.8% of revenue. Operating cash flow covered 190.1% of net income, which is the first test of earnings quality.",
+      "Net debt is $4.8B, or 2.1x EBITDA. Interest cover was 6.9x. Quest Diagnostics bought back 1.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is cash runway and milestone payments: the 11.6% FCF margin and $4.8B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "DGX FCF $1.4B and FCF margin 11.6%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "DGX $4.8B of net debt; net debt/EBITDA 2.1x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "DGX capex $527M; buybacks $450M; dividends $353M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $262.99, the shares trade at 25.6x trailing earnings and 14.6x EV/EBITDA, with a 4.8% free-cash-flow yield. The earnings yield is 3.9%. The earnings multiple is 27.7% below the 35.5x peer median.",
-      "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
+      "The shares trade at 25.6x trailing earnings and 14.6x EV/EBITDA, versus peer medians of 36.0x and 28.9x. The five-year P/E range is 6.5x to 25.1x, with a median of 18.7x. On EV/EBITDA the stock is 49.5% below the peer median.",
+      "On the current-year consensus EPS of $11.32, the shares trade at 23.2x, which is a third-party estimate rather than a company forecast. Quest Diagnostics: 14.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.8% and the earnings yield is 3.9%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "DGX P/E 25.6x; EV/EBITDA 14.6x; EV/Sales 2.8x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 18.7x; EV/EBITDA median 11.5x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 4.8%; forward P/E 23.2x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "15 analysts in the third-party consensus carry a mean target of $257.53, 2.1% below the latest close. The range runs from $235.00 to $279.00. The clustered targets suggest the market is close to the analysts' central case. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $12.1B of revenue and $11.32 of EPS. EPS estimates are up 0.2% over 30 days and up 1.1% over 90 days. That implies 2.1% growth from the trailing base."
+      "15 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $257.53, with a range of $235.00 to $279.00. That is the third-party view for Quest Diagnostics dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $12.1B of revenue and $11.32 of EPS, implying 9.5% revenue growth. The next fiscal year is $12.6B and $11.98. Quest Diagnostics: EPS estimates are +0.2% over 30 days and +1.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 14.6x EV/EBITDA and 4.8% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "DGX target range $235.00 to $279.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "DGX 30-day EPS revision +0.2%; 90-day +1.1%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "15 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is margin and esoteric mix versus reimbursement and volume.",
+    "intro": "Quest Diagnostics's thesis is exposed to clinical readouts, regulatory approval and payer access. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Reimbursement and volume",
         "severity": "High",
-        "detail": "The main risk is reimbursement and volume.",
-        "watch": "Reimbursement rates and payer mix."
+        "detail": "Reimbursement and volume.",
+        "watch": "Margin and esoteric mix."
       },
       {
-        "title": "Volume",
+        "title": "Multiple compression",
+        "severity": "Medium",
+        "detail": "The 25.6x trailing earnings and 14.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.8% FCF yield and the peer multiple spread for DGX."
+      },
+      {
+        "title": "Margin and cost pressure",
+        "severity": "Medium",
+        "detail": "At DGX, R&D, manufacturing and commercial spend can move faster than pricing; the current 14.6% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
+      },
+      {
+        "title": "Balance-sheet flexibility",
         "severity": "High",
-        "detail": "Utilization can fall if physicians change testing patterns.",
-        "watch": "Test volumes and order trends."
+        "detail": "Net debt is $4.8B, or 2.1x EBITDA. For Quest Diagnostics, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
       },
       {
-        "title": "Competition",
+        "title": "Clinical or regulatory failure",
         "severity": "Medium",
-        "detail": "Hospital labs and national chains compete on price and turnaround.",
-        "watch": "Market share and pricing."
-      },
-      {
-        "title": "Regulation",
-        "severity": "Medium",
-        "detail": "Billing rules and lab licensure can change the operating model.",
-        "watch": "Regulatory and compliance actions."
-      },
-      {
-        "title": "Valuation",
-        "severity": "Medium",
-        "detail": "Lab multiples move with reimbursement and volume trends.",
-        "watch": "Volume growth and margin guidance."
+        "detail": "For Quest Diagnostics, A trial miss or a regulatory delay can remove a large part of the pipeline value and the launch case. The current revenue base is $11.8B.",
+        "watch": "DGX: Trial endpoints, regulatory filings and label breadth."
       }
     ],
     "watchlist": [
       {
-        "title": "Volume growth",
-        "detail": "Test counts show whether demand is translating into revenue."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 5.6% historical CAGR and the current consensus."
       },
       {
-        "title": "Reimbursement",
-        "detail": "Price per test is the main swing factor in the margin."
+        "title": "Margin evidence",
+        "detail": "Track the 14.6% operating margin and launch curve versus R&D and SG&A."
       },
       {
-        "title": "Test mix",
-        "detail": "A richer mix lifts revenue per order without more volume."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $1.4B and net debt/EBITDA of 2.1x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 14.6% margins. $4.8B of net debt is the weak link.",
-      "What would change the view is leverage falling below 1.6x EBITDA, not a single quarter. The key exposure is reimbursement and volume.",
-      "The scorecard averages 43/100, but the dispersion matters more: valuation is 54/100 and balance sheet is 26/100."
+      "Quest Diagnostics combines 9.1% revenue growth, 14.6% operating margin and $1.4B of free cash flow. Quest Diagnostics: The evidence supports a profitable business at a 14.6x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Quest Diagnostics: The catalyst to watch is Margin and esoteric mix. (2) For Quest Diagnostics, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much of growth is volume versus price?",
-      "What happens if reimbursement is cut?",
-      "How much of revenue is esoteric testing?",
-      "Can the lab pass through wage inflation?"
+      "DGX: does 9.1% growth persist after the latest quarter?",
+      "What happens to the 14.6% margin if R&D, manufacturing and commercial spend rises?",
+      "DGX: what does the 14.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

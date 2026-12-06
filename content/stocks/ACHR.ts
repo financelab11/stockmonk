@@ -159,5 +159,97 @@ export const ACHR: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Archer Aviation is 6 companies in Aerospace & Defense. For Archer Aviation, median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. ",
+      "Archer Aviation's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Archer Aviation, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.8x trailing earnings and 24.4x EV/EBITDA; Archer Aviation trades at not available and not available. For Archer Aviation, the competitive test is whether backlog, price and utilisation can keep the -14287.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ACHR grew not available against a 19.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ACHR earned -14287.9% against a 11.8% median peer margin and 18.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Archer Aviation, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "not available revenue CAGR is the base",
+      "thesis": "Archer is a $3.42B company with $6.9M of revenue: Revenue compounded at not available from the first to the latest fiscal year. The current-year consensus expects 5668.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ACHR revenue CAGR: not available.",
+        "ACHR latest quarter growth: not available.",
+        "Current-year consensus growth: 5668.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-14287.9% operating margin is the test",
+      "thesis": "The operating margin is -14287.9% against a 11.8% peer median. Return on invested capital was -37.8% versus 18.9% for peers. For Archer Aviation, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "ACHR operating margin: -14287.9%.",
+        "ACHR ROIC: -37.8%.",
+        "ACHR peer median operating margin: 11.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-10000.0% free-cash-flow margin funds the debate",
+      "thesis": "For Archer Aviation, free cash flow was -$660M on $6.6M of revenue, a -10000.0% margin. For Archer Aviation, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "ACHR free cash flow: -$660M.",
+        "ACHR net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -55.4% over the past year and -59.0% year to date, ending at $3.33. That is 10.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -78.7%.",
+      "The price is -32.7% below its 50-day average and -56.8% below its 200-day average. For Archer Aviation, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ACHR 1Y -55.4%; YTD -59.0%; five-year cumulative -45.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $4.94; 200-day average $7.71."
+      },
+      {
+        "title": "Risk",
+        "detail": "ACHR maximum drawdown -78.7%; 52-week range $2.67 to $9.29; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Archer Aviation's growth engine durable?",
+      "answer": "Archer is a $3.42B company with $6.9M of revenue: Revenue compounded at not available from the first to the latest fiscal year, and the latest quarter was flat. The current-year consensus looks for 5668.5% revenue growth and -$0.95 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Archer Aviation can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the -14287.9% operating margin hold?",
+      "answer": "The operating margin is -14299.7% below the 11.8% peer median. Return on invested capital was -37.8%, against a 18.9% peer median. For Archer Aviation, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Archer Aviation, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

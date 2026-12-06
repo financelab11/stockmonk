@@ -160,5 +160,97 @@ export const BLK: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for BlackRock is 6 companies in Asset Management. For BlackRock, median peer revenue growth was 10.5%, operating margin 23.1% and return on invested capital 20.8%. BlackRock grew 24.7% and earned 32.5%, a 9.3% margin gap to that peer median.",
+      "BlackRock's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For BlackRock, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 25.7x trailing earnings and 13.8x EV/EBITDA; BlackRock trades at 26.0x and 16.7x. For BlackRock, the competitive test is whether assets under management and fee rate can keep the 32.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "BLK grew 24.7% against a 10.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "BLK earned 32.5% against a 23.1% median peer margin and 20.8% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For BlackRock, the industry is asset flows, fundraising and capital-markets exits; the evidence is fee rate and compensation ratio."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "10.7% revenue CAGR is the base",
+      "thesis": "BlackRock earns a fee on assets it does not own: Revenue compounded at 10.7% from the first to the latest fiscal year. The current-year consensus expects 21.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "BLK revenue CAGR: 10.7%.",
+        "BLK latest quarter growth: +19.1%.",
+        "Current-year consensus growth: 21.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "32.5% operating margin is the test",
+      "thesis": "The operating margin is 32.5% against a 23.1% peer median. Return on invested capital was 10.0% versus 20.8% for peers. For BlackRock, the margin test is fee rate and compensation ratio.",
+      "evidence": [
+        "BLK operating margin: 32.5%.",
+        "BLK ROIC: 10.0%.",
+        "BLK peer median operating margin: 23.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "16.8% free-cash-flow margin funds the debate",
+      "thesis": "For BlackRock, free cash flow was $4.8B on $28.5B of revenue, a 16.8% margin. At 16.7x EV/EBITDA versus a five-year median of 18.5x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "evidence": [
+        "BLK free cash flow: $4.8B.",
+        "BLK net debt / EBITDA: -0.0x.",
+        "Five-year P/E median: 25.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +14.3% over the past year and +9.0% year to date, ending at $1,163.80. That is 75.9% of the 52-week range. BlackRock earns a fee on assets it does not own: The largest peak-to-trough drawdown in the available year was -39.4%.",
+      "The price is 8.9% above its 50-day average and 39.8% above its 200-day average. For BlackRock, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "BLK 1Y +14.3%; YTD +9.0%; five-year cumulative +45.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $1,068.25; 200-day average $832.40."
+      },
+      {
+        "title": "Risk",
+        "detail": "BLK maximum drawdown -39.4%; 52-week range $917.39 to $1,242.12; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is BlackRock's growth engine durable?",
+      "answer": "Revenue compounded at 10.7% from the first to the latest fiscal year, and the latest quarter grew 19.1%. The current-year consensus looks for 21.9% revenue growth and $57.88 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether BlackRock can keep growing assets under management and fee rate after the latest reported period."
+    },
+    {
+      "question": "Can the 32.5% operating margin hold?",
+      "answer": "The operating margin is 9.3% above the 23.1% peer median. Return on invested capital was 10.0%, against a 20.8% peer median. For BlackRock, the margin test is fee rate and compensation ratio, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 16.7x EV/EBITDA, versus a five-year median of 18.5x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For BlackRock, the FCF yield is 2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

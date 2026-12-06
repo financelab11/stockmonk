@@ -18,7 +18,7 @@ export const HON: StockStory = {
     "paragraphs": [
       "Half of Honeywell disappeared from the revenue line in the third quarter of fiscal 2026: sales fell to $5.0B from $9.7B, with a 21.3% operating margin and $2.08 of EPS. The step-down is a portfolio event, not a demand collapse, and the consensus now models $20.2B of revenue for the full year. That reset is the most important fact in the results because every trailing multiple is calculated across two different companies.",
       "Before the separation, the group was a set of automation and aerospace franchises. Aerospace was 46.8% of FY2025 revenue and carried the aftermarket annuity; Building Automation was 19.7% and Industrial Automation 25.1%, with Energy & Sustainability at 8.4%. Aerospace and Building Automation earn high margins on installed-base service and software, while process and warehouse automation are long-cycle projects recognised as work progresses. The mix between those two models explains most of the quarterly margin volatility, and it is the first thing to rebuild after the separation.",
-      "The valuation debate is about what to apply a multiple to. Honeywell's market value is {{marketCap}} at {{price}}, equal to {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA, both far below peer medians of 31.0x and 20.4x. That is not cheapness; the earnings and EBITDA figures are distorted by separation accounting and one-off gains, and they describe a business that no longer exists in that form. The market capitalisation against $20.2B of expected revenue is a cleaner starting point than either multiple."
+      "The valuation debate is about what to apply a multiple to. Honeywell's market value is $72.4B at $228.18, equal to 10.3x trailing earnings and 6.6x EV/EBITDA, both far below peer medians of 31.0x and 20.4x. That is not cheapness; the earnings and EBITDA figures are distorted by separation accounting and one-off gains, and they describe a business that no longer exists in that form. The market capitalisation against $20.2B of expected revenue is a cleaner starting point than either multiple."
     ],
     "quote": "Honeywell's 6.4x EBITDA multiple is not a discount to peers; it is the arithmetic of a company that has been taken apart."
   },
@@ -85,9 +85,9 @@ export const HON: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Honeywell's market value is {{marketCap}} at {{price}}. The trailing P/E of {{pe}} and EV/EBITDA of {{evEbitda}} are the lowest in the industrial peer group by a wide margin, and that is the tell: the figures mix the continuing business with disposed segments and one-off gains. The 2.4x EV/Sales and the $20.2B consensus revenue are more comparable across the transition than either earnings measure.",
+      "Honeywell's market value is $72.4B at $228.18. The trailing P/E of 10.3x and EV/EBITDA of 6.6x are the lowest in the industrial peer group by a wide margin, and that is the tell: the figures mix the continuing business with disposed segments and one-off gains. The 2.4x EV/Sales and the $20.2B consensus revenue are more comparable across the transition than either earnings measure.",
       "On a standalone basis the relevant comparison is the remaining automation businesses. GE trades at 29.8x EV/EBITDA on a 20.3% operating margin and RTX at 18.1x on 11.8%, so a 6.4x multiple on Honeywell's 21.3% third-quarter margin is the anomaly to explain. Either the market is applying the multiple to the wrong earnings base or it expects the remaining margin to fall. The first is an accounting problem, the second an investment one.",
-      "What would settle it is a clean standalone segment disclosure and a full year of separation-free cash flow. Until then, the market value of {{marketCap}} against $20.2B of revenue is the only ratio that does not depend on which quarter's accounting is included. If the remaining company earns a low-twenties operating margin on that revenue, the current price is not demanding; if standalone costs take five points off it, the discount is deserved."
+      "What would settle it is a clean standalone segment disclosure and a full year of separation-free cash flow. Until then, the market value of $72.4B against $20.2B of revenue is the only ratio that does not depend on which quarter's accounting is included. If the remaining company earns a low-twenties operating margin on that revenue, the current price is not demanding; if standalone costs take five points off it, the discount is deserved."
     ]
   },
   "analysts": {
@@ -159,5 +159,97 @@ export const HON: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for Conglomerates. For Honeywell International, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "Honeywell International's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Honeywell International, the industry frame is industrial production, infrastructure spending and capex cycles. The peer valuation set for Honeywell International does not have a meaningful earnings or EBITDA multiple. For Honeywell International, the competitive test is whether backlog, price and utilisation can keep the 32.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "HON grew -8.8% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "HON earned 32.7% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Honeywell International, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Aerospace Technologies is the growth engine",
+      "thesis": "Revenue compounded at -1.6% from the first to the latest fiscal year, with Aerospace Technologies at 46.8% of revenue. The current-year consensus expects -46.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "HON revenue CAGR: -1.6%.",
+        "HON latest quarter growth: -47.1%.",
+        "Current-year consensus growth: -46.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "32.7% operating margin is the test",
+      "thesis": "The operating margin is 32.7%. Return on invested capital was 23.0%. For Honeywell International, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "HON operating margin: 32.7%.",
+        "HON ROIC: 23.0%.",
+        "HON peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "1.9% free-cash-flow margin funds the debate",
+      "thesis": "For Honeywell International, free cash flow was $629M on $33.6B of revenue, a 1.9% margin. At 6.6x EV/EBITDA versus a five-year median of 8.4x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "HON free cash flow: $629M.",
+        "HON net debt / EBITDA: 0.8x.",
+        "Five-year P/E median: 11.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +16.3% over the past year and +12.9% year to date, ending at $228.18. That is 49.3% of the 52-week range. Honeywell's headline multiples are measuring a different company: The largest peak-to-trough drawdown in the available year was -32.2%.",
+      "The price is 2.8% above its 50-day average and 12.8% above its 200-day average. For Honeywell International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "HON 1Y +16.3%; YTD +12.9%; five-year cumulative +28.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $221.99; 200-day average $202.31."
+      },
+      {
+        "title": "Risk",
+        "detail": "HON maximum drawdown -32.2%; 52-week range $196.98 to $260.28; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Honeywell International's growth engine durable?",
+      "answer": "Revenue compounded at -1.6% from the first to the latest fiscal year, and the latest quarter fell 47.1%. The current-year consensus looks for -46.2% revenue growth and $8.42 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Honeywell International can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 32.7% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for Honeywell International because the available peer set lacks a clean margin match. Return on invested capital was 23.0%. For Honeywell International, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 6.6x EV/EBITDA, versus a five-year median of 8.4x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Honeywell International, the FCF yield is 0.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

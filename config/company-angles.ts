@@ -6,6 +6,7 @@
  */
 export type CompanyAngle = {
   angle: string;
+  headline?: string;
   moat?: string;
   risk?: string;
   catalyst?: string;
@@ -403,7 +404,7 @@ export const COMPANY_ANGLES: Record<string, CompanyAngle> = {
   },
   AUR: {
     angle:
-      "Aurora is a pre-revenue autonomy developer, so the investment case is an option on driverless-trucking milestones and the cash runway to reach them.",
+      "Aurora is a development-stage autonomy developer, so the investment case is an option on driverless-trucking milestones and the cash runway to reach them.",
   },
   AVY: {
     angle:
@@ -1091,7 +1092,7 @@ export const COMPANY_ANGLES: Record<string, CompanyAngle> = {
   },
   DNN: {
     angle:
-      "Denison is a pre-revenue uranium developer, so the value is an option on the Wheeler River project and the uranium price.",
+      "Denison is a development-stage uranium developer, so the value is an option on the Wheeler River project and the uranium price.",
   },
   DOCN: {
     angle:
@@ -1336,5 +1337,382 @@ export const COMPANY_ANGLES: Record<string, CompanyAngle> = {
   GNRC: {
     angle:
       "Generac sells backup generators and energy technology, so outage activity, residential demand and clean-energy products drive revenue.",
+  },
+  NVDA: {
+    angle:
+      "NVIDIA controls the compute and networking layer of AI infrastructure, so the debate is whether a 65% operating margin survives custom silicon, export controls and the next architecture cycle.",
+    headline: "NVIDIA: the AI compute franchise meets its first margin test",
+    moat:
+      "CUDA, the networking stack and a cadence of systems-level products make NVIDIA the default platform for AI training; the moat is the software and deployment ecosystem, not any single chip.",
+    risk:
+      "Custom accelerators, export-licence changes and customer concentration could compress pricing before the next product cycle arrives.",
+    catalyst:
+      "The next catalyst is evidence that Blackwell and Rubin demand converts into networking attach and software revenue without a margin give-back.",
+    valuation:
+      "The shares trade at a mid-teens EV/EBITDA multiple against an 83% revenue growth rate, so the multiple is less demanding than the growth, but it assumes the margin holds.",
+  },
+  PANW: {
+    angle:
+      "Palo Alto Networks has assembled the broadest cybersecurity platform, but a 6% GAAP operating margin leaves the valuation dependent on platform consolidation and cost leverage.",
+    headline: "Palo Alto Networks: platform scale versus a 6% operating margin",
+    moat:
+      "The installed base, product breadth and switching costs in network security support cross-sell; the moat is strongest where the platform replaces several point vendors.",
+    risk:
+      "A pause in enterprise security budgets or aggressive discounting could slow billings while the cost base continues to grow.",
+    catalyst:
+      "The next catalyst is evidence that platformisation lifts the operating margin without sacrificing top-line growth.",
+    valuation:
+      "The earnings multiple is distorted by low GAAP margins; the cash-flow yield and EV/Sales are the cleaner tests of whether the platform earns its price.",
+  },
+  CRWD: {
+    angle:
+      "CrowdStrike has become a platform vendor in endpoint and cloud security, but a negative GAAP operating margin means the valuation rests on cash conversion and module attach.",
+    headline: "CrowdStrike: module attach has to carry the operating margin",
+    moat:
+      "The Falcon platform, telemetry and switching costs create a data advantage; customers consolidate more security spend as modules are adopted.",
+    risk:
+      "A major outage, a slower module attach or a price war with Microsoft could reset growth expectations.",
+    catalyst:
+      "The next catalyst is sustained module adoption and operating leverage as the platform scales.",
+    valuation:
+      "The shares trade on a rich sales multiple; the debate is whether cash margins and retention can grow into it.",
+  },
+  INTU: {
+    angle:
+      "Intuit owns the tax and accounting workflow for small businesses, so the question is whether AI can expand the monetisation surface without eroding the filing franchise.",
+    headline: "Intuit: AI has to widen the tax and accounting moat",
+    moat:
+      "The TurboTax and QuickBooks data set, distribution and compliance work create switching costs; the moat is the workflow, not the software licence.",
+    risk:
+      "Direct-file regulation or a credible AI-native tax product could pressure the filing franchise and pricing.",
+    catalyst:
+      "The next catalyst is AI-driven upsell and mid-market accounting growth without a decline in consumer tax share.",
+    valuation:
+      "A high-teens earnings multiple assumes double-digit revenue growth and steady margin expansion; the debate is regulatory and AI disruption.",
+  },
+  ADI: {
+    angle:
+      "Analog Devices sells high-value analog and mixed-signal chips into industrial, auto and communications markets, so the cycle and design-win content per system drive the economics.",
+    headline: "Analog Devices: the analog cycle is turning, the multiple already knows",
+    moat:
+      "The catalog of analog parts, design-in cycles and manufacturing know-how create sticky share; customers rarely redesign a proven board.",
+    risk:
+      "Industrial and auto inventory corrections can compress utilisation and margins faster than the long-term content story improves.",
+    catalyst:
+      "The next catalyst is a broadening industrial recovery and auto content growth as inventory normalises.",
+    valuation:
+      "The earnings multiple reflects a cyclical trough; the debate is the durability of the recovery and the margin at mid-cycle.",
+  },
+  DIS: {
+    angle:
+      "Disney is a parks and experiences business funding a streaming transition, so the split between linear decline and direct-to-consumer profit decides the equity.",
+    headline: "Disney: parks cash is paying for the streaming handover",
+    moat:
+      "The franchise characters, parks and sports rights are scarce assets; the moat is strongest in experiences and weakest in general entertainment.",
+    risk:
+      "Consumer weakness at parks, rising sports rights and streaming competition could stretch the cash flow that funds the transition.",
+    catalyst:
+      "The next catalyst is streaming profitability and parks attendance holding through the consumer cycle.",
+    valuation:
+      "The multiple is a sum of a premium parks franchise and a lower-quality linear business; the market is still discounting the transition.",
+  },
+  LOW: {
+    angle:
+      "Lowe's is a home-improvement retailer with a professional-contractor opportunity, so housing activity, big-ticket demand and margin execution drive the earnings.",
+    headline: "Lowe's: the pro customer has to offset a soft housing cycle",
+    moat:
+      "Store density and convenience in a bulky, immediate-need category support the retail moat; the pro business is the growth lever.",
+    risk:
+      "A prolonged housing slowdown or a share loss in professional trade can keep big-ticket sales below replacement demand.",
+    catalyst:
+      "The next catalyst is professional sales growth and margin recovery as the housing cycle stabilises.",
+    valuation:
+      "The earnings multiple assumes a normalised housing market; the debate is the timing and the pro mix.",
+  },
+  TJX: {
+    angle:
+      "TJX is an off-price retailer whose buying scale and flexible store format let it profit from other retailers' excess inventory, so traffic and merchandise margin drive the model.",
+    headline: "TJX: off-price buying power is the recession hedge",
+    moat:
+      "Global buying scale, a treasure-hunt format and low-cost leases create a structural cost advantage; the model benefits when branded inventory is abundant.",
+    risk:
+      "A tight inventory environment or rising wage and freight costs can narrow the off-price spread.",
+    catalyst:
+      "The next catalyst is comparable store growth and merchandise margin as branded inventory availability improves.",
+    valuation:
+      "The premium multiple reflects consistent traffic and returns; the debate is whether the current margin is sustainable.",
+  },
+  WMT: {
+    angle:
+      "Walmart is a scale retailer using grocery traffic to build advertising, marketplace and membership profit pools, so the mix shift matters more than the headline sales growth.",
+    headline: "Walmart: grocery scale is funding a higher-margin flywheel",
+    moat:
+      "Store density, supplier scale and everyday-low-price positioning create a cost moat; advertising and marketplace monetise the traffic.",
+    risk:
+      "Low retail margins leave little room for wage, freight or shrinkage shocks, and the new profit pools face competition.",
+    catalyst:
+      "The next catalyst is advertising and membership growth lifting the consolidated margin.",
+    valuation:
+      "The multiple has re-rated for the mix shift; the debate is whether the new profit pools can sustain it.",
+  },
+  VST: {
+    angle:
+      "Vistra combines a competitive power fleet with retail electricity, so power prices, hedging and data-center demand drive the cash flow.",
+    headline: "Vistra: power scarcity is the asset, the hedge book is the risk",
+    moat:
+      "Dispatchable generation in constrained markets and retail load create a portfolio advantage; the moat depends on local market structure.",
+    risk:
+      "Power-price reversals, regulatory intervention or a hedging mistake can swing earnings sharply.",
+    catalyst:
+      "The next catalyst is data-center contracting and the mark-to-market of the generation book.",
+    valuation:
+      "The cash-flow multiple reflects elevated power prices; the debate is the normalised earnings power of the fleet.",
+  },
+  POWL: {
+    angle:
+      "Powell Industries makes electrical distribution equipment for data centers, utilities and industrial projects, so backlog conversion and capacity drive the earnings.",
+    headline: "Powell Industries: the backlog is strong, concentration is the catch",
+    moat:
+      "Engineered switchgear, specification positions and a domestic manufacturing base create switching costs in mission-critical projects.",
+    risk:
+      "Customer concentration and project timing can make backlog conversion lumpy, while capacity additions may pressure pricing.",
+    catalyst:
+      "The next catalyst is backlog conversion and capacity expansion into data-center demand.",
+    valuation:
+      "The multiple assumes the backlog carries high margins; the debate is the durability of the project cycle.",
+  },
+  IREN: {
+    angle:
+      "IREN is converting bitcoin-mining infrastructure into AI cloud capacity, so the value depends on power contracts, GPU utilisation and the cost of financing the build.",
+    headline: "IREN: power and GPUs are the assets, utilisation is the question",
+    moat:
+      "Low-cost power and owned data-center shells are scarce inputs; the moat is only real if utilisation and pricing hold.",
+    risk:
+      "A crypto downturn, GPU obsolescence or a financing shortfall could strand the build.",
+    catalyst:
+      "The next catalyst is contracted AI cloud revenue and the utilisation of new GPU capacity.",
+    valuation:
+      "The equity is priced on AI-cloud optionality rather than current earnings; the debate is financing and customer contracts.",
+  },
+  APLD: {
+    angle:
+      "Applied Digital builds and leases data-center capacity for AI and high-performance computing, so financing, lease-up and customer concentration decide the equity.",
+    headline: "Applied Digital: the build is real, the lease-up is the risk",
+    moat:
+      "Power interconnects and large-scale shell capacity are difficult to replicate quickly; the moat depends on location and tenant demand.",
+    risk:
+      "Construction delays, financing costs and a concentrated tenant base can leave capacity underutilised.",
+    catalyst:
+      "The next catalyst is signed leases at new campuses and the cost of construction financing.",
+    valuation:
+      "The equity is a leveraged bet on AI data-center demand; the debate is the spread between build cost and lease economics.",
+  },
+  CRWV: {
+    angle:
+      "CoreWeave rents GPU capacity to AI customers, so the model depends on contract duration, customer concentration and the cost of debt used to fund the fleet.",
+    headline: "CoreWeave: GPU capacity is easy to buy, contracts are the moat",
+    moat:
+      "Software, cluster scale and early access to new GPUs help, but the structural moat is the customer contract and the financing package.",
+    risk:
+      "Customer concentration, GPU depreciation and refinancing risk can compress returns if AI demand pauses.",
+    catalyst:
+      "The next catalyst is contract backlog and the weighted average cost of new debt.",
+    valuation:
+      "The equity trades on forward capacity rather than current earnings; the debate is the durability of AI rental pricing.",
+  },
+  ESTC: {
+    angle:
+      "Elastic sells search and observability software, so cloud consumption, retention and competition from platform vendors drive the model.",
+    headline: "Elastic: consumption growth has to outrun platform competition",
+    moat:
+      "The Elasticsearch ecosystem and developer familiarity create switching costs; the moat is weaker where cloud platforms bundle competing services.",
+    risk:
+      "Cloud vendor bundling and consumption optimisation can slow growth and pressure the margin.",
+    catalyst:
+      "The next catalyst is cloud revenue reacceleration and the observability mix.",
+    valuation:
+      "The sales multiple assumes durable consumption growth; the debate is competition from hyperscaler-native tools.",
+  },
+  MNDY: {
+    angle:
+      "monday.com sells work-management software to teams, so seat expansion, multi-product adoption and sales efficiency drive the path to profit.",
+    headline: "monday.com: multi-product adoption is the margin lever",
+    moat:
+      "Low-friction adoption and a broad product suite create expansion revenue; the moat depends on workflow depth rather than point features.",
+    risk:
+      "A slowdown in seat growth or rising sales costs could leave the operating margin below expectations.",
+    catalyst:
+      "The next catalyst is multi-product attach and operating leverage in the enterprise segment.",
+    valuation:
+      "The sales multiple prices sustained growth; the debate is whether the margin can scale before growth slows.",
+  },
+  RGTI: {
+    angle:
+      "Rigetti is a development-stage quantum-computing developer, so the investment case is an option on technical milestones and the cash runway to reach them.",
+    headline: "Rigetti: the cash runway is shorter than the quantum timeline",
+    moat:
+      "Superconducting quantum hardware and fabrication know-how are the technical assets; commercial defensibility is unproven.",
+    risk:
+      "Technical delays, dilution or a better-funded competitor could exhaust the runway before commercial revenue.",
+    catalyst:
+      "The next catalyst is a hardware milestone or a government/enterprise contract that validates the roadmap.",
+    valuation:
+      "There is no earnings multiple; the equity is a probability-weighted option on commercialisation.",
+  },
+  QBTS: {
+    angle:
+      "D-Wave sells quantum annealing systems and cloud access, so the investment case depends on commercial bookings and the cash runway.",
+    headline: "D-Wave: commercial bookings have to arrive before the cash does",
+    moat:
+      "Annealing expertise and early customer deployments are differentiators, but the technology remains unproven at scale.",
+    risk:
+      "A slower commercial ramp or a capital raise at a lower price could pressure the equity.",
+    catalyst:
+      "The next catalyst is system sales and cloud bookings from commercial customers.",
+    valuation:
+      "The equity is priced on quantum optionality; the debate is the path from bookings to cash flow.",
+  },
+  HIMS: {
+    angle:
+      "Hims & Hers sells subscription telehealth treatments, so customer acquisition, retention and the regulatory treatment of compounded drugs drive the economics.",
+    headline: "Hims & Hers: subscriber growth meets a compounding regulatory test",
+    moat:
+      "Brand, direct-to-consumer acquisition and a subscription base create a consumer health franchise; the moat is weakest where compounding is lightly regulated.",
+    risk:
+      "Regulatory action on compounded GLP-1s or rising acquisition costs could reverse growth.",
+    catalyst:
+      "The next catalyst is subscriber retention and the mix shift toward higher-margin categories.",
+    valuation:
+      "The multiple assumes subscriber growth persists; the debate is regulation and acquisition efficiency.",
+  },
+  BBIO: {
+    angle:
+      "BridgeBio is a commercial-stage rare-disease company whose value depends on the Attruby launch, label expansion and the cash needed to commercialise it.",
+    headline: "BridgeBio: the launch has to fund the pipeline",
+    moat:
+      "The rare-disease franchise and clinical data create a specialised commercial position; the moat depends on label breadth and payer access.",
+    risk:
+      "A slow launch, trial failure or financing shortfall could dilute equity holders.",
+    catalyst:
+      "The next catalyst is Attruby prescription growth and label expansion.",
+    valuation:
+      "The equity is a launch-and-pipeline option; the debate is commercial execution and cash runway.",
+  },
+  RKLB: {
+    angle:
+      "Rocket Lab sells launch services and space systems, so launch cadence, Neutron milestones and contract backlog drive the path to profitability.",
+    headline: "Rocket Lab: Neutron has to convert backlog into cadence",
+    moat:
+      "Small-launch heritage, vertical integration and government relationships create a position; the moat is unproven in medium launch.",
+    risk:
+      "Launch failure, Neutron delays or contract concentration could stretch the cash runway.",
+    catalyst:
+      "The next catalyst is a successful Neutron flight and backlog conversion.",
+    valuation:
+      "The equity is priced on space infrastructure growth; the debate is cadence and unit economics.",
+  },
+  SYM: {
+    angle:
+      "Symbotic automates warehouse operations for large retailers, so system deployments, customer concentration and gross margin drive the model.",
+    headline: "Symbotic: the warehouse backlog is concentrated, not commoditised",
+    moat:
+      "Robotics, software and integration know-how create switching costs once a warehouse is automated; concentration cuts both ways.",
+    risk:
+      "A delay at a major customer or a costly deployment can swing revenue and margin.",
+    catalyst:
+      "The next catalyst is deployment throughput and gross margin on new systems.",
+    valuation:
+      "The multiple reflects a long automation runway; the debate is execution at scale.",
+  },
+  RDW: {
+    angle:
+      "Redwire supplies space infrastructure and components, so contract awards, acquisition integration and government budgets drive the business.",
+    headline: "Redwire: space backlog is growing faster than the margin",
+    moat:
+      "Flight heritage and specialised components create qualification barriers; the moat is strongest in mission-critical subsystems.",
+    risk:
+      "Contract concentration, integration risk and budget delays can keep the business cash-negative.",
+    catalyst:
+      "The next catalyst is backlog conversion and margin improvement from acquired businesses.",
+    valuation:
+      "The sales multiple assumes space budgets stay firm; the debate is profitability and integration.",
+  },
+  FLNC: {
+    angle:
+      "Fluence sells grid-scale energy storage systems, so project volume, pricing and the cost of batteries and inverters drive the margin.",
+    headline: "Fluence: storage demand is not the problem, project margin is",
+    moat:
+      "Software, integration and an installed base create a position, but the hardware is competitive and project pricing is cyclical.",
+    risk:
+      "Price competition, project delays and warranty costs can erase thin margins.",
+    catalyst:
+      "The next catalyst is order intake and gross margin on new storage projects.",
+    valuation:
+      "The equity trades on revenue growth; the debate is whether storage projects can earn a durable margin.",
+  },
+  MP: {
+    angle:
+      "MP Materials is rebuilding a US rare-earth supply chain from mine to magnet, so production ramp, government pricing support and capital costs decide the equity.",
+    headline: "MP Materials: the rare-earth ramp is strategic, not yet economic",
+    moat:
+      "The Mountain Pass resource and a domestic magnet facility are scarce assets; the moat depends on policy support and processing know-how.",
+    risk:
+      "A slower magnet ramp, Chinese pricing pressure or construction overruns could consume cash.",
+    catalyst:
+      "The next catalyst is magnet production and the economics of the government-supported price floor.",
+    valuation:
+      "The equity is a strategic-supply-chain option; the debate is the cost curve and funding.",
+  },
+  IDR: {
+    angle:
+      "Idaho Strategic Resources produces gold and is developing rare-earth assets, so mine grade, permitting and commodity prices drive the cash flow.",
+    headline: "Idaho Strategic: the gold cash flow funds a rare-earth option",
+    moat:
+      "The Golden Chest mine and consolidated district position are scarce; the rare-earth optionality is early-stage.",
+    risk:
+      "Grade variability, permitting delays or a gold-price reversal could pressure the cash flow.",
+    catalyst:
+      "The next catalyst is mine throughput and rare-earth resource milestones.",
+    valuation:
+      "The equity is a small-cap gold producer with an early rare-earth option; the debate is execution and dilution.",
+  },
+  ONON: {
+    angle:
+      "On Holding is a performance-running brand expanding into apparel and retail, so brand heat, full-price selling and distribution drive the margin.",
+    headline: "On Holding: brand heat has to survive the wholesale build-out",
+    moat:
+      "The technical running franchise and owned retail experience create a differentiated brand; the moat is only as durable as the product pipeline.",
+    risk:
+      "A fashion slowdown or over-distribution could force discounting and compress the margin.",
+    catalyst:
+      "The next catalyst is full-price sell-through and apparel attach in new stores.",
+    valuation:
+      "The multiple prices a global brand; the debate is whether growth can stay premium.",
+  },
+  ROAD: {
+    angle:
+      "Construction Partners builds and maintains roads in the Southeast, so state budgets, backlog and asphalt margins drive the business.",
+    headline: "Construction Partners: state budgets are the backlog, asphalt is the margin",
+    moat:
+      "Local aggregates, paving crews and state qualifications create regional barriers; the model is acquisition-led.",
+    risk:
+      "Budget delays, weather and asphalt costs can swing project margins.",
+    catalyst:
+      "The next catalyst is backlog conversion and acquisition synergies.",
+    valuation:
+      "The multiple assumes infrastructure spending stays strong; the debate is margin execution.",
+  },
+  DY: {
+    angle:
+      "Dycom provides engineering and construction services to telecom and utility customers, so fiber build plans and contract pricing drive the business.",
+    headline: "Dycom: the fiber build is the growth engine, the cycle is the risk",
+    moat:
+      "Crew density, engineering capabilities and long-standing utility relationships create local barriers to entry.",
+    risk:
+      "A pause in telecom capex or a customer concentration shift could leave crews underutilised.",
+    catalyst:
+      "The next catalyst is fiber-to-the-home awards and utility backlog.",
+    valuation:
+      "The earnings multiple reflects a project cycle; the debate is the durability of fiber spending.",
   },
 };

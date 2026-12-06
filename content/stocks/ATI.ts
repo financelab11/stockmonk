@@ -157,5 +157,97 @@ export const ATI: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for ATI is 1 company in Metal Fabrication. Median peer revenue growth was 20.8%, operating margin 21.5% and return on invested capital 23.0%. ATI grew 9.4% and earned 16.5%, a -5.0% margin gap to that peer median.",
+      "ATI's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For ATI, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 13.7x trailing earnings and 9.0x EV/EBITDA; ATI trades at 45.5x and 26.6x. The competitive test is whether backlog, price and utilisation can keep the 16.5% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ATI grew 9.4% against a 20.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ATI earned 16.5% against a 21.5% median peer margin and 23.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For ATI, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "High Performance Materials Components is the growth engine",
+      "thesis": "Revenue compounded at 1.8% from the first to the latest fiscal year, with High Performance Materials Components at 58.1% of revenue. The current-year consensus expects 15.1% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ATI revenue CAGR: 1.8%.",
+        "ATI latest quarter growth: +26.5%.",
+        "Current-year consensus growth: 15.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "16.5% operating margin is the test",
+      "thesis": "The operating margin is 16.5% against a 21.5% peer median. Return on invested capital was 17.4% versus 23.0% for peers. For ATI, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "ATI operating margin: 16.5%.",
+        "ATI ROIC: 17.4%.",
+        "ATI peer median operating margin: 21.5%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "8.4% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $421.1M on $5B of revenue, a 8.4% margin. At 26.6x EV/EBITDA versus a five-year median of 17.6x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "ATI free cash flow: $421.1M.",
+        "ATI net debt / EBITDA: 1.4x.",
+        "Five-year P/E median: 34.8x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +87.8% over the past year and +56.2% year to date, ending at $186.16. That is 60.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -80.4%.",
+      "The price is 40.3% above its 50-day average and 222.2% above its 200-day average. For ATI, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ATI 1Y +87.8%; YTD +56.2%; five-year cumulative +1224.0%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $132.69; 200-day average $57.77."
+      },
+      {
+        "title": "Risk",
+        "detail": "ATI maximum drawdown -80.4%; 52-week range $97.14 to $243.57; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is ATI's growth engine durable?",
+      "answer": "Revenue compounded at 1.8% from the first to the latest fiscal year, and the latest quarter grew 26.5%. The current-year consensus looks for 15.1% revenue growth and $5.24 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether ATI can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 16.5% operating margin hold?",
+      "answer": "The operating margin is -5.0% below the 21.5% peer median. Return on invested capital was 17.4%, against a 23.0% peer median. For ATI, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 26.6x EV/EBITDA, versus a five-year median of 17.6x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. The FCF yield is 1.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

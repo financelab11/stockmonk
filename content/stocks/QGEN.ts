@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const QGEN: StockStory = {
   "ticker": "QGEN",
-  "kicker": "Healthcare Services & Devices · Diagnostics & Research",
-  "title": "Qiagen N.V: Sample-preparation and diagnostic tools",
-  "dek": "Qiagen N.V's revenue rose 5.7% to $2.1B, at a 22.3% operating margin. The key risk is instrument placements and biotech funding.",
-  "readingMinutes": 10,
+  "kicker": "Diagnostics & Research",
+  "title": "Qiagen N.V: Consumable volumes and instrument placements drive revenue",
+  "dek": "$2.1B of revenue, 5.7% growth, 22.3% operating margin. Qiagen sells sample-preparation and diagnostic tools, a life-sciences supplier where consumable volumes and instrument placements drive revenue.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $2.1B, +5.7% year over year.",
-    "Profitability: 22.3% operating margin and 20.3% net margin.",
-    "Cash: $453.3M free cash flow, a 21.7% margin, against $555.5M of net debt.",
-    "Valuation: 23.9x trailing earnings and 16.3x EV/EBITDA."
+    "QGEN growth: revenue +5.7% to $2.1B, with a 4.8% multi-year CAGR.",
+    "QGEN profitability: operating margin 22.3%, 7.8% ROIC and 11.2% ROE.",
+    "QGEN cash: $453.3M of free cash flow and $555.5M of net debt.",
+    "QGEN valuation: P/E 23.9x and EV/EBITDA 16.3x against 28.9x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1015820/000101582026000018/qgen-20251231.htm",
   "irUrl": "https://www.qiagen.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Qiagen N.V's growth engine durable?",
+      "answer": "Qiagen N.V: Revenue compounded at 4.8% from the first to the latest fiscal year. The current-year consensus looks for 2.2% revenue growth and $2.49 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Consumables and QIAstat."
+    },
+    {
+      "question": "Can the 22.3% operating margin hold?",
+      "answer": "The operating margin is 3.2% above the 19.1% peer median. Qiagen N.V: Return on invested capital was 7.8%, against a 9.1% peer median. For Qiagen N.V, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 16.3x EV/EBITDA, the market is capitalising the current cash flow and a path to patients, price and patent life. Qiagen N.V: The FCF yield is 4.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Qiagen N.V is 6 companies in Diagnostics & Research. Median peer revenue growth was 7.1%, operating margin 19.1% and return on invested capital 9.1%. Qiagen N.V grew 5.7% and earned 22.3%, a 3.2% margin gap to that peer median.",
+      "Sample-preparation and diagnostic tools. For Qiagen N.V, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 36.0x trailing earnings and 28.9x EV/EBITDA; Qiagen N.V trades at 23.9x and 16.3x. The competitive test is whether patients, price and patent life can keep the 22.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "QGEN grew 5.7% against a 7.1% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "QGEN earned 22.3% against a 19.1% median peer margin and 9.1% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Sample-preparation and diagnostic tools."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "4.8% revenue CAGR is the base",
+      "thesis": "Qiagen N.V: Revenue compounded at 4.8% from the first to the latest fiscal year. (2) The current-year consensus expects 2.2% growth, a third-party estimate that assumes Consumables and QIAstat.",
+      "evidence": [
+        "QGEN revenue CAGR: 4.8%.",
+        "QGEN latest quarter growth: not available.",
+        "Current-year consensus growth: 2.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "22.3% operating margin is the test",
+      "thesis": "The operating margin is 22.3% against a 19.1% peer median. Qiagen N.V: Return on invested capital was 7.8% versus 9.1% for peers. Sample-preparation and diagnostic tools.",
+      "evidence": [
+        "QGEN operating margin: 22.3%.",
+        "QGEN ROIC: 7.8%.",
+        "QGEN peer median operating margin: 19.1%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "21.7% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $453.3M on $2.1B of revenue, a 21.7% margin. For Qiagen N.V, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "QGEN free cash flow: $453.3M.",
+        "QGEN net debt / EBITDA: 0.8x.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +5.0% over the past year and +10.0% year to date, ending at $49.26. That is 66.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -40.7%.",
+      "The price is 10.4% above its 50-day average and 5.1% above its 200-day average. For Qiagen N.V, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "QGEN 1Y +5.0%; YTD +10.0%; five-year cumulative -7.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $44.61; 200-day average $46.85."
+      },
+      {
+        "title": "Risk",
+        "detail": "QGEN maximum drawdown -40.7%; 52-week range $32.53 to $57.82; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Qiagen N.V's revenue rose 5.7% to $2.1B at a 22.3% operating margin, generating $453.3M of free cash flow. The market is already paying for a view; the financials are the check.",
-      "Revenue is reported as one consolidated line. Total Americas is the largest geography at 52.0% of revenue. The upside is consumables and QIAstat. What would break it is instrument placements and biotech funding.",
-      "At $49.26, the equity is worth $10.2B, or 23.9x trailing earnings and 16.3x EV/EBITDA. The earnings multiple is 32.5% below the 35.5x peer median. The stock is 66% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "Qiagen sells sample-preparation and diagnostic tools, a life-sciences supplier where consumable volumes and instrument placements drive revenue. Revenue was $2.1B, +5.7% year over year, at a 22.3% operating margin and $453.3M of free cash flow.",
+      "Qiagen N.V reports a single consolidated revenue line. Total Americas is 52.0% of revenue. The operating margin is 22.3% against a 19.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $49.26, the equity is worth $10.2B. 23.9x trailing earnings and 16.3x EV/EBITDA compare with peer medians of 36.0x and 28.9x. The 16.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Qiagen sells sample-preparation and diagnostic tools, a life-sciences supplier where consumable volumes and instrument placements drive revenue."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Qiagen N.V operates in Diagnostics & Research.",
-      "Qiagen N.V earned a 62.2% gross margin, and manufacturing, R&D and hospital selling absorbed 39.9% of revenue, leaving a 22.3% operating margin. That is 1.5 points above the peer median of 20.8%.",
-      "Capex is 9.6% of revenue, so the business is capital-hungry. Net debt is $555.5M, or 0.8x EBITDA. Return on invested capital was 7.8%. That is 3.6 points below the peer median of 11.3%."
+      "Qiagen N. V. Qiagen N.V reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, Total Americas is 52.0% and EMEA is 34.1%.",
+      "For Qiagen N.V, the revenue engine is launch uptake, price and patient access. At QGEN, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. Gross margin was 62.2% and operating margin 22.3%. Without a segment split at Qiagen N.V, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "Qiagen N.V reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 62.2%, operating margin 22.3%. Manufacturing, R&D and hospital selling are the bridge between the two."
+        "detail": "QGEN operating margin 22.3%; R&D, manufacturing and commercial spend are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 9.6% of revenue; $555.5M of net debt; ROIC 7.8%."
+        "detail": "QGEN capex was 9.6% of revenue; $555.5M of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Procedure volumes and the installed base drive consumable and device revenue. The edge is sample-preparation and diagnostic tools.",
-      "The operating margin is 22.3%, 1.5 points above the peer median of 20.8%. The incremental margin on new revenue is the number to watch."
+      "For Qiagen N.V, the mix is one consolidated revenue line. At QGEN, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Gross margin was 62.2%, leaving 22.3% at the operating line.",
+      "Sample-preparation and diagnostic tools. Return on invested capital was 7.8%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 4.8% a year from FY2018 to FY2025. The current-year consensus looks for $2.1B of revenue and $2.49 of EPS. The growth rate is only useful if the incremental margin holds.",
-      "The next leg depends on consumables and QIAstat. For Qiagen N.V, procedure growth is only worth paying for if the installed base and reimbursement hold."
+      "Revenue compounded at 4.8% from the first to the latest fiscal year for Qiagen N.V. No quarterly statement is available for QGEN. The current-year consensus looks for 2.2% revenue growth and $2.49 of EPS.",
+      "Qiagen N.V reports one consolidated revenue line. Consumables and QIAstat.",
+      "The next evidence is the reported revenue run rate of $2.1B against the 4.8% historical CAGR and the +5.0% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Procedure growth",
-        "detail": "More procedures expand the consumable and device opportunity. Revenue growth is 5.7%."
+        "title": "Base",
+        "detail": "Revenue $2.1B and 5.7% TTM growth."
       },
       {
-        "title": "Installed base",
-        "detail": "Placed devices create recurring consumable and service revenue. The operating margin is 22.3%."
+        "title": "Quarter",
+        "detail": "latest quarter growth not available."
       },
       {
-        "title": "New indications",
-        "detail": "Label expansions and clinical data widen the addressable market. Return on invested capital is 7.8%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 2.2%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 17.8% in FY2018 to 22.3% in FY2025. The trailing operating margin is 22.3%, the net margin is 20.3%, and diluted EPS is $1.94.",
-      "Return on equity of 11.2% and return on invested capital of 7.8% are close enough that operating performance explains most of the return. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $1.5B in FY2018 to $2.1B in FY2025. The operating margin expanded from 17.8% to 22.3%. No quarterly statement is available for QGEN in the current extract.",
+      "Net margin was 20.3%, and diluted EPS was $1.94, +424.3% year over year. Qiagen N.V: Stock-based compensation was 2.4% of revenue, part of the gap between operating and free cash flow. QGEN cash conversion was 2.3%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $2.1B and the latest quarter is not available; the operating margin of 22.3% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $2.1B and 5.7% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 62.2%, operating 22.3%, net 20.3%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 11.2% and ROIC 7.8%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF was $453.3M, or 21.7% of revenue. Operating cash flow covered 154.0% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 9.6% of revenue, which is a meaningful claim on cash.",
-      "Net debt is $555.5M, or 0.8x EBITDA. The maturity profile and interest cover determine how much flexibility the balance sheet leaves. Leverage is only a problem if the cash flow cannot service it through a downturn."
+      "Qiagen N.V generated $453.3M, a 21.7% margin. Capital expenditure was $201M, or 9.6% of revenue. Operating cash flow covered 154.0% of net income, which is the first test of earnings quality.",
+      "Net debt is $555.5M, or 0.8x EBITDA. Qiagen N.V bought back 2.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is cash runway and milestone payments: the 21.7% FCF margin and $555.5M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "QGEN FCF $453.3M and FCF margin 21.7%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "QGEN $555.5M of net debt; net debt/EBITDA 0.8x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "QGEN capex $201M; buybacks $280.1M; dividends $54.2M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $49.26, the shares trade at 23.9x trailing earnings and 16.3x EV/EBITDA, with a 4.5% free-cash-flow yield. The earnings yield is 4.2%. The earnings multiple is 32.5% below the 35.5x peer median.",
-      "The multiple is below the peer median, so some of the risk is already in the price. The multiple holds if the current economics persist and compresses if they fade."
+      "The shares trade at 23.9x trailing earnings and 16.3x EV/EBITDA, versus peer medians of 36.0x and 28.9x. For Qiagen N.V, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 43.7% below the peer median.",
+      "On the current-year consensus EPS of $2.49, the shares trade at 19.7x, which is a third-party estimate rather than a company forecast. 16.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.5% and the earnings yield is 4.2%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "QGEN P/E 23.9x; EV/EBITDA 16.3x; EV/Sales 5.1x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median not available; EV/EBITDA median not available."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 4.5%; forward P/E 19.7x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the third-party consensus carry a mean target of $49.77, 1.0% above the latest close. The range runs from $40.00 to $53.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $2.1B of revenue and $2.49 of EPS. EPS estimates are up 2.4% over 30 days and up 2.5% over 90 days. That implies 2.2% growth from the trailing base."
+      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $49.77, with a range of $40.00 to $53.00. That is the third-party view for Qiagen N.V dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $2.1B of revenue and $2.49 of EPS, implying 2.2% revenue growth. The next fiscal year is $2.2B and $2.67. Qiagen N.V: EPS estimates are +2.4% over 30 days and +2.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 16.3x EV/EBITDA and 4.5% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "QGEN target range $40.00 to $53.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "QGEN 30-day EPS revision +2.4%; 90-day +2.5%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "11 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is consumables and QIAstat versus instrument placements and biotech funding.",
+    "intro": "Qiagen N.V's thesis is exposed to clinical readouts, regulatory approval and payer access. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Instrument placements and biotech funding",
         "severity": "High",
-        "detail": "The main risk is instrument placements and biotech funding.",
-        "watch": "Payer decisions and coding updates."
+        "detail": "Instrument placements and biotech funding.",
+        "watch": "Consumables and QIAstat."
       },
       {
-        "title": "Clinical and regulatory",
-        "severity": "High",
-        "detail": "Trial data, approvals and recalls can change the franchise.",
-        "watch": "Trial readouts, approvals and quality events."
-      },
-      {
-        "title": "Competition",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "A better device or a cheaper alternative can take share.",
-        "watch": "Procedure share and competitor launches."
+        "detail": "The 23.9x trailing earnings and 16.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.5% FCF yield and the peer multiple spread for QGEN."
       },
       {
-        "title": "Hospital capital budgets",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Capex cuts can delay device purchases.",
-        "watch": "Hospital capex and order trends."
+        "detail": "At QGEN, R&D, manufacturing and commercial spend can move faster than pricing; the current 22.3% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $555.5M, or 0.8x EBITDA. For Qiagen N.V, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Clinical or regulatory failure",
         "severity": "Medium",
-        "detail": "Medtech multiples assume durable procedure growth.",
-        "watch": "Forward revenue and margin."
+        "detail": "For Qiagen N.V, A trial miss or a regulatory delay can remove a large part of the pipeline value and the launch case. The current revenue base is $2.1B.",
+        "watch": "QGEN: Trial endpoints, regulatory filings and label breadth."
       }
     ],
     "watchlist": [
       {
-        "title": "Procedure volumes",
-        "detail": "The leading indicator for device and consumable demand."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 4.8% historical CAGR and the current consensus."
       },
       {
-        "title": "Installed base",
-        "detail": "Placed units determine the recurring revenue stream."
+        "title": "Margin evidence",
+        "detail": "Track the 22.3% operating margin and launch curve versus R&D and SG&A."
       },
       {
-        "title": "Reimbursement",
-        "detail": "Coverage decisions can accelerate or cap adoption."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $453.3M and net debt/EBITDA of 0.8x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on cash generation and the durability of 22.3% margins. $555.5M of net debt is the weak link.",
-      "What would change the view is leverage falling below 1.0x EBITDA, not a single quarter. The key exposure is instrument placements and biotech funding.",
-      "The scorecard averages 57/100, but the dispersion matters more: cash generation is 70/100 and balance sheet is 47/100."
+      "Qiagen N.V combines 5.7% revenue growth, 22.3% operating margin and $453.3M of free cash flow. The evidence supports a profitable business at a 16.3x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "The catalyst to watch is Consumables and QIAstat. For Qiagen N.V, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much revenue is recurring versus capital equipment?",
-      "What does a reimbursement change do to volume?",
-      "How concentrated is the installed base?",
-      "What clinical evidence would expand the label?"
+      "QGEN: does 5.7% growth persist after the latest quarter?",
+      "What happens to the 22.3% margin if R&D, manufacturing and commercial spend rises?",
+      "QGEN: what does the 16.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -161,5 +161,97 @@ export const PODD: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Insulet is 6 companies in Medical Devices. For Insulet, median peer revenue growth was 9.4%, operating margin 13.0% and return on invested capital 8.8%. Insulet grew 26.5% and earned 18.4%, a 5.5% margin gap to that peer median.",
+      "Insulet's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Insulet, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 28.7x trailing earnings and 25.7x EV/EBITDA; Insulet trades at 22.3x and 14.3x. For Insulet, the competitive test is whether patients, price and patent life can keep the 18.4% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "PODD grew 26.5% against a 9.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "PODD earned 18.4% against a 13.0% median peer margin and 8.8% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Insulet, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "25.1% revenue CAGR is the base",
+      "thesis": "Insulet sells the pod, then keeps selling pods: Revenue compounded at 25.1% from the first to the latest fiscal year. The current-year consensus expects 22.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "PODD revenue CAGR: 25.1%.",
+        "PODD latest quarter growth: +19.2%.",
+        "Current-year consensus growth: 22.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "18.4% operating margin is the test",
+      "thesis": "The operating margin is 18.4% against a 13.0% peer median. Return on invested capital was 18.2% versus 8.8% for peers. For Insulet, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "PODD operating margin: 18.4%.",
+        "PODD ROIC: 18.2%.",
+        "PODD peer median operating margin: 13.0%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "8.2% free-cash-flow margin funds the debate",
+      "thesis": "For Insulet, free cash flow was $260M on $3.2B of revenue, a 8.2% margin. At 14.3x EV/EBITDA versus a five-year median of 95.2x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "PODD free cash flow: $260M.",
+        "PODD net debt / EBITDA: 0.5x.",
+        "Five-year P/E median: 152.1x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -55.7% over the past year and -51.3% year to date, ending at $137.79. That is 5.7% of the 52-week range. Insulet sells the pod, then keeps selling pods: The largest peak-to-trough drawdown in the available year was -61.9%.",
+      "The price is -41.5% below its 50-day average and -43.2% below its 200-day average. For Insulet, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "PODD 1Y -55.7%; YTD -51.3%; five-year cumulative -51.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $235.59; 200-day average $242.40."
+      },
+      {
+        "title": "Risk",
+        "detail": "PODD maximum drawdown -61.9%; 52-week range $126.40 to $325.00; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Insulet's growth engine durable?",
+      "answer": "Revenue compounded at 25.1% from the first to the latest fiscal year, and the latest quarter grew 19.2%. The current-year consensus looks for 22.0% revenue growth and $6.77 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Insulet can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 18.4% operating margin hold?",
+      "answer": "The operating margin is 5.5% above the 13.0% peer median. Return on invested capital was 18.2%, against a 8.8% peer median. For Insulet, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 14.3x EV/EBITDA, versus a five-year median of 95.2x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Insulet, the FCF yield is 2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

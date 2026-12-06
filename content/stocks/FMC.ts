@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const FMC: StockStory = {
   "ticker": "FMC",
-  "kicker": "Materials & Mining · Agricultural Inputs",
-  "title": "FMC: margins, cash conversion and the multiple",
-  "dek": "FMC's revenue fell 22.0% to $2.8B, at a -97.0% operating margin. The key risk is channel inventory and pricing.",
-  "readingMinutes": 10,
+  "kicker": "Agricultural Inputs",
+  "title": "FMC: Volume — -22.0% growth at -97.0% margin",
+  "dek": "$2.8B of revenue, -22.0% growth, -97.0% operating margin. FMC sells crop-protection chemicals, so volume, pricing and channel inventory drive margins.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $2.8B, -22.0% year over year.",
-    "Profitability: -97.0% operating margin and a net margin that is not meaningful on the current data.",
-    "Cash: $370.1M free cash flow, a 13.1% margin, against $3.7B of net debt.",
-    "Valuation: no meaningful earnings multiple and no meaningful EV/EBITDA multiple."
+    "FMC growth: revenue -22.0% to $2.8B, with a -3.0% multi-year CAGR.",
+    "FMC profitability: operating margin -97.0%, -49.3% ROIC and 21934.0% ROE.",
+    "FMC cash: $370.1M of free cash flow and $3.7B of net debt.",
+    "FMC valuation: P/E not meaningful and EV/EBITDA not meaningful against 4.2x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/37785/000003778526000041/fmc-20251231.htm",
   "irUrl": "https://www.fmc.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is FMC's growth engine durable?",
+      "answer": "Revenue compounded at -3.0% from the first to the latest fiscal year, and the latest quarter fell 80.5%. The current-year consensus looks for -20.2% revenue growth and -$3.63 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Volume recovery and new products."
+    },
+    {
+      "question": "Can the -97.0% operating margin hold?",
+      "answer": "The operating margin is -104.7% below the 7.7% peer median. Return on invested capital was -49.3%, against a 2.7% peer median. For FMC, the margin test is price-cost spread, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For FMC, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for FMC is 3 companies in Agricultural Inputs. FMC: Median peer revenue growth was 1.0%, operating margin 7.7% and return on invested capital 2.7%. FMC grew -22.0% and earned -97.0%, a -104.7% margin gap to that peer median.",
+      "Crop-protection portfolio. For FMC, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 6.9x trailing earnings and 4.2x EV/EBITDA; FMC trades at not available and not available. The competitive test is whether volume, price and cost position can keep the -97.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "FMC grew -22.0% against a 1.0% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "FMC earned -97.0% against a 7.7% median peer margin and 2.7% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Crop-protection portfolio."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "-3.0% revenue CAGR is the base",
+      "thesis": "Revenue compounded at -3.0% from the first to the latest fiscal year. The current-year consensus expects -20.2% growth, a third-party estimate that assumes Volume recovery and new products.",
+      "evidence": [
+        "FMC revenue CAGR: -3.0%.",
+        "FMC latest quarter growth: -80.5%.",
+        "Current-year consensus growth: -20.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-97.0% operating margin is the test",
+      "thesis": "The operating margin is -97.0% against a 7.7% peer median. Return on invested capital was -49.3% versus 2.7% for peers. Crop-protection portfolio.",
+      "evidence": [
+        "FMC operating margin: -97.0%.",
+        "FMC ROIC: -49.3%.",
+        "FMC peer median operating margin: 7.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "13.1% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $370.1M on $2.8B of revenue, a 13.1% margin. At not available EV/EBITDA versus a five-year median of 10.5x, the market is paying for the current cash profile and capex and working capital.",
+      "evidence": [
+        "FMC free cash flow: $370.1M.",
+        "FMC net debt / EBITDA: not available.",
+        "Five-year P/E median: 12.8x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -67.6% over the past year and -68.9% year to date, ending at $4.37. That is 3.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -96.8%.",
+      "The price is -79.2% below its 50-day average and -94.2% below its 200-day average. For FMC, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "FMC 1Y -67.6%; YTD -68.9%; five-year cumulative -94.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $20.99; 200-day average $75.47."
+      },
+      {
+        "title": "Risk",
+        "detail": "FMC maximum drawdown -96.8%; 52-week range $3.89 to $18.29; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "FMC's revenue fell 22.0% to $2.8B at a -97.0% operating margin, generating $370.1M of free cash flow. The latest quarter (Q3 FY26) fell 80.5%. The next test is whether the current profitability can be sustained.",
-      "Revenue is reported as one consolidated line. Latin America is the largest geography at 39.0% of revenue. The near-term driver is volume recovery and new products. The risk is channel inventory and pricing.",
-      "At $4.37, the equity is worth $679.8M, or no meaningful earnings multiple and no meaningful EV/EBITDA multiple. The stock is 3% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "FMC sells crop-protection chemicals, so volume, pricing and channel inventory drive margins. Revenue was $2.8B, -22.0% year over year, at a -97.0% operating margin and $370.1M of free cash flow. The latest quarter (Q3 FY26) fell 80.5%.",
+      "FMC reports a single consolidated revenue line. Latin America is 39.0% of revenue. The operating margin is -97.0% against a 7.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $4.37, the equity is worth $679.8M. For FMC, there is no meaningful earnings multiple on the current data. For FMC, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "FMC sells crop-protection chemicals, so volume, pricing and channel inventory drive margins."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "FMC Corporation, an agricultural sciences company, develops, markets, and sells crop protection chemicals in Latin America, North America, Europe, the Middle East, Africa, and Asia.",
-      "FMC earned a 22.0% gross margin, and energy, feedstock and maintenance absorbed 118.9% of revenue, leaving a -97.0% operating margin. That is 104.7 points below the peer median of 7.7%.",
-      "Capital spending runs at 3.4% of revenue, which is low relative to the revenue base. Net debt is $3.7B. Return on invested capital was -49.3%. That is 52.1 points below the peer median of 2.7%."
+      "FMC Corporation, an agricultural sciences company, develops, markets, and sells crop protection chemicals in Latin America, North America, Europe, the Middle East, Africa, and Asia. The company offers crop protection chemicals, including insecticides, herbicides, and fungicides. FMC reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, Latin America is 39.0% and North America is 31.8%.",
+      "For FMC, the revenue engine is commodity prices, shipment volumes and product mix. At FMC, energy, feedstock and maintenance determine how much of each revenue dollar reaches the operating line. Gross margin was 22.0% and operating margin -97.0%. Without a segment split at FMC, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "FMC reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 22.0%, operating margin -97.0%. Energy, feedstock and maintenance are the bridge between the two."
+        "detail": "FMC operating margin -97.0%; energy, feedstock and maintenance are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 3.4% of revenue; $3.7B of net debt; ROIC -49.3%."
+        "detail": "FMC capex was 3.4% of revenue; $3.7B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Commodity prices, volumes and input costs drive revenue and margin. The edge is crop-protection portfolio.",
-      "The operating margin is -97.0%, 104.7 points below the peer median of 7.7%. The incremental margin on new revenue is the number to watch."
+      "For FMC, the mix is one consolidated revenue line. At FMC, commodity prices, shipment volumes and product mix drive the top line while energy, feedstock and maintenance decide how much reaches the operating line. Gross margin was 22.0%, leaving -97.0% at the operating line.",
+      "Crop-protection portfolio. Return on invested capital was -49.3%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at -3.0% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) fell 80.5% year over year. The current-year consensus looks for $2.8B of revenue and -$3.63 of EPS.",
-      "The next leg depends on volume recovery and new products. The top line is shrinking, so the margin has to be defended on a smaller base."
+      "Revenue compounded at -3.0% from the first to the latest fiscal year for FMC. The latest quarter (Q3 FY26) fell 80.5%. The current-year consensus looks for -20.2% revenue growth and -$3.63 of EPS.",
+      "FMC reports one consolidated revenue line. Volume recovery and new products.",
+      "The next evidence is the reported revenue run rate of $2.8B against the -3.0% historical CAGR and the -67.6% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Volume",
-        "detail": "Shipments show underlying industrial demand. Revenue growth is -22.0%."
+        "title": "Base",
+        "detail": "Revenue $2.8B and -22.0% TTM growth."
       },
       {
-        "title": "Price and mix",
-        "detail": "Product mix and pricing determine margin per ton. The operating margin is -97.0%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth -80.5%."
       },
       {
-        "title": "Cost position",
-        "detail": "Low-cost assets can earn through the cycle. Return on invested capital is -49.3%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth -20.2%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 17.3% in FY2018 to -47.0% in FY2025. The trailing operating margin is -97.0%, the net margin is not meaningful on the current data, and diluted EPS is -$33.02.",
-      "Return on equity of 21934.0% is well above the -49.3% return on invested capital; leverage or acquisition goodwill explains most of the gap. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $4.3B in FY2018 to $3.5B in FY2025. The operating margin contracted from 17.3% to -47.0%. The latest quarter (Q3 FY26) fell 80.5% and earned -1050.2%.",
+      "Net margin was -151.2%, and diluted EPS was -$33.02, +678.8% year over year. FMC: Stock-based compensation was 0.7% of revenue, part of the gap between operating and free cash flow. FMC cash conversion was -1.6%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $2.8B and the latest quarter fell 80.5%; the operating margin of -97.0% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $2.8B and -22.0% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 22.0%, operating -97.0%, net -151.2%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 21934.0% and ROIC -49.3%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was $370.1M, or 13.1% of revenue. Capex absorbed 3.4% of revenue, which is low relative to the revenue base. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
-      "Net debt is $3.7B. Interest cover is -10.0x. The test is whether that cash is reinvested at a return above the cost of capital. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
+      "FMC generated $370.1M, a 13.1% margin. Capital expenditure was $96.3M, or 2.8% of revenue. Operating cash flow covered 0.3% of net income, which is the first test of earnings quality.",
+      "Net debt is $3.7B. Interest cover was -10.0x. FMC bought back 0.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is capex and working capital: the 13.1% FCF margin and $3.7B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "FMC FCF $370.1M and FCF margin 13.1%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "FMC $3.7B of net debt; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "FMC capex $96.3M; buybacks $0; dividends $291.3M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $4.37, the shares trade at no meaningful earnings multiple and no meaningful EV/EBITDA multiple, with a 54.4% free-cash-flow yield. The market's expectation is embedded in the price; the question is whether it is too high or too low.",
-      "No earnings multiple is meaningful, so the market is valuing the asset base or the pipeline rather than current profit. A re-rating requires evidence that growth or returns can exceed the current expectation."
+      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 6.9x and 4.2x. The five-year P/E range is 4.2x to 29.0x, with a median of 12.8x. ",
+      "For FMC, no positive current-year EPS estimate is available for a forward multiple. For FMC, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 54.4% and the earnings yield is not meaningful."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "FMC P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 1.5x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 12.8x; EV/EBITDA median 10.5x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 54.4%; forward P/E not available."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the third-party consensus carry a mean target of $7.55, 72.8% above the latest close. The range runs from $4.00 to $18.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $2.8B of revenue and -$3.63 of EPS. EPS estimates are down 649.5% over 30 days and down 381.5% over 90 days. That implies a 1.7% decline from the trailing base."
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $7.55, with a range of $4.00 to $18.00. That is the third-party view for FMC dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $2.8B of revenue and -$3.63 of EPS, implying -20.2% revenue growth. The next fiscal year is $3.4B and $0.86. EPS estimates are -649.5% over 30 days and -381.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 54.4% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "FMC target range $4.00 to $18.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "FMC 30-day EPS revision -649.5%; 90-day -381.5%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "14 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is volume recovery and new products versus channel inventory and pricing.",
+    "intro": "FMC's thesis is exposed to commodity cycles, construction activity and global supply. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Channel inventory and pricing",
         "severity": "High",
-        "detail": "The main risk is channel inventory and pricing.",
-        "watch": "Realised prices and inventory."
+        "detail": "Channel inventory and pricing.",
+        "watch": "Volume recovery and new products."
       },
       {
-        "title": "Input costs",
-        "severity": "High",
-        "detail": "Energy and feedstock can compress spreads.",
-        "watch": "Unit cost and price-cost spread."
-      },
-      {
-        "title": "Environmental regulation",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Permits and emissions rules can raise capital needs.",
-        "watch": "Permits and remediation liabilities."
+        "detail": "For FMC, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 54.4% FCF yield and the peer multiple spread for FMC."
       },
       {
-        "title": "Capital intensity",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Maintenance and growth capex can absorb cash flow.",
-        "watch": "Capex and free cash flow."
+        "detail": "At FMC, energy, feedstock and maintenance can move faster than pricing; the current -97.0% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Demand cyclicality",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $3.7B. For FMC, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Price-cost squeeze",
         "severity": "Medium",
-        "detail": "Construction and manufacturing demand are cyclical.",
-        "watch": "End-market volumes and order trends."
+        "detail": "For FMC, A fall in selling prices with sticky input costs can compress the margin and cash flow. The current revenue base is $2.8B.",
+        "watch": "FMC: Realised price, unit cost and spread."
       }
     ],
     "watchlist": [
       {
-        "title": "Price-cost spread",
-        "detail": "The cleanest measure of cyclical profitability."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the -3.0% historical CAGR and the current consensus."
       },
       {
-        "title": "Volumes",
-        "detail": "Shipments show whether demand is holding."
+        "title": "Margin evidence",
+        "detail": "Track the -97.0% operating margin and price-cost spread."
       },
       {
-        "title": "Capex",
-        "detail": "Maintenance needs can limit free cash flow."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $370.1M and net debt/EBITDA of not available."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of -97.0% margins. The weak link is profitability.",
-      "What would change the view is return on invested capital rising above -47.3%, not a single quarter. The key exposure is channel inventory and pricing.",
-      "On the scorecard, the composite is 52/100. The spread between valuation and profitability is the useful part; the average hides it."
+      "FMC combines -22.0% revenue growth, -97.0% operating margin and $370.1M of free cash flow. For FMC, the evidence supports a pre-profit business with no meaningful EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
+      "The catalyst to watch is Volume recovery and new products. For FMC, the view would improve if the capex and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "What is the mid-cycle margin?",
-      "How much of the cost base is fixed?",
-      "Does the dividend survive a downcycle?",
-      "What environmental liabilities are off the income statement?"
+      "FMC: does -22.0% growth persist after the latest quarter?",
+      "What happens to the -97.0% margin if energy, feedstock and maintenance rises?",
+      "FMC: what does the not available EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

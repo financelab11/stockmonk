@@ -161,5 +161,97 @@ export const MA: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Mastercard is 6 companies in Credit Services. For Mastercard, median peer revenue growth was 11.8%, operating margin 35.4% and return on invested capital 8.8%. Mastercard grew 15.3% and earned 58.6%, a 23.2% margin gap to that peer median.",
+      "Mastercard's position depends on payment volume and take rate and the cost advantage implied by processing, credit losses and sales. For Mastercard, the industry frame is consumer spending, digital payments and credit conditions. Peers trade at 20.5x trailing earnings and 20.5x EV/EBITDA; Mastercard trades at 33.8x and 26.1x. For Mastercard, the competitive test is whether payment volume and take rate can keep the 58.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "MA grew 15.3% against a 11.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "MA earned 58.6% against a 35.4% median peer margin and 8.8% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Mastercard, the industry is consumer spending, digital payments and credit conditions; the evidence is take rate and credit normalisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Payment Solutions is the growth engine",
+      "thesis": "Revenue compounded at 6.0% from the first to the latest fiscal year, with Payment Solutions at 100.0% of revenue. The current-year consensus expects 14.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "MA revenue CAGR: 6.0%.",
+        "MA latest quarter growth: +14.0%.",
+        "Current-year consensus growth: 14.0%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "58.6% operating margin is the test",
+      "thesis": "The operating margin is 58.6% against a 35.4% peer median. Return on invested capital was 56.2% versus 8.8% for peers. For Mastercard, the margin test is take rate and credit normalisation.",
+      "evidence": [
+        "MA operating margin: 58.6%.",
+        "MA ROIC: 56.2%.",
+        "MA peer median operating margin: 35.4%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "44.3% free-cash-flow margin funds the debate",
+      "thesis": "For Mastercard, free cash flow was $16.1B on $36.3B of revenue, a 44.3% margin. At 26.1x EV/EBITDA versus a five-year median of 30.0x, the market is paying for the current cash profile and settlement balances and credit losses.",
+      "evidence": [
+        "MA free cash flow: $16.1B.",
+        "MA net debt / EBITDA: 0.6x.",
+        "Five-year P/E median: 38.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +22.8% over the past year and +18.6% year to date, ending at $663.77. That is 91.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -26.9%.",
+      "The price is 19.6% above its 50-day average and 55.1% above its 200-day average. For Mastercard, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "MA 1Y +22.8%; YTD +18.6%; five-year cumulative +123.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $555.15; 200-day average $427.85."
+      },
+      {
+        "title": "Risk",
+        "detail": "MA maximum drawdown -26.9%; 52-week range $464.52 to $681.99; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Mastercard's growth engine durable?",
+      "answer": "Revenue compounded at 6.0% from the first to the latest fiscal year, and the latest quarter grew 14.0%. The current-year consensus looks for 14.0% revenue growth and $20.06 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Mastercard can keep growing payment volume and take rate after the latest reported period."
+    },
+    {
+      "question": "Can the 58.6% operating margin hold?",
+      "answer": "The operating margin is 23.2% above the 35.4% peer median. Return on invested capital was 56.2%, against a 8.8% peer median. For Mastercard, the margin test is take rate and credit normalisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 26.1x EV/EBITDA, versus a five-year median of 30.0x, the market is capitalising the current cash flow and a path to payment volume and take rate. For Mastercard, the FCF yield is 2.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

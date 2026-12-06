@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const DECK: StockStory = {
   "ticker": "DECK",
-  "kicker": "Consumer Retail & Leisure · Footwear & Accessories",
-  "title": "Deckers Outdoor: UGG and Hoka",
-  "dek": "Deckers Outdoor's revenue rose 6.3% to $5.6B, at a 23.6% operating margin. The key risk is hoka growth and consumer demand.",
-  "readingMinutes": 10,
+  "kicker": "Footwear & Accessories",
+  "title": "Deckers Outdoor: Hoka's growth and UGG's durability determine whether the multiple holds",
+  "dek": "$5.6B of revenue, 6.3% growth, 23.6% operating margin. Deckers owns UGG and Hoka, a brand portfolio where Hoka's growth and UGG's durability determine whether the multiple holds.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $5.6B, +6.3% year over year.",
-    "Profitability: 23.6% operating margin and 19.0% net margin.",
-    "Cash: $1.1B free cash flow, an 18.9% margin, against $1.2B of net cash.",
-    "Valuation: 10.5x trailing earnings and 7.1x EV/EBITDA."
+    "DECK growth: revenue +6.3% to $5.6B, with a 15.3% multi-year CAGR.",
+    "DECK profitability: operating margin 23.6%, 44.8% ROIC and 45.7% ROE.",
+    "DECK cash: $1.1B of free cash flow and $1.2B of net cash.",
+    "DECK valuation: P/E 10.5x and EV/EBITDA 7.1x against 11.2x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/910521/000162828026037664/deck-20260331.htm",
   "irUrl": "https://www.deckers.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Deckers Outdoor's growth engine durable?",
+      "answer": "Revenue compounded at 15.3% from the first to the latest fiscal year, and the latest quarter grew 3.5%. The current-year consensus looks for 4.3% revenue growth and $7.85 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is International and product innovation."
+    },
+    {
+      "question": "Can the 23.6% operating margin hold?",
+      "answer": "The operating margin is 7.2% above the 16.3% peer median. Return on invested capital was 44.8%, against a 18.4% peer median. For Deckers Outdoor, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 7.1x EV/EBITDA, versus a five-year median of 15.9x, the market is capitalising the current cash flow and a path to traffic, basket and price. The FCF yield is 9.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Deckers Outdoor is 2 companies in Footwear & Accessories. Median peer revenue growth was 24.5%, operating margin 16.3% and return on invested capital 18.4%. Deckers Outdoor grew 6.3% and earned 23.6%, a 7.2% margin gap to that peer median.",
+      "UGG and Hoka brands. For Deckers Outdoor, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 129.4x trailing earnings and 11.2x EV/EBITDA; Deckers Outdoor trades at 10.5x and 7.1x. The competitive test is whether traffic, basket and price can keep the 23.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "DECK grew 6.3% against a 24.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "DECK earned 23.6% against a 16.3% median peer margin and 18.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "UGG and Hoka brands."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "UGG Brand is the growth engine",
+      "thesis": "Revenue compounded at 15.3% from the first to the latest fiscal year, with UGG Brand at 50.0% of revenue. The current-year consensus expects 4.3% growth, a third-party estimate that assumes International and product innovation.",
+      "evidence": [
+        "DECK revenue CAGR: 15.3%.",
+        "DECK latest quarter growth: +3.5%.",
+        "Current-year consensus growth: 4.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "23.6% operating margin is the test",
+      "thesis": "The operating margin is 23.6% against a 16.3% peer median. Return on invested capital was 44.8% versus 18.4% for peers. UGG and Hoka brands.",
+      "evidence": [
+        "DECK operating margin: 23.6%.",
+        "DECK ROIC: 44.8%.",
+        "DECK peer median operating margin: 16.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "18.9% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $1.1B on $5.6B of revenue, a 18.9% margin. At 7.1x EV/EBITDA versus a five-year median of 15.9x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "DECK free cash flow: $1.1B.",
+        "DECK net debt / EBITDA: -0.9x.",
+        "Five-year P/E median: 23.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -9.3% over the past year and -21.9% year to date, ending at $83.42. That is 13.8% of the 52-week range. Deckers Outdoor: The largest peak-to-trough drawdown in the available year was -63.8%.",
+      "The price is -17.5% below its 50-day average and -5.8% below its 200-day average. For Deckers Outdoor, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "DECK 1Y -9.3%; YTD -21.9%; five-year cumulative +25.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $101.14; 200-day average $88.52."
+      },
+      {
+        "title": "Risk",
+        "detail": "DECK maximum drawdown -63.8%; 52-week range $77.20 to $122.29; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Deckers Outdoor's revenue rose 6.3% to $5.6B at a 23.6% operating margin, generating $1.1B of free cash flow. The latest quarter (Q2 FY27) grew 3.5%.",
-      "UGG Brand is 50.0% of revenue and Hoka Brand is 47.3%. The US is the largest geography at 58.3% of revenue. The upside is international and product innovation. What would break it is hoka growth and consumer demand.",
-      "At $83.42, the equity is worth $11.1B, or 10.5x trailing earnings and 7.1x EV/EBITDA. The earnings multiple is 40.3% below the 17.6x peer median. The stock is 14% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "Deckers owns UGG and Hoka, a brand portfolio where Hoka's growth and UGG's durability determine whether the multiple holds. Revenue was $5.6B, +6.3% year over year, at a 23.6% operating margin and $1.1B of free cash flow. The latest quarter (Q2 FY27) grew 3.5%.",
+      "UGG Brand at 50.0%, Hoka Brand at 47.3% and Other Brands at 2.7%. The US is 58.3% of revenue. The operating margin is 23.6% against a 16.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $83.42, the equity is worth $11.1B. 10.5x trailing earnings and 7.1x EV/EBITDA compare with peer medians of 129.4x and 11.2x. The 7.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Deckers owns UGG and Hoka, a brand portfolio where Hoka's growth and UGG's durability determine whether the multiple holds."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Deckers Outdoor Corporation, together with its subsidiaries, designs, markets, and distributes footwear, apparel, and accessories for casual lifestyle use and high-performance activities in the United States and internationally.",
-      "Deckers Outdoor earned a 58.9% gross margin, and cost of goods, occupancy and labor absorbed 35.3% of revenue, leaving a 23.6% operating margin. That is 13.4 points above the peer median of 10.1%.",
-      "Capex is 1.5% of revenue, so the business is asset-light. The balance sheet carries $1.2B of net cash. Return on invested capital was 44.8%. That is 31.4 points above the peer median of 13.4%."
+      "Deckers Outdoor Corporation, together with its subsidiaries, designs, markets, and distributes footwear, apparel, and accessories for casual lifestyle use and high-performance activities in the United States and internationally. The company offers footwear, apparel, and accessories under the UGG brand; footwear, such as running, trail, hiking, fitness, and lifestyle shoes, as well as apparel and accessories under the HOKA brand; and sandals, shoes, and boots under the Teva brand name. The reported mix is UGG Brand at 50.0%, Hoka Brand at 47.3% and Other Brands at 2.7%. On geography, United States is 58.3% and Non-US is 41.7%.",
+      "For Deckers Outdoor, the revenue engine is traffic, basket size and pricing. At DECK, cost of goods, occupancy and marketing determine how much of each revenue dollar reaches the operating line. Gross margin was 58.9% and operating margin 23.6%. UGG Brand is the largest segment at 50.0% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "UGG Brand at 50.0%, Hoka Brand at 47.3% and Other Brands at 2.7%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "UGG Brand at 50.0%, Hoka Brand at 47.3% and Other Brands at 2.7%. The largest segment is 50.0% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 58.9%, operating margin 23.6%. Cost of goods, occupancy and labor are the bridge between the two."
+        "detail": "DECK operating margin 23.6%; cost of goods, occupancy and marketing are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 1.5% of revenue; $1.2B of net cash; ROIC 44.8%."
+        "detail": "DECK capex was 1.5% of revenue; $1.2B of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Traffic, basket size and inventory turns drive revenue; markdowns and occupancy drive the margin. The edge is UGG and Hoka brands.",
-      "The operating margin is 23.6%, 13.4 points above the peer median of 10.1%. Inventory turns and markdown discipline decide whether volume growth reaches the operating line."
+      "The mix is UGG Brand at 50.0%, Hoka Brand at 47.3% and Other Brands at 2.7%. At DECK, traffic, basket size and pricing drive the top line while cost of goods, occupancy and marketing decide how much reaches the operating line. Gross margin was 58.9%, leaving 23.6% at the operating line.",
+      "UGG and Hoka brands. Return on invested capital was 44.8%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 15.3% a year from FY2019 to FY2026. The latest quarter (Q2 FY27) grew 3.5% year over year. The current-year consensus looks for $5.7B of revenue and $7.85 of EPS.",
-      "The next leg depends on international and product innovation. For Deckers Outdoor, sales growth is only worth paying for if inventory turns and markdowns stay under control."
+      "Revenue compounded at 15.3% from the first to the latest fiscal year for Deckers Outdoor. The latest quarter (Q2 FY27) grew 3.5%. The current-year consensus looks for 4.3% revenue growth and $7.85 of EPS.",
+      "UGG Brand is 50.0% of revenue and the largest source of incremental growth. International and product innovation.",
+      "The next evidence is the reported revenue run rate of $5.6B against the 15.3% historical CAGR and the -9.3% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Comparable sales",
-        "detail": "Same-store growth shows demand without new square footage. Revenue growth is 6.3%."
+        "title": "Base",
+        "detail": "Revenue $5.6B and 6.3% TTM growth."
       },
       {
-        "title": "Unit growth",
-        "detail": "New stores and markets expand the revenue base but carry fixed costs. The operating margin is 23.6%."
+        "title": "Quarter",
+        "detail": "Q2 FY27 growth +3.5%."
       },
       {
-        "title": "Merchandise margin",
-        "detail": "Private label, sourcing and markdown discipline determine gross margin. Return on invested capital is 44.8%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 4.3%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 16.2% in FY2019 to 23.1% in FY2026. The trailing operating margin is 23.6%, the net margin is 19.0%, and diluted EPS is $7.56, up 12.0% year over year.",
-      "Return on equity of 45.7% and return on invested capital of 44.8% are close enough that operating performance explains most of the return. Comparisons with peers are useful, but the company's own history is the better test."
+      "Revenue moved from $2B in FY2019 to $5.5B in FY2026. The operating margin expanded from 16.2% to 23.1%. The latest quarter (Q2 FY27) grew 3.5% and earned 26.3%.",
+      "Net margin was 19.0%, and diluted EPS was $7.56, +12.0% year over year. Deckers Outdoor: Stock-based compensation was 0.8% of revenue, part of the gap between operating and free cash flow. DECK cash conversion was 1.3%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $5.6B and the latest quarter grew 3.5%; the operating margin of 23.6% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $5.6B and 6.3% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 58.9%, operating 23.6%, net 19.0%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 45.7% and ROIC 44.8%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The cash statement was $1.1B, or 18.9% of revenue. Operating cash flow covered 115.4% of net income; reported profit is converting into cash cleanly. Capex absorbed 1.5% of revenue, which is low relative to the revenue base.",
-      "The balance sheet carries $1.2B of net cash. Interest cover is 279.7x. Management can fund the next phase without needing the capital markets. Leverage is only a problem if the cash flow cannot service it through a downturn."
+      "Deckers Outdoor generated $1.1B, a 18.9% margin. Capital expenditure was $84.6M, or 1.5% of revenue. Operating cash flow covered 115.4% of net income, which is the first test of earnings quality.",
+      "Net debt is -$1.2B, or -0.9x EBITDA. Interest cover was 279.7x. Deckers Outdoor bought back 9.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is inventory and working capital: the 18.9% FCF margin and -$1.2B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "DECK FCF $1.1B and FCF margin 18.9%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "DECK $1.2B of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "DECK capex $84.6M; buybacks $1.1B; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $83.42, the shares trade at 10.5x trailing earnings and 7.1x EV/EBITDA, with a 9.5% free-cash-flow yield. The earnings yield is 9.5%. The earnings multiple is 40.3% below the 17.6x peer median.",
-      "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
+      "The shares trade at 10.5x trailing earnings and 7.1x EV/EBITDA, versus peer medians of 129.4x and 11.2x. The five-year P/E range is 8.7x to 49.7x, with a median of 23.7x. On EV/EBITDA the stock is 36.1% below the peer median.",
+      "On the current-year consensus EPS of $7.85, the shares trade at 10.6x, which is a third-party estimate rather than a company forecast. 7.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 9.5% and the earnings yield is 9.5%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "DECK P/E 10.5x; EV/EBITDA 7.1x; EV/Sales 1.8x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 23.7x; EV/EBITDA median 15.9x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 9.5%; forward P/E 10.6x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "23 analysts in the third-party consensus carry a mean target of $96.98, 16.3% above the latest close. The range runs from $70.00 to $137.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $5.7B of revenue and $7.85 of EPS. EPS estimates are up 4.3% over 30 days and up 4.3% over 90 days. That implies 2.3% growth from the trailing base."
+      "23 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $96.98, with a range of $70.00 to $137.00. That is the third-party view for Deckers Outdoor dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $5.7B of revenue and $7.85 of EPS, implying 4.3% revenue growth. The next fiscal year is $6B and $8.10. EPS estimates are +4.3% over 30 days and +4.3% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 7.1x EV/EBITDA and 9.5% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "DECK target range $70.00 to $137.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "DECK 30-day EPS revision +4.3%; 90-day +4.3%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "23 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is international and product innovation versus hoka growth and consumer demand.",
+    "intro": "Deckers Outdoor's thesis is exposed to consumer spending, channel shift and promotional intensity. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Hoka growth and consumer demand",
         "severity": "High",
-        "detail": "The main risk is hoka growth and consumer demand.",
-        "watch": "Comparable sales and transaction counts."
+        "detail": "Hoka growth and consumer demand.",
+        "watch": "International and product innovation."
       },
       {
-        "title": "Inventory",
-        "severity": "High",
-        "detail": "Fashion, seasonal and perishable inventory can become markdowns.",
-        "watch": "Inventory days and markdown cadence."
-      },
-      {
-        "title": "Input and labour costs",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Freight, wages and rent can compress margins.",
-        "watch": "Gross margin and cost per transaction."
+        "detail": "The 10.5x trailing earnings and 7.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 9.5% FCF yield and the peer multiple spread for DECK."
       },
       {
-        "title": "Competition",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Price, convenience and assortment competition can erode traffic.",
-        "watch": "Market share and promotional intensity."
+        "detail": "At DECK, cost of goods, occupancy and marketing can move faster than pricing; the current 23.6% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Expansion execution",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$1.2B, or -0.9x EBITDA. For Deckers Outdoor, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Consumer trade-down",
         "severity": "Medium",
-        "detail": "New units may not earn the same return as the base.",
-        "watch": "New-store productivity and payback."
+        "detail": "For Deckers Outdoor, A weaker consumer can shift spending to lower-price alternatives and force higher promotion. The current revenue base is $5.6B.",
+        "watch": "DECK: Traffic, average basket and promotional penetration."
       }
     ],
     "watchlist": [
       {
-        "title": "Comparable sales",
-        "detail": "Split traffic from ticket size to see whether demand is real."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 15.3% historical CAGR and the current consensus."
       },
       {
-        "title": "Inventory",
-        "detail": "Inventory growth faster than sales usually precedes markdowns."
+        "title": "Margin evidence",
+        "detail": "Track the 23.6% operating margin and gross margin and markdown discipline."
       },
       {
-        "title": "New-unit returns",
-        "detail": "Growth only creates value if new stores earn their capital."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $1.1B and net debt/EBITDA of -0.9x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 23.6% margins. The weak link is growth.",
-      "What would change the view is organic growth returning above 9.3%, not a single quarter. The key exposure is hoka growth and consumer demand.",
-      "The scorecard averages 70/100, but the dispersion matters more: valuation is 92/100 and growth is 36/100."
+      "Deckers Outdoor combines 6.3% revenue growth, 23.6% operating margin and $1.1B of free cash flow. The evidence supports a profitable business at a 7.1x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "The catalyst to watch is International and product innovation. For Deckers Outdoor, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "Is growth coming from traffic or price?",
-      "How much of the margin is protected by sourcing scale?",
-      "What happens to inventory if demand slows?",
-      "Do new units earn the same returns as the base?"
+      "DECK: does 6.3% growth persist after the latest quarter?",
+      "What happens to the 23.6% margin if cost of goods, occupancy and marketing rises?",
+      "DECK: what does the 7.1x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

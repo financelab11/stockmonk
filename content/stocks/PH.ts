@@ -86,7 +86,7 @@ export const PH: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The {{marketCap}} market value at {{price}} puts Parker on {{pe}} trailing earnings, {{evEbitda}} EV/EBITDA and 30.0x free cash flow, a 3.3% cash yield. Against medians of 29.6x and 19.3x, the premium is modest on earnings and large on EBITDA. Eaton, at 33.5x and 23.8x, is the closest comparison, and Parker is cheaper on earnings with a 23.6% operating margin against Eaton's 15.4%.",
+      "The $117.4B market value at $930.88 puts Parker on 31.5x trailing earnings, 23.7x EV/EBITDA and 30.0x free cash flow, a 3.3% cash yield. Against medians of 29.6x and 19.3x, the premium is modest on earnings and large on EBITDA. Eaton, at 33.5x and 23.8x, is the closest comparison, and Parker is cheaper on earnings with a 23.6% operating margin against Eaton's 15.4%.",
       "Forward estimates put FY2027 EPS of $37.04 on about 25x and FY2028 EPS of $41.06 on about 22x. Those multiples assume the margin holds and the new capital starts earning. If the acquired revenue reaches the group margin, the return on capital recovers and the multiple is reasonable. If it does not, the earnings estimates are too high and the premium to the EBITDA median is hard to defend. The 12.7% return on capital is the number that decides which."
     ]
   },
@@ -159,5 +159,97 @@ export const PH: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Parker-Hannifin is 6 companies in Specialty Industrial Machinery. For Parker-Hannifin, median peer revenue growth was 19.4%, operating margin 5.8% and return on invested capital 6.3%. Parker-Hannifin grew 11.9% and earned 23.6%, a 17.8% margin gap to that peer median.",
+      "Parker-Hannifin's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Parker-Hannifin, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 22.0x trailing earnings and 36.1x EV/EBITDA; Parker-Hannifin trades at 31.5x and 23.7x. For Parker-Hannifin, the competitive test is whether backlog, price and utilisation can keep the 23.6% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "PH grew 11.9% against a 19.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "PH earned 23.6% against a 5.8% median peer margin and 6.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Parker-Hannifin, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Diversified Industrial is the growth engine",
+      "thesis": "Revenue compounded at 6.0% from the first to the latest fiscal year, with Diversified Industrial at 67.2% of revenue. The current-year consensus expects 17.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "PH revenue CAGR: 6.0%.",
+        "PH latest quarter growth: +17.9%.",
+        "Current-year consensus growth: 17.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "23.6% operating margin is the test",
+      "thesis": "The operating margin is 23.6% against a 5.8% peer median. Parker Hannifin turned a spread of small parts into a margin machine: Return on invested capital was 12.7% versus 6.3% for peers. For Parker-Hannifin, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "PH operating margin: 23.6%.",
+        "PH ROIC: 12.7%.",
+        "PH peer median operating margin: 5.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "17.2% free-cash-flow margin funds the debate",
+      "thesis": "For Parker-Hannifin, free cash flow was $3.9B on $22.4B of revenue, a 17.2% margin. At 23.7x EV/EBITDA versus a five-year median of 23.2x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "PH free cash flow: $3.9B.",
+        "PH net debt / EBITDA: 3.0x.",
+        "Five-year P/E median: 34.2x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +9.6% over the past year and +5.0% year to date, ending at $930.88. That is 40.7% of the 52-week range. Parker Hannifin turned a spread of small parts into a margin machine: The largest peak-to-trough drawdown in the available year was -40.3%.",
+      "The price is 9.6% above its 50-day average and 90.9% above its 200-day average. For Parker-Hannifin, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "PH 1Y +9.6%; YTD +5.0%; five-year cumulative +237.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $849.11; 200-day average $487.51."
+      },
+      {
+        "title": "Risk",
+        "detail": "PH maximum drawdown -40.3%; 52-week range $815.01 to $1,099.94; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Parker-Hannifin's growth engine durable?",
+      "answer": "Revenue compounded at 6.0% from the first to the latest fiscal year, and the latest quarter grew 17.9%. The current-year consensus looks for 17.9% revenue growth and $37.04 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Parker-Hannifin can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 23.6% operating margin hold?",
+      "answer": "The operating margin is 17.8% above the 5.8% peer median. Parker Hannifin turned a spread of small parts into a margin machine: Return on invested capital was 12.7%, against a 6.3% peer median. For Parker-Hannifin, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 23.7x EV/EBITDA, versus a five-year median of 23.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Parker-Hannifin, the FCF yield is 3.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

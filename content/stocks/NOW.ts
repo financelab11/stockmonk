@@ -161,5 +161,97 @@ export const NOW: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for ServiceNow is 6 companies in Software - Application. For ServiceNow, median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. ServiceNow grew 21.8% and earned 9.7%, a -18.5% margin gap to that peer median.",
+      "ServiceNow's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For ServiceNow, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; ServiceNow trades at 65.1x and 34.3x. For ServiceNow, the competitive test is whether seats, usage and renewals can keep the 9.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "NOW grew 21.8% against a 15.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "NOW earned 9.7% against a 28.2% median peer margin and 15.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For ServiceNow, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "26.2% revenue CAGR is the base",
+      "thesis": "ServiceNow's cash flow and its earnings describe two different companies: Revenue compounded at 26.2% from the first to the latest fiscal year. The current-year consensus expects 22.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "NOW revenue CAGR: 26.2%.",
+        "NOW latest quarter growth: +20.5%.",
+        "Current-year consensus growth: 22.2%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "9.7% operating margin is the test",
+      "thesis": "The operating margin is 9.7% against a 28.2% peer median. Return on invested capital was 5.2% versus 15.5% for peers. For ServiceNow, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "NOW operating margin: 9.7%.",
+        "NOW ROIC: 5.2%.",
+        "NOW peer median operating margin: 28.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "30.8% free-cash-flow margin funds the debate",
+      "thesis": "For ServiceNow, free cash flow was $4.8B on $15.4B of revenue, a 30.8% margin. At 34.3x EV/EBITDA versus a five-year median of 144.7x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "NOW free cash flow: $4.8B.",
+        "NOW net debt / EBITDA: 0.2x.",
+        "Five-year P/E median: 133.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -44.8% over the past year and -38.5% year to date, ending at $90.68. That is 10.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -60.5%.",
+      "The price is -29.2% below its 50-day average and -32.3% below its 200-day average. For ServiceNow, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "NOW 1Y -44.8%; YTD -38.5%; five-year cumulative -24.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $128.16; 200-day average $133.98."
+      },
+      {
+        "title": "Risk",
+        "detail": "NOW maximum drawdown -60.5%; 52-week range $81.24 to $175.00; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is ServiceNow's growth engine durable?",
+      "answer": "Revenue compounded at 26.2% from the first to the latest fiscal year, and the latest quarter grew 20.5%. The current-year consensus looks for 22.2% revenue growth and $3.95 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether ServiceNow can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 9.7% operating margin hold?",
+      "answer": "The operating margin is -18.5% below the 28.2% peer median. Return on invested capital was 5.2%, against a 15.5% peer median. For ServiceNow, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 34.3x EV/EBITDA, versus a five-year median of 144.7x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For ServiceNow, the FCF yield is 5.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

@@ -146,5 +146,97 @@ export const IOT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Samsara is 6 companies in Software - Infrastructure. For Samsara, median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. Samsara grew 29.5% and earned 1.0%, a -19.3% margin gap to that peer median.",
+      "Samsara's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Samsara, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; Samsara trades at 170.0x and 306.9x. For Samsara, the competitive test is whether seats, usage and renewals can keep the 1.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "IOT grew 29.5% against a 24.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "IOT earned 1.0% against a 20.3% median peer margin and 13.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Samsara, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "45.3% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 45.3% from the first to the latest fiscal year. The current-year consensus expects 26.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "IOT revenue CAGR: 45.3%.",
+        "IOT latest quarter growth: +29.9%.",
+        "Current-year consensus growth: 26.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "1.0% operating margin is the test",
+      "thesis": "The operating margin is 1.0% against a 20.3% peer median. Return on invested capital was 1.1% versus 13.0% for peers. For Samsara, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "IOT operating margin: 1.0%.",
+        "IOT ROIC: 1.1%.",
+        "IOT peer median operating margin: 20.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "13.8% free-cash-flow margin funds the debate",
+      "thesis": "For Samsara, free cash flow was $255.5M on $1.8B of revenue, a 13.8% margin. At 306.9x EV/EBITDA versus a five-year median of 1635.2x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "IOT free cash flow: $255.5M.",
+        "IOT net debt / EBITDA: -5.9x.",
+        "Five-year P/E median: 249.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +8.6% over the past year and +19.3% year to date, ending at $40.48. That is 71.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -60.2%.",
+      "The price is 2.0% above its 50-day average and 10.2% above its 200-day average. For Samsara, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "IOT 1Y +8.6%; YTD +19.3%; five-year cumulative +63.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $39.68; 200-day average $36.74."
+      },
+      {
+        "title": "Risk",
+        "detail": "IOT maximum drawdown -60.2%; 52-week range $23.38 to $47.47; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Samsara's growth engine durable?",
+      "answer": "Revenue compounded at 45.3% from the first to the latest fiscal year, and the latest quarter grew 29.9%. The current-year consensus looks for 26.4% revenue growth and $0.77 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Samsara can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 1.0% operating margin hold?",
+      "answer": "The operating margin is -19.3% below the 20.3% peer median. Return on invested capital was 1.1%, against a 13.0% peer median. For Samsara, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 306.9x EV/EBITDA, versus a five-year median of 1635.2x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Samsara, the FCF yield is 1.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

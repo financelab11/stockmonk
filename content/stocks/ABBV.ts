@@ -161,5 +161,97 @@ export const ABBV: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for AbbVie is 6 companies in Drug Manufacturers - General. For AbbVie, median peer revenue growth was 5.7%, operating margin 6.9% and return on invested capital 2.5%. AbbVie grew 10.7% and earned 32.2%, a 25.3% margin gap to that peer median.",
+      "AbbVie's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For AbbVie, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 45.0x trailing earnings and 33.6x EV/EBITDA; AbbVie trades at 49.8x and 26.2x. For AbbVie, the competitive test is whether patients, price and patent life can keep the 32.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ABBV grew 10.7% against a 5.7% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ABBV earned 32.2% against a 6.9% median peer margin and 2.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For AbbVie, the industry is clinical readouts, regulatory approval and payer access; the evidence is launch curve versus R&D and SG&A."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "9.3% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 9.3% from the first to the latest fiscal year. The current-year consensus expects 10.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ABBV revenue CAGR: 9.3%.",
+        "ABBV latest quarter growth: +10.3%.",
+        "Current-year consensus growth: 10.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "32.2% operating margin is the test",
+      "thesis": "The operating margin is 32.2% against a 6.9% peer median. Return on invested capital was 25.3% versus 2.5% for peers. For AbbVie, the margin test is launch curve versus R&D and SG&A.",
+      "evidence": [
+        "ABBV operating margin: 32.2%.",
+        "ABBV ROIC: 25.3%.",
+        "ABBV peer median operating margin: 6.9%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "28.6% free-cash-flow margin funds the debate",
+      "thesis": "For AbbVie, free cash flow was $18.9B on $66B of revenue, a 28.6% margin. At 26.2x EV/EBITDA versus a five-year median of 23.4x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "evidence": [
+        "ABBV free cash flow: $18.9B.",
+        "ABBV net debt / EBITDA: 2.8x.",
+        "Five-year P/E median: 45.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +33.2% over the past year and +30.7% year to date, ending at $291.10. That is 89.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -20.4%.",
+      "The price is 22.2% above its 50-day average and 57.5% above its 200-day average. For AbbVie, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ABBV 1Y +33.2%; YTD +30.7%; five-year cumulative +199.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $238.26; 200-day average $184.88."
+      },
+      {
+        "title": "Risk",
+        "detail": "ABBV maximum drawdown -20.4%; 52-week range $190.75 to $302.98; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is AbbVie's growth engine durable?",
+      "answer": "Revenue compounded at 9.3% from the first to the latest fiscal year, and the latest quarter grew 10.3%. The current-year consensus looks for 10.9% revenue growth and $13.98 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether AbbVie can keep growing patients, price and patent life after the latest reported period."
+    },
+    {
+      "question": "Can the 32.2% operating margin hold?",
+      "answer": "The operating margin is 25.3% above the 6.9% peer median. Return on invested capital was 25.3%, against a 2.5% peer median. For AbbVie, the margin test is launch curve versus R&D and SG&A, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 26.2x EV/EBITDA, versus a five-year median of 23.4x, the market is capitalising the current cash flow and a path to patients, price and patent life. For AbbVie, the FCF yield is 3.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

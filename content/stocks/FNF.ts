@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const FNF: StockStory = {
   "ticker": "FNF",
-  "kicker": "Banks & Insurance · Insurance - Specialty",
-  "title": "Fidelity National Financial: cash generation and the multiple",
-  "dek": "Fidelity National Financial's revenue rose 10.2% to $2.3B. The key risk is mortgage volumes and claims.",
-  "readingMinutes": 10,
+  "kicker": "Insurance - Specialty",
+  "title": "Fidelity National Financial: Mortgage volumes",
+  "dek": "$2.3B of revenue, 10.2% growth, 112.2% operating margin. Fidelity National Financial sells title insurance, so mortgage volumes, claims and investment income drive earnings.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $2.3B, +10.2% year over year.",
-    "Profitability: operating margin not meaningful; net margin 46.4%.",
-    "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 11.4x trailing earnings and 3.6x EV/EBITDA."
+    "FNF growth: revenue +10.2% to $2.3B, with a -0.8% multi-year CAGR.",
+    "FNF profitability: operating margin 112.2%, 11.6% ROIC and 14.2% ROE.",
+    "FNF cash: free cash flow not available and $270M of net debt.",
+    "FNF valuation: P/E 11.4x and EV/EBITDA 3.6x against no peer multiple for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1331875/000133187526000026/fnf-20251231.htm",
   "irUrl": "https://www.fnf.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Fidelity National Financial's growth engine durable?",
+      "answer": "Revenue compounded at -0.8% from the first to the latest fiscal year, and the latest quarter grew 9.0%. The current-year consensus looks for 0.3% revenue growth and $4.88 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Mortgage recovery and investment income."
+    },
+    {
+      "question": "Can the 112.2% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for Fidelity National Financial because the available peer set lacks a clean margin match. Return on invested capital was 11.6%. For Fidelity National Financial, the margin test is underwriting margin and reserve development, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 3.6x EV/EBITDA, versus a five-year median of 5.0x, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Fidelity National Financial, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for Insurance - Specialty. For Fidelity National Financial, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "Title-insurance franchise. For Fidelity National Financial, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. The peer valuation set for Fidelity National Financial does not have a meaningful earnings or EBITDA multiple. The competitive test is whether premiums, reserves and float can keep the 112.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "FNF grew 10.2% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "FNF earned 112.2% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Title-insurance franchise."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Corporate / other is the growth engine",
+      "thesis": "Revenue compounded at -0.8% from the first to the latest fiscal year, with Corporate / other at 77.3% of revenue. The current-year consensus expects 0.3% growth, a third-party estimate that assumes Mortgage recovery and investment income.",
+      "evidence": [
+        "FNF revenue CAGR: -0.8%.",
+        "FNF latest quarter growth: +9.0%.",
+        "Current-year consensus growth: 0.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "112.2% operating margin is the test",
+      "thesis": "The operating margin is 112.2%. Return on invested capital was 11.6%. Title-insurance franchise.",
+      "evidence": [
+        "FNF operating margin: 112.2%.",
+        "FNF ROIC: 11.6%.",
+        "FNF peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "Fidelity National Financial: Book value and returns are the valuation anchors",
+      "thesis": "Free cash flow was not available on $2.3B of revenue, a not meaningful margin. At 3.6x EV/EBITDA versus a five-year median of 5.0x, the market is paying for the current cash profile and reserves, float and capital.",
+      "evidence": [
+        "FNF free cash flow: not available.",
+        "FNF net debt / EBITDA: 0.1x.",
+        "Five-year P/E median: 12.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -18.8% over the past year and -15.0% year to date, ending at $44.63. That is 32.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -50.4%.",
+      "The price is -13.2% below its 50-day average and 1.2% above its 200-day average. For Fidelity National Financial, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "FNF 1Y -18.8%; YTD -15.0%; five-year cumulative +19.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $51.39; 200-day average $44.08."
+      },
+      {
+        "title": "Risk",
+        "detail": "FNF maximum drawdown -50.4%; 52-week range $37.88 to $58.41; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Fidelity National Financial's revenue rose 10.2% to $2.3B, with a 14.2% return on equity. The latest quarter (Q3 FY26) grew 9.0%. The return on equity and credit costs are the next things to test.",
-      "Corporate / other is 77.3% of revenue and Corporate & Other is 16.2%. The near-term driver is mortgage recovery and investment income. The risk is mortgage volumes and claims.",
-      "At $44.63, the equity is worth $12B, or 11.4x trailing earnings and 3.6x EV/EBITDA. The stock is 33% of the way up its 52-week range. The multiple is a claim on the next few years, not a verdict on the last one."
+      "Fidelity National Financial sells title insurance, so mortgage volumes, claims and investment income drive earnings. Revenue was $2.3B, +10.2% year over year, at a 112.2% operating margin. The latest quarter (Q3 FY26) grew 9.0%.",
+      "Corporate / other at 77.3%, Corporate & Other at 16.2% and Corporate & Reconciling Items at 6.4%. For Fidelity National Financial, the competitive comparison is limited by the available peer set.",
+      "At $44.63, the equity is worth $12B. 11.4x trailing earnings and 3.6x EV/EBITDA. The 3.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Fidelity National Financial sells title insurance, so mortgage volumes, claims and investment income drive earnings."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Fidelity National Financial, Inc., together with its subsidiaries, provides various insurance products in the United States.",
-      "The operating margin is not meaningful on the current data. Claims, reserves and acquisition costs remain the main cost line, so the margin trend is the number to watch.",
-      "Capital is held against reserves and the investment portfolio, so book value and the combined ratio matter more than capex. Return on equity was 14.2%."
+      "Fidelity National Financial, Inc. , together with its subsidiaries, provides various insurance products in the United States. The reported mix is Corporate / other at 77.3%, Corporate & Other at 16.2% and Corporate & Reconciling Items at 6.4%. ",
+      "For Fidelity National Financial, the revenue engine is premium growth, retention and investment income. At FNF, claims, reserves and acquisition expenses determine how much of each revenue dollar reaches the operating line. The operating margin was 112.2%. Corporate / other is the largest segment at 77.3% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Corporate / other at 77.3%, Corporate & Other at 16.2% and Corporate & Reconciling Items at 6.4%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Corporate / other at 77.3%, Corporate & Other at 16.2% and Corporate & Reconciling Items at 6.4%. Fidelity National Financial: The largest segment is 77.3% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "The operating margin is not meaningful on the current data. Claims, reserves and acquisition costs are the cost line to watch."
+        "detail": "FNF operating margin 112.2%; claims, reserves and acquisition expenses are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Reserves and the investment portfolio are the capital base; ROE 14.2%."
+        "detail": "FNF capex was not available of revenue; $270M of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Premiums are fixed at underwriting; the combined ratio and investment income decide the profit. The edge is title-insurance franchise.",
-      "The insurer earns underwriting profit when premiums exceed claims and expenses, plus investment income on the float. For an insurer, reserves and the investment portfolio matter more than net debt. Return on equity was 14.2%; reserve development and the combined ratio are the variables that matter."
+      "The mix is Corporate / other at 77.3%, Corporate & Other at 16.2% and Corporate & Reconciling Items at 6.4%. At FNF, premium growth, retention and investment income drive the top line while claims, reserves and acquisition expenses decide how much reaches the operating line. Operating margin was 112.2%.",
+      "Title-insurance franchise. Fidelity National Financial: Return on invested capital was 11.6%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at -0.8% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 9.0% year over year. The current-year consensus looks for 0.3% revenue growth, with EPS of 4.88 in the reporting currency.",
-      "The next leg depends on mortgage recovery and investment income. For Fidelity National Financial, premium growth is only worth paying for if the combined ratio holds."
+      "Revenue compounded at -0.8% from the first to the latest fiscal year for Fidelity National Financial. The latest quarter (Q3 FY26) grew 9.0%. The current-year consensus looks for 0.3% revenue growth and $4.88 of EPS.",
+      "Corporate / other is 77.3% of revenue and the largest source of incremental growth. Mortgage recovery and investment income.",
+      "The next evidence is the reported revenue run rate of $2.3B against the -0.8% historical CAGR and the -18.8% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Rate and exposure",
-        "detail": "Pricing and insured exposure determine whether the premium base grows profitably. Revenue growth is 10.2%."
+        "title": "Base",
+        "detail": "Revenue $2.3B and 10.2% TTM growth."
       },
       {
-        "title": "Underwriting margin",
-        "detail": "The combined ratio decides how much of each premium dollar survives claims and expenses. The combined ratio and investment income are the key variables; revenue growth is 10.2%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +9.0%."
       },
       {
-        "title": "Investment income",
-        "detail": "The float earns a yield that becomes more valuable when short rates are high. Return on invested capital is 11.6%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 0.3%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "For an insurer, the combined ratio and investment income drive earnings rather than a product margin. Return on equity was 14.2%, and diluted EPS was $3.92.",
-      "Return on equity was 14.2%. For an insurer, the combined ratio and investment income explain that return better than return on invested capital. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $2.2B in FY2018 to $2.1B in FY2025. The operating margin expanded from 33.8% to 66.6%. The latest quarter (Q3 FY26) grew 9.0% and earned 206.5%.",
+      "Net margin was 46.4%, and diluted EPS was $3.92, -8.8% year over year. Stock-based compensation was 4.2% of revenue, part of the gap between operating and free cash flow. ",
+      "The reported revenue base is $2.3B and the latest quarter grew 9.0%; the operating margin of 112.2% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $2.3B and 10.2% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating 112.2%, net 46.4%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 14.2% and ROIC 11.6%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "FCF is not meaningful at this stage. Capex and working capital are the relevant cash variables here. Operating cash flow and the balance sheet are the better tests at this stage.",
-      "For an insurer, reserves and the investment portfolio matter more than net debt. For an insurer, cash flow includes investment income and reserve movements, so the margin is not directly comparable to an industrial."
+      "Fidelity National Financial generated no disclosed free cash flow. Fidelity National Financial: Capital expenditure was not disclosed in the current extract, or 0.0% of revenue. Operating cash flow covered 968.1% of net income, which is the first test of earnings quality.",
+      "Net debt is $270M, or 0.1x EBITDA. Fidelity National Financial bought back 2.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is reserves, float and capital: the not available FCF margin and $270M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "FNF FCF not available and FCF margin not meaningful."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "FNF $270M of net debt; net debt/EBITDA 0.1x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "FNF capex not available; buybacks $251M; dividends $546M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $44.63, the shares trade at 11.4x trailing earnings and 3.6x EV/EBITDA. The earnings yield is 8.7%. The peer comparison is a starting point; the company's own history is the second reference.",
-      "The multiple implies the market expects little growth and assumes the current margin is close to peak. For an insurer, price-to-book and return on equity are more relevant than EV/EBITDA."
+      "The shares trade at 11.4x trailing earnings and 3.6x EV/EBITDA. The five-year P/E range is 2.9x to 27.6x, with a median of 12.0x. ",
+      "On the current-year consensus EPS of $4.88, the shares trade at 9.1x, which is a third-party estimate rather than a company forecast. 3.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Fidelity National Financial: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "FNF P/E 11.4x; EV/EBITDA 3.6x; EV/Sales 5.4x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 12.0x; EV/EBITDA median 5.0x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield not meaningful; forward P/E 9.1x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "4 analysts in the third-party consensus carry a mean target of $54.75, 22.7% above the latest close. The range runs from $49.00 to $59.00. The range is tight, so the debate is about timing rather than direction. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 0.3% revenue growth, with EPS of 4.88 in the reporting currency. EPS estimates are down 3.7% over 30 days and down 5.3% over 90 days."
+      "4 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $54.75, with a range of $49.00 to $59.00. That is the third-party view for Fidelity National Financial dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $14.5B of revenue and $4.88 of EPS, implying 0.3% revenue growth. The next fiscal year is $14.6B and $5.31. EPS estimates are -3.7% over 30 days and -5.3% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 3.6x EV/EBITDA and not available FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "FNF target range $49.00 to $59.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "FNF 30-day EPS revision -3.7%; 90-day -5.3%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "4 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is mortgage recovery and investment income versus mortgage volumes and claims.",
+    "intro": "Fidelity National Financial's thesis is exposed to pricing cycles, catastrophe activity and reserve adequacy. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Mortgage volumes and claims",
         "severity": "High",
-        "detail": "The main risk is mortgage volumes and claims.",
-        "watch": "Combined ratio, catastrophe load and prior-year development."
+        "detail": "Mortgage volumes and claims.",
+        "watch": "Mortgage recovery and investment income."
       },
       {
-        "title": "Soft pricing cycle",
-        "severity": "High",
-        "detail": "Capital entering the market can turn a hard market into a soft one quickly.",
-        "watch": "Rate change, retention and new-business competition."
-      },
-      {
-        "title": "Reserve adequacy",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Reserves set today can prove insufficient several years later.",
-        "watch": "Prior-year development and loss picks."
+        "detail": "The 11.4x trailing earnings and 3.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for FNF."
       },
       {
-        "title": "Regulation",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Solvency, pricing and coverage rules can change the economics of a line.",
-        "watch": "Regulatory actions and line-of-business mix."
+        "detail": "At FNF, claims, reserves and acquisition expenses can move faster than pricing; the current 112.2% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $270M, or 0.1x EBITDA. For Fidelity National Financial, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Reserve development",
         "severity": "Medium",
-        "detail": "Insurers are priced on book value and normalized returns, which move with the cycle.",
-        "watch": "Price/book, ROE and reserve development."
+        "detail": "For Fidelity National Financial, Adverse reserve development can turn an apparently adequate underwriting margin into a capital event. The current revenue base is $2.3B.",
+        "watch": "FNF: Prior-year reserve development and loss trends."
       }
     ],
     "watchlist": [
       {
-        "title": "Combined ratio",
-        "detail": "The cleanest measure of underwriting profitability after claims and expenses."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the -0.8% historical CAGR and the current consensus."
       },
       {
-        "title": "Reserve development",
-        "detail": "Releases or charges reveal whether reserves were set conservatively."
+        "title": "Margin evidence",
+        "detail": "Track the 112.2% operating margin and underwriting margin and reserve development."
       },
       {
-        "title": "Rate",
-        "detail": "Pricing versus loss trends determines whether growth adds or destroys value."
+        "title": "Cash evidence",
+        "detail": "Track FCF of not available and net debt/EBITDA of 0.1x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 14.2% returns on equity. The weak link is cash generation.",
-      "What would change the view is return on invested capital rising above 13.6%, not a single quarter. The key exposure is mortgage volumes and claims.",
-      "On the scorecard, the composite is 56/100. The spread between valuation and cash generation is the useful part; the average hides it."
+      "Fidelity National Financial combines 10.2% revenue growth, 112.2% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 3.6x EV/EBITDA multiple; the debate is whether underwriting margin and reserve development can hold through the next cycle.",
+      "The catalyst to watch is Mortgage recovery and investment income. For Fidelity National Financial, the view would improve if the reserves, float and capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "What is the catastrophe loss budget?",
-      "Are reserves redundant or deficient?",
-      "How much of growth is rate versus exposure?",
-      "What does a soft market do to returns?"
+      "FNF: does 10.2% growth persist after the latest quarter?",
+      "What happens to the 112.2% margin if claims, reserves and acquisition expenses rises?",
+      "FNF: what does the 3.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

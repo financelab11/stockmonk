@@ -157,5 +157,97 @@ export const ELF: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for e.l.f. Beauty is 6 companies in Household & Personal Products. For e.l.f. Beauty, median peer revenue growth was 2.6%, operating margin 13.3% and return on invested capital 12.5%. e.l.f. Beauty grew 39.9% and earned 8.9%, a -4.4% margin gap to that peer median.",
+      "e.l.f. Beauty's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For e.l.f. Beauty, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 33.9x trailing earnings and 18.2x EV/EBITDA; e.l.f. Beauty trades at 79.0x and 27.1x. For e.l.f. Beauty, the competitive test is whether traffic, basket and price can keep the 8.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ELF grew 39.9% against a 2.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ELF earned 8.9% against a 13.3% median peer margin and 12.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For e.l.f. Beauty, the industry is consumer spending, channel shift and promotional intensity; the evidence is gross margin and markdown discipline."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "25.4% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 25.4% from the first to the latest fiscal year. The current-year consensus expects 24.1% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ELF revenue CAGR: 25.4%.",
+        "ELF latest quarter growth: +51.4%.",
+        "Current-year consensus growth: 24.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "8.9% operating margin is the test",
+      "thesis": "The operating margin is 8.9% against a 13.3% peer median. Return on invested capital was 5.6% versus 12.5% for peers. For e.l.f. Beauty, the margin test is gross margin and markdown discipline.",
+      "evidence": [
+        "ELF operating margin: 8.9%.",
+        "ELF ROIC: 5.6%.",
+        "ELF peer median operating margin: 13.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "14.2% free-cash-flow margin funds the debate",
+      "thesis": "For e.l.f. Beauty, free cash flow was $275.7M on $1.9B of revenue, a 14.2% margin. At 27.1x EV/EBITDA versus a five-year median of 72.7x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "ELF free cash flow: $275.7M.",
+        "ELF net debt / EBITDA: 1.8x.",
+        "Five-year P/E median: 128.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +51.0% over the past year and +48.7% year to date, ending at $115.72. That is 90.0% of the 52-week range. e.l.f. Beauty keeps 74 cents of gross profit per sales dollar and spends most of it on reach: The largest peak-to-trough drawdown in the available year was -75.3%.",
+      "The price is 37.6% above its 50-day average and 0.6% above its 200-day average. For e.l.f. Beauty, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ELF 1Y +51.0%; YTD +48.7%; five-year cumulative +291.1%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $84.10; 200-day average $115.05."
+      },
+      {
+        "title": "Risk",
+        "detail": "ELF maximum drawdown -75.3%; 52-week range $48.82 to $123.13; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is e.l.f. Beauty's growth engine durable?",
+      "answer": "Revenue compounded at 25.4% from the first to the latest fiscal year, and the latest quarter grew 51.4%. The current-year consensus looks for 24.1% revenue growth and $3.90 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether e.l.f. Beauty can keep growing traffic, basket and price after the latest reported period."
+    },
+    {
+      "question": "Can the 8.9% operating margin hold?",
+      "answer": "The operating margin is -4.4% below the 13.3% peer median. Return on invested capital was 5.6%, against a 12.5% peer median. For e.l.f. Beauty, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 27.1x EV/EBITDA, versus a five-year median of 72.7x, the market is capitalising the current cash flow and a path to traffic, basket and price. For e.l.f. Beauty, the FCF yield is 4.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

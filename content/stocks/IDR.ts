@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const IDR: StockStory = {
   "ticker": "IDR",
-  "kicker": "Gold · Narrow-vein underground mining",
-  "title": "Idaho Strategic Resources: cash generation and the multiple",
-  "dek": "Idaho Strategic Resources' revenue rose 66.8% to $50.9M, at a 45.1% operating margin. The key risk is permitting.",
-  "readingMinutes": 9,
+  "kicker": "Gold",
+  "title": "Idaho Strategic: the gold cash flow funds a rare-earth option",
+  "dek": "$50.9M of revenue, 66.8% growth, 45.1% operating margin. Idaho Strategic Resources produces gold and is developing rare-earth assets, so mine grade, permitting and commodity prices drive the cash flow.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $50.9M, +66.8% year over year.",
-    "Profitability: 45.1% operating margin and 44.0% net margin.",
-    "Cash: $16.8M free cash flow, a 33.0% margin, against $5.3M of net cash.",
-    "Valuation: 10.8x trailing earnings and 9.2x EV/EBITDA."
+    "IDR growth: revenue +66.8% to $50.9M, with a 42.1% multi-year CAGR.",
+    "IDR profitability: operating margin 45.1%, 15.4% ROIC and 18.6% ROE.",
+    "IDR cash: $16.8M of free cash flow and $5.3M of net cash.",
+    "IDR valuation: P/E 10.8x and EV/EBITDA 9.2x against 10.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1030192/000165495426002560/idr_10k.htm",
-  "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001030192&type=&dateb=&owner=include&count=40",
+  "irUrl": "https://www.idahostrategic.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Idaho Strategic Resources's growth engine durable?",
+      "answer": "Revenue compounded at 42.1% from the first to the latest fiscal year, and the latest quarter grew 13.2%. The current-year consensus looks for 16.3% revenue growth and $1.10 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is mine throughput and rare-earth resource milestones."
+    },
+    {
+      "question": "Can the 45.1% operating margin hold?",
+      "answer": "The operating margin is -7.7% below the 52.8% peer median. Return on invested capital was 15.4%, against a 9.0% peer median. For Idaho Strategic Resources, the margin test is price-cost spread, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 9.2x EV/EBITDA, versus a five-year median of 64.7x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Idaho Strategic Resources, the FCF yield is 6.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Idaho Strategic Resources is 4 companies in Gold. For Idaho Strategic Resources, median peer revenue growth was 64.5%, operating margin 52.8% and return on invested capital 9.0%. Idaho Strategic Resources grew 66.8% and earned 45.1%, a -7.7% margin gap to that peer median.",
+      "The Golden Chest mine and consolidated district position are scarce; the rare-earth optionality is early-stage. For Idaho Strategic Resources, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 18.9x trailing earnings and 10.8x EV/EBITDA; Idaho Strategic Resources trades at 10.8x and 9.2x. For Idaho Strategic Resources, the competitive test is whether volume, price and cost position can keep the 45.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "IDR grew 66.8% against a 64.5% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "IDR earned 45.1% against a 52.8% median peer margin and 9.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "The Golden Chest mine and consolidated district position are scarce; the rare-earth optionality is early-stage."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "42.1% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 42.1% from the first to the latest fiscal year. The current-year consensus expects 16.3% growth, a third-party estimate that assumes mine throughput and rare-earth resource milestones.",
+      "evidence": [
+        "IDR revenue CAGR: 42.1%.",
+        "IDR latest quarter growth: +13.2%.",
+        "Current-year consensus growth: 16.3%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "45.1% operating margin is the test",
+      "thesis": "The operating margin is 45.1% against a 52.8% peer median. Return on invested capital was 15.4% versus 9.0% for peers. The Golden Chest mine and consolidated district position are scarce; the rare-earth optionality is early-stage.",
+      "evidence": [
+        "IDR operating margin: 45.1%.",
+        "IDR ROIC: 15.4%.",
+        "IDR peer median operating margin: 52.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "33.0% free-cash-flow margin funds the debate",
+      "thesis": "For Idaho Strategic Resources, free cash flow was $16.8M on $50.9M of revenue, a 33.0% margin. At 9.2x EV/EBITDA versus a five-year median of 64.7x, the market is paying for the current cash profile and capex and working capital.",
+      "evidence": [
+        "IDR free cash flow: $16.8M.",
+        "IDR net debt / EBITDA: -0.2x.",
+        "Five-year P/E median: 79.6x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -57.9% over the past year and -62.8% year to date, ending at $15.31. That is 5.0% of the 52-week range. Idaho Strategic: The largest peak-to-trough drawdown in the available year was -68.5%.",
+      "The price is -48.1% below its 50-day average and 23.2% above its 200-day average. For Idaho Strategic Resources, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "IDR 1Y -57.9%; YTD -62.8%; five-year cumulative +173.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $29.51; 200-day average $12.42."
+      },
+      {
+        "title": "Risk",
+        "detail": "IDR maximum drawdown -68.5%; 52-week range $13.30 to $53.30; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Idaho Strategic Resources' revenue rose 66.8% to $50.9M at a 45.1% operating margin, generating $16.8M of free cash flow. The latest quarter (Q2 FY26) grew 13.2%.",
-      "Revenue is reported as one consolidated line. The risk is permitting. The absence of a segment split puts more weight on the group margin and cash conversion.",
-      "At $15.31, the equity is worth $242.4M, or 10.8x trailing earnings and 9.2x EV/EBITDA. The earnings multiple is 42.7% below the 18.9x peer median. The stock is 5% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "Idaho Strategic Resources produces gold and is developing rare-earth assets, so mine grade, permitting and commodity prices drive the cash flow. Revenue was $50.9M, +66.8% year over year, at a 45.1% operating margin and $16.8M of free cash flow. The latest quarter (Q2 FY26) grew 13.2%.",
+      "Idaho Strategic Resources reports a single consolidated revenue line. The operating margin is 45.1% against a 52.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $15.31, the equity is worth $242.4M. 10.8x trailing earnings and 9.2x EV/EBITDA compare with peer medians of 18.9x and 10.8x. The equity is a small-cap gold producer with an early rare-earth option; the debate is execution and dilution."
     ],
-    "quote": "Idaho Strategic Resources' revenue rose 66.8% to $50.9M, and the investment case depends on whether the current margin and growth are repeatable."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Idaho Strategic Resources, Inc., a resource-based company, engages in the exploration, development, and extraction of gold, silver, and base metal mineral resources in the North Idaho.",
-      "Idaho Strategic Resources earned a 64.1% gross margin, and operating costs absorbed 19.1% of revenue, leaving a 45.1% operating margin. That is 7.7 points below the peer median of 52.8%.",
-      "Capex is 13.2% of revenue, so the business is capital-hungry. The balance sheet carries $5.3M of net cash. Return on invested capital was 15.4%. That is 6.4 points above the peer median of 9.0%."
+      "Idaho Strategic Resources, Inc. , a resource-based company, engages in the exploration, development, and extraction of gold, silver, and base metal mineral resources in the North Idaho. Idaho Strategic Resources reports one consolidated revenue line, so the group margin is the cleanest comparison. ",
+      "For Idaho Strategic Resources, the revenue engine is commodity prices, shipment volumes and product mix. At IDR, energy, feedstock and maintenance determine how much of each revenue dollar reaches the operating line. Gross margin was 64.1% and operating margin 45.1%. Without a segment split at Idaho Strategic Resources, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "Idaho Strategic Resources reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 64.1%, operating margin 45.1%. Operating costs are the bridge between the two."
+        "detail": "IDR operating margin 45.1%; energy, feedstock and maintenance are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 13.2% of revenue; $5.3M of net cash; ROIC 15.4%."
+        "detail": "IDR capex was 13.2% of revenue; $5.3M of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Revenue is converted into profit after operating costs; the mix between recurring and transactional revenue decides how much of the margin is repeatable. Data centers and electrification are increasing long-run electricity demand.",
-      "The operating margin is 45.1%, 7.7 points below the peer median of 52.8%. What matters is whether new revenue carries the same margin as the base."
+      "For Idaho Strategic Resources, the mix is one consolidated revenue line. At IDR, commodity prices, shipment volumes and product mix drive the top line while energy, feedstock and maintenance decide how much reaches the operating line. Gross margin was 64.1%, leaving 45.1% at the operating line.",
+      "The Golden Chest mine and consolidated district position are scarce; the rare-earth optionality is early-stage. Idaho Strategic: Return on invested capital was 15.4%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 42.1% a year from FY2018 to FY2025. The latest quarter (Q2 FY26) grew 13.2% year over year. The current-year consensus looks for $49.3M of revenue and $1.10 of EPS.",
-      "For Idaho Strategic Resources, the quality of growth depends on how much comes from volume, price and acquisitions rather than from buying revenue. The consensus estimate is the first test; the second is whether incremental revenue carries the same margin as the base."
+      "Revenue compounded at 42.1% from the first to the latest fiscal year for Idaho Strategic Resources. The latest quarter (Q2 FY26) grew 13.2%. The current-year consensus looks for 16.3% revenue growth and $1.10 of EPS.",
+      "Idaho Strategic Resources reports one consolidated revenue line. The next catalyst is mine throughput and rare-earth resource milestones.",
+      "The next evidence is the reported revenue run rate of $50.9M against the 42.1% historical CAGR and the -57.9% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Power demand",
-        "detail": "Data centers and electrification are increasing long-run electricity demand. Revenue growth is 66.8%."
+        "title": "Base",
+        "detail": "Revenue $50.9M and 66.8% TTM growth."
       },
       {
-        "title": "Policy support",
-        "detail": "Tax credits and government programmes can improve project economics. The operating margin is 45.1%."
+        "title": "Quarter",
+        "detail": "Q2 FY26 growth +13.2%."
       },
       {
-        "title": "Contracted capacity",
-        "detail": "Long-term agreements can underwrite new build. Return on invested capital is 15.4%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 16.3%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 22.7% in FY2018 to 36.8% in FY2025. The trailing operating margin is 45.1%, the net margin is 44.0%, and diluted EPS is $1.46, up 121.2% year over year.",
-      "Return on equity of 18.6% and return on invested capital of 15.4% are close enough that operating performance explains most of the return. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $3.6M in FY2018 to $42.4M in FY2025. The operating margin expanded from 22.7% to 36.8%. The latest quarter (Q2 FY26) grew 13.2% and earned 34.1%.",
+      "Net margin was 44.0%, and diluted EPS was $1.46, +121.2% year over year. Stock-based compensation was 3.5% of revenue, part of the gap between operating and free cash flow. IDR cash conversion was 4.7%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $50.9M and the latest quarter grew 13.2%; the operating margin of 45.1% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $50.9M and 66.8% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 64.1%, operating 45.1%, net 44.0%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 18.6% and ROIC 15.4%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The cash statement was $16.8M, or 33.0% of revenue. Operating cash flow covered 114.3% of net income; reported profit is converting into cash cleanly. Capex absorbed 13.2% of revenue, which is a meaningful claim on cash.",
-      "The balance sheet carries $5.3M of net cash. Management can fund the next phase without needing the capital markets. The test is whether that cash is reinvested at a return above the cost of capital."
+      "Idaho Strategic Resources generated $16.8M, a 33.0% margin. Capital expenditure was $6.7M, or 15.8% of revenue. Operating cash flow covered 114.3% of net income, which is the first test of earnings quality.",
+      "Net debt is -$5.3M, or -0.2x EBITDA. ",
+      "The cash test is capex and working capital: the 33.0% FCF margin and -$5.3M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "IDR FCF $16.8M and FCF margin 33.0%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "IDR $5.3M of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "IDR capex $6.7M; buybacks not available; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $15.31, the shares trade at 10.8x trailing earnings and 9.2x EV/EBITDA, with a 6.9% free-cash-flow yield. The earnings yield is 9.2%. The earnings multiple is 42.7% below the 18.9x peer median.",
-      "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price."
+      "The shares trade at 10.8x trailing earnings and 9.2x EV/EBITDA, versus peer medians of 18.9x and 10.8x. The five-year P/E range is 13.9x to 235.6x, with a median of 79.6x. Idaho Strategic: On EV/EBITDA the stock is 14.6% below the peer median.",
+      "On the current-year consensus EPS of $1.10, the shares trade at 13.9x, which is a third-party estimate rather than a company forecast. The equity is a small-cap gold producer with an early rare-earth option; the debate is execution and dilution. The FCF yield is 6.9% and the earnings yield is 9.2%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "IDR P/E 10.8x; EV/EBITDA 9.2x; EV/Sales 4.7x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 79.6x; EV/EBITDA median 64.7x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 6.9%; forward P/E 13.9x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "1 analysts in the third-party consensus carry a mean target of $40.00, 161.3% above the latest close. The range runs from $40.00 to $40.00. The clustered targets suggest the market is close to the analysts' central case. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $49.3M of revenue and $1.10 of EPS. EPS estimates are down 20.9% over 30 days and down 20.9% over 90 days. That implies a 3.1% decline from the trailing base."
+      "1 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $40.00, with a range of $40.00 to $40.00. That is the third-party view for Idaho Strategic Resources dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $49.3M of revenue and $1.10 of EPS, implying 16.3% revenue growth. The next fiscal year is $47M and $1.18. EPS estimates are -20.9% over 30 days and -20.9% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 9.2x EV/EBITDA and 6.9% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "IDR target range $40.00 to $40.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "IDR 30-day EPS revision -20.9%; 90-day -20.9%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "1 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The thesis would break if the current growth and margin prove cyclical rather than structural. The risks below are ranked by how quickly they would change that view.",
+    "intro": "Idaho Strategic Resources's thesis is exposed to commodity cycles, construction activity and global supply. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
-        "title": "Permitting",
+        "title": "Grade variability, permitting delays or a",
         "severity": "High",
-        "detail": "Licensing can take years and change project economics.",
-        "watch": "Regulatory milestones and dockets."
+        "detail": "Grade variability, permitting delays or a gold-price reversal could pressure the cash flow.",
+        "watch": "The next catalyst is mine throughput and rare-earth resource milestones."
       },
       {
-        "title": "Construction execution",
-        "severity": "High",
-        "detail": "Cost and schedule overruns are common in large projects.",
-        "watch": "Capex guidance and project updates."
-      },
-      {
-        "title": "Financing",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Capital intensity can require debt and equity.",
-        "watch": "Funding commitments and dilution."
+        "detail": "For Idaho Strategic Resources, the 10.8x trailing earnings and 9.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 6.9% FCF yield and the peer multiple spread for IDR."
       },
       {
-        "title": "Commodity prices",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Uranium and power prices affect project value.",
-        "watch": "Contract prices and spot exposure."
+        "detail": "At IDR, energy, feedstock and maintenance can move faster than pricing; the current 45.1% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Technology risk",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$5.3M, or -0.2x EBITDA. For Idaho Strategic Resources, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Price-cost squeeze",
         "severity": "Medium",
-        "detail": "New reactor designs have limited operating history.",
-        "watch": "Design certification and first-of-a-kind costs."
+        "detail": "For Idaho Strategic Resources, A fall in selling prices with sticky input costs can compress the margin and cash flow. The current revenue base is $50.9M.",
+        "watch": "IDR: Realised price, unit cost and spread."
       }
     ],
     "watchlist": [
       {
-        "title": "Permits",
-        "detail": "Licensing is the gate to revenue."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 42.1% historical CAGR and the current consensus."
       },
       {
-        "title": "Contracted offtake",
-        "detail": "Long-term agreements support project finance."
+        "title": "Margin evidence",
+        "detail": "Track the 45.1% operating margin and price-cost spread."
       },
       {
-        "title": "Capex",
-        "detail": "Construction cost is the largest variable."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $16.8M and net debt/EBITDA of -0.2x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on growth and the durability of 45.1% margins. $5.3M of net cash is the weak link.",
-      "What would change the view is leverage falling below 1.0x EBITDA, not a single quarter. The key exposure is permitting.",
-      "The scorecard averages 82/100, but the dispersion matters more: growth is 91/100 and balance sheet is 65/100."
+      "Idaho Strategic Resources combines 66.8% revenue growth, 45.1% operating margin and $16.8M of free cash flow. The evidence supports a profitable business at a 9.2x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
+      "The catalyst to watch is mine throughput and rare-earth resource milestones. The equity is a small-cap gold producer with an early rare-earth option; the debate is execution and dilution. For Idaho Strategic Resources, the view would improve if the capex and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "Which permits are still outstanding?",
-      "How much of the project is contracted?",
-      "What is the cost per megawatt?",
-      "How much dilution is required?"
+      "IDR: does 66.8% growth persist after the latest quarter?",
+      "What happens to the 45.1% margin if energy, feedstock and maintenance rises?",
+      "IDR: what does the 9.2x EV/EBITDA multiple require from free cash flow?"
     ]
-  },
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02"
+  }
 };

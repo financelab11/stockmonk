@@ -112,7 +112,7 @@ export const MTSI: StockStory = {
       {
         "title": "Non-operating volatility",
         "severity": "Medium",
-        "detail": "Net income was $440.0M in FY2022 and -$54.2M in FY2025, both wildly different from operating income. Valuations built on the earnings multiple inherit that noise.",
+        "detail": "Net income was $440.0M in FY2022 and -$54.2M in FY2025, both wildly different from operating income. MACOM sells the analog parts that make optical links and radar work: Valuations built on the earnings multiple inherit that noise.",
         "watch": "The gap between operating and net income each quarter."
       },
       {
@@ -159,9 +159,101 @@ export const MTSI: StockStory = {
       "What does the $1.94B revenue estimate assume that the trailing $1.16B does not contain?",
       "How much of revenue comes from the largest end market?",
       "Is the 22.5% operating margin a mix effect or a utilisation effect?",
-      "Why has net income diverged so far from operating income in both directions?"
+      "MACOM sells the analog parts that make optical links and radar work: Why has net income diverged so far from operating income in both directions?"
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for MACOM Technology Solutions Holdings is 6 companies in Semiconductors. For MACOM Technology Solutions Holdings, median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. MACOM Technology Solutions Holdings grew 28.4% and earned 18.1%, a -23.7% margin gap to that peer median.",
+      "MACOM Technology Solutions Holdings's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For MACOM Technology Solutions Holdings, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; MACOM Technology Solutions Holdings trades at 71.3x and 59.8x. For MACOM Technology Solutions Holdings, the competitive test is whether design wins and content per system can keep the 18.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "MTSI grew 28.4% against a 45.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "MTSI earned 18.1% against a 41.8% median peer margin and 17.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For MACOM Technology Solutions Holdings, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "7.8% revenue CAGR is the base",
+      "thesis": "MACOM sells the analog parts that make optical links and radar work: Revenue compounded at 7.8% from the first to the latest fiscal year. The current-year consensus expects 46.1% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "MTSI revenue CAGR: 7.8%.",
+        "MTSI latest quarter growth: +35.8%.",
+        "Current-year consensus growth: 46.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "18.1% operating margin is the test",
+      "thesis": "The operating margin is 18.1% against a 41.8% peer median. Return on invested capital was 9.4% versus 17.5% for peers. For MACOM Technology Solutions Holdings, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "MTSI operating margin: 18.1%.",
+        "MTSI ROIC: 9.4%.",
+        "MTSI peer median operating margin: 41.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "17.5% free-cash-flow margin funds the debate",
+      "thesis": "For MACOM Technology Solutions Holdings, free cash flow was $204.1M on $1.2B of revenue, a 17.5% margin. At 59.8x EV/EBITDA versus a five-year median of 48.5x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "MTSI free cash flow: $204.1M.",
+        "MTSI net debt / EBITDA: -2.7x.",
+        "Five-year P/E median: 77.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +29.5% over the past year and +27.9% year to date, ending at $223.85. That is 23.8% of the 52-week range. MACOM sells the analog parts that make optical links and radar work: The largest peak-to-trough drawdown in the available year was -46.7%.",
+      "The price is -8.7% below its 50-day average and 77.5% above its 200-day average. For MACOM Technology Solutions Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "MTSI 1Y +29.5%; YTD +27.9%; five-year cumulative +204.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $245.23; 200-day average $126.15."
+      },
+      {
+        "title": "Risk",
+        "detail": "MTSI maximum drawdown -46.7%; 52-week range $162.94 to $418.90; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is MACOM Technology Solutions Holdings's growth engine durable?",
+      "answer": "Revenue compounded at 7.8% from the first to the latest fiscal year, and the latest quarter grew 35.8%. The current-year consensus looks for 46.1% revenue growth and $9.80 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether MACOM Technology Solutions Holdings can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 18.1% operating margin hold?",
+      "answer": "The operating margin is -23.7% below the 41.8% peer median. Return on invested capital was 9.4%, against a 17.5% peer median. For MACOM Technology Solutions Holdings, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 59.8x EV/EBITDA, versus a five-year median of 48.5x, the market is capitalising the current cash flow and a path to design wins and content per system. For MACOM Technology Solutions Holdings, the FCF yield is 1.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

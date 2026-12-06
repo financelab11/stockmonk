@@ -11,14 +11,14 @@ test.describe("research article", () => {
     );
 
     for (const title of [
-      "Investment snapshot",
+      "Executive summary",
       "Business model and revenue economics",
       "Industry and competitive positioning",
-      "Growth drivers and future runway",
-      "Historical financial performance",
+      "Three thesis pillars",
+      "Financial performance and earnings quality",
       "Cash flow and balance sheet",
-      "Valuation",
-      "Market expectations and catalysts",
+      "Valuation and market expectations",
+      "Technical positioning",
       "Risks and thesis breakers",
       "Investment conclusion",
     ]) {
@@ -40,7 +40,7 @@ test.describe("research article", () => {
 
     const width = page.viewportSize()?.width ?? 1280;
     if (width < 1024) {
-      await page.getByText("Jump to section").first().click();
+      await page.getByRole("button", { name: "Sections" }).first().click();
     }
     await page.locator('a[href="#valuation"]:visible').first().click();
     await expect(page).toHaveURL(/#valuation/);
@@ -52,14 +52,14 @@ test.describe("research article", () => {
     await page.goto("/stocks/CAVA", { waitUntil: "networkidle" });
 
     for (const title of [
-      "Investment snapshot",
+      "Executive summary",
       "Business model and revenue economics",
       "Industry and competitive positioning",
-      "Growth drivers and future runway",
-      "Historical financial performance",
+      "Three thesis pillars",
+      "Financial performance and earnings quality",
       "Cash flow and balance sheet",
-      "Valuation",
-      "Market expectations and catalysts",
+      "Valuation and market expectations",
+      "Technical positioning",
       "Risks and thesis breakers",
       "Investment conclusion",
     ]) {
@@ -235,14 +235,14 @@ test.describe("research article", () => {
     ).toBeVisible();
 
     for (const title of [
-      "Investment snapshot",
+      "Executive summary",
       "Business model and revenue economics",
       "Industry and competitive positioning",
-      "Growth drivers and future runway",
-      "Historical financial performance",
+      "Three thesis pillars",
+      "Financial performance and earnings quality",
       "Cash flow and balance sheet",
-      "Valuation",
-      "Market expectations and catalysts",
+      "Valuation and market expectations",
+      "Technical positioning",
       "Risks and thesis breakers",
       "Investment conclusion",
     ]) {

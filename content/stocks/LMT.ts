@@ -9,7 +9,7 @@ export const LMT: StockStory = {
   "takeaways": [
     "Q3 FY26 revenue reached $20.7B at an 11.8% operating margin, and consensus expects $81.4B and $30.62 of EPS for the full year.",
     "Free cash flow is $8.4B, 10.6% of revenue, and the 2.5% dividend plus buybacks are funded from it rather than from new debt.",
-    "At {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA the shares sit well below the 31.0x and 20.4x peer medians, a discount built on 11.8% margins.",
+    "At 21.7x trailing earnings and 14.1x EV/EBITDA the shares sit well below the 31.0x and 20.4x peer medians, a discount built on 11.8% margins.",
     "Aeronautics is 40.3% of revenue and sustainment is the recurring part, but fixed-price development work in Space can erase a quarter's margin."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm",
@@ -18,7 +18,7 @@ export const LMT: StockStory = {
     "paragraphs": [
       "Lockheed delivered $20.7B of revenue in the quarter ended 27 September 2026, with an 11.8% operating margin and $7.97 of diluted EPS. Revenue was $2.1B higher than the same quarter a year earlier, and the margin was 0.5 points lower, which is the normal texture of this business: the top line grows with appropriations and deliveries, while the margin is decided by contract estimates. The quarter confirms that the programme charges behind the 3.7% margin in Q4 FY24 and 4.1% in Q2 FY25 have not repeated.",
       "The structural context is appropriations. Aeronautics, at 40.3% of FY2025 revenue, sells fighters and transports and then sustains them for decades; Missiles and Fire Control, at 19.3%, is capacity-constrained rather than demand-constrained; Rotary and Mission Systems is 23.1%; Space is 17.4% and carries the most fixed-price development risk. With 71.6% of revenue sourced in the United States, a continuing resolution or a reprogramming decision moves the revenue base more than any commercial cycle.",
-      "The valuation debate is whether a low-teens operating margin deserves a market multiple. {{marketCap}} is what the market pays for Lockheed at {{price}}: {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA, against 31.0x and 20.4x for the peer group. The gap is not a mispricing to be arbitraged; it reflects 3.9% revenue growth from FY2021 to FY2025 and a business whose profit is capped by contract type. The 15.8x P/FCF and 6.3% free-cash-flow yield are the more relevant parts of the return."
+      "The valuation debate is whether a low-teens operating margin deserves a market multiple. $141.1B is what the market pays for Lockheed at $610.65: 21.7x trailing earnings and 14.1x EV/EBITDA, against 31.0x and 20.4x for the peer group. The gap is not a mispricing to be arbitraged; it reflects 3.9% revenue growth from FY2021 to FY2025 and a business whose profit is capped by contract type. The 15.8x P/FCF and 6.3% free-cash-flow yield are the more relevant parts of the return."
     ],
     "quote": "Lockheed's margin is negotiated, not earned: cost-plus contracts cap the upside and fixed-price contracts carry the downside."
   },
@@ -84,7 +84,7 @@ export const LMT: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "{{marketCap}} is what the market pays for Lockheed at {{price}}, or {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA. The peer medians are 31.0x and 20.4x, so the discount is about 11 turns on earnings and seven on EBITDA. On the 2027 consensus EPS of $33.30 the multiple is roughly 17x, still below the market. A 15.8x multiple of free cash flow and a 6.3% free-cash-flow yield frame the cash return.",
+      "$141.1B is what the market pays for Lockheed at $610.65, or 21.7x trailing earnings and 14.1x EV/EBITDA. The peer medians are 31.0x and 20.4x, so the discount is about 11 turns on earnings and seven on EBITDA. On the 2027 consensus EPS of $33.30 the multiple is roughly 17x, still below the market. A 15.8x multiple of free cash flow and a 6.3% free-cash-flow yield frame the cash return.",
       "The discount is defensible on growth and contract structure. GE Aerospace trades at 36.6x with a 20.3% operating margin and 22.2% revenue growth; RTX trades at 31.2x on an 11.8% margin and 11.6% growth. Lockheed's 7.9% trailing growth and 11.8% margin put it at the bottom of that group, and its fixed-price Space work adds a risk those peers do not carry to the same degree.",
       "What would justify a higher multiple is a budget cycle that funds new starts and a clean year without a reach-forward loss. What would break the current one is another charge large enough to cut FY2026 EPS, which consensus puts at $30.62, or a continuing resolution that delays the Q4 revenue step to $22.7B. The 6.3% free-cash-flow yield provides a floor that the earnings multiple alone does not."
     ]
@@ -158,5 +158,97 @@ export const LMT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Lockheed Martin is 6 companies in Aerospace & Defense. For Lockheed Martin, median peer revenue growth was 22.1%, operating margin 11.0% and return on invested capital 12.9%. Lockheed Martin grew 7.9% and earned 11.8%, a 0.8% margin gap to that peer median.",
+      "Lockheed Martin's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Lockheed Martin, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 37.7x trailing earnings and 30.2x EV/EBITDA; Lockheed Martin trades at 21.7x and 14.1x. For Lockheed Martin, the competitive test is whether backlog, price and utilisation can keep the 11.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "LMT grew 7.9% against a 22.1% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "LMT earned 11.8% against a 11.0% median peer margin and 12.9% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Lockheed Martin, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Aeronautics is the growth engine",
+      "thesis": "Revenue compounded at 4.9% from the first to the latest fiscal year, with Aeronautics at 40.3% of revenue. The current-year consensus expects 8.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "LMT revenue CAGR: 4.9%.",
+        "LMT latest quarter growth: +11.3%.",
+        "Current-year consensus growth: 8.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "11.8% operating margin is the test",
+      "thesis": "Lockheed Martin earns a fee on other people's budgets: The operating margin is 11.8% against a 11.0% peer median. Return on invested capital was 25.9% versus 12.9% for peers. For Lockheed Martin, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "LMT operating margin: 11.8%.",
+        "LMT ROIC: 25.9%.",
+        "LMT peer median operating margin: 11.0%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "10.6% free-cash-flow margin funds the debate",
+      "thesis": "For Lockheed Martin, free cash flow was $8.4B on $79.1B of revenue, a 10.6% margin. At 14.1x EV/EBITDA versus a five-year median of 17.0x, the market is paying for the current cash profile and working capital and capex.",
+      "evidence": [
+        "LMT free cash flow: $8.4B.",
+        "LMT net debt / EBITDA: 1.3x.",
+        "Five-year P/E median: 17.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +41.6% over the past year and +25.1% year to date, ending at $610.65. That is 68.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -31.6%.",
+      "The price is 16.6% above its 50-day average and 35.1% above its 200-day average. For Lockheed Martin, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "LMT 1Y +41.6%; YTD +25.1%; five-year cumulative +110.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $523.62; 200-day average $451.91."
+      },
+      {
+        "title": "Risk",
+        "detail": "LMT maximum drawdown -31.6%; 52-week range $437.25 to $692.00; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Lockheed Martin's growth engine durable?",
+      "answer": "Revenue compounded at 4.9% from the first to the latest fiscal year, and the latest quarter grew 11.3%. The current-year consensus looks for 8.5% revenue growth and $30.62 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Lockheed Martin can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the 11.8% operating margin hold?",
+      "answer": "Lockheed Martin earns a fee on other people's budgets: The operating margin is 0.8% above the 11.0% peer median. Return on invested capital was 25.9%, against a 12.9% peer median. For Lockheed Martin, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 14.1x EV/EBITDA, versus a five-year median of 17.0x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Lockheed Martin, the FCF yield is 5.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

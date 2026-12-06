@@ -140,6 +140,32 @@ pnpm build:screener`.
 - Instrument Sans is the only family, self-hosted from `app/fonts/`. It is used
   for headings, UI, tickers and tabular numbers; nothing is set below 12px.
 
+## Research content
+
+- `lib/institutional-story.ts` builds the 500 company reports from SEC XBRL
+  statements, the Yahoo Finance market/consensus snapshot, Stockmonk scores,
+  segment disclosures and company-specific editorial notes. It is the only
+  narrative generator; do not add another template layer.
+- Every report has ten sections: Executive summary, Business model and revenue
+  economics, Industry and competitive positioning, Three thesis pillars,
+  Financial performance and earnings quality, Cash flow and balance sheet,
+  Valuation and market expectations, Technical positioning, Risks and thesis
+  breakers, and Investment conclusion.
+- Three thesis pillars are explicit and each carries evidence. Score evidence
+  is rendered inside Growth (financial performance), Quality (cash flow),
+  Valuation and Technical sections through `FactorEvidencePanel`; do not append
+  a score appendix.
+- The research version and backup live in `data/research/manifest.json` and
+  `data/research/backups/`. Rebuild with `pnpm research:rebuild --dry`, then
+  `pnpm research:rebuild --write`; audit with `pnpm research:audit`; restore
+  with `pnpm research:restore --version=<version> --write`.
+- The engine refuses to write duplicate titles, cross-company duplicate
+  sentences, unresolved values, structural gaps or rating language. The audit
+  must stay at zero duplicates and zero issues before deployment.
+- StockMonk never publishes ratings or its own price targets. Consensus is
+  third-party, dated and attributed; historical results and consensus estimates
+  are labelled separately.
+
 ## Mobile PWA install prompt
 
 - `components/pwa/mobile-install-prompt.tsx` is mounted once in the root layout.

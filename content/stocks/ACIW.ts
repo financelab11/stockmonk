@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const ACIW: StockStory = {
   "ticker": "ACIW",
-  "kicker": "Enterprise Software · Software - Infrastructure",
-  "title": "ACI Worldwide: Payments infrastructure for banks and billers",
-  "dek": "ACI Worldwide's revenue was flat at $1.8B, at a 14.9% operating margin. The key risk is cloud-native competitors and in-house bank platforms.",
-  "readingMinutes": 10,
+  "kicker": "Software - Infrastructure",
+  "title": "ACI Worldwide: Renewals matter more than new logos",
+  "dek": "$1.8B of revenue, 1.9% growth, 14.9% operating margin. ACI Worldwide runs payments infrastructure for banks and billers, a recurring-revenue business where renewals matter more than new logos.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $1.8B, +1.9% year over year.",
-    "Profitability: 14.9% operating margin and 9.5% net margin.",
-    "Cash: $358.1M free cash flow, a 20.3% margin, against $598.2M of net debt.",
-    "Valuation: 30.5x trailing earnings and 15.9x EV/EBITDA."
+    "ACIW growth: revenue +1.9% to $1.8B, with a 8.3% multi-year CAGR.",
+    "ACIW profitability: operating margin 14.9%, 8.3% ROIC and 11.2% ROE.",
+    "ACIW cash: $358.1M of free cash flow and $598.2M of net debt.",
+    "ACIW valuation: P/E 30.5x and EV/EBITDA 15.9x against 33.8x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/935036/000093503626000011/aciw-20251231.htm",
   "irUrl": "https://www.aciworldwide.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is ACI Worldwide's growth engine durable?",
+      "answer": "Revenue compounded at 8.3% from the first to the latest fiscal year, and the latest quarter fell 11.5%. The current-year consensus looks for 8.5% revenue growth and $3.49 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is cloud migration and renewal pricing, especially in the biller segment."
+    },
+    {
+      "question": "Can the 14.9% operating margin hold?",
+      "answer": "The operating margin is -5.4% below the 20.3% peer median. Return on invested capital was 8.3%, against a 13.0% peer median. For ACI Worldwide, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 15.9x EV/EBITDA, versus a five-year median of 17.0x, the market is capitalising the current cash flow and a path to seats, usage and renewals. The FCF yield is 7.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for ACI Worldwide is 6 companies in Software - Infrastructure. ACI Worldwide: Median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. ACI Worldwide grew 1.9% and earned 14.9%, a -5.4% margin gap to that peer median.",
+      "The moat is mission-critical software embedded in payment rails; ripping it out is risky and slow, which supports renewal rates and pricing. For ACI Worldwide, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; ACI Worldwide trades at 30.5x and 15.9x. The competitive test is whether seats, usage and renewals can keep the 14.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ACIW grew 1.9% against a 24.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ACIW earned 14.9% against a 20.3% median peer margin and 13.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "The moat is mission-critical software embedded in payment rails; ripping it out is risky and slow, which supports renewal rates and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Payment Software is the growth engine",
+      "thesis": "Revenue compounded at 8.3% from the first to the latest fiscal year, with Payment Software at 53.5% of revenue. The current-year consensus expects 8.5% growth, a third-party estimate that assumes cloud migration and renewal pricing, especially in the biller segment.",
+      "evidence": [
+        "ACIW revenue CAGR: 8.3%.",
+        "ACIW latest quarter growth: -11.5%.",
+        "Current-year consensus growth: 8.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "14.9% operating margin is the test",
+      "thesis": "The operating margin is 14.9% against a 20.3% peer median. Return on invested capital was 8.3% versus 13.0% for peers. The moat is mission-critical software embedded in payment rails; ripping it out is risky and slow, which supports renewal rates and pricing.",
+      "evidence": [
+        "ACIW operating margin: 14.9%.",
+        "ACIW ROIC: 8.3%.",
+        "ACIW peer median operating margin: 20.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "20.3% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $358.1M on $1.8B of revenue, a 20.3% margin. At 15.9x EV/EBITDA versus a five-year median of 17.0x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "ACIW free cash flow: $358.1M.",
+        "ACIW net debt / EBITDA: 1.7x.",
+        "Five-year P/E median: 43.4x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +10.2% over the past year and +11.4% year to date, ending at $50.89. That is 51.3% of the 52-week range. ACI Worldwide: The largest peak-to-trough drawdown in the available year was -53.8%.",
+      "The price is 5.5% above its 50-day average and 39.0% above its 200-day average. For ACI Worldwide, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ACIW 1Y +10.2%; YTD +11.4%; five-year cumulative +79.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $48.24; 200-day average $36.62."
+      },
+      {
+        "title": "Risk",
+        "detail": "ACIW maximum drawdown -53.8%; 52-week range $38.05 to $63.10; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "ACI Worldwide's revenue was flat at $1.8B at a 14.9% operating margin, generating $358.1M of free cash flow. The latest quarter (Q3 FY26) fell 11.5%.",
-      "Payment Software is 53.5% of revenue and Billers is 46.5%. The US is the largest geography at 57.6% of revenue. The catalyst is cloud migration and renewal pricing, especially in the biller segment. The exposure is cloud-native competitors and in-house bank platforms.",
-      "At $50.89, the equity is worth $5.1B, or 30.5x trailing earnings and 15.9x EV/EBITDA. The earnings multiple is 12.7% below the 35.0x peer median. The stock is 51% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "ACI Worldwide runs payments infrastructure for banks and billers, a recurring-revenue business where renewals matter more than new logos. Revenue was $1.8B, +1.9% year over year, at a 14.9% operating margin and $358.1M of free cash flow. The latest quarter (Q3 FY26) fell 11.5%.",
+      "Payment Software at 53.5% and Billers at 46.5%. The US is 57.6% of revenue. The operating margin is 14.9% against a 20.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $50.89, the equity is worth $5.1B. 30.5x trailing earnings and 15.9x EV/EBITDA compare with peer medians of 91.0x and 33.8x. The multiple reflects a mature software vendor; upside depends on accelerating recurring revenue rather than a re-rating."
     ],
-    "quote": "ACI Worldwide runs payments infrastructure for banks and billers, a recurring-revenue business where renewals matter more than new logos."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "ACI Worldwide, Inc. develops, markets, installs, and supports software products and services for facilitating electronic payments in the United States and worldwide.",
-      "ACI Worldwide earned a 47.0% gross margin, and R&D and sales and marketing absorbed 32.1% of revenue, leaving a 14.9% operating margin. That is 5.7 points above the peer median of 9.3%.",
-      "Capital spending runs at 0.7% of revenue, which is low relative to the revenue base. Net debt is $598.2M, or 1.7x EBITDA. Return on invested capital was 8.3%. That is 9.4 points below the peer median of 17.7%."
+      "ACI Worldwide, Inc. develops, markets, installs, and supports software products and services for facilitating electronic payments in the United States and worldwide. The reported mix is Payment Software at 53.5% and Billers at 46.5%. On geography, United States is 57.6% and Non-US is 42.4%.",
+      "For ACI Worldwide, the revenue engine is subscription renewals and expansion. At ACIW, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. Gross margin was 47.0% and operating margin 14.9%. Payment Software is the largest segment at 53.5% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Payment Software at 53.5% and Billers at 46.5%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Payment Software at 53.5% and Billers at 46.5%. The largest segment is 53.5% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 47.0%, operating margin 14.9%. R&D and sales and marketing are the bridge between the two."
+        "detail": "ACIW operating margin 14.9%; R&D and sales efficiency are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 0.7% of revenue; $598.2M of net debt; ROIC 8.3%."
+        "detail": "ACIW capex was 0.7% of revenue; $598.2M of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The moat is mission-critical software embedded in payment rails; ripping it out is risky and slow, which supports renewal rates and pricing.",
-      "The operating margin is 14.9%, 5.7 points above the peer median of 9.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "The mix is Payment Software at 53.5% and Billers at 46.5%. At ACIW, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 47.0%, leaving 14.9% at the operating line.",
+      "The moat is mission-critical software embedded in payment rails; ripping it out is risky and slow, which supports renewal rates and pricing. ACI Worldwide: Return on invested capital was 8.3%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 8.3% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) fell 11.5% year over year. The current-year consensus looks for $1.9B of revenue and $3.49 of EPS.",
-      "The next leg depends on cloud migration and renewal pricing, especially in the biller segment. For ACI Worldwide, subscription growth is only worth paying for if retention and sales efficiency hold."
+      "Revenue compounded at 8.3% from the first to the latest fiscal year for ACI Worldwide. The latest quarter (Q3 FY26) fell 11.5%. The current-year consensus looks for 8.5% revenue growth and $3.49 of EPS.",
+      "Payment Software is 53.5% of revenue and the largest source of incremental growth. The next catalyst is cloud migration and renewal pricing, especially in the biller segment.",
+      "The next evidence is the reported revenue run rate of $1.8B against the 8.3% historical CAGR and the +10.2% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Net revenue retention",
-        "detail": "Expansion within existing customers compounds revenue. Revenue growth is 1.9%."
+        "title": "Base",
+        "detail": "Revenue $1.8B and 1.9% TTM growth."
       },
       {
-        "title": "New customer adds",
-        "detail": "New logos broaden the base and fund future expansion. The operating margin is 14.9%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth -11.5%."
       },
       {
-        "title": "Operating leverage",
-        "detail": "Scale should improve margins as sales and R&D mature. Return on invested capital is 8.3%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 8.5%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from 12.5% in FY2018 to 18.7% in FY2025. The trailing operating margin is 14.9%, the net margin is 9.5%, and diluted EPS is $1.62, down 34.7% year over year.",
-      "Return on equity of 11.2% and return on invested capital of 8.3% are close enough that operating performance explains most of the return. A single year of returns is less informative than the direction of margins and capital intensity."
+      "Revenue moved from $1B in FY2018 to $1.8B in FY2025. The operating margin expanded from 12.5% to 18.7%. The latest quarter (Q3 FY26) fell 11.5% and earned 12.3%.",
+      "Net margin was 9.5%, and diluted EPS was $1.62, -34.7% year over year. Stock-based compensation was 4.0% of revenue, part of the gap between operating and free cash flow. ACIW cash conversion was 4.3%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $1.8B and the latest quarter fell 11.5%; the operating margin of 14.9% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $1.8B and 1.9% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 47.0%, operating 14.9%, net 9.5%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 11.2% and ROIC 8.3%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex was $358.1M, or 20.3% of revenue. Operating cash flow covered 142.4% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 0.7% of revenue, which is low relative to the revenue base.",
-      "Net debt is $598.2M, or 1.7x EBITDA. Interest cover is 5.2x. The test is whether that cash is reinvested at a return above the cost of capital."
+      "ACI Worldwide generated $358.1M, a 20.3% margin. Capital expenditure was $12.9M, or 0.7% of revenue. ACI Worldwide: Operating cash flow covered 142.4% of net income, which is the first test of earnings quality.",
+      "Net debt is $598.2M, or 1.7x EBITDA. Interest cover was 5.2x. ACI Worldwide bought back 4.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is deferred revenue and cash conversion: the 20.3% FCF margin and $598.2M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "ACIW FCF $358.1M and FCF margin 20.3%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "ACIW $598.2M of net debt; net debt/EBITDA 1.7x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "ACIW capex $12.9M; buybacks $202.6M; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $50.89, the shares trade at 30.5x trailing earnings and 15.9x EV/EBITDA, with a 7.0% free-cash-flow yield. The earnings yield is 3.3%. The earnings multiple is 12.7% below the 35.0x peer median.",
-      "The multiple reflects a mature software vendor; upside depends on accelerating recurring revenue rather than a re-rating. The multiple is below the peer median, so some of the risk is already in the price."
+      "The shares trade at 30.5x trailing earnings and 15.9x EV/EBITDA, versus peer medians of 91.0x and 33.8x. The five-year P/E range is 14.7x to 260.1x, with a median of 43.4x. On EV/EBITDA the stock is 53.0% below the peer median.",
+      "On the current-year consensus EPS of $3.49, the shares trade at 14.6x, which is a third-party estimate rather than a company forecast. The multiple reflects a mature software vendor; upside depends on accelerating recurring revenue rather than a re-rating. The FCF yield is 7.0% and the earnings yield is 3.3%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "ACIW P/E 30.5x; EV/EBITDA 15.9x; EV/Sales 3.2x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 43.4x; EV/EBITDA median 17.0x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 7.0%; forward P/E 14.6x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "4 analysts in the third-party consensus carry a mean target of $69.75, 37.1% above the latest close. The range runs from $63.00 to $74.00. The narrow range means the published views differ mainly on timing. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $1.9B of revenue and $3.49 of EPS. EPS estimates are down 3.1% over 30 days and down 2.9% over 90 days. That implies 8.2% growth from the trailing base."
+      "4 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $69.75, with a range of $63.00 to $74.00. That is the third-party view for ACI Worldwide dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $1.9B of revenue and $3.49 of EPS, implying 8.5% revenue growth. The next fiscal year is $2.1B and $3.83. EPS estimates are -3.1% over 30 days and -2.9% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 15.9x EV/EBITDA and 7.0% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "ACIW target range $63.00 to $74.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "ACIW 30-day EPS revision -3.1%; 90-day -2.9%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "4 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is cloud migration and renewal pricing, especially in the biller segment versus cloud-native competitors and in-house bank platforms.",
+    "intro": "ACI Worldwide's thesis is exposed to software budgets, cloud migration and platform consolidation. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Cloud-native competitors and in-house bank platforms",
         "severity": "High",
         "detail": "Cloud-native competitors and in-house bank platforms can pressure renewals and take rate.",
-        "watch": "Win rates and average contract value."
+        "watch": "The next catalyst is cloud migration and renewal pricing, especially in the biller segment."
       },
       {
-        "title": "Retention",
-        "severity": "High",
-        "detail": "Churn or downselling can offset new sales.",
-        "watch": "Net revenue retention and renewal rates."
-      },
-      {
-        "title": "AI disruption",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "AI-native tools can change the software stack.",
-        "watch": "Product adoption and competitive launches."
+        "detail": "The 30.5x trailing earnings and 15.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 7.0% FCF yield and the peer multiple spread for ACIW."
       },
       {
-        "title": "Sales efficiency",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Growth can become expensive if payback lengthens.",
-        "watch": "CAC payback and sales productivity."
+        "detail": "At ACIW, R&D and sales efficiency can move faster than pricing; the current 14.9% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $598.2M, or 1.7x EBITDA. For ACI Worldwide, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Seat expansion stalls",
         "severity": "Medium",
-        "detail": "High multiples assume durable growth.",
-        "watch": "Forward ARR and margin estimates."
+        "detail": "For ACI Worldwide, A slowdown in seat or usage growth would leave the subscription model with less expansion revenue and a higher cost of acquisition. The current revenue base is $1.8B.",
+        "watch": "ACIW: Net revenue retention, billings and customer count."
       }
     ],
     "watchlist": [
       {
-        "title": "Net retention",
-        "detail": "The single most important SaaS metric."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 8.3% historical CAGR and the current consensus."
       },
       {
-        "title": "Sales efficiency",
-        "detail": "Payback shows whether growth creates value."
+        "title": "Margin evidence",
+        "detail": "Track the 14.9% operating margin and retention and sales efficiency."
       },
       {
-        "title": "Free cash flow",
-        "detail": "The bridge from growth to profitability."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $358.1M and net debt/EBITDA of 1.7x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on cash generation and the durability of 14.9% margins. The weak link is growth.",
-      "What would change the view is organic growth returning above 4.9%, not a single quarter. The key exposure is cloud-native competitors and in-house bank platforms.",
-      "The composite of 42/100 blends a strong cash generation reading with a weak growth one; the gap is the story."
+      "ACI Worldwide combines 1.9% revenue growth, 14.9% operating margin and $358.1M of free cash flow. The evidence supports a profitable business at a 15.9x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "The catalyst to watch is cloud migration and renewal pricing, especially in the biller segment. The multiple reflects a mature software vendor; upside depends on accelerating recurring revenue rather than a re-rating. For ACI Worldwide, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much growth comes from existing customers?",
-      "Is AI a tailwind or a substitute?",
-      "When does the business reach durable free cash flow?",
-      "How expensive is the next dollar of growth?"
+      "ACIW: does 1.9% growth persist after the latest quarter?",
+      "What happens to the 14.9% margin if R&D and sales efficiency rises?",
+      "ACIW: what does the 15.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -10,7 +10,7 @@ export const SO: StockStory = {
     "First-quarter FY26 revenue of $8.4B came with a 24.0% operating margin and $1.20 of EPS, on trailing revenue of $30.2B, up 8.3%.",
     "Free cash flow is negative $3.5B, an -11.5% margin; in FY2025 capex of $12.7B exceeded operating cash flow of $9.8B.",
     "Net debt is $67.8B, or 5.0x EBITDA, and interest cover is 2.2x, so the capital programme depends on continued access to debt markets.",
-    "At {{pe}} earnings and {{evEbitda}} EV/EBITDA, Southern trades at a premium to Duke at 19.6x and 11.2x on a similar 5.7% return on invested capital."
+    "At 25.3x earnings and 13.2x EV/EBITDA, Southern trades at a premium to Duke at 19.6x and 11.2x on a similar 5.7% return on invested capital."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/92122/000009212226000006/so-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000092122&type=&dateb=&owner=include&count=40",
@@ -18,7 +18,7 @@ export const SO: StockStory = {
     "paragraphs": [
       "Southern's first quarter of 2026 reported $8.4B of revenue, a 24.0% operating margin and $1.20 of diluted EPS. The fourth quarter of FY2025, by contrast, produced $7.0B, a 13.1% margin and $0.38, which shows how much weather and seasonality matter to a Southeast utility. The trailing revenue base is $30.2B, 8.3% higher than a year earlier. The quarter matters because it shows the volume and weather sensitivity that sits underneath a regulated return.",
       "The business is 80.5% traditional electric operations and 17.1% gas distribution, with the rest in marketing and smaller investments. Nine million meters in a growing region produce a predictable volume of sales, and a growing population means new connections and new capital investment without having to win a customer from a competitor. The regulator, not the market, decides the return on that capital, which is why the rate case is more informative than the earnings release.",
-      "The valuation is a regulatory-spread argument. Southern is capitalised at {{marketCap}} at {{price}}, or {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA, against 20.5x and 12.5x for the utility peer group. Duke trades at 19.6x and 11.2x with 5.8% revenue growth and a 5.4% return on capital; Southern's return is 5.7%. The premium is for the Southeast territory and the visibility of the capital plan, not for a higher current return. That is a narrow margin for error if the next rate case is contested."
+      "The valuation is a regulatory-spread argument. Southern is capitalised at $109.9B at $94.40, or 25.3x trailing earnings and 13.2x EV/EBITDA, against 20.5x and 12.5x for the utility peer group. Duke trades at 19.6x and 11.2x with 5.8% revenue growth and a 5.4% return on capital; Southern's return is 5.7%. The premium is for the Southeast territory and the visibility of the capital plan, not for a higher current return. That is a narrow margin for error if the next rate case is contested."
     ],
     "quote": "Southern's free cash flow is negative because it is building faster than its assets depreciate, and the regulator decides whether that creates value."
   },
@@ -85,7 +85,7 @@ export const SO: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Southern is capitalised at {{marketCap}} at {{price}}, or {{pe}} trailing earnings and {{evEbitda}} EV/EBITDA. The utility peer medians are 20.5x and 12.5x, so the premium is about 4.5 turns on earnings and 0.6 on EBITDA. P/FCF and the free-cash-flow yield are not meaningful because free cash flow is negative; the {{fcfYield}} figure is a capex artefact. On the FY2027 estimate of $4.94 the multiple is about 18.8x.",
+      "Southern is capitalised at $109.9B at $94.40, or 25.3x trailing earnings and 13.2x EV/EBITDA. The utility peer medians are 20.5x and 12.5x, so the premium is about 4.5 turns on earnings and 0.6 on EBITDA. P/FCF and the free-cash-flow yield are not meaningful because free cash flow is negative; the -3.2% figure is a capex artefact. On the FY2027 estimate of $4.94 the multiple is about 18.8x.",
       "The premium to Duke is the comparison that needs justifying. Duke trades at 19.6x and 11.2x with 5.8% revenue growth and a 5.4% return on capital; Southern trades at 25.0x and 13.1x with 8.3% trailing growth and a 5.7% return. The difference is the Southeast territory and the visibility of the capital plan, which supports a premium but not an unlimited one.",
       "What would justify the multiple is a series of rate cases that allow the capital programme to earn its cost of capital, plus load growth that keeps utilisation high. What would break it is a disallowance, a construction overrun, or a rise in interest costs that compresses the spread before rates adjust. The 3.3% dividend is the part of the return that does not depend on those outcomes."
     ]
@@ -159,5 +159,97 @@ export const SO: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for The Southern is 3 companies in Utilities - Regulated Electric. For The Southern, median peer revenue growth was 8.2%, operating margin 27.7% and return on invested capital 5.4%. The Southern grew 8.3% and earned 24.2%, a -3.5% margin gap to that peer median.",
+      "The Southern's position depends on rate base and allowed returns and the cost advantage implied by fuel, operations and financing. For The Southern, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 19.9x trailing earnings and 13.9x EV/EBITDA; The Southern trades at 25.3x and 13.2x. For The Southern, the competitive test is whether rate base and allowed returns can keep the 24.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "SO grew 8.3% against a 8.2% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "SO earned 24.2% against a 27.7% median peer margin and 5.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For The Southern, the industry is rate cases, power demand and the cost of capital; the evidence is allowed return and cost recovery."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Traditional Electric Operating Companies & Southern Power is the growth engine",
+      "thesis": "Revenue compounded at 3.3% from the first to the latest fiscal year, with Traditional Electric Operating Companies & Southern Power at 80.5% of revenue. At Southern, negative free cash flow is the business model: The current-year consensus expects 5.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "SO revenue CAGR: 3.3%.",
+        "SO latest quarter growth: +8.0%.",
+        "Current-year consensus growth: 5.4%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "24.2% operating margin is the test",
+      "thesis": "The operating margin is 24.2% against a 27.7% peer median. Return on invested capital was 5.7% versus 5.4% for peers. For The Southern, the margin test is allowed return and cost recovery.",
+      "evidence": [
+        "SO operating margin: 24.2%.",
+        "SO ROIC: 5.7%.",
+        "SO peer median operating margin: 27.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-11.5% free-cash-flow margin funds the debate",
+      "thesis": "For The Southern, free cash flow was -$3.5B on $30.2B of revenue, a -11.5% margin. At 13.2x EV/EBITDA versus a five-year median of 13.1x, the market is paying for the current cash profile and capital programme and financing.",
+      "evidence": [
+        "SO free cash flow: -$3.5B.",
+        "SO net debt / EBITDA: 5.0x.",
+        "Five-year P/E median: 21.7x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +9.6% over the past year and +11.9% year to date, ending at $94.40. That is 71.0% of the 52-week range. At Southern, negative free cash flow is the business model: The largest peak-to-trough drawdown in the available year was -27.8%.",
+      "The price is 2.7% above its 50-day average and 25.8% above its 200-day average. For The Southern, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "SO 1Y +9.6%; YTD +11.9%; five-year cumulative +84.9%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $91.94; 200-day average $75.02."
+      },
+      {
+        "title": "Risk",
+        "detail": "SO maximum drawdown -27.8%; 52-week range $81.69 to $99.58; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is The Southern's growth engine durable?",
+      "answer": "Revenue compounded at 3.3% from the first to the latest fiscal year, and the latest quarter grew 8.0%. The current-year consensus looks for 5.4% revenue growth and $4.67 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Southern can keep growing rate base and allowed returns after the latest reported period."
+    },
+    {
+      "question": "Can the 24.2% operating margin hold?",
+      "answer": "The operating margin is -3.5% below the 27.7% peer median. Return on invested capital was 5.7%, against a 5.4% peer median. For The Southern, the margin test is allowed return and cost recovery, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 13.2x EV/EBITDA, versus a five-year median of 13.1x, the market is capitalising the current cash flow and a path to rate base and allowed returns. For The Southern, the FCF yield is -3.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

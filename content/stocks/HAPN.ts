@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const HAPN: StockStory = {
   "ticker": "HAPN",
-  "kicker": "Capital Markets · Banks - Regional",
-  "title": "Happen: The renamed LendingClub bank",
-  "dek": "Happen's revenue rose 10.0% to $1B, at a 25.8% operating margin. The key risk is credit and funding costs.",
-  "readingMinutes": 10,
+  "kicker": "Banks - Regional",
+  "title": "Happen: Credit quality — 10.0% growth at 25.8% margin",
+  "dek": "$1B of revenue, 10.0% growth, 25.8% operating margin. Happen is the renamed LendingClub bank, a digital lender where credit quality, funding costs and the loan marketplace determine earnings.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $1B, +10.0% year over year.",
-    "Profitability: 25.8% operating margin and 20.2% net margin.",
-    "Cash: reported free cash flow of -$2.9B is not comparable to the reported revenue line.",
-    "Valuation: 8.3x trailing earnings and no meaningful EV/EBITDA multiple."
+    "HAPN growth: revenue +10.0% to $1B, with a 5.3% multi-year CAGR.",
+    "HAPN profitability: operating margin 25.8%, 13.2% ROIC and 13.2% ROE.",
+    "HAPN cash: -$2.9B of free cash flow and $793.1M of net cash.",
+    "HAPN valuation: P/E 8.3x and EV/EBITDA not meaningful against 9.5x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1409970/000140997026000018/lc-20251231.htm",
   "irUrl": "https://www.happen.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Happen's growth engine durable?",
+      "answer": "Revenue compounded at 5.3% from the first to the latest fiscal year, and the latest quarter fell 1.2%. The current-year consensus looks for 4.1% revenue growth and $1.89 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Deposit growth and credit normalisation."
+    },
+    {
+      "question": "Can the 25.8% operating margin hold?",
+      "answer": "The operating margin is -127.2% below the 153.0% peer median. Return on invested capital was 13.2%, against a 5.1% peer median. For Happen, the margin test is net interest margin and credit costs, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Happen, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Happen is 5 companies in Banks - Regional. Median peer revenue growth was 19.6%, operating margin 153.0% and return on invested capital 5.1%. Happen grew 10.0% and earned 25.8%, a -127.2% margin gap to that peer median.",
+      "Digital bank and loan marketplace. For Happen, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 12.1x trailing earnings and 9.5x EV/EBITDA; Happen trades at 8.3x and not available. The competitive test is whether spreads, fees and credit costs can keep the 25.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "HAPN grew 10.0% against a 19.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "HAPN earned 25.8% against a 153.0% median peer margin and 5.1% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Digital bank and loan marketplace."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Lending Club Bank is the growth engine",
+      "thesis": "Revenue compounded at 5.3% from the first to the latest fiscal year, with Lending Club Bank at 98.2% of revenue. The current-year consensus expects 4.1% growth, a third-party estimate that assumes Deposit growth and credit normalisation.",
+      "evidence": [
+        "HAPN revenue CAGR: 5.3%.",
+        "HAPN latest quarter growth: -1.2%.",
+        "Current-year consensus growth: 4.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "25.8% operating margin is the test",
+      "thesis": "The operating margin is 25.8% against a 153.0% peer median. Return on invested capital was 13.2% versus 5.1% for peers. Digital bank and loan marketplace.",
+      "evidence": [
+        "HAPN operating margin: 25.8%.",
+        "HAPN ROIC: 13.2%.",
+        "HAPN peer median operating margin: 153.0%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-275.2% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was -$2.9B on $1B of revenue, a -275.2% margin. At not available EV/EBITDA versus a five-year median of 7.3x, the market is paying for the current cash profile and deposits, capital and book value.",
+      "evidence": [
+        "HAPN free cash flow: -$2.9B.",
+        "HAPN net debt / EBITDA: not available.",
+        "Five-year P/E median: 19.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -15.8% over the past year and -21.1% year to date, ending at $15.09. That is 23.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -87.0%.",
+      "The price is -12.2% below its 50-day average and 23.3% above its 200-day average. For Happen, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "HAPN 1Y -15.8%; YTD -21.1%; five-year cumulative -51.0%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $17.19; 200-day average $12.24."
+      },
+      {
+        "title": "Risk",
+        "detail": "HAPN maximum drawdown -87.0%; 52-week range $13.05 to $21.67; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Happen's revenue rose 10.0% to $1B, with a 13.2% return on equity. The latest quarter (Q3 FY26) fell 1.2%. The spread between asset yields and funding costs is the core variable.",
-      "Lending Club Bank is 98.2% of revenue and Lending Club Corporation is 3.8%. The upside is deposit growth and credit normalisation. What would break it is credit and funding costs.",
-      "At $15.09, the equity is worth $1.7B, or 8.3x trailing earnings and no meaningful EV/EBITDA multiple. The earnings multiple is 31.5% below the 12.1x peer median. The stock is 24% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "Happen is the renamed LendingClub bank, a digital lender where credit quality, funding costs and the loan marketplace determine earnings. Revenue was $1B, +10.0% year over year, at a 25.8% operating margin and $2.9B of cash burn. The latest quarter (Q3 FY26) fell 1.2%.",
+      "Lending Club Bank at 98.2% and Lending Club Corporation at 3.8%. The operating margin is 25.8% against a 153.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $15.09, the equity is worth $1.7B. 8.3x trailing earnings compare with peer medians of 12.1x and 9.5x. For Happen, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Happen is the renamed LendingClub bank, a digital lender where credit quality, funding costs and the loan marketplace determine earnings."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Happen, Inc. operates as a bank holding company that provides financial and lending services in the United States.",
-      "The operating margin is a spread measure rather than a product margin: it reflects the difference between asset yields and funding costs after expenses. The relevant drivers are the loan book, deposit costs and credit losses rather than product pricing.",
-      "Capital is regulatory rather than physical: CET1, deposit funding and book value matter more than capex. Return on equity was 13.2%, and the relevant comparison is with other regional banks."
+      "Happen, Inc. operates as a bank holding company that provides financial and lending services in the United States. The reported mix is Lending Club Bank at 98.2% and Lending Club Corporation at 3.8%. ",
+      "For Happen, the revenue engine is net interest income, fees and balance-sheet growth. At HAPN, funding costs, credit losses and compensation determine how much of each revenue dollar reaches the operating line. The operating margin was 25.8%. Lending Club Bank is the largest segment at 98.2% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Lending Club Bank at 98.2% and Lending Club Corporation at 3.8%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Lending Club Bank at 98.2% and Lending Club Corporation at 3.8%. The largest segment is 98.2% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "Net interest margin and credit costs are the bridge between revenue and profit; the reported operating margin is a spread measure."
+        "detail": "HAPN operating margin 25.8%; funding costs, credit losses and compensation are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Deposits and CET1 are the capital base; ROE 13.2%, ROIC 13.2%."
+        "detail": "HAPN capex was 13.4% of revenue; $793.1M of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Net interest income, fees and credit costs drive revenue and margin. The edge is digital bank and loan marketplace.",
-      "The bank earns a spread between asset yields and deposit costs. For a bank, deposits and regulatory capital matter more than a conventional net-debt figure. Return on equity was 13.2%; the key variables are net interest margin, credit costs and capital returns."
+      "The mix is Lending Club Bank at 98.2% and Lending Club Corporation at 3.8%. At HAPN, net interest income, fees and balance-sheet growth drive the top line while funding costs, credit losses and compensation decide how much reaches the operating line. Operating margin was 25.8%.",
+      "Digital bank and loan marketplace. Happen: Return on invested capital was 13.2%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Reported revenue growth is not a clean like-for-like measure for a bank because the revenue line moves with rates and balance-sheet mix. The latest quarter (Q3 FY26) fell 1.2% year over year. The current-year consensus looks for $1B of revenue and $1.89 of EPS.",
-      "The next leg depends on deposit growth and credit normalisation. For Happen, top-line growth only matters if it is priced above funding costs and credit losses."
+      "Revenue compounded at 5.3% from the first to the latest fiscal year for Happen. The latest quarter (Q3 FY26) fell 1.2%. The current-year consensus looks for 4.1% revenue growth and $1.89 of EPS.",
+      "Lending Club Bank is 98.2% of revenue and the largest source of incremental growth. Deposit growth and credit normalisation.",
+      "The next evidence is the reported revenue run rate of $1B against the 5.3% historical CAGR and the -15.8% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Net interest income",
-        "detail": "Loan and securities yields less funding costs are the core revenue line. Revenue growth is 10.0%."
+        "title": "Base",
+        "detail": "Revenue $1B and 10.0% TTM growth."
       },
       {
-        "title": "Fee income",
-        "detail": "Advisory, asset management and trading diversify the revenue base. Net interest margin and credit costs are the key variables; revenue growth is 10.0%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth -1.2%."
       },
       {
-        "title": "Capital returns",
-        "detail": "Buybacks and dividends can grow per-share value when capital is abundant. Return on equity is 13.2%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 4.1%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "For a bank, the operating margin is a spread measure and the reported history is not comparable across rate cycles. Return on equity was 13.2%, and diluted EPS was $1.79.",
-      "Return on equity was 13.2%. For a bank, return on invested capital is distorted by deposit funding; net interest margin, credit costs and capital ratios are the more useful comparisons."
+      "Revenue moved from $694.8M in FY2018 to $998.8M in FY2025. The operating margin expanded from -18.5% to 17.7%. The latest quarter (Q3 FY26) fell 1.2% and earned 29.2%.",
+      "Net margin was 20.2%, and diluted EPS was $1.79, +103.4% year over year. Happen: Stock-based compensation was 3.4% of revenue, part of the gap between operating and free cash flow. HAPN cash conversion was -92.4%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $1B and the latest quarter fell 1.2%; the operating margin of 25.8% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $1B and 10.0% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating 25.8%, net 20.2%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 13.2% and ROIC 13.2%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Reported free cash flow was -$2.9B, but it is not comparable to the reported revenue line in the current data. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
-      "For a bank, deposits and regulatory capital matter more than a conventional net-debt figure. Cash flow is shaped by balance-sheet movements, so the free-cash-flow margin is less comparable than it is for an industrial."
+      "Happen generated -$2.9B, a -275.2% margin. Capital expenditure was $140.3M, or 14.1% of revenue. Operating cash flow covered -2009.9% of net income, which is the first test of earnings quality.",
+      "Net debt is -$793.1M. Interest cover was 0.8x. ",
+      "The cash test is deposits, capital and book value: the -275.2% FCF margin and -$793.1M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "HAPN FCF -$2.9B and FCF margin -275.2%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "HAPN $793.1M of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "HAPN capex $140.3M; buybacks not available; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $15.09, the shares trade at 8.3x trailing earnings and no meaningful EV/EBITDA multiple, with a -165.4% free-cash-flow yield. The earnings yield is 12.1%. The earnings multiple is 31.5% below the 12.1x peer median.",
-      "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price. For a bank, price-to-book and P/E are more relevant than EV/EBITDA."
+      "The shares trade at 8.3x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 12.1x and 9.5x. The five-year P/E range is 2.3x to 47.2x, with a median of 19.5x. ",
+      "On the current-year consensus EPS of $1.89, the shares trade at 8.0x, which is a third-party estimate rather than a company forecast. For Happen, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -165.4% and the earnings yield is 12.1%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "HAPN P/E 8.3x; EV/EBITDA not meaningful; EV/Sales 0.9x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 19.5x; EV/EBITDA median 7.3x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield -165.4%; forward P/E 8.0x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "7 analysts in the third-party consensus carry a mean target of $23.21, 53.8% above the latest close. The range runs from $19.50 to $29.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $1B of revenue and $1.89 of EPS. EPS estimates are up 2.5% over 30 days and up 2.0% over 90 days. That implies a 0.5% decline from the trailing base."
+      "7 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $23.21, with a range of $19.50 to $29.00. That is the third-party view for Happen dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $1B of revenue and $1.89 of EPS, implying 4.1% revenue growth. The next fiscal year is $1.2B and $2.39. EPS estimates are +2.5% over 30 days and +2.0% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and -165.4% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "HAPN target range $19.50 to $29.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "HAPN 30-day EPS revision +2.5%; 90-day +2.0%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "7 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is deposit growth and credit normalisation versus credit and funding costs.",
+    "intro": "Happen's thesis is exposed to interest rates, credit conditions and capital-markets activity. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Credit and funding costs",
         "severity": "High",
-        "detail": "The main risk is credit and funding costs.",
-        "watch": "Provisions, charge-offs and non-performing loans."
+        "detail": "Credit and funding costs.",
+        "watch": "Deposit growth and credit normalisation."
       },
       {
-        "title": "Interest rates",
-        "severity": "High",
-        "detail": "Rate changes affect net interest income and deposit repricing.",
-        "watch": "Net interest income guidance and deposit betas."
-      },
-      {
-        "title": "Regulation",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Capital and liquidity rules influence returns and buybacks.",
-        "watch": "Stress tests and CET1 requirements."
+        "detail": "The 8.3x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the -165.4% FCF yield and the peer multiple spread for HAPN."
       },
       {
-        "title": "Capital markets cyclicality",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Advisory and trading revenue can fall quickly.",
-        "watch": "Investment banking fees and trading revenue."
+        "detail": "At HAPN, funding costs, credit losses and compensation can move faster than pricing; the current 25.8% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Competition",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$793.1M. For Happen, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Credit deterioration",
         "severity": "Medium",
-        "detail": "Deposit and loan pricing competition can compress spreads.",
-        "watch": "Loan and deposit growth relative to peers."
+        "detail": "For Happen, A rise in unemployment or commercial-real-estate stress can lift provisions and consume capital. The current revenue base is $1B.",
+        "watch": "HAPN: Non-performing loans, charge-offs and reserve coverage."
       }
     ],
     "watchlist": [
       {
-        "title": "Net interest income",
-        "detail": "The largest revenue line and the most rate-sensitive."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 5.3% historical CAGR and the current consensus."
       },
       {
-        "title": "Credit costs",
-        "detail": "Provisioning is the main swing factor in a downturn."
+        "title": "Margin evidence",
+        "detail": "Track the 25.8% operating margin and net interest margin and credit costs."
       },
       {
-        "title": "Capital returns",
-        "detail": "Buybacks depend on capital ratios and stress-test results."
+        "title": "Cash evidence",
+        "detail": "Track FCF of -$2.9B and net debt/EBITDA of not available."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 13.2% returns on equity. The weak link is cash generation.",
-      "What would change the view is the free-cash-flow margin rising above -272.2%, not a single quarter. The key exposure is credit and funding costs.",
-      "The scorecard averages 60/100, but the dispersion matters more: valuation is 98/100 and cash generation is 4/100."
+      "Happen combines 10.0% revenue growth, 25.8% operating margin and -$2.9B of free cash flow. For HAPN, the evidence supports a profitable business with no meaningful EV/EBITDA multiple; the debate is whether net interest margin and credit costs can hold through the next cycle.",
+      "The catalyst to watch is Deposit growth and credit normalisation. For Happen, the view would improve if the deposits, capital and book value test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much of net interest income is rate-sensitive?",
-      "Is credit provisioning normalising or deteriorating?",
-      "What does regulation do to buybacks?",
-      "How sustainable is the current return on equity?"
+      "HAPN: does 10.0% growth persist after the latest quarter?",
+      "What happens to the 25.8% margin if funding costs, credit losses and compensation rises?",
+      "HAPN: what does the not available EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

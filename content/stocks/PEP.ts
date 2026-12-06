@@ -128,7 +128,7 @@ export const PEP: StockStory = {
       {
         "title": "Currency and international instability",
         "severity": "Medium",
-        "detail": "A large share of revenue is earned outside the United States. Currency moves and local inflation change reported results without changing the underlying business.",
+        "detail": "PepsiCo sells two businesses at once, and they earn very different margins: A large share of revenue is earned outside the United States. Currency moves and local inflation change reported results without changing the underlying business.",
         "watch": "Organic growth versus reported growth and the currency impact disclosed."
       }
     ],
@@ -161,5 +161,97 @@ export const PEP: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for PepsiCo is 2 companies in Beverages - Non-Alcoholic. For PepsiCo, median peer revenue growth was 28.1%, operating margin 21.5% and return on invested capital 17.1%. PepsiCo grew 6.4% and earned 15.3%, a -6.2% margin gap to that peer median.",
+      "PepsiCo's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For PepsiCo, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 26.8x trailing earnings and 22.2x EV/EBITDA; PepsiCo trades at 17.8x and 12.5x. For PepsiCo, the competitive test is whether traffic, basket and price can keep the 15.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "PEP grew 6.4% against a 28.1% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "PEP earned 15.3% against a 21.5% median peer margin and 17.1% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For PepsiCo, the industry is consumer spending, channel shift and promotional intensity; the evidence is gross margin and markdown discipline."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Pepsi Co Beverages North America is the growth engine",
+      "thesis": "Revenue compounded at 5.5% from the first to the latest fiscal year, with Pepsi Co Beverages North America at 30.0% of revenue. PepsiCo sells two businesses at once, and they earn very different margins: The current-year consensus expects 5.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "PEP revenue CAGR: 5.5%.",
+        "PEP latest quarter growth: +5.6%.",
+        "Current-year consensus growth: 5.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "15.3% operating margin is the test",
+      "thesis": "The operating margin is 15.3% against a 21.5% peer median. Return on invested capital was 16.2% versus 17.1% for peers. For PepsiCo, the margin test is gross margin and markdown discipline.",
+      "evidence": [
+        "PEP operating margin: 15.3%.",
+        "PEP ROIC: 16.2%.",
+        "PEP peer median operating margin: 21.5%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "10.7% free-cash-flow margin funds the debate",
+      "thesis": "For PepsiCo, free cash flow was $10.5B on $98.2B of revenue, a 10.7% margin. At 12.5x EV/EBITDA versus a five-year median of 14.9x, the market is paying for the current cash profile and inventory and working capital.",
+      "evidence": [
+        "PEP free cash flow: $10.5B.",
+        "PEP net debt / EBITDA: 2.2x.",
+        "Five-year P/E median: 20.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -1.0% over the past year and +3.0% year to date, ending at $142.19. That is 39.0% of the 52-week range. PepsiCo sells two businesses at once, and they earn very different margins: The largest peak-to-trough drawdown in the available year was -35.4%.",
+      "The price is -1.1% below its 50-day average and -9.6% below its 200-day average. For PepsiCo, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "PEP 1Y -1.0%; YTD +3.0%; five-year cumulative +4.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $143.81; 200-day average $157.22."
+      },
+      {
+        "title": "Risk",
+        "detail": "PEP maximum drawdown -35.4%; 52-week range $123.47 to $171.48; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is PepsiCo's growth engine durable?",
+      "answer": "Revenue compounded at 5.5% from the first to the latest fiscal year, and the latest quarter grew 5.6%. The current-year consensus looks for 5.8% revenue growth and $8.40 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether PepsiCo can keep growing traffic, basket and price after the latest reported period."
+    },
+    {
+      "question": "Can the 15.3% operating margin hold?",
+      "answer": "The operating margin is -6.2% below the 21.5% peer median. Return on invested capital was 16.2%, against a 17.1% peer median. For PepsiCo, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 12.5x EV/EBITDA, versus a five-year median of 14.9x, the market is capitalising the current cash flow and a path to traffic, basket and price. For PepsiCo, the FCF yield is 5.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

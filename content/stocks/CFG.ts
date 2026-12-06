@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const CFG: StockStory = {
   "ticker": "CFG",
-  "kicker": "Banks & Insurance · Banks - Regional",
-  "title": "Citizens Financial Group: A regional bank",
-  "dek": "Citizens Financial Group's revenue rose 10.1% to $1.8B. The key risk is credit and net interest margin.",
-  "readingMinutes": 10,
+  "kicker": "Banks - Regional",
+  "title": "Citizens Financial Group: Net interest margin",
+  "dek": "$1.8B of revenue, 10.1% growth, 163.9% operating margin. Citizens is a regional bank, so net interest margin, credit costs and capital returns drive earnings.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $1.8B, +10.1% year over year.",
-    "Profitability: operating margin not meaningful; net margin not meaningful.",
-    "Cash: free cash flow is not meaningful at this stage.",
-    "Valuation: 11.5x trailing earnings and 9.3x EV/EBITDA."
+    "CFG growth: revenue +10.1% to $1.8B, with a -17.2% multi-year CAGR.",
+    "CFG profitability: operating margin 163.9%, 5.3% ROIC and 9.0% ROE.",
+    "CFG cash: free cash flow not available and $4.9B of net debt.",
+    "CFG valuation: P/E 11.5x and EV/EBITDA 9.3x against 9.6x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/759944/000075994426000028/cfg-20251231.htm",
   "irUrl": "https://www.citizensbank.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Citizens Financial Group's growth engine durable?",
+      "answer": "Revenue compounded at -17.2% from the first to the latest fiscal year, and the latest quarter grew 2.2%. The current-year consensus looks for 11.1% revenue growth and $5.30 of EPS, which is a third-party estimate rather than company guidance. Citizens Financial Group: The catalyst to watch is Deposit growth and capital returns."
+    },
+    {
+      "question": "Can the 163.9% operating margin hold?",
+      "answer": "The operating margin is 79.6% above the 84.3% peer median. Return on invested capital was 5.3%, against a 5.6% peer median. For Citizens Financial Group, the margin test is net interest margin and credit costs, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 9.3x EV/EBITDA, versus a five-year median of 6.9x, the market is capitalising the current cash flow and a path to spreads, fees and credit costs. For Citizens Financial Group, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Citizens Financial Group is 5 companies in Banks - Regional. Median peer revenue growth was 19.6%, operating margin 84.3% and return on invested capital 5.6%. Citizens Financial Group grew 10.1% and earned 163.9%, a 79.6% margin gap to that peer median.",
+      "Regional banking relationships. For Citizens Financial Group, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 12.1x trailing earnings and 9.6x EV/EBITDA; Citizens Financial Group trades at 11.5x and 9.3x. The competitive test is whether spreads, fees and credit costs can keep the 163.9% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CFG grew 10.1% against a 19.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CFG earned 163.9% against a 84.3% median peer margin and 5.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Regional banking relationships."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Consumer Banking is the growth engine",
+      "thesis": "Revenue compounded at -17.2% from the first to the latest fiscal year, with Consumer Banking at 58.4% of revenue. The current-year consensus expects 11.1% growth, a third-party estimate that assumes Deposit growth and capital returns.",
+      "evidence": [
+        "CFG revenue CAGR: -17.2%.",
+        "CFG latest quarter growth: +2.2%.",
+        "Current-year consensus growth: 11.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "163.9% operating margin is the test",
+      "thesis": "The operating margin is 163.9% against a 84.3% peer median. Return on invested capital was 5.3% versus 5.6% for peers. Regional banking relationships.",
+      "evidence": [
+        "CFG operating margin: 163.9%.",
+        "CFG ROIC: 5.3%.",
+        "CFG peer median operating margin: 84.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "Citizens Financial Group: Book value and returns are the valuation anchors",
+      "thesis": "Citizens Financial Group: Free cash flow was not available on $1.8B of revenue, a not meaningful margin. At 9.3x EV/EBITDA versus a five-year median of 6.9x, the market is paying for the current cash profile and deposits, capital and book value.",
+      "evidence": [
+        "CFG free cash flow: not available.",
+        "CFG net debt / EBITDA: 1.5x.",
+        "Five-year P/E median: 8.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +17.1% over the past year and +7.6% year to date, ending at $62.09. That is 38.6% of the 52-week range. Citizens Financial Group: The largest peak-to-trough drawdown in the available year was -58.4%.",
+      "The price is -3.5% below its 50-day average and 39.0% above its 200-day average. For Citizens Financial Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CFG 1Y +17.1%; YTD +7.6%; five-year cumulative +63.8%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $64.32; 200-day average $44.68."
+      },
+      {
+        "title": "Risk",
+        "detail": "CFG maximum drawdown -58.4%; 52-week range $53.78 to $75.33; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Citizens Financial Group's revenue rose 10.1% to $1.8B, with a 9.0% return on equity. The latest quarter (Q3 FY26) grew 2.2%. The multiple and the capital return are the two numbers that matter from here.",
-      "Consumer Banking is 58.4% of revenue and Commercial Banking is 41.6%. The catalyst is deposit growth and capital returns. The exposure is credit and net interest margin.",
-      "At $62.09, the equity is worth $26B, or 11.5x trailing earnings and 9.3x EV/EBITDA. The earnings multiple is 4.8% below the 12.1x peer median. The stock is 39% of the way up its 52-week range. What matters is whether the current economics can support the multiple through a cycle."
+      "Citizens is a regional bank, so net interest margin, credit costs and capital returns drive earnings. Revenue was $1.8B, +10.1% year over year, at a 163.9% operating margin. The latest quarter (Q3 FY26) grew 2.2%.",
+      "Consumer Banking at 58.4% and Commercial Banking at 41.6%. The operating margin is 163.9% against a 84.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $62.09, the equity is worth $26B. 11.5x trailing earnings and 9.3x EV/EBITDA compare with peer medians of 12.1x and 9.6x. The 9.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Citizens is a regional bank, so net interest margin, credit costs and capital returns drive earnings."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Citizens Financial Group, Inc. operates as the bank holding company that provides retail and commercial banking products and services to individuals, small businesses, middle-market companies, large corporations, and institutions in the United States.",
-      "The operating margin is not meaningful on the current data. Funding costs and credit losses remain the main cost line, so the margin trend is the number to watch.",
-      "Capital is regulatory rather than physical: CET1, deposit funding and book value matter more than capex. Return on equity was 9.0%, and the relevant comparison is with other regional banks."
+      "Citizens Financial Group, Inc. operates as the bank holding company that provides retail and commercial banking products and services to individuals, small businesses, middle-market companies, large corporations, and institutions in the United States. The reported mix is Consumer Banking at 58.4% and Commercial Banking at 41.6%. ",
+      "For Citizens Financial Group, the revenue engine is net interest income, fees and balance-sheet growth. At CFG, funding costs, credit losses and compensation determine how much of each revenue dollar reaches the operating line. The operating margin was 163.9%. Consumer Banking is the largest segment at 58.4% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Consumer Banking at 58.4% and Commercial Banking at 41.6%. The largest segment sets the consolidated margin; the second is the next swing factor."
+        "detail": "Consumer Banking at 58.4% and Commercial Banking at 41.6%. Citizens Financial Group: The largest segment is 58.4% of the base."
       },
       {
         "title": "Margin engine",
-        "detail": "The operating margin is not meaningful on the current data. Funding costs and credit losses are the cost line to watch."
+        "detail": "CFG operating margin 163.9%; funding costs, credit losses and compensation are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Deposits and CET1 are the capital base; ROE 9.0%, ROIC 5.3%."
+        "detail": "CFG capex was not available of revenue; $4.9B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Net interest income, fees and credit costs drive revenue and margin. The edge is regional banking relationships.",
-      "The bank earns a spread between asset yields and deposit costs. For a bank, deposits and regulatory capital matter more than a conventional net-debt figure. Return on equity was 9.0%; the key variables are net interest margin, credit costs and capital returns."
+      "The mix is Consumer Banking at 58.4% and Commercial Banking at 41.6%. At CFG, net interest income, fees and balance-sheet growth drive the top line while funding costs, credit losses and compensation decide how much reaches the operating line. Operating margin was 163.9%.",
+      "Regional banking relationships. Citizens Financial Group: Return on invested capital was 5.3%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Reported revenue growth is not a clean like-for-like measure for a bank because the revenue line moves with rates and balance-sheet mix. The latest quarter (Q3 FY26) grew 2.2% year over year. The current-year consensus looks for 11.1% revenue growth, with EPS of 5.30 in the reporting currency.",
-      "The next leg depends on deposit growth and capital returns. For Citizens Financial Group, top-line growth only matters if it is priced above funding costs and credit losses."
+      "Revenue compounded at -17.2% from the first to the latest fiscal year for Citizens Financial Group. The latest quarter (Q3 FY26) grew 2.2%. The current-year consensus looks for 11.1% revenue growth and $5.30 of EPS.",
+      "Consumer Banking is 58.4% of revenue and the largest source of incremental growth. Deposit growth and capital returns.",
+      "The next evidence is the reported revenue run rate of $1.8B against the -17.2% historical CAGR and the +17.1% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Net interest income",
-        "detail": "Loan and securities yields less funding costs are the core revenue line. Revenue growth is 10.1%."
+        "title": "Base",
+        "detail": "Revenue $1.8B and 10.1% TTM growth."
       },
       {
-        "title": "Fee income",
-        "detail": "Advisory, asset management and trading diversify the revenue base. Net interest margin and credit costs are the key variables; revenue growth is 10.1%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +2.2%."
       },
       {
-        "title": "Capital returns",
-        "detail": "Buybacks and dividends can grow per-share value when capital is abundant. Return on equity is 9.0%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 11.1%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "For a bank, the operating margin is a spread measure and the reported history is not comparable across rate cycles. Return on equity was 9.0%, and diluted EPS was $4.96.",
-      "Return on equity was 9.0%. For a bank, return on invested capital is distorted by deposit funding; net interest margin, credit costs and capital ratios are the more useful comparisons."
+      "Revenue moved from $6.1B in FY2018 to $1.6B in FY2025. The operating margin expanded from 35.6% to 142.4%. The latest quarter (Q3 FY26) grew 2.2% and earned 174.0%.",
+      "Net margin was 128.8%, and diluted EPS was $4.96, +38.9% year over year. Stock-based compensation was 7.3% of revenue, part of the gap between operating and free cash flow. ",
+      "The reported revenue base is $1.8B and the latest quarter grew 2.2%; the operating margin of 163.9% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $1.8B and 10.1% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating 163.9%, net 128.8%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 9.0% and ROIC 5.3%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Free cash flow after capex is not meaningful for a bank; operating cash flow and balance-sheet movements are the better indicators. The cash profile is better judged through the balance sheet than the free-cash-flow margin.",
-      "For a bank, deposits and regulatory capital matter more than a conventional net-debt figure. Cash flow is shaped by balance-sheet movements, so the free-cash-flow margin is less comparable than it is for an industrial."
+      "Citizens Financial Group generated no disclosed free cash flow. Citizens Financial Group: Capital expenditure was not disclosed in the current extract, or 0.0% of revenue. Operating cash flow covered 120.8% of net income, which is the first test of earnings quality.",
+      "Net debt is $4.9B, or 1.5x EBITDA. Interest cover was 0.5x. Citizens Financial Group bought back 2.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is deposits, capital and book value: the not available FCF margin and $4.9B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "CFG FCF not available and FCF margin not meaningful."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "CFG $4.9B of net debt; net debt/EBITDA 1.5x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "CFG capex not available; buybacks $600M; dividends $755M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $62.09, the shares trade at 11.5x trailing earnings and 9.3x EV/EBITDA. The earnings yield is 8.7%. The earnings multiple is 4.8% below the 12.1x peer median.",
-      "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is in line with the peer median, so the debate is company-specific. For a bank, price-to-book and P/E are more relevant than EV/EBITDA."
+      "The shares trade at 11.5x trailing earnings and 9.3x EV/EBITDA, versus peer medians of 12.1x and 9.6x. The five-year P/E range is 4.3x to 17.2x, with a median of 8.3x. On EV/EBITDA the stock is 3.1% below the peer median.",
+      "On the current-year consensus EPS of $5.30, the shares trade at 11.7x, which is a third-party estimate rather than a company forecast. 9.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Citizens Financial Group: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "CFG P/E 11.5x; EV/EBITDA 9.3x; EV/Sales 17.5x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 8.3x; EV/EBITDA median 6.9x."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield not meaningful; forward P/E 11.7x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the third-party consensus carry a mean target of $76.50, 23.2% above the latest close. The range runs from $65.00 to $87.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for 11.1% revenue growth, with EPS of 5.30 in the reporting currency. EPS estimates are little changed over 30 days and little changed over 90 days."
+      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $76.50, with a range of $65.00 to $87.00. That is the third-party view for Citizens Financial Group dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $9.2B of revenue and $5.30 of EPS, implying 11.1% revenue growth. The next fiscal year is $10B and $6.50. Citizens Financial Group: EPS estimates are -0.0% over 30 days and -0.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 9.3x EV/EBITDA and not available FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "CFG target range $65.00 to $87.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "CFG 30-day EPS revision -0.0%; 90-day -0.1%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "19 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is deposit growth and capital returns versus credit and net interest margin.",
+    "intro": "Citizens Financial Group's thesis is exposed to interest rates, credit conditions and capital-markets activity. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Credit and net interest margin",
         "severity": "High",
-        "detail": "The main risk is credit and net interest margin.",
-        "watch": "Provisions, charge-offs and non-performing loans."
+        "detail": "Credit and net interest margin.",
+        "watch": "Deposit growth and capital returns."
       },
       {
-        "title": "Interest rates",
-        "severity": "High",
-        "detail": "Rate changes affect net interest income and deposit repricing.",
-        "watch": "Net interest income guidance and deposit betas."
-      },
-      {
-        "title": "Regulation",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Capital and liquidity rules influence returns and buybacks.",
-        "watch": "Stress tests and CET1 requirements."
+        "detail": "The 11.5x trailing earnings and 9.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for CFG."
       },
       {
-        "title": "Capital markets cyclicality",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Advisory and trading revenue can fall quickly.",
-        "watch": "Investment banking fees and trading revenue."
+        "detail": "At CFG, funding costs, credit losses and compensation can move faster than pricing; the current 163.9% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Competition",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $4.9B, or 1.5x EBITDA. For Citizens Financial Group, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Credit deterioration",
         "severity": "Medium",
-        "detail": "Deposit and loan pricing competition can compress spreads.",
-        "watch": "Loan and deposit growth relative to peers."
+        "detail": "For Citizens Financial Group, A rise in unemployment or commercial-real-estate stress can lift provisions and consume capital. The current revenue base is $1.8B.",
+        "watch": "CFG: Non-performing loans, charge-offs and reserve coverage."
       }
     ],
     "watchlist": [
       {
-        "title": "Net interest income",
-        "detail": "The largest revenue line and the most rate-sensitive."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the -17.2% historical CAGR and the current consensus."
       },
       {
-        "title": "Credit costs",
-        "detail": "Provisioning is the main swing factor in a downturn."
+        "title": "Margin evidence",
+        "detail": "Track the 163.9% operating margin and net interest margin and credit costs."
       },
       {
-        "title": "Capital returns",
-        "detail": "Buybacks depend on capital ratios and stress-test results."
+        "title": "Cash evidence",
+        "detail": "Track FCF of not available and net debt/EBITDA of 1.5x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 9.0% returns on equity. The weak link is cash generation.",
-      "What would change the view is return on invested capital rising above 7.3%, not a single quarter. The key exposure is credit and net interest margin.",
-      "The composite of 51/100 blends a strong valuation reading with a weak cash generation one; the gap is the story."
+      "Citizens Financial Group combines 10.1% revenue growth, 163.9% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 9.3x EV/EBITDA multiple; the debate is whether net interest margin and credit costs can hold through the next cycle.",
+      "Citizens Financial Group: The catalyst to watch is Deposit growth and capital returns. (2) For Citizens Financial Group, the view would improve if the deposits, capital and book value test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much of net interest income is rate-sensitive?",
-      "Is credit provisioning normalising or deteriorating?",
-      "What does regulation do to buybacks?",
-      "How sustainable is the current return on equity?"
+      "CFG: does 10.1% growth persist after the latest quarter?",
+      "What happens to the 163.9% margin if funding costs, credit losses and compensation rises?",
+      "CFG: what does the 9.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

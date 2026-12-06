@@ -161,5 +161,97 @@ export const APH: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Amphenol is 5 companies in Electronic Components. For Amphenol, median peer revenue growth was 20.6%, operating margin 8.3% and return on invested capital 16.4%. Amphenol grew 57.6% and earned 27.7%, a 19.5% margin gap to that peer median.",
+      "Amphenol's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Amphenol, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 24.3x trailing earnings and 14.6x EV/EBITDA; Amphenol trades at 33.0x and 19.6x. For Amphenol, the competitive test is whether design wins and content per system can keep the 27.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "APH grew 57.6% against a 20.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "APH earned 27.7% against a 8.3% median peer margin and 16.4% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Amphenol, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Communications Solutions is the growth engine",
+      "thesis": "Revenue compounded at 15.9% from the first to the latest fiscal year, with Communications Solutions at 52.7% of revenue. The current-year consensus expects 60.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "APH revenue CAGR: 15.9%.",
+        "APH latest quarter growth: +65.1%.",
+        "Current-year consensus growth: 60.9%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "27.7% operating margin is the test",
+      "thesis": "The operating margin is 27.7% against a 8.3% peer median. Return on invested capital was 18.8% versus 16.4% for peers. For Amphenol, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "APH operating margin: 27.7%.",
+        "APH ROIC: 18.8%.",
+        "APH peer median operating margin: 8.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "15.5% free-cash-flow margin funds the debate",
+      "thesis": "For Amphenol, free cash flow was $5.1B on $33B of revenue, a 15.5% margin. At 19.6x EV/EBITDA versus a five-year median of 27.3x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "APH free cash flow: $5.1B.",
+        "APH net debt / EBITDA: 1.1x.",
+        "Five-year P/E median: 42.0x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +14.7% over the past year and +14.1% year to date, ending at $79.28. That is 65.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -31.3%.",
+      "The price is 19.5% above its 50-day average and 143.3% above its 200-day average. For Amphenol, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "APH 1Y +14.7%; YTD +14.1%; five-year cumulative +314.6%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $66.32; 200-day average $32.59."
+      },
+      {
+        "title": "Risk",
+        "detail": "APH maximum drawdown -31.3%; 52-week range $59.01 to $89.93; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Amphenol's growth engine durable?",
+      "answer": "Revenue compounded at 15.9% from the first to the latest fiscal year, and the latest quarter grew 65.1%. The current-year consensus looks for 60.9% revenue growth and $2.84 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Amphenol can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 27.7% operating margin hold?",
+      "answer": "The operating margin is 19.5% above the 8.3% peer median. Return on invested capital was 18.8%, against a 16.4% peer median. For Amphenol, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 19.6x EV/EBITDA, versus a five-year median of 27.3x, the market is capitalising the current cash flow and a path to design wins and content per system. For Amphenol, the FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

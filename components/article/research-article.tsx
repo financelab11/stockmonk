@@ -11,6 +11,7 @@ import {
 import { MobileToc, Toc } from "@/components/article/toc";
 import { ShareButtons } from "@/components/article/share-buttons";
 import { SectionHeading } from "@/components/article/section-heading";
+import { FactorEvidencePanel } from "@/components/article/factor-evidence";
 
 import { RangeBar } from "@/components/article/range-bar";
 import { SegmentBars } from "@/components/article/segment-bars";
@@ -25,7 +26,6 @@ import {
   LazyMixDonut,
   LazyPeerBarChart,
   LazyPriceChart,
-  LazyScorecardChart,
   LazySurpriseChart,
   LazyValuationChart,
 } from "@/components/charts/lazy-charts";
@@ -47,7 +47,6 @@ import {
   buildDrawdown,
   buildPeerRows,
   buildSurprisePoints,
-  estimateRows,
   latestQuarter,
   peerMedian,
   quarterLabel,
@@ -56,7 +55,6 @@ import {
 import {
   annualCashSeries,
   annualMarginSeries,
-  computeCagr,
   quarterlyRevenueSeries,
   valuationSeries,
 } from "@/lib/analytics";
@@ -113,7 +111,7 @@ export function ResearchArticle({
   story: StockStory;
   related: ResearchBundle[];
 }) {
-  const { data, consensus, segments, prices, factors } = bundle;
+  const { data, consensus, segments, prices } = bundle;
   const segmentSlices = segments?.segments ?? [];
   const currency = data.currency ?? "USD";
   // Price and market cap are quoted in the local trading currency, which can
@@ -128,14 +126,12 @@ export function ResearchArticle({
   const quoteCompact = (value: number | null | undefined): string =>
     formatCompactCurrency(value, quoteCurrency);
   const latest = latestQuarter(data);
-  const cagr = computeCagr(data.annual);
   const quarterSeries = quarterlyRevenueSeries(data, 10);
   const marginSeries = annualMarginSeries(data, 7);
   const cashSeries = annualCashSeries(data, 7);
   const multipleSeries = valuationSeries(data, 60);
   const draws = buildDrawdown(prices);
   const surprise = buildSurprisePoints(consensus);
-  const estimates = estimateRows(consensus);
   const { rows: peerRows, basis } = buildPeerRows(bundle);
   const peerRevenueGrowth = peerMedian(peerRows, "revenueGrowth");
   const peerEv = peerMedian(peerRows, "evEbitda");
@@ -242,10 +238,10 @@ export function ResearchArticle({
               />
               <div className="min-w-0">
                 <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
-                  <h1 className="text-[32px] font-semibold leading-[1.08] tracking-[-0.03em] text-ink sm:text-[36px]">
+                  <h1 className="text-[34px] font-semibold leading-[1.06] tracking-[-0.035em] text-ink sm:text-[40px]">
                     {data.name}
                   </h1>
-                  <span className="text-[13.5px] font-semibold text-muted">
+                  <span className="text-[14px] font-semibold text-muted">
                     {data.ticker}
                   </span>
                 </div>
@@ -313,10 +309,13 @@ export function ResearchArticle({
           </div>
 
           <div className="mt-4 max-w-4xl border-t border-line pt-3">
-            <h2 className="text-[20px] font-semibold leading-[1.25] tracking-[-0.02em] text-ink sm:text-[23px]">
+            <p className="text-[12.5px] font-semibold text-faint">
+              Company research
+            </p>
+            <h2 className="mt-1.5 text-[24px] font-semibold leading-[1.2] tracking-[-0.03em] text-ink sm:text-[30px]">
               {story.title}
             </h2>
-            <p className="mt-1.5 max-w-3xl text-[13.5px] leading-relaxed text-muted">
+            <p className="mt-2 max-w-3xl text-[14.5px] leading-relaxed text-muted">
               {story.dek}
             </p>
             <div className="mt-2.5 hidden flex-wrap items-center gap-1.5 sm:flex">
@@ -454,7 +453,7 @@ export function ResearchArticle({
               <SectionHeading
                 number="01"
                 id="big-picture"
-                title="Investment snapshot"
+                title="Executive summary"
                 subtitle={`${data.name} (${data.ticker}) · ${data.sector}`}
               />
               <Paragraphs paragraphs={story.bigPicture.paragraphs} />
@@ -465,6 +464,30 @@ export function ResearchArticle({
                   </p>
                 </blockquote>
               )}
+              {story.executiveQuestions &&
+                story.executiveQuestions.length > 0 && (
+                  <div className="mt-5 border border-line">
+                    <p className="border-b border-line bg-paper-deep px-4 py-2.5 text-[12.5px] font-semibold text-ink">
+                      Three questions that frame the report
+                    </p>
+                    {story.executiveQuestions.map((item, index) => (
+                      <div
+                        key={item.question}
+                        className="grid gap-2 border-b border-line px-4 py-3.5 last:border-b-0 sm:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] sm:gap-5"
+                      >
+                        <p className="text-[14px] font-semibold leading-snug text-ink">
+                          <span className="tabular mr-2 text-[12.5px] text-faint">
+                            0{index + 1}
+                          </span>
+                          {item.question}
+                        </p>
+                        <p className="text-[14px] leading-relaxed text-muted">
+                          {item.answer}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                )}
               {keyStrengths.length > 0 && keyConcerns.length > 0 && (
                 <div className="mt-4 grid gap-3 sm:grid-cols-2">
                   <div className="rounded-lg border border-emerald-200 bg-emerald-50/60 p-3.5">
@@ -507,35 +530,6 @@ export function ResearchArticle({
                   trading on {formatDate(archived.lastTraded)}. The last
                   available close was{" "}
                   {formatCurrency(archived.lastClose, 2, quoteCurrency)}.
-                </div>
-              )}
-              {archived ? (
-                <div className="mt-4 rounded-lg border border-line bg-surface p-4">
-                  <p className="mb-2 text-[12.5px] font-bold text-muted">
-                    Final transaction
-                  </p>
-                  <p className="text-[15px] leading-relaxed text-ink">
-                    {archived.acquirer} completed the transaction on{" "}
-                    {formatDate(archived.lastTraded)}. Consideration:{" "}
-                    {archived.consideration}.
-                  </p>
-                </div>
-              ) : (
-                <div className="mt-4 rounded-lg border border-line bg-surface p-4">
-                  <p className="mb-2 text-[12.5px] font-bold text-muted">
-                    52-week position
-                  </p>
-                  <RangeBar
-                    low={data.latestPrice.low52}
-                    high={data.latestPrice.high52}
-                    current={data.latestPrice.close}
-                    position={bundle.rangePosition}
-                    currency={quoteCurrency}
-                  />
-                  <p className="mt-2 text-[13px] leading-relaxed text-muted">
-                    Trades at {Math.round(cyclePosition * 100)}% of the 52-week
-                    range. This is a price observation, not a recommendation.
-                  </p>
                 </div>
               )}
             </section>
@@ -682,27 +676,14 @@ export function ResearchArticle({
                 </p>
               </div>
               <Paragraphs paragraphs={story.howItMakesMoney.paragraphs} />
-              {segments && (
-                <div className="mt-5 grid gap-3 md:grid-cols-2">
-                  <div className="rounded-lg border border-line bg-surface p-4">
-                    <SegmentBars
-                      slices={segments.segments}
-                      label={`${segments.segmentLabel} · revenue`}
-                      total={segments.segments.reduce(
-                        (sum, slice) => sum + slice.revenue,
-                        0,
-                      )}
-                      currency={currency}
-                    />
-                  </div>
-                  {segments.geography.length > 0 && (
-                    <LazyMixDonut
-                      data={segments.geography}
-                      title={segments.geographyLabel ?? "Geography"}
-                      description="Revenue by billing location from the latest annual report."
-                      currency={currency}
-                    />
-                  )}
+              {segments && segments.geography.length > 0 && (
+                <div className="mt-5">
+                  <LazyMixDonut
+                    data={segments.geography}
+                    title={segments.geographyLabel ?? "Geography"}
+                    description="Revenue by billing location from the latest annual report."
+                    currency={currency}
+                  />
                 </div>
               )}
               <div className="mt-4 rounded-lg border border-line bg-surface p-4">
@@ -744,23 +725,39 @@ export function ResearchArticle({
                 title="Industry and competitive positioning"
                 subtitle={basis}
               />
-              <div className="prose-editorial">
-                <p>
-                  The comparison set is {peerCount}{" "}
-                  {peerCount === 1 ? "company" : "companies"} ({basis}). The
-                  median peer grew revenue {formatPercent(peerRevenueGrowth)},
-                  earned an operating margin of{" "}
-                  {formatPercent(peerOperatingMargin)} and a return on invested
-                  capital of {formatPercent(peerRoic)}, and traded at{" "}
-                  {formatMultiple(peerPe)} trailing earnings and{" "}
-                  {formatMultiple(peerEv)} EV/EBITDA. {data.name} trades at{" "}
-                  {formatMultiple(data.metrics.pe)} trailing earnings and{" "}
-                  {formatMultiple(data.metrics.evEbitda)} EV/EBITDA, with{" "}
-                  {formatPercent(data.metrics.revenueGrowthTtm)} revenue growth,{" "}
-                  {formatPercent(data.metrics.operatingMargin)} operating margin
-                  and {formatPercent(data.metrics.roic)} ROIC.
-                </p>
-              </div>
+              <Paragraphs
+                paragraphs={
+                  story.industry?.paragraphs ?? [
+                    `The comparison set is ${peerCount} ${
+                      peerCount === 1 ? "company" : "companies"
+                    } (${basis}). The median peer grew revenue ${formatPercent(
+                      peerRevenueGrowth,
+                    )}, earned an operating margin of ${formatPercent(
+                      peerOperatingMargin,
+                    )} and a return on invested capital of ${formatPercent(
+                      peerRoic,
+                    )}, and traded at ${formatMultiple(
+                      peerPe,
+                    )} trailing earnings and ${formatMultiple(
+                      peerEv,
+                    )} EV/EBITDA.`,
+                  ]
+                }
+              />
+              {story.industry?.bullets && (
+                <div className="mt-4 grid gap-2.5 sm:grid-cols-3">
+                  {story.industry.bullets.map((bullet) => (
+                    <div key={bullet.title} className="card-flat p-3">
+                      <p className="text-[13px] font-semibold text-ink">
+                        {bullet.title}
+                      </p>
+                      <p className="mt-1 text-[13px] leading-relaxed text-muted">
+                        {bullet.detail}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              )}
               {peerCount > 0 && (
                 <div className="mt-4">
                   <PeerTable rows={peerRows} currency={currency} />
@@ -769,75 +766,66 @@ export function ResearchArticle({
             </section>
 
             <section
-              id="growth-drivers"
+              id="thesis"
               className="scroll-mt-28 border-b border-line py-9"
             >
               <SectionHeading
                 number="04"
-                id="growth-drivers"
-                title="Growth drivers and future runway"
-                subtitle={`${formatPercent(cagr)} compound annual revenue growth from the first to the latest fiscal year`}
+                id="thesis"
+                title="Three thesis pillars"
+                subtitle="The structural case, the evidence behind it and the score input that tests it"
               />
-              <Paragraphs paragraphs={story.growth.paragraphs} />
-              {story.growth.bullets && (
-                <div className="mt-4 grid gap-2.5 sm:grid-cols-3">
-                  {story.growth.bullets.map((bullet) => (
-                    <div key={bullet.title} className="card-flat p-3">
-                      <p className="text-[13.5px] font-semibold text-ink">
-                        {bullet.title}
+              <div className="grid border border-line bg-surface lg:grid-cols-3">
+                {(story.pillars ?? []).map((pillar, index) => {
+                  const factor = v2Score?.scores[pillar.scoreKey] ?? null;
+                  return (
+                    <article
+                      key={pillar.title}
+                      className={`p-4 sm:p-5 ${index > 0 ? "border-t border-line lg:border-l lg:border-t-0" : ""}`}
+                    >
+                      <div className="flex items-baseline justify-between gap-3">
+                        <span className="tabular text-[12.5px] text-faint">
+                          0{index + 1}
+                        </span>
+                        <a
+                          href={`/stocks/${data.ticker}/scores`}
+                          className="inline-flex items-baseline gap-1.5 text-[12.5px] font-semibold text-muted hover:text-ink"
+                        >
+                          {factor?.label ?? pillar.scoreKey}
+                          <span className="tabular text-[15px] text-ink">
+                            {factor?.score == null
+                              ? "N/A"
+                              : Math.round(factor.score)}
+                          </span>
+                        </a>
+                      </div>
+                      <h3 className="mt-3 text-[18px] font-semibold leading-[1.25] tracking-[-0.015em] text-ink">
+                        {pillar.title}
+                      </h3>
+                      <p className="mt-2 text-[14px] leading-relaxed text-muted">
+                        {pillar.thesis}
                       </p>
-                      <p className="mt-1 text-[13.5px] leading-relaxed text-muted">
-                        {bullet.detail}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              )}
-              {quarters.length > 0 ? (
-                <div className="mt-5">
-                  <LazyGrowthChart
-                    points={quarterSeries}
-                    title="Quarterly revenue and year-over-year growth"
-                    description="Discrete quarterly revenue from reported statements; bars are revenue, line is YoY growth."
-                    currency={currency}
-                  />
-                </div>
-              ) : (
-                <p className="mt-5 rounded-lg border border-line bg-paper-deep p-4 text-[13.5px] leading-relaxed text-muted">
-                  This issuer files annual reports with the SEC and does not
-                  publish quarterly XBRL statements, so quarterly figures are
-                  not shown. Annual statements and margins are shown in the
-                  financial-performance section.
-                </p>
-              )}
-              <div className="mt-4 rounded-lg border border-line bg-surface p-4">
-                <p className="text-[12.5px] font-bold text-muted">
-                  Attributed forward estimates
-                </p>
-                <div className="mt-1">
-                  {estimates.map((estimate) => (
-                    <DataRow
-                      key={estimate.period}
-                      label={estimate.period}
-                      value={`${compact(estimate.revenue)} rev · ${money(estimate.eps)} EPS`}
-                      hint={
-                        estimate.endDate
-                          ? formatDate(estimate.endDate)
-                          : undefined
-                      }
-                    />
-                  ))}
-                  {!estimates.length && (
-                    <p className="py-2 text-[13.5px] text-muted">
-                      No consensus estimates available.
-                    </p>
-                  )}
-                </div>
-                <p className="mt-2 text-[12.5px] leading-relaxed text-muted">
-                  Third-party consensus only. Stockmonk does not forecast prices
-                  or issue recommendations.
-                </p>
+                      <ul className="mt-3 space-y-1.5 border-t border-line pt-3">
+                        {pillar.evidence.map((item) => (
+                          <li
+                            key={item}
+                            className="flex gap-2 text-[13px] leading-relaxed text-ink-soft"
+                          >
+                            <span aria-hidden="true" className="text-coral">
+                              �
+                            </span>
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </article>
+                  );
+                })}
               </div>
+              <p className="mt-3 text-[12.5px] leading-relaxed text-faint">
+                The factor scores are descriptive. The full calculation and
+                every input are shown on the score evidence page.
+              </p>
             </section>
 
             <section
@@ -847,10 +835,37 @@ export function ResearchArticle({
               <SectionHeading
                 number="05"
                 id="financial-performance"
-                title="Historical financial performance"
+                title="Financial performance and earnings quality"
                 subtitle={`Latest reported period: ${quarterLabel(latest)}${latest ? ` · reported ${formatDate(latest.reportDate)}` : ""}`}
               />
-              <Paragraphs paragraphs={story.performance.paragraphs} />
+              <Paragraphs paragraphs={story.growth.paragraphs} />
+              {story.growth.bullets && (
+                <div className="mt-4 grid gap-2.5 sm:grid-cols-3">
+                  {story.growth.bullets.map((bullet) => (
+                    <div key={bullet.title} className="card-flat p-3">
+                      <p className="text-[13px] font-semibold text-ink">
+                        {bullet.title}
+                      </p>
+                      <p className="mt-1 text-[13px] leading-relaxed text-muted">
+                        {bullet.detail}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              )}
+              {quarters.length > 0 && (
+                <div className="mt-5">
+                  <LazyGrowthChart
+                    points={quarterSeries}
+                    title="Quarterly revenue and year-over-year growth"
+                    description="Discrete quarterly revenue from reported statements; bars are revenue, line is YoY growth."
+                    currency={currency}
+                  />
+                </div>
+              )}
+              <div className="mt-6 border-t border-line pt-6">
+                <Paragraphs paragraphs={story.performance.paragraphs} />
+              </div>
 
               {latest && (
                 <div className="mt-4 rounded-lg border border-line bg-brand-soft/60 p-4">
@@ -955,6 +970,12 @@ export function ResearchArticle({
                   </table>
                 </div>
               ) : null}
+
+              <FactorEvidencePanel
+                record={v2Score}
+                factor="growth"
+                context={`Growth evidence for ${data.ticker}, built from reported revenue, EPS and forward estimates`}
+              />
             </section>
 
             <section
@@ -1013,6 +1034,11 @@ export function ResearchArticle({
                 meaningful; the report flags that instead of substituting a
                 misleading proxy.
               </p>
+              <FactorEvidencePanel
+                record={v2Score}
+                factor="quality"
+                context={`Quality evidence for ${data.ticker}, covering returns, margins, balance sheet and capital allocation`}
+              />
             </section>
 
             <section
@@ -1022,8 +1048,8 @@ export function ResearchArticle({
               <SectionHeading
                 number="07"
                 id="valuation"
-                title="Valuation"
-                subtitle="What the market is paying, how that compares with history and with peers"
+                title="Valuation and market expectations"
+                subtitle="What the market is paying, how it compares with history and peers, and what the consensus assumes"
               />
               <Paragraphs paragraphs={story.valuation.paragraphs} />
               <div className="mt-5">
@@ -1167,40 +1193,115 @@ export function ResearchArticle({
                   Stockmonk does not provide buy, sell or hold ratings.
                 </strong>
               </p>
+
+              <FactorEvidencePanel
+                record={v2Score}
+                factor="valuation"
+                context={`Valuation evidence for ${data.ticker}, covering historical, peer-relative and cash-yield measures`}
+              />
+
+              <div className="mt-6 border-t border-line pt-6">
+                <h3 className="text-[19px] font-semibold leading-tight text-ink">
+                  What the consensus assumes
+                </h3>
+                <div className="mt-3">
+                  <Paragraphs paragraphs={story.analysts.paragraphs} />
+                </div>
+                <div className="mt-4">
+                  <ConsensusPanel
+                    consensus={consensus}
+                    price={data.latestPrice.close}
+                    currency={quoteCurrency}
+                    estimateCurrency={currency}
+                  />
+                </div>
+                <div className="mt-4">
+                  <LazySurpriseChart
+                    points={surprise}
+                    description="Reported EPS versus the consensus estimate for the last reported quarters. Estimates can be adjusted and may not match the company's own adjusted figure."
+                    currency={currency}
+                  />
+                </div>
+                <p className="mt-3 text-[13px] leading-relaxed text-muted">
+                  Guidance is not machine-readable from the filings used here,
+                  so this dataset shows consensus estimates instead of inventing
+                  a company guidance range. The latest-quarter figures are
+                  reported results, not management forecasts.
+                </p>
+              </div>
             </section>
 
             <section
-              id="analysts"
+              id="technical"
               className="scroll-mt-28 border-b border-line py-9"
             >
               <SectionHeading
                 number="08"
-                id="analysts"
-                title="Market expectations and catalysts"
-                subtitle="Third-party consensus, shown with the date it was collected"
+                id="technical"
+                title="Technical positioning"
+                subtitle="Price trend, drawdown and relative-strength evidence, separated from the business analysis"
               />
-              <Paragraphs paragraphs={story.analysts.paragraphs} />
-              <div className="mt-5">
-                <ConsensusPanel
-                  consensus={consensus}
-                  price={data.latestPrice.close}
-                  currency={quoteCurrency}
-                  estimateCurrency={currency}
+              {story.technical?.paragraphs?.length ? (
+                <Paragraphs paragraphs={story.technical.paragraphs} />
+              ) : (
+                <p className="prose-editorial text-[16px] leading-relaxed text-ink-soft">
+                  Price history is not available for this listing, so the
+                  technical evidence is limited to the reported returns and the
+                  52-week range.
+                </p>
+              )}
+              {archived ? (
+                <div className="mt-4 rounded-lg border border-line bg-surface p-4">
+                  <p className="mb-2 text-[12.5px] font-bold text-muted">
+                    Final transaction
+                  </p>
+                  <p className="text-[15px] leading-relaxed text-ink">
+                    {archived.acquirer} completed the transaction on{" "}
+                    {formatDate(archived.lastTraded)}. Consideration:{" "}
+                    {archived.consideration}.
+                  </p>
+                </div>
+              ) : (
+                <div className="mt-4 rounded-lg border border-line bg-surface p-4">
+                  <p className="mb-2 text-[12.5px] font-bold text-muted">
+                    52-week position
+                  </p>
+                  <RangeBar
+                    low={data.latestPrice.low52}
+                    high={data.latestPrice.high52}
+                    current={data.latestPrice.close}
+                    position={bundle.rangePosition}
+                    currency={quoteCurrency}
+                  />
+                  <p className="mt-2 text-[13px] leading-relaxed text-muted">
+                    Trades at {Math.round(cyclePosition * 100)}% of the 52-week
+                    range. This is a price observation, not a recommendation.
+                  </p>
+                </div>
+              )}
+              <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
+                <StatTile
+                  label="1Y return"
+                  value={formatSignedPercent(data.metrics.return1y)}
+                />
+                <StatTile
+                  label="YTD return"
+                  value={formatSignedPercent(data.metrics.returnYtd)}
+                />
+                <StatTile
+                  label="5Y cumulative"
+                  value={formatSignedPercent(data.metrics.return5y)}
+                />
+                <StatTile
+                  label="52-week high"
+                  value={quoteMoney(data.latestPrice.high52)}
                 />
               </div>
-              <div className="mt-4">
-                <LazySurpriseChart
-                  points={surprise}
-                  description="Reported EPS versus the consensus estimate for the last reported quarters. Estimates can be adjusted and may not match the company's own adjusted figure."
-                  currency={currency}
-                />
-              </div>
-              <p className="mt-3 text-[13px] leading-relaxed text-muted">
-                Guidance is not machine-readable from the filings used here, so
-                this dataset shows consensus estimates instead of inventing a
-                company guidance range. The latest-quarter figures are reported
-                results, not management forecasts.
-              </p>
+              <FactorEvidencePanel
+                record={v2Score}
+                factor="technical"
+                context={`Technical evidence for ${data.ticker}, covering trend, relative strength, volume and entry risk`}
+              />
             </section>
 
             <section
@@ -1257,18 +1358,7 @@ export function ResearchArticle({
                 subtitle="What the data says, what it does not say, and the questions to ask next"
               />
               <Paragraphs paragraphs={story.bottomLine.paragraphs} />
-              <div className="mt-5 grid gap-3 md:grid-cols-[1.1fr_0.9fr]">
-                <LazyScorecardChart
-                  scores={factors}
-                  compare={{
-                    growth: 50,
-                    profitability: 50,
-                    cash: 50,
-                    balance: 50,
-                    valuation: 50,
-                  }}
-                  description="Percentile ranks within the 500-company coverage universe. 50 is the middle of the universe."
-                />
+              <div className="mt-5">
                 <div className="rounded-lg border border-line bg-surface p-4">
                   <p className="text-[12.5px] font-bold text-muted">
                     Questions to take away
@@ -1304,6 +1394,9 @@ export function ResearchArticle({
               <p className="mt-1 text-[13px] leading-relaxed text-muted">
                 Data as of {formatDate(data.latestPrice.asOf)}. Figures are
                 rounded. Third-party analyst estimates can change.
+                {sourceStory.researchMeta
+                  ? ` Research version ${sourceStory.researchMeta.version}.`
+                  : ""}
               </p>
               <ul className="mt-3 grid gap-2 sm:grid-cols-2">
                 {sources.map((source) => (

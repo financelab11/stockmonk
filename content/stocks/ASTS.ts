@@ -160,5 +160,97 @@ export const ASTS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for AST SpaceMobile is 3 companies in Communication Equipment. For AST SpaceMobile, median peer revenue growth was 32.6%, operating margin 23.5% and return on invested capital 10.6%. AST SpaceMobile grew 2256.9% and earned -698.8%, a -722.3% margin gap to that peer median.",
+      "AST SpaceMobile's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For AST SpaceMobile, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 44.5x trailing earnings and 45.6x EV/EBITDA; AST SpaceMobile trades at not available and not available. For AST SpaceMobile, the competitive test is whether unit volumes and product mix can keep the -698.8% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "ASTS grew 2256.9% against a 32.6% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "ASTS earned -698.8% against a 23.5% median peer margin and 10.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For AST SpaceMobile, the industry is product refresh cycles, component supply and enterprise demand; the evidence is gross margin and operating leverage."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "64.1% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 64.1% from the first to the latest fiscal year. The current-year consensus expects 131.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "ASTS revenue CAGR: 64.1%.",
+        "ASTS latest quarter growth: +2626.6%.",
+        "Current-year consensus growth: 131.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-698.8% operating margin is the test",
+      "thesis": "The operating margin is -698.8% against a 23.5% peer median. Return on invested capital was -11.9% versus 10.6% for peers. For AST SpaceMobile, the margin test is gross margin and operating leverage.",
+      "evidence": [
+        "ASTS operating margin: -698.8%.",
+        "ASTS ROIC: -11.9%.",
+        "ASTS peer median operating margin: 23.5%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-1420.7% free-cash-flow margin funds the debate",
+      "thesis": "For AST SpaceMobile, free cash flow was -$1.6B on $115.3M of revenue, a -1420.7% margin. For AST SpaceMobile, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "ASTS free cash flow: -$1.6B.",
+        "ASTS net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -45.7% over the past year and -65.7% year to date, ending at $28.59. That is 5.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -82.3%.",
+      "The price is -55.0% below its 50-day average and -44.9% below its 200-day average. For AST SpaceMobile, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "ASTS 1Y -45.7%; YTD -65.7%; five-year cumulative +201.3%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $63.48; 200-day average $51.85."
+      },
+      {
+        "title": "Risk",
+        "detail": "ASTS maximum drawdown -82.3%; 52-week range $22.50 to $133.86; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is AST SpaceMobile's growth engine durable?",
+      "answer": "Revenue compounded at 64.1% from the first to the latest fiscal year, and the latest quarter grew 2626.6%. The current-year consensus looks for 131.7% revenue growth and -$2.30 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether AST SpaceMobile can keep growing unit volumes and product mix after the latest reported period."
+    },
+    {
+      "question": "Can the -698.8% operating margin hold?",
+      "answer": "The operating margin is -722.3% below the 23.5% peer median. Return on invested capital was -11.9%, against a 10.6% peer median. For AST SpaceMobile, the margin test is gross margin and operating leverage, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For AST SpaceMobile, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

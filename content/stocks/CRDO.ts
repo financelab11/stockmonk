@@ -83,7 +83,7 @@ export const CRDO: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Credo's {{pe}} trailing earnings multiple and {{evEbitda}} EBITDA multiple come with 13.8x sales and a 1.9% free cash flow yield. The peer medians are 37.8x, 31.0x and a 7.0% free cash flow margin, so the shares are close to the group on earnings and at a premium on EBITDA. Coherent at 36.0x EBITDA grows 30.8%; Astera at 89.4x grows 115.2%. Credo's 165.1% growth at 40.6x sits between them and closer to the slower name.",
+      "Credo's 42.0x trailing earnings multiple and 40.3x EBITDA multiple come with 13.8x sales and a 1.9% free cash flow yield. The peer medians are 37.8x, 31.0x and a 7.0% free cash flow margin, so the shares are close to the group on earnings and at a premium on EBITDA. Coherent at 36.0x EBITDA grows 30.8%; Astera at 89.4x grows 115.2%. Credo's 165.1% growth at 40.6x sits between them and closer to the slower name.",
       "The fiscal 2027 estimate of $6.31 implies about 19x, and $9.71 for fiscal 2028 about 12x. Those numbers assume the second-half ramp lands and that the margin recovers from the August level. If the operating margin stays at 25% rather than the 33% earned in FY2026, the earnings base is roughly a quarter lower than the trailing figure implies, and the forward multiple is correspondingly higher.",
       "The price is right if the retimer content per rack rises with each generation, which would make current revenue a base rather than a peak. A rack architecture that moves to optics inside the box, or a hyperscaler that absorbs the function into its own package, would take it apart. The 19.7% one-year decline against 165.1% revenue growth is the market pricing that risk before the income statement shows it."
     ]
@@ -157,5 +157,97 @@ export const CRDO: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Credo Technology Group Holding is 6 companies in Semiconductors. For Credo Technology Group Holding, median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. Credo Technology Group Holding grew 165.1% and earned 31.7%, a -10.1% margin gap to that peer median.",
+      "Credo Technology Group Holding's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Credo Technology Group Holding, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Credo Technology Group Holding trades at 42.0x and 40.3x. For Credo Technology Group Holding, the competitive test is whether design wins and content per system can keep the 31.7% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "CRDO grew 165.1% against a 45.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "CRDO earned 31.7% against a 41.8% median peer margin and 17.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Credo Technology Group Holding, the industry is semiconductor capital spending, inventory and end-market demand; the evidence is utilisation, mix and pricing."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "70.8% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 70.8% from the first to the latest fiscal year. The current-year consensus expects 87.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "CRDO revenue CAGR: 70.8%.",
+        "CRDO latest quarter growth: +114.7%.",
+        "Current-year consensus growth: 87.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "31.7% operating margin is the test",
+      "thesis": "The operating margin is 31.7% against a 41.8% peer median. Return on invested capital was 18.5% versus 17.5% for peers. For Credo Technology Group Holding, the margin test is utilisation, mix and pricing.",
+      "evidence": [
+        "CRDO operating margin: 31.7%.",
+        "CRDO ROIC: 18.5%.",
+        "CRDO peer median operating margin: 41.8%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "27.6% free-cash-flow margin funds the debate",
+      "thesis": "For Credo Technology Group Holding, free cash flow was $438.6M on $1.6B of revenue, a 27.6% margin. At 40.3x EV/EBITDA versus a five-year median of 306.4x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "evidence": [
+        "CRDO free cash flow: $438.6M.",
+        "CRDO net debt / EBITDA: -1.4x.",
+        "Five-year P/E median: 109.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -29.6% over the past year and -15.9% year to date, ending at $120.43. That is 15.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -62.2%.",
+      "The price is -36.1% below its 50-day average and -19.8% below its 200-day average. For Credo Technology Group Holding, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "CRDO 1Y -29.6%; YTD -15.9%; five-year cumulative +933.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $188.42; 200-day average $150.17."
+      },
+      {
+        "title": "Risk",
+        "detail": "CRDO maximum drawdown -62.2%; 52-week range $86.49 to $308.67; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Credo Technology Group Holding's growth engine durable?",
+      "answer": "Revenue compounded at 70.8% from the first to the latest fiscal year, and the latest quarter grew 114.7%. The current-year consensus looks for 87.5% revenue growth and $6.31 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Credo Technology Group Holding can keep growing design wins and content per system after the latest reported period."
+    },
+    {
+      "question": "Can the 31.7% operating margin hold?",
+      "answer": "The operating margin is -10.1% below the 41.8% peer median. Return on invested capital was 18.5%, against a 17.5% peer median. For Credo Technology Group Holding, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 40.3x EV/EBITDA, versus a five-year median of 306.4x, the market is capitalising the current cash flow and a path to design wins and content per system. For Credo Technology Group Holding, the FCF yield is 1.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

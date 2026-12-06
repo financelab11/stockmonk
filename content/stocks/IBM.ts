@@ -161,5 +161,97 @@ export const IBM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for International Business Machines is 6 companies in Information Technology Services. For International Business Machines, median peer revenue growth was 7.3%, operating margin 13.4% and return on invested capital 8.2%. International Business Machines grew 6.8% and earned 15.0%, a 1.6% margin gap to that peer median.",
+      "International Business Machines's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For International Business Machines, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 19.8x trailing earnings and 16.6x EV/EBITDA; International Business Machines trades at 20.7x and 22.5x. For International Business Machines, the competitive test is whether seats, usage and renewals can keep the 15.0% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "IBM grew 6.8% against a 7.3% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "IBM earned 15.0% against a 13.4% median peer margin and 8.2% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For International Business Machines, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Software is the growth engine",
+      "thesis": "Revenue compounded at -2.3% from the first to the latest fiscal year, with Software at 44.4% of revenue. IBM's cash flow is steadier than its revenue: The current-year consensus expects 4.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "IBM revenue CAGR: -2.3%.",
+        "IBM latest quarter growth: +4.7%.",
+        "Current-year consensus growth: 4.5%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "15.0% operating margin is the test",
+      "thesis": "The operating margin is 15.0% against a 13.4% peer median. Return on invested capital was 10.6% versus 8.2% for peers. For International Business Machines, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "IBM operating margin: 15.0%.",
+        "IBM ROIC: 10.6%.",
+        "IBM peer median operating margin: 13.4%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "21.0% free-cash-flow margin funds the debate",
+      "thesis": "For International Business Machines, free cash flow was $14.7B on $69.9B of revenue, a 21.0% margin. At 22.5x EV/EBITDA versus a five-year median of 33.0x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "IBM free cash flow: $14.7B.",
+        "IBM net debt / EBITDA: 4.3x.",
+        "Five-year P/E median: 35.5x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -17.6% over the past year and -13.6% year to date, ending at $245.24. That is 34.6% of the 52-week range. IBM's cash flow is steadier than its revenue: The largest peak-to-trough drawdown in the available year was -34.3%.",
+      "The price is -6.1% below its 50-day average and 38.7% above its 200-day average. For International Business Machines, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "IBM 1Y -17.6%; YTD -13.6%; five-year cumulative +152.4%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $261.21; 200-day average $176.85."
+      },
+      {
+        "title": "Risk",
+        "detail": "IBM maximum drawdown -34.3%; 52-week range $199.19 to $332.46; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is International Business Machines's growth engine durable?",
+      "answer": "Revenue compounded at -2.3% from the first to the latest fiscal year, and the latest quarter grew 4.7%. The current-year consensus looks for 4.5% revenue growth and $12.42 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether International Business Machines can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 15.0% operating margin hold?",
+      "answer": "The operating margin is 1.6% above the 13.4% peer median. Return on invested capital was 10.6%, against a 8.2% peer median. For International Business Machines, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 22.5x EV/EBITDA, versus a five-year median of 33.0x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For International Business Machines, the FCF yield is 6.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

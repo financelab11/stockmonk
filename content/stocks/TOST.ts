@@ -171,5 +171,97 @@ export const TOST: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Toast is 6 companies in Software - Infrastructure. For Toast, median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. Toast grew 22.1% and earned 7.2%, a -13.2% margin gap to that peer median.",
+      "Toast's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Toast, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; Toast trades at 32.3x and 29.5x. For Toast, the competitive test is whether seats, usage and renewals can keep the 7.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "TOST grew 22.1% against a 24.4% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "TOST earned 7.2% against a 20.3% median peer margin and 13.0% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Toast, the industry is software budgets, cloud migration and platform consolidation; the evidence is retention and sales efficiency."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "44.9% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 44.9% from the first to the latest fiscal year. The current-year consensus expects 21.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "TOST revenue CAGR: 44.9%.",
+        "TOST latest quarter growth: +21.3%.",
+        "Current-year consensus growth: 21.7%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "7.2% operating margin is the test",
+      "thesis": "The operating margin is 7.2% against a 20.3% peer median. Return on invested capital was 21.6% versus 13.0% for peers. For Toast, the margin test is retention and sales efficiency.",
+      "evidence": [
+        "TOST operating margin: 7.2%.",
+        "TOST ROIC: 21.6%.",
+        "TOST peer median operating margin: 20.3%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "8.4% free-cash-flow margin funds the debate",
+      "thesis": "For Toast, free cash flow was $604M on $7.2B of revenue, a 8.4% margin. At 29.5x EV/EBITDA versus a five-year median of 42.3x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "evidence": [
+        "TOST free cash flow: $604M.",
+        "TOST net debt / EBITDA: -2.1x.",
+        "Five-year P/E median: 47.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -0.3% over the past year and +0.7% year to date, ending at $34.26. That is 79.1% of the 52-week range. Toast gets paid twice per restaurant: The largest peak-to-trough drawdown in the available year was -54.1%.",
+      "The price is 6.0% above its 50-day average and -0.4% below its 200-day average. For Toast, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "TOST 1Y -0.3%; YTD +0.7%; five-year cumulative -3.0%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $32.32; 200-day average $34.40."
+      },
+      {
+        "title": "Risk",
+        "detail": "TOST maximum drawdown -54.1%; 52-week range $22.26 to $37.43; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Toast's growth engine durable?",
+      "answer": "Revenue compounded at 44.9% from the first to the latest fiscal year, and the latest quarter grew 21.3%. The current-year consensus looks for 21.7% revenue growth and $1.44 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Toast can keep growing seats, usage and renewals after the latest reported period."
+    },
+    {
+      "question": "Can the 7.2% operating margin hold?",
+      "answer": "The operating margin is -13.2% below the 20.3% peer median. Return on invested capital was 21.6%, against a 13.0% peer median. For Toast, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 29.5x EV/EBITDA, versus a five-year median of 42.3x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Toast, the FCF yield is 3.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

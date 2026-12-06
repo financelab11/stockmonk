@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const KVYO: StockStory = {
   "ticker": "KVYO",
-  "kicker": "Enterprise Software · Software - Application",
-  "title": "Klaviyo: Marketing automation to e-commerce brands",
-  "dek": "Klaviyo's revenue rose 27.0% to $1.5B, at a -1.3% operating margin. The key risk is customer growth and competition.",
-  "readingMinutes": 10,
+  "kicker": "Software - Application",
+  "title": "Klaviyo: Customer growth and data-platform expansion drive revenue",
+  "dek": "$1.5B of revenue, 27.0% growth, -1.3% operating margin. Klaviyo sells marketing automation to e-commerce brands, a usage-based SaaS business where customer growth and data-platform expansion drive revenue.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $1.5B, +27.0% year over year.",
-    "Profitability: -1.3% operating margin and 0.5% net margin.",
-    "Cash: $245.3M free cash flow, a 16.7% margin, against $705.4M of net cash.",
-    "Valuation: 394.7x trailing earnings and 197.9x EV/EBITDA."
+    "KVYO growth: revenue +27.0% to $1.5B, with a 43.5% multi-year CAGR.",
+    "KVYO profitability: operating margin -1.3%, -1.3% ROIC and 0.9% ROE.",
+    "KVYO cash: $245.3M of free cash flow and $705.4M of net cash.",
+    "KVYO valuation: P/E 394.7x and EV/EBITDA 197.9x against 15.2x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1835830/000183583026000007/kvyo-20251231.htm",
   "irUrl": "https://www.klaviyo.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Klaviyo's growth engine durable?",
+      "answer": "Revenue compounded at 43.5% from the first to the latest fiscal year, and the latest quarter grew 24.6%. The current-year consensus looks for 24.8% revenue growth and $0.89 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Data-platform expansion and AI."
+    },
+    {
+      "question": "Can the -1.3% operating margin hold?",
+      "answer": "The operating margin is -29.5% below the 28.2% peer median. Return on invested capital was -1.3%, against a 15.5% peer median. For Klaviyo, the margin test is retention and sales efficiency, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 197.9x EV/EBITDA, the market is capitalising the current cash flow and a path to seats, usage and renewals. The FCF yield is 7.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Klaviyo is 6 companies in Software - Application. Klaviyo: Median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. Klaviyo grew 27.0% and earned -1.3%, a -29.5% margin gap to that peer median.",
+      "Marketing automation for e-commerce brands. For Klaviyo, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; Klaviyo trades at 394.7x and 197.9x. The competitive test is whether seats, usage and renewals can keep the -1.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "KVYO grew 27.0% against a 15.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "KVYO earned -1.3% against a 28.2% median peer margin and 15.5% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Marketing automation for e-commerce brands."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "43.5% revenue CAGR is the base",
+      "thesis": "Revenue compounded at 43.5% from the first to the latest fiscal year. The current-year consensus expects 24.8% growth, a third-party estimate that assumes Data-platform expansion and AI.",
+      "evidence": [
+        "KVYO revenue CAGR: 43.5%.",
+        "KVYO latest quarter growth: +24.6%.",
+        "Current-year consensus growth: 24.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-1.3% operating margin is the test",
+      "thesis": "The operating margin is -1.3% against a 28.2% peer median. Return on invested capital was -1.3% versus 15.5% for peers. Marketing automation for e-commerce brands.",
+      "evidence": [
+        "KVYO operating margin: -1.3%.",
+        "KVYO ROIC: -1.3%.",
+        "KVYO peer median operating margin: 28.2%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "16.7% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $245.3M on $1.5B of revenue, a 16.7% margin. For Klaviyo, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "KVYO free cash flow: $245.3M.",
+        "KVYO net debt / EBITDA: -57.7x.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -14.7% over the past year and -18.1% year to date, ending at $24.02. That is 55.2% of the 52-week range. Klaviyo: The largest peak-to-trough drawdown in the available year was -63.5%.",
+      "The price is 25.6% above its 50-day average and 17.9% above its 200-day average. For Klaviyo, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "KVYO 1Y -14.7%; YTD -18.1%; five-year cumulative -26.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $19.12; 200-day average $20.37."
+      },
+      {
+        "title": "Risk",
+        "detail": "KVYO maximum drawdown -63.5%; 52-week range $12.53 to $33.35; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Klaviyo's revenue rose 27.0% to $1.5B at a -1.3% operating margin, generating $245.3M of free cash flow. The latest quarter (Q3 FY26) grew 24.6%. The market is already paying for a view; the financials are the check.",
-      "Revenue is reported as one consolidated line. The US is the largest geography at 60.1% of revenue. What could lift the return is data-platform expansion and AI. The thing to watch is customer growth and competition.",
-      "At $24.02, the equity is worth $3.1B, or 394.7x trailing earnings and 197.9x EV/EBITDA. The earnings multiple is 1209.5% above the 30.1x peer median. The stock is 55% of the way up its 52-week range. The market has a view; the work is checking it against the filings."
+      "Klaviyo sells marketing automation to e-commerce brands, a usage-based SaaS business where customer growth and data-platform expansion drive revenue. Revenue was $1.5B, +27.0% year over year, at a -1.3% operating margin and $245.3M of free cash flow. The latest quarter (Q3 FY26) grew 24.6%.",
+      "Klaviyo reports a single consolidated revenue line. The US is 60.1% of revenue. The operating margin is -1.3% against a 28.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $24.02, the equity is worth $3.1B. 394.7x trailing earnings and 197.9x EV/EBITDA compare with peer medians of 17.3x and 15.2x. The 197.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Klaviyo sells marketing automation to e-commerce brands, a usage-based SaaS business where customer growth and data-platform expansion drive revenue."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Klaviyo, Inc. provides a cloud-based software-as-a-service platform in the United States, rest of the Americas, the Asia-Pacific, the United Kingdom, rest of Europe, the Middle East, and Africa.",
-      "Klaviyo earned a 73.5% gross margin, and R&D and sales and marketing absorbed 74.9% of revenue, leaving a -1.3% operating margin. That is 27.6 points below the peer median of 26.3%.",
-      "Capex is 0.6% of revenue, so the business is asset-light. The balance sheet carries $705.4M of net cash. Return on invested capital was -1.3%. That is 26.9 points below the peer median of 25.6%."
+      "Klaviyo, Inc. provides a cloud-based software-as-a-service platform in the United States, rest of the Americas, the Asia-Pacific, the United Kingdom, rest of Europe, the Middle East, and Africa. Klaviyo reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, United States is 60.1% and EMEA Other Than UNITEDKINGDOM is 14.8%.",
+      "For Klaviyo, the revenue engine is subscription renewals and expansion. At KVYO, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. Gross margin was 73.5% and operating margin -1.3%. Without a segment split at Klaviyo, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "Klaviyo reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "Gross margin 73.5%, operating margin -1.3%. R&D and sales and marketing are the bridge between the two."
+        "detail": "KVYO operating margin -1.3%; R&D and sales efficiency are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Capex 0.6% of revenue; $705.4M of net cash; ROIC -1.3%."
+        "detail": "KVYO capex was 0.6% of revenue; $705.4M of net cash."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Subscriptions and seat or usage growth drive revenue; retention and sales efficiency drive the margin. The edge is marketing automation for e-commerce brands.",
-      "The operating margin is -1.3%, 27.6 points below the peer median of 26.3%. Retention and sales efficiency decide whether subscription growth reaches the operating line."
+      "For Klaviyo, the mix is one consolidated revenue line. At KVYO, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 73.5%, leaving -1.3% at the operating line.",
+      "Marketing automation for e-commerce brands. Klaviyo: Return on invested capital was -1.3%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 43.5% a year from FY2021 to FY2025. The latest quarter (Q3 FY26) grew 24.6% year over year. The current-year consensus looks for $1.5B of revenue and $0.89 of EPS.",
-      "The next leg depends on data-platform expansion and AI. Revenue is scaling ahead of the margin, which makes cost discipline the next test. Growth is only valuable if the new revenue earns a similar return to the existing business."
+      "Revenue compounded at 43.5% from the first to the latest fiscal year for Klaviyo. The latest quarter (Q3 FY26) grew 24.6%. The current-year consensus looks for 24.8% revenue growth and $0.89 of EPS.",
+      "Klaviyo reports one consolidated revenue line. Data-platform expansion and AI.",
+      "The next evidence is the reported revenue run rate of $1.5B against the 43.5% historical CAGR and the -14.7% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Net revenue retention",
-        "detail": "Expansion within existing customers compounds revenue. Revenue growth is 27.0%."
+        "title": "Base",
+        "detail": "Revenue $1.5B and 27.0% TTM growth."
       },
       {
-        "title": "New customer adds",
-        "detail": "New logos broaden the base and fund future expansion. The operating margin is -1.3%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +24.6%."
       },
       {
-        "title": "Operating leverage",
-        "detail": "Scale should improve margins as sales and R&D mature. Return on invested capital is -1.3%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 24.8%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "The operating margin moved from -27.3% in FY2021 to -5.5% in FY2025. The trailing operating margin is -1.3%, the net margin is 0.5%, and diluted EPS is $0.03, down 112.5% year over year.",
-      "Return on equity of 0.9% and return on invested capital of -1.3% are close enough that operating performance explains most of the return. The trend in returns matters more than the level, especially for a business with cyclical end markets."
+      "Revenue moved from $290.6M in FY2021 to $1.2B in FY2025. The operating margin expanded from -27.3% to -5.5%. The latest quarter (Q3 FY26) grew 24.6% and earned -1.2%.",
+      "Net margin was 0.5%, and diluted EPS was $0.03, -112.5% year over year. Stock-based compensation was 13.1% of revenue, part of the gap between operating and free cash flow. KVYO cash conversion was 261.6%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $1.5B and the latest quarter grew 24.6%; the operating margin of -1.3% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $1.5B and 27.0% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross 73.5%, operating -1.3%, net 0.5%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 0.9% and ROIC -1.3%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "The cash statement was $245.3M, or 16.7% of revenue. Capex absorbed 0.6% of revenue, which is low relative to the revenue base. Capex and working capital are the relevant cash variables here.",
-      "The balance sheet carries $705.4M of net cash. That gives management room to invest or return capital without leaning on the balance sheet. The maturity profile and interest cover determine how much flexibility the balance sheet leaves."
+      "Klaviyo generated $245.3M, a 16.7% margin. Capital expenditure was $9.5M, or 0.8% of revenue. Operating cash flow covered -686.2% of net income, which is the first test of earnings quality.",
+      "Net debt is -$705.4M, or -57.7x EBITDA. ",
+      "The cash test is deferred revenue and cash conversion: the 16.7% FCF margin and -$705.4M of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "KVYO FCF $245.3M and FCF margin 16.7%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "KVYO $705.4M of net cash; net debt/EBITDA not meaningful."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "KVYO capex $9.5M; buybacks not available; dividends not available."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $24.02, the shares trade at 394.7x trailing earnings and 197.9x EV/EBITDA, with a 7.8% free-cash-flow yield. The earnings yield is 0.3%. The earnings multiple is 1209.5% above the 30.1x peer median.",
-      "At this multiple, the market is paying for growth to stay well above the peer group. The multiple is above the peer median, leaving less room for disappointment."
+      "The shares trade at 394.7x trailing earnings and 197.9x EV/EBITDA, versus peer medians of 17.3x and 15.2x. For Klaviyo, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 1199.1% above the peer median.",
+      "On the current-year consensus EPS of $0.89, the shares trade at 27.0x, which is a third-party estimate rather than a company forecast. 197.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.8% and the earnings yield is 0.3%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "KVYO P/E 394.7x; EV/EBITDA 197.9x; EV/Sales 1.7x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median not available; EV/EBITDA median not available."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 7.8%; forward P/E 27.0x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the third-party consensus carry a mean target of $27.17, 13.1% above the latest close. The range runs from $22.50 to $38.00. Analysts disagree on the outcome; the mean is a weak summary of a wide range. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $1.5B of revenue and $0.89 of EPS. EPS estimates are up 7.8% over 30 days and up 7.8% over 90 days. That implies 5.0% growth from the trailing base."
+      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $27.17, with a range of $22.50 to $38.00. That is the third-party view for Klaviyo dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $1.5B of revenue and $0.89 of EPS, implying 24.8% revenue growth. The next fiscal year is $1.8B and $1.09. EPS estimates are +7.8% over 30 days and +7.8% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 197.9x EV/EBITDA and 7.8% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "KVYO target range $22.50 to $38.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "KVYO 30-day EPS revision +7.8%; 90-day +7.8%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "21 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is data-platform expansion and AI versus customer growth and competition.",
+    "intro": "Klaviyo's thesis is exposed to software budgets, cloud migration and platform consolidation. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Customer growth and competition",
         "severity": "High",
-        "detail": "The main risk is customer growth and competition.",
-        "watch": "Win rates and average contract value."
+        "detail": "Customer growth and competition.",
+        "watch": "Data-platform expansion and AI."
       },
       {
-        "title": "Retention",
-        "severity": "High",
-        "detail": "Churn or downselling can offset new sales.",
-        "watch": "Net revenue retention and renewal rates."
-      },
-      {
-        "title": "AI disruption",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "AI-native tools can change the software stack.",
-        "watch": "Product adoption and competitive launches."
+        "detail": "The 394.7x trailing earnings and 197.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 7.8% FCF yield and the peer multiple spread for KVYO."
       },
       {
-        "title": "Sales efficiency",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Growth can become expensive if payback lengthens.",
-        "watch": "CAC payback and sales productivity."
+        "detail": "At KVYO, R&D and sales efficiency can move faster than pricing; the current -1.3% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is -$705.4M, or -57.7x EBITDA. For Klaviyo, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Seat expansion stalls",
         "severity": "Medium",
-        "detail": "High multiples assume durable growth.",
-        "watch": "Forward ARR and margin estimates."
+        "detail": "For Klaviyo, A slowdown in seat or usage growth would leave the subscription model with less expansion revenue and a higher cost of acquisition. The current revenue base is $1.5B.",
+        "watch": "KVYO: Net revenue retention, billings and customer count."
       }
     ],
     "watchlist": [
       {
-        "title": "Net retention",
-        "detail": "The single most important SaaS metric."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 43.5% historical CAGR and the current consensus."
       },
       {
-        "title": "Sales efficiency",
-        "detail": "Payback shows whether growth creates value."
+        "title": "Margin evidence",
+        "detail": "Track the -1.3% operating margin and retention and sales efficiency."
       },
       {
-        "title": "Free cash flow",
-        "detail": "The bridge from growth to profitability."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $245.3M and net debt/EBITDA of -57.7x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on balance sheet and the durability of -1.3% margins. The weak link is valuation.",
-      "What would change the view is the multiple falling below 315.7x earnings, not a single quarter. The key exposure is customer growth and competition.",
-      "The scorecard puts the composite at 43/100. Focus on the balance sheet-to-valuation spread rather than the average."
+      "Klaviyo combines 27.0% revenue growth, -1.3% operating margin and $245.3M of free cash flow. The evidence supports a pre-profit business at a 197.9x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "The catalyst to watch is Data-platform expansion and AI. For Klaviyo, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "How much growth comes from existing customers?",
-      "Is AI a tailwind or a substitute?",
-      "When does the business reach durable free cash flow?",
-      "How expensive is the next dollar of growth?"
+      "KVYO: does 27.0% growth persist after the latest quarter?",
+      "What happens to the -1.3% margin if R&D and sales efficiency rises?",
+      "KVYO: what does the 197.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

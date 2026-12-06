@@ -161,5 +161,97 @@ export const MS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Morgan Stanley is 6 companies in Capital Markets. For Morgan Stanley, median peer revenue growth was 28.8%, operating margin 43.7% and return on invested capital 10.3%. Morgan Stanley grew 16.2% and earned 33.2%, a -10.5% margin gap to that peer median.",
+      "Morgan Stanley's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For Morgan Stanley, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 15.2x trailing earnings and 18.8x EV/EBITDA; Morgan Stanley trades at 13.2x and 16.9x. For Morgan Stanley, the competitive test is whether assets under management and fee rate can keep the 33.2% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "MS grew 16.2% against a 28.8% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "MS earned 33.2% against a 43.7% median peer margin and 10.3% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Morgan Stanley, the industry is asset flows, fundraising and capital-markets exits; the evidence is fee rate and compensation ratio."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Institutional Securities is the growth engine",
+      "thesis": "Revenue compounded at 8.4% from the first to the latest fiscal year, with Institutional Securities at 46.8% of revenue. Morgan Stanley's wealth arm is the ballast under the trading floor: The current-year consensus expects 16.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "MS revenue CAGR: 8.4%.",
+        "MS latest quarter growth: +11.6%.",
+        "Current-year consensus growth: 16.8%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "33.2% operating margin is the test",
+      "thesis": "The operating margin is 33.2% against a 43.7% peer median. Return on invested capital was 4.1% versus 10.3% for peers. For Morgan Stanley, the margin test is fee rate and compensation ratio.",
+      "evidence": [
+        "MS operating margin: 33.2%.",
+        "MS ROIC: 4.1%.",
+        "MS peer median operating margin: 43.7%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "Morgan Stanley's wealth arm is the ballast under the trading floor: Book value and returns are the valuation anchors",
+      "thesis": "For Morgan Stanley, free cash flow was not available on $80.2B of revenue, a not meaningful margin. At 16.9x EV/EBITDA versus a five-year median of 18.6x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "evidence": [
+        "MS free cash flow: not available.",
+        "MS net debt / EBITDA: 8.1x.",
+        "Five-year P/E median: 16.9x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +4.5% over the past year and -3.2% year to date, ending at $172.13. That is 24.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -39.6%.",
+      "The price is -0.1% below its 50-day average and 59.1% above its 200-day average. For Morgan Stanley, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "MS 1Y +4.5%; YTD -3.2%; five-year cumulative +111.7%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $172.36; 200-day average $108.20."
+      },
+      {
+        "title": "Risk",
+        "detail": "MS maximum drawdown -39.6%; 52-week range $152.80 to $232.25; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Morgan Stanley's growth engine durable?",
+      "answer": "Revenue compounded at 8.4% from the first to the latest fiscal year, and the latest quarter grew 11.6%. The current-year consensus looks for 16.8% revenue growth and $12.91 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Morgan Stanley can keep growing assets under management and fee rate after the latest reported period."
+    },
+    {
+      "question": "Can the 33.2% operating margin hold?",
+      "answer": "The operating margin is -10.5% below the 43.7% peer median. Return on invested capital was 4.1%, against a 10.3% peer median. For Morgan Stanley, the margin test is fee rate and compensation ratio, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 16.9x EV/EBITDA, versus a five-year median of 18.6x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For Morgan Stanley, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

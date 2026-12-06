@@ -164,5 +164,97 @@ export const JOBY: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24"
+  "narrativeUpdatedAt": "2026-11-24",
+  "industry": {
+    "paragraphs": [
+      "No direct peer set is available for Airports & Air Services. For Joby Aviation, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
+      "Joby Aviation's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Joby Aviation, the industry frame is industrial production, infrastructure spending and capex cycles. The peer valuation set for Joby Aviation does not have a meaningful earnings or EBITDA multiple. For Joby Aviation, the competitive test is whether backlog, price and utilisation can keep the -658.1% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "JOBY grew 557.2% against a not available median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "JOBY earned -658.1% against a not available median peer margin and not available median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "For Joby Aviation, the industry is industrial production, infrastructure spending and capex cycles; the evidence is price-cost spread and factory utilisation."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Flight Services is the growth engine",
+      "thesis": "Revenue compounded at 619.5% from the first to the latest fiscal year, with Flight Services at 100.0% of revenue. The current-year consensus expects 160.1% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "evidence": [
+        "JOBY revenue CAGR: 619.5%.",
+        "JOBY latest quarter growth: +144.0%.",
+        "Current-year consensus growth: 160.1%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "-658.1% operating margin is the test",
+      "thesis": "The operating margin is -658.1%. Return on invested capital was -31.6%. For Joby Aviation, the margin test is price-cost spread and factory utilisation.",
+      "evidence": [
+        "JOBY operating margin: -658.1%.",
+        "JOBY ROIC: -31.6%.",
+        "JOBY peer median operating margin: not available."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "-527.2% free-cash-flow margin funds the debate",
+      "thesis": "For Joby Aviation, free cash flow was -$784.5M on $148.8M of revenue, a -527.2% margin. For Joby Aviation, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "JOBY free cash flow: -$784.5M.",
+        "JOBY net debt / EBITDA: not available.",
+        "Five-year P/E history: not available."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned -70.2% over the past year and -72.0% year to date, ending at $4.02. That is 5.7% of the 52-week range. Joby is an airline that has to build its own aircraft first: The largest peak-to-trough drawdown in the available year was -82.1%.",
+      "The price is -40.8% below its 50-day average and -59.4% below its 200-day average. For Joby Aviation, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "JOBY 1Y -70.2%; YTD -72.0%; five-year cumulative -45.0%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $6.79; 200-day average $9.91."
+      },
+      {
+        "title": "Risk",
+        "detail": "JOBY maximum drawdown -82.1%; 52-week range $3.26 to $16.58; the dates differ by ticker."
+      }
+    ]
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Joby Aviation's growth engine durable?",
+      "answer": "Revenue compounded at 619.5% from the first to the latest fiscal year, and the latest quarter grew 144.0%. The current-year consensus looks for 160.1% revenue growth and -$1.01 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Joby Aviation can keep growing backlog, price and utilisation after the latest reported period."
+    },
+    {
+      "question": "Can the -658.1% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for Joby Aviation because the available peer set lacks a clean margin match. Return on invested capital was -31.6%. For Joby Aviation, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "For Joby Aviation, there is no meaningful EV/EBITDA multiple on the current data, so the earnings base and cash conversion are the relevant tests."
+    }
+  ],
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "curated-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  }
 };

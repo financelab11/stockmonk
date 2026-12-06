@@ -105,18 +105,22 @@ export type SortOption = (typeof SORT_OPTIONS)[number]["value"];
 export const DEFAULT_SORT: SortOption = "v2Composite";
 
 export const ARTICLE_SECTIONS = [
-  { id: "big-picture", number: "01", title: "Investment snapshot" },
+  { id: "big-picture", number: "01", title: "Executive summary" },
   { id: "business", number: "02", title: "Business model" },
   { id: "industry", number: "03", title: "Industry and competition" },
-  { id: "growth-drivers", number: "04", title: "Growth drivers" },
-  { id: "financial-performance", number: "05", title: "Financial performance" },
+  { id: "thesis", number: "04", title: "Investment thesis" },
+  {
+    id: "financial-performance",
+    number: "05",
+    title: "Financial performance",
+  },
   {
     id: "cash-and-balance-sheet",
     number: "06",
     title: "Cash flow and balance sheet",
   },
-  { id: "valuation", number: "07", title: "Valuation" },
-  { id: "analysts", number: "08", title: "Expectations and catalysts" },
+  { id: "valuation", number: "07", title: "Valuation and expectations" },
+  { id: "technical", number: "08", title: "Technical positioning" },
   { id: "risks", number: "09", title: "Risks and thesis breakers" },
   {
     id: "bottom-line",

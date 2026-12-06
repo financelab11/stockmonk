@@ -2,159 +2,308 @@ import type { StockStory } from "./types";
 
 export const GL: StockStory = {
   "ticker": "GL",
-  "kicker": "Banks & Insurance · Insurance - Life",
-  "title": "Globe Life: Life and supplemental health insurance",
-  "dek": "Globe Life's revenue rose 5.6% to $6.3B, at a 23.3% operating margin. The key risk is underwriting and persistency.",
-  "readingMinutes": 10,
+  "kicker": "Insurance - Life",
+  "title": "Globe Life: Underwriting — 5.6% growth at 23.3% margin",
+  "dek": "$6.3B of revenue, 5.6% growth, 23.3% operating margin. Globe Life sells life and supplemental health insurance, so underwriting, persistency and investment income drive earnings.",
+  "readingMinutes": 8,
   "takeaways": [
-    "Revenue: $6.3B, +5.6% year over year.",
-    "Profitability: 23.3% operating margin and 18.9% net margin.",
-    "Cash: $1.3B free cash flow, a 21.3% margin, against $2.9B of net debt.",
-    "Valuation: 9.8x trailing earnings and 10.0x EV/EBITDA."
+    "GL growth: revenue +5.6% to $6.3B, with a 4.8% multi-year CAGR.",
+    "GL profitability: operating margin 23.3%, 11.9% ROIC and 17.9% ROE.",
+    "GL cash: $1.3B of free cash flow and $2.9B of net debt.",
+    "GL valuation: P/E 9.8x and EV/EBITDA 10.0x against 8.8x for peers."
   ],
-  "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-02",
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/320335/000032033526000090/gl-20251231.htm",
   "irUrl": "https://home.globelifeinsurance.com",
+  "narrativeSource": "auto-curated",
+  "narrativeUpdatedAt": "2026-12-06",
+  "researchMeta": {
+    "version": "institutional-v2.1",
+    "generatedAt": "2026-12-06",
+    "model": "institutional-v2",
+    "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
+  },
+  "executiveQuestions": [
+    {
+      "question": "Is Globe Life's growth engine durable?",
+      "answer": "Revenue compounded at 4.8% from the first to the latest fiscal year, and the latest quarter grew 5.5%. The current-year consensus looks for 6.6% revenue growth and $15.49 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Premium growth and investment income."
+    },
+    {
+      "question": "Can the 23.3% operating margin hold?",
+      "answer": "The operating margin is -110.6% below the 133.9% peer median. Return on invested capital was 11.9%, against a 17.6% peer median. For Globe Life, the margin test is underwriting margin and reserve development, not the absolute growth rate."
+    },
+    {
+      "question": "What does the market multiple require?",
+      "answer": "At 10.0x EV/EBITDA, the market is capitalising the current cash flow and a path to premiums, reserves and float. The FCF yield is 11.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+    }
+  ],
+  "industry": {
+    "paragraphs": [
+      "The comparison set for Globe Life is 2 companies in Insurance - Life. Median peer revenue growth was 5.1%, operating margin 133.9% and return on invested capital 17.6%. Globe Life grew 5.6% and earned 23.3%, a -110.6% margin gap to that peer median.",
+      "Life and supplemental insurance. For Globe Life, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 15.0x trailing earnings and 8.8x EV/EBITDA; Globe Life trades at 9.8x and 10.0x. The competitive test is whether premiums, reserves and float can keep the 23.3% operating margin against that peer set."
+    ],
+    "bullets": [
+      {
+        "title": "Peer growth",
+        "detail": "GL grew 5.6% against a 5.1% median peer growth rate."
+      },
+      {
+        "title": "Peer profitability",
+        "detail": "GL earned 23.3% against a 133.9% median peer margin and 17.6% median peer ROIC."
+      },
+      {
+        "title": "Positioning",
+        "detail": "Life and supplemental insurance."
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "4.8% revenue CAGR is the base",
+      "thesis": "Globe Life: Revenue compounded at 4.8% from the first to the latest fiscal year. The current-year consensus expects 6.6% growth, a third-party estimate that assumes Premium growth and investment income.",
+      "evidence": [
+        "GL revenue CAGR: 4.8%.",
+        "GL latest quarter growth: +5.5%.",
+        "Current-year consensus growth: 6.6%."
+      ],
+      "scoreKey": "growth"
+    },
+    {
+      "title": "23.3% operating margin is the test",
+      "thesis": "The operating margin is 23.3% against a 133.9% peer median. Return on invested capital was 11.9% versus 17.6% for peers. Life and supplemental insurance.",
+      "evidence": [
+        "GL operating margin: 23.3%.",
+        "GL ROIC: 11.9%.",
+        "GL peer median operating margin: 133.9%."
+      ],
+      "scoreKey": "quality"
+    },
+    {
+      "title": "21.3% free-cash-flow margin funds the debate",
+      "thesis": "Free cash flow was $1.3B on $6.3B of revenue, a 21.3% margin. For Globe Life, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "evidence": [
+        "GL free cash flow: $1.3B.",
+        "GL net debt / EBITDA: 1.7x.",
+        "Five-year P/E median: 10.3x."
+      ],
+      "scoreKey": "valuation"
+    }
+  ],
+  "technical": {
+    "paragraphs": [
+      "The shares returned +17.7% over the past year and +12.7% year to date, ending at $154.67. That is 40.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -47.1%.",
+      "The price is 5.8% above its 50-day average and 37.3% above its 200-day average. For Globe Life, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+    ],
+    "bullets": [
+      {
+        "title": "Returns",
+        "detail": "GL 1Y +17.7%; YTD +12.7%; five-year cumulative +89.2%."
+      },
+      {
+        "title": "Trend",
+        "detail": "50-day average $146.25; 200-day average $112.68."
+      },
+      {
+        "title": "Risk",
+        "detail": "GL maximum drawdown -47.1%; 52-week range $129.21 to $191.55; the dates differ by ticker."
+      }
+    ]
+  },
   "bigPicture": {
     "paragraphs": [
-      "Globe Life's revenue rose 5.6% to $6.3B, with a 17.9% return on equity, generating $1.3B of free cash flow. The latest quarter (Q3 FY26) grew 5.5%.",
-      "Revenue is reported as one consolidated line. The upside is premium growth and investment income. What would break it is underwriting and persistency. Without a segment split, the consolidated margin is the cleanest unit of analysis.",
-      "At $154.67, the equity is worth $11.7B, or 9.8x trailing earnings and 10.0x EV/EBITDA. The earnings multiple is 34.5% below the 15.0x peer median. The stock is 41% of the way up its 52-week range. The price already embeds a view on growth and margins; the analysis below tests it."
+      "Globe Life sells life and supplemental health insurance, so underwriting, persistency and investment income drive earnings. Revenue was $6.3B, +5.6% year over year, at a 23.3% operating margin and $1.3B of free cash flow. The latest quarter (Q3 FY26) grew 5.5%.",
+      "Globe Life reports a single consolidated revenue line. The operating margin is 23.3% against a 133.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $154.67, the equity is worth $11.7B. 9.8x trailing earnings and 10.0x EV/EBITDA compare with peer medians of 15.0x and 8.8x. The 10.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
-    "quote": "Globe Life sells life and supplemental health insurance, so underwriting, persistency and investment income drive earnings."
+    "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
-      "Globe Life Inc., through its subsidiaries, provides various life and supplemental health insurance products to lower middle- and middle-income families in the United States.",
-      "Claims and expenses consume most of premium revenue, so the combined ratio and investment income decide the operating result. That makes the combined ratio and reserve development the numbers to watch, not the reported operating margin.",
-      "Capital is held against reserves and the investment portfolio, so book value and the combined ratio matter more than capex. Return on equity was 17.9%."
+      "Globe Life Inc. , through its subsidiaries, provides various life and supplemental health insurance products to lower middle- and middle-income families in the United States. Globe Life reports one consolidated revenue line, so the group margin is the cleanest comparison. ",
+      "For Globe Life, the revenue engine is premium growth, retention and investment income. At GL, claims, reserves and acquisition expenses determine how much of each revenue dollar reaches the operating line. The operating margin was 23.3%. Without a segment split at Globe Life, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "The company reports one consolidated revenue line, so the overall margin is the cleanest comparison."
+        "detail": "Globe Life reports one consolidated revenue line; no segment split is disclosed in the current extract."
       },
       {
         "title": "Margin engine",
-        "detail": "The combined ratio and investment income are the bridge to profit; the reported operating margin is not a useful comparison for an insurer."
+        "detail": "GL operating margin 23.3%; claims, reserves and acquisition expenses are the bridge between gross and operating profit."
       },
       {
         "title": "Capital intensity",
-        "detail": "Reserves and the investment portfolio are the capital base; ROE 17.9%."
+        "detail": "GL capex was 2.3% of revenue; $2.9B of net debt."
       }
     ]
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "Premiums are fixed at underwriting; the combined ratio and investment income decide the profit. The edge is life and supplemental insurance.",
-      "The insurer earns underwriting profit when premiums exceed claims and expenses, plus investment income on the float. For an insurer, reserves and the investment portfolio matter more than net debt. Return on equity was 17.9%; reserve development and the combined ratio are the variables that matter."
+      "For Globe Life, the mix is one consolidated revenue line. At GL, premium growth, retention and investment income drive the top line while claims, reserves and acquisition expenses decide how much reaches the operating line. Operating margin was 23.3%.",
+      "Life and supplemental insurance. Globe Life: Return on invested capital was 11.9%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 4.8% a year from FY2018 to FY2025. The latest quarter (Q3 FY26) grew 5.5% year over year. The current-year consensus looks for $6.4B of revenue and $15.49 of EPS.",
-      "The next leg depends on premium growth and investment income. For Globe Life, premium growth is only worth paying for if the combined ratio holds."
+      "Revenue compounded at 4.8% from the first to the latest fiscal year for Globe Life. The latest quarter (Q3 FY26) grew 5.5%. The current-year consensus looks for 6.6% revenue growth and $15.49 of EPS.",
+      "Globe Life reports one consolidated revenue line. Premium growth and investment income.",
+      "The next evidence is the reported revenue run rate of $6.3B against the 4.8% historical CAGR and the +17.7% one-year share-price move."
     ],
     "bullets": [
       {
-        "title": "Rate and exposure",
-        "detail": "Pricing and insured exposure determine whether the premium base grows profitably. Revenue growth is 5.6%."
+        "title": "Base",
+        "detail": "Revenue $6.3B and 5.6% TTM growth."
       },
       {
-        "title": "Underwriting margin",
-        "detail": "The combined ratio decides how much of each premium dollar survives claims and expenses. The combined ratio and investment income are the key variables; revenue growth is 5.6%."
+        "title": "Quarter",
+        "detail": "Q3 FY26 growth +5.5%."
       },
       {
-        "title": "Investment income",
-        "detail": "The float earns a yield that becomes more valuable when short rates are high. Return on invested capital is 11.9%."
+        "title": "Forward",
+        "detail": "Consensus revenue growth 6.6%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
-      "For an insurer, the combined ratio and investment income drive earnings rather than a product margin. Return on equity was 17.9%, and diluted EPS was $14.96.",
-      "Return on equity was 17.9%. For an insurer, the combined ratio and investment income explain that return better than return on invested capital. Comparisons with peers are useful, but the company's own history is the better test."
+      "Revenue moved from $4.3B in FY2018 to $6B in FY2025. The operating margin expanded from 20.2% to 24.0%. The latest quarter (Q3 FY26) grew 5.5% and earned 27.6%.",
+      "Net margin was 18.9%, and diluted EPS was $14.96, +8.4% year over year. Globe Life: Stock-based compensation was 0.9% of revenue, part of the gap between operating and free cash flow. GL cash conversion was 0.8%, so the accounting net margin is not the only test.",
+      "The reported revenue base is $6.3B and the latest quarter grew 5.5%; the operating margin of 23.3% is the bridge from that growth to earnings."
+    ],
+    "bullets": [
+      {
+        "title": "Revenue scale",
+        "detail": "TTM revenue $6.3B and 5.6% growth."
+      },
+      {
+        "title": "Margin",
+        "detail": "Gross not available, operating 23.3%, net 18.9%."
+      },
+      {
+        "title": "Returns",
+        "detail": "ROE 17.9% and ROIC 11.9%; the spread is the capital-allocation test."
+      }
     ]
   },
   "cash": {
     "paragraphs": [
-      "Cash generation was $1.3B, or 21.3% of revenue. Operating cash flow covered 120.3% of net income; the gap reflects non-cash charges or working-capital releases. Capex absorbed 2.3% of revenue, which is low relative to the revenue base.",
-      "For an insurer, reserves and the investment portfolio matter more than net debt. For an insurer, cash flow includes investment income and reserve movements, so the margin is not directly comparable to an industrial."
+      "Globe Life generated $1.3B, a 21.3% margin. Capital expenditure was $142.5M, or 2.4% of revenue. Operating cash flow covered 120.3% of net income, which is the first test of earnings quality.",
+      "Net debt is $2.9B, or 1.7x EBITDA. Interest cover was 10.2x. Globe Life bought back 7.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "The cash test is reserves, float and capital: the 21.3% FCF margin and $2.9B of net debt set the room for reinvestment, distributions or dilution."
+    ],
+    "bullets": [
+      {
+        "title": "Cash generation",
+        "detail": "GL FCF $1.3B and FCF margin 21.3%."
+      },
+      {
+        "title": "Balance sheet",
+        "detail": "GL $2.9B of net debt; net debt/EBITDA 1.7x."
+      },
+      {
+        "title": "Capital allocation",
+        "detail": "GL capex $142.5M; buybacks $881M; dividends $86.1M."
+      }
     ]
   },
   "valuation": {
     "paragraphs": [
-      "At $154.67, the shares trade at 9.8x trailing earnings and 10.0x EV/EBITDA, with an 11.4% free-cash-flow yield. The earnings yield is 10.2%. The earnings multiple is 34.5% below the 15.0x peer median.",
-      "The multiple implies the market expects little growth and assumes the current margin is close to peak. The multiple is below the peer median, so some of the risk is already in the price. For an insurer, price-to-book and return on equity are more relevant than EV/EBITDA."
+      "The shares trade at 9.8x trailing earnings and 10.0x EV/EBITDA, versus peer medians of 15.0x and 8.8x. The five-year P/E range is 5.3x to 13.2x, with a median of 10.3x. On EV/EBITDA the stock is 12.8% above the peer median.",
+      "On the current-year consensus EPS of $15.49, the shares trade at 10.0x, which is a third-party estimate rather than a company forecast. 10.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 11.4% and the earnings yield is 10.2%."
+    ],
+    "bullets": [
+      {
+        "title": "Current",
+        "detail": "GL P/E 9.8x; EV/EBITDA 10.0x; EV/Sales 2.3x."
+      },
+      {
+        "title": "History",
+        "detail": "P/E median 10.3x; EV/EBITDA median not available."
+      },
+      {
+        "title": "Expectations",
+        "detail": "FCF yield 11.4%; forward P/E 10.0x."
+      }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the third-party consensus carry a mean target of $184.82, 19.5% above the latest close. The range runs from $161.00 to $218.00. That is the published view, not a Stockmonk target.",
-      "The current-year consensus looks for $6.4B of revenue and $15.49 of EPS. EPS estimates are down 0.5% over 30 days and down 1.5% over 90 days. That implies 1.8% growth from the trailing base."
+      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $184.82, with a range of $161.00 to $218.00. That is the third-party view for Globe Life dated Dec 1, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $6.4B of revenue and $15.49 of EPS, implying 6.6% revenue growth. The next fiscal year is $6.8B and $16.38. EPS estimates are -0.5% over 30 days and -1.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 1, 2026; the reported 10.0x EV/EBITDA and 11.4% FCF yield are the independent checks on it."
+    ],
+    "bullets": [
+      {
+        "title": "Target dispersion",
+        "detail": "GL target range $161.00 to $218.00."
+      },
+      {
+        "title": "Revisions",
+        "detail": "GL 30-day EPS revision -0.5%; 90-day -1.5%."
+      },
+      {
+        "title": "Coverage",
+        "detail": "11 analysts; consensus dated Dec 1, 2026."
+      }
     ]
   },
   "risks": {
-    "intro": "The central tension is premium growth and investment income versus underwriting and persistency.",
+    "intro": "Globe Life's thesis is exposed to pricing cycles, catastrophe activity and reserve adequacy. The risks below are ordered by how quickly they would change the current view, not by probability alone.",
     "items": [
       {
         "title": "Underwriting and persistency",
         "severity": "High",
-        "detail": "The main risk is underwriting and persistency.",
-        "watch": "Combined ratio, catastrophe load and prior-year development."
+        "detail": "Underwriting and persistency.",
+        "watch": "Premium growth and investment income."
       },
       {
-        "title": "Soft pricing cycle",
-        "severity": "High",
-        "detail": "Capital entering the market can turn a hard market into a soft one quickly.",
-        "watch": "Rate change, retention and new-business competition."
-      },
-      {
-        "title": "Reserve adequacy",
+        "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "Reserves set today can prove insufficient several years later.",
-        "watch": "Prior-year development and loss picks."
+        "detail": "The 9.8x trailing earnings and 10.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 11.4% FCF yield and the peer multiple spread for GL."
       },
       {
-        "title": "Regulation",
+        "title": "Margin and cost pressure",
         "severity": "Medium",
-        "detail": "Solvency, pricing and coverage rules can change the economics of a line.",
-        "watch": "Regulatory actions and line-of-business mix."
+        "detail": "At GL, claims, reserves and acquisition expenses can move faster than pricing; the current 23.3% operating margin is the buffer.",
+        "watch": "Gross margin, operating margin and price-cost spread."
       },
       {
-        "title": "Valuation",
+        "title": "Balance-sheet flexibility",
+        "severity": "Low",
+        "detail": "Net debt is $2.9B, or 1.7x EBITDA. For Globe Life, that balance-sheet position limits or supports the ability to invest through a downturn.",
+        "watch": "Net debt/EBITDA, interest cover and refinancing dates."
+      },
+      {
+        "title": "Reserve development",
         "severity": "Medium",
-        "detail": "Insurers are priced on book value and normalized returns, which move with the cycle.",
-        "watch": "Price/book, ROE and reserve development."
+        "detail": "For Globe Life, Adverse reserve development can turn an apparently adequate underwriting margin into a capital event. The current revenue base is $6.3B.",
+        "watch": "GL: Prior-year reserve development and loss trends."
       }
     ],
     "watchlist": [
       {
-        "title": "Combined ratio",
-        "detail": "The cleanest measure of underwriting profitability after claims and expenses."
+        "title": "Growth evidence",
+        "detail": "Track revenue growth against the 4.8% historical CAGR and the current consensus."
       },
       {
-        "title": "Reserve development",
-        "detail": "Releases or charges reveal whether reserves were set conservatively."
+        "title": "Margin evidence",
+        "detail": "Track the 23.3% operating margin and underwriting margin and reserve development."
       },
       {
-        "title": "Rate",
-        "detail": "Pricing versus loss trends determines whether growth adds or destroys value."
+        "title": "Cash evidence",
+        "detail": "Track FCF of $1.3B and net debt/EBITDA of 1.7x."
       }
     ]
   },
   "bottomLine": {
     "paragraphs": [
-      "The investment case rests on valuation and the durability of 17.9% returns on equity. $2.9B of net debt is the weak link.",
-      "What would change the view is leverage falling below 1.2x EBITDA, not a single quarter. The key exposure is underwriting and persistency.",
-      "The scorecard averages 56/100, but the dispersion matters more: valuation is 86/100 and balance sheet is 32/100."
+      "Globe Life combines 5.6% revenue growth, 23.3% operating margin and $1.3B of free cash flow. The evidence supports a profitable business at a 10.0x EV/EBITDA multiple; the debate is whether underwriting margin and reserve development can hold through the next cycle.",
+      "The catalyst to watch is Premium growth and investment income. For Globe Life, the view would improve if the reserves, float and capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
-      "What is the catastrophe loss budget?",
-      "Are reserves redundant or deficient?",
-      "How much of growth is rate versus exposure?",
-      "What does a soft market do to returns?"
+      "GL: does 5.6% growth persist after the latest quarter?",
+      "What happens to the 23.3% margin if claims, reserves and acquisition expenses rises?",
+      "GL: what does the 10.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

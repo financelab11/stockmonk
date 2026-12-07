@@ -10,6 +10,7 @@ import {
   Info,
   Search,
   SlidersHorizontal,
+  Sparkles,
   Star,
   Target,
   X,
@@ -44,6 +45,13 @@ const PAGES: PageDestination[] = [
     hint: "Research directory",
     keywords: "stocks companies research screener directory",
     icon: Compass,
+  },
+  {
+    label: "Alpha recommendations",
+    href: "/alpha",
+    hint: "Fortnightly short-term opportunities",
+    keywords: "alpha recommendations short term fortnightly live historical performance",
+    icon: Sparkles,
   },
   {
     label: "US equity screener",

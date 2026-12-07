@@ -15,6 +15,7 @@ test.describe("navigation", () => {
     });
     await expect(primary.getByRole("link", { name: "Markets" })).toBeVisible();
     await expect(primary.getByRole("link", { name: "Research" })).toBeVisible();
+    await expect(primary.getByRole("link", { name: "Alpha" })).toBeVisible();
     await expect(primary.getByRole("link", { name: "Screener" })).toBeVisible();
     await expect(
       primary.getByRole("link", { name: "Portfolios" }),
@@ -91,6 +92,7 @@ test.describe("navigation", () => {
     });
     await expect(bar.getByRole("link", { name: "Home" })).toBeVisible();
     await expect(bar.getByRole("link", { name: "Research" })).toBeVisible();
+    await expect(bar.getByRole("link", { name: "Alpha" })).toBeVisible();
     await expect(bar.getByRole("link", { name: "Screener" })).toBeVisible();
     await expect(bar.getByRole("link", { name: "Portfolios" })).toBeVisible();
 

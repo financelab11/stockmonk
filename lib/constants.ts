@@ -10,7 +10,7 @@ export const SITE = {
 } as const;
 
 export const DISCLAIMER =
-  "For informational and educational purposes only. Not investment advice. Stockmonk is not a registered investment adviser and does not provide buy, sell or hold recommendations.";
+  "For informational and educational purposes only. Not investment advice. Stockmonk is not a registered investment adviser. Research scores and Alpha trade plans are descriptive outputs, not personalised instructions or a guarantee of any outcome.";
 
 export const DISCLAIMER_SHORT =
   "Informational and educational only. Not investment advice.";

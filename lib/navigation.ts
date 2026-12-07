@@ -1,6 +1,7 @@
 export const PRIMARY_NAV = [
   { href: "/markets", label: "Markets" },
   { href: "/discover", label: "Research" },
+  { href: "/alpha", label: "Alpha" },
   { href: "/screener", label: "Screener" },
   { href: "/portfolio", label: "Portfolios" },
 ] as const;

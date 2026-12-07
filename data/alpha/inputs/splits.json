@@ -1,0 +1,1365 @@
+{
+  "retrievedAt": "2026-12-07T13:21:57.455Z",
+  "source": "Yahoo Finance v8 chart split events (10-year range); used to split-adjust reported share counts",
+  "tickers": {
+    "AMZN": [
+      {
+        "date": "2022-06-06",
+        "numerator": 20,
+        "denominator": 1,
+        "ratio": 20,
+        "description": "20:1"
+      }
+    ],
+    "MSFT": [],
+    "NVDA": [
+      {
+        "date": "2021-07-20",
+        "numerator": 4,
+        "denominator": 1,
+        "ratio": 4,
+        "description": "4:1"
+      },
+      {
+        "date": "2024-06-10",
+        "numerator": 10,
+        "denominator": 1,
+        "ratio": 10,
+        "description": "10:1"
+      }
+    ],
+    "GOOGL": [
+      {
+        "date": "2022-07-18",
+        "numerator": 20,
+        "denominator": 1,
+        "ratio": 20,
+        "description": "20:1"
+      }
+    ],
+    "AAPL": [
+      {
+        "date": "2020-08-31",
+        "numerator": 4,
+        "denominator": 1,
+        "ratio": 4,
+        "description": "4:1"
+      }
+    ],
+    "META": [],
+    "AVGO": [
+      {
+        "date": "2024-07-15",
+        "numerator": 10,
+        "denominator": 1,
+        "ratio": 10,
+        "description": "10:1"
+      }
+    ],
+    "ORCL": [],
+    "TSLA": [
+      {
+        "date": "2020-08-31",
+        "numerator": 5,
+        "denominator": 1,
+        "ratio": 5,
+        "description": "5:1"
+      },
+      {
+        "date": "2022-08-25",
+        "numerator": 3,
+        "denominator": 1,
+        "ratio": 3,
+        "description": "3:1"
+      }
+    ],
+    "LLY": [],
+    "JPM": [],
+    "AMAT": [],
+    "LRCX": [
+      {
+        "date": "2024-10-03",
+        "numerator": 10,
+        "denominator": 1,
+        "ratio": 10,
+        "description": "10:1"
+      }
+    ],
+    "MU": [],
+    "AMD": [],
+    "KLAC": [
+      {
+        "date": "2026-06-12",
+        "numerator": 10,
+        "denominator": 1,
+        "ratio": 10,
+        "description": "10:1"
+      }
+    ],
+    "PANW": [
+      {
+        "date": "2022-09-14",
+        "numerator": 3,
+        "denominator": 1,
+        "ratio": 3,
+        "description": "3:1"
+      },
+      {
+        "date": "2024-12-16",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      }
+    ],
+    "CDNS": [],
+    "ANET": [
+      {
+        "date": "2021-11-18",
+        "numerator": 4,
+        "denominator": 1,
+        "ratio": 4,
+        "description": "4:1"
+      },
+      {
+        "date": "2024-12-04",
+        "numerator": 4,
+        "denominator": 1,
+        "ratio": 4,
+        "description": "4:1"
+      }
+    ],
+    "INTU": [],
+    "SNPS": [],
+    "CRWD": [
+      {
+        "date": "2026-07-02",
+        "numerator": 4,
+        "denominator": 1,
+        "ratio": 4,
+        "description": "4:1"
+      }
+    ],
+    "APH": [
+      {
+        "date": "2021-03-05",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      },
+      {
+        "date": "2024-06-12",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      },
+      {
+        "date": "2026-09-03",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      }
+    ],
+    "PLTR": [],
+    "FICO": [],
+    "ADI": [],
+    "ADBE": [],
+    "NOW": [
+      {
+        "date": "2025-12-18",
+        "numerator": 5,
+        "denominator": 1,
+        "ratio": 5,
+        "description": "5:1"
+      }
+    ],
+    "CRM": [],
+    "CSCO": [],
+    "DELL": [
+      {
+        "date": "2018-12-28",
+        "numerator": 1806,
+        "denominator": 1000,
+        "ratio": 1.806,
+        "description": "1806:1000"
+      },
+      {
+        "date": "2021-11-02",
+        "numerator": 1973,
+        "denominator": 1000,
+        "ratio": 1.973,
+        "description": "1973:1000"
+      }
+    ],
+    "HPQ": [],
+    "INTC": [],
+    "IBM": [
+      {
+        "date": "2021-11-04",
+        "numerator": 1046,
+        "denominator": 1000,
+        "ratio": 1.046,
+        "description": "1046:1000"
+      }
+    ],
+    "QCOM": [],
+    "DDOG": [],
+    "SNOW": [],
+    "NFLX": [
+      {
+        "date": "2025-11-17",
+        "numerator": 10,
+        "denominator": 1,
+        "ratio": 10,
+        "description": "10:1"
+      }
+    ],
+    "TMUS": [],
+    "TXN": [],
+    "DIS": [],
+    "CMCSA": [
+      {
+        "date": "2017-02-21",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      },
+      {
+        "date": "2026-01-05",
+        "numerator": 1067,
+        "denominator": 1000,
+        "ratio": 1.067,
+        "description": "1067:1000"
+      }
+    ],
+    "SPOT": [],
+    "PINS": [],
+    "HD": [],
+    "BKNG": [
+      {
+        "date": "2026-04-06",
+        "numerator": 25,
+        "denominator": 1,
+        "ratio": 25,
+        "description": "25:1"
+      }
+    ],
+    "TJX": [
+      {
+        "date": "2018-11-07",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      }
+    ],
+    "LOW": [],
+    "ORLY": [
+      {
+        "date": "2025-06-10",
+        "numerator": 15,
+        "denominator": 1,
+        "ratio": 15,
+        "description": "15:1"
+      }
+    ],
+    "MCD": [],
+    "RCL": [],
+    "ABNB": [],
+    "CMG": [
+      {
+        "date": "2024-06-26",
+        "numerator": 50,
+        "denominator": 1,
+        "ratio": 50,
+        "description": "50:1"
+      }
+    ],
+    "UBER": [],
+    "DHI": [],
+    "SHOP": [
+      {
+        "date": "2022-06-29",
+        "numerator": 10,
+        "denominator": 1,
+        "ratio": 10,
+        "description": "10:1"
+      }
+    ],
+    "WMT": [
+      {
+        "date": "2024-02-26",
+        "numerator": 3,
+        "denominator": 1,
+        "ratio": 3,
+        "description": "3:1"
+      }
+    ],
+    "PG": [],
+    "COST": [],
+    "KO": [],
+    "PM": [],
+    "CL": [],
+    "PEP": [],
+    "JNJ": [],
+    "ABBV": [],
+    "VRTX": [],
+    "ISRG": [
+      {
+        "date": "2017-10-06",
+        "numerator": 3,
+        "denominator": 1,
+        "ratio": 3,
+        "description": "3:1"
+      },
+      {
+        "date": "2021-10-05",
+        "numerator": 3,
+        "denominator": 1,
+        "ratio": 3,
+        "description": "3:1"
+      }
+    ],
+    "TMO": [],
+    "ABT": [],
+    "SYK": [],
+    "BSX": [],
+    "MRK": [
+      {
+        "date": "2021-06-03",
+        "numerator": 1048,
+        "denominator": 1000,
+        "ratio": 1.048,
+        "description": "1048:1000"
+      }
+    ],
+    "REGN": [],
+    "PFE": [
+      {
+        "date": "2020-11-17",
+        "numerator": 1054,
+        "denominator": 1000,
+        "ratio": 1.054,
+        "description": "1054:1000"
+      }
+    ],
+    "IDXX": [],
+    "ZTS": [],
+    "UNH": [],
+    "BAC": [],
+    "MA": [],
+    "BRK.B": [],
+    "V": [],
+    "GS": [],
+    "MS": [],
+    "SCHW": [],
+    "SPGI": [
+      {
+        "date": "2026-07-01",
+        "numerator": 1057,
+        "denominator": 1000,
+        "ratio": 1.057,
+        "description": "1057:1000"
+      }
+    ],
+    "CB": [],
+    "BLK": [],
+    "AXP": [],
+    "PGR": [],
+    "ICE": [],
+    "CME": [],
+    "C": [],
+    "AIG": [],
+    "WFC": [],
+    "GEV": [],
+    "GE": [
+      {
+        "date": "2019-02-26",
+        "numerator": 104,
+        "denominator": 100,
+        "ratio": 1.04,
+        "description": "104:100"
+      },
+      {
+        "date": "2021-08-02",
+        "numerator": 1,
+        "denominator": 8,
+        "ratio": 0.125,
+        "description": "1:8"
+      },
+      {
+        "date": "2023-01-04",
+        "numerator": 1281,
+        "denominator": 1000,
+        "ratio": 1.281,
+        "description": "1281:1000"
+      },
+      {
+        "date": "2024-04-02",
+        "numerator": 1253,
+        "denominator": 1000,
+        "ratio": 1.253,
+        "description": "1253:1000"
+      }
+    ],
+    "CAT": [],
+    "RTX": [
+      {
+        "date": "2020-04-03",
+        "numerator": 15890,
+        "denominator": 10000,
+        "ratio": 1.589,
+        "description": "15890:10000"
+      }
+    ],
+    "VRT": [],
+    "ETN": [],
+    "PH": [],
+    "TT": [
+      {
+        "date": "2020-03-02",
+        "numerator": 1289,
+        "denominator": 1000,
+        "ratio": 1.289,
+        "description": "1289:1000"
+      }
+    ],
+    "WM": [],
+    "UNP": [],
+    "URI": [],
+    "HWM": [],
+    "AXON": [],
+    "HON": [
+      {
+        "date": "2018-10-01",
+        "numerator": 1011,
+        "denominator": 1000,
+        "ratio": 1.011,
+        "description": "1011:1000"
+      },
+      {
+        "date": "2018-10-29",
+        "numerator": 1032,
+        "denominator": 1000,
+        "ratio": 1.032,
+        "description": "1032:1000"
+      },
+      {
+        "date": "2025-10-30",
+        "numerator": 1061,
+        "denominator": 1000,
+        "ratio": 1.061,
+        "description": "1061:1000"
+      },
+      {
+        "date": "2026-06-29",
+        "numerator": 1907,
+        "denominator": 2000,
+        "ratio": 0.9535,
+        "description": "1907:2000"
+      }
+    ],
+    "DE": [],
+    "BA": [],
+    "LMT": [],
+    "XOM": [],
+    "COP": [],
+    "WMB": [],
+    "EOG": [],
+    "CVX": [],
+    "CEG": [],
+    "NEE": [
+      {
+        "date": "2020-10-27",
+        "numerator": 4,
+        "denominator": 1,
+        "ratio": 4,
+        "description": "4:1"
+      }
+    ],
+    "VST": [],
+    "DUK": [],
+    "SO": [],
+    "LIN": [],
+    "SHW": [
+      {
+        "date": "2021-04-01",
+        "numerator": 3,
+        "denominator": 1,
+        "ratio": 3,
+        "description": "3:1"
+      }
+    ],
+    "EQIX": [],
+    "FCX": [],
+    "PLD": [],
+    "ECL": [],
+    "WELL": [],
+    "CIEN": [],
+    "ALAB": [],
+    "CLS": [],
+    "CRDO": [],
+    "POWL": [
+      {
+        "date": "2026-04-06",
+        "numerator": 3,
+        "denominator": 1,
+        "ratio": 3,
+        "description": "3:1"
+      }
+    ],
+    "COHR": [],
+    "FIX": [],
+    "LITE": [],
+    "NVT": [],
+    "APLD": [
+      {
+        "date": "2022-04-13",
+        "numerator": 1,
+        "denominator": 6,
+        "ratio": 0.16666666666666666,
+        "description": "1:6"
+      }
+    ],
+    "IREN": [],
+    "BE": [],
+    "NBIS": [],
+    "STRL": [],
+    "CRWV": [],
+    "AMSC": [],
+    "PSTG": [],
+    "ONTO": [],
+    "CAMT": [],
+    "FORM": [],
+    "RMBS": [],
+    "SITM": [],
+    "MTSI": [],
+    "LSCC": [],
+    "AEIS": [],
+    "POWI": [
+      {
+        "date": "2020-08-19",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      }
+    ],
+    "AMKR": [],
+    "S": [],
+    "RBRK": [],
+    "TENB": [],
+    "IOT": [],
+    "GTLB": [],
+    "PEGA": [
+      {
+        "date": "2025-06-23",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      }
+    ],
+    "MNDY": [],
+    "RGTI": [],
+    "ESTC": [],
+    "IONQ": [],
+    "QBTS": [],
+    "SOFI": [],
+    "UPST": [],
+    "AFRM": [],
+    "HOOD": [],
+    "TOST": [],
+    "FOUR": [],
+    "CRCL": [],
+    "PYPL": [],
+    "TMDX": [],
+    "PODD": [],
+    "INSP": [],
+    "PEN": [],
+    "TEM": [],
+    "HIMS": [],
+    "CRNX": [],
+    "RYTM": [],
+    "GMED": [],
+    "MDGL": [],
+    "INSM": [],
+    "BBIO": [],
+    "RKLB": [],
+    "KRYS": [],
+    "VKTX": [],
+    "ASTS": [],
+    "LUNR": [],
+    "KTOS": [],
+    "PL": [],
+    "JOBY": [],
+    "ACHR": [],
+    "AVAV": [],
+    "SYM": [],
+    "OKLO": [],
+    "RDW": [],
+    "SMR": [],
+    "UEC": [],
+    "MP": [],
+    "FLNC": [],
+    "USAR": [],
+    "LEU": [],
+    "TPL": [
+      {
+        "date": "2024-03-27",
+        "numerator": 3,
+        "denominator": 1,
+        "ratio": 3,
+        "description": "3:1"
+      },
+      {
+        "date": "2025-12-23",
+        "numerator": 3,
+        "denominator": 1,
+        "ratio": 3,
+        "description": "3:1"
+      }
+    ],
+    "CAVA": [],
+    "IDR": [
+      {
+        "date": "2021-12-06",
+        "numerator": 1,
+        "denominator": 14,
+        "ratio": 0.07142857142857142,
+        "description": "1:14"
+      }
+    ],
+    "ATI": [],
+    "CDE": [],
+    "ELF": [],
+    "DUOL": [],
+    "BROS": [],
+    "ONON": [],
+    "CELH": [
+      {
+        "date": "2023-11-15",
+        "numerator": 3,
+        "denominator": 1,
+        "ratio": 3,
+        "description": "3:1"
+      }
+    ],
+    "RDDT": [],
+    "WING": [],
+    "AAON": [
+      {
+        "date": "2023-08-17",
+        "numerator": 3,
+        "denominator": 2,
+        "ratio": 1.5,
+        "description": "3:2"
+      }
+    ],
+    "MLI": [
+      {
+        "date": "2023-10-23",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      },
+      {
+        "date": "2026-07-01",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      }
+    ],
+    "ROAD": [],
+    "DY": [],
+    "KNF": [],
+    "WTS": [],
+    "BWXT": [],
+    "KNSL": [],
+    "EVR": [],
+    "PLMR": [],
+    "BOX": [],
+    "RYAN": [],
+    "BILL": [],
+    "GDYN": [],
+    "KVYO": [],
+    "EPAM": [],
+    "CHKP": [],
+    "NTSK": [],
+    "CYBR": [],
+    "ZS": [],
+    "APPF": [],
+    "DOCN": [],
+    "DBX": [],
+    "COUR": [],
+    "DT": [],
+    "DOCU": [],
+    "FIVN": [],
+    "FLYW": [],
+    "FRSH": [],
+    "HUBS": [],
+    "GWRE": [],
+    "GDDY": [],
+    "MANH": [],
+    "MDB": [],
+    "OKTA": [],
+    "FFIV": [],
+    "ADSK": [],
+    "GEN": [],
+    "NICE": [],
+    "ACIW": [],
+    "NET": [],
+    "ACLS": [],
+    "ARM": [],
+    "ALGM": [],
+    "ASML": [],
+    "CRUS": [],
+    "ENTG": [],
+    "ASX": [],
+    "MKSI": [],
+    "ON": [],
+    "DIOD": [],
+    "NXPI": [],
+    "MPWR": [],
+    "BIDU": [],
+    "BABA": [],
+    "CART": [],
+    "CHWY": [],
+    "CPNG": [],
+    "DASH": [],
+    "ETSY": [],
+    "EBAY": [],
+    "EXPE": [],
+    "LYV": [],
+    "MTCH": [
+      {
+        "date": "2020-07-01",
+        "numerator": 3502,
+        "denominator": 1000,
+        "ratio": 3.502,
+        "description": "3502:1000"
+      }
+    ],
+    "JD": [],
+    "MELI": [],
+    "NTES": [
+      {
+        "date": "2020-10-02",
+        "numerator": 5,
+        "denominator": 1,
+        "ratio": 5,
+        "description": "5:1"
+      }
+    ],
+    "NU": [],
+    "EA": [],
+    "GENI": [],
+    "AKAM": [],
+    "PPLI": [
+      {
+        "date": "2020-07-01",
+        "numerator": 3054,
+        "denominator": 1000,
+        "ratio": 3.054,
+        "description": "3054:1000"
+      },
+      {
+        "date": "2021-05-25",
+        "numerator": 1503,
+        "denominator": 1000,
+        "ratio": 1.503,
+        "description": "1503:1000"
+      },
+      {
+        "date": "2025-04-01",
+        "numerator": 1219,
+        "denominator": 1000,
+        "ratio": 1.219,
+        "description": "1219:1000"
+      }
+    ],
+    "IRDM": [],
+    "FDS": [],
+    "BR": [],
+    "ADP": [],
+    "FISV": [
+      {
+        "date": "2018-03-20",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      }
+    ],
+    "FIS": [],
+    "MCO": [],
+    "JKHY": [],
+    "MSCI": [],
+    "GPN": [],
+    "MORN": [],
+    "CWAN": [],
+    "ETON": [],
+    "BIIB": [],
+    "KNSA": [],
+    "GMAB": [
+      {
+        "date": "2018-05-01",
+        "numerator": 5,
+        "denominator": 1,
+        "ratio": 5,
+        "description": "5:1"
+      }
+    ],
+    "KOD": [],
+    "KYMR": [],
+    "GILD": [],
+    "ALNY": [],
+    "AMGN": [],
+    "ARGX": [],
+    "ASND": [],
+    "AXGN": [],
+    "BNTX": [],
+    "AZN": [
+      {
+        "date": "2026-02-02",
+        "numerator": 1,
+        "denominator": 2,
+        "ratio": 0.5,
+        "description": "1:2"
+      }
+    ],
+    "BMY": [],
+    "GSK": [
+      {
+        "date": "2022-07-19",
+        "numerator": 8,
+        "denominator": 10,
+        "ratio": 0.8,
+        "description": "8:10"
+      },
+      {
+        "date": "2022-07-22",
+        "numerator": 1226,
+        "denominator": 1000,
+        "ratio": 1.226,
+        "description": "1226:1000"
+      }
+    ],
+    "HALO": [],
+    "JAZZ": [],
+    "MRNA": [],
+    "INCY": [],
+    "NBIX": [],
+    "NVS": [
+      {
+        "date": "2019-04-09",
+        "numerator": 1116,
+        "denominator": 1000,
+        "ratio": 1.116,
+        "description": "1116:1000"
+      }
+    ],
+    "EXEL": [],
+    "ACHC": [],
+    "LH": [
+      {
+        "date": "2023-07-03",
+        "numerator": 1164,
+        "denominator": 1000,
+        "ratio": 1.164,
+        "description": "1164:1000"
+      }
+    ],
+    "CI": [],
+    "CNC": [
+      {
+        "date": "2019-02-07",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      }
+    ],
+    "DGX": [],
+    "DHR": [
+      {
+        "date": "2023-10-02",
+        "numerator": 1128,
+        "denominator": 1000,
+        "ratio": 1.128,
+        "description": "1128:1000"
+      }
+    ],
+    "DVA": [],
+    "EHC": [
+      {
+        "date": "2022-07-01",
+        "numerator": 1257,
+        "denominator": 1000,
+        "ratio": 1.257,
+        "description": "1257:1000"
+      }
+    ],
+    "DXCM": [
+      {
+        "date": "2022-06-13",
+        "numerator": 4,
+        "denominator": 1,
+        "ratio": 4,
+        "description": "4:1"
+      }
+    ],
+    "DOCS": [],
+    "ELV": [],
+    "EW": [
+      {
+        "date": "2020-06-01",
+        "numerator": 3,
+        "denominator": 1,
+        "ratio": 3,
+        "description": "3:1"
+      }
+    ],
+    "ILMN": [
+      {
+        "date": "2024-06-25",
+        "numerator": 1028,
+        "denominator": 1000,
+        "ratio": 1.028,
+        "description": "1028:1000"
+      }
+    ],
+    "HCA": [],
+    "MASI": [],
+    "MOH": [],
+    "OSCR": [],
+    "GKOS": [],
+    "QGEN": [
+      {
+        "date": "2017-01-25",
+        "numerator": 962,
+        "denominator": 1000,
+        "ratio": 0.962,
+        "description": "962:1000"
+      }
+    ],
+    "BAX": [],
+    "BDX": [
+      {
+        "date": "2022-04-01",
+        "numerator": 1025,
+        "denominator": 1000,
+        "ratio": 1.025,
+        "description": "1025:1000"
+      },
+      {
+        "date": "2026-02-10",
+        "numerator": 1272,
+        "denominator": 1000,
+        "ratio": 1.272,
+        "description": "1272:1000"
+      }
+    ],
+    "AIT": [],
+    "AME": [],
+    "CARR": [],
+    "BLDR": [],
+    "CR": [],
+    "CPRT": [
+      {
+        "date": "2017-04-11",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      },
+      {
+        "date": "2022-11-04",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      },
+      {
+        "date": "2023-08-22",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      }
+    ],
+    "CTAS": [
+      {
+        "date": "2024-09-12",
+        "numerator": 4,
+        "denominator": 1,
+        "ratio": 4,
+        "description": "4:1"
+      }
+    ],
+    "DOV": [
+      {
+        "date": "2018-05-09",
+        "numerator": 1238,
+        "denominator": 1000,
+        "ratio": 1.238,
+        "description": "1238:1000"
+      }
+    ],
+    "DCI": [],
+    "EMR": [],
+    "FLEX": [
+      {
+        "date": "2024-01-03",
+        "numerator": 1327,
+        "denominator": 1000,
+        "ratio": 1.327,
+        "description": "1327:1000"
+      }
+    ],
+    "FAST": [
+      {
+        "date": "2019-05-23",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      },
+      {
+        "date": "2025-05-22",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      }
+    ],
+    "FLS": [],
+    "FN": [],
+    "GGG": [
+      {
+        "date": "2017-12-28",
+        "numerator": 3,
+        "denominator": 1,
+        "ratio": 3,
+        "description": "3:1"
+      }
+    ],
+    "GLW": [],
+    "IR": [],
+    "HUBB": [],
+    "GWW": [],
+    "IEX": [],
+    "ITW": [],
+    "JBL": [],
+    "MSA": [],
+    "J": [
+      {
+        "date": "2024-09-30",
+        "numerator": 1197,
+        "denominator": 1000,
+        "ratio": 1.197,
+        "description": "1197:1000"
+      },
+      {
+        "date": "2025-05-16",
+        "numerator": 101,
+        "denominator": 100,
+        "ratio": 1.01,
+        "description": "101:100"
+      }
+    ],
+    "JCI": [],
+    "NDSN": [],
+    "ROP": [],
+    "VLTO": [],
+    "OTIS": [],
+    "ACM": [],
+    "CW": [],
+    "GEO": [
+      {
+        "date": "2017-04-25",
+        "numerator": 3,
+        "denominator": 2,
+        "ratio": 1.5,
+        "description": "3:2"
+      }
+    ],
+    "DRS": [],
+    "GFL": [],
+    "GD": [],
+    "HEI": [
+      {
+        "date": "2017-04-19",
+        "numerator": 5,
+        "denominator": 4,
+        "ratio": 1.25,
+        "description": "5:4"
+      },
+      {
+        "date": "2018-01-18",
+        "numerator": 125,
+        "denominator": 100,
+        "ratio": 1.25,
+        "description": "125:100"
+      },
+      {
+        "date": "2018-06-28",
+        "numerator": 125,
+        "denominator": 100,
+        "ratio": 1.25,
+        "description": "125:100"
+      }
+    ],
+    "HII": [],
+    "LHX": [],
+    "ALK": [],
+    "AUR": [],
+    "NOC": [],
+    "DAL": [],
+    "LUV": [],
+    "OPLN": [
+      {
+        "date": "2019-06-28",
+        "numerator": 2642,
+        "denominator": 1000,
+        "ratio": 2.642,
+        "description": "2642:1000"
+      }
+    ],
+    "BKR": [],
+    "MBLY": [],
+    "CTRA": [],
+    "DVN": [],
+    "FANG": [],
+    "KMI": [],
+    "HAL": [],
+    "EQT": [
+      {
+        "date": "2018-11-13",
+        "numerator": 1837,
+        "denominator": 1000,
+        "ratio": 1.837,
+        "description": "1837:1000"
+      }
+    ],
+    "LNG": [],
+    "MPC": [],
+    "OXY": [],
+    "OKE": [],
+    "AEP": [],
+    "AES": [],
+    "ARRY": [],
+    "FSLR": [],
+    "ENPH": [],
+    "GNRC": [],
+    "NXT": [],
+    "AEM": [],
+    "NRG": [],
+    "ALB": [],
+    "APD": [],
+    "CCK": [],
+    "AVY": [],
+    "BALL": [
+      {
+        "date": "2017-05-17",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      }
+    ],
+    "CCJ": [],
+    "CF": [],
+    "CTVA": [
+      {
+        "date": "2026-10-01",
+        "numerator": 6665,
+        "denominator": 1000,
+        "ratio": 6.665,
+        "description": "6665:1000"
+      }
+    ],
+    "EMN": [],
+    "EXP": [],
+    "DNN": [],
+    "FMC": [
+      {
+        "date": "2019-03-04",
+        "numerator": 1153,
+        "denominator": 1000,
+        "ratio": 1.153,
+        "description": "1153:1000"
+      }
+    ],
+    "NUE": [],
+    "MLM": [],
+    "NEM": [],
+    "GOLD": [
+      {
+        "date": "2022-06-07",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      }
+    ],
+    "MOS": [],
+    "RGLD": [],
+    "RPM": [],
+    "SG": [],
+    "ANF": [],
+    "PPG": [],
+    "SN": [],
+    "TGT": [],
+    "AAP": [],
+    "AZO": [],
+    "BJ": [],
+    "BURL": [],
+    "COTY": [],
+    "CCL": [],
+    "CASY": [],
+    "DECK": [
+      {
+        "date": "2024-09-17",
+        "numerator": 6,
+        "denominator": 1,
+        "ratio": 6,
+        "description": "6:1"
+      }
+    ],
+    "CROX": [],
+    "FIVE": [],
+    "DPZ": [],
+    "FND": [],
+    "DKS": [],
+    "HOUS": [],
+    "HLT": [
+      {
+        "date": "2017-01-04",
+        "numerator": 1000,
+        "denominator": 2052,
+        "ratio": 0.4873294346978557,
+        "description": "1000:2052"
+      }
+    ],
+    "GPC": [],
+    "LULU": [],
+    "LVS": [],
+    "MAR": [],
+    "MGM": [],
+    "EL": [],
+    "CHD": [],
+    "CLX": [],
+    "CAG": [],
+    "HRL": [],
+    "KHC": [],
+    "LW": [],
+    "AFL": [
+      {
+        "date": "2018-03-19",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      }
+    ],
+    "ACGL": [
+      {
+        "date": "2018-06-21",
+        "numerator": 3,
+        "denominator": 1,
+        "ratio": 3,
+        "description": "3:1"
+      }
+    ],
+    "MDLZ": [],
+    "AIZ": [],
+    "AJG": [],
+    "BRO": [
+      {
+        "date": "2018-03-29",
+        "numerator": 2,
+        "denominator": 1,
+        "ratio": 2,
+        "description": "2:1"
+      }
+    ],
+    "AON": [],
+    "CINF": [],
+    "ALLY": [],
+    "EG": [],
+    "FITB": [],
+    "ERIE": [],
+    "FNF": [
+      {
+        "date": "2017-10-02",
+        "numerator": 1385,
+        "denominator": 1000,
+        "ratio": 1.385,
+        "description": "1385:1000"
+      },
+      {
+        "date": "2022-12-01",
+        "numerator": 104,
+        "denominator": 100,
+        "ratio": 1.04,
+        "description": "104:100"
+      },
+      {
+        "date": "2025-12-17",
+        "numerator": 1037,
+        "denominator": 1000,
+        "ratio": 1.037,
+        "description": "1037:1000"
+      }
+    ],
+    "GL": [],
+    "HBAN": [],
+    "MET": [
+      {
+        "date": "2017-08-07",
+        "numerator": 1122,
+        "denominator": 1000,
+        "ratio": 1.122,
+        "description": "1122:1000"
+      }
+    ],
+    "CFG": [],
+    "KEY": [],
+    "MRSH": [],
+    "AMP": [],
+    "BX": [],
+    "APO": [],
+    "ARES": [],
+    "CBOE": [],
+    "HAPN": [
+      {
+        "date": "2019-07-08",
+        "numerator": 1,
+        "denominator": 5,
+        "ratio": 0.2,
+        "description": "1:5"
+      }
+    ],
+    "IBKR": [
+      {
+        "date": "2025-06-18",
+        "numerator": 4,
+        "denominator": 1,
+        "ratio": 4,
+        "description": "4:1"
+      }
+    ],
+    "CG": [],
+    "KKR": [],
+    "LPLA": [],
+    "MKTX": [],
+    "COIN": []
+  }
+}

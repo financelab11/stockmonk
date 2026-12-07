@@ -34,6 +34,14 @@ const nextConfig: NextConfig = {
       "./public/data/evidence/**",
     ],
     "/discover": ["./public/data/v2/companies/**"],
+    "/alpha": [
+      "./data/alpha/index.json",
+      "./public/data/stocks.json",
+    ],
+    "/alpha/reports/[ticker]/[recommendationId]": [
+      "./data/alpha/reports/**",
+      "./public/data/stocks.json",
+    ],
     "/framework/scores": [
       "./public/data/v2/companies/**",
       "./public/data/v2/scores.json",

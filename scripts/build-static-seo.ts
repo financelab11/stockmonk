@@ -26,6 +26,7 @@ const staticRoutes: Array<{
   { path: "/markets", changeFrequency: "daily", priority: "0.9" },
   { path: "/discover", changeFrequency: "daily", priority: "0.9" },
   { path: "/discover/all-stocks", changeFrequency: "daily", priority: "0.8" },
+  { path: "/alpha", changeFrequency: "daily", priority: "0.9" },
   { path: "/screener", changeFrequency: "daily", priority: "0.9" },
   { path: "/framework", changeFrequency: "monthly", priority: "0.7" },
   { path: "/framework/scores", changeFrequency: "monthly", priority: "0.7" },
@@ -82,11 +83,34 @@ const portfolioRoutes = (portfolioSummaries.portfolios ?? []).flatMap(
   ],
 );
 
+type AlphaIndexFile = {
+  recommendations?: Array<{ reportPath: string; status: string }>;
+};
+
+let alphaIndex: AlphaIndexFile = {};
+try {
+  alphaIndex = JSON.parse(
+    fs.readFileSync(
+      path.join(process.cwd(), "data", "alpha", "index.json"),
+      "utf8",
+    ),
+  ) as AlphaIndexFile;
+} catch {
+  alphaIndex = {};
+}
+
+const alphaRoutes = (alphaIndex.recommendations ?? []).map((rec) => ({
+  path: rec.reportPath,
+  changeFrequency: "monthly",
+  priority: rec.status === "active" ? "0.7" : "0.5",
+}));
+
 const urls = [
   ...staticRoutes,
   ...stockRoutes,
   ...scoreRoutes,
   ...portfolioRoutes,
+  ...alphaRoutes,
 ]
   .map(
     (route) =>
@@ -116,6 +140,7 @@ console.log(
     staticRoutes.length +
     stockRoutes.length +
     scoreRoutes.length +
-    portfolioRoutes.length
+    portfolioRoutes.length +
+    alphaRoutes.length
   } URLs`,
 );

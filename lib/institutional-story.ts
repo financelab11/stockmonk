@@ -830,7 +830,6 @@ function executiveSummary(
   lens: Lens,
 ): StoryBlock {
   const { data } = bundle;
-  const name = displayName(data.name);
   const angle = note?.angle
     ? ensurePeriod(note.angle)
     : `${shortName(data.name)} competes in ${data.industry || data.sector}, where ${lens.unit} decide the revenue base and ${lens.cost} decide the margin.`;

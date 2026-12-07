@@ -245,6 +245,28 @@ PSTG and ACLX have no current Yahoo history (delisted) and CRNX last traded
 and CAMT file Form 20-F and therefore report annually, so their pages use annual
 periods.
 
+## Alpha
+
+Alpha (`/alpha`) is the short-horizon recommendation layer. It reuses
+`scoreCompany` from `lib/scoring-v2` exactly: growth 25%, quality 35%, valuation
+25%, technical 15%, the existing 70% coverage rule and minimum two factors. Do not
+add an Alpha Score, extra factors, weights or a separate ranking model.
+
+- Cycles are every 14 days, moved to the next trading session.
+- Historical data is point-in-time: periods are filtered by their earliest SEC
+  filing date, prices stop at the recommendation date and reports are write-once.
+- Only the quality, valuation and technical factors must be included for Alpha
+  eligibility. Growth is stored and displayed but may be excluded by the existing
+  coverage rule when point-in-time consensus is unavailable.
+- Tracks are separate: `reconstructed` historical simulations and `paper` current
+  recommendations. Reconstructed reports carry the
+  **RECONSTRUCTED HISTORICAL SIMULATION – NOT ORIGINALLY PUBLISHED** label.
+- Reports live at `/alpha/reports/[ticker]/[recommendation-id]` and are separate
+  from Discover reports at `/stocks/[ticker]`.
+- Rebuild with `pnpm alpha:build`; migrate with `pnpm alpha:migrate`; sync with
+  `pnpm alpha:sync`; recompute performance with `pnpm alpha:performance`. Detail
+  and limitations are in `docs/alpha.md`.
+
 ## Screening data
 
 - `public/data/screener.json` and `public/data/screener-factors.json` hold the

@@ -10,6 +10,8 @@ test.describe("responsive layout", () => {
       "/portfolio/ai-infrastructure-leaders/report",
       "/discover",
       "/discover/all-stocks",
+      "/alpha",
+      "/alpha?range=1Y",
       "/markets",
       "/framework",
       "/stocks/NVDA",

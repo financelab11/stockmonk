@@ -1121,7 +1121,7 @@ async function main() {
             tags,
             namespace,
           ),
-        ).slice(-24),
+        ).slice(-32),
         annual,
       );
       const latestAnnualEnd = annual.at(-1)?.reportDate ?? null;

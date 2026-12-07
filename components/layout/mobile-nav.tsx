@@ -14,6 +14,7 @@ import {
   LineChart,
   Menu,
   SlidersHorizontal,
+  Sparkles,
   Target,
   X,
 } from "lucide-react";
@@ -25,6 +26,7 @@ import { useWatchlist } from "@/lib/watchlist";
 const BAR_ITEMS = [
   { href: "/", label: "Home", icon: Home },
   { href: "/discover", label: "Research", icon: Compass },
+  { href: "/alpha", label: "Alpha", icon: Sparkles },
   { href: "/screener", label: "Screener", icon: SlidersHorizontal },
   { href: "/portfolio", label: "Portfolios", icon: Briefcase },
 ] as const;
@@ -72,7 +74,7 @@ export function MobileNav({ asOf }: { asOf: string | null }) {
         aria-label="Mobile primary"
         className="fixed inset-x-0 bottom-0 z-[70] border-t border-line bg-surface pb-[env(safe-area-inset-bottom)] lg:hidden"
       >
-        <div className="grid grid-cols-5">
+        <div className="grid grid-cols-6">
           {BAR_ITEMS.map((item) => {
             const Icon = item.icon;
             const active = isNavActive(pathname, item.href);
@@ -81,7 +83,7 @@ export function MobileNav({ asOf }: { asOf: string | null }) {
                 key={item.href}
                 href={item.href}
                 aria-current={active ? "page" : undefined}
-                className={`flex min-h-16 flex-col items-center justify-center gap-1 border-t-2 px-1 text-[13px] font-medium transition-colors ${
+                className={`flex min-h-16 flex-col items-center justify-center gap-1 border-t-2 px-0.5 text-[11.5px] font-medium transition-colors ${
                   active
                     ? "border-ink text-ink"
                     : "border-transparent text-muted hover:text-ink"

@@ -1,0 +1,174 @@
+name: Alpha research refresh
+
+on:
+  schedule:
+    # Weekly attempts; the build is idempotent and only opens a new fortnightly
+    # cycle when the 14-day schedule is due.
+    - cron: "0 11 * * 0"
+    - cron: "0 13 * * 0"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Build and validate without writing or publishing
+        type: boolean
+        default: false
+      picks:
+        description: Recommendations per cycle (1-20)
+        required: false
+        default: "5"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: alpha-research-refresh
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.34.9
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Validate methodology and inputs
+        run: |
+          pnpm typecheck
+          pnpm validate:content
+          test -f data/alpha/inputs/splits.json
+          test -f data/alpha/inputs/benchmarks.json
+          test -f data/alpha/inputs/financial-availability.json
+
+      - name: Build the fortnightly archive
+        env:
+          ALPHA_PICKS_PER_CYCLE: ${{ inputs.picks || '5' }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            pnpm alpha:build --dry
+          else
+            pnpm alpha:build
+          fi
+
+      - name: Audit the archive
+        if: ${{ inputs.dry_run != 'true' }}
+        run: |
+          node - <<'NODE'
+          const fs = require("node:fs");
+          const index = JSON.parse(fs.readFileSync("data/alpha/index.json", "utf8"));
+          const recs = index.recommendations;
+          if (index.cycles.length < 120) throw new Error("unexpectedly few Alpha cycles");
+          if (recs.length < 500) throw new Error("unexpectedly few Alpha recommendations");
+          if (recs.some((rec) => !rec.snapshotHash)) throw new Error("missing immutable snapshot hash");
+          if (recs.some((rec) => rec.status === "closed" && rec.netReturn == null)) throw new Error("closed trade without a return");
+          const reports = fs.readdirSync("data/alpha/reports");
+          if (reports.length !== recs.length) throw new Error(`report count ${reports.length} != recommendations ${recs.length}`);
+          console.log(`[alpha] ${index.cycles.length} cycles, ${recs.length} recommendations, ${reports.length} immutable reports`);
+          NODE
+
+      - name: Commit the archive
+        if: ${{ inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "stockmonk-alpha-bot"
+          git config user.email "data-bot@stockmonk.app"
+          git add data/alpha
+          if git diff --cached --quiet; then
+            echo "No Alpha changes to commit."
+          else
+            git commit -m "chore: refresh Alpha recommendations"
+            for attempt in 1 2 3; do
+              git push && break
+              sleep $((attempt * 10))
+              git pull --rebase --autostash origin main
+            done
+          fi
+
+  publish:
+    needs: build
+    if: ${{ inputs.dry_run != 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment: alpha-production
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.34.9
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Apply database migration
+        env:
+          SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
+          SUPABASE_DB_HOST: ${{ secrets.SUPABASE_DB_HOST }}
+          SUPABASE_DB_USER: ${{ secrets.SUPABASE_DB_USER }}
+        run: |
+          if [ -z "$SUPABASE_DB_PASSWORD" ]; then
+            echo "SUPABASE_DB_PASSWORD is not configured; skipping Alpha database sync." >&2
+            exit 0
+          fi
+          pnpm alpha:migrate
+          pnpm alpha:sync
+
+      - name: Record the completed Alpha publish
+        run: |
+          node -e "const fs=require('node:fs'); fs.writeFileSync('data/state/alpha-refresh.json', JSON.stringify({publishedAt:new Date().toISOString()},null,2)+'\n')"
+          git config user.name "stockmonk-alpha-bot"
+          git config user.email "data-bot@stockmonk.app"
+          git add data/state/alpha-refresh.json
+          git commit -m "chore: record Alpha publish" || true
+          git push || true
+
+  report:
+    needs: [build, publish]
+    if: failure()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Open or update the failure issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const title = "Alpha research refresh failed";
+            const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: "open",
+              per_page: 100,
+            });
+            const existing = issues.find((issue) => issue.title === title);
+            const body = `The Alpha refresh did not complete.\n\nRun: ${runUrl}\nCommit: ${context.sha}`;
+            if (existing) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                body,
+              });
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title,
+                body,
+              });
+            }

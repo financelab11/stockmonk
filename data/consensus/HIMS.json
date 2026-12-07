@@ -1,7 +1,7 @@
 {
   "ticker": "HIMS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/HIMS/analysis",
   "targetMean": 26.15385,
   "targetHigh": 40,
@@ -21,18 +21,18 @@
       "endDate": "2026-12-31",
       "revenueAvg": 887695790,
       "revenueGrowth": 0.4368,
-      "epsAvg": 0,
-      "epsGrowth": null,
-      "analystCount": 4
+      "epsAvg": -0.0494,
+      "epsGrowth": -1.6175,
+      "analystCount": 12
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
       "revenueAvg": 899970660,
       "revenueGrowth": 0.48,
-      "epsAvg": -0.1,
-      "epsGrowth": null,
-      "analystCount": 3
+      "epsAvg": -0.06942,
+      "epsGrowth": 0.8265,
+      "analystCount": 7
     },
     {
       "period": "Current fiscal year",
@@ -55,14 +55,6 @@
   ],
   "history": [
     {
-      "quarter": "2025-09-30",
-      "endDate": "2025-09-30",
-      "epsActual": 0.2813,
-      "epsEstimate": 0.2336,
-      "revenueActual": null,
-      "revenueEstimate": null
-    },
-    {
       "quarter": "2025-12-31",
       "endDate": "2025-12-31",
       "epsActual": 0.08,
@@ -79,6 +71,14 @@
       "revenueEstimate": null
     },
     {
+      "quarter": "2026-06-30",
+      "endDate": "2026-06-30",
+      "epsActual": -0.37,
+      "epsEstimate": -0.05,
+      "revenueActual": null,
+      "revenueEstimate": null
+    },
+    {
       "quarter": "2026-09-30",
       "endDate": "2026-09-30",
       "epsActual": -0.14,
@@ -91,9 +91,9 @@
     "endDate": "2026-12-31",
     "revenueAvg": 887695790,
     "revenueGrowth": 0.4368,
-    "epsAvg": 0,
-    "epsGrowth": null,
-    "analystCount": 4
+    "epsAvg": -0.0494,
+    "epsGrowth": -1.6175,
+    "analystCount": 12
   },
   "revisions": {
     "eps7d": 0.03725919052668791,

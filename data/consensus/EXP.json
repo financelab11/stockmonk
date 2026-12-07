@@ -1,19 +1,19 @@
 {
   "ticker": "EXP",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/EXP/analysis",
-  "targetMean": 194.1,
+  "targetMean": 191.9,
   "targetHigh": 225,
-  "targetLow": 165,
+  "targetLow": 148,
   "recommendationKey": "hold",
   "analystCount": 10,
   "distribution": {
     "strongBuy": 0,
     "buy": 0,
-    "hold": 11,
+    "hold": 10,
     "sell": 0,
-    "strongSell": 0
+    "strongSell": 1
   },
   "estimates": [
     {
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2027-03-31",
-      "revenueAvg": 2334693790,
-      "revenueGrowth": 0.0113,
+      "revenueAvg": 2334110460,
+      "revenueGrowth": 0.011,
       "epsAvg": 11.20421,
       "epsGrowth": -0.1486,
       "analystCount": 10
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2028-03-31",
-      "revenueAvg": 2387846510,
-      "revenueGrowth": 0.0228,
+      "revenueAvg": 2380873780,
+      "revenueGrowth": 0.02,
       "epsAvg": 11.70047,
       "epsGrowth": 0.044299997,
       "analystCount": 9

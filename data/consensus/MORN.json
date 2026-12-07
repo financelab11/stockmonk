@@ -1,11 +1,11 @@
 {
   "ticker": "MORN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/MORN/analysis",
-  "targetMean": 254.33333,
+  "targetMean": 252.66667,
   "targetHigh": 260,
-  "targetLow": 245,
+  "targetLow": 240,
   "recommendationKey": "buy",
   "analystCount": 3,
   "distribution": {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 2674253410,
-      "revenueGrowth": 0.0935,
-      "epsAvg": 13.12057,
-      "epsGrowth": 0.3307,
+      "revenueAvg": 2673944520,
+      "revenueGrowth": 0.0934,
+      "epsAvg": 13.13029,
+      "epsGrowth": 0.33169997,
       "analystCount": 3
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 2830099880,
-      "revenueGrowth": 0.0583,
-      "epsAvg": 14.95613,
-      "epsGrowth": 0.1399,
+      "revenueAvg": 2827816220,
+      "revenueGrowth": 0.0575,
+      "epsAvg": 14.87943,
+      "epsGrowth": 0.13319999,
       "analystCount": 3
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 2
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": 0.02115218631482052,
-    "eps60d": 0.0653410567204511,
-    "eps90d": 0.0653410567204511,
+    "eps7d": 0.0007408214734572205,
+    "eps30d": 0.021908677782110253,
+    "eps60d": 0.06613028425182543,
+    "eps90d": 0.06613028425182543,
     "revenue30d": null
   }
 }

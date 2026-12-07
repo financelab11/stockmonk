@@ -164,7 +164,7 @@ export const JOBY: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "No direct peer set is available for Airports & Air Services. For Joby Aviation, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
@@ -219,21 +219,21 @@ export const JOBY: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -70.2% over the past year and -72.0% year to date, ending at $4.02. That is 5.7% of the 52-week range. Joby is an airline that has to build its own aircraft first: The largest peak-to-trough drawdown in the available year was -82.1%.",
-      "The price is -40.8% below its 50-day average and -59.4% below its 200-day average. For Joby Aviation, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -76.3% over the past year and -74.0% year to date, ending at $3.74. That is 3.6% of the 52-week range. Joby is an airline that has to build its own aircraft first: The largest peak-to-trough drawdown in the available year was -80.9%.",
+      "The price is -43.8% below its 50-day average and -62.2% below its 200-day average. For Joby Aviation, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "JOBY 1Y -70.2%; YTD -72.0%; five-year cumulative -45.0%."
+        "detail": "JOBY 1Y -76.3%; YTD -74.0%; five-year cumulative -45.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $6.79; 200-day average $9.91."
+        "detail": "50-day average $6.65; 200-day average $9.88."
       },
       {
         "title": "Risk",
-        "detail": "JOBY maximum drawdown -82.1%; 52-week range $3.26 to $16.58; the dates differ by ticker."
+        "detail": "JOBY maximum drawdown -80.9%; 52-week range $3.26 to $16.59; the dates differ by ticker."
       }
     ]
   },
@@ -253,7 +253,7 @@ export const JOBY: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

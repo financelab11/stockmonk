@@ -1,40 +1,40 @@
 {
   "ticker": "HRL",
-  "asOf": "2025-10-26",
+  "asOf": "2026-10-25",
   "source": {
     "name": "HORMEL FOODS CORPORATION Form 10-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846525000059/hrl-20251026.htm",
-    "date": "2025-12-05"
+    "url": "https://www.sec.gov/Archives/edgar/data/48465/000004846526000071/hrl-20261025.htm",
+    "date": "2026-12-03"
   },
   "segmentLabel": "Reportable segment",
   "segments": [
     {
       "name": "Retail",
-      "revenue": 7455218000,
-      "share": 0.6158202105374454
+      "revenue": 7251785000,
+      "share": 0.6011496623531049
     },
     {
       "name": "Foodservice",
-      "revenue": 3941795000,
-      "share": 0.32560242058588357
+      "revenue": 4088577000,
+      "share": 0.3389298887176978
     },
     {
       "name": "International",
-      "revenue": 709146000,
-      "share": 0.05857728627409517
+      "revenue": 722831000,
+      "share": 0.05992036603241231
     }
   ],
   "geographyLabel": "Geography",
   "geography": [
     {
       "name": "United States",
-      "revenue": 11437051000,
-      "share": 0.9447298730563614
+      "revenue": 11401027000,
+      "share": 0.9451084845356876
     },
     {
       "name": "Non-US",
-      "revenue": 669109000,
-      "share": 0.05527012694363861
+      "revenue": 662167000,
+      "share": 0.054891515464312354
     }
   ]
 }

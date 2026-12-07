@@ -10,15 +10,15 @@ export const MPWR: StockStory = {
     "MPWR growth: revenue +40.5% to $3.7B, with a 25.1% multi-year CAGR.",
     "MPWR profitability: operating margin 29.5%, 23.0% ROIC and 23.9% ROE.",
     "MPWR cash: $609.4M of free cash flow and $1.1B of net cash.",
-    "MPWR valuation: P/E 71.8x and EV/EBITDA 54.0x against 28.0x for peers."
+    "MPWR valuation: P/E 73.1x and EV/EBITDA 55.0x against 25.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1280452/000143774926006113/mpwr20251231_10k.htm",
   "irUrl": "https://www.monolithicpower.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,17 +29,17 @@ export const MPWR: StockStory = {
     },
     {
       "question": "Can the 29.5% operating margin hold?",
-      "answer": "The operating margin is -12.3% below the 41.8% peer median. Return on invested capital was 23.0%, against a 17.5% peer median. For Monolithic Power Systems, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+      "answer": "The operating margin is -13.8% below the 43.3% peer median. Return on invested capital was 23.0%, against a 18.0% peer median. For Monolithic Power Systems, the margin test is utilisation, mix and pricing, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 54.0x EV/EBITDA, versus a five-year median of 68.9x, the market is capitalising the current cash flow and a path to design wins and content per system. The FCF yield is 0.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 55.0x EV/EBITDA, versus a five-year median of 68.9x, the market is capitalising the current cash flow and a path to design wins and content per system. The FCF yield is 0.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Monolithic Power Systems is 6 companies in Semiconductors. Monolithic Power Systems: Median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. Monolithic Power Systems grew 40.5% and earned 29.5%, a -12.3% margin gap to that peer median.",
-      "Power-management design wins. For Monolithic Power Systems, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Monolithic Power Systems trades at 71.8x and 54.0x. The competitive test is whether design wins and content per system can keep the 29.5% operating margin against that peer set."
+      "The comparison set for Monolithic Power Systems is 6 companies in Semiconductors. Monolithic Power Systems: Median peer revenue growth was 45.3%, operating margin 43.3% and return on invested capital 18.0%. Monolithic Power Systems grew 40.5% and earned 29.5%, a -13.8% margin gap to that peer median.",
+      "Power-management design wins. For Monolithic Power Systems, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 33.8x trailing earnings and 25.4x EV/EBITDA; Monolithic Power Systems trades at 73.1x and 55.0x. The competitive test is whether design wins and content per system can keep the 29.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const MPWR: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "MPWR earned 29.5% against a 41.8% median peer margin and 17.5% median peer ROIC."
+        "detail": "MPWR earned 29.5% against a 43.3% median peer margin and 18.0% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,50 +69,50 @@ export const MPWR: StockStory = {
     },
     {
       "title": "29.5% operating margin is the test",
-      "thesis": "The operating margin is 29.5% against a 41.8% peer median. Return on invested capital was 23.0% versus 17.5% for peers. Power-management design wins.",
+      "thesis": "The operating margin is 29.5% against a 43.3% peer median. Return on invested capital was 23.0% versus 18.0% for peers. Power-management design wins.",
       "evidence": [
         "MPWR operating margin: 29.5%.",
         "MPWR ROIC: 23.0%.",
-        "MPWR peer median operating margin: 41.8%."
+        "MPWR peer median operating margin: 43.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "16.3% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $609.4M on $3.7B of revenue, a 16.3% margin. At 54.0x EV/EBITDA versus a five-year median of 68.9x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "Free cash flow was $609.4M on $3.7B of revenue, a 16.3% margin. At 55.0x EV/EBITDA versus a five-year median of 68.9x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "MPWR free cash flow: $609.4M.",
         "MPWR net debt / EBITDA: -0.9x.",
-        "Five-year P/E median: 81.3x."
+        "Five-year P/E median: 80.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +42.7% over the past year and +41.2% year to date, ending at $1,315.85. That is 51.4% of the 52-week range. Monolithic Power Systems: The largest peak-to-trough drawdown in the available year was -44.6%.",
-      "The price is 21.4% above its 50-day average and 107.4% above its 200-day average. For Monolithic Power Systems, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +41.6% over the past year and +43.8% year to date, ending at $1,339.74. That is 53.7% of the 52-week range. Monolithic Power Systems: The largest peak-to-trough drawdown in the available year was -47.1%.",
+      "The price is 22.9% above its 50-day average and 110.6% above its 200-day average. For Monolithic Power Systems, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MPWR 1Y +42.7%; YTD +41.2%; five-year cumulative +145.8%."
+        "detail": "MPWR 1Y +41.6%; YTD +43.8%; five-year cumulative +172.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $1,083.74; 200-day average $634.38."
+        "detail": "50-day average $1,090.40; 200-day average $636.06."
       },
       {
         "title": "Risk",
-        "detail": "MPWR maximum drawdown -44.6%; 52-week range $894.39 to $1,714.09; the dates differ by ticker."
+        "detail": "MPWR maximum drawdown -47.1%; 52-week range $906.33 to $1,714.09; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "Monolithic Power sells power-management chips into data centers, autos and industrials, a content-growth story tied to electrification and AI power demand. Revenue was $3.7B, +40.5% year over year, at a 29.5% operating margin and $609.4M of free cash flow. The latest quarter (Q3 FY26) grew 63.1%.",
-      "Monolithic Power Systems reports a single consolidated revenue line. China is 55.3% of revenue. The operating margin is 29.5% against a 41.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $1,315.85, the equity is worth $64.2B. 71.8x trailing earnings and 54.0x EV/EBITDA compare with peer medians of 40.5x and 28.0x. The 54.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "Monolithic Power Systems reports a single consolidated revenue line. China is 55.3% of revenue. The operating margin is 29.5% against a 43.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $1,339.74, the equity is worth $65.3B. 73.1x trailing earnings and 55.0x EV/EBITDA compare with peer medians of 33.8x and 25.4x. The 55.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const MPWR: StockStory = {
     "paragraphs": [
       "Revenue compounded at 25.1% from the first to the latest fiscal year for Monolithic Power Systems. The latest quarter (Q3 FY26) grew 63.1%. The current-year consensus looks for 55.7% revenue growth and $29.24 of EPS.",
       "Monolithic Power Systems reports one consolidated revenue line. AI data-centre power content.",
-      "The next evidence is the reported revenue run rate of $3.7B against the 25.1% historical CAGR and the +42.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $3.7B against the 25.1% historical CAGR and the +41.6% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const MPWR: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $582.4M in FY2018 to $2.8B in FY2025. The operating margin expanded from 19.5% to 26.1%. The latest quarter (Q3 FY26) grew 63.1% and earned 29.7%.",
-      "Net margin was 23.9%, and diluted EPS was $18.14, -48.3% year over year. Monolithic Power Systems: Stock-based compensation was 8.2% of revenue, part of the gap between operating and free cash flow. MPWR cash conversion was 0.1%, so the accounting net margin is not the only test.",
+      "Net margin was 23.9%, and diluted EPS was $18.14, -48.3% year over year. Stock-based compensation was 8.2% of revenue, part of the gap between operating and free cash flow. MPWR cash conversion was 0.1%, so the accounting net margin is not the only test.",
       "The reported revenue base is $3.7B and the latest quarter grew 63.1%; the operating margin of 29.5% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const MPWR: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 71.8x trailing earnings and 54.0x EV/EBITDA, versus peer medians of 40.5x and 28.0x. The five-year P/E range is 32.6x to 124.2x, with a median of 81.3x. On EV/EBITDA the stock is 93.1% above the peer median.",
-      "On the current-year consensus EPS of $29.24, the shares trade at 45.0x, which is a third-party estimate rather than a company forecast. 54.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 0.9% and the earnings yield is 1.4%."
+      "The shares trade at 73.1x trailing earnings and 55.0x EV/EBITDA, versus peer medians of 33.8x and 25.4x. The five-year P/E range is 32.6x to 124.2x, with a median of 80.7x. On EV/EBITDA the stock is 116.2% above the peer median.",
+      "On the current-year consensus EPS of $29.24, the shares trade at 45.8x, which is a third-party estimate rather than a company forecast. 55.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 0.9% and the earnings yield is 1.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "MPWR P/E 71.8x; EV/EBITDA 54.0x; EV/Sales 16.9x."
+        "detail": "MPWR P/E 73.1x; EV/EBITDA 55.0x; EV/Sales 17.2x."
       },
       {
         "title": "History",
-        "detail": "P/E median 81.3x; EV/EBITDA median 68.9x."
+        "detail": "P/E median 80.7x; EV/EBITDA median 68.9x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 0.9%; forward P/E 45.0x."
+        "detail": "FCF yield 0.9%; forward P/E 45.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $1,831.36, with a range of $1,500.00 to $2,163.00. That is the third-party view for Monolithic Power Systems dated Dec 1, 2026, not a Stockmonk target.",
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $1,831.36, with a range of $1,500.00 to $2,163.00. That is the third-party view for Monolithic Power Systems dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $4.3B of revenue and $29.24 of EPS, implying 55.7% revenue growth. The next fiscal year is $6.6B and $46.65. EPS estimates are +6.5% over 30 days and +6.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 54.0x EV/EBITDA and 0.9% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 55.0x EV/EBITDA and 0.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const MPWR: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "14 analysts; consensus dated Dec 1, 2026."
+        "detail": "14 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const MPWR: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 71.8x trailing earnings and 54.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 73.1x trailing earnings and 55.0x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 0.9% FCF yield and the peer multiple spread for MPWR."
       },
       {
@@ -297,13 +297,13 @@ export const MPWR: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Monolithic Power Systems combines 40.5% revenue growth, 29.5% operating margin and $609.4M of free cash flow. The evidence supports a profitable business at a 54.0x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
+      "Monolithic Power Systems combines 40.5% revenue growth, 29.5% operating margin and $609.4M of free cash flow. The evidence supports a profitable business at a 55.0x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
       "The catalyst to watch is AI data-centre power content. For Monolithic Power Systems, the view would improve if the inventory, receivables and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "MPWR: does 40.5% growth persist after the latest quarter?",
       "What happens to the 29.5% margin if materials, fabrication and design spending rises?",
-      "MPWR: what does the 54.0x EV/EBITDA multiple require from free cash flow?"
+      "MPWR: what does the 55.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

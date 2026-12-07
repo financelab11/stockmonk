@@ -1,9 +1,9 @@
 {
   "ticker": "AFL",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AFL/analysis",
-  "targetMean": 120.6,
+  "targetMean": 120.46667,
   "targetHigh": 143,
   "targetLow": 101,
   "recommendationKey": "hold",
@@ -19,10 +19,10 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 4266333330,
+      "revenueAvg": 4266000000,
       "revenueGrowth": -0.0023,
-      "epsAvg": 1.77579,
-      "epsGrowth": 0.1311,
+      "epsAvg": 1.77312,
+      "epsGrowth": 0.1294,
       "analystCount": 15
     },
     {
@@ -30,26 +30,26 @@
       "endDate": "2027-03-31",
       "revenueAvg": 4369000000,
       "revenueGrowth": 0.0297,
-      "epsAvg": 1.92883,
-      "epsGrowth": 0.1022,
+      "epsAvg": 1.91967,
+      "epsGrowth": 0.096999995,
       "analystCount": 12
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 17025120159,
-      "revenueGrowth": -0.0292,
-      "epsAvg": 7.58129,
-      "epsGrowth": 0.012200001,
+      "revenueAvg": 16836200970,
+      "revenueGrowth": -0.04,
+      "epsAvg": 7.57879,
+      "epsGrowth": 0.0119,
       "analystCount": 16
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 17218729480,
-      "revenueGrowth": 0.0114,
-      "epsAvg": 7.80469,
-      "epsGrowth": 0.0295,
+      "revenueAvg": 17115843290,
+      "revenueGrowth": 0.0166,
+      "epsAvg": 7.76469,
+      "epsGrowth": 0.024500001,
       "analystCount": 15
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 4266333330,
+    "revenueAvg": 4266000000,
     "revenueGrowth": -0.0023,
-    "epsAvg": 1.77579,
-    "epsGrowth": 0.1311,
+    "epsAvg": 1.77312,
+    "epsGrowth": 0.1294,
     "analystCount": 15
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": 0.07927475966021458,
-    "eps60d": 0.0807363722802652,
-    "eps90d": 0.08068091269213395,
+    "eps7d": -0.0003297591834635627,
+    "eps30d": 0.078918858896736,
+    "eps60d": 0.08009052546670059,
+    "eps90d": 0.08032454823677981,
     "revenue30d": null
   }
 }

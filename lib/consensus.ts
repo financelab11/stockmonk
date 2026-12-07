@@ -255,6 +255,7 @@ function yahooConsensus(
   result: YahooResult,
   nasdaq: { quarterly: NasdaqRow[]; yearly: NasdaqRow[] },
   asOf: string,
+  provider = "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
 ): Consensus {
   const history = (result.earningsHistory?.history ?? []).slice(-5);
   const latestReportedEnd = history.length
@@ -350,8 +351,7 @@ function yahooConsensus(
 
   return {
     ticker,
-    provider:
-      "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
+    provider,
     asOf,
     sourceUrl: `https://finance.yahoo.com/quote/${encodeURIComponent(ticker)}/analysis`,
     targetMean: ynum(result.financialData?.targetMeanPrice),
@@ -454,7 +454,18 @@ function nasdaqConsensus(
 export async function fetchConsensus(
   ticker: string,
   asOf = new Date().toISOString().slice(0, 10),
+  options: { yahooOnly?: boolean } = {},
 ): Promise<Consensus> {
+  if (options.yahooOnly) {
+    const yahoo = await fetchYahoo(ticker);
+    return yahooConsensus(
+      ticker,
+      yahoo,
+      { quarterly: [], yearly: [] },
+      asOf,
+      "Yahoo Finance analyst consensus",
+    );
+  }
   const [forecast, nasdaqSummary, nasdaqRatings, nasdaqSurprise] =
     await Promise.all([
       fetchNasdaq<NasdaqForecast>(`/analyst/${ticker}/earnings-forecast`).catch(

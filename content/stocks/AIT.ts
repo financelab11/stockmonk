@@ -10,15 +10,15 @@ export const AIT: StockStory = {
     "AIT growth: revenue +8.5% to $5.1B, with a 5.2% multi-year CAGR.",
     "AIT profitability: operating margin 11.2%, 21.7% ROIC and 22.5% ROE.",
     "AIT cash: $421.9M of free cash flow and $18.2M of net cash.",
-    "AIT valuation: P/E 25.2x and EV/EBITDA 18.1x against 25.1x for peers."
+    "AIT valuation: P/E 26.0x and EV/EBITDA 18.7x against 25.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/109563/000010956326000033/ait-20260630.htm",
   "irUrl": "https://www.applied.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const AIT: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 18.1x EV/EBITDA, versus a five-year median of 18.7x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Applied Industrial Technologies: The FCF yield is 3.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.7x EV/EBITDA, versus a five-year median of 18.7x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Applied Industrial Technologies: The FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Applied Industrial Technologies is 2 companies in Industrial Distribution. Median peer revenue growth was 11.3%, operating margin 18.2% and return on invested capital 32.7%. Applied Industrial Technologies grew 8.5% and earned 11.2%, a -7.0% margin gap to that peer median.",
-      "The moat is local technical sales and same-day availability; customers rely on distributors to keep lines running. For Applied Industrial Technologies, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 36.5x trailing earnings and 25.1x EV/EBITDA; Applied Industrial Technologies trades at 25.2x and 18.1x. The competitive test is whether backlog, price and utilisation can keep the 11.2% operating margin against that peer set."
+      "The moat is local technical sales and same-day availability; customers rely on distributors to keep lines running. For Applied Industrial Technologies, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 37.6x trailing earnings and 25.8x EV/EBITDA; Applied Industrial Technologies trades at 26.0x and 18.7x. The competitive test is whether backlog, price and utilisation can keep the 11.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const AIT: StockStory = {
     },
     {
       "title": "8.3% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $421.9M on $5.1B of revenue, a 8.3% margin. At 18.1x EV/EBITDA versus a five-year median of 18.7x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $421.9M on $5.1B of revenue, a 8.3% margin. At 18.7x EV/EBITDA versus a five-year median of 18.7x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "AIT free cash flow: $421.9M.",
         "AIT net debt / EBITDA: -0.0x.",
-        "Five-year P/E median: 25.0x."
+        "Five-year P/E median: 25.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +14.9% over the past year and +13.5% year to date, ending at $292.64. That is 33.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -51.1%.",
-      "The price is 4.3% above its 50-day average and 73.5% above its 200-day average. For Applied Industrial Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +17.6% over the past year and +17.3% year to date, ending at $302.47. That is 41.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -59.8%.",
+      "The price is 7.1% above its 50-day average and 78.2% above its 200-day average. For Applied Industrial Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AIT 1Y +14.9%; YTD +13.5%; five-year cumulative +226.6%."
+        "detail": "AIT 1Y +17.6%; YTD +17.3%; five-year cumulative +210.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $280.54; 200-day average $168.66."
+        "detail": "50-day average $282.53; 200-day average $169.71."
       },
       {
         "title": "Risk",
-        "detail": "AIT maximum drawdown -51.1%; 52-week range $250.90 to $374.80; the dates differ by ticker."
+        "detail": "AIT maximum drawdown -59.8%; 52-week range $250.90 to $374.80; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const AIT: StockStory = {
     "paragraphs": [
       "Applied Industrial distributes motion, fluid-power and automation components, a business that grows with industrial maintenance and small-project spending. Revenue was $5.1B, +8.5% year over year, at a 11.2% operating margin and $421.9M of free cash flow. The latest quarter (Q1 FY27) grew 7.6%.",
       "Service Center Based Distribution at 64.2% and Engineered Solutions at 37.3%. The US is 88.3% of revenue. The operating margin is 11.2% against a 18.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $292.64, the equity is worth $10.7B. 25.2x trailing earnings and 18.1x EV/EBITDA compare with peer medians of 36.5x and 25.1x. The multiple is a distributor multiple; it assumes steady industrial demand and modest operating leverage."
+      "At $302.47, the equity is worth $11B. 26.0x trailing earnings and 18.7x EV/EBITDA compare with peer medians of 37.6x and 25.8x. The multiple is a distributor multiple; it assumes steady industrial demand and modest operating leverage."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const AIT: StockStory = {
     "paragraphs": [
       "Revenue compounded at 5.2% from the first to the latest fiscal year for Applied Industrial Technologies. The latest quarter (Q1 FY27) grew 7.6%. The current-year consensus looks for 6.1% revenue growth and $12.13 of EPS.",
       "Service Center Based Distribution is 64.2% of revenue and the largest source of incremental growth. The next catalyst is organic growth in automation and the margin contribution from acquired businesses.",
-      "The next evidence is the reported revenue run rate of $5.1B against the 5.2% historical CAGR and the +14.9% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $5.1B against the 5.2% historical CAGR and the +17.6% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const AIT: StockStory = {
   "cash": {
     "paragraphs": [
       "Applied Industrial Technologies generated $421.9M, a 8.3% margin. Capital expenditure was $23.6M, or 0.5% of revenue. Operating cash flow covered 116.8% of net income, which is the first test of earnings quality.",
-      "Net debt is -$18.2M, or -0.0x EBITDA. Interest cover was 81.2x. Applied Industrial Technologies bought back 3.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$18.2M, or -0.0x EBITDA. Interest cover was 81.2x. Applied Industrial Technologies bought back 2.9% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capex: the 8.3% FCF margin and -$18.2M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const AIT: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 25.2x trailing earnings and 18.1x EV/EBITDA, versus peer medians of 36.5x and 25.1x. The five-year P/E range is 18.8x to 33.0x, with a median of 25.0x. Applied Industrial Technologies: On EV/EBITDA the stock is 27.9% below the peer median.",
-      "On the current-year consensus EPS of $12.13, the shares trade at 24.1x, which is a third-party estimate rather than a company forecast. The multiple is a distributor multiple; it assumes steady industrial demand and modest operating leverage. Applied Industrial Technologies: The FCF yield is 3.9% and the earnings yield is 4.0%."
+      "The shares trade at 26.0x trailing earnings and 18.7x EV/EBITDA, versus peer medians of 37.6x and 25.8x. The five-year P/E range is 18.8x to 33.0x, with a median of 25.1x. On EV/EBITDA the stock is 27.6% below the peer median.",
+      "On the current-year consensus EPS of $12.13, the shares trade at 24.9x, which is a third-party estimate rather than a company forecast. The multiple is a distributor multiple; it assumes steady industrial demand and modest operating leverage. The FCF yield is 3.8% and the earnings yield is 3.8%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "AIT P/E 25.2x; EV/EBITDA 18.1x; EV/Sales 2.1x."
+        "detail": "AIT P/E 26.0x; EV/EBITDA 18.7x; EV/Sales 2.2x."
       },
       {
         "title": "History",
-        "detail": "P/E median 25.0x; EV/EBITDA median 18.7x."
+        "detail": "P/E median 25.1x; EV/EBITDA median 18.7x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.9%; forward P/E 24.1x."
+        "detail": "FCF yield 3.8%; forward P/E 24.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "6 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $380.00, with a range of $350.00 to $400.00. That is the third-party view for Applied Industrial Technologies dated Dec 1, 2026, not a Stockmonk target.",
+      "6 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $380.00, with a range of $350.00 to $400.00. That is the third-party view for Applied Industrial Technologies dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $5.3B of revenue and $12.13 of EPS, implying 6.1% revenue growth. The next fiscal year is $5.6B and $13.24. EPS estimates are +0.8% over 30 days and +2.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 18.1x EV/EBITDA and 3.9% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 18.7x EV/EBITDA and 3.8% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const AIT: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "6 analysts; consensus dated Dec 1, 2026."
+        "detail": "6 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const AIT: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 25.2x trailing earnings and 18.1x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.9% FCF yield and the peer multiple spread for AIT."
+        "detail": "The 26.0x trailing earnings and 18.7x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.8% FCF yield and the peer multiple spread for AIT."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const AIT: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Applied Industrial Technologies combines 8.5% revenue growth, 11.2% operating margin and $421.9M of free cash flow. The evidence supports a profitable business at a 18.1x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Applied Industrial Technologies combines 8.5% revenue growth, 11.2% operating margin and $421.9M of free cash flow. The evidence supports a profitable business at a 18.7x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is organic growth in automation and the margin contribution from acquired businesses. The multiple is a distributor multiple; it assumes steady industrial demand and modest operating leverage. For Applied Industrial Technologies, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "AIT: does 8.5% growth persist after the latest quarter?",
       "What happens to the 11.2% margin if materials, labour and capacity rises?",
-      "AIT: what does the 18.1x EV/EBITDA multiple require from free cash flow?"
+      "AIT: what does the 18.7x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

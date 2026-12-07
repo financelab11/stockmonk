@@ -165,11 +165,11 @@ export const UNH: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for UnitedHealth Group is 5 companies in Healthcare Plans. For UnitedHealth Group, median peer revenue growth was 6.8%, operating margin 2.7% and return on invested capital 5.9%. UnitedHealth Group grew 3.3% and earned 5.3%, a 2.6% margin gap to that peer median.",
-      "UnitedHealth Group's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For UnitedHealth Group, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 14.2x trailing earnings and 11.1x EV/EBITDA; UnitedHealth Group trades at 20.0x and 12.9x. For UnitedHealth Group, the competitive test is whether patients, price and patent life can keep the 5.3% operating margin against that peer set."
+      "UnitedHealth Group's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For UnitedHealth Group, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 14.2x trailing earnings and 10.9x EV/EBITDA; UnitedHealth Group trades at 20.4x and 13.1x. For UnitedHealth Group, the competitive test is whether patients, price and patent life can keep the 5.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -209,32 +209,32 @@ export const UNH: StockStory = {
     },
     {
       "title": "5.1% free-cash-flow margin funds the debate",
-      "thesis": "For UnitedHealth Group, free cash flow was $22.8B on $449.7B of revenue, a 5.1% margin. At 12.9x EV/EBITDA versus a five-year median of 13.8x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "For UnitedHealth Group, free cash flow was $22.8B on $449.7B of revenue, a 5.1% margin. At 13.1x EV/EBITDA versus a five-year median of 13.8x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "UNH free cash flow: $22.8B.",
         "UNH net debt / EBITDA: 1.6x.",
-        "Five-year P/E median: 21.3x."
+        "Five-year P/E median: 21.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +12.8% over the past year and +7.7% year to date, ending at $355.13. That is 48.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -57.4%.",
-      "The price is 1.1% above its 50-day average and -18.1% below its 200-day average. For UnitedHealth Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +11.5% over the past year and +9.8% year to date, ending at $362.16. That is 51.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -58.9%.",
+      "The price is 2.6% above its 50-day average and -16.6% below its 200-day average. For UnitedHealth Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "UNH 1Y +12.8%; YTD +7.7%; five-year cumulative -12.5%."
+        "detail": "UNH 1Y +11.5%; YTD +9.8%; five-year cumulative -14.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $351.19; 200-day average $433.40."
+        "detail": "50-day average $353.04; 200-day average $434.40."
       },
       {
         "title": "Risk",
-        "detail": "UNH maximum drawdown -57.4%; 52-week range $255.97 to $461.62; the dates differ by ticker."
+        "detail": "UNH maximum drawdown -58.9%; 52-week range $255.97 to $461.62; the dates differ by ticker."
       }
     ]
   },
@@ -249,12 +249,12 @@ export const UNH: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 12.9x EV/EBITDA, versus a five-year median of 13.8x, the market is capitalising the current cash flow and a path to patients, price and patent life. For UnitedHealth Group, the FCF yield is 7.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 13.1x EV/EBITDA, versus a five-year median of 13.8x, the market is capitalising the current cash flow and a path to patients, price and patent life. For UnitedHealth Group, the FCF yield is 7.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

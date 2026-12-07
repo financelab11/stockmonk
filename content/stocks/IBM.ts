@@ -161,11 +161,11 @@ export const IBM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for International Business Machines is 6 companies in Information Technology Services. For International Business Machines, median peer revenue growth was 7.3%, operating margin 13.4% and return on invested capital 8.2%. International Business Machines grew 6.8% and earned 15.0%, a 1.6% margin gap to that peer median.",
-      "International Business Machines's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For International Business Machines, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 19.8x trailing earnings and 16.6x EV/EBITDA; International Business Machines trades at 20.7x and 22.5x. For International Business Machines, the competitive test is whether seats, usage and renewals can keep the 15.0% operating margin against that peer set."
+      "International Business Machines's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For International Business Machines, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 19.9x trailing earnings and 16.3x EV/EBITDA; International Business Machines trades at 22.9x and 24.4x. For International Business Machines, the competitive test is whether seats, usage and renewals can keep the 15.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,32 +205,32 @@ export const IBM: StockStory = {
     },
     {
       "title": "21.0% free-cash-flow margin funds the debate",
-      "thesis": "For International Business Machines, free cash flow was $14.7B on $69.9B of revenue, a 21.0% margin. At 22.5x EV/EBITDA versus a five-year median of 33.0x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "For International Business Machines, free cash flow was $14.7B on $69.9B of revenue, a 21.0% margin. At 24.4x EV/EBITDA versus a five-year median of 32.6x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "IBM free cash flow: $14.7B.",
         "IBM net debt / EBITDA: 4.3x.",
-        "Five-year P/E median: 35.5x."
+        "Five-year P/E median: 33.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -17.6% over the past year and -13.6% year to date, ending at $245.24. That is 34.6% of the 52-week range. IBM's cash flow is steadier than its revenue: The largest peak-to-trough drawdown in the available year was -34.3%.",
-      "The price is -6.1% below its 50-day average and 38.7% above its 200-day average. For International Business Machines, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -9.7% over the past year and -4.6% year to date, ending at $270.61. That is 53.6% of the 52-week range. IBM's cash flow is steadier than its revenue: The largest peak-to-trough drawdown in the available year was -32.5%.",
+      "The price is 4.1% above its 50-day average and 53.1% above its 200-day average. For International Business Machines, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "IBM 1Y -17.6%; YTD -13.6%; five-year cumulative +152.4%."
+        "detail": "IBM 1Y -9.7%; YTD -4.6%; five-year cumulative +171.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $261.21; 200-day average $176.85."
+        "detail": "50-day average $260.05; 200-day average $176.77."
       },
       {
         "title": "Risk",
-        "detail": "IBM maximum drawdown -34.3%; 52-week range $199.19 to $332.46; the dates differ by ticker."
+        "detail": "IBM maximum drawdown -32.5%; 52-week range $199.19 to $332.46; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const IBM: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 22.5x EV/EBITDA, versus a five-year median of 33.0x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For International Business Machines, the FCF yield is 6.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 24.4x EV/EBITDA, versus a five-year median of 32.6x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For International Business Machines, the FCF yield is 5.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

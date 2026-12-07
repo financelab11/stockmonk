@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 304.3900146484375,
-    "prevClose": 304.4800109863281,
-    "changePct": -0.00029557387888645703,
-    "asOf": "2026-11-30",
+    "close": 315.1199951171875,
+    "prevClose": 311.0799865722656,
+    "changePct": 0.012987041016164325,
+    "asOf": "2026-12-04",
     "high52": 460,
     "low52": 255.36000061035156,
-    "marketCap": 11994811180.637207,
+    "marketCap": 12417637434.787598,
     "sharesOutstanding": 39406060,
-    "dividendYield": 0.0185,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0.0185
   },
   "ttm": {
     "period": "TTM",
@@ -1403,21 +1399,21 @@
     "interestCover": 7.752475247524752,
     "freeCashFlowTtm": 327000000,
     "ebitdaTtm": 1100000000,
-    "pe": 16.363998882179,
-    "evEbitda": 13.010737436942916,
-    "evSales": 1.0577835314587736,
-    "pfcf": 36.68137975730033,
-    "fcfYield": 0.027261788041137686,
-    "return1y": 0.009451195876960528,
-    "returnYtd": -0.11494438195103607,
-    "return5y": 0.9172235521521992
+    "pe": 16.940842339410093,
+    "evEbitda": 13.395124940715998,
+    "evSales": 1.0890345480256909,
+    "pfcf": 37.97442640607828,
+    "fcfYield": 0.02633351164561468,
+    "return1y": 0.014499215240303398,
+    "returnYtd": -0.08374549552767152,
+    "return5y": 0.8856037857973798
   },
   "factorChips": [
     {
       "key": "growth",
       "label": "Growth: Strong",
       "tone": "positive",
-      "detail": "67th percentile revenue/EPS growth in the covered universe."
+      "detail": "68th percentile revenue/EPS growth in the covered universe."
     },
     {
       "key": "profitability",
@@ -1441,12 +1437,12 @@
       "key": "valuation",
       "label": "Valuation: In line",
       "tone": "info",
-      "detail": "46th percentile cheapness on EV/EBITDA within the covered universe."
+      "detail": "44th percentile cheapness on EV/EBITDA within the covered universe."
     }
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -1566,10 +1562,10 @@
     },
     {
       "date": "2023-05-01",
-      "pe": 10.945428110754232,
+      "pe": 10.94542811075423,
       "evEbitda": 11.171194176998453,
       "evSales": 1.0550055308764679,
-      "pfcf": 9.927591803959027
+      "pfcf": 9.927591803959025
     },
     {
       "date": "2023-06-01",
@@ -1580,10 +1576,10 @@
     },
     {
       "date": "2023-07-03",
-      "pe": 14.86989762149838,
+      "pe": 14.869897621498378,
       "evEbitda": 15.27357158551572,
       "evSales": 1.1945900730685648,
-      "pfcf": 57.05185209881011
+      "pfcf": 57.0518520988101
     },
     {
       "date": "2023-08-01",
@@ -1594,10 +1590,10 @@
     },
     {
       "date": "2023-09-01",
-      "pe": 13.709098206673053,
+      "pe": 13.709098206673055,
       "evEbitda": 13.918315409428674,
       "evSales": 1.1084128005265417,
-      "pfcf": 21.890334233236004
+      "pfcf": 21.890334233236008
     },
     {
       "date": "2023-10-02",
@@ -1692,10 +1688,10 @@
     },
     {
       "date": "2024-11-01",
-      "pe": 13.05736048121741,
+      "pe": 13.057360481217408,
       "evEbitda": 11.59762724879252,
       "evSales": 0.8690508541010262,
-      "pfcf": 48.08284771799654
+      "pfcf": 48.082847717996536
     },
     {
       "date": "2024-12-02",
@@ -1776,10 +1772,10 @@
     },
     {
       "date": "2025-11-03",
-      "pe": 21.305158142432706,
-      "evEbitda": 15.638414721859647,
-      "evSales": 1.2293527744689174,
-      "pfcf": 395.17632038383243
+      "pe": 21.305158142432703,
+      "evEbitda": 15.638414721859645,
+      "evSales": 1.2293527744689172,
+      "pfcf": 395.1763203838324
     },
     {
       "date": "2025-12-01",
@@ -1797,10 +1793,10 @@
     },
     {
       "date": "2026-02-02",
-      "pe": 28.324136704503868,
+      "pe": 28.324136704503864,
       "evEbitda": 20.162980498979508,
       "evSales": 1.5850338067409644,
-      "pfcf": 525.3670517770879
+      "pfcf": 525.3670517770878
     },
     {
       "date": "2026-03-02",
@@ -1864,6 +1860,13 @@
       "evEbitda": 13.291321729408402,
       "evSales": 1.0805952625535287,
       "pfcf": 37.6252412915879
+    },
+    {
+      "date": "2026-12-01",
+      "pe": 16.267229946917734,
+      "evEbitda": 12.94625413735518,
+      "evSales": 1.0525409867768438,
+      "pfcf": 36.46446345899296
     }
   ],
   "sources": [
@@ -1875,8 +1878,8 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/HII",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:15.224Z"
+  "updatedAt": "2026-12-07T07:20:46.378Z"
 }

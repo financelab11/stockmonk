@@ -2,6 +2,7 @@
   "ticker": "MS",
   "cik": "0000895421",
   "entityName": "MORGAN STANLEY",
+  "sharesOutstanding": 1563043865,
   "quarterly": [
     {
       "period": "Q4",

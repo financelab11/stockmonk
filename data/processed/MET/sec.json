@@ -2,6 +2,7 @@
   "ticker": "MET",
   "cik": "0001099219",
   "entityName": "MetLife, Inc.",
+  "sharesOutstanding": 628442143,
   "quarterly": [
     {
       "period": "Q4",

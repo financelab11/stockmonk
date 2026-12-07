@@ -1,7 +1,8 @@
 {
   "ticker": "AMD",
   "cik": "0000002488",
-  "entityName": "ADVANCED MICRO DEVICES, INC",
+  "entityName": "ADVANCED MICRO DEVICES INC",
+  "sharesOutstanding": 1640087251,
   "quarterly": [
     {
       "period": "Q4",

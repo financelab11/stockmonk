@@ -1033,47 +1033,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "10-K",
-      "filed": "2026-03-02",
-      "reportDate": "2025-12-31",
-      "accession": "0001213900-26-022392",
-      "url": "https://www.sec.gov/Archives/edgar/data/1747172/000121390026022392/ea0274005-10k_kayne.htm",
-      "items": ""
-    },
-    "latest10Q": {
-      "form": "10-Q",
-      "filed": "2026-11-05",
-      "reportDate": "2026-09-30",
-      "accession": "0001193125-26-449830",
-      "url": "https://www.sec.gov/Archives/edgar/data/1747172/000119312526449830/kbdc-20260930.htm",
-      "items": ""
-    },
-    "latest8K": {
-      "form": "8-K",
-      "filed": "2026-11-05",
-      "reportDate": "2026-11-05",
-      "accession": "0001213900-26-116414",
-      "url": "https://www.sec.gov/Archives/edgar/data/1747172/000121390026116414/ea0311032-8k_kayne.htm",
-      "items": "2.02,7.01,9.01"
-    },
-    "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1747172/000121390026116414/ea031103201ex99-1.htm"
+    "latest8K": null,
+    "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 10-K (2026-03-02)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1747172/000121390026022392/ea0274005-10k_kayne.htm",
-      "date": "2026-03-02"
-    },
-    {
-      "name": "SEC 10-Q (2026-11-05)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1747172/000119312526449830/kbdc-20260930.htm",
-      "date": "2026-11-05"
-    },
-    {
-      "name": "SEC 8-K earnings release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1747172/000121390026116414/ea031103201ex99-1.htm",
-      "date": "2026-11-05"
-    }
-  ]
+  "sources": []
 }

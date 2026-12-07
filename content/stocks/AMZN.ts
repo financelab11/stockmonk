@@ -160,11 +160,11 @@ export const AMZN: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Amazon.com is 6 companies in Internet Retail. For Amazon.com, median peer revenue growth was 11.2%, operating margin 5.1% and return on invested capital 9.8%. Amazon.com grew 15.4% and earned 13.1%, a 8.0% margin gap to that peer median.",
-      "Amazon.com's position depends on users, engagement and take rate and the cost advantage implied by fulfilment, content and customer acquisition. For Amazon.com, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 22.9x trailing earnings and 17.2x EV/EBITDA; Amazon.com trades at 20.8x and 15.6x. For Amazon.com, the competitive test is whether users, engagement and take rate can keep the 13.1% operating margin against that peer set."
+      "Amazon.com's position depends on users, engagement and take rate and the cost advantage implied by fulfilment, content and customer acquisition. For Amazon.com, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 27.5x trailing earnings and 17.2x EV/EBITDA; Amazon.com trades at 20.4x and 15.3x. For Amazon.com, the competitive test is whether users, engagement and take rate can keep the 13.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -204,32 +204,32 @@ export const AMZN: StockStory = {
     },
     {
       "title": "-5.9% free-cash-flow margin funds the debate",
-      "thesis": "For Amazon.com, free cash flow was -$46.9B on $797.5B of revenue, a -5.9% margin. At 15.6x EV/EBITDA versus a five-year median of 25.3x, the market is paying for the current cash profile and working capital and capital intensity.",
+      "thesis": "For Amazon.com, free cash flow was -$46.9B on $797.5B of revenue, a -5.9% margin. At 15.3x EV/EBITDA versus a five-year median of 25.3x, the market is paying for the current cash profile and working capital and capital intensity.",
       "evidence": [
         "AMZN free cash flow: -$46.9B.",
         "AMZN net debt / EBITDA: 0.4x.",
-        "Five-year P/E median: 92.7x."
+        "Five-year P/E median: 90.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +10.6% over the past year and +14.2% year to date, ending at $258.74. That is 68.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -54.5%.",
-      "The price is 10.6% above its 50-day average and 49.8% above its 200-day average. For Amazon.com, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +11.1% over the past year and +12.4% year to date, ending at $254.52. That is 64.2% of the 52-week range. Amazon's retail scale funds a cloud and advertising profit pool: The largest peak-to-trough drawdown in the available year was -55.0%.",
+      "The price is 9.3% above its 50-day average and 47.5% above its 200-day average. For Amazon.com, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AMZN 1Y +10.6%; YTD +14.2%; five-year cumulative +50.3%."
+        "detail": "AMZN 1Y +11.1%; YTD +12.4%; five-year cumulative +48.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $233.88; 200-day average $172.70."
+        "detail": "50-day average $232.81; 200-day average $172.61."
       },
       {
         "title": "Risk",
-        "detail": "AMZN maximum drawdown -54.5%; 52-week range $196.00 to $287.20; the dates differ by ticker."
+        "detail": "AMZN maximum drawdown -55.0%; 52-week range $196.00 to $287.20; the dates differ by ticker."
       }
     ]
   },
@@ -244,12 +244,12 @@ export const AMZN: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 15.6x EV/EBITDA, versus a five-year median of 25.3x, the market is capitalising the current cash flow and a path to users, engagement and take rate. For Amazon.com, the FCF yield is -1.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 15.3x EV/EBITDA, versus a five-year median of 25.3x, the market is capitalising the current cash flow and a path to users, engagement and take rate. For Amazon.com, the FCF yield is -1.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

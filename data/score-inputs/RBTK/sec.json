@@ -1320,35 +1320,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "10-K",
-      "filed": "2026-04-16",
-      "reportDate": "2025-12-31",
-      "accession": "0001214659-26-004712",
-      "url": "https://www.sec.gov/Archives/edgar/data/1594204/000121465926004712/zd32026310k.htm",
-      "items": ""
-    },
-    "latest10Q": {
-      "form": "10-Q",
-      "filed": "2026-08-19",
-      "reportDate": "2026-06-30",
-      "accession": "0001214659-26-010602",
-      "url": "https://www.sec.gov/Archives/edgar/data/1594204/000121465926010602/x81026110q.htm",
-      "items": ""
-    },
     "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 10-K (2026-04-16)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1594204/000121465926004712/zd32026310k.htm",
-      "date": "2026-04-16"
-    },
-    {
-      "name": "SEC 10-Q (2026-08-19)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1594204/000121465926010602/x81026110q.htm",
-      "date": "2026-08-19"
-    }
-  ]
+  "sources": []
 }

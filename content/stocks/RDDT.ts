@@ -159,11 +159,11 @@ export const RDDT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Reddit is 6 companies in Internet Content & Information. For Reddit, median peer revenue growth was 23.0%, operating margin 8.5% and return on invested capital 9.7%. Reddit grew 62.2% and earned 29.4%, a 20.9% margin gap to that peer median.",
-      "Reddit's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Reddit, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 35.7x trailing earnings and 25.0x EV/EBITDA; Reddit trades at 14.2x and 11.9x. For Reddit, the competitive test is whether seats, usage and renewals can keep the 29.4% operating margin against that peer set."
+      "Reddit's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Reddit, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 38.2x trailing earnings and 34.0x EV/EBITDA; Reddit trades at 19.0x and 17.1x. For Reddit, the competitive test is whether seats, usage and renewals can keep the 29.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -203,32 +203,32 @@ export const RDDT: StockStory = {
     },
     {
       "title": "38.8% free-cash-flow margin funds the debate",
-      "thesis": "For Reddit, free cash flow was $1.2B on $3.1B of revenue, a 38.8% margin. At 11.9x EV/EBITDA versus a five-year median of 44.5x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "For Reddit, free cash flow was $1.2B on $3.1B of revenue, a 38.8% margin. At 17.1x EV/EBITDA versus a five-year median of 48.6x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "RDDT free cash flow: $1.2B.",
         "RDDT net debt / EBITDA: -3.3x.",
-        "Five-year P/E median: 44.3x."
+        "Five-year P/E median: 47.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -57.2% over the past year and -60.5% year to date, ending at $95.60. That is 6.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -67.0%.",
-      "The price is -26.3% below its 50-day average and -38.7% below its 200-day average. For Reddit, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -56.3% over the past year and -59.7% year to date, ending at $97.39. That is 7.2% of the 52-week range. Reddit sells attention it did not have to create: The largest peak-to-trough drawdown in the available year was -66.6%.",
+      "The price is -22.5% below its 50-day average and -36.6% below its 200-day average. For Reddit, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "RDDT 1Y -57.2%; YTD -60.5%; five-year cumulative +89.5%."
+        "detail": "RDDT 1Y -56.3%; YTD -59.7%; five-year cumulative +93.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $129.70; 200-day average $155.86."
+        "detail": "50-day average $125.71; 200-day average $153.51."
       },
       {
         "title": "Risk",
-        "detail": "RDDT maximum drawdown -67.0%; 52-week range $84.60 to $263.50; the dates differ by ticker."
+        "detail": "RDDT maximum drawdown -66.6%; 52-week range $84.60 to $263.50; the dates differ by ticker."
       }
     ]
   },
@@ -243,12 +243,12 @@ export const RDDT: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 11.9x EV/EBITDA, versus a five-year median of 44.5x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Reddit, the FCF yield is 8.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.1x EV/EBITDA, versus a five-year median of 48.6x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Reddit, the FCF yield is 6.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

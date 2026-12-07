@@ -2,6 +2,7 @@
   "ticker": "MGM",
   "cik": "0000789570",
   "entityName": "MGM Resorts International",
+  "sharesOutstanding": 253010547,
   "quarterly": [
     {
       "period": "Q4",

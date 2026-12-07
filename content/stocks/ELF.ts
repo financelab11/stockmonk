@@ -157,11 +157,11 @@ export const ELF: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for e.l.f. Beauty is 6 companies in Household & Personal Products. For e.l.f. Beauty, median peer revenue growth was 2.6%, operating margin 13.3% and return on invested capital 12.5%. e.l.f. Beauty grew 39.9% and earned 8.9%, a -4.4% margin gap to that peer median.",
-      "e.l.f. Beauty's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For e.l.f. Beauty, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 33.9x trailing earnings and 18.2x EV/EBITDA; e.l.f. Beauty trades at 79.0x and 27.1x. For e.l.f. Beauty, the competitive test is whether traffic, basket and price can keep the 8.9% operating margin against that peer set."
+      "e.l.f. Beauty's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For e.l.f. Beauty, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 34.8x trailing earnings and 18.4x EV/EBITDA; e.l.f. Beauty trades at 84.4x and 28.8x. For e.l.f. Beauty, the competitive test is whether traffic, basket and price can keep the 8.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -201,32 +201,32 @@ export const ELF: StockStory = {
     },
     {
       "title": "14.2% free-cash-flow margin funds the debate",
-      "thesis": "For e.l.f. Beauty, free cash flow was $275.7M on $1.9B of revenue, a 14.2% margin. At 27.1x EV/EBITDA versus a five-year median of 72.7x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For e.l.f. Beauty, free cash flow was $275.7M on $1.9B of revenue, a 14.2% margin. At 28.8x EV/EBITDA versus a five-year median of 67.7x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "ELF free cash flow: $275.7M.",
         "ELF net debt / EBITDA: 1.8x.",
-        "Five-year P/E median: 128.4x."
+        "Five-year P/E median: 126.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +51.0% over the past year and +48.7% year to date, ending at $115.72. That is 90.0% of the 52-week range. e.l.f. Beauty keeps 74 cents of gross profit per sales dollar and spends most of it on reach: The largest peak-to-trough drawdown in the available year was -75.3%.",
-      "The price is 37.6% above its 50-day average and 0.6% above its 200-day average. For e.l.f. Beauty, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +51.5% over the past year and +58.9% year to date, ending at $123.65. That is 94.1% of the 52-week range. e.l.f. Beauty keeps 74 cents of gross profit per sales dollar and spends most of it on reach: The largest peak-to-trough drawdown in the available year was -77.1%.",
+      "The price is 45.8% above its 50-day average and 7.7% above its 200-day average. For e.l.f. Beauty, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ELF 1Y +51.0%; YTD +48.7%; five-year cumulative +291.1%."
+        "detail": "ELF 1Y +51.5%; YTD +58.9%; five-year cumulative +306.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $84.10; 200-day average $115.05."
+        "detail": "50-day average $84.83; 200-day average $114.85."
       },
       {
         "title": "Risk",
-        "detail": "ELF maximum drawdown -75.3%; 52-week range $48.82 to $123.13; the dates differ by ticker."
+        "detail": "ELF maximum drawdown -77.1%; 52-week range $48.82 to $128.31; the dates differ by ticker."
       }
     ]
   },
@@ -241,12 +241,12 @@ export const ELF: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 27.1x EV/EBITDA, versus a five-year median of 72.7x, the market is capitalising the current cash flow and a path to traffic, basket and price. For e.l.f. Beauty, the FCF yield is 4.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 28.8x EV/EBITDA, versus a five-year median of 67.7x, the market is capitalising the current cash flow and a path to traffic, basket and price. For e.l.f. Beauty, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

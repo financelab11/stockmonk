@@ -161,11 +161,11 @@ export const GMED: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Globus Medical is 6 companies in Medical Devices. For Globus Medical, median peer revenue growth was 9.4%, operating margin 16.1% and return on invested capital 9.3%. Globus Medical grew 13.4% and earned 21.6%, a 5.5% margin gap to that peer median.",
-      "Globus Medical's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Globus Medical, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.7x trailing earnings and 22.5x EV/EBITDA; Globus Medical trades at 14.5x and 7.5x. For Globus Medical, the competitive test is whether patients, price and patent life can keep the 21.6% operating margin against that peer set."
+      "Globus Medical's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Globus Medical, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.6x trailing earnings and 22.0x EV/EBITDA; Globus Medical trades at 17.9x and 9.5x. For Globus Medical, the competitive test is whether patients, price and patent life can keep the 21.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -185,11 +185,11 @@ export const GMED: StockStory = {
   "pillars": [
     {
       "title": "22.4% revenue CAGR is the base",
-      "thesis": "Revenue compounded at 22.4% from the first to the latest fiscal year. Globus Medical is a spine implant maker learning to integrate: The current-year consensus expects 5.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 22.4% from the first to the latest fiscal year. Globus Medical is a spine implant maker learning to integrate: The current-year consensus expects 5.5% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "GMED revenue CAGR: 22.4%.",
         "GMED latest quarter growth: -0.7%.",
-        "Current-year consensus growth: 5.8%."
+        "Current-year consensus growth: 5.5%."
       ],
       "scoreKey": "growth"
     },
@@ -205,39 +205,39 @@ export const GMED: StockStory = {
     },
     {
       "title": "24.4% free-cash-flow margin funds the debate",
-      "thesis": "For Globus Medical, free cash flow was $766.6M on $3.1B of revenue, a 24.4% margin. At 7.5x EV/EBITDA versus a five-year median of 19.9x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "For Globus Medical, free cash flow was $766.6M on $3.1B of revenue, a 24.4% margin. At 9.5x EV/EBITDA versus a five-year median of 24.3x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "GMED free cash flow: $766.6M.",
         "GMED net debt / EBITDA: -0.9x.",
-        "Five-year P/E median: 38.5x."
+        "Five-year P/E median: 46.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -18.4% over the past year and -16.1% year to date, ending at $73.26. That is 19.1% of the 52-week range. Globus Medical is a spine implant maker learning to integrate: The largest peak-to-trough drawdown in the available year was -47.5%.",
-      "The price is -9.8% below its 50-day average and 7.9% above its 200-day average. For Globus Medical, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -15.1% over the past year and -13.7% year to date, ending at $75.30. That is 24.9% of the 52-week range. Globus Medical is a spine implant maker learning to integrate: The largest peak-to-trough drawdown in the available year was -45.8%.",
+      "The price is -6.9% below its 50-day average and 10.7% above its 200-day average. For Globus Medical, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GMED 1Y -18.4%; YTD -16.1%; five-year cumulative +16.1%."
+        "detail": "GMED 1Y -15.1%; YTD -13.7%; five-year cumulative +12.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $81.26; 200-day average $67.88."
+        "detail": "50-day average $80.87; 200-day average $68.04."
       },
       {
         "title": "Risk",
-        "detail": "GMED maximum drawdown -47.5%; 52-week range $66.63 to $101.40; the dates differ by ticker."
+        "detail": "GMED maximum drawdown -45.8%; 52-week range $66.63 to $101.40; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is Globus Medical's growth engine durable?",
-      "answer": "Revenue compounded at 22.4% from the first to the latest fiscal year, and the latest quarter fell 0.7%. The current-year consensus looks for 5.8% revenue growth and $4.98 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Globus Medical can keep growing patients, price and patent life after the latest reported period."
+      "answer": "Revenue compounded at 22.4% from the first to the latest fiscal year, and the latest quarter fell 0.7%. The current-year consensus looks for 5.5% revenue growth and $4.98 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Globus Medical can keep growing patients, price and patent life after the latest reported period."
     },
     {
       "question": "Can the 21.6% operating margin hold?",
@@ -245,12 +245,12 @@ export const GMED: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 7.5x EV/EBITDA, versus a five-year median of 19.9x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Globus Medical, the FCF yield is 9.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 9.5x EV/EBITDA, versus a five-year median of 24.3x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Globus Medical, the FCF yield is 7.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

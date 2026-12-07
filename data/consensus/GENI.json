@@ -1,7 +1,7 @@
 {
   "ticker": "GENI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/GENI/analysis",
   "targetMean": 10.2381,
   "targetHigh": 15,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 370954150,
-      "revenueGrowth": 0.5425,
+      "revenueAvg": 370709670,
+      "revenueGrowth": 0.5414,
       "epsAvg": 0.28,
       "epsGrowth": 16.3846,
       "analystCount": 1
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 1024203660,
-      "revenueGrowth": 0.5298,
+      "revenueAvg": 1023974880,
+      "revenueGrowth": 0.5295,
       "epsAvg": 0.62,
       "epsGrowth": 2.6789002,
       "analystCount": 1
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 1278989920,
-      "revenueGrowth": 0.2488,
+      "revenueAvg": 1279596140,
+      "revenueGrowth": 0.2496,
       "epsAvg": 1.06,
       "epsGrowth": 0.7097,
       "analystCount": 1
@@ -89,8 +89,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 370954150,
-    "revenueGrowth": 0.5425,
+    "revenueAvg": 370709670,
+    "revenueGrowth": 0.5414,
     "epsAvg": 0.28,
     "epsGrowth": 16.3846,
     "analystCount": 1

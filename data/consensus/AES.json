@@ -1,7 +1,7 @@
 {
   "ticker": "AES",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AES/analysis",
   "targetMean": 15,
   "targetHigh": 15,
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 13203512530,
-      "revenueGrowth": 0.0793,
+      "revenueAvg": 14332000000,
+      "revenueGrowth": 0.1716,
       "epsAvg": 2.3,
       "epsGrowth": -0.0171,
       "analystCount": 1
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 13437973290,
-      "revenueGrowth": 0.0178,
+      "revenueAvg": 13437926620,
+      "revenueGrowth": -0.0624,
       "epsAvg": 2.38312,
       "epsGrowth": 0.0361,
       "analystCount": 8
@@ -96,8 +96,8 @@
     "analystCount": 2
   },
   "revisions": {
-    "eps7d": 0.004551053031560226,
-    "eps30d": -0.0010857763300762269,
+    "eps7d": 0,
+    "eps30d": -0.009406332908382997,
     "eps60d": -0.012875536480686844,
     "eps90d": null,
     "revenue30d": null

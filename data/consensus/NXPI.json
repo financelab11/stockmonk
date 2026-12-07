@@ -1,17 +1,17 @@
 {
   "ticker": "NXPI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/NXPI/analysis",
-  "targetMean": 302.2069,
+  "targetMean": 300.89285,
   "targetHigh": 400,
   "targetLow": 175,
   "recommendationKey": "buy",
-  "analystCount": 29,
+  "analystCount": 28,
   "distribution": {
-    "strongBuy": 6,
-    "buy": 15,
-    "hold": 8,
+    "strongBuy": 5,
+    "buy": 14,
+    "hold": 9,
     "sell": 1,
     "strongSell": 0
   },
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 16063464000,
-      "revenueGrowth": 0.121400006,
+      "revenueAvg": 16057035890,
+      "revenueGrowth": 0.12100001,
       "epsAvg": 18.356,
       "epsGrowth": 0.2077,
       "analystCount": 26
@@ -96,8 +96,8 @@
     "analystCount": 21
   },
   "revisions": {
-    "eps7d": 0.0018376694554684825,
-    "eps30d": 0.005812152911966129,
+    "eps7d": 0,
+    "eps30d": 0.0016349840455607278,
     "eps60d": 0.0093079931735629,
     "eps90d": 0.0093079931735629,
     "revenue30d": null

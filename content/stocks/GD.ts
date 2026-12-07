@@ -10,15 +10,15 @@ export const GD: StockStory = {
     "GD growth: revenue +9.7% to $56.5B, with a 5.5% multi-year CAGR.",
     "GD profitability: operating margin 10.4%, 13.7% ROIC and 17.1% ROE.",
     "GD cash: $4.1B of free cash flow and $3.4B of net debt.",
-    "GD valuation: P/E 21.1x and EV/EBITDA 14.9x against 24.4x for peers."
+    "GD valuation: P/E 21.9x and EV/EBITDA 15.5x against 25.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/gd-20251231.htm",
   "irUrl": "https://www.gd.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const GD: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.9x EV/EBITDA, versus a five-year median of 16.6x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. The FCF yield is 4.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 15.5x EV/EBITDA, versus a five-year median of 16.5x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. General Dynamics: The FCF yield is 4.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for General Dynamics is 6 companies in Aerospace & Defense. General Dynamics: Median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. General Dynamics grew 9.7% and earned 10.4%, a -1.4% margin gap to that peer median.",
-      "Defense prime and Gulfstream. For General Dynamics, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.8x trailing earnings and 24.4x EV/EBITDA; General Dynamics trades at 21.1x and 14.9x. General Dynamics: The competitive test is whether backlog, price and utilisation can keep the 10.4% operating margin against that peer set."
+      "Defense prime and Gulfstream. For General Dynamics, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 35.7x trailing earnings and 25.1x EV/EBITDA; General Dynamics trades at 21.9x and 15.5x. General Dynamics: The competitive test is whether backlog, price and utilisation can keep the 10.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const GD: StockStory = {
     },
     {
       "title": "7.3% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $4.1B on $56.5B of revenue, a 7.3% margin. At 14.9x EV/EBITDA versus a five-year median of 16.6x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $4.1B on $56.5B of revenue, a 7.3% margin. At 15.5x EV/EBITDA versus a five-year median of 16.5x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "GD free cash flow: $4.1B.",
         "GD net debt / EBITDA: 0.5x.",
-        "Five-year P/E median: 22.3x."
+        "Five-year P/E median: 22.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +11.2% over the past year and +7.6% year to date, ending at $363.08. That is 60.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -44.5%.",
-      "The price is 8.3% above its 50-day average and 45.3% above its 200-day average. For General Dynamics, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +12.4% over the past year and +11.8% year to date, ending at $377.11. That is 75.4% of the 52-week range. General Dynamics: The largest peak-to-trough drawdown in the available year was -40.7%.",
+      "The price is 11.5% above its 50-day average and 50.6% above its 200-day average. For General Dynamics, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GD 1Y +11.2%; YTD +7.6%; five-year cumulative +112.6%."
+        "detail": "GD 1Y +12.4%; YTD +11.8%; five-year cumulative +109.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $335.26; 200-day average $249.86."
+        "detail": "50-day average $338.14; 200-day average $250.49."
       },
       {
         "title": "Risk",
-        "detail": "GD maximum drawdown -44.5%; 52-week range $306.77 to $400.00; the dates differ by ticker."
+        "detail": "GD maximum drawdown -40.7%; 52-week range $306.77 to $400.00; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const GD: StockStory = {
     "paragraphs": [
       "General Dynamics is a defense prime with aerospace and marine franchises, so backlog and program execution drive revenue. Revenue was $56.5B, +9.7% year over year, at a 10.4% operating margin and $4.1B of free cash flow. The latest quarter (Q3 FY26) grew 12.9%.",
       "Marine Systems at 31.8%, Technologies at 25.6% and Aerospace at 24.9%. North America is 84.8% of revenue. The operating margin is 10.4% against a 11.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $363.08, the equity is worth $98.1B. 21.1x trailing earnings and 14.9x EV/EBITDA compare with peer medians of 34.8x and 24.4x. General Dynamics: The 14.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $377.11, the equity is worth $101.9B. 21.9x trailing earnings and 15.5x EV/EBITDA compare with peer medians of 35.7x and 25.1x. The 15.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const GD: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "The mix is Marine Systems at 31.8%, Technologies at 25.6% and Aerospace at 24.9%. At GD, orders, backlog conversion and pricing drive the top line while materials, labour and capacity decide how much reaches the operating line. Operating margin was 10.4%.",
-      "Defense prime and Gulfstream. Return on invested capital was 13.7%; the spread over the cost of capital is the capital-allocation test."
+      "Defense prime and Gulfstream. General Dynamics: Return on invested capital was 13.7%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
       "Revenue compounded at 5.5% from the first to the latest fiscal year for General Dynamics. The latest quarter (Q3 FY26) grew 12.9%. The current-year consensus looks for 8.1% revenue growth and $17.36 of EPS.",
       "Marine Systems is 31.8% of revenue and the largest source of incremental growth. Gulfstream and backlog.",
-      "The next evidence is the reported revenue run rate of $56.5B against the 5.5% historical CAGR and the +11.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $56.5B against the 5.5% historical CAGR and the +12.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const GD: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 21.1x trailing earnings and 14.9x EV/EBITDA, versus peer medians of 34.8x and 24.4x. The five-year P/E range is 17.0x to 27.4x, with a median of 22.3x. General Dynamics: On EV/EBITDA the stock is 38.8% below the peer median.",
-      "On the current-year consensus EPS of $17.36, the shares trade at 20.9x, which is a third-party estimate rather than a company forecast. General Dynamics: 14.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.2% and the earnings yield is 4.7%."
+      "The shares trade at 21.9x trailing earnings and 15.5x EV/EBITDA, versus peer medians of 35.7x and 25.1x. The five-year P/E range is 17.0x to 27.4x, with a median of 22.2x. On EV/EBITDA the stock is 38.4% below the peer median.",
+      "On the current-year consensus EPS of $17.36, the shares trade at 21.7x, which is a third-party estimate rather than a company forecast. 15.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.1% and the earnings yield is 4.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "GD P/E 21.1x; EV/EBITDA 14.9x; EV/Sales 1.8x."
+        "detail": "GD P/E 21.9x; EV/EBITDA 15.5x; EV/Sales 1.9x."
       },
       {
         "title": "History",
-        "detail": "P/E median 22.3x; EV/EBITDA median 16.6x."
+        "detail": "P/E median 22.2x; EV/EBITDA median 16.5x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.2%; forward P/E 20.9x."
+        "detail": "FCF yield 4.1%; forward P/E 21.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $417.96, with a range of $320.00 to $480.00. That is the third-party view for General Dynamics dated Dec 1, 2026, not a Stockmonk target.",
+      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $417.96, with a range of $320.00 to $480.00. That is the third-party view for General Dynamics dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $56.8B of revenue and $17.36 of EPS, implying 8.1% revenue growth. The next fiscal year is $59.9B and $18.99. EPS estimates are -0.1% over 30 days and +2.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 14.9x EV/EBITDA and 4.2% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 15.5x EV/EBITDA and 4.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const GD: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "22 analysts; consensus dated Dec 1, 2026."
+        "detail": "22 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const GD: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 21.1x trailing earnings and 14.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.2% FCF yield and the peer multiple spread for GD."
+        "detail": "The 21.9x trailing earnings and 15.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.1% FCF yield and the peer multiple spread for GD."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const GD: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "General Dynamics combines 9.7% revenue growth, 10.4% operating margin and $4.1B of free cash flow. General Dynamics: The evidence supports a profitable business at a 14.9x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "General Dynamics combines 9.7% revenue growth, 10.4% operating margin and $4.1B of free cash flow. The evidence supports a profitable business at a 15.5x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Gulfstream and backlog. For General Dynamics, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "GD: does 9.7% growth persist after the latest quarter?",
       "General Dynamics: What happens to the 10.4% margin if materials, labour and capacity rises?",
-      "GD: what does the 14.9x EV/EBITDA multiple require from free cash flow?"
+      "GD: what does the 15.5x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -161,11 +161,11 @@ export const DHI: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "No direct peer set is available for Residential Construction. For D.R. Horton, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
-      "D.R. Horton's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For D.R. Horton, the industry frame is consumer spending, channel shift and promotional intensity. The peer valuation set for D.R. Horton does not have a meaningful earnings or EBITDA multiple. For D.R. Horton, the competitive test is whether traffic, basket and price can keep the 12.3% operating margin against that peer set."
+      "D.R. Horton's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For D.R. Horton, the industry frame is consumer spending, channel shift and promotional intensity. The peer valuation set for D.R. Horton does not have a meaningful earnings or EBITDA multiple. For D.R. Horton, the competitive test is whether traffic, basket and price can keep the 11.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -174,7 +174,7 @@ export const DHI: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "DHI earned 12.3% against a not available median peer margin and not available median peer ROIC."
+        "detail": "DHI earned 11.8% against a not available median peer margin and not available median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -185,72 +185,72 @@ export const DHI: StockStory = {
   "pillars": [
     {
       "title": "Home Building Ops is the growth engine",
-      "thesis": "Revenue compounded at 11.4% from the first to the latest fiscal year, with Home Building Ops at 92.0% of revenue. The current-year consensus expects -5.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 9.4% from the first to the latest fiscal year, with Home Building Ops at 92.8% of revenue. The current-year consensus expects -5.2% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
-        "DHI revenue CAGR: 11.4%.",
-        "DHI latest quarter growth: +0.0%.",
+        "DHI revenue CAGR: 9.4%.",
+        "DHI latest quarter growth: -3.2%.",
         "Current-year consensus growth: -5.2%."
       ],
       "scoreKey": "growth"
     },
     {
-      "title": "12.3% operating margin is the test",
-      "thesis": "The operating margin is 12.3%. Return on invested capital was 13.0%. For D.R. Horton, the margin test is gross margin and markdown discipline.",
+      "title": "11.8% operating margin is the test",
+      "thesis": "The operating margin is 11.8%. Return on invested capital was 12.7%. For D.R. Horton, the margin test is gross margin and markdown discipline.",
       "evidence": [
-        "DHI operating margin: 12.3%.",
-        "DHI ROIC: 13.0%.",
+        "DHI operating margin: 11.8%.",
+        "DHI ROIC: 12.7%.",
         "DHI peer median operating margin: not available."
       ],
       "scoreKey": "quality"
     },
     {
-      "title": "9.6% free-cash-flow margin funds the debate",
-      "thesis": "For D.R. Horton, free cash flow was $3.2B on $33.3B of revenue, a 9.6% margin. At 9.2x EV/EBITDA versus a five-year median of 5.4x, the market is paying for the current cash profile and inventory and working capital.",
+      "title": "10.1% free-cash-flow margin funds the debate",
+      "thesis": "For D.R. Horton, free cash flow was $3.3B on $33B of revenue, a 10.1% margin. At 9.4x EV/EBITDA versus a five-year median of 5.4x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
-        "DHI free cash flow: $3.2B.",
+        "DHI free cash flow: $3.3B.",
         "DHI net debt / EBITDA: -0.5x.",
-        "Five-year P/E median: 7.6x."
+        "Five-year P/E median: 7.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -2.4% over the past year and +5.4% year to date, ending at $151.72. That is 52.8% of the 52-week range. D. R. Horton turns land into houses, and land is the risk: The largest peak-to-trough drawdown in the available year was -44.1%.",
-      "The price is 3.7% above its 50-day average and 32.6% above its 200-day average. For D.R. Horton, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -5.8% over the past year and +3.9% year to date, ending at $149.62. That is 47.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -53.5%.",
+      "The price is 2.0% above its 50-day average and 30.1% above its 200-day average. For D.R. Horton, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DHI 1Y -2.4%; YTD +5.4%; five-year cumulative +64.0%."
+        "detail": "DHI 1Y -5.8%; YTD +3.9%; five-year cumulative +49.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $146.33; 200-day average $114.40."
+        "detail": "50-day average $146.62; 200-day average $115.01."
       },
       {
         "title": "Risk",
-        "detail": "DHI maximum drawdown -44.1%; 52-week range $130.40 to $170.79; the dates differ by ticker."
+        "detail": "DHI maximum drawdown -53.5%; 52-week range $130.40 to $170.79; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is D.R. Horton's growth engine durable?",
-      "answer": "Revenue compounded at 11.4% from the first to the latest fiscal year, and the latest quarter grew 0.0%. The current-year consensus looks for -5.2% revenue growth and $8.80 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether D.R. Horton can keep growing traffic, basket and price after the latest reported period."
+      "answer": "Revenue compounded at 9.4% from the first to the latest fiscal year, and the latest quarter fell 3.2%. The current-year consensus looks for -5.2% revenue growth and $8.80 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether D.R. Horton can keep growing traffic, basket and price after the latest reported period."
     },
     {
-      "question": "Can the 12.3% operating margin hold?",
-      "answer": "The operating margin is not directly comparable for D.R. Horton because the available peer set lacks a clean margin match. Return on invested capital was 13.0%. For D.R. Horton, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+      "question": "Can the 11.8% operating margin hold?",
+      "answer": "The operating margin is not directly comparable for D.R. Horton because the available peer set lacks a clean margin match. Return on invested capital was 12.7%. For D.R. Horton, the margin test is gross margin and markdown discipline, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 9.2x EV/EBITDA, versus a five-year median of 5.4x, the market is capitalising the current cash flow and a path to traffic, basket and price. For D.R. Horton, the FCF yield is 7.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 9.4x EV/EBITDA, versus a five-year median of 5.4x, the market is capitalising the current cash flow and a path to traffic, basket and price. For D.R. Horton, the FCF yield is 8.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

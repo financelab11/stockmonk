@@ -1,67 +1,59 @@
 {
   "ticker": "DCI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/DCI/analysis",
-  "targetMean": 100.4,
+  "targetMean": 102,
   "targetHigh": 123,
-  "targetLow": 79,
-  "recommendationKey": "none",
+  "targetLow": 83,
+  "recommendationKey": "hold",
   "analystCount": 5,
   "distribution": {
     "strongBuy": 0,
     "buy": 2,
-    "hold": 6,
+    "hold": 5,
     "sell": 0,
-    "strongSell": 0
+    "strongSell": 1
   },
   "estimates": [
     {
       "period": "Next quarter",
-      "endDate": "2026-10-31",
-      "revenueAvg": 1015806200,
-      "revenueGrowth": 0.086,
-      "epsAvg": 0.96667,
-      "epsGrowth": 0.028399998,
-      "analystCount": 6
+      "endDate": "2027-01-31",
+      "revenueAvg": 992568600,
+      "revenueGrowth": 0.1074,
+      "epsAvg": 0.9,
+      "epsGrowth": null,
+      "analystCount": 5
     },
     {
       "period": "Following quarter",
-      "endDate": "2027-01-31",
-      "revenueAvg": 978813600,
-      "revenueGrowth": 0.0921,
-      "epsAvg": 0.89667,
-      "epsGrowth": 0.080299996,
-      "analystCount": 6
+      "endDate": "2027-04-30",
+      "revenueAvg": 1071234800,
+      "revenueGrowth": 0.0765,
+      "epsAvg": 1.15,
+      "epsGrowth": null,
+      "analystCount": 5
     },
     {
       "period": "Current fiscal year",
       "endDate": "2027-07-31",
-      "revenueAvg": 4191024620,
-      "revenueGrowth": 0.078600004,
-      "epsAvg": 4.33,
-      "epsGrowth": 0.0879,
+      "revenueAvg": 4197770880,
+      "revenueGrowth": 0.080299996,
+      "epsAvg": 4.3775,
+      "epsGrowth": 0.0999,
       "analystCount": 8
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-07-31",
-      "revenueAvg": 4395584260,
-      "revenueGrowth": 0.048800003,
-      "epsAvg": 4.85625,
-      "epsGrowth": 0.12149999,
+      "revenueAvg": 4391848400,
+      "revenueGrowth": 0.0462,
+      "epsAvg": 4.87625,
+      "epsGrowth": 0.113900006,
       "analystCount": 8
     }
   ],
   "history": [
-    {
-      "quarter": "2025-10-31",
-      "endDate": "2025-10-31",
-      "epsActual": 0.94,
-      "epsEstimate": 0.92333,
-      "revenueActual": null,
-      "revenueEstimate": null
-    },
     {
       "quarter": "2026-01-31",
       "endDate": "2026-01-31",
@@ -85,21 +77,29 @@
       "epsEstimate": 1.12667,
       "revenueActual": null,
       "revenueEstimate": null
+    },
+    {
+      "quarter": "2026-10-31",
+      "endDate": "2026-10-31",
+      "epsActual": 1.07,
+      "epsEstimate": 0.96667,
+      "revenueActual": null,
+      "revenueEstimate": null
     }
   ],
   "currentQuarter": {
-    "endDate": "2026-10-31",
-    "revenueAvg": 1015806200,
-    "revenueGrowth": 0.086,
-    "epsAvg": 0.96667,
-    "epsGrowth": 0.028399998,
-    "analystCount": 6
+    "endDate": "2027-01-31",
+    "revenueAvg": 992568600,
+    "revenueGrowth": 0.1074,
+    "epsAvg": 0.9,
+    "epsGrowth": null,
+    "analystCount": 5
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": 0,
-    "eps60d": 0,
-    "eps90d": -0.009606587374199393,
+    "eps7d": 0.010969976905311762,
+    "eps30d": 0.010969976905311762,
+    "eps60d": 0.010969976905311762,
+    "eps90d": 0.010302663829433678,
     "revenue30d": null
   }
 }

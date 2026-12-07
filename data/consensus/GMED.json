@@ -1,17 +1,17 @@
 {
   "ticker": "GMED",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/GMED/analysis",
-  "targetMean": 92.86667,
+  "targetMean": 93.06667,
   "targetHigh": 110,
   "targetLow": 75,
   "recommendationKey": "buy",
   "analystCount": 15,
   "distribution": {
     "strongBuy": 4,
-    "buy": 7,
-    "hold": 4,
+    "buy": 8,
+    "hold": 3,
     "sell": 0,
     "strongSell": 0
   },
@@ -19,10 +19,10 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 783396830,
-      "revenueGrowth": -0.0521,
-      "epsAvg": 1.28856,
-      "epsGrowth": 0.0067000003,
+      "revenueAvg": 777918250,
+      "revenueGrowth": -0.0587,
+      "epsAvg": 1.28642,
+      "epsGrowth": 0.005,
       "analystCount": 14
     },
     {
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 3108271770,
-      "revenueGrowth": 0.057600003,
+      "revenueAvg": 3099625100,
+      "revenueGrowth": 0.0547,
       "epsAvg": 4.97994,
       "epsGrowth": 0.25120002,
       "analystCount": 15
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 3280199140,
-      "revenueGrowth": 0.0553,
-      "epsAvg": 5.337,
-      "epsGrowth": 0.0717,
+      "revenueAvg": 3272459140,
+      "revenueGrowth": 0.0558,
+      "epsAvg": 5.33767,
+      "epsGrowth": 0.0718,
       "analystCount": 15
     }
   ],
@@ -89,10 +89,10 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 783396830,
-    "revenueGrowth": -0.0521,
-    "epsAvg": 1.28856,
-    "epsGrowth": 0.0067000003,
+    "revenueAvg": 777918250,
+    "revenueGrowth": -0.0587,
+    "epsAvg": 1.28642,
+    "epsGrowth": 0.005,
     "analystCount": 14
   },
   "revisions": {

@@ -10,15 +10,15 @@ export const LW: StockStory = {
     "LW growth: revenue +2.6% to $6.6B, with a 8.4% multi-year CAGR.",
     "LW profitability: operating margin 7.8%, 6.6% ROIC and 14.1% ROE.",
     "LW cash: $411.9M of free cash flow and $3.7B of net debt.",
-    "LW valuation: P/E 27.8x and EV/EBITDA 11.7x against 16.2x for peers."
+    "LW valuation: P/E 28.4x and EV/EBITDA 11.9x against 15.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679273/000167927326000026/lw-20260531.htm",
   "irUrl": "https://www.lambweston.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const LW: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 11.7x EV/EBITDA, versus a five-year median of 10.7x, the market is capitalising the current cash flow and a path to traffic, basket and price. Lamb Weston Holdings: The FCF yield is 5.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 11.9x EV/EBITDA, versus a five-year median of 10.8x, the market is capitalising the current cash flow and a path to traffic, basket and price. Lamb Weston Holdings: The FCF yield is 5.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Lamb Weston Holdings is 3 companies in Packaged Foods. Lamb Weston Holdings: Median peer revenue growth was -1.5%, operating margin -13.4% and return on invested capital -5.0%. Lamb Weston Holdings grew 2.6% and earned 7.8%, a 21.2% margin gap to that peer median.",
-      "Frozen-potato scale and foodservice relationships. For Lamb Weston Holdings, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 35.8x trailing earnings and 16.2x EV/EBITDA; Lamb Weston Holdings trades at 27.8x and 11.7x. The competitive test is whether traffic, basket and price can keep the 7.8% operating margin against that peer set."
+      "Frozen-potato scale and foodservice relationships. For Lamb Weston Holdings, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 32.6x trailing earnings and 15.0x EV/EBITDA; Lamb Weston Holdings trades at 28.4x and 11.9x. The competitive test is whether traffic, basket and price can keep the 7.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const LW: StockStory = {
     },
     {
       "title": "6.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $411.9M on $6.6B of revenue, a 6.2% margin. At 11.7x EV/EBITDA versus a five-year median of 10.7x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $411.9M on $6.6B of revenue, a 6.2% margin. At 11.9x EV/EBITDA versus a five-year median of 10.8x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "LW free cash flow: $411.9M.",
         "LW net debt / EBITDA: 4.0x.",
-        "Five-year P/E median: 20.5x."
+        "Five-year P/E median: 20.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -10.9% over the past year and +25.3% year to date, ending at $51.37. That is 58.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -64.9%.",
-      "The price is 8.4% above its 50-day average and -22.9% below its 200-day average. For Lamb Weston Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -9.2% over the past year and +28.3% year to date, ending at $52.59. That is 64.0% of the 52-week range. Lamb Weston Holdings: The largest peak-to-trough drawdown in the available year was -65.1%.",
+      "The price is 10.4% above its 50-day average and -21.1% below its 200-day average. For Lamb Weston Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "LW 1Y -10.9%; YTD +25.3%; five-year cumulative +13.0%."
+        "detail": "LW 1Y -9.2%; YTD +28.3%; five-year cumulative +6.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $47.41; 200-day average $66.65."
+        "detail": "50-day average $47.64; 200-day average $66.66."
       },
       {
         "title": "Risk",
-        "detail": "LW maximum drawdown -64.9%; 52-week range $37.62 to $61.00; the dates differ by ticker."
+        "detail": "LW maximum drawdown -65.1%; 52-week range $37.62 to $61.00; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const LW: StockStory = {
     "paragraphs": [
       "Lamb Weston makes frozen potato products, a volume food business where restaurant traffic, pricing and capacity utilization determine margins. Revenue was $6.6B, +2.6% year over year, at a 7.8% operating margin and $411.9M of free cash flow. The latest quarter (Q1 FY27) grew 0.7%.",
       "Segments North America at 66.5% and Segments International at 33.5%. The US is 64.9% of revenue. The operating margin is 7.8% against a -13.4% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $51.37, the equity is worth $7.1B. 27.8x trailing earnings and 11.7x EV/EBITDA compare with peer medians of 35.8x and 16.2x. Lamb Weston Holdings: The 11.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $52.59, the equity is worth $7.2B. 28.4x trailing earnings and 11.9x EV/EBITDA compare with peer medians of 32.6x and 15.0x. Lamb Weston Holdings: The 11.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const LW: StockStory = {
     "paragraphs": [
       "Revenue compounded at 8.4% from the first to the latest fiscal year for Lamb Weston Holdings. The latest quarter (Q1 FY27) grew 0.7%. The current-year consensus looks for -0.1% revenue growth and $3.22 of EPS.",
       "Segments North America is 66.5% of revenue and the largest source of incremental growth. Pricing and capacity utilization.",
-      "The next evidence is the reported revenue run rate of $6.6B against the 8.4% historical CAGR and the -10.9% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $6.6B against the 8.4% historical CAGR and the -9.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const LW: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $3.8B in FY2019 to $6.6B in FY2026. The operating margin contracted from 17.8% to 8.9%. The latest quarter (Q1 FY27) grew 0.7% and earned 4.9%.",
-      "Net margin was 3.8%, and diluted EPS was $1.83, -12.0% year over year. Lamb Weston Holdings: Stock-based compensation was 0.7% of revenue, part of the gap between operating and free cash flow. LW cash conversion was 3.2%, so the accounting net margin is not the only test.",
+      "Net margin was 3.8%, and diluted EPS was $1.83, -12.0% year over year. Lamb Weston Holdings: Stock-based compensation was 0.7% of revenue, part of the gap between operating and free cash flow. LW cash conversion was 3.1%, so the accounting net margin is not the only test.",
       "The reported revenue base is $6.6B and the latest quarter grew 0.7%; the operating margin of 7.8% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const LW: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 27.8x trailing earnings and 11.7x EV/EBITDA, versus peer medians of 35.8x and 16.2x. The five-year P/E range is 6.8x to 62.2x, with a median of 20.5x. Lamb Weston Holdings: On EV/EBITDA the stock is 27.9% below the peer median.",
-      "On the current-year consensus EPS of $3.22, the shares trade at 15.9x, which is a third-party estimate rather than a company forecast. Lamb Weston Holdings: 11.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.8% and the earnings yield is 3.6%."
+      "The shares trade at 28.4x trailing earnings and 11.9x EV/EBITDA, versus peer medians of 32.6x and 15.0x. The five-year P/E range is 6.8x to 62.2x, with a median of 20.8x. On EV/EBITDA the stock is 20.5% below the peer median.",
+      "On the current-year consensus EPS of $3.22, the shares trade at 16.3x, which is a third-party estimate rather than a company forecast. Lamb Weston Holdings: 11.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.7% and the earnings yield is 3.5%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "LW P/E 27.8x; EV/EBITDA 11.7x; EV/Sales 1.6x."
+        "detail": "LW P/E 28.4x; EV/EBITDA 11.9x; EV/Sales 1.7x."
       },
       {
         "title": "History",
-        "detail": "P/E median 20.5x; EV/EBITDA median 10.7x."
+        "detail": "P/E median 20.8x; EV/EBITDA median 10.8x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 5.8%; forward P/E 15.9x."
+        "detail": "FCF yield 5.7%; forward P/E 16.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $55.69, with a range of $52.00 to $65.00. That is the third-party view for Lamb Weston Holdings dated Dec 1, 2026, not a Stockmonk target.",
+      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $55.69, with a range of $52.00 to $65.00. That is the third-party view for Lamb Weston Holdings dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $6.6B of revenue and $3.22 of EPS, implying -0.1% revenue growth. The next fiscal year is $6.8B and $3.53. EPS estimates are +0.1% over 30 days and +5.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 11.7x EV/EBITDA and 5.8% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 11.9x EV/EBITDA and 5.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const LW: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "13 analysts; consensus dated Dec 1, 2026."
+        "detail": "13 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const LW: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 27.8x trailing earnings and 11.7x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 5.8% FCF yield and the peer multiple spread for LW."
+        "detail": "The 28.4x trailing earnings and 11.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.7% FCF yield and the peer multiple spread for LW."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const LW: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Lamb Weston Holdings combines 2.6% revenue growth, 7.8% operating margin and $411.9M of free cash flow. Lamb Weston Holdings: The evidence supports a profitable business at a 11.7x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "Lamb Weston Holdings combines 2.6% revenue growth, 7.8% operating margin and $411.9M of free cash flow. The evidence supports a profitable business at a 11.9x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is Pricing and capacity utilization. For Lamb Weston Holdings, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "LW: does 2.6% growth persist after the latest quarter?",
       "What happens to the 7.8% margin if cost of goods, occupancy and marketing rises?",
-      "LW: what does the 11.7x EV/EBITDA multiple require from free cash flow?"
+      "LW: what does the 11.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

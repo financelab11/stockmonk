@@ -1,7 +1,7 @@
 {
   "ticker": "CBOE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CBOE/analysis",
   "targetMean": 360.26666,
   "targetHigh": 461,
@@ -96,10 +96,10 @@
     "analystCount": 14
   },
   "revisions": {
-    "eps7d": 0.00026543175404891706,
-    "eps30d": 0.02925627761398175,
-    "eps60d": 0.02818040276751188,
-    "eps90d": 0.024109618436136016,
+    "eps7d": 0.00019026924476905904,
+    "eps30d": 0.007193385584072232,
+    "eps60d": 0.029383342864319095,
+    "eps90d": 0.024830119375574,
     "revenue30d": null
   }
 }

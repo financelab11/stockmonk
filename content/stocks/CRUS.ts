@@ -10,15 +10,15 @@ export const CRUS: StockStory = {
     "CRUS growth: revenue +5.1% to $2B, with a 7.7% multi-year CAGR.",
     "CRUS profitability: operating margin 22.5%, 17.4% ROIC and 18.9% ROE.",
     "CRUS cash: $526.2M of free cash flow and $720.1M of net cash.",
-    "CRUS valuation: P/E 14.1x and EV/EBITDA 9.9x against 28.0x for peers."
+    "CRUS valuation: P/E 13.5x and EV/EBITDA 9.5x against 25.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/772406/000077240626000018/crus-20260328.htm",
   "irUrl": "https://www.cirrus.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,17 +29,17 @@ export const CRUS: StockStory = {
     },
     {
       "question": "Can the 22.5% operating margin hold?",
-      "answer": "The operating margin is -19.3% below the 41.8% peer median. Return on invested capital was 17.4%, against a 17.5% peer median. For Cirrus Logic, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+      "answer": "The operating margin is -20.9% below the 43.3% peer median. Return on invested capital was 17.4%, against a 18.0% peer median. For Cirrus Logic, the margin test is utilisation, mix and pricing, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 9.9x EV/EBITDA, versus a five-year median of 11.0x, the market is capitalising the current cash flow and a path to design wins and content per system. Cirrus Logic: The FCF yield is 9.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 9.5x EV/EBITDA, versus a five-year median of 11.0x, the market is capitalising the current cash flow and a path to design wins and content per system. The FCF yield is 9.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Cirrus Logic is 6 companies in Semiconductors. Cirrus Logic: Median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. Cirrus Logic grew 5.1% and earned 22.5%, a -19.3% margin gap to that peer median.",
-      "Audio and mixed-signal design wins with Apple. For Cirrus Logic, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Cirrus Logic trades at 14.1x and 9.9x. The competitive test is whether design wins and content per system can keep the 22.5% operating margin against that peer set."
+      "The comparison set for Cirrus Logic is 6 companies in Semiconductors. Cirrus Logic: Median peer revenue growth was 45.3%, operating margin 43.3% and return on invested capital 18.0%. Cirrus Logic grew 5.1% and earned 22.5%, a -20.9% margin gap to that peer median.",
+      "Audio and mixed-signal design wins with Apple. For Cirrus Logic, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 33.8x trailing earnings and 25.4x EV/EBITDA; Cirrus Logic trades at 13.5x and 9.5x. The competitive test is whether design wins and content per system can keep the 22.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const CRUS: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "CRUS earned 22.5% against a 41.8% median peer margin and 17.5% median peer ROIC."
+        "detail": "CRUS earned 22.5% against a 43.3% median peer margin and 18.0% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,50 +69,50 @@ export const CRUS: StockStory = {
     },
     {
       "title": "22.5% operating margin is the test",
-      "thesis": "The operating margin is 22.5% against a 41.8% peer median. Return on invested capital was 17.4% versus 17.5% for peers. Audio and mixed-signal design wins with Apple.",
+      "thesis": "The operating margin is 22.5% against a 43.3% peer median. Return on invested capital was 17.4% versus 18.0% for peers. Audio and mixed-signal design wins with Apple.",
       "evidence": [
         "CRUS operating margin: 22.5%.",
         "CRUS ROIC: 17.4%.",
-        "CRUS peer median operating margin: 41.8%."
+        "CRUS peer median operating margin: 43.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "25.7% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $526.2M on $2B of revenue, a 25.7% margin. At 9.9x EV/EBITDA versus a five-year median of 11.0x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "Free cash flow was $526.2M on $2B of revenue, a 25.7% margin. At 9.5x EV/EBITDA versus a five-year median of 11.0x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "CRUS free cash flow: $526.2M.",
         "CRUS net debt / EBITDA: -1.4x.",
-        "Five-year P/E median: 16.7x."
+        "Five-year P/E median: 16.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -1.5% over the past year and -2.5% year to date, ending at $116.62. That is 15.3% of the 52-week range. Cirrus Logic: The largest peak-to-trough drawdown in the available year was -39.1%.",
-      "The price is -6.7% below its 50-day average and 21.7% above its 200-day average. For Cirrus Logic, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -8.1% over the past year and -6.4% year to date, ending at $111.99. That is 9.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -40.1%.",
+      "The price is -10.3% below its 50-day average and 17.0% above its 200-day average. For Cirrus Logic, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CRUS 1Y -1.5%; YTD -2.5%; five-year cumulative +44.3%."
+        "detail": "CRUS 1Y -8.1%; YTD -6.4%; five-year cumulative +37.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $124.94; 200-day average $95.83."
+        "detail": "50-day average $124.84; 200-day average $95.70."
       },
       {
         "title": "Risk",
-        "detail": "CRUS maximum drawdown -39.1%; 52-week range $105.10 to $180.42; the dates differ by ticker."
+        "detail": "CRUS maximum drawdown -40.1%; 52-week range $105.10 to $180.42; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "Cirrus Logic sells audio and mixed-signal chips, a concentrated customer base where content per device and smartphone cycles drive revenue. Revenue was $2B, +5.1% year over year, at a 22.5% operating margin and $526.2M of free cash flow. The latest quarter (Q2 FY27) fell 0.3%.",
-      "Cirrus Logic reports a single consolidated revenue line. China is 53.4% of revenue. The operating margin is 22.5% against a 41.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $116.62, the equity is worth $5.8B. 14.1x trailing earnings and 9.9x EV/EBITDA compare with peer medians of 40.5x and 28.0x. The 9.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "Cirrus Logic reports a single consolidated revenue line. China is 53.4% of revenue. The operating margin is 22.5% against a 43.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $111.99, the equity is worth $5.6B. 13.5x trailing earnings and 9.5x EV/EBITDA compare with peer medians of 33.8x and 25.4x. The 9.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const CRUS: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "For Cirrus Logic, the mix is one consolidated revenue line. At CRUS, unit volumes, content per device and utilisation drive the top line while materials, fabrication and design spending decide how much reaches the operating line. Gross margin was 53.1%, leaving 22.5% at the operating line.",
-      "Audio and mixed-signal design wins with Apple. Return on invested capital was 17.4%; the spread over the cost of capital is the capital-allocation test."
+      "Audio and mixed-signal design wins with Apple. Cirrus Logic: Return on invested capital was 17.4%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
       "Revenue compounded at 7.7% from the first to the latest fiscal year for Cirrus Logic. The latest quarter (Q2 FY27) fell 0.3%. The current-year consensus looks for -1.8% revenue growth and $7.83 of EPS.",
       "Cirrus Logic reports one consolidated revenue line. Content per device and Android diversification.",
-      "The next evidence is the reported revenue run rate of $2B against the 7.7% historical CAGR and the -1.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2B against the 7.7% historical CAGR and the -8.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const CRUS: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $1.2B in FY2019 to $2B in FY2026. The operating margin expanded from 8.5% to 23.0%. The latest quarter (Q2 FY27) fell 0.3% and earned 23.7%.",
-      "Net margin was 20.2%, and diluted EPS was $7.94, +12.8% year over year. Stock-based compensation was 4.1% of revenue, part of the gap between operating and free cash flow. CRUS cash conversion was 1.1%, so the accounting net margin is not the only test.",
+      "Net margin was 20.2%, and diluted EPS was $7.94, +12.8% year over year. Stock-based compensation was 4.1% of revenue, part of the gap between operating and free cash flow. CRUS cash conversion was 1.2%, so the accounting net margin is not the only test.",
       "The reported revenue base is $2B and the latest quarter fell 0.3%; the operating margin of 22.5% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const CRUS: StockStory = {
   "cash": {
     "paragraphs": [
       "Cirrus Logic generated $526.2M, a 25.7% margin. Capital expenditure was $14M, or 0.7% of revenue. Cirrus Logic: Operating cash flow covered 157.0% of net income, which is the first test of earnings quality.",
-      "Net debt is -$720.1M, or -1.4x EBITDA. Interest cover was 452.3x. Cirrus Logic bought back 4.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$720.1M, or -1.4x EBITDA. Interest cover was 452.3x. Cirrus Logic bought back 5.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is inventory, receivables and capex: the 25.7% FCF margin and -$720.1M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const CRUS: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 14.1x trailing earnings and 9.9x EV/EBITDA, versus peer medians of 40.5x and 28.0x. The five-year P/E range is 11.2x to 30.9x, with a median of 16.7x. On EV/EBITDA the stock is 64.5% below the peer median.",
-      "On the current-year consensus EPS of $7.83, the shares trade at 14.9x, which is a third-party estimate rather than a company forecast. 9.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 9.0% and the earnings yield is 7.1%."
+      "The shares trade at 13.5x trailing earnings and 9.5x EV/EBITDA, versus peer medians of 33.8x and 25.4x. The five-year P/E range is 11.2x to 30.9x, with a median of 16.6x. On EV/EBITDA the stock is 62.8% below the peer median.",
+      "On the current-year consensus EPS of $7.83, the shares trade at 14.3x, which is a third-party estimate rather than a company forecast. 9.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 9.4% and the earnings yield is 7.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CRUS P/E 14.1x; EV/EBITDA 9.9x; EV/Sales 2.5x."
+        "detail": "CRUS P/E 13.5x; EV/EBITDA 9.5x; EV/Sales 2.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 16.7x; EV/EBITDA median 11.0x."
+        "detail": "P/E median 16.6x; EV/EBITDA median 11.0x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 9.0%; forward P/E 14.9x."
+        "detail": "FCF yield 9.4%; forward P/E 14.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "3 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $136.67, with a range of $95.00 to $170.00. That is the third-party view for Cirrus Logic dated Dec 1, 2026, not a Stockmonk target.",
+      "3 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $136.67, with a range of $95.00 to $170.00. That is the third-party view for Cirrus Logic dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $2B of revenue and $7.83 of EPS, implying -1.8% revenue growth. The next fiscal year is $2B and $7.82. EPS estimates are -7.2% over 30 days and -7.2% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 9.9x EV/EBITDA and 9.0% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 9.5x EV/EBITDA and 9.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const CRUS: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "3 analysts; consensus dated Dec 1, 2026."
+        "detail": "3 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const CRUS: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 14.1x trailing earnings and 9.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 9.0% FCF yield and the peer multiple spread for CRUS."
+        "detail": "The 13.5x trailing earnings and 9.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 9.4% FCF yield and the peer multiple spread for CRUS."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const CRUS: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Cirrus Logic combines 5.1% revenue growth, 22.5% operating margin and $526.2M of free cash flow. The evidence supports a profitable business at a 9.9x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
+      "Cirrus Logic combines 5.1% revenue growth, 22.5% operating margin and $526.2M of free cash flow. The evidence supports a profitable business at a 9.5x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
       "The catalyst to watch is Content per device and Android diversification. For Cirrus Logic, the view would improve if the inventory, receivables and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "CRUS: does 5.1% growth persist after the latest quarter?",
       "What happens to the 22.5% margin if materials, fabrication and design spending rises?",
-      "CRUS: what does the 9.9x EV/EBITDA multiple require from free cash flow?"
+      "CRUS: what does the 9.5x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

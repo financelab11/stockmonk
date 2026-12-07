@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 5.809999942779541,
-    "prevClose": 5.840000152587891,
-    "changePct": -0.005137022093236632,
-    "asOf": "2026-11-30",
-    "high52": 11.574999809265137,
-    "low52": 3.825000047683716,
-    "marketCap": 1556599393.0896502,
+    "close": 5.71999979019165,
+    "prevClose": 5.46999979019165,
+    "changePct": 0.04570384087551149,
+    "asOf": "2026-12-04",
+    "high52": 11.47,
+    "low52": 3.825,
+    "marketCap": 1532486784,
     "sharesOutstanding": 267917282,
-    "dividendYield": 0,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0
   },
   "ttm": null,
   "quarterly": [],
@@ -339,12 +335,12 @@
     "ebitdaTtm": -80809000,
     "pe": null,
     "evEbitda": null,
-    "evSales": 1.9059915743046565,
-    "pfcf": 24.11687210414059,
-    "fcfYield": 0.04146474699048189,
-    "return1y": -0.4315068697675638,
-    "returnYtd": -0.46103895299650577,
-    "return5y": -0.3449830870642302
+    "evSales": 1.8699751362606405,
+    "pfcf": 23.743288051561727,
+    "fcfYield": 0.04211716582085709,
+    "return1y": -0.49065004244402877,
+    "returnYtd": -0.4693877614211128,
+    "return5y": -0.3066666920979818
   },
   "factorChips": [
     {
@@ -380,7 +376,7 @@
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -798,6 +794,13 @@
       "evEbitda": null,
       "evSales": null,
       "pfcf": null
+    },
+    {
+      "date": "2026-12-01",
+      "pe": null,
+      "evEbitda": null,
+      "evSales": null,
+      "pfcf": null
     }
   ],
   "sources": [
@@ -809,8 +812,8 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/GENI",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:02.796Z"
+  "updatedAt": "2026-12-07T07:52:55.046Z"
 }

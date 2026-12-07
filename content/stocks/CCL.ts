@@ -10,22 +10,22 @@ export const CCL: StockStory = {
     "CCL growth: revenue +5.2% to $27.6B, with a 5.0% multi-year CAGR.",
     "CCL profitability: operating margin 16.0%, 11.3% ROIC and 22.1% ROE.",
     "CCL cash: $3.2B of free cash flow and $23.3B of net debt.",
-    "CCL valuation: P/E 12.3x and EV/EBITDA 8.5x against 13.6x for peers."
+    "CCL valuation: P/E 12.4x and EV/EBITDA 8.5x against 13.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000007/ccl-20251130.htm",
   "irUrl": "https://www.carnivalcorp.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Carnival Corporation's growth engine durable?",
-      "answer": "Revenue compounded at 5.0% from the first to the latest fiscal year, and the latest quarter grew 3.5%. The current-year consensus looks for 4.1% revenue growth and $2.26 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Occupancy and pricing recovery."
+      "answer": "Revenue compounded at 5.0% from the first to the latest fiscal year, and the latest quarter grew 3.5%. The current-year consensus looks for 4.2% revenue growth and $2.26 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Occupancy and pricing recovery."
     },
     {
       "question": "Can the 16.0% operating margin hold?",
@@ -33,13 +33,13 @@ export const CCL: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 8.5x EV/EBITDA, versus a five-year median of 12.7x, the market is capitalising the current cash flow and a path to users, engagement and take rate. Carnival Corporation: The FCF yield is 8.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 8.5x EV/EBITDA, versus a five-year median of 12.3x, the market is capitalising the current cash flow and a path to users, engagement and take rate. The FCF yield is 8.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Carnival Corporation is 4 companies in Travel Services. Median peer revenue growth was 11.3%, operating margin 25.0% and return on invested capital 27.4%. Carnival Corporation grew 5.2% and earned 16.0%, a -9.0% margin gap to that peer median.",
-      "Cruise capacity and loyalty. For Carnival Corporation, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 17.2x trailing earnings and 13.6x EV/EBITDA; Carnival Corporation trades at 12.3x and 8.5x. The competitive test is whether users, engagement and take rate can keep the 16.0% operating margin against that peer set."
+      "Cruise capacity and loyalty. For Carnival Corporation, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 17.5x trailing earnings and 13.8x EV/EBITDA; Carnival Corporation trades at 12.4x and 8.5x. The competitive test is whether users, engagement and take rate can keep the 16.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -59,11 +59,11 @@ export const CCL: StockStory = {
   "pillars": [
     {
       "title": "North America is the growth engine",
-      "thesis": "Revenue compounded at 5.0% from the first to the latest fiscal year, with North America at 66.1% of revenue. The current-year consensus expects 4.1% growth, a third-party estimate that assumes Occupancy and pricing recovery.",
+      "thesis": "Revenue compounded at 5.0% from the first to the latest fiscal year, with North America at 66.1% of revenue. The current-year consensus expects 4.2% growth, a third-party estimate that assumes Occupancy and pricing recovery.",
       "evidence": [
         "CCL revenue CAGR: 5.0%.",
         "CCL latest quarter growth: +3.5%.",
-        "Current-year consensus growth: 4.1%."
+        "Current-year consensus growth: 4.2%."
       ],
       "scoreKey": "growth"
     },
@@ -79,32 +79,32 @@ export const CCL: StockStory = {
     },
     {
       "title": "11.5% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $3.2B on $27.6B of revenue, a 11.5% margin. At 8.5x EV/EBITDA versus a five-year median of 12.7x, the market is paying for the current cash profile and working capital and capital intensity.",
+      "thesis": "Free cash flow was $3.2B on $27.6B of revenue, a 11.5% margin. At 8.5x EV/EBITDA versus a five-year median of 12.3x, the market is paying for the current cash profile and working capital and capital intensity.",
       "evidence": [
         "CCL free cash flow: $3.2B.",
         "CCL net debt / EBITDA: 3.2x.",
-        "Five-year P/E median: 17.4x."
+        "Five-year P/E median: 17.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +12.8% over the past year and -5.4% year to date, ending at $28.64. That is 57.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -89.1%.",
-      "The price is 5.3% above its 50-day average and 44.9% above its 200-day average. For Carnival Corporation, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +14.8% over the past year and -4.2% year to date, ending at $29.02. That is 60.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -89.6%.",
+      "The price is 6.8% above its 50-day average and 46.5% above its 200-day average. For Carnival Corporation, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CCL 1Y +12.8%; YTD -5.4%; five-year cumulative +78.6%."
+        "detail": "CCL 1Y +14.8%; YTD -4.2%; five-year cumulative +59.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $27.19; 200-day average $19.77."
+        "detail": "50-day average $27.18; 200-day average $19.80."
       },
       {
         "title": "Risk",
-        "detail": "CCL maximum drawdown -89.1%; 52-week range $21.45 to $34.03; the dates differ by ticker."
+        "detail": "CCL maximum drawdown -89.6%; 52-week range $21.45 to $34.03; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CCL: StockStory = {
     "paragraphs": [
       "Carnival is a cruise operator, so occupancy, ticket pricing and fuel costs determine the earnings recovery. Revenue was $27.6B, +5.2% year over year, at a 16.0% operating margin and $3.2B of free cash flow. The latest quarter (Q3 FY26) grew 3.5%.",
       "North America at 66.1%, Europe at 31.8% and Cruise at 1.2%. The US is 55.8% of revenue. The operating margin is 16.0% against a 25.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $28.64, the equity is worth $38.5B. 12.3x trailing earnings and 8.5x EV/EBITDA compare with peer medians of 17.2x and 13.6x. The 8.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $29.02, the equity is worth $39B. 12.4x trailing earnings and 8.5x EV/EBITDA compare with peer medians of 17.5x and 13.8x. Carnival Corporation: The 8.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const CCL: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 5.0% from the first to the latest fiscal year for Carnival Corporation. The latest quarter (Q3 FY26) grew 3.5%. The current-year consensus looks for 4.1% revenue growth and $2.26 of EPS.",
+      "Revenue compounded at 5.0% from the first to the latest fiscal year for Carnival Corporation. The latest quarter (Q3 FY26) grew 3.5%. The current-year consensus looks for 4.2% revenue growth and $2.26 of EPS.",
       "North America is 66.1% of revenue and the largest source of incremental growth. Occupancy and pricing recovery.",
-      "The next evidence is the reported revenue run rate of $27.6B against the 5.0% historical CAGR and the +12.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $27.6B against the 5.0% historical CAGR and the +14.8% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,7 +159,7 @@ export const CCL: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 4.1%."
+        "detail": "Consensus revenue growth 4.2%."
       }
     ]
   },
@@ -207,29 +207,29 @@ export const CCL: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 12.3x trailing earnings and 8.5x EV/EBITDA, versus peer medians of 17.2x and 13.6x. The five-year P/E range is 10.7x to 75.3x, with a median of 17.4x. On EV/EBITDA the stock is 37.7% below the peer median.",
-      "On the current-year consensus EPS of $2.26, the shares trade at 12.7x, which is a third-party estimate rather than a company forecast. 8.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 8.2% and the earnings yield is 8.1%."
+      "The shares trade at 12.4x trailing earnings and 8.5x EV/EBITDA, versus peer medians of 17.5x and 13.8x. The five-year P/E range is 10.7x to 75.3x, with a median of 17.1x. Carnival Corporation: On EV/EBITDA the stock is 38.0% below the peer median.",
+      "On the current-year consensus EPS of $2.26, the shares trade at 12.8x, which is a third-party estimate rather than a company forecast. Carnival Corporation: 8.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 8.1% and the earnings yield is 8.0%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CCL P/E 12.3x; EV/EBITDA 8.5x; EV/Sales 2.2x."
+        "detail": "CCL P/E 12.4x; EV/EBITDA 8.5x; EV/Sales 2.3x."
       },
       {
         "title": "History",
-        "detail": "P/E median 17.4x; EV/EBITDA median 12.7x."
+        "detail": "P/E median 17.1x; EV/EBITDA median 12.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 8.2%; forward P/E 12.7x."
+        "detail": "FCF yield 8.1%; forward P/E 12.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $33.56, with a range of $23.00 to $43.00. That is the third-party view for Carnival Corporation dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $27.7B of revenue and $2.26 of EPS, implying 4.1% revenue growth. The next fiscal year is $28.6B and $2.58. Carnival Corporation: EPS estimates are -0.0% over 30 days and +0.9% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 8.5x EV/EBITDA and 8.2% FCF yield are the independent checks on it."
+      "27 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $33.53, with a range of $23.00 to $43.00. That is the third-party view for Carnival Corporation dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $27.7B of revenue and $2.26 of EPS, implying 4.2% revenue growth. The next fiscal year is $28.6B and $2.58. Carnival Corporation: EPS estimates are +0.0% over 30 days and +0.9% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 8.5x EV/EBITDA and 8.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const CCL: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "CCL 30-day EPS revision -0.0%; 90-day +0.9%."
+        "detail": "CCL 30-day EPS revision +0.0%; 90-day +0.9%."
       },
       {
         "title": "Coverage",
-        "detail": "27 analysts; consensus dated Dec 1, 2026."
+        "detail": "27 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const CCL: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 12.3x trailing earnings and 8.5x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 8.2% FCF yield and the peer multiple spread for CCL."
+        "detail": "The 12.4x trailing earnings and 8.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 8.1% FCF yield and the peer multiple spread for CCL."
       },
       {
         "title": "Margin and cost pressure",

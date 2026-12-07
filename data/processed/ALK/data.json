@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 37.099998474121094,
-    "prevClose": 37.45000076293945,
-    "changePct": -0.009345855318772744,
-    "asOf": "2026-11-30",
+    "close": 36.83000183105469,
+    "prevClose": 37.869998931884766,
+    "changePct": -0.027462295488855926,
+    "asOf": "2026-12-04",
     "high52": 60.630001068115234,
     "low52": 32.33000183105469,
-    "marketCap": 4184004416.316864,
+    "marketCap": 4153555165.819763,
     "sharesOutstanding": 112776404,
-    "dividendYield": 0,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0
   },
   "ttm": {
     "period": "TTM",
@@ -1404,13 +1400,13 @@
     "freeCashFlowTtm": 675000000,
     "ebitdaTtm": 536000000,
     "pe": null,
-    "evEbitda": 14.792918687158329,
-    "evSales": 0.5180662800599062,
-    "pfcf": 6.1985250612101686,
-    "fcfYield": 0.16132870160643747,
-    "return1y": -0.12746947143207166,
-    "returnYtd": -0.27989134036332475,
-    "return5y": -0.19853104903101415
+    "evEbitda": 14.736110383992095,
+    "evSales": 0.5160767831309875,
+    "pfcf": 6.153415060473724,
+    "fcfYield": 0.16251138435687038,
+    "return1y": -0.22168212027518064,
+    "returnYtd": -0.2851319583887021,
+    "return5y": -0.2724219160768091
   },
   "factorChips": [
     {
@@ -1446,7 +1442,7 @@
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -1864,6 +1860,13 @@
       "evEbitda": 5.115343294076266,
       "evSales": 0.5713139408001433,
       "pfcf": 4.241855218477291
+    },
+    {
+      "date": "2026-12-01",
+      "pe": null,
+      "evEbitda": 14.992802399549314,
+      "evSales": 0.5250664545023477,
+      "pfcf": 6.357247535049528
     }
   ],
   "sources": [
@@ -1875,7 +1878,7 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/ALK",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     },
     {
       "name": "SEC EDGAR 8-K earnings release",
@@ -1883,5 +1886,5 @@
       "date": "2026-10-20"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:14.876Z"
+  "updatedAt": "2026-12-07T07:20:46.458Z"
 }

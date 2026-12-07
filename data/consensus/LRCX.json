@@ -1,11 +1,11 @@
 {
   "ticker": "LRCX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/LRCX/analysis",
-  "targetMean": 360.43332,
+  "targetMean": 357.4,
   "targetHigh": 500,
-  "targetLow": 255,
+  "targetLow": 248,
   "recommendationKey": "strong_buy",
   "analystCount": 30,
   "distribution": {
@@ -30,15 +30,15 @@
       "endDate": "2027-03-31",
       "revenueAvg": 9015155490,
       "revenueGrowth": 0.54330003,
-      "epsAvg": 2.47975,
-      "epsGrowth": 0.6869,
+      "epsAvg": 2.48013,
+      "epsGrowth": 0.6872,
       "analystCount": 26
     },
     {
       "period": "Current fiscal year",
       "endDate": "2027-06-30",
-      "revenueAvg": 35393246530,
-      "revenueGrowth": 0.5234,
+      "revenueAvg": 35390907130,
+      "revenueGrowth": 0.5233,
       "epsAvg": 9.65557,
       "epsGrowth": 0.65900004,
       "analystCount": 31
@@ -47,9 +47,9 @@
       "period": "Next fiscal year",
       "endDate": "2028-06-30",
       "revenueAvg": 42684682940,
-      "revenueGrowth": 0.206,
-      "epsAvg": 12.25681,
-      "epsGrowth": 0.2694,
+      "revenueGrowth": 0.2061,
+      "epsAvg": 12.2511,
+      "epsGrowth": 0.2688,
       "analystCount": 28
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 26
   },
   "revisions": {
-    "eps7d": 0.00021857448003093083,
-    "eps30d": 0.0028645646702998295,
+    "eps7d": 0,
+    "eps30d": 0.0005523178698148001,
     "eps60d": 0.019831407685621194,
-    "eps90d": 0.020706809631182432,
+    "eps90d": 0.020397228656938715,
     "revenue30d": null
   }
 }

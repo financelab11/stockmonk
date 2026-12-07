@@ -2,6 +2,7 @@
   "ticker": "CME",
   "cik": "0001156375",
   "entityName": "CME GROUP INC.",
+  "sharesOutstanding": 66643583,
   "quarterly": [
     {
       "period": "Q4",

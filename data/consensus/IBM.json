@@ -1,9 +1,9 @@
 {
   "ticker": "IBM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/IBM/analysis",
-  "targetMean": 260.52042,
+  "targetMean": 260.31207,
   "targetHigh": 300,
   "targetLow": 174,
   "recommendationKey": "buy",
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 70568255600,
-      "revenueGrowth": 0.044899996,
+      "revenueAvg": 70544422260,
+      "revenueGrowth": 0.0446,
       "epsAvg": 12.41639,
       "epsGrowth": 0.0713,
       "analystCount": 25
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 73241002240,
-      "revenueGrowth": 0.0379,
+      "revenueAvg": 73210543910,
+      "revenueGrowth": 0.0378,
       "epsAvg": 13.24268,
       "epsGrowth": 0.0665,
       "analystCount": 25
@@ -96,8 +96,8 @@
     "analystCount": 19
   },
   "revisions": {
-    "eps7d": -0.0005948270172202452,
-    "eps30d": -0.0002801961695251265,
+    "eps7d": 0,
+    "eps30d": -0.00021016184878019928,
     "eps60d": 0.00861307061694383,
     "eps90d": 0.007760878581452246,
     "revenue30d": null

@@ -1,16 +1,16 @@
 {
   "ticker": "HEI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/HEI/analysis",
-  "targetMean": 390.7,
+  "targetMean": 389.57895,
   "targetHigh": 491,
   "targetLow": 294,
-  "recommendationKey": "none",
-  "analystCount": 20,
+  "recommendationKey": "buy",
+  "analystCount": 19,
   "distribution": {
     "strongBuy": 3,
-    "buy": 11,
+    "buy": 10,
     "hold": 9,
     "sell": 0,
     "strongSell": 1
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-10-31",
-      "revenueAvg": 1430967560,
-      "revenueGrowth": 0.1832,
+      "revenueAvg": 1431443140,
+      "revenueGrowth": 0.18360001,
       "epsAvg": 1.64003,
       "epsGrowth": 0.2331,
       "analystCount": 20
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-10-31",
-      "revenueAvg": 5406600340,
-      "revenueGrowth": 0.20549999,
+      "revenueAvg": 5407374220,
+      "revenueGrowth": 0.2056,
       "epsAvg": 6.35985,
       "epsGrowth": 0.29790002,
       "analystCount": 22
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-10-31",
-      "revenueAvg": 6022264990,
-      "revenueGrowth": 0.113900006,
+      "revenueAvg": 6023788440,
+      "revenueGrowth": 0.11399999,
       "epsAvg": 7.22799,
       "epsGrowth": 0.1365,
       "analystCount": 20
@@ -89,8 +89,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-10-31",
-    "revenueAvg": 1430967560,
-    "revenueGrowth": 0.1832,
+    "revenueAvg": 1431443140,
+    "revenueGrowth": 0.18360001,
     "epsAvg": 1.64003,
     "epsGrowth": 0.2331,
     "analystCount": 20

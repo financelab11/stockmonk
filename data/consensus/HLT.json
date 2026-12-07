@@ -1,9 +1,9 @@
 {
   "ticker": "HLT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/HLT/analysis",
-  "targetMean": 375.48148,
+  "targetMean": 375.51852,
   "targetHigh": 425,
   "targetLow": 275,
   "recommendationKey": "buy",
@@ -19,26 +19,26 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 3350181540,
-      "revenueGrowth": 0.0853,
-      "epsAvg": 2.38594,
-      "epsGrowth": 0.1471,
+      "revenueAvg": 3351950770,
+      "revenueGrowth": 0.0858,
+      "epsAvg": 2.38507,
+      "epsGrowth": 0.1467,
       "analystCount": 23
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 3164958440,
-      "revenueGrowth": 0.0776,
-      "epsAvg": 2.21172,
-      "epsGrowth": 0.1004,
+      "revenueAvg": 3165625110,
+      "revenueGrowth": 0.077800006,
+      "epsAvg": 2.21244,
+      "epsGrowth": 0.1007,
       "analystCount": 14
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 12975145210,
-      "revenueGrowth": 0.077800006,
+      "revenueAvg": 12972745210,
+      "revenueGrowth": 0.0776,
       "epsAvg": 9.14137,
       "epsGrowth": 0.1272,
       "analystCount": 26
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 14112340210,
-      "revenueGrowth": 0.0876,
-      "epsAvg": 10.44986,
-      "epsGrowth": 0.14310001,
+      "revenueAvg": 14116149730,
+      "revenueGrowth": 0.0881,
+      "epsAvg": 10.44883,
+      "epsGrowth": 0.143,
       "analystCount": 29
     }
   ],
@@ -89,10 +89,10 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 3350181540,
-    "revenueGrowth": 0.0853,
-    "epsAvg": 2.38594,
-    "epsGrowth": 0.1471,
+    "revenueAvg": 3351950770,
+    "revenueGrowth": 0.0858,
+    "epsAvg": 2.38507,
+    "epsGrowth": 0.1467,
     "analystCount": 23
   },
   "revisions": {

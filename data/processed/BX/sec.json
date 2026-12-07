@@ -2,6 +2,7 @@
   "ticker": "BX",
   "cik": "0001393818",
   "entityName": "Blackstone Inc.",
+  "sharesOutstanding": 751115317,
   "quarterly": [
     {
       "period": "Q4",

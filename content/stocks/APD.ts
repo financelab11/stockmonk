@@ -10,15 +10,15 @@ export const APD: StockStory = {
     "APD growth: revenue +7.9% to $13B, with a 5.5% multi-year CAGR.",
     "APD profitability: operating margin 0.2%, 0.2% ROIC and 3.7% ROE.",
     "APD cash: $476.8M of free cash flow and $333M of net cash.",
-    "APD valuation: P/E 133.2x and EV/EBITDA 45.6x against 15.8x for peers."
+    "APD valuation: P/E 133.3x and EV/EBITDA 45.7x against 15.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2969/000000296926000050/apd-20260930.htm",
   "irUrl": "https://www.airproducts.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const APD: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 45.6x EV/EBITDA, versus a five-year median of 16.3x, the market is capitalising the current cash flow and a path to volume, price and cost position. Air Products and Chemicals: The FCF yield is 0.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 45.7x EV/EBITDA, versus a five-year median of 16.3x, the market is capitalising the current cash flow and a path to volume, price and cost position. Air Products and Chemicals: The FCF yield is 0.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Air Products and Chemicals is 6 companies in Specialty Chemicals. Median peer revenue growth was 7.6%, operating margin 14.6% and return on invested capital 9.9%. Air Products and Chemicals grew 7.9% and earned 0.2%, a -14.4% margin gap to that peer median.",
-      "The moat is long-term take-or-pay contracts and on-site plants that make the gas supplier part of the customer's process. For Air Products and Chemicals, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 24.9x trailing earnings and 15.8x EV/EBITDA; Air Products and Chemicals trades at 133.2x and 45.6x. The competitive test is whether volume, price and cost position can keep the 0.2% operating margin against that peer set."
+      "The moat is long-term take-or-pay contracts and on-site plants that make the gas supplier part of the customer's process. For Air Products and Chemicals, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 25.2x trailing earnings and 15.8x EV/EBITDA; Air Products and Chemicals trades at 133.3x and 45.7x. The competitive test is whether volume, price and cost position can keep the 0.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const APD: StockStory = {
     },
     {
       "title": "3.7% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $476.8M on $13B of revenue, a 3.7% margin. At 45.6x EV/EBITDA versus a five-year median of 16.3x, the market is paying for the current cash profile and capex and working capital.",
+      "thesis": "Free cash flow was $476.8M on $13B of revenue, a 3.7% margin. At 45.7x EV/EBITDA versus a five-year median of 16.3x, the market is paying for the current cash profile and capex and working capital.",
       "evidence": [
         "APD free cash flow: $476.8M.",
         "APD net debt / EBITDA: -0.2x.",
-        "Five-year P/E median: 26.9x."
+        "Five-year P/E median: 27.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +25.2% over the past year and +29.5% year to date, ending at $318.21. That is 93.9% of the 52-week range. Air Products and Chemicals: The largest peak-to-trough drawdown in the available year was -31.0%.",
-      "The price is 12.9% above its 50-day average and 14.9% above its 200-day average. For Air Products and Chemicals, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +25.0% over the past year and +29.6% year to date, ending at $318.48. That is 92.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -30.8%.",
+      "The price is 12.2% above its 50-day average and 14.8% above its 200-day average. For Air Products and Chemicals, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "APD 1Y +25.2%; YTD +29.5%; five-year cumulative +26.7%."
+        "detail": "APD 1Y +25.0%; YTD +29.6%; five-year cumulative +23.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $281.97; 200-day average $276.90."
+        "detail": "50-day average $283.81; 200-day average $277.43."
       },
       {
         "title": "Risk",
-        "detail": "APD maximum drawdown -31.0%; 52-week range $229.11 to $324.00; the dates differ by ticker."
+        "detail": "APD maximum drawdown -30.8%; 52-week range $229.11 to $325.29; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const APD: StockStory = {
     "paragraphs": [
       "Air Products is an industrial-gas producer with a large clean-hydrogen bet, so project execution and capital discipline matter more than the base gas business. Revenue was $13B, +7.9% year over year, at a 0.2% operating margin and $476.8M of free cash flow. The latest quarter (Q4 FY26) grew 12.3%.",
       "Americas at 43.7%, Asia at 26.6% and Europe at 25.0%. Other Foreign Operations is 44.6% of revenue. The operating margin is 0.2% against a 14.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $318.21, the equity is worth $70.9B. 133.2x trailing earnings and 45.6x EV/EBITDA compare with peer medians of 24.9x and 15.8x. The multiple reflects the base gas business plus a hydrogen option; the option is only worth what the projects earn."
+      "At $318.48, the equity is worth $70.9B. 133.3x trailing earnings and 45.7x EV/EBITDA compare with peer medians of 25.2x and 15.8x. The multiple reflects the base gas business plus a hydrogen option; the option is only worth what the projects earn."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const APD: StockStory = {
     "paragraphs": [
       "Revenue compounded at 5.5% from the first to the latest fiscal year for Air Products and Chemicals. The latest quarter (Q4 FY26) grew 12.3%. The current-year consensus looks for 4.3% revenue growth and $14.37 of EPS.",
       "Americas is 43.7% of revenue and the largest source of incremental growth. The next catalyst is final investment decisions and partner commitments on clean-hydrogen projects.",
-      "The next evidence is the reported revenue run rate of $13B against the 5.5% historical CAGR and the +25.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $13B against the 5.5% historical CAGR and the +25.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const APD: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 133.2x trailing earnings and 45.6x EV/EBITDA, versus peer medians of 24.9x and 15.8x. The five-year P/E range is 21.0x to 246.1x, with a median of 26.9x. On EV/EBITDA the stock is 189.6% above the peer median.",
-      "On the current-year consensus EPS of $14.37, the shares trade at 22.1x, which is a third-party estimate rather than a company forecast. The multiple reflects the base gas business plus a hydrogen option; the option is only worth what the projects earn. The FCF yield is 0.7% and the earnings yield is 0.8%."
+      "The shares trade at 133.3x trailing earnings and 45.7x EV/EBITDA, versus peer medians of 25.2x and 15.8x. The five-year P/E range is 21.0x to 246.1x, with a median of 27.2x. On EV/EBITDA the stock is 189.5% above the peer median.",
+      "On the current-year consensus EPS of $14.37, the shares trade at 22.2x, which is a third-party estimate rather than a company forecast. The multiple reflects the base gas business plus a hydrogen option; the option is only worth what the projects earn. The FCF yield is 0.7% and the earnings yield is 0.8%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "APD P/E 133.2x; EV/EBITDA 45.6x; EV/Sales 5.4x."
+        "detail": "APD P/E 133.3x; EV/EBITDA 45.7x; EV/Sales 5.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 26.9x; EV/EBITDA median 16.3x."
+        "detail": "P/E median 27.2x; EV/EBITDA median 16.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 0.7%; forward P/E 22.1x."
+        "detail": "FCF yield 0.7%; forward P/E 22.2x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $346.95, with a range of $320.00 to $375.00. That is the third-party view for Air Products and Chemicals dated Dec 1, 2026, not a Stockmonk target.",
+      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $346.95, with a range of $320.00 to $375.00. That is the third-party view for Air Products and Chemicals dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $13.5B of revenue and $14.37 of EPS, implying 4.3% revenue growth. The next fiscal year is $14.5B and $15.54. Air Products and Chemicals: EPS estimates are -0.5% over 30 days and -0.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 45.6x EV/EBITDA and 0.7% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 45.7x EV/EBITDA and 0.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const APD: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "21 analysts; consensus dated Dec 1, 2026."
+        "detail": "21 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const APD: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 133.2x trailing earnings and 45.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 133.3x trailing earnings and 45.7x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 0.7% FCF yield and the peer multiple spread for APD."
       },
       {
@@ -297,13 +297,13 @@ export const APD: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Air Products and Chemicals combines 7.9% revenue growth, 0.2% operating margin and $476.8M of free cash flow. The evidence supports a profitable business at a 45.6x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
+      "Air Products and Chemicals combines 7.9% revenue growth, 0.2% operating margin and $476.8M of free cash flow. The evidence supports a profitable business at a 45.7x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
       "The catalyst to watch is final investment decisions and partner commitments on clean-hydrogen projects. The multiple reflects the base gas business plus a hydrogen option; the option is only worth what the projects earn. For Air Products and Chemicals, the view would improve if the capex and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "APD: does 7.9% growth persist after the latest quarter?",
       "What happens to the 0.2% margin if energy, feedstock and maintenance rises?",
-      "APD: what does the 45.6x EV/EBITDA multiple require from free cash flow?"
+      "APD: what does the 45.7x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

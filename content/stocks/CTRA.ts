@@ -15,10 +15,10 @@ export const CTRA: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/858470/000085847026000073/cog-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000858470",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -108,7 +108,7 @@ export const CTRA: StockStory = {
     "paragraphs": [
       "Coterra is an archived shale producer, and the useful question is what its Permian and Marcellus inventory was worth to Devon. Revenue was $7.7B, +26.7% year over year, at a 31.3% operating margin. The latest quarter (Q1 FY26) grew 18.1%.",
       "Coterra Energy reports a single consolidated revenue line. For Coterra Energy, the competitive comparison is limited by the available peer set.",
-      "At $32.62, the equity is worth $24.8B. 14.9x trailing earnings and 5.8x EV/EBITDA. Coterra Energy: The 5.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $32.62, the equity is worth $24.8B. 14.9x trailing earnings and 5.8x EV/EBITDA. The 5.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -204,7 +204,7 @@ export const CTRA: StockStory = {
   "valuation": {
     "paragraphs": [
       "The shares trade at 14.9x trailing earnings and 5.8x EV/EBITDA. The five-year P/E range is 14.9x to 14.9x, with a median of 14.9x. ",
-      "For Coterra Energy, no positive current-year EPS estimate is available for a forward multiple. Coterra Energy: 5.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Coterra Energy: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+      "For Coterra Energy, no positive current-year EPS estimate is available for a forward multiple. 5.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Coterra Energy: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
     ],
     "bullets": [
       {
@@ -293,7 +293,7 @@ export const CTRA: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Coterra Energy combines 26.7% revenue growth, 31.3% operating margin and free cash flow that is not available. Coterra Energy: The evidence supports a profitable business at a 5.8x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
+      "Coterra Energy combines 26.7% revenue growth, 31.3% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 5.8x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
       "For Coterra Energy, the next evidence is the next filing. For Coterra Energy, the view would improve if the reinvestment and distributions test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [

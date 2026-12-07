@@ -161,7 +161,7 @@ export const CRNX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Crinetics Pharmaceuticals is 3 companies in Healthcare. For Crinetics Pharmaceuticals, median peer revenue growth was 2.2%, operating margin 17.5% and return on invested capital 7.6%. Crinetics Pharmaceuticals grew 2928.4% and earned -1302.5%, a -1320.0% margin gap to that peer median.",
@@ -246,7 +246,7 @@ export const CRNX: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

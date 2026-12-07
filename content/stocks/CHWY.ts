@@ -10,15 +10,15 @@ export const CHWY: StockStory = {
     "CHWY growth: revenue +5.9% to $13.1B, with a 19.9% multi-year CAGR.",
     "CHWY profitability: operating margin 2.5%, 26.3% ROIC and 73.9% ROE.",
     "CHWY cash: $568.1M of free cash flow and $20.5M of net cash.",
-    "CHWY valuation: P/E 16.4x and EV/EBITDA 9.5x against 17.2x for peers."
+    "CHWY valuation: P/E 29.7x and EV/EBITDA 17.2x against 17.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1766502/000176650226000034/chwy-20260201.htm",
   "irUrl": "https://www.chewy.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const CHWY: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 9.5x EV/EBITDA, versus a five-year median of 45.6x, the market is capitalising the current cash flow and a path to users, engagement and take rate. The FCF yield is 12.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.2x EV/EBITDA, versus a five-year median of 84.6x, the market is capitalising the current cash flow and a path to users, engagement and take rate. Chewy: The FCF yield is 7.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Chewy is 6 companies in Internet Retail. Median peer revenue growth was 14.8%, operating margin 9.2% and return on invested capital 9.1%. Chewy grew 5.9% and earned 2.5%, a -6.7% margin gap to that peer median.",
-      "Pet e-commerce and Autoship retention. For Chewy, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 22.9x trailing earnings and 17.2x EV/EBITDA; Chewy trades at 16.4x and 9.5x. The competitive test is whether users, engagement and take rate can keep the 2.5% operating margin against that peer set."
+      "Pet e-commerce and Autoship retention. For Chewy, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 22.6x trailing earnings and 17.0x EV/EBITDA; Chewy trades at 29.7x and 17.2x. The competitive test is whether users, engagement and take rate can keep the 2.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const CHWY: StockStory = {
     },
     {
       "title": "4.3% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $568.1M on $13.1B of revenue, a 4.3% margin. At 9.5x EV/EBITDA versus a five-year median of 45.6x, the market is paying for the current cash profile and working capital and capital intensity.",
+      "thesis": "Free cash flow was $568.1M on $13.1B of revenue, a 4.3% margin. At 17.2x EV/EBITDA versus a five-year median of 84.6x, the market is paying for the current cash profile and working capital and capital intensity.",
       "evidence": [
         "CHWY free cash flow: $568.1M.",
         "CHWY net debt / EBITDA: -0.0x.",
-        "Five-year P/E median: 95.5x."
+        "Five-year P/E median: 166.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -42.7% over the past year and -40.5% year to date, ending at $19.94. That is 12.7% of the 52-week range. Chewy: The largest peak-to-trough drawdown in the available year was -63.2%.",
-      "The price is -7.3% below its 50-day average and -33.8% below its 200-day average. For Chewy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -39.3% over the past year and -39.7% year to date, ending at $20.21. That is 14.1% of the 52-week range. Chewy: The largest peak-to-trough drawdown in the available year was -63.7%.",
+      "The price is -5.0% below its 50-day average and -32.8% below its 200-day average. For Chewy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CHWY 1Y -42.7%; YTD -40.5%; five-year cumulative -70.0%."
+        "detail": "CHWY 1Y -39.3%; YTD -39.7%; five-year cumulative -66.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $21.50; 200-day average $30.11."
+        "detail": "50-day average $21.27; 200-day average $30.07."
       },
       {
         "title": "Risk",
-        "detail": "CHWY maximum drawdown -63.2%; 52-week range $17.40 to $37.34; the dates differ by ticker."
+        "detail": "CHWY maximum drawdown -63.7%; 52-week range $17.40 to $37.34; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CHWY: StockStory = {
     "paragraphs": [
       "Chewy is an online pet retailer, so active customers, autoship retention and fulfilment costs drive the path to margin. Revenue was $13.1B, +5.9% year over year, at a 2.5% operating margin and $568.1M of free cash flow. The latest quarter (Q2 FY27) grew 7.3%.",
       "Chewy reports a single consolidated revenue line. The operating margin is 2.5% against a 9.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $19.94, the equity is worth $4.5B. 16.4x trailing earnings and 9.5x EV/EBITDA compare with peer medians of 22.9x and 17.2x. Chewy: The 9.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $20.21, the equity is worth $8.1B. 29.7x trailing earnings and 17.2x EV/EBITDA compare with peer medians of 22.6x and 17.0x. Chewy: The 17.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const CHWY: StockStory = {
     "paragraphs": [
       "Revenue compounded at 19.9% from the first to the latest fiscal year for Chewy. The latest quarter (Q2 FY27) grew 7.3%. The current-year consensus looks for 7.3% revenue growth and $1.54 of EPS.",
       "Chewy reports one consolidated revenue line. Autoship growth and margin.",
-      "The next evidence is the reported revenue run rate of $13.1B against the 19.9% historical CAGR and the -42.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $13.1B against the 19.9% historical CAGR and the -39.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const CHWY: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $3.5B in FY2019 to $12.6B in FY2026. The operating margin expanded from -7.6% to 2.0%. The latest quarter (Q2 FY27) grew 7.3% and earned 2.8%.",
-      "Net margin was 2.1%, and diluted EPS was $0.66, +83.3% year over year. Chewy: Stock-based compensation was 2.4% of revenue, part of the gap between operating and free cash flow. CHWY cash conversion was 19.1%, so the accounting net margin is not the only test.",
+      "Net margin was 2.1%, and diluted EPS was $0.66, +83.3% year over year. Chewy: Stock-based compensation was 2.4% of revenue, part of the gap between operating and free cash flow. CHWY cash conversion was 10.6%, so the accounting net margin is not the only test.",
       "The reported revenue base is $13.1B and the latest quarter grew 7.3%; the operating margin of 2.5% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const CHWY: StockStory = {
   "cash": {
     "paragraphs": [
       "Chewy generated $568.1M, a 4.3% margin. Capital expenditure was $129.2M, or 1.0% of revenue. Operating cash flow covered 310.4% of net income, which is the first test of earnings quality.",
-      "Net debt is -$20.5M, or -0.0x EBITDA. Interest cover was 28.5x. Chewy bought back 5.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$20.5M, or -0.0x EBITDA. Interest cover was 28.5x. Chewy bought back 3.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capital intensity: the 4.3% FCF margin and -$20.5M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const CHWY: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 16.4x trailing earnings and 9.5x EV/EBITDA, versus peer medians of 22.9x and 17.2x. The five-year P/E range is 14.2x to 1047.6x, with a median of 95.5x. On EV/EBITDA the stock is 44.8% below the peer median.",
-      "On the current-year consensus EPS of $1.54, the shares trade at 12.9x, which is a third-party estimate rather than a company forecast. Chewy: 9.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 12.6% and the earnings yield is 6.1%."
+      "The shares trade at 29.7x trailing earnings and 17.2x EV/EBITDA, versus peer medians of 22.6x and 17.0x. The five-year P/E range is 25.4x to 1867.6x, with a median of 166.1x. On EV/EBITDA the stock is 1.1% above the peer median.",
+      "On the current-year consensus EPS of $1.54, the shares trade at 13.1x, which is a third-party estimate rather than a company forecast. Chewy: 17.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.0% and the earnings yield is 3.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CHWY P/E 16.4x; EV/EBITDA 9.5x; EV/Sales 0.3x."
+        "detail": "CHWY P/E 29.7x; EV/EBITDA 17.2x; EV/Sales 0.6x."
       },
       {
         "title": "History",
-        "detail": "P/E median 95.5x; EV/EBITDA median 45.6x."
+        "detail": "P/E median 166.1x; EV/EBITDA median 84.6x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 12.6%; forward P/E 12.9x."
+        "detail": "FCF yield 7.0%; forward P/E 13.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "23 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $28.35, with a range of $21.00 to $36.00. That is the third-party view for Chewy dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $13.5B of revenue and $1.54 of EPS, implying 7.3% revenue growth. The next fiscal year is $14.4B and $1.86. EPS estimates are -0.2% over 30 days and +0.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 9.5x EV/EBITDA and 12.6% FCF yield are the independent checks on it."
+      "23 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $28.35, with a range of $21.00 to $36.00. That is the third-party view for Chewy dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $13.5B of revenue and $1.54 of EPS, implying 7.3% revenue growth. The next fiscal year is $14.4B and $1.86. Chewy: EPS estimates are -0.1% over 30 days and +1.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 17.2x EV/EBITDA and 7.0% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const CHWY: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "CHWY 30-day EPS revision -0.2%; 90-day +0.7%."
+        "detail": "CHWY 30-day EPS revision -0.1%; 90-day +1.1%."
       },
       {
         "title": "Coverage",
-        "detail": "23 analysts; consensus dated Dec 1, 2026."
+        "detail": "23 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const CHWY: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 16.4x trailing earnings and 9.5x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 12.6% FCF yield and the peer multiple spread for CHWY."
+        "detail": "The 29.7x trailing earnings and 17.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 7.0% FCF yield and the peer multiple spread for CHWY."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const CHWY: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Chewy combines 5.9% revenue growth, 2.5% operating margin and $568.1M of free cash flow. The evidence supports a profitable business at a 9.5x EV/EBITDA multiple; the debate is whether take rate and contribution margin can hold through the next cycle.",
+      "Chewy combines 5.9% revenue growth, 2.5% operating margin and $568.1M of free cash flow. Chewy: The evidence supports a profitable business at a 17.2x EV/EBITDA multiple; the debate is whether take rate and contribution margin can hold through the next cycle.",
       "The catalyst to watch is Autoship growth and margin. For Chewy, the view would improve if the working capital and capital intensity test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "CHWY: does 5.9% growth persist after the latest quarter?",
       "What happens to the 2.5% margin if fulfilment, content and customer acquisition rises?",
-      "CHWY: what does the 9.5x EV/EBITDA multiple require from free cash flow?"
+      "CHWY: what does the 17.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -2,6 +2,7 @@
   "ticker": "PL",
   "cik": "0001836833",
   "entityName": "Planet Labs PBC",
+  "sharesOutstanding": 260091568,
   "quarterly": [
     {
       "period": "Q1",

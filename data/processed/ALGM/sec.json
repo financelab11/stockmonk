@@ -2,6 +2,7 @@
   "ticker": "ALGM",
   "cik": "0000866291",
   "entityName": "ALLEGRO MICROSYSTEMS, INC.",
+  "sharesOutstanding": 186483352,
   "quarterly": [
     {
       "period": "Q4",
@@ -298,7 +299,7 @@
       "ttm": false,
       "restated": true,
       "revenue": 237666000,
-      "grossProfit": 132022000,
+      "grossProfit": 153704000,
       "operatingIncome": 59838000,
       "netIncome": 50614000,
       "epsDiluted": 0.26,
@@ -322,7 +323,7 @@
       "dividendsPaid": null,
       "buybacks": null,
       "ebitda": 72045000,
-      "grossMargin": 0.5554938443025086,
+      "grossMargin": 0.6467227117046611,
       "operatingMargin": 0.2517734972608619,
       "netMargin": 0.21296272920821657,
       "fcfMargin": 0.14482509067346613,

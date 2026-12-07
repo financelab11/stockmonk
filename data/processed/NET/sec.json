@@ -2,6 +2,7 @@
   "ticker": "NET",
   "cik": "0001477333",
   "entityName": "Cloudflare, Inc.",
+  "sharesOutstanding": 354588000,
   "quarterly": [
     {
       "period": "Q4",

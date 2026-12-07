@@ -1,7 +1,7 @@
 {
   "ticker": "DHI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/DHI/analysis",
   "targetMean": 146.5,
   "targetHigh": 186,

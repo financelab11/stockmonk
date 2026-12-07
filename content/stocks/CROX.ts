@@ -10,15 +10,15 @@ export const CROX: StockStory = {
     "CROX growth: revenue +0.7% to $4.1B, with a 20.6% multi-year CAGR.",
     "CROX profitability: operating margin 22.6%, 27.5% ROIC and 49.4% ROE.",
     "CROX cash: $754M of free cash flow and $1.1B of net debt.",
-    "CROX valuation: P/E 11.1x and EV/EBITDA 8.4x against 10.6x for peers."
+    "CROX valuation: P/E 11.1x and EV/EBITDA 8.4x against 11.2x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1334036/000133403626000006/crox-20251231.htm",
   "irUrl": "https://www.crocs.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const CROX: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Crocs is 2 companies in Footwear & Accessories. Median peer revenue growth was 27.3%, operating margin 16.9% and return on invested capital 27.0%. Crocs grew 0.7% and earned 22.6%, a 5.7% margin gap to that peer median.",
-      "Crocs brand and HEYDUDE distribution. For Crocs, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 129.1x trailing earnings and 10.6x EV/EBITDA; Crocs trades at 11.1x and 8.4x. The competitive test is whether traffic, basket and price can keep the 22.6% operating margin against that peer set."
+      "Crocs brand and HEYDUDE distribution. For Crocs, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 142.6x trailing earnings and 11.2x EV/EBITDA; Crocs trades at 11.1x and 8.4x. The competitive test is whether traffic, basket and price can keep the 22.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const CROX: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +85.8% over the past year and +85.1% year to date, ending at $160.93. That is 95.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -73.5%.",
-      "The price is 55.0% above its 50-day average and 62.9% above its 200-day average. For Crocs, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +82.6% over the past year and +85.3% year to date, ending at $161.09. That is 92.6% of the 52-week range. Crocs: The largest peak-to-trough drawdown in the available year was -74.7%.",
+      "The price is 52.8% above its 50-day average and 61.9% above its 200-day average. For Crocs, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CROX 1Y +85.8%; YTD +85.1%; five-year cumulative -1.1%."
+        "detail": "CROX 1Y +82.6%; YTD +85.3%; five-year cumulative +1.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $103.83; 200-day average $98.79."
+        "detail": "50-day average $105.42; 200-day average $99.49."
       },
       {
         "title": "Risk",
-        "detail": "CROX maximum drawdown -73.5%; 52-week range $75.13 to $165.32; the dates differ by ticker."
+        "detail": "CROX maximum drawdown -74.7%; 52-week range $75.13 to $167.99; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CROX: StockStory = {
     "paragraphs": [
       "Crocs sells casual footwear, a brand-driven business where HEYDUDE integration and international growth determine the next leg. Revenue was $4.1B, +0.7% year over year, at a 22.6% operating margin and $754M of free cash flow. The latest quarter (Q3 FY26) grew 4.6%.",
       "Crocs Brand at 82.3% and HEYDUDE Brand at 17.7%. The US is 55.9% of revenue. The operating margin is 22.6% against a 16.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $160.93, the equity is worth $7.4B. 11.1x trailing earnings and 8.4x EV/EBITDA compare with peer medians of 129.1x and 10.6x. The 8.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $161.09, the equity is worth $7.4B. 11.1x trailing earnings and 8.4x EV/EBITDA compare with peer medians of 142.6x and 11.2x. Crocs: The 8.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const CROX: StockStory = {
     "paragraphs": [
       "Revenue compounded at 20.6% from the first to the latest fiscal year for Crocs. The latest quarter (Q3 FY26) grew 4.6%. The current-year consensus looks for 3.4% revenue growth and $14.63 of EPS.",
       "Crocs Brand is 82.3% of revenue and the largest source of incremental growth. International growth and HEYDUDE turnaround.",
-      "The next evidence is the reported revenue run rate of $4.1B against the 20.6% historical CAGR and the +85.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $4.1B against the 20.6% historical CAGR and the +82.6% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,8 +207,8 @@ export const CROX: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 11.1x trailing earnings and 8.4x EV/EBITDA, versus peer medians of 129.1x and 10.6x. The five-year P/E range is 4.2x to 12.8x, with a median of 7.1x. On EV/EBITDA the stock is 20.2% below the peer median.",
-      "On the current-year consensus EPS of $14.63, the shares trade at 11.0x, which is a third-party estimate rather than a company forecast. 8.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 10.2% and the earnings yield is 9.0%."
+      "The shares trade at 11.1x trailing earnings and 8.4x EV/EBITDA, versus peer medians of 142.6x and 11.2x. The five-year P/E range is 4.2x to 12.8x, with a median of 7.1x. On EV/EBITDA the stock is 24.8% below the peer median.",
+      "On the current-year consensus EPS of $14.63, the shares trade at 11.0x, which is a third-party estimate rather than a company forecast. Crocs: 8.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 10.2% and the earnings yield is 9.0%."
     ],
     "bullets": [
       {
@@ -227,9 +227,9 @@ export const CROX: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $165.08, with a range of $128.00 to $190.00. That is the third-party view for Crocs dated Dec 1, 2026, not a Stockmonk target.",
+      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $165.08, with a range of $128.00 to $190.00. That is the third-party view for Crocs dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $4.2B of revenue and $14.63 of EPS, implying 3.4% revenue growth. The next fiscal year is $4.3B and $16.01. EPS estimates are +0.0% over 30 days and +4.9% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 8.4x EV/EBITDA and 10.2% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 8.4x EV/EBITDA and 10.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const CROX: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "12 analysts; consensus dated Dec 1, 2026."
+        "detail": "12 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

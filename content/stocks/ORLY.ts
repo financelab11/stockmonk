@@ -160,11 +160,11 @@ export const ORLY: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for O'Reilly Automotive is 5 companies in Auto Parts. For O'Reilly Automotive, median peer revenue growth was 5.3%, operating margin -0.0% and return on invested capital -0.1%. O'Reilly Automotive grew 8.7% and earned 19.8%, a 19.8% margin gap to that peer median.",
-      "O'Reilly Automotive's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For O'Reilly Automotive, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 35.6x trailing earnings and 13.9x EV/EBITDA; O'Reilly Automotive trades at 28.0x and 19.4x. For O'Reilly Automotive, the competitive test is whether traffic, basket and price can keep the 19.8% operating margin against that peer set."
+      "O'Reilly Automotive's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For O'Reilly Automotive, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 34.6x trailing earnings and 13.5x EV/EBITDA; O'Reilly Automotive trades at 27.0x and 18.7x. For O'Reilly Automotive, the competitive test is whether traffic, basket and price can keep the 19.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -184,11 +184,11 @@ export const ORLY: StockStory = {
   "pillars": [
     {
       "title": "Automotive Aftermarket Parts is the growth engine",
-      "thesis": "Revenue compounded at 9.3% from the first to the latest fiscal year, with Automotive Aftermarket Parts at 100.0% of revenue. O'Reilly sells the parts that keep ageing cars on the road: The current-year consensus expects 8.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 9.3% from the first to the latest fiscal year, with Automotive Aftermarket Parts at 100.0% of revenue. The current-year consensus expects 8.3% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "ORLY revenue CAGR: 9.3%.",
         "ORLY latest quarter growth: +8.8%.",
-        "Current-year consensus growth: 8.4%."
+        "Current-year consensus growth: 8.3%."
       ],
       "scoreKey": "growth"
     },
@@ -204,39 +204,39 @@ export const ORLY: StockStory = {
     },
     {
       "title": "11.1% free-cash-flow margin funds the debate",
-      "thesis": "For O'Reilly Automotive, free cash flow was $2.1B on $19B of revenue, a 11.1% margin. At 19.4x EV/EBITDA versus a five-year median of 19.4x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For O'Reilly Automotive, free cash flow was $2.1B on $19B of revenue, a 11.1% margin. At 18.7x EV/EBITDA versus a five-year median of 19.4x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "ORLY free cash flow: $2.1B.",
         "ORLY net debt / EBITDA: 1.7x.",
-        "Five-year P/E median: 27.9x."
+        "Five-year P/E median: 27.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -6.6% over the past year and +4.7% year to date, ending at $94.60. That is 60.4% of the 52-week range. O'Reilly sells the parts that keep ageing cars on the road: The largest peak-to-trough drawdown in the available year was -32.6%.",
-      "The price is 1.3% above its 50-day average and 51.1% above its 200-day average. For O'Reilly Automotive, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -8.5% over the past year and +0.8% year to date, ending at $91.07. That is 43.4% of the 52-week range. O'Reilly sells the parts that keep ageing cars on the road: The largest peak-to-trough drawdown in the available year was -34.1%.",
+      "The price is -2.8% below its 50-day average and 45.0% above its 200-day average. For O'Reilly Automotive, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ORLY 1Y -6.6%; YTD +4.7%; five-year cumulative +122.9%."
+        "detail": "ORLY 1Y -8.5%; YTD +0.8%; five-year cumulative +106.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $93.34; 200-day average $62.60."
+        "detail": "50-day average $93.68; 200-day average $62.82."
       },
       {
         "title": "Risk",
-        "detail": "ORLY maximum drawdown -32.6%; 52-week range $82.59 to $102.46; the dates differ by ticker."
+        "detail": "ORLY maximum drawdown -34.1%; 52-week range $82.59 to $102.11; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is O'Reilly Automotive's growth engine durable?",
-      "answer": "Revenue compounded at 9.3% from the first to the latest fiscal year, and the latest quarter grew 8.8%. The current-year consensus looks for 8.4% revenue growth and $3.32 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether O'Reilly Automotive can keep growing traffic, basket and price after the latest reported period."
+      "answer": "Revenue compounded at 9.3% from the first to the latest fiscal year, and the latest quarter grew 8.8%. The current-year consensus looks for 8.3% revenue growth and $3.32 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether O'Reilly Automotive can keep growing traffic, basket and price after the latest reported period."
     },
     {
       "question": "Can the 19.8% operating margin hold?",
@@ -244,12 +244,12 @@ export const ORLY: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 19.4x EV/EBITDA, versus a five-year median of 19.4x, the market is capitalising the current cash flow and a path to traffic, basket and price. For O'Reilly Automotive, the FCF yield is 2.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.7x EV/EBITDA, versus a five-year median of 19.4x, the market is capitalising the current cash flow and a path to traffic, basket and price. For O'Reilly Automotive, the FCF yield is 2.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

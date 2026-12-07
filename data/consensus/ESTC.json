@@ -1,9 +1,9 @@
 {
   "ticker": "ESTC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ESTC/analysis",
-  "targetMean": 102.53846,
+  "targetMean": 101.96154,
   "targetHigh": 132,
   "targetLow": 70,
   "recommendationKey": "buy",
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2027-04-30",
-      "revenueAvg": 2004697960,
+      "revenueAvg": 2004775580,
       "revenueGrowth": 0.1526,
-      "epsAvg": 3.38706,
-      "epsGrowth": 0.3179,
-      "analystCount": 28
+      "epsAvg": 3.39156,
+      "epsGrowth": 0.3197,
+      "analystCount": 29
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-04-30",
-      "revenueAvg": 2298230310,
-      "revenueGrowth": 0.1464,
-      "epsAvg": 3.98209,
-      "epsGrowth": 0.1757,
+      "revenueAvg": 2297986820,
+      "revenueGrowth": 0.1463,
+      "epsAvg": 3.9788,
+      "epsGrowth": 0.1731,
       "analystCount": 28
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 28
   },
   "revisions": {
-    "eps7d": 0.002115440943693647,
-    "eps30d": 0.008242616919243773,
-    "eps60d": 0.008242616919243773,
-    "eps90d": 0.006241737347929988,
+    "eps7d": 0.003446837341822606,
+    "eps30d": 0.009582153796694026,
+    "eps60d": 0.009582153796694026,
+    "eps90d": 0.007578615885087903,
     "revenue30d": null
   }
 }

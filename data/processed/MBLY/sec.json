@@ -2,6 +2,7 @@
   "ticker": "MBLY",
   "cik": "0001910139",
   "entityName": "Mobileye Global Inc.",
+  "sharesOutstanding": 252403844,
   "quarterly": [
     {
       "period": "Q3",

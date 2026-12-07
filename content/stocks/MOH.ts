@@ -10,15 +10,15 @@ export const MOH: StockStory = {
     "MOH growth: revenue -0.9% to $44.1B, with a 13.4% multi-year CAGR.",
     "MOH profitability: operating margin 0.4%, 1.7% ROIC and -1.2% ROE.",
     "MOH cash: $236M of free cash flow and $4.8B of net cash.",
-    "MOH valuation: P/E not meaningful and EV/EBITDA 18.2x against 11.1x for peers."
+    "MOH valuation: P/E not meaningful and EV/EBITDA 19.3x against 10.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1179929/000117992926000005/moh-20251231.htm",
   "irUrl": "https://www.molinahealthcare.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const MOH: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 18.2x EV/EBITDA, versus a five-year median of 5.9x, the market is capitalising the current cash flow and a path to patients, price and patent life. Molina Healthcare: The FCF yield is 2.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 19.3x EV/EBITDA, versus a five-year median of 6.1x, the market is capitalising the current cash flow and a path to patients, price and patent life. Molina Healthcare: The FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Molina Healthcare is 5 companies in Healthcare Plans. Molina Healthcare: Median peer revenue growth was 6.8%, operating margin 3.4% and return on invested capital 10.7%. Molina Healthcare grew -0.9% and earned 0.4%, a -3.0% margin gap to that peer median.",
-      "Medicaid managed-care footprint. For Molina Healthcare, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 16.5x trailing earnings and 11.1x EV/EBITDA; Molina Healthcare trades at not available and 18.2x. The competitive test is whether patients, price and patent life can keep the 0.4% operating margin against that peer set."
+      "Medicaid managed-care footprint. For Molina Healthcare, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 16.4x trailing earnings and 10.9x EV/EBITDA; Molina Healthcare trades at not available and 19.3x. The competitive test is whether patients, price and patent life can keep the 0.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const MOH: StockStory = {
     },
     {
       "title": "0.5% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $236M on $44.1B of revenue, a 0.5% margin. At 18.2x EV/EBITDA versus a five-year median of 5.9x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $236M on $44.1B of revenue, a 0.5% margin. At 19.3x EV/EBITDA versus a five-year median of 6.1x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "MOH free cash flow: $236M.",
         "MOH net debt / EBITDA: -14.4x.",
@@ -90,21 +90,21 @@ export const MOH: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +43.8% over the past year and +16.8% year to date, ending at $208.51. That is 70.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -70.0%.",
-      "The price is 3.5% above its 50-day average and -21.8% below its 200-day average. For Molina Healthcare, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +42.9% over the past year and +20.6% year to date, ending at $215.15. That is 76.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -67.7%.",
+      "The price is 7.6% above its 50-day average and -19.4% below its 200-day average. For Molina Healthcare, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MOH 1Y +43.8%; YTD +16.8%; five-year cumulative -26.1%."
+        "detail": "MOH 1Y +42.9%; YTD +20.6%; five-year cumulative -24.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $201.52; 200-day average $266.66."
+        "detail": "50-day average $199.94; 200-day average $267.04."
       },
       {
         "title": "Risk",
-        "detail": "MOH maximum drawdown -70.0%; 52-week range $121.06 to $244.89; the dates differ by ticker."
+        "detail": "MOH maximum drawdown -67.7%; 52-week range $121.06 to $244.89; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const MOH: StockStory = {
     "paragraphs": [
       "Molina is a managed-care company focused on Medicaid and Medicare, so enrollment, acuity and state rate updates drive margins. Revenue was $44.1B, -0.9% year over year, at a 0.4% operating margin and $236M of free cash flow. The latest quarter (Q3 FY26) fell 3.4%.",
       "Medicare at 3.4%. The operating margin is 0.4% against a 3.4% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $208.51, the equity is worth $10.9B. Trailing earnings are not meaningful and 18.2x EV/EBITDA compare with peer medians of 16.5x and 11.1x. Molina Healthcare: The 18.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $215.15, the equity is worth $11.2B. Trailing earnings are not meaningful and 19.3x EV/EBITDA compare with peer medians of 16.4x and 10.9x. The 19.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const MOH: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "The mix is Medicare at 3.4%. At MOH, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Operating margin was 0.4%.",
-      "Medicaid managed-care footprint. Return on invested capital was 1.7%; the spread over the cost of capital is the capital-allocation test."
+      "Medicaid managed-care footprint. Molina Healthcare: Return on invested capital was 1.7%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
       "Revenue compounded at 13.4% from the first to the latest fiscal year for Molina Healthcare. The latest quarter (Q3 FY26) fell 3.4%. The current-year consensus looks for -1.5% revenue growth and $5.27 of EPS.",
       "Medicare is 3.4% of revenue and the largest source of incremental growth. Membership and margin.",
-      "The next evidence is the reported revenue run rate of $44.1B against the 13.4% historical CAGR and the +43.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $44.1B against the 13.4% historical CAGR and the +42.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const MOH: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $18.9B in FY2018 to $45.4B in FY2025. The operating margin contracted from 6.0% to 1.7%. The latest quarter (Q3 FY26) fell 3.4% and earned 1.0%.",
-      "Net margin was -0.1%, and diluted EPS was -$0.68, -104.2% year over year. Molina Healthcare: Stock-based compensation was 0.1% of revenue, part of the gap between operating and free cash flow. MOH cash conversion was -3.2%, so the accounting net margin is not the only test.",
+      "Net margin was -0.1%, and diluted EPS was -$0.68, -104.2% year over year. Molina Healthcare: Stock-based compensation was 0.1% of revenue, part of the gap between operating and free cash flow. MOH cash conversion was -3.1%, so the accounting net margin is not the only test.",
       "The reported revenue base is $44.1B and the latest quarter fell 3.4%; the operating margin of 0.4% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const MOH: StockStory = {
   "cash": {
     "paragraphs": [
       "Molina Healthcare generated $236M, a 0.5% margin. Capital expenditure was $101M, or 0.2% of revenue. Operating cash flow covered -113.3% of net income, which is the first test of earnings quality.",
-      "Net debt is -$4.8B, or -14.4x EBITDA. Interest cover was 0.8x. Molina Healthcare bought back 9.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$4.8B, or -14.4x EBITDA. Interest cover was 0.8x. Molina Healthcare bought back 8.9% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is cash runway and milestone payments: the 0.5% FCF margin and -$4.8B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const MOH: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and 18.2x EV/EBITDA, versus peer medians of 16.5x and 11.1x. The five-year P/E range is 6.5x to 29.4x, with a median of 17.4x. On EV/EBITDA the stock is 63.8% above the peer median.",
-      "On the current-year consensus EPS of $5.27, the shares trade at 39.5x, which is a third-party estimate rather than a company forecast. Molina Healthcare: 18.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.2% and the earnings yield is not meaningful."
+      "The shares trade at no meaningful trailing P/E and 19.3x EV/EBITDA, versus peer medians of 16.4x and 10.9x. The five-year P/E range is 6.5x to 29.4x, with a median of 17.4x. On EV/EBITDA the stock is 77.6% above the peer median.",
+      "On the current-year consensus EPS of $5.27, the shares trade at 40.8x, which is a third-party estimate rather than a company forecast. 19.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Molina Healthcare: The FCF yield is 2.1% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "MOH P/E not meaningful; EV/EBITDA 18.2x; EV/Sales 0.1x."
+        "detail": "MOH P/E not meaningful; EV/EBITDA 19.3x; EV/Sales 0.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 17.4x; EV/EBITDA median 5.9x."
+        "detail": "P/E median 17.4x; EV/EBITDA median 6.1x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.2%; forward P/E 39.5x."
+        "detail": "FCF yield 2.1%; forward P/E 40.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $219.53, with a range of $163.00 to $266.00. That is the third-party view for Molina Healthcare dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $44.7B of revenue and $5.27 of EPS, implying -1.5% revenue growth. The next fiscal year is $47.6B and $9.54. EPS estimates are -0.0% over 30 days and +0.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 18.2x EV/EBITDA and 2.2% FCF yield are the independent checks on it."
+      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $219.53, with a range of $163.00 to $266.00. That is the third-party view for Molina Healthcare dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $44.7B of revenue and $5.27 of EPS, implying -1.5% revenue growth. The next fiscal year is $47.6B and $9.54. Molina Healthcare: EPS estimates are -0.0% over 30 days and +0.6% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 19.3x EV/EBITDA and 2.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const MOH: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "17 analysts; consensus dated Dec 1, 2026."
+        "detail": "17 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const MOH: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The not available trailing earnings and 18.2x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.2% FCF yield and the peer multiple spread for MOH."
+        "detail": "The not available trailing earnings and 19.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.1% FCF yield and the peer multiple spread for MOH."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const MOH: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Molina Healthcare combines -0.9% revenue growth, 0.4% operating margin and $236M of free cash flow. Molina Healthcare: The evidence supports a profitable business at a 18.2x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Molina Healthcare combines -0.9% revenue growth, 0.4% operating margin and $236M of free cash flow. The evidence supports a profitable business at a 19.3x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is Membership and margin. For Molina Healthcare, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "MOH: does -0.9% growth persist after the latest quarter?",
       "What happens to the 0.4% margin if R&D, manufacturing and commercial spend rises?",
-      "MOH: what does the 18.2x EV/EBITDA multiple require from free cash flow?"
+      "MOH: what does the 19.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

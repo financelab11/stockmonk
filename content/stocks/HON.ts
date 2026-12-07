@@ -159,7 +159,7 @@ export const HON: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "No direct peer set is available for Conglomerates. For Honeywell International, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
@@ -203,7 +203,7 @@ export const HON: StockStory = {
     },
     {
       "title": "1.9% free-cash-flow margin funds the debate",
-      "thesis": "For Honeywell International, free cash flow was $629M on $33.6B of revenue, a 1.9% margin. At 6.6x EV/EBITDA versus a five-year median of 8.4x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For Honeywell International, free cash flow was $629M on $33.6B of revenue, a 1.9% margin. At 6.7x EV/EBITDA versus a five-year median of 8.4x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "HON free cash flow: $629M.",
         "HON net debt / EBITDA: 0.8x.",
@@ -214,21 +214,21 @@ export const HON: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +16.3% over the past year and +12.9% year to date, ending at $228.18. That is 49.3% of the 52-week range. Honeywell's headline multiples are measuring a different company: The largest peak-to-trough drawdown in the available year was -32.2%.",
-      "The price is 2.8% above its 50-day average and 12.8% above its 200-day average. For Honeywell International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +17.4% over the past year and +15.2% year to date, ending at $232.74. That is 56.5% of the 52-week range. Honeywell's headline multiples are measuring a different company: The largest peak-to-trough drawdown in the available year was -34.4%.",
+      "The price is 4.7% above its 50-day average and 14.9% above its 200-day average. For Honeywell International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "HON 1Y +16.3%; YTD +12.9%; five-year cumulative +28.1%."
+        "detail": "HON 1Y +17.4%; YTD +15.2%; five-year cumulative +26.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $221.99; 200-day average $202.31."
+        "detail": "50-day average $222.28; 200-day average $202.51."
       },
       {
         "title": "Risk",
-        "detail": "HON maximum drawdown -32.2%; 52-week range $196.98 to $260.28; the dates differ by ticker."
+        "detail": "HON maximum drawdown -34.4%; 52-week range $196.98 to $260.28; the dates differ by ticker."
       }
     ]
   },
@@ -243,12 +243,12 @@ export const HON: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 6.6x EV/EBITDA, versus a five-year median of 8.4x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Honeywell International, the FCF yield is 0.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 6.7x EV/EBITDA, versus a five-year median of 8.4x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Honeywell International, the FCF yield is 0.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

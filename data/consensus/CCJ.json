@@ -1,11 +1,11 @@
 {
   "ticker": "CCJ",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CCJ/analysis",
-  "targetMean": 113.74021,
-  "targetHigh": 169.1249,
-  "targetLow": 82.263435,
+  "targetMean": 114.22605,
+  "targetHigh": 169.39955,
+  "targetLow": 82.397026,
   "recommendationKey": "buy",
   "analystCount": 9,
   "distribution": {
@@ -96,10 +96,10 @@
     "analystCount": 11
   },
   "revisions": {
-    "eps7d": 0.07523985239852382,
-    "eps30d": -0.19434306569343074,
+    "eps7d": 0.07239069630501982,
+    "eps30d": 0.09442253521126753,
     "eps60d": -0.19579391856926998,
-    "eps90d": -0.21324090261699535,
+    "eps90d": -0.21879356568364616,
     "revenue30d": null
   }
 }

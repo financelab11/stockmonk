@@ -1,9 +1,9 @@
 {
   "ticker": "NVDA",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/NVDA/analysis",
-  "targetMean": 239.10759,
+  "targetMean": 238.24551,
   "targetHigh": 369,
   "targetLow": 130,
   "recommendationKey": "buy",
@@ -28,28 +28,28 @@
     {
       "period": "Following quarter",
       "endDate": "2027-04-30",
-      "revenueAvg": 147664513400,
-      "revenueGrowth": 0.8093,
-      "epsAvg": 3.32477,
-      "epsGrowth": 0.77800006,
-      "analystCount": 38
+      "revenueAvg": 147877243130,
+      "revenueGrowth": 0.8119,
+      "epsAvg": 3.31593,
+      "epsGrowth": 0.7732,
+      "analystCount": 39
     },
     {
       "period": "Current fiscal year",
       "endDate": "2027-01-31",
-      "revenueAvg": 423795862720,
+      "revenueAvg": 423796013670,
       "revenueGrowth": 0.9626,
-      "epsAvg": 9.67246,
-      "epsGrowth": 1.0278,
-      "analystCount": 53
+      "epsAvg": 9.65616,
+      "epsGrowth": 1.0244,
+      "analystCount": 52
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-01-31",
-      "revenueAvg": 724979125040,
-      "revenueGrowth": 0.7107,
+      "revenueAvg": 727015232490,
+      "revenueGrowth": 0.71550006,
       "epsAvg": 16.60528,
-      "epsGrowth": 0.7168,
+      "epsGrowth": 0.71970004,
       "analystCount": 55
     }
   ],
@@ -82,7 +82,7 @@
       "quarter": "2026-10-31",
       "endDate": "2026-10-31",
       "epsActual": 2.68,
-      "epsEstimate": 2.47313,
+      "epsEstimate": 2.4752,
       "revenueActual": null,
       "revenueEstimate": null
     }
@@ -96,10 +96,10 @@
     "analystCount": 41
   },
   "revisions": {
-    "eps7d": 0.00033198024665814785,
-    "eps30d": 0.038662345555720234,
-    "eps60d": 0.03923148661483622,
-    "eps90d": 0.04068058478475112,
+    "eps7d": 0,
+    "eps30d": 0.03691199494868158,
+    "eps60d": 0.03691199494868158,
+    "eps90d": 0.037521422163007134,
     "revenue30d": null
   }
 }

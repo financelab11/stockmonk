@@ -147,7 +147,7 @@ export const PM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "No direct peer set is available for Tobacco. For Philip Morris International, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
@@ -191,32 +191,32 @@ export const PM: StockStory = {
     },
     {
       "title": "31.5% free-cash-flow margin funds the debate",
-      "thesis": "For Philip Morris International, free cash flow was $13.6B on $43.1B of revenue, a 31.5% margin. At 17.2x EV/EBITDA versus a five-year median of 19.2x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For Philip Morris International, free cash flow was $13.6B on $43.1B of revenue, a 31.5% margin. At 17.9x EV/EBITDA versus a five-year median of 19.0x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "PM free cash flow: $13.6B.",
         "PM net debt / EBITDA: 2.0x.",
-        "Five-year P/E median: 24.3x."
+        "Five-year P/E median: 24.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +21.3% over the past year and +17.1% year to date, ending at $182.96. That is 53.8% of the 52-week range. Philip Morris sells a shrinking product at a rising price: The largest peak-to-trough drawdown in the available year was -34.2%.",
-      "The price is 4.1% above its 50-day average and 52.5% above its 200-day average. For Philip Morris International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +32.8% over the past year and +22.0% year to date, ending at $190.62. That is 64.9% of the 52-week range. Philip Morris sells a shrinking product at a rising price: The largest peak-to-trough drawdown in the available year was -27.3%.",
+      "The price is 8.7% above its 50-day average and 59.0% above its 200-day average. For Philip Morris International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "PM 1Y +21.3%; YTD +17.1%; five-year cumulative +165.1%."
+        "detail": "PM 1Y +32.8%; YTD +22.0%; five-year cumulative +162.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $175.75; 200-day average $119.95."
+        "detail": "50-day average $175.38; 200-day average $119.87."
       },
       {
         "title": "Risk",
-        "detail": "PM maximum drawdown -34.2%; 52-week range $146.35 to $214.35; the dates differ by ticker."
+        "detail": "PM maximum drawdown -27.3%; 52-week range $146.65 to $214.35; the dates differ by ticker."
       }
     ]
   },
@@ -231,12 +231,12 @@ export const PM: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.2x EV/EBITDA, versus a five-year median of 19.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Philip Morris International, the FCF yield is 4.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.9x EV/EBITDA, versus a five-year median of 19.0x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Philip Morris International, the FCF yield is 4.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

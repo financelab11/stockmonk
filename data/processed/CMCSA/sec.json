@@ -2,6 +2,7 @@
   "ticker": "CMCSA",
   "cik": "0001166691",
   "entityName": "COMCAST CORPORATION",
+  "sharesOutstanding": 2063073161,
   "quarterly": [
     {
       "period": "Q4",

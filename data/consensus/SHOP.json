@@ -1,9 +1,9 @@
 {
   "ticker": "SHOP",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/SHOP/analysis",
-  "targetMean": 177.08205,
+  "targetMean": 176.77592,
   "targetHigh": 220,
   "targetLow": 120,
   "recommendationKey": "buy",
@@ -19,10 +19,10 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 4818169110,
-      "revenueGrowth": 0.3121,
-      "epsAvg": 0.61895,
-      "epsGrowth": 0.2895,
+      "revenueAvg": 4819285390,
+      "revenueGrowth": 0.31239998,
+      "epsAvg": 0.61774,
+      "epsGrowth": 0.287,
       "analystCount": 33
     },
     {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 15310639970,
-      "revenueGrowth": 0.32490003,
-      "epsAvg": 1.90361,
-      "epsGrowth": 0.3312,
+      "revenueAvg": 15311927170,
+      "revenueGrowth": 0.325,
+      "epsAvg": 1.90286,
+      "epsGrowth": 0.3307,
       "analystCount": 40
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 19373015700,
-      "revenueGrowth": 0.2653,
-      "epsAvg": 2.46052,
-      "epsGrowth": 0.2926,
+      "revenueAvg": 19379784930,
+      "revenueGrowth": 0.26569998,
+      "epsAvg": 2.46152,
+      "epsGrowth": 0.2936,
       "analystCount": 40
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 4818169110,
-    "revenueGrowth": 0.3121,
-    "epsAvg": 0.61895,
-    "epsGrowth": 0.2895,
+    "revenueAvg": 4819285390,
+    "revenueGrowth": 0.31239998,
+    "epsAvg": 0.61774,
+    "epsGrowth": 0.287,
     "analystCount": 33
   },
   "revisions": {
-    "eps7d": -0.001080984640572602,
-    "eps30d": -0.004190163316977302,
-    "eps60d": -0.0036950389130514516,
-    "eps90d": -0.0013534852244529993,
+    "eps7d": -0.0014431074564050794,
+    "eps30d": 0.0014947211081988154,
+    "eps60d": -0.004087571375486099,
+    "eps90d": -0.0017469402315614113,
     "revenue30d": null
   }
 }

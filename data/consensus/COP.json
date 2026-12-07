@@ -1,9 +1,9 @@
 {
   "ticker": "COP",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/COP/analysis",
-  "targetMean": 152.7037,
+  "targetMean": 153.33333,
   "targetHigh": 185,
   "targetLow": 122,
   "recommendationKey": "buy",
@@ -19,10 +19,10 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 20550863880,
-      "revenueGrowth": 0.4488,
-      "epsAvg": 3.62268,
-      "epsGrowth": 2.5516,
+      "revenueAvg": 20372800380,
+      "revenueGrowth": 0.4362,
+      "epsAvg": 3.60508,
+      "epsGrowth": 2.5344,
       "analystCount": 25
     },
     {
@@ -30,27 +30,27 @@
       "endDate": "2027-03-31",
       "revenueAvg": 18656285330,
       "revenueGrowth": 0.16209999,
-      "epsAvg": 3.11711,
-      "epsGrowth": 0.6493,
-      "analystCount": 19
+      "epsAvg": 3.11584,
+      "epsGrowth": 0.6486,
+      "analystCount": 18
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 75938678880,
-      "revenueGrowth": 0.2338,
-      "epsAvg": 11.9768,
-      "epsGrowth": 0.9443,
+      "revenueAvg": 75872644610,
+      "revenueGrowth": 0.2327,
+      "epsAvg": 11.96859,
+      "epsGrowth": 0.943,
       "analystCount": 28
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 73501199970,
-      "revenueGrowth": -0.0321,
-      "epsAvg": 11.41904,
-      "epsGrowth": -0.0466,
-      "analystCount": 26
+      "revenueAvg": 72431535150,
+      "revenueGrowth": -0.0454,
+      "epsAvg": 11.4346,
+      "epsGrowth": -0.0446,
+      "analystCount": 25
     }
   ],
   "history": [
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 20550863880,
-    "revenueGrowth": 0.4488,
-    "epsAvg": 3.62268,
-    "epsGrowth": 2.5516,
+    "revenueAvg": 20372800380,
+    "revenueGrowth": 0.4362,
+    "epsAvg": 3.60508,
+    "epsGrowth": 2.5344,
     "analystCount": 25
   },
   "revisions": {
-    "eps7d": 0.001373703321887243,
-    "eps30d": 0.04932165746001571,
-    "eps60d": 0.14552318391324603,
-    "eps90d": 0.1686529968638948,
+    "eps7d": -0.0006854919511054547,
+    "eps30d": 0.044020642117805986,
+    "eps60d": 0.137768968614981,
+    "eps90d": 0.16651673325139815,
     "revenue30d": null
   }
 }

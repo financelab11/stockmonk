@@ -10,15 +10,15 @@ export const BMY: StockStory = {
     "BMY growth: revenue +4.2% to $50B, with a 11.5% multi-year CAGR.",
     "BMY profitability: operating margin 22.6%, 13.8% ROIC and 39.5% ROE.",
     "BMY cash: $9.3B of free cash flow and $30.7B of net debt.",
-    "BMY valuation: P/E 13.7x and EV/EBITDA 11.2x against 29.9x for peers."
+    "BMY valuation: P/E 14.3x and EV/EBITDA 11.6x against 30.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/14272/000001427226000004/bmy-20251231.htm",
   "irUrl": "https://www.bms.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const BMY: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 11.2x EV/EBITDA, versus a five-year median of 8.1x, the market is capitalising the current cash flow and a path to patients, price and patent life. Bristol-Myers Squibb: The FCF yield is 7.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 11.6x EV/EBITDA, versus a five-year median of 8.2x, the market is capitalising the current cash flow and a path to patients, price and patent life. Bristol-Myers Squibb: The FCF yield is 7.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Bristol-Myers Squibb is 6 companies in Drug Manufacturers - General. Bristol-Myers Squibb: Median peer revenue growth was 6.3%, operating margin 12.5% and return on invested capital 7.7%. Bristol-Myers Squibb grew 4.2% and earned 22.6%, a 10.2% margin gap to that peer median.",
-      "Oncology and immunology portfolio. For Bristol-Myers Squibb, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 47.4x trailing earnings and 29.9x EV/EBITDA; Bristol-Myers Squibb trades at 13.7x and 11.2x. The competitive test is whether patients, price and patent life can keep the 22.6% operating margin against that peer set."
+      "Oncology and immunology portfolio. For Bristol-Myers Squibb, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 47.7x trailing earnings and 30.8x EV/EBITDA; Bristol-Myers Squibb trades at 14.3x and 11.6x. The competitive test is whether patients, price and patent life can keep the 22.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const BMY: StockStory = {
     },
     {
       "title": "18.6% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $9.3B on $50B of revenue, a 18.6% margin. At 11.2x EV/EBITDA versus a five-year median of 8.1x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $9.3B on $50B of revenue, a 18.6% margin. At 11.6x EV/EBITDA versus a five-year median of 8.2x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "BMY free cash flow: $9.3B.",
         "BMY net debt / EBITDA: 2.2x.",
@@ -90,21 +90,21 @@ export const BMY: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +32.0% over the past year and +20.0% year to date, ending at $62.15. That is 68.2% of the 52-week range. Bristol-Myers Squibb: The largest peak-to-trough drawdown in the available year was -49.9%.",
-      "The price is 13.9% above its 50-day average and 3.8% above its 200-day average. For Bristol-Myers Squibb, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +30.4% over the past year and +25.3% year to date, ending at $64.88. That is 79.5% of the 52-week range. Bristol-Myers Squibb: The largest peak-to-trough drawdown in the available year was -48.4%.",
+      "The price is 19.0% above its 50-day average and 8.4% above its 200-day average. For Bristol-Myers Squibb, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "BMY 1Y +32.0%; YTD +20.0%; five-year cumulative +39.1%."
+        "detail": "BMY 1Y +30.4%; YTD +25.3%; five-year cumulative +40.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $54.57; 200-day average $59.86."
+        "detail": "50-day average $54.53; 200-day average $59.87."
       },
       {
         "title": "Risk",
-        "detail": "BMY maximum drawdown -49.9%; 52-week range $48.22 to $68.64; the dates differ by ticker."
+        "detail": "BMY maximum drawdown -48.4%; 52-week range $50.33 to $68.64; the dates differ by ticker."
       }
     ]
   },
@@ -112,14 +112,14 @@ export const BMY: StockStory = {
     "paragraphs": [
       "Bristol Myers is a large pharma facing patent cliffs in oncology and immunology, so pipeline replacement is the central issue. Revenue was $50B, +4.2% year over year, at a 22.6% operating margin and $9.3B of free cash flow. The latest quarter (Q3 FY26) grew 6.9%.",
       "Bristol-Myers Squibb reports a single consolidated revenue line. The US is 69.1% of revenue. The operating margin is 22.6% against a 12.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $62.15, the equity is worth $127B. 13.7x trailing earnings and 11.2x EV/EBITDA compare with peer medians of 47.4x and 29.9x. Bristol-Myers Squibb: The 11.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $64.88, the equity is worth $132.6B. 14.3x trailing earnings and 11.6x EV/EBITDA compare with peer medians of 47.7x and 30.8x. The 11.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
       "Bristol-Myers Squibb Company discovers, develops, licenses, manufactures, markets, distributes, and sells biopharmaceutical products worldwide. The company offers products for oncology, hematology, immunology, cardiovascular, and neuroscience indications. Bristol-Myers Squibb reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, United States is 69.1% and Non-US is 28.7%.",
-      "For Bristol-Myers Squibb, the revenue engine is launch uptake, price and patient access. At BMY, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. The operating margin was 22.6%. Without a segment split at Bristol-Myers Squibb, the consolidated margin and cash conversion carry the analysis."
+      "For Bristol-Myers Squibb, the revenue engine is launch uptake, price and patient access. At BMY, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. Gross margin was 69.2% and operating margin 22.6%. Without a segment split at Bristol-Myers Squibb, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
@@ -138,7 +138,7 @@ export const BMY: StockStory = {
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "For Bristol-Myers Squibb, the mix is one consolidated revenue line. At BMY, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Operating margin was 22.6%.",
+      "For Bristol-Myers Squibb, the mix is one consolidated revenue line. At BMY, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Gross margin was 69.2%, leaving 22.6% at the operating line.",
       "Oncology and immunology portfolio. Bristol-Myers Squibb: Return on invested capital was 13.8%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
@@ -146,7 +146,7 @@ export const BMY: StockStory = {
     "paragraphs": [
       "Revenue compounded at 11.5% from the first to the latest fiscal year for Bristol-Myers Squibb. The latest quarter (Q3 FY26) grew 6.9%. The current-year consensus looks for 4.2% revenue growth and $6.45 of EPS.",
       "Bristol-Myers Squibb reports one consolidated revenue line. New launches and pipeline data.",
-      "The next evidence is the reported revenue run rate of $50B against the 11.5% historical CAGR and the +32.0% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $50B against the 11.5% historical CAGR and the +30.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -176,7 +176,7 @@ export const BMY: StockStory = {
       },
       {
         "title": "Margin",
-        "detail": "Gross not available, operating 22.6%, net 18.5%."
+        "detail": "Gross 69.2%, operating 22.6%, net 18.5%."
       },
       {
         "title": "Returns",
@@ -207,29 +207,29 @@ export const BMY: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 13.7x trailing earnings and 11.2x EV/EBITDA, versus peer medians of 47.4x and 29.9x. The five-year P/E range is 11.4x to 30.5x, with a median of 14.9x. On EV/EBITDA the stock is 62.7% below the peer median.",
-      "On the current-year consensus EPS of $6.45, the shares trade at 9.6x, which is a third-party estimate rather than a company forecast. Bristol-Myers Squibb: 11.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.3% and the earnings yield is 7.3%."
+      "The shares trade at 14.3x trailing earnings and 11.6x EV/EBITDA, versus peer medians of 47.7x and 30.8x. The five-year P/E range is 11.4x to 30.5x, with a median of 14.9x. On EV/EBITDA the stock is 62.5% below the peer median.",
+      "On the current-year consensus EPS of $6.45, the shares trade at 10.1x, which is a third-party estimate rather than a company forecast. 11.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.0% and the earnings yield is 7.0%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "BMY P/E 13.7x; EV/EBITDA 11.2x; EV/Sales 3.2x."
+        "detail": "BMY P/E 14.3x; EV/EBITDA 11.6x; EV/Sales 3.3x."
       },
       {
         "title": "History",
-        "detail": "P/E median 14.9x; EV/EBITDA median 8.1x."
+        "detail": "P/E median 14.9x; EV/EBITDA median 8.2x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 7.3%; forward P/E 9.6x."
+        "detail": "FCF yield 7.0%; forward P/E 10.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $65.38, with a range of $40.00 to $80.00. That is the third-party view for Bristol-Myers Squibb dated Dec 1, 2026, not a Stockmonk target.",
+      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $65.38, with a range of $40.00 to $80.00. That is the third-party view for Bristol-Myers Squibb dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $50.2B of revenue and $6.45 of EPS, implying 4.2% revenue growth. The next fiscal year is $48.8B and $6.69. EPS estimates are +0.4% over 30 days and -7.2% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 11.2x EV/EBITDA and 7.3% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 11.6x EV/EBITDA and 7.0% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const BMY: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "24 analysts; consensus dated Dec 1, 2026."
+        "detail": "24 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const BMY: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 13.7x trailing earnings and 11.2x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 7.3% FCF yield and the peer multiple spread for BMY."
+        "detail": "The 14.3x trailing earnings and 11.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 7.0% FCF yield and the peer multiple spread for BMY."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const BMY: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Bristol-Myers Squibb combines 4.2% revenue growth, 22.6% operating margin and $9.3B of free cash flow. The evidence supports a profitable business at a 11.2x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Bristol-Myers Squibb combines 4.2% revenue growth, 22.6% operating margin and $9.3B of free cash flow. The evidence supports a profitable business at a 11.6x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is New launches and pipeline data. For Bristol-Myers Squibb, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "BMY: does 4.2% growth persist after the latest quarter?",
       "What happens to the 22.6% margin if R&D, manufacturing and commercial spend rises?",
-      "BMY: what does the 11.2x EV/EBITDA multiple require from free cash flow?"
+      "BMY: what does the 11.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

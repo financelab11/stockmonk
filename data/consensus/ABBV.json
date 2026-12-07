@@ -1,7 +1,7 @@
 {
   "ticker": "ABBV",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ABBV/analysis",
   "targetMean": 317.14816,
   "targetHigh": 350,
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 18402925730,
       "revenueGrowth": 0.1074,
-      "epsAvg": 3.88175,
-      "epsGrowth": 0.43240002,
+      "epsAvg": 3.8828,
+      "epsGrowth": 0.4328,
       "analystCount": 19
     },
     {
@@ -30,8 +30,8 @@
       "endDate": "2027-03-31",
       "revenueAvg": 16423441670,
       "revenueGrowth": 0.094799995,
-      "epsAvg": 3.44222,
-      "epsGrowth": 0.299,
+      "epsAvg": 3.44889,
+      "epsGrowth": 0.3015,
       "analystCount": 9
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 74023188380,
       "revenueGrowth": 0.0919,
-      "epsAvg": 16.21775,
-      "epsGrowth": 0.1597,
+      "epsAvg": 16.22362,
+      "epsGrowth": 0.1601,
       "analystCount": 29
     }
   ],
@@ -91,14 +91,14 @@
     "endDate": "2026-12-31",
     "revenueAvg": 18402925730,
     "revenueGrowth": 0.1074,
-    "epsAvg": 3.88175,
-    "epsGrowth": 0.43240002,
+    "epsAvg": 3.8828,
+    "epsGrowth": 0.4328,
     "analystCount": 19
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.002008424923385377,
-    "eps60d": -0.0017246794780274577,
+    "eps30d": -0.00047816692671609484,
+    "eps60d": -0.0014866055554206836,
     "eps90d": -0.0017303804552671886,
     "revenue30d": null
   }

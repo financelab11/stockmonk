@@ -1,7 +1,7 @@
 {
   "ticker": "CELH",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CELH/analysis",
   "targetMean": 41.59091,
   "targetHigh": 64,
@@ -19,37 +19,37 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 736618200,
-      "revenueGrowth": 0.0208,
-      "epsAvg": 0.26665,
-      "epsGrowth": 0.0256,
+      "revenueAvg": 736588790,
+      "revenueGrowth": 0.0207,
+      "epsAvg": 0.26664,
+      "epsGrowth": 0.0255,
       "analystCount": 19
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 828342560,
-      "revenueGrowth": 0.0584,
-      "epsAvg": 0.3803,
-      "epsGrowth": -0.072399996,
+      "revenueAvg": 828237520,
+      "revenueGrowth": 0.0583,
+      "epsAvg": 0.38025,
+      "epsGrowth": -0.0726,
       "analystCount": 13
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 3188409230,
+      "revenueAvg": 3188387650,
       "revenueGrowth": 0.2676,
-      "epsAvg": 1.44566,
-      "epsGrowth": 0.0789,
+      "epsAvg": 1.44565,
+      "epsGrowth": 0.0788,
       "analystCount": 22
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 3450987070,
-      "revenueGrowth": 0.082399994,
-      "epsAvg": 1.67186,
-      "epsGrowth": 0.1565,
+      "revenueAvg": 3450842540,
+      "revenueGrowth": 0.08229999,
+      "epsAvg": 1.67178,
+      "epsGrowth": 0.15640001,
       "analystCount": 22
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 736618200,
-    "revenueGrowth": 0.0208,
-    "epsAvg": 0.26665,
-    "epsGrowth": 0.0256,
+    "revenueAvg": 736588790,
+    "revenueGrowth": 0.0207,
+    "epsAvg": 0.26664,
+    "epsGrowth": 0.0255,
     "analystCount": 19
   },
   "revisions": {
-    "eps7d": 0.0036517633990558185,
-    "eps30d": 0.016602791744312784,
-    "eps60d": 0.009729488101806849,
-    "eps90d": 0.003087683266144392,
+    "eps7d": -0.0000069172557861651995,
+    "eps30d": 0.0193195839943594,
+    "eps60d": 0.009722503544662864,
+    "eps90d": 0.0027189556990561137,
     "revenue30d": null
   }
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "NVS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/NVS/analysis",
   "targetMean": 157.1,
   "targetHigh": 185,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 14830557000,
-      "revenueGrowth": 0.07,
+      "revenueAvg": 14874019760,
+      "revenueGrowth": 0.0732,
       "epsAvg": 2.25054,
       "epsGrowth": 0.1086,
       "analystCount": 2
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 57763877380,
-      "revenueGrowth": 0.019199999,
+      "revenueAvg": 57775314950,
+      "revenueGrowth": 0.0194,
       "epsAvg": 9.10622,
       "epsGrowth": 0.014099999,
       "analystCount": 8
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 61589308300,
-      "revenueGrowth": 0.066199996,
+      "revenueAvg": 61621373190,
+      "revenueGrowth": 0.066599995,
       "epsAvg": 9.96039,
       "epsGrowth": 0.0938,
       "analystCount": 9
@@ -89,8 +89,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 14830557000,
-    "revenueGrowth": 0.07,
+    "revenueAvg": 14874019760,
+    "revenueGrowth": 0.0732,
     "epsAvg": 2.25054,
     "epsGrowth": 0.1086,
     "analystCount": 2

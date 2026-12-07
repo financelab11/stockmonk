@@ -10,15 +10,15 @@ export const KNSA: StockStory = {
     "KNSA growth: revenue +58.2% to $946M, with a 104.8% multi-year CAGR.",
     "KNSA profitability: operating margin 13.8%, 13.8% ROIC and 15.4% ROE.",
     "KNSA cash: $197.2M of free cash flow and $568.8M of net cash.",
-    "KNSA valuation: P/E 45.6x and EV/EBITDA 33.4x against 17.5x for peers."
+    "KNSA valuation: P/E 78.1x and EV/EBITDA 60.4x against 18.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1730430/000110465926019168/knsa-20251231x10k.htm",
   "irUrl": "https://www.kiniksa.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,18 +33,18 @@ export const KNSA: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 33.4x EV/EBITDA, versus a five-year median of 33.0x, the market is capitalising the current cash flow and a path to patients, price and patent life. Kiniksa Pharmaceuticals International: The FCF yield is 4.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 60.4x EV/EBITDA, versus a five-year median of 56.9x, the market is capitalising the current cash flow and a path to patients, price and patent life. Kiniksa Pharmaceuticals International: The FCF yield is 2.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Kiniksa Pharmaceuticals International is 4 companies in Drug Manufacturers - Specialty & Generic. Median peer revenue growth was 33.0%, operating margin 26.4% and return on invested capital 18.8%. Kiniksa Pharmaceuticals International grew 58.2% and earned 13.8%, a -12.6% margin gap to that peer median.",
-      "ARCALYST franchise and royalty assets. For Kiniksa Pharmaceuticals International, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 24.0x trailing earnings and 17.5x EV/EBITDA; Kiniksa Pharmaceuticals International trades at 45.6x and 33.4x. The competitive test is whether patients, price and patent life can keep the 13.8% operating margin against that peer set."
+      "The comparison set for Kiniksa Pharmaceuticals International is 4 companies in Drug Manufacturers - Specialty & Generic. Median peer revenue growth was 33.9%, operating margin 26.4% and return on invested capital 18.8%. Kiniksa Pharmaceuticals International grew 58.2% and earned 13.8%, a -12.6% margin gap to that peer median.",
+      "ARCALYST franchise and royalty assets. For Kiniksa Pharmaceuticals International, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 25.2x trailing earnings and 18.4x EV/EBITDA; Kiniksa Pharmaceuticals International trades at 78.1x and 60.4x. The competitive test is whether patients, price and patent life can keep the 13.8% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "KNSA grew 58.2% against a 33.0% median peer growth rate."
+        "detail": "KNSA grew 58.2% against a 33.9% median peer growth rate."
       },
       {
         "title": "Peer profitability",
@@ -79,32 +79,32 @@ export const KNSA: StockStory = {
     },
     {
       "title": "20.8% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $197.2M on $946M of revenue, a 20.8% margin. At 33.4x EV/EBITDA versus a five-year median of 33.0x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $197.2M on $946M of revenue, a 20.8% margin. At 60.4x EV/EBITDA versus a five-year median of 56.9x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "KNSA free cash flow: $197.2M.",
         "KNSA net debt / EBITDA: -4.3x.",
-        "Five-year P/E median: 6.4x."
+        "Five-year P/E median: 10.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +149.7% over the past year and +143.3% year to date, ending at $102.20. That is 95.9% of the 52-week range. Kiniksa Pharmaceuticals International: The largest peak-to-trough drawdown in the available year was -33.0%.",
-      "The price is 49.1% above its 50-day average and 170.3% above its 200-day average. For Kiniksa Pharmaceuticals International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +165.7% over the past year and +159.3% year to date, ending at $108.90. That is 96.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -33.6%.",
+      "The price is 55.7% above its 50-day average and 184.5% above its 200-day average. For Kiniksa Pharmaceuticals International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "KNSA 1Y +149.7%; YTD +143.3%; five-year cumulative +804.4%."
+        "detail": "KNSA 1Y +165.7%; YTD +159.3%; five-year cumulative +791.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $68.57; 200-day average $37.81."
+        "detail": "50-day average $69.94; 200-day average $38.28."
       },
       {
         "title": "Risk",
-        "detail": "KNSA maximum drawdown -33.0%; 52-week range $37.02 to $105.00; the dates differ by ticker."
+        "detail": "KNSA maximum drawdown -33.6%; 52-week range $37.02 to $111.38; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const KNSA: StockStory = {
     "paragraphs": [
       "Kiniksa commercializes ARCALYST and royalty-bearing immunology assets, a small biopharma where label expansion and partnership revenue drive value. Revenue was $946M, +58.2% year over year, at a 13.8% operating margin and $197.2M of free cash flow. The latest quarter (Q3 FY26) grew 58.1%.",
       "Pharmaceutical at 100.0%. The US is 99.9% of revenue. The operating margin is 13.8% against a 26.4% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $102.20, the equity is worth $5B. 45.6x trailing earnings and 33.4x EV/EBITDA compare with peer medians of 24.0x and 17.5x. The 33.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $108.90, the equity is worth $8.6B. 78.1x trailing earnings and 60.4x EV/EBITDA compare with peer medians of 25.2x and 18.4x. The 60.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const KNSA: StockStory = {
     "paragraphs": [
       "Revenue compounded at 104.8% from the first to the latest fiscal year for Kiniksa Pharmaceuticals International. The latest quarter (Q3 FY26) grew 58.1%. The current-year consensus looks for 54.8% revenue growth and $1.47 of EPS.",
       "Pharmaceutical is 100.0% of revenue and the largest source of incremental growth. ARCALYST growth and pipeline.",
-      "The next evidence is the reported revenue run rate of $946M against the 104.8% historical CAGR and the +149.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $946M against the 104.8% historical CAGR and the +165.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const KNSA: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from not available in FY2018 to $677.6M in FY2025. The operating margin is not comparable across the available years for Kiniksa Pharmaceuticals International. The latest quarter (Q3 FY26) grew 58.1% and earned 19.0%.",
-      "Net margin was 11.6%, and diluted EPS was $1.31, +191.1% year over year. Kiniksa Pharmaceuticals International: Stock-based compensation was 5.5% of revenue, part of the gap between operating and free cash flow. KNSA cash conversion was 3.0%, so the accounting net margin is not the only test.",
+      "Net margin was 11.6%, and diluted EPS was $1.31, +191.1% year over year. Kiniksa Pharmaceuticals International: Stock-based compensation was 5.5% of revenue, part of the gap between operating and free cash flow. KNSA cash conversion was 1.8%, so the accounting net margin is not the only test.",
       "The reported revenue base is $946M and the latest quarter grew 58.1%; the operating margin of 13.8% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const KNSA: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 45.6x trailing earnings and 33.4x EV/EBITDA, versus peer medians of 24.0x and 17.5x. The five-year P/E range is 4.3x to 40.5x, with a median of 6.4x. On EV/EBITDA the stock is 90.6% above the peer median.",
-      "On the current-year consensus EPS of $1.47, the shares trade at 69.5x, which is a third-party estimate rather than a company forecast. 33.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.0% and the earnings yield is 2.2%."
+      "The shares trade at 78.1x trailing earnings and 60.4x EV/EBITDA, versus peer medians of 25.2x and 18.4x. The five-year P/E range is 7.0x to 72.4x, with a median of 10.7x. On EV/EBITDA the stock is 228.1% above the peer median.",
+      "On the current-year consensus EPS of $1.47, the shares trade at 74.1x, which is a third-party estimate rather than a company forecast. 60.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.3% and the earnings yield is 1.3%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "KNSA P/E 45.6x; EV/EBITDA 33.4x; EV/Sales 4.7x."
+        "detail": "KNSA P/E 78.1x; EV/EBITDA 60.4x; EV/Sales 8.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 6.4x; EV/EBITDA median 33.0x."
+        "detail": "P/E median 10.7x; EV/EBITDA median 56.9x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.0%; forward P/E 69.5x."
+        "detail": "FCF yield 2.3%; forward P/E 74.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "7 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $111.57, with a range of $98.00 to $134.00. That is the third-party view for Kiniksa Pharmaceuticals International dated Dec 1, 2026, not a Stockmonk target.",
+      "7 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $111.57, with a range of $98.00 to $134.00. That is the third-party view for Kiniksa Pharmaceuticals International dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $1B of revenue and $1.47 of EPS, implying 54.8% revenue growth. The next fiscal year is $1.4B and $2.01. EPS estimates are -1.7% over 30 days and +27.0% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 33.4x EV/EBITDA and 4.0% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 60.4x EV/EBITDA and 2.3% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const KNSA: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "7 analysts; consensus dated Dec 1, 2026."
+        "detail": "7 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const KNSA: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 45.6x trailing earnings and 33.4x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.0% FCF yield and the peer multiple spread for KNSA."
+        "detail": "The 78.1x trailing earnings and 60.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.3% FCF yield and the peer multiple spread for KNSA."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const KNSA: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Kiniksa Pharmaceuticals International combines 58.2% revenue growth, 13.8% operating margin and $197.2M of free cash flow. The evidence supports a profitable business at a 33.4x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Kiniksa Pharmaceuticals International combines 58.2% revenue growth, 13.8% operating margin and $197.2M of free cash flow. The evidence supports a profitable business at a 60.4x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is ARCALYST growth and pipeline. For Kiniksa Pharmaceuticals International, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "KNSA: does 58.2% growth persist after the latest quarter?",
       "What happens to the 13.8% margin if R&D, manufacturing and commercial spend rises?",
-      "KNSA: what does the 33.4x EV/EBITDA multiple require from free cash flow?"
+      "KNSA: what does the 60.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -2,6 +2,7 @@
   "ticker": "PEGA",
   "cik": "0001013857",
   "entityName": "PEGASYSTEMS INC.",
+  "sharesOutstanding": 163663545,
   "quarterly": [
     {
       "period": "Q4",

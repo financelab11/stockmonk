@@ -2,6 +2,7 @@
   "ticker": "WFC",
   "cik": "0000072971",
   "entityName": "WELLS        FARGO & COMPANY/MN",
+  "sharesOutstanding": 3001850317,
   "quarterly": [
     {
       "period": "Q4",

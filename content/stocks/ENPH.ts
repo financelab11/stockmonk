@@ -10,15 +10,15 @@ export const ENPH: StockStory = {
     "ENPH growth: revenue -19.9% to $1.2B, with a 24.6% multi-year CAGR.",
     "ENPH profitability: operating margin 4.2%, 2.8% ROIC and 7.3% ROE.",
     "ENPH cash: $135.4M of free cash flow and $358.7M of net cash.",
-    "ENPH valuation: P/E 31.9x and EV/EBITDA 19.2x against 9.4x for peers."
+    "ENPH valuation: P/E 31.9x and EV/EBITDA 19.2x against 9.5x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1463101/000146310126000013/enph-20251231.htm",
   "irUrl": "https://www.enphase.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const ENPH: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 19.2x EV/EBITDA, versus a five-year median of 25.2x, the market is capitalising the current cash flow and a path to rate base and allowed returns. Enphase Energy: The FCF yield is 4.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 19.2x EV/EBITDA, versus a five-year median of 24.8x, the market is capitalising the current cash flow and a path to rate base and allowed returns. Enphase Energy: The FCF yield is 4.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Enphase Energy is 3 companies in Solar. Enphase Energy: Median peer revenue growth was -0.7%, operating margin 19.0% and return on invested capital 16.4%. Enphase Energy grew -19.9% and earned 4.2%, a -14.8% margin gap to that peer median.",
-      "Microinverter installed base. For Enphase Energy, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 13.3x trailing earnings and 9.4x EV/EBITDA; Enphase Energy trades at 31.9x and 19.2x. The competitive test is whether rate base and allowed returns can keep the 4.2% operating margin against that peer set."
+      "Microinverter installed base. For Enphase Energy, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 13.4x trailing earnings and 9.5x EV/EBITDA; Enphase Energy trades at 31.9x and 19.2x. The competitive test is whether rate base and allowed returns can keep the 4.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const ENPH: StockStory = {
     },
     {
       "title": "11.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $135.4M on $1.2B of revenue, a 11.2% margin. At 19.2x EV/EBITDA versus a five-year median of 25.2x, the market is paying for the current cash profile and capital programme and financing.",
+      "thesis": "Free cash flow was $135.4M on $1.2B of revenue, a 11.2% margin. At 19.2x EV/EBITDA versus a five-year median of 24.8x, the market is paying for the current cash profile and capital programme and financing.",
       "evidence": [
         "ENPH free cash flow: $135.4M.",
         "ENPH net debt / EBITDA: -2.7x.",
-        "Five-year P/E median: 36.4x."
+        "Five-year P/E median: 36.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -23.4% over the past year and -35.1% year to date, ending at $21.89. That is 5.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -93.1%.",
+      "The shares returned -28.9% over the past year and -35.2% year to date, ending at $21.88. That is 5.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -93.8%.",
       "The price is -42.1% below its 50-day average and -81.1% below its 200-day average. For Enphase Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ENPH 1Y -23.4%; YTD -35.1%; five-year cumulative -90.8%."
+        "detail": "ENPH 1Y -28.9%; YTD -35.2%; five-year cumulative -89.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $37.80; 200-day average $115.97."
+        "detail": "50-day average $37.80; 200-day average $115.69."
       },
       {
         "title": "Risk",
-        "detail": "ENPH maximum drawdown -93.1%; 52-week range $19.08 to $73.74; the dates differ by ticker."
+        "detail": "ENPH maximum drawdown -93.8%; 52-week range $19.08 to $73.74; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const ENPH: StockStory = {
     "paragraphs": [
       "Enphase sells solar microinverters and storage, so residential solar demand, channel inventory and competition drive revenue. Revenue was $1.2B, -19.9% year over year, at a 4.2% operating margin and $135.4M of free cash flow. The latest quarter (Q3 FY26) fell 28.5%.",
       "Enphase Energy reports a single consolidated revenue line. The US is 80.7% of revenue. The operating margin is 4.2% against a 19.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $21.89, the equity is worth $2.9B. 31.9x trailing earnings and 19.2x EV/EBITDA compare with peer medians of 13.3x and 9.4x. The 19.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $21.88, the equity is worth $2.9B. 31.9x trailing earnings and 19.2x EV/EBITDA compare with peer medians of 13.4x and 9.5x. The 19.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ENPH: StockStory = {
     "paragraphs": [
       "Revenue compounded at 24.6% from the first to the latest fiscal year for Enphase Energy. The latest quarter (Q3 FY26) fell 28.5%. The current-year consensus looks for -24.5% revenue growth and $1.62 of EPS.",
       "Enphase Energy reports one consolidated revenue line. Storage and international.",
-      "The next evidence is the reported revenue run rate of $1.2B against the 24.6% historical CAGR and the -23.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $1.2B against the 24.6% historical CAGR and the -28.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,7 +207,7 @@ export const ENPH: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 31.9x trailing earnings and 19.2x EV/EBITDA, versus peer medians of 13.3x and 9.4x. The five-year P/E range is 12.2x to 169.9x, with a median of 36.4x. On EV/EBITDA the stock is 103.6% above the peer median.",
+      "The shares trade at 31.9x trailing earnings and 19.2x EV/EBITDA, versus peer medians of 13.4x and 9.5x. The five-year P/E range is 12.2x to 169.9x, with a median of 36.0x. On EV/EBITDA the stock is 100.9% above the peer median.",
       "On the current-year consensus EPS of $1.62, the shares trade at 13.5x, which is a third-party estimate rather than a company forecast. 19.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.7% and the earnings yield is 3.1%."
     ],
     "bullets": [
@@ -217,7 +217,7 @@ export const ENPH: StockStory = {
       },
       {
         "title": "History",
-        "detail": "P/E median 36.4x; EV/EBITDA median 25.2x."
+        "detail": "P/E median 36.0x; EV/EBITDA median 24.8x."
       },
       {
         "title": "Expectations",
@@ -227,9 +227,9 @@ export const ENPH: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "25 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $38.46, with a range of $16.00 to $212.00. That is the third-party view for Enphase Energy dated Dec 1, 2026, not a Stockmonk target.",
+      "25 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $38.46, with a range of $16.00 to $212.00. That is the third-party view for Enphase Energy dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $1.1B of revenue and $1.62 of EPS, implying -24.5% revenue growth. The next fiscal year is $1B and $1.32. EPS estimates are +1.4% over 30 days and -18.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 19.2x EV/EBITDA and 4.7% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 19.2x EV/EBITDA and 4.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const ENPH: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "25 analysts; consensus dated Dec 1, 2026."
+        "detail": "25 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

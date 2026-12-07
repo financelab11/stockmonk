@@ -10,15 +10,15 @@ export const ARM: StockStory = {
     "ARM growth: revenue +23.8% to $5.5B, with a 16.2% multi-year CAGR.",
     "ARM profitability: operating margin 16.7%, 8.1% ROIC and 10.3% ROE.",
     "ARM cash: $1.2B of free cash flow and $3.6B of net cash.",
-    "ARM valuation: P/E 195.8x and EV/EBITDA 149.1x against 28.0x for peers."
+    "ARM valuation: P/E 184.5x and EV/EBITDA 140.3x against 25.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000097/arm-20260331.htm",
   "irUrl": "https://www.arm.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,17 +29,17 @@ export const ARM: StockStory = {
     },
     {
       "question": "Can the 16.7% operating margin hold?",
-      "answer": "The operating margin is -25.1% below the 41.8% peer median. Return on invested capital was 8.1%, against a 17.5% peer median. For Arm Holdings, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+      "answer": "The operating margin is -26.6% below the 43.3% peer median. Return on invested capital was 8.1%, against a 18.0% peer median. For Arm Holdings, the margin test is utilisation, mix and pricing, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 149.1x EV/EBITDA, versus a five-year median of 293.1x, the market is capitalising the current cash flow and a path to design wins and content per system. Arm Holdings: The FCF yield is 0.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 140.3x EV/EBITDA, versus a five-year median of 284.4x, the market is capitalising the current cash flow and a path to design wins and content per system. Arm Holdings: The FCF yield is 0.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Arm Holdings is 6 companies in Semiconductors. Arm Holdings: Median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. Arm Holdings grew 23.8% and earned 16.7%, a -25.1% margin gap to that peer median.",
-      "CPU architecture embedded in smartphone and data-centre designs; royalties persist per chip. For Arm Holdings, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Arm Holdings trades at 195.8x and 149.1x. The competitive test is whether design wins and content per system can keep the 16.7% operating margin against that peer set."
+      "The comparison set for Arm Holdings is 6 companies in Semiconductors. Arm Holdings: Median peer revenue growth was 45.3%, operating margin 43.3% and return on invested capital 18.0%. Arm Holdings grew 23.8% and earned 16.7%, a -26.6% margin gap to that peer median.",
+      "CPU architecture embedded in smartphone and data-centre designs; royalties persist per chip. For Arm Holdings, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 33.8x trailing earnings and 25.4x EV/EBITDA; Arm Holdings trades at 184.5x and 140.3x. The competitive test is whether design wins and content per system can keep the 16.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const ARM: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "ARM earned 16.7% against a 41.8% median peer margin and 17.5% median peer ROIC."
+        "detail": "ARM earned 16.7% against a 43.3% median peer margin and 18.0% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,50 +69,50 @@ export const ARM: StockStory = {
     },
     {
       "title": "16.7% operating margin is the test",
-      "thesis": "The operating margin is 16.7% against a 41.8% peer median. Return on invested capital was 8.1% versus 17.5% for peers. CPU architecture embedded in smartphone and data-centre designs; royalties persist per chip.",
+      "thesis": "The operating margin is 16.7% against a 43.3% peer median. Return on invested capital was 8.1% versus 18.0% for peers. CPU architecture embedded in smartphone and data-centre designs; royalties persist per chip.",
       "evidence": [
         "ARM operating margin: 16.7%.",
         "ARM ROIC: 8.1%.",
-        "ARM peer median operating margin: 41.8%."
+        "ARM peer median operating margin: 43.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "22.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.2B on $5.5B of revenue, a 22.2% margin. At 149.1x EV/EBITDA versus a five-year median of 293.1x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "Free cash flow was $1.2B on $5.5B of revenue, a 22.2% margin. At 140.3x EV/EBITDA versus a five-year median of 284.4x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "ARM free cash flow: $1.2B.",
         "ARM net debt / EBITDA: -3.0x.",
-        "Five-year P/E median: 451.3x."
+        "Five-year P/E median: 438.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +26.9% over the past year and +49.3% year to date, ending at $171.32. That is 20.2% of the 52-week range. Arm Holdings: The largest peak-to-trough drawdown in the available year was -65.4%.",
-      "The price is -27.3% below its 50-day average and -17.3% below its 200-day average. For Arm Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +14.9% over the past year and +40.7% year to date, ending at $161.39. That is 17.4% of the 52-week range. Arm Holdings: The largest peak-to-trough drawdown in the available year was -63.7%.",
+      "The price is -30.5% below its 50-day average and -22.1% below its 200-day average. For Arm Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ARM 1Y +26.9%; YTD +49.3%; five-year cumulative +169.4%."
+        "detail": "ARM 1Y +14.9%; YTD +40.7%; five-year cumulative +153.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $235.59; 200-day average $207.27."
+        "detail": "50-day average $232.07; 200-day average $207.23."
       },
       {
         "title": "Risk",
-        "detail": "ARM maximum drawdown -65.4%; 52-week range $100.02 to $452.70; the dates differ by ticker."
+        "detail": "ARM maximum drawdown -63.7%; 52-week range $100.02 to $452.70; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "Arm licenses CPU IP into phones, data centers and edge devices, so royalty rates and chip content per device drive the long-run economics. Revenue was $5.5B, +23.8% year over year, at a 16.7% operating margin and $1.2B of free cash flow. The latest quarter (Q2 FY27) grew 27.1%.",
-      "Arm Holdings reports a single consolidated revenue line. The US is 35.8% of revenue. The operating margin is 16.7% against a 41.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $171.32, the equity is worth $183.3B. 195.8x trailing earnings and 149.1x EV/EBITDA compare with peer medians of 40.5x and 28.0x. The 149.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "Arm Holdings reports a single consolidated revenue line. The US is 35.8% of revenue. The operating margin is 16.7% against a 43.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $161.39, the equity is worth $172.7B. 184.5x trailing earnings and 140.3x EV/EBITDA compare with peer medians of 33.8x and 25.4x. The 140.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ARM: StockStory = {
     "paragraphs": [
       "Revenue compounded at 16.2% from the first to the latest fiscal year for Arm Holdings. The latest quarter (Q2 FY27) grew 27.1%. The current-year consensus looks for 24.3% revenue growth and $2.27 of EPS.",
       "Arm Holdings reports one consolidated revenue line. Data-centre and AI chip content growth.",
-      "The next evidence is the reported revenue run rate of $5.5B against the 16.2% historical CAGR and the +26.9% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $5.5B against the 16.2% historical CAGR and the +14.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const ARM: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 195.8x trailing earnings and 149.1x EV/EBITDA, versus peer medians of 40.5x and 28.0x. The five-year P/E range is 165.3x to 1967.9x, with a median of 451.3x. On EV/EBITDA the stock is 433.0% above the peer median.",
-      "On the current-year consensus EPS of $2.27, the shares trade at 75.5x, which is a third-party estimate rather than a company forecast. 149.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 0.7% and the earnings yield is 0.5%."
+      "The shares trade at 184.5x trailing earnings and 140.3x EV/EBITDA, versus peer medians of 33.8x and 25.4x. The five-year P/E range is 165.3x to 1967.9x, with a median of 438.3x. On EV/EBITDA the stock is 451.3% above the peer median.",
+      "On the current-year consensus EPS of $2.27, the shares trade at 71.2x, which is a third-party estimate rather than a company forecast. 140.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 0.7% and the earnings yield is 0.5%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ARM P/E 195.8x; EV/EBITDA 149.1x; EV/Sales 32.9x."
+        "detail": "ARM P/E 184.5x; EV/EBITDA 140.3x; EV/Sales 30.9x."
       },
       {
         "title": "History",
-        "detail": "P/E median 451.3x; EV/EBITDA median 293.1x."
+        "detail": "P/E median 438.3x; EV/EBITDA median 284.4x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 0.7%; forward P/E 75.5x."
+        "detail": "FCF yield 0.7%; forward P/E 71.2x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "41 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $267.42, with a range of $125.00 to $500.00. That is the third-party view for Arm Holdings dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $6.1B of revenue and $2.27 of EPS, implying 24.3% revenue growth. The next fiscal year is $8.4B and $3.09. EPS estimates are +1.7% over 30 days and +1.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 149.1x EV/EBITDA and 0.7% FCF yield are the independent checks on it."
+      "41 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $267.42, with a range of $125.00 to $500.00. That is the third-party view for Arm Holdings dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $6.1B of revenue and $2.27 of EPS, implying 24.3% revenue growth. The next fiscal year is $8.4B and $3.09. EPS estimates are +1.5% over 30 days and +1.7% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 140.3x EV/EBITDA and 0.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const ARM: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "ARM 30-day EPS revision +1.7%; 90-day +1.8%."
+        "detail": "ARM 30-day EPS revision +1.5%; 90-day +1.7%."
       },
       {
         "title": "Coverage",
-        "detail": "41 analysts; consensus dated Dec 1, 2026."
+        "detail": "41 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const ARM: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 195.8x trailing earnings and 149.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 184.5x trailing earnings and 140.3x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 0.7% FCF yield and the peer multiple spread for ARM."
       },
       {
@@ -297,13 +297,13 @@ export const ARM: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Arm Holdings combines 23.8% revenue growth, 16.7% operating margin and $1.2B of free cash flow. The evidence supports a profitable business at a 149.1x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
+      "Arm Holdings combines 23.8% revenue growth, 16.7% operating margin and $1.2B of free cash flow. The evidence supports a profitable business at a 140.3x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
       "The catalyst to watch is Data-centre and AI chip content growth. For Arm Holdings, the view would improve if the inventory, receivables and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "ARM: does 23.8% growth persist after the latest quarter?",
       "What happens to the 16.7% margin if materials, fabrication and design spending rises?",
-      "ARM: what does the 149.1x EV/EBITDA multiple require from free cash flow?"
+      "ARM: what does the 140.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -161,11 +161,11 @@ export const INTC: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Intel is 6 companies in Semiconductors. For Intel, median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 21.5%. Intel grew 12.1% and earned 2.9%, a -38.9% margin gap to that peer median.",
-      "Intel's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Intel, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 29.8x trailing earnings and 25.8x EV/EBITDA; Intel trades at not available and 23.1x. For Intel, the competitive test is whether design wins and content per system can keep the 2.9% operating margin against that peer set."
+      "The comparison set for Intel is 6 companies in Semiconductors. For Intel, median peer revenue growth was 45.3%, operating margin 43.3% and return on invested capital 21.5%. Intel grew 12.1% and earned 2.9%, a -40.4% margin gap to that peer median.",
+      "Intel's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Intel, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 25.6x trailing earnings and 22.9x EV/EBITDA; Intel trades at not available and 22.8x. For Intel, the competitive test is whether design wins and content per system can keep the 2.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -174,7 +174,7 @@ export const INTC: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "INTC earned 2.9% against a 41.8% median peer margin and 21.5% median peer ROIC."
+        "detail": "INTC earned 2.9% against a 43.3% median peer margin and 21.5% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -195,17 +195,17 @@ export const INTC: StockStory = {
     },
     {
       "title": "2.9% operating margin is the test",
-      "thesis": "The operating margin is 2.9% against a 41.8% peer median. Return on invested capital was 0.8% versus 21.5% for peers. For Intel, the margin test is utilisation, mix and pricing.",
+      "thesis": "The operating margin is 2.9% against a 43.3% peer median. Return on invested capital was 0.8% versus 21.5% for peers. For Intel, the margin test is utilisation, mix and pricing.",
       "evidence": [
         "INTC operating margin: 2.9%.",
         "INTC ROIC: 0.8%.",
-        "INTC peer median operating margin: 41.8%."
+        "INTC peer median operating margin: 43.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "6.3% free-cash-flow margin funds the debate",
-      "thesis": "For Intel, free cash flow was $3.8B on $59.9B of revenue, a 6.3% margin. At 23.1x EV/EBITDA versus a five-year median of 24.1x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "For Intel, free cash flow was $3.8B on $59.9B of revenue, a 6.3% margin. At 22.8x EV/EBITDA versus a five-year median of 24.4x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "INTC free cash flow: $3.8B.",
         "INTC net debt / EBITDA: -0.3x.",
@@ -216,21 +216,21 @@ export const INTC: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +48.0% over the past year and +50.3% year to date, ending at $59.20. That is 22.6% of the 52-week range. Intel pays for its factories whether or not it fills them: The largest peak-to-trough drawdown in the available year was -71.8%.",
-      "The price is 2.9% above its 50-day average and 31.4% above its 200-day average. For Intel, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +44.5% over the past year and +48.6% year to date, ending at $58.51. That is 21.9% of the 52-week range. Intel pays for its factories whether or not it fills them: The largest peak-to-trough drawdown in the available year was -72.0%.",
+      "The price is -0.4% below its 50-day average and 28.9% above its 200-day average. For Intel, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "INTC 1Y +48.0%; YTD +50.3%; five-year cumulative +31.3%."
+        "detail": "INTC 1Y +44.5%; YTD +48.6%; five-year cumulative +23.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $57.53; 200-day average $45.06."
+        "detail": "50-day average $58.73; 200-day average $45.39."
       },
       {
         "title": "Risk",
-        "detail": "INTC maximum drawdown -71.8%; 52-week range $34.95 to $142.35; the dates differ by ticker."
+        "detail": "INTC maximum drawdown -72.0%; 52-week range $34.95 to $142.35; the dates differ by ticker."
       }
     ]
   },
@@ -241,16 +241,16 @@ export const INTC: StockStory = {
     },
     {
       "question": "Can the 2.9% operating margin hold?",
-      "answer": "The operating margin is -38.9% below the 41.8% peer median. Return on invested capital was 0.8%, against a 21.5% peer median. For Intel, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+      "answer": "The operating margin is -40.4% below the 43.3% peer median. Return on invested capital was 0.8%, against a 21.5% peer median. For Intel, the margin test is utilisation, mix and pricing, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 23.1x EV/EBITDA, versus a five-year median of 24.1x, the market is capitalising the current cash flow and a path to design wins and content per system. For Intel, the FCF yield is 1.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 22.8x EV/EBITDA, versus a five-year median of 24.4x, the market is capitalising the current cash flow and a path to design wins and content per system. For Intel, the FCF yield is 1.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

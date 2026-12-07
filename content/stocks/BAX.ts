@@ -10,15 +10,15 @@ export const BAX: StockStory = {
     "BAX growth: revenue +5.3% to $11.6B, with a 0.2% multi-year CAGR.",
     "BAX profitability: operating margin -1.9%, -2.4% ROIC and -11.1% ROE.",
     "BAX cash: $558M of free cash flow and $1.1B of net cash.",
-    "BAX valuation: P/E not meaningful and EV/EBITDA 17.2x against 28.1x for peers."
+    "BAX valuation: P/E not meaningful and EV/EBITDA 17.2x against 27.7x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/10456/000162828026007733/bax-20251231.htm",
   "irUrl": "https://www.baxter.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const BAX: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.2x EV/EBITDA, versus a five-year median of 13.3x, the market is capitalising the current cash flow and a path to patients, price and patent life. Baxter International: The FCF yield is 4.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.2x EV/EBITDA, versus a five-year median of 13.4x, the market is capitalising the current cash flow and a path to patients, price and patent life. Baxter International: The FCF yield is 4.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Baxter International is 2 companies in Medical Instruments & Supplies. Median peer revenue growth was 12.4%, operating margin 20.0% and return on invested capital 10.7%. Baxter International grew 5.3% and earned -1.9%, a -21.9% margin gap to that peer median.",
-      "Hospital relationships and a broad medical-products portfolio. For Baxter International, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 50.8x trailing earnings and 28.1x EV/EBITDA; Baxter International trades at not available and 17.2x. The competitive test is whether patients, price and patent life can keep the -1.9% operating margin against that peer set."
+      "Hospital relationships and a broad medical-products portfolio. For Baxter International, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 50.5x trailing earnings and 27.7x EV/EBITDA; Baxter International trades at not available and 17.2x. The competitive test is whether patients, price and patent life can keep the -1.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const BAX: StockStory = {
     },
     {
       "title": "4.8% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $558M on $11.6B of revenue, a 4.8% margin. At 17.2x EV/EBITDA versus a five-year median of 13.3x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $558M on $11.6B of revenue, a 4.8% margin. At 17.2x EV/EBITDA versus a five-year median of 13.4x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "BAX free cash flow: $558M.",
         "BAX net debt / EBITDA: -1.5x.",
@@ -90,21 +90,21 @@ export const BAX: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +39.9% over the past year and +36.9% year to date, ending at $26.65. That is 76.5% of the 52-week range. Baxter International: The largest peak-to-trough drawdown in the available year was -82.1%.",
-      "The price is 14.2% above its 50-day average and -47.1% below its 200-day average. For Baxter International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +44.0% over the past year and +36.5% year to date, ending at $26.57. That is 76.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -81.9%.",
+      "The price is 14.5% above its 50-day average and -47.2% below its 200-day average. For Baxter International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "BAX 1Y +39.9%; YTD +36.9%; five-year cumulative -60.8%."
+        "detail": "BAX 1Y +44.0%; YTD +36.5%; five-year cumulative -63.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $23.33; 200-day average $50.34."
+        "detail": "50-day average $23.20; 200-day average $50.29."
       },
       {
         "title": "Risk",
-        "detail": "BAX maximum drawdown -82.1%; 52-week range $15.73 to $30.00; the dates differ by ticker."
+        "detail": "BAX maximum drawdown -81.9%; 52-week range $15.73 to $30.00; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const BAX: StockStory = {
     "paragraphs": [
       "Baxter sells hospital equipment and supplies, a medtech business rebuilding margins after portfolio changes and operational setbacks. Revenue was $11.6B, +5.3% year over year, at a -1.9% operating margin and $558M of free cash flow. The latest quarter (Q3 FY26) grew 5.0%.",
       "Medical Products & Therapies at 47.1%, Healthcare Systems & Technologies at 27.3% and Pharmaceuticals at 22.2%. The US is 54.4% of revenue. The operating margin is -1.9% against a 20.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $26.65, the equity is worth $13.8B. Trailing earnings are not meaningful and 17.2x EV/EBITDA compare with peer medians of 50.8x and 28.1x. Baxter International: The 17.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $26.57, the equity is worth $13.7B. Trailing earnings are not meaningful and 17.2x EV/EBITDA compare with peer medians of 50.5x and 27.7x. Baxter International: The 17.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const BAX: StockStory = {
     "paragraphs": [
       "Revenue compounded at 0.2% from the first to the latest fiscal year for Baxter International. The latest quarter (Q3 FY26) grew 5.0%. The current-year consensus looks for 4.3% revenue growth and $2.11 of EPS.",
       "Medical Products & Therapies is 47.1% of revenue and the largest source of incremental growth. Portfolio simplification and margin programme.",
-      "The next evidence is the reported revenue run rate of $11.6B against the 0.2% historical CAGR and the +39.9% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $11.6B against the 0.2% historical CAGR and the +44.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,8 +207,8 @@ export const BAX: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and 17.2x EV/EBITDA, versus peer medians of 50.8x and 28.1x. The five-year P/E range is 4.2x to 18.8x, with a median of 10.0x. Baxter International: On EV/EBITDA the stock is 38.5% below the peer median.",
-      "On the current-year consensus EPS of $2.11, the shares trade at 12.7x, which is a third-party estimate rather than a company forecast. Baxter International: 17.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.0% and the earnings yield is not meaningful."
+      "The shares trade at no meaningful trailing P/E and 17.2x EV/EBITDA, versus peer medians of 50.5x and 27.7x. The five-year P/E range is 4.2x to 18.8x, with a median of 10.0x. Baxter International: On EV/EBITDA the stock is 38.0% below the peer median.",
+      "On the current-year consensus EPS of $2.11, the shares trade at 12.6x, which is a third-party estimate rather than a company forecast. Baxter International: 17.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.1% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
@@ -217,19 +217,19 @@ export const BAX: StockStory = {
       },
       {
         "title": "History",
-        "detail": "P/E median 10.0x; EV/EBITDA median 13.3x."
+        "detail": "P/E median 10.0x; EV/EBITDA median 13.4x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.0%; forward P/E 12.7x."
+        "detail": "FCF yield 4.1%; forward P/E 12.6x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $27.25, with a range of $23.00 to $40.00. That is the third-party view for Baxter International dated Dec 1, 2026, not a Stockmonk target.",
+      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $27.25, with a range of $23.00 to $40.00. That is the third-party view for Baxter International dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $11.7B of revenue and $2.11 of EPS, implying 4.3% revenue growth. The next fiscal year is $12B and $2.05. EPS estimates are +2.9% over 30 days and +2.8% over 90 days.",
-      "Baxter International: The consensus is a third-party input dated Dec 1, 2026; the reported 17.2x EV/EBITDA and 4.0% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 17.2x EV/EBITDA and 4.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const BAX: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "12 analysts; consensus dated Dec 1, 2026."
+        "detail": "12 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -259,7 +259,7 @@ export const BAX: StockStory = {
         "title": "Multiple compression",
         "severity": "Medium",
         "detail": "The not available trailing earnings and 17.2x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.0% FCF yield and the peer multiple spread for BAX."
+        "watch": "Forward estimates, the 4.1% FCF yield and the peer multiple spread for BAX."
       },
       {
         "title": "Margin and cost pressure",

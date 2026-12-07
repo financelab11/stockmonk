@@ -1,7 +1,7 @@
 {
   "ticker": "DHR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/DHR/analysis",
   "targetMean": 259.85715,
   "targetHigh": 310,
@@ -19,7 +19,7 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 7493695140,
+      "revenueAvg": 7493700400,
       "revenueGrowth": 0.0959,
       "epsAvg": 2.47646,
       "epsGrowth": 0.1105,
@@ -28,11 +28,11 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 6633524120,
-      "revenueGrowth": 0.114700004,
-      "epsAvg": 2.2404,
-      "epsGrowth": 0.0876,
-      "analystCount": 13
+      "revenueAvg": 6631154120,
+      "revenueGrowth": 0.114300005,
+      "epsAvg": 2.2396,
+      "epsGrowth": 0.0872,
+      "analystCount": 12
     },
     {
       "period": "Current fiscal year",
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 28272906470,
-      "revenueGrowth": 0.0765,
-      "epsAvg": 9.31871,
-      "epsGrowth": 0.0846,
+      "revenueAvg": 28269711020,
+      "revenueGrowth": 0.0764,
+      "epsAvg": 9.31746,
+      "epsGrowth": 0.0845,
       "analystCount": 24
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 7493695140,
+    "revenueAvg": 7493700400,
     "revenueGrowth": 0.0959,
     "epsAvg": 2.47646,
     "epsGrowth": 0.1105,
     "analystCount": 20
   },
   "revisions": {
-    "eps7d": 0.000048886607513898284,
-    "eps30d": 0.0009180029939945822,
-    "eps60d": 0.009952909700883916,
-    "eps90d": 0.009696540928545883,
+    "eps7d": 0,
+    "eps30d": 0.000048886607513898284,
+    "eps60d": 0.01001702223706058,
+    "eps90d": 0.00967755582662888,
     "revenue30d": null
   }
 }

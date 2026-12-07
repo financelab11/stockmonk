@@ -2,6 +2,7 @@
   "ticker": "MRNA",
   "cik": "0001682852",
   "entityName": "Moderna, Inc.",
+  "sharesOutstanding": 404620975,
   "quarterly": [
     {
       "period": "Q4",

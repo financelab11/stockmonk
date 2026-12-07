@@ -15,10 +15,10 @@ export const HOUS: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1398987/000139898725000020/hous-20241231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001398987",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -204,7 +204,7 @@ export const HOUS: StockStory = {
   "valuation": {
     "paragraphs": [
       "The shares trade at no meaningful trailing P/E and 80.2x EV/EBITDA. For Anywhere Real Estate, there is not enough multiple history for a five-year range. ",
-      "For Anywhere Real Estate, no positive current-year EPS estimate is available for a forward multiple. 80.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Anywhere Real Estate: The FCF yield is -2.0% and the earnings yield is not meaningful."
+      "For Anywhere Real Estate, no positive current-year EPS estimate is available for a forward multiple. 80.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -2.0% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {

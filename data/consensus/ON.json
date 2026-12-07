@@ -1,18 +1,18 @@
 {
   "ticker": "ON",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ON/analysis",
-  "targetMean": 95.36,
+  "targetMean": 94.76,
   "targetHigh": 125,
-  "targetLow": 75,
+  "targetLow": 70,
   "recommendationKey": "buy",
   "analystCount": 25,
   "distribution": {
     "strongBuy": 2,
     "buy": 13,
-    "hold": 14,
-    "sell": 0,
+    "hold": 13,
+    "sell": 1,
     "strongSell": 0
   },
   "estimates": [
@@ -28,10 +28,10 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 1787711090,
-      "revenueGrowth": 0.18129998,
-      "epsAvg": 1.03398,
-      "epsGrowth": 0.6156,
+      "revenueAvg": 1788140840,
+      "revenueGrowth": 0.1816,
+      "epsAvg": 1.03437,
+      "epsGrowth": 0.6162,
       "analystCount": 26
     },
     {
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 7587507670,
-      "revenueGrowth": 0.14829999,
-      "epsAvg": 4.72989,
-      "epsGrowth": 0.4373,
+      "revenueAvg": 7586413200,
+      "revenueGrowth": 0.14819999,
+      "epsAvg": 4.72679,
+      "epsGrowth": 0.4364,
       "analystCount": 29
     }
   ],
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.025768745227000123,
-    "eps60d": 0.027713236396342378,
+    "eps30d": 0.0026751654458812,
+    "eps60d": 0.02781595122682523,
     "eps90d": 0.027584871724413595,
     "revenue30d": null
   }

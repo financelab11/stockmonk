@@ -1,16 +1,16 @@
 {
   "ticker": "ROAD",
-  "asOf": "2025-09-30",
+  "asOf": "2026-09-30",
   "source": {
-    "name": "Construction Partners, Inc. Form 10-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/1718227/000162828025053871/road-20250930.htm",
-    "date": "2025-11-25"
+    "name": "CONSTRUCTION PARTNERS, INC. Form 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1718227/000162828026075744/road-20260930.htm",
+    "date": "2026-11-24"
   },
   "segmentLabel": "Reportable segment",
   "segments": [
     {
       "name": "Corporate / other",
-      "revenue": 2812356000,
+      "revenue": 3674112000,
       "share": 1
     }
   ],

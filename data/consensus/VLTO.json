@@ -1,10 +1,10 @@
 {
   "ticker": "VLTO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/VLTO/analysis",
-  "targetMean": 124.8125,
-  "targetHigh": 136,
+  "targetMean": 125.125,
+  "targetHigh": 140,
   "targetLow": 100,
   "recommendationKey": "buy",
   "analystCount": 16,
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 5941964360,
+      "revenueAvg": 5942000080,
       "revenueGrowth": 0.0798,
       "epsAvg": 4.50971,
       "epsGrowth": 0.15630001,
@@ -46,7 +46,7 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 6301114610,
+      "revenueAvg": 6301127110,
       "revenueGrowth": 0.060399998,
       "epsAvg": 4.86376,
       "epsGrowth": 0.0785,
@@ -96,9 +96,9 @@
     "analystCount": 13
   },
   "revisions": {
-    "eps7d": 0.00017964470269915545,
-    "eps30d": 0.02424970587834485,
-    "eps60d": 0.024521953668637853,
+    "eps7d": 0,
+    "eps30d": 0.00017964470269915545,
+    "eps60d": 0.024240400819445007,
     "eps90d": 0.024521953668637853,
     "revenue30d": null
   }

@@ -10,15 +10,15 @@ export const SG: StockStory = {
     "SG growth: revenue +0.0% to $685.4M, with a 25.2% multi-year CAGR.",
     "SG profitability: operating margin -20.7%, -29.7% ROIC and 4.3% ROE.",
     "SG cash: -$101.2M of free cash flow and $119.8M of net cash.",
-    "SG valuation: P/E 70.6x and EV/EBITDA not meaningful against 19.3x for peers."
+    "SG valuation: P/E 77.8x and EV/EBITDA not meaningful against 19.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1477815/000162828026012520/sg-20251228.htm",
   "irUrl": "https://www.sweetgreen.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const SG: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Sweetgreen is 6 companies in Restaurants. Median peer revenue growth was 7.4%, operating margin 16.9% and return on invested capital 26.1%. Sweetgreen grew 0.0% and earned -20.7%, a -37.6% margin gap to that peer median.",
-      "Fast-casual brand and digital ordering. For Sweetgreen, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 35.9x trailing earnings and 19.3x EV/EBITDA; Sweetgreen trades at 70.6x and not available. The competitive test is whether traffic, basket and price can keep the -20.7% operating margin against that peer set."
+      "Fast-casual brand and digital ordering. For Sweetgreen, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 36.1x trailing earnings and 19.8x EV/EBITDA; Sweetgreen trades at 77.8x and not available. The competitive test is whether traffic, basket and price can keep the -20.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -83,28 +83,28 @@ export const SG: StockStory = {
       "evidence": [
         "SG free cash flow: -$101.2M.",
         "SG net debt / EBITDA: not available.",
-        "Five-year P/E median: 39.6x."
+        "Five-year P/E median: 44.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +95.6% over the past year and +81.0% year to date, ending at $12.54. That is 85.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -88.7%.",
-      "The price is 46.7% above its 50-day average and 33.6% above its 200-day average. For Sweetgreen, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +100.3% over the past year and +99.4% year to date, ending at $13.82. That is 93.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -89.1%.",
+      "The price is 56.9% above its 50-day average and 48.0% above its 200-day average. For Sweetgreen, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "SG 1Y +95.6%; YTD +81.0%; five-year cumulative -61.6%."
+        "detail": "SG 1Y +100.3%; YTD +99.4%; five-year cumulative -49.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $8.55; 200-day average $9.39."
+        "detail": "50-day average $8.81; 200-day average $9.34."
       },
       {
         "title": "Risk",
-        "detail": "SG maximum drawdown -88.7%; 52-week range $4.49 to $13.89; the dates differ by ticker."
+        "detail": "SG maximum drawdown -89.1%; 52-week range $4.49 to $14.49; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const SG: StockStory = {
     "paragraphs": [
       "Sweetgreen is a fast-casual restaurant chain, so same-store sales, new-unit payback and food/labor costs determine the path to profit. Revenue was $685.4M, +0.0% year over year, at a -20.7% operating margin and $101.2M of cash burn. The latest quarter (Q3 FY26) grew 2.1%.",
       "Sweetgreen reports a single consolidated revenue line. The operating margin is -20.7% against a 16.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $12.54, the equity is worth $1.3B. 70.6x trailing earnings compare with peer medians of 35.9x and 19.3x. For Sweetgreen, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $13.82, the equity is worth $1.5B. 77.8x trailing earnings compare with peer medians of 36.1x and 19.8x. For Sweetgreen, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const SG: StockStory = {
     "paragraphs": [
       "Revenue compounded at 25.2% from the first to the latest fiscal year for Sweetgreen. The latest quarter (Q3 FY26) grew 2.1%. The current-year consensus looks for 3.0% revenue growth and -$0.08 of EPS.",
       "Sweetgreen reports one consolidated revenue line. Same-store sales and new units.",
-      "The next evidence is the reported revenue run rate of $685.4M against the 25.2% historical CAGR and the +95.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $685.4M against the 25.2% historical CAGR and the +100.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const SG: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $220.6M in FY2020 to $679.5M in FY2025. The operating margin expanded from -64.2% to -20.5%. The latest quarter (Q3 FY26) grew 2.1% and earned -18.1%.",
-      "Net margin was 2.8%, and diluted EPS was $0.15, -115.5% year over year. Sweetgreen: Stock-based compensation was 5.4% of revenue, part of the gap between operating and free cash flow. SG cash conversion was -50.1%, so the accounting net margin is not the only test.",
+      "Net margin was 2.8%, and diluted EPS was $0.15, -115.5% year over year. Sweetgreen: Stock-based compensation was 5.4% of revenue, part of the gap between operating and free cash flow. SG cash conversion was -45.5%, so the accounting net margin is not the only test.",
       "The reported revenue base is $685.4M and the latest quarter grew 2.1%; the operating margin of -20.7% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const SG: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 70.6x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 35.9x and 19.3x. The five-year P/E range is 26.0x to 46.6x, with a median of 39.6x. ",
-      "For Sweetgreen, no positive current-year EPS estimate is available for a forward multiple. For Sweetgreen, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -7.5% and the earnings yield is 1.4%."
+      "The shares trade at 77.8x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 36.1x and 19.8x. The five-year P/E range is 26.0x to 75.3x, with a median of 44.4x. ",
+      "For Sweetgreen, no positive current-year EPS estimate is available for a forward multiple. For Sweetgreen, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -6.8% and the earnings yield is 1.3%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "SG P/E 70.6x; EV/EBITDA not meaningful; EV/Sales 1.8x."
+        "detail": "SG P/E 77.8x; EV/EBITDA not meaningful; EV/Sales 2.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 39.6x; EV/EBITDA median not available."
+        "detail": "P/E median 44.4x; EV/EBITDA median not available."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield -7.5%; forward P/E not available."
+        "detail": "FCF yield -6.8%; forward P/E not available."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $12.30, with a range of $8.10 to $15.00. That is the third-party view for Sweetgreen dated Dec 1, 2026, not a Stockmonk target.",
+      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $12.30, with a range of $8.10 to $15.00. That is the third-party view for Sweetgreen dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $699.9M of revenue and -$0.08 of EPS, implying 3.0% revenue growth. The next fiscal year is $751.3M and -$0.51. EPS estimates are -57.5% over 30 days and -69.9% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and -7.5% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and -6.8% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const SG: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "12 analysts; consensus dated Dec 1, 2026."
+        "detail": "12 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const SG: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 70.6x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the -7.5% FCF yield and the peer multiple spread for SG."
+        "detail": "The 77.8x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the -6.8% FCF yield and the peer multiple spread for SG."
       },
       {
         "title": "Margin and cost pressure",

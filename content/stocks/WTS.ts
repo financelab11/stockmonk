@@ -159,11 +159,11 @@ export const WTS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Watts Water Technologies is 6 companies in Specialty Industrial Machinery. For Watts Water Technologies, median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 6.3%. Watts Water Technologies grew 18.7% and earned 21.2%, a 15.4% margin gap to that peer median.",
-      "Watts Water Technologies's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Watts Water Technologies, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.5x trailing earnings and 36.1x EV/EBITDA; Watts Water Technologies trades at 22.0x and 14.5x. For Watts Water Technologies, the competitive test is whether backlog, price and utilisation can keep the 21.2% operating margin against that peer set."
+      "The comparison set for Watts Water Technologies is 6 companies in Specialty Industrial Machinery. For Watts Water Technologies, median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 11.1%. Watts Water Technologies grew 18.7% and earned 21.2%, a 15.4% margin gap to that peer median.",
+      "Watts Water Technologies's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Watts Water Technologies, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.2x trailing earnings and 38.4x EV/EBITDA; Watts Water Technologies trades at 27.9x and 18.5x. For Watts Water Technologies, the competitive test is whether backlog, price and utilisation can keep the 21.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -172,7 +172,7 @@ export const WTS: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "WTS earned 21.2% against a 5.8% median peer margin and 6.3% median peer ROIC."
+        "detail": "WTS earned 21.2% against a 5.8% median peer margin and 11.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -183,7 +183,7 @@ export const WTS: StockStory = {
   "pillars": [
     {
       "title": "Americas is the growth engine",
-      "thesis": "Revenue compounded at 6.5% from the first to the latest fiscal year, with Americas at 76.1% of revenue. The current-year consensus expects 18.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 6.5% from the first to the latest fiscal year, with Americas at 76.1% of revenue. Watts earns 50-cent gross margins on valves nobody sees: The current-year consensus expects 18.0% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "WTS revenue CAGR: 6.5%.",
         "WTS latest quarter growth: +19.0%.",
@@ -193,7 +193,7 @@ export const WTS: StockStory = {
     },
     {
       "title": "21.2% operating margin is the test",
-      "thesis": "The operating margin is 21.2% against a 5.8% peer median. Return on invested capital was 18.5% versus 6.3% for peers. For Watts Water Technologies, the margin test is price-cost spread and factory utilisation.",
+      "thesis": "The operating margin is 21.2% against a 5.8% peer median. Return on invested capital was 18.5% versus 11.1% for peers. For Watts Water Technologies, the margin test is price-cost spread and factory utilisation.",
       "evidence": [
         "WTS operating margin: 21.2%.",
         "WTS ROIC: 18.5%.",
@@ -203,32 +203,32 @@ export const WTS: StockStory = {
     },
     {
       "title": "13.3% free-cash-flow margin funds the debate",
-      "thesis": "For Watts Water Technologies, free cash flow was $370.4M on $2.8B of revenue, a 13.3% margin. At 14.5x EV/EBITDA versus a five-year median of 15.9x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For Watts Water Technologies, free cash flow was $370.4M on $2.8B of revenue, a 13.3% margin. At 18.5x EV/EBITDA versus a five-year median of 19.1x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "WTS free cash flow: $370.4M.",
         "WTS net debt / EBITDA: -0.5x.",
-        "Five-year P/E median: 24.3x."
+        "Five-year P/E median: 29.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +32.0% over the past year and +29.3% year to date, ending at $358.20. That is 71.6% of the 52-week range. Watts earns 50-cent gross margins on valves nobody sees: The largest peak-to-trough drawdown in the available year was -44.0%.",
-      "The price is 20.1% above its 50-day average and 85.2% above its 200-day average. For Watts Water Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +37.3% over the past year and +35.0% year to date, ending at $373.55. That is 83.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -41.9%.",
+      "The price is 23.9% above its 50-day average and 92.0% above its 200-day average. For Watts Water Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "WTS 1Y +32.0%; YTD +29.3%; five-year cumulative +100.3%."
+        "detail": "WTS 1Y +37.3%; YTD +35.0%; five-year cumulative +98.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $298.32; 200-day average $193.44."
+        "detail": "50-day average $301.58; 200-day average $194.51."
       },
       {
         "title": "Risk",
-        "detail": "WTS maximum drawdown -44.0%; 52-week range $266.50 to $394.54; the dates differ by ticker."
+        "detail": "WTS maximum drawdown -41.9%; 52-week range $266.50 to $394.54; the dates differ by ticker."
       }
     ]
   },
@@ -239,16 +239,16 @@ export const WTS: StockStory = {
     },
     {
       "question": "Can the 21.2% operating margin hold?",
-      "answer": "The operating margin is 15.4% above the 5.8% peer median. Return on invested capital was 18.5%, against a 6.3% peer median. For Watts Water Technologies, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is 15.4% above the 5.8% peer median. Return on invested capital was 18.5%, against a 11.1% peer median. For Watts Water Technologies, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.5x EV/EBITDA, versus a five-year median of 15.9x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Watts Water Technologies, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.5x EV/EBITDA, versus a five-year median of 19.1x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Watts Water Technologies, the FCF yield is 3.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

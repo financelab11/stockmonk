@@ -1,9 +1,9 @@
 {
   "ticker": "ICE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ICE/analysis",
-  "targetMean": 193.53333,
+  "targetMean": 194.2,
   "targetHigh": 245,
   "targetLow": 167,
   "recommendationKey": "buy",
@@ -19,10 +19,10 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 2733284820,
-      "revenueGrowth": 0.0916,
-      "epsAvg": 1.94437,
-      "epsGrowth": 0.1371,
+      "revenueAvg": 2733152750,
+      "revenueGrowth": 0.0915,
+      "epsAvg": 1.94423,
+      "epsGrowth": 0.137,
       "analystCount": 10
     },
     {
@@ -37,18 +37,18 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 11133989960,
+      "revenueAvg": 11133884310,
       "revenueGrowth": 0.12109999,
-      "epsAvg": 8.19817,
+      "epsAvg": 8.19806,
       "epsGrowth": 0.17959999,
       "analystCount": 13
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 11737052490,
+      "revenueAvg": 11736869640,
       "revenueGrowth": 0.0542,
-      "epsAvg": 8.94344,
+      "epsAvg": 8.94324,
       "epsGrowth": 0.090900004,
       "analystCount": 13
     }
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 2733284820,
-    "revenueGrowth": 0.0916,
-    "epsAvg": 1.94437,
-    "epsGrowth": 0.1371,
+    "revenueAvg": 2733152750,
+    "revenueGrowth": 0.0915,
+    "epsAvg": 1.94423,
+    "epsGrowth": 0.137,
     "analystCount": 10
   },
   "revisions": {
-    "eps7d": 0.0002183890937217381,
-    "eps30d": 0.0028710533719891185,
-    "eps60d": 0.008603338484099776,
-    "eps90d": 0.006257372173718689,
+    "eps7d": -0.000013417628568213047,
+    "eps30d": 0.00048571651729067966,
+    "eps60d": 0.008667984807341877,
+    "eps90d": 0.006583632514942872,
     "revenue30d": null
   }
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "NUE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/NUE/analysis",
-  "targetMean": 304.5625,
+  "targetMean": 305.5,
   "targetHigh": 345,
   "targetLow": 226,
   "recommendationKey": "strong_buy",
@@ -19,10 +19,10 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 10560536440,
-      "revenueGrowth": 0.3738,
-      "epsAvg": 6.05525,
-      "epsGrowth": 2.5001,
+      "revenueAvg": 10594103490,
+      "revenueGrowth": 0.3782,
+      "epsAvg": 6.14985,
+      "epsGrowth": 2.5548,
       "analystCount": 7
     },
     {
@@ -30,26 +30,26 @@
       "endDate": "2027-03-31",
       "revenueAvg": 11212964720,
       "revenueGrowth": 0.1808,
-      "epsAvg": 7.7225,
-      "epsGrowth": 1.3909,
+      "epsAvg": 7.72,
+      "epsGrowth": 1.3901,
       "analystCount": 4
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 41736818280,
-      "revenueGrowth": 0.28440002,
-      "epsAvg": 19.96886,
-      "epsGrowth": 1.59,
+      "revenueAvg": 41764389580,
+      "revenueGrowth": 0.28530002,
+      "epsAvg": 20.04217,
+      "epsGrowth": 1.5995,
       "analystCount": 9
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 44547953330,
-      "revenueGrowth": 0.0674,
-      "epsAvg": 23.74556,
-      "epsGrowth": 0.1891,
+      "revenueAvg": 44895420440,
+      "revenueGrowth": 0.075,
+      "epsAvg": 24.19138,
+      "epsGrowth": 0.207,
       "analystCount": 12
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 10560536440,
-    "revenueGrowth": 0.3738,
-    "epsAvg": 6.05525,
-    "epsGrowth": 2.5001,
+    "revenueAvg": 10594103490,
+    "revenueGrowth": 0.3782,
+    "epsAvg": 6.14985,
+    "epsGrowth": 2.5548,
     "analystCount": 7
   },
   "revisions": {
-    "eps7d": 0.0005566759780035735,
-    "eps30d": 0.024654165890563684,
-    "eps60d": 0.038268919202780305,
-    "eps90d": 0.06634918227655318,
+    "eps7d": 0.003671216083441786,
+    "eps30d": 0.01118540579511973,
+    "eps60d": 0.04074674321523708,
+    "eps90d": 0.07026398054509198,
     "revenue30d": null
   }
 }

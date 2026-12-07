@@ -161,11 +161,11 @@ export const CMG: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Chipotle Mexican Grill is 6 companies in Restaurants. For Chipotle Mexican Grill, median peer revenue growth was 6.3%, operating margin 14.6% and return on invested capital 14.7%. Chipotle Mexican Grill grew 7.9% and earned 14.1%, a -0.5% margin gap to that peer median.",
-      "Chipotle Mexican Grill's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Chipotle Mexican Grill, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 43.8x trailing earnings and 17.4x EV/EBITDA; Chipotle Mexican Grill trades at 34.2x and 21.1x. For Chipotle Mexican Grill, the competitive test is whether traffic, basket and price can keep the 14.1% operating margin against that peer set."
+      "Chipotle Mexican Grill's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Chipotle Mexican Grill, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 42.2x trailing earnings and 17.7x EV/EBITDA; Chipotle Mexican Grill trades at 35.5x and 22.0x. For Chipotle Mexican Grill, the competitive test is whether traffic, basket and price can keep the 14.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,32 +205,32 @@ export const CMG: StockStory = {
     },
     {
       "title": "11.9% free-cash-flow margin funds the debate",
-      "thesis": "For Chipotle Mexican Grill, free cash flow was $1.5B on $12.7B of revenue, a 11.9% margin. At 21.1x EV/EBITDA versus a five-year median of 39.2x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For Chipotle Mexican Grill, free cash flow was $1.5B on $12.7B of revenue, a 11.9% margin. At 22.0x EV/EBITDA versus a five-year median of 38.2x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "CMG free cash flow: $1.5B.",
         "CMG net debt / EBITDA: -0.4x.",
-        "Five-year P/E median: 61.2x."
+        "Five-year P/E median: 59.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +8.7% over the past year and -0.7% year to date, ending at $37.22. That is 70.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -57.9%.",
-      "The price is -3.6% below its 50-day average and -1.5% below its 200-day average. For Chipotle Mexican Grill, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +13.2% over the past year and +3.1% year to date, ending at $38.65. That is 80.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -55.7%.",
+      "The price is 0.1% above its 50-day average and 2.1% above its 200-day average. For Chipotle Mexican Grill, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CMG 1Y +8.7%; YTD -0.7%; five-year cumulative +16.2%."
+        "detail": "CMG 1Y +13.2%; YTD +3.1%; five-year cumulative +19.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $38.63; 200-day average $37.79."
+        "detail": "50-day average $38.59; 200-day average $37.85."
       },
       {
         "title": "Risk",
-        "detail": "CMG maximum drawdown -57.9%; 52-week range $27.31 to $41.42; the dates differ by ticker."
+        "detail": "CMG maximum drawdown -55.7%; 52-week range $27.31 to $41.42; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const CMG: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 21.1x EV/EBITDA, versus a five-year median of 39.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Chipotle Mexican Grill, the FCF yield is 3.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 22.0x EV/EBITDA, versus a five-year median of 38.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Chipotle Mexican Grill, the FCF yield is 3.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

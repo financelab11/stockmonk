@@ -160,11 +160,11 @@ export const MLI: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Mueller Industries is 1 company in Metal Fabrication. For Mueller Industries, median peer revenue growth was 9.4%, operating margin 16.5% and return on invested capital 17.4%. Mueller Industries grew 20.8% and earned 21.5%, a 5.0% margin gap to that peer median.",
-      "Mueller Industries's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Mueller Industries, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 45.5x trailing earnings and 26.6x EV/EBITDA; Mueller Industries trades at 13.7x and 9.0x. For Mueller Industries, the competitive test is whether backlog, price and utilisation can keep the 21.5% operating margin against that peer set."
+      "Mueller Industries's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Mueller Industries, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 49.5x trailing earnings and 28.8x EV/EBITDA; Mueller Industries trades at 13.4x and 8.8x. For Mueller Industries, the competitive test is whether backlog, price and utilisation can keep the 21.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -204,7 +204,7 @@ export const MLI: StockStory = {
     },
     {
       "title": "13.8% free-cash-flow margin funds the debate",
-      "thesis": "For Mueller Industries, free cash flow was $689.6M on $5B of revenue, a 13.8% margin. At 9.0x EV/EBITDA versus a five-year median of 8.7x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For Mueller Industries, free cash flow was $689.6M on $5B of revenue, a 13.8% margin. At 8.8x EV/EBITDA versus a five-year median of 8.7x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "MLI free cash flow: $689.6M.",
         "MLI net debt / EBITDA: -1.3x.",
@@ -215,21 +215,21 @@ export const MLI: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -0.2% over the past year and -6.5% year to date, ending at $54.16. That is 20.5% of the 52-week range. Mueller Industries earns a manufacturing spread on a copper price it does not set: The largest peak-to-trough drawdown in the available year was -35.4%.",
-      "The price is -1.0% below its 50-day average and 97.1% above its 200-day average. For Mueller Industries, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -4.5% over the past year and -7.8% year to date, ending at $53.22. That is 16.0% of the 52-week range. Mueller Industries earns a manufacturing spread on a copper price it does not set: The largest peak-to-trough drawdown in the available year was -46.7%.",
+      "The price is -2.5% below its 50-day average and 93.1% above its 200-day average. For Mueller Industries, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MLI 1Y -0.2%; YTD -6.5%; five-year cumulative +322.0%."
+        "detail": "MLI 1Y -4.5%; YTD -7.8%; five-year cumulative +297.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $54.70; 200-day average $27.48."
+        "detail": "50-day average $54.57; 200-day average $27.56."
       },
       {
         "title": "Risk",
-        "detail": "MLI maximum drawdown -35.4%; 52-week range $49.80 to $71.12; the dates differ by ticker."
+        "detail": "MLI maximum drawdown -46.7%; 52-week range $49.80 to $71.12; the dates differ by ticker."
       }
     ]
   },
@@ -244,12 +244,12 @@ export const MLI: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 9.0x EV/EBITDA, versus a five-year median of 8.7x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Mueller Industries, the FCF yield is 5.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 8.8x EV/EBITDA, versus a five-year median of 8.7x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Mueller Industries, the FCF yield is 5.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

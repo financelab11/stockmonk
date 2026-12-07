@@ -10,15 +10,15 @@ export const ACM: StockStory = {
     "ACM growth: revenue -6.5% to $15.1B, with a 1.5% multi-year CAGR.",
     "ACM profitability: operating margin 4.1%, 10.4% ROIC and 12.8% ROE.",
     "ACM cash: $343.5M of free cash flow and $1.4B of net debt.",
-    "ACM valuation: P/E 36.4x and EV/EBITDA 14.4x against 11.4x for peers."
+    "ACM valuation: P/E 37.8x and EV/EBITDA 14.8x against 13.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/868857/000086885726000026/acm-20261002.htm",
   "irUrl": "https://aecom.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,26 +29,26 @@ export const ACM: StockStory = {
     },
     {
       "question": "Can the 4.1% operating margin hold?",
-      "answer": "The operating margin is -4.5% below the 8.6% peer median. Return on invested capital was 10.4%, against a 7.9% peer median. For Aecom, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is -4.1% below the 8.2% peer median. Return on invested capital was 10.4%, against a 7.5% peer median. For Aecom, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.4x EV/EBITDA, versus a five-year median of 15.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Aecom: The FCF yield is 3.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 14.8x EV/EBITDA, versus a five-year median of 15.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Aecom: The FCF yield is 3.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Aecom is 5 companies in Engineering & Construction. Median peer revenue growth was 41.9%, operating margin 8.6% and return on invested capital 7.9%. Aecom grew -6.5% and earned 4.1%, a -4.5% margin gap to that peer median.",
-      "The moat is technical expertise, long-standing agency relationships and a global delivery network that few competitors can match on large projects. For Aecom, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 24.7x trailing earnings and 11.4x EV/EBITDA; Aecom trades at 36.4x and 14.4x. The competitive test is whether backlog, price and utilisation can keep the 4.1% operating margin against that peer set."
+      "The comparison set for Aecom is 5 companies in Engineering & Construction. Median peer revenue growth was 44.7%, operating margin 8.2% and return on invested capital 7.5%. Aecom grew -6.5% and earned 4.1%, a -4.1% margin gap to that peer median.",
+      "The moat is technical expertise, long-standing agency relationships and a global delivery network that few competitors can match on large projects. For Aecom, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 25.4x trailing earnings and 13.0x EV/EBITDA; Aecom trades at 37.8x and 14.8x. The competitive test is whether backlog, price and utilisation can keep the 4.1% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "ACM grew -6.5% against a 41.9% median peer growth rate."
+        "detail": "ACM grew -6.5% against a 44.7% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "ACM earned 4.1% against a 8.6% median peer margin and 7.9% median peer ROIC."
+        "detail": "ACM earned 4.1% against a 8.2% median peer margin and 7.5% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,50 +69,50 @@ export const ACM: StockStory = {
     },
     {
       "title": "4.1% operating margin is the test",
-      "thesis": "The operating margin is 4.1% against a 8.6% peer median. Return on invested capital was 10.4% versus 7.9% for peers. The moat is technical expertise, long-standing agency relationships and a global delivery network that few competitors can match on large projects.",
+      "thesis": "The operating margin is 4.1% against a 8.2% peer median. Return on invested capital was 10.4% versus 7.5% for peers. The moat is technical expertise, long-standing agency relationships and a global delivery network that few competitors can match on large projects.",
       "evidence": [
         "ACM operating margin: 4.1%.",
         "ACM ROIC: 10.4%.",
-        "ACM peer median operating margin: 8.6%."
+        "ACM peer median operating margin: 8.2%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "2.3% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $343.5M on $15.1B of revenue, a 2.3% margin. At 14.4x EV/EBITDA versus a five-year median of 15.3x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $343.5M on $15.1B of revenue, a 2.3% margin. At 14.8x EV/EBITDA versus a five-year median of 15.3x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "ACM free cash flow: $343.5M.",
         "ACM net debt / EBITDA: 1.7x.",
-        "Five-year P/E median: 50.4x."
+        "Five-year P/E median: 49.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -16.8% over the past year and -12.4% year to date, ending at $83.07. That is 50.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -55.6%.",
-      "The price is -11.5% below its 50-day average and 3.2% above its 200-day average. For Aecom, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -16.7% over the past year and -9.2% year to date, ending at $86.14. That is 56.5% of the 52-week range. Aecom: The largest peak-to-trough drawdown in the available year was -56.3%.",
+      "The price is -8.4% below its 50-day average and 6.8% above its 200-day average. For Aecom, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ACM 1Y -16.8%; YTD -12.4%; five-year cumulative +29.4%."
+        "detail": "ACM 1Y -16.7%; YTD -9.2%; five-year cumulative +26.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $93.91; 200-day average $80.51."
+        "detail": "50-day average $94.02; 200-day average $80.68."
       },
       {
         "title": "Risk",
-        "detail": "ACM maximum drawdown -55.6%; 52-week range $56.39 to $109.00; the dates differ by ticker."
+        "detail": "ACM maximum drawdown -56.3%; 52-week range $56.39 to $109.00; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "AECOM is an infrastructure consultant whose revenue follows government and private construction budgets, with a backlog that is longer than a typical industrial order book. Revenue was $15.1B, -6.5% year over year, at a 4.1% operating margin and $343.5M of free cash flow. The latest quarter (Q4 FY26) fell 7.1%.",
-      "Americas at 76.0%, International at 24.0% and AECOM Capital at 0.0%. Americas is 76.0% of revenue. The operating margin is 4.1% against a 8.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $83.07, the equity is worth $10.7B. 36.4x trailing earnings and 14.4x EV/EBITDA compare with peer medians of 24.7x and 11.4x. The multiple assumes steady backlog growth and mid-single-digit margins; a budget slowdown would compress both."
+      "Americas at 76.0%, International at 24.0% and AECOM Capital at 0.0%. Americas is 76.0% of revenue. The operating margin is 4.1% against a 8.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $86.14, the equity is worth $11.1B. 37.8x trailing earnings and 14.8x EV/EBITDA compare with peer medians of 25.4x and 13.0x. The multiple assumes steady backlog growth and mid-single-digit margins; a budget slowdown would compress both."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ACM: StockStory = {
     "paragraphs": [
       "Revenue compounded at 1.5% from the first to the latest fiscal year for Aecom. The latest quarter (Q4 FY26) fell 7.1%. The current-year consensus looks for 9.4% revenue growth and $6.25 of EPS.",
       "Americas is 76.0% of revenue and the largest source of incremental growth. The next catalyst is backlog conversion in water, transportation and data-center work, plus margin improvement in the Americas.",
-      "The next evidence is the reported revenue run rate of $15.1B against the 1.5% historical CAGR and the -16.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $15.1B against the 1.5% historical CAGR and the -16.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const ACM: StockStory = {
   "cash": {
     "paragraphs": [
       "Aecom generated $343.5M, a 2.3% margin. Capital expenditure was $192.1M, or 1.3% of revenue. Operating cash flow covered 182.2% of net income, which is the first test of earnings quality.",
-      "Net debt is $1.4B, or 1.7x EBITDA. Interest cover was 3.2x. Aecom bought back 4.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $1.4B, or 1.7x EBITDA. Interest cover was 3.2x. Aecom bought back 4.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capex: the 2.3% FCF margin and $1.4B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const ACM: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 36.4x trailing earnings and 14.4x EV/EBITDA, versus peer medians of 24.7x and 11.4x. The five-year P/E range is 15.2x to 384.9x, with a median of 50.4x. On EV/EBITDA the stock is 26.4% above the peer median.",
-      "On the current-year consensus EPS of $6.25, the shares trade at 13.3x, which is a third-party estimate rather than a company forecast. The multiple assumes steady backlog growth and mid-single-digit margins; a budget slowdown would compress both. The FCF yield is 3.2% and the earnings yield is 2.7%."
+      "The shares trade at 37.8x trailing earnings and 14.8x EV/EBITDA, versus peer medians of 25.4x and 13.0x. The five-year P/E range is 15.2x to 384.9x, with a median of 49.3x. On EV/EBITDA the stock is 14.3% above the peer median.",
+      "On the current-year consensus EPS of $6.25, the shares trade at 13.8x, which is a third-party estimate rather than a company forecast. The multiple assumes steady backlog growth and mid-single-digit margins; a budget slowdown would compress both. The FCF yield is 3.1% and the earnings yield is 2.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ACM P/E 36.4x; EV/EBITDA 14.4x; EV/Sales 0.8x."
+        "detail": "ACM P/E 37.8x; EV/EBITDA 14.8x; EV/Sales 0.8x."
       },
       {
         "title": "History",
-        "detail": "P/E median 50.4x; EV/EBITDA median 15.3x."
+        "detail": "P/E median 49.3x; EV/EBITDA median 15.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.2%; forward P/E 13.3x."
+        "detail": "FCF yield 3.1%; forward P/E 13.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $96.79, with a range of $87.00 to $110.00. That is the third-party view for Aecom dated Dec 1, 2026, not a Stockmonk target.",
+      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $96.79, with a range of $87.00 to $110.00. That is the third-party view for Aecom dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $16.5B of revenue and $6.25 of EPS, implying 9.4% revenue growth. The next fiscal year is $17.3B and $7.08. EPS estimates are +0.1% over 30 days and -2.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 14.4x EV/EBITDA and 3.2% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 14.8x EV/EBITDA and 3.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const ACM: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "12 analysts; consensus dated Dec 1, 2026."
+        "detail": "12 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const ACM: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 36.4x trailing earnings and 14.4x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.2% FCF yield and the peer multiple spread for ACM."
+        "detail": "The 37.8x trailing earnings and 14.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.1% FCF yield and the peer multiple spread for ACM."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const ACM: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Aecom combines -6.5% revenue growth, 4.1% operating margin and $343.5M of free cash flow. The evidence supports a profitable business at a 14.4x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Aecom combines -6.5% revenue growth, 4.1% operating margin and $343.5M of free cash flow. The evidence supports a profitable business at a 14.8x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is backlog conversion in water, transportation and data-center work, plus margin improvement in the Americas. The multiple assumes steady backlog growth and mid-single-digit margins; a budget slowdown would compress both. For Aecom, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "ACM: does -6.5% growth persist after the latest quarter?",
       "What happens to the 4.1% margin if materials, labour and capacity rises?",
-      "ACM: what does the 14.4x EV/EBITDA multiple require from free cash flow?"
+      "ACM: what does the 14.8x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

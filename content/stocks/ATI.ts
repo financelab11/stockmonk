@@ -157,11 +157,11 @@ export const ATI: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for ATI is 1 company in Metal Fabrication. Median peer revenue growth was 20.8%, operating margin 21.5% and return on invested capital 23.0%. ATI grew 9.4% and earned 16.5%, a -5.0% margin gap to that peer median.",
-      "ATI's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For ATI, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 13.7x trailing earnings and 9.0x EV/EBITDA; ATI trades at 45.5x and 26.6x. The competitive test is whether backlog, price and utilisation can keep the 16.5% operating margin against that peer set."
+      "ATI's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For ATI, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 13.4x trailing earnings and 8.8x EV/EBITDA; ATI trades at 49.5x and 28.8x. The competitive test is whether backlog, price and utilisation can keep the 16.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -201,32 +201,32 @@ export const ATI: StockStory = {
     },
     {
       "title": "8.4% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $421.1M on $5B of revenue, a 8.4% margin. At 26.6x EV/EBITDA versus a five-year median of 17.6x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $421.1M on $5B of revenue, a 8.4% margin. At 28.8x EV/EBITDA versus a five-year median of 17.6x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "ATI free cash flow: $421.1M.",
         "ATI net debt / EBITDA: 1.4x.",
-        "Five-year P/E median: 34.8x."
+        "Five-year P/E median: 35.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +87.8% over the past year and +56.2% year to date, ending at $186.16. That is 60.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -80.4%.",
-      "The price is 40.3% above its 50-day average and 222.2% above its 200-day average. For ATI, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +101.5% over the past year and +69.7% year to date, ending at $202.29. That is 71.6% of the 52-week range. ATI is earning more from the same tonnes of metal: The largest peak-to-trough drawdown in the available year was -76.5%.",
+      "The price is 50.4% above its 50-day average and 247.4% above its 200-day average. For ATI, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ATI 1Y +87.8%; YTD +56.2%; five-year cumulative +1224.0%."
+        "detail": "ATI 1Y +101.5%; YTD +69.7%; five-year cumulative +1269.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $132.69; 200-day average $57.77."
+        "detail": "50-day average $134.53; 200-day average $58.23."
       },
       {
         "title": "Risk",
-        "detail": "ATI maximum drawdown -80.4%; 52-week range $97.14 to $243.57; the dates differ by ticker."
+        "detail": "ATI maximum drawdown -76.5%; 52-week range $98.10 to $243.57; the dates differ by ticker."
       }
     ]
   },
@@ -241,12 +241,12 @@ export const ATI: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 26.6x EV/EBITDA, versus a five-year median of 17.6x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. The FCF yield is 1.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 28.8x EV/EBITDA, versus a five-year median of 17.6x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. The FCF yield is 1.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

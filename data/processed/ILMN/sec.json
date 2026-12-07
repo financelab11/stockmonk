@@ -2,6 +2,7 @@
   "ticker": "ILMN",
   "cik": "0001110803",
   "entityName": "Illumina, Inc.",
+  "sharesOutstanding": 151200000,
   "quarterly": [
     {
       "period": "Q4",

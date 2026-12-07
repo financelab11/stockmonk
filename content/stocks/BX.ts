@@ -10,22 +10,22 @@ export const BX: StockStory = {
     "BX growth: revenue +22.1% to $16.1B, with a 11.3% multi-year CAGR.",
     "BX profitability: operating margin 50.7%, 30.7% ROIC and 40.2% ROE.",
     "BX cash: $5.8B of free cash flow and $10.5B of net debt.",
-    "BX valuation: P/E 25.7x and EV/EBITDA 14.0x against 15.1x for peers."
+    "BX valuation: P/E 25.7x and EV/EBITDA 14.0x against 14.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
   "irUrl": "https://www.blackstone.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Blackstone's growth engine durable?",
-      "answer": "Revenue compounded at 11.3% from the first to the latest fiscal year, and the latest quarter fell 0.8%. The current-year consensus looks for 13.1% revenue growth and $5.93 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Fundraising and carry realisations."
+      "answer": "Revenue compounded at 11.3% from the first to the latest fiscal year, and the latest quarter fell 0.8%. The current-year consensus looks for 13.1% revenue growth and $5.95 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Fundraising and carry realisations."
     },
     {
       "question": "Can the 50.7% operating margin hold?",
@@ -33,13 +33,13 @@ export const BX: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.0x EV/EBITDA, the market is capitalising the current cash flow and a path to assets under management and fee rate. Blackstone: The FCF yield is 6.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 14.0x EV/EBITDA, the market is capitalising the current cash flow and a path to assets under management and fee rate. The FCF yield is 6.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Blackstone is 6 companies in Asset Management. Median peer revenue growth was 10.5%, operating margin 23.1% and return on invested capital 13.1%. Blackstone grew 22.1% and earned 50.7%, a 27.6% margin gap to that peer median.",
-      "Scale in alternatives and a real-estate franchise. For Blackstone, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 26.0x trailing earnings and 15.1x EV/EBITDA; Blackstone trades at 25.7x and 14.0x. The competitive test is whether assets under management and fee rate can keep the 50.7% operating margin against that peer set."
+      "Scale in alternatives and a real-estate franchise. For Blackstone, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 25.6x trailing earnings and 14.8x EV/EBITDA; Blackstone trades at 25.7x and 14.0x. The competitive test is whether assets under management and fee rate can keep the 50.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -83,28 +83,28 @@ export const BX: StockStory = {
       "evidence": [
         "BX free cash flow: $5.8B.",
         "BX net debt / EBITDA: 1.4x.",
-        "Five-year P/E median: 34.0x."
+        "Five-year P/E median: 33.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -13.4% over the past year and -20.2% year to date, ending at $121.71. That is 31.5% of the 52-week range. Blackstone: The largest peak-to-trough drawdown in the available year was -50.7%.",
-      "The price is -11.9% below its 50-day average and 6.0% above its 200-day average. For Blackstone, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -16.2% over the past year and -20.1% year to date, ending at $121.88. That is 31.8% of the 52-week range. Blackstone: The largest peak-to-trough drawdown in the available year was -48.4%.",
+      "The price is -11.8% below its 50-day average and 6.1% above its 200-day average. For Blackstone, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "BX 1Y -13.4%; YTD -20.2%; five-year cumulative +5.5%."
+        "detail": "BX 1Y -16.2%; YTD -20.1%; five-year cumulative +7.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $138.10; 200-day average $114.78."
+        "detail": "50-day average $138.22; 200-day average $114.83."
       },
       {
         "title": "Risk",
-        "detail": "BX maximum drawdown -50.7%; 52-week range $101.73 to $165.14; the dates differ by ticker."
+        "detail": "BX maximum drawdown -48.4%; 52-week range $101.73 to $165.14; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const BX: StockStory = {
     "paragraphs": [
       "Blackstone is the largest alternative manager, so fundraising, real-estate valuations and carry realisations drive earnings. Revenue was $16.1B, +22.1% year over year, at a 50.7% operating margin and $5.8B of free cash flow. The latest quarter (Q3 FY26) fell 0.8%.",
       "Blackstone reports a single consolidated revenue line. The operating margin is 50.7% against a 23.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $121.71, the equity is worth $91.4B. 25.7x trailing earnings and 14.0x EV/EBITDA compare with peer medians of 26.0x and 15.1x. The 14.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $121.88, the equity is worth $91.5B. 25.7x trailing earnings and 14.0x EV/EBITDA compare with peer medians of 25.6x and 14.8x. The 14.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const BX: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 11.3% from the first to the latest fiscal year for Blackstone. The latest quarter (Q3 FY26) fell 0.8%. The current-year consensus looks for 13.1% revenue growth and $5.93 of EPS.",
+      "Revenue compounded at 11.3% from the first to the latest fiscal year for Blackstone. The latest quarter (Q3 FY26) fell 0.8%. The current-year consensus looks for 13.1% revenue growth and $5.95 of EPS.",
       "Blackstone reports one consolidated revenue line. Fundraising and carry realisations.",
-      "The next evidence is the reported revenue run rate of $16.1B against the 11.3% historical CAGR and the -13.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $16.1B against the 11.3% historical CAGR and the -16.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,8 +207,8 @@ export const BX: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 25.7x trailing earnings and 14.0x EV/EBITDA, versus peer medians of 26.0x and 15.1x. The five-year P/E range is 10.3x to 160.2x, with a median of 34.0x. On EV/EBITDA the stock is 7.1% below the peer median.",
-      "On the current-year consensus EPS of $5.93, the shares trade at 20.5x, which is a third-party estimate rather than a company forecast. 14.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 6.4% and the earnings yield is 3.9%."
+      "The shares trade at 25.7x trailing earnings and 14.0x EV/EBITDA, versus peer medians of 25.6x and 14.8x. The five-year P/E range is 10.3x to 160.2x, with a median of 33.9x. On EV/EBITDA the stock is 4.9% below the peer median.",
+      "On the current-year consensus EPS of $5.95, the shares trade at 20.5x, which is a third-party estimate rather than a company forecast. 14.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 6.4% and the earnings yield is 3.9%."
     ],
     "bullets": [
       {
@@ -217,7 +217,7 @@ export const BX: StockStory = {
       },
       {
         "title": "History",
-        "detail": "P/E median 34.0x; EV/EBITDA median not available."
+        "detail": "P/E median 33.9x; EV/EBITDA median not available."
       },
       {
         "title": "Expectations",
@@ -227,9 +227,9 @@ export const BX: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "23 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $139.04, with a range of $118.00 to $169.00. That is the third-party view for Blackstone dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $14.8B of revenue and $5.93 of EPS, implying 13.1% revenue growth. The next fiscal year is $18.4B and $7.36. EPS estimates are +0.3% over 30 days and -1.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 14.0x EV/EBITDA and 6.4% FCF yield are the independent checks on it."
+      "23 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $139.04, with a range of $118.00 to $169.00. That is the third-party view for Blackstone dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $14.8B of revenue and $5.95 of EPS, implying 13.1% revenue growth. The next fiscal year is $18.4B and $7.36. EPS estimates are +0.5% over 30 days and -1.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 14.0x EV/EBITDA and 6.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const BX: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "BX 30-day EPS revision +0.3%; 90-day -1.4%."
+        "detail": "BX 30-day EPS revision +0.5%; 90-day -1.1%."
       },
       {
         "title": "Coverage",
-        "detail": "23 analysts; consensus dated Dec 1, 2026."
+        "detail": "23 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

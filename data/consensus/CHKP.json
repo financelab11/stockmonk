@@ -1,9 +1,9 @@
 {
   "ticker": "CHKP",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CHKP/analysis",
-  "targetMean": 153.41933,
+  "targetMean": 154.25267,
   "targetHigh": 192,
   "targetLow": 130,
   "recommendationKey": "buy",

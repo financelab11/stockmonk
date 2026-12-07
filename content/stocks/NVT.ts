@@ -161,11 +161,11 @@ export const NVT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for nVent Electric is 6 companies in Electrical Equipment & Parts. For nVent Electric, median peer revenue growth was 23.8%, operating margin 17.8% and return on invested capital 12.0%. nVent Electric grew 48.0% and earned 17.8%, a -0.0% margin gap to that peer median.",
-      "nVent Electric's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For nVent Electric, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.4x trailing earnings and 22.7x EV/EBITDA; nVent Electric trades at 26.8x and 19.1x. For nVent Electric, the competitive test is whether backlog, price and utilisation can keep the 17.8% operating margin against that peer set."
+      "The comparison set for nVent Electric is 6 companies in Electrical Equipment & Parts. For nVent Electric, median peer revenue growth was 23.8%, operating margin 18.1% and return on invested capital 12.0%. nVent Electric grew 48.0% and earned 17.8%, a -0.3% margin gap to that peer median.",
+      "nVent Electric's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For nVent Electric, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.1x trailing earnings and 20.6x EV/EBITDA; nVent Electric trades at 26.7x and 19.0x. For nVent Electric, the competitive test is whether backlog, price and utilisation can keep the 17.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -174,7 +174,7 @@ export const NVT: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "NVT earned 17.8% against a 17.8% median peer margin and 12.0% median peer ROIC."
+        "detail": "NVT earned 17.8% against a 18.1% median peer margin and 12.0% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -195,42 +195,42 @@ export const NVT: StockStory = {
     },
     {
       "title": "17.8% operating margin is the test",
-      "thesis": "The operating margin is 17.8% against a 17.8% peer median. Return on invested capital was 11.5% versus 12.0% for peers. For nVent Electric, the margin test is price-cost spread and factory utilisation.",
+      "thesis": "The operating margin is 17.8% against a 18.1% peer median. Return on invested capital was 11.5% versus 12.0% for peers. For nVent Electric, the margin test is price-cost spread and factory utilisation.",
       "evidence": [
         "NVT operating margin: 17.8%.",
         "NVT ROIC: 11.5%.",
-        "NVT peer median operating margin: 17.8%."
+        "NVT peer median operating margin: 18.1%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "12.1% free-cash-flow margin funds the debate",
-      "thesis": "For nVent Electric, free cash flow was $642.6M on $5.3B of revenue, a 12.1% margin. At 19.1x EV/EBITDA versus a five-year median of 26.5x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For nVent Electric, free cash flow was $642.6M on $5.3B of revenue, a 12.1% margin. At 19.0x EV/EBITDA versus a five-year median of 26.4x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "NVT free cash flow: $642.6M.",
         "NVT net debt / EBITDA: 1.0x.",
-        "Five-year P/E median: 32.6x."
+        "Five-year P/E median: 32.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +7.3% over the past year and +6.2% year to date, ending at $112.70. That is 21.3% of the 52-week range. nVent sells the boxes, racks and clamps that electrification needs: The largest peak-to-trough drawdown in the available year was -45.5%.",
-      "The price is -24.2% below its 50-day average and 16.9% above its 200-day average. For nVent Electric, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +4.2% over the past year and +5.6% year to date, ending at $112.09. That is 20.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -45.7%.",
+      "The price is -24.3% below its 50-day average and 16.2% above its 200-day average. For nVent Electric, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "NVT 1Y +7.3%; YTD +6.2%; five-year cumulative +243.3%."
+        "detail": "NVT 1Y +4.2%; YTD +5.6%; five-year cumulative +229.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $148.75; 200-day average $96.37."
+        "detail": "50-day average $148.15; 200-day average $96.44."
       },
       {
         "title": "Risk",
-        "detail": "NVT maximum drawdown -45.5%; 52-week range $93.22 to $184.64; the dates differ by ticker."
+        "detail": "NVT maximum drawdown -45.7%; 52-week range $93.22 to $184.64; the dates differ by ticker."
       }
     ]
   },
@@ -241,16 +241,16 @@ export const NVT: StockStory = {
     },
     {
       "question": "Can the 17.8% operating margin hold?",
-      "answer": "The operating margin is -0.0% below the 17.8% peer median. Return on invested capital was 11.5%, against a 12.0% peer median. For nVent Electric, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is -0.3% below the 18.1% peer median. Return on invested capital was 11.5%, against a 12.0% peer median. For nVent Electric, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 19.1x EV/EBITDA, versus a five-year median of 26.5x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For nVent Electric, the FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 19.0x EV/EBITDA, versus a five-year median of 26.4x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For nVent Electric, the FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

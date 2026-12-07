@@ -1,10 +1,10 @@
 {
   "ticker": "TMO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/TMO/analysis",
-  "targetMean": 755.1223,
-  "targetHigh": 830,
+  "targetMean": 757.0454,
+  "targetHigh": 850,
   "targetLow": 590,
   "recommendationKey": "strong_buy",
   "analystCount": 26,
@@ -21,7 +21,7 @@
       "endDate": "2026-12-31",
       "revenueAvg": 12845614090,
       "revenueGrowth": 0.051599998,
-      "epsAvg": 7.12193,
+      "epsAvg": 7.12209,
       "epsGrowth": 0.084,
       "analystCount": 21
     },
@@ -30,26 +30,26 @@
       "endDate": "2027-03-31",
       "revenueAvg": 11742493420,
       "revenueGrowth": 0.067,
-      "epsAvg": 6.05139,
-      "epsGrowth": 0.112399995,
+      "epsAvg": 6.0637,
+      "epsGrowth": 0.114700004,
       "analystCount": 13
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 48002898460,
+      "revenueAvg": 48002888270,
       "revenueGrowth": 0.0774,
-      "epsAvg": 25.27637,
+      "epsAvg": 25.27656,
       "epsGrowth": 0.10520001,
       "analystCount": 28
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 50520135360,
-      "revenueGrowth": 0.052399997,
-      "epsAvg": 27.77296,
-      "epsGrowth": 0.0988,
+      "revenueAvg": 50521805510,
+      "revenueGrowth": 0.0525,
+      "epsAvg": 27.79316,
+      "epsGrowth": 0.0996,
       "analystCount": 28
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 12845614090,
     "revenueGrowth": 0.051599998,
-    "epsAvg": 7.12193,
+    "epsAvg": 7.12209,
     "epsGrowth": 0.084,
     "analystCount": 21
   },
   "revisions": {
-    "eps7d": -0.00015031544487231763,
-    "eps30d": 0.0006345916167398435,
-    "eps60d": 0.005670040336024806,
-    "eps90d": 0.006186066859679373,
+    "eps7d": 0.000007516902150062066,
+    "eps30d": -0.00014279967262875726,
+    "eps60d": 0.005790448783655533,
+    "eps90d": 0.0058596913325514866,
     "revenue30d": null
   }
 }

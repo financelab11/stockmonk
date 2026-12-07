@@ -10,15 +10,15 @@ export const DVN: StockStory = {
     "DVN growth: revenue +34.0% to $23.2B, with a 10.3% multi-year CAGR.",
     "DVN profitability: operating margin 19.6%, 6.7% ROIC and 8.6% ROE.",
     "DVN cash: $5.2B of free cash flow and $11.1B of net debt.",
-    "DVN valuation: P/E 13.9x and EV/EBITDA 6.5x against 5.9x for peers."
+    "DVN valuation: P/E 13.8x and EV/EBITDA 6.4x against 5.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1090012/000119312526056485/dvn-20251231.htm",
   "irUrl": "https://www.devonenergy.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const DVN: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 6.5x EV/EBITDA, versus a five-year median of 8.1x, the market is capitalising the current cash flow and a path to production, realised price and differentials. The FCF yield is 10.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 6.4x EV/EBITDA, versus a five-year median of 8.1x, the market is capitalising the current cash flow and a path to production, realised price and differentials. The FCF yield is 10.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Devon Energy is 6 companies in Oil & Gas E&P. Devon Energy: Median peer revenue growth was 23.2%, operating margin 32.6% and return on invested capital 11.4%. Devon Energy grew 34.0% and earned 19.6%, a -13.0% margin gap to that peer median.",
-      "Permian inventory. For Devon Energy, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 13.2x trailing earnings and 5.9x EV/EBITDA; Devon Energy trades at 13.9x and 6.5x. The competitive test is whether production, realised price and differentials can keep the 19.6% operating margin against that peer set."
+      "Permian inventory. For Devon Energy, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 12.9x trailing earnings and 5.8x EV/EBITDA; Devon Energy trades at 13.8x and 6.4x. The competitive test is whether production, realised price and differentials can keep the 19.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const DVN: StockStory = {
     },
     {
       "title": "22.5% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $5.2B on $23.2B of revenue, a 22.5% margin. At 6.5x EV/EBITDA versus a five-year median of 8.1x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "thesis": "Free cash flow was $5.2B on $23.2B of revenue, a 22.5% margin. At 6.4x EV/EBITDA versus a five-year median of 8.1x, the market is paying for the current cash profile and reinvestment and distributions.",
       "evidence": [
         "DVN free cash flow: $5.2B.",
         "DVN net debt / EBITDA: 1.2x.",
-        "Five-year P/E median: 15.3x."
+        "Five-year P/E median: 15.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +19.0% over the past year and +18.2% year to date, ending at $43.93. That is 52.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -83.6%.",
-      "The price is 9.3% above its 50-day average and 8.4% above its 200-day average. For Devon Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +18.5% over the past year and +17.3% year to date, ending at $43.59. That is 50.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -88.0%.",
+      "The price is 8.4% above its 50-day average and 7.2% above its 200-day average. For Devon Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DVN 1Y +19.0%; YTD +18.2%; five-year cumulative +36.3%."
+        "detail": "DVN 1Y +18.5%; YTD +17.3%; five-year cumulative +30.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $40.19; 200-day average $40.51."
+        "detail": "50-day average $40.21; 200-day average $40.66."
       },
       {
         "title": "Risk",
-        "detail": "DVN maximum drawdown -83.6%; 52-week range $34.23 to $52.71; the dates differ by ticker."
+        "detail": "DVN maximum drawdown -88.0%; 52-week range $34.23 to $52.71; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const DVN: StockStory = {
     "paragraphs": [
       "Devon is a shale oil producer, so oil prices, Permian inventory and capital discipline drive cash flow. Revenue was $23.2B, +34.0% year over year, at a 19.6% operating margin and $5.2B of free cash flow. The latest quarter (Q3 FY26) grew 82.9%.",
       "Devon Energy reports a single consolidated revenue line. The operating margin is 19.6% against a 32.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $43.93, the equity is worth $50.1B. 13.9x trailing earnings and 6.5x EV/EBITDA compare with peer medians of 13.2x and 5.9x. The 6.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $43.59, the equity is worth $49.7B. 13.8x trailing earnings and 6.4x EV/EBITDA compare with peer medians of 12.9x and 5.8x. The 6.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const DVN: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "For Devon Energy, the mix is one consolidated revenue line. At DVN, commodity prices, volumes and hedging drive the top line while lifting costs, royalties and maintenance decide how much reaches the operating line. Operating margin was 19.6%.",
-      "Permian inventory. Devon Energy: Return on invested capital was 6.7%; the spread over the cost of capital is the capital-allocation test."
+      "Permian inventory. Return on invested capital was 6.7%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
       "Revenue compounded at 10.3% from the first to the latest fiscal year for Devon Energy. The latest quarter (Q3 FY26) grew 82.9%. The current-year consensus looks for 49.4% revenue growth and $5.61 of EPS.",
       "Devon Energy reports one consolidated revenue line. Production and capital returns.",
-      "The next evidence is the reported revenue run rate of $23.2B against the 10.3% historical CAGR and the +19.0% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $23.2B against the 10.3% historical CAGR and the +18.5% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const DVN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 13.9x trailing earnings and 6.5x EV/EBITDA, versus peer medians of 13.2x and 5.9x. The five-year P/E range is 9.0x to 28.7x, with a median of 15.3x. On EV/EBITDA the stock is 10.0% above the peer median.",
-      "On the current-year consensus EPS of $5.61, the shares trade at 7.8x, which is a third-party estimate rather than a company forecast. 6.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 10.4% and the earnings yield is 7.2%."
+      "The shares trade at 13.8x trailing earnings and 6.4x EV/EBITDA, versus peer medians of 12.9x and 5.8x. The five-year P/E range is 9.0x to 28.7x, with a median of 15.0x. On EV/EBITDA the stock is 11.3% above the peer median.",
+      "On the current-year consensus EPS of $5.61, the shares trade at 7.8x, which is a third-party estimate rather than a company forecast. 6.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 10.5% and the earnings yield is 7.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "DVN P/E 13.9x; EV/EBITDA 6.5x; EV/Sales 2.6x."
+        "detail": "DVN P/E 13.8x; EV/EBITDA 6.4x; EV/Sales 2.6x."
       },
       {
         "title": "History",
-        "detail": "P/E median 15.3x; EV/EBITDA median 8.1x."
+        "detail": "P/E median 15.0x; EV/EBITDA median 8.1x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 10.4%; forward P/E 7.8x."
+        "detail": "FCF yield 10.5%; forward P/E 7.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $59.81, with a range of $44.00 to $71.00. That is the third-party view for Devon Energy dated Dec 1, 2026, not a Stockmonk target.",
+      "27 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $59.81, with a range of $44.00 to $71.00. That is the third-party view for Devon Energy dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $25.7B of revenue and $5.61 of EPS, implying 49.4% revenue growth. The next fiscal year is $27.3B and $4.90. EPS estimates are +0.8% over 30 days and +2.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 6.5x EV/EBITDA and 10.4% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 6.4x EV/EBITDA and 10.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const DVN: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "27 analysts; consensus dated Dec 1, 2026."
+        "detail": "27 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const DVN: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 13.9x trailing earnings and 6.5x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 10.4% FCF yield and the peer multiple spread for DVN."
+        "detail": "The 13.8x trailing earnings and 6.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 10.5% FCF yield and the peer multiple spread for DVN."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const DVN: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Devon Energy combines 34.0% revenue growth, 19.6% operating margin and $5.2B of free cash flow. The evidence supports a profitable business at a 6.5x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
+      "Devon Energy combines 34.0% revenue growth, 19.6% operating margin and $5.2B of free cash flow. The evidence supports a profitable business at a 6.4x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
       "Devon Energy: The catalyst to watch is Production and capital returns. (2) For Devon Energy, the view would improve if the reinvestment and distributions test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "DVN: does 34.0% growth persist after the latest quarter?",
       "What happens to the 19.6% margin if lifting costs, royalties and maintenance rises?",
-      "DVN: what does the 6.5x EV/EBITDA multiple require from free cash flow?"
+      "DVN: what does the 6.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

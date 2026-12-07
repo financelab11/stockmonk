@@ -1,9 +1,9 @@
 {
   "ticker": "BBIO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/BBIO/analysis",
-  "targetMean": 109.25,
+  "targetMean": 109.6,
   "targetHigh": 156,
   "targetLow": 80,
   "recommendationKey": "strong_buy",
@@ -28,8 +28,8 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 337925740,
-      "revenueGrowth": 0.73730004,
+      "revenueAvg": 339925740,
+      "revenueGrowth": 0.7476,
       "epsAvg": -0.405,
       "epsGrowth": 0.5179,
       "analystCount": 4
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 1097811860,
-      "revenueGrowth": 1.1865001,
+      "revenueAvg": 1097694210,
+      "revenueGrowth": 1.1862999,
       "epsAvg": -2.44682,
       "epsGrowth": 0.3534,
       "analystCount": 6
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 1673899540,
-      "revenueGrowth": 0.5248,
+      "revenueAvg": 1676621760,
+      "revenueGrowth": 0.5274,
       "epsAvg": -0.23617,
       "epsGrowth": 0.90349996,
       "analystCount": 7

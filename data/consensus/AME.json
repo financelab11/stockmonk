@@ -1,12 +1,12 @@
 {
   "ticker": "AME",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AME/analysis",
-  "targetMean": 288.83334,
+  "targetMean": 287.3889,
   "targetHigh": 329,
   "targetLow": 217,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 18,
   "distribution": {
     "strongBuy": 2,
@@ -96,10 +96,10 @@
     "analystCount": 19
   },
   "revisions": {
-    "eps7d": 0.0009167315774907259,
+    "eps7d": 0,
     "eps30d": 0.023105241294351986,
-    "eps60d": 0.027832575229739698,
-    "eps90d": 0.02876649518317853,
+    "eps60d": 0.02600297354692449,
+    "eps90d": 0.02821728787248068,
     "revenue30d": null
   }
 }

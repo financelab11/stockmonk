@@ -10,15 +10,15 @@ export const PPLI: StockStory = {
     "PPLI growth: revenue +13.8% to $2.4B, with a -0.8% multi-year CAGR.",
     "PPLI profitability: operating margin -5.9%, -1.9% ROIC and -7.5% ROE.",
     "PPLI cash: $137.6M of free cash flow and $90.4M of net debt.",
-    "PPLI valuation: P/E not meaningful and EV/EBITDA not meaningful against 12.7x for peers."
+    "PPLI valuation: P/E not meaningful and EV/EBITDA not meaningful against 17.6x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1800227/000162828026009997/iaci-20251231.htm",
   "irUrl": "https://www.people.inc",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const PPLI: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for People is 6 companies in Internet Content & Information. People: Median peer revenue growth was 25.7%, operating margin 21.1% and return on invested capital 18.6%. People grew 13.8% and earned -5.9%, a -27.0% margin gap to that peer median.",
-      "Internet and media assets. For People, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 33.9x trailing earnings and 12.7x EV/EBITDA; People trades at not available and not available. The competitive test is whether seats, usage and renewals can keep the -5.9% operating margin against that peer set."
+      "Internet and media assets. For People, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 35.6x trailing earnings and 17.6x EV/EBITDA; People trades at not available and not available. The competitive test is whether seats, usage and renewals can keep the -5.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const PPLI: StockStory = {
     },
     {
       "title": "5.8% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $137.6M on $2.4B of revenue, a 5.8% margin. At not available EV/EBITDA versus a five-year median of 100.1x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was $137.6M on $2.4B of revenue, a 5.8% margin. At not available EV/EBITDA versus a five-year median of 52.4x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "PPLI free cash flow: $137.6M.",
         "PPLI net debt / EBITDA: not available.",
-        "Five-year P/E median: 5.0x."
+        "Five-year P/E median: 5.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +23.8% over the past year and +13.2% year to date, ending at $44.21. That is 72.8% of the 52-week range. People: The largest peak-to-trough drawdown in the available year was -77.3%.",
-      "The price is 14.1% above its 50-day average and -24.7% below its 200-day average. For People, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +19.8% over the past year and +11.0% year to date, ending at $43.33. That is 67.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -77.6%.",
+      "The price is 12.6% above its 50-day average and -25.9% below its 200-day average. For People, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "PPLI 1Y +23.8%; YTD +13.2%; five-year cumulative -58.0%."
+        "detail": "PPLI 1Y +19.8%; YTD +11.0%; five-year cumulative -59.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $38.73; 200-day average $58.75."
+        "detail": "50-day average $38.47; 200-day average $58.49."
       },
       {
         "title": "Risk",
-        "detail": "PPLI maximum drawdown -77.3%; 52-week range $33.21 to $48.32; the dates differ by ticker."
+        "detail": "PPLI maximum drawdown -77.6%; 52-week range $33.21 to $48.32; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const PPLI: StockStory = {
     "paragraphs": [
       "People Inc. is the renamed IAC, a collection of internet and media assets whose value depends on sum-of-the-parts execution and capital allocation. Revenue was $2.4B, +13.8% year over year, at a -5.9% operating margin and $137.6M of free cash flow. The latest quarter (Q3 FY26) fell 3.6%.",
       "People Inc. at 73.6%, Care.com at 14.5% and Search at 8.9%. The US is 92.9% of revenue. The operating margin is -5.9% against a 21.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $44.21, the equity is worth $3.1B. For People, there is no meaningful earnings multiple on the current data. For People, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $43.33, the equity is worth $3.3B. For People, there is no meaningful earnings multiple on the current data. For People, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const PPLI: StockStory = {
     "paragraphs": [
       "Revenue compounded at -0.8% from the first to the latest fiscal year for People. The latest quarter (Q3 FY26) fell 3.6%. The current-year consensus looks for -24.7% revenue growth and -$2.60 of EPS.",
       "People Inc. is 73.6% of revenue and the largest source of incremental growth. Asset sales and capital allocation.",
-      "The next evidence is the reported revenue run rate of $2.4B against the -0.8% historical CAGR and the +23.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2.4B against the -0.8% historical CAGR and the +19.8% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const PPLI: StockStory = {
   "cash": {
     "paragraphs": [
       "People generated $137.6M, a 5.8% margin. Capital expenditure was $19.2M, or 0.8% of revenue. Operating cash flow covered -61.6% of net income, which is the first test of earnings quality.",
-      "Net debt is $90.4M. Interest cover was -1.3x. People bought back 10.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $90.4M. Interest cover was -1.3x. People bought back 9.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is deferred revenue and cash conversion: the 5.8% FCF margin and $90.4M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const PPLI: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "People: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 33.9x and 12.7x. The five-year P/E range is 2.6x to 11.3x, with a median of 5.0x. ",
-      "For People, no positive current-year EPS estimate is available for a forward multiple. For People, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.5% and the earnings yield is not meaningful."
+      "People: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 35.6x and 17.6x. The five-year P/E range is 2.9x to 12.3x, with a median of 5.4x. ",
+      "For People, no positive current-year EPS estimate is available for a forward multiple. For People, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. People: The FCF yield is 4.2% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "PPLI P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 1.3x."
+        "detail": "PPLI P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 1.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 5.0x; EV/EBITDA median 100.1x."
+        "detail": "P/E median 5.4x; EV/EBITDA median 52.4x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.5%; forward P/E not available."
+        "detail": "FCF yield 4.2%; forward P/E not available."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "10 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $50.80, with a range of $40.00 to $60.00. That is the third-party view for People dated Dec 1, 2026, not a Stockmonk target.",
+      "10 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $50.80, with a range of $40.00 to $60.00. That is the third-party view for People dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $1.8B of revenue and -$2.60 of EPS, implying -24.7% revenue growth. The next fiscal year is $1.8B and $1.27. EPS estimates are -140.6% over 30 days and -140.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 4.5% FCF yield are the independent checks on it."
+      "People: The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and 4.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const PPLI: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "10 analysts; consensus dated Dec 1, 2026."
+        "detail": "10 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -259,7 +259,7 @@ export const PPLI: StockStory = {
         "title": "Multiple compression",
         "severity": "Medium",
         "detail": "For People, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.5% FCF yield and the peer multiple spread for PPLI."
+        "watch": "Forward estimates, the 4.2% FCF yield and the peer multiple spread for PPLI."
       },
       {
         "title": "Margin and cost pressure",

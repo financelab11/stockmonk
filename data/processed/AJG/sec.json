@@ -2,6 +2,7 @@
   "ticker": "AJG",
   "cik": "0000354190",
   "entityName": "ARTHUR J. GALLAGHER & CO.",
+  "sharesOutstanding": 256400000,
   "quarterly": [
     {
       "period": "Q4",

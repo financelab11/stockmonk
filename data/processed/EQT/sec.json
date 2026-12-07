@@ -2,6 +2,7 @@
   "ticker": "EQT",
   "cik": "0000033213",
   "entityName": "EQT CORPORATION",
+  "sharesOutstanding": 625549000,
   "quarterly": [
     {
       "period": "Q4",

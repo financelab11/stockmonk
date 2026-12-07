@@ -156,11 +156,11 @@ export const KNSL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Kinsale Capital Group is 5 companies in Insurance - Property & Casualty. For Kinsale Capital Group, median peer revenue growth was 9.4%, operating margin 22.3% and return on invested capital 17.0%. Kinsale Capital Group grew 8.3% and earned 33.7%, a 11.4% margin gap to that peer median.",
-      "Kinsale Capital Group's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For Kinsale Capital Group, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 12.8x trailing earnings and 9.4x EV/EBITDA; Kinsale Capital Group trades at 17.5x and 14.5x. For Kinsale Capital Group, the competitive test is whether premiums, reserves and float can keep the 33.7% operating margin against that peer set."
+      "Kinsale Capital Group's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For Kinsale Capital Group, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 12.8x trailing earnings and 9.3x EV/EBITDA; Kinsale Capital Group trades at 17.6x and 14.6x. For Kinsale Capital Group, the competitive test is whether premiums, reserves and float can keep the 33.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -204,28 +204,28 @@ export const KNSL: StockStory = {
       "evidence": [
         "KNSL free cash flow: $973M.",
         "KNSL net debt / EBITDA: 0.1x.",
-        "Five-year P/E median: 42.5x."
+        "Five-year P/E median: 41.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +8.8% over the past year and +4.5% year to date, ending at $409.31. That is 90.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -45.4%.",
-      "The price is 14.9% above its 50-day average and -0.4% below its 200-day average. For Kinsale Capital Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +14.2% over the past year and +5.1% year to date, ending at $411.32. That is 92.1% of the 52-week range. Kinsale's premium growth stalled while its earnings multiple stayed at 87.4x: The largest peak-to-trough drawdown in the available year was -42.7%.",
+      "The price is 15.7% above its 50-day average and 0.2% above its 200-day average. For Kinsale Capital Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "KNSL 1Y +8.8%; YTD +4.5%; five-year cumulative +102.6%."
+        "detail": "KNSL 1Y +14.2%; YTD +5.1%; five-year cumulative +96.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $356.30; 200-day average $410.81."
+        "detail": "50-day average $355.39; 200-day average $410.56."
       },
       {
         "title": "Risk",
-        "detail": "KNSL maximum drawdown -45.4%; 52-week range $287.20 to $421.90; the dates differ by ticker."
+        "detail": "KNSL maximum drawdown -42.7%; 52-week range $287.20 to $421.90; the dates differ by ticker."
       }
     ]
   },
@@ -240,12 +240,12 @@ export const KNSL: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.5x EV/EBITDA, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Kinsale Capital Group, the FCF yield is 10.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 14.6x EV/EBITDA, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Kinsale Capital Group, the FCF yield is 10.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

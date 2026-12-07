@@ -2,6 +2,7 @@
   "ticker": "UBER",
   "cik": "0001543151",
   "entityName": "UBER TECHNOLOGIES, INC.",
+  "sharesOutstanding": 2041898070,
   "quarterly": [
     {
       "period": "Q4",

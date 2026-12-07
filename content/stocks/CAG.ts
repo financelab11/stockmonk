@@ -10,22 +10,22 @@ export const CAG: StockStory = {
     "CAG growth: revenue -1.8% to $11.2B, with a 2.4% multi-year CAGR.",
     "CAG profitability: operating margin -15.2%, -9.5% ROIC and -29.8% ROE.",
     "CAG cash: $877M of free cash flow and $7.4B of net debt.",
-    "CAG valuation: P/E not meaningful and EV/EBITDA not meaningful against 14.0x for peers."
+    "CAG valuation: P/E not meaningful and EV/EBITDA not meaningful against 13.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/23217/000110465926083905/tmb-20260531x10k.htm",
   "irUrl": "https://www.conagrabrands.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Conagra Brands's growth engine durable?",
-      "answer": "Revenue compounded at 2.4% from the first to the latest fiscal year, and the latest quarter fell 1.4%. The current-year consensus looks for -4.0% revenue growth and $1.45 of EPS, which is a third-party estimate rather than company guidance. Conagra Brands: The catalyst to watch is Pricing and brand reinvestment."
+      "answer": "Revenue compounded at 2.4% from the first to the latest fiscal year, and the latest quarter fell 1.4%. The current-year consensus looks for -4.0% revenue growth and $1.46 of EPS, which is a third-party estimate rather than company guidance. Conagra Brands: The catalyst to watch is Pricing and brand reinvestment."
     },
     {
       "question": "Can the -15.2% operating margin hold?",
@@ -39,7 +39,7 @@ export const CAG: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Conagra Brands is 3 companies in Packaged Foods. Conagra Brands: Median peer revenue growth was 0.7%, operating margin 4.7% and return on invested capital 3.7%. Conagra Brands grew -1.8% and earned -15.2%, a -19.9% margin gap to that peer median.",
-      "Brand portfolio and shelf space. For Conagra Brands, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 31.8x trailing earnings and 14.0x EV/EBITDA; Conagra Brands trades at not available and not available. The competitive test is whether traffic, basket and price can keep the -15.2% operating margin against that peer set."
+      "Brand portfolio and shelf space. For Conagra Brands, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 30.5x trailing earnings and 13.4x EV/EBITDA; Conagra Brands trades at not available and not available. The competitive test is whether traffic, basket and price can keep the -15.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const CAG: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -10.5% over the past year and -8.6% year to date, ending at $14.79. That is 29.0% of the 52-week range. Conagra Brands: The largest peak-to-trough drawdown in the available year was -67.6%.",
-      "The price is -15.0% below its 50-day average and -49.1% below its 200-day average. For Conagra Brands, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -8.4% over the past year and -10.3% year to date, ending at $14.51. That is 25.4% of the 52-week range. Conagra Brands: The largest peak-to-trough drawdown in the available year was -67.5%.",
+      "The price is -15.9% below its 50-day average and -50.1% below its 200-day average. For Conagra Brands, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CAG 1Y -10.5%; YTD -8.6%; five-year cumulative -37.1%."
+        "detail": "CAG 1Y -8.4%; YTD -10.3%; five-year cumulative -40.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $17.40; 200-day average $29.07."
+        "detail": "50-day average $17.25; 200-day average $29.08."
       },
       {
         "title": "Risk",
-        "detail": "CAG maximum drawdown -67.6%; 52-week range $12.53 to $20.32; the dates differ by ticker."
+        "detail": "CAG maximum drawdown -67.5%; 52-week range $12.53 to $20.32; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CAG: StockStory = {
     "paragraphs": [
       "Conagra is a packaged-food company with mature brands, so volume, pricing and input costs determine whether it can stabilise margins. Revenue was $11.2B, -1.8% year over year, at a -15.2% operating margin and $877M of free cash flow. The latest quarter (Q1 FY27) fell 1.4%.",
       "Refrigerated & Frozen at 41.1%, Grocery & Snacks at 40.9% and Foodservice at 9.9%. Non-US is 8.4% of revenue. The operating margin is -15.2% against a 4.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $14.79, the equity is worth $7.1B. For Conagra Brands, there is no meaningful earnings multiple on the current data. For Conagra Brands, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $14.51, the equity is worth $6.9B. For Conagra Brands, there is no meaningful earnings multiple on the current data. For Conagra Brands, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const CAG: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 2.4% from the first to the latest fiscal year for Conagra Brands. The latest quarter (Q1 FY27) fell 1.4%. The current-year consensus looks for -4.0% revenue growth and $1.45 of EPS.",
+      "Revenue compounded at 2.4% from the first to the latest fiscal year for Conagra Brands. The latest quarter (Q1 FY27) fell 1.4%. The current-year consensus looks for -4.0% revenue growth and $1.46 of EPS.",
       "Refrigerated & Frozen is 41.1% of revenue and the largest source of incremental growth. Pricing and brand reinvestment.",
-      "The next evidence is the reported revenue run rate of $11.2B against the 2.4% historical CAGR and the -10.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $11.2B against the 2.4% historical CAGR and the -8.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const CAG: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $9.5B in FY2019 to $11.3B in FY2026. The operating margin contracted from 17.2% to -14.4%. The latest quarter (Q1 FY27) fell 1.4% and earned 10.3%.",
-      "Net margin was -17.0%, and diluted EPS was -$3.98, -326.1% year over year. Conagra Brands: Stock-based compensation was 0.5% of revenue, part of the gap between operating and free cash flow. CAG cash conversion was -3.1%, so the accounting net margin is not the only test.",
+      "Net margin was -17.0%, and diluted EPS was -$3.98, -326.1% year over year. Conagra Brands: Stock-based compensation was 0.5% of revenue, part of the gap between operating and free cash flow. CAG cash conversion was -3.2%, so the accounting net margin is not the only test.",
       "The reported revenue base is $11.2B and the latest quarter fell 1.4%; the operating margin of -15.2% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,8 +207,8 @@ export const CAG: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Conagra Brands: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 31.8x and 14.0x. The five-year P/E range is 7.2x to 16.8x, with a median of 11.5x. ",
-      "On the current-year consensus EPS of $1.45, the shares trade at 10.2x, which is a third-party estimate rather than a company forecast. For Conagra Brands, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 12.4% and the earnings yield is not meaningful."
+      "Conagra Brands: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 30.5x and 13.4x. The five-year P/E range is 7.2x to 16.8x, with a median of 11.5x. ",
+      "On the current-year consensus EPS of $1.46, the shares trade at 10.0x, which is a third-party estimate rather than a company forecast. For Conagra Brands, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 12.7% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
@@ -221,15 +221,15 @@ export const CAG: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 12.4%; forward P/E 10.2x."
+        "detail": "FCF yield 12.7%; forward P/E 10.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "15 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $13.74, with a range of $11.00 to $16.00. That is the third-party view for Conagra Brands dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $10.8B of revenue and $1.45 of EPS, implying -4.0% revenue growth. The next fiscal year is $10.8B and $1.49. EPS estimates are -0.3% over 30 days and +0.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 12.4% FCF yield are the independent checks on it."
+      "15 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $13.81, with a range of $11.00 to $16.00. That is the third-party view for Conagra Brands dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $10.8B of revenue and $1.46 of EPS, implying -4.0% revenue growth. The next fiscal year is $10.8B and $1.48. EPS estimates are -0.2% over 30 days and +0.6% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and 12.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const CAG: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "CAG 30-day EPS revision -0.3%; 90-day +0.6%."
+        "detail": "CAG 30-day EPS revision -0.2%; 90-day +0.6%."
       },
       {
         "title": "Coverage",
-        "detail": "15 analysts; consensus dated Dec 1, 2026."
+        "detail": "15 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -259,7 +259,7 @@ export const CAG: StockStory = {
         "title": "Multiple compression",
         "severity": "Medium",
         "detail": "For Conagra Brands, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 12.4% FCF yield and the peer multiple spread for CAG."
+        "watch": "Forward estimates, the 12.7% FCF yield and the peer multiple spread for CAG."
       },
       {
         "title": "Margin and cost pressure",

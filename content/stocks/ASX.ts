@@ -10,36 +10,36 @@ export const ASX: StockStory = {
     "ASX growth: revenue +13.7% to $20.7B, with a 7.9% multi-year CAGR.",
     "ASX profitability: operating margin 8.0%, 7.7% ROIC and 11.2% ROE.",
     "ASX cash: -$716.7M of free cash flow and $4.2B of net debt.",
-    "ASX valuation: P/E 55.7x and EV/EBITDA 20.4x against 28.0x for peers."
+    "ASX valuation: P/E 57.2x and EV/EBITDA 20.9x against 25.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
   "irUrl": "https://www.aseglobal.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is ASE Technology Holding Co.'s growth engine durable?",
-      "answer": "Revenue compounded at 7.9% from the first to the latest fiscal year. The current-year consensus looks for 34.7% revenue growth and $1.25 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Advanced packaging demand from AI chips."
+      "answer": "Revenue compounded at 7.9% from the first to the latest fiscal year. The current-year consensus looks for 34.7% revenue growth and $1.36 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Advanced packaging demand from AI chips."
     },
     {
       "question": "Can the 8.0% operating margin hold?",
-      "answer": "The operating margin is -33.8% below the 41.8% peer median. Return on invested capital was 7.7%, against a 17.5% peer median. For ASE Technology Holding Co., the margin test is utilisation, mix and pricing, not the absolute growth rate."
+      "answer": "The operating margin is -35.4% below the 43.3% peer median. Return on invested capital was 7.7%, against a 18.0% peer median. For ASE Technology Holding Co., the margin test is utilisation, mix and pricing, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 20.4x EV/EBITDA, the market is capitalising the current cash flow and a path to design wins and content per system. The FCF yield is -1.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 20.9x EV/EBITDA, the market is capitalising the current cash flow and a path to design wins and content per system. The FCF yield is -1.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for ASE Technology Holding Co. is 6 companies in Semiconductors. ASE Technology Holding Co.: Median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. ASE Technology Holding Co. grew 13.7% and earned 8.0%, a -33.8% margin gap to that peer median.",
-      "Scale in chip packaging and test, with advanced-packaging know-how. For ASE Technology Holding Co., the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; ASE Technology Holding Co. trades at 55.7x and 20.4x. The competitive test is whether design wins and content per system can keep the 8.0% operating margin against that peer set."
+      "The comparison set for ASE Technology Holding Co. is 6 companies in Semiconductors. ASE Technology Holding Co.: Median peer revenue growth was 45.3%, operating margin 43.3% and return on invested capital 18.0%. ASE Technology Holding Co. grew 13.7% and earned 8.0%, a -35.4% margin gap to that peer median.",
+      "Scale in chip packaging and test, with advanced-packaging know-how. For ASE Technology Holding Co., the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 33.8x trailing earnings and 25.4x EV/EBITDA; ASE Technology Holding Co. trades at 57.2x and 20.9x. The competitive test is whether design wins and content per system can keep the 8.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const ASX: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "ASX earned 8.0% against a 41.8% median peer margin and 17.5% median peer ROIC."
+        "detail": "ASX earned 8.0% against a 43.3% median peer margin and 18.0% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,11 +69,11 @@ export const ASX: StockStory = {
     },
     {
       "title": "8.0% operating margin is the test",
-      "thesis": "The operating margin is 8.0% against a 41.8% peer median. Return on invested capital was 7.7% versus 17.5% for peers. Scale in chip packaging and test, with advanced-packaging know-how.",
+      "thesis": "The operating margin is 8.0% against a 43.3% peer median. Return on invested capital was 7.7% versus 18.0% for peers. Scale in chip packaging and test, with advanced-packaging know-how.",
       "evidence": [
         "ASX operating margin: 8.0%.",
         "ASX ROIC: 7.7%.",
-        "ASX peer median operating margin: 41.8%."
+        "ASX peer median operating margin: 43.3%."
       ],
       "scoreKey": "quality"
     },
@@ -90,29 +90,29 @@ export const ASX: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +126.6% over the past year and +99.3% year to date, ending at $33.27. That is 56.0% of the 52-week range. ASE Technology Holding Co.: The largest peak-to-trough drawdown in the available year was -47.4%.",
-      "The price is 43.0% above its 50-day average and 188.6% above its 200-day average. For ASE Technology Holding Co., the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +127.7% over the past year and +104.7% year to date, ending at $34.17. That is 58.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -50.1%.",
+      "The price is 45.7% above its 50-day average and 194.7% above its 200-day average. For ASE Technology Holding Co., the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ASX 1Y +126.6%; YTD +99.3%; five-year cumulative +453.5%."
+        "detail": "ASX 1Y +127.7%; YTD +104.7%; five-year cumulative +460.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $23.26; 200-day average $11.53."
+        "detail": "50-day average $23.45; 200-day average $11.59."
       },
       {
         "title": "Risk",
-        "detail": "ASX maximum drawdown -47.4%; 52-week range $14.63 to $47.93; the dates differ by ticker."
+        "detail": "ASX maximum drawdown -50.1%; 52-week range $14.72 to $47.93; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "ASE is the world's largest chip packaging and test house, a scale business whose margins follow utilisation and advanced-packaging mix. Revenue was $20.7B, +13.7% year over year, at a 8.0% operating margin and $716.7M of cash burn.",
-      "ASE Technology Holding Co. reports a single consolidated revenue line. The operating margin is 8.0% against a 41.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $33.27, the equity is worth $73.4B. 55.7x trailing earnings and 20.4x EV/EBITDA compare with peer medians of 40.5x and 28.0x. The 20.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "ASE Technology Holding Co. reports a single consolidated revenue line. The operating margin is 8.0% against a 43.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $34.17, the equity is worth $75.4B. 57.2x trailing earnings and 20.9x EV/EBITDA compare with peer medians of 33.8x and 25.4x. The 20.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const ASX: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 7.9% from the first to the latest fiscal year for ASE Technology Holding Co.. No quarterly statement is available for ASX. The current-year consensus looks for 34.7% revenue growth and $1.25 of EPS.",
+      "Revenue compounded at 7.9% from the first to the latest fiscal year for ASE Technology Holding Co.. No quarterly statement is available for ASX. The current-year consensus looks for 34.7% revenue growth and $1.36 of EPS.",
       "ASE Technology Holding Co. reports one consolidated revenue line. Advanced packaging demand from AI chips.",
-      "The next evidence is the reported revenue run rate of $20.7B against the 7.9% historical CAGR and the +126.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $20.7B against the 7.9% historical CAGR and the +127.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const ASX: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $12.1B in FY2018 to $20.7B in FY2025. The operating margin expanded from 7.3% to 8.0%. No quarterly statement is available for ASX in the current extract.",
-      "Net margin was 6.4%, and diluted EPS was $0.28, +27.4% year over year. ASE Technology Holding Co.: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. ASX cash conversion was -3.5%, so the accounting net margin is not the only test.",
+      "Net margin was 6.4%, and diluted EPS was $0.28, +27.4% year over year. ASE Technology Holding Co.: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. ASX cash conversion was -3.4%, so the accounting net margin is not the only test.",
       "The reported revenue base is $20.7B and the latest quarter is not available; the operating margin of 8.0% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,13 +207,13 @@ export const ASX: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 55.7x trailing earnings and 20.4x EV/EBITDA, versus peer medians of 40.5x and 28.0x. For ASE Technology Holding Co., there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 27.0% below the peer median.",
-      "On the current-year consensus EPS of $1.25, the shares trade at 26.7x, which is a third-party estimate rather than a company forecast. 20.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -1.0% and the earnings yield is 1.8%."
+      "The shares trade at 57.2x trailing earnings and 20.9x EV/EBITDA, versus peer medians of 33.8x and 25.4x. For ASE Technology Holding Co., there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 17.7% below the peer median.",
+      "On the current-year consensus EPS of $1.36, the shares trade at 25.1x, which is a third-party estimate rather than a company forecast. 20.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -1.0% and the earnings yield is 1.7%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ASX P/E 55.7x; EV/EBITDA 20.4x; EV/Sales 3.8x."
+        "detail": "ASX P/E 57.2x; EV/EBITDA 20.9x; EV/Sales 3.9x."
       },
       {
         "title": "History",
@@ -221,28 +221,28 @@ export const ASX: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield -1.0%; forward P/E 26.7x."
+        "detail": "FCF yield -1.0%; forward P/E 25.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "2 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $54.94, with a range of $51.88 to $58.00. That is the third-party view for ASE Technology Holding Co. ASE Technology Holding Co.: dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $869.2B of revenue and $1.25 of EPS, implying 34.7% revenue growth. The next fiscal year is $1.12T and $2.18. EPS estimates are +8.9% over 30 days and +11.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 20.4x EV/EBITDA and -1.0% FCF yield are the independent checks on it."
+      "3 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $52.96, with a range of $49.00 to $58.00. That is the third-party view for ASE Technology Holding Co. ASE Technology Holding Co.: dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $869.4B of revenue and $1.36 of EPS, implying 34.7% revenue growth. The next fiscal year is $1.12T and $2.43. EPS estimates are +9.3% over 30 days and +21.8% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 20.9x EV/EBITDA and -1.0% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "ASX target range $51.88 to $58.00."
+        "detail": "ASX target range $49.00 to $58.00."
       },
       {
         "title": "Revisions",
-        "detail": "ASX 30-day EPS revision +8.9%; 90-day +11.4%."
+        "detail": "ASX 30-day EPS revision +9.3%; 90-day +21.8%."
       },
       {
         "title": "Coverage",
-        "detail": "2 analysts; consensus dated Dec 1, 2026."
+        "detail": "3 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const ASX: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 55.7x trailing earnings and 20.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 57.2x trailing earnings and 20.9x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the -1.0% FCF yield and the peer multiple spread for ASX."
       },
       {
@@ -297,13 +297,13 @@ export const ASX: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "ASE Technology Holding Co. combines 13.7% revenue growth, 8.0% operating margin and -$716.7M of free cash flow. The evidence supports a profitable business at a 20.4x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
+      "ASE Technology Holding Co. combines 13.7% revenue growth, 8.0% operating margin and -$716.7M of free cash flow. The evidence supports a profitable business at a 20.9x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
       "The catalyst to watch is Advanced packaging demand from AI chips. For ASE Technology Holding Co., the view would improve if the inventory, receivables and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "ASX: does 13.7% growth persist after the latest quarter?",
       "What happens to the 8.0% margin if materials, fabrication and design spending rises?",
-      "ASX: what does the 20.4x EV/EBITDA multiple require from free cash flow?"
+      "ASX: what does the 20.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

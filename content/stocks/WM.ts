@@ -172,7 +172,7 @@ export const WM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Waste Management is 1 company in Waste Management. For Waste Management, median peer revenue growth was 12.9%, operating margin not available and return on invested capital not available. Waste Management grew 5.2% and earned 18.4%, a 18.4% margin gap to that peer median.",
@@ -216,32 +216,32 @@ export const WM: StockStory = {
     },
     {
       "title": "14.3% free-cash-flow margin funds the debate",
-      "thesis": "For Waste Management, free cash flow was $3.7B on $26.1B of revenue, a 14.3% margin. At 15.5x EV/EBITDA versus a five-year median of 16.3x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For Waste Management, free cash flow was $3.7B on $26.1B of revenue, a 14.3% margin. At 15.5x EV/EBITDA versus a five-year median of 16.2x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "WM free cash flow: $3.7B.",
         "WM net debt / EBITDA: 3.0x.",
-        "Five-year P/E median: 33.3x."
+        "Five-year P/E median: 33.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +15.4% over the past year and +13.7% year to date, ending at $245.10. That is 90.2% of the 52-week range. Waste Management's moat is a landfill permit and a dense route: The largest peak-to-trough drawdown in the available year was -27.4%.",
-      "The price is 8.8% above its 50-day average and 38.3% above its 200-day average. For Waste Management, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +16.5% over the past year and +13.8% year to date, ending at $244.42. That is 88.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -25.9%.",
+      "The price is 8.5% above its 50-day average and 37.6% above its 200-day average. For Waste Management, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "WM 1Y +15.4%; YTD +13.7%; five-year cumulative +65.2%."
+        "detail": "WM 1Y +16.5%; YTD +13.8%; five-year cumulative +61.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $225.30; 200-day average $177.25."
+        "detail": "50-day average $225.31; 200-day average $177.59."
       },
       {
         "title": "Risk",
-        "detail": "WM maximum drawdown -27.4%; 52-week range $200.58 to $249.92; the dates differ by ticker."
+        "detail": "WM maximum drawdown -25.9%; 52-week range $200.58 to $249.92; the dates differ by ticker."
       }
     ]
   },
@@ -256,12 +256,12 @@ export const WM: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 15.5x EV/EBITDA, versus a five-year median of 16.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Waste Management, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 15.5x EV/EBITDA, versus a five-year median of 16.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Waste Management, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

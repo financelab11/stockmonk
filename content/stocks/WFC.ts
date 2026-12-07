@@ -161,11 +161,11 @@ export const WFC: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Wells Fargo is 3 companies in Banks - Diversified. For Wells Fargo, median peer revenue growth was 5.6%, operating margin 33.8% and return on invested capital 4.8%. Wells Fargo grew 5.4% and earned 31.7%, a -2.1% margin gap to that peer median.",
-      "Wells Fargo's position depends on spreads, fees and credit costs and the cost advantage implied by funding costs, credit losses and compensation. For Wells Fargo, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 13.0x trailing earnings and 8.8x EV/EBITDA; Wells Fargo trades at 10.6x and 8.1x. For Wells Fargo, the competitive test is whether spreads, fees and credit costs can keep the 31.7% operating margin against that peer set."
+      "Wells Fargo's position depends on spreads, fees and credit costs and the cost advantage implied by funding costs, credit losses and compensation. For Wells Fargo, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 12.8x trailing earnings and 8.7x EV/EBITDA; Wells Fargo trades at 10.5x and 8.0x. For Wells Fargo, the competitive test is whether spreads, fees and credit costs can keep the 31.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -185,7 +185,7 @@ export const WFC: StockStory = {
   "pillars": [
     {
       "title": "Consumer Banking & Lending is the growth engine",
-      "thesis": "Revenue compounded at -0.5% from the first to the latest fiscal year, with Consumer Banking & Lending at 44.6% of revenue. Wells Fargo has the deposits; the question is the return on them: The current-year consensus expects 5.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at -0.5% from the first to the latest fiscal year, with Consumer Banking & Lending at 44.6% of revenue. The current-year consensus expects 5.4% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "WFC revenue CAGR: -0.5%.",
         "WFC latest quarter growth: +2.0%.",
@@ -205,7 +205,7 @@ export const WFC: StockStory = {
     },
     {
       "title": "Wells Fargo has the deposits; the question is the return on them: Book value and returns are the valuation anchors",
-      "thesis": "For Wells Fargo, free cash flow was not available on $87.2B of revenue, a not meaningful margin. At 8.1x EV/EBITDA versus a five-year median of 8.4x, the market is paying for the current cash profile and deposits, capital and book value.",
+      "thesis": "For Wells Fargo, free cash flow was not available on $87.2B of revenue, a not meaningful margin. At 8.0x EV/EBITDA versus a five-year median of 8.3x, the market is paying for the current cash profile and deposits, capital and book value.",
       "evidence": [
         "WFC free cash flow: not available.",
         "WFC net debt / EBITDA: 1.2x.",
@@ -216,21 +216,21 @@ export const WFC: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -2.6% over the past year and -12.6% year to date, ending at $81.39. That is 34.5% of the 52-week range. Wells Fargo has the deposits; the question is the return on them: The largest peak-to-trough drawdown in the available year was -64.1%.",
-      "The price is -1.2% below its 50-day average and 47.8% above its 200-day average. For Wells Fargo, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -8.7% over the past year and -13.4% year to date, ending at $80.59. That is 31.3% of the 52-week range. Wells Fargo has the deposits; the question is the return on them: The largest peak-to-trough drawdown in the available year was -62.5%.",
+      "The price is -2.5% below its 50-day average and 46.1% above its 200-day average. For Wells Fargo, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "WFC 1Y -2.6%; YTD -12.6%; five-year cumulative +95.1%."
+        "detail": "WFC 1Y -8.7%; YTD -13.4%; five-year cumulative +86.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $82.36; 200-day average $55.07."
+        "detail": "50-day average $82.62; 200-day average $55.17."
       },
       {
         "title": "Risk",
-        "detail": "WFC maximum drawdown -64.1%; 52-week range $72.78 to $97.76; the dates differ by ticker."
+        "detail": "WFC maximum drawdown -62.5%; 52-week range $72.78 to $97.76; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const WFC: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 8.1x EV/EBITDA, versus a five-year median of 8.4x, the market is capitalising the current cash flow and a path to spreads, fees and credit costs. For Wells Fargo, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 8.0x EV/EBITDA, versus a five-year median of 8.3x, the market is capitalising the current cash flow and a path to spreads, fees and credit costs. For Wells Fargo, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

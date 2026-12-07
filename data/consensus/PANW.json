@@ -1,16 +1,16 @@
 {
   "ticker": "PANW",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/PANW/analysis",
-  "targetMean": 412.11707,
-  "targetHigh": 510,
+  "targetMean": 416.4802,
+  "targetHigh": 517,
   "targetLow": 190,
   "recommendationKey": "buy",
-  "analystCount": 51,
+  "analystCount": 52,
   "distribution": {
     "strongBuy": 10,
-    "buy": 33,
+    "buy": 34,
     "hold": 9,
     "sell": 1,
     "strongSell": 1
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2027-07-31",
-      "revenueAvg": 14564337590,
-      "revenueGrowth": 0.2687,
+      "revenueAvg": 14563942950,
+      "revenueGrowth": 0.26860002,
       "epsAvg": 4.28006,
       "epsGrowth": 0.1146,
       "analystCount": 54
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2028-07-31",
-      "revenueAvg": 16746874670,
-      "revenueGrowth": 0.1499,
+      "revenueAvg": 16763820430,
+      "revenueGrowth": 0.15100001,
       "epsAvg": 2.15596,
       "epsGrowth": 0.3463,
       "analystCount": 20
@@ -97,9 +97,9 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.02412155291021123,
+    "eps30d": 0.02407009517976011,
     "eps60d": 0.02295889101338422,
-    "eps90d": 0.04063020459767319,
+    "eps90d": 0.020595227591929666,
     "revenue30d": null
   }
 }

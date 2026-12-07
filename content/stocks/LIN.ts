@@ -158,11 +158,11 @@ export const LIN: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Linde is 6 companies in Specialty Chemicals. For Linde, median peer revenue growth was 7.5%, operating margin 12.0% and return on invested capital 7.5%. Linde grew 8.2% and earned 25.3%, a 13.3% margin gap to that peer median.",
-      "Linde's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For Linde, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 24.9x trailing earnings and 18.3x EV/EBITDA; Linde trades at 34.7x and 20.9x. For Linde, the competitive test is whether volume, price and cost position can keep the 25.3% operating margin against that peer set."
+      "Linde's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For Linde, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 25.2x trailing earnings and 18.4x EV/EBITDA; Linde trades at 34.7x and 20.8x. For Linde, the competitive test is whether volume, price and cost position can keep the 25.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -202,32 +202,32 @@ export const LIN: StockStory = {
     },
     {
       "title": "14.0% free-cash-flow margin funds the debate",
-      "thesis": "For Linde, free cash flow was $5.1B on $36.2B of revenue, a 14.0% margin. At 20.9x EV/EBITDA versus a five-year median of 19.5x, the market is paying for the current cash profile and capex and working capital.",
+      "thesis": "For Linde, free cash flow was $5.1B on $36.2B of revenue, a 14.0% margin. At 20.8x EV/EBITDA versus a five-year median of 19.5x, the market is paying for the current cash profile and capex and working capital.",
       "evidence": [
         "LIN free cash flow: $5.1B.",
         "LIN net debt / EBITDA: 2.1x.",
-        "Five-year P/E median: 35.1x."
+        "Five-year P/E median: 34.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +32.0% over the past year and +24.8% year to date, ending at $530.34. That is 88.9% of the 52-week range. Linde sells air, and the contract is what makes it valuable: The largest peak-to-trough drawdown in the available year was -25.7%.",
-      "The price is 11.8% above its 50-day average and 42.1% above its 200-day average. For Linde, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +32.7% over the past year and +24.9% year to date, ending at $528.92. That is 88.0% of the 52-week range. Linde sells air, and the contract is what makes it valuable: The largest peak-to-trough drawdown in the available year was -27.2%.",
+      "The price is 10.8% above its 50-day average and 41.2% above its 200-day average. For Linde, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "LIN 1Y +32.0%; YTD +24.8%; five-year cumulative +78.3%."
+        "detail": "LIN 1Y +32.7%; YTD +24.9%; five-year cumulative +74.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $474.25; 200-day average $373.16."
+        "detail": "50-day average $477.38; 200-day average $374.48."
       },
       {
         "title": "Risk",
-        "detail": "LIN maximum drawdown -25.7%; 52-week range $387.78 to $548.20; the dates differ by ticker."
+        "detail": "LIN maximum drawdown -27.2%; 52-week range $387.78 to $548.20; the dates differ by ticker."
       }
     ]
   },
@@ -242,12 +242,12 @@ export const LIN: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 20.9x EV/EBITDA, versus a five-year median of 19.5x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Linde, the FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 20.8x EV/EBITDA, versus a five-year median of 19.5x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Linde, the FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

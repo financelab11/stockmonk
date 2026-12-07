@@ -1,17 +1,17 @@
 {
   "ticker": "AKAM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AKAM/analysis",
-  "targetMean": 128.60045,
+  "targetMean": 131.87318,
   "targetHigh": 225,
   "targetLow": 73,
   "recommendationKey": "buy",
   "analystCount": 22,
   "distribution": {
     "strongBuy": 4,
-    "buy": 10,
-    "hold": 9,
+    "buy": 11,
+    "hold": 8,
     "sell": 1,
     "strongSell": 0
   },
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 4454650280,
+      "revenueAvg": 4454645930,
       "revenueGrowth": 0.0586,
       "epsAvg": 6.54581,
       "epsGrowth": -0.0806,
@@ -96,10 +96,10 @@
     "analystCount": 21
   },
   "revisions": {
-    "eps7d": 0.00015279282362667956,
-    "eps30d": -0.014378209085570526,
-    "eps60d": -0.022074916673763045,
-    "eps90d": -0.022352426341989418,
+    "eps7d": 0,
+    "eps30d": -0.014507307099938638,
+    "eps60d": -0.013662363180481085,
+    "eps90d": -0.02268377094363161,
     "revenue30d": null
   }
 }

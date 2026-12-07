@@ -2,6 +2,7 @@
   "ticker": "PPG",
   "cik": "0000079879",
   "entityName": "PPG INDUSTRIES INC",
+  "sharesOutstanding": 220900000,
   "quarterly": [
     {
       "period": "Q4",

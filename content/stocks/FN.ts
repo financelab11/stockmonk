@@ -10,15 +10,15 @@ export const FN: StockStory = {
     "FN growth: revenue +43.0% to $5.1B, with a 16.6% multi-year CAGR.",
     "FN profitability: operating margin 10.0%, 16.4% ROIC and 19.1% ROE.",
     "FN cash: -$190.5M of free cash flow and $681M of net cash.",
-    "FN valuation: P/E 24.2x and EV/EBITDA 18.6x against 14.6x for peers."
+    "FN valuation: P/E 24.0x and EV/EBITDA 18.4x against 13.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1408710/000140871026000028/fn-20260626.htm",
   "irUrl": "https://www.fabrinet.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const FN: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 18.6x EV/EBITDA, versus a five-year median of 25.7x, the market is capitalising the current cash flow and a path to design wins and content per system. The FCF yield is -1.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.4x EV/EBITDA, versus a five-year median of 25.6x, the market is capitalising the current cash flow and a path to design wins and content per system. Fabrinet: The FCF yield is -1.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Fabrinet is 5 companies in Electronic Components. Median peer revenue growth was 20.6%, operating margin 8.3% and return on invested capital 18.4%. Fabrinet grew 43.0% and earned 10.0%, a 1.8% margin gap to that peer median.",
-      "Optical manufacturing scale. For Fabrinet, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 26.8x trailing earnings and 14.6x EV/EBITDA; Fabrinet trades at 24.2x and 18.6x. The competitive test is whether design wins and content per system can keep the 10.0% operating margin against that peer set."
+      "Optical manufacturing scale. For Fabrinet, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 26.4x trailing earnings and 13.9x EV/EBITDA; Fabrinet trades at 24.0x and 18.4x. The competitive test is whether design wins and content per system can keep the 10.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const FN: StockStory = {
     },
     {
       "title": "-3.7% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was -$190.5M on $5.1B of revenue, a -3.7% margin. At 18.6x EV/EBITDA versus a five-year median of 25.7x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "Free cash flow was -$190.5M on $5.1B of revenue, a -3.7% margin. At 18.4x EV/EBITDA versus a five-year median of 25.6x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "FN free cash flow: -$190.5M.",
         "FN net debt / EBITDA: -1.2x.",
@@ -90,21 +90,21 @@ export const FN: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -27.5% over the past year and -32.0% year to date, ending at $326.07. That is 12.8% of the 52-week range. Fabrinet: The largest peak-to-trough drawdown in the available year was -55.9%.",
-      "The price is -30.9% below its 50-day average and 38.6% above its 200-day average. For Fabrinet, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -31.5% over the past year and -32.6% year to date, ending at $323.13. That is 12.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -58.6%.",
+      "The price is -30.1% below its 50-day average and 38.3% above its 200-day average. For Fabrinet, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FN 1Y -27.5%; YTD -32.0%; five-year cumulative +185.2%."
+        "detail": "FN 1Y -31.5%; YTD -32.6%; five-year cumulative +178.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $472.13; 200-day average $235.29."
+        "detail": "50-day average $462.34; 200-day average $233.56."
       },
       {
         "title": "Risk",
-        "detail": "FN maximum drawdown -55.9%; 52-week range $264.25 to $748.89; the dates differ by ticker."
+        "detail": "FN maximum drawdown -58.6%; 52-week range $264.25 to $748.89; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const FN: StockStory = {
     "paragraphs": [
       "Fabrinet makes optical and precision components, so AI optical demand and customer concentration drive revenue. Revenue was $5.1B, +43.0% year over year, at a 10.0% operating margin and $190.5M of cash burn. The latest quarter (Q1 FY27) grew 50.7%.",
       "Fabrinet reports a single consolidated revenue line. Asia Pacific is 73.9% of revenue. The operating margin is 10.0% against a 8.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $326.07, the equity is worth $11.6B. 24.2x trailing earnings and 18.6x EV/EBITDA compare with peer medians of 26.8x and 14.6x. Fabrinet: The 18.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $323.13, the equity is worth $11.5B. 24.0x trailing earnings and 18.4x EV/EBITDA compare with peer medians of 26.4x and 13.9x. Fabrinet: The 18.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const FN: StockStory = {
     "paragraphs": [
       "Revenue compounded at 16.6% from the first to the latest fiscal year for Fabrinet. The latest quarter (Q1 FY27) grew 50.7%. The current-year consensus looks for 42.1% revenue growth and $19.72 of EPS.",
       "Fabrinet reports one consolidated revenue line. AI optical demand and new programmes.",
-      "The next evidence is the reported revenue run rate of $5.1B against the 16.6% historical CAGR and the -27.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $5.1B against the 16.6% historical CAGR and the -31.5% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const FN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 24.2x trailing earnings and 18.6x EV/EBITDA, versus peer medians of 26.8x and 14.6x. The five-year P/E range is 20.2x to 70.6x, with a median of 32.4x. Fabrinet: On EV/EBITDA the stock is 27.6% above the peer median.",
-      "On the current-year consensus EPS of $19.72, the shares trade at 16.5x, which is a third-party estimate rather than a company forecast. Fabrinet: 18.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -1.6% and the earnings yield is 4.1%."
+      "The shares trade at 24.0x trailing earnings and 18.4x EV/EBITDA, versus peer medians of 26.4x and 13.9x. The five-year P/E range is 20.2x to 70.6x, with a median of 32.4x. On EV/EBITDA the stock is 32.0% above the peer median.",
+      "On the current-year consensus EPS of $19.72, the shares trade at 16.4x, which is a third-party estimate rather than a company forecast. Fabrinet: 18.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -1.7% and the earnings yield is 4.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "FN P/E 24.2x; EV/EBITDA 18.6x; EV/Sales 2.1x."
+        "detail": "FN P/E 24.0x; EV/EBITDA 18.4x; EV/Sales 2.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 32.4x; EV/EBITDA median 25.7x."
+        "detail": "P/E median 32.4x; EV/EBITDA median 25.6x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield -1.6%; forward P/E 16.5x."
+        "detail": "FCF yield -1.7%; forward P/E 16.4x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "9 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $531.11, with a range of $364.00 to $800.00. That is the third-party view for Fabrinet dated Dec 1, 2026, not a Stockmonk target.",
+      "9 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $531.11, with a range of $364.00 to $800.00. That is the third-party view for Fabrinet dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $6.6B of revenue and $19.72 of EPS, implying 42.1% revenue growth. The next fiscal year is $8B and $24.00. EPS estimates are +7.6% over 30 days and +7.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 18.6x EV/EBITDA and -1.6% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 18.4x EV/EBITDA and -1.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const FN: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "9 analysts; consensus dated Dec 1, 2026."
+        "detail": "9 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const FN: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 24.2x trailing earnings and 18.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the -1.6% FCF yield and the peer multiple spread for FN."
+        "detail": "The 24.0x trailing earnings and 18.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the -1.7% FCF yield and the peer multiple spread for FN."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const FN: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Fabrinet combines 43.0% revenue growth, 10.0% operating margin and -$190.5M of free cash flow. The evidence supports a profitable business at a 18.6x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
+      "Fabrinet combines 43.0% revenue growth, 10.0% operating margin and -$190.5M of free cash flow. The evidence supports a profitable business at a 18.4x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
       "The catalyst to watch is AI optical demand and new programmes. For Fabrinet, the view would improve if the inventory, receivables and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "FN: does 43.0% growth persist after the latest quarter?",
       "What happens to the 10.0% margin if materials, fabrication and design spending rises?",
-      "FN: what does the 18.6x EV/EBITDA multiple require from free cash flow?"
+      "FN: what does the 18.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

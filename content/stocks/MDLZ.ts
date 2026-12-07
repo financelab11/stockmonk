@@ -10,22 +10,22 @@ export const MDLZ: StockStory = {
     "MDLZ growth: revenue +6.0% to $39.9B, with a 5.8% multi-year CAGR.",
     "MDLZ profitability: operating margin 13.7%, 8.9% ROIC and 15.3% ROE.",
     "MDLZ cash: $3.7B of free cash flow and $18.3B of net debt.",
-    "MDLZ valuation: P/E 20.8x and EV/EBITDA 15.0x against no peer multiple for peers."
+    "MDLZ valuation: P/E 20.7x and EV/EBITDA 15.0x against no peer multiple for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/mdlz-20251231.htm",
   "irUrl": "https://www.mondelezinternational.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Mondelez International's growth engine durable?",
-      "answer": "Revenue compounded at 5.8% from the first to the latest fiscal year, and the latest quarter grew 2.3%. The current-year consensus looks for 3.7% revenue growth and $3.05 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Pricing and emerging markets."
+      "answer": "Revenue compounded at 5.8% from the first to the latest fiscal year, and the latest quarter grew 2.3%. The current-year consensus looks for 3.6% revenue growth and $3.05 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Pricing and emerging markets."
     },
     {
       "question": "Can the 13.7% operating margin hold?",
@@ -33,7 +33,7 @@ export const MDLZ: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 15.0x EV/EBITDA, versus a five-year median of 15.8x, the market is capitalising the current cash flow and a path to traffic, basket and price. Mondelez International: The FCF yield is 4.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 15.0x EV/EBITDA, versus a five-year median of 15.7x, the market is capitalising the current cash flow and a path to traffic, basket and price. Mondelez International: The FCF yield is 4.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
@@ -59,11 +59,11 @@ export const MDLZ: StockStory = {
   "pillars": [
     {
       "title": "Europe is the growth engine",
-      "thesis": "Revenue compounded at 5.8% from the first to the latest fiscal year, with Europe at 39.0% of revenue. The current-year consensus expects 3.7% growth, a third-party estimate that assumes Pricing and emerging markets.",
+      "thesis": "Revenue compounded at 5.8% from the first to the latest fiscal year, with Europe at 39.0% of revenue. The current-year consensus expects 3.6% growth, a third-party estimate that assumes Pricing and emerging markets.",
       "evidence": [
         "MDLZ revenue CAGR: 5.8%.",
         "MDLZ latest quarter growth: +2.3%.",
-        "Current-year consensus growth: 3.7%."
+        "Current-year consensus growth: 3.6%."
       ],
       "scoreKey": "growth"
     },
@@ -79,32 +79,32 @@ export const MDLZ: StockStory = {
     },
     {
       "title": "9.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $3.7B on $39.9B of revenue, a 9.2% margin. At 15.0x EV/EBITDA versus a five-year median of 15.8x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $3.7B on $39.9B of revenue, a 9.2% margin. At 15.0x EV/EBITDA versus a five-year median of 15.7x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "MDLZ free cash flow: $3.7B.",
         "MDLZ net debt / EBITDA: 2.7x.",
-        "Five-year P/E median: 19.6x."
+        "Five-year P/E median: 19.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +22.9% over the past year and +28.1% year to date, ending at $66.96. That is 88.9% of the 52-week range. Mondelez International: The largest peak-to-trough drawdown in the available year was -31.0%.",
-      "The price is 8.5% above its 50-day average and 5.6% above its 200-day average. For Mondelez International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +23.5% over the past year and +27.2% year to date, ending at $66.53. That is 86.5% of the 52-week range. Mondelez International: The largest peak-to-trough drawdown in the available year was -30.0%.",
+      "The price is 8.1% above its 50-day average and 4.9% above its 200-day average. For Mondelez International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MDLZ 1Y +22.9%; YTD +28.1%; five-year cumulative +30.9%."
+        "detail": "MDLZ 1Y +23.5%; YTD +27.2%; five-year cumulative +24.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $61.74; 200-day average $63.42."
+        "detail": "50-day average $61.56; 200-day average $63.42."
       },
       {
         "title": "Risk",
-        "detail": "MDLZ maximum drawdown -31.0%; 52-week range $51.20 to $68.92; the dates differ by ticker."
+        "detail": "MDLZ maximum drawdown -30.0%; 52-week range $51.20 to $68.92; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const MDLZ: StockStory = {
     "paragraphs": [
       "Mondelez owns global snack brands, a mature consumer business where volume, pricing and emerging-market growth determine margins. Revenue was $39.9B, +6.0% year over year, at a 13.7% operating margin and $3.7B of free cash flow. The latest quarter (Q3 FY26) grew 2.3%.",
       "Europe at 39.0%, North America at 27.7% and Asia Middle East & Africa at 20.6%. Non-US is 75.8% of revenue. For Mondelez International, the competitive comparison is limited by the available peer set.",
-      "At $66.96, the equity is worth $84.8B. 20.8x trailing earnings and 15.0x EV/EBITDA. Mondelez International: The 15.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $66.53, the equity is worth $84.2B. 20.7x trailing earnings and 15.0x EV/EBITDA. Mondelez International: The 15.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const MDLZ: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 5.8% from the first to the latest fiscal year for Mondelez International. The latest quarter (Q3 FY26) grew 2.3%. The current-year consensus looks for 3.7% revenue growth and $3.05 of EPS.",
+      "Revenue compounded at 5.8% from the first to the latest fiscal year for Mondelez International. The latest quarter (Q3 FY26) grew 2.3%. The current-year consensus looks for 3.6% revenue growth and $3.05 of EPS.",
       "Europe is 39.0% of revenue and the largest source of incremental growth. Pricing and emerging markets.",
-      "The next evidence is the reported revenue run rate of $39.9B against the 5.8% historical CAGR and the +22.9% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $39.9B against the 5.8% historical CAGR and the +23.5% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,7 +159,7 @@ export const MDLZ: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 3.7%."
+        "detail": "Consensus revenue growth 3.6%."
       }
     ]
   },
@@ -207,29 +207,29 @@ export const MDLZ: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 20.8x trailing earnings and 15.0x EV/EBITDA. The five-year P/E range is 15.0x to 26.9x, with a median of 19.6x. ",
-      "On the current-year consensus EPS of $3.05, the shares trade at 21.9x, which is a third-party estimate rather than a company forecast. Mondelez International: 15.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.3% and the earnings yield is 4.8%."
+      "The shares trade at 20.7x trailing earnings and 15.0x EV/EBITDA. The five-year P/E range is 15.0x to 26.9x, with a median of 19.7x. ",
+      "On the current-year consensus EPS of $3.05, the shares trade at 21.8x, which is a third-party estimate rather than a company forecast. Mondelez International: 15.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.3% and the earnings yield is 4.8%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "MDLZ P/E 20.8x; EV/EBITDA 15.0x; EV/Sales 2.6x."
+        "detail": "MDLZ P/E 20.7x; EV/EBITDA 15.0x; EV/Sales 2.6x."
       },
       {
         "title": "History",
-        "detail": "P/E median 19.6x; EV/EBITDA median 15.8x."
+        "detail": "P/E median 19.7x; EV/EBITDA median 15.7x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.3%; forward P/E 21.9x."
+        "detail": "FCF yield 4.3%; forward P/E 21.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $70.64, with a range of $56.00 to $77.00. That is the third-party view for Mondelez International dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $39.9B of revenue and $3.05 of EPS, implying 3.7% revenue growth. The next fiscal year is $41B and $3.36. EPS estimates are +0.2% over 30 days and +0.2% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 15.0x EV/EBITDA and 4.3% FCF yield are the independent checks on it."
+      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $70.64, with a range of $56.00 to $77.00. That is the third-party view for Mondelez International dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $39.9B of revenue and $3.05 of EPS, implying 3.6% revenue growth. The next fiscal year is $40.9B and $3.36. Mondelez International: EPS estimates are +0.0% over 30 days and +0.2% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 15.0x EV/EBITDA and 4.3% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const MDLZ: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "MDLZ 30-day EPS revision +0.2%; 90-day +0.2%."
+        "detail": "MDLZ 30-day EPS revision +0.0%; 90-day +0.2%."
       },
       {
         "title": "Coverage",
-        "detail": "22 analysts; consensus dated Dec 1, 2026."
+        "detail": "22 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const MDLZ: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 20.8x trailing earnings and 15.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 20.7x trailing earnings and 15.0x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 4.3% FCF yield and the peer multiple spread for MDLZ."
       },
       {
@@ -297,7 +297,7 @@ export const MDLZ: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Mondelez International combines 6.0% revenue growth, 13.7% operating margin and $3.7B of free cash flow. The evidence supports a profitable business at a 15.0x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "Mondelez International combines 6.0% revenue growth, 13.7% operating margin and $3.7B of free cash flow. Mondelez International: The evidence supports a profitable business at a 15.0x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is Pricing and emerging markets. For Mondelez International, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [

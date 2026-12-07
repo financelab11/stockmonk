@@ -1,7 +1,7 @@
 {
   "ticker": "BR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/BR/analysis",
   "targetMean": 208.44444,
   "targetHigh": 230,
@@ -97,7 +97,7 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.004652754538758241,
+    "eps30d": 0.004547048731243564,
     "eps60d": 0.004652754538758241,
     "eps90d": 0.004652754538758241,
     "revenue30d": null

@@ -161,11 +161,11 @@ export const ICE: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Intercontinental Exchange is 6 companies in Financial Data & Stock Exchanges. For Intercontinental Exchange, median peer revenue growth was 9.2%, operating margin 44.9% and return on invested capital 17.5%. Intercontinental Exchange grew 12.1% and earned 40.6%, a -4.3% margin gap to that peer median.",
-      "Intercontinental Exchange's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For Intercontinental Exchange, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 26.3x trailing earnings and 20.0x EV/EBITDA; Intercontinental Exchange trades at 23.9x and 17.2x. For Intercontinental Exchange, the competitive test is whether assets under management and fee rate can keep the 40.6% operating margin against that peer set."
+      "Intercontinental Exchange's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For Intercontinental Exchange, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 26.6x trailing earnings and 20.3x EV/EBITDA; Intercontinental Exchange trades at 23.7x and 17.1x. For Intercontinental Exchange, the competitive test is whether assets under management and fee rate can keep the 40.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,32 +205,32 @@ export const ICE: StockStory = {
     },
     {
       "title": "37.6% free-cash-flow margin funds the debate",
-      "thesis": "For Intercontinental Exchange, free cash flow was $5.3B on $14B of revenue, a 37.6% margin. At 17.2x EV/EBITDA versus a five-year median of 18.6x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "thesis": "For Intercontinental Exchange, free cash flow was $5.3B on $14B of revenue, a 37.6% margin. At 17.1x EV/EBITDA versus a five-year median of 18.6x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
       "evidence": [
         "ICE free cash flow: $5.3B.",
         "ICE net debt / EBITDA: 3.5x.",
-        "Five-year P/E median: 32.7x."
+        "Five-year P/E median: 32.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +15.0% over the past year and +12.5% year to date, ending at $178.16. That is 94.6% of the 52-week range. ICE sells access to markets, and increasingly to the data those markets produce: The largest peak-to-trough drawdown in the available year was -34.2%.",
-      "The price is 9.7% above its 50-day average and 36.8% above its 200-day average. For Intercontinental Exchange, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +12.4% over the past year and +11.4% year to date, ending at $176.49. That is 91.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -33.8%.",
+      "The price is 8.5% above its 50-day average and 35.2% above its 200-day average. For Intercontinental Exchange, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ICE 1Y +15.0%; YTD +12.5%; five-year cumulative +47.5%."
+        "detail": "ICE 1Y +12.4%; YTD +11.4%; five-year cumulative +44.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $162.35; 200-day average $130.28."
+        "detail": "50-day average $162.61; 200-day average $130.53."
       },
       {
         "title": "Risk",
-        "detail": "ICE maximum drawdown -34.2%; 52-week range $121.79 to $181.38; the dates differ by ticker."
+        "detail": "ICE maximum drawdown -33.8%; 52-week range $121.79 to $181.57; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const ICE: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.2x EV/EBITDA, versus a five-year median of 18.6x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For Intercontinental Exchange, the FCF yield is 5.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.1x EV/EBITDA, versus a five-year median of 18.6x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For Intercontinental Exchange, the FCF yield is 5.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

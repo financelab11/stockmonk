@@ -1,11 +1,11 @@
 {
   "ticker": "BABA",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/BABA/analysis",
-  "targetMean": 157.56966,
-  "targetHigh": 205.33849,
-  "targetLow": 78.03047,
+  "targetMean": 157.52032,
+  "targetHigh": 205.26762,
+  "targetLow": 78.00354,
   "recommendationKey": "strong_buy",
   "analystCount": 40,
   "distribution": {
@@ -96,10 +96,10 @@
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": 0.0021274990258137727,
+    "eps7d": 0,
     "eps30d": -0.019365474087723156,
-    "eps60d": -0.006580544887214712,
-    "eps90d": -0.018004533159828084,
+    "eps60d": -0.008571621117827832,
+    "eps90d": -0.018006740166470192,
     "revenue30d": null
   }
 }

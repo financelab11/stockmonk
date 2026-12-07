@@ -157,11 +157,11 @@ export const CAVA: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for CAVA Group is 6 companies in Restaurants. For CAVA Group, median peer revenue growth was 6.3%, operating margin 16.9% and return on invested capital 26.1%. CAVA Group grew 31.1% and earned 4.8%, a -12.1% margin gap to that peer median.",
-      "CAVA Group's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For CAVA Group, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 35.9x trailing earnings and 17.4x EV/EBITDA; CAVA Group trades at 118.7x and 45.2x. For CAVA Group, the competitive test is whether traffic, basket and price can keep the 4.8% operating margin against that peer set."
+      "CAVA Group's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For CAVA Group, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 36.1x trailing earnings and 17.7x EV/EBITDA; CAVA Group trades at 125.2x and 47.8x. For CAVA Group, the competitive test is whether traffic, basket and price can keep the 4.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -201,32 +201,32 @@ export const CAVA: StockStory = {
     },
     {
       "title": "-0.3% free-cash-flow margin funds the debate",
-      "thesis": "For CAVA Group, free cash flow was -$3.5M on $1.3B of revenue, a -0.3% margin. At 45.2x EV/EBITDA versus a five-year median of 108.2x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For CAVA Group, free cash flow was -$3.5M on $1.3B of revenue, a -0.3% margin. At 47.8x EV/EBITDA versus a five-year median of 105.5x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "CAVA free cash flow: -$3.5M.",
         "CAVA net debt / EBITDA: -2.1x.",
-        "Five-year P/E median: 77.2x."
+        "Five-year P/E median: 82.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +11.3% over the past year and -6.2% year to date, ending at $56.77. That is 16.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -52.6%.",
-      "The price is -1.1% below its 50-day average and -15.3% below its 200-day average. For CAVA Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +9.9% over the past year and -1.1% year to date, ending at $59.89. That is 22.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -52.6%.",
+      "The price is 6.1% above its 50-day average and -10.5% below its 200-day average. For CAVA Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CAVA 1Y +11.3%; YTD -6.2%; five-year cumulative +29.7%."
+        "detail": "CAVA 1Y +9.9%; YTD -1.1%; five-year cumulative +36.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $57.38; 200-day average $67.06."
+        "detail": "50-day average $56.45; 200-day average $66.89."
       },
       {
         "title": "Risk",
-        "detail": "CAVA maximum drawdown -52.6%; 52-week range $48.76 to $98.79; the dates differ by ticker."
+        "detail": "CAVA maximum drawdown -52.6%; 52-week range $48.82 to $98.79; the dates differ by ticker."
       }
     ]
   },
@@ -241,12 +241,12 @@ export const CAVA: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 45.2x EV/EBITDA, versus a five-year median of 108.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. For CAVA Group, the FCF yield is -0.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 47.8x EV/EBITDA, versus a five-year median of 105.5x, the market is capitalising the current cash flow and a path to traffic, basket and price. For CAVA Group, the FCF yield is -0.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

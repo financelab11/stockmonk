@@ -1,7 +1,7 @@
 {
   "ticker": "CW",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CW/analysis",
   "targetMean": 616.25,
   "targetHigh": 870,
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 1039293900,
       "revenueGrowth": 0.0975,
-      "epsAvg": 4.40625,
-      "epsGrowth": 0.1626,
+      "epsAvg": 4.42292,
+      "epsGrowth": 0.16700001,
       "analystCount": 9
     },
     {
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 3829657030,
       "revenueGrowth": 0.0947,
-      "epsAvg": 15.54106,
-      "epsGrowth": 0.17469999,
+      "epsAvg": 15.55439,
+      "epsGrowth": 0.1757,
       "analystCount": 9
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 4151979590,
       "revenueGrowth": 0.0842,
-      "epsAvg": 17.4974,
-      "epsGrowth": 0.1259,
+      "epsAvg": 17.52406,
+      "epsGrowth": 0.1266,
       "analystCount": 9
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 1039293900,
     "revenueGrowth": 0.0975,
-    "epsAvg": 4.40625,
-    "epsGrowth": 0.1626,
+    "epsAvg": 4.42292,
+    "epsGrowth": 0.16700001,
     "analystCount": 9
   },
   "revisions": {
-    "eps7d": 0.000502792396954943,
-    "eps30d": 0.013208627202470069,
-    "eps60d": 0.016191920321340536,
-    "eps90d": 0.016316854733496644,
+    "eps7d": 0.0008577278512533759,
+    "eps30d": 0.013111367158011866,
+    "eps60d": 0.01706353643361891,
+    "eps90d": 0.017700371503010404,
     "revenue30d": null
   }
 }

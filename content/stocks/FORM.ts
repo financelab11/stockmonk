@@ -163,16 +163,16 @@ export const FORM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for FormFactor is 6 companies in Semiconductor Equipment & Materials. For FormFactor, median peer revenue growth was 15.6%, operating margin 27.7% and return on invested capital 18.4%. FormFactor grew 29.1% and earned 18.3%, a -9.4% margin gap to that peer median.",
-      "FormFactor's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For FormFactor, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 32.7x trailing earnings and 28.5x EV/EBITDA; FormFactor trades at 36.3x and 27.5x. For FormFactor, the competitive test is whether design wins and content per system can keep the 18.3% operating margin against that peer set."
+      "The comparison set for FormFactor is 6 companies in Semiconductor Equipment & Materials. For FormFactor, median peer revenue growth was 15.8%, operating margin 27.7% and return on invested capital 18.4%. FormFactor grew 29.1% and earned 18.3%, a -9.4% margin gap to that peer median.",
+      "FormFactor's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For FormFactor, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 32.6x trailing earnings and 28.0x EV/EBITDA; FormFactor trades at 36.0x and 27.2x. For FormFactor, the competitive test is whether design wins and content per system can keep the 18.3% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "FORM grew 29.1% against a 15.6% median peer growth rate."
+        "detail": "FORM grew 29.1% against a 15.8% median peer growth rate."
       },
       {
         "title": "Peer profitability",
@@ -207,32 +207,32 @@ export const FORM: StockStory = {
     },
     {
       "title": "18.5% free-cash-flow margin funds the debate",
-      "thesis": "For FormFactor, free cash flow was $181.3M on $980.1M of revenue, a 18.5% margin. At 27.5x EV/EBITDA versus a five-year median of 43.4x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "For FormFactor, free cash flow was $181.3M on $980.1M of revenue, a 18.5% margin. At 27.2x EV/EBITDA versus a five-year median of 43.3x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "FORM free cash flow: $181.3M.",
         "FORM net debt / EBITDA: -1.8x.",
-        "Five-year P/E median: 67.6x."
+        "Five-year P/E median: 66.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +46.9% over the past year and +36.1% year to date, ending at $80.57. That is 25.4% of the 52-week range. FormFactor sells a part that wears out every time a wafer is tested: The largest peak-to-trough drawdown in the available year was -61.9%.",
-      "The price is 3.8% above its 50-day average and 71.2% above its 200-day average. For FormFactor, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +39.2% over the past year and +34.9% year to date, ending at $79.83. That is 24.7% of the 52-week range. FormFactor sells a part that wears out every time a wafer is tested: The largest peak-to-trough drawdown in the available year was -63.1%.",
+      "The price is 2.8% above its 50-day average and 69.5% above its 200-day average. For FormFactor, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FORM 1Y +46.9%; YTD +36.1%; five-year cumulative +90.2%."
+        "detail": "FORM 1Y +39.2%; YTD +34.9%; five-year cumulative +89.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $77.64; 200-day average $47.05."
+        "detail": "50-day average $77.62; 200-day average $47.10."
       },
       {
         "title": "Risk",
-        "detail": "FORM maximum drawdown -61.9%; 52-week range $53.41 to $160.27; the dates differ by ticker."
+        "detail": "FORM maximum drawdown -63.1%; 52-week range $53.41 to $160.27; the dates differ by ticker."
       }
     ]
   },
@@ -247,12 +247,12 @@ export const FORM: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 27.5x EV/EBITDA, versus a five-year median of 43.4x, the market is capitalising the current cash flow and a path to design wins and content per system. For FormFactor, the FCF yield is 2.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 27.2x EV/EBITDA, versus a five-year median of 43.3x, the market is capitalising the current cash flow and a path to design wins and content per system. For FormFactor, the FCF yield is 2.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

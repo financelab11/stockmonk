@@ -2,6 +2,7 @@
   "ticker": "TOST",
   "cik": "0001650164",
   "entityName": "Toast, Inc.",
+  "sharesOutstanding": 219755430,
   "quarterly": [
     {
       "period": "Q4",

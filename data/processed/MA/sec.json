@@ -2,6 +2,7 @@
   "ticker": "MA",
   "cik": "0001141391",
   "entityName": "Mastercard Incorporated",
+  "sharesOutstanding": 122530193,
   "quarterly": [
     {
       "period": "Q4",

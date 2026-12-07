@@ -1,19 +1,19 @@
 {
   "ticker": "EBAY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/EBAY/analysis",
-  "targetMean": 127.11111,
+  "targetMean": 127.25926,
   "targetHigh": 153,
-  "targetLow": 71,
+  "targetLow": 75,
   "recommendationKey": "buy",
   "analystCount": 27,
   "distribution": {
     "strongBuy": 4,
     "buy": 8,
     "hold": 18,
-    "sell": 2,
-    "strongSell": 0
+    "sell": 1,
+    "strongSell": 1
   },
   "estimates": [
     {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 12652748490,
-      "revenueGrowth": 0.1399,
-      "epsAvg": 6.26917,
-      "epsGrowth": 0.1357,
-      "analystCount": 30
+      "revenueAvg": 12656267000,
+      "revenueGrowth": 0.1402,
+      "epsAvg": 6.27914,
+      "epsGrowth": 0.1375,
+      "analystCount": 29
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 13568248510,
-      "revenueGrowth": 0.072399996,
-      "epsAvg": 6.88078,
-      "epsGrowth": 0.097600006,
+      "revenueAvg": 13585177080,
+      "revenueGrowth": 0.0734,
+      "epsAvg": 6.88844,
+      "epsGrowth": 0.096999995,
       "analystCount": 30
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 23
   },
   "revisions": {
-    "eps7d": 0.0015240517410775034,
-    "eps30d": 0.021876263251920047,
-    "eps60d": 0.02302686331400161,
-    "eps90d": 0.023912418582469286,
+    "eps7d": 0.0015903221638591258,
+    "eps30d": 0.003812772869043801,
+    "eps60d": 0.02384683240690766,
+    "eps90d": 0.02488460308029783,
     "revenue30d": null
   }
 }

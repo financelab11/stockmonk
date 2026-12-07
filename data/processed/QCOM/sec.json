@@ -2,6 +2,7 @@
   "ticker": "QCOM",
   "cik": "0000804328",
   "entityName": "QUALCOMM INC/DE",
+  "sharesOutstanding": 1070000000,
   "quarterly": [
     {
       "period": "Q1",

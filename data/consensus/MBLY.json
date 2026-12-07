@@ -1,9 +1,9 @@
 {
   "ticker": "MBLY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/MBLY/analysis",
-  "targetMean": 9.23958,
+  "targetMean": 9.11458,
   "targetHigh": 18,
   "targetLow": 5,
   "recommendationKey": "buy",
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 455280200,
       "revenueGrowth": 0.0208,
-      "epsAvg": 0.08406,
-      "epsGrowth": 0.401,
+      "epsAvg": 0.08356,
+      "epsGrowth": 0.39270002,
       "analystCount": 20
     },
     {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 2010967770,
-      "revenueGrowth": 0.0618,
-      "epsAvg": 0.50463,
-      "epsGrowth": 0.4344,
-      "analystCount": 22
+      "revenueAvg": 2011418430,
+      "revenueGrowth": 0.062,
+      "epsAvg": 0.50356,
+      "epsGrowth": 0.4314,
+      "analystCount": 23
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 2163174580,
-      "revenueGrowth": 0.0757,
-      "epsAvg": 0.4848,
-      "epsGrowth": -0.039300002,
+      "revenueAvg": 2159424200,
+      "revenueGrowth": 0.0736,
+      "epsAvg": 0.48146,
+      "epsGrowth": -0.043899998,
       "analystCount": 24
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 455280200,
     "revenueGrowth": 0.0208,
-    "epsAvg": 0.08406,
-    "epsGrowth": 0.401,
+    "epsAvg": 0.08356,
+    "epsGrowth": 0.39270002,
     "analystCount": 20
   },
   "revisions": {
-    "eps7d": -0.0013852334118297227,
-    "eps30d": 0.007607523661195659,
-    "eps60d": 0.00903801163743978,
-    "eps90d": 0.007225404682541292,
+    "eps7d": -0.0021203654162456065,
+    "eps30d": -0.001091031719267499,
+    "eps60d": 0.007704468591783309,
+    "eps90d": 0.006898482333886458,
     "revenue30d": null
   }
 }

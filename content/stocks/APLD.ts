@@ -10,15 +10,15 @@ export const APLD: StockStory = {
     "APLD growth: revenue +277.4% to $516M, with a 190.8% multi-year CAGR.",
     "APLD profitability: operating margin -58.9%, -3.0% ROIC and -21.9% ROE.",
     "APLD cash: -$4.5B of free cash flow and $3.4B of net debt.",
-    "APLD valuation: P/E not meaningful and EV/EBITDA not meaningful against 17.2x for peers."
+    "APLD valuation: P/E not meaningful and EV/EBITDA not meaningful against 16.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm",
   "irUrl": "https://applieddigital.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const APLD: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Applied Digital is 6 companies in Information Technology Services. Median peer revenue growth was 7.0%, operating margin 15.7% and return on invested capital 11.3%. Applied Digital grew 277.4% and earned -58.9%, a -74.6% margin gap to that peer median.",
-      "Power interconnects and large-scale shell capacity are difficult to replicate quickly; the moat depends on location and tenant demand. For Applied Digital, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 20.3x trailing earnings and 17.2x EV/EBITDA; Applied Digital trades at not available and not available. The competitive test is whether seats, usage and renewals can keep the -58.9% operating margin against that peer set."
+      "Power interconnects and large-scale shell capacity are difficult to replicate quickly; the moat depends on location and tenant demand. For Applied Digital, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 21.4x trailing earnings and 16.9x EV/EBITDA; Applied Digital trades at not available and not available. The competitive test is whether seats, usage and renewals can keep the -58.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const APLD: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -50.8% over the past year and -50.6% year to date, ending at $13.88. That is 7.8% of the 52-week range. Applied Digital: The largest peak-to-trough drawdown in the available year was -75.2%.",
-      "The price is -40.9% below its 50-day average and -46.1% below its 200-day average. For Applied Digital, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -53.5% over the past year and -48.5% year to date, ending at $14.49. That is 9.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -75.2%.",
+      "The price is -37.0% below its 50-day average and -43.7% below its 200-day average. For Applied Digital, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "APLD 1Y -50.8%; YTD -50.6%; five-year cumulative +186.2%."
+        "detail": "APLD 1Y -53.5%; YTD -48.5%; five-year cumulative +198.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $23.47; 200-day average $25.74."
+        "detail": "50-day average $22.99; 200-day average $25.72."
       },
       {
         "title": "Risk",
-        "detail": "APLD maximum drawdown -75.2%; 52-week range $10.78 to $50.72; the dates differ by ticker."
+        "detail": "APLD maximum drawdown -75.2%; 52-week range $10.78 to $50.73; the dates differ by ticker."
       }
     ]
   },
@@ -112,14 +112,14 @@ export const APLD: StockStory = {
     "paragraphs": [
       "Applied Digital builds and leases data-center capacity for AI and high-performance computing, so financing, lease-up and customer concentration decide the equity. Revenue was $516M, +277.4% year over year, at a -58.9% operating margin and $4.5B of cash burn. The latest quarter (Q1 FY27) grew 224.7%.",
       "HPC Hosting Business at 44.3%, Corporate / other at 30.5% and Data Center Hosting Business at 25.3%. The operating margin is -58.9% against a 15.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $13.88, the equity is worth $4.2B. For Applied Digital, there is no meaningful earnings multiple on the current data. The equity is a leveraged bet on AI data-center demand; the debate is the spread between build cost and lease economics."
+      "At $14.49, the equity is worth $4.4B. For Applied Digital, there is no meaningful earnings multiple on the current data. The equity is a leveraged bet on AI data-center demand; the debate is the spread between build cost and lease economics."
     ],
     "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
       "Applied Digital Corporation designs, develops, and operates digital infrastructure solutions to high-performance computing (HPC) and artificial intelligence industries in North America. It operates through: Data Center Hosting, and HPC Hosting Business. The reported mix is HPC Hosting Business at 44.3%, Corporate / other at 30.5% and Data Center Hosting Business at 25.3%. ",
-      "For Applied Digital, the revenue engine is subscription renewals and expansion. At APLD, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. The operating margin was -58.9%. HPC Hosting Business is the largest segment at 44.3% of revenue and sets the consolidated margin; the second segment is the next swing factor."
+      "For Applied Digital, the revenue engine is subscription renewals and expansion. At APLD, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. Gross margin was 18.8% and operating margin -58.9%. HPC Hosting Business is the largest segment at 44.3% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
@@ -138,7 +138,7 @@ export const APLD: StockStory = {
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "The mix is HPC Hosting Business at 44.3%, Corporate / other at 30.5% and Data Center Hosting Business at 25.3%. At APLD, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Operating margin was -58.9%.",
+      "The mix is HPC Hosting Business at 44.3%, Corporate / other at 30.5% and Data Center Hosting Business at 25.3%. At APLD, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 18.8%, leaving -58.9% at the operating line.",
       "Power interconnects and large-scale shell capacity are difficult to replicate quickly; the moat depends on location and tenant demand. Applied Digital: Return on invested capital was -3.0%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
@@ -146,7 +146,7 @@ export const APLD: StockStory = {
     "paragraphs": [
       "Revenue compounded at 190.8% from the first to the latest fiscal year for Applied Digital. The latest quarter (Q1 FY27) grew 224.7%. The current-year consensus looks for 56.6% revenue growth and -$1.06 of EPS.",
       "HPC Hosting Business is 44.3% of revenue and the largest source of incremental growth. The next catalyst is signed leases at new campuses and the cost of construction financing.",
-      "The next evidence is the reported revenue run rate of $516M against the 190.8% historical CAGR and the -50.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $516M against the 190.8% historical CAGR and the -53.5% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const APLD: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $0 in FY2021 to $611.3M in FY2026. The operating margin is not comparable across the available years for Applied Digital. The latest quarter (Q1 FY27) grew 224.7% and earned -23.7%.",
-      "Net margin was -68.1%, and diluted EPS was -$1.65, +47.3% year over year. Stock-based compensation was 36.0% of revenue, part of the gap between operating and free cash flow. APLD cash conversion was 64.3%, so the accounting net margin is not the only test.",
+      "Net margin was -68.1%, and diluted EPS was -$1.65, +47.3% year over year. Stock-based compensation was 36.0% of revenue, part of the gap between operating and free cash flow. APLD cash conversion was 61.6%, so the accounting net margin is not the only test.",
       "The reported revenue base is $516M and the latest quarter grew 224.7%; the operating margin of -58.9% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -176,7 +176,7 @@ export const APLD: StockStory = {
       },
       {
         "title": "Margin",
-        "detail": "Gross not available, operating -58.9%, net -68.1%."
+        "detail": "Gross 18.8%, operating -58.9%, net -68.1%."
       },
       {
         "title": "Returns",
@@ -207,13 +207,13 @@ export const APLD: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 20.3x and 17.2x. For Applied Digital, there is not enough multiple history for a five-year range. ",
-      "For Applied Digital, no positive current-year EPS estimate is available for a forward multiple. The equity is a leveraged bet on AI data-center demand; the debate is the spread between build cost and lease economics. The FCF yield is -106.2% and the earnings yield is not meaningful."
+      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 21.4x and 16.9x. For Applied Digital, there is not enough multiple history for a five-year range. ",
+      "For Applied Digital, no positive current-year EPS estimate is available for a forward multiple. The equity is a leveraged bet on AI data-center demand; the debate is the spread between build cost and lease economics. The FCF yield is -101.7% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "APLD P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 14.8x."
+        "detail": "APLD P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 15.1x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const APLD: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield -106.2%; forward P/E not available."
+        "detail": "FCF yield -101.7%; forward P/E not available."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $54.31, with a range of $22.00 to $93.00. That is the third-party view for Applied Digital dated Dec 1, 2026, not a Stockmonk target.",
+      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $54.31, with a range of $22.00 to $93.00. That is the third-party view for Applied Digital dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $957.5M of revenue and -$1.06 of EPS, implying 56.6% revenue growth. The next fiscal year is $1.9B and -$0.71. EPS estimates are +0.0% over 30 days and +11.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and -106.2% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and -101.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const APLD: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "16 analysts; consensus dated Dec 1, 2026."
+        "detail": "16 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -259,7 +259,7 @@ export const APLD: StockStory = {
         "title": "Multiple compression",
         "severity": "Medium",
         "detail": "For Applied Digital, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the -106.2% FCF yield and the peer multiple spread for APLD."
+        "watch": "Forward estimates, the -101.7% FCF yield and the peer multiple spread for APLD."
       },
       {
         "title": "Margin and cost pressure",

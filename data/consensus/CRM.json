@@ -1,13 +1,13 @@
 {
   "ticker": "CRM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CRM/analysis",
-  "targetMean": 281.23453,
+  "targetMean": 254.5486,
   "targetHigh": 475,
   "targetLow": 165,
   "recommendationKey": "buy",
-  "analystCount": 53,
+  "analystCount": 50,
   "distribution": {
     "strongBuy": 7,
     "buy": 33,
@@ -18,38 +18,38 @@
   "estimates": [
     {
       "period": "Next quarter",
-      "endDate": "2026-10-31",
-      "revenueAvg": 11462939140,
-      "revenueGrowth": 0.1174,
-      "epsAvg": 3.44661,
-      "epsGrowth": 0.060500003,
-      "analystCount": 41
+      "endDate": "2027-01-31",
+      "revenueAvg": 12229169570,
+      "revenueGrowth": 0.091800004,
+      "epsAvg": 2.31,
+      "epsGrowth": null,
+      "analystCount": 13
     },
     {
       "period": "Following quarter",
-      "endDate": "2027-01-31",
-      "revenueAvg": 12344668100,
-      "revenueGrowth": 0.1021,
-      "epsAvg": 3.55935,
-      "epsGrowth": -0.065799996,
-      "analystCount": 40
+      "endDate": "2027-04-30",
+      "revenueAvg": 12123124950,
+      "revenueGrowth": 0.0889,
+      "epsAvg": 2.71,
+      "epsGrowth": null,
+      "analystCount": 11
     },
     {
       "period": "Current fiscal year",
       "endDate": "2027-01-31",
-      "revenueAvg": 46295499340,
-      "revenueGrowth": 0.1149,
-      "epsAvg": 16.75621,
-      "epsGrowth": 0.3384,
-      "analystCount": 52
+      "revenueAvg": 46337466500,
+      "revenueGrowth": 0.1159,
+      "epsAvg": 17.26286,
+      "epsGrowth": 0.3788,
+      "analystCount": 47
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-01-31",
-      "revenueAvg": 50736986770,
-      "revenueGrowth": 0.0959,
-      "epsAvg": 16.02494,
-      "epsGrowth": -0.0436,
+      "revenueAvg": 50554635000,
+      "revenueGrowth": 0.091000006,
+      "epsAvg": 16.12104,
+      "epsGrowth": -0.0661,
       "analystCount": 52
     }
   ],
@@ -63,14 +63,6 @@
       "revenueEstimate": null
     },
     {
-      "quarter": "2026-01-31",
-      "endDate": "2026-01-31",
-      "epsActual": 3.81,
-      "epsEstimate": 3.05166,
-      "revenueActual": null,
-      "revenueEstimate": null
-    },
-    {
       "quarter": "2026-04-30",
       "endDate": "2026-04-30",
       "epsActual": 3.88,
@@ -79,27 +71,27 @@
       "revenueEstimate": null
     },
     {
-      "quarter": "2026-07-31",
-      "endDate": "2026-07-31",
-      "epsActual": 5.9,
-      "epsEstimate": 3.27116,
+      "quarter": "2026-10-31",
+      "endDate": "2026-10-31",
+      "epsActual": 4.14,
+      "epsEstimate": 3.44661,
       "revenueActual": null,
       "revenueEstimate": null
     }
   ],
   "currentQuarter": {
-    "endDate": "2026-10-31",
-    "revenueAvg": 11462939140,
-    "revenueGrowth": 0.1174,
-    "epsAvg": 3.44661,
-    "epsGrowth": 0.060500003,
-    "analystCount": 41
+    "endDate": "2027-01-31",
+    "revenueAvg": 12229169570,
+    "revenueGrowth": 0.091800004,
+    "epsAvg": 2.31,
+    "epsGrowth": null,
+    "analystCount": 13
   },
   "revisions": {
-    "eps7d": 0.00003103423374373193,
-    "eps30d": 0.00008176741765342221,
-    "eps60d": 0.0001163883096000351,
-    "eps90d": 0.01949029774511457,
+    "eps7d": 0.030259915504036616,
+    "eps30d": 0.03032079088788664,
+    "eps60d": 0.030356458596201952,
+    "eps90d": 0.03402554446561523,
     "revenue30d": null
   }
 }

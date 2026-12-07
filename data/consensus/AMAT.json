@@ -1,9 +1,9 @@
 {
   "ticker": "AMAT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AMAT/analysis",
-  "targetMean": 557.37146,
+  "targetMean": 553.6,
   "targetHigh": 900,
   "targetLow": 358,
   "recommendationKey": "strong_buy",
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2027-10-31",
-      "revenueAvg": 47997237700,
+      "revenueAvg": 47998229450,
       "revenueGrowth": 0.3934,
-      "epsAvg": 19.28061,
+      "epsAvg": 19.28089,
       "epsGrowth": 0.49580002,
       "analystCount": 35
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-10-31",
-      "revenueAvg": 58176470360,
-      "revenueGrowth": 0.21209998,
-      "epsAvg": 24.7743,
-      "epsGrowth": 0.2849,
+      "revenueAvg": 58151472790,
+      "revenueGrowth": 0.21149999,
+      "epsAvg": 24.76466,
+      "epsGrowth": 0.28440002,
       "analystCount": 28
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 28
   },
   "revisions": {
-    "eps7d": 0.0008107972025939159,
-    "eps30d": 0.0353311693018985,
-    "eps60d": 0.040998830533127695,
-    "eps90d": 0.04038598825717643,
+    "eps7d": 0.000014522362103752684,
+    "eps30d": 0.03171632107370592,
+    "eps60d": 0.04045218727706579,
+    "eps90d": 0.040603241372647814,
     "revenue30d": null
   }
 }

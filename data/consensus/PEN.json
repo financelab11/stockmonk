@@ -1,12 +1,12 @@
 {
   "ticker": "PEN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/PEN/analysis",
   "targetMean": 362.53845,
   "targetHigh": 374,
   "targetLow": 320,
-  "recommendationKey": "hold",
+  "recommendationKey": "none",
   "analystCount": 13,
   "distribution": {
     "strongBuy": 1,

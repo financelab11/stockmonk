@@ -10,15 +10,15 @@ export const ACLS: StockStory = {
     "ACLS growth: revenue +4.3% to $890.2M, with a 9.6% multi-year CAGR.",
     "ACLS profitability: operating margin 10.3%, 7.7% ROIC and 9.4% ROE.",
     "ACLS cash: $59.9M of free cash flow and $615.3M of net cash.",
-    "ACLS valuation: P/E 31.5x and EV/EBITDA 24.5x against 28.6x for peers."
+    "ACLS valuation: P/E 31.2x and EV/EBITDA 24.2x against 28.5x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1113232/000110465926020461/acls-20251231x10k.htm",
   "irUrl": "https://www.axcelis.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,18 +33,18 @@ export const ACLS: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 24.5x EV/EBITDA, versus a five-year median of 13.7x, the market is capitalising the current cash flow and a path to design wins and content per system. Axcelis Technologies: The FCF yield is 1.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 24.2x EV/EBITDA, versus a five-year median of 14.1x, the market is capitalising the current cash flow and a path to design wins and content per system. Axcelis Technologies: The FCF yield is 1.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Axcelis Technologies is 6 companies in Semiconductor Equipment & Materials. Axcelis Technologies: Median peer revenue growth was 15.7%, operating margin 27.7% and return on invested capital 18.4%. Axcelis Technologies grew 4.3% and earned 10.3%, a -17.4% margin gap to that peer median.",
-      "The moat is process know-how in ion implantation and a installed base that generates service revenue through the cycle. For Axcelis Technologies, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 36.2x trailing earnings and 28.6x EV/EBITDA; Axcelis Technologies trades at 31.5x and 24.5x. The competitive test is whether design wins and content per system can keep the 10.3% operating margin against that peer set."
+      "The comparison set for Axcelis Technologies is 6 companies in Semiconductor Equipment & Materials. Axcelis Technologies: Median peer revenue growth was 22.4%, operating margin 27.7% and return on invested capital 18.4%. Axcelis Technologies grew 4.3% and earned 10.3%, a -17.4% margin gap to that peer median.",
+      "The moat is process know-how in ion implantation and a installed base that generates service revenue through the cycle. For Axcelis Technologies, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 36.0x trailing earnings and 28.5x EV/EBITDA; Axcelis Technologies trades at 31.2x and 24.2x. The competitive test is whether design wins and content per system can keep the 10.3% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "ACLS grew 4.3% against a 15.7% median peer growth rate."
+        "detail": "ACLS grew 4.3% against a 22.4% median peer growth rate."
       },
       {
         "title": "Peer profitability",
@@ -79,32 +79,32 @@ export const ACLS: StockStory = {
     },
     {
       "title": "6.7% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $59.9M on $890.2M of revenue, a 6.7% margin. At 24.5x EV/EBITDA versus a five-year median of 13.7x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "Free cash flow was $59.9M on $890.2M of revenue, a 6.7% margin. At 24.2x EV/EBITDA versus a five-year median of 14.1x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "ACLS free cash flow: $59.9M.",
         "ACLS net debt / EBITDA: -5.6x.",
-        "Five-year P/E median: 19.4x."
+        "Five-year P/E median: 20.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +30.9% over the past year and +23.9% year to date, ending at $106.69. That is 26.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -75.4%.",
-      "The price is 7.2% above its 50-day average and 26.8% above its 200-day average. For Axcelis Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +18.5% over the past year and +22.6% year to date, ending at $105.62. That is 25.6% of the 52-week range. Axcelis Technologies: The largest peak-to-trough drawdown in the available year was -77.3%.",
+      "The price is 4.9% above its 50-day average and 24.6% above its 200-day average. For Axcelis Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ACLS 1Y +30.9%; YTD +23.9%; five-year cumulative +68.1%."
+        "detail": "ACLS 1Y +18.5%; YTD +22.6%; five-year cumulative +66.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $99.51; 200-day average $84.17."
+        "detail": "50-day average $100.64; 200-day average $84.79."
       },
       {
         "title": "Risk",
-        "detail": "ACLS maximum drawdown -75.4%; 52-week range $75.31 to $193.78; the dates differ by ticker."
+        "detail": "ACLS maximum drawdown -77.3%; 52-week range $75.31 to $193.78; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const ACLS: StockStory = {
     "paragraphs": [
       "Axcelis is a focused ion-implant supplier whose fortunes follow memory and power-semiconductor capital spending. Revenue was $890.2M, +4.3% year over year, at a 10.3% operating margin and $59.9M of free cash flow. The latest quarter (Q3 FY26) grew 11.3%.",
       "Single Reportable at 100.0%. Asia Pacific is 72.7% of revenue. The operating margin is 10.3% against a 27.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $106.69, the equity is worth $3.3B. 31.5x trailing earnings and 24.5x EV/EBITDA compare with peer medians of 36.2x and 28.6x. The shares are priced as a cyclical equipment maker; the debate is where the next capex upcycle starts."
+      "At $105.62, the equity is worth $3.3B. 31.2x trailing earnings and 24.2x EV/EBITDA compare with peer medians of 36.0x and 28.5x. The shares are priced as a cyclical equipment maker; the debate is where the next capex upcycle starts."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ACLS: StockStory = {
     "paragraphs": [
       "Revenue compounded at 9.6% from the first to the latest fiscal year for Axcelis Technologies. The latest quarter (Q3 FY26) grew 11.3%. The current-year consensus looks for 10.5% revenue growth and $4.54 of EPS.",
       "Axcelis Technologies: Single Reportable is 100.0% of revenue and the largest source of incremental growth. The next catalyst is orders for silicon-carbide and power devices, which are less tied to the memory cycle.",
-      "The next evidence is the reported revenue run rate of $890.2M against the 9.6% historical CAGR and the +30.9% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $890.2M against the 9.6% historical CAGR and the +18.5% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const ACLS: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 31.5x trailing earnings and 24.5x EV/EBITDA, versus peer medians of 36.2x and 28.6x. The five-year P/E range is 6.5x to 78.1x, with a median of 19.4x. Axcelis Technologies: On EV/EBITDA the stock is 14.6% below the peer median.",
-      "On the current-year consensus EPS of $4.54, the shares trade at 23.5x, which is a third-party estimate rather than a company forecast. The shares are priced as a cyclical equipment maker; the debate is where the next capex upcycle starts. The FCF yield is 1.8% and the earnings yield is 3.2%."
+      "The shares trade at 31.2x trailing earnings and 24.2x EV/EBITDA, versus peer medians of 36.0x and 28.5x. The five-year P/E range is 6.5x to 78.1x, with a median of 20.4x. On EV/EBITDA the stock is 15.2% below the peer median.",
+      "On the current-year consensus EPS of $4.54, the shares trade at 23.2x, which is a third-party estimate rather than a company forecast. The shares are priced as a cyclical equipment maker; the debate is where the next capex upcycle starts. The FCF yield is 1.8% and the earnings yield is 3.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ACLS P/E 31.5x; EV/EBITDA 24.5x; EV/Sales 3.0x."
+        "detail": "ACLS P/E 31.2x; EV/EBITDA 24.2x; EV/Sales 3.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 19.4x; EV/EBITDA median 13.7x."
+        "detail": "P/E median 20.4x; EV/EBITDA median 14.1x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 1.8%; forward P/E 23.5x."
+        "detail": "FCF yield 1.8%; forward P/E 23.2x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "3 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $132.00, with a range of $116.00 to $140.00. That is the third-party view for Axcelis Technologies dated Dec 1, 2026, not a Stockmonk target.",
+      "3 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $132.00, with a range of $116.00 to $140.00. That is the third-party view for Axcelis Technologies dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $927M of revenue and $4.54 of EPS, implying 10.5% revenue growth. The next fiscal year is $1.1B and $6.20. EPS estimates are +10.7% over 30 days and +10.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 24.5x EV/EBITDA and 1.8% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 24.2x EV/EBITDA and 1.8% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const ACLS: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "3 analysts; consensus dated Dec 1, 2026."
+        "detail": "3 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const ACLS: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 31.5x trailing earnings and 24.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 31.2x trailing earnings and 24.2x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 1.8% FCF yield and the peer multiple spread for ACLS."
       },
       {
@@ -297,13 +297,13 @@ export const ACLS: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Axcelis Technologies combines 4.3% revenue growth, 10.3% operating margin and $59.9M of free cash flow. The evidence supports a profitable business at a 24.5x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
+      "Axcelis Technologies combines 4.3% revenue growth, 10.3% operating margin and $59.9M of free cash flow. The evidence supports a profitable business at a 24.2x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
       "The catalyst to watch is orders for silicon-carbide and power devices, which are less tied to the memory cycle. The shares are priced as a cyclical equipment maker; the debate is where the next capex upcycle starts. For Axcelis Technologies, the view would improve if the inventory, receivables and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "ACLS: does 4.3% growth persist after the latest quarter?",
       "What happens to the 10.3% margin if materials, fabrication and design spending rises?",
-      "ACLS: what does the 24.5x EV/EBITDA multiple require from free cash flow?"
+      "ACLS: what does the 24.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

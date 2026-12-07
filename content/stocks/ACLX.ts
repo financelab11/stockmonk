@@ -161,7 +161,7 @@ export const ACLX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Arcellx is 3 companies in Healthcare. For Arcellx, median peer revenue growth was 9.2%, operating margin 17.5% and return on invested capital 7.6%. Arcellx grew -79.4% and earned -1135.6%, a -1153.1% margin gap to that peer median.",
@@ -246,7 +246,7 @@ export const ACLX: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

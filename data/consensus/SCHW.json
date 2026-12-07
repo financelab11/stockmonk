@@ -1,7 +1,7 @@
 {
   "ticker": "SCHW",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/SCHW/analysis",
   "targetMean": 116.54545,
   "targetHigh": 147,
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 28100958740,
-      "revenueGrowth": 0.17469999,
-      "epsAvg": 6.44493,
-      "epsGrowth": 0.3234,
-      "analystCount": 23
+      "revenueAvg": 28015876590,
+      "revenueGrowth": 0.1712,
+      "epsAvg": 6.42627,
+      "epsGrowth": 0.3196,
+      "analystCount": 24
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 31616408710,
-      "revenueGrowth": 0.1251,
-      "epsAvg": 7.79652,
-      "epsGrowth": 0.20969999,
+      "revenueAvg": 31616238340,
+      "revenueGrowth": 0.1285,
+      "epsAvg": 7.79649,
+      "epsGrowth": 0.2132,
       "analystCount": 24
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 20
   },
   "revisions": {
-    "eps7d": -0.00013497160942010922,
-    "eps30d": 0.0005386977486470101,
-    "eps60d": -0.006551130416821427,
-    "eps90d": -0.006667498948088824,
+    "eps7d": -0.0028952990955681823,
+    "eps30d": -0.003029879921809586,
+    "eps60d": -0.009514488286066713,
+    "eps90d": -0.009541967084760294,
     "revenue30d": null
   }
 }

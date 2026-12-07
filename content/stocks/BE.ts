@@ -159,11 +159,11 @@ export const BE: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Bloom Energy is 6 companies in Electrical Equipment & Parts. For Bloom Energy, median peer revenue growth was 23.8%, operating margin 18.7% and return on invested capital 11.4%. Bloom Energy grew 112.2% and earned 14.9%, a -3.8% margin gap to that peer median.",
-      "Bloom Energy's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Bloom Energy, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 30.6x trailing earnings and 20.3x EV/EBITDA; Bloom Energy trades at 108.8x and 91.5x. For Bloom Energy, the competitive test is whether backlog, price and utilisation can keep the 14.9% operating margin against that peer set."
+      "The comparison set for Bloom Energy is 6 companies in Electrical Equipment & Parts. For Bloom Energy, median peer revenue growth was 23.8%, operating margin 19.0% and return on invested capital 11.4%. Bloom Energy grew 112.2% and earned 14.9%, a -4.1% margin gap to that peer median.",
+      "Bloom Energy's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Bloom Energy, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 27.9x trailing earnings and 19.3x EV/EBITDA; Bloom Energy trades at 121.8x and 102.5x. For Bloom Energy, the competitive test is whether backlog, price and utilisation can keep the 14.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -172,7 +172,7 @@ export const BE: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "BE earned 14.9% against a 18.7% median peer margin and 11.4% median peer ROIC."
+        "detail": "BE earned 14.9% against a 19.0% median peer margin and 11.4% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -193,42 +193,42 @@ export const BE: StockStory = {
     },
     {
       "title": "14.9% operating margin is the test",
-      "thesis": "The operating margin is 14.9% against a 18.7% peer median. Return on invested capital was 12.8% versus 11.4% for peers. For Bloom Energy, the margin test is price-cost spread and factory utilisation.",
+      "thesis": "The operating margin is 14.9% against a 19.0% peer median. Return on invested capital was 12.8% versus 11.4% for peers. For Bloom Energy, the margin test is price-cost spread and factory utilisation.",
       "evidence": [
         "BE operating margin: 14.9%.",
         "BE ROIC: 12.8%.",
-        "BE peer median operating margin: 18.7%."
+        "BE peer median operating margin: 19.0%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "11.5% free-cash-flow margin funds the debate",
-      "thesis": "For Bloom Energy, free cash flow was $436.7M on $3.8B of revenue, a 11.5% margin. At 91.5x EV/EBITDA versus a five-year median of 209.3x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For Bloom Energy, free cash flow was $436.7M on $3.8B of revenue, a 11.5% margin. At 102.5x EV/EBITDA versus a five-year median of 196.9x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "BE free cash flow: $436.7M.",
         "BE net debt / EBITDA: -0.0x.",
-        "Five-year P/E median: 515.5x."
+        "Five-year P/E median: 434.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +94.5% over the past year and +95.0% year to date, ending at $192.42. That is 42.4% of the 52-week range. Bloom Energy sells power that skips the grid queue: The largest peak-to-trough drawdown in the available year was -51.4%.",
-      "The price is -18.5% below its 50-day average and 107.8% above its 200-day average. For Bloom Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +82.5% over the past year and +118.4% year to date, ending at $215.51. That is 50.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -54.8%.",
+      "The price is -8.2% below its 50-day average and 132.1% above its 200-day average. For Bloom Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "BE 1Y +94.5%; YTD +95.0%; five-year cumulative +650.5%."
+        "detail": "BE 1Y +82.5%; YTD +118.4%; five-year cumulative +781.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $236.04; 200-day average $92.62."
+        "detail": "50-day average $234.88; 200-day average $92.83."
       },
       {
         "title": "Risk",
-        "detail": "BE maximum drawdown -51.4%; 52-week range $75.70 to $351.28; the dates differ by ticker."
+        "detail": "BE maximum drawdown -54.8%; 52-week range $75.70 to $351.28; the dates differ by ticker."
       }
     ]
   },
@@ -239,16 +239,16 @@ export const BE: StockStory = {
     },
     {
       "question": "Can the 14.9% operating margin hold?",
-      "answer": "The operating margin is -3.8% below the 18.7% peer median. Return on invested capital was 12.8%, against a 11.4% peer median. For Bloom Energy, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is -4.1% below the 19.0% peer median. Return on invested capital was 12.8%, against a 11.4% peer median. For Bloom Energy, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 91.5x EV/EBITDA, versus a five-year median of 209.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Bloom Energy, the FCF yield is 0.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 102.5x EV/EBITDA, versus a five-year median of 196.9x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Bloom Energy, the FCF yield is 0.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

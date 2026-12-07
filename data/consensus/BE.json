@@ -1,9 +1,9 @@
 {
   "ticker": "BE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/BE/analysis",
-  "targetMean": 279.30768,
+  "targetMean": 278.73077,
   "targetHigh": 380,
   "targetLow": 102,
   "recommendationKey": "buy",
@@ -11,9 +11,9 @@
   "distribution": {
     "strongBuy": 6,
     "buy": 11,
-    "hold": 11,
+    "hold": 10,
     "sell": 1,
-    "strongSell": 0
+    "strongSell": 1
   },
   "estimates": [
     {
@@ -28,8 +28,8 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 1448276490,
-      "revenueGrowth": 0.9283,
+      "revenueAvg": 1447836050,
+      "revenueGrowth": 0.9277,
       "epsAvg": 0.97859,
       "epsGrowth": 1.2241,
       "analystCount": 10
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 7187052340,
-      "revenueGrowth": 0.588,
-      "epsAvg": 5.35406,
-      "epsGrowth": 0.638,
+      "revenueAvg": 7231333830,
+      "revenueGrowth": 0.5978,
+      "epsAvg": 5.38483,
+      "epsGrowth": 0.6475,
       "analystCount": 26
     }
   ],
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.014696203946306552,
-    "eps60d": 0.2232343343013683,
+    "eps30d": 0.012809707366046474,
+    "eps60d": 0.21863267428984745,
     "eps90d": 0.22355028655493947,
     "revenue30d": null
   }

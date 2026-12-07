@@ -2,6 +2,7 @@
   "ticker": "IOT",
   "cik": "0001642896",
   "entityName": "SAMSARA INC.",
+  "sharesOutstanding": 589069554,
   "quarterly": [
     {
       "period": "Q1",
@@ -1173,10 +1174,10 @@
     },
     "latest8K": {
       "form": "8-K",
-      "filed": "2026-09-03",
-      "reportDate": "2026-09-03",
-      "accession": "0001628280-26-060438",
-      "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026060438/iot-20260903.htm",
+      "filed": "2026-12-03",
+      "reportDate": "2026-12-03",
+      "accession": "0001628280-26-077098",
+      "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/iot-20261203.htm",
       "items": "2.02,9.01"
     },
     "earningsReleaseUrl": null

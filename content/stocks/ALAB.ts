@@ -157,11 +157,11 @@ export const ALAB: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Astera Labs is 6 companies in Semiconductors. For Astera Labs, median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. Astera Labs grew 115.2% and earned 25.5%, a -16.3% margin gap to that peer median.",
-      "Astera Labs's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Astera Labs, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Astera Labs trades at 83.1x and 89.5x. For Astera Labs, the competitive test is whether design wins and content per system can keep the 25.5% operating margin against that peer set."
+      "The comparison set for Astera Labs is 6 companies in Semiconductors. For Astera Labs, median peer revenue growth was 45.3%, operating margin 43.3% and return on invested capital 18.0%. Astera Labs grew 115.2% and earned 25.5%, a -17.8% margin gap to that peer median.",
+      "Astera Labs's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Astera Labs, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 33.8x trailing earnings and 25.4x EV/EBITDA; Astera Labs trades at 76.3x and 82.0x. For Astera Labs, the competitive test is whether design wins and content per system can keep the 25.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -170,7 +170,7 @@ export const ALAB: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "ALAB earned 25.5% against a 41.8% median peer margin and 17.5% median peer ROIC."
+        "detail": "ALAB earned 25.5% against a 43.3% median peer margin and 18.0% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -191,38 +191,38 @@ export const ALAB: StockStory = {
     },
     {
       "title": "25.5% operating margin is the test",
-      "thesis": "The operating margin is 25.5% against a 41.8% peer median. Return on invested capital was 19.9% versus 17.5% for peers. For Astera Labs, the margin test is utilisation, mix and pricing.",
+      "thesis": "The operating margin is 25.5% against a 43.3% peer median. Return on invested capital was 19.9% versus 18.0% for peers. For Astera Labs, the margin test is utilisation, mix and pricing.",
       "evidence": [
         "ALAB operating margin: 25.5%.",
         "ALAB ROIC: 19.9%.",
-        "ALAB peer median operating margin: 41.8%."
+        "ALAB peer median operating margin: 43.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "22.1% free-cash-flow margin funds the debate",
-      "thesis": "For Astera Labs, free cash flow was $344.7M on $1.6B of revenue, a 22.1% margin. At 89.5x EV/EBITDA versus a five-year median of 369.0x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "For Astera Labs, free cash flow was $344.7M on $1.6B of revenue, a 22.1% margin. At 82.0x EV/EBITDA versus a five-year median of 368.5x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "ALAB free cash flow: $344.7M.",
         "ALAB net debt / EBITDA: -3.3x.",
-        "Five-year P/E median: 308.6x."
+        "Five-year P/E median: 308.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +32.7% over the past year and +22.1% year to date, ending at $219.25. That is 30.2% of the 52-week range. Astera Labs sells the wiring diagram of an AI server: The largest peak-to-trough drawdown in the available year was -62.8%.",
-      "The price is -20.7% below its 50-day average and -11.9% below its 200-day average. For Astera Labs, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +32.1% over the past year and +12.2% year to date, ending at $201.43. That is 25.8% of the 52-week range. Astera Labs sells the wiring diagram of an AI server: The largest peak-to-trough drawdown in the available year was -62.8%.",
+      "The price is -26.8% below its 50-day average and -19.3% below its 200-day average. For Astera Labs, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ALAB 1Y +32.7%; YTD +22.1%; five-year cumulative +253.5%."
+        "detail": "ALAB 1Y +32.1%; YTD +12.2%; five-year cumulative +224.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $276.60; 200-day average $248.98."
+        "detail": "50-day average $275.16; 200-day average $249.72."
       },
       {
         "title": "Risk",
@@ -237,16 +237,16 @@ export const ALAB: StockStory = {
     },
     {
       "question": "Can the 25.5% operating margin hold?",
-      "answer": "The operating margin is -16.3% below the 41.8% peer median. Return on invested capital was 19.9%, against a 17.5% peer median. For Astera Labs, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+      "answer": "The operating margin is -17.8% below the 43.3% peer median. Return on invested capital was 19.9%, against a 18.0% peer median. For Astera Labs, the margin test is utilisation, mix and pricing, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 89.5x EV/EBITDA, versus a five-year median of 369.0x, the market is capitalising the current cash flow and a path to design wins and content per system. For Astera Labs, the FCF yield is 0.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 82.0x EV/EBITDA, versus a five-year median of 368.5x, the market is capitalising the current cash flow and a path to design wins and content per system. For Astera Labs, the FCF yield is 1.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

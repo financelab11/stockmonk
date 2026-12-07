@@ -158,11 +158,11 @@ export const ECL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Ecolab is 6 companies in Specialty Chemicals. For Ecolab, median peer revenue growth was 7.5%, operating margin 12.0% and return on invested capital 7.5%. Ecolab grew 9.3% and earned 16.7%, a 4.7% margin gap to that peer median.",
-      "Ecolab's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For Ecolab, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 24.9x trailing earnings and 15.8x EV/EBITDA; Ecolab trades at 41.7x and 27.4x. For Ecolab, the competitive test is whether volume, price and cost position can keep the 16.7% operating margin against that peer set."
+      "Ecolab's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For Ecolab, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 25.2x trailing earnings and 15.8x EV/EBITDA; Ecolab trades at 42.2x and 27.7x. For Ecolab, the competitive test is whether volume, price and cost position can keep the 16.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -202,32 +202,32 @@ export const ECL: StockStory = {
     },
     {
       "title": "10.3% free-cash-flow margin funds the debate",
-      "thesis": "For Ecolab, free cash flow was $1.8B on $17.4B of revenue, a 10.3% margin. At 27.4x EV/EBITDA versus a five-year median of 27.2x, the market is paying for the current cash profile and capex and working capital.",
+      "thesis": "For Ecolab, free cash flow was $1.8B on $17.4B of revenue, a 10.3% margin. At 27.7x EV/EBITDA versus a five-year median of 27.2x, the market is paying for the current cash profile and capex and working capital.",
       "evidence": [
         "ECL free cash flow: $1.8B.",
         "ECL net debt / EBITDA: 3.4x.",
-        "Five-year P/E median: 45.7x."
+        "Five-year P/E median: 45.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +14.7% over the past year and +18.9% year to date, ending at $309.72. That is 87.8% of the 52-week range. Ecolab rents out chemistry and gets paid per wash: The largest peak-to-trough drawdown in the available year was -40.3%.",
-      "The price is 13.7% above its 50-day average and 41.5% above its 200-day average. For Ecolab, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +19.8% over the past year and +20.3% year to date, ending at $313.33. That is 92.6% of the 52-week range. Ecolab rents out chemistry and gets paid per wash: The largest peak-to-trough drawdown in the available year was -44.2%.",
+      "The price is 14.7% above its 50-day average and 43.0% above its 200-day average. For Ecolab, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ECL 1Y +14.7%; YTD +18.9%; five-year cumulative +48.7%."
+        "detail": "ECL 1Y +19.8%; YTD +20.3%; five-year cumulative +44.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $272.43; 200-day average $218.90."
+        "detail": "50-day average $273.11; 200-day average $219.17."
       },
       {
         "title": "Risk",
-        "detail": "ECL maximum drawdown -40.3%; 52-week range $243.15 to $318.93; the dates differ by ticker."
+        "detail": "ECL maximum drawdown -44.2%; 52-week range $243.15 to $318.93; the dates differ by ticker."
       }
     ]
   },
@@ -242,12 +242,12 @@ export const ECL: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 27.4x EV/EBITDA, versus a five-year median of 27.2x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Ecolab, the FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 27.7x EV/EBITDA, versus a five-year median of 27.2x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Ecolab, the FCF yield is 2.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

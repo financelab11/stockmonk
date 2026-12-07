@@ -1,7 +1,7 @@
 {
   "ticker": "BSX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/BSX/analysis",
   "targetMean": 49.59857,
   "targetHigh": 60,
@@ -19,9 +19,9 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 5176605380,
+      "revenueAvg": 5176735820,
       "revenueGrowth": -0.0207,
-      "epsAvg": 0.77536,
+      "epsAvg": 0.77538,
       "epsGrowth": -0.0308,
       "analystCount": 23
     },
@@ -37,20 +37,20 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 20967205890,
+      "revenueAvg": 20967318230,
       "revenueGrowth": 0.044499997,
-      "epsAvg": 3.17159,
+      "epsAvg": 3.1716,
       "epsGrowth": 0.0365,
       "analystCount": 28
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 20849206910,
-      "revenueGrowth": -0.0056,
-      "epsAvg": 3.12576,
-      "epsGrowth": -0.0145000005,
-      "analystCount": 28
+      "revenueAvg": 20860579980,
+      "revenueGrowth": -0.0050999997,
+      "epsAvg": 3.12951,
+      "epsGrowth": -0.013300001,
+      "analystCount": 27
     }
   ],
   "history": [
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 5176605380,
+    "revenueAvg": 5176735820,
     "revenueGrowth": -0.0207,
-    "epsAvg": 0.77536,
+    "epsAvg": 0.77538,
     "epsGrowth": -0.0308,
     "analystCount": 23
   },
   "revisions": {
-    "eps7d": -0.00011034256637898476,
-    "eps30d": -0.017316915983987435,
-    "eps60d": -0.029896033743916917,
-    "eps90d": -0.03997106222227609,
+    "eps7d": -0.00010718992162528362,
+    "eps30d": -0.00010718992162528362,
+    "eps60d": -0.028570728480066476,
+    "eps90d": -0.039968035258078904,
     "revenue30d": null
   }
 }

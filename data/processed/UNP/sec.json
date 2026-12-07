@@ -2,6 +2,7 @@
   "ticker": "UNP",
   "cik": "0000100885",
   "entityName": "UNION PACIFIC CORP",
+  "sharesOutstanding": 594250416,
   "quarterly": [
     {
       "period": "Q4",

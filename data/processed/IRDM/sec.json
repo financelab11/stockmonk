@@ -2,6 +2,7 @@
   "ticker": "IRDM",
   "cik": "0001418819",
   "entityName": "Iridium Communications Inc.",
+  "sharesOutstanding": 106158479,
   "quarterly": [
     {
       "period": "Q4",

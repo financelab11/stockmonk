@@ -160,11 +160,11 @@ export const PINS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Pinterest is 6 companies in Internet Content & Information. For Pinterest, median peer revenue growth was 25.7%, operating margin 21.1% and return on invested capital 18.6%. Pinterest grew 15.4% and earned 4.2%, a -16.9% margin gap to that peer median.",
-      "Pinterest's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Pinterest, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 20.4x trailing earnings and 12.7x EV/EBITDA; Pinterest trades at 56.3x and 41.4x. For Pinterest, the competitive test is whether seats, usage and renewals can keep the 4.2% operating margin against that peer set."
+      "Pinterest's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Pinterest, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 23.9x trailing earnings and 17.6x EV/EBITDA; Pinterest trades at 67.0x and 49.7x. For Pinterest, the competitive test is whether seats, usage and renewals can keep the 4.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -204,32 +204,32 @@ export const PINS: StockStory = {
     },
     {
       "title": "27.0% free-cash-flow margin funds the debate",
-      "thesis": "For Pinterest, free cash flow was $1.3B on $4.7B of revenue, a 27.0% margin. At 41.4x EV/EBITDA versus a five-year median of 53.3x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "For Pinterest, free cash flow was $1.3B on $4.7B of revenue, a 27.0% margin. At 49.7x EV/EBITDA versus a five-year median of 59.9x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "PINS free cash flow: $1.3B.",
         "PINS net debt / EBITDA: -2.1x.",
-        "Five-year P/E median: 69.0x."
+        "Five-year P/E median: 68.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -25.2% over the past year and -24.4% year to date, ending at $20.07. That is 44.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -65.5%.",
-      "The price is -4.4% below its 50-day average and -30.2% below its 200-day average. For Pinterest, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -23.5% over the past year and -21.5% year to date, ending at $20.84. That is 49.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -64.9%.",
+      "The price is -0.6% below its 50-day average and -27.4% below its 200-day average. For Pinterest, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "PINS 1Y -25.2%; YTD -24.4%; five-year cumulative -46.2%."
+        "detail": "PINS 1Y -23.5%; YTD -21.5%; five-year cumulative -44.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $20.99; 200-day average $28.76."
+        "detail": "50-day average $20.96; 200-day average $28.69."
       },
       {
         "title": "Risk",
-        "detail": "PINS maximum drawdown -65.5%; 52-week range $13.84 to $27.96; the dates differ by ticker."
+        "detail": "PINS maximum drawdown -64.9%; 52-week range $13.84 to $27.96; the dates differ by ticker."
       }
     ]
   },
@@ -244,12 +244,12 @@ export const PINS: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 41.4x EV/EBITDA, versus a five-year median of 53.3x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Pinterest, the FCF yield is 12.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 49.7x EV/EBITDA, versus a five-year median of 59.9x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Pinterest, the FCF yield is 10.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

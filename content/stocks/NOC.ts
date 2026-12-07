@@ -10,15 +10,15 @@ export const NOC: StockStory = {
     "NOC growth: revenue +6.5% to $43.6B, with a 4.9% multi-year CAGR.",
     "NOC profitability: operating margin 10.6%, 11.8% ROIC and 24.2% ROE.",
     "NOC cash: $3.8B of free cash flow and $11.5B of net debt.",
-    "NOC valuation: P/E 17.6x and EV/EBITDA 14.8x against 24.4x for peers."
+    "NOC valuation: P/E 18.4x and EV/EBITDA 15.4x against 25.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/noc-20251231.htm",
   "irUrl": "https://www.northropgrumman.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const NOC: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.8x EV/EBITDA, versus a five-year median of 15.4x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Northrop Grumman: The FCF yield is 4.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 15.4x EV/EBITDA, versus a five-year median of 15.4x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Northrop Grumman: The FCF yield is 4.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Northrop Grumman is 6 companies in Aerospace & Defense. Northrop Grumman: Median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. Northrop Grumman grew 6.5% and earned 10.6%, a -1.2% margin gap to that peer median.",
-      "Defense prime and space franchise. For Northrop Grumman, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.8x trailing earnings and 24.4x EV/EBITDA; Northrop Grumman trades at 17.6x and 14.8x. Northrop Grumman: The competitive test is whether backlog, price and utilisation can keep the 10.6% operating margin against that peer set."
+      "Defense prime and space franchise. For Northrop Grumman, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 35.7x trailing earnings and 25.1x EV/EBITDA; Northrop Grumman trades at 18.4x and 15.4x. Northrop Grumman: The competitive test is whether backlog, price and utilisation can keep the 10.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const NOC: StockStory = {
     },
     {
       "title": "8.8% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $3.8B on $43.6B of revenue, a 8.8% margin. At 14.8x EV/EBITDA versus a five-year median of 15.4x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $3.8B on $43.6B of revenue, a 8.8% margin. At 15.4x EV/EBITDA versus a five-year median of 15.4x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "NOC free cash flow: $3.8B.",
         "NOC net debt / EBITDA: 1.9x.",
-        "Five-year P/E median: 17.2x."
+        "Five-year P/E median: 17.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +3.6% over the past year and -3.5% year to date, ending at $558.59. That is 29.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -36.1%.",
-      "The price is -1.7% below its 50-day average and 21.8% above its 200-day average. For Northrop Grumman, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +7.4% over the past year and +1.4% year to date, ending at $586.80. That is 38.4% of the 52-week range. Northrop Grumman: The largest peak-to-trough drawdown in the available year was -37.1%.",
+      "The price is 2.2% above its 50-day average and 27.4% above its 200-day average. For Northrop Grumman, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "NOC 1Y +3.6%; YTD -3.5%; five-year cumulative +74.3%."
+        "detail": "NOC 1Y +7.4%; YTD +1.4%; five-year cumulative +74.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $568.31; 200-day average $458.68."
+        "detail": "50-day average $574.32; 200-day average $460.74."
       },
       {
         "title": "Risk",
-        "detail": "NOC maximum drawdown -36.1%; 52-week range $470.06 to $774.00; the dates differ by ticker."
+        "detail": "NOC maximum drawdown -37.1%; 52-week range $470.06 to $774.00; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const NOC: StockStory = {
     "paragraphs": [
       "Northrop Grumman is a defense prime with aerospace, mission and space franchises, so backlog, program execution and budget priorities drive revenue. Revenue was $43.6B, +6.5% year over year, at a 10.6% operating margin and $3.8B of free cash flow. The latest quarter (Q3 FY26) grew 6.7%.",
       "Aeronautics Systems at 31.0%, Mission Systems at 29.8% and Space Systems at 25.7%. The US is 85.7% of revenue. Northrop Grumman: The operating margin is 10.6% against a 11.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $558.59, the equity is worth $79.4B. 17.6x trailing earnings and 14.8x EV/EBITDA compare with peer medians of 34.8x and 24.4x. Northrop Grumman: The 14.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $586.80, the equity is worth $83.4B. 18.4x trailing earnings and 15.4x EV/EBITDA compare with peer medians of 35.7x and 25.1x. Northrop Grumman: The 15.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const NOC: StockStory = {
     "paragraphs": [
       "Revenue compounded at 4.9% from the first to the latest fiscal year for Northrop Grumman. The latest quarter (Q3 FY26) grew 6.7%. The current-year consensus looks for 5.0% revenue growth and $29.75 of EPS.",
       "Aeronautics Systems is 31.0% of revenue and the largest source of incremental growth. Backlog and space programmes.",
-      "The next evidence is the reported revenue run rate of $43.6B against the 4.9% historical CAGR and the +3.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $43.6B against the 4.9% historical CAGR and the +7.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const NOC: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $30.1B in FY2018 to $42B in FY2025. The operating margin contracted from 12.6% to 10.8%. The latest quarter (Q3 FY26) grew 6.7% and earned 11.4%.",
-      "Net margin was 10.4%, and diluted EPS was $31.67, +14.0% year over year. Northrop Grumman: Stock-based compensation was 0.3% of revenue, part of the gap between operating and free cash flow. NOC cash conversion was 0.2%, so the accounting net margin is not the only test.",
+      "Net margin was 10.4%, and diluted EPS was $31.67, +14.0% year over year. Northrop Grumman: Stock-based compensation was 0.3% of revenue, part of the gap between operating and free cash flow. NOC cash conversion was 0.1%, so the accounting net margin is not the only test.",
       "The reported revenue base is $43.6B and the latest quarter grew 6.7%; the operating margin of 10.6% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const NOC: StockStory = {
   "cash": {
     "paragraphs": [
       "Northrop Grumman generated $3.8B, a 8.8% margin. Capital expenditure was $1.5B, or 3.5% of revenue. Operating cash flow covered 113.7% of net income, which is the first test of earnings quality.",
-      "Net debt is $11.5B, or 1.9x EBITDA. Interest cover was 7.1x. Northrop Grumman bought back 2.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $11.5B, or 1.9x EBITDA. Interest cover was 7.1x. Northrop Grumman bought back 1.9% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capex: the 8.8% FCF margin and $11.5B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const NOC: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 17.6x trailing earnings and 14.8x EV/EBITDA, versus peer medians of 34.8x and 24.4x. The five-year P/E range is 11.0x to 23.3x, with a median of 17.2x. Northrop Grumman: On EV/EBITDA the stock is 39.4% below the peer median.",
-      "On the current-year consensus EPS of $29.75, the shares trade at 18.8x, which is a third-party estimate rather than a company forecast. Northrop Grumman: 14.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.8% and the earnings yield is 5.7%."
+      "The shares trade at 18.4x trailing earnings and 15.4x EV/EBITDA, versus peer medians of 35.7x and 25.1x. The five-year P/E range is 11.0x to 23.3x, with a median of 17.4x. Northrop Grumman: On EV/EBITDA the stock is 38.6% below the peer median.",
+      "On the current-year consensus EPS of $29.75, the shares trade at 19.7x, which is a third-party estimate rather than a company forecast. Northrop Grumman: 15.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.6% and the earnings yield is 5.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "NOC P/E 17.6x; EV/EBITDA 14.8x; EV/Sales 2.1x."
+        "detail": "NOC P/E 18.4x; EV/EBITDA 15.4x; EV/Sales 2.2x."
       },
       {
         "title": "History",
-        "detail": "P/E median 17.2x; EV/EBITDA median 15.4x."
+        "detail": "P/E median 17.4x; EV/EBITDA median 15.4x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.8%; forward P/E 18.8x."
+        "detail": "FCF yield 4.6%; forward P/E 19.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "25 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $638.24, with a range of $430.00 to $815.00. That is the third-party view for Northrop Grumman dated Dec 1, 2026, not a Stockmonk target.",
+      "25 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $638.24, with a range of $430.00 to $815.00. That is the third-party view for Northrop Grumman dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $44.1B of revenue and $29.75 of EPS, implying 5.0% revenue growth. The next fiscal year is $46.9B and $29.93. EPS estimates are +2.7% over 30 days and +2.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 14.8x EV/EBITDA and 4.8% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 15.4x EV/EBITDA and 4.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const NOC: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "25 analysts; consensus dated Dec 1, 2026."
+        "detail": "25 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const NOC: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 17.6x trailing earnings and 14.8x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.8% FCF yield and the peer multiple spread for NOC."
+        "detail": "The 18.4x trailing earnings and 15.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.6% FCF yield and the peer multiple spread for NOC."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const NOC: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Northrop Grumman combines 6.5% revenue growth, 10.6% operating margin and $3.8B of free cash flow. The evidence supports a profitable business at a 14.8x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Northrop Grumman combines 6.5% revenue growth, 10.6% operating margin and $3.8B of free cash flow. Northrop Grumman: The evidence supports a profitable business at a 15.4x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Backlog and space programmes. For Northrop Grumman, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "NOC: does 6.5% growth persist after the latest quarter?",
       "Northrop Grumman: What happens to the 10.6% margin if materials, labour and capacity rises?",
-      "NOC: what does the 14.8x EV/EBITDA multiple require from free cash flow?"
+      "NOC: what does the 15.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -159,11 +159,11 @@ export const WMB: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for The Williams Companies is 3 companies in Oil & Gas Midstream. For The Williams Companies, median peer revenue growth was 27.9%, operating margin 27.5% and return on invested capital 9.9%. The Williams Companies grew 10.1% and earned 30.2%, a 2.7% margin gap to that peer median.",
-      "The Williams Companies's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For The Williams Companies, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 19.8x trailing earnings and 10.9x EV/EBITDA; The Williams Companies trades at 27.5x and 16.2x. For The Williams Companies, the competitive test is whether production, realised price and differentials can keep the 30.2% operating margin against that peer set."
+      "The Williams Companies's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For The Williams Companies, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 20.5x trailing earnings and 11.3x EV/EBITDA; The Williams Companies trades at 29.7x and 17.1x. For The Williams Companies, the competitive test is whether production, realised price and differentials can keep the 30.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -183,11 +183,11 @@ export const WMB: StockStory = {
   "pillars": [
     {
       "title": "Gas NGL Marketing Services is the growth engine",
-      "thesis": "Revenue compounded at 8.2% from the first to the latest fiscal year, with Gas NGL Marketing Services at 40.6% of revenue. The current-year consensus expects 4.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 8.2% from the first to the latest fiscal year, with Gas NGL Marketing Services at 40.6% of revenue. Williams charges a toll, and a toll is worth more than a spread: The current-year consensus expects 5.5% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "WMB revenue CAGR: 8.2%.",
         "WMB latest quarter growth: +0.0%.",
-        "Current-year consensus growth: 4.7%."
+        "Current-year consensus growth: 5.5%."
       ],
       "scoreKey": "growth"
     },
@@ -203,7 +203,7 @@ export const WMB: StockStory = {
     },
     {
       "title": "-0.7% free-cash-flow margin funds the debate",
-      "thesis": "For The Williams Companies, free cash flow was -$108M on $15.4B of revenue, a -0.7% margin. At 16.2x EV/EBITDA versus a five-year median of 14.3x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "thesis": "For The Williams Companies, free cash flow was -$108M on $15.4B of revenue, a -0.7% margin. At 17.1x EV/EBITDA versus a five-year median of 14.4x, the market is paying for the current cash profile and reinvestment and distributions.",
       "evidence": [
         "WMB free cash flow: -$108M.",
         "WMB net debt / EBITDA: 4.1x.",
@@ -214,28 +214,28 @@ export const WMB: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +13.5% over the past year and +13.6% year to date, ending at $67.66. That is 43.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -57.3%.",
-      "The price is 2.2% above its 50-day average and 65.2% above its 200-day average. For The Williams Companies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +18.3% over the past year and +22.8% year to date, ending at $73.10. That is 68.3% of the 52-week range. Williams charges a toll, and a toll is worth more than a spread: The largest peak-to-trough drawdown in the available year was -70.9%.",
+      "The price is 10.0% above its 50-day average and 77.5% above its 200-day average. For The Williams Companies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "WMB 1Y +13.5%; YTD +13.6%; five-year cumulative +216.4%."
+        "detail": "WMB 1Y +18.3%; YTD +22.8%; five-year cumulative +233.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $66.20; 200-day average $40.96."
+        "detail": "50-day average $66.46; 200-day average $41.17."
       },
       {
         "title": "Risk",
-        "detail": "WMB maximum drawdown -57.3%; 52-week range $58.09 to $80.08; the dates differ by ticker."
+        "detail": "WMB maximum drawdown -70.9%; 52-week range $58.09 to $80.08; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is The Williams Companies's growth engine durable?",
-      "answer": "Revenue compounded at 8.2% from the first to the latest fiscal year, and the latest quarter grew 0.0%. The current-year consensus looks for 4.7% revenue growth and $2.40 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Williams Companies can keep growing production, realised price and differentials after the latest reported period."
+      "answer": "Revenue compounded at 8.2% from the first to the latest fiscal year, and the latest quarter grew 0.0%. The current-year consensus looks for 5.5% revenue growth and $2.40 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Williams Companies can keep growing production, realised price and differentials after the latest reported period."
     },
     {
       "question": "Can the 30.2% operating margin hold?",
@@ -243,12 +243,12 @@ export const WMB: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 16.2x EV/EBITDA, versus a five-year median of 14.3x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For The Williams Companies, the FCF yield is -0.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.1x EV/EBITDA, versus a five-year median of 14.4x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For The Williams Companies, the FCF yield is -0.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

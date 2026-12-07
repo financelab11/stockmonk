@@ -158,11 +158,11 @@ export const CIEN: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Ciena is 3 companies in Communication Equipment. For Ciena, median peer revenue growth was 103.2%, operating margin 23.5% and return on invested capital 9.5%. Ciena grew 32.6% and earned 12.3%, a -11.2% margin gap to that peer median.",
-      "Ciena's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For Ciena, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 29.2x trailing earnings and 37.4x EV/EBITDA; Ciena trades at 59.9x and 45.6x. For Ciena, the competitive test is whether unit volumes and product mix can keep the 12.3% operating margin against that peer set."
+      "Ciena's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For Ciena, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 28.8x trailing earnings and 39.9x EV/EBITDA; Ciena trades at 60.2x and 45.8x. For Ciena, the competitive test is whether unit volumes and product mix can keep the 12.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -202,32 +202,32 @@ export const CIEN: StockStory = {
     },
     {
       "title": "13.5% free-cash-flow margin funds the debate",
-      "thesis": "For Ciena, free cash flow was $814.4M on $6B of revenue, a 13.5% margin. At 45.6x EV/EBITDA versus a five-year median of 23.4x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For Ciena, free cash flow was $814.4M on $6B of revenue, a 13.5% margin. At 45.8x EV/EBITDA versus a five-year median of 23.8x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "CIEN free cash flow: $814.4M.",
         "CIEN net debt / EBITDA: 0.4x.",
-        "Five-year P/E median: 47.9x."
+        "Five-year P/E median: 49.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +37.6% over the past year and +12.3% year to date, ending at $276.41. That is 20.0% of the 52-week range. Ciena's margins tripled before its revenue did: The largest peak-to-trough drawdown in the available year was -54.1%.",
-      "The price is 3.2% above its 50-day average and 158.5% above its 200-day average. For Ciena, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +42.0% over the past year and +13.0% year to date, ending at $278.01. That is 17.5% of the 52-week range. Ciena's margins tripled before its revenue did: The largest peak-to-trough drawdown in the available year was -56.1%.",
+      "The price is 2.0% above its 50-day average and 156.8% above its 200-day average. For Ciena, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CIEN 1Y +37.6%; YTD +12.3%; five-year cumulative +360.9%."
+        "detail": "CIEN 1Y +42.0%; YTD +13.0%; five-year cumulative +354.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $267.73; 200-day average $106.93."
+        "detail": "50-day average $272.43; 200-day average $108.25."
       },
       {
         "title": "Risk",
-        "detail": "CIEN maximum drawdown -54.1%; 52-week range $186.39 to $637.51; the dates differ by ticker."
+        "detail": "CIEN maximum drawdown -56.1%; 52-week range $201.70 to $637.51; the dates differ by ticker."
       }
     ]
   },
@@ -242,12 +242,12 @@ export const CIEN: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 45.6x EV/EBITDA, versus a five-year median of 23.4x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For Ciena, the FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 45.8x EV/EBITDA, versus a five-year median of 23.8x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For Ciena, the FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -1844,7 +1844,7 @@
     "ticker": "ARE",
     "name": "Alexandria Real Estate Equities, Inc.",
     "sector": "Real Estate",
-    "industry": "REIT - Office",
+    "industry": "REIT - Healthcare Facilities",
     "research": false
   },
   {
@@ -5890,7 +5890,7 @@
     "ticker": "CRS",
     "name": "Carpenter Technology Corporation",
     "sector": "Industrials",
-    "industry": "Metal Fabrication",
+    "industry": "Aerospace & Defense",
     "research": false
   },
   {
@@ -6392,7 +6392,7 @@
   },
   {
     "ticker": "CWT",
-    "name": "California Water Service Group",
+    "name": "Watermark Utilities",
     "sector": "Utilities",
     "industry": "Utilities - Regulated Water",
     "research": false
@@ -9269,7 +9269,7 @@
   },
   {
     "ticker": "FOTB",
-    "name": "First Ottawa Bancshares, Inc.",
+    "name": "American Commercial Bancshares, Inc.",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
     "research": false
@@ -10993,7 +10993,7 @@
     "ticker": "HL",
     "name": "Hecla Mining Company",
     "sector": "Basic Materials",
-    "industry": "Other Precious Metals & Mining",
+    "industry": "Silver",
     "research": false
   },
   {
@@ -17886,7 +17886,7 @@
   },
   {
     "ticker": "PBT",
-    "name": "Permian Basin Royalty Trust",
+    "name": "PBT Land and Minerals, Inc.",
     "sector": "Energy",
     "industry": "Oil & Gas Midstream",
     "research": false
@@ -18370,8 +18370,8 @@
   {
     "ticker": "PLAY",
     "name": "Dave & Buster's Entertainment, Inc.",
-    "sector": "Communication Services",
-    "industry": "Entertainment",
+    "sector": "Consumer Cyclical",
+    "industry": "Leisure",
     "research": false
   },
   {
@@ -24454,7 +24454,7 @@
     "ticker": "VNO",
     "name": "Vornado Realty Trust",
     "sector": "Real Estate",
-    "industry": "REIT - Office",
+    "industry": "REIT - Diversified",
     "research": false
   },
   {
@@ -25651,7 +25651,7 @@
     "ticker": "YEXT",
     "name": "Yext, Inc.",
     "sector": "Technology",
-    "industry": "Software - Infrastructure",
+    "industry": "Software - Application",
     "research": false
   },
   {

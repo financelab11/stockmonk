@@ -161,20 +161,20 @@ export const SNPS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Synopsys is 6 companies in Software - Infrastructure. For Synopsys, median peer revenue growth was 24.4%, operating margin 19.1% and return on invested capital 12.9%. Synopsys grew 46.3% and earned 8.5%, a -10.6% margin gap to that peer median.",
-      "Synopsys's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Synopsys, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 105.9x trailing earnings and 17.8x EV/EBITDA; Synopsys trades at 76.1x and 33.8x. For Synopsys, the competitive test is whether seats, usage and renewals can keep the 8.5% operating margin against that peer set."
+      "The comparison set for Synopsys is 6 companies in Software - Infrastructure. For Synopsys, median peer revenue growth was 28.1%, operating margin 18.0% and return on invested capital 13.1%. Synopsys grew 46.3% and earned 8.5%, a -9.5% margin gap to that peer median.",
+      "Synopsys's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Synopsys, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 116.8x trailing earnings and 70.5x EV/EBITDA; Synopsys trades at 72.4x and 32.3x. For Synopsys, the competitive test is whether seats, usage and renewals can keep the 8.5% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "SNPS grew 46.3% against a 24.4% median peer growth rate."
+        "detail": "SNPS grew 46.3% against a 28.1% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "SNPS earned 8.5% against a 19.1% median peer margin and 12.9% median peer ROIC."
+        "detail": "SNPS earned 8.5% against a 18.0% median peer margin and 13.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -195,42 +195,42 @@ export const SNPS: StockStory = {
     },
     {
       "title": "8.5% operating margin is the test",
-      "thesis": "The operating margin is 8.5% against a 19.1% peer median. Return on invested capital was 1.6% versus 12.9% for peers. For Synopsys, the margin test is retention and sales efficiency.",
+      "thesis": "The operating margin is 8.5% against a 18.0% peer median. Return on invested capital was 1.6% versus 13.1% for peers. For Synopsys, the margin test is retention and sales efficiency.",
       "evidence": [
         "SNPS operating margin: 8.5%.",
         "SNPS ROIC: 1.6%.",
-        "SNPS peer median operating margin: 19.1%."
+        "SNPS peer median operating margin: 18.0%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "29.2% free-cash-flow margin funds the debate",
-      "thesis": "For Synopsys, free cash flow was $2.7B on $9.4B of revenue, a 29.2% margin. At 33.8x EV/EBITDA versus a five-year median of 63.9x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "For Synopsys, free cash flow was $2.7B on $9.4B of revenue, a 29.2% margin. At 32.3x EV/EBITDA versus a five-year median of 63.7x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "SNPS free cash flow: $2.7B.",
         "SNPS net debt / EBITDA: 2.5x.",
-        "Five-year P/E median: 85.8x."
+        "Five-year P/E median: 85.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -2.5% over the past year and -11.0% year to date, ending at $427.39. That is 36.6% of the 52-week range. Synopsys bought growth, and the income statement is still absorbing it: The largest peak-to-trough drawdown in the available year was -40.3%.",
-      "The price is -8.4% below its 50-day average and 8.8% above its 200-day average. For Synopsys, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -12.4% over the past year and -15.4% year to date, ending at $406.45. That is 24.8% of the 52-week range. Synopsys bought growth, and the income statement is still absorbing it: The largest peak-to-trough drawdown in the available year was -38.6%.",
+      "The price is -12.7% below its 50-day average and 3.3% above its 200-day average. For Synopsys, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "SNPS 1Y -2.5%; YTD -11.0%; five-year cumulative +27.7%."
+        "detail": "SNPS 1Y -12.4%; YTD -15.4%; five-year cumulative +17.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $466.36; 200-day average $392.99."
+        "detail": "50-day average $465.77; 200-day average $393.62."
       },
       {
         "title": "Risk",
-        "detail": "SNPS maximum drawdown -40.3%; 52-week range $362.55 to $539.48; the dates differ by ticker."
+        "detail": "SNPS maximum drawdown -38.6%; 52-week range $362.55 to $539.48; the dates differ by ticker."
       }
     ]
   },
@@ -241,16 +241,16 @@ export const SNPS: StockStory = {
     },
     {
       "question": "Can the 8.5% operating margin hold?",
-      "answer": "The operating margin is -10.6% below the 19.1% peer median. Return on invested capital was 1.6%, against a 12.9% peer median. For Synopsys, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is -9.5% below the 18.0% peer median. Return on invested capital was 1.6%, against a 13.1% peer median. For Synopsys, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 33.8x EV/EBITDA, versus a five-year median of 63.9x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Synopsys, the FCF yield is 3.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 32.3x EV/EBITDA, versus a five-year median of 63.7x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Synopsys, the FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

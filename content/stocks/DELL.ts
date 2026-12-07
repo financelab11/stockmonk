@@ -161,11 +161,11 @@ export const DELL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-25",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Dell Technologies is 6 companies in Computer Hardware. For Dell Technologies, median peer revenue growth was 34.0%, operating margin -164.3% and return on invested capital 0.6%. Dell Technologies grew 49.0% and earned 9.4%, a 173.8% margin gap to that peer median.",
-      "Dell Technologies's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For Dell Technologies, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 48.0x trailing earnings and 40.7x EV/EBITDA; Dell Technologies trades at 9.1x and 7.8x. For Dell Technologies, the competitive test is whether unit volumes and product mix can keep the 9.4% operating margin against that peer set."
+      "The comparison set for Dell Technologies is 6 companies in Computer Hardware. For Dell Technologies, median peer revenue growth was 34.0%, operating margin -164.4% and return on invested capital -0.6%. Dell Technologies grew 49.0% and earned 9.4%, a 173.8% margin gap to that peer median.",
+      "Dell Technologies's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For Dell Technologies, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 54.2x trailing earnings and 44.0x EV/EBITDA; Dell Technologies trades at 19.8x and 14.9x. For Dell Technologies, the competitive test is whether unit volumes and product mix can keep the 9.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -174,7 +174,7 @@ export const DELL: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "DELL earned 9.4% against a -164.3% median peer margin and 0.6% median peer ROIC."
+        "detail": "DELL earned 9.4% against a -164.4% median peer margin and -0.6% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -195,42 +195,42 @@ export const DELL: StockStory = {
     },
     {
       "title": "9.4% operating margin is the test",
-      "thesis": "The operating margin is 9.4% against a -164.3% peer median. Return on invested capital was 28.3% versus 0.6% for peers. For Dell Technologies, the margin test is gross margin and operating leverage.",
+      "thesis": "The operating margin is 9.4% against a -164.4% peer median. Return on invested capital was 28.3% versus -0.6% for peers. For Dell Technologies, the margin test is gross margin and operating leverage.",
       "evidence": [
         "DELL operating margin: 9.4%.",
         "DELL ROIC: 28.3%.",
-        "DELL peer median operating margin: -164.3%."
+        "DELL peer median operating margin: -164.4%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "5.7% free-cash-flow margin funds the debate",
-      "thesis": "For Dell Technologies, free cash flow was $8.6B on $151.2B of revenue, a 5.7% margin. At 7.8x EV/EBITDA versus a five-year median of 7.0x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For Dell Technologies, free cash flow was $8.6B on $151.2B of revenue, a 5.7% margin. At 14.9x EV/EBITDA versus a five-year median of 11.0x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "DELL free cash flow: $8.6B.",
         "DELL net debt / EBITDA: 1.8x.",
-        "Five-year P/E median: 11.8x."
+        "Five-year P/E median: 22.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +151.2% over the past year and +159.7% year to date, ending at $328.40. That is 45.0% of the 52-week range. Dell's revenue nearly doubled and the margin is still thin: The largest peak-to-trough drawdown in the available year was -53.2%.",
-      "The price is -2.5% below its 50-day average and 99.0% above its 200-day average. For Dell Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +158.2% over the past year and +180.8% year to date, ending at $355.17. That is 50.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -57.8%.",
+      "The price is 3.5% above its 50-day average and 112.6% above its 200-day average. For Dell Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DELL 1Y +151.2%; YTD +159.7%; five-year cumulative +549.9%."
+        "detail": "DELL 1Y +158.2%; YTD +180.8%; five-year cumulative +566.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $336.85; 200-day average $165.01."
+        "detail": "50-day average $343.06; 200-day average $167.08."
       },
       {
         "title": "Risk",
-        "detail": "DELL maximum drawdown -53.2%; 52-week range $110.22 to $595.51; the dates differ by ticker."
+        "detail": "DELL maximum drawdown -57.8%; 52-week range $110.22 to $595.51; the dates differ by ticker."
       }
     ]
   },
@@ -241,16 +241,16 @@ export const DELL: StockStory = {
     },
     {
       "question": "Can the 9.4% operating margin hold?",
-      "answer": "The operating margin is 173.8% above the -164.3% peer median. Return on invested capital was 28.3%, against a 0.6% peer median. For Dell Technologies, the margin test is gross margin and operating leverage, not the absolute growth rate."
+      "answer": "The operating margin is 173.8% above the -164.4% peer median. Return on invested capital was 28.3%, against a -0.6% peer median. For Dell Technologies, the margin test is gross margin and operating leverage, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 7.8x EV/EBITDA, versus a five-year median of 7.0x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For Dell Technologies, the FCF yield is 8.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 14.9x EV/EBITDA, versus a five-year median of 11.0x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For Dell Technologies, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

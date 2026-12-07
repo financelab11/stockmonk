@@ -1279,35 +1279,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "10-K",
-      "filed": "2025-11-13",
-      "reportDate": "2025-07-31",
-      "accession": "0001493152-25-022052",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785493/000149315225022052/form10-k.htm",
-      "items": ""
-    },
-    "latest10Q": {
-      "form": "10-Q",
-      "filed": "2025-06-09",
-      "reportDate": "2025-04-30",
-      "accession": "0001641172-25-014247",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785493/000164117225014247/form10-q.htm",
-      "items": ""
-    },
     "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 10-K (2025-11-13)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785493/000149315225022052/form10-k.htm",
-      "date": "2025-11-13"
-    },
-    {
-      "name": "SEC 10-Q (2025-06-09)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1785493/000164117225014247/form10-q.htm",
-      "date": "2025-06-09"
-    }
-  ]
+  "sources": []
 }

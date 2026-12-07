@@ -1,7 +1,7 @@
 {
   "ticker": "GE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/GE/analysis",
   "targetMean": 378.42856,
   "targetHigh": 431,
@@ -48,9 +48,9 @@
       "endDate": "2027-12-31",
       "revenueAvg": 56806738740,
       "revenueGrowth": 0.1165,
-      "epsAvg": 9.89451,
-      "epsGrowth": 0.14,
-      "analystCount": 13
+      "epsAvg": 9.95822,
+      "epsGrowth": 0.1385,
+      "analystCount": 12
     }
   ],
   "history": [

@@ -2,6 +2,7 @@
   "ticker": "AME",
   "cik": "0001037868",
   "entityName": "AMETEK INC/",
+  "sharesOutstanding": 229317998,
   "quarterly": [
     {
       "period": "Q4",

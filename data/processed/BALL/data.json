@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 66.08999633789062,
-    "prevClose": 67.05000305175781,
-    "changePct": -0.014317772858654876,
-    "asOf": "2026-11-30",
+    "close": 66.94999694824219,
+    "prevClose": 66.44999694824219,
+    "changePct": 0.007524454822615656,
+    "asOf": "2026-12-04",
     "high52": 69.58000183105469,
     "low52": 46.650001525878906,
-    "marketCap": 17202667057.563904,
+    "marketCap": 17426517942.553253,
     "sharesOutstanding": 260291542,
-    "dividendYield": 0.0119,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0.0119
   },
   "ttm": {
     "period": "TTM",
@@ -1403,14 +1399,14 @@
     "interestCover": 2.035483870967742,
     "freeCashFlowTtm": 602000000,
     "ebitdaTtm": 1277000000,
-    "pe": 32.2147323175354,
-    "evEbitda": 18.854085401381287,
-    "evSales": 1.5907939912496798,
-    "pfcf": 28.575858899607812,
-    "fcfYield": 0.03499457368939222,
-    "return1y": 0.36126574934494604,
-    "returnYtd": 0.2510376333864097,
-    "return5y": -0.22455937760996425
+    "pe": 32.63392873137313,
+    "evEbitda": 19.0293797514121,
+    "evSales": 1.6055842710639745,
+    "pfcf": 28.94770422351039,
+    "fcfYield": 0.03454505380733552,
+    "return1y": 0.38406046714980335,
+    "returnYtd": 0.26731684639747577,
+    "return5y": -0.2294710400222819
   },
   "factorChips": [
     {
@@ -1446,7 +1442,7 @@
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -1864,6 +1860,13 @@
       "evEbitda": 14.534509622179147,
       "evSales": 1.7113787318519653,
       "pfcf": 21.98268633313316
+    },
+    {
+      "date": "2026-12-01",
+      "pe": 32.170864741573034,
+      "evEbitda": 18.83574140328896,
+      "evSales": 1.58924623534853,
+      "pfcf": 28.53694646511628
     }
   ],
   "sources": [
@@ -1875,7 +1878,7 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/BALL",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     },
     {
       "name": "SEC EDGAR 8-K earnings release",
@@ -1883,5 +1886,5 @@
       "date": "2026-11-03"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:18.251Z"
+  "updatedAt": "2026-12-07T07:20:49.417Z"
 }

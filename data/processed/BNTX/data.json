@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 91.69000244140625,
-    "prevClose": 88.6500015258789,
-    "changePct": 0.034292169917672144,
-    "asOf": "2026-11-30",
+    "close": 97.9000015258789,
+    "prevClose": 97.02999877929688,
+    "changePct": 0.00896632750208437,
+    "asOf": "2026-12-04",
     "high52": 124,
-    "low52": 79.5199966430664,
-    "marketCap": 22732535429.49341,
+    "low52": 79.52,
+    "marketCap": 24272168960,
     "sharesOutstanding": 247928180,
-    "dividendYield": 0,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0
   },
   "ttm": null,
   "quarterly": [],
@@ -122,7 +118,7 @@
       "ttm": false,
       "restated": true,
       "revenue": 593224007.165432,
-      "grossProfit": null,
+      "grossProfit": 520285621.04701996,
       "operatingIncome": -101351146.98410034,
       "netIncome": 18695842.64755249,
       "epsDiluted": 0.0738,
@@ -146,7 +142,7 @@
       "dividendsPaid": 0,
       "buybacks": null,
       "ebitda": -53750547.61171341,
-      "grossMargin": null,
+      "grossMargin": 0.8770474808210658,
       "operatingMargin": -0.17084801990462367,
       "netMargin": 0.03151565415716359,
       "fcfMargin": -0.16483516483516483,
@@ -163,7 +159,7 @@
       "ttm": false,
       "restated": true,
       "revenue": 21491165775.942802,
-      "grossProfit": null,
+      "grossProfit": 18193883890.43808,
       "operatingIncome": 17308946206.998825,
       "netIncome": 11656285009.980202,
       "epsDiluted": 44.8811,
@@ -187,7 +183,7 @@
       "dividendsPaid": 0,
       "buybacks": null,
       "ebitda": 17394110417.12761,
-      "grossMargin": null,
+      "grossMargin": 0.8465750104074997,
       "operatingMargin": 0.8053981988438453,
       "netMargin": 0.5423756501393815,
       "fcfMargin": 0.04016504450194185,
@@ -204,7 +200,7 @@
       "ttm": false,
       "restated": true,
       "revenue": 18454403521.15631,
-      "grossProfit": null,
+      "grossProfit": 15261507922.744751,
       "operatingIncome": 13478070511.53183,
       "netIncome": 10057781046.295166,
       "epsDiluted": 40.2657,
@@ -228,7 +224,7 @@
       "dividendsPaid": 516300279.90341187,
       "buybacks": null,
       "ebitda": 13609517599.105835,
-      "grossMargin": null,
+      "grossMargin": 0.8269846221390362,
       "operatingMargin": 0.7303444132496851,
       "netMargin": 0.5450071054729472,
       "fcfMargin": 0.765322981294698,
@@ -245,7 +241,7 @@
       "ttm": false,
       "restated": true,
       "revenue": 4226942344.6655273,
-      "grossProfit": null,
+      "grossProfit": 3563072216.796875,
       "operatingIncome": 764147943.1152344,
       "netIncome": 1029673857.8796387,
       "epsDiluted": 4.2391,
@@ -269,7 +265,7 @@
       "dividendsPaid": 0,
       "buybacks": null,
       "ebitda": 967138575.7446289,
-      "grossMargin": null,
+      "grossMargin": 0.8429431788426289,
       "operatingMargin": 0.18078030898140873,
       "netMargin": 0.24359780047132756,
       "fcfMargin": 1.3411887928777166,
@@ -286,7 +282,7 @@
       "ttm": false,
       "restated": true,
       "revenue": 2862836479.461193,
-      "grossProfit": null,
+      "grossProfit": 2299551471.1618423,
       "operatingIncome": -1367680558.669567,
       "netIncome": -692321293.2229042,
       "epsDiluted": -2.8825,
@@ -310,7 +306,7 @@
       "dividendsPaid": 0,
       "buybacks": null,
       "ebitda": -1057577228.7726402,
-      "grossMargin": null,
+      "grossMargin": 0.8032423394278653,
       "operatingMargin": -0.4777361782559703,
       "netMargin": -0.2418305405110683,
       "fcfMargin": -0.02864308821925775,
@@ -327,7 +323,7 @@
       "ttm": false,
       "restated": true,
       "revenue": 3371355411.493778,
-      "grossProfit": null,
+      "grossProfit": 2617414192.9507256,
       "operatingIncome": -1650377092.4448967,
       "netIncome": -1334609875.9531975,
       "epsDiluted": -5.5212,
@@ -351,7 +347,7 @@
       "dividendsPaid": null,
       "buybacks": null,
       "ebitda": -1200690743.95895,
-      "grossMargin": null,
+      "grossMargin": 0.7763685145823896,
       "operatingMargin": -0.48952925189030977,
       "netMargin": -0.3958674518275898,
       "fcfMargin": 0.097877974842329,
@@ -367,7 +363,7 @@
     "revenueGrowthLatestQ": null,
     "epsTtm": -5.5212,
     "epsGrowthTtm": 0.9154206418039899,
-    "grossMargin": null,
+    "grossMargin": 0.7763685145823896,
     "operatingMargin": -0.48952925189030977,
     "netMargin": -0.3958674518275898,
     "fcfMargin": 0.097877974842329,
@@ -380,19 +376,19 @@
     "ebitdaTtm": -1200690743.95895,
     "pe": null,
     "evEbitda": null,
-    "evSales": 4.148645617807076,
-    "pfcf": 68.8903455270364,
-    "fcfYield": 0.014515822098867894,
-    "return1y": -0.058527538597028084,
-    "returnYtd": -0.051711654501508386,
-    "return5y": -0.7222421548957014
+    "evSales": 4.60532649021157,
+    "pfcf": 73.55616409490275,
+    "fcfYield": 0.013595053688631615,
+    "return1y": 0.019791682561238533,
+    "returnYtd": 0.012514210920678392,
+    "return5y": -0.6455108377093985
   },
   "factorChips": [
     {
       "key": "growth",
       "label": "Growth: Strong",
       "tone": "positive",
-      "detail": "83rd percentile revenue/EPS growth in the covered universe."
+      "detail": "84th percentile revenue/EPS growth in the covered universe."
     },
     {
       "key": "profitability",
@@ -421,7 +417,7 @@
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -839,6 +835,13 @@
       "evEbitda": null,
       "evSales": null,
       "pfcf": null
+    },
+    {
+      "date": "2026-12-01",
+      "pe": null,
+      "evEbitda": null,
+      "evSales": null,
+      "pfcf": null
     }
   ],
   "sources": [
@@ -850,8 +853,8 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/BNTX",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:06.036Z"
+  "updatedAt": "2026-12-07T07:53:31.179Z"
 }

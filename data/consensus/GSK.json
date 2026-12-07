@@ -1,7 +1,7 @@
 {
   "ticker": "GSK",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/GSK/analysis",
   "targetMean": 57.52,
   "targetHigh": 70,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 8835336870,
-      "revenueGrowth": 0.0252,
+      "revenueAvg": 8843821050,
+      "revenueGrowth": 0.026199998,
       "epsAvg": 0.72765,
       "epsGrowth": 0.0418,
       "analystCount": 2
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 33841066370,
-      "revenueGrowth": 0.0359,
+      "revenueAvg": 33842935579,
+      "revenueGrowth": 0.036,
       "epsAvg": 4.74083,
       "epsGrowth": 0.0063,
       "analystCount": 4
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 35285524080,
-      "revenueGrowth": 0.0427,
+      "revenueAvg": 35307452850,
+      "revenueGrowth": 0.0433,
       "epsAvg": 4.94361,
       "epsGrowth": 0.0428,
       "analystCount": 5
@@ -89,8 +89,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 8835336870,
-    "revenueGrowth": 0.0252,
+    "revenueAvg": 8843821050,
+    "revenueGrowth": 0.026199998,
     "epsAvg": 0.72765,
     "epsGrowth": 0.0418,
     "analystCount": 2

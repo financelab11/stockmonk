@@ -1,12 +1,12 @@
 {
   "ticker": "EHC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/EHC/analysis",
   "targetMean": 156.08333,
   "targetHigh": 177,
   "targetLow": 142,
-  "recommendationKey": "none",
+  "recommendationKey": "strong_buy",
   "analystCount": 12,
   "distribution": {
     "strongBuy": 1,
@@ -96,10 +96,10 @@
     "analystCount": 12
   },
   "revisions": {
-    "eps7d": 0.00027398569539793804,
-    "eps30d": 0.027328143865400945,
-    "eps60d": 0.027198743691877247,
-    "eps90d": 0.02875201509849412,
+    "eps7d": 0,
+    "eps30d": 0,
+    "eps60d": 0.027328143865400945,
+    "eps90d": 0.027198743691877247,
     "revenue30d": null
   }
 }

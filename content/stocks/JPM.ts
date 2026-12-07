@@ -160,11 +160,11 @@ export const JPM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for JPMorgan Chase is 3 companies in Banks - Diversified. For JPMorgan Chase, median peer revenue growth was 5.4%, operating margin 31.7% and return on invested capital 4.8%. JPMorgan Chase grew 13.2% and earned 42.0%, a 10.3% margin gap to that peer median.",
-      "JPMorgan Chase's position depends on spreads, fees and credit costs and the cost advantage implied by funding costs, credit losses and compensation. For JPMorgan Chase, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 10.6x trailing earnings and 8.8x EV/EBITDA; JPMorgan Chase trades at 13.0x and 6.3x. For JPMorgan Chase, the competitive test is whether spreads, fees and credit costs can keep the 42.0% operating margin against that peer set."
+      "JPMorgan Chase's position depends on spreads, fees and credit costs and the cost advantage implied by funding costs, credit losses and compensation. For JPMorgan Chase, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 10.5x trailing earnings and 8.7x EV/EBITDA; JPMorgan Chase trades at 12.8x and 6.2x. For JPMorgan Chase, the competitive test is whether spreads, fees and credit costs can keep the 42.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -204,7 +204,7 @@ export const JPM: StockStory = {
     },
     {
       "title": "Net cash of $254.9B is the buffer",
-      "thesis": "For JPMorgan Chase, free cash flow was not available on $203.2B of revenue, a not meaningful margin. At 6.3x EV/EBITDA versus a five-year median of 3.4x, the market is paying for the current cash profile and deposits, capital and book value.",
+      "thesis": "For JPMorgan Chase, free cash flow was not available on $203.2B of revenue, a not meaningful margin. At 6.2x EV/EBITDA versus a five-year median of 3.6x, the market is paying for the current cash profile and deposits, capital and book value.",
       "evidence": [
         "JPM free cash flow: not available.",
         "JPM net debt / EBITDA: -2.7x.",
@@ -215,21 +215,21 @@ export const JPM: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +6.3% over the past year and +0.9% year to date, ending at $322.31. That is 49.4% of the 52-week range. JPMorgan is a scale bank with a markets business attached: The largest peak-to-trough drawdown in the available year was -39.4%.",
-      "The price is 4.5% above its 50-day average and 67.0% above its 200-day average. For JPMorgan Chase, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +2.5% over the past year and -0.5% year to date, ending at $317.85. That is 44.3% of the 52-week range. JPMorgan is a scale bank with a markets business attached: The largest peak-to-trough drawdown in the available year was -40.2%.",
+      "The price is 2.7% above its 50-day average and 64.2% above its 200-day average. For JPMorgan Chase, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "JPM 1Y +6.3%; YTD +0.9%; five-year cumulative +131.1%."
+        "detail": "JPM 1Y +2.5%; YTD -0.5%; five-year cumulative +124.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $308.41; 200-day average $192.95."
+        "detail": "50-day average $309.64; 200-day average $193.53."
       },
       {
         "title": "Risk",
-        "detail": "JPM maximum drawdown -39.4%; 52-week range $279.10 to $366.50; the dates differ by ticker."
+        "detail": "JPM maximum drawdown -40.2%; 52-week range $279.10 to $366.50; the dates differ by ticker."
       }
     ]
   },
@@ -244,12 +244,12 @@ export const JPM: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 6.3x EV/EBITDA, versus a five-year median of 3.4x, the market is capitalising the current cash flow and a path to spreads, fees and credit costs. For JPMorgan Chase, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 6.2x EV/EBITDA, versus a five-year median of 3.6x, the market is capitalising the current cash flow and a path to spreads, fees and credit costs. For JPMorgan Chase, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -10,22 +10,22 @@ export const EBAY: StockStory = {
     "EBAY growth: revenue +15.7% to $12.4B, with a 3.6% multi-year CAGR.",
     "EBAY profitability: operating margin 20.3%, 21.9% ROIC and 47.6% ROE.",
     "EBAY cash: $2.4B of free cash flow and $4B of net debt.",
-    "EBAY valuation: P/E 22.9x and EV/EBITDA 17.2x against 15.6x for peers."
+    "EBAY valuation: P/E 22.6x and EV/EBITDA 17.0x against 17.2x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1065088/000106508826000027/ebay-20251231.htm",
   "irUrl": "https://www.ebayinc.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is eBay's growth engine durable?",
-      "answer": "Revenue compounded at 3.6% from the first to the latest fiscal year, and the latest quarter grew 13.7%. The current-year consensus looks for 14.0% revenue growth and $6.27 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Advertising and focus categories."
+      "answer": "Revenue compounded at 3.6% from the first to the latest fiscal year, and the latest quarter grew 13.7%. The current-year consensus looks for 14.0% revenue growth and $6.28 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Advertising and focus categories."
     },
     {
       "question": "Can the 20.3% operating margin hold?",
@@ -33,13 +33,13 @@ export const EBAY: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.2x EV/EBITDA, versus a five-year median of 12.9x, the market is capitalising the current cash flow and a path to users, engagement and take rate. eBay: The FCF yield is 5.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.0x EV/EBITDA, versus a five-year median of 13.0x, the market is capitalising the current cash flow and a path to users, engagement and take rate. eBay: The FCF yield is 5.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for eBay is 6 companies in Internet Retail. eBay: Median peer revenue growth was 11.2%, operating margin 5.1% and return on invested capital 9.1%. eBay grew 15.7% and earned 20.3%, a 15.2% margin gap to that peer median.",
-      "Marketplace network. For eBay, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 20.8x trailing earnings and 15.6x EV/EBITDA; eBay trades at 22.9x and 17.2x. The competitive test is whether users, engagement and take rate can keep the 20.3% operating margin against that peer set."
+      "Marketplace network. For eBay, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 27.5x trailing earnings and 17.2x EV/EBITDA; eBay trades at 22.6x and 17.0x. The competitive test is whether users, engagement and take rate can keep the 20.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const EBAY: StockStory = {
     },
     {
       "title": "19.5% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $2.4B on $12.4B of revenue, a 19.5% margin. At 17.2x EV/EBITDA versus a five-year median of 12.9x, the market is paying for the current cash profile and working capital and capital intensity.",
+      "thesis": "Free cash flow was $2.4B on $12.4B of revenue, a 19.5% margin. At 17.0x EV/EBITDA versus a five-year median of 13.0x, the market is paying for the current cash profile and working capital and capital intensity.",
       "evidence": [
         "EBAY free cash flow: $2.4B.",
         "EBAY net debt / EBITDA: 1.3x.",
-        "Five-year P/E median: 14.6x."
+        "Five-year P/E median: 14.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +33.4% over the past year and +26.8% year to date, ending at $109.39. That is 63.1% of the 52-week range. eBay: The largest peak-to-trough drawdown in the available year was -51.3%.",
-      "The price is 15.6% above its 50-day average and 71.8% above its 200-day average. For eBay, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +33.1% over the past year and +25.6% year to date, ending at $108.01. That is 60.3% of the 52-week range. eBay: The largest peak-to-trough drawdown in the available year was -51.7%.",
+      "The price is 13.5% above its 50-day average and 69.1% above its 200-day average. For eBay, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "EBAY 1Y +33.4%; YTD +26.8%; five-year cumulative +78.3%."
+        "detail": "EBAY 1Y +33.1%; YTD +25.6%; five-year cumulative +78.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $94.64; 200-day average $63.68."
+        "detail": "50-day average $95.18; 200-day average $63.86."
       },
       {
         "title": "Risk",
-        "detail": "EBAY maximum drawdown -51.3%; 52-week range $78.03 to $127.74; the dates differ by ticker."
+        "detail": "EBAY maximum drawdown -51.7%; 52-week range $78.03 to $127.74; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const EBAY: StockStory = {
     "paragraphs": [
       "eBay is a marketplace for secondary goods, so GMV, take rate and advertising drive revenue. Revenue was $12.4B, +15.7% year over year, at a 20.3% operating margin and $2.4B of free cash flow. The latest quarter (Q3 FY26) grew 13.7%.",
       "eBay reports a single consolidated revenue line. The US is 52.2% of revenue. The operating margin is 20.3% against a 5.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $109.39, the equity is worth $48B. 22.9x trailing earnings and 17.2x EV/EBITDA compare with peer medians of 20.8x and 15.6x. eBay: The 17.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $108.01, the equity is worth $47.4B. 22.6x trailing earnings and 17.0x EV/EBITDA compare with peer medians of 27.5x and 17.2x. The 17.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const EBAY: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 3.6% from the first to the latest fiscal year for eBay. The latest quarter (Q3 FY26) grew 13.7%. The current-year consensus looks for 14.0% revenue growth and $6.27 of EPS.",
+      "Revenue compounded at 3.6% from the first to the latest fiscal year for eBay. The latest quarter (Q3 FY26) grew 13.7%. The current-year consensus looks for 14.0% revenue growth and $6.28 of EPS.",
       "eBay reports one consolidated revenue line. Advertising and focus categories.",
-      "The next evidence is the reported revenue run rate of $12.4B against the 3.6% historical CAGR and the +33.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $12.4B against the 3.6% historical CAGR and the +33.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const EBAY: StockStory = {
   "cash": {
     "paragraphs": [
       "eBay generated $2.4B, a 19.5% margin. Capital expenditure was $525M, or 4.7% of revenue. Operating cash flow covered 96.5% of net income, which is the first test of earnings quality.",
-      "Net debt is $4B, or 1.3x EBITDA. Interest cover was 10.0x. eBay bought back 5.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $4B, or 1.3x EBITDA. Interest cover was 10.0x. eBay bought back 5.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capital intensity: the 19.5% FCF margin and $4B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,42 +207,42 @@ export const EBAY: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 22.9x trailing earnings and 17.2x EV/EBITDA, versus peer medians of 20.8x and 15.6x. The five-year P/E range is 1.5x to 788.8x, with a median of 14.6x. On EV/EBITDA the stock is 10.1% above the peer median.",
-      "On the current-year consensus EPS of $6.27, the shares trade at 17.4x, which is a third-party estimate rather than a company forecast. eBay: 17.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.0% and the earnings yield is 4.4%."
+      "The shares trade at 22.6x trailing earnings and 17.0x EV/EBITDA, versus peer medians of 27.5x and 17.2x. The five-year P/E range is 1.5x to 786.5x, with a median of 14.5x. On EV/EBITDA the stock is 1.1% below the peer median.",
+      "On the current-year consensus EPS of $6.28, the shares trade at 17.2x, which is a third-party estimate rather than a company forecast. 17.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. eBay: The FCF yield is 5.1% and the earnings yield is 4.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "EBAY P/E 22.9x; EV/EBITDA 17.2x; EV/Sales 4.2x."
+        "detail": "EBAY P/E 22.6x; EV/EBITDA 17.0x; EV/Sales 4.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 14.6x; EV/EBITDA median 12.9x."
+        "detail": "P/E median 14.5x; EV/EBITDA median 13.0x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 5.0%; forward P/E 17.4x."
+        "detail": "FCF yield 5.1%; forward P/E 17.2x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $127.11, with a range of $71.00 to $153.00. That is the third-party view for eBay dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $12.7B of revenue and $6.27 of EPS, implying 14.0% revenue growth. The next fiscal year is $13.6B and $6.88. EPS estimates are +2.2% over 30 days and +2.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 17.2x EV/EBITDA and 5.0% FCF yield are the independent checks on it."
+      "27 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $127.26, with a range of $75.00 to $153.00. That is the third-party view for eBay dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $12.7B of revenue and $6.28 of EPS, implying 14.0% revenue growth. The next fiscal year is $13.6B and $6.89. EPS estimates are +0.4% over 30 days and +2.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 17.0x EV/EBITDA and 5.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "EBAY target range $71.00 to $153.00."
+        "detail": "EBAY target range $75.00 to $153.00."
       },
       {
         "title": "Revisions",
-        "detail": "EBAY 30-day EPS revision +2.2%; 90-day +2.4%."
+        "detail": "EBAY 30-day EPS revision +0.4%; 90-day +2.5%."
       },
       {
         "title": "Coverage",
-        "detail": "27 analysts; consensus dated Dec 1, 2026."
+        "detail": "27 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const EBAY: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 22.9x trailing earnings and 17.2x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 5.0% FCF yield and the peer multiple spread for EBAY."
+        "detail": "The 22.6x trailing earnings and 17.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.1% FCF yield and the peer multiple spread for EBAY."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const EBAY: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "eBay combines 15.7% revenue growth, 20.3% operating margin and $2.4B of free cash flow. The evidence supports a profitable business at a 17.2x EV/EBITDA multiple; the debate is whether take rate and contribution margin can hold through the next cycle.",
+      "eBay combines 15.7% revenue growth, 20.3% operating margin and $2.4B of free cash flow. The evidence supports a profitable business at a 17.0x EV/EBITDA multiple; the debate is whether take rate and contribution margin can hold through the next cycle.",
       "The catalyst to watch is Advertising and focus categories. For eBay, the view would improve if the working capital and capital intensity test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "EBAY: does 15.7% growth persist after the latest quarter?",
       "What happens to the 20.3% margin if fulfilment, content and customer acquisition rises?",
-      "EBAY: what does the 17.2x EV/EBITDA multiple require from free cash flow?"
+      "EBAY: what does the 17.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

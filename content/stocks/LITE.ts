@@ -159,11 +159,11 @@ export const LITE: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Lumentum Holdings is 3 companies in Communication Equipment. For Lumentum Holdings, median peer revenue growth was 32.6%, operating margin 12.3% and return on invested capital 10.6%. Lumentum Holdings grew 103.2% and earned 23.5%, a 11.2% margin gap to that peer median.",
-      "Lumentum Holdings's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For Lumentum Holdings, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 44.5x trailing earnings and 35.4x EV/EBITDA; Lumentum Holdings trades at not available and 49.6x. For Lumentum Holdings, the competitive test is whether unit volumes and product mix can keep the 23.5% operating margin against that peer set."
+      "Lumentum Holdings's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For Lumentum Holdings, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 44.5x trailing earnings and 36.8x EV/EBITDA; Lumentum Holdings trades at not available and 52.0x. For Lumentum Holdings, the competitive test is whether unit volumes and product mix can keep the 23.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -203,7 +203,7 @@ export const LITE: StockStory = {
     },
     {
       "title": "9.5% free-cash-flow margin funds the debate",
-      "thesis": "For Lumentum Holdings, free cash flow was $356.3M on $3.7B of revenue, a 9.5% margin. At 49.6x EV/EBITDA versus a five-year median of 66.1x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For Lumentum Holdings, free cash flow was $356.3M on $3.7B of revenue, a 9.5% margin. At 52.0x EV/EBITDA versus a five-year median of 64.3x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "LITE free cash flow: $356.3M.",
         "LITE net debt / EBITDA: 0.8x.",
@@ -214,21 +214,21 @@ export const LITE: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +73.2% over the past year and +42.6% year to date, ending at $550.74. That is 30.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -60.4%.",
-      "The price is -26.6% below its 50-day average and 123.9% above its 200-day average. For Lumentum Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +76.3% over the past year and +49.7% year to date, ending at $577.87. That is 32.2% of the 52-week range. Lumentum's net income is not the story its lasers tell: The largest peak-to-trough drawdown in the available year was -64.4%.",
+      "The price is -23.1% below its 50-day average and 133.4% above its 200-day average. For Lumentum Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "LITE 1Y +73.2%; YTD +42.6%; five-year cumulative +544.1%."
+        "detail": "LITE 1Y +76.3%; YTD +49.7%; five-year cumulative +563.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $750.08; 200-day average $245.98."
+        "detail": "50-day average $751.04; 200-day average $247.59."
       },
       {
         "title": "Risk",
-        "detail": "LITE maximum drawdown -60.4%; 52-week range $288.50 to $1,143.00; the dates differ by ticker."
+        "detail": "LITE maximum drawdown -64.4%; 52-week range $309.07 to $1,143.00; the dates differ by ticker."
       }
     ]
   },
@@ -243,12 +243,12 @@ export const LITE: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 49.6x EV/EBITDA, versus a five-year median of 66.1x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For Lumentum Holdings, the FCF yield is 0.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 52.0x EV/EBITDA, versus a five-year median of 64.3x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For Lumentum Holdings, the FCF yield is 0.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

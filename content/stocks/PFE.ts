@@ -147,11 +147,11 @@ export const PFE: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Pfizer is 6 companies in Drug Manufacturers - General. For Pfizer, median peer revenue growth was 7.2%, operating margin 12.5% and return on invested capital 7.6%. Pfizer grew 1.3% and earned 6.7%, a -5.8% margin gap to that peer median.",
-      "Pfizer's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Pfizer, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 49.8x trailing earnings and 33.6x EV/EBITDA; Pfizer trades at 40.4x and 20.0x. For Pfizer, the competitive test is whether patients, price and patent life can keep the 6.7% operating margin against that peer set."
+      "Pfizer's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Pfizer, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 49.5x trailing earnings and 35.5x EV/EBITDA; Pfizer trades at 40.8x and 20.1x. For Pfizer, the competitive test is whether patients, price and patent life can keep the 6.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -191,32 +191,32 @@ export const PFE: StockStory = {
     },
     {
       "title": "18.5% free-cash-flow margin funds the debate",
-      "thesis": "For Pfizer, free cash flow was $11.8B on $63.6B of revenue, a 18.5% margin. At 20.0x EV/EBITDA versus a five-year median of 14.3x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "For Pfizer, free cash flow was $11.8B on $63.6B of revenue, a 18.5% margin. At 20.1x EV/EBITDA versus a five-year median of 14.4x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "PFE free cash flow: $11.8B.",
         "PFE net debt / EBITDA: 4.8x.",
-        "Five-year P/E median: 9.4x."
+        "Five-year P/E median: 9.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +20.7% over the past year and +21.1% year to date, ending at $28.59. That is 63.6% of the 52-week range. Pfizer's revenue halved once, and the market has not forgotten: The largest peak-to-trough drawdown in the available year was -64.8%.",
-      "The price is 10.7% above its 50-day average and -18.0% below its 200-day average. For Pfizer, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +19.8% over the past year and +22.3% year to date, ending at $28.86. That is 67.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -62.6%.",
+      "The price is 11.5% above its 50-day average and -17.2% below its 200-day average. For Pfizer, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "PFE 1Y +20.7%; YTD +21.1%; five-year cumulative -31.5%."
+        "detail": "PFE 1Y +19.8%; YTD +22.3%; five-year cumulative -26.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $25.82; 200-day average $34.89."
+        "detail": "50-day average $25.88; 200-day average $34.85."
       },
       {
         "title": "Risk",
-        "detail": "PFE maximum drawdown -64.8%; 52-week range $23.62 to $31.44; the dates differ by ticker."
+        "detail": "PFE maximum drawdown -62.6%; 52-week range $23.62 to $31.44; the dates differ by ticker."
       }
     ]
   },
@@ -231,12 +231,12 @@ export const PFE: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 20.0x EV/EBITDA, versus a five-year median of 14.3x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Pfizer, the FCF yield is 7.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 20.1x EV/EBITDA, versus a five-year median of 14.4x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Pfizer, the FCF yield is 7.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

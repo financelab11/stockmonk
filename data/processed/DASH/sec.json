@@ -2,6 +2,7 @@
   "ticker": "DASH",
   "cik": "0001792789",
   "entityName": "DOORDASH, INC.",
+  "sharesOutstanding": 440658000,
   "quarterly": [
     {
       "period": "Q4",

@@ -10,15 +10,15 @@ export const NBIX: StockStory = {
     "NBIX growth: revenue +38.0% to $3.7B, with a 30.2% multi-year CAGR.",
     "NBIX profitability: operating margin 24.0%, 17.2% ROIC and 18.1% ROE.",
     "NBIX cash: $1B of free cash flow and $789.7M of net cash.",
-    "NBIX valuation: P/E 24.0x and EV/EBITDA 17.5x against 33.4x for peers."
+    "NBIX valuation: P/E 25.2x and EV/EBITDA 18.4x against 44.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/914475/000091447526000007/nbix-20251231.htm",
   "irUrl": "https://www.neurocrine.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,18 +33,18 @@ export const NBIX: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.5x EV/EBITDA, versus a five-year median of 49.0x, the market is capitalising the current cash flow and a path to patients, price and patent life. Neurocrine Biosciences: The FCF yield is 6.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.4x EV/EBITDA, versus a five-year median of 47.3x, the market is capitalising the current cash flow and a path to patients, price and patent life. Neurocrine Biosciences: The FCF yield is 5.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Neurocrine Biosciences is 4 companies in Drug Manufacturers - Specialty & Generic. Median peer revenue growth was 43.1%, operating margin 21.3% and return on invested capital 17.0%. Neurocrine Biosciences grew 38.0% and earned 24.0%, a 2.6% margin gap to that peer median.",
-      "Neurology and endocrine franchise. For Neurocrine Biosciences, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 37.7x trailing earnings and 33.4x EV/EBITDA; Neurocrine Biosciences trades at 24.0x and 17.5x. Neurocrine Biosciences: The competitive test is whether patients, price and patent life can keep the 24.0% operating margin against that peer set."
+      "The comparison set for Neurocrine Biosciences is 4 companies in Drug Manufacturers - Specialty & Generic. Median peer revenue growth was 44.0%, operating margin 21.3% and return on invested capital 17.0%. Neurocrine Biosciences grew 38.0% and earned 24.0%, a 2.6% margin gap to that peer median.",
+      "Neurology and endocrine franchise. For Neurocrine Biosciences, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 41.7x trailing earnings and 44.9x EV/EBITDA; Neurocrine Biosciences trades at 25.2x and 18.4x. Neurocrine Biosciences: The competitive test is whether patients, price and patent life can keep the 24.0% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "NBIX grew 38.0% against a 43.1% median peer growth rate."
+        "detail": "NBIX grew 38.0% against a 44.0% median peer growth rate."
       },
       {
         "title": "Peer profitability",
@@ -79,32 +79,32 @@ export const NBIX: StockStory = {
     },
     {
       "title": "28.0% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1B on $3.7B of revenue, a 28.0% margin. At 17.5x EV/EBITDA versus a five-year median of 49.0x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $1B on $3.7B of revenue, a 28.0% margin. At 18.4x EV/EBITDA versus a five-year median of 47.3x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "NBIX free cash flow: $1B.",
         "NBIX net debt / EBITDA: -0.9x.",
-        "Five-year P/E median: 58.7x."
+        "Five-year P/E median: 56.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +10.6% over the past year and +18.6% year to date, ending at $166.82. That is 69.8% of the 52-week range. Neurocrine Biosciences: The largest peak-to-trough drawdown in the available year was -41.6%.",
-      "The price is 17.9% above its 50-day average and 42.0% above its 200-day average. For Neurocrine Biosciences, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +13.3% over the past year and +24.2% year to date, ending at $174.66. That is 82.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -44.5%.",
+      "The price is 23.0% above its 50-day average and 48.7% above its 200-day average. For Neurocrine Biosciences, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "NBIX 1Y +10.6%; YTD +18.6%; five-year cumulative +106.5%."
+        "detail": "NBIX 1Y +13.3%; YTD +24.2%; five-year cumulative +116.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $141.49; 200-day average $117.48."
+        "detail": "50-day average $142.03; 200-day average $117.42."
       },
       {
         "title": "Risk",
-        "detail": "NBIX maximum drawdown -41.6%; 52-week range $122.14 to $186.12; the dates differ by ticker."
+        "detail": "NBIX maximum drawdown -44.5%; 52-week range $122.14 to $186.12; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const NBIX: StockStory = {
     "paragraphs": [
       "Neurocrine sells neurological and endocrine therapies, a commercial biopharma where label expansion and pipeline readouts drive the out-year. Revenue was $3.7B, +38.0% year over year, at a 24.0% operating margin and $1B of free cash flow. The latest quarter (Q3 FY26) grew 41.2%.",
       "Neurocrine Biosciences reports a single consolidated revenue line. The operating margin is 24.0% against a 21.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $166.82, the equity is worth $16.9B. 24.0x trailing earnings and 17.5x EV/EBITDA compare with peer medians of 37.7x and 33.4x. Neurocrine Biosciences: The 17.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $174.66, the equity is worth $17.7B. 25.2x trailing earnings and 18.4x EV/EBITDA compare with peer medians of 41.7x and 44.9x. Neurocrine Biosciences: The 18.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const NBIX: StockStory = {
     "paragraphs": [
       "Revenue compounded at 30.2% from the first to the latest fiscal year for Neurocrine Biosciences. The latest quarter (Q3 FY26) grew 41.2%. The current-year consensus looks for 39.7% revenue growth and $10.59 of EPS.",
       "Neurocrine Biosciences reports one consolidated revenue line. Label expansion and pipeline.",
-      "The next evidence is the reported revenue run rate of $3.7B against the 30.2% historical CAGR and the +10.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $3.7B against the 30.2% historical CAGR and the +13.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const NBIX: StockStory = {
   "cash": {
     "paragraphs": [
       "Neurocrine Biosciences generated $1B, a 28.0% margin. Capital expenditure was $34M, or 1.2% of revenue. Neurocrine Biosciences: Operating cash flow covered 163.5% of net income, which is the first test of earnings quality.",
-      "Net debt is -$789.7M, or -0.9x EBITDA. Interest cover was 277.2x. Neurocrine Biosciences bought back 1.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$789.7M, or -0.9x EBITDA. Interest cover was 277.2x. Neurocrine Biosciences bought back 0.9% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is cash runway and milestone payments: the 28.0% FCF margin and -$789.7M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const NBIX: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 24.0x trailing earnings and 17.5x EV/EBITDA, versus peer medians of 37.7x and 33.4x. The five-year P/E range is 20.9x to 245.9x, with a median of 58.7x. On EV/EBITDA the stock is 47.5% below the peer median.",
-      "On the current-year consensus EPS of $10.59, the shares trade at 15.8x, which is a third-party estimate rather than a company forecast. Neurocrine Biosciences: 17.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 6.1% and the earnings yield is 4.2%."
+      "The shares trade at 25.2x trailing earnings and 18.4x EV/EBITDA, versus peer medians of 41.7x and 44.9x. The five-year P/E range is 20.9x to 245.9x, with a median of 56.7x. On EV/EBITDA the stock is 59.0% below the peer median.",
+      "On the current-year consensus EPS of $10.59, the shares trade at 16.5x, which is a third-party estimate rather than a company forecast. Neurocrine Biosciences: 18.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.9% and the earnings yield is 4.0%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "NBIX P/E 24.0x; EV/EBITDA 17.5x; EV/Sales 4.3x."
+        "detail": "NBIX P/E 25.2x; EV/EBITDA 18.4x; EV/Sales 4.6x."
       },
       {
         "title": "History",
-        "detail": "P/E median 58.7x; EV/EBITDA median 49.0x."
+        "detail": "P/E median 56.7x; EV/EBITDA median 47.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 6.1%; forward P/E 15.8x."
+        "detail": "FCF yield 5.9%; forward P/E 16.5x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "28 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $209.19, with a range of $150.00 to $253.00. That is the third-party view for Neurocrine Biosciences dated Dec 1, 2026, not a Stockmonk target.",
+      "28 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $209.19, with a range of $150.00 to $253.00. That is the third-party view for Neurocrine Biosciences dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $4B of revenue and $10.59 of EPS, implying 39.7% revenue growth. The next fiscal year is $4.6B and $12.30. EPS estimates are +3.4% over 30 days and +3.9% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 17.5x EV/EBITDA and 6.1% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 18.4x EV/EBITDA and 5.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const NBIX: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "28 analysts; consensus dated Dec 1, 2026."
+        "detail": "28 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const NBIX: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 24.0x trailing earnings and 17.5x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 6.1% FCF yield and the peer multiple spread for NBIX."
+        "detail": "The 25.2x trailing earnings and 18.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.9% FCF yield and the peer multiple spread for NBIX."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const NBIX: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Neurocrine Biosciences combines 38.0% revenue growth, 24.0% operating margin and $1B of free cash flow. The evidence supports a profitable business at a 17.5x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Neurocrine Biosciences combines 38.0% revenue growth, 24.0% operating margin and $1B of free cash flow. Neurocrine Biosciences: The evidence supports a profitable business at a 18.4x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is Label expansion and pipeline. For Neurocrine Biosciences, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "NBIX: does 38.0% growth persist after the latest quarter?",
       "Neurocrine Biosciences: What happens to the 24.0% margin if R&D, manufacturing and commercial spend rises?",
-      "NBIX: what does the 17.5x EV/EBITDA multiple require from free cash flow?"
+      "NBIX: what does the 18.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

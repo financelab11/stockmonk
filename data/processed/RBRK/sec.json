@@ -2,6 +2,7 @@
   "ticker": "RBRK",
   "cik": "0001943896",
   "entityName": "RUBRIK, INC.",
+  "sharesOutstanding": 205881000,
   "quarterly": [
     {
       "period": "Q1",
@@ -417,7 +418,7 @@
       "period": "Q3",
       "fyear": 2026,
       "reportDate": "2025-10-31",
-      "publishDate": "2025-12-08",
+      "publishDate": "2026-12-02",
       "ttm": false,
       "restated": true,
       "revenue": 350166000,
@@ -574,6 +575,47 @@
       "fcfMargin": 0.16675326499087206,
       "roic": null,
       "netDebt": -1747649000,
+      "netDebtToEbitda": null,
+      "roe": null
+    },
+    {
+      "period": "Q3",
+      "fyear": 2027,
+      "reportDate": "2026-10-31",
+      "publishDate": "2026-12-02",
+      "ttm": false,
+      "restated": true,
+      "revenue": 461514000,
+      "grossProfit": 364077000,
+      "operatingIncome": -58409000,
+      "netIncome": -48674000,
+      "epsDiluted": -0.23,
+      "epsBasic": -0.23,
+      "interestExpense": 1102000,
+      "pretaxIncome": -41761000,
+      "incomeTax": 6913000,
+      "rnd": 127327000,
+      "sga": null,
+      "cashAndInvestments": 1775839000,
+      "totalDebt": 0,
+      "totalEquity": -506597000,
+      "totalAssets": 2915382000,
+      "inventory": 8004000,
+      "receivables": 282718000,
+      "cfo": 112288000,
+      "capex": 10732000,
+      "freeCashFlow": 101556000,
+      "da": 13470000,
+      "sbc": 106672000,
+      "dividendsPaid": null,
+      "buybacks": null,
+      "ebitda": -44939000,
+      "grossMargin": 0.7888753103914508,
+      "operatingMargin": -0.12655954098900576,
+      "netMargin": -0.10546592302725377,
+      "fcfMargin": 0.2200496626321195,
+      "roic": null,
+      "netDebt": -1775839000,
       "netDebtToEbitda": null,
       "roe": null
     }
@@ -755,19 +797,19 @@
     },
     "latest10Q": {
       "form": "10-Q",
-      "filed": "2026-09-01",
-      "reportDate": "2026-07-31",
-      "accession": "0001943896-26-000060",
-      "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000060/rbrk-20260731.htm",
+      "filed": "2026-12-02",
+      "reportDate": "2026-10-31",
+      "accession": "0001943896-26-000068",
+      "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000068/rbrk-20261031.htm",
       "items": ""
     },
     "latest8K": {
       "form": "8-K",
-      "filed": "2026-08-27",
-      "reportDate": "2026-08-26",
-      "accession": "0001943896-26-000055",
-      "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000055/rbrk-20260826.htm",
-      "items": "2.02,5.02,9.01"
+      "filed": "2026-11-30",
+      "reportDate": "2026-11-30",
+      "accession": "0001943896-26-000063",
+      "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rbrk-20261130.htm",
+      "items": "2.02,9.01"
     },
     "earningsReleaseUrl": null
   },
@@ -778,9 +820,9 @@
       "date": "2026-03-19"
     },
     {
-      "name": "SEC 10-Q (2026-09-01)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000060/rbrk-20260731.htm",
-      "date": "2026-09-01"
+      "name": "SEC 10-Q (2026-12-02)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000068/rbrk-20261031.htm",
+      "date": "2026-12-02"
     }
   ]
 }

@@ -2,6 +2,7 @@
   "ticker": "HLT",
   "cik": "0001585689",
   "entityName": "Hilton Worldwide Holdings Inc.",
+  "sharesOutstanding": 222504355,
   "quarterly": [
     {
       "period": "Q4",

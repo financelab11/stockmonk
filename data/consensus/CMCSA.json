@@ -1,9 +1,9 @@
 {
   "ticker": "CMCSA",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CMCSA/analysis",
-  "targetMean": 27.97727,
+  "targetMean": 28.06818,
   "targetHigh": 42,
   "targetLow": 17,
   "recommendationKey": "hold",
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": -0.00026006315819560033,
-    "eps30d": -0.00037719027534888205,
-    "eps60d": 0.0016177106388095552,
+    "eps30d": -0.00011718805825100542,
+    "eps60d": 0.005293377243650532,
     "eps90d": -0.0031118558287454023,
     "revenue30d": null
   }

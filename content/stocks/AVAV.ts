@@ -163,11 +163,11 @@ export const AVAV: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for AeroVironment is 6 companies in Aerospace & Defense. For AeroVironment, median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. AeroVironment grew 84.4% and earned -12.6%, a -24.4% margin gap to that peer median.",
-      "AeroVironment's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For AeroVironment, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.8x trailing earnings and 24.4x EV/EBITDA; AeroVironment trades at not available and not available. For AeroVironment, the competitive test is whether backlog, price and utilisation can keep the -12.6% operating margin against that peer set."
+      "AeroVironment's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For AeroVironment, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 35.7x trailing earnings and 25.1x EV/EBITDA; AeroVironment trades at not available and not available. For AeroVironment, the competitive test is whether backlog, price and utilisation can keep the -12.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -218,21 +218,21 @@ export const AVAV: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -61.1% over the past year and -60.9% year to date, ending at $100.26. That is 4.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -75.5%.",
-      "The price is -53.0% below its 50-day average and -26.7% below its 200-day average. For AeroVironment, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -63.8% over the past year and -59.4% year to date, ending at $104.06. That is 6.1% of the 52-week range. AeroVironment doubled its revenue and lost money doing it: The largest peak-to-trough drawdown in the available year was -77.1%.",
+      "The price is -51.1% below its 50-day average and -23.9% below its 200-day average. For AeroVironment, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AVAV 1Y -61.1%; YTD -60.9%; five-year cumulative +27.2%."
+        "detail": "AVAV 1Y -63.8%; YTD -59.4%; five-year cumulative +30.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $213.12; 200-day average $136.72."
+        "detail": "50-day average $212.93; 200-day average $136.83."
       },
       {
         "title": "Risk",
-        "detail": "AVAV maximum drawdown -75.5%; 52-week range $84.27 to $408.25; the dates differ by ticker."
+        "detail": "AVAV maximum drawdown -77.1%; 52-week range $84.27 to $408.25; the dates differ by ticker."
       }
     ]
   },
@@ -252,7 +252,7 @@ export const AVAV: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

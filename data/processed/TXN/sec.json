@@ -2,6 +2,7 @@
   "ticker": "TXN",
   "cik": "0000097476",
   "entityName": "TEXAS INSTRUMENTS INC",
+  "sharesOutstanding": 913770316,
   "quarterly": [
     {
       "period": "Q4",

@@ -1,9 +1,9 @@
 {
   "ticker": "ADP",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ADP/analysis",
-  "targetMean": 304.9412,
+  "targetMean": 305.82352,
   "targetHigh": 365,
   "targetLow": 250,
   "recommendationKey": "hold",
@@ -96,9 +96,9 @@
     "analystCount": 16
   },
   "revisions": {
-    "eps7d": -0.00007438875888821084,
-    "eps30d": 0.008419437198337487,
-    "eps60d": 0.008876847507654384,
+    "eps7d": 0,
+    "eps30d": -0.00007438875888821084,
+    "eps60d": 0.008510721584579661,
     "eps90d": 0.008918824986416274,
     "revenue30d": null
   }

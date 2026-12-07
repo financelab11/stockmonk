@@ -2,6 +2,7 @@
   "ticker": "AIG",
   "cik": "0000005272",
   "entityName": "American International Group, Inc.",
+  "sharesOutstanding": 518438878,
   "quarterly": [
     {
       "period": "Q4",

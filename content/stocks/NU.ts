@@ -10,15 +10,15 @@ export const NU: StockStory = {
     "NU growth: revenue +43.4% to $11.5B, with a 79.8% multi-year CAGR.",
     "NU profitability: operating margin unavailable, not available ROIC and 25.8% ROE.",
     "NU cash: free cash flow not available and $7.5B of net cash.",
-    "NU valuation: P/E 25.1x and EV/EBITDA not meaningful against 9.5x for peers."
+    "NU valuation: P/E 29.4x and EV/EBITDA not meaningful against 9.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1691493/000129281426002166/nuform20f_2025.htm",
   "irUrl": "https://nubank.com.br",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const NU: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Nu Holdings is 5 companies in Banks - Regional. Median peer revenue growth was 10.3%, operating margin 142.1% and return on invested capital 5.3%. Nu Holdings grew 43.4% and earned not available, a -142.1% margin gap to that peer median.",
-      "Latin America digital-banking scale. For Nu Holdings, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 11.5x trailing earnings and 9.5x EV/EBITDA; Nu Holdings trades at 25.1x and not available. For Nu Holdings, the competitive test is whether spreads, fees and credit costs can keep the not available operating margin against that peer set."
+      "Latin America digital-banking scale. For Nu Holdings, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 11.0x trailing earnings and 9.1x EV/EBITDA; Nu Holdings trades at 29.4x and not available. For Nu Holdings, the competitive test is whether spreads, fees and credit costs can keep the not available operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,17 +90,17 @@ export const NU: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -25.8% over the past year and -23.8% year to date, ending at $12.97. That is 22.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -38.6%.",
-      "The price is -6.4% below its 50-day average and -8.9% below its 200-day average. For Nu Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -32.1% over the past year and -29.6% year to date, ending at $11.99. That is 10.2% of the 52-week range. Nu Holdings: The largest peak-to-trough drawdown in the available year was -38.6%.",
+      "The price is -12.8% below its 50-day average and -15.8% below its 200-day average. For Nu Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "NU 1Y -25.8%; YTD -23.8%; five-year cumulative +25.6%."
+        "detail": "NU 1Y -32.1%; YTD -29.6%; five-year cumulative +16.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $13.85; 200-day average $14.24."
+        "detail": "50-day average $13.75; 200-day average $14.25."
       },
       {
         "title": "Risk",
@@ -112,7 +112,7 @@ export const NU: StockStory = {
     "paragraphs": [
       "Nu Holdings is a Latin American digital bank, so customer growth, deposit funding and credit quality drive the earnings model. Revenue was $11.5B, +43.4% year over year, at an unavailable operating margin.",
       "Nu Holdings reports a single consolidated revenue line. The operating margin is not meaningful against a 142.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $12.97, the equity is worth $49.5B. 25.1x trailing earnings compare with peer medians of 11.5x and 9.5x. For Nu Holdings, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $11.99, the equity is worth $58B. 29.4x trailing earnings compare with peer medians of 11.0x and 9.1x. For Nu Holdings, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const NU: StockStory = {
     "paragraphs": [
       "Revenue compounded at 79.8% from the first to the latest fiscal year for Nu Holdings. No quarterly statement is available for NU. The current-year consensus looks for 42.2% revenue growth and $0.85 of EPS.",
       "Nu Holdings reports one consolidated revenue line. Customer growth and deposit funding.",
-      "The next evidence is the reported revenue run rate of $11.5B against the 79.8% historical CAGR and the -25.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $11.5B against the 79.8% historical CAGR and the -32.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,13 +207,13 @@ export const NU: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 25.1x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 11.5x and 9.5x. For Nu Holdings, there is not enough multiple history for a five-year range. ",
-      "On the current-year consensus EPS of $0.85, the shares trade at 15.2x, which is a third-party estimate rather than a company forecast. For Nu Holdings, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Nu Holdings: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+      "The shares trade at 29.4x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 11.0x and 9.1x. For Nu Holdings, there is not enough multiple history for a five-year range. ",
+      "On the current-year consensus EPS of $0.85, the shares trade at 14.0x, which is a third-party estimate rather than a company forecast. For Nu Holdings, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Nu Holdings: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "NU P/E 25.1x; EV/EBITDA not meaningful; EV/Sales 3.6x."
+        "detail": "NU P/E 29.4x; EV/EBITDA not meaningful; EV/Sales 4.4x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const NU: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield not meaningful; forward P/E 15.2x."
+        "detail": "FCF yield not meaningful; forward P/E 14.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "23 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $17.19, with a range of $11.00 to $23.00. That is the third-party view for Nu Holdings dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $22.4B of revenue and $0.85 of EPS, implying 42.2% revenue growth. The next fiscal year is $27.4B and $1.05. EPS estimates are -0.1% over 30 days and +0.8% over 90 days.",
-      "Nu Holdings: The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and not available FCF yield are the independent checks on it."
+      "23 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $17.19, with a range of $11.00 to $23.00. That is the third-party view for Nu Holdings dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $22.4B of revenue and $0.85 of EPS, implying 42.2% revenue growth. The next fiscal year is $27.4B and $1.05. Nu Holdings: EPS estimates are -0.1% over 30 days and +0.8% over 90 days.",
+      "Nu Holdings: The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and not available FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const NU: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "23 analysts; consensus dated Dec 1, 2026."
+        "detail": "23 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const NU: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 25.1x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 29.4x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for NU."
       },
       {

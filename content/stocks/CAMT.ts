@@ -162,16 +162,16 @@ export const CAMT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Camtek is 6 companies in Semiconductor Equipment & Materials. For Camtek, median peer revenue growth was 15.8%, operating margin 24.0% and return on invested capital 18.4%. Camtek grew 15.6% and earned 25.8%, a 1.9% margin gap to that peer median.",
-      "Camtek's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Camtek, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 32.7x trailing earnings and 27.3x EV/EBITDA; Camtek trades at 94.2x and 34.7x. For Camtek, the competitive test is whether design wins and content per system can keep the 25.8% operating margin against that peer set."
+      "The comparison set for Camtek is 6 companies in Semiconductor Equipment & Materials. For Camtek, median peer revenue growth was 22.4%, operating margin 24.0% and return on invested capital 18.4%. Camtek grew 15.6% and earned 25.8%, a 1.9% margin gap to that peer median.",
+      "Camtek's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Camtek, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 32.5x trailing earnings and 26.7x EV/EBITDA; Camtek trades at 91.4x and 33.7x. For Camtek, the competitive test is whether design wins and content per system can keep the 25.8% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "CAMT grew 15.6% against a 15.8% median peer growth rate."
+        "detail": "CAMT grew 15.6% against a 22.4% median peer growth rate."
       },
       {
         "title": "Peer profitability",
@@ -217,21 +217,21 @@ export const CAMT: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -3.0% over the past year and -11.4% year to date, ending at $102.29. That is 11.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -55.8%.",
-      "The price is -17.7% below its 50-day average and 58.2% above its 200-day average. For Camtek, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -16.2% over the past year and -14.1% year to date, ending at $99.21. That is 9.1% of the 52-week range. Camtek inspects the package, not the transistor: The largest peak-to-trough drawdown in the available year was -61.5%.",
+      "The price is -20.1% below its 50-day average and 53.3% above its 200-day average. For Camtek, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CAMT 1Y -3.0%; YTD -11.4%; five-year cumulative +126.9%."
+        "detail": "CAMT 1Y -16.2%; YTD -14.1%; five-year cumulative +134.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $124.33; 200-day average $64.66."
+        "detail": "50-day average $124.22; 200-day average $64.73."
       },
       {
         "title": "Risk",
-        "detail": "CAMT maximum drawdown -55.8%; 52-week range $87.52 to $215.99; the dates differ by ticker."
+        "detail": "CAMT maximum drawdown -61.5%; 52-week range $87.52 to $215.99; the dates differ by ticker."
       }
     ]
   },
@@ -246,12 +246,12 @@ export const CAMT: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 34.7x EV/EBITDA, the market is capitalising the current cash flow and a path to design wins and content per system. For Camtek, the FCF yield is 2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 33.7x EV/EBITDA, the market is capitalising the current cash flow and a path to design wins and content per system. For Camtek, the FCF yield is 2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

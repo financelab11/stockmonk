@@ -1,7 +1,7 @@
 {
   "ticker": "ZTS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ZTS/analysis",
   "targetMean": 89.69231,
   "targetHigh": 115,
@@ -96,9 +96,9 @@
     "analystCount": 12
   },
   "revisions": {
-    "eps7d": 0.001095427026856166,
-    "eps30d": 0.019028249532982544,
-    "eps60d": 0.020185504967847656,
+    "eps7d": 0.0009735944125797147,
+    "eps30d": 0.011032674980683721,
+    "eps60d": 0.019950558432042076,
     "eps90d": 0.02043535705078625,
     "revenue30d": null
   }

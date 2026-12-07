@@ -156,11 +156,11 @@ export const XOM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for ExxonMobil Holdings is 1 company in Oil & Gas Integrated. For ExxonMobil Holdings, median peer revenue growth was 20.8%, operating margin 17.2% and return on invested capital 14.0%. ExxonMobil Holdings grew 19.0% and earned 14.0%, a -3.2% margin gap to that peer median.",
-      "ExxonMobil Holdings's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For ExxonMobil Holdings, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 15.3x trailing earnings and 6.4x EV/EBITDA; ExxonMobil Holdings trades at 16.2x and 8.0x. For ExxonMobil Holdings, the competitive test is whether production, realised price and differentials can keep the 14.0% operating margin against that peer set."
+      "ExxonMobil Holdings's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For ExxonMobil Holdings, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 15.4x trailing earnings and 6.4x EV/EBITDA; ExxonMobil Holdings trades at 16.3x and 8.0x. For ExxonMobil Holdings, the competitive test is whether production, realised price and differentials can keep the 14.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -180,11 +180,11 @@ export const XOM: StockStory = {
   "pillars": [
     {
       "title": "2.5% revenue CAGR is the base",
-      "thesis": "Revenue compounded at 2.5% from the first to the latest fiscal year. The current-year consensus expects 31.3% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 2.5% from the first to the latest fiscal year. ExxonMobil earns the same barrel three times: The current-year consensus expects 31.7% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "XOM revenue CAGR: 2.5%.",
         "XOM latest quarter growth: +32.7%.",
-        "Current-year consensus growth: 31.3%."
+        "Current-year consensus growth: 31.7%."
       ],
       "scoreKey": "growth"
     },
@@ -200,39 +200,39 @@ export const XOM: StockStory = {
     },
     {
       "title": "10.8% free-cash-flow margin funds the debate",
-      "thesis": "For ExxonMobil Holdings, free cash flow was $43B on $396.6B of revenue, a 10.8% margin. At 8.0x EV/EBITDA versus a five-year median of 6.0x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "thesis": "For ExxonMobil Holdings, free cash flow was $43B on $396.6B of revenue, a 10.8% margin. At 8.0x EV/EBITDA versus a five-year median of 6.1x, the market is paying for the current cash profile and reinvestment and distributions.",
       "evidence": [
         "XOM free cash flow: $43B.",
         "XOM net debt / EBITDA: 0.3x.",
-        "Five-year P/E median: 11.4x."
+        "Five-year P/E median: 11.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +42.1% over the past year and +35.2% year to date, ending at $161.50. That is 63.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -63.1%.",
-      "The price is 19.3% above its 50-day average and 64.5% above its 200-day average. For ExxonMobil Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +42.2% over the past year and +35.8% year to date, ending at $162.30. That is 64.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -61.7%.",
+      "The price is 19.5% above its 50-day average and 64.6% above its 200-day average. For ExxonMobil Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "XOM 1Y +42.1%; YTD +35.2%; five-year cumulative +219.6%."
+        "detail": "XOM 1Y +42.2%; YTD +35.8%; five-year cumulative +211.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $135.41; 200-day average $98.16."
+        "detail": "50-day average $135.87; 200-day average $98.60."
       },
       {
         "title": "Risk",
-        "detail": "XOM maximum drawdown -63.1%; 52-week range $114.61 to $188.50; the dates differ by ticker."
+        "detail": "XOM maximum drawdown -61.7%; 52-week range $114.61 to $188.50; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is ExxonMobil Holdings's growth engine durable?",
-      "answer": "Revenue compounded at 2.5% from the first to the latest fiscal year, and the latest quarter grew 32.7%. The current-year consensus looks for 31.3% revenue growth and $13.70 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether ExxonMobil Holdings can keep growing production, realised price and differentials after the latest reported period."
+      "answer": "Revenue compounded at 2.5% from the first to the latest fiscal year, and the latest quarter grew 32.7%. The current-year consensus looks for 31.7% revenue growth and $13.59 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether ExxonMobil Holdings can keep growing production, realised price and differentials after the latest reported period."
     },
     {
       "question": "Can the 14.0% operating margin hold?",
@@ -240,12 +240,12 @@ export const XOM: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 8.0x EV/EBITDA, versus a five-year median of 6.0x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For ExxonMobil Holdings, the FCF yield is 6.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 8.0x EV/EBITDA, versus a five-year median of 6.1x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For ExxonMobil Holdings, the FCF yield is 6.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -10,15 +10,15 @@ export const HALO: StockStory = {
     "HALO growth: revenue +45.0% to $1.8B, with a 37.3% multi-year CAGR.",
     "HALO profitability: operating margin 37.4%, 15.6% ROIC and -878.8% ROE.",
     "HALO cash: $885.9M of free cash flow and $2.2B of net debt.",
-    "HALO valuation: P/E 22.3x and EV/EBITDA 18.9x against 21.5x for peers."
+    "HALO valuation: P/E 23.3x and EV/EBITDA 19.6x against 22.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1159036/000115903626000024/halo-20251231.htm",
   "irUrl": "https://halozyme.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const HALO: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 18.9x EV/EBITDA, versus a five-year median of 23.2x, the market is capitalising the current cash flow and a path to patients, price and patent life. Halozyme Therapeutics: The FCF yield is 8.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 19.6x EV/EBITDA, versus a five-year median of 23.0x, the market is capitalising the current cash flow and a path to patients, price and patent life. Halozyme Therapeutics: The FCF yield is 7.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Halozyme Therapeutics is 6 companies in Biotechnology. Halozyme Therapeutics: Median peer revenue growth was 61.0%, operating margin -10.7% and return on invested capital -23.7%. Halozyme Therapeutics grew 45.0% and earned 37.4%, a 48.1% margin gap to that peer median.",
-      "ENHANZE drug-delivery royalties. For Halozyme Therapeutics, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 26.7x trailing earnings and 21.5x EV/EBITDA; Halozyme Therapeutics trades at 22.3x and 18.9x. The competitive test is whether patients, price and patent life can keep the 37.4% operating margin against that peer set."
+      "ENHANZE drug-delivery royalties. For Halozyme Therapeutics, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 28.4x trailing earnings and 22.9x EV/EBITDA; Halozyme Therapeutics trades at 23.3x and 19.6x. The competitive test is whether patients, price and patent life can keep the 37.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const HALO: StockStory = {
     },
     {
       "title": "49.1% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $885.9M on $1.8B of revenue, a 49.1% margin. At 18.9x EV/EBITDA versus a five-year median of 23.2x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $885.9M on $1.8B of revenue, a 49.1% margin. At 19.6x EV/EBITDA versus a five-year median of 23.0x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "HALO free cash flow: $885.9M.",
         "HALO net debt / EBITDA: 3.2x.",
-        "Five-year P/E median: 23.2x."
+        "Five-year P/E median: 22.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +39.2% over the past year and +34.8% year to date, ending at $94.79. That is 46.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -42.8%.",
-      "The price is 25.5% above its 50-day average and 88.7% above its 200-day average. For Halozyme Therapeutics, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +57.4% over the past year and +40.9% year to date, ending at $99.06. That is 52.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -46.9%.",
+      "The price is 30.7% above its 50-day average and 96.6% above its 200-day average. For Halozyme Therapeutics, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "HALO 1Y +39.2%; YTD +34.8%; five-year cumulative +194.7%."
+        "detail": "HALO 1Y +57.4%; YTD +40.9%; five-year cumulative +201.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $75.52; 200-day average $50.24."
+        "detail": "50-day average $75.80; 200-day average $50.39."
       },
       {
         "title": "Risk",
-        "detail": "HALO maximum drawdown -42.8%; 52-week range $61.23 to $134.00; the dates differ by ticker."
+        "detail": "HALO maximum drawdown -46.9%; 52-week range $61.23 to $134.00; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const HALO: StockStory = {
     "paragraphs": [
       "Halozyme licenses drug-delivery enzymes and earns royalties on partner products, a high-margin business whose value depends on partner launches and patent timing. Revenue was $1.8B, +45.0% year over year, at a 37.4% operating margin and $885.9M of free cash flow. The latest quarter (Q3 FY26) grew 39.2%.",
       "Halozyme Therapeutics reports a single consolidated revenue line. The US is 58.9% of revenue. The operating margin is 37.4% against a -10.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $94.79, the equity is worth $10.8B. 22.3x trailing earnings and 18.9x EV/EBITDA compare with peer medians of 26.7x and 21.5x. Halozyme Therapeutics: The 18.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $99.06, the equity is worth $11.3B. 23.3x trailing earnings and 19.6x EV/EBITDA compare with peer medians of 28.4x and 22.9x. The 19.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const HALO: StockStory = {
     "paragraphs": [
       "Revenue compounded at 37.3% from the first to the latest fiscal year for Halozyme Therapeutics. The latest quarter (Q3 FY26) grew 39.2%. The current-year consensus looks for 35.8% revenue growth and $8.89 of EPS.",
       "Halozyme Therapeutics reports one consolidated revenue line. New partner products and royalties.",
-      "The next evidence is the reported revenue run rate of $1.8B against the 37.3% historical CAGR and the +39.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $1.8B against the 37.3% historical CAGR and the +57.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const HALO: StockStory = {
   "cash": {
     "paragraphs": [
       "Halozyme Therapeutics generated $885.9M, a 49.1% margin. Capital expenditure was $7M, or 0.5% of revenue. Operating cash flow covered 205.6% of net income, which is the first test of earnings quality.",
-      "Net debt is $2.2B, or 3.2x EBITDA. Interest cover was 30.6x. Halozyme Therapeutics bought back 3.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $2.2B, or 3.2x EBITDA. Interest cover was 30.6x. Halozyme Therapeutics bought back 3.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is cash runway and milestone payments: the 49.1% FCF margin and $2.2B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const HALO: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 22.3x trailing earnings and 18.9x EV/EBITDA, versus peer medians of 26.7x and 21.5x. The five-year P/E range is 9.1x to 36.4x, with a median of 23.2x. On EV/EBITDA the stock is 12.1% below the peer median.",
-      "On the current-year consensus EPS of $8.89, the shares trade at 10.7x, which is a third-party estimate rather than a company forecast. Halozyme Therapeutics: 18.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 8.2% and the earnings yield is 4.5%."
+      "The shares trade at 23.3x trailing earnings and 19.6x EV/EBITDA, versus peer medians of 28.4x and 22.9x. The five-year P/E range is 9.1x to 36.4x, with a median of 22.8x. On EV/EBITDA the stock is 14.7% below the peer median.",
+      "On the current-year consensus EPS of $8.89, the shares trade at 11.1x, which is a third-party estimate rather than a company forecast. 19.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.8% and the earnings yield is 4.3%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "HALO P/E 22.3x; EV/EBITDA 18.9x; EV/Sales 7.2x."
+        "detail": "HALO P/E 23.3x; EV/EBITDA 19.6x; EV/Sales 7.5x."
       },
       {
         "title": "History",
-        "detail": "P/E median 23.2x; EV/EBITDA median 23.2x."
+        "detail": "P/E median 22.8x; EV/EBITDA median 23.0x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 8.2%; forward P/E 10.7x."
+        "detail": "FCF yield 7.8%; forward P/E 11.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "9 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $120.11, with a range of $81.00 to $149.00. That is the third-party view for Halozyme Therapeutics dated Dec 1, 2026, not a Stockmonk target.",
+      "9 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $120.11, with a range of $81.00 to $149.00. That is the third-party view for Halozyme Therapeutics dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $1.9B of revenue and $8.89 of EPS, implying 35.8% revenue growth. The next fiscal year is $2.2B and $10.58. EPS estimates are +0.6% over 30 days and +3.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 18.9x EV/EBITDA and 8.2% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 19.6x EV/EBITDA and 7.8% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const HALO: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "9 analysts; consensus dated Dec 1, 2026."
+        "detail": "9 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const HALO: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 22.3x trailing earnings and 18.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 8.2% FCF yield and the peer multiple spread for HALO."
+        "detail": "The 23.3x trailing earnings and 19.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 7.8% FCF yield and the peer multiple spread for HALO."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const HALO: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Halozyme Therapeutics combines 45.0% revenue growth, 37.4% operating margin and $885.9M of free cash flow. The evidence supports a profitable business at a 18.9x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Halozyme Therapeutics combines 45.0% revenue growth, 37.4% operating margin and $885.9M of free cash flow. The evidence supports a profitable business at a 19.6x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is New partner products and royalties. For Halozyme Therapeutics, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "HALO: does 45.0% growth persist after the latest quarter?",
       "What happens to the 37.4% margin if R&D, manufacturing and commercial spend rises?",
-      "HALO: what does the 18.9x EV/EBITDA multiple require from free cash flow?"
+      "HALO: what does the 19.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

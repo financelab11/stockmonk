@@ -1,9 +1,9 @@
 {
   "ticker": "DOV",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/DOV/analysis",
-  "targetMean": 238,
+  "targetMean": 238.10526,
   "targetHigh": 284,
   "targetLow": 178,
   "recommendationKey": "buy",
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.003227796226351387,
-    "eps60d": 0.0014245000894999027,
+    "eps30d": 0.000023396497637939717,
+    "eps60d": 0.002138273119374645,
     "eps90d": 0.0012677940944971766,
     "revenue30d": null
   }

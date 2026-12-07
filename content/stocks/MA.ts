@@ -161,11 +161,11 @@ export const MA: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Mastercard is 6 companies in Credit Services. For Mastercard, median peer revenue growth was 11.8%, operating margin 35.4% and return on invested capital 8.8%. Mastercard grew 15.3% and earned 58.6%, a 23.2% margin gap to that peer median.",
-      "Mastercard's position depends on payment volume and take rate and the cost advantage implied by processing, credit losses and sales. For Mastercard, the industry frame is consumer spending, digital payments and credit conditions. Peers trade at 20.5x trailing earnings and 20.5x EV/EBITDA; Mastercard trades at 33.8x and 26.1x. For Mastercard, the competitive test is whether payment volume and take rate can keep the 58.6% operating margin against that peer set."
+      "Mastercard's position depends on payment volume and take rate and the cost advantage implied by processing, credit losses and sales. For Mastercard, the industry frame is consumer spending, digital payments and credit conditions. Peers trade at 19.8x trailing earnings and 21.3x EV/EBITDA; Mastercard trades at 34.3x and 26.5x. For Mastercard, the competitive test is whether payment volume and take rate can keep the 58.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,32 +205,32 @@ export const MA: StockStory = {
     },
     {
       "title": "44.3% free-cash-flow margin funds the debate",
-      "thesis": "For Mastercard, free cash flow was $16.1B on $36.3B of revenue, a 44.3% margin. At 26.1x EV/EBITDA versus a five-year median of 30.0x, the market is paying for the current cash profile and settlement balances and credit losses.",
+      "thesis": "For Mastercard, free cash flow was $16.1B on $36.3B of revenue, a 44.3% margin. At 26.5x EV/EBITDA versus a five-year median of 30.1x, the market is paying for the current cash profile and settlement balances and credit losses.",
       "evidence": [
         "MA free cash flow: $16.1B.",
         "MA net debt / EBITDA: 0.6x.",
-        "Five-year P/E median: 38.0x."
+        "Five-year P/E median: 38.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +22.8% over the past year and +18.6% year to date, ending at $663.77. That is 91.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -26.9%.",
-      "The price is 19.6% above its 50-day average and 55.1% above its 200-day average. For Mastercard, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +24.0% over the past year and +19.4% year to date, ending at $668.06. That is 93.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -31.1%.",
+      "The price is 19.9% above its 50-day average and 55.8% above its 200-day average. For Mastercard, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MA 1Y +22.8%; YTD +18.6%; five-year cumulative +123.3%."
+        "detail": "MA 1Y +24.0%; YTD +19.4%; five-year cumulative +106.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $555.15; 200-day average $427.85."
+        "detail": "50-day average $557.32; 200-day average $428.89."
       },
       {
         "title": "Risk",
-        "detail": "MA maximum drawdown -26.9%; 52-week range $464.52 to $681.99; the dates differ by ticker."
+        "detail": "MA maximum drawdown -31.1%; 52-week range $464.52 to $681.99; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const MA: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 26.1x EV/EBITDA, versus a five-year median of 30.0x, the market is capitalising the current cash flow and a path to payment volume and take rate. For Mastercard, the FCF yield is 2.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 26.5x EV/EBITDA, versus a five-year median of 30.1x, the market is capitalising the current cash flow and a path to payment volume and take rate. For Mastercard, the FCF yield is 2.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

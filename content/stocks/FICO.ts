@@ -161,20 +161,20 @@ export const FICO: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Fair Isaac is 6 companies in Software - Application. For Fair Isaac, median peer revenue growth was 15.8%, operating margin 23.7% and return on invested capital 11.5%. Fair Isaac grew 27.3% and earned 49.9%, a 26.3% margin gap to that peer median.",
-      "Fair Isaac's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Fair Isaac, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 38.7x trailing earnings and 24.5x EV/EBITDA; Fair Isaac trades at 18.1x and 15.7x. For Fair Isaac, the competitive test is whether seats, usage and renewals can keep the 49.9% operating margin against that peer set."
+      "The comparison set for Fair Isaac is 6 companies in Software - Application. For Fair Isaac, median peer revenue growth was 15.2%, operating margin 24.3% and return on invested capital 11.5%. Fair Isaac grew 27.3% and earned 49.9%, a 25.6% margin gap to that peer median.",
+      "Fair Isaac's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Fair Isaac, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 36.6x trailing earnings and 22.6x EV/EBITDA; Fair Isaac trades at 16.7x and 14.8x. For Fair Isaac, the competitive test is whether seats, usage and renewals can keep the 49.9% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "FICO grew 27.3% against a 15.8% median peer growth rate."
+        "detail": "FICO grew 27.3% against a 15.2% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "FICO earned 49.9% against a 23.7% median peer margin and 11.5% median peer ROIC."
+        "detail": "FICO earned 49.9% against a 24.3% median peer margin and 11.5% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -195,42 +195,42 @@ export const FICO: StockStory = {
     },
     {
       "title": "49.9% operating margin is the test",
-      "thesis": "The operating margin is 49.9% against a 23.7% peer median. Return on invested capital was 69.3% versus 11.5% for peers. For Fair Isaac, the margin test is retention and sales efficiency.",
+      "thesis": "The operating margin is 49.9% against a 24.3% peer median. Return on invested capital was 69.3% versus 11.5% for peers. For Fair Isaac, the margin test is retention and sales efficiency.",
       "evidence": [
         "FICO operating margin: 49.9%.",
         "FICO ROIC: 69.3%.",
-        "FICO peer median operating margin: 23.7%."
+        "FICO peer median operating margin: 24.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "42.2% free-cash-flow margin funds the debate",
-      "thesis": "For Fair Isaac, free cash flow was $1.1B on $2.5B of revenue, a 42.2% margin. At 15.7x EV/EBITDA versus a five-year median of 47.0x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "For Fair Isaac, free cash flow was $1.1B on $2.5B of revenue, a 42.2% margin. At 14.8x EV/EBITDA versus a five-year median of 46.9x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "FICO free cash flow: $1.1B.",
         "FICO net debt / EBITDA: 3.9x.",
-        "Five-year P/E median: 63.8x."
+        "Five-year P/E median: 63.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -60.0% over the past year and -57.0% year to date, ending at $707.19. That is 9.5% of the 52-week range. Fair Isaac earns a royalty on the number that decides who gets credit: The largest peak-to-trough drawdown in the available year was -75.0%.",
-      "The price is -48.3% below its 50-day average and -26.3% below its 200-day average. For Fair Isaac, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -63.1% over the past year and -60.2% year to date, ending at $653.46. That is 5.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -72.5%.",
+      "The price is -51.7% below its 50-day average and -31.9% below its 200-day average. For Fair Isaac, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FICO 1Y -60.0%; YTD -57.0%; five-year cumulative +94.5%."
+        "detail": "FICO 1Y -63.1%; YTD -60.2%; five-year cumulative +63.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $1,368.58; 200-day average $959.42."
+        "detail": "50-day average $1,353.49; 200-day average $959.36."
       },
       {
         "title": "Risk",
-        "detail": "FICO maximum drawdown -75.0%; 52-week range $586.05 to $1,858.91; the dates differ by ticker."
+        "detail": "FICO maximum drawdown -72.5%; 52-week range $586.05 to $1,858.91; the dates differ by ticker."
       }
     ]
   },
@@ -241,16 +241,16 @@ export const FICO: StockStory = {
     },
     {
       "question": "Can the 49.9% operating margin hold?",
-      "answer": "The operating margin is 26.3% above the 23.7% peer median. Return on invested capital was 69.3%, against a 11.5% peer median. For Fair Isaac, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is 25.6% above the 24.3% peer median. Return on invested capital was 69.3%, against a 11.5% peer median. For Fair Isaac, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 15.7x EV/EBITDA, versus a five-year median of 47.0x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Fair Isaac, the FCF yield is 7.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 14.8x EV/EBITDA, versus a five-year median of 46.9x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Fair Isaac, the FCF yield is 7.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

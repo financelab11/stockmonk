@@ -1,11 +1,11 @@
 {
   "ticker": "HBAN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/HBAN/analysis",
-  "targetMean": 18.81579,
+  "targetMean": 18.68421,
   "targetHigh": 22.5,
-  "targetLow": 17,
+  "targetLow": 16,
   "recommendationKey": "buy",
   "analystCount": 19,
   "distribution": {
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 2862980920,
       "revenueGrowth": 0.3067,
-      "epsAvg": 0.39709,
-      "epsGrowth": 0.0732,
+      "epsAvg": 0.39646,
+      "epsGrowth": 0.0715,
       "analystCount": 16
     },
     {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 11121931530,
-      "revenueGrowth": 0.35119998,
-      "epsAvg": 1.54189,
-      "epsGrowth": 0.0561,
+      "revenueAvg": 11120820420,
+      "revenueGrowth": 0.3511,
+      "epsAvg": 1.54133,
+      "epsGrowth": 0.0557,
       "analystCount": 18
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 11879600540,
-      "revenueGrowth": 0.0681,
-      "epsAvg": 1.74837,
-      "epsGrowth": 0.1339,
+      "revenueAvg": 11877378320,
+      "revenueGrowth": 0.068,
+      "epsAvg": 1.74782,
+      "epsGrowth": 0.134,
       "analystCount": 18
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 2862980920,
     "revenueGrowth": 0.3067,
-    "epsAvg": 0.39709,
-    "epsGrowth": 0.0732,
+    "epsAvg": 0.39646,
+    "epsGrowth": 0.0715,
     "analystCount": 16
   },
   "revisions": {
-    "eps7d": 0.004527864281339999,
-    "eps30d": 0.002640083754381184,
-    "eps60d": 0.0044885993485341835,
-    "eps90d": -0.032557818519494575,
+    "eps7d": -0.0003631906296817089,
+    "eps30d": -0.003098077768866503,
+    "eps60d": 0.001969706819216155,
+    "eps90d": -0.03290918445456703,
     "revenue30d": null
   }
 }

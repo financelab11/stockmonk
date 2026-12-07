@@ -157,20 +157,20 @@ export const CDE: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Coeur Mining is 4 companies in Gold. For Coeur Mining, median peer revenue growth was 45.3%, operating margin 52.8% and return on invested capital 13.3%. Coeur Mining grew 111.7% and earned 29.7%, a -23.1% margin gap to that peer median.",
-      "Coeur Mining's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For Coeur Mining, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 11.9x trailing earnings and 12.0x EV/EBITDA; Coeur Mining trades at 18.9x and 6.8x. For Coeur Mining, the competitive test is whether volume, price and cost position can keep the 29.7% operating margin against that peer set."
+      "The comparison set for Coeur Mining is 4 companies in Gold. For Coeur Mining, median peer revenue growth was 34.8%, operating margin 52.8% and return on invested capital 13.7%. Coeur Mining grew 111.7% and earned 29.7%, a -23.1% margin gap to that peer median.",
+      "Coeur Mining's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For Coeur Mining, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 12.9x trailing earnings and 11.9x EV/EBITDA; Coeur Mining trades at 19.7x and 7.1x. For Coeur Mining, the competitive test is whether volume, price and cost position can keep the 29.7% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "CDE grew 111.7% against a 45.3% median peer growth rate."
+        "detail": "CDE grew 111.7% against a 34.8% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "CDE earned 29.7% against a 52.8% median peer margin and 13.3% median peer ROIC."
+        "detail": "CDE earned 29.7% against a 52.8% median peer margin and 13.7% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -191,7 +191,7 @@ export const CDE: StockStory = {
     },
     {
       "title": "29.7% operating margin is the test",
-      "thesis": "The operating margin is 29.7% against a 52.8% peer median. Return on invested capital was 6.7% versus 13.3% for peers. For Coeur Mining, the margin test is price-cost spread.",
+      "thesis": "The operating margin is 29.7% against a 52.8% peer median. Return on invested capital was 6.7% versus 13.7% for peers. For Coeur Mining, the margin test is price-cost spread.",
       "evidence": [
         "CDE operating margin: 29.7%.",
         "CDE ROIC: 6.7%.",
@@ -201,32 +201,32 @@ export const CDE: StockStory = {
     },
     {
       "title": "33.5% free-cash-flow margin funds the debate",
-      "thesis": "For Coeur Mining, free cash flow was $1.2B on $3.6B of revenue, a 33.5% margin. At 6.8x EV/EBITDA versus a five-year median of 28.6x, the market is paying for the current cash profile and capex and working capital.",
+      "thesis": "For Coeur Mining, free cash flow was $1.2B on $3.6B of revenue, a 33.5% margin. At 7.1x EV/EBITDA versus a five-year median of 28.4x, the market is paying for the current cash profile and capex and working capital.",
       "evidence": [
         "CDE free cash flow: $1.2B.",
         "CDE net debt / EBITDA: -0.7x.",
-        "Five-year P/E median: 59.5x."
+        "Five-year P/E median: 59.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -24.3% over the past year and -26.8% year to date, ending at $12.83. That is 14.0% of the 52-week range. Coeur Mining's profit depends on two prices it does not set: The largest peak-to-trough drawdown in the available year was -79.4%.",
-      "The price is -18.4% below its 50-day average and 62.0% above its 200-day average. For Coeur Mining, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -16.7% over the past year and -23.6% year to date, ending at $13.38. That is 17.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -79.8%.",
+      "The price is -15.8% below its 50-day average and 67.6% above its 200-day average. For Coeur Mining, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CDE 1Y -24.3%; YTD -26.8%; five-year cumulative +143.3%."
+        "detail": "CDE 1Y -16.7%; YTD -23.6%; five-year cumulative +151.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $15.71; 200-day average $7.92."
+        "detail": "50-day average $15.88; 200-day average $7.98."
       },
       {
         "title": "Risk",
-        "detail": "CDE maximum drawdown -79.4%; 52-week range $10.39 to $27.77; the dates differ by ticker."
+        "detail": "CDE maximum drawdown -79.8%; 52-week range $10.39 to $27.77; the dates differ by ticker."
       }
     ]
   },
@@ -237,16 +237,16 @@ export const CDE: StockStory = {
     },
     {
       "question": "Can the 29.7% operating margin hold?",
-      "answer": "The operating margin is -23.1% below the 52.8% peer median. Return on invested capital was 6.7%, against a 13.3% peer median. For Coeur Mining, the margin test is price-cost spread, not the absolute growth rate."
+      "answer": "The operating margin is -23.1% below the 52.8% peer median. Return on invested capital was 6.7%, against a 13.7% peer median. For Coeur Mining, the margin test is price-cost spread, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 6.8x EV/EBITDA, versus a five-year median of 28.6x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Coeur Mining, the FCF yield is 9.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 7.1x EV/EBITDA, versus a five-year median of 28.4x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Coeur Mining, the FCF yield is 8.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

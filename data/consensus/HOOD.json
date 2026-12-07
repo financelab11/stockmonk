@@ -1,9 +1,9 @@
 {
   "ticker": "HOOD",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/HOOD/analysis",
-  "targetMean": 123.55065,
+  "targetMean": 122.67968,
   "targetHigh": 170,
   "targetLow": 59,
   "recommendationKey": "buy",
@@ -19,7 +19,7 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 1516141530,
+      "revenueAvg": 1516088890,
       "revenueGrowth": 0.1817,
       "epsAvg": 0.57921,
       "epsGrowth": -0.1224,
@@ -28,16 +28,16 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 1553825880,
-      "revenueGrowth": 0.45630002,
-      "epsAvg": 0.64242,
-      "epsGrowth": 0.6906,
+      "revenueAvg": 1553002350,
+      "revenueGrowth": 0.4555,
+      "epsAvg": 0.64189,
+      "epsGrowth": 0.6892,
       "analystCount": 19
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 5316101680,
+      "revenueAvg": 5316067190,
       "revenueGrowth": 0.1885,
       "epsAvg": 2.09347,
       "epsGrowth": 0.0212,
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 6879703380,
-      "revenueGrowth": 0.2941,
-      "epsAvg": 2.9277,
-      "epsGrowth": 0.3985,
+      "revenueAvg": 6876875800,
+      "revenueGrowth": 0.2936,
+      "epsAvg": 2.92474,
+      "epsGrowth": 0.3971,
       "analystCount": 27
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 1516141530,
+    "revenueAvg": 1516088890,
     "revenueGrowth": 0.1817,
     "epsAvg": 0.57921,
     "epsGrowth": -0.1224,
     "analystCount": 19
   },
   "revisions": {
-    "eps7d": -0.0004488137470695097,
-    "eps30d": -0.03433721879598328,
-    "eps60d": -0.00205455290831269,
-    "eps90d": 0.009952528897551272,
+    "eps7d": 0,
+    "eps30d": -0.00197367480132149,
+    "eps60d": -0.02574018745520712,
+    "eps90d": 0.00829865526143414,
     "revenue30d": null
   }
 }

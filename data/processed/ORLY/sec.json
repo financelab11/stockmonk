@@ -2,6 +2,7 @@
   "ticker": "ORLY",
   "cik": "0000898173",
   "entityName": "O Reilly Automotive Inc",
+  "sharesOutstanding": 802048733,
   "quarterly": [
     {
       "period": "Q4",

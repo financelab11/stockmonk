@@ -159,16 +159,16 @@ export const CEG: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Constellation Energy is 3 companies in Utilities - Independent Power Producers. For Constellation Energy, median peer revenue growth was 17.9%, operating margin 7.8% and return on invested capital 7.5%. Constellation Energy grew 20.5% and earned 18.5%, a 10.8% margin gap to that peer median.",
-      "Constellation Energy's position depends on rate base and allowed returns and the cost advantage implied by fuel, operations and financing. For Constellation Energy, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 17.7x trailing earnings and 10.5x EV/EBITDA; Constellation Energy trades at 24.2x and 10.8x. For Constellation Energy, the competitive test is whether rate base and allowed returns can keep the 18.5% operating margin against that peer set."
+      "The comparison set for Constellation Energy is 3 companies in Utilities - Independent Power Producers. For Constellation Energy, median peer revenue growth was 20.0%, operating margin 7.8% and return on invested capital 7.5%. Constellation Energy grew 20.5% and earned 18.5%, a 10.8% margin gap to that peer median.",
+      "Constellation Energy's position depends on rate base and allowed returns and the cost advantage implied by fuel, operations and financing. For Constellation Energy, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 16.4x trailing earnings and 9.8x EV/EBITDA; Constellation Energy trades at 25.1x and 11.2x. For Constellation Energy, the competitive test is whether rate base and allowed returns can keep the 18.5% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "CEG grew 20.5% against a 17.9% median peer growth rate."
+        "detail": "CEG grew 20.5% against a 20.0% median peer growth rate."
       },
       {
         "title": "Peer profitability",
@@ -203,28 +203,28 @@ export const CEG: StockStory = {
     },
     {
       "title": "1.2% free-cash-flow margin funds the debate",
-      "thesis": "For Constellation Energy, free cash flow was $309M on $24.8B of revenue, a 1.2% margin. At 10.8x EV/EBITDA versus a five-year median of 17.8x, the market is paying for the current cash profile and capital programme and financing.",
+      "thesis": "For Constellation Energy, free cash flow was $309M on $24.8B of revenue, a 1.2% margin. At 11.2x EV/EBITDA versus a five-year median of 17.8x, the market is paying for the current cash profile and capital programme and financing.",
       "evidence": [
         "CEG free cash flow: $309M.",
         "CEG net debt / EBITDA: 0.6x.",
-        "Five-year P/E median: 47.7x."
+        "Five-year P/E median: 45.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -32.8% over the past year and -34.2% year to date, ending at $239.70. That is 7.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -50.8%.",
-      "The price is -10.6% below its 50-day average and -20.1% below its 200-day average. For Constellation Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -32.3% over the past year and -31.9% year to date, ending at $248.05. That is 12.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -50.8%.",
+      "The price is -7.5% below its 50-day average and -17.6% below its 200-day average. For Constellation Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CEG 1Y -32.8%; YTD -34.2%; five-year cumulative +493.8%."
+        "detail": "CEG 1Y -32.3%; YTD -31.9%; five-year cumulative +514.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $268.23; 200-day average $299.90."
+        "detail": "50-day average $268.19; 200-day average $301.12."
       },
       {
         "title": "Risk",
@@ -243,12 +243,12 @@ export const CEG: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 10.8x EV/EBITDA, versus a five-year median of 17.8x, the market is capitalising the current cash flow and a path to rate base and allowed returns. For Constellation Energy, the FCF yield is 0.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 11.2x EV/EBITDA, versus a five-year median of 17.8x, the market is capitalising the current cash flow and a path to rate base and allowed returns. For Constellation Energy, the FCF yield is 0.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

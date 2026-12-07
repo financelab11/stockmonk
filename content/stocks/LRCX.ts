@@ -161,16 +161,16 @@ export const LRCX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Lam Research is 6 companies in Semiconductor Equipment & Materials. For Lam Research, median peer revenue growth was 15.6%, operating margin 22.1% and return on invested capital 13.2%. Lam Research grew 33.4% and earned 37.0%, a 14.9% margin gap to that peer median.",
-      "Lam Research's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Lam Research, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 36.2x trailing earnings and 28.6x EV/EBITDA; Lam Research trades at 29.3x and 24.1x. For Lam Research, the competitive test is whether design wins and content per system can keep the 37.0% operating margin against that peer set."
+      "The comparison set for Lam Research is 6 companies in Semiconductor Equipment & Materials. For Lam Research, median peer revenue growth was 15.8%, operating margin 22.1% and return on invested capital 13.2%. Lam Research grew 33.4% and earned 37.0%, a 14.9% margin gap to that peer median.",
+      "Lam Research's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Lam Research, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 36.0x trailing earnings and 28.5x EV/EBITDA; Lam Research trades at 29.0x and 23.9x. For Lam Research, the competitive test is whether design wins and content per system can keep the 37.0% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "LRCX grew 33.4% against a 15.6% median peer growth rate."
+        "detail": "LRCX grew 33.4% against a 15.8% median peer growth rate."
       },
       {
         "title": "Peer profitability",
@@ -205,7 +205,7 @@ export const LRCX: StockStory = {
     },
     {
       "title": "25.0% free-cash-flow margin funds the debate",
-      "thesis": "For Lam Research, free cash flow was $6.5B on $26.1B of revenue, a 25.0% margin. At 24.1x EV/EBITDA versus a five-year median of 19.3x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "For Lam Research, free cash flow was $6.5B on $26.1B of revenue, a 25.0% margin. At 23.9x EV/EBITDA versus a five-year median of 19.3x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "LRCX free cash flow: $6.5B.",
         "LRCX net debt / EBITDA: -0.4x.",
@@ -216,21 +216,21 @@ export const LRCX: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +28.6% over the past year and +7.4% year to date, ending at $198.08. That is 15.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -55.7%.",
-      "The price is -2.6% below its 50-day average and 106.8% above its 200-day average. For Lam Research, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +25.7% over the past year and +6.7% year to date, ending at $196.50. That is 15.1% of the 52-week range. Lam Research earns its margin inside the etch chamber: The largest peak-to-trough drawdown in the available year was -55.2%.",
+      "The price is -3.7% below its 50-day average and 104.5% above its 200-day average. For Lam Research, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "LRCX 1Y +28.6%; YTD +7.4%; five-year cumulative +200.5%."
+        "detail": "LRCX 1Y +25.7%; YTD +6.7%; five-year cumulative +210.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $203.34; 200-day average $95.79."
+        "detail": "50-day average $203.95; 200-day average $96.07."
       },
       {
         "title": "Risk",
-        "detail": "LRCX maximum drawdown -55.7%; 52-week range $153.15 to $438.50; the dates differ by ticker."
+        "detail": "LRCX maximum drawdown -55.2%; 52-week range $153.60 to $438.50; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const LRCX: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 24.1x EV/EBITDA, versus a five-year median of 19.3x, the market is capitalising the current cash flow and a path to design wins and content per system. For Lam Research, the FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 23.9x EV/EBITDA, versus a five-year median of 19.3x, the market is capitalising the current cash flow and a path to design wins and content per system. For Lam Research, the FCF yield is 2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

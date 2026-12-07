@@ -2,6 +2,7 @@
   "ticker": "JNJ",
   "cik": "0000200406",
   "entityName": "Johnson & Johnson",
+  "sharesOutstanding": 2407310266,
   "quarterly": [
     {
       "period": "Q4",

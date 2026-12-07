@@ -10,22 +10,22 @@ export const MAR: StockStory = {
     "MAR growth: revenue +5.8% to $27.4B, with a 3.4% multi-year CAGR.",
     "MAR profitability: operating margin 15.8%, not available ROIC and -52.2% ROE.",
     "MAR cash: $2.8B of free cash flow and $430M of net cash.",
-    "MAR valuation: P/E 40.9x and EV/EBITDA 25.2x against 29.0x for peers."
+    "MAR valuation: P/E 41.1x and EV/EBITDA 25.3x against 29.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm",
   "irUrl": "https://www.marriott.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Marriott International's growth engine durable?",
-      "answer": "Revenue compounded at 3.4% from the first to the latest fiscal year, and the latest quarter grew 8.0%. The current-year consensus looks for 6.8% revenue growth and $12.12 of EPS, which is a third-party estimate rather than company guidance. Marriott International: The catalyst to watch is System growth and loyalty."
+      "answer": "Revenue compounded at 3.4% from the first to the latest fiscal year, and the latest quarter grew 8.0%. The current-year consensus looks for 6.8% revenue growth and $12.10 of EPS, which is a third-party estimate rather than company guidance. Marriott International: The catalyst to watch is System growth and loyalty."
     },
     {
       "question": "Can the 15.8% operating margin hold?",
@@ -33,13 +33,13 @@ export const MAR: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 25.2x EV/EBITDA, the market is capitalising the current cash flow and a path to traffic, basket and price. Marriott International: The FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 25.3x EV/EBITDA, the market is capitalising the current cash flow and a path to traffic, basket and price. Marriott International: The FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Marriott International is 1 company in Lodging. Median peer revenue growth was 8.1%, operating margin 24.0% and return on invested capital 35.9%. Marriott International grew 5.8% and earned 15.8%, a -8.2% margin gap to that peer median.",
-      "Marriott brand and loyalty. For Marriott International, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 48.3x trailing earnings and 29.0x EV/EBITDA; Marriott International trades at 40.9x and 25.2x. The competitive test is whether traffic, basket and price can keep the 15.8% operating margin against that peer set."
+      "Marriott brand and loyalty. For Marriott International, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 48.4x trailing earnings and 29.0x EV/EBITDA; Marriott International trades at 41.1x and 25.3x. The competitive test is whether traffic, basket and price can keep the 15.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -83,28 +83,28 @@ export const MAR: StockStory = {
       "evidence": [
         "MAR free cash flow: $2.8B.",
         "MAR net debt / EBITDA: -0.1x.",
-        "Five-year P/E median: 29.3x."
+        "Five-year P/E median: 29.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +39.8% over the past year and +35.3% year to date, ending at $420.95. That is 91.8% of the 52-week range. Marriott International: The largest peak-to-trough drawdown in the available year was -53.8%.",
-      "The price is 31.2% above its 50-day average and 98.7% above its 200-day average. For Marriott International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +44.0% over the past year and +36.0% year to date, ending at $423.03. That is 93.2% of the 52-week range. Marriott International: The largest peak-to-trough drawdown in the available year was -57.7%.",
+      "The price is 31.3% above its 50-day average and 99.4% above its 200-day average. For Marriott International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MAR 1Y +39.8%; YTD +35.3%; five-year cumulative +208.7%."
+        "detail": "MAR 1Y +44.0%; YTD +36.0%; five-year cumulative +182.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $320.81; 200-day average $211.83."
+        "detail": "50-day average $322.18; 200-day average $212.19."
       },
       {
         "title": "Risk",
-        "detail": "MAR maximum drawdown -53.8%; 52-week range $282.03 to $433.30; the dates differ by ticker."
+        "detail": "MAR maximum drawdown -57.7%; 52-week range $282.03 to $433.30; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const MAR: StockStory = {
     "paragraphs": [
       "Marriott is an asset-light hotel franchisor, so system growth, revenue per available room and loyalty economics drive fee income. Revenue was $27.4B, +5.8% year over year, at a 15.8% operating margin and $2.8B of free cash flow. The latest quarter (Q3 FY26) grew 8.0%.",
       "US & Canada at 73.9%, Corporate / other at 10.6% and EMEA at 9.2%. Non-US is 21.7% of revenue. The operating margin is 15.8% against a 24.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $420.95, the equity is worth $108.4B. 40.9x trailing earnings and 25.2x EV/EBITDA compare with peer medians of 48.3x and 29.0x. The 25.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $423.03, the equity is worth $108.9B. 41.1x trailing earnings and 25.3x EV/EBITDA compare with peer medians of 48.4x and 29.0x. The 25.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const MAR: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 3.4% from the first to the latest fiscal year for Marriott International. The latest quarter (Q3 FY26) grew 8.0%. The current-year consensus looks for 6.8% revenue growth and $12.12 of EPS.",
+      "Revenue compounded at 3.4% from the first to the latest fiscal year for Marriott International. The latest quarter (Q3 FY26) grew 8.0%. The current-year consensus looks for 6.8% revenue growth and $12.10 of EPS.",
       "US & Canada is 73.9% of revenue and the largest source of incremental growth. System growth and loyalty.",
-      "The next evidence is the reported revenue run rate of $27.4B against the 3.4% historical CAGR and the +39.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $27.4B against the 3.4% historical CAGR and the +44.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const MAR: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 40.9x trailing earnings and 25.2x EV/EBITDA, versus peer medians of 48.3x and 29.0x. The five-year P/E range is 20.8x to 110.2x, with a median of 29.3x. On EV/EBITDA the stock is 13.1% below the peer median.",
-      "On the current-year consensus EPS of $12.12, the shares trade at 34.7x, which is a third-party estimate rather than a company forecast. 25.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Marriott International: The FCF yield is 2.6% and the earnings yield is 2.4%."
+      "The shares trade at 41.1x trailing earnings and 25.3x EV/EBITDA, versus peer medians of 48.4x and 29.0x. The five-year P/E range is 20.8x to 110.2x, with a median of 29.6x. On EV/EBITDA the stock is 12.8% below the peer median.",
+      "On the current-year consensus EPS of $12.10, the shares trade at 35.0x, which is a third-party estimate rather than a company forecast. 25.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.6% and the earnings yield is 2.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "MAR P/E 40.9x; EV/EBITDA 25.2x; EV/Sales 3.9x."
+        "detail": "MAR P/E 41.1x; EV/EBITDA 25.3x; EV/Sales 4.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 29.3x; EV/EBITDA median not available."
+        "detail": "P/E median 29.6x; EV/EBITDA median not available."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.6%; forward P/E 34.7x."
+        "detail": "FCF yield 2.6%; forward P/E 35.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "26 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $424.31, with a range of $302.00 to $479.00. That is the third-party view for Marriott International dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $28B of revenue and $12.12 of EPS, implying 6.8% revenue growth. The next fiscal year is $29.7B and $13.51. EPS estimates are +3.2% over 30 days and +3.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 25.2x EV/EBITDA and 2.6% FCF yield are the independent checks on it."
+      "26 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $425.23, with a range of $302.00 to $479.00. That is the third-party view for Marriott International dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $28B of revenue and $12.10 of EPS, implying 6.8% revenue growth. The next fiscal year is $29.7B and $13.54. EPS estimates are +1.2% over 30 days and +3.3% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 25.3x EV/EBITDA and 2.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const MAR: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "MAR 30-day EPS revision +3.2%; 90-day +3.4%."
+        "detail": "MAR 30-day EPS revision +1.2%; 90-day +3.3%."
       },
       {
         "title": "Coverage",
-        "detail": "26 analysts; consensus dated Dec 1, 2026."
+        "detail": "26 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const MAR: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 40.9x trailing earnings and 25.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 41.1x trailing earnings and 25.3x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 2.6% FCF yield and the peer multiple spread for MAR."
       },
       {
@@ -297,13 +297,13 @@ export const MAR: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Marriott International combines 5.8% revenue growth, 15.8% operating margin and $2.8B of free cash flow. The evidence supports a profitable business at a 25.2x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "Marriott International combines 5.8% revenue growth, 15.8% operating margin and $2.8B of free cash flow. The evidence supports a profitable business at a 25.3x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "Marriott International: The catalyst to watch is System growth and loyalty. (2) For Marriott International, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "MAR: does 5.8% growth persist after the latest quarter?",
       "What happens to the 15.8% margin if cost of goods, occupancy and marketing rises?",
-      "MAR: what does the 25.2x EV/EBITDA multiple require from free cash flow?"
+      "MAR: what does the 25.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

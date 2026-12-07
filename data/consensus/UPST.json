@@ -1,26 +1,26 @@
 {
   "ticker": "UPST",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/UPST/analysis",
-  "targetMean": 30.93333,
+  "targetMean": 31.71429,
   "targetHigh": 46,
-  "targetLow": 18,
+  "targetLow": 24,
   "recommendationKey": "buy",
-  "analystCount": 15,
+  "analystCount": 14,
   "distribution": {
     "strongBuy": 2,
     "buy": 6,
-    "hold": 6,
+    "hold": 7,
     "sell": 0,
-    "strongSell": 1
+    "strongSell": 0
   },
   "estimates": [
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 310849560,
-      "revenueGrowth": 0.0498,
+      "revenueAvg": 310624980,
+      "revenueGrowth": 0.049099997,
       "epsAvg": 0.37667,
       "epsGrowth": -0.24059999,
       "analystCount": 3
@@ -28,17 +28,17 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 371730900,
-      "revenueGrowth": 0.2061,
-      "epsAvg": 0.61667,
-      "epsGrowth": 1.028,
+      "revenueAvg": 369223070,
+      "revenueGrowth": 0.19790001,
+      "epsAvg": 0.60333,
+      "epsGrowth": 0.98410004,
       "analystCount": 3
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 1353154170,
-      "revenueGrowth": 0.2963,
+      "revenueAvg": 1352961670,
+      "revenueGrowth": 0.29610002,
       "epsAvg": 1.84363,
       "epsGrowth": -0.0232,
       "analystCount": 5
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 1743028390,
-      "revenueGrowth": 0.2881,
-      "epsAvg": 2.93958,
-      "epsGrowth": 0.5945,
+      "revenueAvg": 1739142240,
+      "revenueGrowth": 0.2854,
+      "epsAvg": 2.92958,
+      "epsGrowth": 0.589,
       "analystCount": 5
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 310849560,
-    "revenueGrowth": 0.0498,
+    "revenueAvg": 310624980,
+    "revenueGrowth": 0.049099997,
     "epsAvg": 0.37667,
     "epsGrowth": -0.24059999,
     "analystCount": 3
   },
   "revisions": {
-    "eps7d": -0.01410160427807483,
-    "eps30d": -0.19541328445491835,
+    "eps7d": 0,
+    "eps30d": -0.06414720812182739,
     "eps60d": -0.1967313825615643,
-    "eps90d": -0.19335036796555738,
+    "eps90d": -0.1994798179797138,
     "revenue30d": null
   }
 }

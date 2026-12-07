@@ -161,11 +161,11 @@ export const APH: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Amphenol is 5 companies in Electronic Components. For Amphenol, median peer revenue growth was 20.6%, operating margin 8.3% and return on invested capital 16.4%. Amphenol grew 57.6% and earned 27.7%, a 19.5% margin gap to that peer median.",
-      "Amphenol's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Amphenol, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 24.3x trailing earnings and 14.6x EV/EBITDA; Amphenol trades at 33.0x and 19.6x. For Amphenol, the competitive test is whether design wins and content per system can keep the 27.7% operating margin against that peer set."
+      "Amphenol's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Amphenol, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 24.3x trailing earnings and 13.9x EV/EBITDA; Amphenol trades at 33.0x and 19.6x. For Amphenol, the competitive test is whether design wins and content per system can keep the 27.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,32 +205,32 @@ export const APH: StockStory = {
     },
     {
       "title": "15.5% free-cash-flow margin funds the debate",
-      "thesis": "For Amphenol, free cash flow was $5.1B on $33B of revenue, a 15.5% margin. At 19.6x EV/EBITDA versus a five-year median of 27.3x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "For Amphenol, free cash flow was $5.1B on $33B of revenue, a 15.5% margin. At 19.6x EV/EBITDA versus a five-year median of 27.2x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "APH free cash flow: $5.1B.",
         "APH net debt / EBITDA: 1.1x.",
-        "Five-year P/E median: 42.0x."
+        "Five-year P/E median: 41.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +14.7% over the past year and +14.1% year to date, ending at $79.28. That is 65.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -31.3%.",
-      "The price is 19.5% above its 50-day average and 143.3% above its 200-day average. For Amphenol, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +14.6% over the past year and +14.1% year to date, ending at $79.33. That is 65.7% of the 52-week range. Amphenol makes the least exciting parts and earns the highest returns: The largest peak-to-trough drawdown in the available year was -37.7%.",
+      "The price is 19.0% above its 50-day average and 142.3% above its 200-day average. For Amphenol, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "APH 1Y +14.7%; YTD +14.1%; five-year cumulative +314.6%."
+        "detail": "APH 1Y +14.6%; YTD +14.1%; five-year cumulative +301.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $66.32; 200-day average $32.59."
+        "detail": "50-day average $66.65; 200-day average $32.74."
       },
       {
         "title": "Risk",
-        "detail": "APH maximum drawdown -31.3%; 52-week range $59.01 to $89.93; the dates differ by ticker."
+        "detail": "APH maximum drawdown -37.7%; 52-week range $59.01 to $89.93; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const APH: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 19.6x EV/EBITDA, versus a five-year median of 27.3x, the market is capitalising the current cash flow and a path to design wins and content per system. For Amphenol, the FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 19.6x EV/EBITDA, versus a five-year median of 27.2x, the market is capitalising the current cash flow and a path to design wins and content per system. For Amphenol, the FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

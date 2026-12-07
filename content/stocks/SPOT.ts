@@ -160,11 +160,11 @@ export const SPOT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Spotify Technology S.A is 6 companies in Internet Content & Information. For Spotify Technology S.A, median peer revenue growth was 24.9%, operating margin 16.8% and return on invested capital 9.7%. Spotify Technology S.A grew 23.8% and earned 12.8%, a -4.0% margin gap to that peer median.",
-      "Spotify Technology S.A's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Spotify Technology S.A, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 20.4x trailing earnings and 13.5x EV/EBITDA; Spotify Technology S.A trades at 49.2x and not available. For Spotify Technology S.A, the competitive test is whether seats, usage and renewals can keep the 12.8% operating margin against that peer set."
+      "Spotify Technology S.A's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Spotify Technology S.A, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 23.9x trailing earnings and 18.2x EV/EBITDA; Spotify Technology S.A trades at 49.9x and not available. For Spotify Technology S.A, the competitive test is whether seats, usage and renewals can keep the 12.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -215,21 +215,21 @@ export const SPOT: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +7.5% over the past year and +8.3% year to date, ending at $622.55. That is 94.6% of the 52-week range. Spotify keeps a third of each euro and is finally keeping some profit: The largest peak-to-trough drawdown in the available year was -42.6%.",
-      "The price is 22.4% above its 50-day average and 27.2% above its 200-day average. For Spotify Technology S.A, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +12.4% over the past year and +9.7% year to date, ending at $630.52. That is 95.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -42.6%.",
+      "The price is 23.1% above its 50-day average and 28.4% above its 200-day average. For Spotify Technology S.A, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "SPOT 1Y +7.5%; YTD +8.3%; five-year cumulative +176.6%."
+        "detail": "SPOT 1Y +12.4%; YTD +9.7%; five-year cumulative +171.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $508.46; 200-day average $489.42."
+        "detail": "50-day average $512.13; 200-day average $491.23."
       },
       {
         "title": "Risk",
-        "detail": "SPOT maximum drawdown -42.6%; 52-week range $405.00 to $635.00; the dates differ by ticker."
+        "detail": "SPOT maximum drawdown -42.6%; 52-week range $405.00 to $641.79; the dates differ by ticker."
       }
     ]
   },
@@ -249,7 +249,7 @@ export const SPOT: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

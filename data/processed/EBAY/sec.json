@@ -2,6 +2,7 @@
   "ticker": "EBAY",
   "cik": "0001065088",
   "entityName": "eBay Inc.",
+  "sharesOutstanding": 439000000,
   "quarterly": [
     {
       "period": "Q4",

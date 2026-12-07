@@ -1,17 +1,17 @@
 {
   "ticker": "FFIV",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/FFIV/analysis",
-  "targetMean": 436.33334,
+  "targetMean": 439.66666,
   "targetHigh": 540,
   "targetLow": 300,
   "recommendationKey": "hold",
   "analystCount": 9,
   "distribution": {
-    "strongBuy": 3,
+    "strongBuy": 2,
     "buy": 1,
-    "hold": 8,
+    "hold": 9,
     "sell": 0,
     "strongSell": 1
   },
@@ -19,38 +19,38 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 886390140,
-      "revenueGrowth": 0.0777,
-      "epsAvg": 4.32303,
-      "epsGrowth": -0.028499998,
+      "revenueAvg": 880367920,
+      "revenueGrowth": 0.0704,
+      "epsAvg": 4.32386,
+      "epsGrowth": -0.028299998,
       "analystCount": 12
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 884379030,
-      "revenueGrowth": 0.089499995,
-      "epsAvg": 4.07586,
-      "epsGrowth": 0.045100003,
-      "analystCount": 12
+      "revenueAvg": 885357750,
+      "revenueGrowth": 0.0907,
+      "epsAvg": 4.02577,
+      "epsGrowth": 0.0322,
+      "analystCount": 7
     },
     {
       "period": "Current fiscal year",
       "endDate": "2027-09-30",
-      "revenueAvg": 3705945530,
-      "revenueGrowth": 0.0847,
-      "epsAvg": 18.22377,
-      "epsGrowth": 0.042,
-      "analystCount": 13
+      "revenueAvg": 3715194000,
+      "revenueGrowth": 0.0874,
+      "epsAvg": 18.15988,
+      "epsGrowth": 0.0383,
+      "analystCount": 8
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-09-30",
-      "revenueAvg": 3963283780,
-      "revenueGrowth": 0.0694,
-      "epsAvg": 20.07787,
-      "epsGrowth": 0.1017,
-      "analystCount": 13
+      "revenueAvg": 3973570620,
+      "revenueGrowth": 0.0695,
+      "epsAvg": 19.82029,
+      "epsGrowth": 0.091400005,
+      "analystCount": 8
     }
   ],
   "history": [
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 886390140,
-    "revenueGrowth": 0.0777,
-    "epsAvg": 4.32303,
-    "epsGrowth": -0.028499998,
+    "revenueAvg": 880367920,
+    "revenueGrowth": 0.0704,
+    "epsAvg": 4.32386,
+    "epsGrowth": -0.028299998,
     "analystCount": 12
   },
   "revisions": {
-    "eps7d": -0.00020024775859672772,
-    "eps30d": 0.005967764906164019,
-    "eps60d": 0.005967764906164019,
-    "eps90d": 0.005967764906164019,
+    "eps7d": -0.0035058607521932794,
+    "eps30d": -0.0037054064700323686,
+    "eps60d": 0.002440982001207903,
+    "eps90d": 0.002440982001207903,
     "revenue30d": null
   }
 }

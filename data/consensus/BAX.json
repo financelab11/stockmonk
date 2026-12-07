@@ -1,12 +1,12 @@
 {
   "ticker": "BAX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/BAX/analysis",
   "targetMean": 27.25,
   "targetHigh": 40,
   "targetLow": 23,
-  "recommendationKey": "hold",
+  "recommendationKey": "none",
   "analystCount": 12,
   "distribution": {
     "strongBuy": 1,

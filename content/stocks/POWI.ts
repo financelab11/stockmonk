@@ -163,11 +163,11 @@ export const POWI: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Power Integrations is 6 companies in Semiconductors. For Power Integrations, median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. Power Integrations grew 2.3% and earned 8.4%, a -33.4% margin gap to that peer median.",
-      "Power Integrations's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Power Integrations, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Power Integrations trades at 54.3x and 33.7x. For Power Integrations, the competitive test is whether design wins and content per system can keep the 8.4% operating margin against that peer set."
+      "The comparison set for Power Integrations is 6 companies in Semiconductors. For Power Integrations, median peer revenue growth was 45.3%, operating margin 43.3% and return on invested capital 18.0%. Power Integrations grew 2.3% and earned 8.4%, a -34.9% margin gap to that peer median.",
+      "Power Integrations's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Power Integrations, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 33.8x trailing earnings and 25.4x EV/EBITDA; Power Integrations trades at 53.7x and 33.3x. For Power Integrations, the competitive test is whether design wins and content per system can keep the 8.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -176,7 +176,7 @@ export const POWI: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "POWI earned 8.4% against a 41.8% median peer margin and 17.5% median peer ROIC."
+        "detail": "POWI earned 8.4% against a 43.3% median peer margin and 18.0% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -197,42 +197,42 @@ export const POWI: StockStory = {
     },
     {
       "title": "8.4% operating margin is the test",
-      "thesis": "The operating margin is 8.4% against a 41.8% peer median. Return on invested capital was 5.2% versus 17.5% for peers. For Power Integrations, the margin test is utilisation, mix and pricing.",
+      "thesis": "The operating margin is 8.4% against a 43.3% peer median. Return on invested capital was 5.2% versus 18.0% for peers. For Power Integrations, the margin test is utilisation, mix and pricing.",
       "evidence": [
         "POWI operating margin: 8.4%.",
         "POWI ROIC: 5.2%.",
-        "POWI peer median operating margin: 41.8%."
+        "POWI peer median operating margin: 43.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "20.0% free-cash-flow margin funds the debate",
-      "thesis": "For Power Integrations, free cash flow was $91.4M on $455.9M of revenue, a 20.0% margin. At 33.7x EV/EBITDA versus a five-year median of 24.4x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "For Power Integrations, free cash flow was $91.4M on $455.9M of revenue, a 20.0% margin. At 33.3x EV/EBITDA versus a five-year median of 24.3x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "POWI free cash flow: $91.4M.",
         "POWI net debt / EBITDA: -4.5x.",
-        "Five-year P/E median: 37.7x."
+        "Five-year P/E median: 39.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +30.5% over the past year and +17.8% year to date, ending at $43.47. That is 18.3% of the 52-week range. Power Integrations sells one chip where a power supply used to need a shelf of parts: The largest peak-to-trough drawdown in the available year was -68.9%.",
-      "The price is -16.1% below its 50-day average and -37.7% below its 200-day average. For Power Integrations, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +19.3% over the past year and +17.0% year to date, ending at $42.96. That is 13.8% of the 52-week range. Power Integrations sells one chip where a power supply used to need a shelf of parts: The largest peak-to-trough drawdown in the available year was -71.8%.",
+      "The price is -17.2% below its 50-day average and -38.4% below its 200-day average. For Power Integrations, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "POWI 1Y +30.5%; YTD +17.8%; five-year cumulative -53.6%."
+        "detail": "POWI 1Y +19.3%; YTD +17.0%; five-year cumulative -49.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $51.81; 200-day average $69.80."
+        "detail": "50-day average $51.86; 200-day average $69.79."
       },
       {
         "title": "Risk",
-        "detail": "POWI maximum drawdown -68.9%; 52-week range $32.81 to $91.18; the dates differ by ticker."
+        "detail": "POWI maximum drawdown -71.8%; 52-week range $35.22 to $91.18; the dates differ by ticker."
       }
     ]
   },
@@ -243,16 +243,16 @@ export const POWI: StockStory = {
     },
     {
       "question": "Can the 8.4% operating margin hold?",
-      "answer": "The operating margin is -33.4% below the 41.8% peer median. Return on invested capital was 5.2%, against a 17.5% peer median. For Power Integrations, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+      "answer": "The operating margin is -34.9% below the 43.3% peer median. Return on invested capital was 5.2%, against a 18.0% peer median. For Power Integrations, the margin test is utilisation, mix and pricing, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 33.7x EV/EBITDA, versus a five-year median of 24.4x, the market is capitalising the current cash flow and a path to design wins and content per system. For Power Integrations, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 33.3x EV/EBITDA, versus a five-year median of 24.3x, the market is capitalising the current cash flow and a path to design wins and content per system. For Power Integrations, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

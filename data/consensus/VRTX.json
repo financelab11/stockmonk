@@ -1,9 +1,9 @@
 {
   "ticker": "VRTX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/VRTX/analysis",
-  "targetMean": 595.3571,
+  "targetMean": 595.7857,
   "targetHigh": 725,
   "targetLow": 350,
   "recommendationKey": "buy",
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 13255762570,
       "revenueGrowth": 0.104499996,
-      "epsAvg": 18.135,
-      "epsGrowth": -0.014400001,
+      "epsAvg": 18.1334,
+      "epsGrowth": -0.0145000005,
       "analystCount": 25
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 14667890440,
       "revenueGrowth": 0.1065,
-      "epsAvg": 19.91756,
-      "epsGrowth": 0.0983,
+      "epsAvg": 19.90956,
+      "epsGrowth": 0.0979,
       "analystCount": 25
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 22
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": -0.0336158858947353,
-    "eps60d": 0.06653696887076466,
-    "eps90d": -0.04739542623736148,
+    "eps7d": -0.00008822718500134386,
+    "eps30d": -0.033701147244752816,
+    "eps60d": 0.06644287131630122,
+    "eps90d": 0.07616617210682497,
     "revenue30d": null
   }
 }

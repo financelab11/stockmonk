@@ -161,11 +161,11 @@ export const COHR: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Coherent is 1 company in Scientific & Technical Instruments. For Coherent, median peer revenue growth was 24.6%, operating margin 18.2% and return on invested capital 10.7%. Coherent grew 30.8% and earned 12.5%, a -5.7% margin gap to that peer median.",
-      "Coherent's position depends on volume, price and mix and the cost advantage implied by input costs and operating expenses. For Coherent, the industry frame is end-market demand, competition and input costs. Peers trade at 22.3x trailing earnings and 13.8x EV/EBITDA; Coherent trades at 49.8x and 39.8x. For Coherent, the competitive test is whether volume, price and mix can keep the 12.5% operating margin against that peer set."
+      "Coherent's position depends on volume, price and mix and the cost advantage implied by input costs and operating expenses. For Coherent, the industry frame is end-market demand, competition and input costs. Peers trade at 23.5x trailing earnings and 14.3x EV/EBITDA; Coherent trades at 50.1x and 40.1x. For Coherent, the competitive test is whether volume, price and mix can keep the 12.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,32 +205,32 @@ export const COHR: StockStory = {
     },
     {
       "title": "-23.2% free-cash-flow margin funds the debate",
-      "thesis": "For Coherent, free cash flow was -$1.8B on $7.9B of revenue, a -23.2% margin. At 39.8x EV/EBITDA versus a five-year median of 19.2x, the market is paying for the current cash profile and working capital and capital expenditure.",
+      "thesis": "For Coherent, free cash flow was -$1.8B on $7.9B of revenue, a -23.2% margin. At 40.1x EV/EBITDA versus a five-year median of 20.5x, the market is paying for the current cash profile and working capital and capital expenditure.",
       "evidence": [
         "COHR free cash flow: -$1.8B.",
         "COHR net debt / EBITDA: 1.8x.",
-        "Five-year P/E median: 38.0x."
+        "Five-year P/E median: 39.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +48.4% over the past year and +24.9% year to date, ending at $242.64. That is 30.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -69.6%.",
-      "The price is 18.6% above its 50-day average and 156.3% above its 200-day average. For Coherent, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +37.8% over the past year and +25.7% year to date, ending at $244.30. That is 30.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -67.6%.",
+      "The price is 17.4% above its 50-day average and 155.9% above its 200-day average. For Coherent, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "COHR 1Y +48.4%; YTD +24.9%; five-year cumulative +300.5%."
+        "detail": "COHR 1Y +37.8%; YTD +25.7%; five-year cumulative +289.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $204.63; 200-day average $94.68."
+        "detail": "50-day average $208.02; 200-day average $95.46."
       },
       {
         "title": "Risk",
-        "detail": "COHR maximum drawdown -69.6%; 52-week range $158.21 to $440.00; the dates differ by ticker."
+        "detail": "COHR maximum drawdown -67.6%; 52-week range $160.23 to $440.00; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const COHR: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 39.8x EV/EBITDA, versus a five-year median of 19.2x, the market is capitalising the current cash flow and a path to volume, price and mix. For Coherent, the FCF yield is -3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 40.1x EV/EBITDA, versus a five-year median of 20.5x, the market is capitalising the current cash flow and a path to volume, price and mix. For Coherent, the FCF yield is -3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -2,6 +2,7 @@
   "ticker": "APPF",
   "cik": "0001433195",
   "entityName": "AppFolio, Inc.",
+  "sharesOutstanding": 35616000,
   "quarterly": [
     {
       "period": "Q4",

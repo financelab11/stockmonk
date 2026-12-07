@@ -1,15 +1,15 @@
 {
   "ticker": "NBIS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/NBIS/analysis",
-  "targetMean": 231.6,
+  "targetMean": 226.61905,
   "targetHigh": 380,
   "targetLow": 84,
   "recommendationKey": "buy",
-  "analystCount": 20,
+  "analystCount": 21,
   "distribution": {
-    "strongBuy": 3,
+    "strongBuy": 4,
     "buy": 13,
     "hold": 5,
     "sell": 1,
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 3152896230,
-      "revenueGrowth": 4.9511,
+      "revenueAvg": 3163537310,
+      "revenueGrowth": 4.9712,
       "epsAvg": -0.13125,
       "epsGrowth": null,
       "analystCount": 8
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 12340081660,
-      "revenueGrowth": 2.9139001,
+      "revenueAvg": 12339927580,
+      "revenueGrowth": 2.9007,
       "epsAvg": -5.29038,
       "epsGrowth": -39.3077,
       "analystCount": 9

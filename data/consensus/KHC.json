@@ -1,7 +1,7 @@
 {
   "ticker": "KHC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/KHC/analysis",
   "targetMean": 25.17647,
   "targetHigh": 41,
@@ -19,36 +19,36 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 6260920850,
-      "revenueGrowth": -0.0146,
-      "epsAvg": 0.43543,
-      "epsGrowth": -0.35009998,
+      "revenueAvg": 6258314310,
+      "revenueGrowth": -0.0150999995,
+      "epsAvg": 0.43524,
+      "epsGrowth": -0.3504,
       "analystCount": 16
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 5960242120,
-      "revenueGrowth": -0.0143,
-      "epsAvg": 0.50166,
-      "epsGrowth": -0.1351,
+      "revenueAvg": 5951874000,
+      "revenueGrowth": -0.015700001,
+      "epsAvg": 0.5014,
+      "epsGrowth": -0.1355,
       "analystCount": 11
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 24673830020,
+      "revenueAvg": 24671836780,
       "revenueGrowth": -0.0108,
-      "epsAvg": 2.09574,
-      "epsGrowth": -0.19389999,
+      "epsAvg": 2.09558,
+      "epsGrowth": -0.19399999,
       "analystCount": 19
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 24432627390,
-      "revenueGrowth": -0.0098,
-      "epsAvg": 2.0426,
+      "revenueAvg": 24416471080,
+      "revenueGrowth": -0.0104,
+      "epsAvg": 2.04236,
       "epsGrowth": -0.0254,
       "analystCount": 19
     }
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 6260920850,
-    "revenueGrowth": -0.0146,
-    "epsAvg": 0.43543,
-    "epsGrowth": -0.35009998,
+    "revenueAvg": 6258314310,
+    "revenueGrowth": -0.0150999995,
+    "epsAvg": 0.43524,
+    "epsGrowth": -0.3504,
     "analystCount": 16
   },
   "revisions": {
-    "eps7d": 0.0010030377715366523,
-    "eps30d": 0.023485458940736947,
-    "eps60d": 0.02273126549415383,
-    "eps90d": 0.021022220706522043,
+    "eps7d": 0.0009266158460861096,
+    "eps30d": 0.023407320587014446,
+    "eps60d": 0.022653184719592323,
+    "eps90d": 0.020740379931807107,
     "revenue30d": null
   }
 }

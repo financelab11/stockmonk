@@ -1,7 +1,7 @@
 {
   "ticker": "AMZN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AMZN/analysis",
   "targetMean": 326.34033,
   "targetHigh": 405,
@@ -21,7 +21,7 @@
       "endDate": "2026-12-31",
       "revenueAvg": 244980536200,
       "revenueGrowth": 0.1481,
-      "epsAvg": 2.39514,
+      "epsAvg": 2.39515,
       "epsGrowth": 0.2283,
       "analystCount": 43
     },
@@ -37,18 +37,18 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 829232641140,
+      "revenueAvg": 829231787740,
       "revenueGrowth": 0.1567,
-      "epsAvg": 12.79857,
+      "epsAvg": 12.79864,
       "epsGrowth": 0.785,
       "analystCount": 53
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 960547943550,
+      "revenueAvg": 960548419250,
       "revenueGrowth": 0.1584,
-      "epsAvg": 10.67043,
+      "epsAvg": 10.67048,
       "epsGrowth": -0.1663,
       "analystCount": 58
     }
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 244980536200,
     "revenueGrowth": 0.1481,
-    "epsAvg": 2.39514,
+    "epsAvg": 2.39515,
     "epsGrowth": 0.2283,
     "analystCount": 43
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": -0.0017712740069634192,
-    "eps60d": -0.008224903930425409,
-    "eps90d": -0.008876963107517843,
+    "eps7d": 0.0000054693610302969375,
+    "eps30d": -0.0019596421333195613,
+    "eps60d": -0.008219479554364195,
+    "eps90d": -0.009160817126617093,
     "revenue30d": null
   }
 }

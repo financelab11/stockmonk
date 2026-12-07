@@ -10,15 +10,15 @@ export const OPLN: StockStory = {
     "OPLN growth: revenue +12.8% to $2.1B, with a -3.3% multi-year CAGR.",
     "OPLN profitability: operating margin 11.9%, 10.9% ROIC and 12.5% ROE.",
     "OPLN cash: $379.6M of free cash flow and $289.3M of net debt.",
-    "OPLN valuation: P/E 21.5x and EV/EBITDA 13.2x against no peer multiple for peers."
+    "OPLN valuation: P/E 21.2x and EV/EBITDA 13.0x against no peer multiple for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1395942/000139594226000006/opln-20251231.htm",
   "irUrl": "https://corporate.openlane.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,7 +33,7 @@ export const OPLN: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 13.2x EV/EBITDA, versus a five-year median of 13.1x, the market is capitalising the current cash flow and a path to traffic, yield and fuel. OPENLANE: The FCF yield is 9.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 13.0x EV/EBITDA, versus a five-year median of 13.1x, the market is capitalising the current cash flow and a path to traffic, yield and fuel. OPENLANE: The FCF yield is 9.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
@@ -79,32 +79,32 @@ export const OPLN: StockStory = {
     },
     {
       "title": "17.8% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $379.6M on $2.1B of revenue, a 17.8% margin. At 13.2x EV/EBITDA versus a five-year median of 13.1x, the market is paying for the current cash profile and capex and leverage.",
+      "thesis": "Free cash flow was $379.6M on $2.1B of revenue, a 17.8% margin. At 13.0x EV/EBITDA versus a five-year median of 13.1x, the market is paying for the current cash profile and capex and leverage.",
       "evidence": [
         "OPLN free cash flow: $379.6M.",
         "OPLN net debt / EBITDA: 0.8x.",
-        "Five-year P/E median: 23.6x."
+        "Five-year P/E median: 23.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +35.9% over the past year and +19.5% year to date, ending at $34.91. That is 55.4% of the 52-week range. OPENLANE: The largest peak-to-trough drawdown in the available year was -61.5%.",
-      "The price is 10.3% above its 50-day average and 73.3% above its 200-day average. For OPENLANE, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +34.0% over the past year and +18.1% year to date, ending at $34.51. That is 51.5% of the 52-week range. OPENLANE: The largest peak-to-trough drawdown in the available year was -57.7%.",
+      "The price is 8.1% above its 50-day average and 70.1% above its 200-day average. For OPENLANE, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "OPLN 1Y +35.9%; YTD +19.5%; five-year cumulative +141.9%."
+        "detail": "OPLN 1Y +34.0%; YTD +18.1%; five-year cumulative +113.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $31.65; 200-day average $20.14."
+        "detail": "50-day average $31.91; 200-day average $20.29."
       },
       {
         "title": "Risk",
-        "detail": "OPLN maximum drawdown -61.5%; 52-week range $25.00 to $42.90; the dates differ by ticker."
+        "detail": "OPLN maximum drawdown -57.7%; 52-week range $25.60 to $42.90; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const OPLN: StockStory = {
     "paragraphs": [
       "OPENLANE runs a digital wholesale-vehicle marketplace, a network business where auction volumes, take rate and dealer penetration drive revenue. Revenue was $2.1B, +12.8% year over year, at a 11.9% operating margin and $379.6M of free cash flow. The latest quarter (Q3 FY26) grew 12.6%.",
       "Marketplace at 77.6% and Finance at 22.4%. The US is 57.3% of revenue. For OPENLANE, the competitive comparison is limited by the available peer set.",
-      "At $34.91, the equity is worth $4.2B. 21.5x trailing earnings and 13.2x EV/EBITDA. OPENLANE: The 13.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $34.51, the equity is worth $4.2B. 21.2x trailing earnings and 13.0x EV/EBITDA. The 13.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const OPLN: StockStory = {
     "paragraphs": [
       "Revenue compounded at -3.3% from the first to the latest fiscal year for OPENLANE. The latest quarter (Q3 FY26) grew 12.6%. The current-year consensus looks for 13.2% revenue growth and $1.48 of EPS.",
       "Marketplace is 77.6% of revenue and the largest source of incremental growth. Take rate and international growth.",
-      "The next evidence is the reported revenue run rate of $2.1B against the -3.3% historical CAGR and the +35.9% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2.1B against the -3.3% historical CAGR and the +34.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const OPLN: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $2.4B in FY2018 to $1.9B in FY2025. The operating margin contracted from 13.9% to 10.2%. The latest quarter (Q3 FY26) grew 12.6% and earned 12.5%.",
-      "Net margin was 9.2%, and diluted EPS was -$0.52, -160.5% year over year. OPENLANE: Stock-based compensation was 0.8% of revenue, part of the gap between operating and free cash flow. OPLN cash conversion was -17.2%, so the accounting net margin is not the only test.",
+      "Net margin was 9.2%, and diluted EPS was -$0.52, -160.5% year over year. OPENLANE: Stock-based compensation was 0.8% of revenue, part of the gap between operating and free cash flow. OPLN cash conversion was -17.4%, so the accounting net margin is not the only test.",
       "The reported revenue base is $2.1B and the latest quarter grew 12.6%; the operating margin of 11.9% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const OPLN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 21.5x trailing earnings and 13.2x EV/EBITDA. The five-year P/E range is 9.2x to 43.5x, with a median of 23.6x. ",
-      "On the current-year consensus EPS of $1.48, the shares trade at 23.6x, which is a third-party estimate rather than a company forecast. OPENLANE: 13.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 9.0% and the earnings yield is 4.7%."
+      "The shares trade at 21.2x trailing earnings and 13.0x EV/EBITDA. The five-year P/E range is 9.2x to 43.5x, with a median of 23.5x. ",
+      "On the current-year consensus EPS of $1.48, the shares trade at 23.4x, which is a third-party estimate rather than a company forecast. 13.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 9.1% and the earnings yield is 4.7%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "OPLN P/E 21.5x; EV/EBITDA 13.2x; EV/Sales 2.1x."
+        "detail": "OPLN P/E 21.2x; EV/EBITDA 13.0x; EV/Sales 2.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 23.6x; EV/EBITDA median 13.1x."
+        "detail": "P/E median 23.5x; EV/EBITDA median 13.1x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 9.0%; forward P/E 23.6x."
+        "detail": "FCF yield 9.1%; forward P/E 23.4x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "9 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $45.11, with a range of $39.00 to $50.00. That is the third-party view for OPENLANE dated Dec 1, 2026, not a Stockmonk target.",
+      "9 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $45.11, with a range of $39.00 to $50.00. That is the third-party view for OPENLANE dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $2.2B of revenue and $1.48 of EPS, implying 13.2% revenue growth. The next fiscal year is $2.4B and $1.75. OPENLANE: EPS estimates are +2.3% over 30 days and +2.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 13.2x EV/EBITDA and 9.0% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 13.0x EV/EBITDA and 9.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const OPLN: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "9 analysts; consensus dated Dec 1, 2026."
+        "detail": "9 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const OPLN: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 21.5x trailing earnings and 13.2x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 9.0% FCF yield and the peer multiple spread for OPLN."
+        "detail": "The 21.2x trailing earnings and 13.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 9.1% FCF yield and the peer multiple spread for OPLN."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const OPLN: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "OPENLANE combines 12.8% revenue growth, 11.9% operating margin and $379.6M of free cash flow. The evidence supports a profitable business at a 13.2x EV/EBITDA multiple; the debate is whether yield versus unit cost can hold through the next cycle.",
+      "OPENLANE combines 12.8% revenue growth, 11.9% operating margin and $379.6M of free cash flow. The evidence supports a profitable business at a 13.0x EV/EBITDA multiple; the debate is whether yield versus unit cost can hold through the next cycle.",
       "The catalyst to watch is Take rate and international growth. For OPENLANE, the view would improve if the capex and leverage test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "OPLN: does 12.8% growth persist after the latest quarter?",
       "What happens to the 11.9% margin if fuel, labour and maintenance rises?",
-      "OPLN: what does the 13.2x EV/EBITDA multiple require from free cash flow?"
+      "OPLN: what does the 13.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

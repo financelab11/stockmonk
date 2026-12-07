@@ -2,6 +2,7 @@
   "ticker": "OTIS",
   "cik": "0001781335",
   "entityName": "Otis Worldwide Corporation",
+  "sharesOutstanding": 380710513,
   "quarterly": [
     {
       "period": "Q4",

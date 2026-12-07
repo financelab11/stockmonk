@@ -746,22 +746,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "20-F",
-      "filed": "2025-12-18",
-      "reportDate": "2025-09-30",
-      "accession": "0001193125-25-323599",
-      "url": "https://www.sec.gov/Archives/edgar/data/1977102/000119312525323599/birk-20250930.htm",
-      "items": ""
-    },
     "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 20-F (2025-12-18)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1977102/000119312525323599/birk-20250930.htm",
-      "date": "2025-12-18"
-    }
-  ]
+  "sources": []
 }

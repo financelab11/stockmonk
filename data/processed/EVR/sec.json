@@ -2,6 +2,7 @@
   "ticker": "EVR",
   "cik": "0001360901",
   "entityName": "EVERCORE INC.",
+  "sharesOutstanding": 41300000,
   "quarterly": [
     {
       "period": "Q4",

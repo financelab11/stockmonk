@@ -2,6 +2,7 @@
   "ticker": "DDOG",
   "cik": "0001561550",
   "entityName": "Datadog, Inc.",
+  "sharesOutstanding": 78180606,
   "quarterly": [
     {
       "period": "Q4",

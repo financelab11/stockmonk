@@ -1,11 +1,11 @@
 {
   "ticker": "GWRE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/GWRE/analysis",
-  "targetMean": 211.06667,
+  "targetMean": 198.33333,
   "targetHigh": 258,
-  "targetLow": 170,
+  "targetLow": 150,
   "recommendationKey": "buy",
   "analystCount": 15,
   "distribution": {
@@ -18,50 +18,42 @@
   "estimates": [
     {
       "period": "Next quarter",
-      "endDate": "2026-10-31",
-      "revenueAvg": 376330290,
-      "revenueGrowth": 0.1313,
-      "epsAvg": 0.722,
-      "epsGrowth": 0.0939,
-      "analystCount": 16
+      "endDate": "2027-01-31",
+      "revenueAvg": 408771360,
+      "revenueGrowth": 0.1383,
+      "epsAvg": 0.93895,
+      "epsGrowth": -0.1975,
+      "analystCount": 15
     },
     {
       "period": "Following quarter",
-      "endDate": "2027-01-31",
-      "revenueAvg": 418560000,
-      "revenueGrowth": 0.1656,
-      "epsAvg": 1.0667,
-      "epsGrowth": -0.0883,
+      "endDate": "2027-04-30",
+      "revenueAvg": 438615030,
+      "revenueGrowth": 0.1774,
+      "epsAvg": 1.01478,
+      "epsGrowth": 0.2375,
       "analystCount": 15
     },
     {
       "period": "Current fiscal year",
       "endDate": "2027-07-31",
-      "revenueAvg": 1718444570,
-      "revenueGrowth": 0.16479999,
-      "epsAvg": 4.17531,
-      "epsGrowth": 0.2173,
+      "revenueAvg": 1719049010,
+      "revenueGrowth": 0.16520001,
+      "epsAvg": 4.24601,
+      "epsGrowth": 0.2379,
       "analystCount": 16
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-07-31",
-      "revenueAvg": 1986819440,
-      "revenueGrowth": 0.15619999,
-      "epsAvg": 5.34352,
-      "epsGrowth": 0.2798,
+      "revenueAvg": 1994673260,
+      "revenueGrowth": 0.1603,
+      "epsAvg": 5.47574,
+      "epsGrowth": 0.28959998,
       "analystCount": 16
     }
   ],
   "history": [
-    {
-      "quarter": "2025-10-31",
-      "endDate": "2025-10-31",
-      "epsActual": 0.66,
-      "epsEstimate": 0.61369,
-      "revenueActual": null,
-      "revenueEstimate": null
-    },
     {
       "quarter": "2026-01-31",
       "endDate": "2026-01-31",
@@ -85,21 +77,29 @@
       "epsEstimate": 0.93849,
       "revenueActual": null,
       "revenueEstimate": null
+    },
+    {
+      "quarter": "2026-10-31",
+      "endDate": "2026-10-31",
+      "epsActual": 0.9,
+      "epsEstimate": 0.722,
+      "revenueActual": null,
+      "revenueEstimate": null
     }
   ],
   "currentQuarter": {
-    "endDate": "2026-10-31",
-    "revenueAvg": 376330290,
-    "revenueGrowth": 0.1313,
-    "epsAvg": 0.722,
-    "epsGrowth": 0.0939,
-    "analystCount": 16
+    "endDate": "2027-01-31",
+    "revenueAvg": 408771360,
+    "revenueGrowth": 0.1383,
+    "epsAvg": 0.93895,
+    "epsGrowth": -0.1975,
+    "analystCount": 15
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": 0.0032775304144729844,
-    "eps60d": -0.00310863757153812,
-    "eps90d": 0.01929560307303957,
+    "eps7d": 0.016932874445250823,
+    "eps30d": 0.020265902870722607,
+    "eps60d": 0.013771598704018118,
+    "eps90d": 0.01635840073533812,
     "revenue30d": null
   }
 }

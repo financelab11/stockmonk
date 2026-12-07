@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 79.05000305175781,
-    "prevClose": 78.2300033569336,
-    "changePct": 0.010481907959058567,
-    "asOf": "2026-11-30",
+    "close": 75.04000091552734,
+    "prevClose": 77.1500015258789,
+    "changePct": -0.027349326877768032,
+    "asOf": "2026-12-04",
     "high52": 98.75,
     "low52": 62.099998474121094,
-    "marketCap": 35817825073.71184,
+    "marketCap": 34000879475.78855,
     "sharesOutstanding": 453103399,
-    "dividendYield": 0.0077,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0.0077
   },
   "ttm": {
     "period": "TTM",
@@ -1403,14 +1399,14 @@
     "interestCover": 1.3575104141141876,
     "freeCashFlowTtm": null,
     "ebitdaTtm": 5608000000,
-    "pe": 7.08142053651875,
-    "evEbitda": 5.331816168636205,
-    "evSales": 10.618190722198806,
+    "pe": 6.722198393789749,
+    "evEbitda": 5.007824442900954,
+    "evSales": 9.972968563845367,
     "pfcf": null,
     "fcfYield": null,
-    "return1y": 0.24782463758411577,
-    "returnYtd": 0.17933618161239173,
-    "return5y": 3.3232443645222265
+    "return1y": 0.14123995185639804,
+    "returnYtd": 0.11951150830399015,
+    "return5y": 3.077303691801694
   },
   "factorChips": [
     {
@@ -1439,14 +1435,14 @@
     },
     {
       "key": "valuation",
-      "label": "Valuation: Below peers",
+      "label": "Valuation: Above peers",
       "tone": "info",
-      "detail": "20th percentile cheapness on EV/EBITDA within the covered universe."
+      "detail": "87th percentile cheapness on EV/EBITDA within the covered universe."
     }
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -1864,6 +1860,13 @@
       "evEbitda": 5.028343855876267,
       "evSales": 9.692207165986355,
       "pfcf": null
+    },
+    {
+      "date": "2026-12-01",
+      "pe": 6.8081965844207195,
+      "evEbitda": 5.085388431526391,
+      "evSales": 10.127435484375,
+      "pfcf": null
     }
   ],
   "sources": [
@@ -1875,7 +1878,7 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/IBKR",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     },
     {
       "name": "SEC EDGAR 8-K earnings release",
@@ -1883,5 +1886,5 @@
       "date": "2026-10-15"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:25.840Z"
+  "updatedAt": "2026-12-07T07:21:05.004Z"
 }

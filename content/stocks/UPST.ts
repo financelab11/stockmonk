@@ -153,11 +153,11 @@ export const UPST: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Upstart Holdings is 6 companies in Credit Services. For Upstart Holdings, median peer revenue growth was 11.8%, operating margin 47.1% and return on invested capital 12.9%. Upstart Holdings grew 38.6% and earned 4.6%, a -42.5% margin gap to that peer median.",
-      "Upstart Holdings's position depends on payment volume and take rate and the cost advantage implied by processing, credit losses and sales. For Upstart Holdings, the industry frame is consumer spending, digital payments and credit conditions. Peers trade at 20.5x trailing earnings and 20.5x EV/EBITDA; Upstart Holdings trades at 26.5x and 37.6x. For Upstart Holdings, the competitive test is whether payment volume and take rate can keep the 4.6% operating margin against that peer set."
+      "Upstart Holdings's position depends on payment volume and take rate and the cost advantage implied by processing, credit losses and sales. For Upstart Holdings, the industry frame is consumer spending, digital payments and credit conditions. Peers trade at 19.8x trailing earnings and 20.7x EV/EBITDA; Upstart Holdings trades at 25.8x and 37.1x. For Upstart Holdings, the competitive test is whether payment volume and take rate can keep the 4.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -197,32 +197,32 @@ export const UPST: StockStory = {
     },
     {
       "title": "-14.0% free-cash-flow margin funds the debate",
-      "thesis": "For Upstart Holdings, free cash flow was -$187M on $1.3B of revenue, a -14.0% margin. At 37.6x EV/EBITDA versus a five-year median of 60.7x, the market is paying for the current cash profile and settlement balances and credit losses.",
+      "thesis": "For Upstart Holdings, free cash flow was -$187M on $1.3B of revenue, a -14.0% margin. At 37.1x EV/EBITDA versus a five-year median of 56.0x, the market is paying for the current cash profile and settlement balances and credit losses.",
       "evidence": [
         "UPST free cash flow: -$187M.",
         "UPST net debt / EBITDA: 17.9x.",
-        "Five-year P/E median: 63.5x."
+        "Five-year P/E median: 61.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -60.6% over the past year and -62.0% year to date, ending at $17.44. That is 5.2% of the 52-week range. Upstart's marketplace only works while its bank partners keep buying loans: The largest peak-to-trough drawdown in the available year was -82.4%.",
-      "The price is -34.6% below its 50-day average and -61.2% below its 200-day average. For Upstart Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -63.9% over the past year and -62.9% year to date, ending at $17.01. That is 4.0% of the 52-week range. Upstart's marketplace only works while its bank partners keep buying loans: The largest peak-to-trough drawdown in the available year was -80.9%.",
+      "The price is -35.3% below its 50-day average and -61.9% below its 200-day average. For Upstart Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "UPST 1Y -60.6%; YTD -62.0%; five-year cumulative -90.3%."
+        "detail": "UPST 1Y -63.9%; YTD -62.9%; five-year cumulative -90.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $26.66; 200-day average $44.98."
+        "detail": "50-day average $26.29; 200-day average $44.63."
       },
       {
         "title": "Risk",
-        "detail": "UPST maximum drawdown -82.4%; 52-week range $15.54 to $52.10; the dates differ by ticker."
+        "detail": "UPST maximum drawdown -80.9%; 52-week range $15.54 to $52.10; the dates differ by ticker."
       }
     ]
   },
@@ -237,12 +237,12 @@ export const UPST: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 37.6x EV/EBITDA, versus a five-year median of 60.7x, the market is capitalising the current cash flow and a path to payment volume and take rate. For Upstart Holdings, the FCF yield is -10.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 37.1x EV/EBITDA, versus a five-year median of 56.0x, the market is capitalising the current cash flow and a path to payment volume and take rate. For Upstart Holdings, the FCF yield is -11.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

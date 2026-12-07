@@ -10,15 +10,15 @@ export const ACGL: StockStory = {
     "ACGL growth: revenue -3.9% to $18.8B, with a 20.3% multi-year CAGR.",
     "ACGL profitability: operating margin 25.9%, 19.5% ROIC and 19.0% ROE.",
     "ACGL cash: $5.6B of free cash flow and $1.2B of net cash.",
-    "ACGL valuation: P/E 8.1x and EV/EBITDA not meaningful against 5.2x for peers."
+    "ACGL valuation: P/E 7.8x and EV/EBITDA not meaningful against 7.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/947484/000094748426000017/acgl-20251231.htm",
   "irUrl": "https://www.archgroup.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,7 +29,7 @@ export const ACGL: StockStory = {
     },
     {
       "question": "Can the 25.9% operating margin hold?",
-      "answer": "The operating margin is -2.0% below the 27.9% peer median. Return on invested capital was 19.5%, against a 10.0% peer median. For Arch Capital Group, the margin test is underwriting margin and reserve development, not the absolute growth rate."
+      "answer": "The operating margin is 0.9% above the 25.0% peer median. Return on invested capital was 19.5%, against a 9.3% peer median. For Arch Capital Group, the margin test is underwriting margin and reserve development, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
@@ -38,17 +38,17 @@ export const ACGL: StockStory = {
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Arch Capital Group is 2 companies in Insurance - Diversified. Median peer revenue growth was 3.5%, operating margin 27.9% and return on invested capital 10.0%. Arch Capital Group grew -3.9% and earned 25.9%, a -2.0% margin gap to that peer median.",
-      "The moat is underwriting culture, cycle management and a diversified book that lets management shrink lines when prices are inadequate. For Arch Capital Group, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 11.1x trailing earnings and 5.2x EV/EBITDA; Arch Capital Group trades at 8.1x and not available. Arch Capital Group: The competitive test is whether premiums, reserves and float can keep the 25.9% operating margin against that peer set."
+      "The comparison set for Arch Capital Group is 2 companies in Insurance - Diversified. Median peer revenue growth was 5.2%, operating margin 25.0% and return on invested capital 9.3%. Arch Capital Group grew -3.9% and earned 25.9%, a 0.9% margin gap to that peer median.",
+      "The moat is underwriting culture, cycle management and a diversified book that lets management shrink lines when prices are inadequate. For Arch Capital Group, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 14.3x trailing earnings and 7.4x EV/EBITDA; Arch Capital Group trades at 7.8x and not available. Arch Capital Group: The competitive test is whether premiums, reserves and float can keep the 25.9% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "ACGL grew -3.9% against a 3.5% median peer growth rate."
+        "detail": "ACGL grew -3.9% against a 5.2% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "ACGL earned 25.9% against a 27.9% median peer margin and 10.0% median peer ROIC."
+        "detail": "ACGL earned 25.9% against a 25.0% median peer margin and 9.3% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,11 +69,11 @@ export const ACGL: StockStory = {
     },
     {
       "title": "25.9% operating margin is the test",
-      "thesis": "The operating margin is 25.9% against a 27.9% peer median. Return on invested capital was 19.5% versus 10.0% for peers. The moat is underwriting culture, cycle management and a diversified book that lets management shrink lines when prices are inadequate.",
+      "thesis": "The operating margin is 25.9% against a 25.0% peer median. Return on invested capital was 19.5% versus 9.3% for peers. The moat is underwriting culture, cycle management and a diversified book that lets management shrink lines when prices are inadequate.",
       "evidence": [
         "ACGL operating margin: 25.9%.",
         "ACGL ROIC: 19.5%.",
-        "ACGL peer median operating margin: 27.9%."
+        "ACGL peer median operating margin: 25.0%."
       ],
       "scoreKey": "quality"
     },
@@ -83,36 +83,36 @@ export const ACGL: StockStory = {
       "evidence": [
         "ACGL free cash flow: $5.6B.",
         "ACGL net debt / EBITDA: not available.",
-        "Five-year P/E median: 10.5x."
+        "Five-year P/E median: 10.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +17.1% over the past year and +16.2% year to date, ending at $109.11. That is 83.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -50.6%.",
-      "The price is 15.0% above its 50-day average and 57.1% above its 200-day average. For Arch Capital Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +14.0% over the past year and +12.3% year to date, ending at $105.36. That is 68.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -51.0%.",
+      "The price is 10.8% above its 50-day average and 51.5% above its 200-day average. For Arch Capital Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ACGL 1Y +17.1%; YTD +16.2%; five-year cumulative +181.7%."
+        "detail": "ACGL 1Y +14.0%; YTD +12.3%; five-year cumulative +156.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $94.84; 200-day average $69.47."
+        "detail": "50-day average $95.12; 200-day average $69.56."
       },
       {
         "title": "Risk",
-        "detail": "ACGL maximum drawdown -50.6%; 52-week range $87.05 to $113.63; the dates differ by ticker."
+        "detail": "ACGL maximum drawdown -51.0%; 52-week range $87.05 to $113.63; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "Arch Capital is a disciplined specialty underwriter whose returns depend on pricing cycles in reinsurance, specialty lines and mortgage insurance. Revenue was $18.8B, -3.9% year over year, at a 25.9% operating margin and $5.6B of free cash flow. The latest quarter (Q3 FY26) fell 8.9%.",
-      "Arch Capital Group reports a single consolidated revenue line. The operating margin is 25.9% against a 27.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $109.11, the equity is worth $35.5B. 8.1x trailing earnings compare with peer medians of 11.1x and 5.2x. The shares trade on price-to-book and normalized ROE, so the debate is whether current underwriting margins are above or below mid-cycle."
+      "Arch Capital Group reports a single consolidated revenue line. The operating margin is 25.9% against a 25.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $105.36, the equity is worth $34.3B. 7.8x trailing earnings compare with peer medians of 14.3x and 7.4x. The shares trade on price-to-book and normalized ROE, so the debate is whether current underwriting margins are above or below mid-cycle."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ACGL: StockStory = {
     "paragraphs": [
       "Revenue compounded at 20.3% from the first to the latest fiscal year for Arch Capital Group. The latest quarter (Q3 FY26) fell 8.9%. The current-year consensus looks for -4.0% revenue growth and $10.23 of EPS.",
       "Arch Capital Group reports one consolidated revenue line. The next catalyst is rate change at the January renewals and whether mortgage insurance losses stay benign.",
-      "The next evidence is the reported revenue run rate of $18.8B against the 20.3% historical CAGR and the +17.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $18.8B against the 20.3% historical CAGR and the +14.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const ACGL: StockStory = {
   "cash": {
     "paragraphs": [
       "Arch Capital Group generated $5.6B, a 30.0% margin. Capital expenditure was $44M, or 0.2% of revenue. Operating cash flow covered 140.3% of net income, which is the first test of earnings quality.",
-      "Net debt is -$1.2B. Arch Capital Group bought back 5.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$1.2B. Arch Capital Group bought back 5.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is reserves, float and capital: the 30.0% FCF margin and -$1.2B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const ACGL: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 8.1x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 11.1x and 5.2x. The five-year P/E range is 6.7x to 24.7x, with a median of 10.5x. ",
-      "On the current-year consensus EPS of $10.23, the shares trade at 10.7x, which is a third-party estimate rather than a company forecast. The shares trade on price-to-book and normalized ROE, so the debate is whether current underwriting margins are above or below mid-cycle. The FCF yield is 15.8% and the earnings yield is 12.3%."
+      "The shares trade at 7.8x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 14.3x and 7.4x. The five-year P/E range is 6.7x to 24.7x, with a median of 10.4x. ",
+      "On the current-year consensus EPS of $10.23, the shares trade at 10.3x, which is a third-party estimate rather than a company forecast. The shares trade on price-to-book and normalized ROE, so the debate is whether current underwriting margins are above or below mid-cycle. The FCF yield is 16.4% and the earnings yield is 12.8%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ACGL P/E 8.1x; EV/EBITDA not meaningful; EV/Sales 1.8x."
+        "detail": "ACGL P/E 7.8x; EV/EBITDA not meaningful; EV/Sales 1.8x."
       },
       {
         "title": "History",
-        "detail": "P/E median 10.5x; EV/EBITDA median not available."
+        "detail": "P/E median 10.4x; EV/EBITDA median not available."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 15.8%; forward P/E 10.7x."
+        "detail": "FCF yield 16.4%; forward P/E 10.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $114.26, with a range of $97.00 to $140.00. That is the third-party view for Arch Capital Group dated Dec 1, 2026, not a Stockmonk target.",
+      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $114.26, with a range of $97.00 to $140.00. That is the third-party view for Arch Capital Group dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $15.8B of revenue and $10.23 of EPS, implying -4.0% revenue growth. The next fiscal year is $15.7B and $9.98. EPS estimates are +4.8% over 30 days and +9.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 15.8% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and 16.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const ACGL: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "19 analysts; consensus dated Dec 1, 2026."
+        "detail": "19 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const ACGL: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 8.1x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 15.8% FCF yield and the peer multiple spread for ACGL."
+        "detail": "The 7.8x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 16.4% FCF yield and the peer multiple spread for ACGL."
       },
       {
         "title": "Margin and cost pressure",

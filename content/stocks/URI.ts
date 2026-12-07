@@ -144,7 +144,7 @@ export const URI: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "No direct peer set is available for Rental & Leasing Services. For United Rentals, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
@@ -188,7 +188,7 @@ export const URI: StockStory = {
     },
     {
       "title": "United Rentals rents the fleet so contractors do not have to own it: Book value and returns are the valuation anchors",
-      "thesis": "For United Rentals, free cash flow was not available on $3.9B of revenue, a not meaningful margin. At 17.3x EV/EBITDA versus a five-year median of 16.0x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For United Rentals, free cash flow was not available on $3.9B of revenue, a not meaningful margin. At 18.0x EV/EBITDA versus a five-year median of 16.1x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "URI free cash flow: not available.",
         "URI net debt / EBITDA: 3.1x.",
@@ -199,21 +199,21 @@ export const URI: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +35.1% over the past year and +28.8% year to date, ending at $1,079.76. That is 75.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -46.2%.",
-      "The price is 19.3% above its 50-day average and 101.2% above its 200-day average. For United Rentals, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +42.0% over the past year and +35.7% year to date, ending at $1,137.73. That is 87.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -58.8%.",
+      "The price is 24.7% above its 50-day average and 110.6% above its 200-day average. For United Rentals, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "URI 1Y +35.1%; YTD +28.8%; five-year cumulative +237.6%."
+        "detail": "URI 1Y +42.0%; YTD +35.7%; five-year cumulative +243.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $904.92; 200-day average $536.63."
+        "detail": "50-day average $912.43; 200-day average $540.17."
       },
       {
         "title": "Risk",
-        "detail": "URI maximum drawdown -46.2%; 52-week range $701.59 to $1,202.12; the dates differ by ticker."
+        "detail": "URI maximum drawdown -58.8%; 52-week range $701.59 to $1,202.12; the dates differ by ticker."
       }
     ]
   },
@@ -228,12 +228,12 @@ export const URI: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.3x EV/EBITDA, versus a five-year median of 16.0x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For United Rentals, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.0x EV/EBITDA, versus a five-year median of 16.1x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For United Rentals, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

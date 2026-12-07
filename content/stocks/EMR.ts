@@ -10,15 +10,15 @@ export const EMR: StockStory = {
     "EMR growth: revenue +5.4% to $19B, with a 0.5% multi-year CAGR.",
     "EMR profitability: operating margin 18.4%, 8.2% ROIC and 13.0% ROE.",
     "EMR cash: $3.5B of free cash flow and $10.4B of net debt.",
-    "EMR valuation: P/E 33.2x and EV/EBITDA 20.1x against 36.1x for peers."
+    "EMR valuation: P/E 34.0x and EV/EBITDA 20.5x against 38.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000054/emr-20260930.htm",
   "irUrl": "https://www.emerson.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,17 +29,17 @@ export const EMR: StockStory = {
     },
     {
       "question": "Can the 18.4% operating margin hold?",
-      "answer": "The operating margin is 12.6% above the 5.8% peer median. Return on invested capital was 8.2%, against a 6.3% peer median. For Emerson Electric, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is 12.6% above the 5.8% peer median. Return on invested capital was 8.2%, against a 11.1% peer median. For Emerson Electric, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 20.1x EV/EBITDA, versus a five-year median of 22.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Emerson Electric: The FCF yield is 4.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 20.5x EV/EBITDA, versus a five-year median of 21.8x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Emerson Electric: The FCF yield is 3.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Emerson Electric is 6 companies in Specialty Industrial Machinery. Emerson Electric: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 6.3%. Emerson Electric grew 5.4% and earned 18.4%, a 12.6% margin gap to that peer median.",
-      "Automation installed base. For Emerson Electric, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.5x trailing earnings and 36.1x EV/EBITDA; Emerson Electric trades at 33.2x and 20.1x. The competitive test is whether backlog, price and utilisation can keep the 18.4% operating margin against that peer set."
+      "The comparison set for Emerson Electric is 6 companies in Specialty Industrial Machinery. Emerson Electric: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 11.1%. Emerson Electric grew 5.4% and earned 18.4%, a 12.6% margin gap to that peer median.",
+      "Automation installed base. For Emerson Electric, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.2x trailing earnings and 38.4x EV/EBITDA; Emerson Electric trades at 34.0x and 20.5x. The competitive test is whether backlog, price and utilisation can keep the 18.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const EMR: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "EMR earned 18.4% against a 5.8% median peer margin and 6.3% median peer ROIC."
+        "detail": "EMR earned 18.4% against a 5.8% median peer margin and 11.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,7 +69,7 @@ export const EMR: StockStory = {
     },
     {
       "title": "18.4% operating margin is the test",
-      "thesis": "The operating margin is 18.4% against a 5.8% peer median. Return on invested capital was 8.2% versus 6.3% for peers. Automation installed base.",
+      "thesis": "The operating margin is 18.4% against a 5.8% peer median. Return on invested capital was 8.2% versus 11.1% for peers. Automation installed base.",
       "evidence": [
         "EMR operating margin: 18.4%.",
         "EMR ROIC: 8.2%.",
@@ -79,32 +79,32 @@ export const EMR: StockStory = {
     },
     {
       "title": "18.6% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $3.5B on $19B of revenue, a 18.6% margin. At 20.1x EV/EBITDA versus a five-year median of 22.2x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $3.5B on $19B of revenue, a 18.6% margin. At 20.5x EV/EBITDA versus a five-year median of 21.8x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "EMR free cash flow: $3.5B.",
         "EMR net debt / EBITDA: 2.1x.",
-        "Five-year P/E median: 17.9x."
+        "Five-year P/E median: 18.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +25.2% over the past year and +21.6% year to date, ending at $162.72. That is 81.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -43.6%.",
-      "The price is 16.3% above its 50-day average and 56.2% above its 200-day average. For Emerson Electric, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +24.0% over the past year and +24.8% year to date, ending at $166.98. That is 89.3% of the 52-week range. Emerson Electric: The largest peak-to-trough drawdown in the available year was -47.2%.",
+      "The price is 18.9% above its 50-day average and 59.8% above its 200-day average. For Emerson Electric, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "EMR 1Y +25.2%; YTD +21.6%; five-year cumulative +106.6%."
+        "detail": "EMR 1Y +24.0%; YTD +24.8%; five-year cumulative +102.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $139.95; 200-day average $104.20."
+        "detail": "50-day average $140.44; 200-day average $104.47."
       },
       {
         "title": "Risk",
-        "detail": "EMR maximum drawdown -43.6%; 52-week range $122.64 to $172.00; the dates differ by ticker."
+        "detail": "EMR maximum drawdown -47.2%; 52-week range $122.64 to $172.29; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const EMR: StockStory = {
     "paragraphs": [
       "Emerson sells automation and software, so process-industry capex and software mix drive growth. Revenue was $19B, +5.4% year over year, at a 18.4% operating margin and $3.5B of free cash flow. The latest quarter (Q4 FY26) grew 7.1%.",
       "Final Control at 32.6%, Control Systems & Software at 24.1% and Sensors at 22.7%. The US is 42.5% of revenue. The operating margin is 18.4% against a 5.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $162.72, the equity is worth $89.3B. 33.2x trailing earnings and 20.1x EV/EBITDA compare with peer medians of 31.5x and 36.1x. The 20.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $166.98, the equity is worth $91.6B. 34.0x trailing earnings and 20.5x EV/EBITDA compare with peer medians of 32.2x and 38.4x. Emerson Electric: The 20.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const EMR: StockStory = {
     "paragraphs": [
       "Revenue compounded at 0.5% from the first to the latest fiscal year for Emerson Electric. The latest quarter (Q4 FY26) grew 7.1%. The current-year consensus looks for 5.3% revenue growth and $7.31 of EPS.",
       "Final Control is 32.6% of revenue and the largest source of incremental growth. Software mix and margin.",
-      "The next evidence is the reported revenue run rate of $19B against the 0.5% historical CAGR and the +25.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $19B against the 0.5% historical CAGR and the +24.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const EMR: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 33.2x trailing earnings and 20.1x EV/EBITDA, versus peer medians of 31.5x and 36.1x. The five-year P/E range is 4.3x to 53.1x, with a median of 17.9x. On EV/EBITDA the stock is 44.4% below the peer median.",
-      "On the current-year consensus EPS of $7.31, the shares trade at 22.3x, which is a third-party estimate rather than a company forecast. 20.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.0% and the earnings yield is 3.0%."
+      "The shares trade at 34.0x trailing earnings and 20.5x EV/EBITDA, versus peer medians of 32.2x and 38.4x. The five-year P/E range is 4.3x to 53.1x, with a median of 18.0x. On EV/EBITDA the stock is 46.5% below the peer median.",
+      "On the current-year consensus EPS of $7.31, the shares trade at 22.8x, which is a third-party estimate rather than a company forecast. Emerson Electric: 20.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Emerson Electric: The FCF yield is 3.9% and the earnings yield is 2.9%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "EMR P/E 33.2x; EV/EBITDA 20.1x; EV/Sales 5.2x."
+        "detail": "EMR P/E 34.0x; EV/EBITDA 20.5x; EV/Sales 5.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 17.9x; EV/EBITDA median 22.2x."
+        "detail": "P/E median 18.0x; EV/EBITDA median 21.8x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.0%; forward P/E 22.3x."
+        "detail": "FCF yield 3.9%; forward P/E 22.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "28 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $183.11, with a range of $113.00 to $209.00. That is the third-party view for Emerson Electric dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $20B of revenue and $7.31 of EPS, implying 5.3% revenue growth. The next fiscal year is $21.1B and $8.04. EPS estimates are +0.7% over 30 days and +0.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 20.1x EV/EBITDA and 4.0% FCF yield are the independent checks on it."
+      "28 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $183.11, with a range of $113.00 to $209.00. That is the third-party view for Emerson Electric dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $20B of revenue and $7.31 of EPS, implying 5.3% revenue growth. The next fiscal year is $21.1B and $8.05. Emerson Electric: EPS estimates are +0.8% over 30 days and +0.8% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 20.5x EV/EBITDA and 3.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const EMR: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "EMR 30-day EPS revision +0.7%; 90-day +0.8%."
+        "detail": "EMR 30-day EPS revision +0.8%; 90-day +0.8%."
       },
       {
         "title": "Coverage",
-        "detail": "28 analysts; consensus dated Dec 1, 2026."
+        "detail": "28 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const EMR: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 33.2x trailing earnings and 20.1x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.0% FCF yield and the peer multiple spread for EMR."
+        "detail": "The 34.0x trailing earnings and 20.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.9% FCF yield and the peer multiple spread for EMR."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const EMR: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Emerson Electric combines 5.4% revenue growth, 18.4% operating margin and $3.5B of free cash flow. The evidence supports a profitable business at a 20.1x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Emerson Electric combines 5.4% revenue growth, 18.4% operating margin and $3.5B of free cash flow. The evidence supports a profitable business at a 20.5x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Software mix and margin. For Emerson Electric, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "EMR: does 5.4% growth persist after the latest quarter?",
       "What happens to the 18.4% margin if materials, labour and capacity rises?",
-      "EMR: what does the 20.1x EV/EBITDA multiple require from free cash flow?"
+      "EMR: what does the 20.5x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

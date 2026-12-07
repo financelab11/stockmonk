@@ -159,11 +159,11 @@ export const SO: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for The Southern is 3 companies in Utilities - Regulated Electric. For The Southern, median peer revenue growth was 8.2%, operating margin 27.7% and return on invested capital 5.4%. The Southern grew 8.3% and earned 24.2%, a -3.5% margin gap to that peer median.",
-      "The Southern's position depends on rate base and allowed returns and the cost advantage implied by fuel, operations and financing. For The Southern, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 19.9x trailing earnings and 13.9x EV/EBITDA; The Southern trades at 25.3x and 13.2x. For The Southern, the competitive test is whether rate base and allowed returns can keep the 24.2% operating margin against that peer set."
+      "The Southern's position depends on rate base and allowed returns and the cost advantage implied by fuel, operations and financing. For The Southern, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 20.1x trailing earnings and 14.0x EV/EBITDA; The Southern trades at 25.7x and 13.3x. For The Southern, the competitive test is whether rate base and allowed returns can keep the 24.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -183,11 +183,11 @@ export const SO: StockStory = {
   "pillars": [
     {
       "title": "Traditional Electric Operating Companies & Southern Power is the growth engine",
-      "thesis": "Revenue compounded at 3.3% from the first to the latest fiscal year, with Traditional Electric Operating Companies & Southern Power at 80.5% of revenue. At Southern, negative free cash flow is the business model: The current-year consensus expects 5.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 3.3% from the first to the latest fiscal year, with Traditional Electric Operating Companies & Southern Power at 80.5% of revenue. At Southern, negative free cash flow is the business model: The current-year consensus expects 5.5% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "SO revenue CAGR: 3.3%.",
         "SO latest quarter growth: +8.0%.",
-        "Current-year consensus growth: 5.4%."
+        "Current-year consensus growth: 5.5%."
       ],
       "scoreKey": "growth"
     },
@@ -203,7 +203,7 @@ export const SO: StockStory = {
     },
     {
       "title": "-11.5% free-cash-flow margin funds the debate",
-      "thesis": "For The Southern, free cash flow was -$3.5B on $30.2B of revenue, a -11.5% margin. At 13.2x EV/EBITDA versus a five-year median of 13.1x, the market is paying for the current cash profile and capital programme and financing.",
+      "thesis": "For The Southern, free cash flow was -$3.5B on $30.2B of revenue, a -11.5% margin. At 13.3x EV/EBITDA versus a five-year median of 13.1x, the market is paying for the current cash profile and capital programme and financing.",
       "evidence": [
         "SO free cash flow: -$3.5B.",
         "SO net debt / EBITDA: 5.0x.",
@@ -214,28 +214,28 @@ export const SO: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +9.6% over the past year and +11.9% year to date, ending at $94.40. That is 71.0% of the 52-week range. At Southern, negative free cash flow is the business model: The largest peak-to-trough drawdown in the available year was -27.8%.",
-      "The price is 2.7% above its 50-day average and 25.8% above its 200-day average. For The Southern, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +13.3% over the past year and +13.5% year to date, ending at $95.82. That is 79.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -26.1%.",
+      "The price is 4.1% above its 50-day average and 27.5% above its 200-day average. For The Southern, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "SO 1Y +9.6%; YTD +11.9%; five-year cumulative +84.9%."
+        "detail": "SO 1Y +13.3%; YTD +13.5%; five-year cumulative +77.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $91.94; 200-day average $75.02."
+        "detail": "50-day average $92.04; 200-day average $75.14."
       },
       {
         "title": "Risk",
-        "detail": "SO maximum drawdown -27.8%; 52-week range $81.69 to $99.58; the dates differ by ticker."
+        "detail": "SO maximum drawdown -26.1%; 52-week range $81.69 to $99.58; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is The Southern's growth engine durable?",
-      "answer": "Revenue compounded at 3.3% from the first to the latest fiscal year, and the latest quarter grew 8.0%. The current-year consensus looks for 5.4% revenue growth and $4.67 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Southern can keep growing rate base and allowed returns after the latest reported period."
+      "answer": "Revenue compounded at 3.3% from the first to the latest fiscal year, and the latest quarter grew 8.0%. The current-year consensus looks for 5.5% revenue growth and $4.67 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Southern can keep growing rate base and allowed returns after the latest reported period."
     },
     {
       "question": "Can the 24.2% operating margin hold?",
@@ -243,12 +243,12 @@ export const SO: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 13.2x EV/EBITDA, versus a five-year median of 13.1x, the market is capitalising the current cash flow and a path to rate base and allowed returns. For The Southern, the FCF yield is -3.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 13.3x EV/EBITDA, versus a five-year median of 13.1x, the market is capitalising the current cash flow and a path to rate base and allowed returns. For The Southern, the FCF yield is -3.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -1,7 +1,7 @@
 {
   "ticker": "UBER",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/UBER/analysis",
   "targetMean": 98.16174,
   "targetHigh": 150,
@@ -28,17 +28,17 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 15527976010,
-      "revenueGrowth": 0.1761,
-      "epsAvg": 0.95683,
-      "epsGrowth": 6.3602004,
-      "analystCount": 21
+      "revenueAvg": 15515537930,
+      "revenueGrowth": 0.1752,
+      "epsAvg": 0.95788,
+      "epsGrowth": 6.3683,
+      "analystCount": 22
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 57787732010,
-      "revenueGrowth": 0.1109,
+      "revenueAvg": 57780732480,
+      "revenueGrowth": 0.1108,
       "epsAvg": 2.56774,
       "epsGrowth": -0.4571,
       "analystCount": 36
@@ -47,7 +47,7 @@
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
       "revenueAvg": 66942410110,
-      "revenueGrowth": 0.1584,
+      "revenueGrowth": 0.1586,
       "epsAvg": 4.3877,
       "epsGrowth": 0.70879996,
       "analystCount": 37
@@ -98,7 +98,7 @@
   "revisions": {
     "eps7d": -0.008583111001285726,
     "eps30d": -0.1915329055496433,
-    "eps60d": -0.19566340994308296,
+    "eps60d": -0.19274021397065522,
     "eps90d": -0.20932524102933603,
     "revenue30d": null
   }

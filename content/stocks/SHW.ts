@@ -158,11 +158,11 @@ export const SHW: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for The Sherwin-Williams is 6 companies in Specialty Chemicals. For The Sherwin-Williams, median peer revenue growth was 8.0%, operating margin 12.6% and return on invested capital 7.5%. The Sherwin-Williams grew 7.0% and earned 14.0%, a 1.4% margin gap to that peer median.",
-      "The Sherwin-Williams's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For The Sherwin-Williams, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 26.1x trailing earnings and 15.8x EV/EBITDA; The Sherwin-Williams trades at 32.5x and 25.9x. For The Sherwin-Williams, the competitive test is whether volume, price and cost position can keep the 14.0% operating margin against that peer set."
+      "The Sherwin-Williams's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For The Sherwin-Williams, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 26.1x trailing earnings and 15.8x EV/EBITDA; The Sherwin-Williams trades at 32.7x and 26.1x. For The Sherwin-Williams, the competitive test is whether volume, price and cost position can keep the 14.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -202,7 +202,7 @@ export const SHW: StockStory = {
     },
     {
       "title": "12.4% free-cash-flow margin funds the debate",
-      "thesis": "For The Sherwin-Williams, free cash flow was $3.1B on $24.9B of revenue, a 12.4% margin. At 25.9x EV/EBITDA versus a five-year median of 22.2x, the market is paying for the current cash profile and capex and working capital.",
+      "thesis": "For The Sherwin-Williams, free cash flow was $3.1B on $24.9B of revenue, a 12.4% margin. At 26.1x EV/EBITDA versus a five-year median of 22.3x, the market is paying for the current cash profile and capex and working capital.",
       "evidence": [
         "SHW free cash flow: $3.1B.",
         "SHW net debt / EBITDA: 3.6x.",
@@ -213,21 +213,21 @@ export const SHW: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +6.3% over the past year and +10.7% year to date, ending at $359.56. That is 79.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -39.9%.",
-      "The price is 5.9% above its 50-day average and 23.9% above its 200-day average. For The Sherwin-Williams, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +9.1% over the past year and +11.6% year to date, ending at $362.50. That is 82.6% of the 52-week range. Sherwin-Williams sells paint; the store network is what you pay for: The largest peak-to-trough drawdown in the available year was -40.5%.",
+      "The price is 6.7% above its 50-day average and 25.0% above its 200-day average. For The Sherwin-Williams, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "SHW 1Y +6.3%; YTD +10.7%; five-year cumulative +13.8%."
+        "detail": "SHW 1Y +9.1%; YTD +11.6%; five-year cumulative +11.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $339.48; 200-day average $290.13."
+        "detail": "50-day average $339.70; 200-day average $290.01."
       },
       {
         "title": "Risk",
-        "detail": "SHW maximum drawdown -39.9%; 52-week range $289.86 to $377.77; the dates differ by ticker."
+        "detail": "SHW maximum drawdown -40.5%; 52-week range $289.86 to $377.77; the dates differ by ticker."
       }
     ]
   },
@@ -242,12 +242,12 @@ export const SHW: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 25.9x EV/EBITDA, versus a five-year median of 22.2x, the market is capitalising the current cash flow and a path to volume, price and cost position. For The Sherwin-Williams, the FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 26.1x EV/EBITDA, versus a five-year median of 22.3x, the market is capitalising the current cash flow and a path to volume, price and cost position. For The Sherwin-Williams, the FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

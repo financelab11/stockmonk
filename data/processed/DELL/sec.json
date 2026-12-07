@@ -2,6 +2,7 @@
   "ticker": "DELL",
   "cik": "0001571996",
   "entityName": "Dell Technologies Inc.",
+  "sharesOutstanding": 640000000,
   "quarterly": [
     {
       "period": "Q3",
@@ -1337,10 +1338,10 @@
     },
     "latest8K": {
       "form": "8-K",
-      "filed": "2026-09-01",
-      "reportDate": "2026-09-01",
-      "accession": "0001571996-26-000039",
-      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000039/dell-20260901.htm",
+      "filed": "2026-11-24",
+      "reportDate": "2026-11-24",
+      "accession": "0001571996-26-000050",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm",
       "items": "2.02,9.01"
     },
     "earningsReleaseUrl": null

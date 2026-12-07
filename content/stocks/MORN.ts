@@ -10,22 +10,22 @@ export const MORN: StockStory = {
     "MORN growth: revenue +9.4% to $2.6B, with a 13.3% multi-year CAGR.",
     "MORN profitability: operating margin 24.5%, 17.9% ROIC and 43.4% ROE.",
     "MORN cash: $492.8M of free cash flow and $1.2B of net debt.",
-    "MORN valuation: P/E 19.3x and EV/EBITDA 11.5x against 20.0x for peers."
+    "MORN valuation: P/E 19.7x and EV/EBITDA 11.7x against 20.3x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1289419/000128941926000013/morn-20251231.htm",
   "irUrl": "https://www.morningstar.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Morningstar's growth engine durable?",
-      "answer": "Revenue compounded at 13.3% from the first to the latest fiscal year, and the latest quarter grew 8.9%. The current-year consensus looks for 9.3% revenue growth and $13.12 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is PitchBook and index growth."
+      "answer": "Revenue compounded at 13.3% from the first to the latest fiscal year, and the latest quarter grew 8.9%. The current-year consensus looks for 9.3% revenue growth and $13.13 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is PitchBook and index growth."
     },
     {
       "question": "Can the 24.5% operating margin hold?",
@@ -33,13 +33,13 @@ export const MORN: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 11.5x EV/EBITDA, versus a five-year median of 25.4x, the market is capitalising the current cash flow and a path to assets under management and fee rate. Morningstar: The FCF yield is 5.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 11.7x EV/EBITDA, versus a five-year median of 24.3x, the market is capitalising the current cash flow and a path to assets under management and fee rate. Morningstar: The FCF yield is 5.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Morningstar is 6 companies in Financial Data & Stock Exchanges. Morningstar: Median peer revenue growth was 10.6%, operating margin 44.9% and return on invested capital 16.9%. Morningstar grew 9.4% and earned 24.5%, a -20.3% margin gap to that peer median.",
-      "Investment data and index franchise. For Morningstar, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 26.3x trailing earnings and 20.0x EV/EBITDA; Morningstar trades at 19.3x and 11.5x. The competitive test is whether assets under management and fee rate can keep the 24.5% operating margin against that peer set."
+      "Investment data and index franchise. For Morningstar, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 26.6x trailing earnings and 20.3x EV/EBITDA; Morningstar trades at 19.7x and 11.7x. The competitive test is whether assets under management and fee rate can keep the 24.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const MORN: StockStory = {
     },
     {
       "title": "18.8% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $492.8M on $2.6B of revenue, a 18.8% margin. At 11.5x EV/EBITDA versus a five-year median of 25.4x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "thesis": "Free cash flow was $492.8M on $2.6B of revenue, a 18.8% margin. At 11.7x EV/EBITDA versus a five-year median of 24.3x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
       "evidence": [
         "MORN free cash flow: $492.8M.",
         "MORN net debt / EBITDA: 1.4x.",
-        "Five-year P/E median: 84.5x."
+        "Five-year P/E median: 64.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +8.5% over the past year and +11.3% year to date, ending at $232.15. That is 82.8% of the 52-week range. Morningstar: The largest peak-to-trough drawdown in the available year was -60.3%.",
-      "The price is 4.3% above its 50-day average and -4.5% below its 200-day average. For Morningstar, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +10.0% over the past year and +13.2% year to date, ending at $236.11. That is 86.4% of the 52-week range. Morningstar: The largest peak-to-trough drawdown in the available year was -55.9%.",
+      "The price is 6.7% above its 50-day average and -2.8% below its 200-day average. For Morningstar, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MORN 1Y +8.5%; YTD +11.3%; five-year cumulative -22.7%."
+        "detail": "MORN 1Y +10.0%; YTD +13.2%; five-year cumulative -22.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $222.48; 200-day average $243.01."
+        "detail": "50-day average $221.24; 200-day average $242.86."
       },
       {
         "title": "Risk",
-        "detail": "MORN maximum drawdown -60.3%; 52-week range $141.49 to $251.04; the dates differ by ticker."
+        "detail": "MORN maximum drawdown -55.9%; 52-week range $141.49 to $251.04; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const MORN: StockStory = {
     "paragraphs": [
       "Morningstar sells investment data, research and index products, a recurring-revenue business where subscriptions, retention and PitchBook growth drive margins. Revenue was $2.6B, +9.4% year over year, at a 24.5% operating margin and $492.8M of free cash flow. The latest quarter (Q3 FY26) grew 8.9%.",
       "Morningstar Data & Analytics at 34.0%, Pitch Book at 27.5% and Morningstar Credit at 14.5%. The US is 71.8% of revenue. The operating margin is 24.5% against a 44.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $232.15, the equity is worth $8.6B. 19.3x trailing earnings and 11.5x EV/EBITDA compare with peer medians of 26.3x and 20.0x. The 11.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $236.11, the equity is worth $8.8B. 19.7x trailing earnings and 11.7x EV/EBITDA compare with peer medians of 26.6x and 20.3x. The 11.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const MORN: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 13.3% from the first to the latest fiscal year for Morningstar. The latest quarter (Q3 FY26) grew 8.9%. The current-year consensus looks for 9.3% revenue growth and $13.12 of EPS.",
+      "Revenue compounded at 13.3% from the first to the latest fiscal year for Morningstar. The latest quarter (Q3 FY26) grew 8.9%. The current-year consensus looks for 9.3% revenue growth and $13.13 of EPS.",
       "Morningstar Data & Analytics is 34.0% of revenue and the largest source of incremental growth. PitchBook and index growth.",
-      "The next evidence is the reported revenue run rate of $2.6B against the 13.3% historical CAGR and the +8.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2.6B against the 13.3% historical CAGR and the +10.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const MORN: StockStory = {
   "cash": {
     "paragraphs": [
       "Morningstar generated $492.8M, a 18.8% margin. Capital expenditure was $147.1M, or 6.0% of revenue. Operating cash flow covered 157.6% of net income, which is the first test of earnings quality.",
-      "Net debt is $1.2B, or 1.4x EBITDA. Morningstar bought back 9.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $1.2B, or 1.4x EBITDA. Morningstar bought back 9.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is fee-related earnings and balance-sheet investments: the 18.8% FCF margin and $1.2B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,42 +207,42 @@ export const MORN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 19.3x trailing earnings and 11.5x EV/EBITDA, versus peer medians of 26.3x and 20.0x. The five-year P/E range is 14.2x to 220.5x, with a median of 84.5x. On EV/EBITDA the stock is 42.4% below the peer median.",
-      "On the current-year consensus EPS of $13.12, the shares trade at 17.7x, which is a third-party estimate rather than a company forecast. 11.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.7% and the earnings yield is 5.2%."
+      "The shares trade at 19.7x trailing earnings and 11.7x EV/EBITDA, versus peer medians of 26.6x and 20.3x. The five-year P/E range is 14.2x to 220.5x, with a median of 64.2x. On EV/EBITDA the stock is 42.5% below the peer median.",
+      "On the current-year consensus EPS of $13.13, the shares trade at 18.0x, which is a third-party estimate rather than a company forecast. 11.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.6% and the earnings yield is 5.1%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "MORN P/E 19.3x; EV/EBITDA 11.5x; EV/Sales 3.7x."
+        "detail": "MORN P/E 19.7x; EV/EBITDA 11.7x; EV/Sales 3.8x."
       },
       {
         "title": "History",
-        "detail": "P/E median 84.5x; EV/EBITDA median 25.4x."
+        "detail": "P/E median 64.2x; EV/EBITDA median 24.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 5.7%; forward P/E 17.7x."
+        "detail": "FCF yield 5.6%; forward P/E 18.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "3 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $254.33, with a range of $245.00 to $260.00. That is the third-party view for Morningstar dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $2.7B of revenue and $13.12 of EPS, implying 9.3% revenue growth. The next fiscal year is $2.8B and $14.96. EPS estimates are +2.1% over 30 days and +6.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 11.5x EV/EBITDA and 5.7% FCF yield are the independent checks on it."
+      "3 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $252.67, with a range of $240.00 to $260.00. That is the third-party view for Morningstar dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $2.7B of revenue and $13.13 of EPS, implying 9.3% revenue growth. The next fiscal year is $2.8B and $14.88. EPS estimates are +2.2% over 30 days and +6.6% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 11.7x EV/EBITDA and 5.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "MORN target range $245.00 to $260.00."
+        "detail": "MORN target range $240.00 to $260.00."
       },
       {
         "title": "Revisions",
-        "detail": "MORN 30-day EPS revision +2.1%; 90-day +6.5%."
+        "detail": "MORN 30-day EPS revision +2.2%; 90-day +6.6%."
       },
       {
         "title": "Coverage",
-        "detail": "3 analysts; consensus dated Dec 1, 2026."
+        "detail": "3 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const MORN: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 19.3x trailing earnings and 11.5x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 5.7% FCF yield and the peer multiple spread for MORN."
+        "detail": "The 19.7x trailing earnings and 11.7x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.6% FCF yield and the peer multiple spread for MORN."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const MORN: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Morningstar combines 9.4% revenue growth, 24.5% operating margin and $492.8M of free cash flow. The evidence supports a profitable business at a 11.5x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
+      "Morningstar combines 9.4% revenue growth, 24.5% operating margin and $492.8M of free cash flow. The evidence supports a profitable business at a 11.7x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
       "The catalyst to watch is PitchBook and index growth. For Morningstar, the view would improve if the fee-related earnings and balance-sheet investments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "MORN: does 9.4% growth persist after the latest quarter?",
       "What happens to the 24.5% margin if compensation and fund expenses rises?",
-      "MORN: what does the 11.5x EV/EBITDA multiple require from free cash flow?"
+      "MORN: what does the 11.7x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

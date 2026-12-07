@@ -2,6 +2,7 @@
   "ticker": "ALLY",
   "cik": "0000040729",
   "entityName": "Ally Financial Inc.",
+  "sharesOutstanding": 300017687,
   "quarterly": [
     {
       "period": "Q4",

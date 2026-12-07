@@ -10,15 +10,15 @@ export const ETON: StockStory = {
     "ETON growth: revenue +100.6% to $141.1M, with a 109.0% multi-year CAGR.",
     "ETON profitability: operating margin 28.8%, 37.0% ROIC and 57.4% ROE.",
     "ETON cash: $38.2M of free cash flow and $32.6M of net cash.",
-    "ETON valuation: P/E 37.7x and EV/EBITDA 40.4x against 17.5x for peers."
+    "ETON valuation: P/E 41.7x and EV/EBITDA 44.9x against 18.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1710340/000143774926009059/eton20251231_10k.htm",
   "irUrl": "https://www.etonpharma.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,18 +33,18 @@ export const ETON: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 40.4x EV/EBITDA, versus a five-year median of 231.1x, the market is capitalising the current cash flow and a path to patients, price and patent life. Eton Pharmaceuticals: The FCF yield is 2.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 44.9x EV/EBITDA, versus a five-year median of 175.2x, the market is capitalising the current cash flow and a path to patients, price and patent life. Eton Pharmaceuticals: The FCF yield is 1.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Eton Pharmaceuticals is 4 companies in Drug Manufacturers - Specialty & Generic. Median peer revenue growth was 33.0%, operating margin 18.9% and return on invested capital 15.5%. Eton Pharmaceuticals grew 100.6% and earned 28.8%, a 10.0% margin gap to that peer median.",
-      "Rare-disease products. For Eton Pharmaceuticals, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 24.0x trailing earnings and 17.5x EV/EBITDA; Eton Pharmaceuticals trades at 37.7x and 40.4x. The competitive test is whether patients, price and patent life can keep the 28.8% operating margin against that peer set."
+      "The comparison set for Eton Pharmaceuticals is 4 companies in Drug Manufacturers - Specialty & Generic. Median peer revenue growth was 33.9%, operating margin 18.9% and return on invested capital 15.5%. Eton Pharmaceuticals grew 100.6% and earned 28.8%, a 10.0% margin gap to that peer median.",
+      "Rare-disease products. For Eton Pharmaceuticals, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 25.2x trailing earnings and 18.4x EV/EBITDA; Eton Pharmaceuticals trades at 41.7x and 44.9x. The competitive test is whether patients, price and patent life can keep the 28.8% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "ETON grew 100.6% against a 33.0% median peer growth rate."
+        "detail": "ETON grew 100.6% against a 33.9% median peer growth rate."
       },
       {
         "title": "Peer profitability",
@@ -79,32 +79,32 @@ export const ETON: StockStory = {
     },
     {
       "title": "27.1% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $38.2M on $141.1M of revenue, a 27.1% margin. At 40.4x EV/EBITDA versus a five-year median of 231.1x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $38.2M on $141.1M of revenue, a 27.1% margin. At 44.9x EV/EBITDA versus a five-year median of 175.2x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "ETON free cash flow: $38.2M.",
         "ETON net debt / EBITDA: -0.7x.",
-        "Five-year P/E median: 877.4x."
+        "Five-year P/E median: 800.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +321.6% over the past year and +300.6% year to date, ending at $65.13. That is 90.2% of the 52-week range. Eton Pharmaceuticals: The largest peak-to-trough drawdown in the available year was -40.0%.",
-      "The price is 45.0% above its 50-day average and 216.5% above its 200-day average. For Eton Pharmaceuticals, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +329.3% over the past year and +343.8% year to date, ending at $72.16. That is 99.1% of the 52-week range. Eton Pharmaceuticals: The largest peak-to-trough drawdown in the available year was -39.5%.",
+      "The price is 58.2% above its 50-day average and 245.9% above its 200-day average. For Eton Pharmaceuticals, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ETON 1Y +321.6%; YTD +300.6%; five-year cumulative +1679.5%."
+        "detail": "ETON 1Y +329.3%; YTD +343.8%; five-year cumulative +1824.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $44.91; 200-day average $20.58."
+        "detail": "50-day average $45.62; 200-day average $20.86."
       },
       {
         "title": "Risk",
-        "detail": "ETON maximum drawdown -40.0%; 52-week range $14.27 to $70.64; the dates differ by ticker."
+        "detail": "ETON maximum drawdown -39.5%; 52-week range $14.27 to $72.66; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const ETON: StockStory = {
     "paragraphs": [
       "Eton sells rare-disease pharmaceuticals, so product launches and acquisitions drive growth. Revenue was $141.1M, +100.6% year over year, at a 28.8% operating margin and $38.2M of free cash flow. The latest quarter (Q3 FY26) grew 157.9%.",
       "Eton Pharmaceuticals reports a single consolidated revenue line. The operating margin is 28.8% against a 18.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $65.13, the equity is worth $1.9B. 37.7x trailing earnings and 40.4x EV/EBITDA compare with peer medians of 24.0x and 17.5x. The 40.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $72.16, the equity is worth $2.1B. 41.7x trailing earnings and 44.9x EV/EBITDA compare with peer medians of 25.2x and 18.4x. The 44.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ETON: StockStory = {
     "paragraphs": [
       "Revenue compounded at 109.0% from the first to the latest fiscal year for Eton Pharmaceuticals. The latest quarter (Q3 FY26) grew 157.9%. The current-year consensus looks for 125.0% revenue growth and $1.78 of EPS.",
       "Eton Pharmaceuticals reports one consolidated revenue line. Product launches and acquisitions.",
-      "The next evidence is the reported revenue run rate of $141.1M against the 109.0% historical CAGR and the +321.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $141.1M against the 109.0% historical CAGR and the +329.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const ETON: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from not available in FY2018 to $80M in FY2025. The operating margin is not comparable across the available years for Eton Pharmaceuticals. The latest quarter (Q3 FY26) grew 157.9% and earned 39.7%.",
-      "Net margin was 35.3%, and diluted EPS was $1.46, -734.8% year over year. Stock-based compensation was 6.9% of revenue, part of the gap between operating and free cash flow. ETON cash conversion was 1.4%, so the accounting net margin is not the only test.",
+      "Net margin was 35.3%, and diluted EPS was $1.46, -734.8% year over year. Stock-based compensation was 6.9% of revenue, part of the gap between operating and free cash flow. ETON cash conversion was 1.3%, so the accounting net margin is not the only test.",
       "The reported revenue base is $141.1M and the latest quarter grew 157.9%; the operating margin of 28.8% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const ETON: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 37.7x trailing earnings and 40.4x EV/EBITDA, versus peer medians of 24.0x and 17.5x. The five-year P/E range is 121.8x to 4565.2x, with a median of 877.4x. On EV/EBITDA the stock is 130.6% above the peer median.",
-      "On the current-year consensus EPS of $1.78, the shares trade at 36.7x, which is a third-party estimate rather than a company forecast. 40.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.0% and the earnings yield is 2.7%."
+      "The shares trade at 41.7x trailing earnings and 44.9x EV/EBITDA, versus peer medians of 25.2x and 18.4x. The five-year P/E range is 37.6x to 4565.2x, with a median of 800.7x. On EV/EBITDA the stock is 143.9% above the peer median.",
+      "On the current-year consensus EPS of $1.78, the shares trade at 40.7x, which is a third-party estimate rather than a company forecast. 44.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 1.8% and the earnings yield is 2.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ETON P/E 37.7x; EV/EBITDA 40.4x; EV/Sales 13.1x."
+        "detail": "ETON P/E 41.7x; EV/EBITDA 44.9x; EV/Sales 14.5x."
       },
       {
         "title": "History",
-        "detail": "P/E median 877.4x; EV/EBITDA median 231.1x."
+        "detail": "P/E median 800.7x; EV/EBITDA median 175.2x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.0%; forward P/E 36.7x."
+        "detail": "FCF yield 1.8%; forward P/E 40.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "4 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $80.75, with a range of $80.00 to $82.00. That is the third-party view for Eton Pharmaceuticals dated Dec 1, 2026, not a Stockmonk target.",
+      "4 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $80.75, with a range of $80.00 to $82.00. That is the third-party view for Eton Pharmaceuticals dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $179.9M of revenue and $1.78 of EPS, implying 125.0% revenue growth. The next fiscal year is $286.9M and $3.31. EPS estimates are +26.8% over 30 days and +26.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 40.4x EV/EBITDA and 2.0% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 44.9x EV/EBITDA and 1.8% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const ETON: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "4 analysts; consensus dated Dec 1, 2026."
+        "detail": "4 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const ETON: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 37.7x trailing earnings and 40.4x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.0% FCF yield and the peer multiple spread for ETON."
+        "detail": "The 41.7x trailing earnings and 44.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 1.8% FCF yield and the peer multiple spread for ETON."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const ETON: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Eton Pharmaceuticals combines 100.6% revenue growth, 28.8% operating margin and $38.2M of free cash flow. The evidence supports a profitable business at a 40.4x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Eton Pharmaceuticals combines 100.6% revenue growth, 28.8% operating margin and $38.2M of free cash flow. The evidence supports a profitable business at a 44.9x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is Product launches and acquisitions. For Eton Pharmaceuticals, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "ETON: does 100.6% growth persist after the latest quarter?",
       "What happens to the 28.8% margin if R&D, manufacturing and commercial spend rises?",
-      "ETON: what does the 40.4x EV/EBITDA multiple require from free cash flow?"
+      "ETON: what does the 44.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

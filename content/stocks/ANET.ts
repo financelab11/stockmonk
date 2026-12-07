@@ -161,11 +161,11 @@ export const ANET: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Arista Networks is 6 companies in Computer Hardware. For Arista Networks, median peer revenue growth was 38.1%, operating margin -164.3% and return on invested capital 0.6%. Arista Networks grew 40.7% and earned 43.8%, a 208.2% margin gap to that peer median.",
-      "Arista Networks's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For Arista Networks, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 29.5x trailing earnings and 8.2x EV/EBITDA; Arista Networks trades at 48.4x and 40.7x. For Arista Networks, the competitive test is whether unit volumes and product mix can keep the 43.8% operating margin against that peer set."
+      "The comparison set for Arista Networks is 6 companies in Computer Hardware. For Arista Networks, median peer revenue growth was 38.1%, operating margin -164.4% and return on invested capital -0.6%. Arista Networks grew 40.7% and earned 43.8%, a 208.2% margin gap to that peer median.",
+      "Arista Networks's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For Arista Networks, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 38.0x trailing earnings and 14.9x EV/EBITDA; Arista Networks trades at 52.1x and 44.0x. For Arista Networks, the competitive test is whether unit volumes and product mix can keep the 43.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -174,7 +174,7 @@ export const ANET: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "ANET earned 43.8% against a -164.3% median peer margin and 0.6% median peer ROIC."
+        "detail": "ANET earned 43.8% against a -164.4% median peer margin and -0.6% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -195,42 +195,42 @@ export const ANET: StockStory = {
     },
     {
       "title": "43.8% operating margin is the test",
-      "thesis": "The operating margin is 43.8% against a -164.3% peer median. Return on invested capital was 25.8% versus 0.6% for peers. For Arista Networks, the margin test is gross margin and operating leverage.",
+      "thesis": "The operating margin is 43.8% against a -164.4% peer median. Return on invested capital was 25.8% versus -0.6% for peers. For Arista Networks, the margin test is gross margin and operating leverage.",
       "evidence": [
         "ANET operating margin: 43.8%.",
         "ANET ROIC: 25.8%.",
-        "ANET peer median operating margin: -164.3%."
+        "ANET peer median operating margin: -164.4%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "31.9% free-cash-flow margin funds the debate",
-      "thesis": "For Arista Networks, free cash flow was $3.8B on $11.9B of revenue, a 31.9% margin. At 40.7x EV/EBITDA versus a five-year median of 53.3x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For Arista Networks, free cash flow was $3.8B on $11.9B of revenue, a 31.9% margin. At 44.0x EV/EBITDA versus a five-year median of 53.1x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "ANET free cash flow: $3.8B.",
         "ANET net debt / EBITDA: -2.7x.",
-        "Five-year P/E median: 64.5x."
+        "Five-year P/E median: 64.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +42.2% over the past year and +36.3% year to date, ending at $182.13. That is 65.4% of the 52-week range. Arista's switches carry software margins on hardware revenue: The largest peak-to-trough drawdown in the available year was -47.5%.",
-      "The price is 13.4% above its 50-day average and 90.7% above its 200-day average. For Arista Networks, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +52.5% over the past year and +46.7% year to date, ending at $196.05. That is 79.1% of the 52-week range. Arista's switches carry software margins on hardware revenue: The largest peak-to-trough drawdown in the available year was -43.6%.",
+      "The price is 20.8% above its 50-day average and 103.6% above its 200-day average. For Arista Networks, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ANET 1Y +42.2%; YTD +36.3%; five-year cumulative +500.1%."
+        "detail": "ANET 1Y +52.5%; YTD +46.7%; five-year cumulative +544.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $160.66; 200-day average $95.51."
+        "detail": "50-day average $162.24; 200-day average $96.29."
       },
       {
         "title": "Risk",
-        "detail": "ANET maximum drawdown -47.5%; 52-week range $115.42 to $217.41; the dates differ by ticker."
+        "detail": "ANET maximum drawdown -43.6%; 52-week range $115.42 to $217.41; the dates differ by ticker."
       }
     ]
   },
@@ -241,16 +241,16 @@ export const ANET: StockStory = {
     },
     {
       "question": "Can the 43.8% operating margin hold?",
-      "answer": "The operating margin is 208.2% above the -164.3% peer median. Return on invested capital was 25.8%, against a 0.6% peer median. For Arista Networks, the margin test is gross margin and operating leverage, not the absolute growth rate."
+      "answer": "The operating margin is 208.2% above the -164.4% peer median. Return on invested capital was 25.8%, against a -0.6% peer median. For Arista Networks, the margin test is gross margin and operating leverage, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 40.7x EV/EBITDA, versus a five-year median of 53.3x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For Arista Networks, the FCF yield is 1.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 44.0x EV/EBITDA, versus a five-year median of 53.1x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For Arista Networks, the FCF yield is 1.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

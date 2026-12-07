@@ -130,22 +130,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "20-F",
-      "filed": "2026-02-26",
-      "reportDate": "2025-12-31",
-      "accession": "0002003292-26-000007",
-      "url": "https://www.sec.gov/Archives/edgar/data/2003292/000200329226000007/klar-20251231.htm",
-      "items": ""
-    },
     "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 20-F (2026-02-26)",
-      "url": "https://www.sec.gov/Archives/edgar/data/2003292/000200329226000007/klar-20251231.htm",
-      "date": "2026-02-26"
-    }
-  ]
+  "sources": []
 }

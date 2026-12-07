@@ -1,7 +1,7 @@
 {
   "ticker": "AIG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AIG/analysis",
   "targetMean": 88.95,
   "targetHigh": 103,
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 28876238020,
       "revenueGrowth": 0.0785,
-      "epsAvg": 8.22893,
-      "epsGrowth": 0.16059999,
+      "epsAvg": 8.23274,
+      "epsGrowth": 0.1612,
       "analystCount": 21
     },
     {
@@ -48,7 +48,7 @@
       "endDate": "2027-12-31",
       "revenueAvg": 31196415440,
       "revenueGrowth": 0.080299996,
-      "epsAvg": 8.75114,
+      "epsAvg": 8.75523,
       "epsGrowth": 0.0635,
       "analystCount": 22
     }
@@ -96,10 +96,10 @@
     "analystCount": 19
   },
   "revisions": {
-    "eps7d": 0.00007534961614230617,
-    "eps30d": 0.015801908918986918,
-    "eps60d": 0.023269665995175215,
-    "eps90d": 0.023982728155098387,
+    "eps7d": 0.00046300065743665186,
+    "eps30d": 0.01627222587064181,
+    "eps60d": 0.020680814239647516,
+    "eps90d": 0.024091095114235683,
     "revenue30d": null
   }
 }

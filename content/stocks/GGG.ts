@@ -10,15 +10,15 @@ export const GGG: StockStory = {
     "GGG growth: revenue +5.4% to $2.3B, with a 4.4% multi-year CAGR.",
     "GGG profitability: operating margin 26.8%, 19.6% ROIC and 21.0% ROE.",
     "GGG cash: $600.1M of free cash flow and $36M of net cash.",
-    "GGG valuation: P/E 22.1x and EV/EBITDA 15.6x against 36.1x for peers."
+    "GGG valuation: P/E 22.6x and EV/EBITDA 16.0x against 38.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/42888/000004288826000081/ggg-20251226.htm",
   "irUrl": "https://www.graco.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,17 +29,17 @@ export const GGG: StockStory = {
     },
     {
       "question": "Can the 26.8% operating margin hold?",
-      "answer": "The operating margin is 21.0% above the 5.8% peer median. Return on invested capital was 19.6%, against a 6.3% peer median. For Graco, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is 21.0% above the 5.8% peer median. Return on invested capital was 19.6%, against a 11.1% peer median. For Graco, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 15.6x EV/EBITDA, versus a five-year median of 18.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Graco: The FCF yield is 5.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 16.0x EV/EBITDA, versus a five-year median of 18.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Graco: The FCF yield is 5.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Graco is 6 companies in Specialty Industrial Machinery. Graco: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 6.3%. Graco grew 5.4% and earned 26.8%, a 21.0% margin gap to that peer median.",
-      "Fluid-handling equipment. For Graco, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.5x trailing earnings and 36.1x EV/EBITDA; Graco trades at 22.1x and 15.6x. The competitive test is whether backlog, price and utilisation can keep the 26.8% operating margin against that peer set."
+      "The comparison set for Graco is 6 companies in Specialty Industrial Machinery. Graco: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 11.1%. Graco grew 5.4% and earned 26.8%, a 21.0% margin gap to that peer median.",
+      "Fluid-handling equipment. For Graco, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.2x trailing earnings and 38.4x EV/EBITDA; Graco trades at 22.6x and 16.0x. The competitive test is whether backlog, price and utilisation can keep the 26.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const GGG: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "GGG earned 26.8% against a 5.8% median peer margin and 6.3% median peer ROIC."
+        "detail": "GGG earned 26.8% against a 5.8% median peer margin and 11.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,7 +69,7 @@ export const GGG: StockStory = {
     },
     {
       "title": "26.8% operating margin is the test",
-      "thesis": "The operating margin is 26.8% against a 5.8% peer median. Return on invested capital was 19.6% versus 6.3% for peers. Fluid-handling equipment.",
+      "thesis": "The operating margin is 26.8% against a 5.8% peer median. Return on invested capital was 19.6% versus 11.1% for peers. Fluid-handling equipment.",
       "evidence": [
         "GGG operating margin: 26.8%.",
         "GGG ROIC: 19.6%.",
@@ -79,32 +79,32 @@ export const GGG: StockStory = {
     },
     {
       "title": "26.0% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $600.1M on $2.3B of revenue, a 26.0% margin. At 15.6x EV/EBITDA versus a five-year median of 18.3x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $600.1M on $2.3B of revenue, a 26.0% margin. At 16.0x EV/EBITDA versus a five-year median of 18.3x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "GGG free cash flow: $600.1M.",
         "GGG net debt / EBITDA: -0.0x.",
-        "Five-year P/E median: 25.8x."
+        "Five-year P/E median: 25.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -12.2% over the past year and -12.6% year to date, ending at $71.19. That is 17.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -29.3%.",
-      "The price is -12.5% below its 50-day average and -5.4% below its 200-day average. For Graco, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -11.4% over the past year and -10.6% year to date, ending at $72.85. That is 23.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -27.5%.",
+      "The price is -10.9% below its 50-day average and -3.3% below its 200-day average. For Graco, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GGG 1Y -12.2%; YTD -12.6%; five-year cumulative +6.0%."
+        "detail": "GGG 1Y -11.4%; YTD -10.6%; five-year cumulative +0.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $81.37; 200-day average $75.23."
+        "detail": "50-day average $81.77; 200-day average $75.36."
       },
       {
         "title": "Risk",
-        "detail": "GGG maximum drawdown -29.3%; 52-week range $65.96 to $95.69; the dates differ by ticker."
+        "detail": "GGG maximum drawdown -27.5%; 52-week range $65.96 to $95.69; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const GGG: StockStory = {
     "paragraphs": [
       "Graco makes fluid-handling equipment, so contractor and industrial demand drive margins. Revenue was $2.3B, +5.4% year over year, at a 26.8% operating margin and $600.1M of free cash flow. The latest quarter (Q3 FY26) grew 7.9%.",
       "Contractor at 47.9%, Industrial at 44.6% and Process at 7.5%. The US is 52.3% of revenue. The operating margin is 26.8% against a 5.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $71.19, the equity is worth $11.4B. 22.1x trailing earnings and 15.6x EV/EBITDA compare with peer medians of 31.5x and 36.1x. The 15.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $72.85, the equity is worth $11.7B. 22.6x trailing earnings and 16.0x EV/EBITDA compare with peer medians of 32.2x and 38.4x. The 16.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const GGG: StockStory = {
     "paragraphs": [
       "Revenue compounded at 4.4% from the first to the latest fiscal year for Graco. The latest quarter (Q3 FY26) grew 7.9%. The current-year consensus looks for 4.8% revenue growth and $3.23 of EPS.",
       "Contractor is 47.9% of revenue and the largest source of incremental growth. Contractor demand and margin.",
-      "The next evidence is the reported revenue run rate of $2.3B against the 4.4% historical CAGR and the -12.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2.3B against the 4.4% historical CAGR and the -11.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const GGG: StockStory = {
   "cash": {
     "paragraphs": [
       "Graco generated $600.1M, a 26.0% margin. Capital expenditure was $45.7M, or 2.0% of revenue. Operating cash flow covered 131.0% of net income, which is the first test of earnings quality.",
-      "Net debt is -$36M, or -0.0x EBITDA. Interest cover was 189.0x. Graco bought back 3.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$36M, or -0.0x EBITDA. Interest cover was 189.0x. Graco bought back 3.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capex: the 26.0% FCF margin and -$36M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const GGG: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 22.1x trailing earnings and 15.6x EV/EBITDA, versus peer medians of 31.5x and 36.1x. The five-year P/E range is 21.4x to 31.4x, with a median of 25.8x. On EV/EBITDA the stock is 56.7% below the peer median.",
-      "On the current-year consensus EPS of $3.23, the shares trade at 22.0x, which is a third-party estimate rather than a company forecast. 15.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.3% and the earnings yield is 4.5%."
+      "The shares trade at 22.6x trailing earnings and 16.0x EV/EBITDA, versus peer medians of 32.2x and 38.4x. The five-year P/E range is 21.4x to 31.4x, with a median of 25.7x. On EV/EBITDA the stock is 58.4% below the peer median.",
+      "On the current-year consensus EPS of $3.23, the shares trade at 22.6x, which is a third-party estimate rather than a company forecast. 16.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Graco: The FCF yield is 5.1% and the earnings yield is 4.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "GGG P/E 22.1x; EV/EBITDA 15.6x; EV/Sales 4.9x."
+        "detail": "GGG P/E 22.6x; EV/EBITDA 16.0x; EV/Sales 5.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 25.8x; EV/EBITDA median 18.3x."
+        "detail": "P/E median 25.7x; EV/EBITDA median 18.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 5.3%; forward P/E 22.0x."
+        "detail": "FCF yield 5.1%; forward P/E 22.6x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "7 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $83.29, with a range of $76.00 to $100.00. That is the third-party view for Graco dated Dec 1, 2026, not a Stockmonk target.",
+      "7 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $83.29, with a range of $76.00 to $100.00. That is the third-party view for Graco dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $2.3B of revenue and $3.23 of EPS, implying 4.8% revenue growth. The next fiscal year is $2.5B and $3.46. EPS estimates are -0.1% over 30 days and -1.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 15.6x EV/EBITDA and 5.3% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 16.0x EV/EBITDA and 5.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const GGG: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "7 analysts; consensus dated Dec 1, 2026."
+        "detail": "7 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const GGG: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 22.1x trailing earnings and 15.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 5.3% FCF yield and the peer multiple spread for GGG."
+        "detail": "The 22.6x trailing earnings and 16.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.1% FCF yield and the peer multiple spread for GGG."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const GGG: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Graco combines 5.4% revenue growth, 26.8% operating margin and $600.1M of free cash flow. The evidence supports a profitable business at a 15.6x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Graco combines 5.4% revenue growth, 26.8% operating margin and $600.1M of free cash flow. The evidence supports a profitable business at a 16.0x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Contractor demand and margin. For Graco, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "GGG: does 5.4% growth persist after the latest quarter?",
       "What happens to the 26.8% margin if materials, labour and capacity rises?",
-      "GGG: what does the 15.6x EV/EBITDA multiple require from free cash flow?"
+      "GGG: what does the 16.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -147,11 +147,11 @@ export const CL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Colgate-Palmolive is 6 companies in Household & Personal Products. For Colgate-Palmolive, median peer revenue growth was 2.6%, operating margin 10.3% and return on invested capital 8.7%. Colgate-Palmolive grew 5.9% and earned 14.8%, a 4.5% margin gap to that peer median.",
-      "Colgate-Palmolive's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Colgate-Palmolive, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 33.9x trailing earnings and 18.2x EV/EBITDA; Colgate-Palmolive trades at 38.2x and 22.1x. For Colgate-Palmolive, the competitive test is whether traffic, basket and price can keep the 14.8% operating margin against that peer set."
+      "Colgate-Palmolive's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Colgate-Palmolive, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 34.8x trailing earnings and 18.4x EV/EBITDA; Colgate-Palmolive trades at 38.4x and 22.2x. For Colgate-Palmolive, the competitive test is whether traffic, basket and price can keep the 14.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -191,7 +191,7 @@ export const CL: StockStory = {
     },
     {
       "title": "17.8% free-cash-flow margin funds the debate",
-      "thesis": "For Colgate-Palmolive, free cash flow was $3.8B on $21.3B of revenue, a 17.8% margin. At 22.1x EV/EBITDA versus a five-year median of 17.2x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For Colgate-Palmolive, free cash flow was $3.8B on $21.3B of revenue, a 17.8% margin. At 22.2x EV/EBITDA versus a five-year median of 17.2x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "CL free cash flow: $3.8B.",
         "CL net debt / EBITDA: 1.5x.",
@@ -202,21 +202,21 @@ export const CL: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +26.4% over the past year and +30.1% year to date, ending at $98.70. That is 88.0% of the 52-week range. Colgate buys shelf space with advertising, and the receipt is a 14.8% margin: The largest peak-to-trough drawdown in the available year was -30.4%.",
-      "The price is 12.4% above its 50-day average and 19.0% above its 200-day average. For Colgate-Palmolive, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +30.7% over the past year and +30.6% year to date, ending at $99.08. That is 89.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -28.5%.",
+      "The price is 12.9% above its 50-day average and 19.4% above its 200-day average. For Colgate-Palmolive, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CL 1Y +26.4%; YTD +30.1%; five-year cumulative +47.4%."
+        "detail": "CL 1Y +30.7%; YTD +30.6%; five-year cumulative +42.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $87.85; 200-day average $82.94."
+        "detail": "50-day average $87.75; 200-day average $82.98."
       },
       {
         "title": "Risk",
-        "detail": "CL maximum drawdown -30.4%; 52-week range $75.96 to $101.81; the dates differ by ticker."
+        "detail": "CL maximum drawdown -28.5%; 52-week range $75.96 to $101.81; the dates differ by ticker."
       }
     ]
   },
@@ -231,12 +231,12 @@ export const CL: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 22.1x EV/EBITDA, versus a five-year median of 17.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Colgate-Palmolive, the FCF yield is 4.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 22.2x EV/EBITDA, versus a five-year median of 17.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Colgate-Palmolive, the FCF yield is 4.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

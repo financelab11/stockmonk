@@ -161,11 +161,11 @@ export const PEP: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for PepsiCo is 2 companies in Beverages - Non-Alcoholic. For PepsiCo, median peer revenue growth was 28.1%, operating margin 21.5% and return on invested capital 17.1%. PepsiCo grew 6.4% and earned 15.3%, a -6.2% margin gap to that peer median.",
-      "PepsiCo's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For PepsiCo, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 26.8x trailing earnings and 22.2x EV/EBITDA; PepsiCo trades at 17.8x and 12.5x. For PepsiCo, the competitive test is whether traffic, basket and price can keep the 15.3% operating margin against that peer set."
+      "PepsiCo's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For PepsiCo, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 27.4x trailing earnings and 22.7x EV/EBITDA; PepsiCo trades at 17.3x and 12.2x. For PepsiCo, the competitive test is whether traffic, basket and price can keep the 15.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,32 +205,32 @@ export const PEP: StockStory = {
     },
     {
       "title": "10.7% free-cash-flow margin funds the debate",
-      "thesis": "For PepsiCo, free cash flow was $10.5B on $98.2B of revenue, a 10.7% margin. At 12.5x EV/EBITDA versus a five-year median of 14.9x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For PepsiCo, free cash flow was $10.5B on $98.2B of revenue, a 10.7% margin. At 12.2x EV/EBITDA versus a five-year median of 14.8x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "PEP free cash flow: $10.5B.",
         "PEP net debt / EBITDA: 2.2x.",
-        "Five-year P/E median: 20.5x."
+        "Five-year P/E median: 20.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -1.0% over the past year and +3.0% year to date, ending at $142.19. That is 39.0% of the 52-week range. PepsiCo sells two businesses at once, and they earn very different margins: The largest peak-to-trough drawdown in the available year was -35.4%.",
-      "The price is -1.1% below its 50-day average and -9.6% below its 200-day average. For PepsiCo, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -1.1% over the past year and +1.2% year to date, ending at $138.17. That is 30.6% of the 52-week range. PepsiCo sells two businesses at once, and they earn very different margins: The largest peak-to-trough drawdown in the available year was -35.3%.",
+      "The price is -3.5% below its 50-day average and -12.0% below its 200-day average. For PepsiCo, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "PEP 1Y -1.0%; YTD +3.0%; five-year cumulative +4.4%."
+        "detail": "PEP 1Y -1.1%; YTD +1.2%; five-year cumulative -2.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $143.81; 200-day average $157.22."
+        "detail": "50-day average $143.16; 200-day average $156.98."
       },
       {
         "title": "Risk",
-        "detail": "PEP maximum drawdown -35.4%; 52-week range $123.47 to $171.48; the dates differ by ticker."
+        "detail": "PEP maximum drawdown -35.3%; 52-week range $123.47 to $171.48; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const PEP: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 12.5x EV/EBITDA, versus a five-year median of 14.9x, the market is capitalising the current cash flow and a path to traffic, basket and price. For PepsiCo, the FCF yield is 5.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 12.2x EV/EBITDA, versus a five-year median of 14.8x, the market is capitalising the current cash flow and a path to traffic, basket and price. For PepsiCo, the FCF yield is 5.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

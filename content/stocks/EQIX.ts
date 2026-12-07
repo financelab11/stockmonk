@@ -158,7 +158,7 @@ export const EQIX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "No direct peer set is available for REIT - Specialty. For Equinix, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
@@ -202,7 +202,7 @@ export const EQIX: StockStory = {
     },
     {
       "title": "13.6% free-cash-flow margin funds the debate",
-      "thesis": "For Equinix, free cash flow was $1.4B on $10.1B of revenue, a 13.6% margin. At 26.2x EV/EBITDA versus a five-year median of 29.0x, the market is paying for the current cash profile and development spend and refinancing.",
+      "thesis": "For Equinix, free cash flow was $1.4B on $10.1B of revenue, a 13.6% margin. At 26.9x EV/EBITDA versus a five-year median of 28.8x, the market is paying for the current cash profile and development spend and refinancing.",
       "evidence": [
         "EQIX free cash flow: $1.4B.",
         "EQIX net debt / EBITDA: 4.3x.",
@@ -213,21 +213,21 @@ export const EQIX: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +36.8% over the past year and +31.3% year to date, ending at $983.30. That is 64.4% of the 52-week range. Equinix builds the building two years before the tenant arrives: The largest peak-to-trough drawdown in the available year was -36.3%.",
-      "The price is 7.6% above its 50-day average and 23.6% above its 200-day average. For Equinix, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +42.6% over the past year and +35.5% year to date, ending at $1,014.52. That is 71.6% of the 52-week range. Equinix builds the building two years before the tenant arrives: The largest peak-to-trough drawdown in the available year was -40.6%.",
+      "The price is 10.5% above its 50-day average and 27.2% above its 200-day average. For Equinix, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "EQIX 1Y +36.8%; YTD +31.3%; five-year cumulative +35.4%."
+        "detail": "EQIX 1Y +42.6%; YTD +35.5%; five-year cumulative +40.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $914.04; 200-day average $795.56."
+        "detail": "50-day average $918.10; 200-day average $797.37."
       },
       {
         "title": "Risk",
-        "detail": "EQIX maximum drawdown -36.3%; 52-week range $720.62 to $1,128.68; the dates differ by ticker."
+        "detail": "EQIX maximum drawdown -40.6%; 52-week range $726.95 to $1,128.68; the dates differ by ticker."
       }
     ]
   },
@@ -242,12 +242,12 @@ export const EQIX: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 26.2x EV/EBITDA, versus a five-year median of 29.0x, the market is capitalising the current cash flow and a path to occupancy, rent and financing. For Equinix, the FCF yield is 1.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 26.9x EV/EBITDA, versus a five-year median of 28.8x, the market is capitalising the current cash flow and a path to occupancy, rent and financing. For Equinix, the FCF yield is 1.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

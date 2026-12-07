@@ -1,13 +1,13 @@
 {
   "ticker": "NEM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/NEM/analysis",
-  "targetMean": 133.8,
+  "targetMean": 133.18668,
   "targetHigh": 165,
   "targetLow": 70,
-  "recommendationKey": "buy",
-  "analystCount": 16,
+  "recommendationKey": "none",
+  "analystCount": 15,
   "distribution": {
     "strongBuy": 5,
     "buy": 12,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 6370053480,
-      "revenueGrowth": -0.0657,
+      "revenueAvg": 6337908370,
+      "revenueGrowth": -0.0704,
       "epsAvg": 1.86767,
       "epsGrowth": -0.2589,
       "analystCount": 3
@@ -28,8 +28,8 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 6282138160,
-      "revenueGrowth": -0.14029999,
+      "revenueAvg": 6263220500,
+      "revenueGrowth": -0.1428,
       "epsAvg": 2.23698,
       "epsGrowth": -0.22860001,
       "analystCount": 4
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 26210749930,
-      "revenueGrowth": 0.15619999,
+      "revenueAvg": 26203033560,
+      "revenueGrowth": 0.1559,
       "epsAvg": 9.155,
       "epsGrowth": 0.32869998,
       "analystCount": 8
@@ -47,7 +47,7 @@
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
       "revenueAvg": 27547721280,
-      "revenueGrowth": 0.051,
+      "revenueGrowth": 0.0513,
       "epsAvg": 9.73378,
       "epsGrowth": 0.063200004,
       "analystCount": 9
@@ -89,8 +89,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 6370053480,
-    "revenueGrowth": -0.0657,
+    "revenueAvg": 6337908370,
+    "revenueGrowth": -0.0704,
     "epsAvg": 1.86767,
     "epsGrowth": -0.2589,
     "analystCount": 3

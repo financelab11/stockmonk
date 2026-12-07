@@ -1,7 +1,7 @@
 {
   "ticker": "ABT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ABT/analysis",
   "targetMean": 119.24654,
   "targetHigh": 130,
@@ -96,9 +96,9 @@
     "analystCount": 23
   },
   "revisions": {
-    "eps7d": -0.0002011365118943509,
-    "eps30d": -0.00039675925590443306,
-    "eps60d": -0.00038770433739698795,
+    "eps7d": 0,
+    "eps30d": -0.0002011365118943509,
+    "eps60d": -0.0002645411569870415,
     "eps90d": -0.00024099179903103174,
     "revenue30d": null
   }

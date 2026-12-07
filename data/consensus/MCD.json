@@ -1,10 +1,10 @@
 {
   "ticker": "MCD",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/MCD/analysis",
-  "targetMean": 299,
-  "targetHigh": 390,
+  "targetMean": 297.9655,
+  "targetHigh": 360,
   "targetLow": 230,
   "recommendationKey": "buy",
   "analystCount": 29,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 7085559660,
-      "revenueGrowth": 0.0109,
+      "revenueAvg": 7082206890,
+      "revenueGrowth": 0.0104,
       "epsAvg": 3.17068,
       "epsGrowth": 0.0162,
       "analystCount": 26
@@ -28,8 +28,8 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 6597617050,
-      "revenueGrowth": 0.0124,
+      "revenueAvg": 6580064420,
+      "revenueGrowth": 0.0097,
       "epsAvg": 2.97884,
       "epsGrowth": 0.052600004,
       "analystCount": 20
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 27865505000,
-      "revenueGrowth": 0.0365,
+      "revenueAvg": 27868724200,
+      "revenueGrowth": 0.0366,
       "epsAvg": 12.93596,
       "epsGrowth": 0.060300004,
       "analystCount": 30
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 28106960680,
-      "revenueGrowth": 0.0087,
+      "revenueAvg": 28043212290,
+      "revenueGrowth": 0.0063,
       "epsAvg": 13.64071,
       "epsGrowth": 0.0545,
       "analystCount": 31
@@ -89,8 +89,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 7085559660,
-    "revenueGrowth": 0.0109,
+    "revenueAvg": 7082206890,
+    "revenueGrowth": 0.0104,
     "epsAvg": 3.17068,
     "epsGrowth": 0.0162,
     "analystCount": 26
@@ -98,8 +98,8 @@
   "revisions": {
     "eps7d": -0.0002133132179999997,
     "eps30d": 0.0042971567340366335,
-    "eps60d": 0.0027487306693538827,
-    "eps90d": 0.0004555273095969703,
+    "eps60d": 0.003066744931341292,
+    "eps90d": 0.0005553501567820973,
     "revenue30d": null
   }
 }

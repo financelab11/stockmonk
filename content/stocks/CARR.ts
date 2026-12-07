@@ -10,36 +10,36 @@ export const CARR: StockStory = {
     "CARR growth: revenue +3.3% to $22.8B, with a 2.0% multi-year CAGR.",
     "CARR profitability: operating margin -4.8%, -4.2% ROIC and -16.6% ROE.",
     "CARR cash: $2.4B of free cash flow and $8.8B of net debt.",
-    "CARR valuation: P/E not meaningful and EV/EBITDA 275.3x against 21.6x for peers."
+    "CARR valuation: P/E not meaningful and EV/EBITDA 281.8x against 19.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1783180/000178318026000008/carr-20251231.htm",
   "irUrl": "https://www.carrier.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Carrier Global's growth engine durable?",
-      "answer": "Revenue compounded at 2.0% from the first to the latest fiscal year, and the latest quarter grew 12.3%. The current-year consensus looks for 9.5% revenue growth and $2.86 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Aftermarket and efficiency retrofits."
+      "answer": "Revenue compounded at 2.0% from the first to the latest fiscal year, and the latest quarter grew 12.3%. The current-year consensus looks for 9.6% revenue growth and $2.86 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Aftermarket and efficiency retrofits."
     },
     {
       "question": "Can the -4.8% operating margin hold?",
-      "answer": "The operating margin is -17.0% below the 12.2% peer median. Return on invested capital was -4.2%, against a 12.4% peer median. For Carrier Global, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is -17.4% below the 12.7% peer median. Return on invested capital was -4.2%, against a 13.6% peer median. For Carrier Global, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 275.3x EV/EBITDA, versus a five-year median of 14.1x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Carrier Global: The FCF yield is 5.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 281.8x EV/EBITDA, versus a five-year median of 14.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Carrier Global: The FCF yield is 5.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Carrier Global is 4 companies in Building Products & Equipment. Carrier Global: Median peer revenue growth was 9.6%, operating margin 12.2% and return on invested capital 12.4%. Carrier Global grew 3.3% and earned -4.8%, a -17.0% margin gap to that peer median.",
-      "HVAC installed base and service network. For Carrier Global, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 35.4x trailing earnings and 21.6x EV/EBITDA; Carrier Global trades at not available and 275.3x. The competitive test is whether backlog, price and utilisation can keep the -4.8% operating margin against that peer set."
+      "The comparison set for Carrier Global is 4 companies in Building Products & Equipment. Carrier Global: Median peer revenue growth was 9.6%, operating margin 12.7% and return on invested capital 13.6%. Carrier Global grew 3.3% and earned -4.8%, a -17.4% margin gap to that peer median.",
+      "HVAC installed base and service network. For Carrier Global, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.6x trailing earnings and 19.9x EV/EBITDA; Carrier Global trades at not available and 281.8x. The competitive test is whether backlog, price and utilisation can keep the -4.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const CARR: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "CARR earned -4.8% against a 12.2% median peer margin and 12.4% median peer ROIC."
+        "detail": "CARR earned -4.8% against a 12.7% median peer margin and 13.6% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -59,27 +59,27 @@ export const CARR: StockStory = {
   "pillars": [
     {
       "title": "Climate Solutions Americas is the growth engine",
-      "thesis": "Revenue compounded at 2.0% from the first to the latest fiscal year, with Climate Solutions Americas at 48.1% of revenue. The current-year consensus expects 9.5% growth, a third-party estimate that assumes Aftermarket and efficiency retrofits.",
+      "thesis": "Revenue compounded at 2.0% from the first to the latest fiscal year, with Climate Solutions Americas at 48.1% of revenue. The current-year consensus expects 9.6% growth, a third-party estimate that assumes Aftermarket and efficiency retrofits.",
       "evidence": [
         "CARR revenue CAGR: 2.0%.",
         "CARR latest quarter growth: +12.3%.",
-        "Current-year consensus growth: 9.5%."
+        "Current-year consensus growth: 9.6%."
       ],
       "scoreKey": "growth"
     },
     {
       "title": "-4.8% operating margin is the test",
-      "thesis": "The operating margin is -4.8% against a 12.2% peer median. Return on invested capital was -4.2% versus 12.4% for peers. HVAC installed base and service network.",
+      "thesis": "The operating margin is -4.8% against a 12.7% peer median. Return on invested capital was -4.2% versus 13.6% for peers. HVAC installed base and service network.",
       "evidence": [
         "CARR operating margin: -4.8%.",
         "CARR ROIC: -4.2%.",
-        "CARR peer median operating margin: 12.2%."
+        "CARR peer median operating margin: 12.7%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "10.4% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $2.4B on $22.8B of revenue, a 10.4% margin. At 275.3x EV/EBITDA versus a five-year median of 14.1x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $2.4B on $22.8B of revenue, a 10.4% margin. At 281.8x EV/EBITDA versus a five-year median of 14.3x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "CARR free cash flow: $2.4B.",
         "CARR net debt / EBITDA: 45.5x.",
@@ -90,29 +90,29 @@ export const CARR: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +2.1% over the past year and +3.4% year to date, ending at $54.50. That is 17.6% of the 52-week range. Carrier Global: The largest peak-to-trough drawdown in the available year was -38.3%.",
-      "The price is -10.7% below its 50-day average and -15.4% below its 200-day average. For Carrier Global, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +4.5% over the past year and +6.4% year to date, ending at $56.04. That is 23.3% of the 52-week range. Carrier Global: The largest peak-to-trough drawdown in the available year was -36.3%.",
+      "The price is -7.8% below its 50-day average and -13.1% below its 200-day average. For Carrier Global, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CARR 1Y +2.1%; YTD +3.4%; five-year cumulative +9.4%."
+        "detail": "CARR 1Y +4.5%; YTD +6.4%; five-year cumulative +7.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $61.04; 200-day average $64.45."
+        "detail": "50-day average $60.80; 200-day average $64.45."
       },
       {
         "title": "Risk",
-        "detail": "CARR maximum drawdown -38.3%; 52-week range $49.74 to $76.76; the dates differ by ticker."
+        "detail": "CARR maximum drawdown -36.3%; 52-week range $49.74 to $76.76; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "Carrier sells HVAC and refrigeration equipment, a building-products business tied to construction, replacement demand and efficiency rules. Revenue was $22.8B, +3.3% year over year, at a -4.8% operating margin and $2.4B of free cash flow. The latest quarter (Q3 FY26) grew 12.3%.",
-      "Climate Solutions Americas at 48.1%, Climate Solutions Europe at 23.2% and Climate Solutions Asia Pacific Middle East & Africa at 15.4%. The US is 51.2% of revenue. The operating margin is -4.8% against a 12.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $54.50, the equity is worth $44.6B. Trailing earnings are not meaningful and 275.3x EV/EBITDA compare with peer medians of 35.4x and 21.6x. The 275.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "Climate Solutions Americas at 48.1%, Climate Solutions Europe at 23.2% and Climate Solutions Asia Pacific Middle East & Africa at 15.4%. The US is 51.2% of revenue. The operating margin is -4.8% against a 12.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $56.04, the equity is worth $45.8B. Trailing earnings are not meaningful and 281.8x EV/EBITDA compare with peer medians of 31.6x and 19.9x. The 281.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const CARR: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "The mix is Climate Solutions Americas at 48.1%, Climate Solutions Europe at 23.2% and Climate Solutions Asia Pacific Middle East & Africa at 15.4%. At CARR, orders, backlog conversion and pricing drive the top line while materials, labour and capacity decide how much reaches the operating line. Operating margin was -4.8%.",
-      "HVAC installed base and service network. Return on invested capital was -4.2%; the spread over the cost of capital is the capital-allocation test."
+      "HVAC installed base and service network. Carrier Global: Return on invested capital was -4.2%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 2.0% from the first to the latest fiscal year for Carrier Global. The latest quarter (Q3 FY26) grew 12.3%. The current-year consensus looks for 9.5% revenue growth and $2.86 of EPS.",
+      "Revenue compounded at 2.0% from the first to the latest fiscal year for Carrier Global. The latest quarter (Q3 FY26) grew 12.3%. The current-year consensus looks for 9.6% revenue growth and $2.86 of EPS.",
       "Climate Solutions Americas is 48.1% of revenue and the largest source of incremental growth. Aftermarket and efficiency retrofits.",
-      "The next evidence is the reported revenue run rate of $22.8B against the 2.0% historical CAGR and the +2.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $22.8B against the 2.0% historical CAGR and the +4.5% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,14 +159,14 @@ export const CARR: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 9.5%."
+        "detail": "Consensus revenue growth 9.6%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
       "Revenue moved from $18.9B in FY2018 to $21.7B in FY2025. The operating margin contracted from 19.2% to 10.0%. The latest quarter (Q3 FY26) grew 12.3% and earned -36.3%.",
-      "Net margin was -7.6%, and diluted EPS was -$2.21, -149.6% year over year. Carrier Global: Stock-based compensation was 0.3% of revenue, part of the gap between operating and free cash flow. CARR cash conversion was -2.4%, so the accounting net margin is not the only test.",
+      "Net margin was -7.6%, and diluted EPS was -$2.21, -149.6% year over year. Carrier Global: Stock-based compensation was 0.3% of revenue, part of the gap between operating and free cash flow. CARR cash conversion was -2.3%, so the accounting net margin is not the only test.",
       "The reported revenue base is $22.8B and the latest quarter grew 12.3%; the operating margin of -4.8% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const CARR: StockStory = {
   "cash": {
     "paragraphs": [
       "Carrier Global generated $2.4B, a 10.4% margin. Capital expenditure was $392M, or 1.8% of revenue. Operating cash flow covered 169.3% of net income, which is the first test of earnings quality.",
-      "Net debt is $8.8B, or 45.5x EBITDA. Carrier Global bought back 6.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $8.8B, or 45.5x EBITDA. Carrier Global bought back 6.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capex: the 10.4% FCF margin and $8.8B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const CARR: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and 275.3x EV/EBITDA, versus peer medians of 35.4x and 21.6x. The five-year P/E range is 8.3x to 47.4x, with a median of 14.1x. On EV/EBITDA the stock is 1173.3% above the peer median.",
-      "On the current-year consensus EPS of $2.86, the shares trade at 19.1x, which is a third-party estimate rather than a company forecast. 275.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.3% and the earnings yield is not meaningful."
+      "The shares trade at no meaningful trailing P/E and 281.8x EV/EBITDA, versus peer medians of 31.6x and 19.9x. The five-year P/E range is 8.3x to 47.4x, with a median of 14.1x. On EV/EBITDA the stock is 1314.9% above the peer median.",
+      "On the current-year consensus EPS of $2.86, the shares trade at 19.6x, which is a third-party estimate rather than a company forecast. 281.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.2% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CARR P/E not meaningful; EV/EBITDA 275.3x; EV/Sales 2.3x."
+        "detail": "CARR P/E not meaningful; EV/EBITDA 281.8x; EV/Sales 2.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 14.1x; EV/EBITDA median 14.1x."
+        "detail": "P/E median 14.1x; EV/EBITDA median 14.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 5.3%; forward P/E 19.1x."
+        "detail": "FCF yield 5.2%; forward P/E 19.6x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "23 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $68.70, with a range of $55.00 to $88.00. That is the third-party view for Carrier Global dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $23.8B of revenue and $2.86 of EPS, implying 9.5% revenue growth. The next fiscal year is $25.3B and $3.18. Carrier Global: EPS estimates are -0.7% over 30 days and -0.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 275.3x EV/EBITDA and 5.3% FCF yield are the independent checks on it."
+      "23 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $68.61, with a range of $55.00 to $88.00. That is the third-party view for Carrier Global dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $23.8B of revenue and $2.86 of EPS, implying 9.6% revenue growth. The next fiscal year is $25.3B and $3.18. Carrier Global: EPS estimates are -0.1% over 30 days and -0.8% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 281.8x EV/EBITDA and 5.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const CARR: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "CARR 30-day EPS revision -0.7%; 90-day -0.7%."
+        "detail": "CARR 30-day EPS revision -0.1%; 90-day -0.8%."
       },
       {
         "title": "Coverage",
-        "detail": "23 analysts; consensus dated Dec 1, 2026."
+        "detail": "23 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const CARR: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The not available trailing earnings and 275.3x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 5.3% FCF yield and the peer multiple spread for CARR."
+        "detail": "The not available trailing earnings and 281.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.2% FCF yield and the peer multiple spread for CARR."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const CARR: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Carrier Global combines 3.3% revenue growth, -4.8% operating margin and $2.4B of free cash flow. The evidence supports a pre-profit business at a 275.3x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Carrier Global combines 3.3% revenue growth, -4.8% operating margin and $2.4B of free cash flow. The evidence supports a pre-profit business at a 281.8x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Aftermarket and efficiency retrofits. For Carrier Global, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "CARR: does 3.3% growth persist after the latest quarter?",
       "What happens to the -4.8% margin if materials, labour and capacity rises?",
-      "CARR: what does the 275.3x EV/EBITDA multiple require from free cash flow?"
+      "CARR: what does the 281.8x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

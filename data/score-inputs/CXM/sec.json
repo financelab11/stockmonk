@@ -5,47 +5,6 @@
   "sharesOutstanding": 95456264,
   "quarterly": [
     {
-      "period": "Q3",
-      "fyear": 2021,
-      "reportDate": "2020-10-31",
-      "publishDate": "2021-12-10",
-      "ttm": false,
-      "restated": true,
-      "revenue": 96332000,
-      "grossProfit": 66109000,
-      "operatingIncome": -15281000,
-      "netIncome": -18968000,
-      "epsDiluted": -0.21,
-      "epsBasic": -0.21,
-      "interestExpense": 1977000,
-      "pretaxIncome": -17868000,
-      "incomeTax": 1100000,
-      "rnd": 10394000,
-      "sga": null,
-      "cashAndInvestments": 137407000,
-      "totalDebt": 0,
-      "totalEquity": 201405000,
-      "totalAssets": null,
-      "inventory": null,
-      "receivables": null,
-      "cfo": -7675000,
-      "capex": 492000,
-      "freeCashFlow": -8167000,
-      "da": 1371000,
-      "sbc": 23306000,
-      "dividendsPaid": null,
-      "buybacks": null,
-      "ebitda": -13910000,
-      "grossMargin": 0.686262093592991,
-      "operatingMargin": -0.15862849312793256,
-      "netMargin": -0.1969023792716854,
-      "fcfMargin": -0.08477972013453473,
-      "roic": -0.059938879372408826,
-      "netDebt": -137407000,
-      "netDebtToEbitda": null,
-      "roe": -0.09417839676274174
-    },
-    {
       "period": "Q4",
       "fyear": 2021,
       "reportDate": "2021-01-31",
@@ -828,7 +787,7 @@
       "period": "Q3",
       "fyear": 2026,
       "reportDate": "2025-10-31",
-      "publishDate": "2025-12-04",
+      "publishDate": "2026-12-03",
       "ttm": false,
       "restated": true,
       "revenue": 219068000,
@@ -987,6 +946,47 @@
       "netDebt": -231415000,
       "netDebtToEbitda": -15.609780775716695,
       "roe": 0.013702242832695192
+    },
+    {
+      "period": "Q3",
+      "fyear": 2027,
+      "reportDate": "2026-10-31",
+      "publishDate": "2026-12-03",
+      "ttm": false,
+      "restated": true,
+      "revenue": 215544000,
+      "grossProfit": 141139000,
+      "operatingIncome": 13159000,
+      "netIncome": 6065000,
+      "epsDiluted": 0.03,
+      "epsBasic": 0.03,
+      "interestExpense": null,
+      "pretaxIncome": 15001000,
+      "incomeTax": 8936000,
+      "rnd": 23138000,
+      "sga": null,
+      "cashAndInvestments": 359547000,
+      "totalDebt": 0,
+      "totalEquity": 541513000,
+      "totalAssets": 1045490000,
+      "inventory": null,
+      "receivables": 160897000,
+      "cfo": 18278000,
+      "capex": 335000,
+      "freeCashFlow": 17943000,
+      "da": 4896000,
+      "sbc": 20870000,
+      "dividendsPaid": null,
+      "buybacks": 5853000,
+      "ebitda": 18055000,
+      "grossMargin": 0.6548036595776269,
+      "operatingMargin": 0.06105018000965,
+      "netMargin": 0.028138106372712763,
+      "fcfMargin": 0.08324518427792005,
+      "roic": 0.012150216153628815,
+      "netDebt": -359547000,
+      "netDebtToEbitda": -19.913985045693714,
+      "roe": 0.011200100459268753
     }
   ],
   "annual": [
@@ -1279,42 +1279,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "10-K",
-      "filed": "2026-03-19",
-      "reportDate": "2026-01-31",
-      "accession": "0001569345-26-000015",
-      "url": "https://www.sec.gov/Archives/edgar/data/1569345/000156934526000015/cxm-20260131.htm",
-      "items": ""
-    },
-    "latest10Q": {
-      "form": "10-Q",
-      "filed": "2026-09-03",
-      "reportDate": "2026-07-31",
-      "accession": "0001569345-26-000038",
-      "url": "https://www.sec.gov/Archives/edgar/data/1569345/000156934526000038/cxm-20260731.htm",
-      "items": ""
-    },
-    "latest8K": {
-      "form": "8-K",
-      "filed": "2026-09-02",
-      "reportDate": "2026-09-02",
-      "accession": "0001569345-26-000035",
-      "url": "https://www.sec.gov/Archives/edgar/data/1569345/000156934526000035/cxm-20260902.htm",
-      "items": "2.02,9.01"
-    },
+    "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 10-K (2026-03-19)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1569345/000156934526000015/cxm-20260131.htm",
-      "date": "2026-03-19"
-    },
-    {
-      "name": "SEC 10-Q (2026-09-03)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1569345/000156934526000038/cxm-20260731.htm",
-      "date": "2026-09-03"
-    }
-  ]
+  "sources": []
 }

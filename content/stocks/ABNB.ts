@@ -147,11 +147,11 @@ export const ABNB: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Airbnb is 4 companies in Travel Services. For Airbnb, median peer revenue growth was 8.9%, operating margin 22.4% and return on invested capital 23.1%. Airbnb grew 16.7% and earned 22.5%, a 0.1% margin gap to that peer median.",
-      "Airbnb's position depends on users, engagement and take rate and the cost advantage implied by fulfilment, content and customer acquisition. For Airbnb, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 14.4x trailing earnings and 10.1x EV/EBITDA; Airbnb trades at 23.6x and 25.5x. For Airbnb, the competitive test is whether users, engagement and take rate can keep the 22.5% operating margin against that peer set."
+      "Airbnb's position depends on users, engagement and take rate and the cost advantage implied by fulfilment, content and customer acquisition. For Airbnb, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 15.1x trailing earnings and 10.2x EV/EBITDA; Airbnb trades at 33.6x and 38.1x. For Airbnb, the competitive test is whether users, engagement and take rate can keep the 22.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -195,28 +195,28 @@ export const ABNB: StockStory = {
       "evidence": [
         "ABNB free cash flow: not available.",
         "ABNB net debt / EBITDA: -3.5x.",
-        "Five-year P/E median: 21.5x."
+        "Five-year P/E median: 30.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +49.9% over the past year and +33.9% year to date, ending at $178.11. That is 76.0% of the 52-week range. Airbnb is a two-sided marketplace with a summer-shaped year: The largest peak-to-trough drawdown in the available year was -34.2%.",
-      "The price is 9.1% above its 50-day average and 28.9% above its 200-day average. For Airbnb, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +49.4% over the past year and +35.7% year to date, ending at $180.46. That is 78.9% of the 52-week range. Airbnb is a two-sided marketplace with a summer-shaped year: The largest peak-to-trough drawdown in the available year was -32.5%.",
+      "The price is 9.4% above its 50-day average and 30.1% above its 200-day average. For Airbnb, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ABNB 1Y +49.9%; YTD +33.9%; five-year cumulative +9.2%."
+        "detail": "ABNB 1Y +49.4%; YTD +35.7%; five-year cumulative -0.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $163.31; 200-day average $138.20."
+        "detail": "50-day average $164.93; 200-day average $138.68."
       },
       {
         "title": "Risk",
-        "detail": "ABNB maximum drawdown -34.2%; 52-week range $115.53 to $197.87; the dates differ by ticker."
+        "detail": "ABNB maximum drawdown -32.5%; 52-week range $115.53 to $197.87; the dates differ by ticker."
       }
     ]
   },
@@ -231,12 +231,12 @@ export const ABNB: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 25.5x EV/EBITDA, the market is capitalising the current cash flow and a path to users, engagement and take rate. For Airbnb, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 38.1x EV/EBITDA, the market is capitalising the current cash flow and a path to users, engagement and take rate. For Airbnb, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

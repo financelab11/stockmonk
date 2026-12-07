@@ -1,11 +1,11 @@
 {
   "ticker": "CG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CG/analysis",
-  "targetMean": 49.31579,
+  "targetMean": 49.26316,
   "targetHigh": 73,
-  "targetLow": 40,
+  "targetLow": 39,
   "recommendationKey": "none",
   "analystCount": 19,
   "distribution": {
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 853993560,
       "revenueGrowth": -0.2178,
-      "epsAvg": 0.548,
-      "epsGrowth": -0.45740002,
+      "epsAvg": 0.54741,
+      "epsGrowth": -0.458,
       "analystCount": 17
     },
     {
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 3691940850,
       "revenueGrowth": -0.0537,
-      "epsAvg": 3.6316,
-      "epsGrowth": -0.096599996,
+      "epsAvg": 3.63105,
+      "epsGrowth": -0.0968,
       "analystCount": 18
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 4597644950,
       "revenueGrowth": 0.24530001,
-      "epsAvg": 4.83817,
-      "epsGrowth": 0.33220002,
+      "epsAvg": 4.83659,
+      "epsGrowth": 0.33200002,
       "analystCount": 19
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 853993560,
     "revenueGrowth": -0.2178,
-    "epsAvg": 0.548,
-    "epsGrowth": -0.45740002,
+    "epsAvg": 0.54741,
+    "epsGrowth": -0.458,
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": 0.036628530976684726,
-    "eps30d": 0.024856639725470808,
-    "eps60d": -0.011222983974166989,
-    "eps90d": -0.005605040429126462,
+    "eps7d": -0.00015144839740055538,
+    "eps30d": 0.036471535246968445,
+    "eps60d": -0.0021407921205658376,
+    "eps90d": -0.011372732668630703,
     "revenue30d": null
   }
 }

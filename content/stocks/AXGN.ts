@@ -10,15 +10,15 @@ export const AXGN: StockStory = {
     "AXGN growth: revenue +24.3% to $266.9M, with a 15.1% multi-year CAGR.",
     "AXGN profitability: operating margin -5.2%, -2.2% ROIC and -6.4% ROE.",
     "AXGN cash: $22M of free cash flow and $348.1M of net cash.",
-    "AXGN valuation: P/E not meaningful and EV/EBITDA not meaningful against 22.5x for peers."
+    "AXGN valuation: P/E not meaningful and EV/EBITDA not meaningful against 22.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/805928/000080592826000031/axgn-20251231.htm",
   "irUrl": "https://www.axogeninc.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const AXGN: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Axogen is 6 companies in Medical Devices. Axogen: Median peer revenue growth was 9.4%, operating margin 16.1% and return on invested capital 9.3%. Axogen grew 24.3% and earned -5.2%, a -21.3% margin gap to that peer median.",
-      "Peripheral nerve repair products with clinical evidence and surgeon relationships. For Axogen, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.7x trailing earnings and 22.5x EV/EBITDA; Axogen trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -5.2% operating margin against that peer set."
+      "Peripheral nerve repair products with clinical evidence and surgeon relationships. For Axogen, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.6x trailing earnings and 22.0x EV/EBITDA; Axogen trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -5.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const AXGN: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +114.2% over the past year and +97.1% year to date, ending at $61.11. That is 99.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -93.2%.",
-      "The price is 100.4% above its 50-day average and 273.4% above its 200-day average. For Axogen, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +92.5% over the past year and +104.1% year to date, ending at $63.27. That is 95.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -92.8%.",
+      "The price is 104.9% above its 50-day average and 283.5% above its 200-day average. For Axogen, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AXGN 1Y +114.2%; YTD +97.1%; five-year cumulative +548.0%."
+        "detail": "AXGN 1Y +92.5%; YTD +104.1%; five-year cumulative +559.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $30.50; 200-day average $16.37."
+        "detail": "50-day average $30.88; 200-day average $16.50."
       },
       {
         "title": "Risk",
-        "detail": "AXGN maximum drawdown -93.2%; 52-week range $27.50 to $61.20; the dates differ by ticker."
+        "detail": "AXGN maximum drawdown -92.8%; 52-week range $27.54 to $64.87; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const AXGN: StockStory = {
     "paragraphs": [
       "Axogen sells peripheral-nerve repair products, a small medtech franchise where procedure adoption and reimbursement are the gating factors. Revenue was $266.9M, +24.3% year over year, at a -5.2% operating margin and $22M of free cash flow. The latest quarter (Q3 FY26) grew 26.2%.",
       "Axogen reports a single consolidated revenue line. The US is 98.8% of revenue. The operating margin is -5.2% against a 16.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $61.11, the equity is worth $3.7B. For Axogen, there is no meaningful earnings multiple on the current data. For Axogen, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $63.27, the equity is worth $3.8B. For Axogen, there is no meaningful earnings multiple on the current data. For Axogen, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const AXGN: StockStory = {
     "paragraphs": [
       "Revenue compounded at 15.1% from the first to the latest fiscal year for Axogen. The latest quarter (Q3 FY26) grew 26.2%. The current-year consensus looks for 28.9% revenue growth and $0.55 of EPS.",
       "Axogen reports one consolidated revenue line. New indication data and sales-force expansion.",
-      "The next evidence is the reported revenue run rate of $266.9M against the 15.1% historical CAGR and the +114.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $266.9M against the 15.1% historical CAGR and the +92.5% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,13 +207,13 @@ export const AXGN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Axogen: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 22.7x and 22.5x. For Axogen, there is not enough multiple history for a five-year range. ",
-      "On the current-year consensus EPS of $0.55, the shares trade at 110.2x, which is a third-party estimate rather than a company forecast. For Axogen, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 0.6% and the earnings yield is not meaningful."
+      "Axogen: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 22.6x and 22.0x. For Axogen, there is not enough multiple history for a five-year range. ",
+      "On the current-year consensus EPS of $0.55, the shares trade at 114.1x, which is a third-party estimate rather than a company forecast. For Axogen, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 0.6% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "AXGN P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 12.4x."
+        "detail": "AXGN P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 12.9x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const AXGN: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 0.6%; forward P/E 110.2x."
+        "detail": "FCF yield 0.6%; forward P/E 114.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $60.09, with a range of $56.00 to $65.00. That is the third-party view for Axogen dated Dec 1, 2026, not a Stockmonk target.",
+      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $60.09, with a range of $56.00 to $65.00. That is the third-party view for Axogen dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $290.3M of revenue and $0.55 of EPS, implying 28.9% revenue growth. The next fiscal year is $372.7M and $0.71. EPS estimates are +15.9% over 30 days and +20.9% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 0.6% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and 0.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const AXGN: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "11 analysts; consensus dated Dec 1, 2026."
+        "detail": "11 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

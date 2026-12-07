@@ -1,7 +1,7 @@
 {
   "ticker": "BLK",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/BLK/analysis",
   "targetMean": 1366,
   "targetHigh": 1531,
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 29511451740,
-      "revenueGrowth": 0.2187,
-      "epsAvg": 57.8821,
-      "epsGrowth": 0.2036,
-      "analystCount": 17
+      "revenueAvg": 29423330760,
+      "revenueGrowth": 0.215,
+      "epsAvg": 57.67241,
+      "epsGrowth": 0.1993,
+      "analystCount": 19
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
       "revenueAvg": 32821708229,
-      "revenueGrowth": 0.1122,
+      "revenueGrowth": 0.1155,
       "epsAvg": 64.94982,
-      "epsGrowth": 0.1221,
+      "epsGrowth": 0.1262,
       "analystCount": 19
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 14
   },
   "revisions": {
-    "eps7d": 0.0006351416950296507,
-    "eps30d": 0.00038714338304557394,
-    "eps60d": 0.028357876166254625,
-    "eps90d": 0.029229007770681603,
+    "eps7d": -0.003622708920374418,
+    "eps30d": -0.0029898681588289566,
+    "eps60d": 0.025549464912096642,
+    "eps90d": 0.02465773917394043,
     "revenue30d": null
   }
 }

@@ -10,15 +10,15 @@ export const KKR: StockStory = {
     "KKR growth: revenue +19.8% to $20.3B, with a 40.1% multi-year CAGR.",
     "KKR profitability: operating margin 29.2%, 16.2% ROIC and 11.3% ROE.",
     "KKR cash: free cash flow not available and $22.6B of net cash.",
-    "KKR valuation: P/E 25.2x and EV/EBITDA 11.1x against 15.3x for peers."
+    "KKR valuation: P/E 24.8x and EV/EBITDA 10.9x against 15.2x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/kkr-20251231.htm",
   "irUrl": "https://www.kkr.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const KKR: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 11.1x EV/EBITDA, versus a five-year median of 14.3x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For KKR & Co, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 10.9x EV/EBITDA, versus a five-year median of 14.3x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For KKR & Co, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for KKR & Co is 6 companies in Asset Management. Median peer revenue growth was 10.5%, operating margin 23.1% and return on invested capital 17.7%. KKR & Co grew 19.8% and earned 29.2%, a 6.1% margin gap to that peer median.",
-      "Global alternatives platform and insurance capital. For KKR & Co, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 26.0x trailing earnings and 15.3x EV/EBITDA; KKR & Co trades at 25.2x and 11.1x. The competitive test is whether assets under management and fee rate can keep the 29.2% operating margin against that peer set."
+      "Global alternatives platform and insurance capital. For KKR & Co, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 25.7x trailing earnings and 15.2x EV/EBITDA; KKR & Co trades at 24.8x and 10.9x. The competitive test is whether assets under management and fee rate can keep the 29.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const KKR: StockStory = {
     },
     {
       "title": "Net cash of $22.6B is the buffer",
-      "thesis": "Free cash flow was not available on $20.3B of revenue, a not meaningful margin. At 11.1x EV/EBITDA versus a five-year median of 14.3x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "thesis": "Free cash flow was not available on $20.3B of revenue, a not meaningful margin. At 10.9x EV/EBITDA versus a five-year median of 14.3x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
       "evidence": [
         "KKR free cash flow: not available.",
         "KKR net debt / EBITDA: -4.0x.",
-        "Five-year P/E median: 33.0x."
+        "Five-year P/E median: 32.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -20.5% over the past year and -24.6% year to date, ending at $96.43. That is 22.1% of the 52-week range. KKR & Co: The largest peak-to-trough drawdown in the available year was -48.2%.",
-      "The price is -12.8% below its 50-day average and 8.3% above its 200-day average. For KKR & Co, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -25.6% over the past year and -25.9% year to date, ending at $94.77. That is 19.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -47.9%.",
+      "The price is -13.6% below its 50-day average and 6.5% above its 200-day average. For KKR & Co, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "KKR 1Y -20.5%; YTD -24.6%; five-year cumulative +35.9%."
+        "detail": "KKR 1Y -25.6%; YTD -25.9%; five-year cumulative +32.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $110.56; 200-day average $89.06."
+        "detail": "50-day average $109.72; 200-day average $88.99."
       },
       {
         "title": "Risk",
-        "detail": "KKR maximum drawdown -48.2%; 52-week range $82.67 to $144.84; the dates differ by ticker."
+        "detail": "KKR maximum drawdown -47.9%; 52-week range $82.67 to $144.84; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const KKR: StockStory = {
     "paragraphs": [
       "KKR is an alternative manager with private equity, credit, real assets and an insurance balance sheet, so fundraising and spread income both matter. Revenue was $20.3B, +19.8% year over year, at a 29.2% operating margin. The latest quarter (Q3 FY26) fell 17.4%.",
       "Insurance at 59.7%, Asset Management at 21.1% and Asset Management & Strategic Holdings Segments at 20.9%. Americas is 12.8% of revenue. The operating margin is 29.2% against a 23.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $96.43, the equity is worth $86B. 25.2x trailing earnings and 11.1x EV/EBITDA compare with peer medians of 26.0x and 15.3x. KKR & Co: The 11.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $94.77, the equity is worth $84.5B. 24.8x trailing earnings and 10.9x EV/EBITDA compare with peer medians of 25.7x and 15.2x. KKR & Co: The 10.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const KKR: StockStory = {
     "paragraphs": [
       "Revenue compounded at 40.1% from the first to the latest fiscal year for KKR & Co. The latest quarter (Q3 FY26) fell 17.4%. The current-year consensus looks for 56.4% revenue growth and $8.42 of EPS.",
       "Insurance is 59.7% of revenue and the largest source of incremental growth. Fundraising and carried interest.",
-      "The next evidence is the reported revenue run rate of $20.3B against the 40.1% historical CAGR and the -20.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $20.3B against the 40.1% historical CAGR and the -25.6% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const KKR: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 25.2x trailing earnings and 11.1x EV/EBITDA, versus peer medians of 26.0x and 15.3x. The five-year P/E range is 8.0x to 226.4x, with a median of 33.0x. On EV/EBITDA the stock is 27.5% below the peer median.",
-      "On the current-year consensus EPS of $8.42, the shares trade at 11.5x, which is a third-party estimate rather than a company forecast. KKR & Co: 11.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. KKR & Co: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+      "The shares trade at 24.8x trailing earnings and 10.9x EV/EBITDA, versus peer medians of 25.7x and 15.2x. The five-year P/E range is 8.0x to 226.4x, with a median of 32.5x. On EV/EBITDA the stock is 28.6% below the peer median.",
+      "On the current-year consensus EPS of $8.42, the shares trade at 11.3x, which is a third-party estimate rather than a company forecast. KKR & Co: 10.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. KKR & Co: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "KKR P/E 25.2x; EV/EBITDA 11.1x; EV/Sales 3.1x."
+        "detail": "KKR P/E 24.8x; EV/EBITDA 10.9x; EV/Sales 3.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 33.0x; EV/EBITDA median 14.3x."
+        "detail": "P/E median 32.5x; EV/EBITDA median 14.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield not meaningful; forward P/E 11.5x."
+        "detail": "FCF yield not meaningful; forward P/E 11.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $121.99, with a range of $103.00 to $156.00. That is the third-party view for KKR & Co dated Dec 1, 2026, not a Stockmonk target.",
+      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $121.99, with a range of $103.00 to $156.00. That is the third-party view for KKR & Co dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $12B of revenue and $8.42 of EPS, implying 56.4% revenue growth. The next fiscal year is $12.1B and $7.19. EPS estimates are +4.9% over 30 days and +28.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 11.1x EV/EBITDA and not available FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 10.9x EV/EBITDA and not available FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const KKR: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "22 analysts; consensus dated Dec 1, 2026."
+        "detail": "22 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const KKR: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 25.2x trailing earnings and 11.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 24.8x trailing earnings and 10.9x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for KKR."
       },
       {
@@ -297,13 +297,13 @@ export const KKR: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "KKR & Co combines 19.8% revenue growth, 29.2% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 11.1x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
+      "KKR & Co combines 19.8% revenue growth, 29.2% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 10.9x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
       "The catalyst to watch is Fundraising and carried interest. For KKR & Co, the view would improve if the fee-related earnings and balance-sheet investments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "KKR: does 19.8% growth persist after the latest quarter?",
       "What happens to the 29.2% margin if compensation and fund expenses rises?",
-      "KKR: what does the 11.1x EV/EBITDA multiple require from free cash flow?"
+      "KKR: what does the 10.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

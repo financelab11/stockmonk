@@ -1,10 +1,10 @@
 {
   "ticker": "PLMR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/PLMR/analysis",
-  "targetMean": 172,
-  "targetHigh": 181,
+  "targetMean": 174.16667,
+  "targetHigh": 194,
   "targetLow": 155,
   "recommendationKey": "buy",
   "analystCount": 6,
@@ -96,9 +96,9 @@
     "analystCount": 7
   },
   "revisions": {
-    "eps7d": 0.002245274044747614,
-    "eps30d": 0.035427780225814054,
-    "eps60d": 0.0304566166200253,
+    "eps7d": 0,
+    "eps30d": 0.01410056074912025,
+    "eps60d": 0.03264725489262421,
     "eps90d": 0.0304566166200253,
     "revenue30d": null
   }

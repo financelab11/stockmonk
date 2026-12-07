@@ -1,9 +1,9 @@
 {
   "ticker": "EW",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/EW/analysis",
-  "targetMean": 114.20037,
+  "targetMean": 114.75593,
   "targetHigh": 126,
   "targetLow": 84,
   "recommendationKey": "buy",
@@ -19,38 +19,38 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 1708859670,
-      "revenueGrowth": 0.0887,
-      "epsAvg": 0.66026,
-      "epsGrowth": 0.1384,
+      "revenueAvg": 1709109670,
+      "revenueGrowth": 0.0889,
+      "epsAvg": 0.66022,
+      "epsGrowth": 0.1383,
       "analystCount": 24
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 1795925840,
-      "revenueGrowth": 0.08939999,
-      "epsAvg": 0.84344,
-      "epsGrowth": 0.0813,
-      "analystCount": 19
+      "revenueAvg": 1789077270,
+      "revenueGrowth": 0.085200004,
+      "epsAvg": 0.84133,
+      "epsGrowth": 0.078600004,
+      "analystCount": 15
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 6810063740,
+      "revenueAvg": 6810103180,
       "revenueGrowth": 0.1224,
-      "epsAvg": 3.0139,
-      "epsGrowth": 0.17729999,
+      "epsAvg": 3.01403,
+      "epsGrowth": 0.1774,
       "analystCount": 29
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 7480033790,
-      "revenueGrowth": 0.098400004,
-      "epsAvg": 3.40347,
-      "epsGrowth": 0.1293,
-      "analystCount": 29
+      "revenueAvg": 7456581900,
+      "revenueGrowth": 0.0949,
+      "epsAvg": 3.40337,
+      "epsGrowth": 0.1292,
+      "analystCount": 20
     }
   ],
   "history": [
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 1708859670,
-    "revenueGrowth": 0.0887,
-    "epsAvg": 0.66026,
-    "epsGrowth": 0.1384,
+    "revenueAvg": 1709109670,
+    "revenueGrowth": 0.0889,
+    "epsAvg": 0.66022,
+    "epsGrowth": 0.1383,
     "analystCount": 24
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": 0.004767302306974308,
-    "eps60d": 0.004830950086850416,
-    "eps90d": 0.004820899901315068,
+    "eps7d": 0.00004313348153561769,
+    "eps30d": 0.004810641418855788,
+    "eps60d": 0.00486424132504748,
+    "eps90d": 0.00486424132504748,
     "revenue30d": null
   }
 }

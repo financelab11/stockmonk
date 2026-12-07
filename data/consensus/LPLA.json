@@ -1,11 +1,11 @@
 {
   "ticker": "LPLA",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/LPLA/analysis",
-  "targetMean": 399.6875,
+  "targetMean": 385.86063,
   "targetHigh": 526,
-  "targetLow": 304,
+  "targetLow": 278.77,
   "recommendationKey": "buy",
   "analystCount": 16,
   "distribution": {

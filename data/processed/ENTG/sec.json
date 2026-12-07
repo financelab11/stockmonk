@@ -2,6 +2,7 @@
   "ticker": "ENTG",
   "cik": "0001101302",
   "entityName": "Entegris, Inc.",
+  "sharesOutstanding": 152800000,
   "quarterly": [
     {
       "period": "Q4",

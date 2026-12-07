@@ -1,12 +1,12 @@
 {
   "ticker": "IDXX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/IDXX/analysis",
   "targetMean": 717.1667,
   "targetHigh": 810,
   "targetLow": 470,
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "analystCount": 12,
   "distribution": {
     "strongBuy": 4,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 1182736500,
-      "revenueGrowth": 0.0845,
+      "revenueAvg": 1182202470,
+      "revenueGrowth": 0.084,
       "epsAvg": 3.30982,
       "epsGrowth": 0.0746,
       "analystCount": 10
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 4755674250,
-      "revenueGrowth": 0.105,
+      "revenueAvg": 4755222370,
+      "revenueGrowth": 0.104899995,
       "epsAvg": 15.02454,
       "epsGrowth": 0.1487,
       "analystCount": 11
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 5177780980,
-      "revenueGrowth": 0.0888,
+      "revenueAvg": 5174147380,
+      "revenueGrowth": 0.0881,
       "epsAvg": 16.8929,
       "epsGrowth": 0.1244,
       "analystCount": 13
@@ -89,8 +89,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 1182736500,
-    "revenueGrowth": 0.0845,
+    "revenueAvg": 1182202470,
+    "revenueGrowth": 0.084,
     "epsAvg": 3.30982,
     "epsGrowth": 0.0746,
     "analystCount": 10

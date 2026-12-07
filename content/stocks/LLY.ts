@@ -159,11 +159,11 @@ export const LLY: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Eli Lilly is 6 companies in Drug Manufacturers - General. For Eli Lilly, median peer revenue growth was 5.7%, operating margin 6.9% and return on invested capital 2.5%. Eli Lilly grew 45.5% and earned 40.2%, a 33.3% margin gap to that peer median.",
-      "Eli Lilly's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Eli Lilly, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 49.8x trailing earnings and 26.3x EV/EBITDA; Eli Lilly trades at 45.0x and 34.8x. For Eli Lilly, the competitive test is whether patients, price and patent life can keep the 40.2% operating margin against that peer set."
+      "Eli Lilly's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Eli Lilly, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 49.5x trailing earnings and 26.1x EV/EBITDA; Eli Lilly trades at 46.0x and 35.5x. For Eli Lilly, the competitive test is whether patients, price and patent life can keep the 40.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -183,11 +183,11 @@ export const LLY: StockStory = {
   "pillars": [
     {
       "title": "Cardiometabolic Health is the growth engine",
-      "thesis": "Revenue compounded at 17.2% from the first to the latest fiscal year, with Cardiometabolic Health at 74.0% of revenue. The current-year consensus expects 40.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 17.2% from the first to the latest fiscal year, with Cardiometabolic Health at 74.0% of revenue. Eli Lilly's obesity franchise is a once-in-a-generation growth engine: The current-year consensus expects 40.8% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "LLY revenue CAGR: 17.2%.",
         "LLY latest quarter growth: +38.6%.",
-        "Current-year consensus growth: 40.7%."
+        "Current-year consensus growth: 40.8%."
       ],
       "scoreKey": "growth"
     },
@@ -203,39 +203,39 @@ export const LLY: StockStory = {
     },
     {
       "title": "22.7% free-cash-flow margin funds the debate",
-      "thesis": "For Eli Lilly, free cash flow was $19.7B on $86.5B of revenue, a 22.7% margin. At 34.8x EV/EBITDA versus a five-year median of 78.8x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "For Eli Lilly, free cash flow was $19.7B on $86.5B of revenue, a 22.7% margin. At 35.5x EV/EBITDA versus a five-year median of 76.6x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "LLY free cash flow: $19.7B.",
         "LLY net debt / EBITDA: 1.2x.",
-        "Five-year P/E median: 106.4x."
+        "Five-year P/E median: 106.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +32.6% over the past year and +29.8% year to date, ending at $1,394.32. That is 87.0% of the 52-week range. Eli Lilly's obesity franchise is a once-in-a-generation growth engine: The largest peak-to-trough drawdown in the available year was -33.2%.",
-      "The price is 41.2% above its 50-day average and 146.1% above its 200-day average. For Eli Lilly, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +41.2% over the past year and +32.6% year to date, ending at $1,424.07. That is 91.8% of the 52-week range. Eli Lilly's obesity franchise is a once-in-a-generation growth engine: The largest peak-to-trough drawdown in the available year was -26.6%.",
+      "The price is 42.3% above its 50-day average and 149.8% above its 200-day average. For Eli Lilly, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "LLY 1Y +32.6%; YTD +29.8%; five-year cumulative +484.5%."
+        "detail": "LLY 1Y +41.2%; YTD +32.6%; five-year cumulative +503.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $987.56; 200-day average $566.55."
+        "detail": "50-day average $1,000.55; 200-day average $570.16."
       },
       {
         "title": "Risk",
-        "detail": "LLY maximum drawdown -33.2%; 52-week range $850.51 to $1,475.25; the dates differ by ticker."
+        "detail": "LLY maximum drawdown -26.6%; 52-week range $850.51 to $1,475.25; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is Eli Lilly's growth engine durable?",
-      "answer": "Revenue compounded at 17.2% from the first to the latest fiscal year, and the latest quarter grew 38.6%. The current-year consensus looks for 40.7% revenue growth and $35.48 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Eli Lilly can keep growing patients, price and patent life after the latest reported period."
+      "answer": "Revenue compounded at 17.2% from the first to the latest fiscal year, and the latest quarter grew 38.6%. The current-year consensus looks for 40.8% revenue growth and $35.49 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Eli Lilly can keep growing patients, price and patent life after the latest reported period."
     },
     {
       "question": "Can the 40.2% operating margin hold?",
@@ -243,12 +243,12 @@ export const LLY: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 34.8x EV/EBITDA, versus a five-year median of 78.8x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Eli Lilly, the FCF yield is 1.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 35.5x EV/EBITDA, versus a five-year median of 76.6x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Eli Lilly, the FCF yield is 1.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

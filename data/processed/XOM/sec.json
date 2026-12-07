@@ -2,6 +2,7 @@
   "ticker": "XOM",
   "cik": "0002115436",
   "entityName": "ExxonMobil Holdings Corporation",
+  "sharesOutstanding": 4079222444,
   "quarterly": [
     {
       "period": "Q4",

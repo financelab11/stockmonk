@@ -147,20 +147,20 @@ export const CRM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Salesforce is 6 companies in Software - Application. For Salesforce, median peer revenue growth was 19.7%, operating margin 28.2% and return on invested capital 15.5%. Salesforce grew 11.2% and earned 19.9%, a -8.3% margin gap to that peer median.",
-      "Salesforce's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Salesforce, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 39.6x trailing earnings and 25.0x EV/EBITDA; Salesforce trades at 16.5x and 14.8x. For Salesforce, the competitive test is whether seats, usage and renewals can keep the 19.9% operating margin against that peer set."
+      "The comparison set for Salesforce is 6 companies in Software - Application. For Salesforce, median peer revenue growth was 19.7%, operating margin 28.6% and return on invested capital 15.8%. Salesforce grew 12.4% and earned 20.3%, a -8.3% margin gap to that peer median.",
+      "Salesforce's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Salesforce, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 37.4x trailing earnings and 23.4x EV/EBITDA; Salesforce trades at 14.9x and 13.3x. For Salesforce, the competitive test is whether seats, usage and renewals can keep the 20.3% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "CRM grew 11.2% against a 19.7% median peer growth rate."
+        "detail": "CRM grew 12.4% against a 19.7% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "CRM earned 19.9% against a 28.2% median peer margin and 15.5% median peer ROIC."
+        "detail": "CRM earned 20.3% against a 28.6% median peer margin and 15.8% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -171,72 +171,72 @@ export const CRM: StockStory = {
   "pillars": [
     {
       "title": "17.7% revenue CAGR is the base",
-      "thesis": "Revenue compounded at 17.7% from the first to the latest fiscal year. The current-year consensus expects 11.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 17.7% from the first to the latest fiscal year. The current-year consensus expects 11.6% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "CRM revenue CAGR: 17.7%.",
-        "CRM latest quarter growth: +10.8%.",
-        "Current-year consensus growth: 11.5%."
+        "CRM latest quarter growth: +13.4%.",
+        "Current-year consensus growth: 11.6%."
       ],
       "scoreKey": "growth"
     },
     {
-      "title": "19.9% operating margin is the test",
-      "thesis": "The operating margin is 19.9% against a 28.2% peer median. Return on invested capital was 8.8% versus 15.5% for peers. For Salesforce, the margin test is retention and sales efficiency.",
+      "title": "20.3% operating margin is the test",
+      "thesis": "The operating margin is 20.3% against a 28.6% peer median. Return on invested capital was 8.7% versus 15.8% for peers. For Salesforce, the margin test is retention and sales efficiency.",
       "evidence": [
-        "CRM operating margin: 19.9%.",
-        "CRM ROIC: 8.8%.",
-        "CRM peer median operating margin: 28.2%."
+        "CRM operating margin: 20.3%.",
+        "CRM ROIC: 8.7%.",
+        "CRM peer median operating margin: 28.6%."
       ],
       "scoreKey": "quality"
     },
     {
-      "title": "34.5% free-cash-flow margin funds the debate",
-      "thesis": "For Salesforce, free cash flow was $15.2B on $43.9B of revenue, a 34.5% margin. At 14.8x EV/EBITDA versus a five-year median of 34.2x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "title": "31.9% free-cash-flow margin funds the debate",
+      "thesis": "For Salesforce, free cash flow was $14.4B on $45.3B of revenue, a 31.9% margin. At 13.3x EV/EBITDA versus a five-year median of 33.0x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
-        "CRM free cash flow: $15.2B.",
-        "CRM net debt / EBITDA: 2.2x.",
-        "Five-year P/E median: 85.1x."
+        "CRM free cash flow: $14.4B.",
+        "CRM net debt / EBITDA: 2.4x.",
+        "Five-year P/E median: 88.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -16.2% over the past year and -23.2% year to date, ending at $193.56. That is 38.5% of the 52-week range. Salesforce has learned to make money; now it has to grow again: The largest peak-to-trough drawdown in the available year was -58.5%.",
-      "The price is -14.2% below its 50-day average and -15.2% below its 200-day average. For Salesforce, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -26.6% over the past year and -28.4% year to date, ending at $180.23. That is 27.6% of the 52-week range. Salesforce has learned to make money; now it has to grow again: The largest peak-to-trough drawdown in the available year was -57.3%.",
+      "The price is -19.4% below its 50-day average and -20.7% below its 200-day average. For Salesforce, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CRM 1Y -16.2%; YTD -23.2%; five-year cumulative -21.6%."
+        "detail": "CRM 1Y -26.6%; YTD -28.4%; five-year cumulative -29.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $225.48; 200-day average $228.33."
+        "detail": "50-day average $223.50; 200-day average $227.26."
       },
       {
         "title": "Risk",
-        "detail": "CRM maximum drawdown -58.5%; 52-week range $146.32 to $269.11; the dates differ by ticker."
+        "detail": "CRM maximum drawdown -57.3%; 52-week range $146.32 to $269.11; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is Salesforce's growth engine durable?",
-      "answer": "Revenue compounded at 17.7% from the first to the latest fiscal year, and the latest quarter grew 10.8%. The current-year consensus looks for 11.5% revenue growth and $16.76 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Salesforce can keep growing seats, usage and renewals after the latest reported period."
+      "answer": "Revenue compounded at 17.7% from the first to the latest fiscal year, and the latest quarter grew 13.4%. The current-year consensus looks for 11.6% revenue growth and $17.26 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Salesforce can keep growing seats, usage and renewals after the latest reported period."
     },
     {
-      "question": "Can the 19.9% operating margin hold?",
-      "answer": "The operating margin is -8.3% below the 28.2% peer median. Return on invested capital was 8.8%, against a 15.5% peer median. For Salesforce, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "question": "Can the 20.3% operating margin hold?",
+      "answer": "The operating margin is -8.3% below the 28.6% peer median. Return on invested capital was 8.7%, against a 15.8% peer median. For Salesforce, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.8x EV/EBITDA, versus a five-year median of 34.2x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Salesforce, the FCF yield is 9.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 13.3x EV/EBITDA, versus a five-year median of 33.0x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Salesforce, the FCF yield is 10.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

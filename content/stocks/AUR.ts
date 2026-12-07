@@ -15,10 +15,10 @@ export const AUR: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1828108/000182810826000016/aur-20251231.htm",
   "irUrl": "https://aurora.tech",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -88,21 +88,21 @@ export const AUR: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +4.3% over the past year and +7.5% year to date, ending at $4.16. That is 13.9% of the 52-week range. Aurora Innovation: The largest peak-to-trough drawdown in the available year was -62.8%.",
-      "The price is -27.0% below its 50-day average and -26.7% below its 200-day average. For Aurora Innovation, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -12.5% over the past year and +3.4% year to date, ending at $4.00. That is 10.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -65.6%.",
+      "The price is -29.1% below its 50-day average and -29.3% below its 200-day average. For Aurora Innovation, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AUR 1Y +4.3%; YTD +7.5%; five-year cumulative -66.1%."
+        "detail": "AUR 1Y -12.5%; YTD +3.4%; five-year cumulative -63.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $5.70; 200-day average $5.68."
+        "detail": "50-day average $5.64; 200-day average $5.66."
       },
       {
         "title": "Risk",
-        "detail": "AUR maximum drawdown -62.8%; 52-week range $3.45 to $8.56; the dates differ by ticker."
+        "detail": "AUR maximum drawdown -65.6%; 52-week range $3.45 to $8.56; the dates differ by ticker."
       }
     ]
   },
@@ -223,9 +223,9 @@ export const AUR: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $11.55, with a range of $3.59 to $18.00. That is the third-party view for Aurora Innovation dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $9.1M of revenue and -$0.46 of EPS, implying 203.8% revenue growth. The next fiscal year is $150M and -$0.47. EPS estimates are -6.1% over 30 days and -6.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and -11.1% FCF yield are the independent checks on it."
+      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $11.20, with a range of $3.59 to $18.00. That is the third-party view for Aurora Innovation dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $9.1M of revenue and -$0.48 of EPS, implying 202.5% revenue growth. The next fiscal year is $146.1M and -$0.49. EPS estimates are +4.0% over 30 days and -2.4% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and -11.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -234,11 +234,11 @@ export const AUR: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "AUR 30-day EPS revision -6.1%; 90-day -6.1%."
+        "detail": "AUR 30-day EPS revision +4.0%; 90-day -2.4%."
       },
       {
         "title": "Coverage",
-        "detail": "12 analysts; consensus dated Dec 1, 2026."
+        "detail": "13 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -255,7 +255,7 @@ export const AUR: StockStory = {
         "title": "Multiple compression",
         "severity": "Medium",
         "detail": "For Aurora Innovation, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the -11.1% FCF yield and the peer multiple spread for AUR."
+        "watch": "Forward estimates, the -11.6% FCF yield and the peer multiple spread for AUR."
       },
       {
         "title": "Margin and cost pressure",

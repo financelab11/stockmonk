@@ -10,15 +10,15 @@ export const EXPE: StockStory = {
     "EXPE growth: revenue +12.9% to $16.2B, with a 4.0% multi-year CAGR.",
     "EXPE profitability: operating margin 17.2%, 31.9% ROIC and 127.5% ROE.",
     "EXPE cash: $3.7B of free cash flow and $107M of net cash.",
-    "EXPE valuation: P/E 13.3x and EV/EBITDA 7.6x against 13.6x for peers."
+    "EXPE valuation: P/E 14.5x and EV/EBITDA 8.3x against 13.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1324424/000132442426000008/expe-20251231.htm",
   "irUrl": "https://www.expediagroup.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const EXPE: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 7.6x EV/EBITDA, versus a five-year median of 10.7x, the market is capitalising the current cash flow and a path to users, engagement and take rate. The FCF yield is 13.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 8.3x EV/EBITDA, versus a five-year median of 10.9x, the market is capitalising the current cash flow and a path to users, engagement and take rate. Expedia Group: The FCF yield is 12.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Expedia Group is 4 companies in Travel Services. Median peer revenue growth was 8.9%, operating margin 25.0% and return on invested capital 18.6%. Expedia Group grew 12.9% and earned 17.2%, a -7.8% margin gap to that peer median.",
-      "Travel demand and brand portfolio. For Expedia Group, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 17.2x trailing earnings and 13.6x EV/EBITDA; Expedia Group trades at 13.3x and 7.6x. The competitive test is whether users, engagement and take rate can keep the 17.2% operating margin against that peer set."
+      "Travel demand and brand portfolio. For Expedia Group, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 17.5x trailing earnings and 13.8x EV/EBITDA; Expedia Group trades at 14.5x and 8.3x. The competitive test is whether users, engagement and take rate can keep the 17.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const EXPE: StockStory = {
     },
     {
       "title": "23.1% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $3.7B on $16.2B of revenue, a 23.1% margin. At 7.6x EV/EBITDA versus a five-year median of 10.7x, the market is paying for the current cash profile and working capital and capital intensity.",
+      "thesis": "Free cash flow was $3.7B on $16.2B of revenue, a 23.1% margin. At 8.3x EV/EBITDA versus a five-year median of 10.9x, the market is paying for the current cash profile and working capital and capital intensity.",
       "evidence": [
         "EXPE free cash flow: $3.7B.",
         "EXPE net debt / EBITDA: -0.0x.",
-        "Five-year P/E median: 26.0x."
+        "Five-year P/E median: 26.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -3.2% over the past year and -11.4% year to date, ending at $248.70. That is 40.4% of the 52-week range. Expedia Group: The largest peak-to-trough drawdown in the available year was -61.8%.",
-      "The price is 4.9% above its 50-day average and 57.1% above its 200-day average. For Expedia Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +0.7% over the past year and -8.0% year to date, ending at $258.23. That is 46.5% of the 52-week range. Expedia Group: The largest peak-to-trough drawdown in the available year was -66.6%.",
+      "The price is 9.9% above its 50-day average and 64.0% above its 200-day average. For Expedia Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "EXPE 1Y -3.2%; YTD -11.4%; five-year cumulative +62.3%."
+        "detail": "EXPE 1Y +0.7%; YTD -8.0%; five-year cumulative +58.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $237.09; 200-day average $158.29."
+        "detail": "50-day average $234.92; 200-day average $157.48."
       },
       {
         "title": "Risk",
-        "detail": "EXPE maximum drawdown -61.8%; 52-week range $185.34 to $342.00; the dates differ by ticker."
+        "detail": "EXPE maximum drawdown -66.6%; 52-week range $185.34 to $342.00; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const EXPE: StockStory = {
     "paragraphs": [
       "Expedia is an online travel agency, so bookings, take rate and marketing efficiency drive margins. Revenue was $16.2B, +12.9% year over year, at a 17.2% operating margin and $3.7B of free cash flow. The latest quarter (Q3 FY26) grew 11.9%.",
       "B2 C at 64.3%, Business To Business at 32.9% and Trivago at 4.2%. The US is 59.1% of revenue. The operating margin is 17.2% against a 25.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $248.70, the equity is worth $28.1B. 13.3x trailing earnings and 7.6x EV/EBITDA compare with peer medians of 17.2x and 13.6x. Expedia Group: The 7.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $258.23, the equity is worth $30.6B. 14.5x trailing earnings and 8.3x EV/EBITDA compare with peer medians of 17.5x and 13.8x. The 8.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const EXPE: StockStory = {
     "paragraphs": [
       "Revenue compounded at 4.0% from the first to the latest fiscal year for Expedia Group. The latest quarter (Q3 FY26) grew 11.9%. The current-year consensus looks for 11.4% revenue growth and $21.36 of EPS.",
       "B2 C is 64.3% of revenue and the largest source of incremental growth. B2B and advertising.",
-      "The next evidence is the reported revenue run rate of $16.2B against the 4.0% historical CAGR and the -3.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $16.2B against the 4.0% historical CAGR and the +0.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const EXPE: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $11.2B in FY2018 to $14.7B in FY2025. The operating margin expanded from 6.4% to 12.7%. The latest quarter (Q3 FY26) grew 11.9% and earned 26.9%.",
-      "Net margin was 13.0%, and diluted EPS was $17.16, +64.2% year over year. Stock-based compensation was 2.7% of revenue, part of the gap between operating and free cash flow. EXPE cash conversion was 0.8%, so the accounting net margin is not the only test.",
+      "Net margin was 13.0%, and diluted EPS was $17.16, +64.2% year over year. Expedia Group: Stock-based compensation was 2.7% of revenue, part of the gap between operating and free cash flow. EXPE cash conversion was 0.7%, so the accounting net margin is not the only test.",
       "The reported revenue base is $16.2B and the latest quarter grew 11.9%; the operating margin of 17.2% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const EXPE: StockStory = {
   "cash": {
     "paragraphs": [
       "Expedia Group generated $3.7B, a 23.1% margin. Capital expenditure was $770M, or 5.2% of revenue. Operating cash flow covered 299.8% of net income, which is the first test of earnings quality.",
-      "Net debt is -$107M, or -0.0x EBITDA. Interest cover was 7.9x. Expedia Group bought back 6.9% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$107M, or -0.0x EBITDA. Interest cover was 7.9x. Expedia Group bought back 6.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capital intensity: the 23.1% FCF margin and -$107M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const EXPE: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 13.3x trailing earnings and 7.6x EV/EBITDA, versus peer medians of 17.2x and 13.6x. The five-year P/E range is 15.2x to 454.4x, with a median of 26.0x. On EV/EBITDA the stock is 44.2% below the peer median.",
-      "On the current-year consensus EPS of $21.36, the shares trade at 11.6x, which is a third-party estimate rather than a company forecast. Expedia Group: 7.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 13.3% and the earnings yield is 7.5%."
+      "The shares trade at 14.5x trailing earnings and 8.3x EV/EBITDA, versus peer medians of 17.5x and 13.8x. The five-year P/E range is 14.0x to 476.6x, with a median of 26.8x. On EV/EBITDA the stock is 40.0% below the peer median.",
+      "On the current-year consensus EPS of $21.36, the shares trade at 12.1x, which is a third-party estimate rather than a company forecast. 8.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 12.2% and the earnings yield is 6.9%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "EXPE P/E 13.3x; EV/EBITDA 7.6x; EV/Sales 1.7x."
+        "detail": "EXPE P/E 14.5x; EV/EBITDA 8.3x; EV/Sales 1.9x."
       },
       {
         "title": "History",
-        "detail": "P/E median 26.0x; EV/EBITDA median 10.7x."
+        "detail": "P/E median 26.8x; EV/EBITDA median 10.9x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 13.3%; forward P/E 11.6x."
+        "detail": "FCF yield 12.2%; forward P/E 12.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "33 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $332.03, with a range of $235.00 to $430.00. That is the third-party view for Expedia Group dated Dec 1, 2026, not a Stockmonk target.",
+      "33 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $332.03, with a range of $235.00 to $430.00. That is the third-party view for Expedia Group dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $16.4B of revenue and $21.36 of EPS, implying 11.4% revenue growth. The next fiscal year is $17.5B and $24.90. EPS estimates are +2.2% over 30 days and +2.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 7.6x EV/EBITDA and 13.3% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 8.3x EV/EBITDA and 12.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const EXPE: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "33 analysts; consensus dated Dec 1, 2026."
+        "detail": "33 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const EXPE: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 13.3x trailing earnings and 7.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 13.3% FCF yield and the peer multiple spread for EXPE."
+        "detail": "The 14.5x trailing earnings and 8.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 12.2% FCF yield and the peer multiple spread for EXPE."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const EXPE: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Expedia Group combines 12.9% revenue growth, 17.2% operating margin and $3.7B of free cash flow. The evidence supports a profitable business at a 7.6x EV/EBITDA multiple; the debate is whether take rate and contribution margin can hold through the next cycle.",
+      "Expedia Group combines 12.9% revenue growth, 17.2% operating margin and $3.7B of free cash flow. The evidence supports a profitable business at a 8.3x EV/EBITDA multiple; the debate is whether take rate and contribution margin can hold through the next cycle.",
       "The catalyst to watch is B2B and advertising. For Expedia Group, the view would improve if the working capital and capital intensity test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "EXPE: does 12.9% growth persist after the latest quarter?",
       "What happens to the 17.2% margin if fulfilment, content and customer acquisition rises?",
-      "EXPE: what does the 7.6x EV/EBITDA multiple require from free cash flow?"
+      "EXPE: what does the 8.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

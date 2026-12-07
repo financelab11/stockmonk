@@ -158,11 +158,11 @@ export const WING: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Wingstop is 6 companies in Restaurants. For Wingstop, median peer revenue growth was 6.8%, operating margin 11.8% and return on invested capital 14.7%. Wingstop grew 6.9% and earned 27.7%, a 15.9% margin gap to that peer median.",
-      "Wingstop's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Wingstop, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 42.1x trailing earnings and 17.4x EV/EBITDA; Wingstop trades at 37.7x and 23.8x. For Wingstop, the competitive test is whether traffic, basket and price can keep the 27.7% operating margin against that peer set."
+      "Wingstop's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Wingstop, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 41.7x trailing earnings and 17.7x EV/EBITDA; Wingstop trades at 36.7x and 23.3x. For Wingstop, the competitive test is whether traffic, basket and price can keep the 27.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -202,32 +202,32 @@ export const WING: StockStory = {
     },
     {
       "title": "16.0% free-cash-flow margin funds the debate",
-      "thesis": "For Wingstop, free cash flow was $116.6M on $730.1M of revenue, a 16.0% margin. At 23.8x EV/EBITDA versus a five-year median of 70.0x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For Wingstop, free cash flow was $116.6M on $730.1M of revenue, a 16.0% margin. At 23.3x EV/EBITDA versus a five-year median of 69.4x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "WING free cash flow: $116.6M.",
         "WING net debt / EBITDA: 4.8x.",
-        "Five-year P/E median: 130.2x."
+        "Five-year P/E median: 127.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -38.9% over the past year and -36.0% year to date, ending at $162.94. That is 32.4% of the 52-week range. Wingstop collects royalties on other people's restaurants: The largest peak-to-trough drawdown in the available year was -76.3%.",
-      "The price is -4.9% below its 50-day average and -35.1% below its 200-day average. For Wingstop, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -39.1% over the past year and -37.7% year to date, ending at $158.61. That is 30.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -76.1%.",
+      "The price is -6.6% below its 50-day average and -36.8% below its 200-day average. For Wingstop, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "WING 1Y -38.9%; YTD -36.0%; five-year cumulative +9.2%."
+        "detail": "WING 1Y -39.1%; YTD -37.7%; five-year cumulative +4.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $171.36; 200-day average $250.98."
+        "detail": "50-day average $169.77; 200-day average $251.14."
       },
       {
         "title": "Risk",
-        "detail": "WING maximum drawdown -76.3%; 52-week range $95.82 to $302.80; the dates differ by ticker."
+        "detail": "WING maximum drawdown -76.1%; 52-week range $95.82 to $302.80; the dates differ by ticker."
       }
     ]
   },
@@ -242,12 +242,12 @@ export const WING: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 23.8x EV/EBITDA, versus a five-year median of 70.0x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Wingstop, the FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 23.3x EV/EBITDA, versus a five-year median of 69.4x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Wingstop, the FCF yield is 2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

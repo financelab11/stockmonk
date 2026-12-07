@@ -10,15 +10,15 @@ export const IR: StockStory = {
     "IR growth: revenue +8.0% to $8.1B, with a 16.1% multi-year CAGR.",
     "IR profitability: operating margin 22.9%, 10.9% ROIC and 13.2% ROE.",
     "IR cash: $1.5B of free cash flow and $2.7B of net debt.",
-    "IR valuation: P/E 23.8x and EV/EBITDA 14.9x against 36.1x for peers."
+    "IR valuation: P/E 24.4x and EV/EBITDA 15.2x against 38.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1699150/000162828026008617/iri-20251231.htm",
   "irUrl": "https://www.irco.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,17 +29,17 @@ export const IR: StockStory = {
     },
     {
       "question": "Can the 22.9% operating margin hold?",
-      "answer": "The operating margin is 17.1% above the 5.8% peer median. Ingersoll Rand: Return on invested capital was 10.9%, against a 6.3% peer median. For Ingersoll Rand, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is 17.1% above the 5.8% peer median. Return on invested capital was 10.9%, against a 11.1% peer median. For Ingersoll Rand, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.9x EV/EBITDA, versus a five-year median of 23.7x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Ingersoll Rand: The FCF yield is 4.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 15.2x EV/EBITDA, versus a five-year median of 21.9x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Ingersoll Rand: The FCF yield is 4.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Ingersoll Rand is 6 companies in Specialty Industrial Machinery. Ingersoll Rand: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 6.3%. Ingersoll Rand grew 8.0% and earned 22.9%, a 17.1% margin gap to that peer median.",
-      "Air and medical technology aftermarket. For Ingersoll Rand, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.5x trailing earnings and 36.1x EV/EBITDA; Ingersoll Rand trades at 23.8x and 14.9x. The competitive test is whether backlog, price and utilisation can keep the 22.9% operating margin against that peer set."
+      "The comparison set for Ingersoll Rand is 6 companies in Specialty Industrial Machinery. Ingersoll Rand: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 11.1%. Ingersoll Rand grew 8.0% and earned 22.9%, a 17.1% margin gap to that peer median.",
+      "Air and medical technology aftermarket. For Ingersoll Rand, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.2x trailing earnings and 38.4x EV/EBITDA; Ingersoll Rand trades at 24.4x and 15.2x. The competitive test is whether backlog, price and utilisation can keep the 22.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const IR: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "IR earned 22.9% against a 5.8% median peer margin and 6.3% median peer ROIC."
+        "detail": "IR earned 22.9% against a 5.8% median peer margin and 11.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,7 +69,7 @@ export const IR: StockStory = {
     },
     {
       "title": "22.9% operating margin is the test",
-      "thesis": "The operating margin is 22.9% against a 5.8% peer median. Ingersoll Rand: Return on invested capital was 10.9% versus 6.3% for peers. Air and medical technology aftermarket.",
+      "thesis": "The operating margin is 22.9% against a 5.8% peer median. Return on invested capital was 10.9% versus 11.1% for peers. Air and medical technology aftermarket.",
       "evidence": [
         "IR operating margin: 22.9%.",
         "IR ROIC: 10.9%.",
@@ -79,28 +79,28 @@ export const IR: StockStory = {
     },
     {
       "title": "18.8% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.5B on $8.1B of revenue, a 18.8% margin. At 14.9x EV/EBITDA versus a five-year median of 23.7x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $1.5B on $8.1B of revenue, a 18.8% margin. At 15.2x EV/EBITDA versus a five-year median of 21.9x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "IR free cash flow: $1.5B.",
         "IR net debt / EBITDA: 1.1x.",
-        "Five-year P/E median: 48.2x."
+        "Five-year P/E median: 48.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +8.3% over the past year and +7.5% year to date, ending at $85.66. That is 53.5% of the 52-week range. Ingersoll Rand: The largest peak-to-trough drawdown in the available year was -36.3%.",
-      "The price is 7.0% above its 50-day average and 2.3% above its 200-day average. For Ingersoll Rand, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +10.0% over the past year and +10.3% year to date, ending at $87.87. That is 60.2% of the 52-week range. Ingersoll Rand: The largest peak-to-trough drawdown in the available year was -36.3%.",
+      "The price is 10.1% above its 50-day average and 4.8% above its 200-day average. For Ingersoll Rand, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "IR 1Y +8.3%; YTD +7.5%; five-year cumulative +50.9%."
+        "detail": "IR 1Y +10.0%; YTD +10.3%; five-year cumulative +50.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $80.08; 200-day average $83.77."
+        "detail": "50-day average $79.84; 200-day average $83.83."
       },
       {
         "title": "Risk",
@@ -112,7 +112,7 @@ export const IR: StockStory = {
     "paragraphs": [
       "Ingersoll Rand sells air, fluid and medical technologies, an industrial compounder where aftermarket share and acquisition integration drive margins. Revenue was $8.1B, +8.0% year over year, at a 22.9% operating margin and $1.5B of free cash flow. The latest quarter (Q3 FY26) grew 5.6%.",
       "Industrial Technologies & Services at 79.2% and Precision & Science Technologies at 20.8%. Americas is 49.7% of revenue. The operating margin is 22.9% against a 5.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $85.66, the equity is worth $32.9B. 23.8x trailing earnings and 14.9x EV/EBITDA compare with peer medians of 31.5x and 36.1x. Ingersoll Rand: The 14.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $87.87, the equity is worth $33.7B. 24.4x trailing earnings and 15.2x EV/EBITDA compare with peer medians of 32.2x and 38.4x. The 15.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const IR: StockStory = {
     "paragraphs": [
       "Revenue compounded at 16.1% from the first to the latest fiscal year for Ingersoll Rand. The latest quarter (Q3 FY26) grew 5.6%. The current-year consensus looks for 6.3% revenue growth and $3.66 of EPS.",
       "Industrial Technologies & Services is 79.2% of revenue and the largest source of incremental growth. Aftermarket and margin.",
-      "The next evidence is the reported revenue run rate of $8.1B against the 16.1% historical CAGR and the +8.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $8.1B against the 16.1% historical CAGR and the +10.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const IR: StockStory = {
   "cash": {
     "paragraphs": [
       "Ingersoll Rand generated $1.5B, a 18.8% margin. Capital expenditure was $135.6M, or 1.8% of revenue. Operating cash flow covered 233.2% of net income, which is the first test of earnings quality.",
-      "Net debt is $2.7B, or 1.1x EBITDA. Interest cover was 7.2x. Ingersoll Rand bought back 3.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $2.7B, or 1.1x EBITDA. Interest cover was 7.2x. Ingersoll Rand bought back 3.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capex: the 18.8% FCF margin and $2.7B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const IR: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 23.8x trailing earnings and 14.9x EV/EBITDA, versus peer medians of 31.5x and 36.1x. The five-year P/E range is 22.9x to 67.7x, with a median of 48.2x. On EV/EBITDA the stock is 58.7% below the peer median.",
-      "On the current-year consensus EPS of $3.66, the shares trade at 23.4x, which is a third-party estimate rather than a company forecast. Ingersoll Rand: 14.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.6% and the earnings yield is 4.2%."
+      "The shares trade at 24.4x trailing earnings and 15.2x EV/EBITDA, versus peer medians of 32.2x and 38.4x. The five-year P/E range is 22.9x to 67.7x, with a median of 48.0x. On EV/EBITDA the stock is 60.3% below the peer median.",
+      "On the current-year consensus EPS of $3.66, the shares trade at 24.0x, which is a third-party estimate rather than a company forecast. 15.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.5% and the earnings yield is 4.1%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "IR P/E 23.8x; EV/EBITDA 14.9x; EV/Sales 4.4x."
+        "detail": "IR P/E 24.4x; EV/EBITDA 15.2x; EV/Sales 4.5x."
       },
       {
         "title": "History",
-        "detail": "P/E median 48.2x; EV/EBITDA median 23.7x."
+        "detail": "P/E median 48.0x; EV/EBITDA median 21.9x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.6%; forward P/E 23.4x."
+        "detail": "FCF yield 4.5%; forward P/E 24.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $95.85, with a range of $83.00 to $113.00. That is the third-party view for Ingersoll Rand dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $8.1B of revenue and $3.66 of EPS, implying 6.3% revenue growth. The next fiscal year is $8.6B and $3.97. EPS estimates are +3.1% over 30 days and +3.0% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 14.9x EV/EBITDA and 4.6% FCF yield are the independent checks on it."
+      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $96.16, with a range of $83.00 to $113.00. That is the third-party view for Ingersoll Rand dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $8.1B of revenue and $3.66 of EPS, implying 6.3% revenue growth. The next fiscal year is $8.6B and $3.97. EPS estimates are +0.3% over 30 days and +3.0% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 15.2x EV/EBITDA and 4.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const IR: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "IR 30-day EPS revision +3.1%; 90-day +3.0%."
+        "detail": "IR 30-day EPS revision +0.3%; 90-day +3.0%."
       },
       {
         "title": "Coverage",
-        "detail": "13 analysts; consensus dated Dec 1, 2026."
+        "detail": "13 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const IR: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 23.8x trailing earnings and 14.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.6% FCF yield and the peer multiple spread for IR."
+        "detail": "The 24.4x trailing earnings and 15.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.5% FCF yield and the peer multiple spread for IR."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const IR: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Ingersoll Rand combines 8.0% revenue growth, 22.9% operating margin and $1.5B of free cash flow. Ingersoll Rand: The evidence supports a profitable business at a 14.9x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Ingersoll Rand combines 8.0% revenue growth, 22.9% operating margin and $1.5B of free cash flow. The evidence supports a profitable business at a 15.2x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "Ingersoll Rand: The catalyst to watch is Aftermarket and margin. (2) For Ingersoll Rand, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "IR: does 8.0% growth persist after the latest quarter?",
       "What happens to the 22.9% margin if materials, labour and capacity rises?",
-      "IR: what does the 14.9x EV/EBITDA multiple require from free cash flow?"
+      "IR: what does the 15.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

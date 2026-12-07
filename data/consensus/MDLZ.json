@@ -1,7 +1,7 @@
 {
   "ticker": "MDLZ",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/MDLZ/analysis",
   "targetMean": 70.63636,
   "targetHigh": 77,
@@ -19,36 +19,36 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 10566368890,
-      "revenueGrowth": 0.0067000003,
-      "epsAvg": 0.94442,
-      "epsGrowth": 0.3117,
+      "revenueAvg": 10560309960,
+      "revenueGrowth": 0.0061000003,
+      "epsAvg": 0.88137,
+      "epsGrowth": 0.2241,
       "analystCount": 17
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 10246254000,
-      "revenueGrowth": 0.0165,
-      "epsAvg": 0.80448,
-      "epsGrowth": 0.2007,
+      "revenueAvg": 10233078000,
+      "revenueGrowth": 0.0152,
+      "epsAvg": 0.80331,
+      "epsGrowth": 0.199,
       "analystCount": 12
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 39948229800,
-      "revenueGrowth": 0.0366,
-      "epsAvg": 3.05415,
-      "epsGrowth": 0.045900002,
+      "revenueAvg": 39943988550,
+      "revenueGrowth": 0.0365,
+      "epsAvg": 3.05383,
+      "epsGrowth": 0.0458,
       "analystCount": 23
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 40952984750,
-      "revenueGrowth": 0.0252,
-      "epsAvg": 3.36316,
+      "revenueAvg": 40930819860,
+      "revenueGrowth": 0.0247,
+      "epsAvg": 3.36284,
       "epsGrowth": 0.1012,
       "analystCount": 23
     }
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 10566368890,
-    "revenueGrowth": 0.0067000003,
-    "epsAvg": 0.94442,
-    "epsGrowth": 0.3117,
+    "revenueAvg": 10560309960,
+    "revenueGrowth": 0.0061000003,
+    "epsAvg": 0.88137,
+    "epsGrowth": 0.2241,
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": 0.0001440870285651652,
-    "eps30d": 0.0022446026167339816,
-    "eps60d": 0.0018139354855639667,
-    "eps90d": 0.0018139354855639667,
+    "eps7d": -0.00010477546944320792,
+    "eps30d": 0.00024237739470511777,
+    "eps60d": 0.002014640596648798,
+    "eps90d": 0.0017089699601786634,
     "revenue30d": null
   }
 }

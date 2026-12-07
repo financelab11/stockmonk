@@ -159,11 +159,11 @@ export const BA: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for The Boeing is 6 companies in Aerospace & Defense. For The Boeing, median peer revenue growth was 22.1%, operating margin 11.8% and return on invested capital 15.1%. The Boeing grew 17.5% and earned 10.3%, a -1.5% margin gap to that peer median.",
-      "The Boeing's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For The Boeing, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 37.7x trailing earnings and 30.2x EV/EBITDA; The Boeing trades at 17.7x and 13.7x. For The Boeing, the competitive test is whether backlog, price and utilisation can keep the 10.3% operating margin against that peer set."
+      "The Boeing's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For The Boeing, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 38.2x trailing earnings and 31.1x EV/EBITDA; The Boeing trades at 17.5x and 13.6x. For The Boeing, the competitive test is whether backlog, price and utilisation can keep the 10.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -183,7 +183,7 @@ export const BA: StockStory = {
   "pillars": [
     {
       "title": "Commercial Airplanes is the growth engine",
-      "thesis": "Revenue compounded at -1.7% from the first to the latest fiscal year, with Commercial Airplanes at 46.4% of revenue. The current-year consensus expects 8.1% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at -1.7% from the first to the latest fiscal year, with Commercial Airplanes at 46.4% of revenue. Boeing's income statement is a stack of cumulative estimates: The current-year consensus expects 8.1% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "BA revenue CAGR: -1.7%.",
         "BA latest quarter growth: +3.9%.",
@@ -203,39 +203,39 @@ export const BA: StockStory = {
     },
     {
       "title": "0.0% free-cash-flow margin funds the debate",
-      "thesis": "For The Boeing, free cash flow was $16M on $94.9B of revenue, a 0.0% margin. At 13.7x EV/EBITDA versus a five-year median of 95.8x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For The Boeing, free cash flow was $16M on $94.9B of revenue, a 0.0% margin. At 13.6x EV/EBITDA versus a five-year median of 95.1x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "BA free cash flow: $16M.",
         "BA net debt / EBITDA: 2.5x.",
-        "Five-year P/E median: 25.8x."
+        "Five-year P/E median: 24.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -8.3% over the past year and -24.9% year to date, ending at $171.02. That is 15.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -72.4%.",
-      "The price is -18.7% below its 50-day average and -12.5% below its 200-day average. For The Boeing, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -16.0% over the past year and -25.6% year to date, ending at $169.49. That is 14.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -76.0%.",
+      "The price is -19.6% below its 50-day average and -13.3% below its 200-day average. For The Boeing, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "BA 1Y -8.3%; YTD -24.9%; five-year cumulative -9.1%."
+        "detail": "BA 1Y -16.0%; YTD -25.6%; five-year cumulative -17.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $210.43; 200-day average $195.41."
+        "detail": "50-day average $210.85; 200-day average $195.47."
       },
       {
         "title": "Risk",
-        "detail": "BA maximum drawdown -72.4%; 52-week range $155.56 to $254.35; the dates differ by ticker."
+        "detail": "BA maximum drawdown -76.0%; 52-week range $155.56 to $254.35; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is The Boeing's growth engine durable?",
-      "answer": "Revenue compounded at -1.7% from the first to the latest fiscal year, and the latest quarter grew 3.9%. The current-year consensus looks for 8.1% revenue growth and -$2.03 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Boeing can keep growing backlog, price and utilisation after the latest reported period."
+      "answer": "Revenue compounded at -1.7% from the first to the latest fiscal year, and the latest quarter grew 3.9%. The current-year consensus looks for 8.1% revenue growth and -$2.04 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Boeing can keep growing backlog, price and utilisation after the latest reported period."
     },
     {
       "question": "Can the 10.3% operating margin hold?",
@@ -243,12 +243,12 @@ export const BA: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 13.7x EV/EBITDA, versus a five-year median of 95.8x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For The Boeing, the FCF yield is 0.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 13.6x EV/EBITDA, versus a five-year median of 95.1x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For The Boeing, the FCF yield is 0.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

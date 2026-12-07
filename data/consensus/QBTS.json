@@ -1,7 +1,7 @@
 {
   "ticker": "QBTS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/QBTS/analysis",
   "targetMean": 23.72,
   "targetHigh": 35,
@@ -21,18 +21,18 @@
       "endDate": "2026-12-31",
       "revenueAvg": 26402650,
       "revenueGrowth": 8.594,
-      "epsAvg": -0.09,
-      "epsGrowth": null,
-      "analystCount": 2
+      "epsAvg": -0.06188,
+      "epsGrowth": 0.31239998,
+      "analystCount": 16
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
       "revenueAvg": 10932670,
       "revenueGrowth": 2.8253,
-      "epsAvg": -0.13,
-      "epsGrowth": null,
-      "analystCount": 2
+      "epsAvg": -0.105,
+      "epsGrowth": -1.1,
+      "analystCount": 14
     },
     {
       "period": "Current fiscal year",
@@ -55,10 +55,10 @@
   ],
   "history": [
     {
-      "quarter": "2025-09-30",
-      "endDate": "2025-09-30",
-      "epsActual": -0.05,
-      "epsEstimate": -0.06625,
+      "quarter": "2025-12-31",
+      "endDate": "2025-12-31",
+      "epsActual": -0.09,
+      "epsEstimate": -0.06167,
       "revenueActual": null,
       "revenueEstimate": null
     },
@@ -67,6 +67,14 @@
       "endDate": "2026-03-31",
       "epsActual": -0.05,
       "epsEstimate": -0.07636,
+      "revenueActual": null,
+      "revenueEstimate": null
+    },
+    {
+      "quarter": "2026-06-30",
+      "endDate": "2026-06-30",
+      "epsActual": -0.13,
+      "epsEstimate": -0.09143,
       "revenueActual": null,
       "revenueEstimate": null
     },
@@ -83,9 +91,9 @@
     "endDate": "2026-12-31",
     "revenueAvg": 26402650,
     "revenueGrowth": 8.594,
-    "epsAvg": -0.09,
-    "epsGrowth": null,
-    "analystCount": 2
+    "epsAvg": -0.06188,
+    "epsGrowth": 0.31239998,
+    "analystCount": 16
   },
   "revisions": {
     "eps7d": 0.043153165236051505,

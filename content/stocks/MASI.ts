@@ -15,10 +15,10 @@ export const MASI: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/937556/000093755626000017/masi-20260103.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000937556",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -108,7 +108,7 @@ export const MASI: StockStory = {
     "paragraphs": [
       "Masimo is an archived medical-device company, and the useful question is what its pulse-oximetry and hospital-monitoring franchise was worth to Danaher. Revenue was $1.6B, +9.2% year over year, at a 19.9% operating margin and $210.9M of free cash flow. The latest quarter (Q1 FY27) grew 8.5%.",
       "Health Care at 99.8% and Corporate / other at 0.2%. The operating margin is 19.9% against a -1135.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $180.00, the equity is worth $9.4B. 123.5x trailing earnings and 28.1x EV/EBITDA compare with peer medians of 31.2x and 16.8x. The 28.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $180.00, the equity is worth $9.4B. 123.5x trailing earnings and 28.1x EV/EBITDA compare with peer medians of 31.2x and 16.8x. Masimo: The 28.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -204,7 +204,7 @@ export const MASI: StockStory = {
   "valuation": {
     "paragraphs": [
       "The shares trade at 123.5x trailing earnings and 28.1x EV/EBITDA, versus peer medians of 31.2x and 16.8x. The five-year P/E range is 123.5x to 123.5x, with a median of 123.5x. On EV/EBITDA the stock is 66.8% above the peer median.",
-      "For Masimo, no positive current-year EPS estimate is available for a forward multiple. 28.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.2% and the earnings yield is 0.8%."
+      "For Masimo, no positive current-year EPS estimate is available for a forward multiple. Masimo: 28.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.2% and the earnings yield is 0.8%."
     ],
     "bullets": [
       {

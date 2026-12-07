@@ -1,7 +1,7 @@
 {
   "ticker": "CLS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CLS/analysis",
   "targetMean": 454.30313,
   "targetHigh": 535,
@@ -21,9 +21,9 @@
       "endDate": "2026-12-31",
       "revenueAvg": 6486554280,
       "revenueGrowth": 0.77480006,
-      "epsAvg": 3.4514,
-      "epsGrowth": 0.4941,
-      "analystCount": 6
+      "epsAvg": 3.4312,
+      "epsGrowth": 0.48540002,
+      "analystCount": 7
     },
     {
       "period": "Following quarter",
@@ -91,13 +91,13 @@
     "endDate": "2026-12-31",
     "revenueAvg": 6486554280,
     "revenueGrowth": 0.77480006,
-    "epsAvg": 3.4514,
-    "epsGrowth": 0.4941,
-    "analystCount": 6
+    "epsAvg": 3.4312,
+    "epsGrowth": 0.48540002,
+    "analystCount": 7
   },
   "revisions": {
-    "eps7d": 0.00003888901851900606,
-    "eps30d": 0.001429644527369156,
+    "eps7d": 0,
+    "eps30d": 0.0014123120378832787,
     "eps60d": 0.03271314951522841,
     "eps90d": 0.03159642020751674,
     "revenue30d": null

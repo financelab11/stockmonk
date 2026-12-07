@@ -10,15 +10,15 @@ export const DASH: StockStory = {
     "DASH growth: revenue +35.0% to $17.1B, with a 73.4% multi-year CAGR.",
     "DASH profitability: operating margin 5.3%, 8.0% ROIC and 9.9% ROE.",
     "DASH cash: $2.7B of free cash flow and $6.8B of net cash.",
-    "DASH valuation: P/E 65.2x and EV/EBITDA 30.6x against 15.6x for peers."
+    "DASH valuation: P/E 70.3x and EV/EBITDA 33.3x against 17.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1792789/000179278926000013/dash-20251231.htm",
   "irUrl": "https://www.doordash.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const DASH: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 30.6x EV/EBITDA, versus a five-year median of 81.9x, the market is capitalising the current cash flow and a path to users, engagement and take rate. DoorDash: The FCF yield is 3.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 33.3x EV/EBITDA, versus a five-year median of 85.4x, the market is capitalising the current cash flow and a path to users, engagement and take rate. DoorDash: The FCF yield is 3.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for DoorDash is 6 companies in Internet Retail. Median peer revenue growth was 11.2%, operating margin 9.0% and return on invested capital 10.9%. DoorDash grew 35.0% and earned 5.3%, a -3.7% margin gap to that peer median.",
-      "Local-delivery network. For DoorDash, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 20.8x trailing earnings and 15.6x EV/EBITDA; DoorDash trades at 65.2x and 30.6x. The competitive test is whether users, engagement and take rate can keep the 5.3% operating margin against that peer set."
+      "Local-delivery network. For DoorDash, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 22.6x trailing earnings and 17.0x EV/EBITDA; DoorDash trades at 70.3x and 33.3x. The competitive test is whether users, engagement and take rate can keep the 5.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const DASH: StockStory = {
     },
     {
       "title": "15.8% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $2.7B on $17.1B of revenue, a 15.8% margin. At 30.6x EV/EBITDA versus a five-year median of 81.9x, the market is paying for the current cash profile and working capital and capital intensity.",
+      "thesis": "Free cash flow was $2.7B on $17.1B of revenue, a 15.8% margin. At 33.3x EV/EBITDA versus a five-year median of 85.4x, the market is paying for the current cash profile and working capital and capital intensity.",
       "evidence": [
         "DASH free cash flow: $2.7B.",
         "DASH net debt / EBITDA: -3.3x.",
-        "Five-year P/E median: 202.5x."
+        "Five-year P/E median: 213.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -18.2% over the past year and -23.5% year to date, ending at $168.12. That is 25.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -47.0%.",
-      "The price is -11.1% below its 50-day average and -16.2% below its 200-day average. For DoorDash, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -22.5% over the past year and -22.0% year to date, ending at $171.39. That is 29.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -47.3%.",
+      "The price is -9.5% below its 50-day average and -14.5% below its 200-day average. For DoorDash, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DASH 1Y -18.2%; YTD -23.5%; five-year cumulative +4.0%."
+        "detail": "DASH 1Y -22.5%; YTD -22.0%; five-year cumulative +6.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $189.15; 200-day average $200.53."
+        "detail": "50-day average $189.46; 200-day average $200.54."
       },
       {
         "title": "Risk",
-        "detail": "DASH maximum drawdown -47.0%; 52-week range $143.30 to $239.00; the dates differ by ticker."
+        "detail": "DASH maximum drawdown -47.3%; 52-week range $143.30 to $239.00; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const DASH: StockStory = {
     "paragraphs": [
       "DoorDash is a local-delivery marketplace, so order volume, take rate, advertising and courier costs drive profitability. Revenue was $17.1B, +35.0% year over year, at a 5.3% operating margin and $2.7B of free cash flow. The latest quarter (Q3 FY26) grew 34.0%.",
       "DoorDash reports a single consolidated revenue line. The US is 83.5% of revenue. The operating margin is 5.3% against a 9.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $168.12, the equity is worth $69.3B. 65.2x trailing earnings and 30.6x EV/EBITDA compare with peer medians of 20.8x and 15.6x. DoorDash: The 30.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $171.39, the equity is worth $74.7B. 70.3x trailing earnings and 33.3x EV/EBITDA compare with peer medians of 22.6x and 17.0x. The 33.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const DASH: StockStory = {
     "paragraphs": [
       "Revenue compounded at 73.4% from the first to the latest fiscal year for DoorDash. The latest quarter (Q3 FY26) grew 34.0%. The current-year consensus looks for 30.8% revenue growth and $2.81 of EPS.",
       "DoorDash reports one consolidated revenue line. Advertising and new categories.",
-      "The next evidence is the reported revenue run rate of $17.1B against the 73.4% historical CAGR and the -18.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $17.1B against the 73.4% historical CAGR and the -22.5% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const DASH: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $291M in FY2018 to $13.7B in FY2025. The operating margin expanded from -72.2% to 5.3%. The latest quarter (Q3 FY26) grew 34.0% and earned 9.6%.",
-      "Net margin was 6.2%, and diluted EPS was $2.42, +22.8% year over year. Stock-based compensation was 7.7% of revenue, part of the gap between operating and free cash flow. DASH cash conversion was 1.6%, so the accounting net margin is not the only test.",
+      "Net margin was 6.2%, and diluted EPS was $2.42, +22.8% year over year. Stock-based compensation was 7.7% of revenue, part of the gap between operating and free cash flow. DASH cash conversion was 1.5%, so the accounting net margin is not the only test.",
       "The reported revenue base is $17.1B and the latest quarter grew 34.0%; the operating margin of 5.3% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const DASH: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 65.2x trailing earnings and 30.6x EV/EBITDA, versus peer medians of 20.8x and 15.6x. The five-year P/E range is 73.7x to 259.0x, with a median of 202.5x. On EV/EBITDA the stock is 96.5% above the peer median.",
-      "On the current-year consensus EPS of $2.81, the shares trade at 59.9x, which is a third-party estimate rather than a company forecast. DoorDash: 30.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.9% and the earnings yield is 1.5%."
+      "The shares trade at 70.3x trailing earnings and 33.3x EV/EBITDA, versus peer medians of 22.6x and 17.0x. The five-year P/E range is 69.4x to 274.0x, with a median of 213.9x. On EV/EBITDA the stock is 96.3% above the peer median.",
+      "On the current-year consensus EPS of $2.81, the shares trade at 61.0x, which is a third-party estimate rather than a company forecast. 33.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.6% and the earnings yield is 1.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "DASH P/E 65.2x; EV/EBITDA 30.6x; EV/Sales 3.7x."
+        "detail": "DASH P/E 70.3x; EV/EBITDA 33.3x; EV/Sales 4.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 202.5x; EV/EBITDA median 81.9x."
+        "detail": "P/E median 213.9x; EV/EBITDA median 85.4x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.9%; forward P/E 59.9x."
+        "detail": "FCF yield 3.6%; forward P/E 61.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "38 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $250.39, with a range of $200.00 to $340.00. That is the third-party view for DoorDash dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $17.9B of revenue and $2.81 of EPS, implying 30.8% revenue growth. The next fiscal year is $21.7B and $4.57. EPS estimates are +1.8% over 30 days and +7.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 30.6x EV/EBITDA and 3.9% FCF yield are the independent checks on it."
+      "37 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $250.40, with a range of $200.00 to $340.00. That is the third-party view for DoorDash dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $17.9B of revenue and $2.81 of EPS, implying 30.8% revenue growth. The next fiscal year is $21.7B and $4.56. EPS estimates are +1.8% over 30 days and +7.7% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 33.3x EV/EBITDA and 3.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const DASH: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "DASH 30-day EPS revision +1.8%; 90-day +7.4%."
+        "detail": "DASH 30-day EPS revision +1.8%; 90-day +7.7%."
       },
       {
         "title": "Coverage",
-        "detail": "38 analysts; consensus dated Dec 1, 2026."
+        "detail": "37 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const DASH: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 65.2x trailing earnings and 30.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.9% FCF yield and the peer multiple spread for DASH."
+        "detail": "The 70.3x trailing earnings and 33.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.6% FCF yield and the peer multiple spread for DASH."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const DASH: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "DoorDash combines 35.0% revenue growth, 5.3% operating margin and $2.7B of free cash flow. The evidence supports a profitable business at a 30.6x EV/EBITDA multiple; the debate is whether take rate and contribution margin can hold through the next cycle.",
+      "DoorDash combines 35.0% revenue growth, 5.3% operating margin and $2.7B of free cash flow. The evidence supports a profitable business at a 33.3x EV/EBITDA multiple; the debate is whether take rate and contribution margin can hold through the next cycle.",
       "The catalyst to watch is Advertising and new categories. For DoorDash, the view would improve if the working capital and capital intensity test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "DASH: does 35.0% growth persist after the latest quarter?",
       "What happens to the 5.3% margin if fulfilment, content and customer acquisition rises?",
-      "DASH: what does the 30.6x EV/EBITDA multiple require from free cash flow?"
+      "DASH: what does the 33.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

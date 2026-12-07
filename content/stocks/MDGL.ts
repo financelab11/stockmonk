@@ -161,11 +161,11 @@ export const MDGL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Madrigal Pharmaceuticals is 6 companies in Biotechnology. For Madrigal Pharmaceuticals, median peer revenue growth was 26.0%, operating margin 28.8% and return on invested capital -11.7%. Madrigal Pharmaceuticals grew 92.8% and earned -10.7%, a -39.5% margin gap to that peer median.",
-      "Madrigal Pharmaceuticals's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Madrigal Pharmaceuticals, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 33.0x trailing earnings and 27.7x EV/EBITDA; Madrigal Pharmaceuticals trades at not available and not available. For Madrigal Pharmaceuticals, the competitive test is whether patients, price and patent life can keep the -10.7% operating margin against that peer set."
+      "Madrigal Pharmaceuticals's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Madrigal Pharmaceuticals, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 34.9x trailing earnings and 29.4x EV/EBITDA; Madrigal Pharmaceuticals trades at not available and not available. For Madrigal Pharmaceuticals, the competitive test is whether patients, price and patent life can keep the -10.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -216,21 +216,21 @@ export const MDGL: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -25.1% over the past year and -26.9% year to date, ending at $433.86. That is 30.7% of the 52-week range. Madrigal turned a liver disease into a launch story: The largest peak-to-trough drawdown in the available year was -75.3%.",
-      "The price is -3.8% below its 50-day average and 82.3% above its 200-day average. For Madrigal Pharmaceuticals, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -22.6% over the past year and -23.6% year to date, ending at $453.85. That is 38.4% of the 52-week range. Madrigal turned a liver disease into a launch story: The largest peak-to-trough drawdown in the available year was -77.3%.",
+      "The price is 0.2% above its 50-day average and 90.2% above its 200-day average. For Madrigal Pharmaceuticals, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MDGL 1Y -25.1%; YTD -26.9%; five-year cumulative +440.6%."
+        "detail": "MDGL 1Y -22.6%; YTD -23.6%; five-year cumulative +487.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $450.89; 200-day average $237.99."
+        "detail": "50-day average $453.00; 200-day average $238.63."
       },
       {
         "title": "Risk",
-        "detail": "MDGL maximum drawdown -75.3%; 52-week range $353.54 to $615.00; the dates differ by ticker."
+        "detail": "MDGL maximum drawdown -77.3%; 52-week range $353.54 to $615.00; the dates differ by ticker."
       }
     ]
   },
@@ -250,7 +250,7 @@ export const MDGL: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

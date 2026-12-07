@@ -2,6 +2,7 @@
   "ticker": "COP",
   "cik": "0001163165",
   "entityName": "ConocoPhillips",
+  "sharesOutstanding": 1182335057,
   "quarterly": [
     {
       "period": "Q4",

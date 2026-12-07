@@ -10,15 +10,15 @@ export const ALK: StockStory = {
     "ALK growth: revenue +8.2% to $15.3B, with a 8.1% multi-year CAGR.",
     "ALK profitability: operating margin -1.9%, -2.4% ROIC and -11.2% ROE.",
     "ALK cash: $675M of free cash flow and $3.7B of net debt.",
-    "ALK valuation: P/E not meaningful and EV/EBITDA 14.8x against 7.9x for peers."
+    "ALK valuation: P/E not meaningful and EV/EBITDA 14.7x against 7.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000010/alk-20251231.htm",
   "irUrl": "https://www.alaskaair.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const ALK: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.8x EV/EBITDA, versus a five-year median of 7.6x, the market is capitalising the current cash flow and a path to traffic, yield and fuel. The FCF yield is 16.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 14.7x EV/EBITDA, versus a five-year median of 7.7x, the market is capitalising the current cash flow and a path to traffic, yield and fuel. Alaska Air Group: The FCF yield is 16.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Alaska Air Group is 2 companies in Airlines. Median peer revenue growth was 14.3%, operating margin 5.9% and return on invested capital 10.6%. Alaska Air Group grew 8.2% and earned -1.9%, a -7.8% margin gap to that peer median.",
-      "The moat is a West Coast network, a loyal co-brand card and a cost structure that has historically been below the large network carriers. For Alaska Air Group, the industry frame is travel demand, freight volumes and fuel prices. Peers trade at 19.2x trailing earnings and 7.9x EV/EBITDA; Alaska Air Group trades at not available and 14.8x. The competitive test is whether traffic, yield and fuel can keep the -1.9% operating margin against that peer set."
+      "The moat is a West Coast network, a loyal co-brand card and a cost structure that has historically been below the large network carriers. For Alaska Air Group, the industry frame is travel demand, freight volumes and fuel prices. Peers trade at 19.3x trailing earnings and 7.9x EV/EBITDA; Alaska Air Group trades at not available and 14.7x. The competitive test is whether traffic, yield and fuel can keep the -1.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const ALK: StockStory = {
     },
     {
       "title": "4.4% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $675M on $15.3B of revenue, a 4.4% margin. At 14.8x EV/EBITDA versus a five-year median of 7.6x, the market is paying for the current cash profile and capex and leverage.",
+      "thesis": "Free cash flow was $675M on $15.3B of revenue, a 4.4% margin. At 14.7x EV/EBITDA versus a five-year median of 7.7x, the market is paying for the current cash profile and capex and leverage.",
       "evidence": [
         "ALK free cash flow: $675M.",
         "ALK net debt / EBITDA: 7.0x.",
@@ -90,21 +90,21 @@ export const ALK: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -12.7% over the past year and -28.0% year to date, ending at $37.10. That is 16.9% of the 52-week range. Alaska Air Group: The largest peak-to-trough drawdown in the available year was -63.4%.",
-      "The price is -20.8% below its 50-day average and -21.7% below its 200-day average. For Alaska Air Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -22.2% over the past year and -28.5% year to date, ending at $36.83. That is 15.9% of the 52-week range. Alaska Air Group: The largest peak-to-trough drawdown in the available year was -64.5%.",
+      "The price is -20.9% below its 50-day average and -22.3% below its 200-day average. For Alaska Air Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ALK 1Y -12.7%; YTD -28.0%; five-year cumulative -19.9%."
+        "detail": "ALK 1Y -22.2%; YTD -28.5%; five-year cumulative -27.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $46.83; 200-day average $47.40."
+        "detail": "50-day average $46.54; 200-day average $47.42."
       },
       {
         "title": "Risk",
-        "detail": "ALK maximum drawdown -63.4%; 52-week range $32.33 to $60.63; the dates differ by ticker."
+        "detail": "ALK maximum drawdown -64.5%; 52-week range $32.33 to $60.63; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const ALK: StockStory = {
     "paragraphs": [
       "Alaska Air is a premium-leisure airline integrating Hawaiian, so the question is whether network synergies can offset integration and fuel costs. Revenue was $15.3B, +8.2% year over year, at a -1.9% operating margin and $675M of free cash flow. The latest quarter (Q3 FY26) grew 14.4%.",
       "Alaska Airlines at 63.8%, Hawaiian Airlines at 23.1% and Regional at 13.0%. North America is 81.7% of revenue. The operating margin is -1.9% against a 5.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $37.10, the equity is worth $4.2B. Trailing earnings are not meaningful and 14.8x EV/EBITDA compare with peer medians of 19.2x and 7.9x. The multiple is an airline multiple; it assumes integration synergies and mid-cycle margins."
+      "At $36.83, the equity is worth $4.2B. Trailing earnings are not meaningful and 14.7x EV/EBITDA compare with peer medians of 19.3x and 7.9x. The multiple is an airline multiple; it assumes integration synergies and mid-cycle margins."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ALK: StockStory = {
     "paragraphs": [
       "Revenue compounded at 8.1% from the first to the latest fiscal year for Alaska Air Group. The latest quarter (Q3 FY26) grew 14.4%. The current-year consensus looks for 10.9% revenue growth and -$4.70 of EPS.",
       "Alaska Airlines is 63.8% of revenue and the largest source of incremental growth. The next catalyst is Hawaiian integration, corporate travel recovery and premium-seat growth.",
-      "The next evidence is the reported revenue run rate of $15.3B against the 8.1% historical CAGR and the -12.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $15.3B against the 8.1% historical CAGR and the -22.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const ALK: StockStory = {
   "cash": {
     "paragraphs": [
       "Alaska Air Group generated $675M, a 4.4% margin. Capital expenditure was $309M, or 2.2% of revenue. Operating cash flow covered 1249.0% of net income, which is the first test of earnings quality.",
-      "Net debt is $3.7B, or 7.0x EBITDA. Interest cover was -0.9x. Alaska Air Group bought back 13.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $3.7B, or 7.0x EBITDA. Interest cover was -0.9x. Alaska Air Group bought back 13.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is capex and leverage: the 4.4% FCF margin and $3.7B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const ALK: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and 14.8x EV/EBITDA, versus peer medians of 19.2x and 7.9x. The five-year P/E range is 7.7x to 461.4x, with a median of 22.4x. On EV/EBITDA the stock is 87.1% above the peer median.",
-      "For Alaska Air Group, no positive current-year EPS estimate is available for a forward multiple. The multiple is an airline multiple; it assumes integration synergies and mid-cycle margins. The FCF yield is 16.1% and the earnings yield is not meaningful."
+      "The shares trade at no meaningful trailing P/E and 14.7x EV/EBITDA, versus peer medians of 19.3x and 7.9x. The five-year P/E range is 7.7x to 461.4x, with a median of 22.4x. On EV/EBITDA the stock is 85.4% above the peer median.",
+      "For Alaska Air Group, no positive current-year EPS estimate is available for a forward multiple. The multiple is an airline multiple; it assumes integration synergies and mid-cycle margins. The FCF yield is 16.3% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ALK P/E not meaningful; EV/EBITDA 14.8x; EV/Sales 0.5x."
+        "detail": "ALK P/E not meaningful; EV/EBITDA 14.7x; EV/Sales 0.5x."
       },
       {
         "title": "History",
-        "detail": "P/E median 22.4x; EV/EBITDA median 7.6x."
+        "detail": "P/E median 22.4x; EV/EBITDA median 7.7x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 16.1%; forward P/E not available."
+        "detail": "FCF yield 16.3%; forward P/E not available."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $52.13, with a range of $33.00 to $78.00. That is the third-party view for Alaska Air Group dated Dec 1, 2026, not a Stockmonk target.",
+      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $52.13, with a range of $33.00 to $78.00. That is the third-party view for Alaska Air Group dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $15.8B of revenue and -$4.70 of EPS, implying 10.9% revenue growth. The next fiscal year is $17.4B and $2.41. EPS estimates are -0.4% over 30 days and +184.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 14.8x EV/EBITDA and 16.1% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 14.7x EV/EBITDA and 16.3% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const ALK: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "16 analysts; consensus dated Dec 1, 2026."
+        "detail": "16 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const ALK: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The not available trailing earnings and 14.8x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 16.1% FCF yield and the peer multiple spread for ALK."
+        "detail": "The not available trailing earnings and 14.7x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 16.3% FCF yield and the peer multiple spread for ALK."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const ALK: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Alaska Air Group combines 8.2% revenue growth, -1.9% operating margin and $675M of free cash flow. The evidence supports a pre-profit business at a 14.8x EV/EBITDA multiple; the debate is whether yield versus unit cost can hold through the next cycle.",
+      "Alaska Air Group combines 8.2% revenue growth, -1.9% operating margin and $675M of free cash flow. The evidence supports a pre-profit business at a 14.7x EV/EBITDA multiple; the debate is whether yield versus unit cost can hold through the next cycle.",
       "The catalyst to watch is Hawaiian integration, corporate travel recovery and premium-seat growth. The multiple is an airline multiple; it assumes integration synergies and mid-cycle margins. For Alaska Air Group, the view would improve if the capex and leverage test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "ALK: does 8.2% growth persist after the latest quarter?",
       "What happens to the -1.9% margin if fuel, labour and maintenance rises?",
-      "ALK: what does the 14.8x EV/EBITDA multiple require from free cash flow?"
+      "ALK: what does the 14.7x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

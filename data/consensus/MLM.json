@@ -1,12 +1,12 @@
 {
   "ticker": "MLM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/MLM/analysis",
   "targetMean": 626,
   "targetHigh": 800,
   "targetLow": 500,
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "analystCount": 24,
   "distribution": {
     "strongBuy": 4,
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 7758742600,
+      "revenueAvg": 7758752120,
       "revenueGrowth": 0.2616,
-      "epsAvg": 14.95363,
-      "epsGrowth": -0.2033,
+      "epsAvg": 14.95304,
+      "epsGrowth": -0.2034,
       "analystCount": 17
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 9351234000,
-      "revenueGrowth": 0.2053,
-      "epsAvg": 17.80175,
-      "epsGrowth": 0.19049999,
+      "revenueAvg": 9351229450,
+      "revenueGrowth": 0.2052,
+      "epsAvg": 17.8007,
+      "epsGrowth": 0.1904,
       "analystCount": 19
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 13
   },
   "revisions": {
-    "eps7d": -0.00393997647337796,
-    "eps30d": -0.12565574518145683,
-    "eps60d": -0.13957137464843195,
-    "eps90d": -0.19373878517572773,
+    "eps7d": -0.00003945530282623011,
+    "eps30d": -0.12508915547603328,
+    "eps60d": -0.137258748408292,
+    "eps90d": -0.1413700832615561,
     "revenue30d": null
   }
 }

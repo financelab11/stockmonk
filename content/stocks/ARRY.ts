@@ -10,15 +10,15 @@ export const ARRY: StockStory = {
     "ARRY growth: revenue -15.9% to $1.1B, with a 23.6% multi-year CAGR.",
     "ARRY profitability: operating margin -8.2%, -16.1% ROIC and 53.4% ROE.",
     "ARRY cash: $111.8M of free cash flow and $518.5M of net debt.",
-    "ARRY valuation: P/E not meaningful and EV/EBITDA not meaningful against 13.0x for peers."
+    "ARRY valuation: P/E not meaningful and EV/EBITDA not meaningful against 13.2x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1820721/000182072126000008/arry-20251231.htm",
   "irUrl": "https://arraytechinc.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const ARRY: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Array Technologies is 3 companies in Solar. Array Technologies: Median peer revenue growth was -0.7%, operating margin 19.0% and return on invested capital 16.4%. Array Technologies grew -15.9% and earned -8.2%, a -27.2% margin gap to that peer median.",
-      "Tracker design and utility relationships in a project-based market. For Array Technologies, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 18.0x trailing earnings and 13.0x EV/EBITDA; Array Technologies trades at not available and not available. The competitive test is whether rate base and allowed returns can keep the -8.2% operating margin against that peer set."
+      "Tracker design and utility relationships in a project-based market. For Array Technologies, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 18.2x trailing earnings and 13.2x EV/EBITDA; Array Technologies trades at not available and not available. The competitive test is whether rate base and allowed returns can keep the -8.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const ARRY: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -40.6% over the past year and -54.1% year to date, ending at $4.44. That is 14.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -76.7%.",
-      "The price is -15.2% below its 50-day average and -36.0% below its 200-day average. For Array Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -49.3% over the past year and -57.1% year to date, ending at $4.15. That is 11.6% of the 52-week range. Array Technologies: The largest peak-to-trough drawdown in the available year was -77.8%.",
+      "The price is -18.7% below its 50-day average and -40.1% below its 200-day average. For Array Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ARRY 1Y -40.6%; YTD -54.1%; five-year cumulative -74.8%."
+        "detail": "ARRY 1Y -49.3%; YTD -57.1%; five-year cumulative -76.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $5.23; 200-day average $6.94."
+        "detail": "50-day average $5.10; 200-day average $6.93."
       },
       {
         "title": "Risk",
-        "detail": "ARRY maximum drawdown -76.7%; 52-week range $3.09 to $12.23; the dates differ by ticker."
+        "detail": "ARRY maximum drawdown -77.8%; 52-week range $3.09 to $12.23; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const ARRY: StockStory = {
     "paragraphs": [
       "Array makes solar trackers, a project-driven business where utility-scale installations, steel costs and customer concentration drive margins. Revenue was $1.1B, -15.9% year over year, at a -8.2% operating margin and $111.8M of free cash flow. The latest quarter (Q3 FY26) fell 16.1%.",
       "Array Legacy Operations at 83.4% and STI Operations at 16.6%. The US is 81.1% of revenue. The operating margin is -8.2% against a 19.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $4.44, the equity is worth $685M. For Array Technologies, there is no meaningful earnings multiple on the current data. For Array Technologies, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $4.15, the equity is worth $640.2M. For Array Technologies, there is no meaningful earnings multiple on the current data. For Array Technologies, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const ARRY: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "The mix is Array Legacy Operations at 83.4% and STI Operations at 16.6%. At ARRY, regulated rate base, volumes and allowed returns drive the top line while fuel, operations and financing decide how much reaches the operating line. Gross margin was 22.4%, leaving -8.2% at the operating line.",
-      "Tracker design and utility relationships in a project-based market. Return on invested capital was -16.1%; the spread over the cost of capital is the capital-allocation test."
+      "Tracker design and utility relationships in a project-based market. Array Technologies: Return on invested capital was -16.1%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
       "Revenue compounded at 23.6% from the first to the latest fiscal year for Array Technologies. The latest quarter (Q3 FY26) fell 16.1%. The current-year consensus looks for 7.4% revenue growth and $0.64 of EPS.",
       "Array Legacy Operations is 83.4% of revenue and the largest source of incremental growth. Utility bookings and international project wins.",
-      "The next evidence is the reported revenue run rate of $1.1B against the 23.6% historical CAGR and the -40.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $1.1B against the 23.6% historical CAGR and the -49.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const ARRY: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $290.8M in FY2018 to $1.3B in FY2025. The operating margin expanded from -21.0% to -2.3%. The latest quarter (Q3 FY26) fell 16.1% and earned 4.2%.",
-      "Net margin was -9.9%, and diluted EPS was -$1.14, +90.0% year over year. Array Technologies: Stock-based compensation was 1.2% of revenue, part of the gap between operating and free cash flow. ARRY cash conversion was -14.3%, so the accounting net margin is not the only test.",
+      "Net margin was -9.9%, and diluted EPS was -$1.14, +90.0% year over year. Array Technologies: Stock-based compensation was 1.2% of revenue, part of the gap between operating and free cash flow. ARRY cash conversion was -15.3%, so the accounting net margin is not the only test.",
       "The reported revenue base is $1.1B and the latest quarter fell 16.1%; the operating margin of -8.2% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,13 +207,13 @@ export const ARRY: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 18.0x and 13.0x. The five-year P/E range is 6.7x to 78.8x, with a median of 8.5x. ",
-      "On the current-year consensus EPS of $0.64, the shares trade at 7.0x, which is a third-party estimate rather than a company forecast. For Array Technologies, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 16.3% and the earnings yield is not meaningful."
+      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 18.2x and 13.2x. The five-year P/E range is 6.7x to 78.8x, with a median of 8.5x. ",
+      "On the current-year consensus EPS of $0.64, the shares trade at 6.5x, which is a third-party estimate rather than a company forecast. For Array Technologies, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 17.5% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ARRY P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 1.1x."
+        "detail": "ARRY P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 1.0x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const ARRY: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 16.3%; forward P/E 7.0x."
+        "detail": "FCF yield 17.5%; forward P/E 6.5x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $6.79, with a range of $4.00 to $11.00. That is the third-party view for Array Technologies dated Dec 1, 2026, not a Stockmonk target.",
+      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $6.79, with a range of $4.00 to $11.00. That is the third-party view for Array Technologies dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $1.4B of revenue and $0.64 of EPS, implying 7.4% revenue growth. The next fiscal year is $1.6B and $0.86. EPS estimates are -15.3% over 30 days and -14.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 16.3% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and 17.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const ARRY: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "19 analysts; consensus dated Dec 1, 2026."
+        "detail": "19 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -259,7 +259,7 @@ export const ARRY: StockStory = {
         "title": "Multiple compression",
         "severity": "Medium",
         "detail": "For Array Technologies, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 16.3% FCF yield and the peer multiple spread for ARRY."
+        "watch": "Forward estimates, the 17.5% FCF yield and the peer multiple spread for ARRY."
       },
       {
         "title": "Margin and cost pressure",

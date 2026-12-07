@@ -541,42 +541,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "10-K",
-      "filed": "2026-04-02",
-      "reportDate": "2026-01-31",
-      "accession": "0001628280-26-023250",
-      "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026023250/navn-20260131.htm",
-      "items": ""
-    },
-    "latest10Q": {
-      "form": "10-Q",
-      "filed": "2026-09-10",
-      "reportDate": "2026-07-31",
-      "accession": "0001628280-26-061416",
-      "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026061416/navn-20260731.htm",
-      "items": ""
-    },
-    "latest8K": {
-      "form": "8-K",
-      "filed": "2026-09-09",
-      "reportDate": "2026-09-09",
-      "accession": "0001628280-26-061136",
-      "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026061136/navn-20260909.htm",
-      "items": "2.02,7.01,9.01"
-    },
+    "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 10-K (2026-04-02)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026023250/navn-20260131.htm",
-      "date": "2026-04-02"
-    },
-    {
-      "name": "SEC 10-Q (2026-09-10)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026061416/navn-20260731.htm",
-      "date": "2026-09-10"
-    }
-  ]
+  "sources": []
 }

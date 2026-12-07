@@ -2,49 +2,8 @@
   "ticker": "VSXY",
   "cik": "0001856437",
   "entityName": "VICTORIA'S SECRET & CO.",
-  "sharesOutstanding": 79764039,
+  "sharesOutstanding": 79867862,
   "quarterly": [
-    {
-      "period": "Q3",
-      "fyear": 2021,
-      "reportDate": "2020-10-31",
-      "publishDate": "2022-03-18",
-      "ttm": false,
-      "restated": true,
-      "revenue": 1353000000,
-      "grossProfit": 497000000,
-      "operatingIncome": 127000000,
-      "netIncome": 143000000,
-      "epsDiluted": 1.62,
-      "epsBasic": 1.62,
-      "interestExpense": 1000000,
-      "pretaxIncome": 127000000,
-      "incomeTax": -16000000,
-      "rnd": null,
-      "sga": 370000000,
-      "cashAndInvestments": 189000000,
-      "totalDebt": 109000000,
-      "totalEquity": 1020000000,
-      "totalAssets": 4617000000,
-      "inventory": 981000000,
-      "receivables": 135000000,
-      "cfo": 171000000,
-      "capex": 41000000,
-      "freeCashFlow": 130000000,
-      "da": 79000000,
-      "sbc": 4000000,
-      "dividendsPaid": null,
-      "buybacks": null,
-      "ebitda": 206000000,
-      "grossMargin": 0.36733185513673317,
-      "operatingMargin": 0.09386548410938655,
-      "netMargin": 0.10569105691056911,
-      "fcfMargin": 0.09608277900960828,
-      "roic": 0.112488928255093,
-      "netDebt": -80000000,
-      "netDebtToEbitda": -0.3883495145631068,
-      "roe": 0.14019607843137255
-    },
     {
       "period": "Q4",
       "fyear": 2021,
@@ -828,7 +787,7 @@
       "period": "Q3",
       "fyear": 2026,
       "reportDate": "2025-11-01",
-      "publishDate": "2025-12-05",
+      "publishDate": "2026-12-03",
       "ttm": false,
       "restated": true,
       "revenue": 1472000000,
@@ -853,8 +812,8 @@
       "freeCashFlow": -232000000,
       "da": 60000000,
       "sbc": 12000000,
-      "dividendsPaid": null,
-      "buybacks": null,
+      "dividendsPaid": 0,
+      "buybacks": 0,
       "ebitda": 41000000,
       "grossMargin": 0.3641304347826087,
       "operatingMargin": -0.012907608695652174,
@@ -895,7 +854,7 @@
       "da": 53000000,
       "sbc": 14000000,
       "dividendsPaid": null,
-      "buybacks": null,
+      "buybacks": 0,
       "ebitda": 282000000,
       "grossMargin": 0.376817981489643,
       "operatingMargin": 0.10092551784927281,
@@ -987,6 +946,47 @@
       "netDebt": 457000000,
       "netDebtToEbitda": 1.4837662337662338,
       "roe": 0.18484848484848485
+    },
+    {
+      "period": "Q3",
+      "fyear": 2027,
+      "reportDate": "2026-10-31",
+      "publishDate": "2026-12-03",
+      "ttm": false,
+      "restated": true,
+      "revenue": 1637000000,
+      "grossProfit": 628000000,
+      "operatingIncome": 12000000,
+      "netIncome": -5000000,
+      "epsDiluted": -0.06,
+      "epsBasic": -0.06,
+      "interestExpense": 15000000,
+      "pretaxIncome": null,
+      "incomeTax": -2000000,
+      "rnd": null,
+      "sga": 616000000,
+      "cashAndInvestments": 274000000,
+      "totalDebt": 1008000000,
+      "totalEquity": 989000000,
+      "totalAssets": 5335000000,
+      "inventory": 1510000000,
+      "receivables": 216000000,
+      "cfo": -207000000,
+      "capex": 51000000,
+      "freeCashFlow": -258000000,
+      "da": 53000000,
+      "sbc": 16000000,
+      "dividendsPaid": 8000000,
+      "buybacks": 0,
+      "ebitda": 65000000,
+      "grossMargin": 0.3836285888821014,
+      "operatingMargin": 0.007330482590103849,
+      "netMargin": -0.0030543677458766036,
+      "fcfMargin": -0.15760537568723273,
+      "roic": 0.004747120681021532,
+      "netDebt": 734000000,
+      "netDebtToEbitda": 11.292307692307693,
+      "roe": -0.005055611729019211
     }
   ],
   "annual": [
@@ -1279,47 +1279,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "10-K",
-      "filed": "2026-03-20",
-      "reportDate": "2026-01-31",
-      "accession": "0001856437-26-000004",
-      "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000004/vsco-20260131.htm",
-      "items": ""
-    },
-    "latest10Q": {
-      "form": "10-Q",
-      "filed": "2026-09-04",
-      "reportDate": "2026-08-01",
-      "accession": "0001856437-26-000021",
-      "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000021/vsco-20260801.htm",
-      "items": ""
-    },
-    "latest8K": {
-      "form": "8-K",
-      "filed": "2026-09-03",
-      "reportDate": "2026-09-03",
-      "accession": "0001856437-26-000019",
-      "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000019/vsco-20260903.htm",
-      "items": "2.02,7.01,9.01"
-    },
-    "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000019/ex991vsxyq22026earningsrel.htm"
+    "latest8K": null,
+    "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 10-K (2026-03-20)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000004/vsco-20260131.htm",
-      "date": "2026-03-20"
-    },
-    {
-      "name": "SEC 10-Q (2026-09-04)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000021/vsco-20260801.htm",
-      "date": "2026-09-04"
-    },
-    {
-      "name": "SEC 8-K earnings release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000019/ex991vsxyq22026earningsrel.htm",
-      "date": "2026-09-03"
-    }
-  ]
+  "sources": []
 }

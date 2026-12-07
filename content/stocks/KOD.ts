@@ -15,10 +15,10 @@ export const KOD: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526134887/kod-20251231.htm",
   "irUrl": "https://kodiak.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -88,21 +88,21 @@ export const KOD: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +439.0% over the past year and +354.5% year to date, ending at $118.26. That is 99.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -80.7%.",
-      "The price is 111.7% above its 50-day average and 466.1% above its 200-day average. For Kodiak Sciences, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +380.7% over the past year and +357.5% year to date, ending at $119.03. That is 96.1% of the 52-week range. Kodiak Sciences: The largest peak-to-trough drawdown in the available year was -81.0%.",
+      "The price is 107.3% above its 50-day average and 453.8% above its 200-day average. For Kodiak Sciences, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "KOD 1Y +439.0%; YTD +354.5%; five-year cumulative +34.5%."
+        "detail": "KOD 1Y +380.7%; YTD +357.5%; five-year cumulative +42.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $55.86; 200-day average $20.89."
+        "detail": "50-day average $57.42; 200-day average $21.49."
       },
       {
         "title": "Risk",
-        "detail": "KOD maximum drawdown -80.7%; 52-week range $20.88 to $118.47; the dates differ by ticker."
+        "detail": "KOD maximum drawdown -81.0%; 52-week range $20.88 to $123.00; the dates differ by ticker."
       }
     ]
   },
@@ -223,14 +223,14 @@ export const KOD: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "6 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $130.17, with a range of $103.00 to $150.00. That is the third-party view for Kodiak Sciences dated Dec 1, 2026, not a Stockmonk target.",
+      "6 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $135.00, with a range of $103.00 to $153.00. That is the third-party view for Kodiak Sciences dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $0 of revenue and -$4.00 of EPS, implying 0.0% revenue growth. The next fiscal year is $49.3M and -$3.50. EPS estimates are +0.5% over 30 days and +1.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and -2.2% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and -2.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "KOD target range $103.00 to $150.00."
+        "detail": "KOD target range $103.00 to $153.00."
       },
       {
         "title": "Revisions",
@@ -238,7 +238,7 @@ export const KOD: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "6 analysts; consensus dated Dec 1, 2026."
+        "detail": "6 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

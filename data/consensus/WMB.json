@@ -1,11 +1,11 @@
 {
   "ticker": "WMB",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/WMB/analysis",
-  "targetMean": 85.41667,
-  "targetHigh": 103,
-  "targetLow": 69,
+  "targetMean": 86.29167,
+  "targetHigh": 104,
+  "targetLow": 75,
   "recommendationKey": "strong_buy",
   "analystCount": 24,
   "distribution": {
@@ -30,26 +30,26 @@
       "endDate": "2027-03-31",
       "revenueAvg": 3632064850,
       "revenueGrowth": 0.19870001,
-      "epsAvg": 0.69247,
-      "epsGrowth": -0.0514,
+      "epsAvg": 0.69503,
+      "epsGrowth": -0.0479,
       "analystCount": 7
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 12511596600,
-      "revenueGrowth": 0.047,
-      "epsAvg": 2.40157,
-      "epsGrowth": 0.1436,
+      "revenueAvg": 12600683100,
+      "revenueGrowth": 0.0545,
+      "epsAvg": 2.40224,
+      "epsGrowth": 0.1439,
       "analystCount": 15
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 14466739500,
-      "revenueGrowth": 0.15630001,
-      "epsAvg": 2.54788,
-      "epsGrowth": 0.060900003,
+      "revenueAvg": 14741785960,
+      "revenueGrowth": 0.1699,
+      "epsAvg": 2.54465,
+      "epsGrowth": 0.059299998,
       "analystCount": 16
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 11
   },
   "revisions": {
-    "eps7d": -0.002769657509218426,
-    "eps30d": -0.009257387552031537,
-    "eps60d": -0.0076403064386832975,
-    "eps90d": -0.018092091813788347,
+    "eps7d": 0.000278984164525653,
+    "eps30d": -0.007334741052648974,
+    "eps60d": -0.006710854383143117,
+    "eps90d": -0.012468294848658079,
     "revenue30d": null
   }
 }

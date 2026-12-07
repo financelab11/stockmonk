@@ -1,9 +1,9 @@
 {
   "ticker": "RGLD",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/RGLD/analysis",
-  "targetMean": 313.5,
+  "targetMean": 313.66666,
   "targetHigh": 380,
   "targetLow": 222,
   "recommendationKey": "buy",
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 2156921600,
       "revenueGrowth": 0.152,
-      "epsAvg": 12.57818,
-      "epsGrowth": 0.1775,
+      "epsAvg": 12.57727,
+      "epsGrowth": 0.1774,
       "analystCount": 11
     }
   ],

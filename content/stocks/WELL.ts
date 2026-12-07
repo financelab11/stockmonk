@@ -158,7 +158,7 @@ export const WELL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "No direct peer set is available for REIT - Healthcare Facilities. For Welltower, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
@@ -202,32 +202,32 @@ export const WELL: StockStory = {
     },
     {
       "title": "-58.4% free-cash-flow margin funds the debate",
-      "thesis": "For Welltower, free cash flow was -$6.7B on $11.4B of revenue, a -58.4% margin. At 63.8x EV/EBITDA versus a five-year median of 64.4x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "For Welltower, free cash flow was -$6.7B on $11.4B of revenue, a -58.4% margin. At 65.9x EV/EBITDA versus a five-year median of 63.7x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "WELL free cash flow: -$6.7B.",
         "WELL net debt / EBITDA: 5.2x.",
-        "Five-year P/E median: 175.5x."
+        "Five-year P/E median: 172.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +22.0% over the past year and +33.1% year to date, ending at $245.35. That is 86.6% of the 52-week range. Welltower's revenue is resident fees, not rent: The largest peak-to-trough drawdown in the available year was -58.5%.",
-      "The price is 24.8% above its 50-day average and 117.6% above its 200-day average. For Welltower, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +26.4% over the past year and +37.9% year to date, ending at $254.11. That is 98.5% of the 52-week range. Welltower's revenue is resident fees, not rent: The largest peak-to-trough drawdown in the available year was -63.9%.",
+      "The price is 28.4% above its 50-day average and 124.3% above its 200-day average. For Welltower, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "WELL 1Y +22.0%; YTD +33.1%; five-year cumulative +247.2%."
+        "detail": "WELL 1Y +26.4%; YTD +37.9%; five-year cumulative +243.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $196.57; 200-day average $112.74."
+        "detail": "50-day average $197.90; 200-day average $113.27."
       },
       {
         "title": "Risk",
-        "detail": "WELL maximum drawdown -58.5%; 52-week range $181.47 to $255.20; the dates differ by ticker."
+        "detail": "WELL maximum drawdown -63.9%; 52-week range $181.47 to $255.20; the dates differ by ticker."
       }
     ]
   },
@@ -242,12 +242,12 @@ export const WELL: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 63.8x EV/EBITDA, versus a five-year median of 64.4x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Welltower, the FCF yield is -3.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 65.9x EV/EBITDA, versus a five-year median of 63.7x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Welltower, the FCF yield is -3.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -1,9 +1,9 @@
 {
   "ticker": "WFC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/WFC/analysis",
-  "targetMean": 96.64,
+  "targetMean": 96.8,
   "targetHigh": 108,
   "targetLow": 79,
   "recommendationKey": "buy",
@@ -21,36 +21,36 @@
       "endDate": "2026-12-31",
       "revenueAvg": 22358285710,
       "revenueGrowth": 0.050100002,
-      "epsAvg": 1.86388,
-      "epsGrowth": 0.1505,
-      "analystCount": 19
+      "epsAvg": 1.86465,
+      "epsGrowth": 0.15100001,
+      "analystCount": 18
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 22722750000,
-      "revenueGrowth": 0.059499998,
-      "epsAvg": 1.79432,
-      "epsGrowth": 0.121400006,
+      "revenueAvg": 22711500000,
+      "revenueGrowth": 0.059,
+      "epsAvg": 1.79236,
+      "epsGrowth": 0.12020001,
       "analystCount": 12
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 88193147810,
+      "revenueAvg": 88193173810,
       "revenueGrowth": 0.0537,
-      "epsAvg": 7.34156,
-      "epsGrowth": 0.1728,
-      "analystCount": 21
+      "epsAvg": 7.33807,
+      "epsGrowth": 0.1722,
+      "analystCount": 22
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 92871573000,
-      "revenueGrowth": 0.053000003,
-      "epsAvg": 8.05513,
-      "epsGrowth": 0.097200006,
-      "analystCount": 21
+      "revenueAvg": 92857246460,
+      "revenueGrowth": 0.0529,
+      "epsAvg": 8.05909,
+      "epsGrowth": 0.0983,
+      "analystCount": 22
     }
   ],
   "history": [
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 22358285710,
     "revenueGrowth": 0.050100002,
-    "epsAvg": 1.86388,
-    "epsGrowth": 0.1505,
-    "analystCount": 19
+    "epsAvg": 1.86465,
+    "epsGrowth": 0.15100001,
+    "analystCount": 18
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": -0.00011440400958806496,
-    "eps60d": 0.0031331000474132953,
-    "eps90d": 0.004927753656119416,
+    "eps7d": -0.00047537580568712823,
+    "eps30d": -0.00047537580568712823,
+    "eps60d": -0.0000054509948747005765,
+    "eps90d": 0.004447285499576958,
     "revenue30d": null
   }
 }

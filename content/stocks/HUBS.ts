@@ -10,15 +10,15 @@ export const HUBS: StockStory = {
     "HUBS growth: revenue +20.1% to $3.6B, with a 29.5% multi-year CAGR.",
     "HUBS profitability: operating margin 5.3%, 10.4% ROIC and 13.1% ROE.",
     "HUBS cash: $842.5M of free cash flow and $1.3B of net cash.",
-    "HUBS valuation: P/E 45.6x and EV/EBITDA 23.3x against 15.2x for peers."
+    "HUBS valuation: P/E 43.6x and EV/EBITDA 22.2x against 14.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/hubs-20251231.htm",
   "irUrl": "https://www.hubspot.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,26 +29,26 @@ export const HUBS: StockStory = {
     },
     {
       "question": "Can the 5.3% operating margin hold?",
-      "answer": "The operating margin is -22.8% below the 28.2% peer median. Return on invested capital was 10.4%, against a 15.5% peer median. For HubSpot, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is -23.3% below the 28.6% peer median. Return on invested capital was 10.4%, against a 15.8% peer median. For HubSpot, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 23.3x EV/EBITDA, versus a five-year median of 86.6x, the market is capitalising the current cash flow and a path to seats, usage and renewals. HubSpot: The FCF yield is 8.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 22.2x EV/EBITDA, versus a five-year median of 84.9x, the market is capitalising the current cash flow and a path to seats, usage and renewals. HubSpot: The FCF yield is 9.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for HubSpot is 6 companies in Software - Application. HubSpot: Median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. HubSpot grew 20.1% and earned 5.3%, a -22.8% margin gap to that peer median.",
-      "CRM platform for small and mid-sized businesses. For HubSpot, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; HubSpot trades at 45.6x and 23.3x. The competitive test is whether seats, usage and renewals can keep the 5.3% operating margin against that peer set."
+      "The comparison set for HubSpot is 6 companies in Software - Application. HubSpot: Median peer revenue growth was 15.2%, operating margin 28.6% and return on invested capital 15.8%. HubSpot grew 20.1% and earned 5.3%, a -23.3% margin gap to that peer median.",
+      "CRM platform for small and mid-sized businesses. For HubSpot, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 15.9x trailing earnings and 14.0x EV/EBITDA; HubSpot trades at 43.6x and 22.2x. The competitive test is whether seats, usage and renewals can keep the 5.3% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "HUBS grew 20.1% against a 15.8% median peer growth rate."
+        "detail": "HUBS grew 20.1% against a 15.2% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "HUBS earned 5.3% against a 28.2% median peer margin and 15.5% median peer ROIC."
+        "detail": "HUBS earned 5.3% against a 28.6% median peer margin and 15.8% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,17 +69,17 @@ export const HUBS: StockStory = {
     },
     {
       "title": "5.3% operating margin is the test",
-      "thesis": "The operating margin is 5.3% against a 28.2% peer median. Return on invested capital was 10.4% versus 15.5% for peers. CRM platform for small and mid-sized businesses.",
+      "thesis": "The operating margin is 5.3% against a 28.6% peer median. Return on invested capital was 10.4% versus 15.8% for peers. CRM platform for small and mid-sized businesses.",
       "evidence": [
         "HUBS operating margin: 5.3%.",
         "HUBS ROIC: 10.4%.",
-        "HUBS peer median operating margin: 28.2%."
+        "HUBS peer median operating margin: 28.6%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "23.5% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $842.5M on $3.6B of revenue, a 23.5% margin. At 23.3x EV/EBITDA versus a five-year median of 86.6x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was $842.5M on $3.6B of revenue, a 23.5% margin. At 22.2x EV/EBITDA versus a five-year median of 84.9x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "HUBS free cash flow: $842.5M.",
         "HUBS net debt / EBITDA: -3.6x.",
@@ -90,29 +90,29 @@ export const HUBS: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -46.7% over the past year and -47.9% year to date, ending at $198.99. That is 12.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -79.2%.",
-      "The price is -19.9% below its 50-day average and -56.4% below its 200-day average. For HubSpot, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -49.5% over the past year and -50.1% year to date, ending at $190.59. That is 8.8% of the 52-week range. HubSpot: The largest peak-to-trough drawdown in the available year was -79.1%.",
+      "The price is -22.3% below its 50-day average and -58.2% below its 200-day average. For HubSpot, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "HUBS 1Y -46.7%; YTD -47.9%; five-year cumulative -74.0%."
+        "detail": "HUBS 1Y -49.5%; YTD -50.1%; five-year cumulative -73.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $248.50; 200-day average $456.90."
+        "detail": "50-day average $245.39; 200-day average $455.85."
       },
       {
         "title": "Risk",
-        "detail": "HUBS maximum drawdown -79.2%; 52-week range $169.63 to $406.94; the dates differ by ticker."
+        "detail": "HUBS maximum drawdown -79.1%; 52-week range $169.63 to $406.94; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "HubSpot sells CRM and marketing software to small and mid-sized businesses, so seat growth, retention and multi-hub adoption drive revenue. Revenue was $3.6B, +20.1% year over year, at a 5.3% operating margin and $842.5M of free cash flow. The latest quarter (Q3 FY26) grew 17.1%.",
-      "HubSpot reports a single consolidated revenue line. Americas is 59.8% of revenue. The operating margin is 5.3% against a 28.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $198.99, the equity is worth $9.7B. 45.6x trailing earnings and 23.3x EV/EBITDA compare with peer medians of 17.3x and 15.2x. The 23.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "HubSpot reports a single consolidated revenue line. Americas is 59.8% of revenue. The operating margin is 5.3% against a 28.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $190.59, the equity is worth $9.3B. 43.6x trailing earnings and 22.2x EV/EBITDA compare with peer medians of 15.9x and 14.0x. HubSpot: The 22.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const HUBS: StockStory = {
     "paragraphs": [
       "Revenue compounded at 29.5% from the first to the latest fiscal year for HubSpot. The latest quarter (Q3 FY26) grew 17.1%. The current-year consensus looks for 17.8% revenue growth and $13.62 of EPS.",
       "HubSpot reports one consolidated revenue line. Multi-hub adoption and AI.",
-      "The next evidence is the reported revenue run rate of $3.6B against the 29.5% historical CAGR and the -46.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $3.6B against the 29.5% historical CAGR and the -49.5% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const HUBS: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $513M in FY2018 to $3.1B in FY2025. The operating margin expanded from -9.4% to 0.2%. The latest quarter (Q3 FY26) grew 17.1% and earned 7.6%.",
-      "Net margin was 5.9%, and diluted EPS was $4.17, -6057.1% year over year. HubSpot: Stock-based compensation was 16.9% of revenue, part of the gap between operating and free cash flow. HUBS cash conversion was 2.1%, so the accounting net margin is not the only test.",
+      "Net margin was 5.9%, and diluted EPS was $4.17, -6057.1% year over year. HubSpot: Stock-based compensation was 16.9% of revenue, part of the gap between operating and free cash flow. HUBS cash conversion was 2.2%, so the accounting net margin is not the only test.",
       "The reported revenue base is $3.6B and the latest quarter grew 17.1%; the operating margin of 5.3% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const HUBS: StockStory = {
   "cash": {
     "paragraphs": [
       "HubSpot generated $842.5M, a 23.5% margin. Capital expenditure was $53.2M, or 1.7% of revenue. Operating cash flow covered 1656.9% of net income, which is the first test of earnings quality.",
-      "Net debt is -$1.3B, or -3.6x EBITDA. Interest cover was 180.1x. HubSpot bought back 5.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$1.3B, or -3.6x EBITDA. Interest cover was 180.1x. HubSpot bought back 5.4% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is deferred revenue and cash conversion: the 23.5% FCF margin and -$1.3B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const HUBS: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 45.6x trailing earnings and 23.3x EV/EBITDA, versus peer medians of 17.3x and 15.2x. The five-year P/E range is 172.6x to 242.3x, with a median of 220.6x. On EV/EBITDA the stock is 53.0% above the peer median.",
-      "On the current-year consensus EPS of $13.62, the shares trade at 14.6x, which is a third-party estimate rather than a company forecast. 23.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 8.7% and the earnings yield is 2.2%."
+      "The shares trade at 43.6x trailing earnings and 22.2x EV/EBITDA, versus peer medians of 15.9x and 14.0x. The five-year P/E range is 45.8x to 242.3x, with a median of 220.6x. On EV/EBITDA the stock is 57.9% above the peer median.",
+      "On the current-year consensus EPS of $13.62, the shares trade at 14.0x, which is a third-party estimate rather than a company forecast. HubSpot: 22.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 9.1% and the earnings yield is 2.3%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "HUBS P/E 45.6x; EV/EBITDA 23.3x; EV/Sales 2.3x."
+        "detail": "HUBS P/E 43.6x; EV/EBITDA 22.2x; EV/Sales 2.2x."
       },
       {
         "title": "History",
-        "detail": "P/E median 220.6x; EV/EBITDA median 86.6x."
+        "detail": "P/E median 220.6x; EV/EBITDA median 84.9x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 8.7%; forward P/E 14.6x."
+        "detail": "FCF yield 9.1%; forward P/E 14.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $225.53, with a range of $170.00 to $300.00. That is the third-party view for HubSpot dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $3.7B of revenue and $13.62 of EPS, implying 17.8% revenue growth. The next fiscal year is $4.1B and $16.77. HubSpot: EPS estimates are +2.3% over 30 days and +2.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 23.3x EV/EBITDA and 8.7% FCF yield are the independent checks on it."
+      "27 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $225.53, with a range of $170.00 to $300.00. That is the third-party view for HubSpot dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $3.7B of revenue and $13.62 of EPS, implying 17.8% revenue growth. The next fiscal year is $4.1B and $16.72. HubSpot: EPS estimates are +2.3% over 30 days and +2.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 22.2x EV/EBITDA and 9.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const HUBS: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "27 analysts; consensus dated Dec 1, 2026."
+        "detail": "27 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const HUBS: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 45.6x trailing earnings and 23.3x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 8.7% FCF yield and the peer multiple spread for HUBS."
+        "detail": "The 43.6x trailing earnings and 22.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 9.1% FCF yield and the peer multiple spread for HUBS."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const HUBS: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "HubSpot combines 20.1% revenue growth, 5.3% operating margin and $842.5M of free cash flow. The evidence supports a profitable business at a 23.3x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "HubSpot combines 20.1% revenue growth, 5.3% operating margin and $842.5M of free cash flow. The evidence supports a profitable business at a 22.2x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
       "The catalyst to watch is Multi-hub adoption and AI. For HubSpot, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "HUBS: does 20.1% growth persist after the latest quarter?",
       "What happens to the 5.3% margin if R&D and sales efficiency rises?",
-      "HUBS: what does the 23.3x EV/EBITDA multiple require from free cash flow?"
+      "HUBS: what does the 22.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

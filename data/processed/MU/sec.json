@@ -1,7 +1,8 @@
 {
   "ticker": "MU",
   "cik": "0000723125",
-  "entityName": "Micron Technology, Inc.",
+  "entityName": "Micron Technology, Inc.",
+  "sharesOutstanding": 1131423212,
   "quarterly": [
     {
       "period": "Q1",

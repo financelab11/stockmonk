@@ -10,22 +10,22 @@ export const MSA: StockStory = {
     "MSA growth: revenue +8.1% to $2B, with a 4.7% multi-year CAGR.",
     "MSA profitability: operating margin 20.2%, 11.9% ROIC and 21.1% ROE.",
     "MSA cash: $322M of free cash flow and $967.1M of net debt.",
-    "MSA valuation: P/E 22.8x and EV/EBITDA 16.2x against 7.8x for peers."
+    "MSA valuation: P/E 23.8x and EV/EBITDA 16.8x against 8.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/66570/000006657026000005/msa-20251231.htm",
   "irUrl": "https://www.msasafety.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is MSA Safety's growth engine durable?",
-      "answer": "Revenue compounded at 4.7% from the first to the latest fiscal year, and the latest quarter grew 14.5%. The current-year consensus looks for 11.7% revenue growth and $9.12 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is New products and margin."
+      "answer": "Revenue compounded at 4.7% from the first to the latest fiscal year, and the latest quarter grew 14.5%. The current-year consensus looks for 11.7% revenue growth and $9.10 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is New products and margin."
     },
     {
       "question": "Can the 20.2% operating margin hold?",
@@ -33,13 +33,13 @@ export const MSA: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 16.2x EV/EBITDA, versus a five-year median of 29.9x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. MSA Safety: The FCF yield is 4.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 16.8x EV/EBITDA, versus a five-year median of 29.9x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. MSA Safety: The FCF yield is 4.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for MSA Safety is 1 company in Security & Protection Services. Median peer revenue growth was 14.8%, operating margin 13.0% and return on invested capital 16.5%. MSA Safety grew 8.1% and earned 20.2%, a 7.2% margin gap to that peer median.",
-      "Safety-equipment brand and specification. For MSA Safety, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 24.9x trailing earnings and 7.8x EV/EBITDA; MSA Safety trades at 22.8x and 16.2x. MSA Safety: The competitive test is whether backlog, price and utilisation can keep the 20.2% operating margin against that peer set."
+      "Safety-equipment brand and specification. For MSA Safety, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 27.0x trailing earnings and 8.4x EV/EBITDA; MSA Safety trades at 23.8x and 16.8x. MSA Safety: The competitive test is whether backlog, price and utilisation can keep the 20.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const MSA: StockStory = {
     },
     {
       "title": "16.0% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $322M on $2B of revenue, a 16.0% margin. At 16.2x EV/EBITDA versus a five-year median of 29.9x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $322M on $2B of revenue, a 16.0% margin. At 16.8x EV/EBITDA versus a five-year median of 29.9x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "MSA free cash flow: $322M.",
         "MSA net debt / EBITDA: 2.0x.",
-        "Five-year P/E median: 92.0x."
+        "Five-year P/E median: 91.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +11.1% over the past year and +12.0% year to date, ending at $179.58. That is 44.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -33.5%.",
-      "The price is 4.6% above its 50-day average and 15.3% above its 200-day average. For MSA Safety, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +15.8% over the past year and +16.5% year to date, ending at $186.77. That is 58.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -34.3%.",
+      "The price is 8.4% above its 50-day average and 19.6% above its 200-day average. For MSA Safety, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MSA 1Y +11.1%; YTD +12.0%; five-year cumulative +35.1%."
+        "detail": "MSA 1Y +15.8%; YTD +16.5%; five-year cumulative +37.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $171.63; 200-day average $155.81."
+        "detail": "50-day average $172.35; 200-day average $156.12."
       },
       {
         "title": "Risk",
-        "detail": "MSA maximum drawdown -33.5%; 52-week range $155.78 to $208.92; the dates differ by ticker."
+        "detail": "MSA maximum drawdown -34.3%; 52-week range $155.78 to $208.92; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const MSA: StockStory = {
     "paragraphs": [
       "MSA Safety sells breathing apparatus, gas detection and fall protection, a safety-equipment business where industrial capex and regulation drive demand. Revenue was $2B, +8.1% year over year, at a 20.2% operating margin and $322M of free cash flow. The latest quarter (Q3 FY26) grew 14.5%.",
       "Americas at 67.3% and International at 32.7%. The US is 50.3% of revenue. The operating margin is 20.2% against a 13.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $179.58, the equity is worth $6.9B. 22.8x trailing earnings and 16.2x EV/EBITDA compare with peer medians of 24.9x and 7.8x. MSA Safety: The 16.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $186.77, the equity is worth $7.2B. 23.8x trailing earnings and 16.8x EV/EBITDA compare with peer medians of 27.0x and 8.4x. MSA Safety: The 16.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const MSA: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 4.7% from the first to the latest fiscal year for MSA Safety. The latest quarter (Q3 FY26) grew 14.5%. The current-year consensus looks for 11.7% revenue growth and $9.12 of EPS.",
+      "Revenue compounded at 4.7% from the first to the latest fiscal year for MSA Safety. The latest quarter (Q3 FY26) grew 14.5%. The current-year consensus looks for 11.7% revenue growth and $9.10 of EPS.",
       "Americas is 67.3% of revenue and the largest source of incremental growth. New products and margin.",
-      "The next evidence is the reported revenue run rate of $2B against the 4.7% historical CAGR and the +11.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2B against the 4.7% historical CAGR and the +15.8% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,42 +207,42 @@ export const MSA: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 22.8x trailing earnings and 16.2x EV/EBITDA, versus peer medians of 24.9x and 7.8x. The five-year P/E range is 20.2x to 205.1x, with a median of 92.0x. On EV/EBITDA the stock is 109.1% above the peer median.",
-      "On the current-year consensus EPS of $9.12, the shares trade at 19.7x, which is a third-party estimate rather than a company forecast. MSA Safety: 16.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.7% and the earnings yield is 4.4%."
+      "The shares trade at 23.8x trailing earnings and 16.8x EV/EBITDA, versus peer medians of 27.0x and 8.4x. The five-year P/E range is 20.2x to 205.1x, with a median of 91.8x. On EV/EBITDA the stock is 99.1% above the peer median.",
+      "On the current-year consensus EPS of $9.10, the shares trade at 20.5x, which is a third-party estimate rather than a company forecast. MSA Safety: 16.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. MSA Safety: The FCF yield is 4.5% and the earnings yield is 4.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "MSA P/E 22.8x; EV/EBITDA 16.2x; EV/Sales 3.9x."
+        "detail": "MSA P/E 23.8x; EV/EBITDA 16.8x; EV/Sales 4.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 92.0x; EV/EBITDA median 29.9x."
+        "detail": "P/E median 91.8x; EV/EBITDA median 29.9x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.7%; forward P/E 19.7x."
+        "detail": "FCF yield 4.5%; forward P/E 20.5x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "5 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $207.60, with a range of $190.00 to $220.00. That is the third-party view for MSA Safety dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $2.1B of revenue and $9.12 of EPS, implying 11.7% revenue growth. The next fiscal year is $2.3B and $10.05. EPS estimates are +0.6% over 30 days and -0.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 16.2x EV/EBITDA and 4.7% FCF yield are the independent checks on it."
+      "5 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $209.60, with a range of $190.00 to $230.00. That is the third-party view for MSA Safety dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $2.1B of revenue and $9.10 of EPS, implying 11.7% revenue growth. The next fiscal year is $2.3B and $10.04. EPS estimates are +0.3% over 30 days and -0.7% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 16.8x EV/EBITDA and 4.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "MSA target range $190.00 to $220.00."
+        "detail": "MSA target range $190.00 to $230.00."
       },
       {
         "title": "Revisions",
-        "detail": "MSA 30-day EPS revision +0.6%; 90-day -0.5%."
+        "detail": "MSA 30-day EPS revision +0.3%; 90-day -0.7%."
       },
       {
         "title": "Coverage",
-        "detail": "5 analysts; consensus dated Dec 1, 2026."
+        "detail": "5 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const MSA: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 22.8x trailing earnings and 16.2x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.7% FCF yield and the peer multiple spread for MSA."
+        "detail": "The 23.8x trailing earnings and 16.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.5% FCF yield and the peer multiple spread for MSA."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const MSA: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "MSA Safety combines 8.1% revenue growth, 20.2% operating margin and $322M of free cash flow. The evidence supports a profitable business at a 16.2x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "MSA Safety combines 8.1% revenue growth, 20.2% operating margin and $322M of free cash flow. The evidence supports a profitable business at a 16.8x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is New products and margin. For MSA Safety, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "MSA: does 8.1% growth persist after the latest quarter?",
       "MSA Safety: What happens to the 20.2% margin if materials, labour and capacity rises?",
-      "MSA: what does the 16.2x EV/EBITDA multiple require from free cash flow?"
+      "MSA: what does the 16.8x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

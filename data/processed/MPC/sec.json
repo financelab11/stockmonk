@@ -2,6 +2,7 @@
   "ticker": "MPC",
   "cik": "0001510295",
   "entityName": "Marathon Petroleum Corporation",
+  "sharesOutstanding": 272282280,
   "quarterly": [
     {
       "period": "Q4",

@@ -147,20 +147,20 @@ export const HPQ: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-25",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for HP is 6 companies in Computer Hardware. For HP, median peer revenue growth was 44.9%, operating margin -164.3% and return on invested capital 0.6%. HP grew 8.1% and earned 5.4%, a 169.8% margin gap to that peer median.",
-      "HP's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For HP, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 48.0x trailing earnings and 40.7x EV/EBITDA; HP trades at 11.3x and 8.2x. For HP, the competitive test is whether unit volumes and product mix can keep the 5.4% operating margin against that peer set."
+      "The comparison set for HP is 6 companies in Computer Hardware. For HP, median peer revenue growth was 44.9%, operating margin -164.3% and return on invested capital -0.6%. HP grew 9.5% and earned 5.1%, a 169.5% margin gap to that peer median.",
+      "HP's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For HP, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 54.2x trailing earnings and 44.0x EV/EBITDA; HP trades at 11.7x and 8.6x. For HP, the competitive test is whether unit volumes and product mix can keep the 5.1% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "HPQ grew 8.1% against a 44.9% median peer growth rate."
+        "detail": "HPQ grew 9.5% against a 44.9% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "HPQ earned 5.4% against a -164.3% median peer margin and 0.6% median peer ROIC."
+        "detail": "HPQ earned 5.1% against a -164.3% median peer margin and -0.6% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -171,72 +171,72 @@ export const HPQ: StockStory = {
   "pillars": [
     {
       "title": "Personal Systems is the growth engine",
-      "thesis": "Revenue compounded at -0.8% from the first to the latest fiscal year, with Personal Systems at 69.7% of revenue. HP earns its profit on supplies, not on the hardware: The current-year consensus expects 0.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 0.4% from the first to the latest fiscal year, with Personal Systems at 72.7% of revenue. HP earns its profit on supplies, not on the hardware: The current-year consensus expects 0.0% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
-        "HPQ revenue CAGR: -0.8%.",
-        "HPQ latest quarter growth: +12.5%.",
+        "HPQ revenue CAGR: 0.4%.",
+        "HPQ latest quarter growth: +9.3%.",
         "Current-year consensus growth: 0.0%."
       ],
       "scoreKey": "growth"
     },
     {
-      "title": "5.4% operating margin is the test",
-      "thesis": "The operating margin is 5.4% against a -164.3% peer median. Return on invested capital was 27.3% versus 0.6% for peers. For HP, the margin test is gross margin and operating leverage.",
+      "title": "5.1% operating margin is the test",
+      "thesis": "The operating margin is 5.1% against a -164.3% peer median. Return on invested capital was 24.6% versus -0.6% for peers. For HP, the margin test is gross margin and operating leverage.",
       "evidence": [
-        "HPQ operating margin: 5.4%.",
-        "HPQ ROIC: 27.3%.",
+        "HPQ operating margin: 5.1%.",
+        "HPQ ROIC: 24.6%.",
         "HPQ peer median operating margin: -164.3%."
       ],
       "scoreKey": "quality"
     },
     {
-      "title": "6.6% free-cash-flow margin funds the debate",
-      "thesis": "For HP, free cash flow was $3.9B on $59.2B of revenue, a 6.6% margin. At 8.2x EV/EBITDA versus a five-year median of 5.8x, the market is paying for the current cash profile and inventory and working capital.",
+      "title": "5.3% free-cash-flow margin funds the debate",
+      "thesis": "For HP, free cash flow was $3.2B on $60.5B of revenue, a 5.3% margin. At 8.6x EV/EBITDA versus a five-year median of 6.8x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
-        "HPQ free cash flow: $3.9B.",
+        "HPQ free cash flow: $3.2B.",
         "HPQ net debt / EBITDA: 1.5x.",
-        "Five-year P/E median: 6.4x."
+        "Five-year P/E median: 8.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +32.1% over the past year and +44.0% year to date, ending at $30.66. That is 70.2% of the 52-week range. HP earns its profit on supplies, not on the hardware: The largest peak-to-trough drawdown in the available year was -53.9%.",
-      "The price is 20.9% above its 50-day average and 7.9% above its 200-day average. For HP, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +27.8% over the past year and +47.9% year to date, ending at $31.50. That is 74.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -53.4%.",
+      "The price is 23.9% above its 50-day average and 10.7% above its 200-day average. For HP, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "HPQ 1Y +32.1%; YTD +44.0%; five-year cumulative +1.5%."
+        "detail": "HPQ 1Y +27.8%; YTD +47.9%; five-year cumulative +3.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $25.37; 200-day average $28.42."
+        "detail": "50-day average $25.42; 200-day average $28.45."
       },
       {
         "title": "Risk",
-        "detail": "HPQ maximum drawdown -53.9%; 52-week range $17.56 to $36.23; the dates differ by ticker."
+        "detail": "HPQ maximum drawdown -53.4%; 52-week range $17.56 to $36.23; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is HP's growth engine durable?",
-      "answer": "Revenue compounded at -0.8% from the first to the latest fiscal year, and the latest quarter grew 12.5%. The current-year consensus looks for 0.0% revenue growth and $3.25 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether HP can keep growing unit volumes and product mix after the latest reported period."
+      "answer": "Revenue compounded at 0.4% from the first to the latest fiscal year, and the latest quarter grew 9.3%. The current-year consensus looks for 0.0% revenue growth and $3.25 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether HP can keep growing unit volumes and product mix after the latest reported period."
     },
     {
-      "question": "Can the 5.4% operating margin hold?",
-      "answer": "The operating margin is 169.8% above the -164.3% peer median. Return on invested capital was 27.3%, against a 0.6% peer median. For HP, the margin test is gross margin and operating leverage, not the absolute growth rate."
+      "question": "Can the 5.1% operating margin hold?",
+      "answer": "The operating margin is 169.5% above the -164.3% peer median. Return on invested capital was 24.6%, against a -0.6% peer median. For HP, the margin test is gross margin and operating leverage, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 8.2x EV/EBITDA, versus a five-year median of 5.8x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For HP, the FCF yield is 14.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 8.6x EV/EBITDA, versus a five-year median of 6.8x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For HP, the FCF yield is 11.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

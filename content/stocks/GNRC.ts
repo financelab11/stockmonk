@@ -10,15 +10,15 @@ export const GNRC: StockStory = {
     "GNRC growth: revenue +6.1% to $4.6B, with a 11.0% multi-year CAGR.",
     "GNRC profitability: operating margin 10.4%, 8.3% ROIC and 10.0% ROE.",
     "GNRC cash: $414.5M of free cash flow and $903.2M of net debt.",
-    "GNRC valuation: P/E 43.0x and EV/EBITDA 20.6x against 36.1x for peers."
+    "GNRC valuation: P/E 44.6x and EV/EBITDA 21.3x against 38.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1474735/000143774926004568/gnrc20251231_10k.htm",
   "irUrl": "https://www.generac.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,17 +29,17 @@ export const GNRC: StockStory = {
     },
     {
       "question": "Can the 10.4% operating margin hold?",
-      "answer": "The operating margin is 4.6% above the 5.8% peer median. Return on invested capital was 8.3%, against a 6.3% peer median. For Generac Holdings, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is 4.6% above the 5.8% peer median. Return on invested capital was 8.3%, against a 11.1% peer median. For Generac Holdings, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 20.6x EV/EBITDA, versus a five-year median of 19.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Generac Holdings: The FCF yield is 3.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 21.3x EV/EBITDA, versus a five-year median of 19.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Generac Holdings: The FCF yield is 3.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Generac Holdings is 6 companies in Specialty Industrial Machinery. Generac Holdings: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 6.3%. Generac Holdings grew 6.1% and earned 10.4%, a 4.6% margin gap to that peer median.",
-      "Backup-generator installed base. For Generac Holdings, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.5x trailing earnings and 36.1x EV/EBITDA; Generac Holdings trades at 43.0x and 20.6x. Generac Holdings: The competitive test is whether backlog, price and utilisation can keep the 10.4% operating margin against that peer set."
+      "The comparison set for Generac Holdings is 6 companies in Specialty Industrial Machinery. Generac Holdings: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 11.1%. Generac Holdings grew 6.1% and earned 10.4%, a 4.6% margin gap to that peer median.",
+      "Backup-generator installed base. For Generac Holdings, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.2x trailing earnings and 38.4x EV/EBITDA; Generac Holdings trades at 44.6x and 21.3x. Generac Holdings: The competitive test is whether backlog, price and utilisation can keep the 10.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const GNRC: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "GNRC earned 10.4% against a 5.8% median peer margin and 6.3% median peer ROIC."
+        "detail": "GNRC earned 10.4% against a 5.8% median peer margin and 11.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,7 +69,7 @@ export const GNRC: StockStory = {
     },
     {
       "title": "10.4% operating margin is the test",
-      "thesis": "The operating margin is 10.4% against a 5.8% peer median. Return on invested capital was 8.3% versus 6.3% for peers. Backup-generator installed base.",
+      "thesis": "The operating margin is 10.4% against a 5.8% peer median. Return on invested capital was 8.3% versus 11.1% for peers. Backup-generator installed base.",
       "evidence": [
         "GNRC operating margin: 10.4%.",
         "GNRC ROIC: 8.3%.",
@@ -79,32 +79,32 @@ export const GNRC: StockStory = {
     },
     {
       "title": "9.0% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $414.5M on $4.6B of revenue, a 9.0% margin. At 20.6x EV/EBITDA versus a five-year median of 19.2x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $414.5M on $4.6B of revenue, a 9.0% margin. At 21.3x EV/EBITDA versus a five-year median of 19.3x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "GNRC free cash flow: $414.5M.",
         "GNRC net debt / EBITDA: 1.3x.",
-        "Five-year P/E median: 34.2x."
+        "Five-year P/E median: 35.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +47.1% over the past year and +55.5% year to date, ending at $219.48. That is 52.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -82.6%.",
-      "The price is 10.2% above its 50-day average and 11.1% above its 200-day average. For Generac Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +39.4% over the past year and +61.3% year to date, ending at $227.56. That is 57.4% of the 52-week range. Generac Holdings: The largest peak-to-trough drawdown in the available year was -83.7%.",
+      "The price is 13.8% above its 50-day average and 15.1% above its 200-day average. For Generac Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GNRC 1Y +47.1%; YTD +55.5%; five-year cumulative -45.6%."
+        "detail": "GNRC 1Y +39.4%; YTD +61.3%; five-year cumulative -37.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $199.21; 200-day average $197.58."
+        "detail": "50-day average $200.01; 200-day average $197.66."
       },
       {
         "title": "Risk",
-        "detail": "GNRC maximum drawdown -82.6%; 52-week range $134.80 to $296.44; the dates differ by ticker."
+        "detail": "GNRC maximum drawdown -83.7%; 52-week range $134.80 to $296.44; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const GNRC: StockStory = {
     "paragraphs": [
       "Generac sells backup generators and energy technology, so outage activity, residential demand and clean-energy products drive revenue. Revenue was $4.6B, +6.1% year over year, at a 10.4% operating margin and $414.5M of free cash flow. The latest quarter (Q3 FY26) grew 16.2%.",
       "Domestic at 83.0% and International at 18.5%. The operating margin is 10.4% against a 5.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $219.48, the equity is worth $12.9B. 43.0x trailing earnings and 20.6x EV/EBITDA compare with peer medians of 31.5x and 36.1x. The 20.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $227.56, the equity is worth $13.4B. 44.6x trailing earnings and 21.3x EV/EBITDA compare with peer medians of 32.2x and 38.4x. The 21.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const GNRC: StockStory = {
     "paragraphs": [
       "Revenue compounded at 11.0% from the first to the latest fiscal year for Generac Holdings. The latest quarter (Q3 FY26) grew 16.2%. The current-year consensus looks for 17.3% revenue growth and $9.90 of EPS.",
       "Domestic is 83.0% of revenue and the largest source of incremental growth. Clean-energy products and international.",
-      "The next evidence is the reported revenue run rate of $4.6B against the 11.0% historical CAGR and the +47.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $4.6B against the 11.0% historical CAGR and the +39.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const GNRC: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 43.0x trailing earnings and 20.6x EV/EBITDA, versus peer medians of 31.5x and 36.1x. The five-year P/E range is 10.6x to 77.9x, with a median of 34.2x. On EV/EBITDA the stock is 42.8% below the peer median.",
-      "On the current-year consensus EPS of $9.90, the shares trade at 22.2x, which is a third-party estimate rather than a company forecast. 20.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.2% and the earnings yield is 2.3%."
+      "The shares trade at 44.6x trailing earnings and 21.3x EV/EBITDA, versus peer medians of 32.2x and 38.4x. The five-year P/E range is 10.6x to 77.9x, with a median of 35.3x. On EV/EBITDA the stock is 44.4% below the peer median.",
+      "On the current-year consensus EPS of $9.90, the shares trade at 23.0x, which is a third-party estimate rather than a company forecast. 21.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.1% and the earnings yield is 2.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "GNRC P/E 43.0x; EV/EBITDA 20.6x; EV/Sales 3.0x."
+        "detail": "GNRC P/E 44.6x; EV/EBITDA 21.3x; EV/Sales 3.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 34.2x; EV/EBITDA median 19.2x."
+        "detail": "P/E median 35.3x; EV/EBITDA median 19.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.2%; forward P/E 22.2x."
+        "detail": "FCF yield 3.1%; forward P/E 23.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $289.06, with a range of $227.00 to $375.00. That is the third-party view for Generac Holdings dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $4.9B of revenue and $9.90 of EPS, implying 17.3% revenue growth. The next fiscal year is $6.9B and $14.11. EPS estimates are +2.0% over 30 days and +1.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 20.6x EV/EBITDA and 3.2% FCF yield are the independent checks on it."
+      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $289.22, with a range of $227.00 to $375.00. That is the third-party view for Generac Holdings dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $4.9B of revenue and $9.90 of EPS, implying 17.3% revenue growth. The next fiscal year is $6.9B and $14.11. EPS estimates are +0.0% over 30 days and +1.6% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 21.3x EV/EBITDA and 3.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const GNRC: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "GNRC 30-day EPS revision +2.0%; 90-day +1.6%."
+        "detail": "GNRC 30-day EPS revision +0.0%; 90-day +1.6%."
       },
       {
         "title": "Coverage",
-        "detail": "18 analysts; consensus dated Dec 1, 2026."
+        "detail": "18 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const GNRC: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 43.0x trailing earnings and 20.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.2% FCF yield and the peer multiple spread for GNRC."
+        "detail": "The 44.6x trailing earnings and 21.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.1% FCF yield and the peer multiple spread for GNRC."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const GNRC: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Generac Holdings combines 6.1% revenue growth, 10.4% operating margin and $414.5M of free cash flow. The evidence supports a profitable business at a 20.6x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Generac Holdings combines 6.1% revenue growth, 10.4% operating margin and $414.5M of free cash flow. The evidence supports a profitable business at a 21.3x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Clean-energy products and international. For Generac Holdings, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "GNRC: does 6.1% growth persist after the latest quarter?",
       "Generac Holdings: What happens to the 10.4% margin if materials, labour and capacity rises?",
-      "GNRC: what does the 20.6x EV/EBITDA multiple require from free cash flow?"
+      "GNRC: what does the 21.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

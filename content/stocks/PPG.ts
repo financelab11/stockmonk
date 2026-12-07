@@ -10,15 +10,15 @@ export const PPG: StockStory = {
     "PPG growth: revenue +6.4% to $16.7B, with a 0.5% multi-year CAGR.",
     "PPG profitability: operating margin 15.1%, 12.6% ROIC and 18.6% ROE.",
     "PPG cash: $1.3B of free cash flow and $5.2B of net debt.",
-    "PPG valuation: P/E 17.4x and EV/EBITDA 10.7x against 23.4x for peers."
+    "PPG valuation: P/E 17.6x and EV/EBITDA 10.8x against 23.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/79879/000007987926000046/ppg-20251231.htm",
   "irUrl": "https://www.ppg.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const PPG: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 10.7x EV/EBITDA, versus a five-year median of 11.5x, the market is capitalising the current cash flow and a path to volume, price and cost position. PPG Industries: The FCF yield is 4.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 10.8x EV/EBITDA, versus a five-year median of 11.5x, the market is capitalising the current cash flow and a path to volume, price and cost position. PPG Industries: The FCF yield is 4.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for PPG Industries is 6 companies in Specialty Chemicals. PPG Industries: Median peer revenue growth was 8.0%, operating margin 12.0% and return on invested capital 7.5%. PPG Industries grew 6.4% and earned 15.1%, a 3.1% margin gap to that peer median.",
-      "Coatings brand and specification. For PPG Industries, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 33.6x trailing earnings and 23.4x EV/EBITDA; PPG Industries trades at 17.4x and 10.7x. The competitive test is whether volume, price and cost position can keep the 15.1% operating margin against that peer set."
+      "Coatings brand and specification. For PPG Industries, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 33.7x trailing earnings and 23.4x EV/EBITDA; PPG Industries trades at 17.6x and 10.8x. The competitive test is whether volume, price and cost position can keep the 15.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const PPG: StockStory = {
     },
     {
       "title": "7.7% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.3B on $16.7B of revenue, a 7.7% margin. At 10.7x EV/EBITDA versus a five-year median of 11.5x, the market is paying for the current cash profile and capex and working capital.",
+      "thesis": "Free cash flow was $1.3B on $16.7B of revenue, a 7.7% margin. At 10.8x EV/EBITDA versus a five-year median of 11.5x, the market is paying for the current cash profile and capex and working capital.",
       "evidence": [
         "PPG free cash flow: $1.3B.",
         "PPG net debt / EBITDA: 1.7x.",
-        "Five-year P/E median: 20.2x."
+        "Five-year P/E median: 20.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +27.5% over the past year and +22.0% year to date, ending at $124.21. That is 75.3% of the 52-week range. PPG Industries: The largest peak-to-trough drawdown in the available year was -47.2%.",
-      "The price is 12.8% above its 50-day average and -3.2% below its 200-day average. For PPG Industries, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +27.7% over the past year and +23.2% year to date, ending at $125.44. That is 78.6% of the 52-week range. PPG Industries: The largest peak-to-trough drawdown in the available year was -47.1%.",
+      "The price is 13.4% above its 50-day average and -2.4% below its 200-day average. For PPG Industries, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "PPG 1Y +27.5%; YTD +22.0%; five-year cumulative -9.8%."
+        "detail": "PPG 1Y +27.7%; YTD +23.2%; five-year cumulative -15.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $110.12; 200-day average $128.34."
+        "detail": "50-day average $110.59; 200-day average $128.51."
       },
       {
         "title": "Risk",
-        "detail": "PPG maximum drawdown -47.2%; 52-week range $96.06 to $133.43; the dates differ by ticker."
+        "detail": "PPG maximum drawdown -47.1%; 52-week range $96.06 to $133.43; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const PPG: StockStory = {
     "paragraphs": [
       "PPG makes industrial and architectural coatings, a volume business where pricing, raw materials and end-market mix determine margins. Revenue was $16.7B, +6.4% year over year, at a 15.1% operating margin and $1.3B of free cash flow. The latest quarter (Q3 FY26) grew 6.6%.",
       "Industrial Coatings at 41.1%, Performance Coatings at 34.7% and Global Architectural Coatings at 24.2%. North America is 33.8% of revenue. The operating margin is 15.1% against a 12.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $124.21, the equity is worth $27.4B. 17.4x trailing earnings and 10.7x EV/EBITDA compare with peer medians of 33.6x and 23.4x. The 10.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $125.44, the equity is worth $27.7B. 17.6x trailing earnings and 10.8x EV/EBITDA compare with peer medians of 33.7x and 23.4x. The 10.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const PPG: StockStory = {
     "paragraphs": [
       "Revenue compounded at 0.5% from the first to the latest fiscal year for PPG Industries. The latest quarter (Q3 FY26) grew 6.6%. The current-year consensus looks for 6.0% revenue growth and $8.01 of EPS.",
       "Industrial Coatings is 41.1% of revenue and the largest source of incremental growth. Pricing and volume recovery.",
-      "The next evidence is the reported revenue run rate of $16.7B against the 0.5% historical CAGR and the +27.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $16.7B against the 0.5% historical CAGR and the +27.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const PPG: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 17.4x trailing earnings and 10.7x EV/EBITDA, versus peer medians of 33.6x and 23.4x. The five-year P/E range is 11.0x to 27.3x, with a median of 20.2x. On EV/EBITDA the stock is 54.4% below the peer median.",
-      "On the current-year consensus EPS of $8.01, the shares trade at 15.5x, which is a third-party estimate rather than a company forecast. 10.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.7% and the earnings yield is 5.7%."
+      "The shares trade at 17.6x trailing earnings and 10.8x EV/EBITDA, versus peer medians of 33.7x and 23.4x. The five-year P/E range is 11.0x to 27.3x, with a median of 20.0x. On EV/EBITDA the stock is 54.1% below the peer median.",
+      "On the current-year consensus EPS of $8.01, the shares trade at 15.7x, which is a third-party estimate rather than a company forecast. 10.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.6% and the earnings yield is 5.7%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "PPG P/E 17.4x; EV/EBITDA 10.7x; EV/Sales 2.0x."
+        "detail": "PPG P/E 17.6x; EV/EBITDA 10.8x; EV/Sales 2.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 20.2x; EV/EBITDA median 11.5x."
+        "detail": "P/E median 20.0x; EV/EBITDA median 11.5x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.7%; forward P/E 15.5x."
+        "detail": "FCF yield 4.6%; forward P/E 15.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $130.14, with a range of $115.00 to $140.00. That is the third-party view for PPG Industries dated Dec 1, 2026, not a Stockmonk target.",
+      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $130.14, with a range of $115.00 to $140.00. That is the third-party view for PPG Industries dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $16.8B of revenue and $8.01 of EPS, implying 6.0% revenue growth. The next fiscal year is $17.3B and $8.67. EPS estimates are +1.7% over 30 days and +1.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 10.7x EV/EBITDA and 4.7% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 10.8x EV/EBITDA and 4.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const PPG: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "22 analysts; consensus dated Dec 1, 2026."
+        "detail": "22 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const PPG: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 17.4x trailing earnings and 10.7x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.7% FCF yield and the peer multiple spread for PPG."
+        "detail": "The 17.6x trailing earnings and 10.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.6% FCF yield and the peer multiple spread for PPG."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const PPG: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "PPG Industries combines 6.4% revenue growth, 15.1% operating margin and $1.3B of free cash flow. The evidence supports a profitable business at a 10.7x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
+      "PPG Industries combines 6.4% revenue growth, 15.1% operating margin and $1.3B of free cash flow. The evidence supports a profitable business at a 10.8x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
       "The catalyst to watch is Pricing and volume recovery. For PPG Industries, the view would improve if the capex and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "PPG: does 6.4% growth persist after the latest quarter?",
       "What happens to the 15.1% margin if energy, feedstock and maintenance rises?",
-      "PPG: what does the 10.7x EV/EBITDA multiple require from free cash flow?"
+      "PPG: what does the 10.8x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

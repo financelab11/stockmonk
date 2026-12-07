@@ -10,15 +10,15 @@ export const KHC: StockStory = {
     "KHC growth: revenue -1.5% to $24.8B, with a -0.7% multi-year CAGR.",
     "KHC profitability: operating margin -13.4%, -5.0% ROIC and -9.6% ROE.",
     "KHC cash: $3.5B of free cash flow and $15.2B of net debt.",
-    "KHC valuation: P/E not meaningful and EV/EBITDA not meaningful against 14.0x for peers."
+    "KHC valuation: P/E not meaningful and EV/EBITDA not meaningful against 13.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1637459/000163745926000009/khc-20251227.htm",
   "irUrl": "https://www.kraftheinzcompany.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const KHC: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for The Kraft Heinz is 3 companies in Packaged Foods. The Kraft Heinz: Median peer revenue growth was 0.7%, operating margin 4.7% and return on invested capital 3.7%. The Kraft Heinz grew -1.5% and earned -13.4%, a -18.2% margin gap to that peer median.",
-      "Brand portfolio and shelf space. For The Kraft Heinz, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 31.8x trailing earnings and 14.0x EV/EBITDA; The Kraft Heinz trades at not available and not available. The competitive test is whether traffic, basket and price can keep the -13.4% operating margin against that peer set."
+      "Brand portfolio and shelf space. For The Kraft Heinz, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 30.5x trailing earnings and 13.4x EV/EBITDA; The Kraft Heinz trades at not available and not available. The competitive test is whether traffic, basket and price can keep the -13.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const KHC: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +5.1% over the past year and +9.3% year to date, ending at $25.35. That is 61.2% of the 52-week range. The Kraft Heinz: The largest peak-to-trough drawdown in the available year was -51.4%.",
-      "The price is 5.7% above its 50-day average and -17.0% below its 200-day average. For The Kraft Heinz, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +9.2% over the past year and +10.1% year to date, ending at $25.54. That is 63.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -51.5%.",
+      "The price is 6.3% above its 50-day average and -16.3% below its 200-day average. For The Kraft Heinz, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "KHC 1Y +5.1%; YTD +9.3%; five-year cumulative -1.9%."
+        "detail": "KHC 1Y +9.2%; YTD +10.1%; five-year cumulative -5.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $23.97; 200-day average $30.56."
+        "detail": "50-day average $24.03; 200-day average $30.53."
       },
       {
         "title": "Risk",
-        "detail": "KHC maximum drawdown -51.4%; 52-week range $21.03 to $28.09; the dates differ by ticker."
+        "detail": "KHC maximum drawdown -51.5%; 52-week range $21.03 to $28.09; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const KHC: StockStory = {
     "paragraphs": [
       "Kraft Heinz owns mature food brands, so volume recovery, pricing and brand reinvestment determine whether the portfolio can grow again. Revenue was $24.8B, -1.5% year over year, at a -13.4% operating margin and $3.5B of free cash flow. The latest quarter (Q3 FY26) fell 2.0%.",
       "North America at 74.5%, International at 14.2% and Emerging Markets at 11.3%. The US is 67.3% of revenue. The operating margin is -13.4% against a 4.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $25.35, the equity is worth $30B. For The Kraft Heinz, there is no meaningful earnings multiple on the current data. For The Kraft Heinz, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $25.54, the equity is worth $30.2B. For The Kraft Heinz, there is no meaningful earnings multiple on the current data. For The Kraft Heinz, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const KHC: StockStory = {
     "paragraphs": [
       "Revenue compounded at -0.7% from the first to the latest fiscal year for The Kraft Heinz. The latest quarter (Q3 FY26) fell 2.0%. The current-year consensus looks for -1.1% revenue growth and $2.10 of EPS.",
       "North America is 74.5% of revenue and the largest source of incremental growth. Pricing and brand reinvestment.",
-      "The next evidence is the reported revenue run rate of $24.8B against the -0.7% historical CAGR and the +5.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $24.8B against the -0.7% historical CAGR and the +9.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const KHC: StockStory = {
   "cash": {
     "paragraphs": [
       "The Kraft Heinz generated $3.5B, a 14.3% margin. Capital expenditure was $801M, or 3.2% of revenue. Operating cash flow covered -76.3% of net income, which is the first test of earnings quality.",
-      "Net debt is $15.2B. Interest cover was -5.1x. The Kraft Heinz bought back 1.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $15.2B. Interest cover was -5.1x. The Kraft Heinz bought back 1.4% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is inventory and working capital: the 14.3% FCF margin and $15.2B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,8 +207,8 @@ export const KHC: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The Kraft Heinz: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 31.8x and 14.0x. The five-year P/E range is 6.3x to 32.6x, with a median of 14.6x. ",
-      "On the current-year consensus EPS of $2.10, the shares trade at 12.1x, which is a third-party estimate rather than a company forecast. For The Kraft Heinz, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 11.8% and the earnings yield is not meaningful."
+      "The Kraft Heinz: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 30.5x and 13.4x. The five-year P/E range is 6.3x to 32.6x, with a median of 14.6x. ",
+      "On the current-year consensus EPS of $2.10, the shares trade at 12.2x, which is a third-party estimate rather than a company forecast. For The Kraft Heinz, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 11.7% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
@@ -221,15 +221,15 @@ export const KHC: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 11.8%; forward P/E 12.1x."
+        "detail": "FCF yield 11.7%; forward P/E 12.2x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $25.18, with a range of $20.00 to $41.00. That is the third-party view for The Kraft Heinz dated Dec 1, 2026, not a Stockmonk target.",
+      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $25.18, with a range of $20.00 to $41.00. That is the third-party view for The Kraft Heinz dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $24.7B of revenue and $2.10 of EPS, implying -1.1% revenue growth. The next fiscal year is $24.4B and $2.04. EPS estimates are +2.3% over 30 days and +2.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 11.8% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and 11.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const KHC: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "17 analysts; consensus dated Dec 1, 2026."
+        "detail": "17 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -259,7 +259,7 @@ export const KHC: StockStory = {
         "title": "Multiple compression",
         "severity": "Medium",
         "detail": "For The Kraft Heinz, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 11.8% FCF yield and the peer multiple spread for KHC."
+        "watch": "Forward estimates, the 11.7% FCF yield and the peer multiple spread for KHC."
       },
       {
         "title": "Margin and cost pressure",

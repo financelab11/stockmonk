@@ -1,7 +1,7 @@
 {
   "ticker": "CHD",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CHD/analysis",
   "targetMean": 111.83333,
   "targetHigh": 125,
@@ -10,8 +10,8 @@
   "analystCount": 18,
   "distribution": {
     "strongBuy": 2,
-    "buy": 8,
-    "hold": 8,
+    "buy": 7,
+    "hold": 9,
     "sell": 1,
     "strongSell": 1
   },
@@ -19,37 +19,37 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 1644299890,
-      "revenueGrowth": 0.0001,
-      "epsAvg": 1.01705,
-      "epsGrowth": 0.1826,
+      "revenueAvg": 1644184580,
+      "revenueGrowth": 0,
+      "epsAvg": 1.01732,
+      "epsGrowth": 0.18290001,
       "analystCount": 17
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 1545810450,
-      "revenueGrowth": 0.0521,
-      "epsAvg": 0.99973,
-      "epsGrowth": 0.0523,
+      "revenueAvg": 1545353950,
+      "revenueGrowth": 0.051799998,
+      "epsAvg": 0.99951,
+      "epsGrowth": 0.0521,
       "analystCount": 13
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 6245433420,
+      "revenueAvg": 6245345250,
       "revenueGrowth": 0.0068,
-      "epsAvg": 3.77419,
+      "epsAvg": 3.77442,
       "epsGrowth": 0.0692,
       "analystCount": 19
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 6516332500,
-      "revenueGrowth": 0.0434,
-      "epsAvg": 4.05432,
-      "epsGrowth": 0.074200004,
+      "revenueAvg": 6515294010,
+      "revenueGrowth": 0.0432,
+      "epsAvg": 4.05416,
+      "epsGrowth": 0.074099995,
       "analystCount": 18
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 1644299890,
-    "revenueGrowth": 0.0001,
-    "epsAvg": 1.01705,
-    "epsGrowth": 0.1826,
+    "revenueAvg": 1644184580,
+    "revenueGrowth": 0,
+    "epsAvg": 1.01732,
+    "epsGrowth": 0.18290001,
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": 0.00035251771865363324,
-    "eps60d": 0.000806120149026146,
-    "eps90d": -0.0000794809364974558,
+    "eps7d": 0.000060940228234551697,
+    "eps30d": 0.000060940228234551697,
+    "eps60d": 0.0008671095024064268,
+    "eps90d": -0.00001854555184943596,
     "revenue30d": null
   }
 }

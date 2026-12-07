@@ -1,7 +1,7 @@
 {
   "ticker": "VKTX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/VKTX/analysis",
   "targetMean": 95.31579,
   "targetHigh": 125,
@@ -97,7 +97,7 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.15831587757940113,
+    "eps30d": 0,
     "eps60d": 0.15384414958409054,
     "eps90d": 0.15384414958409054,
     "revenue30d": null

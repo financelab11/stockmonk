@@ -15,10 +15,10 @@ export const CYBR: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1598110/000117891325000811/zk2532806.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001598110",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -204,7 +204,7 @@ export const CYBR: StockStory = {
   "valuation": {
     "paragraphs": [
       "CyberArk Software: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 368.3x and 90.8x. For CyberArk Software, there is not enough multiple history for a five-year range. ",
-      "For CyberArk Software, no positive current-year EPS estimate is available for a forward multiple. For CyberArk Software, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. CyberArk Software: The FCF yield is 1.1% and the earnings yield is not meaningful."
+      "For CyberArk Software, no positive current-year EPS estimate is available for a forward multiple. For CyberArk Software, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 1.1% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {

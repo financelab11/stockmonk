@@ -2,6 +2,7 @@
   "ticker": "BA",
   "cik": "0000012927",
   "entityName": "THE BOEING COMPANY",
+  "sharesOutstanding": 792449940,
   "quarterly": [
     {
       "period": "Q4",

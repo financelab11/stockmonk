@@ -1,7 +1,7 @@
 {
   "ticker": "FSLR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/FSLR/analysis",
   "targetMean": 250.67133,
   "targetHigh": 328,
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 1438562880,
       "revenueGrowth": -0.1451,
-      "epsAvg": 5.24092,
-      "epsGrowth": 0.0828,
+      "epsAvg": 5.24399,
+      "epsGrowth": 0.083500005,
       "analystCount": 26
     },
     {
@@ -39,17 +39,17 @@
       "endDate": "2026-12-31",
       "revenueAvg": 4792862460,
       "revenueGrowth": -0.0817,
-      "epsAvg": 17.5887,
-      "epsGrowth": 0.2378,
+      "epsAvg": 17.59113,
+      "epsGrowth": 0.2379,
       "analystCount": 33
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 5752398480,
-      "revenueGrowth": 0.2002,
-      "epsAvg": 23.09139,
-      "epsGrowth": 0.3129,
+      "revenueAvg": 5744891870,
+      "revenueGrowth": 0.19860001,
+      "epsAvg": 23.05775,
+      "epsGrowth": 0.3108,
       "analystCount": 33
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 1438562880,
     "revenueGrowth": -0.1451,
-    "epsAvg": 5.24092,
-    "epsGrowth": 0.0828,
+    "epsAvg": 5.24399,
+    "epsGrowth": 0.083500005,
     "analystCount": 26
   },
   "revisions": {
-    "eps7d": -0.0015310232310211669,
-    "eps30d": -0.0015553953485731853,
-    "eps60d": 0.0069466708191736615,
-    "eps90d": 0.006433294976559534,
+    "eps7d": -0.0013930778676032318,
+    "eps30d": -0.0014174533523311217,
+    "eps60d": 0.007085787434391921,
+    "eps90d": 0.006572340665370824,
     "revenue30d": null
   }
 }

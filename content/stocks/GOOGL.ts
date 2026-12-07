@@ -160,11 +160,11 @@ export const GOOGL: StockStory = {
   },
   "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Alphabet is 6 companies in Internet Content & Information. For Alphabet, median peer revenue growth was 25.7%, operating margin 8.5% and return on invested capital 12.3%. Alphabet grew 22.2% and earned 33.3%, a 24.8% margin gap to that peer median.",
-      "Alphabet's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Alphabet, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 35.7x trailing earnings and 25.0x EV/EBITDA; Alphabet trades at 7.4x and 8.6x. For Alphabet, the competitive test is whether seats, usage and renewals can keep the 33.3% operating margin against that peer set."
+      "Alphabet's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Alphabet, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 38.2x trailing earnings and 33.4x EV/EBITDA; Alphabet trades at 14.9x and 18.2x. For Alphabet, the competitive test is whether seats, usage and renewals can keep the 33.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -204,32 +204,32 @@ export const GOOGL: StockStory = {
     },
     {
       "title": "4.2% free-cash-flow margin funds the debate",
-      "thesis": "For Alphabet, free cash flow was $19.7B on $471.1B of revenue, a 4.2% margin. At 8.6x EV/EBITDA versus a five-year median of 12.9x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "For Alphabet, free cash flow was $19.7B on $471.1B of revenue, a 4.2% margin. At 18.2x EV/EBITDA versus a five-year median of 28.3x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "GOOGL free cash flow: $19.7B.",
         "GOOGL net debt / EBITDA: -0.8x.",
-        "Five-year P/E median: 13.5x."
+        "Five-year P/E median: 28.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -6.0% over the past year and -6.2% year to date, ending at $295.16. That is 22.2% of the 52-week range. Alphabet's cash machine is funding a second act in cloud and AI: The largest peak-to-trough drawdown in the available year was -40.5%.",
-      "The price is 3.8% above its 50-day average and 79.5% above its 200-day average. For Alphabet, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -9.9% over the past year and -9.3% year to date, ending at $285.39. That is 15.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -43.8%.",
+      "The price is 0.3% above its 50-day average and 73.3% above its 200-day average. For Alphabet, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GOOGL 1Y -6.0%; YTD -6.2%; five-year cumulative +111.2%."
+        "detail": "GOOGL 1Y -9.9%; YTD -9.3%; five-year cumulative +101.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $284.25; 200-day average $164.39."
+        "detail": "50-day average $284.67; 200-day average $164.72."
       },
       {
         "title": "Risk",
-        "detail": "GOOGL maximum drawdown -40.5%; 52-week range $262.73 to $408.61; the dates differ by ticker."
+        "detail": "GOOGL maximum drawdown -43.8%; 52-week range $262.73 to $408.61; the dates differ by ticker."
       }
     ]
   },
@@ -244,12 +244,12 @@ export const GOOGL: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 8.6x EV/EBITDA, versus a five-year median of 12.9x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Alphabet, the FCF yield is 1.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.2x EV/EBITDA, versus a five-year median of 28.3x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Alphabet, the FCF yield is 0.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

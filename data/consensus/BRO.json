@@ -1,7 +1,7 @@
 {
   "ticker": "BRO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/BRO/analysis",
   "targetMean": 76,
   "targetHigh": 85,
@@ -21,18 +21,18 @@
       "endDate": "2026-12-31",
       "revenueAvg": 1592706820,
       "revenueGrowth": -0.0089,
-      "epsAvg": 0.88729,
-      "epsGrowth": -0.045900002,
-      "analystCount": 18
+      "epsAvg": 0.89691,
+      "epsGrowth": -0.0356,
+      "analystCount": 19
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
       "revenueAvg": 1945045300,
       "revenueGrowth": 0.0232,
-      "epsAvg": 1.47388,
-      "epsGrowth": 0.060300004,
-      "analystCount": 17
+      "epsAvg": 1.48367,
+      "epsGrowth": 0.0674,
+      "analystCount": 18
     },
     {
       "period": "Current fiscal year",
@@ -91,14 +91,14 @@
     "endDate": "2026-12-31",
     "revenueAvg": 1592706820,
     "revenueGrowth": -0.0089,
-    "epsAvg": 0.88729,
-    "epsGrowth": -0.045900002,
-    "analystCount": 18
+    "epsAvg": 0.89691,
+    "epsGrowth": -0.0356,
+    "analystCount": 19
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": -0.011407361473275923,
-    "eps60d": -0.011246357929117212,
+    "eps30d": -0.0014644818100093548,
+    "eps60d": -0.010939644495028822,
     "eps90d": -0.011246357929117212,
     "revenue30d": null
   }

@@ -10,15 +10,15 @@ export const HLT: StockStory = {
     "HLT growth: revenue +8.1% to $12.7B, with a 4.4% multi-year CAGR.",
     "HLT profitability: operating margin 24.0%, 35.9% ROIC and -25.8% ROE.",
     "HLT cash: $1.9B of free cash flow and $12B of net debt.",
-    "HLT valuation: P/E 48.3x and EV/EBITDA 29.0x against 25.2x for peers."
+    "HLT valuation: P/E 48.4x and EV/EBITDA 29.0x against 25.3x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000007/hlt-20251231.htm",
   "irUrl": "https://www.hilton.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const HLT: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 29.0x EV/EBITDA, versus a five-year median of 25.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. Hilton Worldwide Holdings: The FCF yield is 2.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 29.0x EV/EBITDA, versus a five-year median of 25.4x, the market is capitalising the current cash flow and a path to traffic, basket and price. Hilton Worldwide Holdings: The FCF yield is 2.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Hilton Worldwide Holdings is 1 company in Lodging. Median peer revenue growth was 5.8%, operating margin 15.8% and return on invested capital not available. Hilton Worldwide Holdings grew 8.1% and earned 24.0%, a 8.2% margin gap to that peer median.",
-      "Hilton brand and loyalty. For Hilton Worldwide Holdings, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 40.9x trailing earnings and 25.2x EV/EBITDA; Hilton Worldwide Holdings trades at 48.3x and 29.0x. The competitive test is whether traffic, basket and price can keep the 24.0% operating margin against that peer set."
+      "Hilton brand and loyalty. For Hilton Worldwide Holdings, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 41.1x trailing earnings and 25.3x EV/EBITDA; Hilton Worldwide Holdings trades at 48.4x and 29.0x. The competitive test is whether traffic, basket and price can keep the 24.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const HLT: StockStory = {
     },
     {
       "title": "15.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.9B on $12.7B of revenue, a 15.2% margin. At 29.0x EV/EBITDA versus a five-year median of 25.2x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $1.9B on $12.7B of revenue, a 15.2% margin. At 29.0x EV/EBITDA versus a five-year median of 25.4x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "HLT free cash flow: $1.9B.",
         "HLT net debt / EBITDA: 3.7x.",
-        "Five-year P/E median: 42.2x."
+        "Five-year P/E median: 42.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +30.5% over the past year and +26.1% year to date, ending at $368.85. That is 89.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -27.6%.",
-      "The price is 16.2% above its 50-day average and 63.7% above its 200-day average. For Hilton Worldwide Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +35.4% over the past year and +26.4% year to date, ending at $369.84. That is 89.9% of the 52-week range. Hilton Worldwide Holdings: The largest peak-to-trough drawdown in the available year was -31.4%.",
+      "The price is 16.0% above its 50-day average and 63.9% above its 200-day average. For Hilton Worldwide Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "HLT 1Y +30.5%; YTD +26.1%; five-year cumulative +187.8%."
+        "detail": "HLT 1Y +35.4%; YTD +26.4%; five-year cumulative +159.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $317.30; 200-day average $225.25."
+        "detail": "50-day average $318.78; 200-day average $225.65."
       },
       {
         "title": "Risk",
-        "detail": "HLT maximum drawdown -27.6%; 52-week range $267.19 to $381.34; the dates differ by ticker."
+        "detail": "HLT maximum drawdown -31.4%; 52-week range $267.19 to $381.34; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const HLT: StockStory = {
     "paragraphs": [
       "Hilton is an asset-light hotel franchisor, so system growth, revenue per available room and unit economics drive fee income. Revenue was $12.7B, +8.1% year over year, at a 24.0% operating margin and $1.9B of free cash flow. The latest quarter (Q3 FY26) grew 6.6%.",
       "Corporate / other at 60.1%, Managementand Franchise at 29.7% and Ownership at 10.2%. The US is 79.1% of revenue. The operating margin is 24.0% against a 15.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $368.85, the equity is worth $82.1B. 48.3x trailing earnings and 29.0x EV/EBITDA compare with peer medians of 40.9x and 25.2x. The 29.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $369.84, the equity is worth $82.3B. 48.4x trailing earnings and 29.0x EV/EBITDA compare with peer medians of 41.1x and 25.3x. Hilton Worldwide Holdings: The 29.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -124,7 +124,7 @@ export const HLT: StockStory = {
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Corporate / other at 60.1%, Managementand Franchise at 29.7% and Ownership at 10.2%. The largest segment is 60.1% of the base."
+        "detail": "Corporate / other at 60.1%, Managementand Franchise at 29.7% and Ownership at 10.2%. Hilton Worldwide Holdings: The largest segment is 60.1% of the base."
       },
       {
         "title": "Margin engine",
@@ -146,7 +146,7 @@ export const HLT: StockStory = {
     "paragraphs": [
       "Revenue compounded at 4.4% from the first to the latest fiscal year for Hilton Worldwide Holdings. The latest quarter (Q3 FY26) grew 6.6%. The current-year consensus looks for 7.8% revenue growth and $9.14 of EPS.",
       "Corporate / other is 60.1% of revenue and the largest source of incremental growth. System growth and loyalty.",
-      "The next evidence is the reported revenue run rate of $12.7B against the 4.4% historical CAGR and the +30.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $12.7B against the 4.4% historical CAGR and the +35.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const HLT: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 48.3x trailing earnings and 29.0x EV/EBITDA, versus peer medians of 40.9x and 25.2x. The five-year P/E range is 28.6x to 822.3x, with a median of 42.2x. On EV/EBITDA the stock is 15.0% above the peer median.",
-      "On the current-year consensus EPS of $9.14, the shares trade at 40.3x, which is a third-party estimate rather than a company forecast. 29.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.4% and the earnings yield is 2.1%."
+      "The shares trade at 48.4x trailing earnings and 29.0x EV/EBITDA, versus peer medians of 41.1x and 25.3x. The five-year P/E range is 28.6x to 822.3x, with a median of 42.3x. On EV/EBITDA the stock is 14.7% above the peer median.",
+      "On the current-year consensus EPS of $9.14, the shares trade at 40.5x, which is a third-party estimate rather than a company forecast. Hilton Worldwide Holdings: 29.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.3% and the earnings yield is 2.1%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "HLT P/E 48.3x; EV/EBITDA 29.0x; EV/Sales 7.4x."
+        "detail": "HLT P/E 48.4x; EV/EBITDA 29.0x; EV/Sales 7.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 42.2x; EV/EBITDA median 25.2x."
+        "detail": "P/E median 42.3x; EV/EBITDA median 25.4x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.4%; forward P/E 40.3x."
+        "detail": "FCF yield 2.3%; forward P/E 40.5x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "27 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $375.48, with a range of $275.00 to $425.00. That is the third-party view for Hilton Worldwide Holdings dated Dec 1, 2026, not a Stockmonk target.",
+      "27 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $375.52, with a range of $275.00 to $425.00. That is the third-party view for Hilton Worldwide Holdings dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $13B of revenue and $9.14 of EPS, implying 7.8% revenue growth. The next fiscal year is $14.1B and $10.45. EPS estimates are +1.0% over 30 days and +1.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 29.0x EV/EBITDA and 2.4% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 29.0x EV/EBITDA and 2.3% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const HLT: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "27 analysts; consensus dated Dec 1, 2026."
+        "detail": "27 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const HLT: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 48.3x trailing earnings and 29.0x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.4% FCF yield and the peer multiple spread for HLT."
+        "detail": "The 48.4x trailing earnings and 29.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.3% FCF yield and the peer multiple spread for HLT."
       },
       {
         "title": "Margin and cost pressure",

@@ -2,6 +2,7 @@
   "ticker": "IEX",
   "cik": "0000832101",
   "entityName": "IDEX CORP",
+  "sharesOutstanding": 73452801,
   "quarterly": [
     {
       "period": "Q4",

@@ -1,7 +1,7 @@
 {
   "ticker": "ALLY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ALLY/analysis",
   "targetMean": 47.33889,
   "targetHigh": 56,
@@ -19,26 +19,26 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 2347884620,
-      "revenueGrowth": 0.105900005,
-      "epsAvg": 1.35605,
-      "epsGrowth": 0.2441,
+      "revenueAvg": 2348035250,
+      "revenueGrowth": 0.106000006,
+      "epsAvg": 1.34965,
+      "epsGrowth": 0.2382,
       "analystCount": 16
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 2340169120,
-      "revenueGrowth": 0.113299996,
-      "epsAvg": 1.39556,
-      "epsGrowth": 0.2573,
+      "revenueAvg": 2339317910,
+      "revenueGrowth": 0.1129,
+      "epsAvg": 1.38976,
+      "epsGrowth": 0.252,
       "analystCount": 13
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 9060317620,
-      "revenueGrowth": 0.14479999,
+      "revenueAvg": 9060440010,
+      "revenueGrowth": 0.1449,
       "epsAvg": 5.00159,
       "epsGrowth": 0.31280002,
       "analystCount": 16
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 9541455070,
-      "revenueGrowth": 0.0531,
-      "epsAvg": 6.00623,
-      "epsGrowth": 0.2009,
+      "revenueAvg": 9535180900,
+      "revenueGrowth": 0.052399997,
+      "epsAvg": 5.9864,
+      "epsGrowth": 0.19690001,
       "analystCount": 16
     }
   ],
@@ -89,10 +89,10 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 2347884620,
-    "revenueGrowth": 0.105900005,
-    "epsAvg": 1.35605,
-    "epsGrowth": 0.2441,
+    "revenueAvg": 2348035250,
+    "revenueGrowth": 0.106000006,
+    "epsAvg": 1.34965,
+    "epsGrowth": 0.2382,
     "analystCount": 16
   },
   "revisions": {

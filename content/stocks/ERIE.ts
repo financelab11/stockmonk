@@ -10,15 +10,15 @@ export const ERIE: StockStory = {
     "ERIE growth: revenue +2.0% to $4.1B, with a 7.9% multi-year CAGR.",
     "ERIE profitability: operating margin 17.9%, 22.6% ROIC and 22.6% ROE.",
     "ERIE cash: $554M of free cash flow and $1.7B of net cash.",
-    "ERIE valuation: P/E 22.2x and EV/EBITDA 14.1x against 18.7x for peers."
+    "ERIE valuation: P/E 22.3x and EV/EBITDA 14.1x against 19.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/922621/000162828026010666/erie-20251231.htm",
   "irUrl": "https://www.erieinsurance.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const ERIE: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Erie Indemnity is 5 companies in Insurance Brokers. Median peer revenue growth was 10.1%, operating margin 21.4% and return on invested capital 9.5%. Erie Indemnity grew 2.0% and earned 17.9%, a -3.5% margin gap to that peer median.",
-      "Erie Insurance Exchange relationship. For Erie Indemnity, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 25.3x trailing earnings and 18.7x EV/EBITDA; Erie Indemnity trades at 22.2x and 14.1x. The competitive test is whether premiums, reserves and float can keep the 17.9% operating margin against that peer set."
+      "Erie Insurance Exchange relationship. For Erie Indemnity, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 25.3x trailing earnings and 19.4x EV/EBITDA; Erie Indemnity trades at 22.3x and 14.1x. The competitive test is whether premiums, reserves and float can keep the 17.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -83,28 +83,28 @@ export const ERIE: StockStory = {
       "evidence": [
         "ERIE free cash flow: $554M.",
         "ERIE net debt / EBITDA: -2.1x.",
-        "Five-year P/E median: 39.2x."
+        "Five-year P/E median: 38.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -3.4% over the past year and +2.2% year to date, ending at $277.37. That is 75.4% of the 52-week range. Erie Indemnity: The largest peak-to-trough drawdown in the available year was -60.7%.",
-      "The price is -3.8% below its 50-day average and 1.6% above its 200-day average. For Erie Indemnity, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -5.2% over the past year and +2.3% year to date, ending at $277.70. That is 75.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -59.5%.",
+      "The price is -3.0% below its 50-day average and 1.9% above its 200-day average. For Erie Indemnity, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ERIE 1Y -3.4%; YTD +2.2%; five-year cumulative +64.2%."
+        "detail": "ERIE 1Y -5.2%; YTD +2.3%; five-year cumulative +59.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $288.32; 200-day average $272.90."
+        "detail": "50-day average $286.37; 200-day average $272.56."
       },
       {
         "title": "Risk",
-        "detail": "ERIE maximum drawdown -60.7%; 52-week range $204.63 to $301.14; the dates differ by ticker."
+        "detail": "ERIE maximum drawdown -59.5%; 52-week range $204.63 to $301.14; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const ERIE: StockStory = {
     "paragraphs": [
       "Erie Indemnity manages the Erie Insurance Exchange, so policy growth and management-fee rates drive revenue. Revenue was $4.1B, +2.0% year over year, at a 17.9% operating margin and $554M of free cash flow. The latest quarter (Q3 FY26) grew 0.3%.",
       "Management Operations at 100.0%. The operating margin is 17.9% against a 21.4% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $277.37, the equity is worth $12.8B. 22.2x trailing earnings and 14.1x EV/EBITDA compare with peer medians of 25.3x and 18.7x. Erie Indemnity: The 14.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $277.70, the equity is worth $12.8B. 22.3x trailing earnings and 14.1x EV/EBITDA compare with peer medians of 25.3x and 19.4x. The 14.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ERIE: StockStory = {
     "paragraphs": [
       "Revenue compounded at 7.9% from the first to the latest fiscal year for Erie Indemnity. The latest quarter (Q3 FY26) grew 0.3%. The current-year consensus looks for 1.6% revenue growth and $12.86 of EPS.",
       "Management Operations is 100.0% of revenue and the largest source of incremental growth. Policy growth and management fee.",
-      "The next evidence is the reported revenue run rate of $4.1B against the 7.9% historical CAGR and the -3.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $4.1B against the 7.9% historical CAGR and the -5.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,17 +207,17 @@ export const ERIE: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 22.2x trailing earnings and 14.1x EV/EBITDA, versus peer medians of 25.3x and 18.7x. The five-year P/E range is 17.9x to 83.0x, with a median of 39.2x. On EV/EBITDA the stock is 24.8% below the peer median.",
-      "On the current-year consensus EPS of $12.86, the shares trade at 21.6x, which is a third-party estimate rather than a company forecast. Erie Indemnity: 14.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.3% and the earnings yield is 4.5%."
+      "The shares trade at 22.3x trailing earnings and 14.1x EV/EBITDA, versus peer medians of 25.3x and 19.4x. The five-year P/E range is 17.9x to 83.0x, with a median of 38.6x. On EV/EBITDA the stock is 27.4% below the peer median.",
+      "On the current-year consensus EPS of $12.86, the shares trade at 21.6x, which is a third-party estimate rather than a company forecast. 14.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.3% and the earnings yield is 4.5%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ERIE P/E 22.2x; EV/EBITDA 14.1x; EV/Sales 2.7x."
+        "detail": "ERIE P/E 22.3x; EV/EBITDA 14.1x; EV/Sales 2.7x."
       },
       {
         "title": "History",
-        "detail": "P/E median 39.2x; EV/EBITDA median not available."
+        "detail": "P/E median 38.6x; EV/EBITDA median not available."
       },
       {
         "title": "Expectations",
@@ -227,9 +227,9 @@ export const ERIE: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "No consensus target is available in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) snapshot dated Dec 1, 2026.",
+      "No consensus target is available in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) snapshot dated Dec 7, 2026.",
       "The current fiscal-year consensus is $4.1B of revenue and $12.86 of EPS, implying 1.6% revenue growth. The next fiscal year is $4.1B and $13.33. Erie Indemnity: EPS estimates are +1.3% over 30 days and +1.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 14.1x EV/EBITDA and 4.3% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 14.1x EV/EBITDA and 4.3% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const ERIE: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "1 analysts; consensus dated Dec 1, 2026."
+        "detail": "1 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const ERIE: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 22.2x trailing earnings and 14.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 22.3x trailing earnings and 14.1x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 4.3% FCF yield and the peer multiple spread for ERIE."
       },
       {

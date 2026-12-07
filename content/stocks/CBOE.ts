@@ -10,15 +10,15 @@ export const CBOE: StockStory = {
     "CBOE growth: revenue +14.3% to $5.3B, with a 7.9% multi-year CAGR.",
     "CBOE profitability: operating margin 36.4%, 19.1% ROIC and 25.0% ROE.",
     "CBOE cash: $3.1B of free cash flow and $1.3B of net cash.",
-    "CBOE valuation: P/E 25.3x and EV/EBITDA 17.8x against 20.0x for peers."
+    "CBOE valuation: P/E 26.2x and EV/EBITDA 18.4x against 20.3x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1374310/000162828026010013/cboe-20251231.htm",
   "irUrl": "https://www.cboe.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const CBOE: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.8x EV/EBITDA, versus a five-year median of 21.3x, the market is capitalising the current cash flow and a path to assets under management and fee rate. Cboe Global Markets: The FCF yield is 8.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.4x EV/EBITDA, versus a five-year median of 21.3x, the market is capitalising the current cash flow and a path to assets under management and fee rate. The FCF yield is 7.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Cboe Global Markets is 6 companies in Financial Data & Stock Exchanges. Cboe Global Markets: Median peer revenue growth was 10.6%, operating margin 44.9% and return on invested capital 16.9%. Cboe Global Markets grew 14.3% and earned 36.4%, a -8.5% margin gap to that peer median.",
-      "Options exchange network and proprietary products. For Cboe Global Markets, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 26.3x trailing earnings and 20.0x EV/EBITDA; Cboe Global Markets trades at 25.3x and 17.8x. The competitive test is whether assets under management and fee rate can keep the 36.4% operating margin against that peer set."
+      "Options exchange network and proprietary products. For Cboe Global Markets, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 26.6x trailing earnings and 20.3x EV/EBITDA; Cboe Global Markets trades at 26.2x and 18.4x. The competitive test is whether assets under management and fee rate can keep the 36.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const CBOE: StockStory = {
     },
     {
       "title": "58.1% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $3.1B on $5.3B of revenue, a 58.1% margin. At 17.8x EV/EBITDA versus a five-year median of 21.3x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "thesis": "Free cash flow was $3.1B on $5.3B of revenue, a 58.1% margin. At 18.4x EV/EBITDA versus a five-year median of 21.3x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
       "evidence": [
         "CBOE free cash flow: $3.1B.",
         "CBOE net debt / EBITDA: -0.6x.",
@@ -90,21 +90,21 @@ export const CBOE: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +41.5% over the past year and +45.6% year to date, ending at $358.65. That is 86.2% of the 52-week range. Cboe Global Markets: The largest peak-to-trough drawdown in the available year was -36.3%.",
-      "The price is 27.6% above its 50-day average and 91.2% above its 200-day average. For Cboe Global Markets, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +46.7% over the past year and +50.7% year to date, ending at $371.25. That is 94.4% of the 52-week range. Cboe Global Markets: The largest peak-to-trough drawdown in the available year was -40.7%.",
+      "The price is 31.6% above its 50-day average and 97.3% above its 200-day average. For Cboe Global Markets, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CBOE 1Y +41.5%; YTD +45.6%; five-year cumulative +198.5%."
+        "detail": "CBOE 1Y +46.7%; YTD +50.7%; five-year cumulative +199.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $281.07; 200-day average $187.55."
+        "detail": "50-day average $282.09; 200-day average $188.13."
       },
       {
         "title": "Risk",
-        "detail": "CBOE maximum drawdown -36.3%; 52-week range $227.15 to $379.76; the dates differ by ticker."
+        "detail": "CBOE maximum drawdown -40.7%; 52-week range $227.15 to $379.76; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CBOE: StockStory = {
     "paragraphs": [
       "Cboe operates options and equities exchanges, a toll-road business where volumes, product mix and pricing determine revenue. Revenue was $5.3B, +14.3% year over year, at a 36.4% operating margin and $3.1B of free cash flow. The latest quarter (Q3 FY26) grew 19.0%.",
       "Options at 51.6%, North American Equities at 35.5% and Europe & Asia Pacific at 8.0%. The operating margin is 36.4% against a 44.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $358.65, the equity is worth $37.4B. 25.3x trailing earnings and 17.8x EV/EBITDA compare with peer medians of 26.3x and 20.0x. The 17.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $371.25, the equity is worth $38.7B. 26.2x trailing earnings and 18.4x EV/EBITDA compare with peer medians of 26.6x and 20.3x. Cboe Global Markets: The 18.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const CBOE: StockStory = {
     "paragraphs": [
       "Revenue compounded at 7.9% from the first to the latest fiscal year for Cboe Global Markets. The latest quarter (Q3 FY26) grew 19.0%. The current-year consensus looks for 19.0% revenue growth and $14.51 of EPS.",
       "Options is 51.6% of revenue and the largest source of incremental growth. Options volume and product expansion.",
-      "The next evidence is the reported revenue run rate of $5.3B against the 7.9% historical CAGR and the +41.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $5.3B against the 7.9% historical CAGR and the +46.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,13 +207,13 @@ export const CBOE: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 25.3x trailing earnings and 17.8x EV/EBITDA, versus peer medians of 26.3x and 20.0x. The five-year P/E range is 24.6x to 96.0x, with a median of 33.9x. On EV/EBITDA the stock is 11.2% below the peer median.",
-      "On the current-year consensus EPS of $14.51, the shares trade at 24.7x, which is a third-party estimate rather than a company forecast. 17.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 8.2% and the earnings yield is 4.0%."
+      "The shares trade at 26.2x trailing earnings and 18.4x EV/EBITDA, versus peer medians of 26.6x and 20.3x. The five-year P/E range is 24.6x to 96.0x, with a median of 33.9x. On EV/EBITDA the stock is 9.4% below the peer median.",
+      "On the current-year consensus EPS of $14.51, the shares trade at 25.6x, which is a third-party estimate rather than a company forecast. Cboe Global Markets: 18.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.9% and the earnings yield is 3.8%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CBOE P/E 25.3x; EV/EBITDA 17.8x; EV/Sales 6.9x."
+        "detail": "CBOE P/E 26.2x; EV/EBITDA 18.4x; EV/Sales 7.1x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const CBOE: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 8.2%; forward P/E 24.7x."
+        "detail": "FCF yield 7.9%; forward P/E 25.6x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "15 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $360.27, with a range of $299.00 to $461.00. That is the third-party view for Cboe Global Markets dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $2.9B of revenue and $14.51 of EPS, implying 19.0% revenue growth. The next fiscal year is $3B and $15.54. EPS estimates are +2.9% over 30 days and +2.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 17.8x EV/EBITDA and 8.2% FCF yield are the independent checks on it."
+      "15 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $360.27, with a range of $299.00 to $461.00. That is the third-party view for Cboe Global Markets dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $2.9B of revenue and $14.51 of EPS, implying 19.0% revenue growth. The next fiscal year is $3B and $15.54. EPS estimates are +0.7% over 30 days and +2.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 18.4x EV/EBITDA and 7.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const CBOE: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "CBOE 30-day EPS revision +2.9%; 90-day +2.4%."
+        "detail": "CBOE 30-day EPS revision +0.7%; 90-day +2.5%."
       },
       {
         "title": "Coverage",
-        "detail": "15 analysts; consensus dated Dec 1, 2026."
+        "detail": "15 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const CBOE: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 25.3x trailing earnings and 17.8x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 8.2% FCF yield and the peer multiple spread for CBOE."
+        "detail": "The 26.2x trailing earnings and 18.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 7.9% FCF yield and the peer multiple spread for CBOE."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const CBOE: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Cboe Global Markets combines 14.3% revenue growth, 36.4% operating margin and $3.1B of free cash flow. The evidence supports a profitable business at a 17.8x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
+      "Cboe Global Markets combines 14.3% revenue growth, 36.4% operating margin and $3.1B of free cash flow. The evidence supports a profitable business at a 18.4x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
       "The catalyst to watch is Options volume and product expansion. For Cboe Global Markets, the view would improve if the fee-related earnings and balance-sheet investments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "CBOE: does 14.3% growth persist after the latest quarter?",
       "What happens to the 36.4% margin if compensation and fund expenses rises?",
-      "CBOE: what does the 17.8x EV/EBITDA multiple require from free cash flow?"
+      "CBOE: what does the 18.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

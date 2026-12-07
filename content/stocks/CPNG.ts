@@ -10,15 +10,15 @@ export const CPNG: StockStory = {
     "CPNG growth: revenue +7.4% to $36.2B, with a 32.9% multi-year CAGR.",
     "CPNG profitability: operating margin -3.4%, -21.9% ROIC and -48.0% ROE.",
     "CPNG cash: -$412M of free cash flow and $3.8B of net cash.",
-    "CPNG valuation: P/E not meaningful and EV/EBITDA not meaningful against 16.4x for peers."
+    "CPNG valuation: P/E not meaningful and EV/EBITDA not meaningful against 17.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1834584/000183458426000024/cpng-20251231.htm",
   "irUrl": "https://www.aboutcoupang.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const CPNG: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Coupang is 6 companies in Internet Retail. Coupang: Median peer revenue growth was 14.8%, operating margin 9.2% and return on invested capital 10.9%. Coupang grew 7.4% and earned -3.4%, a -12.6% margin gap to that peer median.",
-      "Logistics density and Rocket Delivery in Korea. For Coupang, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 21.8x trailing earnings and 16.4x EV/EBITDA; Coupang trades at not available and not available. The competitive test is whether users, engagement and take rate can keep the -3.4% operating margin against that peer set."
+      "Logistics density and Rocket Delivery in Korea. For Coupang, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 25.1x trailing earnings and 17.1x EV/EBITDA; Coupang trades at not available and not available. The competitive test is whether users, engagement and take rate can keep the -3.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const CPNG: StockStory = {
     },
     {
       "title": "-1.1% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was -$412M on $36.2B of revenue, a -1.1% margin. At not available EV/EBITDA versus a five-year median of 51.7x, the market is paying for the current cash profile and working capital and capital intensity.",
+      "thesis": "Free cash flow was -$412M on $36.2B of revenue, a -1.1% margin. At not available EV/EBITDA versus a five-year median of 57.2x, the market is paying for the current cash profile and working capital and capital intensity.",
       "evidence": [
         "CPNG free cash flow: -$412M.",
         "CPNG net debt / EBITDA: -4.8x.",
-        "Five-year P/E median: 199.4x."
+        "Five-year P/E median: 218.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -38.6% over the past year and -30.0% year to date, ending at $16.35. That is 20.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -59.0%.",
-      "The price is 3.2% above its 50-day average and -26.8% below its 200-day average. For Coupang, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -40.1% over the past year and -30.7% year to date, ending at $16.19. That is 19.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -59.0%.",
+      "The price is 2.7% above its 50-day average and -27.3% below its 200-day average. For Coupang, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CPNG 1Y -38.6%; YTD -30.0%; five-year cumulative -37.1%."
+        "detail": "CPNG 1Y -40.1%; YTD -30.7%; five-year cumulative -37.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $15.84; 200-day average $22.35."
+        "detail": "50-day average $15.77; 200-day average $22.28."
       },
       {
         "title": "Risk",
-        "detail": "CPNG maximum drawdown -59.0%; 52-week range $13.35 to $27.69; the dates differ by ticker."
+        "detail": "CPNG maximum drawdown -59.0%; 52-week range $13.35 to $27.66; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CPNG: StockStory = {
     "paragraphs": [
       "Coupang is a Korean e-commerce and logistics platform, so active customers, basket size and fulfilment density drive margins. Revenue was $36.2B, +7.4% year over year, at a -3.4% operating margin and $412M of cash burn. The latest quarter (Q3 FY26) grew 7.5%.",
       "Product Commerce at 85.7% and Developing Offerings at 14.3%. The operating margin is -3.4% against a 9.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $16.35, the equity is worth $26.7B. For Coupang, there is no meaningful earnings multiple on the current data. For Coupang, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $16.19, the equity is worth $29B. For Coupang, there is no meaningful earnings multiple on the current data. For Coupang, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const CPNG: StockStory = {
     "paragraphs": [
       "Revenue compounded at 32.9% from the first to the latest fiscal year for Coupang. The latest quarter (Q3 FY26) grew 7.5%. The current-year consensus looks for 9.1% revenue growth and -$0.78 of EPS.",
       "Product Commerce is 85.7% of revenue and the largest source of incremental growth. Developing offerings and margin.",
-      "The next evidence is the reported revenue run rate of $36.2B against the 32.9% historical CAGR and the -38.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $36.2B against the 32.9% historical CAGR and the -40.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const CPNG: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $6.3B in FY2019 to $34.5B in FY2025. The operating margin expanded from -10.2% to 1.4%. The latest quarter (Q3 FY26) grew 7.5% and earned -4.5%.",
-      "Net margin was -3.8%, and diluted EPS was -$0.77, -466.7% year over year. Coupang: Stock-based compensation was 1.4% of revenue, part of the gap between operating and free cash flow. CPNG cash conversion was 2.0%, so the accounting net margin is not the only test.",
+      "Net margin was -3.8%, and diluted EPS was -$0.77, -466.7% year over year. Coupang: Stock-based compensation was 1.4% of revenue, part of the gap between operating and free cash flow. CPNG cash conversion was 1.8%, so the accounting net margin is not the only test.",
       "The reported revenue base is $36.2B and the latest quarter grew 7.5%; the operating margin of -3.4% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const CPNG: StockStory = {
   "cash": {
     "paragraphs": [
       "Coupang generated -$412M, a -1.1% margin. Capital expenditure was $1.3B, or 3.6% of revenue. Operating cash flow covered 852.4% of net income, which is the first test of earnings quality.",
-      "Net debt is -$3.8B, or -4.8x EBITDA. Interest cover was -16.3x. Coupang bought back 0.9% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$3.8B, or -4.8x EBITDA. Interest cover was -16.3x. Coupang bought back 0.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capital intensity: the -1.1% FCF margin and -$3.8B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const CPNG: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 21.8x and 16.4x. The five-year P/E range is 84.5x to 489.4x, with a median of 199.4x. ",
-      "For Coupang, no positive current-year EPS estimate is available for a forward multiple. For Coupang, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Coupang: The FCF yield is -1.5% and the earnings yield is not meaningful."
+      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 25.1x and 17.1x. The five-year P/E range is 92.6x to 536.7x, with a median of 218.6x. ",
+      "For Coupang, no positive current-year EPS estimate is available for a forward multiple. For Coupang, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Coupang: The FCF yield is -1.4% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CPNG P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 0.6x."
+        "detail": "CPNG P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 0.7x."
       },
       {
         "title": "History",
-        "detail": "P/E median 199.4x; EV/EBITDA median 51.7x."
+        "detail": "P/E median 218.6x; EV/EBITDA median 57.2x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield -1.5%; forward P/E not available."
+        "detail": "FCF yield -1.4%; forward P/E not available."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $22.53, with a range of $11.00 to $32.00. That is the third-party view for Coupang dated Dec 1, 2026, not a Stockmonk target.",
+      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $22.53, with a range of $11.00 to $32.00. That is the third-party view for Coupang dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $37.7B of revenue and -$0.78 of EPS, implying 9.1% revenue growth. The next fiscal year is $43.8B and $0.22. EPS estimates are +74.9% over 30 days and +79.7% over 90 days.",
-      "Coupang: The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and -1.5% FCF yield are the independent checks on it."
+      "Coupang: The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and -1.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const CPNG: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "18 analysts; consensus dated Dec 1, 2026."
+        "detail": "18 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -259,7 +259,7 @@ export const CPNG: StockStory = {
         "title": "Multiple compression",
         "severity": "Medium",
         "detail": "For Coupang, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the -1.5% FCF yield and the peer multiple spread for CPNG."
+        "watch": "Forward estimates, the -1.4% FCF yield and the peer multiple spread for CPNG."
       },
       {
         "title": "Margin and cost pressure",

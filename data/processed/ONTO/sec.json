@@ -2,48 +2,8 @@
   "ticker": "ONTO",
   "cik": "0000704532",
   "entityName": "ONTO INNOVATION INC.",
+  "sharesOutstanding": 49084327,
   "quarterly": [
-    {
-      "period": "Q3",
-      "fyear": 2020,
-      "reportDate": "2020-09-26",
-      "publishDate": "2021-11-04",
-      "ttm": false,
-      "restated": true,
-      "revenue": 126492000,
-      "grossProfit": 68888000,
-      "operatingIncome": 9282000,
-      "netIncome": 8091000,
-      "epsDiluted": 0.16,
-      "epsBasic": 0.17,
-      "interestExpense": null,
-      "pretaxIncome": 8927000,
-      "incomeTax": 836000,
-      "rnd": 19678000,
-      "sga": null,
-      "cashAndInvestments": 340403000,
-      "totalDebt": 0,
-      "totalEquity": 1237683000,
-      "totalAssets": 1430715000,
-      "inventory": 184981000,
-      "receivables": 131429000,
-      "cfo": 25988000,
-      "capex": 782000,
-      "freeCashFlow": 25206000,
-      "da": 3594000,
-      "sbc": 4253000,
-      "dividendsPaid": null,
-      "buybacks": 0,
-      "ebitda": 12876000,
-      "grossMargin": 0.544603611295576,
-      "operatingMargin": 0.07338013471207665,
-      "netMargin": 0.06396451949530405,
-      "fcfMargin": 0.19926951902096576,
-      "roic": 0.006797180529136165,
-      "netDebt": -340403000,
-      "netDebtToEbitda": -26.437014600807704,
-      "roe": 0.006537215102736323
-    },
     {
       "period": "Q4",
       "fyear": 2020,
@@ -827,7 +787,7 @@
       "period": "Q3",
       "fyear": 2026,
       "reportDate": "2025-09-27",
-      "publishDate": "2025-11-06",
+      "publishDate": "2026-11-09",
       "ttm": false,
       "restated": true,
       "revenue": 218193000,
@@ -986,6 +946,47 @@
       "netDebt": -1882150000,
       "netDebtToEbitda": -27.376727272727273,
       "roe": 0.031259849645646806
+    },
+    {
+      "period": "Q3",
+      "fyear": 2027,
+      "reportDate": "2026-09-30",
+      "publishDate": "2026-11-09",
+      "ttm": false,
+      "restated": true,
+      "revenue": 409748000,
+      "grossProfit": 224482000,
+      "operatingIncome": 95449000,
+      "netIncome": 46846000,
+      "epsDiluted": 0.95,
+      "epsBasic": 0.96,
+      "interestExpense": null,
+      "pretaxIncome": 64987000,
+      "incomeTax": 18141000,
+      "rnd": 45068000,
+      "sga": null,
+      "cashAndInvestments": 1251471000,
+      "totalDebt": 1500000000,
+      "totalEquity": 1979299000,
+      "totalAssets": 3802973000,
+      "inventory": 424180000,
+      "receivables": 384481000,
+      "cfo": 78750000,
+      "capex": 1561000,
+      "freeCashFlow": 77189000,
+      "da": 5800000,
+      "sbc": 8805000,
+      "dividendsPaid": null,
+      "buybacks": 0,
+      "ebitda": 101249000,
+      "grossMargin": 0.5478538028251511,
+      "operatingMargin": 0.23294561535382724,
+      "netMargin": 0.11432880697404259,
+      "fcfMargin": 0.1883816394466843,
+      "roic": 0.019775417243808338,
+      "netDebt": 248529000,
+      "netDebtToEbitda": 2.4546316506829697,
+      "roe": 0.023667975379162015
     }
   ],
   "annual": [
@@ -1329,21 +1330,21 @@
     },
     "latest10Q": {
       "form": "10-Q",
-      "filed": "2026-08-06",
-      "reportDate": "2026-06-30",
-      "accession": "0001193125-26-338401",
-      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526338401/onto-20260630.htm",
+      "filed": "2026-11-09",
+      "reportDate": "2026-09-30",
+      "accession": "0001193125-26-453859",
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526453859/onto-20260930.htm",
       "items": ""
     },
     "latest8K": {
       "form": "8-K",
-      "filed": "2026-08-06",
-      "reportDate": "2026-08-06",
-      "accession": "0001193125-26-337990",
-      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526337990/onto-20260806.htm",
+      "filed": "2026-11-09",
+      "reportDate": "2026-11-09",
+      "accession": "0001193125-26-453582",
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526453582/onto-20261109.htm",
       "items": "2.02,9.01"
     },
-    "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/704532/000119312526337990/onto-ex99_1.htm"
+    "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/704532/000119312526453582/onto-ex99_1.htm"
   },
   "sources": [
     {
@@ -1352,14 +1353,14 @@
       "date": "2026-02-24"
     },
     {
-      "name": "SEC 10-Q (2026-08-06)",
-      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526338401/onto-20260630.htm",
-      "date": "2026-08-06"
+      "name": "SEC 10-Q (2026-11-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526453859/onto-20260930.htm",
+      "date": "2026-11-09"
     },
     {
       "name": "SEC 8-K earnings release",
-      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526337990/onto-ex99_1.htm",
-      "date": "2026-08-06"
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526453582/onto-ex99_1.htm",
+      "date": "2026-11-09"
     }
   ]
 }

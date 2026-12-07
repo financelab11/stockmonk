@@ -10,15 +10,15 @@ export const DT: StockStory = {
     "DT growth: revenue +17.8% to $2.2B, with a 24.7% multi-year CAGR.",
     "DT profitability: operating margin 12.7%, 3.8% ROIC and 7.1% ROE.",
     "DT cash: $578.7M of free cash flow and $770M of net cash.",
-    "DT valuation: P/E 82.3x and EV/EBITDA 42.4x against 15.2x for peers."
+    "DT valuation: P/E 88.1x and EV/EBITDA 45.6x against 14.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1773383/000177338326000019/dt-20260331.htm",
   "irUrl": "https://www.dynatrace.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,26 +29,26 @@ export const DT: StockStory = {
     },
     {
       "question": "Can the 12.7% operating margin hold?",
-      "answer": "The operating margin is -15.5% below the 28.2% peer median. Return on invested capital was 3.8%, against a 15.5% peer median. For Dynatrace, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is -15.9% below the 28.6% peer median. Return on invested capital was 3.8%, against a 15.8% peer median. For Dynatrace, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 42.4x EV/EBITDA, versus a five-year median of 110.1x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Dynatrace: The FCF yield is 4.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 45.6x EV/EBITDA, versus a five-year median of 108.0x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Dynatrace: The FCF yield is 4.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Dynatrace is 6 companies in Software - Application. Dynatrace: Median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. Dynatrace grew 17.8% and earned 12.7%, a -15.5% margin gap to that peer median.",
-      "Observability platform. For Dynatrace, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; Dynatrace trades at 82.3x and 42.4x. The competitive test is whether seats, usage and renewals can keep the 12.7% operating margin against that peer set."
+      "The comparison set for Dynatrace is 6 companies in Software - Application. Dynatrace: Median peer revenue growth was 15.2%, operating margin 28.6% and return on invested capital 15.8%. Dynatrace grew 17.8% and earned 12.7%, a -15.9% margin gap to that peer median.",
+      "Observability platform. For Dynatrace, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 15.9x trailing earnings and 14.0x EV/EBITDA; Dynatrace trades at 88.1x and 45.6x. The competitive test is whether seats, usage and renewals can keep the 12.7% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "DT grew 17.8% against a 15.8% median peer growth rate."
+        "detail": "DT grew 17.8% against a 15.2% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "DT earned 12.7% against a 28.2% median peer margin and 15.5% median peer ROIC."
+        "detail": "DT earned 12.7% against a 28.6% median peer margin and 15.8% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -59,7 +59,7 @@ export const DT: StockStory = {
   "pillars": [
     {
       "title": "24.7% revenue CAGR is the base",
-      "thesis": "Revenue compounded at 24.7% from the first to the latest fiscal year. The current-year consensus expects 15.8% growth, a third-party estimate that assumes Cloud migration and AI.",
+      "thesis": "Dynatrace: Revenue compounded at 24.7% from the first to the latest fiscal year. The current-year consensus expects 15.8% growth, a third-party estimate that assumes Cloud migration and AI.",
       "evidence": [
         "DT revenue CAGR: 24.7%.",
         "DT latest quarter growth: +17.4%.",
@@ -69,50 +69,50 @@ export const DT: StockStory = {
     },
     {
       "title": "12.7% operating margin is the test",
-      "thesis": "The operating margin is 12.7% against a 28.2% peer median. Return on invested capital was 3.8% versus 15.5% for peers. Observability platform.",
+      "thesis": "The operating margin is 12.7% against a 28.6% peer median. Return on invested capital was 3.8% versus 15.8% for peers. Observability platform.",
       "evidence": [
         "DT operating margin: 12.7%.",
         "DT ROIC: 3.8%.",
-        "DT peer median operating margin: 28.2%."
+        "DT peer median operating margin: 28.6%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "26.5% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $578.7M on $2.2B of revenue, a 26.5% margin. At 42.4x EV/EBITDA versus a five-year median of 110.1x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was $578.7M on $2.2B of revenue, a 26.5% margin. At 45.6x EV/EBITDA versus a five-year median of 108.0x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "DT free cash flow: $578.7M.",
         "DT net debt / EBITDA: -2.6x.",
-        "Five-year P/E median: 159.6x."
+        "Five-year P/E median: 156.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +4.0% over the past year and +9.6% year to date, ending at $46.41. That is 42.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -45.2%.",
-      "The price is -2.8% below its 50-day average and -3.8% below its 200-day average. For Dynatrace, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +12.1% over the past year and +17.3% year to date, ending at $49.68. That is 52.1% of the 52-week range. Dynatrace: The largest peak-to-trough drawdown in the available year was -45.8%.",
+      "The price is 3.4% above its 50-day average and 3.0% above its 200-day average. For Dynatrace, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DT 1Y +4.0%; YTD +9.6%; five-year cumulative -20.2%."
+        "detail": "DT 1Y +12.1%; YTD +17.3%; five-year cumulative -16.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $47.74; 200-day average $48.24."
+        "detail": "50-day average $48.04; 200-day average $48.24."
       },
       {
         "title": "Risk",
-        "detail": "DT maximum drawdown -45.2%; 52-week range $31.64 to $66.30; the dates differ by ticker."
+        "detail": "DT maximum drawdown -45.8%; 52-week range $31.64 to $66.30; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "Dynatrace sells observability software, so cloud migration, consumption and retention drive revenue. Revenue was $2.2B, +17.8% year over year, at a 12.7% operating margin and $578.7M of free cash flow. The latest quarter (Q2 FY27) grew 17.4%.",
-      "Dynatrace reports a single consolidated revenue line. North America is 50.4% of revenue. The operating margin is 12.7% against a 28.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $46.41, the equity is worth $13.3B. 82.3x trailing earnings and 42.4x EV/EBITDA compare with peer medians of 17.3x and 15.2x. The 42.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "Dynatrace reports a single consolidated revenue line. North America is 50.4% of revenue. The operating margin is 12.7% against a 28.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $49.68, the equity is worth $14.3B. 88.1x trailing earnings and 45.6x EV/EBITDA compare with peer medians of 15.9x and 14.0x. The 45.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const DT: StockStory = {
     "paragraphs": [
       "Revenue compounded at 24.7% from the first to the latest fiscal year for Dynatrace. The latest quarter (Q2 FY27) grew 17.4%. The current-year consensus looks for 15.8% revenue growth and $1.89 of EPS.",
       "Dynatrace reports one consolidated revenue line. Cloud migration and AI.",
-      "The next evidence is the reported revenue run rate of $2.2B against the 24.7% historical CAGR and the +4.0% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2.2B against the 24.7% historical CAGR and the +12.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const DT: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $431M in FY2019 to $2B in FY2026. The operating margin expanded from -16.9% to 12.2%. The latest quarter (Q2 FY27) grew 17.4% and earned 16.5%.",
-      "Net margin was 7.4%, and diluted EPS was $0.54, -67.5% year over year. Stock-based compensation was 14.8% of revenue, part of the gap between operating and free cash flow. DT cash conversion was 8.0%, so the accounting net margin is not the only test.",
+      "Net margin was 7.4%, and diluted EPS was $0.54, -67.5% year over year. Stock-based compensation was 14.8% of revenue, part of the gap between operating and free cash flow. DT cash conversion was 7.5%, so the accounting net margin is not the only test.",
       "The reported revenue base is $2.2B and the latest quarter grew 17.4%; the operating margin of 12.7% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const DT: StockStory = {
   "cash": {
     "paragraphs": [
       "Dynatrace generated $578.7M, a 26.5% margin. Capital expenditure was $32.2M, or 1.6% of revenue. Operating cash flow covered 345.4% of net income, which is the first test of earnings quality.",
-      "Net debt is -$770M, or -2.6x EBITDA. Interest cover was 252.0x. Dynatrace bought back 3.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$770M, or -2.6x EBITDA. Interest cover was 252.0x. Dynatrace bought back 3.4% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is deferred revenue and cash conversion: the 26.5% FCF margin and -$770M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const DT: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 82.3x trailing earnings and 42.4x EV/EBITDA, versus peer medians of 17.3x and 15.2x. The five-year P/E range is 21.7x to 456.3x, with a median of 159.6x. On EV/EBITDA the stock is 178.4% above the peer median.",
-      "On the current-year consensus EPS of $1.89, the shares trade at 24.5x, which is a third-party estimate rather than a company forecast. 42.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.3% and the earnings yield is 1.2%."
+      "The shares trade at 88.1x trailing earnings and 45.6x EV/EBITDA, versus peer medians of 15.9x and 14.0x. The five-year P/E range is 21.7x to 456.3x, with a median of 156.7x. On EV/EBITDA the stock is 224.8% above the peer median.",
+      "On the current-year consensus EPS of $1.89, the shares trade at 26.3x, which is a third-party estimate rather than a company forecast. 45.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.1% and the earnings yield is 1.1%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "DT P/E 82.3x; EV/EBITDA 42.4x; EV/Sales 5.8x."
+        "detail": "DT P/E 88.1x; EV/EBITDA 45.6x; EV/Sales 6.2x."
       },
       {
         "title": "History",
-        "detail": "P/E median 159.6x; EV/EBITDA median 110.1x."
+        "detail": "P/E median 156.7x; EV/EBITDA median 108.0x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.3%; forward P/E 24.5x."
+        "detail": "FCF yield 4.1%; forward P/E 26.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "35 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $61.37, with a range of $42.00 to $75.00. That is the third-party view for Dynatrace dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $2.3B of revenue and $1.89 of EPS, implying 15.8% revenue growth. The next fiscal year is $2.7B and $2.14. EPS estimates are -1.2% over 30 days and -4.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 42.4x EV/EBITDA and 4.3% FCF yield are the independent checks on it."
+      "35 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $61.37, with a range of $42.00 to $75.00. That is the third-party view for Dynatrace dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $2.3B of revenue and $1.89 of EPS, implying 15.8% revenue growth. The next fiscal year is $2.7B and $2.14. EPS estimates are -0.4% over 30 days and -4.3% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 45.6x EV/EBITDA and 4.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const DT: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "DT 30-day EPS revision -1.2%; 90-day -4.3%."
+        "detail": "DT 30-day EPS revision -0.4%; 90-day -4.3%."
       },
       {
         "title": "Coverage",
-        "detail": "35 analysts; consensus dated Dec 1, 2026."
+        "detail": "35 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const DT: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 82.3x trailing earnings and 42.4x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.3% FCF yield and the peer multiple spread for DT."
+        "detail": "The 88.1x trailing earnings and 45.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.1% FCF yield and the peer multiple spread for DT."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const DT: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Dynatrace combines 17.8% revenue growth, 12.7% operating margin and $578.7M of free cash flow. The evidence supports a profitable business at a 42.4x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "Dynatrace combines 17.8% revenue growth, 12.7% operating margin and $578.7M of free cash flow. The evidence supports a profitable business at a 45.6x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
       "The catalyst to watch is Cloud migration and AI. For Dynatrace, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "DT: does 17.8% growth persist after the latest quarter?",
       "What happens to the 12.7% margin if R&D and sales efficiency rises?",
-      "DT: what does the 42.4x EV/EBITDA multiple require from free cash flow?"
+      "DT: what does the 45.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

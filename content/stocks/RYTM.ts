@@ -161,11 +161,11 @@ export const RYTM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Rhythm Pharmaceuticals is 6 companies in Biotechnology. For Rhythm Pharmaceuticals, median peer revenue growth was 26.0%, operating margin 28.8% and return on invested capital -0.4%. Rhythm Pharmaceuticals grew 61.0% and earned -66.7%, a -95.5% margin gap to that peer median.",
-      "Rhythm Pharmaceuticals's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Rhythm Pharmaceuticals, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 33.0x trailing earnings and 27.7x EV/EBITDA; Rhythm Pharmaceuticals trades at not available and not available. For Rhythm Pharmaceuticals, the competitive test is whether patients, price and patent life can keep the -66.7% operating margin against that peer set."
+      "Rhythm Pharmaceuticals's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Rhythm Pharmaceuticals, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 34.9x trailing earnings and 29.4x EV/EBITDA; Rhythm Pharmaceuticals trades at not available and not available. For Rhythm Pharmaceuticals, the competitive test is whether patients, price and patent life can keep the -66.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -216,21 +216,21 @@ export const RYTM: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +12.1% over the past year and +12.2% year to date, ending at $117.80. That is 90.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -44.9%.",
-      "The price is 20.3% above its 50-day average and 62.1% above its 200-day average. For Rhythm Pharmaceuticals, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +14.6% over the past year and +15.4% year to date, ending at $121.15. That is 94.9% of the 52-week range. Rhythm prices a rare disease drug and pays for the funnel: The largest peak-to-trough drawdown in the available year was -46.5%.",
+      "The price is 23.2% above its 50-day average and 65.9% above its 200-day average. For Rhythm Pharmaceuticals, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "RYTM 1Y +12.1%; YTD +12.2%; five-year cumulative +1266.6%."
+        "detail": "RYTM 1Y +14.6%; YTD +15.4%; five-year cumulative +1208.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $97.89; 200-day average $72.67."
+        "detail": "50-day average $98.36; 200-day average $73.04."
       },
       {
         "title": "Risk",
-        "detail": "RYTM maximum drawdown -44.9%; 52-week range $74.50 to $122.20; the dates differ by ticker."
+        "detail": "RYTM maximum drawdown -46.5%; 52-week range $74.50 to $123.67; the dates differ by ticker."
       }
     ]
   },
@@ -250,7 +250,7 @@ export const RYTM: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

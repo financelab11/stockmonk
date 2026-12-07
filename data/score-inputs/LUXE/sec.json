@@ -418,22 +418,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "20-F",
-      "filed": "2026-09-16",
-      "reportDate": "2026-06-30",
-      "accession": "0001104659-26-108069",
-      "url": "https://www.sec.gov/Archives/edgar/data/1831907/000110465926108069/luxe-20260630x20f.htm",
-      "items": ""
-    },
     "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 20-F (2026-09-16)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1831907/000110465926108069/luxe-20260630x20f.htm",
-      "date": "2026-09-16"
-    }
-  ]
+  "sources": []
 }

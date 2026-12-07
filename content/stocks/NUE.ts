@@ -10,22 +10,22 @@ export const NUE: StockStory = {
     "NUE growth: revenue +21.8% to $38.8B, with a 3.8% multi-year CAGR.",
     "NUE profitability: operating margin 13.1%, 13.8% ROIC and 15.8% ROE.",
     "NUE cash: $2.7B of free cash flow and $2.9B of net debt.",
-    "NUE valuation: P/E 16.2x and EV/EBITDA 9.6x against no peer multiple for peers."
+    "NUE valuation: P/E 17.1x and EV/EBITDA 10.1x against no peer multiple for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/73309/000119312526071575/nue-20251231.htm",
   "irUrl": "https://nucor.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Nucor's growth engine durable?",
-      "answer": "Revenue compounded at 3.8% from the first to the latest fiscal year, and the latest quarter grew 32.0%. The current-year consensus looks for 28.4% revenue growth and $19.97 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Mill utilization and infrastructure demand."
+      "answer": "Revenue compounded at 3.8% from the first to the latest fiscal year, and the latest quarter grew 32.0%. The current-year consensus looks for 28.5% revenue growth and $20.04 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Mill utilization and infrastructure demand."
     },
     {
       "question": "Can the 13.1% operating margin hold?",
@@ -33,7 +33,7 @@ export const NUE: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 9.6x EV/EBITDA, versus a five-year median of 4.9x, the market is capitalising the current cash flow and a path to volume, price and cost position. Nucor: The FCF yield is 4.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 10.1x EV/EBITDA, versus a five-year median of 4.9x, the market is capitalising the current cash flow and a path to volume, price and cost position. Nucor: The FCF yield is 4.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
@@ -59,11 +59,11 @@ export const NUE: StockStory = {
   "pillars": [
     {
       "title": "Steel Mills is the growth engine",
-      "thesis": "Revenue compounded at 3.8% from the first to the latest fiscal year, with Steel Mills at 61.6% of revenue. The current-year consensus expects 28.4% growth, a third-party estimate that assumes Mill utilization and infrastructure demand.",
+      "thesis": "Revenue compounded at 3.8% from the first to the latest fiscal year, with Steel Mills at 61.6% of revenue. The current-year consensus expects 28.5% growth, a third-party estimate that assumes Mill utilization and infrastructure demand.",
       "evidence": [
         "NUE revenue CAGR: 3.8%.",
         "NUE latest quarter growth: +32.0%.",
-        "Current-year consensus growth: 28.4%."
+        "Current-year consensus growth: 28.5%."
       ],
       "scoreKey": "growth"
     },
@@ -79,32 +79,32 @@ export const NUE: StockStory = {
     },
     {
       "title": "6.8% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $2.7B on $38.8B of revenue, a 6.8% margin. At 9.6x EV/EBITDA versus a five-year median of 4.9x, the market is paying for the current cash profile and capex and working capital.",
+      "thesis": "Free cash flow was $2.7B on $38.8B of revenue, a 6.8% margin. At 10.1x EV/EBITDA versus a five-year median of 4.9x, the market is paying for the current cash profile and capex and working capital.",
       "evidence": [
         "NUE free cash flow: $2.7B.",
         "NUE net debt / EBITDA: 0.5x.",
-        "Five-year P/E median: 6.7x."
+        "Five-year P/E median: 6.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +63.0% over the past year and +54.1% year to date, ending at $258.87. That is 78.3% of the 52-week range. Nucor: The largest peak-to-trough drawdown in the available year was -52.4%.",
-      "The price is 39.4% above its 50-day average and 88.3% above its 200-day average. For Nucor, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +70.6% over the past year and +63.2% year to date, ending at $274.16. That is 89.8% of the 52-week range. Nucor: The largest peak-to-trough drawdown in the available year was -56.3%.",
+      "The price is 46.0% above its 50-day average and 98.5% above its 200-day average. For Nucor, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "NUE 1Y +63.0%; YTD +54.1%; five-year cumulative +165.9%."
+        "detail": "NUE 1Y +70.6%; YTD +63.2%; five-year cumulative +167.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $185.74; 200-day average $137.49."
+        "detail": "50-day average $187.80; 200-day average $138.10."
       },
       {
         "title": "Risk",
-        "detail": "NUE maximum drawdown -52.4%; 52-week range $155.00 to $287.70; the dates differ by ticker."
+        "detail": "NUE maximum drawdown -56.3%; 52-week range $155.00 to $287.70; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const NUE: StockStory = {
     "paragraphs": [
       "Nucor is a steel producer and recycler, a commodity business where mill utilisation, scrap spreads and end-market demand drive margins. Revenue was $38.8B, +21.8% year over year, at a 13.1% operating margin and $2.7B of free cash flow. The latest quarter (Q3 FY26) grew 32.0%.",
       "Steel Mills at 61.6%, Raw Materials at 32.6% and Corporate / other at 5.8%. For Nucor, the competitive comparison is limited by the available peer set.",
-      "At $258.87, the equity is worth $58.2B. 16.2x trailing earnings and 9.6x EV/EBITDA. Nucor: The 9.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $274.16, the equity is worth $61.7B. 17.1x trailing earnings and 10.1x EV/EBITDA. The 10.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -124,7 +124,7 @@ export const NUE: StockStory = {
     "bullets": [
       {
         "title": "Revenue mix",
-        "detail": "Steel Mills at 61.6%, Raw Materials at 32.6% and Corporate / other at 5.8%. Nucor: The largest segment is 61.6% of the base."
+        "detail": "Steel Mills at 61.6%, Raw Materials at 32.6% and Corporate / other at 5.8%. The largest segment is 61.6% of the base."
       },
       {
         "title": "Margin engine",
@@ -144,9 +144,9 @@ export const NUE: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 3.8% from the first to the latest fiscal year for Nucor. The latest quarter (Q3 FY26) grew 32.0%. The current-year consensus looks for 28.4% revenue growth and $19.97 of EPS.",
+      "Revenue compounded at 3.8% from the first to the latest fiscal year for Nucor. The latest quarter (Q3 FY26) grew 32.0%. The current-year consensus looks for 28.5% revenue growth and $20.04 of EPS.",
       "Steel Mills is 61.6% of revenue and the largest source of incremental growth. Mill utilization and infrastructure demand.",
-      "The next evidence is the reported revenue run rate of $38.8B against the 3.8% historical CAGR and the +63.0% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $38.8B against the 3.8% historical CAGR and the +70.6% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,7 +159,7 @@ export const NUE: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 28.4%."
+        "detail": "Consensus revenue growth 28.5%."
       }
     ]
   },
@@ -187,7 +187,7 @@ export const NUE: StockStory = {
   "cash": {
     "paragraphs": [
       "Nucor generated $2.7B, a 6.8% margin. Capital expenditure was $3.4B, or 10.5% of revenue. Operating cash flow covered 185.4% of net income, which is the first test of earnings quality.",
-      "Net debt is $2.9B, or 0.5x EBITDA. Interest cover was 36.6x. Nucor bought back 1.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $2.9B, or 0.5x EBITDA. Interest cover was 36.6x. Nucor bought back 1.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is capex and working capital: the 6.8% FCF margin and $2.9B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const NUE: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 16.2x trailing earnings and 9.6x EV/EBITDA. The five-year P/E range is 2.9x to 37.5x, with a median of 6.7x. ",
-      "On the current-year consensus EPS of $19.97, the shares trade at 13.0x, which is a third-party estimate rather than a company forecast. Nucor: 9.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.6% and the earnings yield is 6.2%."
+      "The shares trade at 17.1x trailing earnings and 10.1x EV/EBITDA. The five-year P/E range is 2.9x to 37.5x, with a median of 6.9x. ",
+      "On the current-year consensus EPS of $20.04, the shares trade at 13.7x, which is a third-party estimate rather than a company forecast. 10.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.3% and the earnings yield is 5.8%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "NUE P/E 16.2x; EV/EBITDA 9.6x; EV/Sales 1.6x."
+        "detail": "NUE P/E 17.1x; EV/EBITDA 10.1x; EV/Sales 1.7x."
       },
       {
         "title": "History",
-        "detail": "P/E median 6.7x; EV/EBITDA median 4.9x."
+        "detail": "P/E median 6.9x; EV/EBITDA median 4.9x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.6%; forward P/E 13.0x."
+        "detail": "FCF yield 4.3%; forward P/E 13.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $304.56, with a range of $226.00 to $345.00. That is the third-party view for Nucor dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $41.7B of revenue and $19.97 of EPS, implying 28.4% revenue growth. The next fiscal year is $44.5B and $23.75. EPS estimates are +2.5% over 30 days and +6.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 9.6x EV/EBITDA and 4.6% FCF yield are the independent checks on it."
+      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $305.50, with a range of $226.00 to $345.00. That is the third-party view for Nucor dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $41.8B of revenue and $20.04 of EPS, implying 28.5% revenue growth. The next fiscal year is $44.9B and $24.19. EPS estimates are +1.1% over 30 days and +7.0% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 10.1x EV/EBITDA and 4.3% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const NUE: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "NUE 30-day EPS revision +2.5%; 90-day +6.6%."
+        "detail": "NUE 30-day EPS revision +1.1%; 90-day +7.0%."
       },
       {
         "title": "Coverage",
-        "detail": "16 analysts; consensus dated Dec 1, 2026."
+        "detail": "16 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const NUE: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 16.2x trailing earnings and 9.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.6% FCF yield and the peer multiple spread for NUE."
+        "detail": "The 17.1x trailing earnings and 10.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.3% FCF yield and the peer multiple spread for NUE."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const NUE: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Nucor combines 21.8% revenue growth, 13.1% operating margin and $2.7B of free cash flow. The evidence supports a profitable business at a 9.6x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
+      "Nucor combines 21.8% revenue growth, 13.1% operating margin and $2.7B of free cash flow. The evidence supports a profitable business at a 10.1x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
       "The catalyst to watch is Mill utilization and infrastructure demand. For Nucor, the view would improve if the capex and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "NUE: does 21.8% growth persist after the latest quarter?",
       "What happens to the 13.1% margin if energy, feedstock and maintenance rises?",
-      "NUE: what does the 9.6x EV/EBITDA multiple require from free cash flow?"
+      "NUE: what does the 10.1x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 12.970000267028809,
-    "prevClose": 12.90999984741211,
-    "changePct": 0.004647592589145377,
-    "asOf": "2026-11-30",
-    "high52": 18.979999542236328,
-    "low52": 11.199999809265137,
-    "marketCap": 49492660031.45421,
+    "close": 11.989999771118164,
+    "prevClose": 12.15999984741211,
+    "changePct": -0.013980269607497098,
+    "asOf": "2026-12-04",
+    "high52": 18.98,
+    "low52": 11.2,
+    "marketCap": 58014023680,
     "sharesOutstanding": 3815933617,
-    "dividendYield": 0,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0
   },
   "ttm": null,
   "quarterly": [],
@@ -296,14 +292,14 @@
     "interestCover": null,
     "freeCashFlowTtm": null,
     "ebitdaTtm": null,
-    "pe": 25.0962724386111,
+    "pe": 29.417205351420204,
     "evEbitda": null,
-    "evSales": 3.649995769885514,
+    "evSales": 4.38988533807412,
     "pfcf": null,
     "fcfYield": null,
-    "return1y": -0.258009118610682,
-    "returnYtd": -0.23795535145755276,
-    "return5y": 0.2555663468364877
+    "return1y": -0.3206798849712055,
+    "returnYtd": -0.29553469749473915,
+    "return5y": 0.16069698544746536
   },
   "factorChips": [
     {
@@ -757,6 +753,13 @@
       "evEbitda": null,
       "evSales": null,
       "pfcf": null
+    },
+    {
+      "date": "2026-12-01",
+      "pe": null,
+      "evEbitda": null,
+      "evSales": null,
+      "pfcf": null
     }
   ],
   "sources": [
@@ -768,8 +771,8 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/NU",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:02.802Z"
+  "updatedAt": "2026-12-07T07:52:51.100Z"
 }

@@ -161,11 +161,11 @@ export const V: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Visa is 6 companies in Credit Services. For Visa, median peer revenue growth was 12.1%, operating margin 35.4% and return on invested capital 8.8%. Visa grew 14.8% and earned 61.2%, a 25.8% margin gap to that peer median.",
-      "Visa's position depends on payment volume and take rate and the cost advantage implied by processing, credit losses and sales. For Visa, the industry frame is consumer spending, digital payments and credit conditions. Peers trade at 20.5x trailing earnings and 20.8x EV/EBITDA; Visa trades at 31.5x and 25.4x. For Visa, the competitive test is whether payment volume and take rate can keep the 61.2% operating margin against that peer set."
+      "Visa's position depends on payment volume and take rate and the cost advantage implied by processing, credit losses and sales. For Visa, the industry frame is consumer spending, digital payments and credit conditions. Peers trade at 19.8x trailing earnings and 20.7x EV/EBITDA; Visa trades at 34.2x and 27.6x. For Visa, the competitive test is whether payment volume and take rate can keep the 61.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,39 +205,39 @@ export const V: StockStory = {
     },
     {
       "title": "48.1% free-cash-flow margin funds the debate",
-      "thesis": "For Visa, free cash flow was $22.1B on $45.9B of revenue, a 48.1% margin. At 25.4x EV/EBITDA versus a five-year median of 23.1x, the market is paying for the current cash profile and settlement balances and credit losses.",
+      "thesis": "For Visa, free cash flow was $22.1B on $45.9B of revenue, a 48.1% margin. At 27.6x EV/EBITDA versus a five-year median of 25.1x, the market is paying for the current cash profile and settlement balances and credit losses.",
       "evidence": [
         "V free cash flow: $22.1B.",
         "V net debt / EBITDA: 0.3x.",
-        "Five-year P/E median: 29.8x."
+        "Five-year P/E median: 32.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +30.8% over the past year and +24.7% year to date, ending at $428.75. That is 90.9% of the 52-week range. Visa charges a toll on money that is already moving: The largest peak-to-trough drawdown in the available year was -36.4%.",
-      "The price is 22.9% above its 50-day average and 59.6% above its 200-day average. For Visa, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +32.8% over the past year and +25.4% year to date, ending at $430.97. That is 92.4% of the 52-week range. Visa charges a toll on money that is already moving: The largest peak-to-trough drawdown in the available year was -27.2%.",
+      "The price is 23.2% above its 50-day average and 60.3% above its 200-day average. For Visa, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "V 1Y +30.8%; YTD +24.7%; five-year cumulative +134.2%."
+        "detail": "V 1Y +32.8%; YTD +25.4%; five-year cumulative +120.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $348.78; 200-day average $268.68."
+        "detail": "50-day average $349.80; 200-day average $268.81."
       },
       {
         "title": "Risk",
-        "detail": "V maximum drawdown -36.4%; 52-week range $293.89 to $442.23; the dates differ by ticker."
+        "detail": "V maximum drawdown -27.2%; 52-week range $293.89 to $442.23; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is Visa's growth engine durable?",
-      "answer": "Revenue compounded at 10.4% from the first to the latest fiscal year, and the latest quarter grew 13.2%. The current-year consensus looks for 11.3% revenue growth and $15.04 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Visa can keep growing payment volume and take rate after the latest reported period."
+      "answer": "Revenue compounded at 10.4% from the first to the latest fiscal year, and the latest quarter grew 13.2%. The current-year consensus looks for 11.3% revenue growth and $15.03 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Visa can keep growing payment volume and take rate after the latest reported period."
     },
     {
       "question": "Can the 61.2% operating margin hold?",
@@ -245,12 +245,12 @@ export const V: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 25.4x EV/EBITDA, versus a five-year median of 23.1x, the market is capitalising the current cash flow and a path to payment volume and take rate. For Visa, the FCF yield is 3.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 27.6x EV/EBITDA, versus a five-year median of 25.1x, the market is capitalising the current cash flow and a path to payment volume and take rate. For Visa, the FCF yield is 2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

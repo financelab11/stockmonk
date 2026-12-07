@@ -161,16 +161,16 @@ export const KLAC: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for KLA is 6 companies in Semiconductor Equipment & Materials. For KLA, median peer revenue growth was 15.6%, operating margin 22.1% and return on invested capital 13.2%. KLA grew 15.8% and earned 42.2%, a 20.1% margin gap to that peer median.",
-      "KLA's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For KLA, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 32.8x trailing earnings and 27.3x EV/EBITDA; KLA trades at 36.2x and 29.8x. For KLA, the competitive test is whether design wins and content per system can keep the 42.2% operating margin against that peer set."
+      "The comparison set for KLA is 6 companies in Semiconductor Equipment & Materials. For KLA, median peer revenue growth was 22.4%, operating margin 22.1% and return on invested capital 13.2%. KLA grew 15.8% and earned 42.2%, a 20.1% margin gap to that peer median.",
+      "KLA's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For KLA, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 32.5x trailing earnings and 26.7x EV/EBITDA; KLA trades at 36.1x and 29.8x. For KLA, the competitive test is whether design wins and content per system can keep the 42.2% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "KLAC grew 15.8% against a 15.6% median peer growth rate."
+        "detail": "KLAC grew 15.8% against a 22.4% median peer growth rate."
       },
       {
         "title": "Peer profitability",
@@ -209,28 +209,28 @@ export const KLAC: StockStory = {
       "evidence": [
         "KLAC free cash flow: $4B.",
         "KLAC net debt / EBITDA: 0.6x.",
-        "Five-year P/E median: 28.8x."
+        "Five-year P/E median: 29.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +26.8% over the past year and +15.1% year to date, ending at $145.97. That is 16.0% of the 52-week range. KLA sells the measurement that decides whether a wafer is worth keeping: The largest peak-to-trough drawdown in the available year was -44.1%.",
-      "The price is 3.4% above its 50-day average and 115.1% above its 200-day average. For KLA, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +21.2% over the past year and +14.9% year to date, ending at $145.65. That is 15.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -45.3%.",
+      "The price is 3.0% above its 50-day average and 113.7% above its 200-day average. For KLA, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "KLAC 1Y +26.8%; YTD +15.1%; five-year cumulative +271.4%."
+        "detail": "KLAC 1Y +21.2%; YTD +14.9%; five-year cumulative +282.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $141.13; 200-day average $67.85."
+        "detail": "50-day average $141.44; 200-day average $68.16."
       },
       {
         "title": "Risk",
-        "detail": "KLAC maximum drawdown -44.1%; 52-week range $115.12 to $307.37; the dates differ by ticker."
+        "detail": "KLAC maximum drawdown -45.3%; 52-week range $116.94 to $307.37; the dates differ by ticker."
       }
     ]
   },
@@ -250,7 +250,7 @@ export const KLAC: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -2,6 +2,7 @@
   "ticker": "GKOS",
   "cik": "0001192448",
   "entityName": "GLAUKOS Corp",
+  "sharesOutstanding": 59196870,
   "quarterly": [
     {
       "period": "Q4",

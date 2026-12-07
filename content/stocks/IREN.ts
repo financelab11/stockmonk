@@ -10,22 +10,22 @@ export const IREN: StockStory = {
     "IREN growth: revenue +46.4% to $666.7M, with a 110.8% multi-year CAGR.",
     "IREN profitability: operating margin -173.4%, -6.1% ROIC and -26.4% ROE.",
     "IREN cash: -$2.5B of free cash flow and $6.4B of net debt.",
-    "IREN valuation: P/E not meaningful and EV/EBITDA not meaningful against 16.9x for peers."
+    "IREN valuation: P/E not meaningful and EV/EBITDA not meaningful against 16.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
   "irUrl": "https://iren.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is IREN's growth engine durable?",
-      "answer": "Revenue compounded at 110.8% from the first to the latest fiscal year, and the latest quarter grew 2757.1%. The current-year consensus looks for 234.2% revenue growth and -$1.66 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is contracted AI cloud revenue and the utilisation of new GPU capacity."
+      "answer": "Revenue compounded at 110.8% from the first to the latest fiscal year, and the latest quarter grew 2757.1%. The current-year consensus looks for 231.8% revenue growth and -$1.66 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is contracted AI cloud revenue and the utilisation of new GPU capacity."
     },
     {
       "question": "Can the -173.4% operating margin hold?",
@@ -39,7 +39,7 @@ export const IREN: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for IREN is 6 companies in Capital Markets. Median peer revenue growth was 19.8%, operating margin 43.7% and return on invested capital 10.3%. IREN grew 46.4% and earned -173.4%, a -217.1% margin gap to that peer median.",
-      "Low-cost power and owned data-center shells are scarce inputs; the moat is only real if utilisation and pricing hold. For IREN, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 15.0x trailing earnings and 16.9x EV/EBITDA; IREN trades at not available and not available. The competitive test is whether assets under management and fee rate can keep the -173.4% operating margin against that peer set."
+      "Low-cost power and owned data-center shells are scarce inputs; the moat is only real if utilisation and pricing hold. For IREN, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 14.7x trailing earnings and 16.8x EV/EBITDA; IREN trades at not available and not available. The competitive test is whether assets under management and fee rate can keep the -173.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -59,11 +59,11 @@ export const IREN: StockStory = {
   "pillars": [
     {
       "title": "Bitcoin Mining is the growth engine",
-      "thesis": "Revenue compounded at 110.8% from the first to the latest fiscal year, with Bitcoin Mining at 81.8% of revenue. The current-year consensus expects 234.2% growth, a third-party estimate that assumes contracted AI cloud revenue and the utilisation of new GPU capacity.",
+      "thesis": "Revenue compounded at 110.8% from the first to the latest fiscal year, with Bitcoin Mining at 81.8% of revenue. The current-year consensus expects 231.8% growth, a third-party estimate that assumes contracted AI cloud revenue and the utilisation of new GPU capacity.",
       "evidence": [
         "IREN revenue CAGR: 110.8%.",
         "IREN latest quarter growth: +2757.1%.",
-        "Current-year consensus growth: 234.2%."
+        "Current-year consensus growth: 231.8%."
       ],
       "scoreKey": "growth"
     },
@@ -90,21 +90,21 @@ export const IREN: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -69.3% over the past year and -65.1% year to date, ending at $14.89. That is 6.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -81.1%.",
-      "The price is -56.9% below its 50-day average and -58.1% below its 200-day average. For IREN, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -68.8% over the past year and -66.1% year to date, ending at $14.48. That is 5.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -83.2%.",
+      "The price is -56.7% below its 50-day average and -59.4% below its 200-day average. For IREN, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "IREN 1Y -69.3%; YTD -65.1%; five-year cumulative -19.4%."
+        "detail": "IREN 1Y -68.8%; YTD -66.1%; five-year cumulative -5.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $34.53; 200-day average $35.52."
+        "detail": "50-day average $33.43; 200-day average $35.67."
       },
       {
         "title": "Risk",
-        "detail": "IREN maximum drawdown -81.1%; 52-week range $11.34 to $70.71; the dates differ by ticker."
+        "detail": "IREN maximum drawdown -83.2%; 52-week range $11.34 to $70.71; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const IREN: StockStory = {
     "paragraphs": [
       "IREN is converting bitcoin-mining infrastructure into AI cloud capacity, so the value depends on power contracts, GPU utilisation and the cost of financing the build. Revenue was $666.7M, +46.4% year over year, at a -173.4% operating margin and $2.5B of cash burn. The latest quarter (Q1 FY27) grew 2757.1%.",
       "Bitcoin Mining at 81.8% and AI Cloud Services at 18.2%. AU is 81.8% of revenue. The operating margin is -173.4% against a 43.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $14.89, the equity is worth $6.3B. For IREN, there is no meaningful earnings multiple on the current data. The equity is priced on AI-cloud optionality rather than current earnings; the debate is financing and customer contracts."
+      "At $14.48, the equity is worth $6.1B. For IREN, there is no meaningful earnings multiple on the current data. The equity is priced on AI-cloud optionality rather than current earnings; the debate is financing and customer contracts."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const IREN: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 110.8% from the first to the latest fiscal year for IREN. The latest quarter (Q1 FY27) grew 2757.1%. The current-year consensus looks for 234.2% revenue growth and -$1.66 of EPS.",
+      "Revenue compounded at 110.8% from the first to the latest fiscal year for IREN. The latest quarter (Q1 FY27) grew 2757.1%. The current-year consensus looks for 231.8% revenue growth and -$1.66 of EPS.",
       "Bitcoin Mining is 81.8% of revenue and the largest source of incremental growth. The next catalyst is contracted AI cloud revenue and the utilisation of new GPU capacity.",
-      "The next evidence is the reported revenue run rate of $666.7M against the 110.8% historical CAGR and the -69.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $666.7M against the 110.8% historical CAGR and the -68.8% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,14 +159,14 @@ export const IREN: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 234.2%."
+        "detail": "Consensus revenue growth 231.8%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
       "Revenue moved from $75.5M in FY2023 to $707M in FY2026. The operating margin expanded from -208.2% to -148.0%. The latest quarter (Q1 FY27) grew 2757.1% and earned -93.0%.",
-      "Net margin was -202.5%, and diluted EPS was -$4.08, -334.5% year over year. Stock-based compensation was 29.0% of revenue, part of the gap between operating and free cash flow. IREN cash conversion was 9.5%, so the accounting net margin is not the only test.",
+      "Net margin was -202.5%, and diluted EPS was -$4.08, -334.5% year over year. Stock-based compensation was 29.0% of revenue, part of the gap between operating and free cash flow. IREN cash conversion was 9.8%, so the accounting net margin is not the only test.",
       "The reported revenue base is $666.7M and the latest quarter grew 2757.1%; the operating margin of -173.4% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,13 +207,13 @@ export const IREN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 15.0x and 16.9x. For IREN, there is not enough multiple history for a five-year range. ",
-      "For IREN, no positive current-year EPS estimate is available for a forward multiple. The equity is priced on AI-cloud optionality rather than current earnings; the debate is financing and customer contracts. The FCF yield is -39.0% and the earnings yield is not meaningful."
+      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 14.7x and 16.8x. For IREN, there is not enough multiple history for a five-year range. ",
+      "For IREN, no positive current-year EPS estimate is available for a forward multiple. The equity is priced on AI-cloud optionality rather than current earnings; the debate is financing and customer contracts. The FCF yield is -40.1% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "IREN P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 19.0x."
+        "detail": "IREN P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 18.8x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const IREN: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield -39.0%; forward P/E not available."
+        "detail": "FCF yield -40.1%; forward P/E not available."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $52.74, with a range of $23.00 to $80.00. That is the third-party view for IREN dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $2.4B of revenue and -$1.66 of EPS, implying 234.2% revenue growth. The next fiscal year is $7.1B and $0.27. EPS estimates are -51.5% over 30 days and +65.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and -39.0% FCF yield are the independent checks on it."
+      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $49.72, with a range of $23.00 to $80.00. That is the third-party view for IREN dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $2.3B of revenue and -$1.66 of EPS, implying 231.8% revenue growth. The next fiscal year is $7.2B and $0.27. EPS estimates are -51.5% over 30 days and +65.4% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and -40.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const IREN: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "19 analysts; consensus dated Dec 1, 2026."
+        "detail": "21 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -259,7 +259,7 @@ export const IREN: StockStory = {
         "title": "Multiple compression",
         "severity": "Medium",
         "detail": "For IREN, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the -39.0% FCF yield and the peer multiple spread for IREN."
+        "watch": "Forward estimates, the -40.1% FCF yield and the peer multiple spread for IREN."
       },
       {
         "title": "Margin and cost pressure",

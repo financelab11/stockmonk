@@ -10,15 +10,15 @@ export const CHD: StockStory = {
     "CHD growth: revenue +1.7% to $6.2B, with a 5.9% multi-year CAGR.",
     "CHD profitability: operating margin 18.0%, 13.2% ROIC and 17.3% ROE.",
     "CHD cash: $1.1B of free cash flow and $1.8B of net debt.",
-    "CHD valuation: P/E 33.9x and EV/EBITDA 21.7x against 18.2x for peers."
+    "CHD valuation: P/E 34.8x and EV/EBITDA 22.2x against 18.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/313927/000119312526048139/chd-20251231.htm",
   "irUrl": "https://www.churchdwight.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const CHD: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 21.7x EV/EBITDA, versus a five-year median of 23.8x, the market is capitalising the current cash flow and a path to traffic, basket and price. Church & Dwight Co.: The FCF yield is 4.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 22.2x EV/EBITDA, versus a five-year median of 23.7x, the market is capitalising the current cash flow and a path to traffic, basket and price. Church & Dwight Co.: The FCF yield is 3.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Church & Dwight Co. is 6 companies in Household & Personal Products. Median peer revenue growth was 4.7%, operating margin 10.3% and return on invested capital 8.7%. Church & Dwight Co. grew 1.7% and earned 18.0%, a 7.7% margin gap to that peer median.",
-      "Value brands and household penetration. For Church & Dwight Co., the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 38.2x trailing earnings and 18.2x EV/EBITDA; Church & Dwight Co. trades at 33.9x and 21.7x. The competitive test is whether traffic, basket and price can keep the 18.0% operating margin against that peer set."
+      "Value brands and household penetration. For Church & Dwight Co., the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 38.4x trailing earnings and 18.4x EV/EBITDA; Church & Dwight Co. trades at 34.8x and 22.2x. The competitive test is whether traffic, basket and price can keep the 18.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const CHD: StockStory = {
     },
     {
       "title": "16.9% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.1B on $6.2B of revenue, a 16.9% margin. At 21.7x EV/EBITDA versus a five-year median of 23.8x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $1.1B on $6.2B of revenue, a 16.9% margin. At 22.2x EV/EBITDA versus a five-year median of 23.7x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "CHD free cash flow: $1.1B.",
         "CHD net debt / EBITDA: 1.4x.",
-        "Five-year P/E median: 32.9x."
+        "Five-year P/E median: 33.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +33.3% over the past year and +36.5% year to date, ending at $111.42. That is 88.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -29.9%.",
-      "The price is 16.3% above its 50-day average and 19.9% above its 200-day average. For Church & Dwight Co., the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +37.8% over the past year and +40.0% year to date, ending at $114.27. That is 96.5% of the 52-week range. Church & Dwight Co.: The largest peak-to-trough drawdown in the available year was -31.4%.",
+      "The price is 19.3% above its 50-day average and 22.8% above its 200-day average. For Church & Dwight Co., the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CHD 1Y +33.3%; YTD +36.5%; five-year cumulative +30.4%."
+        "detail": "CHD 1Y +37.8%; YTD +40.0%; five-year cumulative +28.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $95.77; 200-day average $92.91."
+        "detail": "50-day average $95.78; 200-day average $93.02."
       },
       {
         "title": "Risk",
-        "detail": "CHD maximum drawdown -29.9%; 52-week range $81.49 to $115.46; the dates differ by ticker."
+        "detail": "CHD maximum drawdown -31.4%; 52-week range $81.49 to $115.46; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CHD: StockStory = {
     "paragraphs": [
       "Church & Dwight owns value brands in household and personal care, a steady consumer business where volume, pricing and gross margin matter. Revenue was $6.2B, +1.7% year over year, at a 18.0% operating margin and $1.1B of free cash flow. The latest quarter (Q3 FY26) grew 1.0%.",
       "Consumer Domestic at 77.0%, Consumer International at 18.2% and Specialty Products Division at 4.8%. The operating margin is 18.0% against a 10.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $111.42, the equity is worth $26.3B. 33.9x trailing earnings and 21.7x EV/EBITDA compare with peer medians of 38.2x and 18.2x. The 21.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $114.27, the equity is worth $27B. 34.8x trailing earnings and 22.2x EV/EBITDA compare with peer medians of 38.4x and 18.4x. Church & Dwight Co.: The 22.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const CHD: StockStory = {
     "paragraphs": [
       "Revenue compounded at 5.9% from the first to the latest fiscal year for Church & Dwight Co.. The latest quarter (Q3 FY26) grew 1.0%. The current-year consensus looks for 0.7% revenue growth and $3.77 of EPS.",
       "Consumer Domestic is 77.0% of revenue and the largest source of incremental growth. Pricing and innovation.",
-      "The next evidence is the reported revenue run rate of $6.2B against the 5.9% historical CAGR and the +33.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $6.2B against the 5.9% historical CAGR and the +37.8% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const CHD: StockStory = {
   "cash": {
     "paragraphs": [
       "Church & Dwight Co. generated $1.1B, a 16.9% margin. Capital expenditure was $122.4M, or 2.0% of revenue. Church & Dwight Co.: Operating cash flow covered 165.0% of net income, which is the first test of earnings quality.",
-      "Net debt is $1.8B, or 1.4x EBITDA. Interest cover was 11.6x. Church & Dwight Co. bought back 3.4% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $1.8B, or 1.4x EBITDA. Interest cover was 11.6x. Church & Dwight Co. bought back 3.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is inventory and working capital: the 16.9% FCF margin and $1.8B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const CHD: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 33.9x trailing earnings and 21.7x EV/EBITDA, versus peer medians of 38.2x and 18.2x. The five-year P/E range is 22.9x to 59.2x, with a median of 32.9x. On EV/EBITDA the stock is 18.9% above the peer median.",
-      "On the current-year consensus EPS of $3.77, the shares trade at 29.5x, which is a third-party estimate rather than a company forecast. 21.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Church & Dwight Co.: The FCF yield is 4.0% and the earnings yield is 2.9%."
+      "The shares trade at 34.8x trailing earnings and 22.2x EV/EBITDA, versus peer medians of 38.4x and 18.4x. The five-year P/E range is 22.9x to 59.2x, with a median of 33.1x. On EV/EBITDA the stock is 20.4% above the peer median.",
+      "On the current-year consensus EPS of $3.77, the shares trade at 30.3x, which is a third-party estimate rather than a company forecast. Church & Dwight Co.: 22.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Church & Dwight Co.: The FCF yield is 3.9% and the earnings yield is 2.9%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CHD P/E 33.9x; EV/EBITDA 21.7x; EV/Sales 4.5x."
+        "detail": "CHD P/E 34.8x; EV/EBITDA 22.2x; EV/Sales 4.6x."
       },
       {
         "title": "History",
-        "detail": "P/E median 32.9x; EV/EBITDA median 23.8x."
+        "detail": "P/E median 33.1x; EV/EBITDA median 23.7x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.0%; forward P/E 29.5x."
+        "detail": "FCF yield 3.9%; forward P/E 30.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $111.83, with a range of $78.00 to $125.00. That is the third-party view for Church & Dwight Co. Church & Dwight Co.: dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $6.2B of revenue and $3.77 of EPS, implying 0.7% revenue growth. The next fiscal year is $6.5B and $4.05. Church & Dwight Co.: EPS estimates are +0.0% over 30 days and -0.0% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 21.7x EV/EBITDA and 4.0% FCF yield are the independent checks on it."
+      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $111.83, with a range of $78.00 to $125.00. That is the third-party view for Church & Dwight Co. Church & Dwight Co.: dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $6.2B of revenue and $3.77 of EPS, implying 0.7% revenue growth. The next fiscal year is $6.5B and $4.05. EPS estimates are +0.0% over 30 days and -0.0% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 22.2x EV/EBITDA and 3.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const CHD: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "18 analysts; consensus dated Dec 1, 2026."
+        "detail": "18 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const CHD: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 33.9x trailing earnings and 21.7x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.0% FCF yield and the peer multiple spread for CHD."
+        "detail": "The 34.8x trailing earnings and 22.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.9% FCF yield and the peer multiple spread for CHD."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const CHD: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Church & Dwight Co. combines 1.7% revenue growth, 18.0% operating margin and $1.1B of free cash flow. The evidence supports a profitable business at a 21.7x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "Church & Dwight Co. combines 1.7% revenue growth, 18.0% operating margin and $1.1B of free cash flow. The evidence supports a profitable business at a 22.2x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is Pricing and innovation. For Church & Dwight Co., the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "CHD: does 1.7% growth persist after the latest quarter?",
       "What happens to the 18.0% margin if cost of goods, occupancy and marketing rises?",
-      "CHD: what does the 21.7x EV/EBITDA multiple require from free cash flow?"
+      "CHD: what does the 22.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -10,15 +10,15 @@ export const OKE: StockStory = {
     "OKE growth: revenue +36.8% to $43.2B, with a 15.1% multi-year CAGR.",
     "OKE profitability: operating margin 14.2%, 9.9% ROIC and 17.5% ROE.",
     "OKE cash: $2.5B of free cash flow and $28.3B of net debt.",
-    "OKE valuation: P/E 13.6x and EV/EBITDA 10.9x against 13.2x for peers."
+    "OKE valuation: P/E 14.3x and EV/EBITDA 11.3x against 13.6x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1039684/000103968426000006/oke-20251231.htm",
   "irUrl": "https://www.oneok.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const OKE: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 10.9x EV/EBITDA, versus a five-year median of 15.7x, the market is capitalising the current cash flow and a path to production, realised price and differentials. ONEOK: The FCF yield is 4.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 11.3x EV/EBITDA, versus a five-year median of 15.7x, the market is capitalising the current cash flow and a path to production, realised price and differentials. ONEOK: The FCF yield is 4.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for ONEOK is 3 companies in Oil & Gas Midstream. ONEOK: Median peer revenue growth was 13.4%, operating margin 30.2% and return on invested capital 8.5%. ONEOK grew 36.8% and earned 14.2%, a -16.0% margin gap to that peer median.",
-      "NGL pipeline network. For ONEOK, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 20.9x trailing earnings and 13.2x EV/EBITDA; ONEOK trades at 13.6x and 10.9x. The competitive test is whether production, realised price and differentials can keep the 14.2% operating margin against that peer set."
+      "NGL pipeline network. For ONEOK, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 21.8x trailing earnings and 13.6x EV/EBITDA; ONEOK trades at 14.3x and 11.3x. The competitive test is whether production, realised price and differentials can keep the 14.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const OKE: StockStory = {
     },
     {
       "title": "5.9% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $2.5B on $43.2B of revenue, a 5.9% margin. At 10.9x EV/EBITDA versus a five-year median of 15.7x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "thesis": "Free cash flow was $2.5B on $43.2B of revenue, a 5.9% margin. At 11.3x EV/EBITDA versus a five-year median of 15.7x, the market is paying for the current cash profile and reinvestment and distributions.",
       "evidence": [
         "OKE free cash flow: $2.5B.",
         "OKE net debt / EBITDA: 3.7x.",
-        "Five-year P/E median: 22.7x."
+        "Five-year P/E median: 22.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +25.2% over the past year and +24.1% year to date, ending at $87.90. That is 59.4% of the 52-week range. ONEOK: The largest peak-to-trough drawdown in the available year was -71.3%.",
-      "The price is 5.9% above its 50-day average and 29.2% above its 200-day average. For ONEOK, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +27.0% over the past year and +30.1% year to date, ending at $92.16. That is 73.9% of the 52-week range. ONEOK: The largest peak-to-trough drawdown in the available year was -80.0%.",
+      "The price is 10.8% above its 50-day average and 35.1% above its 200-day average. For ONEOK, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "OKE 1Y +25.2%; YTD +24.1%; five-year cumulative +95.7%."
+        "detail": "OKE 1Y +27.0%; YTD +30.1%; five-year cumulative +97.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $83.00; 200-day average $68.04."
+        "detail": "50-day average $83.21; 200-day average $68.21."
       },
       {
         "title": "Risk",
-        "detail": "OKE maximum drawdown -71.3%; 52-week range $70.41 to $99.85; the dates differ by ticker."
+        "detail": "OKE maximum drawdown -80.0%; 52-week range $70.41 to $99.85; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const OKE: StockStory = {
     "paragraphs": [
       "ONEOK owns natural-gas liquids and refined-product pipelines, a fee-based midstream business where volumes, contract rates and acquisitions drive cash flow. Revenue was $43.2B, +36.8% year over year, at a 14.2% operating margin and $2.5B of free cash flow. The latest quarter (Q3 FY26) grew 44.3%.",
       "Natural Gas Liquids at 47.6%, Refined Products & Crude Oil at 38.8% and Corporate / other at 8.1%. The operating margin is 14.2% against a 30.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $87.90, the equity is worth $55.4B. 13.6x trailing earnings and 10.9x EV/EBITDA compare with peer medians of 20.9x and 13.2x. ONEOK: The 10.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $92.16, the equity is worth $58.1B. 14.3x trailing earnings and 11.3x EV/EBITDA compare with peer medians of 21.8x and 13.6x. ONEOK: The 11.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const OKE: StockStory = {
     "paragraphs": [
       "Revenue compounded at 15.1% from the first to the latest fiscal year for ONEOK. The latest quarter (Q3 FY26) grew 44.3%. The current-year consensus looks for 33.8% revenue growth and $6.39 of EPS.",
       "Natural Gas Liquids is 47.6% of revenue and the largest source of incremental growth. NGL exports and acquisitions.",
-      "The next evidence is the reported revenue run rate of $43.2B against the 15.1% historical CAGR and the +25.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $43.2B against the 15.1% historical CAGR and the +27.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const OKE: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 13.6x trailing earnings and 10.9x EV/EBITDA, versus peer medians of 20.9x and 13.2x. The five-year P/E range is 14.3x to 32.2x, with a median of 22.7x. On EV/EBITDA the stock is 17.5% below the peer median.",
-      "On the current-year consensus EPS of $6.39, the shares trade at 13.8x, which is a third-party estimate rather than a company forecast. ONEOK: 10.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.6% and the earnings yield is 7.3%."
+      "The shares trade at 14.3x trailing earnings and 11.3x EV/EBITDA, versus peer medians of 21.8x and 13.6x. The five-year P/E range is 13.9x to 32.2x, with a median of 22.4x. On EV/EBITDA the stock is 17.1% below the peer median.",
+      "On the current-year consensus EPS of $6.39, the shares trade at 14.4x, which is a third-party estimate rather than a company forecast. ONEOK: 11.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.4% and the earnings yield is 7.0%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "OKE P/E 13.6x; EV/EBITDA 10.9x; EV/Sales 1.9x."
+        "detail": "OKE P/E 14.3x; EV/EBITDA 11.3x; EV/Sales 2.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 22.7x; EV/EBITDA median 15.7x."
+        "detail": "P/E median 22.4x; EV/EBITDA median 15.7x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.6%; forward P/E 13.8x."
+        "detail": "FCF yield 4.4%; forward P/E 14.4x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $102.43, with a range of $93.00 to $115.00. That is the third-party view for ONEOK dated Dec 1, 2026, not a Stockmonk target.",
+      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $102.43, with a range of $93.00 to $115.00. That is the third-party view for ONEOK dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $45B of revenue and $6.39 of EPS, implying 33.8% revenue growth. The next fiscal year is $43.4B and $6.12. EPS estimates are +9.1% over 30 days and +10.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 10.9x EV/EBITDA and 4.6% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 11.3x EV/EBITDA and 4.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const OKE: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "21 analysts; consensus dated Dec 1, 2026."
+        "detail": "21 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const OKE: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 13.6x trailing earnings and 10.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.6% FCF yield and the peer multiple spread for OKE."
+        "detail": "The 14.3x trailing earnings and 11.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.4% FCF yield and the peer multiple spread for OKE."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const OKE: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "ONEOK combines 36.8% revenue growth, 14.2% operating margin and $2.5B of free cash flow. ONEOK: The evidence supports a profitable business at a 10.9x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
+      "ONEOK combines 36.8% revenue growth, 14.2% operating margin and $2.5B of free cash flow. The evidence supports a profitable business at a 11.3x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
       "The catalyst to watch is NGL exports and acquisitions. For ONEOK, the view would improve if the reinvestment and distributions test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "OKE: does 36.8% growth persist after the latest quarter?",
       "What happens to the 14.2% margin if lifting costs, royalties and maintenance rises?",
-      "OKE: what does the 10.9x EV/EBITDA multiple require from free cash flow?"
+      "OKE: what does the 11.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

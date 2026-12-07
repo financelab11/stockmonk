@@ -158,11 +158,11 @@ export const NEE: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for NextEra Energy is 3 companies in Utilities - Regulated Electric. For NextEra Energy, median peer revenue growth was 8.2%, operating margin 24.3% and return on invested capital 5.7%. NextEra Energy grew 8.3% and earned 31.7%, a 7.4% margin gap to that peer median.",
-      "NextEra Energy's position depends on rate base and allowed returns and the cost advantage implied by fuel, operations and financing. For NextEra Energy, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 19.9x trailing earnings and 13.2x EV/EBITDA; NextEra Energy trades at 21.8x and 18.5x. For NextEra Energy, the competitive test is whether rate base and allowed returns can keep the 31.7% operating margin against that peer set."
+      "NextEra Energy's position depends on rate base and allowed returns and the cost advantage implied by fuel, operations and financing. For NextEra Energy, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 20.1x trailing earnings and 13.3x EV/EBITDA; NextEra Energy trades at 22.4x and 18.9x. For NextEra Energy, the competitive test is whether rate base and allowed returns can keep the 31.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -182,11 +182,11 @@ export const NEE: StockStory = {
   "pillars": [
     {
       "title": "7.7% revenue CAGR is the base",
-      "thesis": "NextEra is a rate base that grows, paid for with other people's money: Revenue compounded at 7.7% from the first to the latest fiscal year. NextEra is a rate base that grows, paid for with other people's money: The current-year consensus expects 11.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "NextEra is a rate base that grows, paid for with other people's money: Revenue compounded at 7.7% from the first to the latest fiscal year. The current-year consensus expects 11.2% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "NEE revenue CAGR: 7.7%.",
         "NEE latest quarter growth: +1.7%.",
-        "Current-year consensus growth: 11.4%."
+        "Current-year consensus growth: 11.2%."
       ],
       "scoreKey": "growth"
     },
@@ -202,39 +202,39 @@ export const NEE: StockStory = {
     },
     {
       "title": "NextEra is a rate base that grows, paid for with other people's money: Book value and returns are the valuation anchors",
-      "thesis": "For NextEra Energy, free cash flow was not available on $26B of revenue, a not meaningful margin. At 18.5x EV/EBITDA versus a five-year median of 20.1x, the market is paying for the current cash profile and capital programme and financing.",
+      "thesis": "For NextEra Energy, free cash flow was not available on $26B of revenue, a not meaningful margin. At 18.9x EV/EBITDA versus a five-year median of 19.9x, the market is paying for the current cash profile and capital programme and financing.",
       "evidence": [
         "NEE free cash flow: not available.",
         "NEE net debt / EBITDA: 6.7x.",
-        "Five-year P/E median: 25.4x."
+        "Five-year P/E median: 24.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +3.4% over the past year and +8.1% year to date, ending at $85.00. That is 43.5% of the 52-week range. NextEra is a rate base that grows, paid for with other people's money: The largest peak-to-trough drawdown in the available year was -45.5%.",
-      "The price is 3.9% above its 50-day average and 11.8% above its 200-day average. For NextEra Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +7.9% over the past year and +11.2% year to date, ending at $87.44. That is 53.5% of the 52-week range. NextEra is a rate base that grows, paid for with other people's money: The largest peak-to-trough drawdown in the available year was -41.6%.",
+      "The price is 6.9% above its 50-day average and 15.1% above its 200-day average. For NextEra Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "NEE 1Y +3.4%; YTD +8.1%; five-year cumulative +11.0%."
+        "detail": "NEE 1Y +7.9%; YTD +11.2%; five-year cumulative +12.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $81.79; 200-day average $76.01."
+        "detail": "50-day average $81.76; 200-day average $75.97."
       },
       {
         "title": "Risk",
-        "detail": "NEE maximum drawdown -45.5%; 52-week range $74.41 to $98.75; the dates differ by ticker."
+        "detail": "NEE maximum drawdown -41.6%; 52-week range $74.41 to $98.75; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is NextEra Energy's growth engine durable?",
-      "answer": "Revenue compounded at 7.7% from the first to the latest fiscal year, and the latest quarter grew 1.7%. The current-year consensus looks for 11.4% revenue growth and $4.02 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether NextEra Energy can keep growing rate base and allowed returns after the latest reported period."
+      "answer": "Revenue compounded at 7.7% from the first to the latest fiscal year, and the latest quarter grew 1.7%. The current-year consensus looks for 11.2% revenue growth and $4.02 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether NextEra Energy can keep growing rate base and allowed returns after the latest reported period."
     },
     {
       "question": "Can the 31.7% operating margin hold?",
@@ -242,12 +242,12 @@ export const NEE: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 18.5x EV/EBITDA, versus a five-year median of 20.1x, the market is capitalising the current cash flow and a path to rate base and allowed returns. For NextEra Energy, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.9x EV/EBITDA, versus a five-year median of 19.9x, the market is capitalising the current cash flow and a path to rate base and allowed returns. For NextEra Energy, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

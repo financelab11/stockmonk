@@ -2,6 +2,7 @@
   "ticker": "BILL",
   "cik": "0001786352",
   "entityName": "BILL HOLDINGS, INC.",
+  "sharesOutstanding": 85883042,
   "quarterly": [
     {
       "period": "Q2",

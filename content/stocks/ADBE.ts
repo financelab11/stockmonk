@@ -160,11 +160,11 @@ export const ADBE: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Adobe is 6 companies in Software - Application. For Adobe, median peer revenue growth was 19.7%, operating margin 23.7% and return on invested capital 11.5%. Adobe grew 12.0% and earned 35.7%, a 12.0% margin gap to that peer median.",
-      "Adobe's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Adobe, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 39.6x trailing earnings and 25.0x EV/EBITDA; Adobe trades at 12.1x and 8.9x. For Adobe, the competitive test is whether seats, usage and renewals can keep the 35.7% operating margin against that peer set."
+      "The comparison set for Adobe is 6 companies in Software - Application. For Adobe, median peer revenue growth was 19.7%, operating margin 24.3% and return on invested capital 11.5%. Adobe grew 12.0% and earned 35.7%, a 11.4% margin gap to that peer median.",
+      "Adobe's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Adobe, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 37.4x trailing earnings and 23.4x EV/EBITDA; Adobe trades at 11.7x and 8.5x. For Adobe, the competitive test is whether seats, usage and renewals can keep the 35.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -173,7 +173,7 @@ export const ADBE: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "ADBE earned 35.7% against a 23.7% median peer margin and 11.5% median peer ROIC."
+        "detail": "ADBE earned 35.7% against a 24.3% median peer margin and 11.5% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -194,62 +194,62 @@ export const ADBE: StockStory = {
     },
     {
       "title": "35.7% operating margin is the test",
-      "thesis": "The operating margin is 35.7% against a 23.7% peer median. Return on invested capital was 40.1% versus 11.5% for peers. For Adobe, the margin test is retention and sales efficiency.",
+      "thesis": "The operating margin is 35.7% against a 24.3% peer median. Return on invested capital was 40.1% versus 11.5% for peers. For Adobe, the margin test is retention and sales efficiency.",
       "evidence": [
         "ADBE operating margin: 35.7%.",
         "ADBE ROIC: 40.1%.",
-        "ADBE peer median operating margin: 23.7%."
+        "ADBE peer median operating margin: 24.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "40.8% free-cash-flow margin funds the debate",
-      "thesis": "For Adobe, free cash flow was $10.6B on $26B of revenue, a 40.8% margin. At 8.9x EV/EBITDA versus a five-year median of 23.0x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "For Adobe, free cash flow was $10.6B on $26B of revenue, a 40.8% margin. At 8.5x EV/EBITDA versus a five-year median of 22.9x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "ADBE free cash flow: $10.6B.",
         "ADBE net debt / EBITDA: 0.1x.",
-        "Five-year P/E median: 33.0x."
+        "Five-year P/E median: 32.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -29.9% over the past year and -32.1% year to date, ending at $226.43. That is 21.0% of the 52-week range. Adobe's margins are intact; its growth rate is what changed: The largest peak-to-trough drawdown in the available year was -71.3%.",
-      "The price is -24.7% below its 50-day average and -47.6% below its 200-day average. For Adobe, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -33.5% over the past year and -34.4% year to date, ending at $218.60. That is 16.5% of the 52-week range. Adobe's margins are intact; its growth rate is what changed: The largest peak-to-trough drawdown in the available year was -70.6%.",
+      "The price is -26.6% below its 50-day average and -49.3% below its 200-day average. For Adobe, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ADBE 1Y -29.9%; YTD -32.1%; five-year cumulative -65.6%."
+        "detail": "ADBE 1Y -33.5%; YTD -34.4%; five-year cumulative -64.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $300.72; 200-day average $432.08."
+        "detail": "50-day average $297.83; 200-day average $431.29."
       },
       {
         "title": "Risk",
-        "detail": "ADBE maximum drawdown -71.3%; 52-week range $190.12 to $362.71; the dates differ by ticker."
+        "detail": "ADBE maximum drawdown -70.6%; 52-week range $190.12 to $362.71; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is Adobe's growth engine durable?",
-      "answer": "Revenue compounded at 14.8% from the first to the latest fiscal year, and the latest quarter grew 12.9%. The current-year consensus looks for 11.9% revenue growth and $24.47 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Adobe can keep growing seats, usage and renewals after the latest reported period."
+      "answer": "Revenue compounded at 14.8% from the first to the latest fiscal year, and the latest quarter grew 12.9%. The current-year consensus looks for 11.9% revenue growth and $24.39 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Adobe can keep growing seats, usage and renewals after the latest reported period."
     },
     {
       "question": "Can the 35.7% operating margin hold?",
-      "answer": "The operating margin is 12.0% above the 23.7% peer median. Return on invested capital was 40.1%, against a 11.5% peer median. For Adobe, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is 11.4% above the 24.3% peer median. Return on invested capital was 40.1%, against a 11.5% peer median. For Adobe, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 8.9x EV/EBITDA, versus a five-year median of 23.0x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Adobe, the FCF yield is 12.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 8.5x EV/EBITDA, versus a five-year median of 22.9x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Adobe, the FCF yield is 12.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

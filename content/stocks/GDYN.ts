@@ -10,15 +10,15 @@ export const GDYN: StockStory = {
     "GDYN growth: revenue +6.6% to $432.7M, with a 23.9% multi-year CAGR.",
     "GDYN profitability: operating margin 1.7%, 0.7% ROIC and 1.5% ROE.",
     "GDYN cash: $26.3M of free cash flow and $304.3M of net cash.",
-    "GDYN valuation: P/E 148.2x and EV/EBITDA 29.9x against 16.6x for peers."
+    "GDYN valuation: P/E 151.5x and EV/EBITDA 30.8x against 16.3x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1743725/000174372526000007/gdyn-20251231.htm",
   "irUrl": "https://www.griddynamics.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const GDYN: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 29.9x EV/EBITDA, versus a five-year median of 53.5x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Grid Dynamics Holdings: The FCF yield is 2.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 30.8x EV/EBITDA, versus a five-year median of 52.8x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Grid Dynamics Holdings: The FCF yield is 2.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Grid Dynamics Holdings is 6 companies in Information Technology Services. Median peer revenue growth was 7.3%, operating margin 15.7% and return on invested capital 11.3%. Grid Dynamics Holdings grew 6.6% and earned 1.7%, a -14.0% margin gap to that peer median.",
-      "AI and digital-engineering services. For Grid Dynamics Holdings, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 19.8x trailing earnings and 16.6x EV/EBITDA; Grid Dynamics Holdings trades at 148.2x and 29.9x. The competitive test is whether seats, usage and renewals can keep the 1.7% operating margin against that peer set."
+      "AI and digital-engineering services. For Grid Dynamics Holdings, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 19.9x trailing earnings and 16.3x EV/EBITDA; Grid Dynamics Holdings trades at 151.5x and 30.8x. The competitive test is whether seats, usage and renewals can keep the 1.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const GDYN: StockStory = {
     },
     {
       "title": "6.1% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $26.3M on $432.7M of revenue, a 6.1% margin. At 29.9x EV/EBITDA versus a five-year median of 53.5x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was $26.3M on $432.7M of revenue, a 6.1% margin. At 30.8x EV/EBITDA versus a five-year median of 52.8x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "GDYN free cash flow: $26.3M.",
         "GDYN net debt / EBITDA: -10.6x.",
-        "Five-year P/E median: 81.2x."
+        "Five-year P/E median: 110.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +66.7% over the past year and +63.9% year to date, ending at $14.47. That is 99.0% of the 52-week range. Grid Dynamics Holdings: The largest peak-to-trough drawdown in the available year was -77.3%.",
-      "The price is 84.1% above its 50-day average and 29.1% above its 200-day average. For Grid Dynamics Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +53.2% over the past year and +67.6% year to date, ending at $14.80. That is 95.5% of the 52-week range. Grid Dynamics Holdings: The largest peak-to-trough drawdown in the available year was -77.8%.",
+      "The price is 85.0% above its 50-day average and 32.2% above its 200-day average. For Grid Dynamics Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GDYN 1Y +66.7%; YTD +63.9%; five-year cumulative -61.6%."
+        "detail": "GDYN 1Y +53.2%; YTD +67.6%; five-year cumulative -59.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $7.86; 200-day average $11.21."
+        "detail": "50-day average $8.00; 200-day average $11.20."
       },
       {
         "title": "Risk",
-        "detail": "GDYN maximum drawdown -77.3%; 52-week range $5.11 to $14.56; the dates differ by ticker."
+        "detail": "GDYN maximum drawdown -77.8%; 52-week range $5.11 to $15.26; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const GDYN: StockStory = {
     "paragraphs": [
       "Grid Dynamics provides AI and digital-engineering services, so client spending and utilisation drive margins. Revenue was $432.7M, +6.6% year over year, at a 1.7% operating margin and $26.3M of free cash flow. The latest quarter (Q3 FY26) grew 9.7%.",
       "Grid Dynamics Holdings reports a single consolidated revenue line. North America is 70.3% of revenue. The operating margin is 1.7% against a 15.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $14.47, the equity is worth $1.2B. 148.2x trailing earnings and 29.9x EV/EBITDA compare with peer medians of 19.8x and 16.6x. The 29.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $14.80, the equity is worth $1.2B. 151.5x trailing earnings and 30.8x EV/EBITDA compare with peer medians of 19.9x and 16.3x. The 30.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const GDYN: StockStory = {
     "paragraphs": [
       "Revenue compounded at 23.9% from the first to the latest fiscal year for Grid Dynamics Holdings. The latest quarter (Q3 FY26) grew 9.7%. The current-year consensus looks for 7.3% revenue growth and $0.54 of EPS.",
       "Grid Dynamics Holdings reports one consolidated revenue line. AI demand and headcount.",
-      "The next evidence is the reported revenue run rate of $432.7M against the 23.9% historical CAGR and the +66.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $432.7M against the 23.9% historical CAGR and the +53.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const GDYN: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $91.9M in FY2018 to $411.8M in FY2025. The operating margin contracted from 15.1% to -0.5%. The latest quarter (Q3 FY26) grew 9.7% and earned 8.0%.",
-      "Net margin was 1.8%, and diluted EPS was $0.09, -43.8% year over year. Grid Dynamics Holdings: Stock-based compensation was 7.4% of revenue, part of the gap between operating and free cash flow. GDYN cash conversion was 25.1%, so the accounting net margin is not the only test.",
+      "Net margin was 1.8%, and diluted EPS was $0.09, -43.8% year over year. Grid Dynamics Holdings: Stock-based compensation was 7.4% of revenue, part of the gap between operating and free cash flow. GDYN cash conversion was 24.6%, so the accounting net margin is not the only test.",
       "The reported revenue base is $432.7M and the latest quarter grew 9.7%; the operating margin of 1.7% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const GDYN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 148.2x trailing earnings and 29.9x EV/EBITDA, versus peer medians of 19.8x and 16.6x. The five-year P/E range is 54.6x to 3727.0x, with a median of 81.2x. On EV/EBITDA the stock is 80.0% above the peer median.",
-      "On the current-year consensus EPS of $0.54, the shares trade at 26.7x, which is a third-party estimate rather than a company forecast. 29.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.3% and the earnings yield is 0.7%."
+      "The shares trade at 151.5x trailing earnings and 30.8x EV/EBITDA, versus peer medians of 19.9x and 16.3x. The five-year P/E range is 54.6x to 3727.0x, with a median of 110.7x. On EV/EBITDA the stock is 89.3% above the peer median.",
+      "On the current-year consensus EPS of $0.54, the shares trade at 27.3x, which is a third-party estimate rather than a company forecast. 30.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.2% and the earnings yield is 0.7%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "GDYN P/E 148.2x; EV/EBITDA 29.9x; EV/Sales 2.0x."
+        "detail": "GDYN P/E 151.5x; EV/EBITDA 30.8x; EV/Sales 2.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 81.2x; EV/EBITDA median 53.5x."
+        "detail": "P/E median 110.7x; EV/EBITDA median 52.8x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.3%; forward P/E 26.7x."
+        "detail": "FCF yield 2.2%; forward P/E 27.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "6 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $13.33, with a range of $10.00 to $16.00. That is the third-party view for Grid Dynamics Holdings dated Dec 1, 2026, not a Stockmonk target.",
+      "6 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $13.33, with a range of $10.00 to $16.00. That is the third-party view for Grid Dynamics Holdings dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $441.7M of revenue and $0.54 of EPS, implying 7.3% revenue growth. The next fiscal year is $484.2M and $0.61. EPS estimates are +16.3% over 30 days and +16.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 29.9x EV/EBITDA and 2.3% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 30.8x EV/EBITDA and 2.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const GDYN: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "6 analysts; consensus dated Dec 1, 2026."
+        "detail": "6 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const GDYN: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 148.2x trailing earnings and 29.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.3% FCF yield and the peer multiple spread for GDYN."
+        "detail": "The 151.5x trailing earnings and 30.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.2% FCF yield and the peer multiple spread for GDYN."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const GDYN: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Grid Dynamics Holdings combines 6.6% revenue growth, 1.7% operating margin and $26.3M of free cash flow. The evidence supports a profitable business at a 29.9x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "Grid Dynamics Holdings combines 6.6% revenue growth, 1.7% operating margin and $26.3M of free cash flow. The evidence supports a profitable business at a 30.8x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
       "The catalyst to watch is AI demand and headcount. For Grid Dynamics Holdings, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "GDYN: does 6.6% growth persist after the latest quarter?",
       "What happens to the 1.7% margin if R&D and sales efficiency rises?",
-      "GDYN: what does the 29.9x EV/EBITDA multiple require from free cash flow?"
+      "GDYN: what does the 30.8x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

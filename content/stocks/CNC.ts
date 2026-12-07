@@ -10,15 +10,15 @@ export const CNC: StockStory = {
     "CNC growth: revenue +7.7% to $178.9B, with a 17.5% multi-year CAGR.",
     "CNC profitability: operating margin 0.6%, 2.0% ROIC and 6.6% ROE.",
     "CNC cash: $3.9B of free cash flow and $8B of net cash.",
-    "CNC valuation: P/E 22.6x and EV/EBITDA 11.1x against 11.3x for peers."
+    "CNC valuation: P/E 22.1x and EV/EBITDA 10.9x against 11.3x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1071739/000107173926000049/cnc-20251231.htm",
   "irUrl": "https://www.centene.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const CNC: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 11.1x EV/EBITDA, versus a five-year median of 8.6x, the market is capitalising the current cash flow and a path to patients, price and patent life. Centene: The FCF yield is 12.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 10.9x EV/EBITDA, versus a five-year median of 8.7x, the market is capitalising the current cash flow and a path to patients, price and patent life. Centene: The FCF yield is 12.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Centene is 5 companies in Healthcare Plans. Median peer revenue growth was 3.6%, operating margin 3.4% and return on invested capital 10.7%. Centene grew 7.7% and earned 0.6%, a -2.9% margin gap to that peer median.",
-      "Medicaid footprint and government relationships. For Centene, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 14.2x trailing earnings and 11.3x EV/EBITDA; Centene trades at 22.6x and 11.1x. The competitive test is whether patients, price and patent life can keep the 0.6% operating margin against that peer set."
+      "Medicaid footprint and government relationships. For Centene, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 14.2x trailing earnings and 11.3x EV/EBITDA; Centene trades at 22.1x and 10.9x. The competitive test is whether patients, price and patent life can keep the 0.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const CNC: StockStory = {
     },
     {
       "title": "2.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $3.9B on $178.9B of revenue, a 2.2% margin. At 11.1x EV/EBITDA versus a five-year median of 8.6x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $3.9B on $178.9B of revenue, a 2.2% margin. At 10.9x EV/EBITDA versus a five-year median of 8.7x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "CNC free cash flow: $3.9B.",
         "CNC net debt / EBITDA: -3.6x.",
-        "Five-year P/E median: 14.4x."
+        "Five-year P/E median: 14.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +75.6% over the past year and +59.3% year to date, ending at $66.55. That is 75.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -73.4%.",
-      "The price is 33.1% above its 50-day average and 1.3% above its 200-day average. For Centene, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +68.0% over the past year and +56.2% year to date, ending at $65.27. That is 72.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -72.8%.",
+      "The price is 31.0% above its 50-day average and -0.8% below its 200-day average. For Centene, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CNC 1Y +75.6%; YTD +59.3%; five-year cumulative -5.2%."
+        "detail": "CNC 1Y +68.0%; YTD +56.2%; five-year cumulative -9.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $49.99; 200-day average $65.71."
+        "detail": "50-day average $49.81; 200-day average $65.79."
       },
       {
         "title": "Risk",
-        "detail": "CNC maximum drawdown -73.4%; 52-week range $31.63 to $78.08; the dates differ by ticker."
+        "detail": "CNC maximum drawdown -72.8%; 52-week range $31.63 to $78.08; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CNC: StockStory = {
     "paragraphs": [
       "Centene is a managed-care company focused on Medicaid, so enrollment, acuity and state rate updates drive margins. Revenue was $178.9B, +7.7% year over year, at a 0.6% operating margin and $3.9B of free cash flow. The latest quarter (Q3 FY26) grew 0.5%.",
       "Medicaid at 63.3%, Commercial at 24.1% and Other Bets at 9.7%. The operating margin is 0.6% against a 3.4% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $66.55, the equity is worth $32.9B. 22.6x trailing earnings and 11.1x EV/EBITDA compare with peer medians of 14.2x and 11.3x. Centene: The 11.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $65.27, the equity is worth $32.3B. 22.1x trailing earnings and 10.9x EV/EBITDA compare with peer medians of 14.2x and 11.3x. Centene: The 10.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const CNC: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "The mix is Medicaid at 63.3%, Commercial at 24.1% and Other Bets at 9.7%. At CNC, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Gross margin was 9.0%, leaving 0.6% at the operating line.",
-      "Medicaid footprint and government relationships. Centene: Return on invested capital was 2.0%; the spread over the cost of capital is the capital-allocation test."
+      "Medicaid footprint and government relationships. Return on invested capital was 2.0%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
       "Revenue compounded at 17.5% from the first to the latest fiscal year for Centene. The latest quarter (Q3 FY26) grew 0.5%. The current-year consensus looks for 2.8% revenue growth and $5.29 of EPS.",
       "Medicaid is 63.3% of revenue and the largest source of incremental growth. Rate updates and membership stabilisation.",
-      "The next evidence is the reported revenue run rate of $178.9B against the 17.5% historical CAGR and the +75.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $178.9B against the 17.5% historical CAGR and the +68.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const CNC: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $56.4B in FY2018 to $174.6B in FY2025. The operating margin contracted from 2.6% to -4.4%. The latest quarter (Q3 FY26) grew 0.5% and earned -0.7%.",
-      "Net margin was 0.8%, and diluted EPS was $2.92, -127.1% year over year. Centene: Stock-based compensation was 0.1% of revenue, part of the gap between operating and free cash flow. CNC cash conversion was 4.1%, so the accounting net margin is not the only test.",
+      "Net margin was 0.8%, and diluted EPS was $2.92, -127.1% year over year. Centene: Stock-based compensation was 0.1% of revenue, part of the gap between operating and free cash flow. CNC cash conversion was 4.2%, so the accounting net margin is not the only test.",
       "The reported revenue base is $178.9B and the latest quarter grew 0.5%; the operating margin of 0.6% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const CNC: StockStory = {
   "cash": {
     "paragraphs": [
       "Centene generated $3.9B, a 2.2% margin. Capital expenditure was $767M, or 0.4% of revenue. Operating cash flow covered -76.2% of net income, which is the first test of earnings quality.",
-      "Net debt is -$8B, or -3.6x EBITDA. Interest cover was 1.6x. Centene bought back 1.4% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$8B, or -3.6x EBITDA. Interest cover was 1.6x. Centene bought back 1.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is cash runway and milestone payments: the 2.2% FCF margin and -$8B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const CNC: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 22.6x trailing earnings and 11.1x EV/EBITDA, versus peer medians of 14.2x and 11.3x. The five-year P/E range is 3.3x to 47.3x, with a median of 14.4x. On EV/EBITDA the stock is 1.4% below the peer median.",
-      "On the current-year consensus EPS of $5.29, the shares trade at 12.6x, which is a third-party estimate rather than a company forecast. Centene: 11.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 12.0% and the earnings yield is 4.4%."
+      "The shares trade at 22.1x trailing earnings and 10.9x EV/EBITDA, versus peer medians of 14.2x and 11.3x. The five-year P/E range is 3.3x to 47.3x, with a median of 14.8x. Centene: On EV/EBITDA the stock is 3.6% below the peer median.",
+      "On the current-year consensus EPS of $5.29, the shares trade at 12.3x, which is a third-party estimate rather than a company forecast. Centene: 10.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 12.2% and the earnings yield is 4.5%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CNC P/E 22.6x; EV/EBITDA 11.1x; EV/Sales 0.1x."
+        "detail": "CNC P/E 22.1x; EV/EBITDA 10.9x; EV/Sales 0.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 14.4x; EV/EBITDA median 8.6x."
+        "detail": "P/E median 14.8x; EV/EBITDA median 8.7x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 12.0%; forward P/E 12.6x."
+        "detail": "FCF yield 12.2%; forward P/E 12.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $76.11, with a range of $62.00 to $90.00. That is the third-party view for Centene dated Dec 1, 2026, not a Stockmonk target.",
+      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $76.11, with a range of $62.00 to $90.00. That is the third-party view for Centene dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $200.2B of revenue and $5.29 of EPS, implying 2.8% revenue growth. The next fiscal year is $195.6B and $5.57. EPS estimates are +0.1% over 30 days and +8.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 11.1x EV/EBITDA and 12.0% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 10.9x EV/EBITDA and 12.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const CNC: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "18 analysts; consensus dated Dec 1, 2026."
+        "detail": "18 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const CNC: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 22.6x trailing earnings and 11.1x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 12.0% FCF yield and the peer multiple spread for CNC."
+        "detail": "The 22.1x trailing earnings and 10.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 12.2% FCF yield and the peer multiple spread for CNC."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const CNC: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Centene combines 7.7% revenue growth, 0.6% operating margin and $3.9B of free cash flow. Centene: The evidence supports a profitable business at a 11.1x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Centene combines 7.7% revenue growth, 0.6% operating margin and $3.9B of free cash flow. The evidence supports a profitable business at a 10.9x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is Rate updates and membership stabilisation. For Centene, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "CNC: does 7.7% growth persist after the latest quarter?",
       "What happens to the 0.6% margin if R&D, manufacturing and commercial spend rises?",
-      "CNC: what does the 11.1x EV/EBITDA multiple require from free cash flow?"
+      "CNC: what does the 10.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

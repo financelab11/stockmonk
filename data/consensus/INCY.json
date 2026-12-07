@@ -1,9 +1,9 @@
 {
   "ticker": "INCY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/INCY/analysis",
-  "targetMean": 133.4,
+  "targetMean": 133.6,
   "targetHigh": 157,
   "targetLow": 100,
   "recommendationKey": "buy",
@@ -19,7 +19,7 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 1556135570,
+      "revenueAvg": 1556137430,
       "revenueGrowth": 0.0327,
       "epsAvg": 1.93219,
       "epsGrowth": 0.0734,
@@ -28,7 +28,7 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 1378561340,
+      "revenueAvg": 1378558670,
       "revenueGrowth": 0.0832,
       "epsAvg": 1.77875,
       "epsGrowth": -0.0173,
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 6055431020,
+      "revenueAvg": 6055431850,
       "revenueGrowth": 0.1778,
       "epsAvg": 3.3673,
       "epsGrowth": -0.5048,
@@ -46,7 +46,7 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 6314625310,
+      "revenueAvg": 6314626680,
       "revenueGrowth": 0.0428,
       "epsAvg": 8.6915,
       "epsGrowth": 1.5811,
@@ -89,7 +89,7 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 1556135570,
+    "revenueAvg": 1556137430,
     "revenueGrowth": 0.0327,
     "epsAvg": 1.93219,
     "epsGrowth": 0.0734,
@@ -97,9 +97,9 @@
   },
   "revisions": {
     "eps7d": -0.0004155905839047236,
-    "eps30d": -0.027634998556165136,
-    "eps60d": -0.02265372168284785,
-    "eps90d": -0.03759806793660769,
+    "eps30d": -0.020891790122559373,
+    "eps60d": 0.015862576627890146,
+    "eps90d": -0.031107121174192343,
     "revenue30d": null
   }
 }

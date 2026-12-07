@@ -1,29 +1,29 @@
 {
   "ticker": "CRWD",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CRWD/analysis",
-  "targetMean": 248.5875,
+  "targetMean": 251.2702,
   "targetHigh": 320,
   "targetLow": 174,
   "recommendationKey": "buy",
-  "analystCount": 48,
+  "analystCount": 47,
   "distribution": {
     "strongBuy": 8,
-    "buy": 31,
-    "hold": 10,
+    "buy": 30,
+    "hold": 9,
     "sell": 0,
-    "strongSell": 0
+    "strongSell": 1
   },
   "estimates": [
     {
       "period": "Next quarter",
       "endDate": "2027-01-31",
-      "revenueAvg": 1643444150,
+      "revenueAvg": 1643455000,
       "revenueGrowth": 0.259,
-      "epsAvg": 0.36071,
+      "epsAvg": 0.36069,
       "epsGrowth": 0.2882,
-      "analystCount": 43
+      "analystCount": 44
     },
     {
       "period": "Following quarter",
@@ -37,20 +37,20 @@
     {
       "period": "Current fiscal year",
       "endDate": "2027-01-31",
-      "revenueAvg": 6083179790,
+      "revenueAvg": 6083197240,
       "revenueGrowth": 0.2642,
-      "epsAvg": 1.28336,
-      "epsGrowth": 0.3763,
-      "analystCount": 49
+      "epsAvg": 1.2833,
+      "epsGrowth": 0.3762,
+      "analystCount": 50
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-01-31",
-      "revenueAvg": 7529337240,
-      "revenueGrowth": 0.2377,
-      "epsAvg": 1.65484,
-      "epsGrowth": 0.2895,
-      "analystCount": 52
+      "revenueAvg": 7535548210,
+      "revenueGrowth": 0.2387,
+      "epsAvg": 1.65851,
+      "epsGrowth": 0.2924,
+      "analystCount": 51
     }
   ],
   "history": [
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2027-01-31",
-    "revenueAvg": 1643444150,
+    "revenueAvg": 1643455000,
     "revenueGrowth": 0.259,
-    "epsAvg": 0.36071,
+    "epsAvg": 0.36069,
     "epsGrowth": 0.2882,
-    "analystCount": 43
+    "analystCount": 44
   },
   "revisions": {
-    "eps7d": 0.020345532172018732,
-    "eps30d": 0.0211411612122947,
-    "eps60d": 0.02171022777030318,
-    "eps90d": 0.021498786166275208,
+    "eps7d": 0.000054549846870699525,
+    "eps30d": 0.021077171569290565,
+    "eps60d": 0.021564865746969142,
+    "eps90d": 0.021459159144817663,
     "revenue30d": null
   }
 }

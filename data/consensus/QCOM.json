@@ -1,9 +1,9 @@
 {
   "ticker": "QCOM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/QCOM/analysis",
-  "targetMean": 185.25,
+  "targetMean": 185.42857,
   "targetHigh": 305,
   "targetLow": 100,
   "recommendationKey": "hold",
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2027-09-30",
-      "revenueAvg": 45382519280,
+      "revenueAvg": 45380255020,
       "revenueGrowth": 0.0495,
-      "epsAvg": 9.62373,
-      "epsGrowth": -0.086899996,
-      "analystCount": 30
+      "epsAvg": 9.62328,
+      "epsGrowth": -0.087,
+      "analystCount": 31
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-09-30",
-      "revenueAvg": 52372072320,
-      "revenueGrowth": 0.154,
-      "epsAvg": 12.1817,
-      "epsGrowth": 0.2658,
+      "revenueAvg": 52365154320,
+      "revenueGrowth": 0.1539,
+      "epsAvg": 12.14303,
+      "epsGrowth": 0.2618,
       "analystCount": 30
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 26
   },
   "revisions": {
-    "eps7d": -0.0016939728590901204,
-    "eps30d": -0.054661062318090314,
-    "eps60d": -0.05517894081645269,
-    "eps90d": -0.054987818781171094,
+    "eps7d": -0.00004675941656728799,
+    "eps30d": -0.051062457659960314,
+    "eps60d": -0.054540881590659396,
+    "eps90d": -0.05647457467585948,
     "revenue30d": null
   }
 }

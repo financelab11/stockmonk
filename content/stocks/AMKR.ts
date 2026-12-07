@@ -163,16 +163,16 @@ export const AMKR: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Amkor Technology is 6 companies in Semiconductor Equipment & Materials. For Amkor Technology, median peer revenue growth was 15.7%, operating margin 27.7% and return on invested capital 18.4%. Amkor Technology grew 15.7% and earned 9.5%, a -18.2% margin gap to that peer median.",
-      "Amkor Technology's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Amkor Technology, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 36.2x trailing earnings and 28.6x EV/EBITDA; Amkor Technology trades at 14.2x and 6.4x. For Amkor Technology, the competitive test is whether design wins and content per system can keep the 9.5% operating margin against that peer set."
+      "The comparison set for Amkor Technology is 6 companies in Semiconductor Equipment & Materials. For Amkor Technology, median peer revenue growth was 22.4%, operating margin 27.7% and return on invested capital 18.4%. Amkor Technology grew 15.7% and earned 9.5%, a -18.2% margin gap to that peer median.",
+      "Amkor Technology's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Amkor Technology, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 36.0x trailing earnings and 28.5x EV/EBITDA; Amkor Technology trades at 13.3x and 6.0x. For Amkor Technology, the competitive test is whether design wins and content per system can keep the 9.5% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "AMKR grew 15.7% against a 15.7% median peer growth rate."
+        "detail": "AMKR grew 15.7% against a 22.4% median peer growth rate."
       },
       {
         "title": "Peer profitability",
@@ -207,32 +207,32 @@ export const AMKR: StockStory = {
     },
     {
       "title": "-2.1% free-cash-flow margin funds the debate",
-      "thesis": "For Amkor Technology, free cash flow was -$156.1M on $7.5B of revenue, a -2.1% margin. At 6.4x EV/EBITDA versus a five-year median of 5.4x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "For Amkor Technology, free cash flow was -$156.1M on $7.5B of revenue, a -2.1% margin. At 6.0x EV/EBITDA versus a five-year median of 5.4x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "AMKR free cash flow: -$156.1M.",
         "AMKR net debt / EBITDA: 0.2x.",
-        "Five-year P/E median: 12.9x."
+        "Five-year P/E median: 13.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -5.0% over the past year and -16.6% year to date, ending at $35.60. That is 9.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -63.3%.",
-      "The price is -15.5% below its 50-day average and 27.4% above its 200-day average. For Amkor Technology, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -22.5% over the past year and -22.0% year to date, ending at $33.31. That is 6.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -62.2%.",
+      "The price is -21.1% below its 50-day average and 19.1% above its 200-day average. For Amkor Technology, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AMKR 1Y -5.0%; YTD -16.6%; five-year cumulative +72.9%."
+        "detail": "AMKR 1Y -22.5%; YTD -22.0%; five-year cumulative +54.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $42.13; 200-day average $27.95."
+        "detail": "50-day average $42.20; 200-day average $27.97."
       },
       {
         "title": "Risk",
-        "detail": "AMKR maximum drawdown -63.3%; 52-week range $29.20 to $96.68; the dates differ by ticker."
+        "detail": "AMKR maximum drawdown -62.2%; 52-week range $29.20 to $96.68; the dates differ by ticker."
       }
     ]
   },
@@ -247,12 +247,12 @@ export const AMKR: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 6.4x EV/EBITDA, versus a five-year median of 5.4x, the market is capitalising the current cash flow and a path to design wins and content per system. For Amkor Technology, the FCF yield is -1.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 6.0x EV/EBITDA, versus a five-year median of 5.4x, the market is capitalising the current cash flow and a path to design wins and content per system. For Amkor Technology, the FCF yield is -1.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

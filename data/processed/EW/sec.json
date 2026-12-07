@@ -2,6 +2,7 @@
   "ticker": "EW",
   "cik": "0001099800",
   "entityName": "EDWARDS LIFESCIENCES CORPORATION",
+  "sharesOutstanding": 575000000,
   "quarterly": [
     {
       "period": "Q4",

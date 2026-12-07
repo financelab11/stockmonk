@@ -10,15 +10,15 @@ export const DAL: StockStory = {
     "DAL growth: revenue +14.1% to $71.8B, with a 5.2% multi-year CAGR.",
     "DAL profitability: operating margin 7.4%, 11.5% ROIC and 14.6% ROE.",
     "DAL cash: $2.6B of free cash flow and $8.3B of net debt.",
-    "DAL valuation: P/E 16.8x and EV/EBITDA 8.1x against 11.3x for peers."
+    "DAL valuation: P/E 16.7x and EV/EBITDA 8.0x against 11.3x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm",
   "irUrl": "https://www.delta.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const DAL: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 8.1x EV/EBITDA, versus a five-year median of 6.7x, the market is capitalising the current cash flow and a path to traffic, yield and fuel. Delta Air Lines: The FCF yield is 4.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 8.0x EV/EBITDA, versus a five-year median of 6.7x, the market is capitalising the current cash flow and a path to traffic, yield and fuel. Delta Air Lines: The FCF yield is 4.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Delta Air Lines is 2 companies in Airlines. Median peer revenue growth was 11.4%, operating margin 1.2% and return on invested capital 3.7%. Delta Air Lines grew 14.1% and earned 7.4%, a 6.1% margin gap to that peer median.",
-      "Network and loyalty. For Delta Air Lines, the industry frame is travel demand, freight volumes and fuel prices. Peers trade at 21.6x trailing earnings and 11.3x EV/EBITDA; Delta Air Lines trades at 16.8x and 8.1x. The competitive test is whether traffic, yield and fuel can keep the 7.4% operating margin against that peer set."
+      "Network and loyalty. For Delta Air Lines, the industry frame is travel demand, freight volumes and fuel prices. Peers trade at 22.0x trailing earnings and 11.3x EV/EBITDA; Delta Air Lines trades at 16.7x and 8.0x. The competitive test is whether traffic, yield and fuel can keep the 7.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const DAL: StockStory = {
     },
     {
       "title": "3.6% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $2.6B on $71.8B of revenue, a 3.6% margin. At 8.1x EV/EBITDA versus a five-year median of 6.7x, the market is paying for the current cash profile and capex and leverage.",
+      "thesis": "Free cash flow was $2.6B on $71.8B of revenue, a 3.6% margin. At 8.0x EV/EBITDA versus a five-year median of 6.7x, the market is paying for the current cash profile and capex and leverage.",
       "evidence": [
         "DAL free cash flow: $2.6B.",
         "DAL net debt / EBITDA: 1.1x.",
-        "Five-year P/E median: 11.9x."
+        "Five-year P/E median: 12.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +32.1% over the past year and +22.7% year to date, ending at $83.83. That is 70.7% of the 52-week range. Delta Air Lines: The largest peak-to-trough drawdown in the available year was -68.5%.",
-      "The price is 23.3% above its 50-day average and 75.7% above its 200-day average. For Delta Air Lines, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +25.3% over the past year and +22.0% year to date, ending at $83.38. That is 69.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -66.3%.",
+      "The price is 21.8% above its 50-day average and 74.1% above its 200-day average. For Delta Air Lines, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DAL 1Y +32.1%; YTD +22.7%; five-year cumulative +159.7%."
+        "detail": "DAL 1Y +25.3%; YTD +22.0%; five-year cumulative +127.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $67.98; 200-day average $47.70."
+        "detail": "50-day average $68.47; 200-day average $47.90."
       },
       {
         "title": "Risk",
-        "detail": "DAL maximum drawdown -68.5%; 52-week range $55.28 to $95.68; the dates differ by ticker."
+        "detail": "DAL maximum drawdown -66.3%; 52-week range $55.28 to $95.68; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const DAL: StockStory = {
     "paragraphs": [
       "Delta is a network airline with premium and loyalty revenue, so corporate travel recovery, premium mix and fuel costs drive margins. Revenue was $71.8B, +14.1% year over year, at a 7.4% operating margin and $2.6B of free cash flow. The latest quarter (Q3 FY26) grew 21.1%.",
       "Airline at 92.0% and Refinery at 11.0%. The operating margin is 7.4% against a 1.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $83.83, the equity is worth $55.2B. 16.8x trailing earnings and 8.1x EV/EBITDA compare with peer medians of 21.6x and 11.3x. Delta Air Lines: The 8.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $83.38, the equity is worth $54.9B. 16.7x trailing earnings and 8.0x EV/EBITDA compare with peer medians of 22.0x and 11.3x. The 8.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const DAL: StockStory = {
     "paragraphs": [
       "Revenue compounded at 5.2% from the first to the latest fiscal year for Delta Air Lines. The latest quarter (Q3 FY26) grew 21.1%. The current-year consensus looks for 18.8% revenue growth and $5.36 of EPS.",
       "Airline is 92.0% of revenue and the largest source of incremental growth. Premium seats and international.",
-      "The next evidence is the reported revenue run rate of $71.8B against the 5.2% historical CAGR and the +32.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $71.8B against the 5.2% historical CAGR and the +25.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const DAL: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 16.8x trailing earnings and 8.1x EV/EBITDA, versus peer medians of 21.6x and 11.3x. The five-year P/E range is 7.9x to 395.9x, with a median of 11.9x. On EV/EBITDA the stock is 28.4% below the peer median.",
-      "On the current-year consensus EPS of $5.36, the shares trade at 15.6x, which is a third-party estimate rather than a company forecast. Delta Air Lines: 8.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.7% and the earnings yield is 6.0%."
+      "The shares trade at 16.7x trailing earnings and 8.0x EV/EBITDA, versus peer medians of 22.0x and 11.3x. The five-year P/E range is 7.9x to 395.9x, with a median of 12.0x. On EV/EBITDA the stock is 29.0% below the peer median.",
+      "On the current-year consensus EPS of $5.36, the shares trade at 15.5x, which is a third-party estimate rather than a company forecast. 8.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.7% and the earnings yield is 6.0%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "DAL P/E 16.8x; EV/EBITDA 8.1x; EV/Sales 0.9x."
+        "detail": "DAL P/E 16.7x; EV/EBITDA 8.0x; EV/Sales 0.9x."
       },
       {
         "title": "History",
-        "detail": "P/E median 11.9x; EV/EBITDA median 6.7x."
+        "detail": "P/E median 12.0x; EV/EBITDA median 6.7x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.7%; forward P/E 15.6x."
+        "detail": "FCF yield 4.7%; forward P/E 15.5x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $101.86, with a range of $53.00 to $125.00. That is the third-party view for Delta Air Lines dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $75.2B of revenue and $5.36 of EPS, implying 18.8% revenue growth. The next fiscal year is $77.5B and $7.09. EPS estimates are -0.5% over 30 days and -17.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 8.1x EV/EBITDA and 4.7% FCF yield are the independent checks on it."
+      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $101.86, with a range of $53.00 to $125.00. That is the third-party view for Delta Air Lines dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $75.2B of revenue and $5.36 of EPS, implying 18.8% revenue growth. The next fiscal year is $77.4B and $7.32. EPS estimates are -0.4% over 30 days and -17.2% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 8.0x EV/EBITDA and 4.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const DAL: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "DAL 30-day EPS revision -0.5%; 90-day -17.3%."
+        "detail": "DAL 30-day EPS revision -0.4%; 90-day -17.2%."
       },
       {
         "title": "Coverage",
-        "detail": "24 analysts; consensus dated Dec 1, 2026."
+        "detail": "24 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const DAL: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 16.8x trailing earnings and 8.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 16.7x trailing earnings and 8.0x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 4.7% FCF yield and the peer multiple spread for DAL."
       },
       {
@@ -297,13 +297,13 @@ export const DAL: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Delta Air Lines combines 14.1% revenue growth, 7.4% operating margin and $2.6B of free cash flow. The evidence supports a profitable business at a 8.1x EV/EBITDA multiple; the debate is whether yield versus unit cost can hold through the next cycle.",
+      "Delta Air Lines combines 14.1% revenue growth, 7.4% operating margin and $2.6B of free cash flow. The evidence supports a profitable business at a 8.0x EV/EBITDA multiple; the debate is whether yield versus unit cost can hold through the next cycle.",
       "The catalyst to watch is Premium seats and international. For Delta Air Lines, the view would improve if the capex and leverage test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "DAL: does 14.1% growth persist after the latest quarter?",
       "What happens to the 7.4% margin if fuel, labour and maintenance rises?",
-      "DAL: what does the 8.1x EV/EBITDA multiple require from free cash flow?"
+      "DAL: what does the 8.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

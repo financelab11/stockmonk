@@ -1,7 +1,7 @@
 {
   "ticker": "AZN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AZN/analysis",
   "targetMean": 209.33833,
   "targetHigh": 240,
@@ -19,7 +19,7 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 16604626479,
+      "revenueAvg": 16604559790,
       "revenueGrowth": 0.071100004,
       "epsAvg": 1.72047,
       "epsGrowth": null,
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 63430181470,
+      "revenueAvg": 63430935870,
       "revenueGrowth": 0.0799,
       "epsAvg": 10.13667,
       "epsGrowth": 1.2132,
@@ -46,7 +46,7 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 67443622489,
+      "revenueAvg": 67446813080,
       "revenueGrowth": 0.0633,
       "epsAvg": 11.25667,
       "epsGrowth": 0.1105,
@@ -81,7 +81,7 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 16604626479,
+    "revenueAvg": 16604559790,
     "revenueGrowth": 0.071100004,
     "epsAvg": 1.72047,
     "epsGrowth": null,

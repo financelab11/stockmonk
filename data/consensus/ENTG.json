@@ -1,7 +1,7 @@
 {
   "ticker": "ENTG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ENTG/analysis",
   "targetMean": 188.35715,
   "targetHigh": 224,
@@ -9,9 +9,9 @@
   "recommendationKey": "buy",
   "analystCount": 14,
   "distribution": {
-    "strongBuy": 3,
+    "strongBuy": 2,
     "buy": 10,
-    "hold": 1,
+    "hold": 2,
     "sell": 1,
     "strongSell": 0
   },
@@ -96,9 +96,9 @@
     "analystCount": 13
   },
   "revisions": {
-    "eps7d": 0.0027875506202699185,
-    "eps30d": 0.114791709105724,
-    "eps60d": 0.11843705293276097,
+    "eps7d": 0,
+    "eps30d": -0.0026357874785286617,
+    "eps60d": 0.11713851924622665,
     "eps90d": 0.11843705293276097,
     "revenue30d": null
   }

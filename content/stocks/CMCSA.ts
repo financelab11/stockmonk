@@ -160,11 +160,11 @@ export const CMCSA: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Comcast is 2 companies in Telecom Services. For Comcast, median peer revenue growth was 6.4%, operating margin 19.8% and return on invested capital 14.1%. Comcast grew -0.2% and earned 14.7%, a -5.1% margin gap to that peer median.",
-      "Comcast's position depends on volume, price and mix and the cost advantage implied by input costs and operating expenses. For Comcast, the industry frame is end-market demand, competition and input costs. Peers trade at 22.5x trailing earnings and 11.2x EV/EBITDA; Comcast trades at 8.0x and 5.1x. For Comcast, the competitive test is whether volume, price and mix can keep the 14.7% operating margin against that peer set."
+      "Comcast's position depends on volume, price and mix and the cost advantage implied by input costs and operating expenses. For Comcast, the industry frame is end-market demand, competition and input costs. Peers trade at 22.7x trailing earnings and 11.3x EV/EBITDA; Comcast trades at 7.7x and 5.0x. For Comcast, the competitive test is whether volume, price and mix can keep the 14.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -204,7 +204,7 @@ export const CMCSA: StockStory = {
     },
     {
       "title": "16.0% free-cash-flow margin funds the debate",
-      "thesis": "For Comcast, free cash flow was $19.7B on $123B of revenue, a 16.0% margin. At 5.1x EV/EBITDA versus a five-year median of 5.6x, the market is paying for the current cash profile and working capital and capital expenditure.",
+      "thesis": "For Comcast, free cash flow was $19.7B on $123B of revenue, a 16.0% margin. At 5.0x EV/EBITDA versus a five-year median of 5.5x, the market is paying for the current cash profile and working capital and capital expenditure.",
       "evidence": [
         "CMCSA free cash flow: $19.7B.",
         "CMCSA net debt / EBITDA: 2.4x.",
@@ -215,21 +215,21 @@ export const CMCSA: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +8.3% over the past year and -2.6% year to date, ending at $25.60. That is 41.4% of the 52-week range. Comcast is priced for decline and still produces a great deal of cash: The largest peak-to-trough drawdown in the available year was -63.2%.",
-      "The price is -8.1% below its 50-day average and -32.2% below its 200-day average. For Comcast, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +1.0% over the past year and -7.0% year to date, ending at $24.45. That is 32.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -62.7%.",
+      "The price is -11.8% below its 50-day average and -35.0% below its 200-day average. For Comcast, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CMCSA 1Y +8.3%; YTD -2.6%; five-year cumulative -33.8%."
+        "detail": "CMCSA 1Y +1.0%; YTD -7.0%; five-year cumulative -40.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $27.86; 200-day average $37.74."
+        "detail": "50-day average $27.72; 200-day average $37.61."
       },
       {
         "title": "Risk",
-        "detail": "CMCSA maximum drawdown -63.2%; 52-week range $20.48 to $32.86; the dates differ by ticker."
+        "detail": "CMCSA maximum drawdown -62.7%; 52-week range $20.48 to $32.86; the dates differ by ticker."
       }
     ]
   },
@@ -244,12 +244,12 @@ export const CMCSA: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 5.1x EV/EBITDA, versus a five-year median of 5.6x, the market is capitalising the current cash flow and a path to volume, price and mix. For Comcast, the FCF yield is 21.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 5.0x EV/EBITDA, versus a five-year median of 5.5x, the market is capitalising the current cash flow and a path to volume, price and mix. For Comcast, the FCF yield is 22.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

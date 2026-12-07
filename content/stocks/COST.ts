@@ -147,20 +147,20 @@ export const COST: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Costco Wholesale is 3 companies in Discount Stores. For Costco Wholesale, median peer revenue growth was 6.1%, operating margin 4.4% and return on invested capital 16.7%. Costco Wholesale grew 10.1% and earned 3.9%, a -0.6% margin gap to that peer median.",
-      "Costco Wholesale's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Costco Wholesale, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 18.8x trailing earnings and 10.2x EV/EBITDA; Costco Wholesale trades at 51.9x and 32.3x. For Costco Wholesale, the competitive test is whether traffic, basket and price can keep the 3.9% operating margin against that peer set."
+      "The comparison set for Costco Wholesale is 3 companies in Discount Stores. For Costco Wholesale, median peer revenue growth was 5.9%, operating margin 4.5% and return on invested capital 16.3%. Costco Wholesale grew 10.1% and earned 3.9%, a -0.7% margin gap to that peer median.",
+      "Costco Wholesale's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Costco Wholesale, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 19.5x trailing earnings and 10.6x EV/EBITDA; Costco Wholesale trades at 53.1x and 33.0x. For Costco Wholesale, the competitive test is whether traffic, basket and price can keep the 3.9% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "COST grew 10.1% against a 6.1% median peer growth rate."
+        "detail": "COST grew 10.1% against a 5.9% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "COST earned 3.9% against a 4.4% median peer margin and 16.7% median peer ROIC."
+        "detail": "COST earned 3.9% against a 4.5% median peer margin and 16.3% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -171,7 +171,7 @@ export const COST: StockStory = {
   "pillars": [
     {
       "title": "United States is the growth engine",
-      "thesis": "Revenue compounded at 10.3% from the first to the latest fiscal year, with United States at 72.5% of revenue. The current-year consensus expects 8.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 10.3% from the first to the latest fiscal year, with United States at 72.5% of revenue. Costco sells merchandise near cost and charges for the right to shop: The current-year consensus expects 8.8% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "COST revenue CAGR: 10.3%.",
         "COST latest quarter growth: +11.1%.",
@@ -181,62 +181,62 @@ export const COST: StockStory = {
     },
     {
       "title": "3.9% operating margin is the test",
-      "thesis": "The operating margin is 3.9% against a 4.4% peer median. Return on invested capital was 22.0% versus 16.7% for peers. For Costco Wholesale, the margin test is gross margin and markdown discipline.",
+      "thesis": "The operating margin is 3.9% against a 4.5% peer median. Return on invested capital was 22.0% versus 16.3% for peers. For Costco Wholesale, the margin test is gross margin and markdown discipline.",
       "evidence": [
         "COST operating margin: 3.9%.",
         "COST ROIC: 22.0%.",
-        "COST peer median operating margin: 4.4%."
+        "COST peer median operating margin: 4.5%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "3.1% free-cash-flow margin funds the debate",
-      "thesis": "For Costco Wholesale, free cash flow was $9.4B on $303.2B of revenue, a 3.1% margin. At 32.3x EV/EBITDA versus a five-year median of 34.3x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For Costco Wholesale, free cash flow was $9.4B on $303.2B of revenue, a 3.1% margin. At 33.0x EV/EBITDA versus a five-year median of 33.9x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "COST free cash flow: $9.4B.",
         "COST net debt / EBITDA: -1.1x.",
-        "Five-year P/E median: 56.0x."
+        "Five-year P/E median: 55.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +22.4% over the past year and +30.7% year to date, ending at $1,079.73. That is 84.3% of the 52-week range. Costco sells merchandise near cost and charges for the right to shop: The largest peak-to-trough drawdown in the available year was -26.3%.",
-      "The price is 11.7% above its 50-day average and 63.8% above its 200-day average. For Costco Wholesale, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +27.6% over the past year and +33.7% year to date, ending at $1,105.04. That is 93.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -23.0%.",
+      "The price is 14.0% above its 50-day average and 67.0% above its 200-day average. For Costco Wholesale, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "COST 1Y +22.4%; YTD +30.7%; five-year cumulative +121.0%."
+        "detail": "COST 1Y +27.6%; YTD +33.7%; five-year cumulative +124.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $966.91; 200-day average $659.16."
+        "detail": "50-day average $969.02; 200-day average $661.55."
       },
       {
         "title": "Risk",
-        "detail": "COST maximum drawdown -26.3%; 52-week range $844.06 to $1,123.67; the dates differ by ticker."
+        "detail": "COST maximum drawdown -23.0%; 52-week range $844.06 to $1,123.67; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is Costco Wholesale's growth engine durable?",
-      "answer": "Revenue compounded at 10.3% from the first to the latest fiscal year, and the latest quarter grew 11.1%. The current-year consensus looks for 8.8% revenue growth and $22.84 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Costco Wholesale can keep growing traffic, basket and price after the latest reported period."
+      "answer": "Revenue compounded at 10.3% from the first to the latest fiscal year, and the latest quarter grew 11.1%. The current-year consensus looks for 8.8% revenue growth and $22.83 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Costco Wholesale can keep growing traffic, basket and price after the latest reported period."
     },
     {
       "question": "Can the 3.9% operating margin hold?",
-      "answer": "The operating margin is -0.6% below the 4.4% peer median. Return on invested capital was 22.0%, against a 16.7% peer median. For Costco Wholesale, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+      "answer": "The operating margin is -0.7% below the 4.5% peer median. Return on invested capital was 22.0%, against a 16.3% peer median. For Costco Wholesale, the margin test is gross margin and markdown discipline, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 32.3x EV/EBITDA, versus a five-year median of 34.3x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Costco Wholesale, the FCF yield is 2.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 33.0x EV/EBITDA, versus a five-year median of 33.9x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Costco Wholesale, the FCF yield is 1.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

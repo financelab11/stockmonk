@@ -1,7 +1,7 @@
 {
   "ticker": "MET",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/MET/analysis",
   "targetMean": 111.70588,
   "targetHigh": 131,
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 79371679650,
       "revenueGrowth": 0.0067000003,
-      "epsAvg": 10.25297,
-      "epsGrowth": 0.1612,
+      "epsAvg": 10.27075,
+      "epsGrowth": 0.16319999,
       "analystCount": 18
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 83199492330,
       "revenueGrowth": 0.0482,
-      "epsAvg": 11.19238,
-      "epsGrowth": 0.0916,
+      "epsAvg": 11.20738,
+      "epsGrowth": 0.0912,
       "analystCount": 18
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 15
   },
   "revisions": {
-    "eps7d": 0.0021679655236788165,
-    "eps30d": 0.0032643124346232177,
-    "eps60d": 0.023246414185971176,
-    "eps90d": 0.027824420249393134,
+    "eps7d": 0.0013542156176451492,
+    "eps30d": 0.00500410485331626,
+    "eps60d": 0.013346185873782002,
+    "eps90d": 0.026588397099774674,
     "revenue30d": null
   }
 }

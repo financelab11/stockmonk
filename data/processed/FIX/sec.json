@@ -2,6 +2,7 @@
   "ticker": "FIX",
   "cik": "0001035983",
   "entityName": "COMFORT SYSTEMS USA, INC.",
+  "sharesOutstanding": 34985904,
   "quarterly": [
     {
       "period": "Q4",

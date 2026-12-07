@@ -10,22 +10,22 @@ export const AFL: StockStory = {
     "AFL growth: revenue -6.2% to $16.6B, with a -3.3% multi-year CAGR.",
     "AFL profitability: operating margin 25.9%, 12.0% ROIC and 12.0% ROE.",
     "AFL cash: free cash flow not available and $5.6B of net cash.",
-    "AFL valuation: P/E 17.7x and EV/EBITDA 12.4x against 7.6x for peers."
+    "AFL valuation: P/E 17.4x and EV/EBITDA 12.2x against 7.5x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/4977/000162828026011402/afl-20251231.htm",
   "irUrl": "https://www.aflac.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Aflac's growth engine durable?",
-      "answer": "Revenue compounded at -3.3% from the first to the latest fiscal year, and the latest quarter fell 31.0%. The current-year consensus looks for -2.9% revenue growth and $7.58 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Japan sales through new channels and US benefit enrollment."
+      "answer": "Revenue compounded at -3.3% from the first to the latest fiscal year, and the latest quarter fell 31.0%. The current-year consensus looks for -4.0% revenue growth and $7.58 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Japan sales through new channels and US benefit enrollment."
     },
     {
       "question": "Can the 25.9% operating margin hold?",
@@ -33,13 +33,13 @@ export const AFL: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 12.4x EV/EBITDA, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Aflac, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 12.2x EV/EBITDA, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Aflac, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Aflac is 2 companies in Insurance - Life. Median peer revenue growth was 11.0%, operating margin 132.6% and return on invested capital 17.6%. Aflac grew -6.2% and earned 25.9%, a -106.7% margin gap to that peer median.",
-      "The moat is brand recognition, agent relationships and a product design that pays cash when a policyholder is diagnosed. For Aflac, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 11.1x trailing earnings and 7.6x EV/EBITDA; Aflac trades at 17.7x and 12.4x. Aflac: The competitive test is whether premiums, reserves and float can keep the 25.9% operating margin against that peer set."
+      "The moat is brand recognition, agent relationships and a product design that pays cash when a policyholder is diagnosed. For Aflac, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 11.0x trailing earnings and 7.5x EV/EBITDA; Aflac trades at 17.4x and 12.2x. Aflac: The competitive test is whether premiums, reserves and float can keep the 25.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -59,11 +59,11 @@ export const AFL: StockStory = {
   "pillars": [
     {
       "title": "Aflac Japan is the growth engine",
-      "thesis": "Revenue compounded at -3.3% from the first to the latest fiscal year, with Aflac Japan at 54.5% of revenue. The current-year consensus expects -2.9% growth, a third-party estimate that assumes Japan sales through new channels and US benefit enrollment.",
+      "thesis": "Revenue compounded at -3.3% from the first to the latest fiscal year, with Aflac Japan at 54.5% of revenue. The current-year consensus expects -4.0% growth, a third-party estimate that assumes Japan sales through new channels and US benefit enrollment.",
       "evidence": [
         "AFL revenue CAGR: -3.3%.",
         "AFL latest quarter growth: -31.0%.",
-        "Current-year consensus growth: -2.9%."
+        "Current-year consensus growth: -4.0%."
       ],
       "scoreKey": "growth"
     },
@@ -83,28 +83,28 @@ export const AFL: StockStory = {
       "evidence": [
         "AFL free cash flow: not available.",
         "AFL net debt / EBITDA: -1.4x.",
-        "Five-year P/E median: 10.0x."
+        "Five-year P/E median: 10.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +17.6% over the past year and +16.9% year to date, ending at $126.28. That is 80.7% of the 52-week range. Aflac: The largest peak-to-trough drawdown in the available year was -48.8%.",
-      "The price is 12.5% above its 50-day average and 60.6% above its 200-day average. For Aflac, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +15.7% over the past year and +14.7% year to date, ending at $123.90. That is 71.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -55.4%.",
+      "The price is 10.2% above its 50-day average and 56.9% above its 200-day average. For Aflac, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AFL 1Y +17.6%; YTD +16.9%; five-year cumulative +163.2%."
+        "detail": "AFL 1Y +15.7%; YTD +14.7%; five-year cumulative +148.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $112.28; 200-day average $78.65."
+        "detail": "50-day average $112.48; 200-day average $78.96."
       },
       {
         "title": "Risk",
-        "detail": "AFL maximum drawdown -48.8%; 52-week range $105.76 to $131.19; the dates differ by ticker."
+        "detail": "AFL maximum drawdown -55.4%; 52-week range $105.76 to $131.19; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const AFL: StockStory = {
     "paragraphs": [
       "Aflac sells supplemental health insurance in Japan and the US, a mature business where sales, persistency and investment yield drive earnings. Revenue was $16.6B, -6.2% year over year, at a 25.9% operating margin. The latest quarter (Q3 FY26) fell 31.0%.",
       "Aflac Japan at 54.5%, Aflac US at 40.2% and Corporate & Other at 7.4%. The operating margin is 25.9% against a 132.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $126.28, the equity is worth $62.5B. 17.7x trailing earnings and 12.4x EV/EBITDA compare with peer medians of 11.1x and 7.6x. The multiple reflects a mature insurer with a high dividend; the debate is currency and persistency, not growth."
+      "At $123.90, the equity is worth $61.3B. 17.4x trailing earnings and 12.2x EV/EBITDA compare with peer medians of 11.0x and 7.5x. The multiple reflects a mature insurer with a high dividend; the debate is currency and persistency, not growth."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const AFL: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at -3.3% from the first to the latest fiscal year for Aflac. The latest quarter (Q3 FY26) fell 31.0%. The current-year consensus looks for -2.9% revenue growth and $7.58 of EPS.",
+      "Revenue compounded at -3.3% from the first to the latest fiscal year for Aflac. The latest quarter (Q3 FY26) fell 31.0%. The current-year consensus looks for -4.0% revenue growth and $7.58 of EPS.",
       "Aflac Japan is 54.5% of revenue and the largest source of incremental growth. The next catalyst is Japan sales through new channels and US benefit enrollment.",
-      "The next evidence is the reported revenue run rate of $16.6B against the -3.3% historical CAGR and the +17.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $16.6B against the -3.3% historical CAGR and the +15.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,7 +159,7 @@ export const AFL: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth -2.9%."
+        "detail": "Consensus revenue growth -4.0%."
       }
     ]
   },
@@ -187,7 +187,7 @@ export const AFL: StockStory = {
   "cash": {
     "paragraphs": [
       "Aflac generated no disclosed free cash flow. Aflac: Capital expenditure was not disclosed in the current extract, or 0.0% of revenue. Operating cash flow covered 70.1% of net income, which is the first test of earnings quality.",
-      "Net debt is -$5.6B, or -1.4x EBITDA. Interest cover was 17.2x. Aflac bought back 5.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$5.6B, or -1.4x EBITDA. Interest cover was 17.2x. Aflac bought back 5.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is reserves, float and capital: the not available FCF margin and -$5.6B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const AFL: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 17.7x trailing earnings and 12.4x EV/EBITDA, versus peer medians of 11.1x and 7.6x. The five-year P/E range is 7.0x to 12.6x, with a median of 10.0x. On EV/EBITDA the stock is 63.5% above the peer median.",
-      "On the current-year consensus EPS of $7.58, the shares trade at 16.7x, which is a third-party estimate rather than a company forecast. The multiple reflects a mature insurer with a high dividend; the debate is currency and persistency, not growth. Aflac: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+      "The shares trade at 17.4x trailing earnings and 12.2x EV/EBITDA, versus peer medians of 11.0x and 7.5x. The five-year P/E range is 7.0x to 17.5x, with a median of 10.1x. On EV/EBITDA the stock is 61.6% above the peer median.",
+      "On the current-year consensus EPS of $7.58, the shares trade at 16.3x, which is a third-party estimate rather than a company forecast. The multiple reflects a mature insurer with a high dividend; the debate is currency and persistency, not growth. Aflac: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "AFL P/E 17.7x; EV/EBITDA 12.4x; EV/Sales 3.4x."
+        "detail": "AFL P/E 17.4x; EV/EBITDA 12.2x; EV/Sales 3.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 10.0x; EV/EBITDA median not available."
+        "detail": "P/E median 10.1x; EV/EBITDA median not available."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield not meaningful; forward P/E 16.7x."
+        "detail": "FCF yield not meaningful; forward P/E 16.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "15 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $120.60, with a range of $101.00 to $143.00. That is the third-party view for Aflac dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $17B of revenue and $7.58 of EPS, implying -2.9% revenue growth. The next fiscal year is $17.2B and $7.80. EPS estimates are +7.9% over 30 days and +8.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 12.4x EV/EBITDA and not available FCF yield are the independent checks on it."
+      "15 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $120.47, with a range of $101.00 to $143.00. That is the third-party view for Aflac dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $16.8B of revenue and $7.58 of EPS, implying -4.0% revenue growth. The next fiscal year is $17.1B and $7.76. EPS estimates are +7.9% over 30 days and +8.0% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 12.2x EV/EBITDA and not available FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const AFL: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "AFL 30-day EPS revision +7.9%; 90-day +8.1%."
+        "detail": "AFL 30-day EPS revision +7.9%; 90-day +8.0%."
       },
       {
         "title": "Coverage",
-        "detail": "15 analysts; consensus dated Dec 1, 2026."
+        "detail": "15 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const AFL: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 17.7x trailing earnings and 12.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 17.4x trailing earnings and 12.2x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for AFL."
       },
       {
@@ -297,13 +297,13 @@ export const AFL: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Aflac combines -6.2% revenue growth, 25.9% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 12.4x EV/EBITDA multiple; the debate is whether underwriting margin and reserve development can hold through the next cycle.",
+      "Aflac combines -6.2% revenue growth, 25.9% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 12.2x EV/EBITDA multiple; the debate is whether underwriting margin and reserve development can hold through the next cycle.",
       "The catalyst to watch is Japan sales through new channels and US benefit enrollment. The multiple reflects a mature insurer with a high dividend; the debate is currency and persistency, not growth. For Aflac, the view would improve if the reserves, float and capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "AFL: does -6.2% growth persist after the latest quarter?",
       "Aflac: What happens to the 25.9% margin if claims, reserves and acquisition expenses rises?",
-      "AFL: what does the 12.4x EV/EBITDA multiple require from free cash flow?"
+      "AFL: what does the 12.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

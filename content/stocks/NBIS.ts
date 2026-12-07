@@ -158,11 +158,11 @@ export const NBIS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Nebius Group N.V is 6 companies in Internet Content & Information. For Nebius Group N.V, median peer revenue growth was 23.0%, operating margin 21.1% and return on invested capital 18.6%. Nebius Group N.V grew 479.0% and earned -115.5%, a -136.6% margin gap to that peer median.",
-      "Nebius Group N.V's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Nebius Group N.V, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 20.4x trailing earnings and 13.5x EV/EBITDA; Nebius Group N.V trades at 300.0x and not available. For Nebius Group N.V, the competitive test is whether seats, usage and renewals can keep the -115.5% operating margin against that peer set."
+      "Nebius Group N.V's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Nebius Group N.V, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 23.9x trailing earnings and 18.2x EV/EBITDA; Nebius Group N.V trades at 360.9x and not available. For Nebius Group N.V, the competitive test is whether seats, usage and renewals can keep the -115.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -182,11 +182,11 @@ export const NBIS: StockStory = {
   "pillars": [
     {
       "title": "Nebius is the growth engine",
-      "thesis": "Revenue compounded at -16.3% from the first to the latest fiscal year, with Nebius at 90.7% of revenue. The current-year consensus expects 495.1% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at -16.3% from the first to the latest fiscal year, with Nebius at 90.7% of revenue. The current-year consensus expects 497.1% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "NBIS revenue CAGR: -16.3%.",
         "NBIS latest quarter growth: not available.",
-        "Current-year consensus growth: 495.1%."
+        "Current-year consensus growth: 497.1%."
       ],
       "scoreKey": "growth"
     },
@@ -213,17 +213,17 @@ export const NBIS: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -4.8% over the past year and +6.0% year to date, ending at $95.33. That is 9.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -71.6%.",
-      "The price is -43.6% below its 50-day average and -47.0% below its 200-day average. For Nebius Group N.V, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -1.1% over the past year and +13.0% year to date, ending at $101.65. That is 12.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -71.6%.",
+      "The price is -35.9% below its 50-day average and -43.5% below its 200-day average. For Nebius Group N.V, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "NBIS 1Y -4.8%; YTD +6.0%; five-year cumulative +376.7%."
+        "detail": "NBIS 1Y -1.1%; YTD +13.0%; five-year cumulative +408.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $168.99; 200-day average $179.78."
+        "detail": "50-day average $158.66; 200-day average $179.86."
       },
       {
         "title": "Risk",
@@ -234,7 +234,7 @@ export const NBIS: StockStory = {
   "executiveQuestions": [
     {
       "question": "Is Nebius Group N.V's growth engine durable?",
-      "answer": "Revenue compounded at -16.3% from the first to the latest fiscal year. The current-year consensus looks for 495.1% revenue growth and -$0.13 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Nebius Group N.V can keep growing seats, usage and renewals after the latest reported period."
+      "answer": "Revenue compounded at -16.3% from the first to the latest fiscal year. The current-year consensus looks for 497.1% revenue growth and -$0.13 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Nebius Group N.V can keep growing seats, usage and renewals after the latest reported period."
     },
     {
       "question": "Can the -115.5% operating margin hold?",
@@ -247,7 +247,7 @@ export const NBIS: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -164,11 +164,11 @@ export const PL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Planet Labs PBC is 6 companies in Aerospace & Defense. For Planet Labs PBC, median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. Planet Labs PBC grew 44.1% and earned -27.2%, a -38.9% margin gap to that peer median.",
-      "Planet Labs PBC's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Planet Labs PBC, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.8x trailing earnings and 24.4x EV/EBITDA; Planet Labs PBC trades at not available and not available. For Planet Labs PBC, the competitive test is whether backlog, price and utilisation can keep the -27.2% operating margin against that peer set."
+      "Planet Labs PBC's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Planet Labs PBC, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 35.7x trailing earnings and 25.1x EV/EBITDA; Planet Labs PBC trades at not available and not available. For Planet Labs PBC, the competitive test is whether backlog, price and utilisation can keep the -27.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -219,21 +219,21 @@ export const PL: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +0.4% over the past year and -42.4% year to date, ending at $11.75. That is 4.9% of the 52-week range. Planet Labs sells pictures of the Earth by subscription: The largest peak-to-trough drawdown in the available year was -79.4%.",
-      "The price is -39.2% below its 50-day average and -28.4% below its 200-day average. For Planet Labs PBC, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -12.6% over the past year and -44.6% year to date, ending at $11.31. That is 3.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -79.5%.",
+      "The price is -39.6% below its 50-day average and -31.4% below its 200-day average. For Planet Labs PBC, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "PL 1Y +0.4%; YTD -42.4%; five-year cumulative +14.5%."
+        "detail": "PL 1Y -12.6%; YTD -44.6%; five-year cumulative +14.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $19.31; 200-day average $16.42."
+        "detail": "50-day average $18.74; 200-day average $16.49."
       },
       {
         "title": "Risk",
-        "detail": "PL maximum drawdown -79.4%; 52-week range $9.71 to $51.76; the dates differ by ticker."
+        "detail": "PL maximum drawdown -79.5%; 52-week range $9.71 to $51.76; the dates differ by ticker."
       }
     ]
   },
@@ -253,7 +253,7 @@ export const PL: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

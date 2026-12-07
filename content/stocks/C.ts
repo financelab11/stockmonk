@@ -161,11 +161,11 @@ export const C: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Citigroup is 3 companies in Banks - Diversified. For Citigroup, median peer revenue growth was 5.4%, operating margin 33.8% and return on invested capital 5.9%. Citigroup grew 5.6% and earned 23.3%, a -10.5% margin gap to that peer median.",
-      "Citigroup's position depends on spreads, fees and credit costs and the cost advantage implied by funding costs, credit losses and compensation. For Citigroup, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 10.6x trailing earnings and 8.1x EV/EBITDA; Citigroup trades at 13.6x and 8.8x. For Citigroup, the competitive test is whether spreads, fees and credit costs can keep the 23.3% operating margin against that peer set."
+      "Citigroup's position depends on spreads, fees and credit costs and the cost advantage implied by funding costs, credit losses and compensation. For Citigroup, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 10.5x trailing earnings and 8.0x EV/EBITDA; Citigroup trades at 13.5x and 8.7x. For Citigroup, the competitive test is whether spreads, fees and credit costs can keep the 23.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -185,11 +185,11 @@ export const C: StockStory = {
   "pillars": [
     {
       "title": "Markets is the growth engine",
-      "thesis": "Revenue compounded at 2.3% from the first to the latest fiscal year, with Markets at 25.8% of revenue. The current-year consensus expects 12.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 2.3% from the first to the latest fiscal year, with Markets at 25.8% of revenue. The current-year consensus expects 12.6% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "C revenue CAGR: 2.3%.",
         "C latest quarter growth: +2.1%.",
-        "Current-year consensus growth: 12.7%."
+        "Current-year consensus growth: 12.6%."
       ],
       "scoreKey": "growth"
     },
@@ -205,7 +205,7 @@ export const C: StockStory = {
     },
     {
       "title": "-87.0% free-cash-flow margin funds the debate",
-      "thesis": "For Citigroup, free cash flow was -$74.2B on $85.2B of revenue, a -87.0% margin. At 8.8x EV/EBITDA versus a five-year median of 4.4x, the market is paying for the current cash profile and deposits, capital and book value.",
+      "thesis": "For Citigroup, free cash flow was -$74.2B on $85.2B of revenue, a -87.0% margin. At 8.7x EV/EBITDA versus a five-year median of 4.6x, the market is paying for the current cash profile and deposits, capital and book value.",
       "evidence": [
         "C free cash flow: -$74.2B.",
         "C net debt / EBITDA: 0.7x.",
@@ -216,28 +216,28 @@ export const C: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +16.4% over the past year and +0.7% year to date, ending at $117.12. That is 32.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -51.0%.",
-      "The price is 6.1% above its 50-day average and 66.8% above its 200-day average. For Citigroup, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +10.4% over the past year and +0.3% year to date, ending at $116.59. That is 31.7% of the 52-week range. Citigroup's global network is valuable, but the reported numbers are noisy: The largest peak-to-trough drawdown in the available year was -55.0%.",
+      "The price is 5.4% above its 50-day average and 65.5% above its 200-day average. For Citigroup, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "C 1Y +16.4%; YTD +0.7%; five-year cumulative +121.8%."
+        "detail": "C 1Y +10.4%; YTD +0.3%; five-year cumulative +120.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $110.40; 200-day average $70.24."
+        "detail": "50-day average $110.62; 200-day average $70.45."
       },
       {
         "title": "Risk",
-        "detail": "C maximum drawdown -51.0%; 52-week range $102.01 to $147.96; the dates differ by ticker."
+        "detail": "C maximum drawdown -55.0%; 52-week range $102.01 to $147.96; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is Citigroup's growth engine durable?",
-      "answer": "Revenue compounded at 2.3% from the first to the latest fiscal year, and the latest quarter grew 2.1%. The current-year consensus looks for 12.7% revenue growth and $11.42 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Citigroup can keep growing spreads, fees and credit costs after the latest reported period."
+      "answer": "Revenue compounded at 2.3% from the first to the latest fiscal year, and the latest quarter grew 2.1%. The current-year consensus looks for 12.6% revenue growth and $11.41 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Citigroup can keep growing spreads, fees and credit costs after the latest reported period."
     },
     {
       "question": "Can the 23.3% operating margin hold?",
@@ -245,12 +245,12 @@ export const C: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 8.8x EV/EBITDA, versus a five-year median of 4.4x, the market is capitalising the current cash flow and a path to spreads, fees and credit costs. For Citigroup, the FCF yield is -38.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 8.7x EV/EBITDA, versus a five-year median of 4.6x, the market is capitalising the current cash flow and a path to spreads, fees and credit costs. For Citigroup, the FCF yield is -38.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

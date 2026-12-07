@@ -1,7 +1,7 @@
 {
   "ticker": "NFLX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/NFLX/analysis",
   "targetMean": 84.54884,
   "targetHigh": 126,
@@ -96,9 +96,9 @@
     "analystCount": 31
   },
   "revisions": {
-    "eps7d": -0.0033036636066854363,
+    "eps7d": 0,
     "eps30d": -0.00325638371194259,
-    "eps60d": -0.003225788448551925,
+    "eps60d": -0.0032313513634182334,
     "eps90d": -0.003434355270242717,
     "revenue30d": null
   }

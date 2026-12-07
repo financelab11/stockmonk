@@ -10,15 +10,15 @@ export const GOLD: StockStory = {
     "GOLD growth: revenue -78.8% to $645.1M, with a -25.3% multi-year CAGR.",
     "GOLD profitability: operating margin 17.4%, 10.9% ROIC and 10.3% ROE.",
     "GOLD cash: $373.6M of free cash flow and $126.6M of net cash.",
-    "GOLD valuation: P/E 13.3x and EV/EBITDA 6.9x against 18.8x for peers."
+    "GOLD valuation: P/E 13.9x and EV/EBITDA 7.3x against 19.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1591588/000119312526386799/gold-20260630.htm",
   "irUrl": "https://www.gold.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,17 +29,17 @@ export const GOLD: StockStory = {
     },
     {
       "question": "Can the 17.4% operating margin hold?",
-      "answer": "The operating margin is -26.3% below the 43.7% peer median. Gold.com: Return on invested capital was 10.9%, against a 6.3% peer median. For Gold.com, the margin test is fee rate and compensation ratio, not the absolute growth rate."
+      "answer": "The operating margin is -26.3% below the 43.7% peer median. Return on invested capital was 10.9%, against a 6.3% peer median. For Gold.com, the margin test is fee rate and compensation ratio, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 6.9x EV/EBITDA, versus a five-year median of 4.8x, the market is capitalising the current cash flow and a path to assets under management and fee rate. The FCF yield is 32.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 7.3x EV/EBITDA, versus a five-year median of 4.8x, the market is capitalising the current cash flow and a path to assets under management and fee rate. The FCF yield is 31.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Gold.com is 6 companies in Capital Markets. Gold.com: Median peer revenue growth was 19.8%, operating margin 43.7% and return on invested capital 6.3%. Gold.com grew -78.8% and earned 17.4%, a -26.3% margin gap to that peer median.",
-      "Precious-metals dealing and distribution. For Gold.com, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 15.2x trailing earnings and 18.8x EV/EBITDA; Gold.com trades at 13.3x and 6.9x. The competitive test is whether assets under management and fee rate can keep the 17.4% operating margin against that peer set."
+      "Precious-metals dealing and distribution. For Gold.com, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 14.6x trailing earnings and 19.0x EV/EBITDA; Gold.com trades at 13.9x and 7.3x. The competitive test is whether assets under management and fee rate can keep the 17.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -69,7 +69,7 @@ export const GOLD: StockStory = {
     },
     {
       "title": "17.4% operating margin is the test",
-      "thesis": "The operating margin is 17.4% against a 43.7% peer median. Gold.com: Return on invested capital was 10.9% versus 6.3% for peers. Precious-metals dealing and distribution.",
+      "thesis": "The operating margin is 17.4% against a 43.7% peer median. Return on invested capital was 10.9% versus 6.3% for peers. Precious-metals dealing and distribution.",
       "evidence": [
         "GOLD operating margin: 17.4%.",
         "GOLD ROIC: 10.9%.",
@@ -79,32 +79,32 @@ export const GOLD: StockStory = {
     },
     {
       "title": "57.9% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $373.6M on $645.1M of revenue, a 57.9% margin. At 6.9x EV/EBITDA versus a five-year median of 4.8x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "thesis": "Free cash flow was $373.6M on $645.1M of revenue, a 57.9% margin. At 7.3x EV/EBITDA versus a five-year median of 4.8x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
       "evidence": [
         "GOLD free cash flow: $373.6M.",
         "GOLD net debt / EBITDA: -0.9x.",
-        "Five-year P/E median: 6.8x."
+        "Five-year P/E median: 7.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +40.4% over the past year and +18.1% year to date, ending at $39.48. That is 28.7% of the 52-week range. Gold.com: The largest peak-to-trough drawdown in the available year was -56.5%.",
-      "The price is -5.8% below its 50-day average and 16.8% above its 200-day average. For Gold.com, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +39.4% over the past year and +23.3% year to date, ending at $41.23. That is 30.7% of the 52-week range. Gold.com: The largest peak-to-trough drawdown in the available year was -54.9%.",
+      "The price is -2.7% below its 50-day average and 21.7% above its 200-day average. For Gold.com, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GOLD 1Y +40.4%; YTD +18.1%; five-year cumulative +44.0%."
+        "detail": "GOLD 1Y +39.4%; YTD +23.3%; five-year cumulative +59.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $41.93; 200-day average $33.81."
+        "detail": "50-day average $42.36; 200-day average $33.87."
       },
       {
         "title": "Risk",
-        "detail": "GOLD maximum drawdown -56.5%; 52-week range $28.50 to $66.70; the dates differ by ticker."
+        "detail": "GOLD maximum drawdown -54.9%; 52-week range $29.93 to $66.70; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const GOLD: StockStory = {
     "paragraphs": [
       "Gold.com is a precious-metals dealer whose earnings depend on wholesale volumes, premiums and the gold price rather than on a recurring subscription. Revenue was $645.1M, -78.8% year over year, at a 17.4% operating margin and $373.6M of free cash flow. The latest quarter (Q1 FY27) grew 22.1%.",
       "Wholesale Sales at 3803.4% and Direct To Consumer at 986.8%. Asia Pacific is 118.4% of revenue. The operating margin is 17.4% against a 43.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $39.48, the equity is worth $1.2B. 13.3x trailing earnings and 6.9x EV/EBITDA compare with peer medians of 15.2x and 18.8x. The 6.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $41.23, the equity is worth $1.2B. 13.9x trailing earnings and 7.3x EV/EBITDA compare with peer medians of 14.6x and 19.0x. Gold.com: The 7.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const GOLD: StockStory = {
     "paragraphs": [
       "Revenue compounded at -25.3% from the first to the latest fiscal year for Gold.com. The latest quarter (Q1 FY27) grew 22.1%. The current-year consensus looks for -35.8% revenue growth and $3.35 of EPS.",
       "Wholesale Sales is 3803.4% of revenue and the largest source of incremental growth. Premium capture and volumes.",
-      "The next evidence is the reported revenue run rate of $645.1M against the -25.3% historical CAGR and the +40.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $645.1M against the -25.3% historical CAGR and the +39.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const GOLD: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $4.8B in FY2019 to $618M in FY2026. The operating margin expanded from 0.1% to 17.7%. The latest quarter (Q1 FY27) grew 22.1% and earned 1.5%.",
-      "Net margin was 13.5%, and diluted EPS was $2.97, +924.1% year over year. Gold.com: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. GOLD cash conversion was 10.9%, so the accounting net margin is not the only test.",
+      "Net margin was 13.5%, and diluted EPS was $2.97, +924.1% year over year. Gold.com: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. GOLD cash conversion was 10.5%, so the accounting net margin is not the only test.",
       "The reported revenue base is $645.1M and the latest quarter grew 22.1%; the operating margin of 17.4% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const GOLD: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 13.3x trailing earnings and 6.9x EV/EBITDA, versus peer medians of 15.2x and 18.8x. The five-year P/E range is 4.4x to 20.0x, with a median of 6.8x. Gold.com: On EV/EBITDA the stock is 63.3% below the peer median.",
-      "On the current-year consensus EPS of $3.35, the shares trade at 11.8x, which is a third-party estimate rather than a company forecast. 6.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 32.5% and the earnings yield is 7.5%."
+      "The shares trade at 13.9x trailing earnings and 7.3x EV/EBITDA, versus peer medians of 14.6x and 19.0x. The five-year P/E range is 4.4x to 20.0x, with a median of 7.0x. On EV/EBITDA the stock is 61.9% below the peer median.",
+      "On the current-year consensus EPS of $3.35, the shares trade at 12.3x, which is a third-party estimate rather than a company forecast. Gold.com: 7.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 31.1% and the earnings yield is 7.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "GOLD P/E 13.3x; EV/EBITDA 6.9x; EV/Sales 1.6x."
+        "detail": "GOLD P/E 13.9x; EV/EBITDA 7.3x; EV/Sales 1.7x."
       },
       {
         "title": "History",
-        "detail": "P/E median 6.8x; EV/EBITDA median 4.8x."
+        "detail": "P/E median 7.0x; EV/EBITDA median 4.8x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 32.5%; forward P/E 11.8x."
+        "detail": "FCF yield 31.1%; forward P/E 12.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "5 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $60.80, with a range of $44.00 to $90.00. That is the third-party view for Gold.com dated Dec 1, 2026, not a Stockmonk target.",
+      "5 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $60.80, with a range of $44.00 to $90.00. That is the third-party view for Gold.com dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $16.4B of revenue and $3.35 of EPS, implying -35.8% revenue growth. The next fiscal year is $16.1B and $3.48. EPS estimates are -10.2% over 30 days and -7.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 6.9x EV/EBITDA and 32.5% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 7.3x EV/EBITDA and 31.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const GOLD: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "5 analysts; consensus dated Dec 1, 2026."
+        "detail": "5 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const GOLD: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 13.3x trailing earnings and 6.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 32.5% FCF yield and the peer multiple spread for GOLD."
+        "detail": "The 13.9x trailing earnings and 7.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 31.1% FCF yield and the peer multiple spread for GOLD."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const GOLD: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Gold.com combines -78.8% revenue growth, 17.4% operating margin and $373.6M of free cash flow. The evidence supports a profitable business at a 6.9x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
+      "Gold.com combines -78.8% revenue growth, 17.4% operating margin and $373.6M of free cash flow. The evidence supports a profitable business at a 7.3x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
       "The catalyst to watch is Premium capture and volumes. For Gold.com, the view would improve if the fee-related earnings and balance-sheet investments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "GOLD: does -78.8% growth persist after the latest quarter?",
       "What happens to the 17.4% margin if compensation and fund expenses rises?",
-      "GOLD: what does the 6.9x EV/EBITDA multiple require from free cash flow?"
+      "GOLD: what does the 7.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

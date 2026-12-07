@@ -10,15 +10,15 @@ export const ONON: StockStory = {
     "ONON growth: revenue +48.3% to $2.4B, with a 54.9% multi-year CAGR.",
     "ONON profitability: operating margin 10.1%, 9.3% ROIC and 2.1% ROE.",
     "ONON cash: $362M of free cash flow and $440M of net cash.",
-    "ONON valuation: P/E 247.6x and EV/EBITDA 14.0x against 7.8x for peers."
+    "ONON valuation: P/E 275.2x and EV/EBITDA 15.6x against 7.6x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1858985/000185898526000008/onholdingag-20251231.htm",
   "irUrl": "https://www.on.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const ONON: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.0x EV/EBITDA, the market is capitalising the current cash flow and a path to traffic, basket and price. For On Holding AG, the FCF yield is 3.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 15.6x EV/EBITDA, the market is capitalising the current cash flow and a path to traffic, basket and price. For On Holding AG, the FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for On Holding AG is 2 companies in Footwear & Accessories. For On Holding AG, median peer revenue growth was 3.5%, operating margin 23.1% and return on invested capital 36.2%. On Holding AG grew 48.3% and earned 10.1%, a -12.9% margin gap to that peer median.",
-      "The technical running franchise and owned retail experience create a differentiated brand; the moat is only as durable as the product pipeline. For On Holding AG, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 10.8x trailing earnings and 7.8x EV/EBITDA; On Holding AG trades at 247.6x and 14.0x. For On Holding AG, the competitive test is whether traffic, basket and price can keep the 10.1% operating margin against that peer set."
+      "The technical running franchise and owned retail experience create a differentiated brand; the moat is only as durable as the product pipeline. For On Holding AG, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 10.6x trailing earnings and 7.6x EV/EBITDA; On Holding AG trades at 275.2x and 15.6x. For On Holding AG, the competitive test is whether traffic, basket and price can keep the 10.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -83,28 +83,28 @@ export const ONON: StockStory = {
       "evidence": [
         "ONON free cash flow: $362M.",
         "ONON net debt / EBITDA: -1.0x.",
-        "Five-year P/E median: 304.0x."
+        "Five-year P/E median: 330.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -30.8% over the past year and -34.2% year to date, ending at $30.91. That is 18.4% of the 52-week range. On Holding: The largest peak-to-trough drawdown in the available year was -57.8%.",
-      "The price is -6.7% below its 50-day average and -25.8% below its 200-day average. For On Holding AG, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -33.3% over the past year and -34.0% year to date, ending at $31.01. That is 18.8% of the 52-week range. On Holding: The largest peak-to-trough drawdown in the available year was -57.9%.",
+      "The price is -5.5% below its 50-day average and -25.4% below its 200-day average. For On Holding AG, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ONON 1Y -30.8%; YTD -34.2%; five-year cumulative -20.8%."
+        "detail": "ONON 1Y -33.3%; YTD -34.0%; five-year cumulative -22.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $33.12; 200-day average $41.68."
+        "detail": "50-day average $32.81; 200-day average $41.56."
       },
       {
         "title": "Risk",
-        "detail": "ONON maximum drawdown -57.8%; 52-week range $26.36 to $51.08; the dates differ by ticker."
+        "detail": "ONON maximum drawdown -57.9%; 52-week range $26.37 to $51.08; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const ONON: StockStory = {
     "paragraphs": [
       "On Holding is a performance-running brand expanding into apparel and retail, so brand heat, full-price selling and distribution drive the margin. Revenue was $2.4B, +48.3% year over year, at a 10.1% operating margin and $362M of free cash flow. The latest quarter (Q2 FY25) grew 49.9%.",
       "On Holding AG reports a single consolidated revenue line. The operating margin is 10.1% against a 23.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $30.91, the equity is worth $9.3B. 247.6x trailing earnings and 14.0x EV/EBITDA compare with peer medians of 10.8x and 7.8x. The multiple prices a global brand; the debate is whether growth can stay premium."
+      "At $31.01, the equity is worth $10.4B. 275.2x trailing earnings and 15.6x EV/EBITDA compare with peer medians of 10.6x and 7.6x. The multiple prices a global brand; the debate is whether growth can stay premium."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ONON: StockStory = {
     "paragraphs": [
       "Revenue compounded at 54.9% from the first to the latest fiscal year for On Holding AG. The latest quarter (Q2 FY25) grew 49.9%. The current-year consensus looks for 16.6% revenue growth and $1.50 of EPS.",
       "On Holding AG reports one consolidated revenue line. The next catalyst is full-price sell-through and apparel attach in new stores.",
-      "The next evidence is the reported revenue run rate of $2.4B against the 54.9% historical CAGR and the -30.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2.4B against the 54.9% historical CAGR and the -33.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,34 +207,34 @@ export const ONON: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 247.6x trailing earnings and 14.0x EV/EBITDA, versus peer medians of 10.8x and 7.8x. The five-year P/E range is 222.2x to 376.1x, with a median of 304.0x. On EV/EBITDA the stock is 79.3% above the peer median.",
-      "On the current-year consensus EPS of $1.50, the shares trade at 20.6x, which is a third-party estimate rather than a company forecast. The multiple prices a global brand; the debate is whether growth can stay premium. The FCF yield is 3.9% and the earnings yield is 0.4%."
+      "The shares trade at 275.2x trailing earnings and 15.6x EV/EBITDA, versus peer medians of 10.6x and 7.6x. The five-year P/E range is 246.1x to 416.6x, with a median of 330.1x. On EV/EBITDA the stock is 104.0% above the peer median.",
+      "On the current-year consensus EPS of $1.50, the shares trade at 20.6x, which is a third-party estimate rather than a company forecast. The multiple prices a global brand; the debate is whether growth can stay premium. The FCF yield is 3.5% and the earnings yield is 0.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ONON P/E 247.6x; EV/EBITDA 14.0x; EV/Sales 3.7x."
+        "detail": "ONON P/E 275.2x; EV/EBITDA 15.6x; EV/Sales 4.2x."
       },
       {
         "title": "History",
-        "detail": "P/E median 304.0x; EV/EBITDA median not available."
+        "detail": "P/E median 330.1x; EV/EBITDA median not available."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.9%; forward P/E 20.6x."
+        "detail": "FCF yield 3.5%; forward P/E 20.6x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "31 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $43.64, with a range of $19.75 to $64.01. That is the third-party view for On Holding AG dated Dec 1, 2026, not a Stockmonk target.",
+      "31 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $43.26, with a range of $19.91 to $63.43. That is the third-party view for On Holding AG dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $3.5B of revenue and $1.50 of EPS, implying 16.6% revenue growth. The next fiscal year is $4.2B and $1.71. EPS estimates are +4.9% over 30 days and +6.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 14.0x EV/EBITDA and 3.9% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 15.6x EV/EBITDA and 3.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "ONON target range $19.75 to $64.01."
+        "detail": "ONON target range $19.91 to $63.43."
       },
       {
         "title": "Revisions",
@@ -242,7 +242,7 @@ export const ONON: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "31 analysts; consensus dated Dec 1, 2026."
+        "detail": "31 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const ONON: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "For On Holding AG, the 247.6x trailing earnings and 14.0x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.9% FCF yield and the peer multiple spread for ONON."
+        "detail": "For On Holding AG, the 275.2x trailing earnings and 15.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.5% FCF yield and the peer multiple spread for ONON."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const ONON: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "On Holding AG combines 48.3% revenue growth, 10.1% operating margin and $362M of free cash flow. The evidence supports a profitable business at a 14.0x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "On Holding AG combines 48.3% revenue growth, 10.1% operating margin and $362M of free cash flow. On Holding: The evidence supports a profitable business at a 15.6x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is full-price sell-through and apparel attach in new stores. The multiple prices a global brand; the debate is whether growth can stay premium. For On Holding AG, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "ONON: does 48.3% growth persist after the latest quarter?",
       "What happens to the 10.1% margin if cost of goods, occupancy and marketing rises?",
-      "ONON: what does the 14.0x EV/EBITDA multiple require from free cash flow?"
+      "ONON: what does the 15.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

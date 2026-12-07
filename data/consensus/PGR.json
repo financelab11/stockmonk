@@ -1,12 +1,12 @@
 {
   "ticker": "PGR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/PGR/analysis",
-  "targetMean": 233.2381,
+  "targetMean": 233.95238,
   "targetHigh": 265,
   "targetLow": 194,
-  "recommendationKey": "hold",
+  "recommendationKey": "none",
   "analystCount": 21,
   "distribution": {
     "strongBuy": 4,
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 19998340000,
       "revenueGrowth": 0.0251,
-      "epsAvg": 4.07632,
-      "epsGrowth": -0.1268,
+      "epsAvg": 4.04867,
+      "epsGrowth": -0.13270001,
       "analystCount": 20
     },
     {
@@ -30,8 +30,8 @@
       "endDate": "2027-03-31",
       "revenueAvg": 24518780000,
       "revenueGrowth": 0.037100002,
-      "epsAvg": 4.35935,
-      "epsGrowth": -0.1216,
+      "epsAvg": 4.34988,
+      "epsGrowth": -0.1236,
       "analystCount": 19
     },
     {
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 86965533330,
       "revenueGrowth": 0.0456,
-      "epsAvg": 18.4545,
-      "epsGrowth": 0.0115,
+      "epsAvg": 18.45132,
+      "epsGrowth": 0.0113,
       "analystCount": 23
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 90478500000,
       "revenueGrowth": 0.0404,
-      "epsAvg": 16.02646,
-      "epsGrowth": -0.13159999,
+      "epsAvg": 16.00525,
+      "epsGrowth": -0.13260001,
       "analystCount": 24
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 19998340000,
     "revenueGrowth": 0.0251,
-    "epsAvg": 4.07632,
-    "epsGrowth": -0.1268,
+    "epsAvg": 4.04867,
+    "epsGrowth": -0.13270001,
     "analystCount": 20
   },
   "revisions": {
-    "eps7d": 0.0012978430412933228,
-    "eps30d": -0.00016470233844823046,
-    "eps60d": 0.024149608143250623,
-    "eps90d": 0.03145016152650926,
+    "eps7d": -0.00005419372740123052,
+    "eps30d": -0.000336989653009101,
+    "eps60d": 0.023900966726431383,
+    "eps90d": 0.03127242647469797,
     "revenue30d": null
   }
 }

@@ -10,15 +10,15 @@ export const HII: StockStory = {
     "HII growth: revenue +12.6% to $13.5B, with a 6.2% multi-year CAGR.",
     "HII profitability: operating margin 5.8%, 7.7% ROIC and 13.3% ROE.",
     "HII cash: $327M of free cash flow and $2.3B of net debt.",
-    "HII valuation: P/E 16.4x and EV/EBITDA 13.0x against 24.4x for peers."
+    "HII valuation: P/E 16.9x and EV/EBITDA 13.4x against 25.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1501585/000150158526000006/hii-20251231.htm",
   "irUrl": "https://www.hii.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const HII: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 13.0x EV/EBITDA, versus a five-year median of 14.5x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Huntington Ingalls Industries: The FCF yield is 2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 13.4x EV/EBITDA, versus a five-year median of 14.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Huntington Ingalls Industries: The FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Huntington Ingalls Industries is 6 companies in Aerospace & Defense. Huntington Ingalls Industries: Median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. Huntington Ingalls Industries grew 12.6% and earned 5.8%, a -6.0% margin gap to that peer median.",
-      "Navy shipbuilding and backlog. For Huntington Ingalls Industries, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.8x trailing earnings and 24.4x EV/EBITDA; Huntington Ingalls Industries trades at 16.4x and 13.0x. The competitive test is whether backlog, price and utilisation can keep the 5.8% operating margin against that peer set."
+      "Navy shipbuilding and backlog. For Huntington Ingalls Industries, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 35.7x trailing earnings and 25.1x EV/EBITDA; Huntington Ingalls Industries trades at 16.9x and 13.4x. The competitive test is whether backlog, price and utilisation can keep the 5.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const HII: StockStory = {
     },
     {
       "title": "2.4% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $327M on $13.5B of revenue, a 2.4% margin. At 13.0x EV/EBITDA versus a five-year median of 14.5x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $327M on $13.5B of revenue, a 2.4% margin. At 13.4x EV/EBITDA versus a five-year median of 14.2x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "HII free cash flow: $327M.",
         "HII net debt / EBITDA: 2.1x.",
-        "Five-year P/E median: 16.8x."
+        "Five-year P/E median: 16.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +0.9% over the past year and -11.5% year to date, ending at $304.39. That is 24.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -45.3%.",
-      "The price is -5.7% below its 50-day average and 22.2% above its 200-day average. For Huntington Ingalls Industries, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +1.4% over the past year and -8.4% year to date, ending at $315.12. That is 29.2% of the 52-week range. Huntington Ingalls Industries: The largest peak-to-trough drawdown in the available year was -44.8%.",
+      "The price is -2.7% below its 50-day average and 26.0% above its 200-day average. For Huntington Ingalls Industries, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "HII 1Y +0.9%; YTD -11.5%; five-year cumulative +91.7%."
+        "detail": "HII 1Y +1.4%; YTD -8.4%; five-year cumulative +88.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $322.78; 200-day average $249.01."
+        "detail": "50-day average $323.74; 200-day average $250.07."
       },
       {
         "title": "Risk",
-        "detail": "HII maximum drawdown -45.3%; 52-week range $255.36 to $460.00; the dates differ by ticker."
+        "detail": "HII maximum drawdown -44.8%; 52-week range $255.36 to $460.00; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const HII: StockStory = {
     "paragraphs": [
       "Huntington Ingalls builds and maintains military ships, a backlog business where program execution and Navy budgets determine revenue and margin. Revenue was $13.5B, +12.6% year over year, at a 5.8% operating margin and $327M of free cash flow. The latest quarter (Q3 FY26) grew 10.8%.",
       "Newport News Shipbuilding at 52.1%, Ingalls at 24.7% and Mission Technologies at 24.4%. The operating margin is 5.8% against a 11.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $304.39, the equity is worth $12B. 16.4x trailing earnings and 13.0x EV/EBITDA compare with peer medians of 34.8x and 24.4x. Huntington Ingalls Industries: The 13.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $315.12, the equity is worth $12.4B. 16.9x trailing earnings and 13.4x EV/EBITDA compare with peer medians of 35.7x and 25.1x. Huntington Ingalls Industries: The 13.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const HII: StockStory = {
     "paragraphs": [
       "Revenue compounded at 6.2% from the first to the latest fiscal year for Huntington Ingalls Industries. The latest quarter (Q3 FY26) grew 10.8%. The current-year consensus looks for 9.3% revenue growth and $19.72 of EPS.",
       "Newport News Shipbuilding is 52.1% of revenue and the largest source of incremental growth. Shipbuilding backlog and margin.",
-      "The next evidence is the reported revenue run rate of $13.5B against the 6.2% historical CAGR and the +0.9% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $13.5B against the 6.2% historical CAGR and the +1.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const HII: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 16.4x trailing earnings and 13.0x EV/EBITDA, versus peer medians of 34.8x and 24.4x. The five-year P/E range is 10.9x to 31.7x, with a median of 16.8x. On EV/EBITDA the stock is 46.6% below the peer median.",
-      "On the current-year consensus EPS of $19.72, the shares trade at 15.4x, which is a third-party estimate rather than a company forecast. Huntington Ingalls Industries: 13.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.7% and the earnings yield is 6.1%."
+      "The shares trade at 16.9x trailing earnings and 13.4x EV/EBITDA, versus peer medians of 35.7x and 25.1x. The five-year P/E range is 10.9x to 31.7x, with a median of 16.5x. On EV/EBITDA the stock is 46.7% below the peer median.",
+      "On the current-year consensus EPS of $19.72, the shares trade at 16.0x, which is a third-party estimate rather than a company forecast. Huntington Ingalls Industries: 13.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.6% and the earnings yield is 5.9%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "HII P/E 16.4x; EV/EBITDA 13.0x; EV/Sales 1.1x."
+        "detail": "HII P/E 16.9x; EV/EBITDA 13.4x; EV/Sales 1.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 16.8x; EV/EBITDA median 14.5x."
+        "detail": "P/E median 16.5x; EV/EBITDA median 14.2x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.7%; forward P/E 15.4x."
+        "detail": "FCF yield 2.6%; forward P/E 16.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $357.67, with a range of $300.00 to $407.00. That is the third-party view for Huntington Ingalls Industries dated Dec 1, 2026, not a Stockmonk target.",
+      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $357.67, with a range of $300.00 to $407.00. That is the third-party view for Huntington Ingalls Industries dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $13.7B of revenue and $19.72 of EPS, implying 9.3% revenue growth. The next fiscal year is $14.5B and $20.53. EPS estimates are +1.7% over 30 days and +6.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 13.0x EV/EBITDA and 2.7% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 13.4x EV/EBITDA and 2.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const HII: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "12 analysts; consensus dated Dec 1, 2026."
+        "detail": "12 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const HII: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 16.4x trailing earnings and 13.0x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.7% FCF yield and the peer multiple spread for HII."
+        "detail": "The 16.9x trailing earnings and 13.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.6% FCF yield and the peer multiple spread for HII."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const HII: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Huntington Ingalls Industries combines 12.6% revenue growth, 5.8% operating margin and $327M of free cash flow. The evidence supports a profitable business at a 13.0x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Huntington Ingalls Industries combines 12.6% revenue growth, 5.8% operating margin and $327M of free cash flow. The evidence supports a profitable business at a 13.4x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Shipbuilding backlog and margin. For Huntington Ingalls Industries, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "HII: does 12.6% growth persist after the latest quarter?",
       "What happens to the 5.8% margin if materials, labour and capacity rises?",
-      "HII: what does the 13.0x EV/EBITDA multiple require from free cash flow?"
+      "HII: what does the 13.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

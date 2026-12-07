@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 997.8499755859375,
-    "prevClose": 994.5399780273438,
-    "changePct": 0.003328169436847661,
-    "asOf": "2026-11-30",
-    "high52": 1072.75,
+    "close": 1187.719970703125,
+    "prevClose": 1195.22998046875,
+    "changePct": -0.006283317761724527,
+    "asOf": "2026-12-04",
+    "high52": 1215.280029296875,
     "low52": 661.8499755859375,
-    "marketCap": 62750867405.59546,
+    "marketCap": 74691045968.91455,
     "sharesOutstanding": 62886074,
-    "dividendYield": 0,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0
   },
   "ttm": null,
   "quarterly": [],
@@ -378,14 +374,14 @@
     "interestCover": null,
     "freeCashFlowTtm": 679027000,
     "ebitdaTtm": null,
-    "pe": 48.56746713950896,
+    "pe": 57.808841067706794,
     "evEbitda": null,
     "evSales": null,
-    "pfcf": 92.41291937668967,
-    "fcfYield": 0.01082099782957664,
-    "return1y": 0.11504072897895123,
-    "returnYtd": 0.18793079344614116,
-    "return5y": 2.5182638486882456
+    "pfcf": 109.99716648809923,
+    "fcfYield": 0.00909114327147865,
+    "return1y": 0.29668003176064484,
+    "returnYtd": 0.4139691954802056,
+    "return5y": 3.25767137612774
   },
   "factorChips": [
     {
@@ -421,7 +417,7 @@
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -839,6 +835,13 @@
       "evEbitda": null,
       "evSales": null,
       "pfcf": null
+    },
+    {
+      "date": "2026-12-01",
+      "pe": null,
+      "evEbitda": null,
+      "evSales": null,
+      "pfcf": null
     }
   ],
   "sources": [
@@ -850,8 +853,8 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/ARGX",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     }
   ],
-  "updatedAt": "2026-12-01T15:20:11.115Z"
+  "updatedAt": "2026-12-07T07:20:30.573Z"
 }

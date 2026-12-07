@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 182.8800048828125,
-    "prevClose": 182.25999450683594,
-    "changePct": 0.0034017908189571955,
-    "asOf": "2026-11-30",
+    "close": 182.3699951171875,
+    "prevClose": 181.5,
+    "changePct": 0.004793361527203777,
+    "asOf": "2026-12-04",
     "high52": 216.89999389648438,
     "low52": 139.41000366210938,
-    "marketCap": 51054216125.20422,
+    "marketCap": 50911837800.04578,
     "sharesOutstanding": 279167841,
-    "dividendYield": 0.025899999,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0.025899999
   },
   "ttm": {
     "period": "TTM",
@@ -1403,21 +1399,21 @@
     "interestCover": null,
     "freeCashFlowTtm": 7923000000,
     "ebitdaTtm": 7620000000,
-    "pe": 21.780808927134906,
-    "evEbitda": 8.566170095171158,
-    "evSales": 3.507669199054448,
-    "pfcf": 6.443798576953707,
-    "fcfYield": 0.1551879668580125,
-    "return1y": 0.19892703787528299,
-    "returnYtd": 0.22899080258316018,
-    "return5y": 1.1990673816697721
+    "pe": 21.72006732083864,
+    "evEbitda": 8.547485275596559,
+    "evSales": 3.5000181525093113,
+    "pfcf": 6.425828322610852,
+    "fcfYield": 0.15562196028195385,
+    "return1y": 0.17047421549640962,
+    "returnYtd": 0.22556343330032158,
+    "return5y": 1.0869649640004742
   },
   "factorChips": [
     {
       "key": "growth",
       "label": "Growth: Slow",
       "tone": "caution",
-      "detail": "31st percentile revenue/EPS growth in the covered universe."
+      "detail": "32nd percentile revenue/EPS growth in the covered universe."
     },
     {
       "key": "profitability",
@@ -1441,12 +1437,12 @@
       "key": "valuation",
       "label": "Valuation: Above peers",
       "tone": "info",
-      "detail": "70th percentile cheapness on EV/EBITDA within the covered universe."
+      "detail": "69th percentile cheapness on EV/EBITDA within the covered universe."
     }
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -1643,10 +1639,10 @@
     },
     {
       "date": "2024-04-01",
-      "pe": 11.570386988476251,
-      "evEbitda": 7.225670579842192,
-      "evSales": 5.917523135283262,
-      "pfcf": 10.105637310837942
+      "pe": 11.570386988476253,
+      "evEbitda": 7.225670579842193,
+      "evSales": 5.917523135283263,
+      "pfcf": 10.105637310837944
     },
     {
       "date": "2024-05-01",
@@ -1811,9 +1807,9 @@
     },
     {
       "date": "2026-04-01",
-      "pe": 44.73126684380693,
-      "evEbitda": 15.808450759589851,
-      "evSales": 5.520986569006165,
+      "pe": 44.731266843806935,
+      "evEbitda": 15.808450759589853,
+      "evSales": 5.5209865690061655,
       "pfcf": null
     },
     {
@@ -1853,17 +1849,24 @@
     },
     {
       "date": "2026-10-01",
-      "pe": 44.01262766565322,
-      "evEbitda": 15.611524083719788,
-      "evSales": 5.4522113582602225,
+      "pe": 44.01262766565321,
+      "evEbitda": 15.611524083719786,
+      "evSales": 5.452211358260222,
       "pfcf": null
     },
     {
       "date": "2026-11-02",
-      "pe": 47.388728678664734,
-      "evEbitda": 16.53666756337531,
-      "evSales": 5.775310996754733,
+      "pe": 47.38872867866474,
+      "evEbitda": 16.536667563375314,
+      "evSales": 5.775310996754735,
       "pfcf": null
+    },
+    {
+      "date": "2026-12-01",
+      "pe": 22.244103607638095,
+      "evEbitda": 8.7086848892787,
+      "evSales": 3.5660260549359823,
+      "pfcf": 6.580863165001097
     }
   ],
   "sources": [
@@ -1875,7 +1878,7 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/FANG",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     },
     {
       "name": "SEC EDGAR 8-K earnings release",
@@ -1883,5 +1886,5 @@
       "date": "2026-11-02"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:16.293Z"
+  "updatedAt": "2026-12-07T07:20:47.244Z"
 }

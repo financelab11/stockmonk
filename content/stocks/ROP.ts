@@ -10,15 +10,15 @@ export const ROP: StockStory = {
     "ROP growth: revenue +9.2% to $8.4B, with a 6.2% multi-year CAGR.",
     "ROP profitability: operating margin 28.0%, 7.0% ROIC and 13.5% ROE.",
     "ROP cash: free cash flow not available and $9.4B of net debt.",
-    "ROP valuation: P/E 18.4x and EV/EBITDA 23.8x against 15.2x for peers."
+    "ROP valuation: P/E 18.8x and EV/EBITDA 24.2x against 14.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/882835/000088283526000009/rop-20251231.htm",
   "irUrl": "https://www.ropertech.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,26 +29,26 @@ export const ROP: StockStory = {
     },
     {
       "question": "Can the 28.0% operating margin hold?",
-      "answer": "The operating margin is -0.1% below the 28.2% peer median. Return on invested capital was 7.0%, against a 15.5% peer median. For Roper Technologies, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is -0.6% below the 28.6% peer median. Return on invested capital was 7.0%, against a 15.8% peer median. For Roper Technologies, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 23.8x EV/EBITDA, versus a five-year median of 40.5x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Roper Technologies, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 24.2x EV/EBITDA, versus a five-year median of 40.5x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Roper Technologies, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Roper Technologies is 6 companies in Software - Application. Roper Technologies: Median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. Roper Technologies grew 9.2% and earned 28.0%, a -0.1% margin gap to that peer median.",
-      "Vertical software and niche products. For Roper Technologies, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; Roper Technologies trades at 18.4x and 23.8x. The competitive test is whether seats, usage and renewals can keep the 28.0% operating margin against that peer set."
+      "The comparison set for Roper Technologies is 6 companies in Software - Application. Roper Technologies: Median peer revenue growth was 15.2%, operating margin 28.6% and return on invested capital 15.8%. Roper Technologies grew 9.2% and earned 28.0%, a -0.6% margin gap to that peer median.",
+      "Vertical software and niche products. For Roper Technologies, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 15.9x trailing earnings and 14.0x EV/EBITDA; Roper Technologies trades at 18.8x and 24.2x. The competitive test is whether seats, usage and renewals can keep the 28.0% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "ROP grew 9.2% against a 15.8% median peer growth rate."
+        "detail": "ROP grew 9.2% against a 15.2% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "ROP earned 28.0% against a 28.2% median peer margin and 15.5% median peer ROIC."
+        "detail": "ROP earned 28.0% against a 28.6% median peer margin and 15.8% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,50 +69,50 @@ export const ROP: StockStory = {
     },
     {
       "title": "28.0% operating margin is the test",
-      "thesis": "The operating margin is 28.0% against a 28.2% peer median. Return on invested capital was 7.0% versus 15.5% for peers. Vertical software and niche products.",
+      "thesis": "The operating margin is 28.0% against a 28.6% peer median. Return on invested capital was 7.0% versus 15.8% for peers. Vertical software and niche products.",
       "evidence": [
         "ROP operating margin: 28.0%.",
         "ROP ROIC: 7.0%.",
-        "ROP peer median operating margin: 28.2%."
+        "ROP peer median operating margin: 28.6%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "Roper Technologies: Book value and returns are the valuation anchors",
-      "thesis": "Free cash flow was not available on $8.4B of revenue, a not meaningful margin. At 23.8x EV/EBITDA versus a five-year median of 40.5x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was not available on $8.4B of revenue, a not meaningful margin. At 24.2x EV/EBITDA versus a five-year median of 40.5x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "ROP free cash flow: not available.",
         "ROP net debt / EBITDA: 3.9x.",
-        "Five-year P/E median: 21.8x."
+        "Five-year P/E median: 21.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +9.7% over the past year and +11.8% year to date, ending at $482.14. That is 87.5% of the 52-week range. Roper Technologies: The largest peak-to-trough drawdown in the available year was -44.6%.",
-      "The price is 8.8% above its 50-day average and 4.7% above its 200-day average. For Roper Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +11.8% over the past year and +14.2% year to date, ending at $492.57. That is 92.7% of the 52-week range. Roper Technologies: The largest peak-to-trough drawdown in the available year was -45.6%.",
+      "The price is 12.1% above its 50-day average and 7.2% above its 200-day average. For Roper Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ROP 1Y +9.7%; YTD +11.8%; five-year cumulative +8.4%."
+        "detail": "ROP 1Y +11.8%; YTD +14.2%; five-year cumulative +7.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $443.04; 200-day average $460.43."
+        "detail": "50-day average $439.35; 200-day average $459.60."
       },
       {
         "title": "Risk",
-        "detail": "ROP maximum drawdown -44.6%; 52-week range $305.96 to $507.24; the dates differ by ticker."
+        "detail": "ROP maximum drawdown -45.6%; 52-week range $305.96 to $507.24; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "Roper owns vertical software and technology-enabled products, a serial acquirer where recurring revenue and capital deployment drive returns. Revenue was $8.4B, +9.2% year over year, at a 28.0% operating margin. The latest quarter (Q3 FY26) grew 7.6%.",
-      "Application Software at 56.7%, Technology Enabled Products at 23.0% and Network Software & Systems at 20.3%. The US is 87.0% of revenue. The operating margin is 28.0% against a 28.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $482.14, the equity is worth $47.7B. 18.4x trailing earnings and 23.8x EV/EBITDA compare with peer medians of 17.3x and 15.2x. The 23.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "Application Software at 56.7%, Technology Enabled Products at 23.0% and Network Software & Systems at 20.3%. The US is 87.0% of revenue. The operating margin is 28.0% against a 28.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $492.57, the equity is worth $48.8B. 18.8x trailing earnings and 24.2x EV/EBITDA compare with peer medians of 15.9x and 14.0x. The 24.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ROP: StockStory = {
     "paragraphs": [
       "Revenue compounded at 6.2% from the first to the latest fiscal year for Roper Technologies. The latest quarter (Q3 FY26) grew 7.6%. The current-year consensus looks for 8.4% revenue growth and $22.38 of EPS.",
       "Application Software is 56.7% of revenue and the largest source of incremental growth. Recurring revenue and capital deployment.",
-      "The next evidence is the reported revenue run rate of $8.4B against the 6.2% historical CAGR and the +9.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $8.4B against the 6.2% historical CAGR and the +11.8% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const ROP: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 18.4x trailing earnings and 23.8x EV/EBITDA, versus peer medians of 17.3x and 15.2x. The five-year P/E range is 14.4x to 47.3x, with a median of 21.8x. On EV/EBITDA the stock is 55.9% above the peer median.",
-      "On the current-year consensus EPS of $22.38, the shares trade at 21.5x, which is a third-party estimate rather than a company forecast. 23.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Roper Technologies: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+      "The shares trade at 18.8x trailing earnings and 24.2x EV/EBITDA, versus peer medians of 15.9x and 14.0x. The five-year P/E range is 14.4x to 47.3x, with a median of 21.1x. On EV/EBITDA the stock is 72.3% above the peer median.",
+      "On the current-year consensus EPS of $22.38, the shares trade at 22.0x, which is a third-party estimate rather than a company forecast. 24.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Roper Technologies: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ROP P/E 18.4x; EV/EBITDA 23.8x; EV/Sales 6.8x."
+        "detail": "ROP P/E 18.8x; EV/EBITDA 24.2x; EV/Sales 6.9x."
       },
       {
         "title": "History",
-        "detail": "P/E median 21.8x; EV/EBITDA median 40.5x."
+        "detail": "P/E median 21.1x; EV/EBITDA median 40.5x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield not meaningful; forward P/E 21.5x."
+        "detail": "FCF yield not meaningful; forward P/E 22.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $469.18, with a range of $335.00 to $550.00. That is the third-party view for Roper Technologies dated Dec 1, 2026, not a Stockmonk target.",
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $469.18, with a range of $335.00 to $550.00. That is the third-party view for Roper Technologies dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $8.6B of revenue and $22.38 of EPS, implying 8.4% revenue growth. The next fiscal year is $9.1B and $24.57. Roper Technologies: EPS estimates are +0.7% over 30 days and +0.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 23.8x EV/EBITDA and not available FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 24.2x EV/EBITDA and not available FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const ROP: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "14 analysts; consensus dated Dec 1, 2026."
+        "detail": "14 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const ROP: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 18.4x trailing earnings and 23.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 18.8x trailing earnings and 24.2x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for ROP."
       },
       {
@@ -297,13 +297,13 @@ export const ROP: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Roper Technologies combines 9.2% revenue growth, 28.0% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 23.8x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "Roper Technologies combines 9.2% revenue growth, 28.0% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 24.2x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
       "The catalyst to watch is Recurring revenue and capital deployment. For Roper Technologies, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "ROP: does 9.2% growth persist after the latest quarter?",
       "What happens to the 28.0% margin if R&D and sales efficiency rises?",
-      "ROP: what does the 23.8x EV/EBITDA multiple require from free cash flow?"
+      "ROP: what does the 24.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

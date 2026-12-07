@@ -1,7 +1,7 @@
 {
   "ticker": "OKLO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/OKLO/analysis",
   "targetMean": 55.42857,
   "targetHigh": 100,
@@ -19,10 +19,10 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 1299140,
+      "revenueAvg": 1352990,
       "revenueGrowth": 0,
-      "epsAvg": -0.25747,
-      "epsGrowth": 0.0464,
+      "epsAvg": -0.2575,
+      "epsGrowth": 0.0463,
       "analystCount": 13
     },
     {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 4339990,
+      "revenueAvg": 4420050,
       "revenueGrowth": 0,
-      "epsAvg": -0.92696,
-      "epsGrowth": -0.2874,
+      "epsAvg": -0.92543,
+      "epsGrowth": -0.28530002,
       "analystCount": 17
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 9062300,
-      "revenueGrowth": 1.0881,
-      "epsAvg": -1.14928,
-      "epsGrowth": -0.23979999,
+      "revenueAvg": 9200070,
+      "revenueGrowth": 1.0814,
+      "epsAvg": -1.14886,
+      "epsGrowth": -0.24139999,
       "analystCount": 18
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 1299140,
+    "revenueAvg": 1352990,
     "revenueGrowth": 0,
-    "epsAvg": -0.25747,
-    "epsGrowth": 0.0464,
+    "epsAvg": -0.2575,
+    "epsGrowth": 0.0463,
     "analystCount": 13
   },
   "revisions": {
-    "eps7d": -0.02250342718548981,
-    "eps30d": -0.03414501995352859,
-    "eps60d": -0.0627584603095962,
-    "eps90d": -0.013400031930179357,
+    "eps7d": -0.024116840662237737,
+    "eps30d": -0.036873217742439124,
+    "eps60d": -0.014650922603520078,
+    "eps90d": -0.01502847107657923,
     "revenue30d": null
   }
 }

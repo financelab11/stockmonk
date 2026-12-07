@@ -10,15 +10,15 @@ export const FIS: StockStory = {
     "FIS growth: revenue +23.6% to $12.9B, with a 3.4% multi-year CAGR.",
     "FIS profitability: operating margin 16.4%, 4.3% ROIC and 21.3% ROE.",
     "FIS cash: $2.8B of free cash flow and $20B of net debt.",
-    "FIS valuation: P/E 4.1x and EV/EBITDA 7.5x against 17.7x for peers."
+    "FIS valuation: P/E 3.9x and EV/EBITDA 7.4x against 17.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1136893/000113689326000013/fis-20251231.htm",
   "irUrl": "https://www.fisglobal.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const FIS: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 7.5x EV/EBITDA, versus a five-year median of 10.7x, the market is capitalising the current cash flow and a path to seats, usage and renewals. The FCF yield is 19.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 7.4x EV/EBITDA, versus a five-year median of 10.5x, the market is capitalising the current cash flow and a path to seats, usage and renewals. The FCF yield is 20.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Fidelity National Information Services is 6 companies in Information Technology Services. Median peer revenue growth was 7.0%, operating margin 12.8% and return on invested capital 11.3%. Fidelity National Information Services grew 23.6% and earned 16.4%, a 3.6% margin gap to that peer median.",
-      "Banking and capital-markets software. For Fidelity National Information Services, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 20.7x trailing earnings and 17.7x EV/EBITDA; Fidelity National Information Services trades at 4.1x and 7.5x. The competitive test is whether seats, usage and renewals can keep the 16.4% operating margin against that peer set."
+      "Banking and capital-markets software. For Fidelity National Information Services, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 22.9x trailing earnings and 17.4x EV/EBITDA; Fidelity National Information Services trades at 3.9x and 7.4x. The competitive test is whether seats, usage and renewals can keep the 16.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const FIS: StockStory = {
     },
     {
       "title": "21.5% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $2.8B on $12.9B of revenue, a 21.5% margin. At 7.5x EV/EBITDA versus a five-year median of 10.7x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was $2.8B on $12.9B of revenue, a 21.5% margin. At 7.4x EV/EBITDA versus a five-year median of 10.5x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "FIS free cash flow: $2.8B.",
         "FIS net debt / EBITDA: 4.4x.",
-        "Five-year P/E median: 42.7x."
+        "Five-year P/E median: 42.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -56.7% over the past year and -56.6% year to date, ending at $27.60. That is 4.6% of the 52-week range. Fidelity National Information Services: The largest peak-to-trough drawdown in the available year was -82.4%.",
-      "The price is -50.8% below its 50-day average and -68.1% below its 200-day average. For Fidelity National Information Services, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -58.2% over the past year and -58.5% year to date, ending at $26.39. That is 1.7% of the 52-week range. Fidelity National Information Services: The largest peak-to-trough drawdown in the available year was -82.8%.",
+      "The price is -52.2% below its 50-day average and -69.4% below its 200-day average. For Fidelity National Information Services, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FIS 1Y -56.7%; YTD -56.6%; five-year cumulative -69.2%."
+        "detail": "FIS 1Y -58.2%; YTD -58.5%; five-year cumulative -71.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $56.12; 200-day average $86.61."
+        "detail": "50-day average $55.25; 200-day average $86.11."
       },
       {
         "title": "Risk",
-        "detail": "FIS maximum drawdown -82.4%; 52-week range $25.65 to $68.37; the dates differ by ticker."
+        "detail": "FIS maximum drawdown -82.8%; 52-week range $25.65 to $68.37; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const FIS: StockStory = {
     "paragraphs": [
       "FIS sells banking and capital-markets software, so renewals, cloud migration and margin improvement drive earnings. Revenue was $12.9B, +23.6% year over year, at a 16.4% operating margin and $2.8B of free cash flow. The latest quarter (Q3 FY26) grew 27.1%.",
       "Banking Solutions at 68.2%, Capital Market Solutions at 29.9% and Corporate & Other at 1.8%. North America is 77.8% of revenue. The operating margin is 16.4% against a 12.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $27.60, the equity is worth $14.2B. 4.1x trailing earnings and 7.5x EV/EBITDA compare with peer medians of 20.7x and 17.7x. The 7.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $26.39, the equity is worth $13.6B. 3.9x trailing earnings and 7.4x EV/EBITDA compare with peer medians of 22.9x and 17.4x. Fidelity National Information Services: The 7.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const FIS: StockStory = {
     "paragraphs": [
       "Revenue compounded at 3.4% from the first to the latest fiscal year for Fidelity National Information Services. The latest quarter (Q3 FY26) grew 27.1%. The current-year consensus looks for 26.2% revenue growth and $5.86 of EPS.",
       "Banking Solutions is 68.2% of revenue and the largest source of incremental growth. Margin and cloud.",
-      "The next evidence is the reported revenue run rate of $12.9B against the 3.4% historical CAGR and the -56.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $12.9B against the 3.4% historical CAGR and the -58.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const FIS: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $8.4B in FY2018 to $10.7B in FY2025. The operating margin contracted from 17.3% to 16.3%. The latest quarter (Q3 FY26) grew 27.1% and earned 19.1%.",
-      "Net margin was 26.8%, and diluted EPS was $6.69, +2289.3% year over year. Fidelity National Information Services: Stock-based compensation was 1.7% of revenue, part of the gap between operating and free cash flow. FIS cash conversion was 2.9%, so the accounting net margin is not the only test.",
+      "Net margin was 26.8%, and diluted EPS was $6.69, +2289.3% year over year. Fidelity National Information Services: Stock-based compensation was 1.7% of revenue, part of the gap between operating and free cash flow. FIS cash conversion was 3.1%, so the accounting net margin is not the only test.",
       "The reported revenue base is $12.9B and the latest quarter grew 27.1%; the operating margin of 16.4% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const FIS: StockStory = {
   "cash": {
     "paragraphs": [
       "Fidelity National Information Services generated $2.8B, a 21.5% margin. Capital expenditure was $154M, or 1.4% of revenue. Operating cash flow covered 682.7% of net income, which is the first test of earnings quality.",
-      "Net debt is $20B, or 4.4x EBITDA. Interest cover was 3.0x. Fidelity National Information Services bought back 10.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $20B, or 4.4x EBITDA. Interest cover was 3.0x. Fidelity National Information Services bought back 10.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is deferred revenue and cash conversion: the 21.5% FCF margin and $20B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const FIS: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 4.1x trailing earnings and 7.5x EV/EBITDA, versus peer medians of 20.7x and 17.7x. The five-year P/E range is 6.4x to 131.1x, with a median of 42.7x. On EV/EBITDA the stock is 57.6% below the peer median.",
-      "On the current-year consensus EPS of $5.86, the shares trade at 4.7x, which is a third-party estimate rather than a company forecast. 7.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 19.5% and the earnings yield is 24.3%."
+      "The shares trade at 3.9x trailing earnings and 7.4x EV/EBITDA, versus peer medians of 22.9x and 17.4x. The five-year P/E range is 4.0x to 131.1x, with a median of 42.2x. On EV/EBITDA the stock is 57.6% below the peer median.",
+      "On the current-year consensus EPS of $5.86, the shares trade at 4.5x, which is a third-party estimate rather than a company forecast. Fidelity National Information Services: 7.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 20.4% and the earnings yield is 25.5%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "FIS P/E 4.1x; EV/EBITDA 7.5x; EV/Sales 2.6x."
+        "detail": "FIS P/E 3.9x; EV/EBITDA 7.4x; EV/Sales 2.6x."
       },
       {
         "title": "History",
-        "detail": "P/E median 42.7x; EV/EBITDA median 10.7x."
+        "detail": "P/E median 42.2x; EV/EBITDA median 10.5x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 19.5%; forward P/E 4.7x."
+        "detail": "FCF yield 20.4%; forward P/E 4.5x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "23 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $34.70, with a range of $25.00 to $61.00. That is the third-party view for Fidelity National Information Services dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $13.5B of revenue and $5.86 of EPS, implying 26.2% revenue growth. The next fiscal year is $13.6B and $5.43. EPS estimates are -5.4% over 30 days and -5.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 7.5x EV/EBITDA and 19.5% FCF yield are the independent checks on it."
+      "23 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $34.70, with a range of $25.00 to $61.00. That is the third-party view for Fidelity National Information Services dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $13.5B of revenue and $5.86 of EPS, implying 26.2% revenue growth. The next fiscal year is $13.5B and $5.39. EPS estimates are -5.4% over 30 days and -5.4% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 7.4x EV/EBITDA and 20.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const FIS: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "23 analysts; consensus dated Dec 1, 2026."
+        "detail": "23 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const FIS: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 4.1x trailing earnings and 7.5x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 19.5% FCF yield and the peer multiple spread for FIS."
+        "detail": "The 3.9x trailing earnings and 7.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 20.4% FCF yield and the peer multiple spread for FIS."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const FIS: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Fidelity National Information Services combines 23.6% revenue growth, 16.4% operating margin and $2.8B of free cash flow. The evidence supports a profitable business at a 7.5x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "Fidelity National Information Services combines 23.6% revenue growth, 16.4% operating margin and $2.8B of free cash flow. The evidence supports a profitable business at a 7.4x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
       "The catalyst to watch is Margin and cloud. For Fidelity National Information Services, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "FIS: does 23.6% growth persist after the latest quarter?",
       "What happens to the 16.4% margin if R&D and sales efficiency rises?",
-      "FIS: what does the 7.5x EV/EBITDA multiple require from free cash flow?"
+      "FIS: what does the 7.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -335,22 +335,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "20-F",
-      "filed": "2026-10-07",
-      "reportDate": "2026-06-30",
-      "accession": "0001213900-26-107581",
-      "url": "https://www.sec.gov/Archives/edgar/data/1829667/000121390026107581/ea0307551-20f_regencell.htm",
-      "items": ""
-    },
     "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 20-F (2026-10-07)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1829667/000121390026107581/ea0307551-20f_regencell.htm",
-      "date": "2026-10-07"
-    }
-  ]
+  "sources": []
 }

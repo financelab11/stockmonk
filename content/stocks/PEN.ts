@@ -161,11 +161,11 @@ export const PEN: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Penumbra is 6 companies in Medical Devices. For Penumbra, median peer revenue growth was 9.4%, operating margin 16.1% and return on invested capital 9.3%. Penumbra grew 17.0% and earned 12.1%, a -4.0% margin gap to that peer median.",
-      "Penumbra's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Penumbra, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.7x trailing earnings and 22.5x EV/EBITDA; Penumbra trades at 81.0x and 57.5x. For Penumbra, the competitive test is whether patients, price and patent life can keep the 12.1% operating margin against that peer set."
+      "Penumbra's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Penumbra, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.6x trailing earnings and 22.0x EV/EBITDA; Penumbra trades at 81.3x and 57.7x. For Penumbra, the competitive test is whether patients, price and patent life can keep the 12.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,32 +205,32 @@ export const PEN: StockStory = {
     },
     {
       "title": "12.8% free-cash-flow margin funds the debate",
-      "thesis": "For Penumbra, free cash flow was $200.3M on $1.6B of revenue, a 12.8% margin. At 57.5x EV/EBITDA versus a five-year median of 158.7x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "For Penumbra, free cash flow was $200.3M on $1.6B of revenue, a 12.8% margin. At 57.7x EV/EBITDA versus a five-year median of 158.2x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "PEN free cash flow: $200.3M.",
         "PEN net debt / EBITDA: -3.2x.",
-        "Five-year P/E median: 274.5x."
+        "Five-year P/E median: 271.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +10.7% over the past year and +4.3% year to date, ending at $322.75. That is 48.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -49.7%.",
-      "The price is -0.9% below its 50-day average and 20.4% above its 200-day average. For Penumbra, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +9.8% over the past year and +4.6% year to date, ending at $323.70. That is 48.8% of the 52-week range. Penumbra sells consumables into every clot procedure: The largest peak-to-trough drawdown in the available year was -52.4%.",
+      "The price is -0.9% below its 50-day average and 20.5% above its 200-day average. For Penumbra, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "PEN 1Y +10.7%; YTD +4.3%; five-year cumulative +32.5%."
+        "detail": "PEN 1Y +9.8%; YTD +4.6%; five-year cumulative +30.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $325.79; 200-day average $268.17."
+        "detail": "50-day average $326.67; 200-day average $268.67."
       },
       {
         "title": "Risk",
-        "detail": "PEN maximum drawdown -49.7%; 52-week range $284.95 to $362.41; the dates differ by ticker."
+        "detail": "PEN maximum drawdown -52.4%; 52-week range $286.75 to $362.41; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const PEN: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 57.5x EV/EBITDA, versus a five-year median of 158.7x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Penumbra, the FCF yield is 1.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 57.7x EV/EBITDA, versus a five-year median of 158.2x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Penumbra, the FCF yield is 1.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

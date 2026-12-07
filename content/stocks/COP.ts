@@ -158,11 +158,11 @@ export const COP: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for ConocoPhillips is 6 companies in Oil & Gas E&P. Median peer revenue growth was 28.5%, operating margin 32.3% and return on invested capital 9.8%. ConocoPhillips grew 13.1% and earned 29.4%, a -2.9% margin gap to that peer median.",
-      "ConocoPhillips's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For ConocoPhillips, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 13.1x trailing earnings and 6.1x EV/EBITDA; ConocoPhillips trades at 14.2x and 6.0x. The competitive test is whether production, realised price and differentials can keep the 29.4% operating margin against that peer set."
+      "ConocoPhillips's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For ConocoPhillips, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 12.8x trailing earnings and 6.0x EV/EBITDA; ConocoPhillips trades at 14.0x and 5.9x. The competitive test is whether production, realised price and differentials can keep the 29.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -182,11 +182,11 @@ export const COP: StockStory = {
   "pillars": [
     {
       "title": "Lower Forty Eight is the growth engine",
-      "thesis": "Revenue compounded at 5.2% from the first to the latest fiscal year, with Lower Forty Eight at 79.9% of revenue. The current-year consensus expects 23.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 5.2% from the first to the latest fiscal year, with Lower Forty Eight at 79.9% of revenue. The current-year consensus expects 23.3% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "COP revenue CAGR: 5.2%.",
         "COP latest quarter growth: +29.0%.",
-        "Current-year consensus growth: 23.4%."
+        "Current-year consensus growth: 23.3%."
       ],
       "scoreKey": "growth"
     },
@@ -202,7 +202,7 @@ export const COP: StockStory = {
     },
     {
       "title": "ConocoPhillips: Book value and returns are the valuation anchors",
-      "thesis": "Free cash flow was not available on $60.2B of revenue, a not meaningful margin. At 6.0x EV/EBITDA versus a five-year median of 7.1x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "thesis": "Free cash flow was not available on $60.2B of revenue, a not meaningful margin. At 5.9x EV/EBITDA versus a five-year median of 7.1x, the market is paying for the current cash profile and reinvestment and distributions.",
       "evidence": [
         "COP free cash flow: not available.",
         "COP net debt / EBITDA: 0.5x.",
@@ -213,28 +213,28 @@ export const COP: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +57.8% over the past year and +47.3% year to date, ending at $138.48. That is 76.0% of the 52-week range. ConocoPhillips: The largest peak-to-trough drawdown in the available year was -63.2%.",
-      "The price is 27.4% above its 50-day average and 48.9% above its 200-day average. For ConocoPhillips, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +51.7% over the past year and +46.1% year to date, ending at $137.33. That is 73.3% of the 52-week range. ConocoPhillips: The largest peak-to-trough drawdown in the available year was -71.4%.",
+      "The price is 26.4% above its 50-day average and 47.0% above its 200-day average. For ConocoPhillips, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "COP 1Y +57.8%; YTD +47.3%; five-year cumulative +139.1%."
+        "detail": "COP 1Y +51.7%; YTD +46.1%; five-year cumulative +125.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $108.66; 200-day average $93.03."
+        "detail": "50-day average $108.68; 200-day average $93.40."
       },
       {
         "title": "Risk",
-        "detail": "COP maximum drawdown -63.2%; 52-week range $88.58 to $154.28; the dates differ by ticker."
+        "detail": "COP maximum drawdown -71.4%; 52-week range $90.75 to $154.28; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is ConocoPhillips's growth engine durable?",
-      "answer": "Revenue compounded at 5.2% from the first to the latest fiscal year, and the latest quarter grew 29.0%. The current-year consensus looks for 23.4% revenue growth and $11.98 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether ConocoPhillips can keep growing production, realised price and differentials after the latest reported period."
+      "answer": "Revenue compounded at 5.2% from the first to the latest fiscal year, and the latest quarter grew 29.0%. The current-year consensus looks for 23.3% revenue growth and $11.97 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether ConocoPhillips can keep growing production, realised price and differentials after the latest reported period."
     },
     {
       "question": "Can the 29.4% operating margin hold?",
@@ -242,12 +242,12 @@ export const COP: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 6.0x EV/EBITDA, versus a five-year median of 7.1x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For ConocoPhillips, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 5.9x EV/EBITDA, versus a five-year median of 7.1x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For ConocoPhillips, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

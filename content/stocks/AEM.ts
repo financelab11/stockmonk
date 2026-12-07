@@ -10,15 +10,15 @@ export const AEM: StockStory = {
     "AEM growth: revenue +17.1% to $15B, with a 17.8% multi-year CAGR.",
     "AEM profitability: operating margin unavailable, 6.0% ROIC and -6.0% ROE.",
     "AEM cash: free cash flow not available and $1.1B of net debt.",
-    "AEM valuation: P/E not meaningful and EV/EBITDA 118.2x against 8.0x for peers."
+    "AEM valuation: P/E not meaningful and EV/EBITDA 126.9x against 7.6x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2809/000104746913003581/a2211934z20-f.htm",
   "irUrl": "https://www.agnicoeagle.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,26 +29,26 @@ export const AEM: StockStory = {
     },
     {
       "question": "Can the not available operating margin hold?",
-      "answer": "The operating margin is -48.9% below the 48.9% peer median. Return on invested capital was 6.0%, against a 13.3% peer median. For Agnico Eagle Mines, the margin test is price-cost spread, not the absolute growth rate."
+      "answer": "The operating margin is -48.8% below the 48.8% peer median. Return on invested capital was 6.0%, against a 13.7% peer median. For Agnico Eagle Mines, the margin test is price-cost spread, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 118.2x EV/EBITDA, versus a five-year median of 44.5x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Agnico Eagle Mines, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 126.9x EV/EBITDA, versus a five-year median of 44.9x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Agnico Eagle Mines, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Agnico Eagle Mines is 4 companies in Gold. Median peer revenue growth was 86.0%, operating margin 48.9% and return on invested capital 13.3%. Agnico Eagle Mines grew 17.1% and earned not available, a -48.9% margin gap to that peer median.",
-      "The moat is a portfolio of long-life, low-cost mines in stable jurisdictions, which lets it earn through the gold cycle. For Agnico Eagle Mines, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 15.4x trailing earnings and 8.0x EV/EBITDA; Agnico Eagle Mines trades at not available and 118.2x. For Agnico Eagle Mines, the competitive test is whether volume, price and cost position can keep the not available operating margin against that peer set."
+      "The comparison set for Agnico Eagle Mines is 4 companies in Gold. Median peer revenue growth was 75.6%, operating margin 48.8% and return on invested capital 13.7%. Agnico Eagle Mines grew 17.1% and earned not available, a -48.8% margin gap to that peer median.",
+      "The moat is a portfolio of long-life, low-cost mines in stable jurisdictions, which lets it earn through the gold cycle. For Agnico Eagle Mines, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 16.3x trailing earnings and 7.6x EV/EBITDA; Agnico Eagle Mines trades at not available and 126.9x. For Agnico Eagle Mines, the competitive test is whether volume, price and cost position can keep the not available operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "AEM grew 17.1% against a 86.0% median peer growth rate."
+        "detail": "AEM grew 17.1% against a 75.6% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "AEM earned not available against a 48.9% median peer margin and 13.3% median peer ROIC."
+        "detail": "AEM earned not available against a 48.8% median peer margin and 13.7% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,17 +69,17 @@ export const AEM: StockStory = {
     },
     {
       "title": "Agnico Eagle Mines: The path to a positive operating margin is the test",
-      "thesis": "The operating margin is not available against a 48.9% peer median. Return on invested capital was 6.0% versus 13.3% for peers. The moat is a portfolio of long-life, low-cost mines in stable jurisdictions, which lets it earn through the gold cycle.",
+      "thesis": "The operating margin is not available against a 48.8% peer median. Return on invested capital was 6.0% versus 13.7% for peers. The moat is a portfolio of long-life, low-cost mines in stable jurisdictions, which lets it earn through the gold cycle.",
       "evidence": [
         "AEM operating margin: not available.",
         "AEM ROIC: 6.0%.",
-        "AEM peer median operating margin: 48.9%."
+        "AEM peer median operating margin: 48.8%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "Agnico Eagle Mines: Book value and returns are the valuation anchors",
-      "thesis": "Free cash flow was not available on $15B of revenue, a not meaningful margin. At 118.2x EV/EBITDA versus a five-year median of 44.5x, the market is paying for the current cash profile and capex and working capital.",
+      "thesis": "Free cash flow was not available on $15B of revenue, a not meaningful margin. At 126.9x EV/EBITDA versus a five-year median of 44.9x, the market is paying for the current cash profile and capex and working capital.",
       "evidence": [
         "AEM free cash flow: not available.",
         "AEM net debt / EBITDA: 1.5x.",
@@ -90,29 +90,29 @@ export const AEM: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -0.6% over the past year and +0.4% year to date, ending at $169.95. That is 29.4% of the 52-week range. Agnico Eagle Mines: The largest peak-to-trough drawdown in the available year was -53.5%.",
-      "The price is 1.9% above its 50-day average and 93.8% above its 200-day average. For Agnico Eagle Mines, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +7.3% over the past year and +7.9% year to date, ending at $182.71. That is 40.0% of the 52-week range. Agnico Eagle Mines: The largest peak-to-trough drawdown in the available year was -52.4%.",
+      "The price is 8.3% above its 50-day average and 106.4% above its 200-day average. For Agnico Eagle Mines, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AEM 1Y -0.6%; YTD +0.4%; five-year cumulative +293.8%."
+        "detail": "AEM 1Y +7.3%; YTD +7.9%; five-year cumulative +313.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $166.75; 200-day average $87.69."
+        "detail": "50-day average $168.66; 200-day average $88.51."
       },
       {
         "title": "Risk",
-        "detail": "AEM maximum drawdown -53.5%; 52-week range $134.38 to $255.24; the dates differ by ticker."
+        "detail": "AEM maximum drawdown -52.4%; 52-week range $134.38 to $255.24; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "Agnico Eagle is a senior gold miner whose cash flow is geared to the gold price, production volumes and cost inflation. Revenue was $15B, +17.1% year over year, at an unavailable operating margin. The latest quarter (Q2 FY14) grew 116.1%.",
-      "Agnico Eagle Mines reports a single consolidated revenue line. The operating margin is not meaningful against a 48.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $169.95, the equity is worth $85.9B. Trailing earnings are not meaningful and 118.2x EV/EBITDA compare with peer medians of 15.4x and 8.0x. The shares trade on free-cash-flow yield and net asset value, so the gold-price assumption matters more than the trailing P/E."
+      "Agnico Eagle Mines reports a single consolidated revenue line. The operating margin is not meaningful against a 48.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $182.71, the equity is worth $92.4B. Trailing earnings are not meaningful and 126.9x EV/EBITDA compare with peer medians of 16.3x and 7.6x. The shares trade on free-cash-flow yield and net asset value, so the gold-price assumption matters more than the trailing P/E."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const AEM: StockStory = {
     "paragraphs": [
       "Revenue compounded at 17.8% from the first to the latest fiscal year for Agnico Eagle Mines. The latest quarter (Q2 FY14) grew 116.1%. The current-year consensus looks for 25.9% revenue growth and $11.54 of EPS.",
       "Agnico Eagle Mines reports one consolidated revenue line. The next catalyst is production growth from Canadian and Australian assets and the pace of cost inflation.",
-      "The next evidence is the reported revenue run rate of $15B against the 17.8% historical CAGR and the -0.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $15B against the 17.8% historical CAGR and the +7.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const AEM: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and 118.2x EV/EBITDA, versus peer medians of 15.4x and 8.0x. For Agnico Eagle Mines, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 1376.7% above the peer median.",
-      "On the current-year consensus EPS of $11.54, the shares trade at 14.7x, which is a third-party estimate rather than a company forecast. The shares trade on free-cash-flow yield and net asset value, so the gold-price assumption matters more than the trailing P/E. Agnico Eagle Mines: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+      "The shares trade at no meaningful trailing P/E and 126.9x EV/EBITDA, versus peer medians of 16.3x and 7.6x. For Agnico Eagle Mines, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 1560.5% above the peer median.",
+      "On the current-year consensus EPS of $11.54, the shares trade at 15.8x, which is a third-party estimate rather than a company forecast. The shares trade on free-cash-flow yield and net asset value, so the gold-price assumption matters more than the trailing P/E. Agnico Eagle Mines: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "AEM P/E not meaningful; EV/EBITDA 118.2x; EV/Sales not meaningful."
+        "detail": "AEM P/E not meaningful; EV/EBITDA 126.9x; EV/Sales not meaningful."
       },
       {
         "title": "History",
-        "detail": "P/E median not available; EV/EBITDA median 44.5x."
+        "detail": "P/E median not available; EV/EBITDA median 44.9x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield not meaningful; forward P/E 14.7x."
+        "detail": "FCF yield not meaningful; forward P/E 15.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $207.87, with a range of $90.00 to $253.00. That is the third-party view for Agnico Eagle Mines dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $15B of revenue and $11.54 of EPS, implying 25.9% revenue growth. The next fiscal year is $15.3B and $11.51. EPS estimates are -0.1% over 30 days and -4.9% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 118.2x EV/EBITDA and not available FCF yield are the independent checks on it."
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $207.51, with a range of $90.00 to $253.00. That is the third-party view for Agnico Eagle Mines dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $15B of revenue and $11.54 of EPS, implying 25.9% revenue growth. The next fiscal year is $15.3B and $11.50. EPS estimates are -0.4% over 30 days and -5.0% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 126.9x EV/EBITDA and not available FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const AEM: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "AEM 30-day EPS revision -0.1%; 90-day -4.9%."
+        "detail": "AEM 30-day EPS revision -0.4%; 90-day -5.0%."
       },
       {
         "title": "Coverage",
-        "detail": "14 analysts; consensus dated Dec 1, 2026."
+        "detail": "14 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const AEM: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The not available trailing earnings and 118.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The not available trailing earnings and 126.9x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for AEM."
       },
       {
@@ -297,13 +297,13 @@ export const AEM: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Agnico Eagle Mines combines 17.1% revenue growth, an unavailable operating margin and free cash flow that is not available. The evidence supports a business with incomplete margin data at a 118.2x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
+      "Agnico Eagle Mines combines 17.1% revenue growth, an unavailable operating margin and free cash flow that is not available. The evidence supports a business with incomplete margin data at a 126.9x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
       "The catalyst to watch is production growth from Canadian and Australian assets and the pace of cost inflation. The shares trade on free-cash-flow yield and net asset value, so the gold-price assumption matters more than the trailing P/E. For Agnico Eagle Mines, the view would improve if the capex and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "AEM: does 17.1% growth persist after the latest quarter?",
       "What happens to the not available margin if energy, feedstock and maintenance rises?",
-      "AEM: what does the 118.2x EV/EBITDA multiple require from free cash flow?"
+      "AEM: what does the 126.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

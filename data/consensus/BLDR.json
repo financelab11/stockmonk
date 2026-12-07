@@ -1,7 +1,7 @@
 {
   "ticker": "BLDR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/BLDR/analysis",
   "targetMean": 67.5,
   "targetHigh": 83,
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.20429660017638263,
-    "eps60d": 0.151449884097699,
+    "eps30d": -0.006214532192912237,
+    "eps60d": 0.1562553515364855,
     "eps90d": 0.1553723250869059,
     "revenue30d": null
   }

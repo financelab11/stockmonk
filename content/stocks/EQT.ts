@@ -10,15 +10,15 @@ export const EQT: StockStory = {
     "EQT growth: revenue +18.6% to $9.3B, with a 9.1% multi-year CAGR.",
     "EQT profitability: operating margin 41.8%, 9.9% ROIC and 10.4% ROE.",
     "EQT cash: $3.8B of free cash flow and $5.5B of net debt.",
-    "EQT valuation: P/E 12.3x and EV/EBITDA 5.8x against 6.2x for peers."
+    "EQT valuation: P/E 11.8x and EV/EBITDA 5.6x against 6.2x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/33213/000003321326000018/eqt-20251231.htm",
   "irUrl": "https://www.eqt.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const EQT: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 5.8x EV/EBITDA, versus a five-year median of 7.3x, the market is capitalising the current cash flow and a path to production, realised price and differentials. The FCF yield is 11.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 5.6x EV/EBITDA, versus a five-year median of 7.1x, the market is capitalising the current cash flow and a path to production, realised price and differentials. The FCF yield is 12.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for EQT is 6 companies in Oil & Gas E&P. Median peer revenue growth was 28.5%, operating margin 29.1% and return on invested capital 11.4%. EQT grew 18.6% and earned 41.8%, a 12.7% margin gap to that peer median.",
-      "Low-cost natural-gas inventory. For EQT, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 14.0x trailing earnings and 6.2x EV/EBITDA; EQT trades at 12.3x and 5.8x. The competitive test is whether production, realised price and differentials can keep the 41.8% operating margin against that peer set."
+      "Low-cost natural-gas inventory. For EQT, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 13.9x trailing earnings and 6.2x EV/EBITDA; EQT trades at 11.8x and 5.6x. The competitive test is whether production, realised price and differentials can keep the 41.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const EQT: StockStory = {
     },
     {
       "title": "40.7% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $3.8B on $9.3B of revenue, a 40.7% margin. At 5.8x EV/EBITDA versus a five-year median of 7.3x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "thesis": "Free cash flow was $3.8B on $9.3B of revenue, a 40.7% margin. At 5.6x EV/EBITDA versus a five-year median of 7.1x, the market is paying for the current cash profile and reinvestment and distributions.",
       "evidence": [
         "EQT free cash flow: $3.8B.",
         "EQT net debt / EBITDA: 0.8x.",
@@ -90,21 +90,21 @@ export const EQT: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -13.1% over the past year and -1.6% year to date, ending at $51.99. That is 20.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -81.3%.",
-      "The price is -5.0% below its 50-day average and 40.8% above its 200-day average. For EQT, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -15.4% over the past year and -5.0% year to date, ending at $50.19. That is 11.1% of the 52-week range. EQT: The largest peak-to-trough drawdown in the available year was -82.8%.",
+      "The price is -8.5% below its 50-day average and 35.6% above its 200-day average. For EQT, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "EQT 1Y -13.1%; YTD -1.6%; five-year cumulative +205.1%."
+        "detail": "EQT 1Y -15.4%; YTD -5.0%; five-year cumulative +174.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $54.75; 200-day average $36.93."
+        "detail": "50-day average $54.84; 200-day average $37.02."
       },
       {
         "title": "Risk",
-        "detail": "EQT maximum drawdown -81.3%; 52-week range $47.94 to $68.24; the dates differ by ticker."
+        "detail": "EQT maximum drawdown -82.8%; 52-week range $47.94 to $68.24; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const EQT: StockStory = {
     "paragraphs": [
       "EQT is a natural-gas producer, so gas prices, production and midstream integration drive cash flow. Revenue was $9.3B, +18.6% year over year, at a 41.8% operating margin and $3.8B of free cash flow. The latest quarter (Q3 FY26) fell 9.6%.",
       "Upstream at 92.8%, Transmission at 6.6% and Corporate / other at 0.6%. The operating margin is 41.8% against a 29.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $51.99, the equity is worth $32.5B. 12.3x trailing earnings and 5.8x EV/EBITDA compare with peer medians of 14.0x and 6.2x. EQT: The 5.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $50.19, the equity is worth $31.4B. 11.8x trailing earnings and 5.6x EV/EBITDA compare with peer medians of 13.9x and 6.2x. EQT: The 5.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const EQT: StockStory = {
     "paragraphs": [
       "Revenue compounded at 9.1% from the first to the latest fiscal year for EQT. The latest quarter (Q3 FY26) fell 9.6%. The current-year consensus looks for 5.0% revenue growth and $3.78 of EPS.",
       "Upstream is 92.8% of revenue and the largest source of incremental growth. Production and midstream integration.",
-      "The next evidence is the reported revenue run rate of $9.3B against the 9.1% historical CAGR and the -13.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $9.3B against the 9.1% historical CAGR and the -15.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const EQT: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $4.7B in FY2018 to $8.6B in FY2025. The operating margin expanded from -59.1% to 37.6%. The latest quarter (Q3 FY26) fell 9.6% and earned 26.0%.",
-      "Net margin was 28.4%, and diluted EPS was $4.22, +37.5% year over year. EQT: Stock-based compensation was 0.7% of revenue, part of the gap between operating and free cash flow. EQT cash conversion was 2.8%, so the accounting net margin is not the only test.",
+      "Net margin was 28.4%, and diluted EPS was $4.22, +37.5% year over year. EQT: Stock-based compensation was 0.7% of revenue, part of the gap between operating and free cash flow. EQT cash conversion was 2.9%, so the accounting net margin is not the only test.",
       "The reported revenue base is $9.3B and the latest quarter fell 9.6%; the operating margin of 41.8% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const EQT: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 12.3x trailing earnings and 5.8x EV/EBITDA, versus peer medians of 14.0x and 6.2x. The five-year P/E range is 7.3x to 271.2x, with a median of 12.9x. On EV/EBITDA the stock is 7.0% below the peer median.",
-      "On the current-year consensus EPS of $3.78, the shares trade at 13.7x, which is a third-party estimate rather than a company forecast. EQT: 5.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 11.7% and the earnings yield is 8.2%."
+      "The shares trade at 11.8x trailing earnings and 5.6x EV/EBITDA, versus peer medians of 13.9x and 6.2x. The five-year P/E range is 7.3x to 271.2x, with a median of 12.9x. On EV/EBITDA the stock is 9.2% below the peer median.",
+      "On the current-year consensus EPS of $3.78, the shares trade at 13.3x, which is a third-party estimate rather than a company forecast. EQT: 5.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 12.1% and the earnings yield is 8.5%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "EQT P/E 12.3x; EV/EBITDA 5.8x; EV/Sales 4.1x."
+        "detail": "EQT P/E 11.8x; EV/EBITDA 5.6x; EV/Sales 3.9x."
       },
       {
         "title": "History",
-        "detail": "P/E median 12.9x; EV/EBITDA median 7.3x."
+        "detail": "P/E median 12.9x; EV/EBITDA median 7.1x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 11.7%; forward P/E 13.7x."
+        "detail": "FCF yield 12.1%; forward P/E 13.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "23 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $66.52, with a range of $52.00 to $77.00. That is the third-party view for EQT dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $9.1B of revenue and $3.78 of EPS, implying 5.0% revenue growth. The next fiscal year is $11.7B and $3.88. EPS estimates are -2.6% over 30 days and -7.0% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 5.8x EV/EBITDA and 11.7% FCF yield are the independent checks on it."
+      "23 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $66.43, with a range of $52.00 to $77.00. That is the third-party view for EQT dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $9.1B of revenue and $3.78 of EPS, implying 5.0% revenue growth. The next fiscal year is $11.6B and $3.79. EPS estimates are -1.1% over 30 days and -7.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 5.6x EV/EBITDA and 12.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const EQT: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "EQT 30-day EPS revision -2.6%; 90-day -7.0%."
+        "detail": "EQT 30-day EPS revision -1.1%; 90-day -7.1%."
       },
       {
         "title": "Coverage",
-        "detail": "23 analysts; consensus dated Dec 1, 2026."
+        "detail": "23 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const EQT: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 12.3x trailing earnings and 5.8x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 11.7% FCF yield and the peer multiple spread for EQT."
+        "detail": "The 11.8x trailing earnings and 5.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 12.1% FCF yield and the peer multiple spread for EQT."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const EQT: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "EQT combines 18.6% revenue growth, 41.8% operating margin and $3.8B of free cash flow. EQT: The evidence supports a profitable business at a 5.8x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
+      "EQT combines 18.6% revenue growth, 41.8% operating margin and $3.8B of free cash flow. The evidence supports a profitable business at a 5.6x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
       "The catalyst to watch is Production and midstream integration. For EQT, the view would improve if the reinvestment and distributions test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "EQT: does 18.6% growth persist after the latest quarter?",
       "What happens to the 41.8% margin if lifting costs, royalties and maintenance rises?",
-      "EQT: what does the 5.8x EV/EBITDA multiple require from free cash flow?"
+      "EQT: what does the 5.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

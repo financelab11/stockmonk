@@ -1,16 +1,16 @@
 {
   "ticker": "IREN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/IREN/analysis",
-  "targetMean": 52.74,
+  "targetMean": 49.71714,
   "targetHigh": 80,
   "targetLow": 23,
   "recommendationKey": "buy",
-  "analystCount": 19,
+  "analystCount": 21,
   "distribution": {
-    "strongBuy": 3,
-    "buy": 13,
+    "strongBuy": 4,
+    "buy": 14,
     "hold": 4,
     "sell": 0,
     "strongSell": 0
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 289710780,
-      "revenueGrowth": 0.5685,
+      "revenueAvg": 288848170,
+      "revenueGrowth": 0.5639,
       "epsAvg": -0.71,
       "epsGrowth": -23.5675,
       "analystCount": 1
@@ -28,8 +28,8 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 725765030,
-      "revenueGrowth": 4.0122,
+      "revenueAvg": 715191890,
+      "revenueGrowth": 3.9392002,
       "epsAvg": -0.15,
       "epsGrowth": 0.0631,
       "analystCount": 1
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2027-06-30",
-      "revenueAvg": 2362503170,
-      "revenueGrowth": 2.3416,
+      "revenueAvg": 2345788950,
+      "revenueGrowth": 2.3179,
       "epsAvg": -1.66,
       "epsGrowth": -2.5125,
       "analystCount": 2
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2028-06-30",
-      "revenueAvg": 7106182150,
-      "revenueGrowth": 2.0079,
+      "revenueAvg": 7217250570,
+      "revenueGrowth": 2.0767,
       "epsAvg": 0.27,
       "epsGrowth": 1.1626999,
       "analystCount": 2
@@ -89,8 +89,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 289710780,
-    "revenueGrowth": 0.5685,
+    "revenueAvg": 288848170,
+    "revenueGrowth": 0.5639,
     "epsAvg": -0.71,
     "epsGrowth": -23.5675,
     "analystCount": 1

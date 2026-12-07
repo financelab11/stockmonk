@@ -157,11 +157,11 @@ export const PSTG: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Everpure is 6 companies in Computer Hardware. For Everpure, median peer revenue growth was 44.9%, operating margin -164.2% and return on invested capital 6.9%. Everpure grew 27.2% and earned 5.3%, a 169.5% margin gap to that peer median.",
-      "Everpure's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For Everpure, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 29.5x trailing earnings and 8.2x EV/EBITDA; Everpure trades at 139.7x and 92.6x. For Everpure, the competitive test is whether unit volumes and product mix can keep the 5.3% operating margin against that peer set."
+      "The comparison set for Everpure is 6 companies in Computer Hardware. For Everpure, median peer revenue growth was 44.9%, operating margin -164.4% and return on invested capital 5.1%. Everpure grew 27.2% and earned 5.3%, a 169.7% margin gap to that peer median.",
+      "Everpure's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For Everpure, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 36.0x trailing earnings and 14.9x EV/EBITDA; Everpure trades at 147.9x and 98.1x. For Everpure, the competitive test is whether unit volumes and product mix can keep the 5.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -170,7 +170,7 @@ export const PSTG: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "PSTG earned 5.3% against a -164.2% median peer margin and 6.9% median peer ROIC."
+        "detail": "PSTG earned 5.3% against a -164.4% median peer margin and 5.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -191,42 +191,42 @@ export const PSTG: StockStory = {
     },
     {
       "title": "5.3% operating margin is the test",
-      "thesis": "The operating margin is 5.3% against a -164.2% peer median. Return on invested capital was 13.2% versus 6.9% for peers. For Everpure, the margin test is gross margin and operating leverage.",
+      "thesis": "The operating margin is 5.3% against a -164.4% peer median. Pure Storage sells storage as a subscription, and the accounts need care: Return on invested capital was 13.2% versus 5.1% for peers. For Everpure, the margin test is gross margin and operating leverage.",
       "evidence": [
         "PSTG operating margin: 5.3%.",
         "PSTG ROIC: 13.2%.",
-        "PSTG peer median operating margin: -164.2%."
+        "PSTG peer median operating margin: -164.4%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "3.0% free-cash-flow margin funds the debate",
-      "thesis": "For Everpure, free cash flow was $128.2M on $4.3B of revenue, a 3.0% margin. At 92.6x EV/EBITDA versus a five-year median of 157.6x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For Everpure, free cash flow was $128.2M on $4.3B of revenue, a 3.0% margin. At 98.1x EV/EBITDA versus a five-year median of 153.5x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "PSTG free cash flow: $128.2M.",
         "PSTG net debt / EBITDA: -1.0x.",
-        "Five-year P/E median: 194.9x."
+        "Five-year P/E median: 193.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +19.9% over the past year and +53.8% year to date, ending at $106.15. That is 49.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -41.4%.",
-      "The price is 22.1% above its 50-day average and 75.4% above its 200-day average. For Everpure, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +55.7% over the past year and +62.9% year to date, ending at $112.41. That is 55.2% of the 52-week range. Pure Storage sells storage as a subscription, and the accounts need care: The largest peak-to-trough drawdown in the available year was -46.5%.",
+      "The price is 29.7% above its 50-day average and 85.1% above its 200-day average. For Everpure, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "PSTG 1Y +19.9%; YTD +53.8%; five-year cumulative +246.6%."
+        "detail": "PSTG 1Y +55.7%; YTD +62.9%; five-year cumulative +256.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $86.94; 200-day average $60.51."
+        "detail": "50-day average $86.70; 200-day average $60.74."
       },
       {
         "title": "Risk",
-        "detail": "PSTG maximum drawdown -41.4%; 52-week range $56.78 to $157.57; the dates differ by ticker."
+        "detail": "PSTG maximum drawdown -46.5%; 52-week range $56.78 to $157.57; the dates differ by ticker."
       }
     ]
   },
@@ -237,16 +237,16 @@ export const PSTG: StockStory = {
     },
     {
       "question": "Can the 5.3% operating margin hold?",
-      "answer": "The operating margin is 169.5% above the -164.2% peer median. Return on invested capital was 13.2%, against a 6.9% peer median. For Everpure, the margin test is gross margin and operating leverage, not the absolute growth rate."
+      "answer": "The operating margin is 169.7% above the -164.4% peer median. Pure Storage sells storage as a subscription, and the accounts need care: Return on invested capital was 13.2%, against a 5.1% peer median. For Everpure, the margin test is gross margin and operating leverage, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 92.6x EV/EBITDA, versus a five-year median of 157.6x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For Everpure, the FCF yield is 0.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 98.1x EV/EBITDA, versus a five-year median of 153.5x, the market is capitalising the current cash flow and a path to unit volumes and product mix. For Everpure, the FCF yield is 0.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

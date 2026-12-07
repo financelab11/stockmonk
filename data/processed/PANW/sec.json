@@ -1,49 +1,9 @@
 {
   "ticker": "PANW",
   "cik": "0001327567",
-  "entityName": "Palo Alto Networks, Inc.",
+  "entityName": "PALO ALTO NETWORKS, INC",
+  "sharesOutstanding": 821000000,
   "quarterly": [
-    {
-      "period": "Q1",
-      "fyear": 2021,
-      "reportDate": "2020-10-31",
-      "publishDate": "2021-11-19",
-      "ttm": false,
-      "restated": true,
-      "revenue": 946000000,
-      "grossProfit": 668200000,
-      "operatingIncome": -44500000,
-      "netIncome": -92200000,
-      "epsDiluted": -0.97,
-      "epsBasic": null,
-      "interestExpense": 40200000,
-      "pretaxIncome": -82300000,
-      "incomeTax": 9900000,
-      "rnd": 237400000,
-      "sga": null,
-      "cashAndInvestments": 3217600000,
-      "totalDebt": 3119100000,
-      "totalEquity": 747000000,
-      "totalAssets": 8726500000,
-      "inventory": null,
-      "receivables": 675500000,
-      "cfo": 534900000,
-      "capex": 29600000,
-      "freeCashFlow": 505300000,
-      "da": 58000000,
-      "sbc": 205800000,
-      "dividendsPaid": null,
-      "buybacks": 500000000,
-      "ebitda": 13500000,
-      "grossMargin": 0.7063424947145878,
-      "operatingMargin": -0.04704016913319239,
-      "netMargin": -0.0974630021141649,
-      "fcfMargin": 0.5341437632135306,
-      "roic": -0.009093142960606296,
-      "netDebt": -98500000,
-      "netDebtToEbitda": -7.296296296296297,
-      "roe": -0.12342704149933066
-    },
     {
       "period": "Q2",
       "fyear": 2021,
@@ -827,7 +787,7 @@
       "period": "Q1",
       "fyear": 2026,
       "reportDate": "2025-10-31",
-      "publishDate": "2025-11-20",
+      "publishDate": "2026-11-19",
       "ttm": false,
       "restated": true,
       "revenue": 2474000000,
@@ -986,6 +946,47 @@
       "netDebt": -1297000000,
       "netDebtToEbitda": -2.5282651072124755,
       "roe": -0.010257529463116543
+    },
+    {
+      "period": "Q1",
+      "fyear": 2027,
+      "reportDate": "2026-10-31",
+      "publishDate": "2026-11-19",
+      "ttm": false,
+      "restated": true,
+      "revenue": 3445000000,
+      "grossProfit": 2342000000,
+      "operatingIncome": 96000000,
+      "netIncome": 482000000,
+      "epsDiluted": 0.57,
+      "epsBasic": 0.59,
+      "interestExpense": null,
+      "pretaxIncome": 25000000,
+      "incomeTax": -457000000,
+      "rnd": 798000000,
+      "sga": null,
+      "cashAndInvestments": 3055000000,
+      "totalDebt": 0,
+      "totalEquity": 28665000000,
+      "totalAssets": 49110000000,
+      "inventory": null,
+      "receivables": 2045000000,
+      "cfo": 1929000000,
+      "capex": 87000000,
+      "freeCashFlow": 1842000000,
+      "da": 347000000,
+      "sbc": 596000000,
+      "dividendsPaid": null,
+      "buybacks": null,
+      "ebitda": 443000000,
+      "grossMargin": 0.6798258345428156,
+      "operatingMargin": 0.02786647314949202,
+      "netMargin": 0.13991291727140784,
+      "fcfMargin": 0.5346879535558781,
+      "roic": 0.003349031920460492,
+      "netDebt": -3055000000,
+      "netDebtToEbitda": -6.8961625282167045,
+      "roe": 0.016814931100645386
     }
   ],
   "annual": [
@@ -1329,21 +1330,21 @@
     },
     "latest10Q": {
       "form": "10-Q",
-      "filed": "2026-06-03",
-      "reportDate": "2026-04-30",
-      "accession": "0001327567-26-000015",
-      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000015/panw-20260430.htm",
+      "filed": "2026-11-19",
+      "reportDate": "2026-10-31",
+      "accession": "0001327567-26-000033",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm",
       "items": ""
     },
     "latest8K": {
       "form": "8-K",
-      "filed": "2026-09-01",
-      "reportDate": "2026-09-01",
-      "accession": "0001327567-26-000019",
-      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000019/panw-20260901.htm",
-      "items": "2.02,9.01"
+      "filed": "2026-11-18",
+      "reportDate": "2026-11-17",
+      "accession": "0001327567-26-000030",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/panw-20261117.htm",
+      "items": "2.02,3.02,7.01,8.01,9.01"
     },
-    "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000019/ex991q426earningsrelease.htm"
+    "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm"
   },
   "sources": [
     {
@@ -1352,14 +1353,14 @@
       "date": "2026-09-10"
     },
     {
-      "name": "SEC 10-Q (2026-06-03)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000015/panw-20260430.htm",
-      "date": "2026-06-03"
+      "name": "SEC 10-Q (2026-11-19)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm",
+      "date": "2026-11-19"
     },
     {
       "name": "SEC 8-K earnings release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000019/ex991q426earningsrelease.htm",
-      "date": "2026-09-01"
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm",
+      "date": "2026-11-18"
     }
   ]
 }

@@ -2,6 +2,7 @@
   "ticker": "ICE",
   "cik": "0001571949",
   "entityName": "INTERCONTINENTAL EXCHANGE, INC.",
+  "sharesOutstanding": 558858412,
   "quarterly": [
     {
       "period": "Q4",

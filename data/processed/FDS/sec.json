@@ -2,6 +2,7 @@
   "ticker": "FDS",
   "cik": "0001013237",
   "entityName": "FACTSET RESEARCH SYSTEMS INC",
+  "sharesOutstanding": 35255660,
   "quarterly": [
     {
       "period": "Q1",

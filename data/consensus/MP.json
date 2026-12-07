@@ -1,7 +1,7 @@
 {
   "ticker": "MP",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/MP/analysis",
   "targetMean": 64.5,
   "targetHigh": 100,
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 14.271293375394322,
-    "eps60d": -2.654477101845523,
+    "eps30d": 3.1025423728813566,
+    "eps60d": -3.604088219472835,
     "eps90d": 5.905848787446505,
     "revenue30d": null
   }

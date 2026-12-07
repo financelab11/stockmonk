@@ -2,6 +2,7 @@
   "ticker": "CHWY",
   "cik": "0001766502",
   "entityName": "Chewy, Inc.",
+  "sharesOutstanding": 100,
   "quarterly": [
     {
       "period": "Q3",

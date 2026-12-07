@@ -145,11 +145,11 @@ export const RTX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for RTX is 6 companies in Aerospace & Defense. Median peer revenue growth was 22.1%, operating margin 11.0% and return on invested capital 18.9%. RTX grew 11.6% and earned 11.8%, a 0.8% margin gap to that peer median.",
-      "RTX's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For RTX, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 37.7x trailing earnings and 30.2x EV/EBITDA; RTX trades at 32.0x and 18.5x. The competitive test is whether backlog, price and utilisation can keep the 11.8% operating margin against that peer set."
+      "RTX's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For RTX, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 38.2x trailing earnings and 31.1x EV/EBITDA; RTX trades at 33.1x and 19.1x. The competitive test is whether backlog, price and utilisation can keep the 11.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -189,32 +189,32 @@ export const RTX: StockStory = {
     },
     {
       "title": "9.9% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $9.5B on $96B of revenue, a 9.9% margin. At 18.5x EV/EBITDA versus a five-year median of 18.8x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $9.5B on $96B of revenue, a 9.9% margin. At 19.1x EV/EBITDA versus a five-year median of 18.8x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "RTX free cash flow: $9.5B.",
         "RTX net debt / EBITDA: 1.4x.",
-        "Five-year P/E median: 36.2x."
+        "Five-year P/E median: 35.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +20.2% over the past year and +7.8% year to date, ending at $199.02. That is 53.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -46.8%.",
-      "The price is 12.4% above its 50-day average and 77.3% above its 200-day average. For RTX, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +22.2% over the past year and +11.8% year to date, ending at $206.26. That is 64.0% of the 52-week range. RTX is three businesses with three different clocks: The largest peak-to-trough drawdown in the available year was -48.9%.",
+      "The price is 15.2% above its 50-day average and 82.8% above its 200-day average. For RTX, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "RTX 1Y +20.2%; YTD +7.8%; five-year cumulative +179.7%."
+        "detail": "RTX 1Y +22.2%; YTD +11.8%; five-year cumulative +173.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $177.05; 200-day average $112.22."
+        "detail": "50-day average $178.98; 200-day average $112.82."
       },
       {
         "title": "Risk",
-        "detail": "RTX maximum drawdown -46.8%; 52-week range $166.74 to $226.88; the dates differ by ticker."
+        "detail": "RTX maximum drawdown -48.9%; 52-week range $169.54 to $226.88; the dates differ by ticker."
       }
     ]
   },
@@ -229,12 +229,12 @@ export const RTX: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 18.5x EV/EBITDA, versus a five-year median of 18.8x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. RTX is three businesses with three different clocks: The FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 19.1x EV/EBITDA, versus a five-year median of 18.8x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. RTX is three businesses with three different clocks: The FCF yield is 3.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

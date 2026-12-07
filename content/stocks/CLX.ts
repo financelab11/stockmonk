@@ -10,22 +10,22 @@ export const CLX: StockStory = {
     "CLX growth: revenue -6.0% to $6.7B, with a 2.1% multi-year CAGR.",
     "CLX profitability: operating margin 11.8%, 11.9% ROIC and -1523.1% ROE.",
     "CLX cash: $266M of free cash flow and $5B of net debt.",
-    "CLX valuation: P/E 22.8x and EV/EBITDA 18.0x against 20.0x for peers."
+    "CLX valuation: P/E 23.0x and EV/EBITDA 18.1x against 20.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/21076/000002107626000034/clx-20260630.htm",
   "irUrl": "https://www.thecloroxcompany.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is The Clorox's growth engine durable?",
-      "answer": "Revenue compounded at 2.1% from the first to the latest fiscal year, and the latest quarter fell 4.2%. The current-year consensus looks for 13.7% revenue growth and $5.73 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Innovation and pricing."
+      "answer": "Revenue compounded at 2.1% from the first to the latest fiscal year, and the latest quarter fell 4.2%. The current-year consensus looks for 13.6% revenue growth and $5.73 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Innovation and pricing."
     },
     {
       "question": "Can the 11.8% operating margin hold?",
@@ -33,13 +33,13 @@ export const CLX: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 18.0x EV/EBITDA, versus a five-year median of 24.3x, the market is capitalising the current cash flow and a path to traffic, basket and price. The Clorox: The FCF yield is 2.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.1x EV/EBITDA, versus a five-year median of 24.1x, the market is capitalising the current cash flow and a path to traffic, basket and price. The Clorox: The FCF yield is 1.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for The Clorox is 6 companies in Household & Personal Products. Median peer revenue growth was 4.7%, operating margin 11.9% and return on invested capital 9.4%. The Clorox grew -6.0% and earned 11.8%, a -0.1% margin gap to that peer median.",
-      "Brands in household staples and shelf space. For The Clorox, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 38.2x trailing earnings and 20.0x EV/EBITDA; The Clorox trades at 22.8x and 18.0x. The competitive test is whether traffic, basket and price can keep the 11.8% operating margin against that peer set."
+      "Brands in household staples and shelf space. For The Clorox, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 38.4x trailing earnings and 20.4x EV/EBITDA; The Clorox trades at 23.0x and 18.1x. The competitive test is whether traffic, basket and price can keep the 11.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -59,11 +59,11 @@ export const CLX: StockStory = {
   "pillars": [
     {
       "title": "Health & Wellness is the growth engine",
-      "thesis": "Revenue compounded at 2.1% from the first to the latest fiscal year, with Health & Wellness at 38.0% of revenue. The current-year consensus expects 13.7% growth, a third-party estimate that assumes Innovation and pricing.",
+      "thesis": "Revenue compounded at 2.1% from the first to the latest fiscal year, with Health & Wellness at 38.0% of revenue. The current-year consensus expects 13.6% growth, a third-party estimate that assumes Innovation and pricing.",
       "evidence": [
         "CLX revenue CAGR: 2.1%.",
         "CLX latest quarter growth: -4.2%.",
-        "Current-year consensus growth: 13.7%."
+        "Current-year consensus growth: 13.6%."
       ],
       "scoreKey": "growth"
     },
@@ -79,32 +79,32 @@ export const CLX: StockStory = {
     },
     {
       "title": "4.0% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $266M on $6.7B of revenue, a 4.0% margin. At 18.0x EV/EBITDA versus a five-year median of 24.3x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $266M on $6.7B of revenue, a 4.0% margin. At 18.1x EV/EBITDA versus a five-year median of 24.1x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "CLX free cash flow: $266M.",
         "CLX net debt / EBITDA: 4.8x.",
-        "Five-year P/E median: 34.7x."
+        "Five-year P/E median: 32.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +10.3% over the past year and +16.3% year to date, ending at $111.65. That is 65.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -65.8%.",
-      "The price is 1.7% above its 50-day average and -25.6% below its 200-day average. For The Clorox, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +12.7% over the past year and +17.4% year to date, ending at $112.71. That is 67.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -64.6%.",
+      "The price is 2.9% above its 50-day average and -25.0% below its 200-day average. For The Clorox, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CLX 1Y +10.3%; YTD +16.3%; five-year cumulative -19.1%."
+        "detail": "CLX 1Y +12.7%; YTD +17.4%; five-year cumulative -19.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $109.78; 200-day average $150.10."
+        "detail": "50-day average $109.58; 200-day average $150.23."
       },
       {
         "title": "Risk",
-        "detail": "CLX maximum drawdown -65.8%; 52-week range $79.12 to $128.90; the dates differ by ticker."
+        "detail": "CLX maximum drawdown -64.6%; 52-week range $79.12 to $128.90; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CLX: StockStory = {
     "paragraphs": [
       "Clorox sells household staples, a mature consumer business where volume recovery and pricing power determine margins. Revenue was $6.7B, -6.0% year over year, at a 11.8% operating margin and $266M of free cash flow. The latest quarter (Q4 FY26) fell 4.2%.",
       "Health & Wellness at 38.0%, Household at 28.2% and Lifestyle at 18.3%. The US is 85.6% of revenue. The operating margin is 11.8% against a 11.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $111.65, the equity is worth $13.5B. 22.8x trailing earnings and 18.0x EV/EBITDA compare with peer medians of 38.2x and 20.0x. The 18.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $112.71, the equity is worth $13.7B. 23.0x trailing earnings and 18.1x EV/EBITDA compare with peer medians of 38.4x and 20.4x. The 18.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const CLX: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 2.1% from the first to the latest fiscal year for The Clorox. The latest quarter (Q4 FY26) fell 4.2%. The current-year consensus looks for 13.7% revenue growth and $5.73 of EPS.",
+      "Revenue compounded at 2.1% from the first to the latest fiscal year for The Clorox. The latest quarter (Q4 FY26) fell 4.2%. The current-year consensus looks for 13.6% revenue growth and $5.73 of EPS.",
       "Health & Wellness is 38.0% of revenue and the largest source of incremental growth. Innovation and pricing.",
-      "The next evidence is the reported revenue run rate of $6.7B against the 2.1% historical CAGR and the +10.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $6.7B against the 2.1% historical CAGR and the +12.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,7 +159,7 @@ export const CLX: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 13.7%."
+        "detail": "Consensus revenue growth 13.6%."
       }
     ]
   },
@@ -187,7 +187,7 @@ export const CLX: StockStory = {
   "cash": {
     "paragraphs": [
       "The Clorox generated $266M, a 4.0% margin. Capital expenditure was $220M, or 3.1% of revenue. Operating cash flow covered 121.1% of net income, which is the first test of earnings quality.",
-      "Net debt is $5B, or 4.8x EBITDA. Interest cover was 6.2x. The Clorox bought back 2.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $5B, or 4.8x EBITDA. Interest cover was 6.2x. The Clorox bought back 2.4% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is inventory and working capital: the 4.0% FCF margin and $5B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const CLX: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 22.8x trailing earnings and 18.0x EV/EBITDA, versus peer medians of 38.2x and 20.0x. The five-year P/E range is 11.2x to 5963.7x, with a median of 34.7x. On EV/EBITDA the stock is 10.2% below the peer median.",
-      "On the current-year consensus EPS of $5.73, the shares trade at 19.5x, which is a third-party estimate rather than a company forecast. 18.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.0% and the earnings yield is 4.4%."
+      "The shares trade at 23.0x trailing earnings and 18.1x EV/EBITDA, versus peer medians of 38.4x and 20.4x. The five-year P/E range is 11.2x to 5963.7x, with a median of 32.5x. On EV/EBITDA the stock is 11.4% below the peer median.",
+      "On the current-year consensus EPS of $5.73, the shares trade at 19.7x, which is a third-party estimate rather than a company forecast. 18.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 1.9% and the earnings yield is 4.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CLX P/E 22.8x; EV/EBITDA 18.0x; EV/Sales 2.8x."
+        "detail": "CLX P/E 23.0x; EV/EBITDA 18.1x; EV/Sales 2.8x."
       },
       {
         "title": "History",
-        "detail": "P/E median 34.7x; EV/EBITDA median 24.3x."
+        "detail": "P/E median 32.5x; EV/EBITDA median 24.1x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.0%; forward P/E 19.5x."
+        "detail": "FCF yield 1.9%; forward P/E 19.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $97.69, with a range of $74.00 to $142.00. That is the third-party view for The Clorox dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $7.6B of revenue and $5.73 of EPS, implying 13.7% revenue growth. The next fiscal year is $7.8B and $6.17. EPS estimates are +0.5% over 30 days and -1.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 18.0x EV/EBITDA and 2.0% FCF yield are the independent checks on it."
+      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $97.94, with a range of $74.00 to $142.00. That is the third-party view for The Clorox dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $7.6B of revenue and $5.73 of EPS, implying 13.6% revenue growth. The next fiscal year is $7.8B and $6.17. EPS estimates are -0.1% over 30 days and -1.3% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 18.1x EV/EBITDA and 1.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const CLX: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "CLX 30-day EPS revision +0.5%; 90-day -1.4%."
+        "detail": "CLX 30-day EPS revision -0.1%; 90-day -1.3%."
       },
       {
         "title": "Coverage",
-        "detail": "16 analysts; consensus dated Dec 1, 2026."
+        "detail": "16 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const CLX: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 22.8x trailing earnings and 18.0x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.0% FCF yield and the peer multiple spread for CLX."
+        "detail": "The 23.0x trailing earnings and 18.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 1.9% FCF yield and the peer multiple spread for CLX."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const CLX: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "The Clorox combines -6.0% revenue growth, 11.8% operating margin and $266M of free cash flow. The evidence supports a profitable business at a 18.0x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "The Clorox combines -6.0% revenue growth, 11.8% operating margin and $266M of free cash flow. The evidence supports a profitable business at a 18.1x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is Innovation and pricing. For The Clorox, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "CLX: does -6.0% growth persist after the latest quarter?",
       "What happens to the 11.8% margin if cost of goods, occupancy and marketing rises?",
-      "CLX: what does the 18.0x EV/EBITDA multiple require from free cash flow?"
+      "CLX: what does the 18.1x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

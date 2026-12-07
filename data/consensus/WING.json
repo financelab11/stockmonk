@@ -1,12 +1,12 @@
 {
   "ticker": "WING",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/WING/analysis",
   "targetMean": 184.92,
   "targetHigh": 265,
   "targetLow": 120,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 25,
   "distribution": {
     "strongBuy": 3,

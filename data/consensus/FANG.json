@@ -1,16 +1,16 @@
 {
   "ticker": "FANG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/FANG/analysis",
-  "targetMean": 237.3793,
+  "targetMean": 237.41379,
   "targetHigh": 266,
   "targetLow": 185,
   "recommendationKey": "buy",
   "analystCount": 29,
   "distribution": {
     "strongBuy": 6,
-    "buy": 20,
+    "buy": 19,
     "hold": 5,
     "sell": 0,
     "strongSell": 0
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 5304937500,
       "revenueGrowth": 0.5714,
-      "epsAvg": 6.74601,
-      "epsGrowth": 2.877,
+      "epsAvg": 6.72139,
+      "epsGrowth": 2.8629,
       "analystCount": 25
     },
     {
@@ -30,26 +30,26 @@
       "endDate": "2027-03-31",
       "revenueAvg": 5116550140,
       "revenueGrowth": 0.2067,
-      "epsAvg": 5.71011,
-      "epsGrowth": 0.3499,
-      "analystCount": 20
+      "epsAvg": 5.82773,
+      "epsGrowth": 0.3777,
+      "analystCount": 21
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 20195913390,
-      "revenueGrowth": 0.3441,
-      "epsAvg": 23.23311,
-      "epsGrowth": 0.7377,
+      "revenueAvg": 20180266700,
+      "revenueGrowth": 0.343,
+      "epsAvg": 23.21125,
+      "epsGrowth": 0.7361,
       "analystCount": 27
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 19255589870,
-      "revenueGrowth": -0.0466,
-      "epsAvg": 21.24026,
-      "epsGrowth": -0.0858,
+      "revenueAvg": 19388310690,
+      "revenueGrowth": -0.0392,
+      "epsAvg": 21.25666,
+      "epsGrowth": -0.0842,
       "analystCount": 28
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 5304937500,
     "revenueGrowth": 0.5714,
-    "epsAvg": 6.74601,
-    "epsGrowth": 2.877,
+    "epsAvg": 6.72139,
+    "epsGrowth": 2.8629,
     "analystCount": 25
   },
   "revisions": {
-    "eps7d": 0.0008339884766570549,
-    "eps30d": 0.03048185765286493,
-    "eps60d": 0.1109591032417685,
-    "eps90d": 0.13549372458554898,
+    "eps7d": -0.0009408985710479545,
+    "eps30d": 0.007888550290539476,
+    "eps60d": 0.10663031813073931,
+    "eps90d": 0.13509272195833777,
     "revenue30d": null
   }
 }

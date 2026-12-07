@@ -15,10 +15,10 @@ export const AZEK: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1782754/000162828024048629/azek-20240930.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001782754",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -108,7 +108,7 @@ export const AZEK: StockStory = {
     "paragraphs": [
       "AZEK is an archived building-products company, and the useful question is what its composite-decking franchise was worth to James Hardie. Revenue was $1.5B, +5.9% year over year, at a 15.4% operating margin and $207.9M of free cash flow. The latest quarter (Q2 FY25) grew 8.1%.",
       "Residential at 95.0% and Commercial at 5.0%. For The AZEK, the competitive comparison is limited by the available peer set.",
-      "At $54.25, the equity is worth $7.9B. 52.3x trailing earnings and 22.4x EV/EBITDA. The 22.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $54.25, the equity is worth $7.9B. 52.3x trailing earnings and 22.4x EV/EBITDA. The AZEK: The 22.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -141,7 +141,7 @@ export const AZEK: StockStory = {
   "growth": {
     "paragraphs": [
       "Revenue compounded at 13.3% from the first to the latest fiscal year for The AZEK. The latest quarter (Q2 FY25) grew 8.1%. No current-year consensus estimate is available.",
-      "Residential is 95.0% of revenue and the largest source of incremental growth. The test is whether backlog, price and utilisation can grow without a proportional increase in materials, labour and capacity.",
+      "Residential is 95.0% of revenue and the largest source of incremental growth. The AZEK: The test is whether backlog, price and utilisation can grow without a proportional increase in materials, labour and capacity.",
       "The next evidence is the reported revenue run rate of $1.5B against the 13.3% historical CAGR and the not available one-year share-price move."
     ],
     "bullets": [
@@ -204,7 +204,7 @@ export const AZEK: StockStory = {
   "valuation": {
     "paragraphs": [
       "The shares trade at 52.3x trailing earnings and 22.4x EV/EBITDA. The five-year P/E range is 52.3x to 52.3x, with a median of 52.3x. ",
-      "For The AZEK, no positive current-year EPS estimate is available for a forward multiple. 22.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.6% and the earnings yield is 1.9%."
+      "For The AZEK, no positive current-year EPS estimate is available for a forward multiple. The AZEK: 22.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.6% and the earnings yield is 1.9%."
     ],
     "bullets": [
       {
@@ -248,8 +248,8 @@ export const AZEK: StockStory = {
       {
         "title": "That price-cost spread and factory utilisation",
         "severity": "High",
-        "detail": "The central risk is that price-cost spread and factory utilisation deteriorates before the current multiple is supported by cash flow.",
-        "watch": "Track backlog, price and utilisation and the operating margin."
+        "detail": "The AZEK: The central risk is that price-cost spread and factory utilisation deteriorates before the current multiple is supported by cash flow.",
+        "watch": "The AZEK: Track backlog, price and utilisation and the operating margin."
       },
       {
         "title": "Multiple compression",
@@ -293,7 +293,7 @@ export const AZEK: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "The AZEK combines 5.9% revenue growth, 15.4% operating margin and $207.9M of free cash flow. The evidence supports a profitable business at a 22.4x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "The AZEK combines 5.9% revenue growth, 15.4% operating margin and $207.9M of free cash flow. The AZEK: The evidence supports a profitable business at a 22.4x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "For The AZEK, the next evidence is the next filing. For The AZEK, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [

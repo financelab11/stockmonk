@@ -1,9 +1,9 @@
 {
   "ticker": "GS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/GS/analysis",
-  "targetMean": 1031.1904,
+  "targetMean": 1022.6667,
   "targetHigh": 1250,
   "targetLow": 730,
   "recommendationKey": "buy",
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 17776864400,
       "revenueGrowth": 0.3213,
-      "epsAvg": 15.79496,
-      "epsGrowth": 0.1274,
+      "epsAvg": 15.71711,
+      "epsGrowth": 0.121800005,
       "analystCount": 17
     },
     {
@@ -30,26 +30,26 @@
       "endDate": "2027-03-31",
       "revenueAvg": 18849735860,
       "revenueGrowth": 0.0942,
-      "epsAvg": 19.11586,
-      "epsGrowth": 0.0892,
+      "epsAvg": 19.03677,
+      "epsGrowth": 0.0847,
       "analystCount": 11
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 73625446670,
-      "revenueGrowth": 0.26319999,
-      "epsAvg": 71.57923,
-      "epsGrowth": 0.3948,
+      "revenueAvg": 73578772790,
+      "revenueGrowth": 0.2624,
+      "epsAvg": 71.52498,
+      "epsGrowth": 0.3937,
       "analystCount": 24
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 74468827820,
-      "revenueGrowth": 0.0115,
-      "epsAvg": 74.73754,
-      "epsGrowth": 0.044099998,
+      "revenueAvg": 74388850310,
+      "revenueGrowth": 0.011,
+      "epsAvg": 74.65762,
+      "epsGrowth": 0.0438,
       "analystCount": 24
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 17776864400,
     "revenueGrowth": 0.3213,
-    "epsAvg": 15.79496,
-    "epsGrowth": 0.1274,
+    "epsAvg": 15.71711,
+    "epsGrowth": 0.121800005,
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": -0.00019275619428316126,
-    "eps30d": 0.0015309960947147427,
-    "eps60d": 0.04121634811620445,
-    "eps90d": 0.013293569367117897,
+    "eps7d": -0.0009505115232586459,
+    "eps30d": 0.0008289286586831146,
+    "eps60d": 0.043787271351785506,
+    "eps90d": 0.012525592732860025,
     "revenue30d": null
   }
 }

@@ -165,20 +165,20 @@ export const AMD: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Advanced Micro Devices is 6 companies in Semiconductors. For Advanced Micro Devices, median peer revenue growth was 41.2%, operating margin 41.8% and return on invested capital 21.5%. Advanced Micro Devices grew 41.9% and earned 17.7%, a -24.1% margin gap to that peer median.",
-      "Advanced Micro Devices's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Advanced Micro Devices, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 19.1x trailing earnings and 20.9x EV/EBITDA; Advanced Micro Devices trades at 92.9x and 165.9x. For Advanced Micro Devices, the competitive test is whether design wins and content per system can keep the 17.7% operating margin against that peer set."
+      "The comparison set for Advanced Micro Devices is 6 companies in Semiconductors. For Advanced Micro Devices, median peer revenue growth was 43.2%, operating margin 43.3% and return on invested capital 21.5%. Advanced Micro Devices grew 41.9% and earned 17.7%, a -25.6% margin gap to that peer median.",
+      "Advanced Micro Devices's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Advanced Micro Devices, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 17.4x trailing earnings and 20.3x EV/EBITDA; Advanced Micro Devices trades at 98.0x and 175.1x. For Advanced Micro Devices, the competitive test is whether design wins and content per system can keep the 17.7% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "AMD grew 41.9% against a 41.2% median peer growth rate."
+        "detail": "AMD grew 41.9% against a 43.2% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "AMD earned 17.7% against a 41.8% median peer margin and 21.5% median peer ROIC."
+        "detail": "AMD earned 17.7% against a 43.3% median peer margin and 21.5% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -189,7 +189,7 @@ export const AMD: StockStory = {
   "pillars": [
     {
       "title": "Datacenter is the growth engine",
-      "thesis": "Revenue compounded at 27.1% from the first to the latest fiscal year, with Datacenter at 48.0% of revenue. AMD's growth is real; the margin is the part still under construction: The current-year consensus expects 50.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 27.1% from the first to the latest fiscal year, with Datacenter at 48.0% of revenue. The current-year consensus expects 50.8% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "AMD revenue CAGR: 27.1%.",
         "AMD latest quarter growth: +44.7%.",
@@ -199,11 +199,11 @@ export const AMD: StockStory = {
     },
     {
       "title": "17.7% operating margin is the test",
-      "thesis": "The operating margin is 17.7% against a 41.8% peer median. AMD's growth is real; the margin is the part still under construction: Return on invested capital was 10.2% versus 21.5% for peers. For Advanced Micro Devices, the margin test is utilisation, mix and pricing.",
+      "thesis": "The operating margin is 17.7% against a 43.3% peer median. Return on invested capital was 10.2% versus 21.5% for peers. For Advanced Micro Devices, the margin test is utilisation, mix and pricing.",
       "evidence": [
         "AMD operating margin: 17.7%.",
         "AMD ROIC: 10.2%.",
-        "AMD peer median operating margin: 41.8%."
+        "AMD peer median operating margin: 43.3%."
       ],
       "scoreKey": "quality"
     },
@@ -213,28 +213,28 @@ export const AMD: StockStory = {
       "evidence": [
         "AMD free cash flow: $7.1B.",
         "AMD net debt / EBITDA: -1.5x.",
-        "Five-year P/E median: 206.7x."
+        "Five-year P/E median: 206.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +94.7% over the past year and +91.4% year to date, ending at $427.78. That is 50.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -62.0%.",
-      "The price is 42.1% above its 50-day average and 176.0% above its 200-day average. For Advanced Micro Devices, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +108.9% over the past year and +101.9% year to date, ending at $451.14. That is 55.9% of the 52-week range. AMD's growth is real; the margin is the part still under construction: The largest peak-to-trough drawdown in the available year was -62.8%.",
+      "The price is 47.6% above its 50-day average and 188.6% above its 200-day average. For Advanced Micro Devices, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AMD 1Y +94.7%; YTD +91.4%; five-year cumulative +186.9%."
+        "detail": "AMD 1Y +108.9%; YTD +101.9%; five-year cumulative +224.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $301.03; 200-day average $154.99."
+        "detail": "50-day average $305.63; 200-day average $156.32."
       },
       {
         "title": "Risk",
-        "detail": "AMD maximum drawdown -62.0%; 52-week range $188.22 to $658.52; the dates differ by ticker."
+        "detail": "AMD maximum drawdown -62.8%; 52-week range $188.22 to $658.52; the dates differ by ticker."
       }
     ]
   },
@@ -245,16 +245,16 @@ export const AMD: StockStory = {
     },
     {
       "question": "Can the 17.7% operating margin hold?",
-      "answer": "The operating margin is -24.1% below the 41.8% peer median. AMD's growth is real; the margin is the part still under construction: Return on invested capital was 10.2%, against a 21.5% peer median. For Advanced Micro Devices, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+      "answer": "The operating margin is -25.6% below the 43.3% peer median. Return on invested capital was 10.2%, against a 21.5% peer median. For Advanced Micro Devices, the margin test is utilisation, mix and pricing, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 165.9x EV/EBITDA, the market is capitalising the current cash flow and a path to design wins and content per system. For Advanced Micro Devices, the FCF yield is 1.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 175.1x EV/EBITDA, the market is capitalising the current cash flow and a path to design wins and content per system. For Advanced Micro Devices, the FCF yield is 0.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

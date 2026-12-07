@@ -10,22 +10,22 @@ export const NRG: StockStory = {
     "NRG growth: revenue +17.2% to $34.5B, with a 20.7% multi-year CAGR.",
     "NRG profitability: operating margin 7.8%, 7.5% ROIC and 23.9% ROE.",
     "NRG cash: $689M of free cash flow and $22.9B of net debt.",
-    "NRG valuation: P/E 16.0x and EV/EBITDA 9.6x against 11.2x for peers."
+    "NRG valuation: P/E 16.6x and EV/EBITDA 9.7x against 10.5x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/nrg-20251231.htm",
   "irUrl": "https://www.nrg.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is NRG Energy's growth engine durable?",
-      "answer": "Revenue compounded at 20.7% from the first to the latest fiscal year, and the latest quarter grew 24.5%. The current-year consensus looks for 15.7% revenue growth and $8.82 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Home services and hedging."
+      "answer": "Revenue compounded at 20.7% from the first to the latest fiscal year, and the latest quarter grew 24.5%. The current-year consensus looks for 15.7% revenue growth and $8.81 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Home services and hedging."
     },
     {
       "question": "Can the 7.8% operating margin hold?",
@@ -33,18 +33,18 @@ export const NRG: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 9.6x EV/EBITDA, versus a five-year median of 6.7x, the market is capitalising the current cash flow and a path to rate base and allowed returns. NRG Energy: The FCF yield is 3.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 9.7x EV/EBITDA, versus a five-year median of 6.7x, the market is capitalising the current cash flow and a path to rate base and allowed returns. NRG Energy: The FCF yield is 3.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for NRG Energy is 3 companies in Utilities - Independent Power Producers. Median peer revenue growth was 19.6%, operating margin 18.5% and return on invested capital 8.2%. NRG Energy grew 17.2% and earned 7.8%, a -10.8% margin gap to that peer median.",
-      "Retail electricity and generation. For NRG Energy, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 21.8x trailing earnings and 11.2x EV/EBITDA; NRG Energy trades at 16.0x and 9.6x. The competitive test is whether rate base and allowed returns can keep the 7.8% operating margin against that peer set."
+      "The comparison set for NRG Energy is 3 companies in Utilities - Independent Power Producers. Median peer revenue growth was 21.7%, operating margin 18.5% and return on invested capital 8.2%. NRG Energy grew 17.2% and earned 7.8%, a -10.8% margin gap to that peer median.",
+      "Retail electricity and generation. For NRG Energy, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 20.6x trailing earnings and 10.5x EV/EBITDA; NRG Energy trades at 16.6x and 9.7x. The competitive test is whether rate base and allowed returns can keep the 7.8% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "NRG grew 17.2% against a 19.6% median peer growth rate."
+        "detail": "NRG grew 17.2% against a 21.7% median peer growth rate."
       },
       {
         "title": "Peer profitability",
@@ -79,32 +79,32 @@ export const NRG: StockStory = {
     },
     {
       "title": "2.0% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $689M on $34.5B of revenue, a 2.0% margin. At 9.6x EV/EBITDA versus a five-year median of 6.7x, the market is paying for the current cash profile and capital programme and financing.",
+      "thesis": "Free cash flow was $689M on $34.5B of revenue, a 2.0% margin. At 9.7x EV/EBITDA versus a five-year median of 6.7x, the market is paying for the current cash profile and capital programme and financing.",
       "evidence": [
         "NRG free cash flow: $689M.",
         "NRG net debt / EBITDA: 5.1x.",
-        "Five-year P/E median: 8.3x."
+        "Five-year P/E median: 8.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -41.1% over the past year and -41.3% year to date, ending at $96.10. That is 14.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -54.8%.",
-      "The price is -31.8% below its 50-day average and 34.2% above its 200-day average. For NRG Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -40.4% over the past year and -39.3% year to date, ending at $99.39. That is 17.9% of the 52-week range. NRG Energy: The largest peak-to-trough drawdown in the available year was -48.1%.",
+      "The price is -29.7% below its 50-day average and 37.9% above its 200-day average. For NRG Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "NRG 1Y -41.1%; YTD -41.3%; five-year cumulative +206.9%."
+        "detail": "NRG 1Y -40.4%; YTD -39.3%; five-year cumulative +196.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $140.89; 200-day average $71.63."
+        "detail": "50-day average $141.45; 200-day average $72.07."
       },
       {
         "title": "Risk",
-        "detail": "NRG maximum drawdown -54.8%; 52-week range $79.65 to $189.96; the dates differ by ticker."
+        "detail": "NRG maximum drawdown -48.1%; 52-week range $79.65 to $189.96; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const NRG: StockStory = {
     "paragraphs": [
       "NRG sells electricity and home services, a retail-and-generation business where customer growth, power prices and hedging drive earnings. Revenue was $34.5B, +17.2% year over year, at a 7.8% operating margin and $689M of free cash flow. The latest quarter (Q3 FY26) grew 24.5%.",
       "East at 47.0%, Texas at 36.7% and West Services & Other at 10.6%. The operating margin is 7.8% against a 18.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $96.10, the equity is worth $20.2B. 16.0x trailing earnings and 9.6x EV/EBITDA compare with peer medians of 21.8x and 11.2x. NRG Energy: The 9.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $99.39, the equity is worth $20.9B. 16.6x trailing earnings and 9.7x EV/EBITDA compare with peer medians of 20.6x and 10.5x. NRG Energy: The 9.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const NRG: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 20.7% from the first to the latest fiscal year for NRG Energy. The latest quarter (Q3 FY26) grew 24.5%. The current-year consensus looks for 15.7% revenue growth and $8.82 of EPS.",
+      "Revenue compounded at 20.7% from the first to the latest fiscal year for NRG Energy. The latest quarter (Q3 FY26) grew 24.5%. The current-year consensus looks for 15.7% revenue growth and $8.81 of EPS.",
       "East is 47.0% of revenue and the largest source of incremental growth. Home services and hedging.",
-      "The next evidence is the reported revenue run rate of $34.5B against the 20.7% historical CAGR and the -41.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $34.5B against the 20.7% historical CAGR and the -40.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const NRG: StockStory = {
   "cash": {
     "paragraphs": [
       "NRG Energy generated $689M, a 2.0% margin. Capital expenditure was $1.1B, or 3.8% of revenue. Operating cash flow covered 221.4% of net income, which is the first test of earnings quality.",
-      "Net debt is $22.9B, or 5.1x EBITDA. Interest cover was 2.4x. NRG Energy bought back 6.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $22.9B, or 5.1x EBITDA. Interest cover was 2.4x. NRG Energy bought back 6.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is capital programme and financing: the 2.0% FCF margin and $22.9B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const NRG: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 16.0x trailing earnings and 9.6x EV/EBITDA, versus peer medians of 21.8x and 11.2x. The five-year P/E range is 2.5x to 53.6x, with a median of 8.3x. On EV/EBITDA the stock is 14.2% below the peer median.",
-      "On the current-year consensus EPS of $8.82, the shares trade at 10.9x, which is a third-party estimate rather than a company forecast. NRG Energy: 9.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.4% and the earnings yield is 6.2%."
+      "The shares trade at 16.6x trailing earnings and 9.7x EV/EBITDA, versus peer medians of 20.6x and 10.5x. The five-year P/E range is 2.5x to 53.6x, with a median of 8.4x. On EV/EBITDA the stock is 7.3% below the peer median.",
+      "On the current-year consensus EPS of $8.81, the shares trade at 11.3x, which is a third-party estimate rather than a company forecast. NRG Energy: 9.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.3% and the earnings yield is 6.0%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "NRG P/E 16.0x; EV/EBITDA 9.6x; EV/Sales 1.2x."
+        "detail": "NRG P/E 16.6x; EV/EBITDA 9.7x; EV/Sales 1.3x."
       },
       {
         "title": "History",
-        "detail": "P/E median 8.3x; EV/EBITDA median 6.7x."
+        "detail": "P/E median 8.4x; EV/EBITDA median 6.7x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.4%; forward P/E 10.9x."
+        "detail": "FCF yield 3.3%; forward P/E 11.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $155.94, with a range of $104.00 to $221.00. That is the third-party view for NRG Energy dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $35.5B of revenue and $8.82 of EPS, implying 15.7% revenue growth. The next fiscal year is $35.6B and $9.80. NRG Energy: EPS estimates are +0.5% over 30 days and -0.2% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 9.6x EV/EBITDA and 3.4% FCF yield are the independent checks on it."
+      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $154.35, with a range of $104.00 to $221.00. That is the third-party view for NRG Energy dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $35.5B of revenue and $8.81 of EPS, implying 15.7% revenue growth. The next fiscal year is $35.6B and $9.67. EPS estimates are +0.3% over 30 days and -0.2% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 9.7x EV/EBITDA and 3.3% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const NRG: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "NRG 30-day EPS revision +0.5%; 90-day -0.2%."
+        "detail": "NRG 30-day EPS revision +0.3%; 90-day -0.2%."
       },
       {
         "title": "Coverage",
-        "detail": "17 analysts; consensus dated Dec 1, 2026."
+        "detail": "17 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const NRG: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 16.0x trailing earnings and 9.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.4% FCF yield and the peer multiple spread for NRG."
+        "detail": "The 16.6x trailing earnings and 9.7x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.3% FCF yield and the peer multiple spread for NRG."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const NRG: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "NRG Energy combines 17.2% revenue growth, 7.8% operating margin and $689M of free cash flow. The evidence supports a profitable business at a 9.6x EV/EBITDA multiple; the debate is whether allowed return and cost recovery can hold through the next cycle.",
+      "NRG Energy combines 17.2% revenue growth, 7.8% operating margin and $689M of free cash flow. The evidence supports a profitable business at a 9.7x EV/EBITDA multiple; the debate is whether allowed return and cost recovery can hold through the next cycle.",
       "The catalyst to watch is Home services and hedging. For NRG Energy, the view would improve if the capital programme and financing test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "NRG: does 17.2% growth persist after the latest quarter?",
       "What happens to the 7.8% margin if fuel, operations and financing rises?",
-      "NRG: what does the 9.6x EV/EBITDA multiple require from free cash flow?"
+      "NRG: what does the 9.7x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -10,15 +10,15 @@ export const MANH: StockStory = {
     "MANH growth: revenue +8.4% to $1.2B, with a 9.9% multi-year CAGR.",
     "MANH profitability: operating margin 24.1%, 102.9% ROIC and 106.1% ROE.",
     "MANH cash: $379.6M of free cash flow and $199.4M of net cash.",
-    "MANH valuation: P/E 67.9x and EV/EBITDA 49.8x against 15.2x for peers."
+    "MANH valuation: P/E 70.1x and EV/EBITDA 51.5x against 14.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1056696/000119312526037138/manh-20251231.htm",
   "irUrl": "https://www.manh.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,26 +29,26 @@ export const MANH: StockStory = {
     },
     {
       "question": "Can the 24.1% operating margin hold?",
-      "answer": "The operating margin is -4.0% below the 28.2% peer median. Return on invested capital was 102.9%, against a 15.5% peer median. For Manhattan Associates, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is -4.5% below the 28.6% peer median. Return on invested capital was 102.9%, against a 15.8% peer median. For Manhattan Associates, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 49.8x EV/EBITDA, versus a five-year median of 59.1x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Manhattan Associates: The FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 51.5x EV/EBITDA, versus a five-year median of 57.8x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Manhattan Associates: The FCF yield is 2.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Manhattan Associates is 6 companies in Software - Application. Manhattan Associates: Median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. Manhattan Associates grew 8.4% and earned 24.1%, a -4.0% margin gap to that peer median.",
-      "Supply-chain software for retail. For Manhattan Associates, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; Manhattan Associates trades at 67.9x and 49.8x. The competitive test is whether seats, usage and renewals can keep the 24.1% operating margin against that peer set."
+      "The comparison set for Manhattan Associates is 6 companies in Software - Application. Manhattan Associates: Median peer revenue growth was 15.2%, operating margin 28.6% and return on invested capital 15.8%. Manhattan Associates grew 8.4% and earned 24.1%, a -4.5% margin gap to that peer median.",
+      "Supply-chain software for retail. For Manhattan Associates, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 15.9x trailing earnings and 14.0x EV/EBITDA; Manhattan Associates trades at 70.1x and 51.5x. The competitive test is whether seats, usage and renewals can keep the 24.1% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "MANH grew 8.4% against a 15.8% median peer growth rate."
+        "detail": "MANH grew 8.4% against a 15.2% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "MANH earned 24.1% against a 28.2% median peer margin and 15.5% median peer ROIC."
+        "detail": "MANH earned 24.1% against a 28.6% median peer margin and 15.8% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,50 +69,50 @@ export const MANH: StockStory = {
     },
     {
       "title": "24.1% operating margin is the test",
-      "thesis": "The operating margin is 24.1% against a 28.2% peer median. Return on invested capital was 102.9% versus 15.5% for peers. Supply-chain software for retail.",
+      "thesis": "The operating margin is 24.1% against a 28.6% peer median. Return on invested capital was 102.9% versus 15.8% for peers. Supply-chain software for retail.",
       "evidence": [
         "MANH operating margin: 24.1%.",
         "MANH ROIC: 102.9%.",
-        "MANH peer median operating margin: 28.2%."
+        "MANH peer median operating margin: 28.6%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "32.8% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $379.6M on $1.2B of revenue, a 32.8% margin. At 49.8x EV/EBITDA versus a five-year median of 59.1x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was $379.6M on $1.2B of revenue, a 32.8% margin. At 51.5x EV/EBITDA versus a five-year median of 57.8x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "MANH free cash flow: $379.6M.",
         "MANH net debt / EBITDA: -0.7x.",
-        "Five-year P/E median: 75.6x."
+        "Five-year P/E median: 74.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +40.9% over the past year and +48.8% year to date, ending at $248.86. That is 89.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -58.3%.",
-      "The price is 35.4% above its 50-day average and 46.9% above its 200-day average. For Manhattan Associates, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +44.0% over the past year and +53.7% year to date, ending at $257.15. That is 95.4% of the 52-week range. Manhattan Associates: The largest peak-to-trough drawdown in the available year was -57.9%.",
+      "The price is 40.4% above its 50-day average and 52.2% above its 200-day average. For Manhattan Associates, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MANH 1Y +40.9%; YTD +48.8%; five-year cumulative +64.6%."
+        "detail": "MANH 1Y +44.0%; YTD +53.7%; five-year cumulative +71.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $183.76; 200-day average $169.40."
+        "detail": "50-day average $183.10; 200-day average $168.93."
       },
       {
         "title": "Risk",
-        "detail": "MANH maximum drawdown -58.3%; 52-week range $119.06 to $263.47; the dates differ by ticker."
+        "detail": "MANH maximum drawdown -57.9%; 52-week range $119.06 to $263.83; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "Manhattan Associates sells supply-chain and omnichannel software, a mission-critical vertical SaaS business where cloud migrations and renewals drive revenue. Revenue was $1.2B, +8.4% year over year, at a 24.1% operating margin and $379.6M of free cash flow. The latest quarter (Q3 FY26) grew 11.0%.",
-      "Manhattan Associates reports a single consolidated revenue line. Americas is 74.9% of revenue. The operating margin is 24.1% against a 28.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $248.86, the equity is worth $14.4B. 67.9x trailing earnings and 49.8x EV/EBITDA compare with peer medians of 17.3x and 15.2x. The 49.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "Manhattan Associates reports a single consolidated revenue line. Americas is 74.9% of revenue. The operating margin is 24.1% against a 28.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $257.15, the equity is worth $14.9B. 70.1x trailing earnings and 51.5x EV/EBITDA compare with peer medians of 15.9x and 14.0x. The 51.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const MANH: StockStory = {
     "paragraphs": [
       "Revenue compounded at 9.9% from the first to the latest fiscal year for Manhattan Associates. The latest quarter (Q3 FY26) grew 11.0%. The current-year consensus looks for 8.9% revenue growth and $5.58 of EPS.",
       "Manhattan Associates reports one consolidated revenue line. SaaS growth and margin.",
-      "The next evidence is the reported revenue run rate of $1.2B against the 9.9% historical CAGR and the +40.9% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $1.2B against the 9.9% historical CAGR and the +44.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const MANH: StockStory = {
   "cash": {
     "paragraphs": [
       "Manhattan Associates generated $379.6M, a 32.8% margin. Capital expenditure was $15.5M, or 1.4% of revenue. Manhattan Associates: Operating cash flow covered 177.1% of net income, which is the first test of earnings quality.",
-      "Net debt is -$199.4M, or -0.7x EBITDA. Interest cover was 71.7x. Manhattan Associates bought back 2.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$199.4M, or -0.7x EBITDA. Interest cover was 71.7x. Manhattan Associates bought back 2.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is deferred revenue and cash conversion: the 32.8% FCF margin and -$199.4M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const MANH: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 67.9x trailing earnings and 49.8x EV/EBITDA, versus peer medians of 17.3x and 15.2x. The five-year P/E range is 36.0x to 133.5x, with a median of 75.6x. On EV/EBITDA the stock is 227.2% above the peer median.",
-      "On the current-year consensus EPS of $5.58, the shares trade at 44.6x, which is a third-party estimate rather than a company forecast. 49.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.6% and the earnings yield is 1.5%."
+      "The shares trade at 70.1x trailing earnings and 51.5x EV/EBITDA, versus peer medians of 15.9x and 14.0x. The five-year P/E range is 36.0x to 133.5x, with a median of 74.7x. On EV/EBITDA the stock is 267.1% above the peer median.",
+      "On the current-year consensus EPS of $5.58, the shares trade at 46.1x, which is a third-party estimate rather than a company forecast. 51.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.5% and the earnings yield is 1.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "MANH P/E 67.9x; EV/EBITDA 49.8x; EV/Sales 12.3x."
+        "detail": "MANH P/E 70.1x; EV/EBITDA 51.5x; EV/Sales 12.7x."
       },
       {
         "title": "History",
-        "detail": "P/E median 75.6x; EV/EBITDA median 59.1x."
+        "detail": "P/E median 74.7x; EV/EBITDA median 57.8x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.6%; forward P/E 44.6x."
+        "detail": "FCF yield 2.5%; forward P/E 46.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $284.36, with a range of $230.00 to $310.00. That is the third-party view for Manhattan Associates dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $1.2B of revenue and $5.58 of EPS, implying 8.9% revenue growth. The next fiscal year is $1.3B and $6.17. EPS estimates are +1.5% over 30 days and +1.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 49.8x EV/EBITDA and 2.6% FCF yield are the independent checks on it."
+      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $284.36, with a range of $230.00 to $310.00. That is the third-party view for Manhattan Associates dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $1.2B of revenue and $5.58 of EPS, implying 8.9% revenue growth. The next fiscal year is $1.3B and $6.17. EPS estimates are +0.1% over 30 days and +1.4% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 51.5x EV/EBITDA and 2.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const MANH: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "MANH 30-day EPS revision +1.5%; 90-day +1.5%."
+        "detail": "MANH 30-day EPS revision +0.1%; 90-day +1.4%."
       },
       {
         "title": "Coverage",
-        "detail": "11 analysts; consensus dated Dec 1, 2026."
+        "detail": "11 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const MANH: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 67.9x trailing earnings and 49.8x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.6% FCF yield and the peer multiple spread for MANH."
+        "detail": "The 70.1x trailing earnings and 51.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.5% FCF yield and the peer multiple spread for MANH."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const MANH: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Manhattan Associates combines 8.4% revenue growth, 24.1% operating margin and $379.6M of free cash flow. The evidence supports a profitable business at a 49.8x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "Manhattan Associates combines 8.4% revenue growth, 24.1% operating margin and $379.6M of free cash flow. The evidence supports a profitable business at a 51.5x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
       "The catalyst to watch is SaaS growth and margin. For Manhattan Associates, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "MANH: does 8.4% growth persist after the latest quarter?",
       "What happens to the 24.1% margin if R&D and sales efficiency rises?",
-      "MANH: what does the 49.8x EV/EBITDA multiple require from free cash flow?"
+      "MANH: what does the 51.5x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

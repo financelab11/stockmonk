@@ -2,6 +2,7 @@
   "ticker": "CBOE",
   "cik": "0001374310",
   "entityName": "Cboe Global Markets, Inc.",
+  "sharesOutstanding": 104330235,
   "quarterly": [
     {
       "period": "Q4",

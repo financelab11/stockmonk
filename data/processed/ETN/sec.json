@@ -2,6 +2,7 @@
   "ticker": "ETN",
   "cik": "0001551182",
   "entityName": "EATON CORPORATION plc",
+  "sharesOutstanding": 388500000,
   "quarterly": [
     {
       "period": "Q4",

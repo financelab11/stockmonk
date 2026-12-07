@@ -1,7 +1,7 @@
 {
   "ticker": "EVR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/EVR/analysis",
   "targetMean": 353.5,
   "targetHigh": 391,

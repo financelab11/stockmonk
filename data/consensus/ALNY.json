@@ -1,9 +1,9 @@
 {
   "ticker": "ALNY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ALNY/analysis",
-  "targetMean": 285,
+  "targetMean": 284.37036,
   "targetHigh": 410,
   "targetLow": 180,
   "recommendationKey": "buy",
@@ -28,10 +28,10 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 1465958570,
-      "revenueGrowth": 0.256,
-      "epsAvg": 2.19449,
-      "epsGrowth": 0.1028,
+      "revenueAvg": 1515104020,
+      "revenueGrowth": 0.2981,
+      "epsAvg": 2.49115,
+      "epsGrowth": 0.2518,
       "analystCount": 9
     },
     {
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 6381970060,
-      "revenueGrowth": 0.1745,
-      "epsAvg": 9.90902,
-      "epsGrowth": -0.5639,
+      "revenueAvg": 6451698610,
+      "revenueGrowth": 0.1873,
+      "epsAvg": 10.54621,
+      "epsGrowth": -0.5359,
       "analystCount": 16
     }
   ],
@@ -97,7 +97,7 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.002320609313225752,
+    "eps30d": 0.004983036799817375,
     "eps60d": 1.5722232158421758,
     "eps90d": 1.5487728003840537,
     "revenue30d": null

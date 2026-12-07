@@ -161,20 +161,20 @@ export const FIX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Comfort Systems USA is 5 companies in Engineering & Construction. For Comfort Systems USA, median peer revenue growth was 37.8%, operating margin 6.1% and return on invested capital 7.9%. Comfort Systems USA grew 50.7% and earned 16.7%, a 10.6% margin gap to that peer median.",
-      "Comfort Systems USA's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Comfort Systems USA, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 25.3x trailing earnings and 11.4x EV/EBITDA; Comfort Systems USA trades at 24.7x and 17.6x. For Comfort Systems USA, the competitive test is whether backlog, price and utilisation can keep the 16.7% operating margin against that peer set."
+      "The comparison set for Comfort Systems USA is 5 companies in Engineering & Construction. For Comfort Systems USA, median peer revenue growth was 31.1%, operating margin 5.5% and return on invested capital 7.5%. Comfort Systems USA grew 50.7% and earned 16.7%, a 11.2% margin gap to that peer median.",
+      "Comfort Systems USA's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Comfort Systems USA, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 30.5x trailing earnings and 13.0x EV/EBITDA; Comfort Systems USA trades at 25.4x and 18.1x. For Comfort Systems USA, the competitive test is whether backlog, price and utilisation can keep the 16.7% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "FIX grew 50.7% against a 37.8% median peer growth rate."
+        "detail": "FIX grew 50.7% against a 31.1% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "FIX earned 16.7% against a 6.1% median peer margin and 7.9% median peer ROIC."
+        "detail": "FIX earned 16.7% against a 5.5% median peer margin and 7.5% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -185,72 +185,72 @@ export const FIX: StockStory = {
   "pillars": [
     {
       "title": "Mechanical is the growth engine",
-      "thesis": "Revenue compounded at 22.6% from the first to the latest fiscal year, with Mechanical at 73.3% of revenue. Comfort Systems is the labour bottleneck in the AI build-out: The current-year consensus expects 50.8% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 22.6% from the first to the latest fiscal year, with Mechanical at 73.3% of revenue. The current-year consensus expects 50.9% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "FIX revenue CAGR: 22.6%.",
         "FIX latest quarter growth: +53.7%.",
-        "Current-year consensus growth: 50.8%."
+        "Current-year consensus growth: 50.9%."
       ],
       "scoreKey": "growth"
     },
     {
       "title": "16.7% operating margin is the test",
-      "thesis": "The operating margin is 16.7% against a 6.1% peer median. Return on invested capital was 48.1% versus 7.9% for peers. For Comfort Systems USA, the margin test is price-cost spread and factory utilisation.",
+      "thesis": "The operating margin is 16.7% against a 5.5% peer median. Return on invested capital was 48.1% versus 7.5% for peers. For Comfort Systems USA, the margin test is price-cost spread and factory utilisation.",
       "evidence": [
         "FIX operating margin: 16.7%.",
         "FIX ROIC: 48.1%.",
-        "FIX peer median operating margin: 6.1%."
+        "FIX peer median operating margin: 5.5%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "19.5% free-cash-flow margin funds the debate",
-      "thesis": "For Comfort Systems USA, free cash flow was $2.4B on $12.5B of revenue, a 19.5% margin. At 17.6x EV/EBITDA versus a five-year median of 42.3x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For Comfort Systems USA, free cash flow was $2.4B on $12.5B of revenue, a 19.5% margin. At 18.1x EV/EBITDA versus a five-year median of 41.8x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "FIX free cash flow: $2.4B.",
         "FIX net debt / EBITDA: -1.0x.",
-        "Five-year P/E median: 49.7x."
+        "Five-year P/E median: 49.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +20.2% over the past year and +15.1% year to date, ending at $1,153.02. That is 23.0% of the 52-week range. Comfort Systems is the labour bottleneck in the AI build-out: The largest peak-to-trough drawdown in the available year was -49.9%.",
-      "The price is -0.0% below its 50-day average and 182.1% above its 200-day average. For Comfort Systems USA, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +18.0% over the past year and +18.2% year to date, ending at $1,183.17. That is 25.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -48.0%.",
+      "The price is 1.2% above its 50-day average and 185.7% above its 200-day average. For Comfort Systems USA, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FIX 1Y +20.2%; YTD +15.1%; five-year cumulative +1154.9%."
+        "detail": "FIX 1Y +18.0%; YTD +18.2%; five-year cumulative +1153.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $1,153.30; 200-day average $408.73."
+        "detail": "50-day average $1,169.66; 200-day average $414.08."
       },
       {
         "title": "Risk",
-        "detail": "FIX maximum drawdown -49.9%; 52-week range $878.59 to $2,073.99; the dates differ by ticker."
+        "detail": "FIX maximum drawdown -48.0%; 52-week range $878.59 to $2,073.99; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is Comfort Systems USA's growth engine durable?",
-      "answer": "Revenue compounded at 22.6% from the first to the latest fiscal year, and the latest quarter grew 53.7%. The current-year consensus looks for 50.8% revenue growth and $50.82 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Comfort Systems USA can keep growing backlog, price and utilisation after the latest reported period."
+      "answer": "Revenue compounded at 22.6% from the first to the latest fiscal year, and the latest quarter grew 53.7%. The current-year consensus looks for 50.9% revenue growth and $50.86 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Comfort Systems USA can keep growing backlog, price and utilisation after the latest reported period."
     },
     {
       "question": "Can the 16.7% operating margin hold?",
-      "answer": "The operating margin is 10.6% above the 6.1% peer median. Return on invested capital was 48.1%, against a 7.9% peer median. For Comfort Systems USA, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is 11.2% above the 5.5% peer median. Return on invested capital was 48.1%, against a 7.5% peer median. For Comfort Systems USA, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.6x EV/EBITDA, versus a five-year median of 42.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Comfort Systems USA, the FCF yield is 6.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.1x EV/EBITDA, versus a five-year median of 41.8x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Comfort Systems USA, the FCF yield is 5.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

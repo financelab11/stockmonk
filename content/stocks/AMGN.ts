@@ -10,15 +10,15 @@ export const AMGN: StockStory = {
     "AMGN growth: revenue +8.2% to $38.9B, with a 6.4% multi-year CAGR.",
     "AMGN profitability: operating margin 32.4%, 15.7% ROIC and 65.4% ROE.",
     "AMGN cash: $9.6B of free cash flow and $40.8B of net debt.",
-    "AMGN valuation: P/E 26.9x and EV/EBITDA 17.2x against 29.9x for peers."
+    "AMGN valuation: P/E 28.0x and EV/EBITDA 17.7x against 30.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm",
   "irUrl": "https://www.amgen.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const AMGN: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.2x EV/EBITDA, versus a five-year median of 14.6x, the market is capitalising the current cash flow and a path to patients, price and patent life. Amgen: The FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.7x EV/EBITDA, versus a five-year median of 14.7x, the market is capitalising the current cash flow and a path to patients, price and patent life. Amgen: The FCF yield is 3.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Amgen is 6 companies in Drug Manufacturers - General. Amgen: Median peer revenue growth was 6.3%, operating margin 12.5% and return on invested capital 7.7%. Amgen grew 8.2% and earned 32.4%, a 20.0% margin gap to that peer median.",
-      "The moat is biologics manufacturing, commercial scale and a portfolio of durable franchises in inflammation, bone and oncology. For Amgen, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 47.4x trailing earnings and 29.9x EV/EBITDA; Amgen trades at 26.9x and 17.2x. The competitive test is whether patients, price and patent life can keep the 32.4% operating margin against that peer set."
+      "The moat is biologics manufacturing, commercial scale and a portfolio of durable franchises in inflammation, bone and oncology. For Amgen, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 47.7x trailing earnings and 30.8x EV/EBITDA; Amgen trades at 28.0x and 17.7x. The competitive test is whether patients, price and patent life can keep the 32.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const AMGN: StockStory = {
     },
     {
       "title": "24.6% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $9.6B on $38.9B of revenue, a 24.6% margin. At 17.2x EV/EBITDA versus a five-year median of 14.6x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $9.6B on $38.9B of revenue, a 24.6% margin. At 17.7x EV/EBITDA versus a five-year median of 14.7x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "AMGN free cash flow: $9.6B.",
         "AMGN net debt / EBITDA: 2.4x.",
-        "Five-year P/E median: 23.3x."
+        "Five-year P/E median: 23.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +41.9% over the past year and +46.1% year to date, ending at $466.52. That is 89.8% of the 52-week range. Amgen: The largest peak-to-trough drawdown in the available year was -25.1%.",
-      "The price is 35.8% above its 50-day average and 68.0% above its 200-day average. For Amgen, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +46.4% over the past year and +52.0% year to date, ending at $485.35. That is 98.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -22.9%.",
+      "The price is 40.2% above its 50-day average and 74.1% above its 200-day average. For Amgen, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AMGN 1Y +41.9%; YTD +46.1%; five-year cumulative +170.7%."
+        "detail": "AMGN 1Y +46.4%; YTD +52.0%; five-year cumulative +170.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $343.48; 200-day average $277.69."
+        "detail": "50-day average $346.22; 200-day average $278.84."
       },
       {
         "title": "Risk",
-        "detail": "AMGN maximum drawdown -25.1%; 52-week range $312.39 to $483.99; the dates differ by ticker."
+        "detail": "AMGN maximum drawdown -22.9%; 52-week range $312.39 to $488.53; the dates differ by ticker."
       }
     ]
   },
@@ -112,14 +112,14 @@ export const AMGN: StockStory = {
     "paragraphs": [
       "Amgen is a mature biopharma with a patent cliff in some products and a large obesity opportunity in MariTide, so the pipeline is doing most of the work. Revenue was $38.9B, +8.2% year over year, at a 32.4% operating margin and $9.6B of free cash flow. The latest quarter (Q3 FY26) grew 8.5%.",
       "Amgen reports a single consolidated revenue line. The US is 71.9% of revenue. The operating margin is 32.4% against a 12.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $466.52, the equity is worth $252.3B. 26.9x trailing earnings and 17.2x EV/EBITDA compare with peer medians of 47.4x and 29.9x. The multiple assumes the base business funds the pipeline while obesity becomes a second growth engine."
+      "At $485.35, the equity is worth $262.5B. 28.0x trailing earnings and 17.7x EV/EBITDA compare with peer medians of 47.7x and 30.8x. The multiple assumes the base business funds the pipeline while obesity becomes a second growth engine."
     ],
     "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
       "Amgen Inc. discovers, develops, manufactures, and delivers human therapeutics worldwide. Amgen reports one consolidated revenue line, so the group margin is the cleanest comparison. On geography, United States is 71.9% and Non-US is 28.1%.",
-      "For Amgen, the revenue engine is launch uptake, price and patient access. At AMGN, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. Gross margin was 67.2% and operating margin 32.4%. Without a segment split at Amgen, the consolidated margin and cash conversion carry the analysis."
+      "For Amgen, the revenue engine is launch uptake, price and patient access. At AMGN, R&D, manufacturing and commercial spend determine how much of each revenue dollar reaches the operating line. Gross margin was 70.9% and operating margin 32.4%. Without a segment split at Amgen, the consolidated margin and cash conversion carry the analysis."
     ],
     "bullets": [
       {
@@ -138,7 +138,7 @@ export const AMGN: StockStory = {
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "For Amgen, the mix is one consolidated revenue line. At AMGN, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Gross margin was 67.2%, leaving 32.4% at the operating line.",
+      "For Amgen, the mix is one consolidated revenue line. At AMGN, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Gross margin was 70.9%, leaving 32.4% at the operating line.",
       "The moat is biologics manufacturing, commercial scale and a portfolio of durable franchises in inflammation, bone and oncology. Amgen: Return on invested capital was 15.7%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
@@ -146,7 +146,7 @@ export const AMGN: StockStory = {
     "paragraphs": [
       "Revenue compounded at 6.4% from the first to the latest fiscal year for Amgen. The latest quarter (Q3 FY26) grew 8.5%. The current-year consensus looks for 7.5% revenue growth and $23.55 of EPS.",
       "Amgen reports one consolidated revenue line. The next catalyst is MariTide data and launch preparation, plus the pace of biosimilar competition.",
-      "The next evidence is the reported revenue run rate of $38.9B against the 6.4% historical CAGR and the +41.9% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $38.9B against the 6.4% historical CAGR and the +46.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -176,7 +176,7 @@ export const AMGN: StockStory = {
       },
       {
         "title": "Margin",
-        "detail": "Gross 67.2%, operating 32.4%, net 24.1%."
+        "detail": "Gross 70.9%, operating 32.4%, net 24.1%."
       },
       {
         "title": "Returns",
@@ -207,29 +207,29 @@ export const AMGN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 26.9x trailing earnings and 17.2x EV/EBITDA, versus peer medians of 47.4x and 29.9x. The five-year P/E range is 16.4x to 41.7x, with a median of 23.3x. On EV/EBITDA the stock is 42.7% below the peer median.",
-      "On the current-year consensus EPS of $23.55, the shares trade at 19.8x, which is a third-party estimate rather than a company forecast. The multiple assumes the base business funds the pipeline while obesity becomes a second growth engine. The FCF yield is 3.8% and the earnings yield is 3.7%."
+      "The shares trade at 28.0x trailing earnings and 17.7x EV/EBITDA, versus peer medians of 47.7x and 30.8x. The five-year P/E range is 16.4x to 41.7x, with a median of 23.5x. On EV/EBITDA the stock is 42.4% below the peer median.",
+      "On the current-year consensus EPS of $23.55, the shares trade at 20.6x, which is a third-party estimate rather than a company forecast. The multiple assumes the base business funds the pipeline while obesity becomes a second growth engine. The FCF yield is 3.6% and the earnings yield is 3.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "AMGN P/E 26.9x; EV/EBITDA 17.2x; EV/Sales 7.5x."
+        "detail": "AMGN P/E 28.0x; EV/EBITDA 17.7x; EV/Sales 7.8x."
       },
       {
         "title": "History",
-        "detail": "P/E median 23.3x; EV/EBITDA median 14.6x."
+        "detail": "P/E median 23.5x; EV/EBITDA median 14.7x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.8%; forward P/E 19.8x."
+        "detail": "FCF yield 3.6%; forward P/E 20.6x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "30 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $440.78, with a range of $230.00 to $550.00. That is the third-party view for Amgen dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $39.5B of revenue and $23.55 of EPS, implying 7.5% revenue growth. The next fiscal year is $41.3B and $25.13. EPS estimates are +2.3% over 30 days and +2.2% over 90 days.",
-      "Amgen: The consensus is a third-party input dated Dec 1, 2026; the reported 17.2x EV/EBITDA and 3.8% FCF yield are the independent checks on it."
+      "30 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $443.78, with a range of $230.00 to $550.00. That is the third-party view for Amgen dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $39.5B of revenue and $23.55 of EPS, implying 7.5% revenue growth. The next fiscal year is $41.3B and $25.17. EPS estimates are +0.4% over 30 days and +2.2% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 17.7x EV/EBITDA and 3.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const AMGN: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "AMGN 30-day EPS revision +2.3%; 90-day +2.2%."
+        "detail": "AMGN 30-day EPS revision +0.4%; 90-day +2.2%."
       },
       {
         "title": "Coverage",
-        "detail": "30 analysts; consensus dated Dec 1, 2026."
+        "detail": "30 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const AMGN: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 26.9x trailing earnings and 17.2x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.8% FCF yield and the peer multiple spread for AMGN."
+        "detail": "The 28.0x trailing earnings and 17.7x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.6% FCF yield and the peer multiple spread for AMGN."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const AMGN: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Amgen combines 8.2% revenue growth, 32.4% operating margin and $9.6B of free cash flow. The evidence supports a profitable business at a 17.2x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Amgen combines 8.2% revenue growth, 32.4% operating margin and $9.6B of free cash flow. The evidence supports a profitable business at a 17.7x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is MariTide data and launch preparation, plus the pace of biosimilar competition. The multiple assumes the base business funds the pipeline while obesity becomes a second growth engine. For Amgen, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "AMGN: does 8.2% growth persist after the latest quarter?",
       "What happens to the 32.4% margin if R&D, manufacturing and commercial spend rises?",
-      "AMGN: what does the 17.2x EV/EBITDA multiple require from free cash flow?"
+      "AMGN: what does the 17.7x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

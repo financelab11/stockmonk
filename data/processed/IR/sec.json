@@ -2,6 +2,7 @@
   "ticker": "IR",
   "cik": "0001699150",
   "entityName": "Ingersoll Rand Inc.",
+  "sharesOutstanding": 384019778,
   "quarterly": [
     {
       "period": "Q4",

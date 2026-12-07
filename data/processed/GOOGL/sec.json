@@ -2,6 +2,7 @@
   "ticker": "GOOGL",
   "cik": "0001652044",
   "entityName": "Alphabet Inc.",
+  "sharesOutstanding": 12294000000,
   "quarterly": [
     {
       "period": "Q4",

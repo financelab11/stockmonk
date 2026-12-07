@@ -2,6 +2,7 @@
   "ticker": "PLTR",
   "cik": "0001321655",
   "entityName": "Palantir Technologies Inc.",
+  "sharesOutstanding": 2409153000,
   "quarterly": [
     {
       "period": "Q4",

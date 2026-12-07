@@ -15,10 +15,10 @@ export const EA: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/712515/000162828026033617/ea-20260331.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000712515",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -248,7 +248,7 @@ export const EA: StockStory = {
       {
         "title": "That gross margin and operating leverage",
         "severity": "High",
-        "detail": "The central risk is that gross margin and operating leverage deteriorates before the current multiple is supported by cash flow.",
+        "detail": "Electronic Arts: The central risk is that gross margin and operating leverage deteriorates before the current multiple is supported by cash flow.",
         "watch": "Track volume, price and mix and the operating margin."
       },
       {

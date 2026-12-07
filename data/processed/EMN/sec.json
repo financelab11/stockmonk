@@ -2,6 +2,7 @@
   "ticker": "EMN",
   "cik": "0000915389",
   "entityName": "EASTMAN CHEMICAL CO",
+  "sharesOutstanding": 114380456,
   "quarterly": [
     {
       "period": "Q4",

@@ -2,6 +2,7 @@
   "ticker": "SPGI",
   "cik": "0000064040",
   "entityName": "S&P Global Inc.",
+  "sharesOutstanding": 289900000,
   "quarterly": [
     {
       "period": "Q4",

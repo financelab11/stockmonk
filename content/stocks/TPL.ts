@@ -157,11 +157,11 @@ export const TPL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Texas Pacific Land is 6 companies in Oil & Gas E&P. For Texas Pacific Land, median peer revenue growth was 26.4%, operating margin 29.1% and return on invested capital 9.8%. Texas Pacific Land grew 25.3% and earned 75.5%, a 46.5% margin gap to that peer median.",
-      "Texas Pacific Land's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For Texas Pacific Land, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 13.1x trailing earnings and 5.9x EV/EBITDA; Texas Pacific Land trades at 31.4x and 22.4x. For Texas Pacific Land, the competitive test is whether production, realised price and differentials can keep the 75.5% operating margin against that peer set."
+      "Texas Pacific Land's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For Texas Pacific Land, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 12.8x trailing earnings and 5.8x EV/EBITDA; Texas Pacific Land trades at 32.8x and 23.5x. For Texas Pacific Land, the competitive test is whether production, realised price and differentials can keep the 75.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -181,11 +181,11 @@ export const TPL: StockStory = {
   "pillars": [
     {
       "title": "Land & Resource Management is the growth engine",
-      "thesis": "Revenue compounded at 15.0% from the first to the latest fiscal year, with Land & Resource Management at 61.5% of revenue. The current-year consensus expects 32.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 15.0% from the first to the latest fiscal year, with Land & Resource Management at 61.5% of revenue. Texas Pacific Land collects rent from 880,000 acres: The current-year consensus expects 31.2% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "TPL revenue CAGR: 15.0%.",
         "TPL latest quarter growth: +34.6%.",
-        "Current-year consensus growth: 32.2%."
+        "Current-year consensus growth: 31.2%."
       ],
       "scoreKey": "growth"
     },
@@ -201,39 +201,39 @@ export const TPL: StockStory = {
     },
     {
       "title": "53.5% free-cash-flow margin funds the debate",
-      "thesis": "For Texas Pacific Land, free cash flow was $518.2M on $967.8M of revenue, a 53.5% margin. At 22.4x EV/EBITDA versus a five-year median of 41.8x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "thesis": "For Texas Pacific Land, free cash flow was $518.2M on $967.8M of revenue, a 53.5% margin. At 23.5x EV/EBITDA versus a five-year median of 41.7x, the market is paying for the current cash profile and reinvestment and distributions.",
       "evidence": [
         "TPL free cash flow: $518.2M.",
         "TPL net debt / EBITDA: -0.5x.",
-        "Five-year P/E median: 54.4x."
+        "Five-year P/E median: 54.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -5.6% over the past year and -9.8% year to date, ending at $267.52. That is 7.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -56.7%.",
-      "The price is -27.0% below its 50-day average and 14.5% above its 200-day average. For Texas Pacific Land, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -8.2% over the past year and -5.5% year to date, ending at $279.70. That is 11.4% of the 52-week range. Texas Pacific Land collects rent from 880,000 acres: The largest peak-to-trough drawdown in the available year was -65.3%.",
+      "The price is -23.3% below its 50-day average and 19.7% above its 200-day average. For Texas Pacific Land, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "TPL 1Y -5.6%; YTD -9.8%; five-year cumulative +116.5%."
+        "detail": "TPL 1Y -8.2%; YTD -5.5%; five-year cumulative +111.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $366.67; 200-day average $233.72."
+        "detail": "50-day average $364.43; 200-day average $233.76."
       },
       {
         "title": "Risk",
-        "detail": "TPL maximum drawdown -56.7%; 52-week range $245.26 to $547.20; the dates differ by ticker."
+        "detail": "TPL maximum drawdown -65.3%; 52-week range $245.26 to $547.20; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is Texas Pacific Land's growth engine durable?",
-      "answer": "Revenue compounded at 15.0% from the first to the latest fiscal year, and the latest quarter grew 34.6%. The current-year consensus looks for 32.2% revenue growth and $9.36 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Texas Pacific Land can keep growing production, realised price and differentials after the latest reported period."
+      "answer": "Revenue compounded at 15.0% from the first to the latest fiscal year, and the latest quarter grew 34.6%. The current-year consensus looks for 31.2% revenue growth and $9.37 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Texas Pacific Land can keep growing production, realised price and differentials after the latest reported period."
     },
     {
       "question": "Can the 75.5% operating margin hold?",
@@ -241,12 +241,12 @@ export const TPL: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 22.4x EV/EBITDA, versus a five-year median of 41.8x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For Texas Pacific Land, the FCF yield is 2.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 23.5x EV/EBITDA, versus a five-year median of 41.7x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For Texas Pacific Land, the FCF yield is 2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

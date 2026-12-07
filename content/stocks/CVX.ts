@@ -157,11 +157,11 @@ export const CVX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Chevron is 1 company in Oil & Gas Integrated. For Chevron, median peer revenue growth was 19.0%, operating margin 14.0% and return on invested capital 14.0%. Chevron grew 20.8% and earned 17.2%, a 3.2% margin gap to that peer median.",
-      "Chevron's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For Chevron, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 16.2x trailing earnings and 8.0x EV/EBITDA; Chevron trades at 15.3x and 6.4x. For Chevron, the competitive test is whether production, realised price and differentials can keep the 17.2% operating margin against that peer set."
+      "Chevron's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For Chevron, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 16.3x trailing earnings and 8.0x EV/EBITDA; Chevron trades at 15.4x and 6.4x. For Chevron, the competitive test is whether production, realised price and differentials can keep the 17.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -181,11 +181,11 @@ export const CVX: StockStory = {
   "pillars": [
     {
       "title": "Other Bets is the growth engine",
-      "thesis": "Revenue compounded at 2.2% from the first to the latest fiscal year, with Other Bets at 0.3% of revenue. The current-year consensus expects 32.4% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 2.2% from the first to the latest fiscal year, with Other Bets at 0.3% of revenue. Chevron's earnings move with crack spreads, not only crude: The current-year consensus expects 32.5% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "CVX revenue CAGR: 2.2%.",
         "CVX latest quarter growth: +35.4%.",
-        "Current-year consensus growth: 32.4%."
+        "Current-year consensus growth: 32.5%."
       ],
       "scoreKey": "growth"
     },
@@ -201,39 +201,39 @@ export const CVX: StockStory = {
     },
     {
       "title": "15.1% free-cash-flow margin funds the debate",
-      "thesis": "For Chevron, free cash flow was $34.1B on $225.8B of revenue, a 15.1% margin. At 6.4x EV/EBITDA versus a five-year median of 5.5x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "thesis": "For Chevron, free cash flow was $34.1B on $225.8B of revenue, a 15.1% margin. At 6.4x EV/EBITDA versus a five-year median of 5.7x, the market is paying for the current cash profile and reinvestment and distributions.",
       "evidence": [
         "CVX free cash flow: $34.1B.",
         "CVX net debt / EBITDA: -0.2x.",
-        "Five-year P/E median: 11.3x."
+        "Five-year P/E median: 11.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +44.0% over the past year and +40.9% year to date, ending at $211.99. That is 72.8% of the 52-week range. Chevron's earnings move with crack spreads, not only crude: The largest peak-to-trough drawdown in the available year was -47.2%.",
-      "The price is 21.5% above its 50-day average and 46.0% above its 200-day average. For Chevron, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +44.5% over the past year and +41.1% year to date, ending at $212.31. That is 73.1% of the 52-week range. Chevron's earnings move with crack spreads, not only crude: The largest peak-to-trough drawdown in the available year was -56.9%.",
+      "The price is 21.5% above its 50-day average and 45.9% above its 200-day average. For Chevron, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CVX 1Y +44.0%; YTD +40.9%; five-year cumulative +130.3%."
+        "detail": "CVX 1Y +44.5%; YTD +41.1%; five-year cumulative +122.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $174.50; 200-day average $145.20."
+        "detail": "50-day average $174.76; 200-day average $145.56."
       },
       {
         "title": "Risk",
-        "detail": "CVX maximum drawdown -47.2%; 52-week range $146.49 to $236.48; the dates differ by ticker."
+        "detail": "CVX maximum drawdown -56.9%; 52-week range $146.49 to $236.48; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is Chevron's growth engine durable?",
-      "answer": "Revenue compounded at 2.2% from the first to the latest fiscal year, and the latest quarter grew 35.4%. The current-year consensus looks for 32.4% revenue growth and $18.32 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Chevron can keep growing production, realised price and differentials after the latest reported period."
+      "answer": "Revenue compounded at 2.2% from the first to the latest fiscal year, and the latest quarter grew 35.4%. The current-year consensus looks for 32.5% revenue growth and $18.39 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Chevron can keep growing production, realised price and differentials after the latest reported period."
     },
     {
       "question": "Can the 17.2% operating margin hold?",
@@ -241,12 +241,12 @@ export const CVX: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 6.4x EV/EBITDA, versus a five-year median of 5.5x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For Chevron, the FCF yield is 8.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 6.4x EV/EBITDA, versus a five-year median of 5.7x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For Chevron, the FCF yield is 8.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

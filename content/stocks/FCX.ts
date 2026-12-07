@@ -158,7 +158,7 @@ export const FCX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "No direct peer set is available for Copper. For Freeport-McMoRan, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
@@ -202,7 +202,7 @@ export const FCX: StockStory = {
     },
     {
       "title": "0.8% free-cash-flow margin funds the debate",
-      "thesis": "For Freeport-McMoRan, free cash flow was $210M on $25.9B of revenue, a 0.8% margin. At 8.3x EV/EBITDA versus a five-year median of 7.3x, the market is paying for the current cash profile and capex and working capital.",
+      "thesis": "For Freeport-McMoRan, free cash flow was $210M on $25.9B of revenue, a 0.8% margin. At 8.8x EV/EBITDA versus a five-year median of 7.3x, the market is paying for the current cash profile and capex and working capital.",
       "evidence": [
         "FCX free cash flow: $210M.",
         "FCX net debt / EBITDA: 0.5x.",
@@ -213,21 +213,21 @@ export const FCX: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +18.8% over the past year and -1.4% year to date, ending at $50.71. That is 22.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -58.1%.",
-      "The price is -5.8% below its 50-day average and 26.5% above its 200-day average. For Freeport-McMoRan, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +22.3% over the past year and +5.1% year to date, ending at $54.06. That is 27.9% of the 52-week range. Freeport is a copper price with a mine attached: The largest peak-to-trough drawdown in the available year was -68.3%.",
+      "The price is -0.3% below its 50-day average and 33.9% above its 200-day average. For Freeport-McMoRan, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FCX 1Y +18.8%; YTD -1.4%; five-year cumulative +50.0%."
+        "detail": "FCX 1Y +22.3%; YTD +5.1%; five-year cumulative +55.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $53.81; 200-day average $40.09."
+        "detail": "50-day average $54.23; 200-day average $40.36."
       },
       {
         "title": "Risk",
-        "detail": "FCX maximum drawdown -58.1%; 52-week range $42.31 to $80.24; the dates differ by ticker."
+        "detail": "FCX maximum drawdown -68.3%; 52-week range $43.93 to $80.24; the dates differ by ticker."
       }
     ]
   },
@@ -242,12 +242,12 @@ export const FCX: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 8.3x EV/EBITDA, versus a five-year median of 7.3x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Freeport-McMoRan, the FCF yield is 0.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 8.8x EV/EBITDA, versus a five-year median of 7.3x, the market is capitalising the current cash flow and a path to volume, price and cost position. For Freeport-McMoRan, the FCF yield is 0.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

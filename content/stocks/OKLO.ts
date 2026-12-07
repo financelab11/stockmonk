@@ -161,16 +161,16 @@ export const OKLO: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Oklo is 3 companies in Utilities - Independent Power Producers. For Oklo, median peer revenue growth was 18.6%, operating margin 18.5% and return on invested capital 8.2%. ",
-      "Oklo's position depends on rate base and allowed returns and the cost advantage implied by fuel, operations and financing. For Oklo, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 19.4x trailing earnings and 10.8x EV/EBITDA; Oklo trades at not available and not available. For Oklo, the competitive test is whether rate base and allowed returns can keep the -8223.8% operating margin against that peer set."
+      "The comparison set for Oklo is 3 companies in Utilities - Independent Power Producers. For Oklo, median peer revenue growth was 20.5%, operating margin 18.5% and return on invested capital 8.2%. ",
+      "Oklo's position depends on rate base and allowed returns and the cost advantage implied by fuel, operations and financing. For Oklo, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 16.6x trailing earnings and 9.8x EV/EBITDA; Oklo trades at not available and not available. For Oklo, the competitive test is whether rate base and allowed returns can keep the -8223.8% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "OKLO grew not available against a 18.6% median peer growth rate."
+        "detail": "OKLO grew not available against a 20.5% median peer growth rate."
       },
       {
         "title": "Peer profitability",
@@ -216,21 +216,21 @@ export const OKLO: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -75.2% over the past year and -72.2% year to date, ending at $21.64. That is 4.4% of the 52-week range. Oklo's first power plant is the entire investment case: The largest peak-to-trough drawdown in the available year was -89.0%.",
-      "The price is -41.3% below its 50-day average and -64.6% below its 200-day average. For Oklo, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -82.3% over the past year and -74.6% year to date, ending at $19.76. That is 2.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -88.8%.",
+      "The price is -44.8% below its 50-day average and -67.6% below its 200-day average. For Oklo, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "OKLO 1Y -75.2%; YTD -72.2%; five-year cumulative +119.0%."
+        "detail": "OKLO 1Y -82.3%; YTD -74.6%; five-year cumulative +99.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $36.87; 200-day average $61.10."
+        "detail": "50-day average $35.77; 200-day average $60.93."
       },
       {
         "title": "Risk",
-        "detail": "OKLO maximum drawdown -89.0%; 52-week range $17.28 to $115.72; the dates differ by ticker."
+        "detail": "OKLO maximum drawdown -88.8%; 52-week range $17.28 to $115.72; the dates differ by ticker."
       }
     ]
   },
@@ -250,7 +250,7 @@ export const OKLO: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

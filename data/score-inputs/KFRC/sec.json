@@ -1320,42 +1320,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "10-K",
-      "filed": "2026-02-20",
-      "reportDate": "2025-12-31",
-      "accession": "0000930420-26-000007",
-      "url": "https://www.sec.gov/Archives/edgar/data/930420/000093042026000007/kfrc-20251231.htm",
-      "items": ""
-    },
-    "latest10Q": {
-      "form": "10-Q",
-      "filed": "2026-10-28",
-      "reportDate": "2026-09-30",
-      "accession": "0000930420-26-000074",
-      "url": "https://www.sec.gov/Archives/edgar/data/930420/000093042026000074/kfrc-20260930.htm",
-      "items": ""
-    },
-    "latest8K": {
-      "form": "8-K",
-      "filed": "2026-10-26",
-      "reportDate": "2026-10-26",
-      "accession": "0000930420-26-000070",
-      "url": "https://www.sec.gov/Archives/edgar/data/930420/000093042026000070/kfrc-20261026.htm",
-      "items": "2.02,9.01"
-    },
+    "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 10-K (2026-02-20)",
-      "url": "https://www.sec.gov/Archives/edgar/data/930420/000093042026000007/kfrc-20251231.htm",
-      "date": "2026-02-20"
-    },
-    {
-      "name": "SEC 10-Q (2026-10-28)",
-      "url": "https://www.sec.gov/Archives/edgar/data/930420/000093042026000074/kfrc-20260930.htm",
-      "date": "2026-10-28"
-    }
-  ]
+  "sources": []
 }

@@ -1,12 +1,12 @@
 {
   "ticker": "FDS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/FDS/analysis",
-  "targetMean": 306.1875,
+  "targetMean": 309.3125,
   "targetHigh": 382,
   "targetLow": 212,
-  "recommendationKey": "none",
+  "recommendationKey": "hold",
   "analystCount": 16,
   "distribution": {
     "strongBuy": 0,
@@ -39,8 +39,8 @@
       "endDate": "2027-08-31",
       "revenueAvg": 2620183420,
       "revenueGrowth": 0.0581,
-      "epsAvg": 19.61976,
-      "epsGrowth": 0.08939999,
+      "epsAvg": 19.62698,
+      "epsGrowth": 0.08979999,
       "analystCount": 18
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2028-08-31",
       "revenueAvg": 2776939260,
       "revenueGrowth": 0.0598,
-      "epsAvg": 21.73754,
-      "epsGrowth": 0.1079,
+      "epsAvg": 21.74754,
+      "epsGrowth": 0.108,
       "analystCount": 17
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 16
   },
   "revisions": {
-    "eps7d": -0.0005679818205065468,
-    "eps30d": 0.00014630249749059132,
-    "eps60d": -0.005665041856844355,
-    "eps90d": -0.004116571560835336,
+    "eps7d": 0,
+    "eps30d": -0.0002001944892009444,
+    "eps60d": 0.00006114406663071392,
+    "eps90d": -0.004199444437397726,
     "revenue30d": null
   }
 }

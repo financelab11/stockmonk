@@ -10,15 +10,15 @@ export const AVY: StockStory = {
     "AVY growth: revenue +6.8% to $9.4B, with a 3.1% multi-year CAGR.",
     "AVY profitability: operating margin 10.4%, 11.8% ROIC and 29.7% ROE.",
     "AVY cash: $1B of free cash flow and $3.3B of net debt.",
-    "AVY valuation: P/E 20.2x and EV/EBITDA 13.4x against 14.2x for peers."
+    "AVY valuation: P/E 19.9x and EV/EBITDA 13.2x against 14.3x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/8818/000000881826000015/avy-20251231.htm",
   "irUrl": "https://www.averydennison.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const AVY: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 13.4x EV/EBITDA, versus a five-year median of 14.1x, the market is capitalising the current cash flow and a path to traffic, basket and price. Avery Dennison: The FCF yield is 7.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 13.2x EV/EBITDA, versus a five-year median of 14.1x, the market is capitalising the current cash flow and a path to traffic, basket and price. Avery Dennison: The FCF yield is 7.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Avery Dennison is 2 companies in Packaging & Containers. Median peer revenue growth was 16.3%, operating margin 8.1% and return on invested capital 8.9%. Avery Dennison grew 6.8% and earned 10.4%, a 2.3% margin gap to that peer median.",
-      "Materials science and label scale, with products specified into packaging. For Avery Dennison, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 23.9x trailing earnings and 14.2x EV/EBITDA; Avery Dennison trades at 20.2x and 13.4x. The competitive test is whether traffic, basket and price can keep the 10.4% operating margin against that peer set."
+      "Materials science and label scale, with products specified into packaging. For Avery Dennison, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 24.2x trailing earnings and 14.3x EV/EBITDA; Avery Dennison trades at 19.9x and 13.2x. The competitive test is whether traffic, basket and price can keep the 10.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const AVY: StockStory = {
     },
     {
       "title": "11.1% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1B on $9.4B of revenue, a 11.1% margin. At 13.4x EV/EBITDA versus a five-year median of 14.1x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $1B on $9.4B of revenue, a 11.1% margin. At 13.2x EV/EBITDA versus a five-year median of 14.1x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "AVY free cash flow: $1B.",
         "AVY net debt / EBITDA: 2.5x.",
-        "Five-year P/E median: 19.4x."
+        "Five-year P/E median: 19.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +12.3% over the past year and +5.6% year to date, ending at $189.43. That is 78.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -32.5%.",
-      "The price is 9.0% above its 50-day average and 5.1% above its 200-day average. For Avery Dennison, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +8.4% over the past year and +4.0% year to date, ending at $186.44. That is 72.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -32.0%.",
+      "The price is 7.4% above its 50-day average and 3.3% above its 200-day average. For Avery Dennison, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AVY 1Y +12.3%; YTD +5.6%; five-year cumulative +2.0%."
+        "detail": "AVY 1Y +8.4%; YTD +4.0%; five-year cumulative -3.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $173.71; 200-day average $180.22."
+        "detail": "50-day average $173.55; 200-day average $180.48."
       },
       {
         "title": "Risk",
-        "detail": "AVY maximum drawdown -32.5%; 52-week range $152.42 to $199.54; the dates differ by ticker."
+        "detail": "AVY maximum drawdown -32.0%; 52-week range $152.42 to $199.54; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const AVY: StockStory = {
     "paragraphs": [
       "Avery Dennison makes labels and packaging materials, a GDP-plus business where pricing, volume and the digital-ID mix drive margins. Revenue was $9.4B, +6.8% year over year, at a 10.4% operating margin and $1B of free cash flow. The latest quarter (Q3 FY26) grew 5.2%.",
       "Materials Group at 68.8% and Solutions Group at 31.2%. The US is 31.1% of revenue. The operating margin is 10.4% against a 8.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $189.43, the equity is worth $14.3B. 20.2x trailing earnings and 13.4x EV/EBITDA compare with peer medians of 23.9x and 14.2x. The 13.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $186.44, the equity is worth $14.1B. 19.9x trailing earnings and 13.2x EV/EBITDA compare with peer medians of 24.2x and 14.3x. Avery Dennison: The 13.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const AVY: StockStory = {
     "paragraphs": [
       "Revenue compounded at 3.1% from the first to the latest fiscal year for Avery Dennison. The latest quarter (Q3 FY26) grew 5.2%. The current-year consensus looks for 5.9% revenue growth and $10.19 of EPS.",
       "Materials Group is 68.8% of revenue and the largest source of incremental growth. Digital ID and apparel volume recovery.",
-      "The next evidence is the reported revenue run rate of $9.4B against the 3.1% historical CAGR and the +12.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $9.4B against the 3.1% historical CAGR and the +8.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const AVY: StockStory = {
   "cash": {
     "paragraphs": [
       "Avery Dennison generated $1B, a 11.1% margin. Capital expenditure was $169M, or 1.9% of revenue. Operating cash flow covered 128.1% of net income, which is the first test of earnings quality.",
-      "Net debt is $3.3B, or 2.5x EBITDA. Interest cover was 6.7x. Avery Dennison bought back 4.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $3.3B, or 2.5x EBITDA. Interest cover was 6.7x. Avery Dennison bought back 4.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is inventory and working capital: the 11.1% FCF margin and $3.3B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const AVY: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 20.2x trailing earnings and 13.4x EV/EBITDA, versus peer medians of 23.9x and 14.2x. The five-year P/E range is 14.9x to 28.0x, with a median of 19.4x. On EV/EBITDA the stock is 5.3% below the peer median.",
-      "On the current-year consensus EPS of $10.19, the shares trade at 18.6x, which is a third-party estimate rather than a company forecast. 13.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.3% and the earnings yield is 5.0%."
+      "The shares trade at 19.9x trailing earnings and 13.2x EV/EBITDA, versus peer medians of 24.2x and 14.3x. The five-year P/E range is 14.9x to 28.0x, with a median of 19.5x. On EV/EBITDA the stock is 7.4% below the peer median.",
+      "On the current-year consensus EPS of $10.19, the shares trade at 18.3x, which is a third-party estimate rather than a company forecast. Avery Dennison: 13.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.4% and the earnings yield is 5.0%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "AVY P/E 20.2x; EV/EBITDA 13.4x; EV/Sales 1.9x."
+        "detail": "AVY P/E 19.9x; EV/EBITDA 13.2x; EV/Sales 1.9x."
       },
       {
         "title": "History",
-        "detail": "P/E median 19.4x; EV/EBITDA median 14.1x."
+        "detail": "P/E median 19.5x; EV/EBITDA median 14.1x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 7.3%; forward P/E 18.6x."
+        "detail": "FCF yield 7.4%; forward P/E 18.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "10 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $203.30, with a range of $182.00 to $230.00. That is the third-party view for Avery Dennison dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $9.4B of revenue and $10.19 of EPS, implying 5.9% revenue growth. The next fiscal year is $9.6B and $11.08. EPS estimates are +0.2% over 30 days and +0.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 13.4x EV/EBITDA and 7.3% FCF yield are the independent checks on it."
+      "10 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $203.30, with a range of $182.00 to $230.00. That is the third-party view for Avery Dennison dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $9.4B of revenue and $10.19 of EPS, implying 5.9% revenue growth. The next fiscal year is $9.6B and $11.07. Avery Dennison: EPS estimates are -0.0% over 30 days and +0.2% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 13.2x EV/EBITDA and 7.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const AVY: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "AVY 30-day EPS revision +0.2%; 90-day +0.3%."
+        "detail": "AVY 30-day EPS revision -0.0%; 90-day +0.2%."
       },
       {
         "title": "Coverage",
-        "detail": "10 analysts; consensus dated Dec 1, 2026."
+        "detail": "10 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const AVY: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 20.2x trailing earnings and 13.4x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 7.3% FCF yield and the peer multiple spread for AVY."
+        "detail": "The 19.9x trailing earnings and 13.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 7.4% FCF yield and the peer multiple spread for AVY."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const AVY: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Avery Dennison combines 6.8% revenue growth, 10.4% operating margin and $1B of free cash flow. The evidence supports a profitable business at a 13.4x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "Avery Dennison combines 6.8% revenue growth, 10.4% operating margin and $1B of free cash flow. The evidence supports a profitable business at a 13.2x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is Digital ID and apparel volume recovery. For Avery Dennison, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "AVY: does 6.8% growth persist after the latest quarter?",
       "What happens to the 10.4% margin if cost of goods, occupancy and marketing rises?",
-      "AVY: what does the 13.4x EV/EBITDA multiple require from free cash flow?"
+      "AVY: what does the 13.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

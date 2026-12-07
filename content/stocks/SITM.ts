@@ -163,11 +163,11 @@ export const SITM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for SiTime is 6 companies in Semiconductors. For SiTime, median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. SiTime grew 142.6% and earned 0.9%, a -40.9% margin gap to that peer median.",
-      "SiTime's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For SiTime, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; SiTime trades at 503.5x and 115.4x. For SiTime, the competitive test is whether design wins and content per system can keep the 0.9% operating margin against that peer set."
+      "The comparison set for SiTime is 6 companies in Semiconductors. For SiTime, median peer revenue growth was 45.3%, operating margin 43.3% and return on invested capital 18.0%. SiTime grew 142.6% and earned 0.9%, a -42.4% margin gap to that peer median.",
+      "SiTime's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For SiTime, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 33.8x trailing earnings and 25.4x EV/EBITDA; SiTime trades at 484.5x and 111.0x. For SiTime, the competitive test is whether design wins and content per system can keep the 0.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -176,7 +176,7 @@ export const SITM: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "SITM earned 0.9% against a 41.8% median peer margin and 17.5% median peer ROIC."
+        "detail": "SITM earned 0.9% against a 43.3% median peer margin and 18.0% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -197,62 +197,62 @@ export const SITM: StockStory = {
     },
     {
       "title": "0.9% operating margin is the test",
-      "thesis": "The operating margin is 0.9% against a 41.8% peer median. Return on invested capital was 0.2% versus 17.5% for peers. For SiTime, the margin test is utilisation, mix and pricing.",
+      "thesis": "The operating margin is 0.9% against a 43.3% peer median. Return on invested capital was 0.2% versus 18.0% for peers. For SiTime, the margin test is utilisation, mix and pricing.",
       "evidence": [
         "SITM operating margin: 0.9%.",
         "SITM ROIC: 0.2%.",
-        "SITM peer median operating margin: 41.8%."
+        "SITM peer median operating margin: 43.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "6.1% free-cash-flow margin funds the debate",
-      "thesis": "For SiTime, free cash flow was $41.4M on $683M of revenue, a 6.1% margin. At 115.4x EV/EBITDA versus a five-year median of 135.9x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "For SiTime, free cash flow was $41.4M on $683M of revenue, a 6.1% margin. At 111.0x EV/EBITDA versus a five-year median of 377.7x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "SITM free cash flow: $41.4M.",
         "SITM net debt / EBITDA: -2.9x.",
-        "Five-year P/E median: 196.4x."
+        "Five-year P/E median: 545.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +53.6% over the past year and +19.2% year to date, ending at $440.95. That is 25.4% of the 52-week range. SiTime replaced quartz with silicon, and the profit has not caught up: The largest peak-to-trough drawdown in the available year was -54.7%.",
-      "The price is -27.2% below its 50-day average and 30.6% above its 200-day average. For SiTime, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -59.6% over the past year and -61.8% year to date, ending at $141.44. That is 11.4% of the 52-week range. SiTime replaced quartz with silicon, and the profit has not caught up: The largest peak-to-trough drawdown in the available year was -84.3%.",
+      "The price is -76.3% below its 50-day average and -57.9% below its 200-day average. For SiTime, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "SITM 1Y +53.6%; YTD +19.2%; five-year cumulative +45.8%."
+        "detail": "SITM 1Y -59.6%; YTD -61.8%; five-year cumulative -50.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $605.87; 200-day average $337.53."
+        "detail": "50-day average $595.64; 200-day average $335.93."
       },
       {
         "title": "Risk",
-        "detail": "SITM maximum drawdown -54.7%; 52-week range $284.32 to $901.81; the dates differ by ticker."
+        "detail": "SITM maximum drawdown -84.3%; 52-week range $101.74 to $448.52; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is SiTime's growth engine durable?",
-      "answer": "Revenue compounded at 21.2% from the first to the latest fiscal year, and the latest quarter grew 257.4%. The current-year consensus looks for 177.5% revenue growth and $12.72 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether SiTime can keep growing design wins and content per system after the latest reported period."
+      "answer": "Revenue compounded at 21.2% from the first to the latest fiscal year, and the latest quarter grew 257.4%. The current-year consensus looks for 177.5% revenue growth and $4.24 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether SiTime can keep growing design wins and content per system after the latest reported period."
     },
     {
       "question": "Can the 0.9% operating margin hold?",
-      "answer": "The operating margin is -40.9% below the 41.8% peer median. Return on invested capital was 0.2%, against a 17.5% peer median. For SiTime, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+      "answer": "The operating margin is -42.4% below the 43.3% peer median. Return on invested capital was 0.2%, against a 18.0% peer median. For SiTime, the margin test is utilisation, mix and pricing, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 115.4x EV/EBITDA, versus a five-year median of 135.9x, the market is capitalising the current cash flow and a path to design wins and content per system. For SiTime, the FCF yield is 0.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 111.0x EV/EBITDA, versus a five-year median of 377.7x, the market is capitalising the current cash flow and a path to design wins and content per system. For SiTime, the FCF yield is 0.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

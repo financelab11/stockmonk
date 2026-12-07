@@ -10,15 +10,15 @@ export const ENTG: StockStory = {
     "ENTG growth: revenue +9.4% to $3.5B, with a 10.9% multi-year CAGR.",
     "ENTG profitability: operating margin 18.2%, 7.5% ROIC and 9.1% ROE.",
     "ENTG cash: $616M of free cash flow and $2.9B of net debt.",
-    "ENTG valuation: P/E 56.9x and EV/EBITDA 31.7x against 28.6x for peers."
+    "ENTG valuation: P/E 61.8x and EV/EBITDA 34.1x against 28.5x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000012/entg-20251231.htm",
   "irUrl": "https://www.entegris.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,18 +33,18 @@ export const ENTG: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 31.7x EV/EBITDA, versus a five-year median of 29.9x, the market is capitalising the current cash flow and a path to design wins and content per system. Entegris: The FCF yield is 2.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 34.1x EV/EBITDA, versus a five-year median of 30.2x, the market is capitalising the current cash flow and a path to design wins and content per system. Entegris: The FCF yield is 2.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Entegris is 6 companies in Semiconductor Equipment & Materials. Entegris: Median peer revenue growth was 15.7%, operating margin 27.7% and return on invested capital 18.4%. Entegris grew 9.4% and earned 18.2%, a -9.5% margin gap to that peer median.",
-      "Semiconductor materials and filtration. For Entegris, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 36.2x trailing earnings and 28.6x EV/EBITDA; Entegris trades at 56.9x and 31.7x. The competitive test is whether design wins and content per system can keep the 18.2% operating margin against that peer set."
+      "The comparison set for Entegris is 6 companies in Semiconductor Equipment & Materials. Entegris: Median peer revenue growth was 22.4%, operating margin 27.7% and return on invested capital 18.4%. Entegris grew 9.4% and earned 18.2%, a -9.5% margin gap to that peer median.",
+      "Semiconductor materials and filtration. For Entegris, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 36.0x trailing earnings and 28.5x EV/EBITDA; Entegris trades at 61.8x and 34.1x. The competitive test is whether design wins and content per system can keep the 18.2% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "ENTG grew 9.4% against a 15.7% median peer growth rate."
+        "detail": "ENTG grew 9.4% against a 22.4% median peer growth rate."
       },
       {
         "title": "Peer profitability",
@@ -79,32 +79,32 @@ export const ENTG: StockStory = {
     },
     {
       "title": "17.5% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $616M on $3.5B of revenue, a 17.5% margin. At 31.7x EV/EBITDA versus a five-year median of 29.9x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "Free cash flow was $616M on $3.5B of revenue, a 17.5% margin. At 34.1x EV/EBITDA versus a five-year median of 30.2x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "ENTG free cash flow: $616M.",
         "ENTG net debt / EBITDA: 3.6x.",
-        "Five-year P/E median: 64.4x."
+        "Five-year P/E median: 63.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +92.4% over the past year and +63.9% year to date, ending at $146.33. That is 63.5% of the 52-week range. Entegris: The largest peak-to-trough drawdown in the available year was -59.3%.",
-      "The price is 29.1% above its 50-day average and 38.9% above its 200-day average. For Entegris, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +81.3% over the past year and +78.5% year to date, ending at $159.35. That is 73.3% of the 52-week range. Entegris: The largest peak-to-trough drawdown in the available year was -57.7%.",
+      "The price is 40.3% above its 50-day average and 51.6% above its 200-day average. For Entegris, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ENTG 1Y +92.4%; YTD +63.9%; five-year cumulative +0.4%."
+        "detail": "ENTG 1Y +81.3%; YTD +78.5%; five-year cumulative +11.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $113.35; 200-day average $105.36."
+        "detail": "50-day average $113.54; 200-day average $105.14."
       },
       {
         "title": "Risk",
-        "detail": "ENTG maximum drawdown -59.3%; 52-week range $75.53 to $186.94; the dates differ by ticker."
+        "detail": "ENTG maximum drawdown -57.7%; 52-week range $83.43 to $186.94; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const ENTG: StockStory = {
     "paragraphs": [
       "Entegris sells semiconductor materials and filtration, so fab capex and consumable intensity drive growth. Revenue was $3.5B, +9.4% year over year, at a 18.2% operating margin and $616M of free cash flow. The latest quarter (Q3 FY26) grew 24.6%.",
       "Advanced Purity Solutions at 56.3% and Materials Solutions MS at 44.0%. Taiwan is 23.0% of revenue. The operating margin is 18.2% against a 27.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $146.33, the equity is worth $22.4B. 56.9x trailing earnings and 31.7x EV/EBITDA compare with peer medians of 36.2x and 28.6x. The 31.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $159.35, the equity is worth $24.3B. 61.8x trailing earnings and 34.1x EV/EBITDA compare with peer medians of 36.0x and 28.5x. The 34.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ENTG: StockStory = {
     "paragraphs": [
       "Revenue compounded at 10.9% from the first to the latest fiscal year for Entegris. The latest quarter (Q3 FY26) grew 24.6%. The current-year consensus looks for 17.1% revenue growth and $4.38 of EPS.",
       "Advanced Purity Solutions is 56.3% of revenue and the largest source of incremental growth. Consumables and advanced nodes.",
-      "The next evidence is the reported revenue run rate of $3.5B against the 10.9% historical CAGR and the +92.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $3.5B against the 10.9% historical CAGR and the +81.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const ENTG: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $1.6B in FY2018 to $3.2B in FY2025. The operating margin contracted from 18.9% to 14.3%. The latest quarter (Q3 FY26) grew 24.6% and earned 22.9%.",
-      "Net margin was 11.1%, and diluted EPS was $2.57, +35.3% year over year. Stock-based compensation was 2.2% of revenue, part of the gap between operating and free cash flow. ENTG cash conversion was 1.1%, so the accounting net margin is not the only test.",
+      "Net margin was 11.1%, and diluted EPS was $2.57, +35.3% year over year. Stock-based compensation was 2.2% of revenue, part of the gap between operating and free cash flow. ENTG cash conversion was 1.0%, so the accounting net margin is not the only test.",
       "The reported revenue base is $3.5B and the latest quarter grew 24.6%; the operating margin of 18.2% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const ENTG: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 56.9x trailing earnings and 31.7x EV/EBITDA, versus peer medians of 36.2x and 28.6x. The five-year P/E range is 29.9x to 319.3x, with a median of 64.4x. On EV/EBITDA the stock is 10.5% above the peer median.",
-      "On the current-year consensus EPS of $4.38, the shares trade at 33.4x, which is a third-party estimate rather than a company forecast. 31.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.8% and the earnings yield is 1.8%."
+      "The shares trade at 61.8x trailing earnings and 34.1x EV/EBITDA, versus peer medians of 36.0x and 28.5x. The five-year P/E range is 29.8x to 318.2x, with a median of 63.3x. On EV/EBITDA the stock is 19.6% above the peer median.",
+      "On the current-year consensus EPS of $4.38, the shares trade at 36.4x, which is a third-party estimate rather than a company forecast. 34.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.5% and the earnings yield is 1.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ENTG P/E 56.9x; EV/EBITDA 31.7x; EV/Sales 7.2x."
+        "detail": "ENTG P/E 61.8x; EV/EBITDA 34.1x; EV/Sales 7.7x."
       },
       {
         "title": "History",
-        "detail": "P/E median 64.4x; EV/EBITDA median 29.9x."
+        "detail": "P/E median 63.3x; EV/EBITDA median 30.2x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.8%; forward P/E 33.4x."
+        "detail": "FCF yield 2.5%; forward P/E 36.4x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $188.36, with a range of $135.00 to $224.00. That is the third-party view for Entegris dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $3.7B of revenue and $4.38 of EPS, implying 17.1% revenue growth. The next fiscal year is $4.3B and $5.68. EPS estimates are +11.5% over 30 days and +11.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 31.7x EV/EBITDA and 2.8% FCF yield are the independent checks on it."
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $188.36, with a range of $135.00 to $224.00. That is the third-party view for Entegris dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $3.7B of revenue and $4.38 of EPS, implying 17.1% revenue growth. The next fiscal year is $4.3B and $5.68. EPS estimates are -0.3% over 30 days and +11.8% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 34.1x EV/EBITDA and 2.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const ENTG: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "ENTG 30-day EPS revision +11.5%; 90-day +11.8%."
+        "detail": "ENTG 30-day EPS revision -0.3%; 90-day +11.8%."
       },
       {
         "title": "Coverage",
-        "detail": "14 analysts; consensus dated Dec 1, 2026."
+        "detail": "14 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const ENTG: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 56.9x trailing earnings and 31.7x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.8% FCF yield and the peer multiple spread for ENTG."
+        "detail": "The 61.8x trailing earnings and 34.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.5% FCF yield and the peer multiple spread for ENTG."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const ENTG: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Entegris combines 9.4% revenue growth, 18.2% operating margin and $616M of free cash flow. The evidence supports a profitable business at a 31.7x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
+      "Entegris combines 9.4% revenue growth, 18.2% operating margin and $616M of free cash flow. The evidence supports a profitable business at a 34.1x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
       "The catalyst to watch is Consumables and advanced nodes. For Entegris, the view would improve if the inventory, receivables and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "ENTG: does 9.4% growth persist after the latest quarter?",
       "What happens to the 18.2% margin if materials, fabrication and design spending rises?",
-      "ENTG: what does the 31.7x EV/EBITDA multiple require from free cash flow?"
+      "ENTG: what does the 34.1x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

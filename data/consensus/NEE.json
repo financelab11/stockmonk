@@ -1,7 +1,7 @@
 {
   "ticker": "NEE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/NEE/analysis",
   "targetMean": 94.31053,
   "targetHigh": 117,
@@ -19,10 +19,10 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 7956596850,
-      "revenueGrowth": 0.2241,
-      "epsAvg": 0.5726,
-      "epsGrowth": 0.060399998,
+      "revenueAvg": 7954996850,
+      "revenueGrowth": 0.22379999,
+      "epsAvg": 0.57677,
+      "epsGrowth": 0.0681,
       "analystCount": 12
     },
     {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 30529695620,
-      "revenueGrowth": 0.1137,
-      "epsAvg": 4.02112,
-      "epsGrowth": 0.083900005,
+      "revenueAvg": 30492745620,
+      "revenueGrowth": 0.112399995,
+      "epsAvg": 4.02412,
+      "epsGrowth": 0.0847,
       "analystCount": 20
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 34245544540,
-      "revenueGrowth": 0.121700004,
-      "epsAvg": 4.36962,
-      "epsGrowth": 0.0867,
+      "revenueAvg": 34185375790,
+      "revenueGrowth": 0.12109999,
+      "epsAvg": 4.37092,
+      "epsGrowth": 0.0862,
       "analystCount": 23
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 7956596850,
-    "revenueGrowth": 0.2241,
-    "epsAvg": 0.5726,
-    "epsGrowth": 0.060399998,
+    "revenueAvg": 7954996850,
+    "revenueGrowth": 0.22379999,
+    "epsAvg": 0.57677,
+    "epsGrowth": 0.0681,
     "analystCount": 12
   },
   "revisions": {
-    "eps7d": -0.0019855452307203647,
-    "eps30d": -0.002109380040798081,
-    "eps60d": -0.007018081065997772,
-    "eps90d": -0.006650131915692636,
+    "eps7d": -0.0012409657692001863,
+    "eps30d": -0.001117007809125714,
+    "eps60d": -0.005931133634542229,
+    "eps90d": -0.005909032519441637,
     "revenue30d": null
   }
 }

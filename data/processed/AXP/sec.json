@@ -2,6 +2,7 @@
   "ticker": "AXP",
   "cik": "0000004962",
   "entityName": "AMERICAN EXPRESS CO",
+  "sharesOutstanding": 670552018,
   "quarterly": [
     {
       "period": "Q4",

@@ -158,7 +158,7 @@ export const PLD: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "No direct peer set is available for REIT - Industrial. For Prologis, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
@@ -202,7 +202,7 @@ export const PLD: StockStory = {
     },
     {
       "title": "43.5% free-cash-flow margin funds the debate",
-      "thesis": "For Prologis, free cash flow was $3.9B on $8.9B of revenue, a 43.5% margin. At 20.9x EV/EBITDA versus a five-year median of 22.9x, the market is paying for the current cash profile and development spend and refinancing.",
+      "thesis": "For Prologis, free cash flow was $3.9B on $8.9B of revenue, a 43.5% margin. At 21.4x EV/EBITDA versus a five-year median of 23.1x, the market is paying for the current cash profile and development spend and refinancing.",
       "evidence": [
         "PLD free cash flow: $3.9B.",
         "PLD net debt / EBITDA: 4.6x.",
@@ -213,21 +213,21 @@ export const PLD: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +1.3% over the past year and +0.5% year to date, ending at $126.68. That is 14.4% of the 52-week range. Prologis is a landlord with a development business bolted on: The largest peak-to-trough drawdown in the available year was -44.0%.",
-      "The price is 0.3% above its 50-day average and 4.6% above its 200-day average. For Prologis, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +3.3% over the past year and +1.8% year to date, ending at $128.37. That is 19.9% of the 52-week range. Prologis is a landlord with a development business bolted on: The largest peak-to-trough drawdown in the available year was -40.6%.",
+      "The price is 1.5% above its 50-day average and 5.9% above its 200-day average. For Prologis, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "PLD 1Y +1.3%; YTD +0.5%; five-year cumulative -3.2%."
+        "detail": "PLD 1Y +3.3%; YTD +1.8%; five-year cumulative -5.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $126.30; 200-day average $121.12."
+        "detail": "50-day average $126.44; 200-day average $121.22."
       },
       {
         "title": "Risk",
-        "detail": "PLD maximum drawdown -44.0%; 52-week range $122.18 to $153.35; the dates differ by ticker."
+        "detail": "PLD maximum drawdown -40.6%; 52-week range $122.18 to $153.35; the dates differ by ticker."
       }
     ]
   },
@@ -242,12 +242,12 @@ export const PLD: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 20.9x EV/EBITDA, versus a five-year median of 22.9x, the market is capitalising the current cash flow and a path to occupancy, rent and financing. For Prologis, the FCF yield is 3.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 21.4x EV/EBITDA, versus a five-year median of 23.1x, the market is capitalising the current cash flow and a path to occupancy, rent and financing. For Prologis, the FCF yield is 3.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

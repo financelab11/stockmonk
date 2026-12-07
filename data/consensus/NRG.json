@@ -1,9 +1,9 @@
 {
   "ticker": "NRG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/NRG/analysis",
-  "targetMean": 155.94118,
+  "targetMean": 154.35294,
   "targetHigh": 221,
   "targetLow": 104,
   "recommendationKey": "strong_buy",
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 8494194320,
       "revenueGrowth": 0.0956,
-      "epsAvg": 1.65,
-      "epsGrowth": null,
+      "epsAvg": 1.61,
+      "epsGrowth": 0.5481,
       "analystCount": 3
     },
     {
@@ -30,17 +30,17 @@
       "endDate": "2027-03-31",
       "revenueAvg": 10174607880,
       "revenueGrowth": -0.007900001,
-      "epsAvg": 1.64,
-      "epsGrowth": null,
-      "analystCount": 3
+      "epsAvg": 3.12,
+      "epsGrowth": 1.094,
+      "analystCount": 2
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
       "revenueAvg": 35524725100,
       "revenueGrowth": 0.1567,
-      "epsAvg": 8.81542,
-      "epsGrowth": 0.0698,
+      "epsAvg": 8.81292,
+      "epsGrowth": 0.0695,
       "analystCount": 8
     },
     {
@@ -48,20 +48,12 @@
       "endDate": "2027-12-31",
       "revenueAvg": 35553397500,
       "revenueGrowth": 0.0008,
-      "epsAvg": 9.80317,
-      "epsGrowth": 0.111999996,
+      "epsAvg": 9.6715,
+      "epsGrowth": 0.097399995,
       "analystCount": 6
     }
   ],
   "history": [
-    {
-      "quarter": "2025-09-30",
-      "endDate": "2025-09-30",
-      "epsActual": 2.78,
-      "epsEstimate": 2.12647,
-      "revenueActual": null,
-      "revenueEstimate": null
-    },
     {
       "quarter": "2025-12-31",
       "endDate": "2025-12-31",
@@ -79,6 +71,14 @@
       "revenueEstimate": null
     },
     {
+      "quarter": "2026-06-30",
+      "endDate": "2026-06-30",
+      "epsActual": 1.49,
+      "epsEstimate": 1.74005,
+      "revenueActual": null,
+      "revenueEstimate": null
+    },
+    {
       "quarter": "2026-09-30",
       "endDate": "2026-09-30",
       "epsActual": 4.68,
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 8494194320,
     "revenueGrowth": 0.0956,
-    "epsAvg": 1.65,
-    "epsGrowth": null,
+    "epsAvg": 1.61,
+    "epsGrowth": 0.5481,
     "analystCount": 3
   },
   "revisions": {
-    "eps7d": 0.013073367610317854,
-    "eps30d": 0.0049991050632895995,
-    "eps60d": -0.0019563666828943393,
-    "eps90d": -0.0017303271541327936,
+    "eps7d": -0.0002835939751026917,
+    "eps30d": 0.002573291013958645,
+    "eps60d": -0.002239405844192688,
+    "eps90d": -0.0020134304188795804,
     "revenue30d": null
   }
 }

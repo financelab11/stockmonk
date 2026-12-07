@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 15.029999732971191,
+    "close": 15.039999961853027,
     "prevClose": 15.029999732971191,
-    "changePct": 0,
-    "asOf": "2026-11-30",
+    "changePct": 0.0006653512348306911,
+    "asOf": "2026-12-04",
     "high52": 17.649999618530273,
     "low52": 13.359999656677246,
-    "marketCap": 10724876619.19768,
+    "marketCap": 10732012429.099669,
     "sharesOutstanding": 713564658,
-    "dividendYield": 0.017,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0.017
   },
   "ttm": {
     "period": "TTM",
@@ -1403,14 +1399,14 @@
     "interestCover": 0.640635798203179,
     "freeCashFlowTtm": -1516000000,
     "ebitdaTtm": 2608000000,
-    "pe": 6.004970111532855,
-    "evEbitda": 3.335458826379478,
-    "evSales": 0.6408012242502895,
+    "pe": 6.008965525811685,
+    "evEbitda": 3.338194949808155,
+    "evSales": 0.6413268824382813,
     "pfcf": null,
-    "fcfYield": -0.1413536074891844,
-    "return1y": 0.1268398442968599,
-    "returnYtd": 0.06373085507168019,
-    "return5y": -0.21552950337549204
+    "fcfYield": -0.14125962022643507,
+    "return1y": 0.1324464577996538,
+    "returnYtd": 0.06443860970962967,
+    "return5y": -0.24014269756426798
   },
   "factorChips": [
     {
@@ -1441,12 +1437,12 @@
       "key": "valuation",
       "label": "Valuation: Above peers",
       "tone": "info",
-      "detail": "94th percentile cheapness on EV/EBITDA within the covered universe."
+      "detail": "93rd percentile cheapness on EV/EBITDA within the covered universe."
     }
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -1588,7 +1584,7 @@
     {
       "date": "2023-08-01",
       "pe": 32.4642627273475,
-      "evEbitda": 9.499511786858635,
+      "evEbitda": 9.499511786858633,
       "evSales": 1.0064082254811473,
       "pfcf": null
     },
@@ -1657,9 +1653,9 @@
     },
     {
       "date": "2024-06-03",
-      "pe": 20.630638109894775,
-      "evEbitda": 5.233396447524769,
-      "evSales": 0.8421040391883009,
+      "pe": 20.63063810989478,
+      "evEbitda": 5.23339644752477,
+      "evSales": 0.8421040391883011,
       "pfcf": null
     },
     {
@@ -1699,16 +1695,16 @@
     },
     {
       "date": "2024-12-02",
-      "pe": 10.56883362544265,
-      "evEbitda": 2.5128266987819528,
-      "evSales": 0.45290085769297295,
+      "pe": 10.568833625442648,
+      "evEbitda": 2.5128266987819523,
+      "evSales": 0.4529008576929729,
       "pfcf": null
     },
     {
       "date": "2025-01-02",
       "pe": 10.601325524307105,
-      "evEbitda": 2.5234995165188616,
-      "evSales": 0.454824479528649,
+      "evEbitda": 2.523499516518862,
+      "evSales": 0.45482447952864913,
       "pfcf": null
     },
     {
@@ -1721,8 +1717,8 @@
     {
       "date": "2025-03-03",
       "pe": 9.234545760123526,
-      "evEbitda": 2.074544797975629,
-      "evSales": 0.37390685110958666,
+      "evEbitda": 2.0745447979756295,
+      "evSales": 0.3739068511095867,
       "pfcf": null
     },
     {
@@ -1742,8 +1738,8 @@
     {
       "date": "2025-06-02",
       "pe": 8.706030529758298,
-      "evEbitda": 2.0620499813446926,
-      "evSales": 0.3409600047370106,
+      "evEbitda": 2.062049981344693,
+      "evSales": 0.34096000473701066,
       "pfcf": null
     },
     {
@@ -1864,6 +1860,13 @@
       "evEbitda": 4.586788470217704,
       "evSales": 0.7114354239867654,
       "pfcf": null
+    },
+    {
+      "date": "2026-12-04",
+      "pe": 6.008965525811685,
+      "evEbitda": 3.338194949808155,
+      "evSales": 0.6413268824382813,
+      "pfcf": null
     }
   ],
   "sources": [
@@ -1875,8 +1878,8 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/AES",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:16.834Z"
+  "updatedAt": "2026-12-07T07:20:48.345Z"
 }

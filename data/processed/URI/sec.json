@@ -2,6 +2,7 @@
   "ticker": "URI",
   "cik": "0001067701",
   "entityName": "United Rentals, Inc.",
+  "sharesOutstanding": 61916588,
   "quarterly": [
     {
       "period": "Q3",

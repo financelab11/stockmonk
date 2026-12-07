@@ -1,7 +1,7 @@
 {
   "ticker": "FCX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/FCX/analysis",
   "targetMean": 78.22273,
   "targetHigh": 90,
@@ -12,8 +12,8 @@
     "strongBuy": 6,
     "buy": 12,
     "hold": 4,
-    "sell": 0,
-    "strongSell": 1
+    "sell": 1,
+    "strongSell": 0
   },
   "estimates": [
     {

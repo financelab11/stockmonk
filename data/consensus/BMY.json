@@ -1,7 +1,7 @@
 {
   "ticker": "BMY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/BMY/analysis",
   "targetMean": 65.375,
   "targetHigh": 80,
@@ -96,7 +96,7 @@
     "analystCount": 22
   },
   "revisions": {
-    "eps7d": 0.000057356604613145734,
+    "eps7d": 0,
     "eps30d": 0.0036841351928260657,
     "eps60d": -0.0715676553170238,
     "eps90d": -0.07164113810749051,

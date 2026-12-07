@@ -10,15 +10,15 @@ export const FRSH: StockStory = {
     "FRSH growth: revenue +15.2% to $934.2M, with a 30.2% multi-year CAGR.",
     "FRSH profitability: operating margin 7.1%, 7.2% ROIC and 22.8% ROE.",
     "FRSH cash: $246.9M of free cash flow and $696.2M of net cash.",
-    "FRSH valuation: P/E 14.6x and EV/EBITDA 23.9x against 15.2x for peers."
+    "FRSH valuation: P/E 16.1x and EV/EBITDA 27.1x against 14.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1544522/000154452226000036/frsh-20251231.htm",
   "irUrl": "https://www.freshworks.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,26 +29,26 @@ export const FRSH: StockStory = {
     },
     {
       "question": "Can the 7.1% operating margin hold?",
-      "answer": "The operating margin is -21.1% below the 28.2% peer median. Return on invested capital was 7.2%, against a 15.5% peer median. For Freshworks, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is -21.6% below the 28.6% peer median. Return on invested capital was 7.2%, against a 15.8% peer median. For Freshworks, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 23.9x EV/EBITDA, versus a five-year median of 58.6x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Freshworks: The FCF yield is 8.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 27.1x EV/EBITDA, versus a five-year median of 52.7x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Freshworks: The FCF yield is 7.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Freshworks is 6 companies in Software - Application. Freshworks: Median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. Freshworks grew 15.2% and earned 7.1%, a -21.1% margin gap to that peer median.",
-      "Customer-support software. For Freshworks, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; Freshworks trades at 14.6x and 23.9x. The competitive test is whether seats, usage and renewals can keep the 7.1% operating margin against that peer set."
+      "The comparison set for Freshworks is 6 companies in Software - Application. Freshworks: Median peer revenue growth was 15.2%, operating margin 28.6% and return on invested capital 15.8%. Freshworks grew 15.2% and earned 7.1%, a -21.6% margin gap to that peer median.",
+      "Customer-support software. For Freshworks, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 15.9x trailing earnings and 14.0x EV/EBITDA; Freshworks trades at 16.1x and 27.1x. The competitive test is whether seats, usage and renewals can keep the 7.1% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "FRSH grew 15.2% against a 15.8% median peer growth rate."
+        "detail": "FRSH grew 15.2% against a 15.2% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "FRSH earned 7.1% against a 28.2% median peer margin and 15.5% median peer ROIC."
+        "detail": "FRSH earned 7.1% against a 28.6% median peer margin and 15.8% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,50 +69,50 @@ export const FRSH: StockStory = {
     },
     {
       "title": "7.1% operating margin is the test",
-      "thesis": "The operating margin is 7.1% against a 28.2% peer median. Return on invested capital was 7.2% versus 15.5% for peers. Customer-support software.",
+      "thesis": "The operating margin is 7.1% against a 28.6% peer median. Return on invested capital was 7.2% versus 15.8% for peers. Customer-support software.",
       "evidence": [
         "FRSH operating margin: 7.1%.",
         "FRSH ROIC: 7.2%.",
-        "FRSH peer median operating margin: 28.2%."
+        "FRSH peer median operating margin: 28.6%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "26.4% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $246.9M on $934.2M of revenue, a 26.4% margin. At 23.9x EV/EBITDA versus a five-year median of 58.6x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was $246.9M on $934.2M of revenue, a 26.4% margin. At 27.1x EV/EBITDA versus a five-year median of 52.7x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "FRSH free cash flow: $246.9M.",
         "FRSH net debt / EBITDA: -7.1x.",
-        "Five-year P/E median: 16.8x."
+        "Five-year P/E median: 18.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +6.4% over the past year and +8.7% year to date, ending at $12.61. That is 66.7% of the 52-week range. Freshworks: The largest peak-to-trough drawdown in the available year was -63.5%.",
-      "The price is 0.6% above its 50-day average and 5.5% above its 200-day average. For Freshworks, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +1.1% over the past year and +9.8% year to date, ending at $12.74. That is 68.2% of the 52-week range. Freshworks: The largest peak-to-trough drawdown in the available year was -63.0%.",
+      "The price is 1.2% above its 50-day average and 6.8% above its 200-day average. For Freshworks, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FRSH 1Y +6.4%; YTD +8.7%; five-year cumulative -59.1%."
+        "detail": "FRSH 1Y +1.1%; YTD +9.8%; five-year cumulative -52.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $12.54; 200-day average $11.95."
+        "detail": "50-day average $12.59; 200-day average $11.93."
       },
       {
         "title": "Risk",
-        "detail": "FRSH maximum drawdown -63.5%; 52-week range $6.79 to $15.51; the dates differ by ticker."
+        "detail": "FRSH maximum drawdown -63.0%; 52-week range $6.79 to $15.51; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "Freshworks sells customer-support software, so seat growth, retention and margin expansion drive revenue. Revenue was $934.2M, +15.2% year over year, at a 7.1% operating margin and $246.9M of free cash flow. The latest quarter (Q3 FY26) grew 14.1%.",
-      "Freshworks reports a single consolidated revenue line. North America is 46.6% of revenue. The operating margin is 7.1% against a 28.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $12.61, the equity is worth $3B. 14.6x trailing earnings and 23.9x EV/EBITDA compare with peer medians of 17.3x and 15.2x. The 23.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "Freshworks reports a single consolidated revenue line. North America is 46.6% of revenue. The operating margin is 7.1% against a 28.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $12.74, the equity is worth $3.3B. 16.1x trailing earnings and 27.1x EV/EBITDA compare with peer medians of 15.9x and 14.0x. The 27.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const FRSH: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "For Freshworks, the mix is one consolidated revenue line. At FRSH, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 85.1%, leaving 7.1% at the operating line.",
-      "Customer-support software. Freshworks: Return on invested capital was 7.2%; the spread over the cost of capital is the capital-allocation test."
+      "Customer-support software. Return on invested capital was 7.2%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
       "Revenue compounded at 30.2% from the first to the latest fiscal year for Freshworks. The latest quarter (Q3 FY26) grew 14.1%. The current-year consensus looks for 15.1% revenue growth and $0.71 of EPS.",
       "Freshworks reports one consolidated revenue line. AI and margin.",
-      "The next evidence is the reported revenue run rate of $934.2M against the 30.2% historical CAGR and the +6.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $934.2M against the 30.2% historical CAGR and the +1.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const FRSH: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $172.4M in FY2019 to $838.8M in FY2025. The operating margin expanded from -17.2% to 1.6%. The latest quarter (Q3 FY26) grew 14.1% and earned 11.5%.",
-      "Net margin was 22.3%, and diluted EPS was $0.72, -754.5% year over year. Freshworks: Stock-based compensation was 17.5% of revenue, part of the gap between operating and free cash flow. FRSH cash conversion was 11.3%, so the accounting net margin is not the only test.",
+      "Net margin was 22.3%, and diluted EPS was $0.72, -754.5% year over year. Freshworks: Stock-based compensation was 17.5% of revenue, part of the gap between operating and free cash flow. FRSH cash conversion was 10.3%, so the accounting net margin is not the only test.",
       "The reported revenue base is $934.2M and the latest quarter grew 14.1%; the operating margin of 7.1% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const FRSH: StockStory = {
   "cash": {
     "paragraphs": [
       "Freshworks generated $246.9M, a 26.4% margin. Capital expenditure was $5.7M, or 0.7% of revenue. Operating cash flow covered 131.9% of net income, which is the first test of earnings quality.",
-      "Net debt is -$696.2M, or -7.1x EBITDA. Freshworks bought back 12.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$696.2M, or -7.1x EBITDA. Freshworks bought back 11.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is deferred revenue and cash conversion: the 26.4% FCF margin and -$696.2M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const FRSH: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 14.6x trailing earnings and 23.9x EV/EBITDA, versus peer medians of 17.3x and 15.2x. The five-year P/E range is 15.3x to 18.2x, with a median of 16.8x. On EV/EBITDA the stock is 57.0% above the peer median.",
-      "On the current-year consensus EPS of $0.71, the shares trade at 17.8x, which is a third-party estimate rather than a company forecast. 23.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 8.1% and the earnings yield is 6.9%."
+      "The shares trade at 16.1x trailing earnings and 27.1x EV/EBITDA, versus peer medians of 15.9x and 14.0x. The five-year P/E range is 15.7x to 19.8x, with a median of 18.0x. On EV/EBITDA the stock is 93.0% above the peer median.",
+      "On the current-year consensus EPS of $0.71, the shares trade at 18.0x, which is a third-party estimate rather than a company forecast. 27.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.4% and the earnings yield is 6.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "FRSH P/E 14.6x; EV/EBITDA 23.9x; EV/Sales 2.5x."
+        "detail": "FRSH P/E 16.1x; EV/EBITDA 27.1x; EV/Sales 2.8x."
       },
       {
         "title": "History",
-        "detail": "P/E median 16.8x; EV/EBITDA median 58.6x."
+        "detail": "P/E median 18.0x; EV/EBITDA median 52.7x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 8.1%; forward P/E 17.8x."
+        "detail": "FCF yield 7.4%; forward P/E 18.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $16.69, with a range of $13.00 to $25.00. That is the third-party view for Freshworks dated Dec 1, 2026, not a Stockmonk target.",
+      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $16.69, with a range of $13.00 to $25.00. That is the third-party view for Freshworks dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $965.5M of revenue and $0.71 of EPS, implying 15.1% revenue growth. The next fiscal year is $1.1B and $0.87. EPS estimates are +5.9% over 30 days and +5.9% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 23.9x EV/EBITDA and 8.1% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 27.1x EV/EBITDA and 7.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const FRSH: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "13 analysts; consensus dated Dec 1, 2026."
+        "detail": "13 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const FRSH: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 14.6x trailing earnings and 23.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 8.1% FCF yield and the peer multiple spread for FRSH."
+        "detail": "The 16.1x trailing earnings and 27.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 7.4% FCF yield and the peer multiple spread for FRSH."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const FRSH: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Freshworks combines 15.2% revenue growth, 7.1% operating margin and $246.9M of free cash flow. The evidence supports a profitable business at a 23.9x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "Freshworks combines 15.2% revenue growth, 7.1% operating margin and $246.9M of free cash flow. The evidence supports a profitable business at a 27.1x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
       "The catalyst to watch is AI and margin. For Freshworks, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "FRSH: does 15.2% growth persist after the latest quarter?",
       "What happens to the 7.1% margin if R&D and sales efficiency rises?",
-      "FRSH: what does the 23.9x EV/EBITDA multiple require from free cash flow?"
+      "FRSH: what does the 27.1x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

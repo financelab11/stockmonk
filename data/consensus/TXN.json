@@ -1,18 +1,18 @@
 {
   "ticker": "TXN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/TXN/analysis",
-  "targetMean": 339.65518,
+  "targetMean": 342.2414,
   "targetHigh": 422,
-  "targetLow": 250,
+  "targetLow": 278,
   "recommendationKey": "buy",
   "analystCount": 29,
   "distribution": {
-    "strongBuy": 3,
+    "strongBuy": 2,
     "buy": 19,
-    "hold": 11,
-    "sell": 2,
+    "hold": 13,
+    "sell": 1,
     "strongSell": 0
   },
   "estimates": [
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 26375045790,
-      "revenueGrowth": 0.1766,
-      "epsAvg": 11.58989,
-      "epsGrowth": 0.2798,
+      "revenueAvg": 26379997630,
+      "revenueGrowth": 0.1768,
+      "epsAvg": 11.59545,
+      "epsGrowth": 0.2805,
       "analystCount": 27
     }
   ],
@@ -98,7 +98,7 @@
   "revisions": {
     "eps7d": 0,
     "eps30d": -0.0004911585934542773,
-    "eps60d": 0.06437800524915871,
+    "eps60d": 0.06494627500002936,
     "eps90d": 0.06437800524915871,
     "revenue30d": null
   }

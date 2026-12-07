@@ -2,6 +2,7 @@
   "ticker": "MSCI",
   "cik": "0001408198",
   "entityName": "MSCI INC.",
+  "sharesOutstanding": 71500000,
   "quarterly": [
     {
       "period": "Q4",

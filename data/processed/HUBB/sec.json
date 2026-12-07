@@ -2,6 +2,7 @@
   "ticker": "HUBB",
   "cik": "0000048898",
   "entityName": "HUBBELL INC",
+  "sharesOutstanding": 52835035,
   "quarterly": [
     {
       "period": "Q4",

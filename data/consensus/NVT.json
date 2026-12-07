@@ -1,9 +1,9 @@
 {
   "ticker": "NVT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/NVT/analysis",
-  "targetMean": 193,
+  "targetMean": 189.88889,
   "targetHigh": 233,
   "targetLow": 125,
   "recommendationKey": "strong_buy",
@@ -97,7 +97,7 @@
   },
   "revisions": {
     "eps7d": 0.0000055726553518375965,
-    "eps30d": 0.0005780293103609946,
+    "eps30d": 0.00015605783057326406,
     "eps60d": 0.04655539096186234,
     "eps90d": 0.048920773598213785,
     "revenue30d": null

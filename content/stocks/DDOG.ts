@@ -146,20 +146,20 @@ export const DDOG: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Datadog is 6 companies in Software - Application. For Datadog, median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. Datadog grew 33.2% and earned 2.3%, a -25.9% margin gap to that peer median.",
-      "Datadog's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Datadog, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; Datadog trades at 220.0x and 319.6x. For Datadog, the competitive test is whether seats, usage and renewals can keep the 2.3% operating margin against that peer set."
+      "The comparison set for Datadog is 6 companies in Software - Application. For Datadog, median peer revenue growth was 15.2%, operating margin 28.6% and return on invested capital 15.8%. Datadog grew 33.2% and earned 2.3%, a -26.4% margin gap to that peer median.",
+      "Datadog's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Datadog, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 15.9x trailing earnings and 14.0x EV/EBITDA; Datadog trades at 257.0x and 378.9x. For Datadog, the competitive test is whether seats, usage and renewals can keep the 2.3% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "DDOG grew 33.2% against a 15.8% median peer growth rate."
+        "detail": "DDOG grew 33.2% against a 15.2% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "DDOG earned 2.3% against a 28.2% median peer margin and 15.5% median peer ROIC."
+        "detail": "DDOG earned 2.3% against a 28.6% median peer margin and 15.8% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -180,42 +180,42 @@ export const DDOG: StockStory = {
     },
     {
       "title": "2.3% operating margin is the test",
-      "thesis": "The operating margin is 2.3% against a 28.2% peer median. Return on invested capital was 1.9% versus 15.5% for peers. For Datadog, the margin test is retention and sales efficiency.",
+      "thesis": "The operating margin is 2.3% against a 28.6% peer median. Return on invested capital was 1.9% versus 15.8% for peers. For Datadog, the margin test is retention and sales efficiency.",
       "evidence": [
         "DDOG operating margin: 2.3%.",
         "DDOG ROIC: 1.9%.",
-        "DDOG peer median operating margin: 28.2%."
+        "DDOG peer median operating margin: 28.6%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "28.7% free-cash-flow margin funds the debate",
-      "thesis": "For Datadog, free cash flow was $1.2B on $4.3B of revenue, a 28.7% margin. At 319.6x EV/EBITDA versus a five-year median of 1417.4x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "For Datadog, free cash flow was $1.2B on $4.3B of revenue, a 28.7% margin. At 378.9x EV/EBITDA versus a five-year median of 1474.5x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "DDOG free cash flow: $1.2B.",
         "DDOG net debt / EBITDA: -31.9x.",
-        "Five-year P/E median: 507.0x."
+        "Five-year P/E median: 533.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +8.2% over the past year and +27.7% year to date, ending at $170.86. That is 35.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -47.7%.",
-      "The price is -26.5% below its 50-day average and 9.8% above its 200-day average. For Datadog, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +21.9% over the past year and +39.4% year to date, ending at $186.54. That is 43.7% of the 52-week range. Datadog charges by usage, which is both the model and the risk: The largest peak-to-trough drawdown in the available year was -48.4%.",
+      "The price is -20.0% below its 50-day average and 19.8% above its 200-day average. For Datadog, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DDOG 1Y +8.2%; YTD +27.7%; five-year cumulative +3.8%."
+        "detail": "DDOG 1Y +21.9%; YTD +39.4%; five-year cumulative +15.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $232.56; 200-day average $155.66."
+        "detail": "50-day average $233.09; 200-day average $155.71."
       },
       {
         "title": "Risk",
-        "detail": "DDOG maximum drawdown -47.7%; 52-week range $98.01 to $300.68; the dates differ by ticker."
+        "detail": "DDOG maximum drawdown -48.4%; 52-week range $98.01 to $300.68; the dates differ by ticker."
       }
     ]
   },
@@ -226,16 +226,16 @@ export const DDOG: StockStory = {
     },
     {
       "question": "Can the 2.3% operating margin hold?",
-      "answer": "The operating margin is -25.9% below the 28.2% peer median. Return on invested capital was 1.9%, against a 15.5% peer median. For Datadog, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is -26.4% below the 28.6% peer median. Return on invested capital was 1.9%, against a 15.8% peer median. For Datadog, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 319.6x EV/EBITDA, versus a five-year median of 1417.4x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Datadog, the FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 378.9x EV/EBITDA, versus a five-year median of 1474.5x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Datadog, the FCF yield is 1.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

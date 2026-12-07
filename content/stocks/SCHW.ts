@@ -160,11 +160,11 @@ export const SCHW: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for The Charles Schwab is 6 companies in Capital Markets. For The Charles Schwab, median peer revenue growth was 28.8%, operating margin 36.6% and return on invested capital 6.3%. The Charles Schwab grew 18.1% and earned 51.0%, a 14.4% margin gap to that peer median.",
-      "The Charles Schwab's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For The Charles Schwab, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 14.8x trailing earnings and 16.9x EV/EBITDA; The Charles Schwab trades at 15.2x and not available. For The Charles Schwab, the competitive test is whether assets under management and fee rate can keep the 51.0% operating margin against that peer set."
+      "The Charles Schwab's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For The Charles Schwab, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 14.9x trailing earnings and 16.8x EV/EBITDA; The Charles Schwab trades at 14.6x and not available. For The Charles Schwab, the competitive test is whether assets under management and fee rate can keep the 51.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -184,11 +184,11 @@ export const SCHW: StockStory = {
   "pillars": [
     {
       "title": "Investor Services is the growth engine",
-      "thesis": "Revenue compounded at 13.1% from the first to the latest fiscal year, with Investor Services at 79.4% of revenue. The current-year consensus expects 17.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 13.1% from the first to the latest fiscal year, with Investor Services at 79.4% of revenue. The current-year consensus expects 17.1% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "SCHW revenue CAGR: 13.1%.",
         "SCHW latest quarter growth: +16.9%.",
-        "Current-year consensus growth: 17.5%."
+        "Current-year consensus growth: 17.1%."
       ],
       "scoreKey": "growth"
     },
@@ -208,35 +208,35 @@ export const SCHW: StockStory = {
       "evidence": [
         "SCHW free cash flow: $11.7B.",
         "SCHW net debt / EBITDA: not available.",
-        "Five-year P/E median: 18.9x."
+        "Five-year P/E median: 18.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +2.6% over the past year and -6.4% year to date, ending at $93.82. That is 32.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -46.6%.",
-      "The price is -1.2% below its 50-day average and 29.2% above its 200-day average. For The Charles Schwab, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -4.1% over the past year and -10.3% year to date, ending at $89.89. That is 19.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -48.5%.",
+      "The price is -5.0% below its 50-day average and 23.6% above its 200-day average. For The Charles Schwab, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "SCHW 1Y +2.6%; YTD -6.4%; five-year cumulative +31.2%."
+        "detail": "SCHW 1Y -4.1%; YTD -10.3%; five-year cumulative +19.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $94.96; 200-day average $72.60."
+        "detail": "50-day average $94.62; 200-day average $72.72."
       },
       {
         "title": "Risk",
-        "detail": "SCHW maximum drawdown -46.6%; 52-week range $83.96 to $114.53; the dates differ by ticker."
+        "detail": "SCHW maximum drawdown -48.5%; 52-week range $83.96 to $114.53; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is The Charles Schwab's growth engine durable?",
-      "answer": "Revenue compounded at 13.1% from the first to the latest fiscal year, and the latest quarter grew 16.9%. The current-year consensus looks for 17.5% revenue growth and $6.44 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Charles Schwab can keep growing assets under management and fee rate after the latest reported period."
+      "answer": "Revenue compounded at 13.1% from the first to the latest fiscal year, and the latest quarter grew 16.9%. The current-year consensus looks for 17.1% revenue growth and $6.43 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Charles Schwab can keep growing assets under management and fee rate after the latest reported period."
     },
     {
       "question": "Can the 51.0% operating margin hold?",
@@ -249,7 +249,7 @@ export const SCHW: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

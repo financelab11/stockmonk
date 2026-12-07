@@ -1,7 +1,7 @@
 {
   "ticker": "HAPN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/HAPN/analysis",
   "targetMean": 23.21429,
   "targetHigh": 29,

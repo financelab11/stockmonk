@@ -160,20 +160,20 @@ export const MSFT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Microsoft is 6 companies in Software - Infrastructure. For Microsoft, median peer revenue growth was 35.4%, operating margin 7.3% and return on invested capital 1.5%. Microsoft grew 17.9% and earned 47.1%, a 39.8% margin gap to that peer median.",
-      "Microsoft's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Microsoft, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 105.9x trailing earnings and 33.8x EV/EBITDA; Microsoft trades at 25.4x and 17.8x. For Microsoft, the competitive test is whether seats, usage and renewals can keep the 47.1% operating margin against that peer set."
+      "The comparison set for Microsoft is 6 companies in Software - Infrastructure. For Microsoft, median peer revenue growth was 38.3%, operating margin 6.2% and return on invested capital 1.6%. Microsoft grew 17.9% and earned 47.1%, a 40.9% margin gap to that peer median.",
+      "Microsoft's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Microsoft, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 116.8x trailing earnings and 78.4x EV/EBITDA; Microsoft trades at 23.4x and 16.4x. For Microsoft, the competitive test is whether seats, usage and renewals can keep the 47.1% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "MSFT grew 17.9% against a 35.4% median peer growth rate."
+        "detail": "MSFT grew 17.9% against a 38.3% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "MSFT earned 47.1% against a 7.3% median peer margin and 1.5% median peer ROIC."
+        "detail": "MSFT earned 47.1% against a 6.2% median peer margin and 1.6% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -194,62 +194,62 @@ export const MSFT: StockStory = {
     },
     {
       "title": "47.1% operating margin is the test",
-      "thesis": "The operating margin is 47.1% against a 7.3% peer median. Return on invested capital was 25.9% versus 1.5% for peers. For Microsoft, the margin test is retention and sales efficiency.",
+      "thesis": "The operating margin is 47.1% against a 6.2% peer median. Return on invested capital was 25.9% versus 1.6% for peers. For Microsoft, the margin test is retention and sales efficiency.",
       "evidence": [
         "MSFT operating margin: 47.1%.",
         "MSFT ROIC: 25.9%.",
-        "MSFT peer median operating margin: 7.3%."
+        "MSFT peer median operating margin: 6.2%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "17.3% free-cash-flow margin funds the debate",
-      "thesis": "For Microsoft, free cash flow was $60B on $346.4B of revenue, a 17.3% margin. At 17.8x EV/EBITDA versus a five-year median of 20.3x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "For Microsoft, free cash flow was $60B on $346.4B of revenue, a 17.3% margin. At 16.4x EV/EBITDA versus a five-year median of 20.2x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "MSFT free cash flow: $60B.",
         "MSFT net debt / EBITDA: -0.1x.",
-        "Five-year P/E median: 36.8x."
+        "Five-year P/E median: 36.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +0.9% over the past year and +3.9% year to date, ending at $487.20. That is 65.7% of the 52-week range. Microsoft is selling AI through the software enterprises already own: The largest peak-to-trough drawdown in the available year was -34.3%.",
-      "The price is 5.0% above its 50-day average and 41.0% above its 200-day average. For Microsoft, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -5.6% over the past year and -4.1% year to date, ending at $450.00. That is 48.0% of the 52-week range. Microsoft is selling AI through the software enterprises already own: The largest peak-to-trough drawdown in the available year was -36.2%.",
+      "The price is -2.7% below its 50-day average and 30.4% above its 200-day average. For Microsoft, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MSFT 1Y +0.9%; YTD +3.9%; five-year cumulative +53.8%."
+        "detail": "MSFT 1Y -5.6%; YTD -4.1%; five-year cumulative +43.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $463.94; 200-day average $345.54."
+        "detail": "50-day average $462.39; 200-day average $345.20."
       },
       {
         "title": "Risk",
-        "detail": "MSFT maximum drawdown -34.3%; 52-week range $349.20 to $559.15; the dates differ by ticker."
+        "detail": "MSFT maximum drawdown -36.2%; 52-week range $349.20 to $559.15; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is Microsoft's growth engine durable?",
-      "answer": "Revenue compounded at 14.9% from the first to the latest fiscal year, and the latest quarter grew 18.8%. The current-year consensus looks for 19.3% revenue growth and $20.09 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Microsoft can keep growing seats, usage and renewals after the latest reported period."
+      "answer": "Revenue compounded at 14.9% from the first to the latest fiscal year, and the latest quarter grew 18.8%. The current-year consensus looks for 19.3% revenue growth and $20.08 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Microsoft can keep growing seats, usage and renewals after the latest reported period."
     },
     {
       "question": "Can the 47.1% operating margin hold?",
-      "answer": "The operating margin is 39.8% above the 7.3% peer median. Return on invested capital was 25.9%, against a 1.5% peer median. For Microsoft, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is 40.9% above the 6.2% peer median. Return on invested capital was 25.9%, against a 1.6% peer median. For Microsoft, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.8x EV/EBITDA, versus a five-year median of 20.3x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Microsoft, the FCF yield is 1.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 16.4x EV/EBITDA, versus a five-year median of 20.2x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Microsoft, the FCF yield is 1.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

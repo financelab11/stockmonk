@@ -1,18 +1,18 @@
 {
   "ticker": "CAMT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CAMT/analysis",
-  "targetMean": 150.72726,
+  "targetMean": 148.90909,
   "targetHigh": 200,
-  "targetLow": 120,
+  "targetLow": 105,
   "recommendationKey": "buy",
   "analystCount": 11,
   "distribution": {
     "strongBuy": 2,
     "buy": 5,
-    "hold": 3,
-    "sell": 1,
+    "hold": 2,
+    "sell": 2,
     "strongSell": 0
   },
   "estimates": [
@@ -97,7 +97,7 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": -0.0074045528365768165,
+    "eps30d": -0.007795109414940327,
     "eps60d": -0.0035315769402948227,
     "eps90d": -0.0035315769402948227,
     "revenue30d": null

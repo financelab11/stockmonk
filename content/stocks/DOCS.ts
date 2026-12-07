@@ -10,15 +10,15 @@ export const DOCS: StockStory = {
     "DOCS growth: revenue +6.5% to $661.6M, with a 33.0% multi-year CAGR.",
     "DOCS profitability: operating margin 26.3%, 12.9% ROIC and 15.0% ROE.",
     "DOCS cash: $244.7M of free cash flow and $218.6M of net cash.",
-    "DOCS valuation: P/E 26.4x and EV/EBITDA 18.2x against no peer multiple for peers."
+    "DOCS valuation: P/E 26.8x and EV/EBITDA 18.4x against no peer multiple for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1516513/000151651326000025/docs-20260331.htm",
   "irUrl": "https://www.doximity.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,7 +33,7 @@ export const DOCS: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 18.2x EV/EBITDA, versus a five-year median of 29.2x, the market is capitalising the current cash flow and a path to patients, price and patent life. Doximity: The FCF yield is 6.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.4x EV/EBITDA, versus a five-year median of 28.7x, the market is capitalising the current cash flow and a path to patients, price and patent life. Doximity: The FCF yield is 6.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
@@ -79,32 +79,32 @@ export const DOCS: StockStory = {
     },
     {
       "title": "37.0% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $244.7M on $661.6M of revenue, a 37.0% margin. At 18.2x EV/EBITDA versus a five-year median of 29.2x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $244.7M on $661.6M of revenue, a 37.0% margin. At 18.4x EV/EBITDA versus a five-year median of 28.7x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "DOCS free cash flow: $244.7M.",
         "DOCS net debt / EBITDA: -1.1x.",
-        "Five-year P/E median: 29.7x."
+        "Five-year P/E median: 29.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -43.3% over the past year and -33.1% year to date, ending at $28.94. That is 34.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -78.3%.",
-      "The price is 9.1% above its 50-day average and -33.5% below its 200-day average. For Doximity, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -42.9% over the past year and -32.3% year to date, ending at $29.31. That is 35.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -76.4%.",
+      "The price is 8.9% above its 50-day average and -32.2% below its 200-day average. For Doximity, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DOCS 1Y -43.3%; YTD -33.1%; five-year cumulative -55.3%."
+        "detail": "DOCS 1Y -42.9%; YTD -32.3%; five-year cumulative -49.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $26.51; 200-day average $43.53."
+        "detail": "50-day average $26.92; 200-day average $43.24."
       },
       {
         "title": "Risk",
-        "detail": "DOCS maximum drawdown -78.3%; 52-week range $17.15 to $51.83; the dates differ by ticker."
+        "detail": "DOCS maximum drawdown -76.4%; 52-week range $17.15 to $51.80; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const DOCS: StockStory = {
     "paragraphs": [
       "Doximity is a medical-professional network, so physician engagement and pharmaceutical marketing budgets drive revenue. Revenue was $661.6M, +6.5% year over year, at a 26.3% operating margin and $244.7M of free cash flow. The latest quarter (Q2 FY27) grew 3.6%.",
       "Doximity reports a single consolidated revenue line. The operating margin is 26.3% against a -18.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $28.94, the equity is worth $3.7B. 26.4x trailing earnings and 18.2x EV/EBITDA. Doximity: The 18.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $29.31, the equity is worth $3.7B. 26.8x trailing earnings and 18.4x EV/EBITDA. Doximity: The 18.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const DOCS: StockStory = {
     "paragraphs": [
       "Revenue compounded at 33.0% from the first to the latest fiscal year for Doximity. The latest quarter (Q2 FY27) grew 3.6%. The current-year consensus looks for 5.5% revenue growth and $1.35 of EPS.",
       "Doximity reports one consolidated revenue line. Engagement and new products.",
-      "The next evidence is the reported revenue run rate of $661.6M against the 33.0% historical CAGR and the -43.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $661.6M against the 33.0% historical CAGR and the -42.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const DOCS: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $116.4M in FY2020 to $644.9M in FY2026. The operating margin expanded from 19.0% to 33.3%. The latest quarter (Q2 FY27) grew 3.6% and earned 25.2%.",
-      "Net margin was 21.1%, and diluted EPS was $0.72, -42.9% year over year. Stock-based compensation was 18.9% of revenue, part of the gap between operating and free cash flow. DOCS cash conversion was 9.2%, so the accounting net margin is not the only test.",
+      "Net margin was 21.1%, and diluted EPS was $0.72, -42.9% year over year. Stock-based compensation was 18.9% of revenue, part of the gap between operating and free cash flow. DOCS cash conversion was 9.1%, so the accounting net margin is not the only test.",
       "The reported revenue base is $661.6M and the latest quarter grew 3.6%; the operating margin of 26.3% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const DOCS: StockStory = {
   "cash": {
     "paragraphs": [
       "Doximity generated $244.7M, a 37.0% margin. Capital expenditure was $0, or 0.0% of revenue. Operating cash flow covered 166.5% of net income, which is the first test of earnings quality.",
-      "Net debt is -$218.6M, or -1.1x EBITDA. Doximity bought back 11.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$218.6M, or -1.1x EBITDA. Doximity bought back 11.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is cash runway and milestone payments: the 37.0% FCF margin and -$218.6M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const DOCS: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 26.4x trailing earnings and 18.2x EV/EBITDA. The five-year P/E range is 12.6x to 63.5x, with a median of 29.7x. ",
-      "On the current-year consensus EPS of $1.35, the shares trade at 21.5x, which is a third-party estimate rather than a company forecast. Doximity: 18.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 6.6% and the earnings yield is 3.8%."
+      "The shares trade at 26.8x trailing earnings and 18.4x EV/EBITDA. The five-year P/E range is 12.6x to 63.5x, with a median of 29.6x. ",
+      "On the current-year consensus EPS of $1.35, the shares trade at 21.8x, which is a third-party estimate rather than a company forecast. Doximity: 18.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 6.5% and the earnings yield is 3.7%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "DOCS P/E 26.4x; EV/EBITDA 18.2x; EV/Sales 5.2x."
+        "detail": "DOCS P/E 26.8x; EV/EBITDA 18.4x; EV/Sales 5.3x."
       },
       {
         "title": "History",
-        "detail": "P/E median 29.7x; EV/EBITDA median 29.2x."
+        "detail": "P/E median 29.6x; EV/EBITDA median 28.7x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 6.6%; forward P/E 21.5x."
+        "detail": "FCF yield 6.5%; forward P/E 21.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $31.78, with a range of $18.00 to $41.00. That is the third-party view for Doximity dated Dec 1, 2026, not a Stockmonk target.",
+      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $31.78, with a range of $18.00 to $41.00. That is the third-party view for Doximity dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $680.5M of revenue and $1.35 of EPS, implying 5.5% revenue growth. The next fiscal year is $722.9M and $1.55. Doximity: EPS estimates are -0.5% over 30 days and -0.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 18.2x EV/EBITDA and 6.6% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 18.4x EV/EBITDA and 6.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const DOCS: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "18 analysts; consensus dated Dec 1, 2026."
+        "detail": "18 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const DOCS: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 26.4x trailing earnings and 18.2x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 6.6% FCF yield and the peer multiple spread for DOCS."
+        "detail": "The 26.8x trailing earnings and 18.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 6.5% FCF yield and the peer multiple spread for DOCS."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const DOCS: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Doximity combines 6.5% revenue growth, 26.3% operating margin and $244.7M of free cash flow. Doximity: The evidence supports a profitable business at a 18.2x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Doximity combines 6.5% revenue growth, 26.3% operating margin and $244.7M of free cash flow. Doximity: The evidence supports a profitable business at a 18.4x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is Engagement and new products. For Doximity, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "DOCS: does 6.5% growth persist after the latest quarter?",
       "What happens to the 26.3% margin if R&D, manufacturing and commercial spend rises?",
-      "DOCS: what does the 18.2x EV/EBITDA multiple require from free cash flow?"
+      "DOCS: what does the 18.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

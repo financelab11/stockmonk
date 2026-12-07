@@ -10,15 +10,15 @@ export const AMP: StockStory = {
     "AMP growth: revenue +8.8% to $20.1B, with a 5.6% multi-year CAGR.",
     "AMP profitability: operating margin 26.3%, 81.4% ROIC and 81.4% ROE.",
     "AMP cash: $7.3B of free cash flow and $10.1B of net cash.",
-    "AMP valuation: P/E 10.5x and EV/EBITDA 6.4x against 15.3x for peers."
+    "AMP valuation: P/E 10.4x and EV/EBITDA 6.3x against 15.2x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/820027/000082002726000011/amp-20251231.htm",
   "irUrl": "https://www.ameriprise.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const AMP: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 6.4x EV/EBITDA, versus a five-year median of 7.3x, the market is capitalising the current cash flow and a path to assets under management and fee rate. Ameriprise Financial: The FCF yield is 16.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 6.3x EV/EBITDA, versus a five-year median of 7.3x, the market is capitalising the current cash flow and a path to assets under management and fee rate. The FCF yield is 17.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Ameriprise Financial is 6 companies in Asset Management. Median peer revenue growth was 16.0%, operating margin 24.6% and return on invested capital 13.1%. Ameriprise Financial grew 8.8% and earned 26.3%, a 1.8% margin gap to that peer median.",
-      "The moat is a large advisor network and a planning-led client relationship that keeps assets sticky. For Ameriprise Financial, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 26.0x trailing earnings and 15.3x EV/EBITDA; Ameriprise Financial trades at 10.5x and 6.4x. The competitive test is whether assets under management and fee rate can keep the 26.3% operating margin against that peer set."
+      "The moat is a large advisor network and a planning-led client relationship that keeps assets sticky. For Ameriprise Financial, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 25.7x trailing earnings and 15.2x EV/EBITDA; Ameriprise Financial trades at 10.4x and 6.3x. The competitive test is whether assets under management and fee rate can keep the 26.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const AMP: StockStory = {
     },
     {
       "title": "36.4% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $7.3B on $20.1B of revenue, a 36.4% margin. At 6.4x EV/EBITDA versus a five-year median of 7.3x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "thesis": "Free cash flow was $7.3B on $20.1B of revenue, a 36.4% margin. At 6.3x EV/EBITDA versus a five-year median of 7.3x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
       "evidence": [
         "AMP free cash flow: $7.3B.",
         "AMP net debt / EBITDA: -1.9x.",
@@ -90,21 +90,21 @@ export const AMP: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +12.3% over the past year and +3.5% year to date, ending at $504.38. That is 54.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -47.9%.",
-      "The price is 1.7% above its 50-day average and 40.6% above its 200-day average. For Ameriprise Financial, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +6.3% over the past year and +2.1% year to date, ending at $497.53. That is 50.0% of the 52-week range. Ameriprise Financial: The largest peak-to-trough drawdown in the available year was -47.1%.",
+      "The price is 0.6% above its 50-day average and 38.6% above its 200-day average. For Ameriprise Financial, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AMP 1Y +12.3%; YTD +3.5%; five-year cumulative +90.3%."
+        "detail": "AMP 1Y +6.3%; YTD +2.1%; five-year cumulative +82.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $496.03; 200-day average $358.76."
+        "detail": "50-day average $494.65; 200-day average $359.02."
       },
       {
         "title": "Risk",
-        "detail": "AMP maximum drawdown -47.9%; 52-week range $422.37 to $572.56; the dates differ by ticker."
+        "detail": "AMP maximum drawdown -47.1%; 52-week range $422.37 to $572.56; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const AMP: StockStory = {
     "paragraphs": [
       "Ameriprise is a wealth-management and asset-management business whose earnings depend on advisor productivity, client assets and markets. Revenue was $20.1B, +8.8% year over year, at a 26.3% operating margin and $7.3B of free cash flow. The latest quarter (Q3 FY26) grew 6.1%.",
       "Advice & Wealth Management at 57.1%, Asset Management at 18.7% and Retirement & Protection Solutions at 18.6%. The operating margin is 26.3% against a 24.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $504.38, the equity is worth $43.8B. 10.5x trailing earnings and 6.4x EV/EBITDA compare with peer medians of 26.0x and 15.3x. The multiple is a wealth-manager multiple; it assumes steady net flows and market-level returns."
+      "At $497.53, the equity is worth $43.2B. 10.4x trailing earnings and 6.3x EV/EBITDA compare with peer medians of 25.7x and 15.2x. The multiple is a wealth-manager multiple; it assumes steady net flows and market-level returns."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const AMP: StockStory = {
     "paragraphs": [
       "Revenue compounded at 5.6% from the first to the latest fiscal year for Ameriprise Financial. The latest quarter (Q3 FY26) grew 6.1%. The current-year consensus looks for 9.0% revenue growth and $46.06 of EPS.",
       "Advice & Wealth Management is 57.1% of revenue and the largest source of incremental growth. The next catalyst is advisor recruiting, client net flows and margin in the advice segment.",
-      "The next evidence is the reported revenue run rate of $20.1B against the 5.6% historical CAGR and the +12.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $20.1B against the 5.6% historical CAGR and the +6.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const AMP: StockStory = {
   "cash": {
     "paragraphs": [
       "Ameriprise Financial generated $7.3B, a 36.4% margin. Capital expenditure was $162M, or 0.9% of revenue. Operating cash flow covered 233.6% of net income, which is the first test of earnings quality.",
-      "Net debt is -$10.1B, or -1.9x EBITDA. Ameriprise Financial bought back 6.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$10.1B, or -1.9x EBITDA. Ameriprise Financial bought back 6.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is fee-related earnings and balance-sheet investments: the 36.4% FCF margin and -$10.1B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,13 +207,13 @@ export const AMP: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 10.5x trailing earnings and 6.4x EV/EBITDA, versus peer medians of 26.0x and 15.3x. The five-year P/E range is 10.3x to 16.0x, with a median of 12.2x. On EV/EBITDA the stock is 58.3% below the peer median.",
-      "On the current-year consensus EPS of $46.06, the shares trade at 11.0x, which is a third-party estimate rather than a company forecast. The multiple is a wealth-manager multiple; it assumes steady net flows and market-level returns. Ameriprise Financial: The FCF yield is 16.7% and the earnings yield is 9.5%."
+      "The shares trade at 10.4x trailing earnings and 6.3x EV/EBITDA, versus peer medians of 25.7x and 15.2x. The five-year P/E range is 10.3x to 16.0x, with a median of 12.2x. On EV/EBITDA the stock is 58.6% below the peer median.",
+      "On the current-year consensus EPS of $46.06, the shares trade at 10.8x, which is a third-party estimate rather than a company forecast. The multiple is a wealth-manager multiple; it assumes steady net flows and market-level returns. The FCF yield is 17.0% and the earnings yield is 9.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "AMP P/E 10.5x; EV/EBITDA 6.4x; EV/Sales 1.7x."
+        "detail": "AMP P/E 10.4x; EV/EBITDA 6.3x; EV/Sales 1.6x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const AMP: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 16.7%; forward P/E 11.0x."
+        "detail": "FCF yield 17.0%; forward P/E 10.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $545.18, with a range of $447.00 to $638.00. That is the third-party view for Ameriprise Financial dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $19.9B of revenue and $46.06 of EPS, implying 9.0% revenue growth. The next fiscal year is $21B and $51.56. EPS estimates are -0.8% over 30 days and -0.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 6.4x EV/EBITDA and 16.7% FCF yield are the independent checks on it."
+      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $545.18, with a range of $447.00 to $638.00. That is the third-party view for Ameriprise Financial dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $19.9B of revenue and $46.06 of EPS, implying 9.0% revenue growth. The next fiscal year is $21B and $51.56. Ameriprise Financial: EPS estimates are -0.8% over 30 days and -0.8% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 6.3x EV/EBITDA and 17.0% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const AMP: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "11 analysts; consensus dated Dec 1, 2026."
+        "detail": "11 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const AMP: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 10.5x trailing earnings and 6.4x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 16.7% FCF yield and the peer multiple spread for AMP."
+        "detail": "The 10.4x trailing earnings and 6.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 17.0% FCF yield and the peer multiple spread for AMP."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const AMP: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Ameriprise Financial combines 8.8% revenue growth, 26.3% operating margin and $7.3B of free cash flow. The evidence supports a profitable business at a 6.4x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
+      "Ameriprise Financial combines 8.8% revenue growth, 26.3% operating margin and $7.3B of free cash flow. The evidence supports a profitable business at a 6.3x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
       "The catalyst to watch is advisor recruiting, client net flows and margin in the advice segment. The multiple is a wealth-manager multiple; it assumes steady net flows and market-level returns. For Ameriprise Financial, the view would improve if the fee-related earnings and balance-sheet investments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "AMP: does 8.8% growth persist after the latest quarter?",
       "What happens to the 26.3% margin if compensation and fund expenses rises?",
-      "AMP: what does the 6.4x EV/EBITDA multiple require from free cash flow?"
+      "AMP: what does the 6.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

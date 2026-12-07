@@ -1,12 +1,12 @@
 {
   "ticker": "FIVN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/FIVN/analysis",
   "targetMean": 35.5,
   "targetHigh": 50,
   "targetLow": 24,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 20,
   "distribution": {
     "strongBuy": 3,

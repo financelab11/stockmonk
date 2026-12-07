@@ -1,9 +1,9 @@
 {
   "ticker": "LEU",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/LEU/analysis",
-  "targetMean": 177.9,
+  "targetMean": 172.5,
   "targetHigh": 300,
   "targetLow": 100,
   "recommendationKey": "buy",
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 169600550,
-      "revenueGrowth": 0.1601,
+      "revenueAvg": 169955220,
+      "revenueGrowth": 0.1625,
       "epsAvg": 1.43451,
       "epsGrowth": 0.8158,
       "analystCount": 6
@@ -28,8 +28,8 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 80318970,
-      "revenueGrowth": 0.047199998,
+      "revenueAvg": 79511590,
+      "revenueGrowth": 0.0367,
       "epsAvg": 0.65875,
       "epsGrowth": -0.3726,
       "analystCount": 4
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 476647700,
-      "revenueGrowth": 0.0623,
+      "revenueAvg": 476983700,
+      "revenueGrowth": 0.063,
       "epsAvg": 3.56087,
       "epsGrowth": 0.0572,
       "analystCount": 6
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 511310600,
-      "revenueGrowth": 0.0727,
+      "revenueAvg": 508364510,
+      "revenueGrowth": 0.065799996,
       "epsAvg": 4.42339,
       "epsGrowth": 0.24219999,
       "analystCount": 5
@@ -89,8 +89,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 169600550,
-    "revenueGrowth": 0.1601,
+    "revenueAvg": 169955220,
+    "revenueGrowth": 0.1625,
     "epsAvg": 1.43451,
     "epsGrowth": 0.8158,
     "analystCount": 6

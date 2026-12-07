@@ -1,11 +1,11 @@
 {
   "ticker": "DNN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/DNN/analysis",
-  "targetMean": 4.2505474,
-  "targetHigh": 5.646882,
-  "targetLow": 3.470955,
+  "targetMean": 4.2579594,
+  "targetHigh": 5.656729,
+  "targetLow": 3.4770079,
   "recommendationKey": "strong_buy",
   "analystCount": 3,
   "distribution": {
@@ -39,9 +39,9 @@
       "endDate": "2026-12-31",
       "revenueAvg": 14270000,
       "revenueGrowth": 1.9016,
-      "epsAvg": -0.0575,
-      "epsGrowth": 0.28129998,
-      "analystCount": 4
+      "epsAvg": -0.066,
+      "epsGrowth": 0.175,
+      "analystCount": 5
     },
     {
       "period": "Next fiscal year",
@@ -49,7 +49,7 @@
       "revenueAvg": 28400000,
       "revenueGrowth": 0.9902,
       "epsAvg": -0.055,
-      "epsGrowth": 0.0435,
+      "epsGrowth": 0.1667,
       "analystCount": 6
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 2
   },
   "revisions": {
-    "eps7d": -0.015242336016441094,
-    "eps30d": -0.4772727272727273,
-    "eps60d": -0.4750296722359171,
-    "eps90d": -0.4073997732660002,
+    "eps7d": -0.010643081996702164,
+    "eps30d": -0.4,
+    "eps60d": -0.39742536291427,
+    "eps90d": -0.3197980006183655,
     "revenue30d": null
   }
 }

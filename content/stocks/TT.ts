@@ -159,11 +159,11 @@ export const TT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Trane Technologies is 4 companies in Building Products & Equipment. For Trane Technologies, median peer revenue growth was 6.1%, operating margin 6.6% and return on invested capital 7.9%. Trane Technologies grew 10.3% and earned 17.9%, a 11.3% margin gap to that peer median.",
-      "Trane Technologies's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Trane Technologies, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 41.3x trailing earnings and 23.1x EV/EBITDA; Trane Technologies trades at 28.6x and 20.6x. For Trane Technologies, the competitive test is whether backlog, price and utilisation can keep the 17.9% operating margin against that peer set."
+      "The comparison set for Trane Technologies is 4 companies in Building Products & Equipment. For Trane Technologies, median peer revenue growth was 6.1%, operating margin 7.0% and return on invested capital 8.1%. Trane Technologies grew 10.3% and earned 17.9%, a 10.9% margin gap to that peer median.",
+      "Trane Technologies's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Trane Technologies, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.8x trailing earnings and 21.1x EV/EBITDA; Trane Technologies trades at 29.2x and 21.0x. For Trane Technologies, the competitive test is whether backlog, price and utilisation can keep the 17.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -172,7 +172,7 @@ export const TT: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "TT earned 17.9% against a 6.6% median peer margin and 7.9% median peer ROIC."
+        "detail": "TT earned 17.9% against a 7.0% median peer margin and 8.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -193,42 +193,42 @@ export const TT: StockStory = {
     },
     {
       "title": "17.9% operating margin is the test",
-      "thesis": "The operating margin is 17.9% against a 6.6% peer median. Return on invested capital was 20.5% versus 7.9% for peers. For Trane Technologies, the margin test is price-cost spread and factory utilisation.",
+      "thesis": "The operating margin is 17.9% against a 7.0% peer median. Return on invested capital was 20.5% versus 8.1% for peers. For Trane Technologies, the margin test is price-cost spread and factory utilisation.",
       "evidence": [
         "TT operating margin: 17.9%.",
         "TT ROIC: 20.5%.",
-        "TT peer median operating margin: 6.6%."
+        "TT peer median operating margin: 7.0%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "11.9% free-cash-flow margin funds the debate",
-      "thesis": "For Trane Technologies, free cash flow was $2.8B on $23.2B of revenue, a 11.9% margin. At 20.6x EV/EBITDA versus a five-year median of 24.5x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For Trane Technologies, free cash flow was $2.8B on $23.2B of revenue, a 11.9% margin. At 21.0x EV/EBITDA versus a five-year median of 24.5x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "TT free cash flow: $2.8B.",
         "TT net debt / EBITDA: 0.8x.",
-        "Five-year P/E median: 37.3x."
+        "Five-year P/E median: 37.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +1.4% over the past year and +4.5% year to date, ending at $412.87. That is 41.1% of the 52-week range. Trane sells the chiller, then collects the service bill: The largest peak-to-trough drawdown in the available year was -40.3%.",
-      "The price is -4.5% below its 50-day average and 56.8% above its 200-day average. For Trane Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +5.2% over the past year and +7.1% year to date, ending at $422.35. That is 47.1% of the 52-week range. Trane sells the chiller, then collects the service bill: The largest peak-to-trough drawdown in the available year was -37.1%.",
+      "The price is -2.7% below its 50-day average and 59.7% above its 200-day average. For Trane Technologies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "TT 1Y +1.4%; YTD +4.5%; five-year cumulative +136.5%."
+        "detail": "TT 1Y +5.2%; YTD +7.1%; five-year cumulative +131.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $432.23; 200-day average $263.27."
+        "detail": "50-day average $434.24; 200-day average $264.38."
       },
       {
         "title": "Risk",
-        "detail": "TT maximum drawdown -40.3%; 52-week range $348.06 to $505.87; the dates differ by ticker."
+        "detail": "TT maximum drawdown -37.1%; 52-week range $348.06 to $505.87; the dates differ by ticker."
       }
     ]
   },
@@ -239,16 +239,16 @@ export const TT: StockStory = {
     },
     {
       "question": "Can the 17.9% operating margin hold?",
-      "answer": "The operating margin is 11.3% above the 6.6% peer median. Return on invested capital was 20.5%, against a 7.9% peer median. For Trane Technologies, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is 10.9% above the 7.0% peer median. Return on invested capital was 20.5%, against a 8.1% peer median. For Trane Technologies, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 20.6x EV/EBITDA, versus a five-year median of 24.5x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Trane Technologies, the FCF yield is 3.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 21.0x EV/EBITDA, versus a five-year median of 24.5x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Trane Technologies, the FCF yield is 3.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

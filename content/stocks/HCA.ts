@@ -10,15 +10,15 @@ export const HCA: StockStory = {
     "HCA growth: revenue +5.8% to $78.7B, with a 7.1% multi-year CAGR.",
     "HCA profitability: operating margin 12.5%, 15.4% ROIC and -83.9% ROE.",
     "HCA cash: $6B of free cash flow and $57.2B of net debt.",
-    "HCA valuation: P/E 15.1x and EV/EBITDA 11.8x against 9.2x for peers."
+    "HCA valuation: P/E 14.5x and EV/EBITDA 11.5x against 9.2x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
   "irUrl": "https://www.hcahealthcare.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const HCA: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 11.8x EV/EBITDA, versus a five-year median of 10.4x, the market is capitalising the current cash flow and a path to patients, price and patent life. HCA Healthcare: The FCF yield is 5.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 11.5x EV/EBITDA, versus a five-year median of 10.4x, the market is capitalising the current cash flow and a path to patients, price and patent life. HCA Healthcare: The FCF yield is 6.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for HCA Healthcare is 3 companies in Medical Care Facilities. HCA Healthcare: Median peer revenue growth was 6.4%, operating margin 15.0% and return on invested capital 16.2%. HCA Healthcare grew 5.8% and earned 12.5%, a -2.5% margin gap to that peer median.",
-      "Hospital density and physician relationships. For HCA Healthcare, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 16.1x trailing earnings and 9.2x EV/EBITDA; HCA Healthcare trades at 15.1x and 11.8x. The competitive test is whether patients, price and patent life can keep the 12.5% operating margin against that peer set."
+      "Hospital density and physician relationships. For HCA Healthcare, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 16.1x trailing earnings and 9.2x EV/EBITDA; HCA Healthcare trades at 14.5x and 11.5x. The competitive test is whether patients, price and patent life can keep the 12.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const HCA: StockStory = {
     },
     {
       "title": "7.6% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $6B on $78.7B of revenue, a 7.6% margin. At 11.8x EV/EBITDA versus a five-year median of 10.4x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $6B on $78.7B of revenue, a 7.6% margin. At 11.5x EV/EBITDA versus a five-year median of 10.4x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "HCA free cash flow: $6B.",
         "HCA net debt / EBITDA: 4.2x.",
-        "Five-year P/E median: 12.9x."
+        "Five-year P/E median: 13.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -1.8% over the past year and +4.9% year to date, ending at $490.66. That is 67.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -36.6%.",
-      "The price is 9.5% above its 50-day average and 51.4% above its 200-day average. For HCA Healthcare, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -2.8% over the past year and +0.6% year to date, ending at $470.63. That is 57.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -37.3%.",
+      "The price is 4.4% above its 50-day average and 44.6% above its 200-day average. For HCA Healthcare, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "HCA 1Y -1.8%; YTD +4.9%; five-year cumulative +126.8%."
+        "detail": "HCA 1Y -2.8%; YTD +0.6%; five-year cumulative +109.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $447.93; 200-day average $324.04."
+        "detail": "50-day average $450.96; 200-day average $325.45."
       },
       {
         "title": "Risk",
-        "detail": "HCA maximum drawdown -36.6%; 52-week range $353.99 to $556.52; the dates differ by ticker."
+        "detail": "HCA maximum drawdown -37.3%; 52-week range $353.99 to $556.52; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const HCA: StockStory = {
     "paragraphs": [
       "HCA operates hospitals and surgery centers, a volume-driven healthcare business where reimbursement, acuity and labor costs determine margins. Revenue was $78.7B, +5.8% year over year, at a 12.5% operating margin and $6B of free cash flow. The latest quarter (Q3 FY26) grew 3.6%.",
       "American Group at 35.0%, Atlantic Group at 32.7% and National Group at 28.1%. The operating margin is 12.5% against a 15.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $490.66, the equity is worth $102.5B. 15.1x trailing earnings and 11.8x EV/EBITDA compare with peer medians of 16.1x and 9.2x. The 11.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $470.63, the equity is worth $98.3B. 14.5x trailing earnings and 11.5x EV/EBITDA compare with peer medians of 16.1x and 9.2x. The 11.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const HCA: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "The mix is American Group at 35.0%, Atlantic Group at 32.7% and National Group at 28.1%. At HCA, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Operating margin was 12.5%.",
-      "Hospital density and physician relationships. HCA Healthcare: Return on invested capital was 15.4%; the spread over the cost of capital is the capital-allocation test."
+      "Hospital density and physician relationships. Return on invested capital was 15.4%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
       "Revenue compounded at 7.1% from the first to the latest fiscal year for HCA Healthcare. The latest quarter (Q3 FY26) grew 3.6%. The current-year consensus looks for 4.7% revenue growth and $30.08 of EPS.",
       "American Group is 35.0% of revenue and the largest source of incremental growth. Volume growth and margin.",
-      "The next evidence is the reported revenue run rate of $78.7B against the 7.1% historical CAGR and the -1.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $78.7B against the 7.1% historical CAGR and the -2.8% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const HCA: StockStory = {
   "cash": {
     "paragraphs": [
       "HCA Healthcare generated $6B, a 7.6% margin. Capital expenditure was $4.9B, or 6.5% of revenue. Operating cash flow covered 186.3% of net income, which is the first test of earnings quality.",
-      "Net debt is $57.2B, or 4.2x EBITDA. Interest cover was 4.2x. HCA Healthcare bought back 9.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $57.2B, or 4.2x EBITDA. Interest cover was 4.2x. HCA Healthcare bought back 10.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is cash runway and milestone payments: the 7.6% FCF margin and $57.2B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const HCA: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 15.1x trailing earnings and 11.8x EV/EBITDA, versus peer medians of 16.1x and 9.2x. The five-year P/E range is 7.5x to 19.3x, with a median of 12.9x. On EV/EBITDA the stock is 28.0% above the peer median.",
-      "On the current-year consensus EPS of $30.08, the shares trade at 16.3x, which is a third-party estimate rather than a company forecast. 11.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.8% and the earnings yield is 6.6%."
+      "The shares trade at 14.5x trailing earnings and 11.5x EV/EBITDA, versus peer medians of 16.1x and 9.2x. The five-year P/E range is 7.5x to 19.3x, with a median of 13.0x. On EV/EBITDA the stock is 24.3% above the peer median.",
+      "On the current-year consensus EPS of $30.08, the shares trade at 15.6x, which is a third-party estimate rather than a company forecast. 11.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 6.1% and the earnings yield is 6.9%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "HCA P/E 15.1x; EV/EBITDA 11.8x; EV/Sales 2.0x."
+        "detail": "HCA P/E 14.5x; EV/EBITDA 11.5x; EV/Sales 2.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 12.9x; EV/EBITDA median 10.4x."
+        "detail": "P/E median 13.0x; EV/EBITDA median 10.4x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 5.8%; forward P/E 16.3x."
+        "detail": "FCF yield 6.1%; forward P/E 15.6x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $485.68, with a range of $380.00 to $585.00. That is the third-party view for HCA Healthcare dated Dec 1, 2026, not a Stockmonk target.",
+      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $485.68, with a range of $380.00 to $585.00. That is the third-party view for HCA Healthcare dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $79.2B of revenue and $30.08 of EPS, implying 4.7% revenue growth. The next fiscal year is $81.7B and $31.24. EPS estimates are +2.0% over 30 days and +2.0% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 11.8x EV/EBITDA and 5.8% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 11.5x EV/EBITDA and 6.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const HCA: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "22 analysts; consensus dated Dec 1, 2026."
+        "detail": "22 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const HCA: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 15.1x trailing earnings and 11.8x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 5.8% FCF yield and the peer multiple spread for HCA."
+        "detail": "The 14.5x trailing earnings and 11.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 6.1% FCF yield and the peer multiple spread for HCA."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const HCA: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "HCA Healthcare combines 5.8% revenue growth, 12.5% operating margin and $6B of free cash flow. The evidence supports a profitable business at a 11.8x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "HCA Healthcare combines 5.8% revenue growth, 12.5% operating margin and $6B of free cash flow. The evidence supports a profitable business at a 11.5x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "HCA Healthcare: The catalyst to watch is Volume growth and margin. (2) For HCA Healthcare, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "HCA: does 5.8% growth persist after the latest quarter?",
       "What happens to the 12.5% margin if R&D, manufacturing and commercial spend rises?",
-      "HCA: what does the 11.8x EV/EBITDA multiple require from free cash flow?"
+      "HCA: what does the 11.5x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

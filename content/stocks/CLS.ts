@@ -158,11 +158,11 @@ export const CLS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Celestica is 5 companies in Electronic Components. For Celestica, median peer revenue growth was 20.6%, operating margin 10.0% and return on invested capital 16.4%. Celestica grew 61.6% and earned 8.3%, a -1.8% margin gap to that peer median.",
-      "Celestica's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Celestica, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 26.8x trailing earnings and 18.6x EV/EBITDA; Celestica trades at 22.3x and 14.6x. For Celestica, the competitive test is whether design wins and content per system can keep the 8.3% operating margin against that peer set."
+      "Celestica's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Celestica, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 26.4x trailing earnings and 18.4x EV/EBITDA; Celestica trades at 20.8x and 13.4x. For Celestica, the competitive test is whether design wins and content per system can keep the 8.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -202,32 +202,32 @@ export const CLS: StockStory = {
     },
     {
       "title": "3.0% free-cash-flow margin funds the debate",
-      "thesis": "For Celestica, free cash flow was $545.4M on $18.2B of revenue, a 3.0% margin. At 14.6x EV/EBITDA versus a five-year median of 35.4x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "For Celestica, free cash flow was $545.4M on $18.2B of revenue, a 3.0% margin. At 13.4x EV/EBITDA versus a five-year median of 33.5x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "CLS free cash flow: $545.4M.",
         "CLS net debt / EBITDA: -1.9x.",
-        "Five-year P/E median: 55.8x."
+        "Five-year P/E median: 50.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -30.8% over the past year and -27.1% year to date, ending at $220.35. That is 16.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -74.1%.",
-      "The price is -18.8% below its 50-day average and 155.5% above its 200-day average. For Celestica, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -36.5% over the past year and -32.2% year to date, ending at $205.10. That is 11.7% of the 52-week range. Celestica assembles the AI rack and keeps the sliver: The largest peak-to-trough drawdown in the available year was -77.3%.",
+      "The price is -23.8% below its 50-day average and 138.1% above its 200-day average. For Celestica, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CLS 1Y -30.8%; YTD -27.1%; five-year cumulative +2137.1%."
+        "detail": "CLS 1Y -36.5%; YTD -32.2%; five-year cumulative +1822.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $271.51; 200-day average $86.23."
+        "detail": "50-day average $269.28; 200-day average $86.15."
       },
       {
         "title": "Risk",
-        "detail": "CLS maximum drawdown -74.1%; 52-week range $169.54 to $474.03; the dates differ by ticker."
+        "detail": "CLS maximum drawdown -77.3%; 52-week range $169.54 to $474.03; the dates differ by ticker."
       }
     ]
   },
@@ -242,12 +242,12 @@ export const CLS: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.6x EV/EBITDA, versus a five-year median of 35.4x, the market is capitalising the current cash flow and a path to design wins and content per system. For Celestica, the FCF yield is 2.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 13.4x EV/EBITDA, versus a five-year median of 33.5x, the market is capitalising the current cash flow and a path to design wins and content per system. For Celestica, the FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

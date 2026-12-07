@@ -1,29 +1,29 @@
 {
   "ticker": "LNG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/LNG/analysis",
   "targetMean": 340.8,
   "targetHigh": 377,
   "targetLow": 275,
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "buy",
   "analystCount": 20,
   "distribution": {
     "strongBuy": 5,
     "buy": 14,
-    "hold": 3,
+    "hold": 2,
     "sell": 0,
-    "strongSell": 0
+    "strongSell": 1
   },
   "estimates": [
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 6672254470,
-      "revenueGrowth": 0.2243,
-      "epsAvg": 8.49274,
-      "epsGrowth": 2.2739,
-      "analystCount": 2
+      "revenueAvg": 6738004470,
+      "revenueGrowth": 0.23629999,
+      "epsAvg": 8.64516,
+      "epsGrowth": 2.3325999,
+      "analystCount": 3
     },
     {
       "period": "Following quarter",
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 23938653230,
-      "revenueGrowth": 0.1984,
-      "epsAvg": 22.57355,
-      "epsGrowth": 1.1032,
-      "analystCount": 4
+      "revenueAvg": 24053471410,
+      "revenueGrowth": 0.2041,
+      "epsAvg": 24.86684,
+      "epsGrowth": 1.3167999,
+      "analystCount": 5
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 23890824330,
-      "revenueGrowth": -0.002,
+      "revenueAvg": 23895006150,
+      "revenueGrowth": -0.0066000004,
       "epsAvg": 23.00554,
-      "epsGrowth": 0.0191,
+      "epsGrowth": -0.0749,
       "analystCount": 6
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 6672254470,
-    "revenueGrowth": 0.2243,
-    "epsAvg": 8.49274,
-    "epsGrowth": 2.2739,
-    "analystCount": 2
+    "revenueAvg": 6738004470,
+    "revenueGrowth": 0.23629999,
+    "epsAvg": 8.64516,
+    "epsGrowth": 2.3325999,
+    "analystCount": 3
   },
   "revisions": {
-    "eps7d": 0.07400679510535446,
-    "eps30d": -0.025510177651300592,
-    "eps60d": -0.010146919857311754,
-    "eps90d": 0.037808063746426646,
+    "eps7d": 0.1015919073428857,
+    "eps30d": 0.18311719391932746,
+    "eps60d": 0.07774861905391384,
+    "eps90d": 0.09041414254361424,
     "revenue30d": null
   }
 }

@@ -156,20 +156,20 @@ export const S: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for SentinelOne is 6 companies in Software - Infrastructure. For SentinelOne, median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. SentinelOne grew 21.1% and earned -29.5%, a -49.8% margin gap to that peer median.",
-      "SentinelOne's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For SentinelOne, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; SentinelOne trades at not available and not available. For SentinelOne, the competitive test is whether seats, usage and renewals can keep the -29.5% operating margin against that peer set."
+      "The comparison set for SentinelOne is 6 companies in Software - Infrastructure. For SentinelOne, median peer revenue growth was 28.1%, operating margin 20.3% and return on invested capital 13.1%. SentinelOne grew 20.8% and earned -25.3%, a -45.6% margin gap to that peer median.",
+      "SentinelOne's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For SentinelOne, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 94.6x trailing earnings and 78.4x EV/EBITDA; SentinelOne trades at not available and not available. For SentinelOne, the competitive test is whether seats, usage and renewals can keep the -25.3% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "S grew 21.1% against a 24.4% median peer growth rate."
+        "detail": "S grew 20.8% against a 28.1% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "S earned -29.5% against a 20.3% median peer margin and 13.0% median peer ROIC."
+        "detail": "S earned -25.3% against a 20.3% median peer margin and 13.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -180,29 +180,29 @@ export const S: StockStory = {
   "pillars": [
     {
       "title": "66.8% revenue CAGR is the base",
-      "thesis": "Revenue compounded at 66.8% from the first to the latest fiscal year. The current-year consensus expects 20.3% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 66.8% from the first to the latest fiscal year. The current-year consensus expects 20.8% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "S revenue CAGR: 66.8%.",
-        "S latest quarter growth: +20.6%.",
-        "Current-year consensus growth: 20.3%."
+        "S latest quarter growth: +21.5%.",
+        "Current-year consensus growth: 20.8%."
       ],
       "scoreKey": "growth"
     },
     {
-      "title": "-29.5% operating margin is the test",
-      "thesis": "The operating margin is -29.5% against a 20.3% peer median. Return on invested capital was -17.7% versus 13.0% for peers. For SentinelOne, the margin test is retention and sales efficiency.",
+      "title": "-25.3% operating margin is the test",
+      "thesis": "The operating margin is -25.3% against a 20.3% peer median. Return on invested capital was -19.4% versus 13.1% for peers. For SentinelOne, the margin test is retention and sales efficiency.",
       "evidence": [
-        "S operating margin: -29.5%.",
-        "S ROIC: -17.7%.",
+        "S operating margin: -25.3%.",
+        "S ROIC: -19.4%.",
         "S peer median operating margin: 20.3%."
       ],
       "scoreKey": "quality"
     },
     {
-      "title": "5.1% free-cash-flow margin funds the debate",
-      "thesis": "For SentinelOne, free cash flow was $56.5M on $1.1B of revenue, a 5.1% margin. For SentinelOne, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "title": "5.9% free-cash-flow margin funds the debate",
+      "thesis": "For SentinelOne, free cash flow was $68.6M on $1.2B of revenue, a 5.9% margin. For SentinelOne, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
       "evidence": [
-        "S free cash flow: $56.5M.",
+        "S free cash flow: $68.6M.",
         "S net debt / EBITDA: not available.",
         "Five-year P/E history: not available."
       ],
@@ -211,32 +211,32 @@ export const S: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +61.0% over the past year and +76.8% year to date, ending at $25.89. That is 95.2% of the 52-week range. SentinelOne's agents are sticky, but its income statement is still catching up: The largest peak-to-trough drawdown in the available year was -58.4%.",
-      "The price is 20.3% above its 50-day average and 44.0% above its 200-day average. For SentinelOne, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +87.9% over the past year and +117.8% year to date, ending at $31.89. That is 98.0% of the 52-week range. SentinelOne's agents are sticky, but its income statement is still catching up: The largest peak-to-trough drawdown in the available year was -56.9%.",
+      "The price is 45.3% above its 50-day average and 76.5% above its 200-day average. For SentinelOne, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "S 1Y +61.0%; YTD +76.8%; five-year cumulative -46.7%."
+        "detail": "S 1Y +87.9%; YTD +117.8%; five-year cumulative -29.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $21.51; 200-day average $17.97."
+        "detail": "50-day average $21.95; 200-day average $18.06."
       },
       {
         "title": "Risk",
-        "detail": "S maximum drawdown -58.4%; 52-week range $11.81 to $26.60; the dates differ by ticker."
+        "detail": "S maximum drawdown -56.9%; 52-week range $11.81 to $32.30; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is SentinelOne's growth engine durable?",
-      "answer": "Revenue compounded at 66.8% from the first to the latest fiscal year, and the latest quarter grew 20.6%. The current-year consensus looks for 20.3% revenue growth and $0.32 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether SentinelOne can keep growing seats, usage and renewals after the latest reported period."
+      "answer": "Revenue compounded at 66.8% from the first to the latest fiscal year, and the latest quarter grew 21.5%. The current-year consensus looks for 20.8% revenue growth and $0.34 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether SentinelOne can keep growing seats, usage and renewals after the latest reported period."
     },
     {
-      "question": "Can the -29.5% operating margin hold?",
-      "answer": "The operating margin is -49.8% below the 20.3% peer median. Return on invested capital was -17.7%, against a 13.0% peer median. For SentinelOne, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "question": "Can the -25.3% operating margin hold?",
+      "answer": "The operating margin is -45.6% below the 20.3% peer median. Return on invested capital was -19.4%, against a 13.1% peer median. For SentinelOne, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
@@ -245,7 +245,7 @@ export const S: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

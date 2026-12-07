@@ -2,6 +2,7 @@
   "ticker": "IBKR",
   "cik": "0001381197",
   "entityName": "INTERACTIVE BROKERS GROUP, INC.",
+  "sharesOutstanding": 42231651,
   "quarterly": [
     {
       "period": "Q4",

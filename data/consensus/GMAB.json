@@ -1,7 +1,7 @@
 {
   "ticker": "GMAB",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/GMAB/analysis",
   "targetMean": 66.14545,
   "targetHigh": 80,
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 30120261270,
-      "revenueGrowth": 0.28190002,
+      "revenueAvg": 30275354870,
+      "revenueGrowth": 0.2885,
       "epsAvg": 1.25914,
       "epsGrowth": -0.1808,
       "analystCount": 5
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 36593986340,
-      "revenueGrowth": 0.2149,
+      "revenueAvg": 36834004840,
+      "revenueGrowth": 0.2166,
       "epsAvg": 1.68784,
       "epsGrowth": 0.3405,
       "analystCount": 5

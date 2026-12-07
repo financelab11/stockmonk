@@ -160,11 +160,11 @@ export const CME: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for CME Group is 6 companies in Financial Data & Stock Exchanges. For CME Group, median peer revenue growth was 10.8%, operating margin 42.6% and return on invested capital 17.5%. CME Group grew 9.0% and earned 65.7%, a 23.1% margin gap to that peer median.",
-      "CME Group's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For CME Group, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 25.4x trailing earnings and 17.9x EV/EBITDA; CME Group trades at 25.7x and 30.5x. For CME Group, the competitive test is whether assets under management and fee rate can keep the 65.7% operating margin against that peer set."
+      "CME Group's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For CME Group, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 25.5x trailing earnings and 18.0x EV/EBITDA; CME Group trades at 25.9x and 30.8x. For CME Group, the competitive test is whether assets under management and fee rate can keep the 65.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -184,11 +184,11 @@ export const CME: StockStory = {
   "pillars": [
     {
       "title": "6.1% revenue CAGR is the base",
-      "thesis": "Revenue compounded at 6.1% from the first to the latest fiscal year. The current-year consensus expects 8.7% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 6.1% from the first to the latest fiscal year. CME Group runs the market where interest-rate risk gets priced: The current-year consensus expects 8.8% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "CME revenue CAGR: 6.1%.",
         "CME latest quarter growth: +13.0%.",
-        "Current-year consensus growth: 8.7%."
+        "Current-year consensus growth: 8.8%."
       ],
       "scoreKey": "growth"
     },
@@ -204,39 +204,39 @@ export const CME: StockStory = {
     },
     {
       "title": "62.1% free-cash-flow margin funds the debate",
-      "thesis": "For CME Group, free cash flow was $4.3B on $7B of revenue, a 62.1% margin. At 30.5x EV/EBITDA versus a five-year median of 23.4x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "thesis": "For CME Group, free cash flow was $4.3B on $7B of revenue, a 62.1% margin. At 30.8x EV/EBITDA versus a five-year median of 23.7x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
       "evidence": [
         "CME free cash flow: $4.3B.",
         "CME net debt / EBITDA: -0.6x.",
-        "Five-year P/E median: 23.9x."
+        "Five-year P/E median: 24.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +18.1% over the past year and +21.6% year to date, ending at $317.17. That is 89.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -31.2%.",
-      "The price is 13.8% above its 50-day average and 43.3% above its 200-day average. For CME Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +21.5% over the past year and +22.5% year to date, ending at $319.43. That is 91.2% of the 52-week range. CME Group runs the market where interest-rate risk gets priced: The largest peak-to-trough drawdown in the available year was -35.4%.",
+      "The price is 14.7% above its 50-day average and 44.3% above its 200-day average. For CME Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CME 1Y +18.1%; YTD +21.6%; five-year cumulative +77.9%."
+        "detail": "CME 1Y +21.5%; YTD +22.5%; five-year cumulative +75.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $278.61; 200-day average $221.41."
+        "detail": "50-day average $278.46; 200-day average $221.32."
       },
       {
         "title": "Risk",
-        "detail": "CME maximum drawdown -31.2%; 52-week range $218.31 to $329.16; the dates differ by ticker."
+        "detail": "CME maximum drawdown -35.4%; 52-week range $218.31 to $329.16; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is CME Group's growth engine durable?",
-      "answer": "Revenue compounded at 6.1% from the first to the latest fiscal year, and the latest quarter grew 13.0%. The current-year consensus looks for 8.7% revenue growth and $12.40 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether CME Group can keep growing assets under management and fee rate after the latest reported period."
+      "answer": "Revenue compounded at 6.1% from the first to the latest fiscal year, and the latest quarter grew 13.0%. The current-year consensus looks for 8.8% revenue growth and $12.41 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether CME Group can keep growing assets under management and fee rate after the latest reported period."
     },
     {
       "question": "Can the 65.7% operating margin hold?",
@@ -244,12 +244,12 @@ export const CME: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 30.5x EV/EBITDA, versus a five-year median of 23.4x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For CME Group, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 30.8x EV/EBITDA, versus a five-year median of 23.7x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For CME Group, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

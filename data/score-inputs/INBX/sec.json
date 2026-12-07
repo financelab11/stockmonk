@@ -746,42 +746,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "10-K",
-      "filed": "2026-03-19",
-      "reportDate": "2025-12-31",
-      "accession": "0002007919-26-000006",
-      "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000006/inbx-20251231.htm",
-      "items": ""
-    },
-    "latest10Q": {
-      "form": "10-Q",
-      "filed": "2026-11-13",
-      "reportDate": "2026-09-30",
-      "accession": "0002007919-26-000059",
-      "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000059/inhibrx-20260930.htm",
-      "items": ""
-    },
-    "latest8K": {
-      "form": "8-K",
-      "filed": "2026-11-13",
-      "reportDate": "2026-11-13",
-      "accession": "0002007919-26-000057",
-      "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000057/inhibrx-20261113.htm",
-      "items": "2.02,9.01"
-    },
+    "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 10-K (2026-03-19)",
-      "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000006/inbx-20251231.htm",
-      "date": "2026-03-19"
-    },
-    {
-      "name": "SEC 10-Q (2026-11-13)",
-      "url": "https://www.sec.gov/Archives/edgar/data/2007919/000200791926000059/inhibrx-20260930.htm",
-      "date": "2026-11-13"
-    }
-  ]
+  "sources": []
 }

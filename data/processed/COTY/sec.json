@@ -2,6 +2,7 @@
   "ticker": "COTY",
   "cik": "0001024305",
   "entityName": "COTY INC.",
+  "sharesOutstanding": 881343089,
   "quarterly": [
     {
       "period": "Q2",

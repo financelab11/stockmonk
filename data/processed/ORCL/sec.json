@@ -2,6 +2,7 @@
   "ticker": "ORCL",
   "cik": "0001341439",
   "entityName": "ORACLE CORP",
+  "sharesOutstanding": 3023736000,
   "quarterly": [
     {
       "period": "Q2",

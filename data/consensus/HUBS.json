@@ -1,7 +1,7 @@
 {
   "ticker": "HUBS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/HUBS/analysis",
   "targetMean": 225.52667,
   "targetHigh": 300,
@@ -28,10 +28,10 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 977167550,
-      "revenueGrowth": 0.1092,
-      "epsAvg": 3.67503,
-      "epsGrowth": 0.3511,
+      "revenueAvg": 976542550,
+      "revenueGrowth": 0.108500004,
+      "epsAvg": 3.66466,
+      "epsGrowth": 0.3473,
       "analystCount": 27
     },
     {
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 4094265710,
-      "revenueGrowth": 0.1103,
-      "epsAvg": 16.76691,
-      "epsGrowth": 0.2313,
+      "revenueAvg": 4092703210,
+      "revenueGrowth": 0.109799996,
+      "epsAvg": 16.71632,
+      "epsGrowth": 0.22760001,
       "analystCount": 34
     }
   ],

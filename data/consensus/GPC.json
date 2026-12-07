@@ -1,7 +1,7 @@
 {
   "ticker": "GPC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/GPC/analysis",
   "targetMean": 137.7,
   "targetHigh": 165,
@@ -46,7 +46,7 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 26464340690,
+      "revenueAvg": 26464339550,
       "revenueGrowth": 0.036199998,
       "epsAvg": 8.13937,
       "epsGrowth": 0.0731,

@@ -1,18 +1,18 @@
 {
   "ticker": "MKSI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/MKSI/analysis",
-  "targetMean": 332.7143,
+  "targetMean": 337.7143,
   "targetHigh": 499,
   "targetLow": 195,
-  "recommendationKey": "buy",
+  "recommendationKey": "strong_buy",
   "analystCount": 14,
   "distribution": {
     "strongBuy": 3,
-    "buy": 9,
+    "buy": 10,
     "hold": 1,
-    "sell": 1,
+    "sell": 0,
     "strongSell": 0
   },
   "estimates": [
@@ -28,10 +28,10 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 1510825450,
-      "revenueGrowth": 0.40150002,
-      "epsAvg": 4.47553,
-      "epsGrowth": 0.94589996,
+      "revenueAvg": 1513526540,
+      "revenueGrowth": 0.404,
+      "epsAvg": 4.48784,
+      "epsGrowth": 0.9512,
       "analystCount": 13
     },
     {
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 6431086810,
-      "revenueGrowth": 0.22860001,
-      "epsAvg": 19.71284,
-      "epsGrowth": 0.32919997,
+      "revenueAvg": 6448107740,
+      "revenueGrowth": 0.2318,
+      "epsAvg": 19.81284,
+      "epsGrowth": 0.3359,
       "analystCount": 13
     }
   ],

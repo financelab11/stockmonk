@@ -10,15 +10,15 @@ export const AON: StockStory = {
     "AON growth: revenue +3.8% to $17.7B, with a 6.9% multi-year CAGR.",
     "AON profitability: operating margin 26.3%, 9.5% ROIC and 38.9% ROE.",
     "AON cash: $3.3B of free cash flow and $12.7B of net debt.",
-    "AON valuation: P/E 18.5x and EV/EBITDA 17.6x against 18.7x for peers."
+    "AON valuation: P/E 18.0x and EV/EBITDA 17.2x against 19.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/315293/000162828026008116/aon-20251231.htm",
   "irUrl": "https://www.aon.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const AON: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.6x EV/EBITDA, versus a five-year median of 20.4x, the market is capitalising the current cash flow and a path to premiums, reserves and float. Aon: The FCF yield is 4.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.2x EV/EBITDA, versus a five-year median of 20.3x, the market is capitalising the current cash flow and a path to premiums, reserves and float. Aon: The FCF yield is 4.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Aon is 5 companies in Insurance Brokers. Median peer revenue growth was 10.1%, operating margin 17.9% and return on invested capital 10.3%. Aon grew 3.8% and earned 26.3%, a 8.4% margin gap to that peer median.",
-      "The moat is global placement scale, data and advisory expertise; clients buy access to markets and specialized advice. For Aon, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 25.3x trailing earnings and 18.7x EV/EBITDA; Aon trades at 18.5x and 17.6x. The competitive test is whether premiums, reserves and float can keep the 26.3% operating margin against that peer set."
+      "The moat is global placement scale, data and advisory expertise; clients buy access to markets and specialized advice. For Aon, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 25.3x trailing earnings and 19.4x EV/EBITDA; Aon trades at 18.0x and 17.2x. The competitive test is whether premiums, reserves and float can keep the 26.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const AON: StockStory = {
     },
     {
       "title": "18.5% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $3.3B on $17.7B of revenue, a 18.5% margin. At 17.6x EV/EBITDA versus a five-year median of 20.4x, the market is paying for the current cash profile and reserves, float and capital.",
+      "thesis": "Free cash flow was $3.3B on $17.7B of revenue, a 18.5% margin. At 17.2x EV/EBITDA versus a five-year median of 20.3x, the market is paying for the current cash profile and reserves, float and capital.",
       "evidence": [
         "AON free cash flow: $3.3B.",
         "AON net debt / EBITDA: 2.6x.",
-        "Five-year P/E median: 25.7x."
+        "Five-year P/E median: 25.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -1.8% over the past year and +0.2% year to date, ending at $342.36. That is 65.5% of the 52-week range. Aon: The largest peak-to-trough drawdown in the available year was -32.0%.",
-      "The price is 0.3% above its 50-day average and 13.8% above its 200-day average. For Aon, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -3.4% over the past year and -2.4% year to date, ending at $333.37. That is 57.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -32.6%.",
+      "The price is -1.9% below its 50-day average and 10.8% above its 200-day average. For Aon, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AON 1Y -1.8%; YTD +0.2%; five-year cumulative +22.0%."
+        "detail": "AON 1Y -3.4%; YTD -2.4%; five-year cumulative +16.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $341.33; 200-day average $300.72."
+        "detail": "50-day average $339.84; 200-day average $300.83."
       },
       {
         "title": "Risk",
-        "detail": "AON maximum drawdown -32.0%; 52-week range $266.33 to $382.34; the dates differ by ticker."
+        "detail": "AON maximum drawdown -32.6%; 52-week range $266.33 to $382.34; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const AON: StockStory = {
     "paragraphs": [
       "Aon is an insurance broker that earns fees on risk and people advisory, so organic growth, retention and the NFP acquisition matter more than underwriting cycles. Revenue was $17.7B, +3.8% year over year, at a 26.3% operating margin and $3.3B of free cash flow. The latest quarter (Q3 FY26) grew 2.6%.",
       "Risk Capital at 65.7% and Human Capital at 34.4%. The US is 48.2% of revenue. The operating margin is 26.3% against a 17.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $342.36, the equity is worth $72.6B. 18.5x trailing earnings and 17.6x EV/EBITDA compare with peer medians of 25.3x and 18.7x. The multiple assumes recurring fee growth and margin expansion; a soft rate cycle would test it."
+      "At $333.37, the equity is worth $70.7B. 18.0x trailing earnings and 17.2x EV/EBITDA compare with peer medians of 25.3x and 19.4x. The multiple assumes recurring fee growth and margin expansion; a soft rate cycle would test it."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const AON: StockStory = {
     "paragraphs": [
       "Revenue compounded at 6.9% from the first to the latest fiscal year for Aon. The latest quarter (Q3 FY26) grew 2.6%. The current-year consensus looks for 4.6% revenue growth and $18.59 of EPS.",
       "Risk Capital is 65.7% of revenue and the largest source of incremental growth. The next catalyst is NFP synergies, middle-market organic growth and commercial-rate trends.",
-      "The next evidence is the reported revenue run rate of $17.7B against the 6.9% historical CAGR and the -1.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $17.7B against the 6.9% historical CAGR and the -3.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const AON: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $10.8B in FY2018 to $17.2B in FY2025. The operating margin expanded from 14.3% to 25.3%. The latest quarter (Q3 FY26) grew 2.6% and earned 19.7%.",
-      "Net margin was 22.2%, and diluted EPS was $18.25, +46.1% year over year. Aon: Stock-based compensation was 2.5% of revenue, part of the gap between operating and free cash flow. AON cash conversion was 0.2%, so the accounting net margin is not the only test.",
+      "Net margin was 22.2%, and diluted EPS was $18.25, +46.1% year over year. Aon: Stock-based compensation was 2.5% of revenue, part of the gap between operating and free cash flow. AON cash conversion was 0.3%, so the accounting net margin is not the only test.",
       "The reported revenue base is $17.7B and the latest quarter grew 2.6%; the operating margin of 26.3% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const AON: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 18.5x trailing earnings and 17.6x EV/EBITDA, versus peer medians of 25.3x and 18.7x. The five-year P/E range is 17.7x to 72.9x, with a median of 25.7x. On EV/EBITDA the stock is 5.9% below the peer median.",
-      "On the current-year consensus EPS of $18.59, the shares trade at 18.4x, which is a third-party estimate rather than a company forecast. The multiple assumes recurring fee growth and margin expansion; a soft rate cycle would test it. The FCF yield is 4.5% and the earnings yield is 5.4%."
+      "The shares trade at 18.0x trailing earnings and 17.2x EV/EBITDA, versus peer medians of 25.3x and 19.4x. The five-year P/E range is 17.7x to 72.9x, with a median of 25.6x. On EV/EBITDA the stock is 11.2% below the peer median.",
+      "On the current-year consensus EPS of $18.59, the shares trade at 17.9x, which is a third-party estimate rather than a company forecast. The multiple assumes recurring fee growth and margin expansion; a soft rate cycle would test it. The FCF yield is 4.6% and the earnings yield is 5.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "AON P/E 18.5x; EV/EBITDA 17.6x; EV/Sales 4.8x."
+        "detail": "AON P/E 18.0x; EV/EBITDA 17.2x; EV/Sales 4.7x."
       },
       {
         "title": "History",
-        "detail": "P/E median 25.7x; EV/EBITDA median 20.4x."
+        "detail": "P/E median 25.6x; EV/EBITDA median 20.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.5%; forward P/E 18.4x."
+        "detail": "FCF yield 4.6%; forward P/E 17.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $367.37, with a range of $259.00 to $435.00. That is the third-party view for Aon dated Dec 1, 2026, not a Stockmonk target.",
+      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $367.37, with a range of $259.00 to $435.00. That is the third-party view for Aon dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $18B of revenue and $18.59 of EPS, implying 4.6% revenue growth. The next fiscal year is $21.7B and $20.22. EPS estimates are +0.1% over 30 days and -2.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 17.6x EV/EBITDA and 4.5% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 17.2x EV/EBITDA and 4.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const AON: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "19 analysts; consensus dated Dec 1, 2026."
+        "detail": "19 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const AON: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 18.5x trailing earnings and 17.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.5% FCF yield and the peer multiple spread for AON."
+        "detail": "The 18.0x trailing earnings and 17.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.6% FCF yield and the peer multiple spread for AON."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const AON: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Aon combines 3.8% revenue growth, 26.3% operating margin and $3.3B of free cash flow. The evidence supports a profitable business at a 17.6x EV/EBITDA multiple; the debate is whether underwriting margin and reserve development can hold through the next cycle.",
+      "Aon combines 3.8% revenue growth, 26.3% operating margin and $3.3B of free cash flow. The evidence supports a profitable business at a 17.2x EV/EBITDA multiple; the debate is whether underwriting margin and reserve development can hold through the next cycle.",
       "The catalyst to watch is NFP synergies, middle-market organic growth and commercial-rate trends. The multiple assumes recurring fee growth and margin expansion; a soft rate cycle would test it. For Aon, the view would improve if the reserves, float and capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "AON: does 3.8% growth persist after the latest quarter?",
       "What happens to the 26.3% margin if claims, reserves and acquisition expenses rises?",
-      "AON: what does the 17.6x EV/EBITDA multiple require from free cash flow?"
+      "AON: what does the 17.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

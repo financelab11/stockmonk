@@ -10,22 +10,22 @@ export const FDS: StockStory = {
     "FDS growth: revenue +6.7% to $2.5B, with a 8.1% multi-year CAGR.",
     "FDS profitability: operating margin 28.3%, 17.0% ROIC and 26.6% ROE.",
     "FDS cash: $707.5M of free cash flow and $1.1B of net debt.",
-    "FDS valuation: P/E 21.2x and EV/EBITDA 14.1x against 20.0x for peers."
+    "FDS valuation: P/E 21.9x and EV/EBITDA 14.5x against 20.3x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026066391/fds-20260831.htm",
   "irUrl": "https://www.factset.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is FactSet Research Systems's growth engine durable?",
-      "answer": "Revenue compounded at 8.1% from the first to the latest fiscal year, and the latest quarter grew 6.3%. The current-year consensus looks for 5.8% revenue growth and $19.62 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is AI products and retention."
+      "answer": "Revenue compounded at 8.1% from the first to the latest fiscal year, and the latest quarter grew 6.3%. The current-year consensus looks for 5.8% revenue growth and $19.63 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is AI products and retention."
     },
     {
       "question": "Can the 28.3% operating margin hold?",
@@ -33,13 +33,13 @@ export const FDS: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.1x EV/EBITDA, versus a five-year median of 21.7x, the market is capitalising the current cash flow and a path to assets under management and fee rate. The FCF yield is 6.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 14.5x EV/EBITDA, versus a five-year median of 21.3x, the market is capitalising the current cash flow and a path to assets under management and fee rate. FactSet Research Systems: The FCF yield is 6.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for FactSet Research Systems is 6 companies in Financial Data & Stock Exchanges. Median peer revenue growth was 10.8%, operating margin 44.9% and return on invested capital 17.4%. FactSet Research Systems grew 6.7% and earned 28.3%, a -16.6% margin gap to that peer median.",
-      "Financial data and analytics. For FactSet Research Systems, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 26.3x trailing earnings and 20.0x EV/EBITDA; FactSet Research Systems trades at 21.2x and 14.1x. The competitive test is whether assets under management and fee rate can keep the 28.3% operating margin against that peer set."
+      "Financial data and analytics. For FactSet Research Systems, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 26.6x trailing earnings and 20.3x EV/EBITDA; FactSet Research Systems trades at 21.9x and 14.5x. The competitive test is whether assets under management and fee rate can keep the 28.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const FDS: StockStory = {
     },
     {
       "title": "28.6% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $707.5M on $2.5B of revenue, a 28.6% margin. At 14.1x EV/EBITDA versus a five-year median of 21.7x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "thesis": "Free cash flow was $707.5M on $2.5B of revenue, a 28.6% margin. At 14.5x EV/EBITDA versus a five-year median of 21.3x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
       "evidence": [
         "FDS free cash flow: $707.5M.",
         "FDS net debt / EBITDA: 1.3x.",
-        "Five-year P/E median: 29.5x."
+        "Five-year P/E median: 29.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +17.6% over the past year and +14.4% year to date, ending at $321.34. That is 83.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -58.7%.",
-      "The price is 4.5% above its 50-day average and -14.9% below its 200-day average. For FactSet Research Systems, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +21.1% over the past year and +18.6% year to date, ending at $332.06. That is 90.2% of the 52-week range. FactSet Research Systems: The largest peak-to-trough drawdown in the available year was -61.3%.",
+      "The price is 8.9% above its 50-day average and -12.0% below its 200-day average. For FactSet Research Systems, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FDS 1Y +17.6%; YTD +14.4%; five-year cumulative -26.9%."
+        "detail": "FDS 1Y +21.1%; YTD +18.6%; five-year cumulative -23.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $307.47; 200-day average $377.77."
+        "detail": "50-day average $305.04; 200-day average $377.18."
       },
       {
         "title": "Risk",
-        "detail": "FDS maximum drawdown -58.7%; 52-week range $185.00 to $348.00; the dates differ by ticker."
+        "detail": "FDS maximum drawdown -61.3%; 52-week range $185.00 to $348.00; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const FDS: StockStory = {
     "paragraphs": [
       "FactSet sells financial data and analytics, so subscriptions, retention and AI products drive growth. Revenue was $2.5B, +6.7% year over year, at a 28.3% operating margin and $707.5M of free cash flow. The latest quarter (Q4 FY26) grew 6.3%.",
       "Americas at 65.3%, EMEA at 24.4% and Asia Pacific at 10.2%. The US is 61.2% of revenue. The operating margin is 28.3% against a 44.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $321.34, the equity is worth $11.3B. 21.2x trailing earnings and 14.1x EV/EBITDA compare with peer medians of 26.3x and 20.0x. FactSet Research Systems: The 14.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $332.06, the equity is worth $11.7B. 21.9x trailing earnings and 14.5x EV/EBITDA compare with peer medians of 26.6x and 20.3x. FactSet Research Systems: The 14.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const FDS: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 8.1% from the first to the latest fiscal year for FactSet Research Systems. The latest quarter (Q4 FY26) grew 6.3%. The current-year consensus looks for 5.8% revenue growth and $19.62 of EPS.",
+      "Revenue compounded at 8.1% from the first to the latest fiscal year for FactSet Research Systems. The latest quarter (Q4 FY26) grew 6.3%. The current-year consensus looks for 5.8% revenue growth and $19.63 of EPS.",
       "Americas is 65.3% of revenue and the largest source of incremental growth. AI products and retention.",
-      "The next evidence is the reported revenue run rate of $2.5B against the 8.1% historical CAGR and the +17.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2.5B against the 8.1% historical CAGR and the +21.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const FDS: StockStory = {
   "cash": {
     "paragraphs": [
       "FactSet Research Systems generated $707.5M, a 28.6% margin. Capital expenditure was $114.7M, or 4.6% of revenue. Operating cash flow covered 154.1% of net income, which is the first test of earnings quality.",
-      "Net debt is $1.1B, or 1.3x EBITDA. Interest cover was 12.9x. FactSet Research Systems bought back 5.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $1.1B, or 1.3x EBITDA. Interest cover was 12.9x. FactSet Research Systems bought back 5.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is fee-related earnings and balance-sheet investments: the 28.6% FCF margin and $1.1B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const FDS: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 21.2x trailing earnings and 14.1x EV/EBITDA, versus peer medians of 26.3x and 20.0x. The five-year P/E range is 12.8x to 40.0x, with a median of 29.5x. FactSet Research Systems: On EV/EBITDA the stock is 29.4% below the peer median.",
-      "On the current-year consensus EPS of $19.62, the shares trade at 16.4x, which is a third-party estimate rather than a company forecast. FactSet Research Systems: 14.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 6.2% and the earnings yield is 4.7%."
+      "The shares trade at 21.9x trailing earnings and 14.5x EV/EBITDA, versus peer medians of 26.6x and 20.3x. The five-year P/E range is 12.7x to 39.9x, with a median of 29.2x. On EV/EBITDA the stock is 28.4% below the peer median.",
+      "On the current-year consensus EPS of $19.63, the shares trade at 16.9x, which is a third-party estimate rather than a company forecast. FactSet Research Systems: 14.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 6.0% and the earnings yield is 4.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "FDS P/E 21.2x; EV/EBITDA 14.1x; EV/Sales 5.0x."
+        "detail": "FDS P/E 21.9x; EV/EBITDA 14.5x; EV/Sales 5.2x."
       },
       {
         "title": "History",
-        "detail": "P/E median 29.5x; EV/EBITDA median 21.7x."
+        "detail": "P/E median 29.2x; EV/EBITDA median 21.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 6.2%; forward P/E 16.4x."
+        "detail": "FCF yield 6.0%; forward P/E 16.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $306.19, with a range of $212.00 to $382.00. That is the third-party view for FactSet Research Systems dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $2.6B of revenue and $19.62 of EPS, implying 5.8% revenue growth. The next fiscal year is $2.8B and $21.74. FactSet Research Systems: EPS estimates are +0.0% over 30 days and -0.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 14.1x EV/EBITDA and 6.2% FCF yield are the independent checks on it."
+      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $309.31, with a range of $212.00 to $382.00. That is the third-party view for FactSet Research Systems dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $2.6B of revenue and $19.63 of EPS, implying 5.8% revenue growth. The next fiscal year is $2.8B and $21.75. EPS estimates are -0.0% over 30 days and -0.4% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 14.5x EV/EBITDA and 6.0% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const FDS: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "FDS 30-day EPS revision +0.0%; 90-day -0.4%."
+        "detail": "FDS 30-day EPS revision -0.0%; 90-day -0.4%."
       },
       {
         "title": "Coverage",
-        "detail": "16 analysts; consensus dated Dec 1, 2026."
+        "detail": "16 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const FDS: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 21.2x trailing earnings and 14.1x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 6.2% FCF yield and the peer multiple spread for FDS."
+        "detail": "The 21.9x trailing earnings and 14.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 6.0% FCF yield and the peer multiple spread for FDS."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const FDS: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "FactSet Research Systems combines 6.7% revenue growth, 28.3% operating margin and $707.5M of free cash flow. The evidence supports a profitable business at a 14.1x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
+      "FactSet Research Systems combines 6.7% revenue growth, 28.3% operating margin and $707.5M of free cash flow. The evidence supports a profitable business at a 14.5x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
       "The catalyst to watch is AI products and retention. For FactSet Research Systems, the view would improve if the fee-related earnings and balance-sheet investments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "FDS: does 6.7% growth persist after the latest quarter?",
       "What happens to the 28.3% margin if compensation and fund expenses rises?",
-      "FDS: what does the 14.1x EV/EBITDA multiple require from free cash flow?"
+      "FDS: what does the 14.5x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

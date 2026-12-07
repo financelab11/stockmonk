@@ -170,11 +170,11 @@ export const RYAN: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Ryan Specialty Holdings is 5 companies in Insurance Brokers. For Ryan Specialty Holdings, median peer revenue growth was 7.6%, operating margin 21.4% and return on invested capital 9.5%. Ryan Specialty Holdings grew 10.1% and earned 15.9%, a -5.5% margin gap to that peer median.",
-      "Ryan Specialty Holdings's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For Ryan Specialty Holdings, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 22.2x trailing earnings and 18.7x EV/EBITDA; Ryan Specialty Holdings trades at 30.5x and 18.1x. For Ryan Specialty Holdings, the competitive test is whether premiums, reserves and float can keep the 15.9% operating margin against that peer set."
+      "Ryan Specialty Holdings's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For Ryan Specialty Holdings, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 22.3x trailing earnings and 18.8x EV/EBITDA; Ryan Specialty Holdings trades at 65.1x and 30.8x. For Ryan Specialty Holdings, the competitive test is whether premiums, reserves and float can keep the 15.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -214,32 +214,32 @@ export const RYAN: StockStory = {
     },
     {
       "title": "17.8% free-cash-flow margin funds the debate",
-      "thesis": "For Ryan Specialty Holdings, free cash flow was $568.6M on $3.2B of revenue, a 17.8% margin. At 18.1x EV/EBITDA versus a five-year median of 22.1x, the market is paying for the current cash profile and reserves, float and capital.",
+      "thesis": "For Ryan Specialty Holdings, free cash flow was $568.6M on $3.2B of revenue, a 17.8% margin. At 30.8x EV/EBITDA versus a five-year median of 48.7x, the market is paying for the current cash profile and reserves, float and capital.",
       "evidence": [
         "RYAN free cash flow: $568.6M.",
         "RYAN net debt / EBITDA: 6.8x.",
-        "Five-year P/E median: 57.5x."
+        "Five-year P/E median: 121.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -14.3% over the past year and -1.1% year to date, ending at $49.39. That is 68.3% of the 52-week range. Ryan Specialty sells access to insurers and keeps a commission: The largest peak-to-trough drawdown in the available year was -59.3%.",
-      "The price is 17.3% above its 50-day average and -3.1% below its 200-day average. For Ryan Specialty Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -10.2% over the past year and -0.4% year to date, ending at $49.73. That is 76.5% of the 52-week range. Ryan Specialty sells access to insurers and keeps a commission: The largest peak-to-trough drawdown in the available year was -60.7%.",
+      "The price is 16.4% above its 50-day average and -2.1% below its 200-day average. For Ryan Specialty Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "RYAN 1Y -14.3%; YTD -1.1%; five-year cumulative +32.7%."
+        "detail": "RYAN 1Y -10.2%; YTD -0.4%; five-year cumulative +35.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $42.09; 200-day average $50.96."
+        "detail": "50-day average $42.71; 200-day average $50.78."
       },
       {
         "title": "Risk",
-        "detail": "RYAN maximum drawdown -59.3%; 52-week range $29.28 to $58.71; the dates differ by ticker."
+        "detail": "RYAN maximum drawdown -60.7%; 52-week range $29.28 to $56.00; the dates differ by ticker."
       }
     ]
   },
@@ -254,12 +254,12 @@ export const RYAN: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 18.1x EV/EBITDA, versus a five-year median of 22.1x, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Ryan Specialty Holdings, the FCF yield is 9.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 30.8x EV/EBITDA, versus a five-year median of 48.7x, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Ryan Specialty Holdings, the FCF yield is 4.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

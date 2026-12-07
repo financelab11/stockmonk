@@ -165,11 +165,11 @@ export const ABT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Abbott Laboratories is 6 companies in Medical Devices. For Abbott Laboratories, median peer revenue growth was 12.9%, operating margin 15.3% and return on invested capital 9.5%. Abbott Laboratories grew 10.0% and earned 13.8%, a -1.5% margin gap to that peer median.",
-      "Abbott Laboratories's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Abbott Laboratories, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.7x trailing earnings and 22.6x EV/EBITDA; Abbott Laboratories trades at 39.1x and 25.7x. For Abbott Laboratories, the competitive test is whether patients, price and patent life can keep the 13.8% operating margin against that peer set."
+      "Abbott Laboratories's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Abbott Laboratories, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.6x trailing earnings and 22.6x EV/EBITDA; Abbott Laboratories trades at 38.2x and 25.2x. For Abbott Laboratories, the competitive test is whether patients, price and patent life can keep the 13.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -209,32 +209,32 @@ export const ABT: StockStory = {
     },
     {
       "title": "14.0% free-cash-flow margin funds the debate",
-      "thesis": "For Abbott Laboratories, free cash flow was $6.8B on $48.2B of revenue, a 14.0% margin. At 25.7x EV/EBITDA versus a five-year median of 21.9x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "For Abbott Laboratories, free cash flow was $6.8B on $48.2B of revenue, a 14.0% margin. At 25.2x EV/EBITDA versus a five-year median of 22.2x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "ABT free cash flow: $6.8B.",
         "ABT net debt / EBITDA: 3.3x.",
-        "Five-year P/E median: 29.6x."
+        "Five-year P/E median: 29.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -15.0% over the past year and -12.3% year to date, ending at $106.23. That is 50.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -38.9%.",
-      "The price is -8.1% below its 50-day average and -5.4% below its 200-day average. For Abbott Laboratories, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -15.2% over the past year and -14.3% year to date, ending at $103.81. That is 45.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -38.0%.",
+      "The price is -9.4% below its 50-day average and -7.4% below its 200-day average. For Abbott Laboratories, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ABT 1Y -15.0%; YTD -12.3%; five-year cumulative -7.4%."
+        "detail": "ABT 1Y -15.2%; YTD -14.3%; five-year cumulative -13.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $115.56; 200-day average $112.29."
+        "detail": "50-day average $114.53; 200-day average $112.06."
       },
       {
         "title": "Risk",
-        "detail": "ABT maximum drawdown -38.9%; 52-week range $81.97 to $129.85; the dates differ by ticker."
+        "detail": "ABT maximum drawdown -38.0%; 52-week range $81.97 to $129.64; the dates differ by ticker."
       }
     ]
   },
@@ -249,12 +249,12 @@ export const ABT: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 25.7x EV/EBITDA, versus a five-year median of 21.9x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Abbott Laboratories, the FCF yield is 3.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 25.2x EV/EBITDA, versus a five-year median of 22.2x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Abbott Laboratories, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

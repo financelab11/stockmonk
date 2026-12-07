@@ -10,22 +10,22 @@ export const AZO: StockStory = {
     "AZO growth: revenue +7.4% to $20.3B, with a 8.0% multi-year CAGR.",
     "AZO profitability: operating margin 18.3%, 44.5% ROIC and -102.8% ROE.",
     "AZO cash: $1.8B of free cash flow and $8.8B of net debt.",
-    "AZO valuation: P/E 20.4x and EV/EBITDA 13.9x against 19.4x for peers."
+    "AZO valuation: P/E 19.7x and EV/EBITDA 13.5x against 18.7x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/866787/000110465926118791/azo-20260829x10k.htm",
   "irUrl": "https://www.autozone.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is AutoZone's growth engine durable?",
-      "answer": "Revenue compounded at 8.0% from the first to the latest fiscal year, and the latest quarter grew 5.6%. The current-year consensus looks for 7.1% revenue growth and $168.72 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Commercial programme growth and buybacks."
+      "answer": "Revenue compounded at 8.0% from the first to the latest fiscal year, and the latest quarter grew 5.6%. The current-year consensus looks for 7.1% revenue growth and $168.66 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Commercial programme growth and buybacks."
     },
     {
       "question": "Can the 18.3% operating margin hold?",
@@ -33,13 +33,13 @@ export const AZO: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 13.9x EV/EBITDA, versus a five-year median of 15.9x, the market is capitalising the current cash flow and a path to traffic, basket and price. AutoZone: The FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 13.5x EV/EBITDA, versus a five-year median of 15.9x, the market is capitalising the current cash flow and a path to traffic, basket and price. AutoZone: The FCF yield is 3.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for AutoZone is 5 companies in Auto Parts. Median peer revenue growth was 5.3%, operating margin -0.0% and return on invested capital -0.1%. AutoZone grew 7.4% and earned 18.3%, a 18.4% margin gap to that peer median.",
-      "Aftermarket scale, distribution density and private-label parts. For AutoZone, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 35.6x trailing earnings and 19.4x EV/EBITDA; AutoZone trades at 20.4x and 13.9x. The competitive test is whether traffic, basket and price can keep the 18.3% operating margin against that peer set."
+      "Aftermarket scale, distribution density and private-label parts. For AutoZone, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 34.6x trailing earnings and 18.7x EV/EBITDA; AutoZone trades at 19.7x and 13.5x. The competitive test is whether traffic, basket and price can keep the 18.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const AZO: StockStory = {
     },
     {
       "title": "8.9% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.8B on $20.3B of revenue, a 8.9% margin. At 13.9x EV/EBITDA versus a five-year median of 15.9x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $1.8B on $20.3B of revenue, a 8.9% margin. At 13.5x EV/EBITDA versus a five-year median of 15.9x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "AZO free cash flow: $1.8B.",
         "AZO net debt / EBITDA: 2.0x.",
-        "Five-year P/E median: 22.4x."
+        "Five-year P/E median: 22.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -17.2% over the past year and -1.1% year to date, ending at $3,266.23. That is 42.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -34.0%.",
-      "The price is -7.0% below its 50-day average and 29.8% above its 200-day average. For AutoZone, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -18.1% over the past year and -4.8% year to date, ending at $3,145.99. That is 35.9% of the 52-week range. AutoZone: The largest peak-to-trough drawdown in the available year was -35.3%.",
+      "The price is -10.7% below its 50-day average and 24.5% above its 200-day average. For AutoZone, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AZO 1Y -17.2%; YTD -1.1%; five-year cumulative +80.8%."
+        "detail": "AZO 1Y -18.1%; YTD -4.8%; five-year cumulative +67.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $3,510.79; 200-day average $2,515.60."
+        "detail": "50-day average $3,523.13; 200-day average $2,527.48."
       },
       {
         "title": "Risk",
-        "detail": "AZO maximum drawdown -34.0%; 52-week range $2,730.65 to $3,996.25; the dates differ by ticker."
+        "detail": "AZO maximum drawdown -35.3%; 52-week range $2,730.65 to $3,887.03; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const AZO: StockStory = {
     "paragraphs": [
       "AutoZone is an aftermarket retailer with a mature store base, so same-store sales, inventory turns and buybacks drive per-share value. Revenue was $20.3B, +7.4% year over year, at a 18.3% operating margin and $1.8B of free cash flow. The latest quarter (Q4 FY26) grew 5.6%.",
       "Auto Parts Locations at 100.0%. The US is 86.6% of revenue. The operating margin is 18.3% against a -0.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $3,266.23, the equity is worth $52.6B. 20.4x trailing earnings and 13.9x EV/EBITDA compare with peer medians of 35.6x and 19.4x. The 13.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $3,145.99, the equity is worth $50.6B. 19.7x trailing earnings and 13.5x EV/EBITDA compare with peer medians of 34.6x and 18.7x. The 13.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const AZO: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 8.0% from the first to the latest fiscal year for AutoZone. The latest quarter (Q4 FY26) grew 5.6%. The current-year consensus looks for 7.1% revenue growth and $168.72 of EPS.",
+      "Revenue compounded at 8.0% from the first to the latest fiscal year for AutoZone. The latest quarter (Q4 FY26) grew 5.6%. The current-year consensus looks for 7.1% revenue growth and $168.66 of EPS.",
       "Auto Parts Locations is 100.0% of revenue and the largest source of incremental growth. Commercial programme growth and buybacks.",
-      "The next evidence is the reported revenue run rate of $20.3B against the 8.0% historical CAGR and the -17.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $20.3B against the 8.0% historical CAGR and the -18.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const AZO: StockStory = {
   "cash": {
     "paragraphs": [
       "AutoZone generated $1.8B, a 8.9% margin. Capital expenditure was $1.4B, or 7.0% of revenue. Operating cash flow covered 126.3% of net income, which is the first test of earnings quality.",
-      "Net debt is $8.8B, or 2.0x EBITDA. AutoZone bought back 3.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $8.8B, or 2.0x EBITDA. AutoZone bought back 4.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is inventory and working capital: the 8.9% FCF margin and $8.8B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const AZO: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 20.4x trailing earnings and 13.9x EV/EBITDA, versus peer medians of 35.6x and 19.4x. The five-year P/E range is 16.7x to 28.4x, with a median of 22.4x. On EV/EBITDA the stock is 28.2% below the peer median.",
-      "On the current-year consensus EPS of $168.72, the shares trade at 19.4x, which is a third-party estimate rather than a company forecast. 13.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.5% and the earnings yield is 4.9%."
+      "The shares trade at 19.7x trailing earnings and 13.5x EV/EBITDA, versus peer medians of 34.6x and 18.7x. The five-year P/E range is 16.7x to 28.4x, with a median of 22.2x. On EV/EBITDA the stock is 28.0% below the peer median.",
+      "On the current-year consensus EPS of $168.66, the shares trade at 18.7x, which is a third-party estimate rather than a company forecast. 13.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.6% and the earnings yield is 5.1%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "AZO P/E 20.4x; EV/EBITDA 13.9x; EV/Sales 3.0x."
+        "detail": "AZO P/E 19.7x; EV/EBITDA 13.5x; EV/Sales 2.9x."
       },
       {
         "title": "History",
-        "detail": "P/E median 22.4x; EV/EBITDA median 15.9x."
+        "detail": "P/E median 22.2x; EV/EBITDA median 15.9x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.5%; forward P/E 19.4x."
+        "detail": "FCF yield 3.6%; forward P/E 18.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $3,680.58, with a range of $3,000.00 to $4,450.00. That is the third-party view for AutoZone dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $21.8B of revenue and $168.72 of EPS, implying 7.1% revenue growth. The next fiscal year is $23.3B and $190.47. EPS estimates are -0.4% over 30 days and -3.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 13.9x EV/EBITDA and 3.5% FCF yield are the independent checks on it."
+      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $3,680.58, with a range of $3,000.00 to $4,450.00. That is the third-party view for AutoZone dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $21.8B of revenue and $168.66 of EPS, implying 7.1% revenue growth. The next fiscal year is $23.3B and $190.44. EPS estimates are -0.4% over 30 days and -3.6% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 13.5x EV/EBITDA and 3.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const AZO: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "24 analysts; consensus dated Dec 1, 2026."
+        "detail": "24 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const AZO: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 20.4x trailing earnings and 13.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.5% FCF yield and the peer multiple spread for AZO."
+        "detail": "The 19.7x trailing earnings and 13.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.6% FCF yield and the peer multiple spread for AZO."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const AZO: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "AutoZone combines 7.4% revenue growth, 18.3% operating margin and $1.8B of free cash flow. The evidence supports a profitable business at a 13.9x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "AutoZone combines 7.4% revenue growth, 18.3% operating margin and $1.8B of free cash flow. The evidence supports a profitable business at a 13.5x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is Commercial programme growth and buybacks. For AutoZone, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "AZO: does 7.4% growth persist after the latest quarter?",
       "What happens to the 18.3% margin if cost of goods, occupancy and marketing rises?",
-      "AZO: what does the 13.9x EV/EBITDA multiple require from free cash flow?"
+      "AZO: what does the 13.5x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

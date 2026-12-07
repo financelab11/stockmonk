@@ -10,15 +10,15 @@ export const MLM: StockStory = {
     "MLM growth: revenue +19.6% to $7.2B, with a 5.4% multi-year CAGR.",
     "MLM profitability: operating margin 18.2%, 3.4% ROIC and 13.0% ROE.",
     "MLM cash: $875M of free cash flow and $12.7B of net debt.",
-    "MLM valuation: P/E 16.8x and EV/EBITDA 24.6x against 8.4x for peers."
+    "MLM valuation: P/E 17.2x and EV/EBITDA 25.0x against 8.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/916076/000119312526059193/mlm-20251231.htm",
   "irUrl": "https://www.martinmarietta.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const MLM: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 24.6x EV/EBITDA, versus a five-year median of 22.3x, the market is capitalising the current cash flow and a path to volume, price and cost position. Martin Marietta Materials: The FCF yield is 2.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 25.0x EV/EBITDA, versus a five-year median of 22.3x, the market is capitalising the current cash flow and a path to volume, price and cost position. Martin Marietta Materials: The FCF yield is 2.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Martin Marietta Materials is 2 companies in Building Materials. Median peer revenue growth was 6.2%, operating margin 15.8% and return on invested capital 10.1%. Martin Marietta Materials grew 19.6% and earned 18.2%, a 2.4% margin gap to that peer median.",
-      "Local aggregates reserves. For Martin Marietta Materials, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 18.8x trailing earnings and 8.4x EV/EBITDA; Martin Marietta Materials trades at 16.8x and 24.6x. The competitive test is whether volume, price and cost position can keep the 18.2% operating margin against that peer set."
+      "Local aggregates reserves. For Martin Marietta Materials, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 18.9x trailing earnings and 8.4x EV/EBITDA; Martin Marietta Materials trades at 17.2x and 25.0x. The competitive test is whether volume, price and cost position can keep the 18.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const MLM: StockStory = {
     },
     {
       "title": "12.1% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $875M on $7.2B of revenue, a 12.1% margin. At 24.6x EV/EBITDA versus a five-year median of 22.3x, the market is paying for the current cash profile and capex and working capital.",
+      "thesis": "Free cash flow was $875M on $7.2B of revenue, a 12.1% margin. At 25.0x EV/EBITDA versus a five-year median of 22.3x, the market is paying for the current cash profile and capex and working capital.",
       "evidence": [
         "MLM free cash flow: $875M.",
         "MLM net debt / EBITDA: 6.1x.",
-        "Five-year P/E median: 35.4x."
+        "Five-year P/E median: 35.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -11.2% over the past year and -13.9% year to date, ending at $544.10. That is 32.2% of the 52-week range. Martin Marietta Materials: The largest peak-to-trough drawdown in the available year was -42.4%.",
-      "Martin Marietta Materials: The price is -5.9% below its 50-day average and 23.4% above its 200-day average. For Martin Marietta Materials, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -9.8% over the past year and -12.0% year to date, ending at $555.99. That is 37.0% of the 52-week range. Martin Marietta Materials: The largest peak-to-trough drawdown in the available year was -45.8%.",
+      "The price is -4.1% below its 50-day average and 25.8% above its 200-day average. For Martin Marietta Materials, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MLM 1Y -11.2%; YTD -13.9%; five-year cumulative +39.6%."
+        "detail": "MLM 1Y -9.8%; YTD -12.0%; five-year cumulative +37.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $578.19; 200-day average $440.80."
+        "detail": "50-day average $579.82; 200-day average $442.12."
       },
       {
         "title": "Risk",
-        "detail": "MLM maximum drawdown -42.4%; 52-week range $464.92 to $710.97; the dates differ by ticker."
+        "detail": "MLM maximum drawdown -45.8%; 52-week range $464.92 to $710.97; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const MLM: StockStory = {
     "paragraphs": [
       "Martin Marietta supplies aggregates and heavy building materials, a local-quarry business where pricing, volume and reserves determine returns. Revenue was $7.2B, +19.6% year over year, at a 18.2% operating margin and $875M of free cash flow. The latest quarter (Q3 FY26) grew 28.3%.",
       "Building Materials Business at 92.8% and Specialties at 7.2%. California & Colorado is 5.8% of revenue. The operating margin is 18.2% against a 15.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $544.10, the equity is worth $38.7B. 16.8x trailing earnings and 24.6x EV/EBITDA compare with peer medians of 18.8x and 8.4x. The 24.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $555.99, the equity is worth $39.5B. 17.2x trailing earnings and 25.0x EV/EBITDA compare with peer medians of 18.9x and 8.4x. The 25.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const MLM: StockStory = {
     "paragraphs": [
       "Revenue compounded at 5.4% from the first to the latest fiscal year for Martin Marietta Materials. The latest quarter (Q3 FY26) grew 28.3%. The current-year consensus looks for 26.2% revenue growth and $14.95 of EPS.",
       "Building Materials Business is 92.8% of revenue and the largest source of incremental growth. Infrastructure spending and pricing.",
-      "The next evidence is the reported revenue run rate of $7.2B against the 5.4% historical CAGR and the -11.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $7.2B against the 5.4% historical CAGR and the -9.8% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const MLM: StockStory = {
   "cash": {
     "paragraphs": [
       "Martin Marietta Materials generated $875M, a 12.1% margin. Capital expenditure was $807M, or 13.1% of revenue. Martin Marietta Materials: Operating cash flow covered 157.0% of net income, which is the first test of earnings quality.",
-      "Net debt is $12.7B, or 6.1x EBITDA. Interest cover was 4.2x. Martin Marietta Materials bought back 1.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $12.7B, or 6.1x EBITDA. Interest cover was 4.2x. Martin Marietta Materials bought back 1.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is capex and working capital: the 12.1% FCF margin and $12.7B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const MLM: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 16.8x trailing earnings and 24.6x EV/EBITDA, versus peer medians of 18.8x and 8.4x. The five-year P/E range is 14.4x to 56.2x, with a median of 35.4x. On EV/EBITDA the stock is 193.4% above the peer median.",
-      "On the current-year consensus EPS of $14.95, the shares trade at 36.4x, which is a third-party estimate rather than a company forecast. 24.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.3% and the earnings yield is 5.9%."
+      "The shares trade at 17.2x trailing earnings and 25.0x EV/EBITDA, versus peer medians of 18.9x and 8.4x. The five-year P/E range is 14.4x to 56.2x, with a median of 35.2x. Martin Marietta Materials: On EV/EBITDA the stock is 196.8% above the peer median.",
+      "On the current-year consensus EPS of $14.95, the shares trade at 37.2x, which is a third-party estimate rather than a company forecast. 25.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.2% and the earnings yield is 5.8%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "MLM P/E 16.8x; EV/EBITDA 24.6x; EV/Sales 7.1x."
+        "detail": "MLM P/E 17.2x; EV/EBITDA 25.0x; EV/Sales 7.2x."
       },
       {
         "title": "History",
-        "detail": "P/E median 35.4x; EV/EBITDA median 22.3x."
+        "detail": "P/E median 35.2x; EV/EBITDA median 22.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.3%; forward P/E 36.4x."
+        "detail": "FCF yield 2.2%; forward P/E 37.2x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $626.00, with a range of $500.00 to $800.00. That is the third-party view for Martin Marietta Materials dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $7.8B of revenue and $14.95 of EPS, implying 26.2% revenue growth. The next fiscal year is $9.4B and $17.80. EPS estimates are -12.6% over 30 days and -19.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 24.6x EV/EBITDA and 2.3% FCF yield are the independent checks on it."
+      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $626.00, with a range of $500.00 to $800.00. That is the third-party view for Martin Marietta Materials dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $7.8B of revenue and $14.95 of EPS, implying 26.2% revenue growth. The next fiscal year is $9.4B and $17.80. EPS estimates are -12.5% over 30 days and -14.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 25.0x EV/EBITDA and 2.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const MLM: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "MLM 30-day EPS revision -12.6%; 90-day -19.4%."
+        "detail": "MLM 30-day EPS revision -12.5%; 90-day -14.1%."
       },
       {
         "title": "Coverage",
-        "detail": "24 analysts; consensus dated Dec 1, 2026."
+        "detail": "24 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const MLM: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 16.8x trailing earnings and 24.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.3% FCF yield and the peer multiple spread for MLM."
+        "detail": "The 17.2x trailing earnings and 25.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.2% FCF yield and the peer multiple spread for MLM."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const MLM: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Martin Marietta Materials combines 19.6% revenue growth, 18.2% operating margin and $875M of free cash flow. The evidence supports a profitable business at a 24.6x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
+      "Martin Marietta Materials combines 19.6% revenue growth, 18.2% operating margin and $875M of free cash flow. The evidence supports a profitable business at a 25.0x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
       "Martin Marietta Materials: The catalyst to watch is Infrastructure spending and pricing. (2) For Martin Marietta Materials, the view would improve if the capex and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "MLM: does 19.6% growth persist after the latest quarter?",
       "What happens to the 18.2% margin if energy, feedstock and maintenance rises?",
-      "MLM: what does the 24.6x EV/EBITDA multiple require from free cash flow?"
+      "MLM: what does the 25.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

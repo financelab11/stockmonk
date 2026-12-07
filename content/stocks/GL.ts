@@ -10,15 +10,15 @@ export const GL: StockStory = {
     "GL growth: revenue +5.6% to $6.3B, with a 4.8% multi-year CAGR.",
     "GL profitability: operating margin 23.3%, 11.9% ROIC and 17.9% ROE.",
     "GL cash: $1.3B of free cash flow and $2.9B of net debt.",
-    "GL valuation: P/E 9.8x and EV/EBITDA 10.0x against 8.8x for peers."
+    "GL valuation: P/E 9.8x and EV/EBITDA 10.0x against 8.7x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/320335/000032033526000090/gl-20251231.htm",
   "irUrl": "https://home.globelifeinsurance.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const GL: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 10.0x EV/EBITDA, the market is capitalising the current cash flow and a path to premiums, reserves and float. The FCF yield is 11.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 10.0x EV/EBITDA, the market is capitalising the current cash flow and a path to premiums, reserves and float. The FCF yield is 11.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Globe Life is 2 companies in Insurance - Life. Median peer revenue growth was 5.1%, operating margin 133.9% and return on invested capital 17.6%. Globe Life grew 5.6% and earned 23.3%, a -110.6% margin gap to that peer median.",
-      "Life and supplemental insurance. For Globe Life, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 15.0x trailing earnings and 8.8x EV/EBITDA; Globe Life trades at 9.8x and 10.0x. The competitive test is whether premiums, reserves and float can keep the 23.3% operating margin against that peer set."
+      "Life and supplemental insurance. For Globe Life, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 14.8x trailing earnings and 8.7x EV/EBITDA; Globe Life trades at 9.8x and 10.0x. The competitive test is whether premiums, reserves and float can keep the 23.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -83,28 +83,28 @@ export const GL: StockStory = {
       "evidence": [
         "GL free cash flow: $1.3B.",
         "GL net debt / EBITDA: 1.7x.",
-        "Five-year P/E median: 10.3x."
+        "Five-year P/E median: 10.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +17.7% over the past year and +12.7% year to date, ending at $154.67. That is 40.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -47.1%.",
-      "The price is 5.8% above its 50-day average and 37.3% above its 200-day average. For Globe Life, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +19.0% over the past year and +12.5% year to date, ending at $154.41. That is 39.6% of the 52-week range. Globe Life: The largest peak-to-trough drawdown in the available year was -56.1%.",
+      "The price is 5.1% above its 50-day average and 36.8% above its 200-day average. For Globe Life, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GL 1Y +17.7%; YTD +12.7%; five-year cumulative +89.2%."
+        "detail": "GL 1Y +19.0%; YTD +12.5%; five-year cumulative +76.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $146.25; 200-day average $112.68."
+        "detail": "50-day average $146.97; 200-day average $112.86."
       },
       {
         "title": "Risk",
-        "detail": "GL maximum drawdown -47.1%; 52-week range $129.21 to $191.55; the dates differ by ticker."
+        "detail": "GL maximum drawdown -56.1%; 52-week range $130.07 to $191.55; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const GL: StockStory = {
     "paragraphs": [
       "Globe Life sells life and supplemental health insurance, so underwriting, persistency and investment income drive earnings. Revenue was $6.3B, +5.6% year over year, at a 23.3% operating margin and $1.3B of free cash flow. The latest quarter (Q3 FY26) grew 5.5%.",
       "Globe Life reports a single consolidated revenue line. The operating margin is 23.3% against a 133.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $154.67, the equity is worth $11.7B. 9.8x trailing earnings and 10.0x EV/EBITDA compare with peer medians of 15.0x and 8.8x. The 10.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $154.41, the equity is worth $11.6B. 9.8x trailing earnings and 10.0x EV/EBITDA compare with peer medians of 14.8x and 8.7x. Globe Life: The 10.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const GL: StockStory = {
     "paragraphs": [
       "Revenue compounded at 4.8% from the first to the latest fiscal year for Globe Life. The latest quarter (Q3 FY26) grew 5.5%. The current-year consensus looks for 6.6% revenue growth and $15.49 of EPS.",
       "Globe Life reports one consolidated revenue line. Premium growth and investment income.",
-      "The next evidence is the reported revenue run rate of $6.3B against the 4.8% historical CAGR and the +17.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $6.3B against the 4.8% historical CAGR and the +19.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,8 +207,8 @@ export const GL: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 9.8x trailing earnings and 10.0x EV/EBITDA, versus peer medians of 15.0x and 8.8x. The five-year P/E range is 5.3x to 13.2x, with a median of 10.3x. On EV/EBITDA the stock is 12.8% above the peer median.",
-      "On the current-year consensus EPS of $15.49, the shares trade at 10.0x, which is a third-party estimate rather than a company forecast. 10.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 11.4% and the earnings yield is 10.2%."
+      "The shares trade at 9.8x trailing earnings and 10.0x EV/EBITDA, versus peer medians of 14.8x and 8.7x. The five-year P/E range is 5.3x to 13.2x, with a median of 10.2x. On EV/EBITDA the stock is 15.1% above the peer median.",
+      "On the current-year consensus EPS of $15.49, the shares trade at 10.0x, which is a third-party estimate rather than a company forecast. Globe Life: 10.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 11.5% and the earnings yield is 10.2%."
     ],
     "bullets": [
       {
@@ -217,19 +217,19 @@ export const GL: StockStory = {
       },
       {
         "title": "History",
-        "detail": "P/E median 10.3x; EV/EBITDA median not available."
+        "detail": "P/E median 10.2x; EV/EBITDA median not available."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 11.4%; forward P/E 10.0x."
+        "detail": "FCF yield 11.5%; forward P/E 10.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $184.82, with a range of $161.00 to $218.00. That is the third-party view for Globe Life dated Dec 1, 2026, not a Stockmonk target.",
+      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $184.82, with a range of $161.00 to $218.00. That is the third-party view for Globe Life dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $6.4B of revenue and $15.49 of EPS, implying 6.6% revenue growth. The next fiscal year is $6.8B and $16.38. EPS estimates are -0.5% over 30 days and -1.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 10.0x EV/EBITDA and 11.4% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 10.0x EV/EBITDA and 11.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const GL: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "11 analysts; consensus dated Dec 1, 2026."
+        "detail": "11 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -259,7 +259,7 @@ export const GL: StockStory = {
         "title": "Multiple compression",
         "severity": "Medium",
         "detail": "The 9.8x trailing earnings and 10.0x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 11.4% FCF yield and the peer multiple spread for GL."
+        "watch": "Forward estimates, the 11.5% FCF yield and the peer multiple spread for GL."
       },
       {
         "title": "Margin and cost pressure",

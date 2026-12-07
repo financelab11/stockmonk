@@ -31,6 +31,7 @@ import {
   researchText,
 } from "../lib/institutional-story";
 import { auditStories } from "../lib/research-audit";
+import { latestQuarterScore, storyQuarterScore } from "../lib/story-freshness";
 import {
   consensusSchema,
   segmentMixSchema,
@@ -46,7 +47,7 @@ const SEGMENTS = path.join(ROOT, "data", "segments");
 const PRICES = path.join(ROOT, "public", "data", "prices");
 const RESEARCH = path.join(ROOT, "data", "research");
 const BACKUPS = path.join(RESEARCH, "backups");
-const VERSION = "2026.12.06-institutional-v2.1";
+const VERSION = "2026.12.07-institutional-v2.1";
 const WRITE = process.argv.includes("--write");
 const FORCE = process.argv.includes("--force");
 
@@ -260,7 +261,21 @@ function main() {
       ),
     } satisfies ResearchBundle;
     const base = STOCK_STORIES[ticker] ?? null;
-    const story = sanitize(generateInstitutionalStory(bundle, base));
+    // Preserve hand-written prose only while it covers the latest reported
+    // quarter. Once a newer statement lands, regenerate the report so the
+    // narrative cannot silently lag the dataset.
+    const baseQuarter = base ? storyQuarterScore(base) : null;
+    const dataQuarter = latestQuarterScore(data.quarterly);
+    const curatedBase =
+      base &&
+      (base.narrativeSource === "curated" ||
+        base.narrativeSource === "handwritten") &&
+      (baseQuarter == null ||
+        dataQuarter == null ||
+        baseQuarter >= dataQuarter)
+        ? base
+        : null;
+    const story = sanitize(generateInstitutionalStory(bundle, curatedBase));
     const errors = validateStory(story);
     if (errors.length) failures.push(...errors);
     drafts.push({ ticker, story });

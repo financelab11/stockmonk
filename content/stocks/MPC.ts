@@ -10,22 +10,22 @@ export const MPC: StockStory = {
     "MPC growth: revenue +31.2% to $174.8B, with a 6.4% multi-year CAGR.",
     "MPC profitability: operating margin 12.5%, 30.8% ROIC and 63.0% ROE.",
     "MPC cash: $20.8B of free cash flow and $19.4B of net debt.",
-    "MPC valuation: P/E 6.9x and EV/EBITDA 4.8x against no peer multiple for peers."
+    "MPC valuation: P/E 7.0x and EV/EBITDA 4.8x against no peer multiple for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm",
   "irUrl": "https://www.marathonpetroleum.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Marathon Petroleum's growth engine durable?",
-      "answer": "Revenue compounded at 6.4% from the first to the latest fiscal year, and the latest quarter grew 61.0%. The current-year consensus looks for 36.3% revenue growth and $67.53 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Utilization and capital returns."
+      "answer": "Revenue compounded at 6.4% from the first to the latest fiscal year, and the latest quarter grew 61.0%. The current-year consensus looks for 36.4% revenue growth and $66.97 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Utilization and capital returns."
     },
     {
       "question": "Can the 12.5% operating margin hold?",
@@ -33,7 +33,7 @@ export const MPC: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 4.8x EV/EBITDA, versus a five-year median of 3.6x, the market is capitalising the current cash flow and a path to production, realised price and differentials. The FCF yield is 20.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 4.8x EV/EBITDA, versus a five-year median of 3.6x, the market is capitalising the current cash flow and a path to production, realised price and differentials. The FCF yield is 20.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
@@ -59,11 +59,11 @@ export const MPC: StockStory = {
   "pillars": [
     {
       "title": "Refining & Marketing is the growth engine",
-      "thesis": "Revenue compounded at 6.4% from the first to the latest fiscal year, with Refining & Marketing at 93.7% of revenue. The current-year consensus expects 36.3% growth, a third-party estimate that assumes Utilization and capital returns.",
+      "thesis": "Revenue compounded at 6.4% from the first to the latest fiscal year, with Refining & Marketing at 93.7% of revenue. The current-year consensus expects 36.4% growth, a third-party estimate that assumes Utilization and capital returns.",
       "evidence": [
         "MPC revenue CAGR: 6.4%.",
         "MPC latest quarter growth: +61.0%.",
-        "Current-year consensus growth: 36.3%."
+        "Current-year consensus growth: 36.4%."
       ],
       "scoreKey": "growth"
     },
@@ -83,28 +83,28 @@ export const MPC: StockStory = {
       "evidence": [
         "MPC free cash flow: $20.8B.",
         "MPC net debt / EBITDA: 0.8x.",
-        "Five-year P/E median: 3.5x."
+        "Five-year P/E median: 3.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +92.2% over the past year and +128.3% year to date, ending at $371.64. That is 63.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -43.7%.",
-      "The price is 40.5% above its 50-day average and 125.6% above its 200-day average. For Marathon Petroleum, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +100.7% over the past year and +131.1% year to date, ending at $376.21. That is 64.5% of the 52-week range. Marathon Petroleum: The largest peak-to-trough drawdown in the available year was -44.0%.",
+      "The price is 41.9% above its 50-day average and 127.8% above its 200-day average. For Marathon Petroleum, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MPC 1Y +92.2%; YTD +128.3%; five-year cumulative +577.9%."
+        "detail": "MPC 1Y +100.7%; YTD +131.1%; five-year cumulative +565.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $264.47; 200-day average $164.71."
+        "detail": "50-day average $265.20; 200-day average $165.14."
       },
       {
         "title": "Risk",
-        "detail": "MPC maximum drawdown -43.7%; 52-week range $161.93 to $493.98; the dates differ by ticker."
+        "detail": "MPC maximum drawdown -44.0%; 52-week range $161.93 to $493.98; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const MPC: StockStory = {
     "paragraphs": [
       "Marathon Petroleum refines and markets fuel, a crack-spread business where utilisation, crude differentials and midstream integration drive cash flow. Revenue was $174.8B, +31.2% year over year, at a 12.5% operating margin and $20.8B of free cash flow. The latest quarter (Q3 FY26) grew 61.0%.",
       "Refining & Marketing at 93.7% and Midstream at 8.7%. For Marathon Petroleum, the competitive comparison is limited by the available peer set.",
-      "At $371.64, the equity is worth $101.2B. 6.9x trailing earnings and 4.8x EV/EBITDA. The 4.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $376.21, the equity is worth $102.4B. 7.0x trailing earnings and 4.8x EV/EBITDA. Marathon Petroleum: The 4.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const MPC: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 6.4% from the first to the latest fiscal year for Marathon Petroleum. The latest quarter (Q3 FY26) grew 61.0%. The current-year consensus looks for 36.3% revenue growth and $67.53 of EPS.",
+      "Revenue compounded at 6.4% from the first to the latest fiscal year for Marathon Petroleum. The latest quarter (Q3 FY26) grew 61.0%. The current-year consensus looks for 36.4% revenue growth and $66.97 of EPS.",
       "Refining & Marketing is 93.7% of revenue and the largest source of incremental growth. Utilization and capital returns.",
-      "The next evidence is the reported revenue run rate of $174.8B against the 6.4% historical CAGR and the +92.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $174.8B against the 6.4% historical CAGR and the +100.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,7 +159,7 @@ export const MPC: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 36.3%."
+        "detail": "Consensus revenue growth 36.4%."
       }
     ]
   },
@@ -207,29 +207,29 @@ export const MPC: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 6.9x trailing earnings and 4.8x EV/EBITDA. The five-year P/E range is 2.2x to 35.5x, with a median of 3.5x. ",
-      "On the current-year consensus EPS of $67.53, the shares trade at 5.5x, which is a third-party estimate rather than a company forecast. 4.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 20.6% and the earnings yield is 14.5%."
+      "The shares trade at 7.0x trailing earnings and 4.8x EV/EBITDA. The five-year P/E range is 2.2x to 35.5x, with a median of 3.6x. ",
+      "On the current-year consensus EPS of $66.97, the shares trade at 5.6x, which is a third-party estimate rather than a company forecast. Marathon Petroleum: 4.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 20.3% and the earnings yield is 14.3%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "MPC P/E 6.9x; EV/EBITDA 4.8x; EV/Sales 0.7x."
+        "detail": "MPC P/E 7.0x; EV/EBITDA 4.8x; EV/Sales 0.7x."
       },
       {
         "title": "History",
-        "detail": "P/E median 3.5x; EV/EBITDA median 3.6x."
+        "detail": "P/E median 3.6x; EV/EBITDA median 3.6x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 20.6%; forward P/E 5.5x."
+        "detail": "FCF yield 20.3%; forward P/E 5.6x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $447.18, with a range of $236.00 to $564.00. That is the third-party view for Marathon Petroleum dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $184.3B of revenue and $67.53 of EPS, implying 36.3% revenue growth. The next fiscal year is $154.1B and $57.64. EPS estimates are +1.6% over 30 days and +33.0% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 4.8x EV/EBITDA and 20.6% FCF yield are the independent checks on it."
+      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $440.82, with a range of $236.00 to $564.00. That is the third-party view for Marathon Petroleum dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $184.5B of revenue and $66.97 of EPS, implying 36.4% revenue growth. The next fiscal year is $153.1B and $57.36. EPS estimates are -4.3% over 30 days and +29.9% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 4.8x EV/EBITDA and 20.3% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const MPC: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "MPC 30-day EPS revision +1.6%; 90-day +33.0%."
+        "detail": "MPC 30-day EPS revision -4.3%; 90-day +29.9%."
       },
       {
         "title": "Coverage",
-        "detail": "17 analysts; consensus dated Dec 1, 2026."
+        "detail": "17 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const MPC: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 6.9x trailing earnings and 4.8x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 20.6% FCF yield and the peer multiple spread for MPC."
+        "detail": "The 7.0x trailing earnings and 4.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 20.3% FCF yield and the peer multiple spread for MPC."
       },
       {
         "title": "Margin and cost pressure",

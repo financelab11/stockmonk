@@ -1,10 +1,10 @@
 {
   "ticker": "OXY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/OXY/analysis",
-  "targetMean": 70.62963,
-  "targetHigh": 80,
+  "targetMean": 71.33333,
+  "targetHigh": 90,
   "targetLow": 60,
   "recommendationKey": "buy",
   "analystCount": 27,
@@ -21,17 +21,17 @@
       "endDate": "2026-12-31",
       "revenueAvg": 7566393910,
       "revenueGrowth": 0.3952,
-      "epsAvg": 1.4806,
-      "epsGrowth": 3.7761,
-      "analystCount": 23
+      "epsAvg": 1.99807,
+      "epsGrowth": 5.4453998,
+      "analystCount": 22
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
       "revenueAvg": 6702483680,
       "revenueGrowth": 0.31190002,
-      "epsAvg": 1.99216,
-      "epsGrowth": 0.8794,
+      "epsAvg": 1.52425,
+      "epsGrowth": 0.438,
       "analystCount": 19
     },
     {
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 27899797130,
       "revenueGrowth": 0.26389998,
-      "epsAvg": 7.32222,
-      "epsGrowth": 2.3132,
+      "epsAvg": 7.32764,
+      "epsGrowth": 2.3157,
       "analystCount": 24
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 26454427660,
       "revenueGrowth": -0.051799998,
-      "epsAvg": 5.26795,
-      "epsGrowth": -0.28059998,
+      "epsAvg": 5.33755,
+      "epsGrowth": -0.2716,
       "analystCount": 25
     }
   ],
@@ -73,8 +73,8 @@
     {
       "quarter": "2026-06-30",
       "endDate": "2026-06-30",
-      "epsActual": 2.75,
-      "epsEstimate": 1.7603,
+      "epsActual": 2.4,
+      "epsEstimate": 1.86063,
       "revenueActual": null,
       "revenueEstimate": null
     },
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 7566393910,
     "revenueGrowth": 0.3952,
-    "epsAvg": 1.4806,
-    "epsGrowth": 3.7761,
-    "analystCount": 23
+    "epsAvg": 1.99807,
+    "epsGrowth": 5.4453998,
+    "analystCount": 22
   },
   "revisions": {
-    "eps7d": 0.007645878574200404,
-    "eps30d": 0.06689066520572218,
-    "eps60d": 0.19296753570485947,
-    "eps90d": 0.2551394547969674,
+    "eps7d": 0.0007402126677429344,
+    "eps30d": 0.06646989563275985,
+    "eps60d": 0.17529387800273621,
+    "eps90d": 0.25171076681300275,
     "revenue30d": null
   }
 }

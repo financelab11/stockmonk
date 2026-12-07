@@ -1,7 +1,7 @@
 {
   "ticker": "AAON",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AAON/analysis",
   "targetMean": 117.5,
   "targetHigh": 140,
@@ -21,18 +21,18 @@
       "endDate": "2026-12-31",
       "revenueAvg": 668620000,
       "revenueGrowth": 0.5761,
-      "epsAvg": 0.75,
-      "epsGrowth": null,
-      "analystCount": 4
+      "epsAvg": 0.79,
+      "epsGrowth": 1.0256,
+      "analystCount": 5
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
       "revenueAvg": 618775000,
       "revenueGrowth": 0.24520001,
-      "epsAvg": 0.73,
-      "epsGrowth": null,
-      "analystCount": 1
+      "epsAvg": 0.6325,
+      "epsGrowth": 0.3177,
+      "analystCount": 4
     },
     {
       "period": "Current fiscal year",
@@ -55,10 +55,10 @@
   ],
   "history": [
     {
-      "quarter": "2025-09-30",
-      "endDate": "2025-09-30",
-      "epsActual": 0.37,
-      "epsEstimate": 0.322,
+      "quarter": "2025-12-31",
+      "endDate": "2025-12-31",
+      "epsActual": 0.39,
+      "epsEstimate": 0.46,
       "revenueActual": null,
       "revenueEstimate": null
     },
@@ -67,6 +67,14 @@
       "endDate": "2026-03-31",
       "epsActual": 0.48,
       "epsEstimate": 0.294,
+      "revenueActual": null,
+      "revenueEstimate": null
+    },
+    {
+      "quarter": "2026-06-30",
+      "endDate": "2026-06-30",
+      "epsActual": 0.69,
+      "epsEstimate": 0.494,
       "revenueActual": null,
       "revenueEstimate": null
     },
@@ -83,9 +91,9 @@
     "endDate": "2026-12-31",
     "revenueAvg": 668620000,
     "revenueGrowth": 0.5761,
-    "epsAvg": 0.75,
-    "epsGrowth": null,
-    "analystCount": 4
+    "epsAvg": 0.79,
+    "epsGrowth": 1.0256,
+    "analystCount": 5
   },
   "revisions": {
     "eps7d": 0.20649895178197064,

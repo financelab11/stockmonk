@@ -2,6 +2,7 @@
   "ticker": "BAC",
   "cik": "0000070858",
   "entityName": "BofA Finance LLC",
+  "sharesOutstanding": 6900209006,
   "quarterly": [
     {
       "period": "Q4",

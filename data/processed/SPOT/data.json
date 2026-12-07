@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 622.5499877929688,
-    "prevClose": 620.3800048828125,
-    "changePct": 0.0034978285777700346,
-    "asOf": "2026-11-30",
-    "high52": 635,
+    "close": 630.52001953125,
+    "prevClose": 629.8900146484375,
+    "changePct": 0.0010001823622558526,
+    "asOf": "2026-12-04",
+    "high52": 641.793,
     "low52": 405,
-    "marketCap": 127949868878.84436,
+    "marketCap": 129587912704,
     "sharesOutstanding": 205525454,
-    "dividendYield": 0,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0
   },
   "ttm": null,
   "quarterly": [],
@@ -378,14 +374,14 @@
     "interestCover": null,
     "freeCashFlowTtm": 3373822342.8726196,
     "ebitdaTtm": null,
-    "pe": 49.239875720532325,
+    "pe": 49.87025600213951,
     "evEbitda": null,
-    "evSales": 6.1165253749457404,
-    "pfcf": 37.924305394783254,
-    "fcfYield": 0.026368314187701823,
-    "return1y": 0.0754201524292073,
-    "returnYtd": 0.08269563094429344,
-    "return5y": 1.7657825666247589
+    "evSales": 6.197661251991889,
+    "pfcf": 38.409821126996036,
+    "fcfYield": 0.026035007991671123,
+    "return1y": 0.12398176811666106,
+    "returnYtd": 0.09655655570652177,
+    "return5y": 1.7176416294974413
   },
   "factorChips": [
     {
@@ -421,7 +417,7 @@
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -839,6 +835,13 @@
       "evEbitda": null,
       "evSales": null,
       "pfcf": null
+    },
+    {
+      "date": "2026-12-01",
+      "pe": null,
+      "evEbitda": null,
+      "evSales": null,
+      "pfcf": null
     }
   ],
   "sources": [
@@ -850,8 +853,8 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/SPOT",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     }
   ],
-  "updatedAt": "2026-12-01T14:40:40.900Z"
+  "updatedAt": "2026-12-07T07:47:15.435Z"
 }

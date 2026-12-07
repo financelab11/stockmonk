@@ -2,6 +2,7 @@
   "ticker": "HBAN",
   "cik": "0000049196",
   "entityName": "Huntington Bancshares Incorporated",
+  "sharesOutstanding": 2015387251,
   "quarterly": [
     {
       "period": "Q4",

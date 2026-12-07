@@ -10,15 +10,15 @@ export const MOS: StockStory = {
     "MOS growth: revenue +0.0% to $11.9B, with a 3.3% multi-year CAGR.",
     "MOS profitability: operating margin -5.1%, -2.8% ROIC and -9.9% ROE.",
     "MOS cash: -$808.3M of free cash flow and $5.6B of net debt.",
-    "MOS valuation: P/E not meaningful and EV/EBITDA 21.8x against 3.8x for peers."
+    "MOS valuation: P/E not meaningful and EV/EBITDA 22.0x against 3.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1285785/000128578526000017/mos-20251231.htm",
   "irUrl": "https://www.mosaicco.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const MOS: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 21.8x EV/EBITDA, versus a five-year median of 4.1x, the market is capitalising the current cash flow and a path to volume, price and cost position. The FCF yield is -12.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 22.0x EV/EBITDA, versus a five-year median of 4.1x, the market is capitalising the current cash flow and a path to volume, price and cost position. The Mosaic: The FCF yield is -11.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for The Mosaic is 3 companies in Agricultural Inputs. The Mosaic: Median peer revenue growth was 1.0%, operating margin 7.7% and return on invested capital 2.7%. The Mosaic grew 0.0% and earned -5.1%, a -12.8% margin gap to that peer median.",
-      "Phosphate and potash reserves. For The Mosaic, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 6.9x trailing earnings and 3.8x EV/EBITDA; The Mosaic trades at not available and 21.8x. The competitive test is whether volume, price and cost position can keep the -5.1% operating margin against that peer set."
+      "Phosphate and potash reserves. For The Mosaic, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 7.0x trailing earnings and 3.9x EV/EBITDA; The Mosaic trades at not available and 22.0x. The competitive test is whether volume, price and cost position can keep the -5.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const MOS: StockStory = {
     },
     {
       "title": "-6.8% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was -$808.3M on $11.9B of revenue, a -6.8% margin. At 21.8x EV/EBITDA versus a five-year median of 4.1x, the market is paying for the current cash profile and capex and working capital.",
+      "thesis": "Free cash flow was -$808.3M on $11.9B of revenue, a -6.8% margin. At 22.0x EV/EBITDA versus a five-year median of 4.1x, the market is paying for the current cash profile and capex and working capital.",
       "evidence": [
         "MOS free cash flow: -$808.3M.",
         "MOS net debt / EBITDA: 9.9x.",
@@ -90,21 +90,21 @@ export const MOS: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -12.7% over the past year and -13.7% year to date, ending at $21.03. That is 26.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -77.2%.",
-      "The price is -22.0% below its 50-day average and -35.9% below its 200-day average. For The Mosaic, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -8.7% over the past year and -12.1% year to date, ending at $21.41. That is 29.0% of the 52-week range. The Mosaic: The largest peak-to-trough drawdown in the available year was -80.6%.",
+      "The price is -21.4% below its 50-day average and -35.1% below its 200-day average. For The Mosaic, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MOS 1Y -12.7%; YTD -13.7%; five-year cumulative -29.2%."
+        "detail": "MOS 1Y -8.7%; YTD -12.1%; five-year cumulative -29.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $26.97; 200-day average $32.80."
+        "detail": "50-day average $27.24; 200-day average $32.99."
       },
       {
         "title": "Risk",
-        "detail": "MOS maximum drawdown -77.2%; 52-week range $16.99 to $32.25; the dates differ by ticker."
+        "detail": "MOS maximum drawdown -80.6%; 52-week range $16.99 to $32.25; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const MOS: StockStory = {
     "paragraphs": [
       "Mosaic produces phosphate and potash fertiliser, a commodity business where crop prices, nutrient affordability and plant utilisation drive margins. Revenue was $11.9B, +0.0% year over year, at a -5.1% operating margin and $808.3M of cash burn. The latest quarter (Q3 FY26) fell 10.2%.",
       "Mosaic Fertilizantes at 40.2%, Phosphates at 32.2% and Potash at 22.1%. Total Foreign is 64.1% of revenue. The operating margin is -5.1% against a 7.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $21.03, the equity is worth $6.7B. Trailing earnings are not meaningful and 21.8x EV/EBITDA compare with peer medians of 6.9x and 3.8x. The 21.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $21.41, the equity is worth $6.8B. Trailing earnings are not meaningful and 22.0x EV/EBITDA compare with peer medians of 7.0x and 3.9x. The Mosaic: The 22.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const MOS: StockStory = {
     "paragraphs": [
       "Revenue compounded at 3.3% from the first to the latest fiscal year for The Mosaic. The latest quarter (Q3 FY26) fell 10.2%. The current-year consensus looks for 0.0% revenue growth and -$0.24 of EPS.",
       "Mosaic Fertilizantes is 40.2% of revenue and the largest source of incremental growth. Nutrient prices and plant utilization.",
-      "The next evidence is the reported revenue run rate of $11.9B against the 3.3% historical CAGR and the -12.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $11.9B against the 3.3% historical CAGR and the -8.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,13 +207,13 @@ export const MOS: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and 21.8x EV/EBITDA, versus peer medians of 6.9x and 3.8x. The five-year P/E range is 2.4x to 4964.0x, with a median of 4.9x. On EV/EBITDA the stock is 470.2% above the peer median.",
-      "For The Mosaic, no positive current-year EPS estimate is available for a forward multiple. 21.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -12.1% and the earnings yield is not meaningful."
+      "The shares trade at no meaningful trailing P/E and 22.0x EV/EBITDA, versus peer medians of 7.0x and 3.9x. The five-year P/E range is 2.4x to 4964.0x, with a median of 4.9x. On EV/EBITDA the stock is 470.7% above the peer median.",
+      "For The Mosaic, no positive current-year EPS estimate is available for a forward multiple. The Mosaic: 22.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -11.9% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "MOS P/E not meaningful; EV/EBITDA 21.8x; EV/Sales 1.0x."
+        "detail": "MOS P/E not meaningful; EV/EBITDA 22.0x; EV/Sales 1.0x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const MOS: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield -12.1%; forward P/E not available."
+        "detail": "FCF yield -11.9%; forward P/E not available."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $24.89, with a range of $18.00 to $35.00. That is the third-party view for The Mosaic dated Dec 1, 2026, not a Stockmonk target.",
+      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $24.89, with a range of $18.00 to $35.00. That is the third-party view for The Mosaic dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $12.1B of revenue and -$0.24 of EPS, implying 0.0% revenue growth. The next fiscal year is $12.5B and $1.22. EPS estimates are -169.1% over 30 days and -157.9% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 21.8x EV/EBITDA and -12.1% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 22.0x EV/EBITDA and -11.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const MOS: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "18 analysts; consensus dated Dec 1, 2026."
+        "detail": "18 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const MOS: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The not available trailing earnings and 21.8x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the -12.1% FCF yield and the peer multiple spread for MOS."
+        "detail": "The not available trailing earnings and 22.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the -11.9% FCF yield and the peer multiple spread for MOS."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const MOS: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "The Mosaic combines 0.0% revenue growth, -5.1% operating margin and -$808.3M of free cash flow. The evidence supports a pre-profit business at a 21.8x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
+      "The Mosaic combines 0.0% revenue growth, -5.1% operating margin and -$808.3M of free cash flow. The evidence supports a pre-profit business at a 22.0x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
       "The catalyst to watch is Nutrient prices and plant utilization. For The Mosaic, the view would improve if the capex and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "MOS: does 0.0% growth persist after the latest quarter?",
       "What happens to the -5.1% margin if energy, feedstock and maintenance rises?",
-      "MOS: what does the 21.8x EV/EBITDA multiple require from free cash flow?"
+      "MOS: what does the 22.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -15,10 +15,10 @@ export const HOLX: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/859737/000085973725000072/holx-20250927.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000859737",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -108,7 +108,7 @@ export const HOLX: StockStory = {
     "paragraphs": [
       "Hologic is an archived women's-health company, and the useful question is what its diagnostics and breast-health franchise was worth to Blackstone and TPG. Revenue was $4.1B, +2.2% year over year, at a 17.5% operating margin and $1B of free cash flow. The latest quarter (Q1 FY26) grew 2.5%.",
       "Diagnostics at 44.6%, Breast Health at 36.2% and Gyn Surgical at 16.6%. The US is 74.3% of revenue. The operating margin is 17.5% against a -1135.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $76.00, the equity is worth $17B. 31.2x trailing earnings and 16.8x EV/EBITDA compare with peer medians of 123.5x and 28.1x. The 16.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $76.00, the equity is worth $17B. 31.2x trailing earnings and 16.8x EV/EBITDA compare with peer medians of 123.5x and 28.1x. Hologic: The 16.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -204,7 +204,7 @@ export const HOLX: StockStory = {
   "valuation": {
     "paragraphs": [
       "The shares trade at 31.2x trailing earnings and 16.8x EV/EBITDA, versus peer medians of 123.5x and 28.1x. The five-year P/E range is 31.2x to 31.2x, with a median of 31.2x. On EV/EBITDA the stock is 40.1% below the peer median.",
-      "For Hologic, no positive current-year EPS estimate is available for a forward multiple. 16.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 6.1% and the earnings yield is 3.2%."
+      "For Hologic, no positive current-year EPS estimate is available for a forward multiple. Hologic: 16.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 6.1% and the earnings yield is 3.2%."
     ],
     "bullets": [
       {

@@ -10,15 +10,15 @@ export const ADP: StockStory = {
     "ADP growth: revenue +6.5% to $22.3B, with a 6.5% multi-year CAGR.",
     "ADP profitability: operating margin 26.4%, 45.0% ROIC and 88.9% ROE.",
     "ADP cash: $5B of free cash flow and $1.4B of net debt.",
-    "ADP valuation: P/E 27.5x and EV/EBITDA 19.4x against 15.2x for peers."
+    "ADP valuation: P/E 27.9x and EV/EBITDA 19.7x against 14.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/8670/000000867026000030/adp-20260630.htm",
   "irUrl": "https://www.adp.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,26 +29,26 @@ export const ADP: StockStory = {
     },
     {
       "question": "Can the 26.4% operating margin hold?",
-      "answer": "The operating margin is -1.8% below the 28.2% peer median. Return on invested capital was 45.0%, against a 15.5% peer median. For Automatic Data Processing, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is -2.2% below the 28.6% peer median. Return on invested capital was 45.0%, against a 15.8% peer median. For Automatic Data Processing, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 19.4x EV/EBITDA, versus a five-year median of 19.2x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Automatic Data Processing: The FCF yield is 4.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 19.7x EV/EBITDA, versus a five-year median of 19.3x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Automatic Data Processing: The FCF yield is 3.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Automatic Data Processing is 6 companies in Software - Application. Automatic Data Processing: Median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. Automatic Data Processing grew 6.5% and earned 26.4%, a -1.8% margin gap to that peer median.",
-      "The moat is switching cost and regulatory complexity: payroll is embedded in how clients pay people and file taxes. For Automatic Data Processing, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; Automatic Data Processing trades at 27.5x and 19.4x. The competitive test is whether seats, usage and renewals can keep the 26.4% operating margin against that peer set."
+      "The comparison set for Automatic Data Processing is 6 companies in Software - Application. Automatic Data Processing: Median peer revenue growth was 15.2%, operating margin 28.6% and return on invested capital 15.8%. Automatic Data Processing grew 6.5% and earned 26.4%, a -2.2% margin gap to that peer median.",
+      "The moat is switching cost and regulatory complexity: payroll is embedded in how clients pay people and file taxes. For Automatic Data Processing, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 15.9x trailing earnings and 14.0x EV/EBITDA; Automatic Data Processing trades at 27.9x and 19.7x. The competitive test is whether seats, usage and renewals can keep the 26.4% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "ADP grew 6.5% against a 15.8% median peer growth rate."
+        "detail": "ADP grew 6.5% against a 15.2% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "ADP earned 26.4% against a 28.2% median peer margin and 15.5% median peer ROIC."
+        "detail": "ADP earned 26.4% against a 28.6% median peer margin and 15.8% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,57 +69,57 @@ export const ADP: StockStory = {
     },
     {
       "title": "26.4% operating margin is the test",
-      "thesis": "The operating margin is 26.4% against a 28.2% peer median. Return on invested capital was 45.0% versus 15.5% for peers. The moat is switching cost and regulatory complexity: payroll is embedded in how clients pay people and file taxes.",
+      "thesis": "The operating margin is 26.4% against a 28.6% peer median. Return on invested capital was 45.0% versus 15.8% for peers. The moat is switching cost and regulatory complexity: payroll is embedded in how clients pay people and file taxes.",
       "evidence": [
         "ADP operating margin: 26.4%.",
         "ADP ROIC: 45.0%.",
-        "ADP peer median operating margin: 28.2%."
+        "ADP peer median operating margin: 28.6%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "22.3% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $5B on $22.3B of revenue, a 22.3% margin. At 19.4x EV/EBITDA versus a five-year median of 19.2x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was $5B on $22.3B of revenue, a 22.3% margin. At 19.7x EV/EBITDA versus a five-year median of 19.3x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "ADP free cash flow: $5B.",
         "ADP net debt / EBITDA: 0.2x.",
-        "Five-year P/E median: 27.8x."
+        "Five-year P/E median: 27.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +26.8% over the past year and +27.4% year to date, ending at $315.16. That is 96.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -39.7%.",
-      "The price is 17.8% above its 50-day average and 35.3% above its 200-day average. For Automatic Data Processing, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +27.0% over the past year and +29.4% year to date, ending at $320.06. That is 96.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -38.5%.",
+      "The price is 19.8% above its 50-day average and 37.3% above its 200-day average. For Automatic Data Processing, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ADP 1Y +26.8%; YTD +27.4%; five-year cumulative +55.3%."
+        "detail": "ADP 1Y +27.0%; YTD +29.4%; five-year cumulative +54.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $267.56; 200-day average $233.01."
+        "detail": "50-day average $267.18; 200-day average $233.03."
       },
       {
         "title": "Risk",
-        "detail": "ADP maximum drawdown -39.7%; 52-week range $188.16 to $319.92; the dates differ by ticker."
+        "detail": "ADP maximum drawdown -38.5%; 52-week range $188.16 to $324.46; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "ADP sells payroll and human-capital software, a recurring-revenue business whose growth tracks employment and client funds rather than a single product cycle. Revenue was $22.3B, +6.5% year over year, at a 26.4% operating margin and $5B of free cash flow. The latest quarter (Q1 FY27) grew 6.1%.",
-      "Employer Services at 67.6% and Professional Employee Organization Services at 32.5%. The US is 87.8% of revenue. The operating margin is 26.4% against a 28.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $315.16, the equity is worth $124.4B. 27.5x trailing earnings and 19.4x EV/EBITDA compare with peer medians of 17.3x and 15.2x. The multiple is a premium recurring-revenue multiple; it assumes steady employment growth and continued pricing power."
+      "Employer Services at 67.6% and Professional Employee Organization Services at 32.5%. The US is 87.8% of revenue. The operating margin is 26.4% against a 28.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $320.06, the equity is worth $126.3B. 27.9x trailing earnings and 19.7x EV/EBITDA compare with peer medians of 15.9x and 14.0x. The multiple is a premium recurring-revenue multiple; it assumes steady employment growth and continued pricing power."
     ],
     "quote": ""
   },
   "whatItDoes": {
     "paragraphs": [
       "Automatic Data Processing, Inc. provides cloud-based human capital management (HCM) solutions worldwide. The reported mix is Employer Services at 67.6% and Professional Employee Organization Services at 32.5%. On geography, United States is 87.8% and EMEA is 7.9%.",
-      "For Automatic Data Processing, the revenue engine is subscription renewals and expansion. At ADP, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. Gross margin was 46.4% and operating margin 26.4%. Employer Services is the largest segment at 67.6% of revenue and sets the consolidated margin; the second segment is the next swing factor."
+      "For Automatic Data Processing, the revenue engine is subscription renewals and expansion. At ADP, R&D and sales efficiency determine how much of each revenue dollar reaches the operating line. Gross margin was 46.6% and operating margin 26.4%. Employer Services is the largest segment at 67.6% of revenue and sets the consolidated margin; the second segment is the next swing factor."
     ],
     "bullets": [
       {
@@ -138,7 +138,7 @@ export const ADP: StockStory = {
   },
   "howItMakesMoney": {
     "paragraphs": [
-      "The mix is Employer Services at 67.6% and Professional Employee Organization Services at 32.5%. At ADP, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 46.4%, leaving 26.4% at the operating line.",
+      "The mix is Employer Services at 67.6% and Professional Employee Organization Services at 32.5%. At ADP, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 46.6%, leaving 26.4% at the operating line.",
       "The moat is switching cost and regulatory complexity: payroll is embedded in how clients pay people and file taxes. Return on invested capital was 45.0%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
@@ -146,7 +146,7 @@ export const ADP: StockStory = {
     "paragraphs": [
       "Revenue compounded at 6.5% from the first to the latest fiscal year for Automatic Data Processing. The latest quarter (Q1 FY27) grew 6.1%. The current-year consensus looks for 6.1% revenue growth and $12.37 of EPS.",
       "Employer Services is 67.6% of revenue and the largest source of incremental growth. The next catalyst is pricing, new-business bookings and the yield on client funds.",
-      "The next evidence is the reported revenue run rate of $22.3B against the 6.5% historical CAGR and the +26.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $22.3B against the 6.5% historical CAGR and the +27.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const ADP: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $14.1B in FY2019 to $21.9B in FY2026. The operating margin expanded from 21.3% to 26.1%. The latest quarter (Q1 FY27) grew 6.1% and earned 26.5%.",
-      "Net margin was 20.3%, and diluted EPS was $11.28, +11.4% year over year. Automatic Data Processing: Stock-based compensation was 1.1% of revenue, part of the gap between operating and free cash flow. ADP cash conversion was 0.4%, so the accounting net margin is not the only test.",
+      "Net margin was 20.3%, and diluted EPS was $11.28, +11.4% year over year. Automatic Data Processing: Stock-based compensation was 1.1% of revenue, part of the gap between operating and free cash flow. ADP cash conversion was 0.3%, so the accounting net margin is not the only test.",
       "The reported revenue base is $22.3B and the latest quarter grew 6.1%; the operating margin of 26.4% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -176,7 +176,7 @@ export const ADP: StockStory = {
       },
       {
         "title": "Margin",
-        "detail": "Gross 46.4%, operating 26.4%, net 20.3%."
+        "detail": "Gross 46.6%, operating 26.4%, net 20.3%."
       },
       {
         "title": "Returns",
@@ -187,7 +187,7 @@ export const ADP: StockStory = {
   "cash": {
     "paragraphs": [
       "Automatic Data Processing generated $5B, a 22.3% margin. Capital expenditure was $468.5M, or 2.1% of revenue. Operating cash flow covered 123.3% of net income, which is the first test of earnings quality.",
-      "Net debt is $1.4B, or 0.2x EBITDA. Interest cover was 12.5x. Automatic Data Processing bought back 1.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $1.4B, or 0.2x EBITDA. Interest cover was 12.5x. Automatic Data Processing bought back 1.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is deferred revenue and cash conversion: the 22.3% FCF margin and $1.4B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const ADP: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 27.5x trailing earnings and 19.4x EV/EBITDA, versus peer medians of 17.3x and 15.2x. The five-year P/E range is 18.0x to 33.5x, with a median of 27.8x. Automatic Data Processing: On EV/EBITDA the stock is 27.6% above the peer median.",
-      "On the current-year consensus EPS of $12.37, the shares trade at 25.5x, which is a third-party estimate rather than a company forecast. The multiple is a premium recurring-revenue multiple; it assumes steady employment growth and continued pricing power. The FCF yield is 4.0% and the earnings yield is 3.6%."
+      "The shares trade at 27.9x trailing earnings and 19.7x EV/EBITDA, versus peer medians of 15.9x and 14.0x. The five-year P/E range is 18.0x to 33.5x, with a median of 27.7x. On EV/EBITDA the stock is 40.7% above the peer median.",
+      "On the current-year consensus EPS of $12.37, the shares trade at 25.9x, which is a third-party estimate rather than a company forecast. The multiple is a premium recurring-revenue multiple; it assumes steady employment growth and continued pricing power. The FCF yield is 3.9% and the earnings yield is 3.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ADP P/E 27.5x; EV/EBITDA 19.4x; EV/Sales 5.7x."
+        "detail": "ADP P/E 27.9x; EV/EBITDA 19.7x; EV/Sales 5.7x."
       },
       {
         "title": "History",
-        "detail": "P/E median 27.8x; EV/EBITDA median 19.2x."
+        "detail": "P/E median 27.7x; EV/EBITDA median 19.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.0%; forward P/E 25.5x."
+        "detail": "FCF yield 3.9%; forward P/E 25.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $304.94, with a range of $250.00 to $365.00. That is the third-party view for Automatic Data Processing dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $23.3B of revenue and $12.37 of EPS, implying 6.1% revenue growth. The next fiscal year is $24.6B and $13.52. EPS estimates are +0.8% over 30 days and +0.9% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 19.4x EV/EBITDA and 4.0% FCF yield are the independent checks on it."
+      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $305.82, with a range of $250.00 to $365.00. That is the third-party view for Automatic Data Processing dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $23.3B of revenue and $12.37 of EPS, implying 6.1% revenue growth. The next fiscal year is $24.6B and $13.52. Automatic Data Processing: EPS estimates are -0.0% over 30 days and +0.9% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 19.7x EV/EBITDA and 3.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const ADP: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "ADP 30-day EPS revision +0.8%; 90-day +0.9%."
+        "detail": "ADP 30-day EPS revision -0.0%; 90-day +0.9%."
       },
       {
         "title": "Coverage",
-        "detail": "17 analysts; consensus dated Dec 1, 2026."
+        "detail": "17 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const ADP: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 27.5x trailing earnings and 19.4x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.0% FCF yield and the peer multiple spread for ADP."
+        "detail": "The 27.9x trailing earnings and 19.7x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.9% FCF yield and the peer multiple spread for ADP."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const ADP: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Automatic Data Processing combines 6.5% revenue growth, 26.4% operating margin and $5B of free cash flow. The evidence supports a profitable business at a 19.4x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "Automatic Data Processing combines 6.5% revenue growth, 26.4% operating margin and $5B of free cash flow. The evidence supports a profitable business at a 19.7x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
       "The catalyst to watch is pricing, new-business bookings and the yield on client funds. The multiple is a premium recurring-revenue multiple; it assumes steady employment growth and continued pricing power. For Automatic Data Processing, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "ADP: does 6.5% growth persist after the latest quarter?",
       "What happens to the 26.4% margin if R&D and sales efficiency rises?",
-      "ADP: what does the 19.4x EV/EBITDA multiple require from free cash flow?"
+      "ADP: what does the 19.7x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

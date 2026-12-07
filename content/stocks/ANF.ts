@@ -10,15 +10,15 @@ export const ANF: StockStory = {
     "ANF growth: revenue +4.7% to $5.3B, with a 5.6% multi-year CAGR.",
     "ANF profitability: operating margin 13.7%, 38.8% ROIC and 39.6% ROE.",
     "ANF cash: $566.5M of free cash flow and $638M of net cash.",
-    "ANF valuation: P/E 14.7x and EV/EBITDA 8.1x against 11.7x for peers."
+    "ANF valuation: P/E 14.6x and EV/EBITDA 8.0x against 11.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1018840/000101884026000012/anf-20260131.htm",
   "irUrl": "https://corporate.abercrombie.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,26 +29,26 @@ export const ANF: StockStory = {
     },
     {
       "question": "Can the 13.7% operating margin hold?",
-      "answer": "The operating margin is 0.8% above the 12.9% peer median. Return on invested capital was 38.8%, against a 29.2% peer median. For Abercrombie & Fitch, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+      "answer": "The operating margin is 0.7% above the 13.0% peer median. Return on invested capital was 38.8%, against a 29.2% peer median. For Abercrombie & Fitch, the margin test is gross margin and markdown discipline, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 8.1x EV/EBITDA, versus a five-year median of 6.0x, the market is capitalising the current cash flow and a path to traffic, basket and price. The FCF yield is 7.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 8.0x EV/EBITDA, versus a five-year median of 6.0x, the market is capitalising the current cash flow and a path to traffic, basket and price. Abercrombie & Fitch: The FCF yield is 7.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Abercrombie & Fitch is 3 companies in Apparel Retail. Median peer revenue growth was 7.7%, operating margin 12.9% and return on invested capital 29.2%. Abercrombie & Fitch grew 4.7% and earned 13.7%, a 0.8% margin gap to that peer median.",
-      "The moat is brand relevance and a smaller, more productive store base; fashion brands are only as durable as their next collection. For Abercrombie & Fitch, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 21.0x trailing earnings and 11.7x EV/EBITDA; Abercrombie & Fitch trades at 14.7x and 8.1x. Abercrombie & Fitch: The competitive test is whether traffic, basket and price can keep the 13.7% operating margin against that peer set."
+      "The comparison set for Abercrombie & Fitch is 3 companies in Apparel Retail. Median peer revenue growth was 7.2%, operating margin 13.0% and return on invested capital 29.2%. Abercrombie & Fitch grew 4.7% and earned 13.7%, a 0.7% margin gap to that peer median.",
+      "The moat is brand relevance and a smaller, more productive store base; fashion brands are only as durable as their next collection. For Abercrombie & Fitch, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 19.8x trailing earnings and 11.1x EV/EBITDA; Abercrombie & Fitch trades at 14.6x and 8.0x. Abercrombie & Fitch: The competitive test is whether traffic, basket and price can keep the 13.7% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "ANF grew 4.7% against a 7.7% median peer growth rate."
+        "detail": "ANF grew 4.7% against a 7.2% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "ANF earned 13.7% against a 12.9% median peer margin and 29.2% median peer ROIC."
+        "detail": "ANF earned 13.7% against a 13.0% median peer margin and 29.2% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,50 +69,50 @@ export const ANF: StockStory = {
     },
     {
       "title": "13.7% operating margin is the test",
-      "thesis": "The operating margin is 13.7% against a 12.9% peer median. Return on invested capital was 38.8% versus 29.2% for peers. The moat is brand relevance and a smaller, more productive store base; fashion brands are only as durable as their next collection.",
+      "thesis": "The operating margin is 13.7% against a 13.0% peer median. Return on invested capital was 38.8% versus 29.2% for peers. The moat is brand relevance and a smaller, more productive store base; fashion brands are only as durable as their next collection.",
       "evidence": [
         "ANF operating margin: 13.7%.",
         "ANF ROIC: 38.8%.",
-        "ANF peer median operating margin: 12.9%."
+        "ANF peer median operating margin: 13.0%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "10.6% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $566.5M on $5.3B of revenue, a 10.6% margin. At 8.1x EV/EBITDA versus a five-year median of 6.0x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $566.5M on $5.3B of revenue, a 10.6% margin. At 8.0x EV/EBITDA versus a five-year median of 6.0x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "ANF free cash flow: $566.5M.",
         "ANF net debt / EBITDA: -0.7x.",
-        "Five-year P/E median: 13.4x."
+        "Five-year P/E median: 13.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +82.6% over the past year and +50.4% year to date, ending at $186.12. That is 96.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -69.4%.",
-      "The price is 87.1% above its 50-day average and 179.4% above its 200-day average. For Abercrombie & Fitch, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +92.5% over the past year and +48.8% year to date, ending at $184.17. That is 92.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -72.3%.",
+      "The price is 82.9% above its 50-day average and 172.7% above its 200-day average. For Abercrombie & Fitch, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ANF 1Y +82.6%; YTD +50.4%; five-year cumulative +437.1%."
+        "detail": "ANF 1Y +92.5%; YTD +48.8%; five-year cumulative +410.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $99.50; 200-day average $66.63."
+        "detail": "50-day average $100.71; 200-day average $67.55."
       },
       {
         "title": "Risk",
-        "detail": "ANF maximum drawdown -69.4%; 52-week range $69.68 to $190.71; the dates differ by ticker."
+        "detail": "ANF maximum drawdown -72.3%; 52-week range $69.68 to $193.48; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "Abercrombie is a apparel brand that has rebuilt its product and store fleet, so the question is whether the current brand heat can be sustained. Revenue was $5.3B, +4.7% year over year, at a 13.7% operating margin and $566.5M of free cash flow. The latest quarter (Q2 FY27) grew 4.8%.",
-      "Abercrombie & Fitch reports a single consolidated revenue line. Americas is 81.5% of revenue. The operating margin is 13.7% against a 12.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $186.12, the equity is worth $7.9B. 14.7x trailing earnings and 8.1x EV/EBITDA compare with peer medians of 21.0x and 11.7x. The multiple reflects peak brand momentum; it assumes comps stay positive without heavy markdowns."
+      "Abercrombie & Fitch reports a single consolidated revenue line. Americas is 81.5% of revenue. The operating margin is 13.7% against a 13.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $184.17, the equity is worth $7.8B. 14.6x trailing earnings and 8.0x EV/EBITDA compare with peer medians of 19.8x and 11.1x. The multiple reflects peak brand momentum; it assumes comps stay positive without heavy markdowns."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ANF: StockStory = {
     "paragraphs": [
       "Revenue compounded at 5.6% from the first to the latest fiscal year for Abercrombie & Fitch. The latest quarter (Q2 FY27) grew 4.8%. The current-year consensus looks for 6.5% revenue growth and $13.95 of EPS.",
       "Abercrombie & Fitch reports one consolidated revenue line. The next catalyst is comparable sales in the core Abercrombie brand and international expansion.",
-      "The next evidence is the reported revenue run rate of $5.3B against the 5.6% historical CAGR and the +82.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $5.3B against the 5.6% historical CAGR and the +92.5% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const ANF: StockStory = {
   "cash": {
     "paragraphs": [
       "Abercrombie & Fitch generated $566.5M, a 10.6% margin. Capital expenditure was $240.8M, or 4.6% of revenue. Operating cash flow covered 122.1% of net income, which is the first test of earnings quality.",
-      "Net debt is -$638M, or -0.7x EBITDA. Interest cover was 29.0x. Abercrombie & Fitch bought back 5.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$638M, or -0.7x EBITDA. Interest cover was 29.0x. Abercrombie & Fitch bought back 5.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is inventory and working capital: the 10.6% FCF margin and -$638M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const ANF: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 14.7x trailing earnings and 8.1x EV/EBITDA, versus peer medians of 21.0x and 11.7x. The five-year P/E range is 3.5x to 475.8x, with a median of 13.4x. On EV/EBITDA the stock is 30.7% below the peer median.",
-      "On the current-year consensus EPS of $13.95, the shares trade at 13.3x, which is a third-party estimate rather than a company forecast. The multiple reflects peak brand momentum; it assumes comps stay positive without heavy markdowns. The FCF yield is 7.2% and the earnings yield is 6.8%."
+      "The shares trade at 14.6x trailing earnings and 8.0x EV/EBITDA, versus peer medians of 19.8x and 11.1x. The five-year P/E range is 3.5x to 475.8x, with a median of 13.6x. On EV/EBITDA the stock is 27.7% below the peer median.",
+      "On the current-year consensus EPS of $13.95, the shares trade at 13.2x, which is a third-party estimate rather than a company forecast. The multiple reflects peak brand momentum; it assumes comps stay positive without heavy markdowns. The FCF yield is 7.2% and the earnings yield is 6.9%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ANF P/E 14.7x; EV/EBITDA 8.1x; EV/Sales 1.4x."
+        "detail": "ANF P/E 14.6x; EV/EBITDA 8.0x; EV/Sales 1.3x."
       },
       {
         "title": "History",
-        "detail": "P/E median 13.4x; EV/EBITDA median 6.0x."
+        "detail": "P/E median 13.6x; EV/EBITDA median 6.0x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 7.2%; forward P/E 13.3x."
+        "detail": "FCF yield 7.2%; forward P/E 13.2x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $189.64, with a range of $165.00 to $220.00. That is the third-party view for Abercrombie & Fitch dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $5.6B of revenue and $13.95 of EPS, implying 6.5% revenue growth. The next fiscal year is $5.9B and $13.62. EPS estimates are +3.8% over 30 days and +2.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 8.1x EV/EBITDA and 7.2% FCF yield are the independent checks on it."
+      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $189.64, with a range of $165.00 to $220.00. That is the third-party view for Abercrombie & Fitch dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $5.6B of revenue and $13.95 of EPS, implying 6.5% revenue growth. The next fiscal year is $5.9B and $13.79. EPS estimates are +3.7% over 30 days and +3.3% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 8.0x EV/EBITDA and 7.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const ANF: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "ANF 30-day EPS revision +3.8%; 90-day +2.8%."
+        "detail": "ANF 30-day EPS revision +3.7%; 90-day +3.3%."
       },
       {
         "title": "Coverage",
-        "detail": "11 analysts; consensus dated Dec 1, 2026."
+        "detail": "11 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const ANF: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 14.7x trailing earnings and 8.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 14.6x trailing earnings and 8.0x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 7.2% FCF yield and the peer multiple spread for ANF."
       },
       {
@@ -297,13 +297,13 @@ export const ANF: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Abercrombie & Fitch combines 4.7% revenue growth, 13.7% operating margin and $566.5M of free cash flow. The evidence supports a profitable business at a 8.1x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "Abercrombie & Fitch combines 4.7% revenue growth, 13.7% operating margin and $566.5M of free cash flow. The evidence supports a profitable business at a 8.0x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is comparable sales in the core Abercrombie brand and international expansion. The multiple reflects peak brand momentum; it assumes comps stay positive without heavy markdowns. For Abercrombie & Fitch, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "ANF: does 4.7% growth persist after the latest quarter?",
       "Abercrombie & Fitch: What happens to the 13.7% margin if cost of goods, occupancy and marketing rises?",
-      "ANF: what does the 8.1x EV/EBITDA multiple require from free cash flow?"
+      "ANF: what does the 8.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

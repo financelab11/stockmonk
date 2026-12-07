@@ -1,12 +1,12 @@
 {
   "ticker": "DBX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/DBX/analysis",
   "targetMean": 35,
   "targetHigh": 48,
   "targetLow": 26,
-  "recommendationKey": "hold",
+  "recommendationKey": "none",
   "analystCount": 6,
   "distribution": {
     "strongBuy": 1,

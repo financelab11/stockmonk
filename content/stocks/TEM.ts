@@ -161,11 +161,11 @@ export const TEM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Tempus AI is 1 company in Health Information Services. For Tempus AI, median peer revenue growth was 6.5%, operating margin 26.3% and return on invested capital 12.9%. Tempus AI grew 36.6% and earned -18.5%, a -44.8% margin gap to that peer median.",
-      "Tempus AI's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Tempus AI, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 26.4x trailing earnings and 18.2x EV/EBITDA; Tempus AI trades at not available and not available. For Tempus AI, the competitive test is whether patients, price and patent life can keep the -18.5% operating margin against that peer set."
+      "Tempus AI's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Tempus AI, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 26.8x trailing earnings and 18.4x EV/EBITDA; Tempus AI trades at not available and not available. For Tempus AI, the competitive test is whether patients, price and patent life can keep the -18.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -216,17 +216,17 @@ export const TEM: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -19.2% over the past year and -4.0% year to date, ending at $59.87. That is 39.5% of the 52-week range. Tempus AI sells sequencing now and data later: The largest peak-to-trough drawdown in the available year was -46.7%.",
-      "The price is -16.0% below its 50-day average and 4.0% above its 200-day average. For Tempus AI, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -17.3% over the past year and +1.2% year to date, ending at $63.09. That is 46.2% of the 52-week range. Tempus AI sells sequencing now and data later: The largest peak-to-trough drawdown in the available year was -46.7%.",
+      "The price is -10.1% below its 50-day average and 9.7% above its 200-day average. For Tempus AI, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "TEM 1Y -19.2%; YTD -4.0%; five-year cumulative +48.7%."
+        "detail": "TEM 1Y -17.3%; YTD +1.2%; five-year cumulative +56.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $71.25; 200-day average $57.57."
+        "detail": "50-day average $70.14; 200-day average $57.53."
       },
       {
         "title": "Risk",
@@ -250,7 +250,7 @@ export const TEM: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

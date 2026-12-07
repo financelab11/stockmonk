@@ -2,6 +2,7 @@
   "ticker": "CINF",
   "cik": "0000020286",
   "entityName": "CINCINNATI FINANCIAL CORPORATION",
+  "sharesOutstanding": 153510324,
   "quarterly": [
     {
       "period": "Q4",

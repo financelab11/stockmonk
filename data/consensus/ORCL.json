@@ -1,7 +1,7 @@
 {
   "ticker": "ORCL",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ORCL/analysis",
   "targetMean": 236.184,
   "targetHigh": 400,
@@ -21,23 +21,23 @@
       "endDate": "2026-11-30",
       "revenueAvg": 21325430780,
       "revenueGrowth": 0.32799998,
-      "epsAvg": 1.89,
+      "epsAvg": 1.88999,
       "epsGrowth": -0.16370001,
       "analystCount": 33
     },
     {
       "period": "Following quarter",
       "endDate": "2027-02-28",
-      "revenueAvg": 23366715390,
+      "revenueAvg": 23366822530,
       "revenueGrowth": 0.35930002,
-      "epsAvg": 2.02081,
+      "epsAvg": 2.02078,
       "epsGrowth": 0.1289,
       "analystCount": 32
     },
     {
       "period": "Current fiscal year",
       "endDate": "2027-05-31",
-      "revenueAvg": 90462336210,
+      "revenueAvg": 90463140760,
       "revenueGrowth": 0.343,
       "epsAvg": 8.15047,
       "epsGrowth": 0.0682,
@@ -47,7 +47,7 @@
       "period": "Next fiscal year",
       "endDate": "2028-05-31",
       "revenueAvg": 131818019210,
-      "revenueGrowth": 0.45720002,
+      "revenueGrowth": 0.4571,
       "epsAvg": 11.05881,
       "epsGrowth": 0.3568,
       "analystCount": 40
@@ -91,15 +91,15 @@
     "endDate": "2026-11-30",
     "revenueAvg": 21325430780,
     "revenueGrowth": 0.32799998,
-    "epsAvg": 1.89,
+    "epsAvg": 1.88999,
     "epsGrowth": -0.16370001,
     "analystCount": 33
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.0012136712449590803,
+    "eps30d": -0.00016315415000356381,
     "eps60d": 0.0011140590070504164,
-    "eps90d": 0.012087225712238636,
+    "eps90d": 0.010854587960982043,
     "revenue30d": null
   }
 }

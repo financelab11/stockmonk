@@ -10,22 +10,22 @@ export const FIVE: StockStory = {
     "FIVE growth: revenue +25.6% to $5.3B, with a 17.3% multi-year CAGR.",
     "FIVE profitability: operating margin 14.7%, 23.9% ROIC and 25.0% ROE.",
     "FIVE cash: $599.3M of free cash flow and $1.2B of net cash.",
-    "FIVE valuation: P/E 19.2x and EV/EBITDA 10.9x against 14.6x for peers."
+    "FIVE valuation: P/E 18.8x and EV/EBITDA 10.6x against 15.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1177609/000117760926000010/five-20260131.htm",
   "irUrl": "https://www.fivebelow.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Five Below's growth engine durable?",
-      "answer": "Revenue compounded at 17.3% from the first to the latest fiscal year, and the latest quarter grew 22.9%. The current-year consensus looks for 20.4% revenue growth and $10.34 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Store growth and margin."
+      "answer": "Revenue compounded at 17.3% from the first to the latest fiscal year, and the latest quarter grew 22.9%. The current-year consensus looks for 21.6% revenue growth and $10.75 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Store growth and margin."
     },
     {
       "question": "Can the 14.7% operating margin hold?",
@@ -33,13 +33,13 @@ export const FIVE: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 10.9x EV/EBITDA, versus a five-year median of 18.9x, the market is capitalising the current cash flow and a path to traffic, basket and price. Five Below: The FCF yield is 5.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 10.6x EV/EBITDA, versus a five-year median of 18.9x, the market is capitalising the current cash flow and a path to traffic, basket and price. Five Below: The FCF yield is 5.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Five Below is 2 companies in Specialty Retail. Median peer revenue growth was 33.7%, operating margin 4.9% and return on invested capital 11.6%. Five Below grew 25.6% and earned 14.7%, a 9.9% margin gap to that peer median.",
-      "Value retail and new stores. For Five Below, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 22.3x trailing earnings and 14.6x EV/EBITDA; Five Below trades at 19.2x and 10.9x. The competitive test is whether traffic, basket and price can keep the 14.7% operating margin against that peer set."
+      "Value retail and new stores. For Five Below, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 22.8x trailing earnings and 15.0x EV/EBITDA; Five Below trades at 18.8x and 10.6x. The competitive test is whether traffic, basket and price can keep the 14.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -59,11 +59,11 @@ export const FIVE: StockStory = {
   "pillars": [
     {
       "title": "17.3% revenue CAGR is the base",
-      "thesis": "Five Below: Revenue compounded at 17.3% from the first to the latest fiscal year. The current-year consensus expects 20.4% growth, a third-party estimate that assumes Store growth and margin.",
+      "thesis": "Five Below: Revenue compounded at 17.3% from the first to the latest fiscal year. The current-year consensus expects 21.6% growth, a third-party estimate that assumes Store growth and margin.",
       "evidence": [
         "FIVE revenue CAGR: 17.3%.",
         "FIVE latest quarter growth: +22.9%.",
-        "Current-year consensus growth: 20.4%."
+        "Current-year consensus growth: 21.6%."
       ],
       "scoreKey": "growth"
     },
@@ -79,32 +79,32 @@ export const FIVE: StockStory = {
     },
     {
       "title": "11.3% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $599.3M on $5.3B of revenue, a 11.3% margin. At 10.9x EV/EBITDA versus a five-year median of 18.9x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $599.3M on $5.3B of revenue, a 11.3% margin. At 10.6x EV/EBITDA versus a five-year median of 18.9x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "FIVE free cash flow: $599.3M.",
         "FIVE net debt / EBITDA: -1.2x.",
-        "Five-year P/E median: 33.8x."
+        "Five-year P/E median: 33.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +33.5% over the past year and +11.7% year to date, ending at $216.06. That is 54.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -73.8%.",
-      "The price is 5.6% above its 50-day average and 34.9% above its 200-day average. For Five Below, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +25.3% over the past year and +9.1% year to date, ending at $210.98. That is 49.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -72.2%.",
+      "The price is 2.2% above its 50-day average and 31.1% above its 200-day average. For Five Below, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FIVE 1Y +33.5%; YTD +11.7%; five-year cumulative +14.2%."
+        "detail": "FIVE 1Y +25.3%; YTD +9.1%; five-year cumulative +8.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $204.53; 200-day average $160.13."
+        "detail": "50-day average $206.50; 200-day average $160.89."
       },
       {
         "title": "Risk",
-        "detail": "FIVE maximum drawdown -73.8%; 52-week range $158.86 to $263.88; the dates differ by ticker."
+        "detail": "FIVE maximum drawdown -72.2%; 52-week range $159.00 to $263.88; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const FIVE: StockStory = {
     "paragraphs": [
       "Five Below is a value retailer, so comparable sales, new stores and shrink drive margins. Revenue was $5.3B, +25.6% year over year, at a 14.7% operating margin and $599.3M of free cash flow. The latest quarter (Q2 FY27) grew 22.9%.",
       "Five Below reports a single consolidated revenue line. The operating margin is 14.7% against a 4.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $216.06, the equity is worth $11.9B. 19.2x trailing earnings and 10.9x EV/EBITDA compare with peer medians of 22.3x and 14.6x. Five Below: The 10.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $210.98, the equity is worth $11.6B. 18.8x trailing earnings and 10.6x EV/EBITDA compare with peer medians of 22.8x and 15.0x. Five Below: The 10.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const FIVE: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 17.3% from the first to the latest fiscal year for Five Below. The latest quarter (Q2 FY27) grew 22.9%. The current-year consensus looks for 20.4% revenue growth and $10.34 of EPS.",
+      "Revenue compounded at 17.3% from the first to the latest fiscal year for Five Below. The latest quarter (Q2 FY27) grew 22.9%. The current-year consensus looks for 21.6% revenue growth and $10.75 of EPS.",
       "Five Below reports one consolidated revenue line. Store growth and margin.",
-      "The next evidence is the reported revenue run rate of $5.3B against the 17.3% historical CAGR and the +33.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $5.3B against the 17.3% historical CAGR and the +25.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,7 +159,7 @@ export const FIVE: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 20.4%."
+        "detail": "Consensus revenue growth 21.6%."
       }
     ]
   },
@@ -207,29 +207,29 @@ export const FIVE: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 19.2x trailing earnings and 10.9x EV/EBITDA, versus peer medians of 22.3x and 14.6x. The five-year P/E range is 15.4x to 119.8x, with a median of 33.8x. On EV/EBITDA the stock is 25.3% below the peer median.",
-      "On the current-year consensus EPS of $10.34, the shares trade at 20.9x, which is a third-party estimate rather than a company forecast. Five Below: 10.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.0% and the earnings yield is 5.2%."
+      "The shares trade at 18.8x trailing earnings and 10.6x EV/EBITDA, versus peer medians of 22.8x and 15.0x. The five-year P/E range is 15.4x to 119.8x, with a median of 33.6x. On EV/EBITDA the stock is 29.3% below the peer median.",
+      "On the current-year consensus EPS of $10.75, the shares trade at 19.6x, which is a third-party estimate rather than a company forecast. Five Below: 10.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.2% and the earnings yield is 5.3%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "FIVE P/E 19.2x; EV/EBITDA 10.9x; EV/Sales 2.0x."
+        "detail": "FIVE P/E 18.8x; EV/EBITDA 10.6x; EV/Sales 2.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 33.8x; EV/EBITDA median 18.9x."
+        "detail": "P/E median 33.6x; EV/EBITDA median 18.9x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 5.0%; forward P/E 20.9x."
+        "detail": "FCF yield 5.2%; forward P/E 19.6x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $302.88, with a range of $226.00 to $420.00. That is the third-party view for Five Below dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $5.7B of revenue and $10.34 of EPS, implying 20.4% revenue growth. The next fiscal year is $6.3B and $11.13. EPS estimates are +0.9% over 30 days and +11.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 10.9x EV/EBITDA and 5.0% FCF yield are the independent checks on it."
+      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $302.88, with a range of $226.00 to $420.00. That is the third-party view for Five Below dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $5.8B of revenue and $10.75 of EPS, implying 21.6% revenue growth. The next fiscal year is $6.3B and $11.48. EPS estimates are +4.9% over 30 days and +4.9% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 10.6x EV/EBITDA and 5.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const FIVE: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "FIVE 30-day EPS revision +0.9%; 90-day +11.7%."
+        "detail": "FIVE 30-day EPS revision +4.9%; 90-day +4.9%."
       },
       {
         "title": "Coverage",
-        "detail": "24 analysts; consensus dated Dec 1, 2026."
+        "detail": "24 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const FIVE: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 19.2x trailing earnings and 10.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 5.0% FCF yield and the peer multiple spread for FIVE."
+        "detail": "The 18.8x trailing earnings and 10.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.2% FCF yield and the peer multiple spread for FIVE."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const FIVE: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Five Below combines 25.6% revenue growth, 14.7% operating margin and $599.3M of free cash flow. The evidence supports a profitable business at a 10.9x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "Five Below combines 25.6% revenue growth, 14.7% operating margin and $599.3M of free cash flow. Five Below: The evidence supports a profitable business at a 10.6x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is Store growth and margin. For Five Below, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "FIVE: does 25.6% growth persist after the latest quarter?",
       "What happens to the 14.7% margin if cost of goods, occupancy and marketing rises?",
-      "FIVE: what does the 10.9x EV/EBITDA multiple require from free cash flow?"
+      "FIVE: what does the 10.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

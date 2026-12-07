@@ -1,9 +1,9 @@
 {
   "ticker": "NET",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/NET/analysis",
-  "targetMean": 343.25,
+  "targetMean": 346.35938,
   "targetHigh": 430,
   "targetLow": 190,
   "recommendationKey": "buy",
@@ -11,9 +11,9 @@
   "distribution": {
     "strongBuy": 8,
     "buy": 17,
-    "hold": 8,
+    "hold": 7,
     "sell": 1,
-    "strongSell": 1
+    "strongSell": 2
   },
   "estimates": [
     {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 2965138760,
-      "revenueGrowth": 0.3677,
-      "epsAvg": 1.3523,
-      "epsGrowth": 0.4541,
-      "analystCount": 32
+      "revenueAvg": 2964962470,
+      "revenueGrowth": 0.3676,
+      "epsAvg": 1.35223,
+      "epsGrowth": 0.45400003,
+      "analystCount": 33
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 3919955330,
-      "revenueGrowth": 0.322,
-      "epsAvg": 1.8633,
-      "epsGrowth": 0.3779,
+      "revenueAvg": 3927081180,
+      "revenueGrowth": 0.3245,
+      "epsAvg": 1.86906,
+      "epsGrowth": 0.3822,
       "analystCount": 33
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 29
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": 0.0705690490515849,
-    "eps60d": 0.0705690490515849,
-    "eps90d": 0.074550251096561,
+    "eps7d": -0.00005176366190939863,
+    "eps30d": 0.06981067888195325,
+    "eps60d": 0.07051363247727926,
+    "eps90d": 0.07396553093479463,
     "revenue30d": null
   }
 }

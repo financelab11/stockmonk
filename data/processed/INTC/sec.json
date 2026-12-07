@@ -2,6 +2,7 @@
   "ticker": "INTC",
   "cik": "0000050863",
   "entityName": "Intel Corporation",
+  "sharesOutstanding": 5315000000,
   "quarterly": [
     {
       "period": "Q4",

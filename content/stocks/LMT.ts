@@ -158,11 +158,11 @@ export const LMT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Lockheed Martin is 6 companies in Aerospace & Defense. For Lockheed Martin, median peer revenue growth was 22.1%, operating margin 11.0% and return on invested capital 12.9%. Lockheed Martin grew 7.9% and earned 11.8%, a 0.8% margin gap to that peer median.",
-      "Lockheed Martin's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Lockheed Martin, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 37.7x trailing earnings and 30.2x EV/EBITDA; Lockheed Martin trades at 21.7x and 14.1x. For Lockheed Martin, the competitive test is whether backlog, price and utilisation can keep the 11.8% operating margin against that peer set."
+      "Lockheed Martin's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Lockheed Martin, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 38.2x trailing earnings and 31.1x EV/EBITDA; Lockheed Martin trades at 22.2x and 14.5x. For Lockheed Martin, the competitive test is whether backlog, price and utilisation can keep the 11.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -202,7 +202,7 @@ export const LMT: StockStory = {
     },
     {
       "title": "10.6% free-cash-flow margin funds the debate",
-      "thesis": "For Lockheed Martin, free cash flow was $8.4B on $79.1B of revenue, a 10.6% margin. At 14.1x EV/EBITDA versus a five-year median of 17.0x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For Lockheed Martin, free cash flow was $8.4B on $79.1B of revenue, a 10.6% margin. At 14.5x EV/EBITDA versus a five-year median of 16.8x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "LMT free cash flow: $8.4B.",
         "LMT net debt / EBITDA: 1.3x.",
@@ -213,21 +213,21 @@ export const LMT: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +41.6% over the past year and +25.1% year to date, ending at $610.65. That is 68.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -31.6%.",
-      "The price is 16.6% above its 50-day average and 35.1% above its 200-day average. For Lockheed Martin, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +43.2% over the past year and +29.2% year to date, ending at $627.11. That is 73.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -31.2%.",
+      "The price is 18.6% above its 50-day average and 38.4% above its 200-day average. For Lockheed Martin, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "LMT 1Y +41.6%; YTD +25.1%; five-year cumulative +110.8%."
+        "detail": "LMT 1Y +43.2%; YTD +29.2%; five-year cumulative +110.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $523.62; 200-day average $451.91."
+        "detail": "50-day average $528.66; 200-day average $452.99."
       },
       {
         "title": "Risk",
-        "detail": "LMT maximum drawdown -31.6%; 52-week range $437.25 to $692.00; the dates differ by ticker."
+        "detail": "LMT maximum drawdown -31.2%; 52-week range $451.48 to $692.00; the dates differ by ticker."
       }
     ]
   },
@@ -242,12 +242,12 @@ export const LMT: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.1x EV/EBITDA, versus a five-year median of 17.0x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Lockheed Martin, the FCF yield is 5.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 14.5x EV/EBITDA, versus a five-year median of 16.8x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Lockheed Martin, the FCF yield is 5.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

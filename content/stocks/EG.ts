@@ -10,15 +10,15 @@ export const EG: StockStory = {
     "EG growth: revenue -8.7% to $16.2B, with a 13.2% multi-year CAGR.",
     "EG profitability: operating margin 13.9%, 11.4% ROIC and 13.3% ROE.",
     "EG cash: free cash flow not available and $1.7B of net cash.",
-    "EG valuation: P/E 8.4x and EV/EBITDA not meaningful against no peer multiple for peers."
+    "EG valuation: P/E 8.2x and EV/EBITDA not meaningful against no peer multiple for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1095073/000109507326000006/eg-20251231.htm",
   "irUrl": "https://www.everestglobal.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -83,28 +83,28 @@ export const EG: StockStory = {
       "evidence": [
         "EG free cash flow: not available.",
         "EG net debt / EBITDA: not available.",
-        "Five-year P/E median: 10.9x."
+        "Five-year P/E median: 10.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +40.5% over the past year and +31.1% year to date, ending at $430.80. That is 94.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -40.6%.",
-      "The price is 23.2% above its 50-day average and 35.6% above its 200-day average. For Everest Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +35.1% over the past year and +26.7% year to date, ending at $416.28. That is 83.7% of the 52-week range. Everest Group: The largest peak-to-trough drawdown in the available year was -43.6%.",
+      "The price is 18.9% above its 50-day average and 30.8% above its 200-day average. For Everest Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "EG 1Y +40.5%; YTD +31.1%; five-year cumulative +83.5%."
+        "detail": "EG 1Y +35.1%; YTD +26.7%; five-year cumulative +70.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $349.54; 200-day average $317.75."
+        "detail": "50-day average $350.22; 200-day average $318.25."
       },
       {
         "title": "Risk",
-        "detail": "EG maximum drawdown -40.6%; 52-week range $306.09 to $437.77; the dates differ by ticker."
+        "detail": "EG maximum drawdown -43.6%; 52-week range $306.09 to $437.77; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const EG: StockStory = {
     "paragraphs": [
       "Everest is a reinsurer, so catastrophe losses, reserve development and pricing drive returns. Revenue was $16.2B, -8.7% year over year, at a 13.9% operating margin. The latest quarter (Q3 FY26) fell 14.0%.",
       "Everest Group reports a single consolidated revenue line. For Everest Group, the competitive comparison is limited by the available peer set.",
-      "At $430.80, the equity is worth $16B. 8.4x trailing earnings. For Everest Group, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $416.28, the equity is worth $15.4B. 8.2x trailing earnings. For Everest Group, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const EG: StockStory = {
     "paragraphs": [
       "Revenue compounded at 13.2% from the first to the latest fiscal year for Everest Group. The latest quarter (Q3 FY26) fell 14.0%. The current-year consensus looks for -21.0% revenue growth and $54.23 of EPS.",
       "Everest Group reports one consolidated revenue line. Pricing and reserve development.",
-      "The next evidence is the reported revenue run rate of $16.2B against the 13.2% historical CAGR and the +40.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $16.2B against the 13.2% historical CAGR and the +35.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const EG: StockStory = {
   "cash": {
     "paragraphs": [
       "Everest Group generated no disclosed free cash flow. Everest Group: Capital expenditure was not disclosed in the current extract, or 0.0% of revenue. Everest Group: Operating cash flow covered 192.8% of net income, which is the first test of earnings quality.",
-      "Net debt is -$1.7B. Everest Group bought back 5.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$1.7B. Everest Group bought back 5.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is reserves, float and capital: the not available FCF margin and -$1.7B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const EG: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 8.4x trailing earnings and no meaningful EV/EBITDA. The five-year P/E range is 4.3x to 495.7x, with a median of 10.9x. ",
-      "On the current-year consensus EPS of $54.23, the shares trade at 7.9x, which is a third-party estimate rather than a company forecast. For Everest Group, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Everest Group: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+      "The shares trade at 8.2x trailing earnings and no meaningful EV/EBITDA. The five-year P/E range is 4.3x to 495.7x, with a median of 10.5x. ",
+      "On the current-year consensus EPS of $54.23, the shares trade at 7.7x, which is a third-party estimate rather than a company forecast. For Everest Group, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Everest Group: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "EG P/E 8.4x; EV/EBITDA not meaningful; EV/Sales 0.9x."
+        "detail": "EG P/E 8.2x; EV/EBITDA not meaningful; EV/Sales 0.8x."
       },
       {
         "title": "History",
-        "detail": "P/E median 10.9x; EV/EBITDA median not available."
+        "detail": "P/E median 10.5x; EV/EBITDA median not available."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield not meaningful; forward P/E 7.9x."
+        "detail": "FCF yield not meaningful; forward P/E 7.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $440.31, with a range of $378.00 to $530.00. That is the third-party view for Everest Group dated Dec 1, 2026, not a Stockmonk target.",
+      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $440.31, with a range of $378.00 to $530.00. That is the third-party view for Everest Group dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $12.3B of revenue and $54.23 of EPS, implying -21.0% revenue growth. The next fiscal year is $11.5B and $60.79. EPS estimates are +0.1% over 30 days and +0.9% over 90 days.",
-      "Everest Group: The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and not available FCF yield are the independent checks on it."
+      "Everest Group: The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and not available FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const EG: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "16 analysts; consensus dated Dec 1, 2026."
+        "detail": "16 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const EG: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 8.4x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 8.2x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for EG."
       },
       {

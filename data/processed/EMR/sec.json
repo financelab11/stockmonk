@@ -2,6 +2,7 @@
   "ticker": "EMR",
   "cik": "0000032604",
   "entityName": "Emerson Electric Co.",
+  "sharesOutstanding": 548600000,
   "quarterly": [
     {
       "period": "Q1",

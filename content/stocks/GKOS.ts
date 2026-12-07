@@ -10,15 +10,15 @@ export const GKOS: StockStory = {
     "GKOS growth: revenue +46.9% to $690.3M, with a 15.8% multi-year CAGR.",
     "GKOS profitability: operating margin -25.5%, -19.4% ROIC and -23.7% ROE.",
     "GKOS cash: $36M of free cash flow and $162.3M of net cash.",
-    "GKOS valuation: P/E not meaningful and EV/EBITDA not meaningful against 22.5x for peers."
+    "GKOS valuation: P/E not meaningful and EV/EBITDA not meaningful against 22.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1192448/000119312526061944/gkos-20251231.htm",
   "irUrl": "https://www.glaukos.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const GKOS: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Glaukos is 6 companies in Medical Devices. Glaukos: Median peer revenue growth was 9.4%, operating margin 16.1% and return on invested capital 9.3%. Glaukos grew 46.9% and earned -25.5%, a -41.6% margin gap to that peer median.",
-      "Ophthalmic devices and procedures. For Glaukos, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.7x trailing earnings and 22.5x EV/EBITDA; Glaukos trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -25.5% operating margin against that peer set."
+      "Ophthalmic devices and procedures. For Glaukos, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.6x trailing earnings and 22.0x EV/EBITDA; Glaukos trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -25.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const GKOS: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +147.1% over the past year and +136.8% year to date, ending at $262.21. That is 97.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -52.9%.",
-      "The price is 76.1% above its 50-day average and 142.1% above its 200-day average. For Glaukos, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +144.7% over the past year and +140.6% year to date, ending at $266.37. That is 94.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -53.2%.",
+      "The price is 76.3% above its 50-day average and 144.2% above its 200-day average. For Glaukos, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GKOS 1Y +147.1%; YTD +136.8%; five-year cumulative +528.3%."
+        "detail": "GKOS 1Y +144.7%; YTD +140.6%; five-year cumulative +542.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $148.91; 200-day average $108.32."
+        "detail": "50-day average $151.13; 200-day average $109.06."
       },
       {
         "title": "Risk",
-        "detail": "GKOS maximum drawdown -52.9%; 52-week range $93.96 to $266.82; the dates differ by ticker."
+        "detail": "GKOS maximum drawdown -53.2%; 52-week range $93.96 to $276.33; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const GKOS: StockStory = {
     "paragraphs": [
       "Glaukos sells ophthalmic devices, so procedure adoption and reimbursement drive growth. Revenue was $690.3M, +46.9% year over year, at a -25.5% operating margin and $36M of free cash flow. The latest quarter (Q3 FY26) grew 58.0%.",
       "Development & Commercialization Of Ophthalmic Therapies at 100.0%. The US is 73.9% of revenue. The operating margin is -25.5% against a 16.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $262.21, the equity is worth $15.5B. For Glaukos, there is no meaningful earnings multiple on the current data. For Glaukos, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $266.37, the equity is worth $15.8B. For Glaukos, there is no meaningful earnings multiple on the current data. For Glaukos, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const GKOS: StockStory = {
     "paragraphs": [
       "Revenue compounded at 15.8% from the first to the latest fiscal year for Glaukos. The latest quarter (Q3 FY26) grew 58.0%. The current-year consensus looks for 53.8% revenue growth and $0.64 of EPS.",
       "Development & Commercialization Of Ophthalmic Therapies is 100.0% of revenue and the largest source of incremental growth. Procedure growth and new products.",
-      "The next evidence is the reported revenue run rate of $690.3M against the 15.8% historical CAGR and the +147.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $690.3M against the 15.8% historical CAGR and the +144.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,13 +207,13 @@ export const GKOS: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Glaukos: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 22.7x and 22.5x. For Glaukos, there is not enough multiple history for a five-year range. ",
-      "On the current-year consensus EPS of $0.64, the shares trade at 410.5x, which is a third-party estimate rather than a company forecast. For Glaukos, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 0.2% and the earnings yield is not meaningful."
+      "Glaukos: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 22.6x and 22.0x. For Glaukos, there is not enough multiple history for a five-year range. ",
+      "On the current-year consensus EPS of $0.64, the shares trade at 417.0x, which is a third-party estimate rather than a company forecast. For Glaukos, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Glaukos: The FCF yield is 0.2% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "GKOS P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 22.2x."
+        "detail": "GKOS P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 22.6x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const GKOS: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 0.2%; forward P/E 410.5x."
+        "detail": "FCF yield 0.2%; forward P/E 417.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $248.08, with a range of $225.00 to $280.00. That is the third-party view for Glaukos dated Dec 1, 2026, not a Stockmonk target.",
+      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $248.08, with a range of $225.00 to $280.00. That is the third-party view for Glaukos dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $780.5M of revenue and $0.64 of EPS, implying 53.8% revenue growth. The next fiscal year is $1B and $1.41. EPS estimates are -314.7% over 30 days and -319.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 0.2% FCF yield are the independent checks on it."
+      "Glaukos: The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and 0.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const GKOS: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "13 analysts; consensus dated Dec 1, 2026."
+        "detail": "13 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

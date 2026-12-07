@@ -1,7 +1,7 @@
 {
   "ticker": "BURL",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/BURL/analysis",
   "targetMean": 329.58823,
   "targetHigh": 440,
@@ -96,10 +96,10 @@
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": -0.017618241420876424,
+    "eps7d": -0.022749435932971185,
     "eps30d": -0.019926082302720194,
     "eps60d": -0.020048995474146958,
-    "eps90d": -0.017929416879960525,
+    "eps90d": -0.01932103324788237,
     "revenue30d": null
   }
 }

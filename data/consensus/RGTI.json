@@ -1,7 +1,7 @@
 {
   "ticker": "RGTI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/RGTI/analysis",
   "targetMean": 18.99077,
   "targetHigh": 40,
@@ -21,18 +21,18 @@
       "endDate": "2026-12-31",
       "revenueAvg": 9232330,
       "revenueGrowth": 3.9424,
-      "epsAvg": -0.09,
-      "epsGrowth": null,
-      "analystCount": 3
+      "epsAvg": -0.055,
+      "epsGrowth": -0.8333,
+      "analystCount": 8
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
       "revenueAvg": 5560830,
       "revenueGrowth": 0.2638,
-      "epsAvg": -0.08,
-      "epsGrowth": null,
-      "analystCount": 1
+      "epsAvg": -0.06,
+      "epsGrowth": -0.5,
+      "analystCount": 8
     },
     {
       "period": "Current fiscal year",
@@ -55,18 +55,10 @@
   ],
   "history": [
     {
-      "quarter": "2025-09-30",
-      "endDate": "2025-09-30",
-      "epsActual": -0.03,
-      "epsEstimate": -0.04,
-      "revenueActual": null,
-      "revenueEstimate": null
-    },
-    {
       "quarter": "2025-12-31",
       "endDate": "2025-12-31",
-      "epsActual": -0.06,
-      "epsEstimate": -0.04625,
+      "epsActual": -0.03,
+      "epsEstimate": -0.03286,
       "revenueActual": null,
       "revenueEstimate": null
     },
@@ -99,9 +91,9 @@
     "endDate": "2026-12-31",
     "revenueAvg": 9232330,
     "revenueGrowth": 3.9424,
-    "epsAvg": -0.09,
-    "epsGrowth": null,
-    "analystCount": 3
+    "epsAvg": -0.055,
+    "epsGrowth": -0.8333,
+    "analystCount": 8
   },
   "revisions": {
     "eps7d": 0,

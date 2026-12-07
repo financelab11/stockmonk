@@ -1,7 +1,7 @@
 {
   "ticker": "DPZ",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/DPZ/analysis",
   "targetMean": 357.42856,
   "targetHigh": 425,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 1670048090,
-      "revenueGrowth": 0.0875,
+      "revenueAvg": 1667129420,
+      "revenueGrowth": 0.0856,
       "epsAvg": 6.35585,
       "epsGrowth": 0.188,
       "analystCount": 22
@@ -30,9 +30,9 @@
       "endDate": "2027-03-31",
       "revenueAvg": 1180931510,
       "revenueGrowth": 0.026400002,
-      "epsAvg": 4.50285,
-      "epsGrowth": 0.090299994,
-      "analystCount": 16
+      "epsAvg": 4.50739,
+      "epsGrowth": 0.091400005,
+      "analystCount": 17
     },
     {
       "period": "Current fiscal year",
@@ -89,8 +89,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 1670048090,
-    "revenueGrowth": 0.0875,
+    "revenueAvg": 1667129420,
+    "revenueGrowth": 0.0856,
     "epsAvg": 6.35585,
     "epsGrowth": 0.188,
     "analystCount": 22

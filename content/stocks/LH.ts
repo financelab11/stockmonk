@@ -10,15 +10,15 @@ export const LH: StockStory = {
     "LH growth: revenue +6.0% to $14.6B, with a 3.0% multi-year CAGR.",
     "LH profitability: operating margin 10.3%, 8.1% ROIC and 11.3% ROE.",
     "LH cash: $1.3B of free cash flow and $5.6B of net debt.",
-    "LH valuation: P/E 30.0x and EV/EBITDA 16.1x against 28.9x for peers."
+    "LH valuation: P/E 30.9x and EV/EBITDA 16.6x against 29.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/920148/000092014826000111/lh-20251231.htm",
   "irUrl": "https://www.labcorp.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const LH: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 16.1x EV/EBITDA, versus a five-year median of 10.3x, the market is capitalising the current cash flow and a path to patients, price and patent life. Labcorp Holdings: The FCF yield is 4.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 16.6x EV/EBITDA, versus a five-year median of 10.5x, the market is capitalising the current cash flow and a path to patients, price and patent life. Labcorp Holdings: The FCF yield is 4.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Labcorp Holdings is 6 companies in Diagnostics & Research. Median peer revenue growth was 7.0%, operating margin 20.8% and return on invested capital 8.9%. Labcorp Holdings grew 6.0% and earned 10.3%, a -10.5% margin gap to that peer median.",
-      "Lab network and test menu. For Labcorp Holdings, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 36.0x trailing earnings and 28.9x EV/EBITDA; Labcorp Holdings trades at 30.0x and 16.1x. The competitive test is whether patients, price and patent life can keep the 10.3% operating margin against that peer set."
+      "Lab network and test menu. For Labcorp Holdings, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 36.3x trailing earnings and 29.1x EV/EBITDA; Labcorp Holdings trades at 30.9x and 16.6x. The competitive test is whether patients, price and patent life can keep the 10.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const LH: StockStory = {
     },
     {
       "title": "8.8% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.3B on $14.6B of revenue, a 8.8% margin. At 16.1x EV/EBITDA versus a five-year median of 10.3x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $1.3B on $14.6B of revenue, a 8.8% margin. At 16.6x EV/EBITDA versus a five-year median of 10.5x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "LH free cash flow: $1.3B.",
         "LH net debt / EBITDA: 2.5x.",
-        "Five-year P/E median: 20.4x."
+        "Five-year P/E median: 20.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +39.7% over the past year and +48.6% year to date, ending at $370.44. That is 93.7% of the 52-week range. Labcorp Holdings: The largest peak-to-trough drawdown in the available year was -38.3%.",
-      "The price is 32.7% above its 50-day average and 63.6% above its 200-day average. For Labcorp Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +47.4% over the past year and +53.1% year to date, ending at $381.83. That is 97.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -42.5%.",
+      "The price is 36.2% above its 50-day average and 68.1% above its 200-day average. For Labcorp Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "LH 1Y +39.7%; YTD +48.6%; five-year cumulative +59.6%."
+        "detail": "LH 1Y +47.4%; YTD +53.1%; five-year cumulative +62.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $279.18; 200-day average $226.40."
+        "detail": "50-day average $280.39; 200-day average $227.09."
       },
       {
         "title": "Risk",
-        "detail": "LH maximum drawdown -38.3%; 52-week range $245.00 to $378.88; the dates differ by ticker."
+        "detail": "LH maximum drawdown -42.5%; 52-week range $245.00 to $385.51; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const LH: StockStory = {
     "paragraphs": [
       "Labcorp runs diagnostic labs and biopharma research services, a volume business where reimbursement, test mix and lab efficiency drive margins. Revenue was $14.6B, +6.0% year over year, at a 10.3% operating margin and $1.3B of free cash flow. The latest quarter (Q3 FY26) grew 6.9%.",
       "Diagnostics at 78.0% and Biopharma Laboratory Services at 22.2%. The operating margin is 10.3% against a 20.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $370.44, the equity is worth $30.1B. 30.0x trailing earnings and 16.1x EV/EBITDA compare with peer medians of 36.0x and 28.9x. Labcorp Holdings: The 16.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $381.83, the equity is worth $31B. 30.9x trailing earnings and 16.6x EV/EBITDA compare with peer medians of 36.3x and 29.1x. Labcorp Holdings: The 16.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const LH: StockStory = {
     "paragraphs": [
       "Revenue compounded at 3.0% from the first to the latest fiscal year for Labcorp Holdings. The latest quarter (Q3 FY26) grew 6.9%. The current-year consensus looks for 6.3% revenue growth and $18.49 of EPS.",
       "Diagnostics is 78.0% of revenue and the largest source of incremental growth. Margin and esoteric mix.",
-      "The next evidence is the reported revenue run rate of $14.6B against the 3.0% historical CAGR and the +39.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $14.6B against the 3.0% historical CAGR and the +47.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const LH: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $11.3B in FY2018 to $14B in FY2025. The operating margin contracted from 11.7% to 9.9%. The latest quarter (Q3 FY26) grew 6.9% and earned 10.6%.",
-      "Net margin was 6.9%, and diluted EPS was $12.19, +19.6% year over year. Labcorp Holdings: Stock-based compensation was 0.9% of revenue, part of the gap between operating and free cash flow. LH cash conversion was 0.4%, so the accounting net margin is not the only test.",
+      "Net margin was 6.9%, and diluted EPS was $12.19, +19.6% year over year. Labcorp Holdings: Stock-based compensation was 0.9% of revenue, part of the gap between operating and free cash flow. LH cash conversion was 0.3%, so the accounting net margin is not the only test.",
       "The reported revenue base is $14.6B and the latest quarter grew 6.9%; the operating margin of 10.3% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const LH: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 30.0x trailing earnings and 16.1x EV/EBITDA, versus peer medians of 36.0x and 28.9x. The five-year P/E range is 5.2x to 38.9x, with a median of 20.4x. On EV/EBITDA the stock is 44.1% below the peer median.",
-      "On the current-year consensus EPS of $18.49, the shares trade at 20.0x, which is a third-party estimate rather than a company forecast. Labcorp Holdings: 16.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.3% and the earnings yield is 3.3%."
+      "The shares trade at 30.9x trailing earnings and 16.6x EV/EBITDA, versus peer medians of 36.3x and 29.1x. The five-year P/E range is 5.2x to 38.9x, with a median of 20.7x. On EV/EBITDA the stock is 43.1% below the peer median.",
+      "On the current-year consensus EPS of $18.49, the shares trade at 20.6x, which is a third-party estimate rather than a company forecast. Labcorp Holdings: 16.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.2% and the earnings yield is 3.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "LH P/E 30.0x; EV/EBITDA 16.1x; EV/Sales 2.4x."
+        "detail": "LH P/E 30.9x; EV/EBITDA 16.6x; EV/Sales 2.5x."
       },
       {
         "title": "History",
-        "detail": "P/E median 20.4x; EV/EBITDA median 10.3x."
+        "detail": "P/E median 20.7x; EV/EBITDA median 10.5x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.3%; forward P/E 20.0x."
+        "detail": "FCF yield 4.2%; forward P/E 20.6x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $391.00, with a range of $347.00 to $420.00. That is the third-party view for Labcorp Holdings dated Dec 1, 2026, not a Stockmonk target.",
+      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $391.00, with a range of $347.00 to $420.00. That is the third-party view for Labcorp Holdings dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $14.8B of revenue and $18.49 of EPS, implying 6.3% revenue growth. The next fiscal year is $15.6B and $19.60. Labcorp Holdings: EPS estimates are +0.7% over 30 days and +0.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 16.1x EV/EBITDA and 4.3% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 16.6x EV/EBITDA and 4.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const LH: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "16 analysts; consensus dated Dec 1, 2026."
+        "detail": "16 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const LH: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 30.0x trailing earnings and 16.1x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.3% FCF yield and the peer multiple spread for LH."
+        "detail": "The 30.9x trailing earnings and 16.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.2% FCF yield and the peer multiple spread for LH."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const LH: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Labcorp Holdings combines 6.0% revenue growth, 10.3% operating margin and $1.3B of free cash flow. Labcorp Holdings: The evidence supports a profitable business at a 16.1x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Labcorp Holdings combines 6.0% revenue growth, 10.3% operating margin and $1.3B of free cash flow. The evidence supports a profitable business at a 16.6x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "Labcorp Holdings: The catalyst to watch is Margin and esoteric mix. (2) For Labcorp Holdings, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "LH: does 6.0% growth persist after the latest quarter?",
       "What happens to the 10.3% margin if R&D, manufacturing and commercial spend rises?",
-      "LH: what does the 16.1x EV/EBITDA multiple require from free cash flow?"
+      "LH: what does the 16.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -2,6 +2,7 @@
   "ticker": "PPLI",
   "cik": "0001800227",
   "entityName": "People Incorporated",
+  "sharesOutstanding": 75554000,
   "quarterly": [
     {
       "period": "Q4",

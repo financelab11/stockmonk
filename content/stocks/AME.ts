@@ -10,15 +10,15 @@ export const AME: StockStory = {
     "AME growth: revenue +14.3% to $8.2B, with a 6.2% multi-year CAGR.",
     "AME profitability: operating margin 26.0%, 9.6% ROIC and 13.9% ROE.",
     "AME cash: $1.9B of free cash flow and $6B of net debt.",
-    "AME valuation: P/E 33.2x and EV/EBITDA 23.4x against 36.1x for peers."
+    "AME valuation: P/E 34.0x and EV/EBITDA 23.9x against 38.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1037868/000103786826000016/ame-20251231.htm",
   "irUrl": "https://www.ametek.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,17 +29,17 @@ export const AME: StockStory = {
     },
     {
       "question": "Can the 26.0% operating margin hold?",
-      "answer": "The operating margin is 20.3% above the 5.8% peer median. Return on invested capital was 9.6%, against a 6.3% peer median. For AMETEK, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is 20.3% above the 5.8% peer median. Return on invested capital was 9.6%, against a 11.1% peer median. For AMETEK, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 23.4x EV/EBITDA, versus a five-year median of 22.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. AMETEK: The FCF yield is 3.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 23.9x EV/EBITDA, versus a five-year median of 22.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. AMETEK: The FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for AMETEK is 6 companies in Specialty Industrial Machinery. AMETEK: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 6.3%. AMETEK grew 14.3% and earned 26.0%, a 20.3% margin gap to that peer median.",
-      "The moat is brand specification and application engineering in niches where the instrument is a small part of the customer's total cost. For AMETEK, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.5x trailing earnings and 36.1x EV/EBITDA; AMETEK trades at 33.2x and 23.4x. The competitive test is whether backlog, price and utilisation can keep the 26.0% operating margin against that peer set."
+      "The comparison set for AMETEK is 6 companies in Specialty Industrial Machinery. AMETEK: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 11.1%. AMETEK grew 14.3% and earned 26.0%, a 20.3% margin gap to that peer median.",
+      "The moat is brand specification and application engineering in niches where the instrument is a small part of the customer's total cost. For AMETEK, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.2x trailing earnings and 38.4x EV/EBITDA; AMETEK trades at 34.0x and 23.9x. The competitive test is whether backlog, price and utilisation can keep the 26.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const AME: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "AME earned 26.0% against a 5.8% median peer margin and 6.3% median peer ROIC."
+        "detail": "AME earned 26.0% against a 5.8% median peer margin and 11.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,7 +69,7 @@ export const AME: StockStory = {
     },
     {
       "title": "26.0% operating margin is the test",
-      "thesis": "The operating margin is 26.0% against a 5.8% peer median. Return on invested capital was 9.6% versus 6.3% for peers. The moat is brand specification and application engineering in niches where the instrument is a small part of the customer's total cost.",
+      "thesis": "The operating margin is 26.0% against a 5.8% peer median. Return on invested capital was 9.6% versus 11.1% for peers. The moat is brand specification and application engineering in niches where the instrument is a small part of the customer's total cost.",
       "evidence": [
         "AME operating margin: 26.0%.",
         "AME ROIC: 9.6%.",
@@ -79,7 +79,7 @@ export const AME: StockStory = {
     },
     {
       "title": "23.6% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.9B on $8.2B of revenue, a 23.6% margin. At 23.4x EV/EBITDA versus a five-year median of 22.2x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $1.9B on $8.2B of revenue, a 23.6% margin. At 23.9x EV/EBITDA versus a five-year median of 22.2x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "AME free cash flow: $1.9B.",
         "AME net debt / EBITDA: 2.3x.",
@@ -90,21 +90,21 @@ export const AME: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +21.4% over the past year and +13.4% year to date, ending at $236.09. That is 61.9% of the 52-week range. AMETEK: The largest peak-to-trough drawdown in the available year was -33.0%.",
-      "The price is 11.7% above its 50-day average and 49.6% above its 200-day average. For AMETEK, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +22.0% over the past year and +16.0% year to date, ending at $241.52. That is 69.9% of the 52-week range. AMETEK: The largest peak-to-trough drawdown in the available year was -35.0%.",
+      "The price is 13.6% above its 50-day average and 52.7% above its 200-day average. For AMETEK, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AME 1Y +21.4%; YTD +13.4%; five-year cumulative +79.6%."
+        "detail": "AME 1Y +22.0%; YTD +16.0%; five-year cumulative +78.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $211.33; 200-day average $157.77."
+        "detail": "50-day average $212.59; 200-day average $158.17."
       },
       {
         "title": "Risk",
-        "detail": "AME maximum drawdown -33.0%; 52-week range $195.30 to $261.16; the dates differ by ticker."
+        "detail": "AME maximum drawdown -35.0%; 52-week range $195.82 to $261.16; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const AME: StockStory = {
     "paragraphs": [
       "AMETEK is a serial acquirer of niche electronic and electromechanical instruments, so the quality of acquisitions and pricing power drive returns. Revenue was $8.2B, +14.3% year over year, at a 26.0% operating margin and $1.9B of free cash flow. The latest quarter (Q3 FY26) grew 17.3%.",
       "Electronic Instruments Group at 66.5% and Electromechanical Group at 33.5%. The US is 51.8% of revenue. The operating margin is 26.0% against a 5.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $236.09, the equity is worth $54.1B. 33.2x trailing earnings and 23.4x EV/EBITDA compare with peer medians of 31.5x and 36.1x. The multiple is a premium industrial multiple; it assumes the acquisition engine keeps compounding."
+      "At $241.52, the equity is worth $55.4B. 34.0x trailing earnings and 23.9x EV/EBITDA compare with peer medians of 32.2x and 38.4x. The multiple is a premium industrial multiple; it assumes the acquisition engine keeps compounding."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const AME: StockStory = {
     "paragraphs": [
       "Revenue compounded at 6.2% from the first to the latest fiscal year for AMETEK. The latest quarter (Q3 FY26) grew 17.3%. The current-year consensus looks for 16.6% revenue growth and $8.57 of EPS.",
       "Electronic Instruments Group is 66.5% of revenue and the largest source of incremental growth. The next catalyst is order growth in aerospace and automation, plus the margin contribution from recent deals.",
-      "The next evidence is the reported revenue run rate of $8.2B against the 6.2% historical CAGR and the +21.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $8.2B against the 6.2% historical CAGR and the +22.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,13 +207,13 @@ export const AME: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 33.2x trailing earnings and 23.4x EV/EBITDA, versus peer medians of 31.5x and 36.1x. The five-year P/E range is 28.9x to 39.1x, with a median of 33.6x. On EV/EBITDA the stock is 35.0% below the peer median.",
-      "On the current-year consensus EPS of $8.57, the shares trade at 27.5x, which is a third-party estimate rather than a company forecast. The multiple is a premium industrial multiple; it assumes the acquisition engine keeps compounding. The FCF yield is 3.6% and the earnings yield is 3.0%."
+      "The shares trade at 34.0x trailing earnings and 23.9x EV/EBITDA, versus peer medians of 32.2x and 38.4x. The five-year P/E range is 28.9x to 39.1x, with a median of 33.6x. On EV/EBITDA the stock is 37.7% below the peer median.",
+      "On the current-year consensus EPS of $8.57, the shares trade at 28.2x, which is a third-party estimate rather than a company forecast. The multiple is a premium industrial multiple; it assumes the acquisition engine keeps compounding. The FCF yield is 3.5% and the earnings yield is 2.9%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "AME P/E 33.2x; EV/EBITDA 23.4x; EV/Sales 7.3x."
+        "detail": "AME P/E 34.0x; EV/EBITDA 23.9x; EV/Sales 7.5x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const AME: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.6%; forward P/E 27.5x."
+        "detail": "FCF yield 3.5%; forward P/E 28.2x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $288.83, with a range of $217.00 to $329.00. That is the third-party view for AMETEK dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $8.6B of revenue and $8.57 of EPS, implying 16.6% revenue growth. The next fiscal year is $9.9B and $9.67. EPS estimates are +2.3% over 30 days and +2.9% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 23.4x EV/EBITDA and 3.6% FCF yield are the independent checks on it."
+      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $287.39, with a range of $217.00 to $329.00. That is the third-party view for AMETEK dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $8.6B of revenue and $8.57 of EPS, implying 16.6% revenue growth. The next fiscal year is $9.9B and $9.67. EPS estimates are +2.3% over 30 days and +2.8% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 23.9x EV/EBITDA and 3.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const AME: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "AME 30-day EPS revision +2.3%; 90-day +2.9%."
+        "detail": "AME 30-day EPS revision +2.3%; 90-day +2.8%."
       },
       {
         "title": "Coverage",
-        "detail": "18 analysts; consensus dated Dec 1, 2026."
+        "detail": "18 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const AME: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 33.2x trailing earnings and 23.4x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.6% FCF yield and the peer multiple spread for AME."
+        "detail": "The 34.0x trailing earnings and 23.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.5% FCF yield and the peer multiple spread for AME."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const AME: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "AMETEK combines 14.3% revenue growth, 26.0% operating margin and $1.9B of free cash flow. The evidence supports a profitable business at a 23.4x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "AMETEK combines 14.3% revenue growth, 26.0% operating margin and $1.9B of free cash flow. The evidence supports a profitable business at a 23.9x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is order growth in aerospace and automation, plus the margin contribution from recent deals. The multiple is a premium industrial multiple; it assumes the acquisition engine keeps compounding. For AMETEK, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "AME: does 14.3% growth persist after the latest quarter?",
       "What happens to the 26.0% margin if materials, labour and capacity rises?",
-      "AME: what does the 23.4x EV/EBITDA multiple require from free cash flow?"
+      "AME: what does the 23.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -1,7 +1,7 @@
 {
   "ticker": "KKR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/KKR/analysis",
   "targetMean": 121.99273,
   "targetHigh": 156,
@@ -21,18 +21,18 @@
       "endDate": "2026-12-31",
       "revenueAvg": 3987717340,
       "revenueGrowth": 1.4380001,
-      "epsAvg": 3.31,
-      "epsGrowth": null,
-      "analystCount": 6
+      "epsAvg": 3.61188,
+      "epsGrowth": 2.2249,
+      "analystCount": 19
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
       "revenueAvg": 2559828000,
       "revenueGrowth": 0.0908,
-      "epsAvg": 1.47,
-      "epsGrowth": null,
-      "analystCount": 3
+      "epsAvg": 1.64153,
+      "epsGrowth": 0.18100001,
+      "analystCount": 15
     },
     {
       "period": "Current fiscal year",
@@ -48,20 +48,12 @@
       "endDate": "2027-12-31",
       "revenueAvg": 12069240310,
       "revenueGrowth": 0.007900001,
-      "epsAvg": 7.18906,
-      "epsGrowth": -0.1458,
+      "epsAvg": 7.18864,
+      "epsGrowth": -0.1459,
       "analystCount": 24
     }
   ],
   "history": [
-    {
-      "quarter": "2025-09-30",
-      "endDate": "2025-09-30",
-      "epsActual": 1.41,
-      "epsEstimate": 1.29786,
-      "revenueActual": null,
-      "revenueEstimate": null
-    },
     {
       "quarter": "2025-12-31",
       "endDate": "2025-12-31",
@@ -79,6 +71,14 @@
       "revenueEstimate": null
     },
     {
+      "quarter": "2026-06-30",
+      "endDate": "2026-06-30",
+      "epsActual": 1.63,
+      "epsEstimate": 1.42696,
+      "revenueActual": null,
+      "revenueEstimate": null
+    },
+    {
       "quarter": "2026-09-30",
       "endDate": "2026-09-30",
       "epsActual": 1.78,
@@ -91,14 +91,14 @@
     "endDate": "2026-12-31",
     "revenueAvg": 3987717340,
     "revenueGrowth": 1.4380001,
-    "epsAvg": 3.31,
-    "epsGrowth": null,
-    "analystCount": 6
+    "epsAvg": 3.61188,
+    "epsGrowth": 2.2249,
+    "analystCount": 19
   },
   "revisions": {
     "eps7d": 0,
     "eps30d": 0.04868026275131321,
-    "eps60d": 0.2464110226845282,
+    "eps60d": 0.1948540528876388,
     "eps90d": 0.28410141553333457,
     "revenue30d": null
   }

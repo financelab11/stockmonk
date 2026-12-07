@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 85.66000366210938,
-    "prevClose": 85.11000061035156,
-    "changePct": 0.006462261165709693,
-    "asOf": "2026-11-30",
+    "close": 87.87000274658203,
+    "prevClose": 88.47000122070312,
+    "changePct": -0.006781942645443184,
+    "asOf": "2026-12-04",
     "high52": 100.95999908447266,
     "low52": 68.06999969482422,
-    "marketCap": 32895135589.80243,
+    "marketCap": 33743818947.60182,
     "sharesOutstanding": 384019778,
-    "dividendYield": 0.00090000004,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0.00090000004
   },
   "ttm": {
     "period": "TTM",
@@ -1403,21 +1399,21 @@
     "interestCover": 7.234786022771888,
     "freeCashFlowTtm": 1517100000,
     "ebitdaTtm": 2390900000,
-    "pe": 23.75271542335362,
-    "evEbitda": 14.885079087290322,
-    "evSales": 4.419807949454482,
-    "pfcf": 21.682905273088412,
-    "fcfYield": 0.04611928094530501,
-    "return1y": 0.08275187014261975,
-    "returnYtd": 0.0750140102099075,
-    "return5y": 0.5087745443509148
+    "pe": 24.365527437072583,
+    "evEbitda": 15.24004305809604,
+    "evSales": 4.525206958135371,
+    "pfcf": 22.242316885901932,
+    "fcfYield": 0.04495934506867132,
+    "return1y": 0.09957813834965568,
+    "returnYtd": 0.10274900760414729,
+    "return5y": 0.5044890538409528
   },
   "factorChips": [
     {
       "key": "growth",
       "label": "Growth: Strong",
       "tone": "positive",
-      "detail": "88th percentile revenue/EPS growth in the covered universe."
+      "detail": "89th percentile revenue/EPS growth in the covered universe."
     },
     {
       "key": "profitability",
@@ -1441,12 +1437,12 @@
       "key": "valuation",
       "label": "Valuation: In line",
       "tone": "info",
-      "detail": "39th percentile cheapness on EV/EBITDA within the covered universe."
+      "detail": "37th percentile cheapness on EV/EBITDA within the covered universe."
     }
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -1664,10 +1660,10 @@
     },
     {
       "date": "2024-07-01",
-      "pe": 62.55225807373388,
+      "pe": 62.552258073733896,
       "evEbitda": null,
       "evSales": 6.061729905543097,
-      "pfcf": 57.42159077274132
+      "pfcf": 57.421590772741325
     },
     {
       "date": "2024-08-01",
@@ -1678,10 +1674,10 @@
     },
     {
       "date": "2024-09-03",
-      "pe": 54.2254649579546,
+      "pe": 54.225464957954614,
       "evEbitda": null,
       "evSales": 5.639783019223023,
-      "pfcf": 44.026450607121824
+      "pfcf": 44.02645060712184
     },
     {
       "date": "2024-10-01",
@@ -1797,10 +1793,10 @@
     },
     {
       "date": "2026-02-02",
-      "pe": 41.75940507792905,
+      "pe": 41.759405077929046,
       "evEbitda": 29.326177923869523,
       "evSales": 5.3041863792596535,
-      "pfcf": 30.319539620735586
+      "pfcf": 30.319539620735583
     },
     {
       "date": "2026-03-02",
@@ -1839,10 +1835,10 @@
     },
     {
       "date": "2026-08-03",
-      "pe": 56.18372327798546,
+      "pe": 56.18372327798545,
       "evEbitda": 21.94086042804502,
       "evSales": 4.646109744613767,
-      "pfcf": 30.513837031160914
+      "pfcf": 30.51383703116091
     },
     {
       "date": "2026-09-01",
@@ -1864,6 +1860,13 @@
       "evEbitda": 14.41134692584473,
       "evSales": 4.279143250208289,
       "pfcf": 20.9363188748284
+    },
+    {
+      "date": "2026-12-01",
+      "pe": 24.21579024904413,
+      "evEbitda": 15.153309597181487,
+      "evSales": 4.499453299872234,
+      "pfcf": 22.105627787160515
     }
   ],
   "sources": [
@@ -1875,7 +1878,7 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/IR",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     },
     {
       "name": "SEC EDGAR 8-K earnings release",
@@ -1883,5 +1886,5 @@
       "date": "2026-10-29"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:12.468Z"
+  "updatedAt": "2026-12-07T07:20:42.772Z"
 }

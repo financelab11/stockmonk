@@ -157,20 +157,20 @@ export const GTLB: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for GitLab is 6 companies in Software - Infrastructure. For GitLab, median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. GitLab grew 23.0% and earned -8.5%, a -28.9% margin gap to that peer median.",
-      "GitLab's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For GitLab, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; GitLab trades at not available and not available. For GitLab, the competitive test is whether seats, usage and renewals can keep the -8.5% operating margin against that peer set."
+      "The comparison set for GitLab is 6 companies in Software - Infrastructure. For GitLab, median peer revenue growth was 28.1%, operating margin 20.3% and return on invested capital 13.1%. GitLab grew 21.9% and earned -10.8%, a -31.1% margin gap to that peer median.",
+      "GitLab's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For GitLab, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 94.6x trailing earnings and 78.4x EV/EBITDA; GitLab trades at not available and not available. For GitLab, the competitive test is whether seats, usage and renewals can keep the -10.8% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "GTLB grew 23.0% against a 24.4% median peer growth rate."
+        "detail": "GTLB grew 21.9% against a 28.1% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "GTLB earned -8.5% against a 20.3% median peer margin and 13.0% median peer ROIC."
+        "detail": "GTLB earned -10.8% against a 20.3% median peer margin and 13.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -181,63 +181,63 @@ export const GTLB: StockStory = {
   "pillars": [
     {
       "title": "50.8% revenue CAGR is the base",
-      "thesis": "Revenue compounded at 50.8% from the first to the latest fiscal year. The current-year consensus expects 18.6% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 50.8% from the first to the latest fiscal year. The current-year consensus expects 21.2% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "GTLB revenue CAGR: 50.8%.",
-        "GTLB latest quarter growth: +21.3%.",
-        "Current-year consensus growth: 18.6%."
+        "GTLB latest quarter growth: +20.2%.",
+        "Current-year consensus growth: 21.2%."
       ],
       "scoreKey": "growth"
     },
     {
-      "title": "-8.5% operating margin is the test",
-      "thesis": "The operating margin is -8.5% against a 20.3% peer median. Return on invested capital was -7.7% versus 13.0% for peers. For GitLab, the margin test is retention and sales efficiency.",
+      "title": "-10.8% operating margin is the test",
+      "thesis": "The operating margin is -10.8% against a 20.3% peer median. Return on invested capital was -11.1% versus 13.1% for peers. For GitLab, the margin test is retention and sales efficiency.",
       "evidence": [
-        "GTLB operating margin: -8.5%.",
-        "GTLB ROIC: -7.7%.",
+        "GTLB operating margin: -10.8%.",
+        "GTLB ROIC: -11.1%.",
         "GTLB peer median operating margin: 20.3%."
       ],
       "scoreKey": "quality"
     },
     {
-      "title": "20.3% free-cash-flow margin funds the debate",
-      "thesis": "For GitLab, free cash flow was $213.7M on $1.1B of revenue, a 20.3% margin. For GitLab, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "title": "22.5% free-cash-flow margin funds the debate",
+      "thesis": "For GitLab, free cash flow was $248.7M on $1.1B of revenue, a 22.5% margin. For GitLab, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
       "evidence": [
-        "GTLB free cash flow: $213.7M.",
+        "GTLB free cash flow: $248.7M.",
         "GTLB net debt / EBITDA: not available.",
-        "Five-year P/E median: 158.4x."
+        "Five-year P/E median: 86.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +12.3% over the past year and +27.8% year to date, ending at $46.22. That is 70.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -73.3%.",
-      "The price is 4.0% above its 50-day average and 15.7% above its 200-day average. For GitLab, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +42.7% over the past year and +48.0% year to date, ending at $53.54. That is 87.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -73.0%.",
+      "The price is 18.3% above its 50-day average and 34.1% above its 200-day average. For GitLab, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GTLB 1Y +12.3%; YTD +27.8%; five-year cumulative -48.3%."
+        "detail": "GTLB 1Y +42.7%; YTD +48.0%; five-year cumulative -40.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $44.45; 200-day average $39.95."
+        "detail": "50-day average $45.27; 200-day average $39.93."
       },
       {
         "title": "Risk",
-        "detail": "GTLB maximum drawdown -73.3%; 52-week range $18.73 to $58.01; the dates differ by ticker."
+        "detail": "GTLB maximum drawdown -73.0%; 52-week range $18.73 to $58.51; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is GitLab's growth engine durable?",
-      "answer": "Revenue compounded at 50.8% from the first to the latest fiscal year, and the latest quarter grew 21.3%. The current-year consensus looks for 18.6% revenue growth and $0.87 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether GitLab can keep growing seats, usage and renewals after the latest reported period."
+      "answer": "Revenue compounded at 50.8% from the first to the latest fiscal year, and the latest quarter grew 20.2%. The current-year consensus looks for 21.2% revenue growth and $0.91 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether GitLab can keep growing seats, usage and renewals after the latest reported period."
     },
     {
-      "question": "Can the -8.5% operating margin hold?",
-      "answer": "The operating margin is -28.9% below the 20.3% peer median. Return on invested capital was -7.7%, against a 13.0% peer median. For GitLab, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "question": "Can the -10.8% operating margin hold?",
+      "answer": "The operating margin is -31.1% below the 20.3% peer median. Return on invested capital was -11.1%, against a 13.1% peer median. For GitLab, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
@@ -246,7 +246,7 @@ export const GTLB: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

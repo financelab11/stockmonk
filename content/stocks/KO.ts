@@ -161,11 +161,11 @@ export const KO: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for The Coca-Cola is 2 companies in Beverages - Non-Alcoholic. For The Coca-Cola, median peer revenue growth was 27.7%, operating margin 14.2% and return on invested capital 16.6%. The Coca-Cola grew 7.1% and earned 30.0%, a 15.9% margin gap to that peer median.",
-      "The Coca-Cola's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For The Coca-Cola, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 21.6x trailing earnings and 15.2x EV/EBITDA; The Coca-Cola trades at 28.2x and 26.6x. For The Coca-Cola, the competitive test is whether traffic, basket and price can keep the 30.0% operating margin against that peer set."
+      "The Coca-Cola's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For The Coca-Cola, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 22.0x trailing earnings and 15.5x EV/EBITDA; The Coca-Cola trades at 28.1x and 26.6x. For The Coca-Cola, the competitive test is whether traffic, basket and price can keep the 30.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,32 +205,32 @@ export const KO: StockStory = {
     },
     {
       "title": "28.0% free-cash-flow margin funds the debate",
-      "thesis": "For The Coca-Cola, free cash flow was $14.3B on $51.1B of revenue, a 28.0% margin. At 26.6x EV/EBITDA versus a five-year median of 24.3x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For The Coca-Cola, free cash flow was $14.3B on $51.1B of revenue, a 28.0% margin. At 26.6x EV/EBITDA versus a five-year median of 24.2x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "KO free cash flow: $14.3B.",
         "KO net debt / EBITDA: 1.4x.",
-        "Five-year P/E median: 25.0x."
+        "Five-year P/E median: 24.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +35.9% over the past year and +41.5% year to date, ending at $95.94. That is 86.1% of the 52-week range. Coca-Cola sells syrup, not bottles, and that changes everything: The largest peak-to-trough drawdown in the available year was -30.4%.",
-      "The price is 24.1% above its 50-day average and 51.6% above its 200-day average. For The Coca-Cola, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +39.3% over the past year and +42.0% year to date, ending at $95.72. That is 85.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -25.7%.",
+      "The price is 23.7% above its 50-day average and 51.2% above its 200-day average. For The Coca-Cola, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "KO 1Y +35.9%; YTD +41.5%; five-year cumulative +110.7%."
+        "detail": "KO 1Y +39.3%; YTD +42.0%; five-year cumulative +101.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $77.31; 200-day average $63.28."
+        "detail": "50-day average $77.39; 200-day average $63.30."
       },
       {
         "title": "Risk",
-        "detail": "KO maximum drawdown -30.4%; 52-week range $67.27 to $100.56; the dates differ by ticker."
+        "detail": "KO maximum drawdown -25.7%; 52-week range $67.27 to $100.56; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const KO: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 26.6x EV/EBITDA, versus a five-year median of 24.3x, the market is capitalising the current cash flow and a path to traffic, basket and price. For The Coca-Cola, the FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 26.6x EV/EBITDA, versus a five-year median of 24.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. For The Coca-Cola, the FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

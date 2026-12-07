@@ -1,9 +1,9 @@
 {
   "ticker": "REGN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/REGN/analysis",
-  "targetMean": 993.7407,
+  "targetMean": 996.96295,
   "targetHigh": 1175,
   "targetLow": 812,
   "recommendationKey": "buy",
@@ -11,9 +11,9 @@
   "distribution": {
     "strongBuy": 4,
     "buy": 15,
-    "hold": 9,
+    "hold": 8,
     "sell": 0,
-    "strongSell": 0
+    "strongSell": 1
   },
   "estimates": [
     {
@@ -39,14 +39,14 @@
       "endDate": "2026-12-31",
       "revenueAvg": 18814831890,
       "revenueGrowth": 0.3118,
-      "epsAvg": 69.02385,
-      "epsGrowth": 0.5577,
-      "analystCount": 27
+      "epsAvg": 69.01692,
+      "epsGrowth": 0.55759996,
+      "analystCount": 28
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 20242469910,
+      "revenueAvg": 20242453110,
       "revenueGrowth": 0.0759,
       "epsAvg": 62.10689,
       "epsGrowth": 0.0477,
@@ -96,10 +96,10 @@
     "analystCount": 22
   },
   "revisions": {
-    "eps7d": -0.0009373469809279555,
-    "eps30d": 0.16797987978363604,
-    "eps60d": 0.27588834917537675,
-    "eps90d": 0.28902216632164546,
+    "eps7d": 0.000041295927047935166,
+    "eps30d": 0.0038862692426182566,
+    "eps60d": 0.25346561842091875,
+    "eps90d": 0.2888927483941812,
     "revenue30d": null
   }
 }

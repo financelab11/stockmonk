@@ -2,6 +2,7 @@
   "ticker": "FMC",
   "cik": "0000037785",
   "entityName": "FMC CORPORATION",
+  "sharesOutstanding": 155558399,
   "quarterly": [
     {
       "period": "Q4",

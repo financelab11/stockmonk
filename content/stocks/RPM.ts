@@ -10,15 +10,15 @@ export const RPM: StockStory = {
     "RPM growth: revenue +6.0% to $8B, with a 5.1% multi-year CAGR.",
     "RPM profitability: operating margin 11.4%, 12.6% ROIC and 19.8% ROE.",
     "RPM cash: $705.6M of free cash flow and $1.7B of net debt.",
-    "RPM valuation: P/E 19.7x and EV/EBITDA 13.6x against 23.4x for peers."
+    "RPM valuation: P/E 20.1x and EV/EBITDA 13.8x against 23.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/110621/000119312526312142/rpm-20260531.htm",
   "irUrl": "https://www.rpminc.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const RPM: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 13.6x EV/EBITDA, versus a five-year median of 20.1x, the market is capitalising the current cash flow and a path to volume, price and cost position. RPM International: The FCF yield is 5.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 13.8x EV/EBITDA, versus a five-year median of 20.0x, the market is capitalising the current cash flow and a path to volume, price and cost position. RPM International: The FCF yield is 5.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for RPM International is 6 companies in Specialty Chemicals. RPM International: Median peer revenue growth was 8.0%, operating margin 12.0% and return on invested capital 7.5%. RPM International grew 6.0% and earned 11.4%, a -0.6% margin gap to that peer median.",
-      "Specialty coatings and brands. For RPM International, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 33.6x trailing earnings and 23.4x EV/EBITDA; RPM International trades at 19.7x and 13.6x. The competitive test is whether volume, price and cost position can keep the 11.4% operating margin against that peer set."
+      "Specialty coatings and brands. For RPM International, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 33.7x trailing earnings and 23.4x EV/EBITDA; RPM International trades at 20.1x and 13.8x. The competitive test is whether volume, price and cost position can keep the 11.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const RPM: StockStory = {
     },
     {
       "title": "8.9% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $705.6M on $8B of revenue, a 8.9% margin. At 13.6x EV/EBITDA versus a five-year median of 20.1x, the market is paying for the current cash profile and capex and working capital.",
+      "thesis": "Free cash flow was $705.6M on $8B of revenue, a 8.9% margin. At 13.8x EV/EBITDA versus a five-year median of 20.0x, the market is paying for the current cash profile and capex and working capital.",
       "evidence": [
         "RPM free cash flow: $705.6M.",
         "RPM net debt / EBITDA: 1.5x.",
-        "Five-year P/E median: 28.0x."
+        "Five-year P/E median: 27.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +1.9% over the past year and +4.9% year to date, ending at $106.63. That is 47.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -31.1%.",
-      "The price is -1.7% below its 50-day average and 8.0% above its 200-day average. For RPM International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +5.8% over the past year and +7.1% year to date, ending at $108.81. That is 55.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -30.3%.",
+      "The price is 0.0% above its 50-day average and 10.1% above its 200-day average. For RPM International, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "RPM 1Y +1.9%; YTD +4.9%; five-year cumulative +29.6%."
+        "detail": "RPM 1Y +5.8%; YTD +7.1%; five-year cumulative +25.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $108.52; 200-day average $98.72."
+        "detail": "50-day average $108.79; 200-day average $98.80."
       },
       {
         "title": "Risk",
-        "detail": "RPM maximum drawdown -31.1%; 52-week range $92.92 to $121.78; the dates differ by ticker."
+        "detail": "RPM maximum drawdown -30.3%; 52-week range $92.92 to $121.78; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const RPM: StockStory = {
     "paragraphs": [
       "RPM sells specialty coatings and sealants, a brand-and-project business where pricing, volume and acquisition integration drive margins. Revenue was $8B, +6.0% year over year, at a 11.4% operating margin and $705.6M of free cash flow. The latest quarter (Q1 FY27) grew 4.8%.",
       "Construction Products Group at 39.0%, Consumer at 33.8% and Performance Coatings Group at 27.1%. The US is 70.2% of revenue. The operating margin is 11.4% against a 12.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $106.63, the equity is worth $13.6B. 19.7x trailing earnings and 13.6x EV/EBITDA compare with peer medians of 33.6x and 23.4x. RPM International: The 13.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $108.81, the equity is worth $13.9B. 20.1x trailing earnings and 13.8x EV/EBITDA compare with peer medians of 33.7x and 23.4x. RPM International: The 13.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const RPM: StockStory = {
     "paragraphs": [
       "Revenue compounded at 5.1% from the first to the latest fiscal year for RPM International. The latest quarter (Q1 FY27) grew 4.8%. The current-year consensus looks for 4.9% revenue growth and $5.91 of EPS.",
       "Construction Products Group is 39.0% of revenue and the largest source of incremental growth. Pricing and acquisitions.",
-      "The next evidence is the reported revenue run rate of $8B against the 5.1% historical CAGR and the +1.9% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $8B against the 5.1% historical CAGR and the +5.8% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const RPM: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $5.6B in FY2019 to $7.9B in FY2026. The operating margin expanded from 6.1% to 11.1%. The latest quarter (Q1 FY27) grew 4.8% and earned 15.2%.",
-      "Net margin was 8.7%, and diluted EPS was $5.41, +1.1% year over year. RPM International: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. RPM cash conversion was 1.0%, so the accounting net margin is not the only test.",
+      "Net margin was 8.7%, and diluted EPS was $5.41, +1.1% year over year. RPM International: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. RPM cash conversion was 0.9%, so the accounting net margin is not the only test.",
       "The reported revenue base is $8B and the latest quarter grew 4.8%; the operating margin of 11.4% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const RPM: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 19.7x trailing earnings and 13.6x EV/EBITDA, versus peer medians of 33.6x and 23.4x. The five-year P/E range is 19.1x to 37.2x, with a median of 28.0x. RPM International: On EV/EBITDA the stock is 41.9% below the peer median.",
-      "On the current-year consensus EPS of $5.91, the shares trade at 18.0x, which is a third-party estimate rather than a company forecast. RPM International: 13.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.2% and the earnings yield is 5.1%."
+      "The shares trade at 20.1x trailing earnings and 13.8x EV/EBITDA, versus peer medians of 33.7x and 23.4x. The five-year P/E range is 19.1x to 37.2x, with a median of 27.9x. On EV/EBITDA the stock is 41.0% below the peer median.",
+      "On the current-year consensus EPS of $5.91, the shares trade at 18.4x, which is a third-party estimate rather than a company forecast. RPM International: 13.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.1% and the earnings yield is 5.0%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "RPM P/E 19.7x; EV/EBITDA 13.6x; EV/Sales 1.9x."
+        "detail": "RPM P/E 20.1x; EV/EBITDA 13.8x; EV/Sales 2.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 28.0x; EV/EBITDA median 20.1x."
+        "detail": "P/E median 27.9x; EV/EBITDA median 20.0x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 5.2%; forward P/E 18.0x."
+        "detail": "FCF yield 5.1%; forward P/E 18.4x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $124.56, with a range of $107.00 to $147.00. That is the third-party view for RPM International dated Dec 1, 2026, not a Stockmonk target.",
+      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $124.56, with a range of $107.00 to $147.00. That is the third-party view for RPM International dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $8.3B of revenue and $5.91 of EPS, implying 4.9% revenue growth. The next fiscal year is $8.6B and $6.63. EPS estimates are +0.0% over 30 days and -1.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 13.6x EV/EBITDA and 5.2% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 13.8x EV/EBITDA and 5.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const RPM: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "16 analysts; consensus dated Dec 1, 2026."
+        "detail": "16 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const RPM: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 19.7x trailing earnings and 13.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 5.2% FCF yield and the peer multiple spread for RPM."
+        "detail": "The 20.1x trailing earnings and 13.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.1% FCF yield and the peer multiple spread for RPM."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const RPM: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "RPM International combines 6.0% revenue growth, 11.4% operating margin and $705.6M of free cash flow. The evidence supports a profitable business at a 13.6x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
+      "RPM International combines 6.0% revenue growth, 11.4% operating margin and $705.6M of free cash flow. The evidence supports a profitable business at a 13.8x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
       "RPM International: The catalyst to watch is Pricing and acquisitions. (2) For RPM International, the view would improve if the capex and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "RPM: does 6.0% growth persist after the latest quarter?",
       "What happens to the 11.4% margin if energy, feedstock and maintenance rises?",
-      "RPM: what does the 13.6x EV/EBITDA multiple require from free cash flow?"
+      "RPM: what does the 13.8x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

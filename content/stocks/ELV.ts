@@ -10,15 +10,15 @@ export const ELV: StockStory = {
     "ELV growth: revenue +3.6% to $201.8B, with a 11.6% multi-year CAGR.",
     "ELV profitability: operating margin 2.7%, 5.9% ROIC and 11.5% ROE.",
     "ELV cash: $6.5B of free cash flow and $6.1B of net cash.",
-    "ELV valuation: P/E 16.5x and EV/EBITDA 11.3x against 11.1x for peers."
+    "ELV valuation: P/E 16.4x and EV/EBITDA 11.3x against 10.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000013/elv-20251231.htm",
   "irUrl": "https://www.elevancehealth.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const ELV: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 11.3x EV/EBITDA, versus a five-year median of 7.6x, the market is capitalising the current cash flow and a path to patients, price and patent life. Elevance Health: The FCF yield is 7.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 11.3x EV/EBITDA, versus a five-year median of 7.6x, the market is capitalising the current cash flow and a path to patients, price and patent life. Elevance Health: The FCF yield is 7.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Elevance Health is 5 companies in Healthcare Plans. Elevance Health: Median peer revenue growth was 6.8%, operating margin 3.4% and return on invested capital 10.7%. Elevance Health grew 3.6% and earned 2.7%, a -0.7% margin gap to that peer median.",
-      "Managed-care scale and provider networks. For Elevance Health, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 16.0x trailing earnings and 11.1x EV/EBITDA; Elevance Health trades at 16.5x and 11.3x. The competitive test is whether patients, price and patent life can keep the 2.7% operating margin against that peer set."
+      "Managed-care scale and provider networks. For Elevance Health, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 16.2x trailing earnings and 10.9x EV/EBITDA; Elevance Health trades at 16.4x and 11.3x. The competitive test is whether patients, price and patent life can keep the 2.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const ELV: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +20.8% over the past year and +11.8% year to date, ending at $390.34. That is 65.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -50.2%.",
-      "The price is 7.3% above its 50-day average and -4.8% below its 200-day average. For Elevance Health, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +19.0% over the past year and +11.4% year to date, ending at $388.96. That is 64.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -49.2%.",
+      "The price is 6.8% above its 50-day average and -5.4% below its 200-day average. For Elevance Health, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ELV 1Y +20.8%; YTD +11.8%; five-year cumulative +3.8%."
+        "detail": "ELV 1Y +19.0%; YTD +11.4%; five-year cumulative +3.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $363.78; 200-day average $409.81."
+        "detail": "50-day average $364.33; 200-day average $411.23."
       },
       {
         "title": "Risk",
-        "detail": "ELV maximum drawdown -50.2%; 52-week range $274.84 to $450.69; the dates differ by ticker."
+        "detail": "ELV maximum drawdown -49.2%; 52-week range $274.84 to $450.69; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const ELV: StockStory = {
     "paragraphs": [
       "Elevance is a managed-care insurer, so medical costs, enrollment and rate updates drive margins. Revenue was $201.8B, +3.6% year over year, at a 2.7% operating margin and $6.5B of free cash flow. The latest quarter (Q3 FY26) grew 1.4%.",
       "Carelon Services at 0.4%. The operating margin is 2.7% against a 3.4% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $390.34, the equity is worth $84.3B. 16.5x trailing earnings and 11.3x EV/EBITDA compare with peer medians of 16.0x and 11.1x. Elevance Health: The 11.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $388.96, the equity is worth $84B. 16.4x trailing earnings and 11.3x EV/EBITDA compare with peer medians of 16.2x and 10.9x. Elevance Health: The 11.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ELV: StockStory = {
     "paragraphs": [
       "Revenue compounded at 11.6% from the first to the latest fiscal year for Elevance Health. The latest quarter (Q3 FY26) grew 1.4%. The current-year consensus looks for 0.6% revenue growth and $29.14 of EPS.",
       "Carelon Services is 0.4% of revenue and the largest source of incremental growth. Rate filings and margin recovery.",
-      "The next evidence is the reported revenue run rate of $201.8B against the 11.6% historical CAGR and the +20.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $201.8B against the 11.6% historical CAGR and the +19.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,13 +207,13 @@ export const ELV: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 16.5x trailing earnings and 11.3x EV/EBITDA, versus peer medians of 16.0x and 11.1x. The five-year P/E range is 9.6x to 20.9x, with a median of 16.6x. On EV/EBITDA the stock is 1.5% above the peer median.",
-      "On the current-year consensus EPS of $29.14, the shares trade at 13.4x, which is a third-party estimate rather than a company forecast. Elevance Health: 11.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.7% and the earnings yield is 6.1%."
+      "The shares trade at 16.4x trailing earnings and 11.3x EV/EBITDA, versus peer medians of 16.2x and 10.9x. The five-year P/E range is 9.6x to 20.9x, with a median of 16.6x. Elevance Health: On EV/EBITDA the stock is 3.7% above the peer median.",
+      "On the current-year consensus EPS of $29.14, the shares trade at 13.3x, which is a third-party estimate rather than a company forecast. Elevance Health: 11.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.8% and the earnings yield is 6.1%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ELV P/E 16.5x; EV/EBITDA 11.3x; EV/Sales 0.4x."
+        "detail": "ELV P/E 16.4x; EV/EBITDA 11.3x; EV/Sales 0.4x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const ELV: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 7.7%; forward P/E 13.4x."
+        "detail": "FCF yield 7.8%; forward P/E 13.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $482.38, with a range of $406.00 to $523.00. That is the third-party view for Elevance Health dated Dec 1, 2026, not a Stockmonk target.",
+      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $482.38, with a range of $406.00 to $523.00. That is the third-party view for Elevance Health dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $198.8B of revenue and $29.14 of EPS, implying 0.6% revenue growth. The next fiscal year is $203.7B and $30.29. EPS estimates are +7.0% over 30 days and +7.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 11.3x EV/EBITDA and 7.7% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 11.3x EV/EBITDA and 7.8% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const ELV: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "21 analysts; consensus dated Dec 1, 2026."
+        "detail": "21 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const ELV: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 16.5x trailing earnings and 11.3x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 7.7% FCF yield and the peer multiple spread for ELV."
+        "detail": "The 16.4x trailing earnings and 11.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 7.8% FCF yield and the peer multiple spread for ELV."
       },
       {
         "title": "Margin and cost pressure",

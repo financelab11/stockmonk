@@ -1,10 +1,10 @@
 {
   "ticker": "KOD",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/KOD/analysis",
-  "targetMean": 130.16667,
-  "targetHigh": 150,
+  "targetMean": 135,
+  "targetHigh": 153,
   "targetLow": 103,
   "recommendationKey": "strong_buy",
   "analystCount": 6,
@@ -21,17 +21,17 @@
       "endDate": "2026-12-31",
       "revenueAvg": 0,
       "revenueGrowth": 0,
-      "epsAvg": -0.97722,
-      "epsGrowth": 0.060399998,
+      "epsAvg": -0.98507,
+      "epsGrowth": 0.052800003,
       "analystCount": 5
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
       "revenueAvg": 0,
-      "revenueGrowth": null,
-      "epsAvg": -1.16,
-      "epsGrowth": -0.234,
+      "revenueGrowth": -0.1489,
+      "epsAvg": -1.08,
+      "epsGrowth": -0.1489,
       "analystCount": 1
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 49263670,
       "revenueGrowth": 0,
-      "epsAvg": -3.49733,
-      "epsGrowth": 0.1258,
+      "epsAvg": -3.50085,
+      "epsGrowth": 0.1249,
       "analystCount": 4
     }
   ],
@@ -91,8 +91,8 @@
     "endDate": "2026-12-31",
     "revenueAvg": 0,
     "revenueGrowth": 0,
-    "epsAvg": -0.97722,
-    "epsGrowth": 0.060399998,
+    "epsAvg": -0.98507,
+    "epsGrowth": 0.052800003,
     "analystCount": 5
   },
   "revisions": {

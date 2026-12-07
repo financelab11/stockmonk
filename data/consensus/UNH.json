@@ -1,7 +1,7 @@
 {
   "ticker": "UNH",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/UNH/analysis",
   "targetMean": 473.69345,
   "targetHigh": 531,
@@ -9,8 +9,8 @@
   "recommendationKey": "buy",
   "analystCount": 26,
   "distribution": {
-    "strongBuy": 7,
-    "buy": 16,
+    "strongBuy": 6,
+    "buy": 17,
     "hold": 4,
     "sell": 0,
     "strongSell": 0
@@ -19,11 +19,11 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 112395419250,
+      "revenueAvg": 112400806360,
       "revenueGrowth": -0.0072000003,
-      "epsAvg": 2.27622,
-      "epsGrowth": 0.0788,
-      "analystCount": 21
+      "epsAvg": 2.2723,
+      "epsGrowth": 0.0769,
+      "analystCount": 22
     },
     {
       "period": "Following quarter",
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 448974178450,
-      "revenueGrowth": 0.0031,
+      "revenueAvg": 449018048100,
+      "revenueGrowth": 0.0032,
       "epsAvg": 20.60935,
       "epsGrowth": 0.26049998,
       "analystCount": 27
@@ -47,7 +47,7 @@
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
       "revenueAvg": 463169489840,
-      "revenueGrowth": 0.031600002,
+      "revenueGrowth": 0.0315,
       "epsAvg": 23.46686,
       "epsGrowth": 0.1387,
       "analystCount": 27
@@ -89,11 +89,11 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 112395419250,
+    "revenueAvg": 112400806360,
     "revenueGrowth": -0.0072000003,
-    "epsAvg": 2.27622,
-    "epsGrowth": 0.0788,
-    "analystCount": 21
+    "epsAvg": 2.2723,
+    "epsGrowth": 0.0769,
+    "analystCount": 22
   },
   "revisions": {
     "eps7d": -0.0002037494754664193,

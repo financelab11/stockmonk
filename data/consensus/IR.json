@@ -1,12 +1,12 @@
 {
   "ticker": "IR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/IR/analysis",
-  "targetMean": 95.84923,
+  "targetMean": 96.15692,
   "targetHigh": 113,
   "targetLow": 83,
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "analystCount": 13,
   "distribution": {
     "strongBuy": 0,
@@ -96,9 +96,9 @@
     "analystCount": 13
   },
   "revisions": {
-    "eps7d": 0.001851345438634855,
-    "eps30d": 0.031401761809444206,
-    "eps60d": 0.030380672469800585,
+    "eps7d": 0,
+    "eps30d": 0.002671184325402809,
+    "eps60d": 0.030986700286481428,
     "eps90d": 0.030380672469800585,
     "revenue30d": null
   }

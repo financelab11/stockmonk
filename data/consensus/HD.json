@@ -1,10 +1,10 @@
 {
   "ticker": "HD",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/HD/analysis",
-  "targetMean": 375.34375,
-  "targetHigh": 417,
+  "targetMean": 375.65625,
+  "targetHigh": 420,
   "targetLow": 310,
   "recommendationKey": "buy",
   "analystCount": 32,
@@ -28,10 +28,10 @@
     {
       "period": "Following quarter",
       "endDate": "2027-04-30",
-      "revenueAvg": 43027771450,
-      "revenueGrowth": 0.030199999,
-      "epsAvg": 3.6101,
-      "epsGrowth": 0.0525,
+      "revenueAvg": 43043458950,
+      "revenueGrowth": 0.0306,
+      "epsAvg": 3.6121,
+      "epsGrowth": 0.0531,
       "analystCount": 20
     },
     {
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2028-01-31",
-      "revenueAvg": 177229032470,
-      "revenueGrowth": 0.0295,
-      "epsAvg": 15.67763,
-      "epsGrowth": 0.0471,
+      "revenueAvg": 177257514290,
+      "revenueGrowth": 0.0297,
+      "epsAvg": 15.68439,
+      "epsGrowth": 0.0476,
       "analystCount": 34
     }
   ],
@@ -96,7 +96,7 @@
     "analystCount": 30
   },
   "revisions": {
-    "eps7d": 0.0000728056769725427,
+    "eps7d": -0.00006077460236042498,
     "eps30d": -0.0031604695630869095,
     "eps60d": -0.003590347654794268,
     "eps90d": -0.0032971685490194025,

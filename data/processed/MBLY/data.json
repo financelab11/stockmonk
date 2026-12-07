@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 4.570000171661377,
-    "prevClose": 4.480000019073486,
-    "changePct": 0.020089319688552987,
-    "asOf": "2026-11-30",
+    "close": 4.579999923706055,
+    "prevClose": 5.039999961853027,
+    "changePct": -0.09126984952949224,
+    "asOf": "2026-12-04",
     "high52": 14.329999923706055,
     "low52": 4.360000133514404,
-    "marketCap": 1153485610.4079914,
+    "marketCap": 1156009586.263115,
     "sharesOutstanding": 252403844,
-    "dividendYield": 0,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0
   },
   "ttm": {
     "period": "TTM",
@@ -1200,12 +1196,12 @@
     "ebitdaTtm": -4064000000,
     "pe": null,
     "evEbitda": null,
-    "evSales": -0.09606506466667096,
-    "pfcf": 3.6387558687949255,
-    "fcfYield": 0.27481920635999624,
-    "return1y": -0.6039861189975644,
-    "returnYtd": -0.5930542869148405,
-    "return5y": -0.8422505944087229
+    "evSales": -0.09480559567708836,
+    "pfcf": 3.646717937738533,
+    "fcfYield": 0.27421917929307627,
+    "return1y": -0.6128486937241457,
+    "returnYtd": -0.5921638370081359,
+    "return5y": -0.8419054182857788
   },
   "factorChips": [
     {
@@ -1580,7 +1576,7 @@
       "date": "2026-10-01",
       "pe": null,
       "evEbitda": null,
-      "evSales": 0.26965719986565595,
+      "evSales": 0.2696571998656558,
       "pfcf": 4.178306822812823
     },
     {
@@ -1589,6 +1585,13 @@
       "evEbitda": null,
       "evSales": 0.03996094943667981,
       "pfcf": 4.498680576249547
+    },
+    {
+      "date": "2026-12-01",
+      "pe": null,
+      "evEbitda": null,
+      "evSales": -0.057020565067201795,
+      "pfcf": 3.885586080773904
     }
   ],
   "sources": [
@@ -1600,7 +1603,7 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/MBLY",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     },
     {
       "name": "SEC EDGAR 8-K earnings release",
@@ -1608,5 +1611,5 @@
       "date": "2026-10-29"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:15.771Z"
+  "updatedAt": "2026-12-07T07:20:46.415Z"
 }

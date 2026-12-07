@@ -161,11 +161,11 @@ export const KRYS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Krystal Biotech is 6 companies in Biotechnology. For Krystal Biotech, median peer revenue growth was 61.0%, operating margin -10.7% and return on invested capital -23.7%. Krystal Biotech grew 26.0% and earned 48.4%, a 59.1% margin gap to that peer median.",
-      "Krystal Biotech's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Krystal Biotech, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 26.7x trailing earnings and 21.5x EV/EBITDA; Krystal Biotech trades at 45.9x and 40.4x. For Krystal Biotech, the competitive test is whether patients, price and patent life can keep the 48.4% operating margin against that peer set."
+      "Krystal Biotech's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Krystal Biotech, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 28.4x trailing earnings and 22.9x EV/EBITDA; Krystal Biotech trades at 47.7x and 42.1x. For Krystal Biotech, the competitive test is whether patients, price and patent life can keep the 48.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,32 +205,32 @@ export const KRYS: StockStory = {
     },
     {
       "title": "66.0% free-cash-flow margin funds the debate",
-      "thesis": "For Krystal Biotech, free cash flow was $310.1M on $470M of revenue, a 66.0% margin. At 40.4x EV/EBITDA versus a five-year median of 71.8x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "For Krystal Biotech, free cash flow was $310.1M on $470M of revenue, a 66.0% margin. At 42.1x EV/EBITDA versus a five-year median of 70.3x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "KRYS free cash flow: $310.1M.",
         "KRYS net debt / EBITDA: -3.9x.",
-        "Five-year P/E median: 58.8x."
+        "Five-year P/E median: 57.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +62.3% over the past year and +41.4% year to date, ending at $349.03. That is 80.3% of the 52-week range. Krystal Biotech sells a gene therapy by the week: The largest peak-to-trough drawdown in the available year was -39.4%.",
-      "The price is 11.3% above its 50-day average and 68.6% above its 200-day average. For Krystal Biotech, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +63.2% over the past year and +46.7% year to date, ending at $362.18. That is 86.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -39.6%.",
+      "The price is 14.8% above its 50-day average and 73.7% above its 200-day average. For Krystal Biotech, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "KRYS 1Y +62.3%; YTD +41.4%; five-year cumulative +400.9%."
+        "detail": "KRYS 1Y +63.2%; YTD +46.7%; five-year cumulative +436.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $313.58; 200-day average $207.02."
+        "detail": "50-day average $315.52; 200-day average $208.55."
       },
       {
         "title": "Risk",
-        "detail": "KRYS maximum drawdown -39.4%; 52-week range $212.75 to $382.54; the dates differ by ticker."
+        "detail": "KRYS maximum drawdown -39.6%; 52-week range $227.86 to $382.54; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const KRYS: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 40.4x EV/EBITDA, versus a five-year median of 71.8x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Krystal Biotech, the FCF yield is 3.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 42.1x EV/EBITDA, versus a five-year median of 70.3x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Krystal Biotech, the FCF yield is 2.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -158,11 +158,11 @@ export const VRT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Vertiv Holdings is 6 companies in Electrical Equipment & Parts. For Vertiv Holdings, median peer revenue growth was 23.8%, operating margin 16.9% and return on invested capital 11.4%. Vertiv Holdings grew 35.3% and earned 20.1%, a 3.2% margin gap to that peer median.",
-      "Vertiv Holdings's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Vertiv Holdings, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 30.6x trailing earnings and 20.3x EV/EBITDA; Vertiv Holdings trades at 34.5x and 23.4x. For Vertiv Holdings, the competitive test is whether backlog, price and utilisation can keep the 20.1% operating margin against that peer set."
+      "Vertiv Holdings's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Vertiv Holdings, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 27.9x trailing earnings and 19.3x EV/EBITDA; Vertiv Holdings trades at 35.2x and 23.9x. For Vertiv Holdings, the competitive test is whether backlog, price and utilisation can keep the 20.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -202,32 +202,32 @@ export const VRT: StockStory = {
     },
     {
       "title": "24.0% free-cash-flow margin funds the debate",
-      "thesis": "For Vertiv Holdings, free cash flow was $3.1B on $13.1B of revenue, a 24.0% margin. At 23.4x EV/EBITDA versus a five-year median of 58.8x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For Vertiv Holdings, free cash flow was $3.1B on $13.1B of revenue, a 24.0% margin. At 23.9x EV/EBITDA versus a five-year median of 56.7x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "VRT free cash flow: $3.1B.",
         "VRT net debt / EBITDA: -0.2x.",
-        "Five-year P/E median: 155.6x."
+        "Five-year P/E median: 154.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +4.9% over the past year and +7.0% year to date, ending at $187.74. That is 17.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -56.0%.",
-      "The price is -31.1% below its 50-day average and 16.7% above its 200-day average. For Vertiv Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +5.1% over the past year and +9.2% year to date, ending at $191.54. That is 18.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -56.0%.",
+      "The price is -29.5% below its 50-day average and 18.7% above its 200-day average. For Vertiv Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "VRT 1Y +4.9%; YTD +7.0%; five-year cumulative +664.0%."
+        "detail": "VRT 1Y +5.1%; YTD +9.2%; five-year cumulative +645.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $272.57; 200-day average $160.83."
+        "detail": "50-day average $271.78; 200-day average $161.40."
       },
       {
         "title": "Risk",
-        "detail": "VRT maximum drawdown -56.0%; 52-week range $147.82 to $379.93; the dates differ by ticker."
+        "detail": "VRT maximum drawdown -56.0%; 52-week range $147.82 to $379.94; the dates differ by ticker."
       }
     ]
   },
@@ -242,12 +242,12 @@ export const VRT: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 23.4x EV/EBITDA, versus a five-year median of 58.8x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Vertiv Holdings, the FCF yield is 4.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 23.9x EV/EBITDA, versus a five-year median of 56.7x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Vertiv Holdings, the FCF yield is 4.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -10,15 +10,15 @@ export const CFG: StockStory = {
     "CFG growth: revenue +10.1% to $1.8B, with a -17.2% multi-year CAGR.",
     "CFG profitability: operating margin 163.9%, 5.3% ROIC and 9.0% ROE.",
     "CFG cash: free cash flow not available and $4.9B of net debt.",
-    "CFG valuation: P/E 11.5x and EV/EBITDA 9.3x against 9.6x for peers."
+    "CFG valuation: P/E 11.0x and EV/EBITDA 9.0x against 9.3x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/759944/000075994426000028/cfg-20251231.htm",
   "irUrl": "https://www.citizensbank.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const CFG: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 9.3x EV/EBITDA, versus a five-year median of 6.9x, the market is capitalising the current cash flow and a path to spreads, fees and credit costs. For Citizens Financial Group, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 9.0x EV/EBITDA, versus a five-year median of 7.0x, the market is capitalising the current cash flow and a path to spreads, fees and credit costs. For Citizens Financial Group, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Citizens Financial Group is 5 companies in Banks - Regional. Median peer revenue growth was 19.6%, operating margin 84.3% and return on invested capital 5.6%. Citizens Financial Group grew 10.1% and earned 163.9%, a 79.6% margin gap to that peer median.",
-      "Regional banking relationships. For Citizens Financial Group, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 12.1x trailing earnings and 9.6x EV/EBITDA; Citizens Financial Group trades at 11.5x and 9.3x. The competitive test is whether spreads, fees and credit costs can keep the 163.9% operating margin against that peer set."
+      "Regional banking relationships. For Citizens Financial Group, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 11.6x trailing earnings and 9.3x EV/EBITDA; Citizens Financial Group trades at 11.0x and 9.0x. The competitive test is whether spreads, fees and credit costs can keep the 163.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const CFG: StockStory = {
     },
     {
       "title": "Citizens Financial Group: Book value and returns are the valuation anchors",
-      "thesis": "Citizens Financial Group: Free cash flow was not available on $1.8B of revenue, a not meaningful margin. At 9.3x EV/EBITDA versus a five-year median of 6.9x, the market is paying for the current cash profile and deposits, capital and book value.",
+      "thesis": "Citizens Financial Group: Free cash flow was not available on $1.8B of revenue, a not meaningful margin. At 9.0x EV/EBITDA versus a five-year median of 7.0x, the market is paying for the current cash profile and deposits, capital and book value.",
       "evidence": [
         "CFG free cash flow: not available.",
         "CFG net debt / EBITDA: 1.5x.",
-        "Five-year P/E median: 8.3x."
+        "Five-year P/E median: 8.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +17.1% over the past year and +7.6% year to date, ending at $62.09. That is 38.6% of the 52-week range. Citizens Financial Group: The largest peak-to-trough drawdown in the available year was -58.4%.",
-      "The price is -3.5% below its 50-day average and 39.0% above its 200-day average. For Citizens Financial Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +9.1% over the past year and +2.7% year to date, ending at $59.25. That is 20.6% of the 52-week range. Citizens Financial Group: The largest peak-to-trough drawdown in the available year was -58.4%.",
+      "The price is -7.9% below its 50-day average and 32.5% above its 200-day average. For Citizens Financial Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CFG 1Y +17.1%; YTD +7.6%; five-year cumulative +63.8%."
+        "detail": "CFG 1Y +9.1%; YTD +2.7%; five-year cumulative +52.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $64.32; 200-day average $44.68."
+        "detail": "50-day average $64.34; 200-day average $44.71."
       },
       {
         "title": "Risk",
-        "detail": "CFG maximum drawdown -58.4%; 52-week range $53.78 to $75.33; the dates differ by ticker."
+        "detail": "CFG maximum drawdown -58.4%; 52-week range $55.09 to $75.33; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CFG: StockStory = {
     "paragraphs": [
       "Citizens is a regional bank, so net interest margin, credit costs and capital returns drive earnings. Revenue was $1.8B, +10.1% year over year, at a 163.9% operating margin. The latest quarter (Q3 FY26) grew 2.2%.",
       "Consumer Banking at 58.4% and Commercial Banking at 41.6%. The operating margin is 163.9% against a 84.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $62.09, the equity is worth $26B. 11.5x trailing earnings and 9.3x EV/EBITDA compare with peer medians of 12.1x and 9.6x. The 9.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $59.25, the equity is worth $24.8B. 11.0x trailing earnings and 9.0x EV/EBITDA compare with peer medians of 11.6x and 9.3x. Citizens Financial Group: The 9.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const CFG: StockStory = {
     "paragraphs": [
       "Revenue compounded at -17.2% from the first to the latest fiscal year for Citizens Financial Group. The latest quarter (Q3 FY26) grew 2.2%. The current-year consensus looks for 11.1% revenue growth and $5.30 of EPS.",
       "Consumer Banking is 58.4% of revenue and the largest source of incremental growth. Deposit growth and capital returns.",
-      "The next evidence is the reported revenue run rate of $1.8B against the -17.2% historical CAGR and the +17.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $1.8B against the -17.2% historical CAGR and the +9.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const CFG: StockStory = {
   "cash": {
     "paragraphs": [
       "Citizens Financial Group generated no disclosed free cash flow. Citizens Financial Group: Capital expenditure was not disclosed in the current extract, or 0.0% of revenue. Operating cash flow covered 120.8% of net income, which is the first test of earnings quality.",
-      "Net debt is $4.9B, or 1.5x EBITDA. Interest cover was 0.5x. Citizens Financial Group bought back 2.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $4.9B, or 1.5x EBITDA. Interest cover was 0.5x. Citizens Financial Group bought back 2.4% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is deposits, capital and book value: the not available FCF margin and $4.9B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const CFG: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 11.5x trailing earnings and 9.3x EV/EBITDA, versus peer medians of 12.1x and 9.6x. The five-year P/E range is 4.3x to 17.2x, with a median of 8.3x. On EV/EBITDA the stock is 3.1% below the peer median.",
-      "On the current-year consensus EPS of $5.30, the shares trade at 11.7x, which is a third-party estimate rather than a company forecast. 9.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Citizens Financial Group: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+      "The shares trade at 11.0x trailing earnings and 9.0x EV/EBITDA, versus peer medians of 11.6x and 9.3x. The five-year P/E range is 4.3x to 17.2x, with a median of 8.4x. Citizens Financial Group: On EV/EBITDA the stock is 3.6% below the peer median.",
+      "On the current-year consensus EPS of $5.30, the shares trade at 11.2x, which is a third-party estimate rather than a company forecast. Citizens Financial Group: 9.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Citizens Financial Group: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CFG P/E 11.5x; EV/EBITDA 9.3x; EV/Sales 17.5x."
+        "detail": "CFG P/E 11.0x; EV/EBITDA 9.0x; EV/Sales 16.9x."
       },
       {
         "title": "History",
-        "detail": "P/E median 8.3x; EV/EBITDA median 6.9x."
+        "detail": "P/E median 8.4x; EV/EBITDA median 7.0x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield not meaningful; forward P/E 11.7x."
+        "detail": "FCF yield not meaningful; forward P/E 11.2x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $76.50, with a range of $65.00 to $87.00. That is the third-party view for Citizens Financial Group dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $9.2B of revenue and $5.30 of EPS, implying 11.1% revenue growth. The next fiscal year is $10B and $6.50. Citizens Financial Group: EPS estimates are -0.0% over 30 days and -0.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 9.3x EV/EBITDA and not available FCF yield are the independent checks on it."
+      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $76.50, with a range of $65.00 to $87.00. That is the third-party view for Citizens Financial Group dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $9.2B of revenue and $5.30 of EPS, implying 11.1% revenue growth. The next fiscal year is $10B and $6.50. Citizens Financial Group: EPS estimates are +0.0% over 30 days and -0.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 9.0x EV/EBITDA and not available FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const CFG: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "CFG 30-day EPS revision -0.0%; 90-day -0.1%."
+        "detail": "CFG 30-day EPS revision +0.0%; 90-day -0.1%."
       },
       {
         "title": "Coverage",
-        "detail": "19 analysts; consensus dated Dec 1, 2026."
+        "detail": "19 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const CFG: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 11.5x trailing earnings and 9.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 11.0x trailing earnings and 9.0x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for CFG."
       },
       {
@@ -297,13 +297,13 @@ export const CFG: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Citizens Financial Group combines 10.1% revenue growth, 163.9% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 9.3x EV/EBITDA multiple; the debate is whether net interest margin and credit costs can hold through the next cycle.",
+      "Citizens Financial Group combines 10.1% revenue growth, 163.9% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 9.0x EV/EBITDA multiple; the debate is whether net interest margin and credit costs can hold through the next cycle.",
       "Citizens Financial Group: The catalyst to watch is Deposit growth and capital returns. (2) For Citizens Financial Group, the view would improve if the deposits, capital and book value test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "CFG: does 10.1% growth persist after the latest quarter?",
       "What happens to the 163.9% margin if funding costs, credit losses and compensation rises?",
-      "CFG: what does the 9.3x EV/EBITDA multiple require from free cash flow?"
+      "CFG: what does the 9.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

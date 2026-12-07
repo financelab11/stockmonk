@@ -2,6 +2,7 @@
   "ticker": "CRDO",
   "cik": "0001807794",
   "entityName": "Credo Technology Group Holding Ltd",
+  "sharesOutstanding": 189091968,
   "quarterly": [
     {
       "period": "Q3",
@@ -786,7 +787,7 @@
       "period": "Q2",
       "fyear": 2026,
       "reportDate": "2025-11-01",
-      "publishDate": "2025-12-02",
+      "publishDate": "2026-12-02",
       "ttm": false,
       "restated": true,
       "revenue": 268027000,
@@ -809,18 +810,18 @@
       "cfo": 61665000,
       "capex": 23188000,
       "freeCashFlow": 38477000,
-      "da": 6500000,
+      "da": 6600000,
       "sbc": 45324000,
       "dividendsPaid": null,
       "buybacks": null,
-      "ebitda": 85296000,
+      "ebitda": 85396000,
       "grossMargin": 0.6754767243598593,
       "operatingMargin": 0.2939853074503688,
       "netMargin": 0.308312222276114,
       "fcfMargin": 0.1435564327474471,
       "roic": 0.06050067462192501,
       "netDebt": -813575000,
-      "netDebtToEbitda": -9.538255017820296,
+      "netDebtToEbitda": -9.527085577778818,
       "roe": 0.06425451743408034
     },
     {
@@ -945,6 +946,47 @@
       "netDebt": -764258000,
       "netDebtToEbitda": -5.91046045813806,
       "roe": 0.047434661662677895
+    },
+    {
+      "period": "Q2",
+      "fyear": 2027,
+      "reportDate": "2026-10-31",
+      "publishDate": "2026-12-02",
+      "ttm": false,
+      "restated": true,
+      "revenue": 540189000,
+      "grossProfit": 345018000,
+      "operatingIncome": 144082000,
+      "netIncome": 156977000,
+      "epsDiluted": 0.8,
+      "epsBasic": 0.83,
+      "interestExpense": null,
+      "pretaxIncome": 165910000,
+      "incomeTax": 8933000,
+      "rnd": 128203000,
+      "sga": 72733000,
+      "cashAndInvestments": 872576000,
+      "totalDebt": 0,
+      "totalEquity": 2979845000,
+      "totalAssets": 3350149000,
+      "inventory": 397249000,
+      "receivables": 385877000,
+      "cfo": 152729000,
+      "capex": 30902000,
+      "freeCashFlow": 121827000,
+      "da": 11300000,
+      "sbc": 101973000,
+      "dividendsPaid": null,
+      "buybacks": null,
+      "ebitda": 155382000,
+      "grossMargin": 0.6386986776850324,
+      "operatingMargin": 0.2667251647108697,
+      "netMargin": 0.29059643939436014,
+      "fcfMargin": 0.2255266212381222,
+      "roic": 0.045748779846900865,
+      "netDebt": -872576000,
+      "netDebtToEbitda": -5.615682640202855,
+      "roe": 0.05267958568314795
     }
   ],
   "annual": [
@@ -1247,21 +1289,21 @@
     },
     "latest10Q": {
       "form": "10-Q",
-      "filed": "2026-09-02",
-      "reportDate": "2026-08-01",
-      "accession": "0001628280-26-060111",
-      "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026060111/crdo-20260801.htm",
+      "filed": "2026-12-02",
+      "reportDate": "2026-10-31",
+      "accession": "0001628280-26-076748",
+      "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm",
       "items": ""
     },
     "latest8K": {
       "form": "8-K",
-      "filed": "2026-09-01",
-      "reportDate": "2026-09-01",
-      "accession": "0001628280-26-059795",
-      "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026059795/crdo-20260901.htm",
+      "filed": "2026-12-01",
+      "reportDate": "2026-12-01",
+      "accession": "0001628280-26-076473",
+      "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/crdo-20261201.htm",
       "items": "2.02,9.01"
     },
-    "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026059795/credoq12027ex-991.htm"
+    "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm"
   },
   "sources": [
     {
@@ -1270,14 +1312,14 @@
       "date": "2026-06-15"
     },
     {
-      "name": "SEC 10-Q (2026-09-02)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026060111/crdo-20260801.htm",
-      "date": "2026-09-02"
+      "name": "SEC 10-Q (2026-12-02)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm",
+      "date": "2026-12-02"
     },
     {
       "name": "SEC 8-K earnings release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026059795/credoq12027ex-991.htm",
-      "date": "2026-09-01"
+      "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+      "date": "2026-12-01"
     }
   ]
 }

@@ -144,11 +144,11 @@ export const HWM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Howmet Aerospace is 6 companies in Aerospace & Defense. For Howmet Aerospace, median peer revenue growth was 19.9%, operating margin 11.0% and return on invested capital 12.9%. Howmet Aerospace grew 22.0% and earned 28.1%, a 17.0% margin gap to that peer median.",
-      "Howmet Aerospace's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Howmet Aerospace, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.0x trailing earnings and 18.5x EV/EBITDA; Howmet Aerospace trades at 42.9x and 30.2x. For Howmet Aerospace, the competitive test is whether backlog, price and utilisation can keep the 28.1% operating margin against that peer set."
+      "Howmet Aerospace's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Howmet Aerospace, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 33.1x trailing earnings and 19.1x EV/EBITDA; Howmet Aerospace trades at 44.3x and 31.2x. For Howmet Aerospace, the competitive test is whether backlog, price and utilisation can keep the 28.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -188,7 +188,7 @@ export const HWM: StockStory = {
     },
     {
       "title": "19.8% free-cash-flow margin funds the debate",
-      "thesis": "For Howmet Aerospace, free cash flow was $1.9B on $9.7B of revenue, a 19.8% margin. At 30.2x EV/EBITDA versus a five-year median of 34.3x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For Howmet Aerospace, free cash flow was $1.9B on $9.7B of revenue, a 19.8% margin. At 31.2x EV/EBITDA versus a five-year median of 33.7x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "HWM free cash flow: $1.9B.",
         "HWM net debt / EBITDA: 1.4x.",
@@ -199,21 +199,21 @@ export const HWM: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +11.6% over the past year and +4.8% year to date, ending at $221.29. That is 29.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -36.5%.",
-      "The price is -10.4% below its 50-day average and 49.9% above its 200-day average. For Howmet Aerospace, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +16.7% over the past year and +8.2% year to date, ending at $228.64. That is 35.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -34.0%.",
+      "The price is -7.6% below its 50-day average and 54.4% above its 200-day average. For Howmet Aerospace, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "HWM 1Y +11.6%; YTD +4.8%; five-year cumulative +719.1%."
+        "detail": "HWM 1Y +16.7%; YTD +8.2%; five-year cumulative +662.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $247.00; 200-day average $147.60."
+        "detail": "50-day average $247.53; 200-day average $148.12."
       },
       {
         "title": "Risk",
-        "detail": "HWM maximum drawdown -36.5%; 52-week range $183.52 to $310.00; the dates differ by ticker."
+        "detail": "HWM maximum drawdown -34.0%; 52-week range $183.52 to $310.00; the dates differ by ticker."
       }
     ]
   },
@@ -228,12 +228,12 @@ export const HWM: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 30.2x EV/EBITDA, versus a five-year median of 34.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Howmet Aerospace, the FCF yield is 2.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 31.2x EV/EBITDA, versus a five-year median of 33.7x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Howmet Aerospace, the FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

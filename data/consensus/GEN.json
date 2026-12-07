@@ -1,7 +1,7 @@
 {
   "ticker": "GEN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/GEN/analysis",
   "targetMean": 32.275,
   "targetHigh": 46,
@@ -11,9 +11,9 @@
   "distribution": {
     "strongBuy": 0,
     "buy": 5,
-    "hold": 6,
+    "hold": 5,
     "sell": 0,
-    "strongSell": 0
+    "strongSell": 1
   },
   "estimates": [
     {
@@ -96,10 +96,10 @@
     "analystCount": 7
   },
   "revisions": {
-    "eps7d": 0.000615861478541202,
-    "eps30d": 0.004303142278797356,
-    "eps60d": 0.011600618517200845,
-    "eps90d": 0.012643359325504866,
+    "eps7d": 0,
+    "eps30d": 0.000615861478541202,
+    "eps60d": 0.011164759709750394,
+    "eps90d": 0.011600618517200845,
     "revenue30d": null
   }
 }

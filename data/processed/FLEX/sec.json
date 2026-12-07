@@ -2,6 +2,7 @@
   "ticker": "FLEX",
   "cik": "0000866374",
   "entityName": "FLEX LTD.",
+  "sharesOutstanding": 369460804,
   "quarterly": [
     {
       "period": "Q3",

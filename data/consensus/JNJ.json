@@ -1,9 +1,9 @@
 {
   "ticker": "JNJ",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/JNJ/analysis",
-  "targetMean": 279.84726,
+  "targetMean": 279.93817,
   "targetHigh": 320,
   "targetLow": 190,
   "recommendationKey": "buy",
@@ -21,35 +21,35 @@
       "endDate": "2026-12-31",
       "revenueAvg": 26409307360,
       "revenueGrowth": 0.075100005,
-      "epsAvg": 2.91681,
-      "epsGrowth": 0.1857,
-      "analystCount": 17
+      "epsAvg": 2.01,
+      "epsGrowth": -0.18290001,
+      "analystCount": 2
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
       "revenueAvg": 25550550170,
       "revenueGrowth": 0.0619,
-      "epsAvg": 2.64963,
-      "epsGrowth": -0.0187,
+      "epsAvg": 2.67463,
+      "epsGrowth": -0.0094,
       "analystCount": 8
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 101199562040,
+      "revenueAvg": 101199425680,
       "revenueGrowth": 0.0744,
-      "epsAvg": 11.11928,
-      "epsGrowth": 0.0305,
-      "analystCount": 22
+      "epsAvg": 10.2425,
+      "epsGrowth": -0.0507,
+      "analystCount": 4
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 107593719010,
-      "revenueGrowth": 0.063200004,
-      "epsAvg": 11.60848,
-      "epsGrowth": 0.044,
+      "revenueAvg": 107537918920,
+      "revenueGrowth": 0.0626,
+      "epsAvg": 11.56196,
+      "epsGrowth": 0.1288,
       "analystCount": 23
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 26409307360,
     "revenueGrowth": 0.075100005,
-    "epsAvg": 2.91681,
-    "epsGrowth": 0.1857,
-    "analystCount": 17
+    "epsAvg": 2.01,
+    "epsGrowth": -0.18290001,
+    "analystCount": 2
   },
   "revisions": {
-    "eps7d": 0.00008094704444339129,
-    "eps30d": -0.000040468608500487946,
-    "eps60d": 0.003463617576189737,
-    "eps90d": 0.006042071929427628,
+    "eps7d": -0.07877766365243866,
+    "eps30d": -0.07888950541065298,
+    "eps60d": -0.07537551444508539,
+    "eps90d": -0.07328658674508037,
     "revenue30d": null
   }
 }

@@ -2,6 +2,7 @@
   "ticker": "BAX",
   "cik": "0000010456",
   "entityName": "BAXTER INTERNATIONAL INC.",
+  "sharesOutstanding": 517348188,
   "quarterly": [
     {
       "period": "Q4",

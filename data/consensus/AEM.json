@@ -1,9 +1,9 @@
 {
   "ticker": "AEM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AEM/analysis",
-  "targetMean": 207.86858,
+  "targetMean": 207.51143,
   "targetHigh": 253,
   "targetLow": 90,
   "recommendationKey": "buy",
@@ -28,11 +28,11 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 3576932290,
-      "revenueGrowth": -0.1275,
-      "epsAvg": 2.86207,
-      "epsGrowth": -0.1582,
-      "analystCount": 9
+      "revenueAvg": 3480633280,
+      "revenueGrowth": -0.15100001,
+      "epsAvg": 2.77386,
+      "epsGrowth": -0.1842,
+      "analystCount": 10
     },
     {
       "period": "Current fiscal year",
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 15316213600,
+      "revenueAvg": 15317403320,
       "revenueGrowth": 0.0218,
-      "epsAvg": 11.51193,
-      "epsGrowth": -0.0025,
+      "epsAvg": 11.50137,
+      "epsGrowth": -0.0034,
       "analystCount": 18
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 13
   },
   "revisions": {
-    "eps7d": -0.0011856616294798616,
-    "eps30d": -0.0013516027568543088,
-    "eps60d": -0.043688117683810535,
-    "eps90d": -0.04898603271393853,
+    "eps7d": 0,
+    "eps30d": -0.003589004195949097,
+    "eps60d": -0.04491953296264528,
+    "eps90d": -0.04981207882397998,
     "revenue30d": null
   }
 }

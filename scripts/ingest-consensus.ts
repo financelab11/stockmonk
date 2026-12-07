@@ -20,6 +20,22 @@ const OUT = path.join(process.cwd(), "data", "consensus");
 const summary: Array<Record<string, unknown>> = [];
 const DELAY_MS = Number(process.env.CONSENSUS_DELAY_MS ?? 1200);
 const CONCURRENCY = Math.max(1, Number(process.env.CONSENSUS_CONCURRENCY ?? 1));
+const TODAY = new Date().toISOString().slice(0, 10);
+const SKIP_FRESH = process.env.CONSENSUS_SKIP_FRESH === "1";
+const YAHOO_ONLY_SCORE = process.env.CONSENSUS_YAHOO_ONLY_SCORE === "1";
+const NO_META = process.env.CONSENSUS_NO_META === "1";
+const META_ONLY = process.env.CONSENSUS_META_ONLY === "1";
+
+function summaryRow(consensus: Consensus): Record<string, unknown> {
+  return {
+    ticker: consensus.ticker,
+    provider: consensus.provider,
+    targetMean: consensus.targetMean,
+    analysts: consensus.analystCount,
+    estimates: consensus.estimates.length,
+    history: consensus.history.length,
+  };
+}
 
 type SecQuarter = { end: string; revenue: number | null };
 
@@ -56,23 +72,34 @@ function attachRevenueActual(
 }
 
 async function refreshTicker(ticker: string): Promise<void> {
+  const file = isResearchTicker(ticker)
+    ? path.join(OUT, `${ticker}.json`)
+    : tickerDir(ticker, "consensus.json");
   try {
-    const consensus = await fetchConsensus(ticker);
+    if (SKIP_FRESH) {
+      try {
+        const existing = JSON.parse(
+          await fs.readFile(file, "utf8"),
+        ) as Consensus;
+        if (
+          existing.asOf === TODAY &&
+          existing.provider.startsWith("Yahoo Finance")
+        ) {
+          summary.push(summaryRow(existing));
+          return;
+        }
+      } catch {
+        // no fresh file; fetch below
+      }
+    }
+    const consensus = await fetchConsensus(ticker, TODAY, {
+      yahooOnly: YAHOO_ONLY_SCORE && !isResearchTicker(ticker),
+    });
     const enriched = attachRevenueActual(consensus, await secQuarters(ticker));
     const parsed = consensusSchema.parse(enriched);
-    const file = isResearchTicker(ticker)
-      ? path.join(OUT, `${ticker}.json`)
-      : tickerDir(ticker, "consensus.json");
     await fs.mkdir(path.dirname(file), { recursive: true });
     await fs.writeFile(file, JSON.stringify(parsed, null, 2), "utf8");
-    summary.push({
-      ticker,
-      provider: parsed.provider,
-      targetMean: parsed.targetMean,
-      analysts: parsed.analystCount,
-      estimates: parsed.estimates.length,
-      history: parsed.history.length,
-    });
+    summary.push(summaryRow(parsed));
     console.log(
       `[consensus] ${ticker}: target ${parsed.targetMean ?? "n/a"}, ${parsed.analystCount ?? "?"} analysts, ${parsed.estimates.length} estimates`,
     );
@@ -82,8 +109,50 @@ async function refreshTicker(ticker: string): Promise<void> {
   }
 }
 
+async function writeMeta() {
+  summary.sort((a, b) => String(a.ticker).localeCompare(String(b.ticker)));
+  await fs.writeFile(
+    path.join(OUT, "_meta.json"),
+    JSON.stringify(
+      {
+        generatedAt: new Date().toISOString(),
+        providers: ["Yahoo Finance", "Nasdaq"],
+        note: "Third-party analyst consensus, shown with attribution. Not a Stockmonk rating or price target.",
+        succeeded: summary.filter((row) => !row.error).length,
+        failed: summary.filter((row) => row.error).length,
+        tickers: summary,
+      },
+      null,
+      2,
+    ),
+    "utf8",
+  );
+}
+
 async function main() {
   await fs.mkdir(OUT, { recursive: true });
+
+  if (META_ONLY) {
+    for (const ticker of ACTIVE_SCORE_TICKERS) {
+      const file = isResearchTicker(ticker)
+        ? path.join(OUT, `${ticker}.json`)
+        : tickerDir(ticker, "consensus.json");
+      try {
+        const existing = JSON.parse(
+          await fs.readFile(file, "utf8"),
+        ) as Consensus;
+        summary.push(summaryRow(existing));
+      } catch {
+        summary.push({ ticker, error: "missing consensus file" });
+      }
+    }
+    await writeMeta();
+    console.log(
+      `[consensus] metadata rebuilt for ${summary.length} tickers`,
+    );
+    return;
+  }
+
   const requested = [
     ...(process.env.CONSENSUS_TICKERS ?? "").split(","),
     ...process.argv.slice(2),
@@ -114,29 +183,14 @@ async function main() {
 
   summary.sort((a, b) => String(a.ticker).localeCompare(String(b.ticker)));
 
-  if (requested.length > 0) {
+  if (NO_META || requested.length > 0) {
     console.log(
-      "[consensus] filtered run; keeping the existing full metadata snapshot",
+      "[consensus] scoped run; keeping the existing full metadata snapshot",
     );
     return;
   }
 
-  await fs.writeFile(
-    path.join(OUT, "_meta.json"),
-    JSON.stringify(
-      {
-        generatedAt: new Date().toISOString(),
-        providers: ["Yahoo Finance", "Nasdaq"],
-        note: "Third-party analyst consensus, shown with attribution. Not a Stockmonk rating or price target.",
-        succeeded: summary.filter((row) => !row.error).length,
-        failed: summary.filter((row) => row.error).length,
-        tickers: summary,
-      },
-      null,
-      2,
-    ),
-    "utf8",
-  );
+  await writeMeta();
 }
 
 main().catch((error) => {

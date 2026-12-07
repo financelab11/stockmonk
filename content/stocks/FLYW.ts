@@ -10,45 +10,45 @@ export const FLYW: StockStory = {
     "FLYW growth: revenue +31.0% to $763.7M, with a 36.8% multi-year CAGR.",
     "FLYW profitability: operating margin 7.8%, 6.6% ROIC and 8.7% ROE.",
     "FLYW cash: $134.3M of free cash flow and $410.2M of net cash.",
-    "FLYW valuation: P/E 36.3x and EV/EBITDA 83.6x against 33.8x for peers."
+    "FLYW valuation: P/E 38.2x and EV/EBITDA 88.7x against 78.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1580560/000119312526067540/flyw-20251231.htm",
   "irUrl": "https://www.flywire.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Flywire's growth engine durable?",
-      "answer": "Revenue compounded at 36.8% from the first to the latest fiscal year, and the latest quarter grew 25.1%. The current-year consensus looks for 28.5% revenue growth and $1.34 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Client growth and margin."
+      "answer": "Revenue compounded at 36.8% from the first to the latest fiscal year, and the latest quarter grew 25.1%. The current-year consensus looks for 28.4% revenue growth and $1.34 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Client growth and margin."
     },
     {
       "question": "Can the 7.8% operating margin hold?",
-      "answer": "The operating margin is -12.5% below the 20.3% peer median. Return on invested capital was 6.6%, against a 13.0% peer median. For Flywire, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is -12.5% below the 20.3% peer median. Return on invested capital was 6.6%, against a 13.1% peer median. For Flywire, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 83.6x EV/EBITDA, versus a five-year median of 93.8x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Flywire: The FCF yield is 4.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 88.7x EV/EBITDA, versus a five-year median of 95.4x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Flywire: The FCF yield is 4.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Flywire is 6 companies in Software - Infrastructure. Flywire: Median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. Flywire grew 31.0% and earned 7.8%, a -12.5% margin gap to that peer median.",
-      "Cross-border education and healthcare payments. For Flywire, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; Flywire trades at 36.3x and 83.6x. The competitive test is whether seats, usage and renewals can keep the 7.8% operating margin against that peer set."
+      "The comparison set for Flywire is 6 companies in Software - Infrastructure. Flywire: Median peer revenue growth was 28.1%, operating margin 20.3% and return on invested capital 13.1%. Flywire grew 31.0% and earned 7.8%, a -12.5% margin gap to that peer median.",
+      "Cross-border education and healthcare payments. For Flywire, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 94.6x trailing earnings and 78.4x EV/EBITDA; Flywire trades at 38.2x and 88.7x. The competitive test is whether seats, usage and renewals can keep the 7.8% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "FLYW grew 31.0% against a 24.4% median peer growth rate."
+        "detail": "FLYW grew 31.0% against a 28.1% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "FLYW earned 7.8% against a 20.3% median peer margin and 13.0% median peer ROIC."
+        "detail": "FLYW earned 7.8% against a 20.3% median peer margin and 13.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -59,17 +59,17 @@ export const FLYW: StockStory = {
   "pillars": [
     {
       "title": "36.8% revenue CAGR is the base",
-      "thesis": "Revenue compounded at 36.8% from the first to the latest fiscal year. The current-year consensus expects 28.5% growth, a third-party estimate that assumes Client growth and margin.",
+      "thesis": "Revenue compounded at 36.8% from the first to the latest fiscal year. The current-year consensus expects 28.4% growth, a third-party estimate that assumes Client growth and margin.",
       "evidence": [
         "FLYW revenue CAGR: 36.8%.",
         "FLYW latest quarter growth: +25.1%.",
-        "Current-year consensus growth: 28.5%."
+        "Current-year consensus growth: 28.4%."
       ],
       "scoreKey": "growth"
     },
     {
       "title": "7.8% operating margin is the test",
-      "thesis": "The operating margin is 7.8% against a 20.3% peer median. Return on invested capital was 6.6% versus 13.0% for peers. Cross-border education and healthcare payments.",
+      "thesis": "The operating margin is 7.8% against a 20.3% peer median. Return on invested capital was 6.6% versus 13.1% for peers. Cross-border education and healthcare payments.",
       "evidence": [
         "FLYW operating margin: 7.8%.",
         "FLYW ROIC: 6.6%.",
@@ -79,32 +79,32 @@ export const FLYW: StockStory = {
     },
     {
       "title": "17.6% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $134.3M on $763.7M of revenue, a 17.6% margin. At 83.6x EV/EBITDA versus a five-year median of 93.8x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was $134.3M on $763.7M of revenue, a 17.6% margin. At 88.7x EV/EBITDA versus a five-year median of 95.4x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "FLYW free cash flow: $134.3M.",
         "FLYW net debt / EBITDA: -14.0x.",
-        "Five-year P/E median: 106.5x."
+        "Five-year P/E median: 58.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +69.7% over the past year and +68.2% year to date, ending at $23.38. That is 95.1% of the 52-week range. Flywire: The largest peak-to-trough drawdown in the available year was -63.9%.",
-      "The price is 25.8% above its 50-day average and 63.9% above its 200-day average. For Flywire, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +76.0% over the past year and +74.4% year to date, ending at $24.24. That is 98.0% of the 52-week range. Flywire: The largest peak-to-trough drawdown in the available year was -63.9%.",
+      "The price is 28.2% above its 50-day average and 69.4% above its 200-day average. For Flywire, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FLYW 1Y +69.7%; YTD +68.2%; five-year cumulative -39.8%."
+        "detail": "FLYW 1Y +76.0%; YTD +74.4%; five-year cumulative -41.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $18.59; 200-day average $14.26."
+        "detail": "50-day average $18.91; 200-day average $14.31."
       },
       {
         "title": "Risk",
-        "detail": "FLYW maximum drawdown -63.9%; 52-week range $10.55 to $24.04; the dates differ by ticker."
+        "detail": "FLYW maximum drawdown -63.9%; 52-week range $10.55 to $24.52; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const FLYW: StockStory = {
     "paragraphs": [
       "Flywire enables cross-border education and healthcare payments, so payment volume, take rate and client growth drive revenue. Revenue was $763.7M, +31.0% year over year, at a 7.8% operating margin and $134.3M of free cash flow. The latest quarter (Q3 FY26) grew 25.1%.",
       "Flywire reports a single consolidated revenue line. United States & Canada Americas is 45.9% of revenue. The operating margin is 7.8% against a 20.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $23.38, the equity is worth $2.9B. 36.3x trailing earnings and 83.6x EV/EBITDA compare with peer medians of 91.0x and 33.8x. The 83.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $24.24, the equity is worth $3B. 38.2x trailing earnings and 88.7x EV/EBITDA compare with peer medians of 94.6x and 78.4x. The 88.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const FLYW: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 36.8% from the first to the latest fiscal year for Flywire. The latest quarter (Q3 FY26) grew 25.1%. The current-year consensus looks for 28.5% revenue growth and $1.34 of EPS.",
+      "Revenue compounded at 36.8% from the first to the latest fiscal year for Flywire. The latest quarter (Q3 FY26) grew 25.1%. The current-year consensus looks for 28.4% revenue growth and $1.34 of EPS.",
       "Flywire reports one consolidated revenue line. Client growth and margin.",
-      "The next evidence is the reported revenue run rate of $763.7M against the 36.8% historical CAGR and the +69.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $763.7M against the 36.8% historical CAGR and the +76.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,14 +159,14 @@ export const FLYW: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 28.5%."
+        "detail": "Consensus revenue growth 28.4%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
       "Revenue moved from $94.9M in FY2019 to $623M in FY2025. The operating margin expanded from -18.4% to 1.8%. The latest quarter (Q3 FY26) grew 25.1% and earned 21.1%.",
-      "Net margin was 10.3%, and diluted EPS was $0.60, -2100.0% year over year. Stock-based compensation was 11.5% of revenue, part of the gap between operating and free cash flow. FLYW cash conversion was 7.8%, so the accounting net margin is not the only test.",
+      "Net margin was 10.3%, and diluted EPS was $0.60, -2100.0% year over year. Stock-based compensation was 11.5% of revenue, part of the gap between operating and free cash flow. FLYW cash conversion was 7.4%, so the accounting net margin is not the only test.",
       "The reported revenue base is $763.7M and the latest quarter grew 25.1%; the operating margin of 7.8% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const FLYW: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 36.3x trailing earnings and 83.6x EV/EBITDA, versus peer medians of 91.0x and 33.8x. The five-year P/E range is 52.4x to 187.5x, with a median of 106.5x. On EV/EBITDA the stock is 147.3% above the peer median.",
-      "On the current-year consensus EPS of $1.34, the shares trade at 17.5x, which is a third-party estimate rather than a company forecast. 83.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.7% and the earnings yield is 2.8%."
+      "The shares trade at 38.2x trailing earnings and 88.7x EV/EBITDA, versus peer medians of 94.6x and 78.4x. The five-year P/E range is 37.2x to 190.4x, with a median of 58.7x. On EV/EBITDA the stock is 13.1% above the peer median.",
+      "On the current-year consensus EPS of $1.34, the shares trade at 18.2x, which is a third-party estimate rather than a company forecast. 88.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.5% and the earnings yield is 2.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "FLYW P/E 36.3x; EV/EBITDA 83.6x; EV/Sales 3.2x."
+        "detail": "FLYW P/E 38.2x; EV/EBITDA 88.7x; EV/Sales 3.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 106.5x; EV/EBITDA median 93.8x."
+        "detail": "P/E median 58.7x; EV/EBITDA median 95.4x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.7%; forward P/E 17.5x."
+        "detail": "FCF yield 4.5%; forward P/E 18.2x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $23.39, with a range of $21.50 to $26.00. That is the third-party view for Flywire dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $774.8M of revenue and $1.34 of EPS, implying 28.5% revenue growth. The next fiscal year is $890.3M and $1.34. EPS estimates are +24.2% over 30 days and +26.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 83.6x EV/EBITDA and 4.7% FCF yield are the independent checks on it."
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $23.89, with a range of $21.50 to $26.00. That is the third-party view for Flywire dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $774.6M of revenue and $1.34 of EPS, implying 28.4% revenue growth. The next fiscal year is $891.4M and $1.34. EPS estimates are +24.2% over 30 days and +26.8% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 88.7x EV/EBITDA and 4.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const FLYW: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "14 analysts; consensus dated Dec 1, 2026."
+        "detail": "14 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const FLYW: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 36.3x trailing earnings and 83.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.7% FCF yield and the peer multiple spread for FLYW."
+        "detail": "The 38.2x trailing earnings and 88.7x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.5% FCF yield and the peer multiple spread for FLYW."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const FLYW: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Flywire combines 31.0% revenue growth, 7.8% operating margin and $134.3M of free cash flow. The evidence supports a profitable business at a 83.6x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "Flywire combines 31.0% revenue growth, 7.8% operating margin and $134.3M of free cash flow. The evidence supports a profitable business at a 88.7x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
       "The catalyst to watch is Client growth and margin. For Flywire, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "FLYW: does 31.0% growth persist after the latest quarter?",
       "What happens to the 7.8% margin if R&D and sales efficiency rises?",
-      "FLYW: what does the 83.6x EV/EBITDA multiple require from free cash flow?"
+      "FLYW: what does the 88.7x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

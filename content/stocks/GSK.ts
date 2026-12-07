@@ -10,15 +10,15 @@ export const GSK: StockStory = {
     "GSK growth: revenue +11.7% to $44B, with a 1.7% multi-year CAGR.",
     "GSK profitability: operating margin 24.3%, 21.8% ROIC and 39.4% ROE.",
     "GSK cash: $8.6B of free cash flow and $19.3B of net debt.",
-    "GSK valuation: P/E 12.1x and EV/EBITDA 8.9x against 29.9x for peers."
+    "GSK valuation: P/E 12.3x and EV/EBITDA 9.0x against 30.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1131399/000113139926000004/gsk-20251231.htm",
   "irUrl": "https://www.gsk.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const GSK: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 8.9x EV/EBITDA, the market is capitalising the current cash flow and a path to patients, price and patent life. The FCF yield is 8.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 9.0x EV/EBITDA, the market is capitalising the current cash flow and a path to patients, price and patent life. The FCF yield is 8.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for GSK is 6 companies in Drug Manufacturers - General. GSK: Median peer revenue growth was 6.3%, operating margin 12.5% and return on invested capital 7.7%. GSK grew 11.7% and earned 24.3%, a 11.8% margin gap to that peer median.",
-      "Vaccines and specialty medicines. For GSK, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 47.4x trailing earnings and 29.9x EV/EBITDA; GSK trades at 12.1x and 8.9x. The competitive test is whether patients, price and patent life can keep the 24.3% operating margin against that peer set."
+      "Vaccines and specialty medicines. For GSK, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 47.7x trailing earnings and 30.8x EV/EBITDA; GSK trades at 12.3x and 9.0x. The competitive test is whether patients, price and patent life can keep the 24.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const GSK: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +12.0% over the past year and +6.5% year to date, ending at $51.03. That is 32.8% of the 52-week range. GSK: The largest peak-to-trough drawdown in the available year was -37.2%.",
-      "The price is 8.2% above its 50-day average and 25.5% above its 200-day average. For GSK, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +10.6% over the past year and +8.3% year to date, ending at $51.88. That is 38.1% of the 52-week range. GSK: The largest peak-to-trough drawdown in the available year was -37.7%.",
+      "The price is 9.3% above its 50-day average and 27.2% above its 200-day average. For GSK, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GSK 1Y +12.0%; YTD +6.5%; five-year cumulative +50.5%."
+        "detail": "GSK 1Y +10.6%; YTD +8.3%; five-year cumulative +51.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $47.14; 200-day average $40.66."
+        "detail": "50-day average $47.46; 200-day average $40.78."
       },
       {
         "title": "Risk",
-        "detail": "GSK maximum drawdown -37.2%; 52-week range $45.83 to $61.70; the dates differ by ticker."
+        "detail": "GSK maximum drawdown -37.7%; 52-week range $45.83 to $61.70; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const GSK: StockStory = {
     "paragraphs": [
       "GSK is a vaccines and specialty-medicines company whose value depends on vaccine franchises, oncology launches and the patent timetable. Revenue was $44B, +11.7% year over year, at a 24.3% operating margin and $8.6B of free cash flow.",
       "GSK reports a single consolidated revenue line. The operating margin is 24.3% against a 12.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $51.03, the equity is worth $102.8B. 12.1x trailing earnings and 8.9x EV/EBITDA compare with peer medians of 47.4x and 29.9x. The 8.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $51.88, the equity is worth $104.6B. 12.3x trailing earnings and 9.0x EV/EBITDA compare with peer medians of 47.7x and 30.8x. GSK: The 9.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const GSK: StockStory = {
     "paragraphs": [
       "Revenue compounded at 1.7% from the first to the latest fiscal year for GSK. No quarterly statement is available for GSK. The current-year consensus looks for 3.6% revenue growth and $4.74 of EPS.",
       "GSK reports one consolidated revenue line. Oncology launches and vaccine data.",
-      "The next evidence is the reported revenue run rate of $44B against the 1.7% historical CAGR and the +12.0% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $44B against the 1.7% historical CAGR and the +10.6% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const GSK: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $39.1B in FY2018 to $44B in FY2025. The operating margin expanded from 17.8% to 24.3%. No quarterly statement is available for GSK in the current extract.",
-      "Net margin was 19.3%, and diluted EPS was $1.87, +139.5% year over year. GSK: Stock-based compensation was 1.2% of revenue, part of the gap between operating and free cash flow. GSK cash conversion was 4.5%, so the accounting net margin is not the only test.",
+      "Net margin was 19.3%, and diluted EPS was $1.87, +139.5% year over year. GSK: Stock-based compensation was 1.2% of revenue, part of the gap between operating and free cash flow. GSK cash conversion was 4.4%, so the accounting net margin is not the only test.",
       "The reported revenue base is $44B and the latest quarter is not available; the operating margin of 24.3% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,13 +207,13 @@ export const GSK: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 12.1x trailing earnings and 8.9x EV/EBITDA, versus peer medians of 47.4x and 29.9x. For GSK, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 70.4% below the peer median.",
-      "On the current-year consensus EPS of $4.74, the shares trade at 10.8x, which is a third-party estimate rather than a company forecast. 8.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 8.4% and the earnings yield is 8.2%."
+      "The shares trade at 12.3x trailing earnings and 9.0x EV/EBITDA, versus peer medians of 47.7x and 30.8x. For GSK, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 70.9% below the peer median.",
+      "On the current-year consensus EPS of $4.74, the shares trade at 10.9x, which is a third-party estimate rather than a company forecast. GSK: 9.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 8.2% and the earnings yield is 8.1%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "GSK P/E 12.1x; EV/EBITDA 8.9x; EV/Sales 2.8x."
+        "detail": "GSK P/E 12.3x; EV/EBITDA 9.0x; EV/Sales 2.8x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const GSK: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 8.4%; forward P/E 10.8x."
+        "detail": "FCF yield 8.2%; forward P/E 10.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "9 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $57.52, with a range of $49.00 to $70.00. That is the third-party view for GSK dated Dec 1, 2026, not a Stockmonk target.",
+      "9 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $57.52, with a range of $49.00 to $70.00. That is the third-party view for GSK dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $33.8B of revenue and $4.74 of EPS, implying 3.6% revenue growth. The next fiscal year is $35.3B and $4.94. EPS estimates are -0.4% over 30 days and -1.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 8.9x EV/EBITDA and 8.4% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 9.0x EV/EBITDA and 8.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const GSK: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "9 analysts; consensus dated Dec 1, 2026."
+        "detail": "9 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const GSK: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 12.1x trailing earnings and 8.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 8.4% FCF yield and the peer multiple spread for GSK."
+        "detail": "The 12.3x trailing earnings and 9.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 8.2% FCF yield and the peer multiple spread for GSK."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const GSK: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "GSK combines 11.7% revenue growth, 24.3% operating margin and $8.6B of free cash flow. The evidence supports a profitable business at a 8.9x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "GSK combines 11.7% revenue growth, 24.3% operating margin and $8.6B of free cash flow. The evidence supports a profitable business at a 9.0x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is Oncology launches and vaccine data. For GSK, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "GSK: does 11.7% growth persist after the latest quarter?",
       "What happens to the 24.3% margin if R&D, manufacturing and commercial spend rises?",
-      "GSK: what does the 8.9x EV/EBITDA multiple require from free cash flow?"
+      "GSK: what does the 9.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

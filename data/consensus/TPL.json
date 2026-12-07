@@ -1,7 +1,7 @@
 {
   "ticker": "TPL",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/TPL/analysis",
   "targetMean": 319,
   "targetHigh": 388,
@@ -19,38 +19,38 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 298000000,
-      "revenueGrowth": 0.4085,
-      "epsAvg": 2.64058,
-      "epsGrowth": 0.4752,
-      "analystCount": 2
+      "revenueAvg": 291000000,
+      "revenueGrowth": 0.3754,
+      "epsAvg": 2.64,
+      "epsGrowth": 0.4749,
+      "analystCount": 1
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
       "revenueAvg": 304000000,
       "revenueGrowth": 0.28370002,
-      "epsAvg": 2.63208,
-      "epsGrowth": 0.2715,
-      "analystCount": 2
+      "epsAvg": 2.78,
+      "epsGrowth": 0.343,
+      "analystCount": 1
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 1055000000,
-      "revenueGrowth": 0.32169998,
-      "epsAvg": 9.363,
-      "epsGrowth": 0.3433,
-      "analystCount": 2
+      "revenueAvg": 1047000000,
+      "revenueGrowth": 0.3117,
+      "epsAvg": 9.37,
+      "epsGrowth": 0.3443,
+      "analystCount": 1
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
       "revenueAvg": 1318000000,
-      "revenueGrowth": 0.2493,
-      "epsAvg": 10.49566,
-      "epsGrowth": 0.12100001,
-      "analystCount": 2
+      "revenueGrowth": 0.2588,
+      "epsAvg": 10.71,
+      "epsGrowth": 0.143,
+      "analystCount": 1
     }
   ],
   "history": [
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 298000000,
-    "revenueGrowth": 0.4085,
-    "epsAvg": 2.64058,
-    "epsGrowth": 0.4752,
-    "analystCount": 2
+    "revenueAvg": 291000000,
+    "revenueGrowth": 0.3754,
+    "epsAvg": 2.64,
+    "epsGrowth": 0.4749,
+    "analystCount": 1
   },
   "revisions": {
-    "eps7d": 0.00937904269081491,
-    "eps30d": 0.013035405928253141,
-    "eps60d": 0.006501464119399891,
-    "eps90d": 0.06391924076868527,
+    "eps7d": -0.00846560846560851,
+    "eps30d": 0.013792775130591961,
+    "eps60d": 0.007253948392478504,
+    "eps90d": 0.06471465192807657,
     "revenue30d": null
   }
 }

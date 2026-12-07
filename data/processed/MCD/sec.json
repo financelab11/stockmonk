@@ -1,7 +1,8 @@
 {
   "ticker": "MCD",
   "cik": "0000063908",
-  "entityName": "McDONALD’S CORPORATION",
+  "entityName": "MCDONALDS CORP",
+  "sharesOutstanding": 705784744,
   "quarterly": [
     {
       "period": "Q4",

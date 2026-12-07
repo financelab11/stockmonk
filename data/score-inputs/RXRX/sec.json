@@ -1279,42 +1279,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "10-K",
-      "filed": "2026-02-25",
-      "reportDate": "2025-12-31",
-      "accession": "0001601830-26-000039",
-      "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm",
-      "items": ""
-    },
-    "latest10Q": {
-      "form": "10-Q",
-      "filed": "2026-11-02",
-      "reportDate": "2026-09-30",
-      "accession": "0001601830-26-000145",
-      "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000145/rxrx-20260930.htm",
-      "items": ""
-    },
-    "latest8K": {
-      "form": "8-K",
-      "filed": "2026-11-02",
-      "reportDate": "2026-10-31",
-      "accession": "0001601830-26-000144",
-      "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000144/rxrx-20261031.htm",
-      "items": "2.02,5.02,7.01,9.01"
-    },
+    "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 10-K (2026-02-25)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm",
-      "date": "2026-02-25"
-    },
-    {
-      "name": "SEC 10-Q (2026-11-02)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000145/rxrx-20260930.htm",
-      "date": "2026-11-02"
-    }
-  ]
+  "sources": []
 }

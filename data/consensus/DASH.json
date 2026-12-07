@@ -1,13 +1,13 @@
 {
   "ticker": "DASH",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/DASH/analysis",
-  "targetMean": 250.39105,
+  "targetMean": 250.40163,
   "targetHigh": 340,
   "targetLow": 200,
-  "recommendationKey": "strong_buy",
-  "analystCount": 38,
+  "recommendationKey": "none",
+  "analystCount": 37,
   "distribution": {
     "strongBuy": 8,
     "buy": 28,
@@ -19,37 +19,37 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 4845128880,
-      "revenueGrowth": 0.2251,
-      "epsAvg": 0.83253,
-      "epsGrowth": 0.73440003,
+      "revenueAvg": 4845864990,
+      "revenueGrowth": 0.22530001,
+      "epsAvg": 0.83153,
+      "epsGrowth": 0.7324,
       "analystCount": 30
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 4976000840,
-      "revenueGrowth": 0.23290001,
-      "epsAvg": 0.89312,
-      "epsGrowth": 1.1265,
-      "analystCount": 16
+      "revenueAvg": 4979478110,
+      "revenueGrowth": 0.2338,
+      "epsAvg": 0.88882,
+      "epsGrowth": 1.1162,
+      "analystCount": 17
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 17946364430,
-      "revenueGrowth": 0.3083,
-      "epsAvg": 2.80522,
-      "epsGrowth": 0.317,
+      "revenueAvg": 17946888820,
+      "revenueGrowth": 0.3084,
+      "epsAvg": 2.8098,
+      "epsGrowth": 0.3192,
       "analystCount": 35
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 21749366390,
-      "revenueGrowth": 0.21190001,
-      "epsAvg": 4.57322,
-      "epsGrowth": 0.6303,
+      "revenueAvg": 21748900540,
+      "revenueGrowth": 0.21180001,
+      "epsAvg": 4.55881,
+      "epsGrowth": 0.6225,
       "analystCount": 34
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 4845128880,
-    "revenueGrowth": 0.2251,
-    "epsAvg": 0.83253,
-    "epsGrowth": 0.73440003,
+    "revenueAvg": 4845864990,
+    "revenueGrowth": 0.22530001,
+    "epsAvg": 0.83153,
+    "epsGrowth": 0.7324,
     "analystCount": 30
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": 0.017995884788596372,
-    "eps60d": 0.08489351087322228,
-    "eps90d": 0.07374376090884027,
+    "eps7d": 0.00163267052138516,
+    "eps30d": 0.017766911165444377,
+    "eps60d": 0.08898957053550327,
+    "eps90d": 0.07691894937354138,
     "revenue30d": null
   }
 }

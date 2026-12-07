@@ -10,15 +10,15 @@ export const INCY: StockStory = {
     "INCY growth: revenue +24.9% to $6B, with a 15.4% multi-year CAGR.",
     "INCY profitability: operating margin 10.4%, 5.6% ROIC and 7.1% ROE.",
     "INCY cash: $740M of free cash flow and $3.3B of net cash.",
-    "INCY valuation: P/E 61.0x and EV/EBITDA 29.4x against 21.5x for peers."
+    "INCY valuation: P/E 60.8x and EV/EBITDA 29.3x against 22.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000010/incy-20251231.htm",
   "irUrl": "https://www.incyte.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const INCY: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 29.4x EV/EBITDA, versus a five-year median of 17.7x, the market is capitalising the current cash flow and a path to patients, price and patent life. Incyte: The FCF yield is 3.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 29.3x EV/EBITDA, versus a five-year median of 17.9x, the market is capitalising the current cash flow and a path to patients, price and patent life. The FCF yield is 3.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Incyte is 6 companies in Biotechnology. Incyte: Median peer revenue growth was 61.0%, operating margin -10.7% and return on invested capital -23.7%. Incyte grew 24.9% and earned 10.4%, a 21.1% margin gap to that peer median.",
-      "JAKAFI franchise and oncology pipeline. For Incyte, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 26.7x trailing earnings and 21.5x EV/EBITDA; Incyte trades at 61.0x and 29.4x. The competitive test is whether patients, price and patent life can keep the 10.4% operating margin against that peer set."
+      "JAKAFI franchise and oncology pipeline. For Incyte, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 28.4x trailing earnings and 22.9x EV/EBITDA; Incyte trades at 60.8x and 29.3x. The competitive test is whether patients, price and patent life can keep the 10.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const INCY: StockStory = {
     },
     {
       "title": "12.3% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $740M on $6B of revenue, a 12.3% margin. At 29.4x EV/EBITDA versus a five-year median of 17.7x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $740M on $6B of revenue, a 12.3% margin. At 29.3x EV/EBITDA versus a five-year median of 17.9x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "INCY free cash flow: $740M.",
         "INCY net debt / EBITDA: -4.5x.",
-        "Five-year P/E median: 29.5x."
+        "Five-year P/E median: 29.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +18.3% over the past year and +19.0% year to date, ending at $120.67. That is 72.5% of the 52-week range. Incyte: The largest peak-to-trough drawdown in the available year was -49.1%.",
-      "The price is 25.3% above its 50-day average and 52.0% above its 200-day average. For Incyte, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +19.8% over the past year and +18.7% year to date, ending at $120.37. That is 71.8% of the 52-week range. Incyte: The largest peak-to-trough drawdown in the available year was -52.9%.",
+      "The price is 25.0% above its 50-day average and 51.7% above its 200-day average. For Incyte, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "INCY 1Y +18.3%; YTD +19.0%; five-year cumulative +85.8%."
+        "detail": "INCY 1Y +19.8%; YTD +18.7%; five-year cumulative +85.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $96.32; 200-day average $79.37."
+        "detail": "50-day average $96.33; 200-day average $79.34."
       },
       {
         "title": "Risk",
-        "detail": "INCY maximum drawdown -49.1%; 52-week range $89.25 to $132.60; the dates differ by ticker."
+        "detail": "INCY maximum drawdown -52.9%; 52-week range $89.25 to $132.60; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const INCY: StockStory = {
     "paragraphs": [
       "Incyte is a commercial biopharma with a JAKAFI base and a pipeline in oncology and inflammation, so patent timing and new launches matter. Revenue was $6B, +24.9% year over year, at a 10.4% operating margin and $740M of free cash flow. The latest quarter (Q3 FY26) grew 14.0%.",
       "Incyte reports a single consolidated revenue line. The US is 93.4% of revenue. The operating margin is 10.4% against a -10.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $120.67, the equity is worth $24.6B. 61.0x trailing earnings and 29.4x EV/EBITDA compare with peer medians of 26.7x and 21.5x. The 29.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $120.37, the equity is worth $24.5B. 60.8x trailing earnings and 29.3x EV/EBITDA compare with peer medians of 28.4x and 22.9x. The 29.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const INCY: StockStory = {
     "paragraphs": [
       "Revenue compounded at 15.4% from the first to the latest fiscal year for Incyte. The latest quarter (Q3 FY26) grew 14.0%. The current-year consensus looks for 17.8% revenue growth and $3.37 of EPS.",
       "Incyte reports one consolidated revenue line. Pipeline readouts and label expansion.",
-      "The next evidence is the reported revenue run rate of $6B against the 15.4% historical CAGR and the +18.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $6B against the 15.4% historical CAGR and the +19.8% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const INCY: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 61.0x trailing earnings and 29.4x EV/EBITDA, versus peer medians of 26.7x and 21.5x. The five-year P/E range is 12.3x to 7832.1x, with a median of 29.5x. On EV/EBITDA the stock is 37.0% above the peer median.",
-      "On the current-year consensus EPS of $3.37, the shares trade at 35.8x, which is a third-party estimate rather than a company forecast. 29.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.0% and the earnings yield is 1.6%."
+      "The shares trade at 60.8x trailing earnings and 29.3x EV/EBITDA, versus peer medians of 28.4x and 22.9x. The five-year P/E range is 12.3x to 7832.1x, with a median of 29.6x. On EV/EBITDA the stock is 27.9% above the peer median.",
+      "On the current-year consensus EPS of $3.37, the shares trade at 35.7x, which is a third-party estimate rather than a company forecast. 29.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.0% and the earnings yield is 1.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "INCY P/E 61.0x; EV/EBITDA 29.4x; EV/Sales 3.5x."
+        "detail": "INCY P/E 60.8x; EV/EBITDA 29.3x; EV/Sales 3.5x."
       },
       {
         "title": "History",
-        "detail": "P/E median 29.5x; EV/EBITDA median 17.7x."
+        "detail": "P/E median 29.6x; EV/EBITDA median 17.9x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.0%; forward P/E 35.8x."
+        "detail": "FCF yield 3.0%; forward P/E 35.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "25 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $133.40, with a range of $100.00 to $157.00. That is the third-party view for Incyte dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $6.1B of revenue and $3.37 of EPS, implying 17.8% revenue growth. The next fiscal year is $6.3B and $8.69. EPS estimates are -2.8% over 30 days and -3.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 29.4x EV/EBITDA and 3.0% FCF yield are the independent checks on it."
+      "25 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $133.60, with a range of $100.00 to $157.00. That is the third-party view for Incyte dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $6.1B of revenue and $3.37 of EPS, implying 17.8% revenue growth. The next fiscal year is $6.3B and $8.69. EPS estimates are -2.1% over 30 days and -3.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 29.3x EV/EBITDA and 3.0% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const INCY: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "INCY 30-day EPS revision -2.8%; 90-day -3.8%."
+        "detail": "INCY 30-day EPS revision -2.1%; 90-day -3.1%."
       },
       {
         "title": "Coverage",
-        "detail": "25 analysts; consensus dated Dec 1, 2026."
+        "detail": "25 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const INCY: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 61.0x trailing earnings and 29.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 60.8x trailing earnings and 29.3x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 3.0% FCF yield and the peer multiple spread for INCY."
       },
       {
@@ -297,13 +297,13 @@ export const INCY: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Incyte combines 24.9% revenue growth, 10.4% operating margin and $740M of free cash flow. The evidence supports a profitable business at a 29.4x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Incyte combines 24.9% revenue growth, 10.4% operating margin and $740M of free cash flow. The evidence supports a profitable business at a 29.3x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "Incyte: The catalyst to watch is Pipeline readouts and label expansion. (2) For Incyte, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "INCY: does 24.9% growth persist after the latest quarter?",
       "What happens to the 10.4% margin if R&D, manufacturing and commercial spend rises?",
-      "INCY: what does the 29.4x EV/EBITDA multiple require from free cash flow?"
+      "INCY: what does the 29.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

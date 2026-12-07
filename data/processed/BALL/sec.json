@@ -2,6 +2,7 @@
   "ticker": "BALL",
   "cik": "0000009389",
   "entityName": "BALL CORPORATION",
+  "sharesOutstanding": 260291542,
   "quarterly": [
     {
       "period": "Q4",

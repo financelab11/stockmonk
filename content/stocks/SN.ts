@@ -10,15 +10,15 @@ export const SN: StockStory = {
     "SN growth: revenue +15.7% to $7.3B, with a 14.5% multi-year CAGR.",
     "SN profitability: operating margin 15.6%, 22.8% ROIC and 26.7% ROE.",
     "SN cash: $508.7M of free cash flow and $218.8M of net debt.",
-    "SN valuation: P/E 39.3x and EV/EBITDA 25.9x against no peer multiple for peers."
+    "SN valuation: P/E 43.8x and EV/EBITDA 28.9x against no peer multiple for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm",
   "irUrl": "https://www.sharkninja.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,7 +33,7 @@ export const SN: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 25.9x EV/EBITDA, versus a five-year median of 25.0x, the market is capitalising the current cash flow and a path to traffic, basket and price. SharkNinja: The FCF yield is 1.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 28.9x EV/EBITDA, versus a five-year median of 25.8x, the market is capitalising the current cash flow and a path to traffic, basket and price. SharkNinja: The FCF yield is 1.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
@@ -79,32 +79,32 @@ export const SN: StockStory = {
     },
     {
       "title": "7.0% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $508.7M on $7.3B of revenue, a 7.0% margin. At 25.9x EV/EBITDA versus a five-year median of 25.0x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $508.7M on $7.3B of revenue, a 7.0% margin. At 28.9x EV/EBITDA versus a five-year median of 25.8x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "SN free cash flow: $508.7M.",
         "SN net debt / EBITDA: 0.2x.",
-        "Five-year P/E median: 39.2x."
+        "Five-year P/E median: 39.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +132.5% over the past year and +107.0% year to date, ending at $235.70. That is 97.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -30.0%.",
-      "The price is 20.8% above its 50-day average and 68.1% above its 200-day average. For SharkNinja, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +147.0% over the past year and +130.8% year to date, ending at $262.71. That is 99.2% of the 52-week range. SharkNinja: The largest peak-to-trough drawdown in the available year was -30.0%.",
+      "The price is 32.1% above its 50-day average and 84.9% above its 200-day average. For SharkNinja, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "SN 1Y +132.5%; YTD +107.0%; five-year cumulative +470.3%."
+        "detail": "SN 1Y +147.0%; YTD +130.8%; five-year cumulative +535.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $195.07; 200-day average $140.19."
+        "detail": "50-day average $198.88; 200-day average $142.06."
       },
       {
         "title": "Risk",
-        "detail": "SN maximum drawdown -30.0%; 52-week range $94.94 to $238.99; the dates differ by ticker."
+        "detail": "SN maximum drawdown -30.0%; 52-week range $96.86 to $264.04; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const SN: StockStory = {
     "paragraphs": [
       "SharkNinja sells small appliances and cleaning products, a product-innovation business where new launches, retail distribution and international growth drive revenue. Revenue was $7.3B, +15.7% year over year, at a 15.6% operating margin and $508.7M of free cash flow. The latest quarter (Q3 FY26) grew 21.2%.",
       "SharkNinja reports a single consolidated revenue line. North America is 67.3% of revenue. For SharkNinja, the competitive comparison is limited by the available peer set.",
-      "At $235.70, the equity is worth $33.2B. 39.3x trailing earnings and 25.9x EV/EBITDA. The 25.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $262.71, the equity is worth $37B. 43.8x trailing earnings and 28.9x EV/EBITDA. The 28.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const SN: StockStory = {
     "paragraphs": [
       "Revenue compounded at 14.5% from the first to the latest fiscal year for SharkNinja. The latest quarter (Q3 FY26) grew 21.2%. The current-year consensus looks for 19.4% revenue growth and $6.77 of EPS.",
       "SharkNinja reports one consolidated revenue line. New launches and international.",
-      "The next evidence is the reported revenue run rate of $7.3B against the 14.5% historical CAGR and the +132.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $7.3B against the 14.5% historical CAGR and the +147.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const SN: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $3.7B in FY2021 to $6.4B in FY2025. The operating margin expanded from 11.8% to 14.4%. The latest quarter (Q3 FY26) grew 21.2% and earned 22.4%.",
-      "Net margin was 11.6%, and diluted EPS was $5.96, +58.8% year over year. SharkNinja: Stock-based compensation was 0.7% of revenue, part of the gap between operating and free cash flow. SN cash conversion was 0.3%, so the accounting net margin is not the only test.",
+      "Net margin was 11.6%, and diluted EPS was $5.96, +58.8% year over year. SharkNinja: Stock-based compensation was 0.7% of revenue, part of the gap between operating and free cash flow. SN cash conversion was 0.2%, so the accounting net margin is not the only test.",
       "The reported revenue base is $7.3B and the latest quarter grew 21.2%; the operating margin of 15.6% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const SN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 39.3x trailing earnings and 25.9x EV/EBITDA. The five-year P/E range is 38.1x to 46.5x, with a median of 39.2x. ",
-      "On the current-year consensus EPS of $6.77, the shares trade at 34.8x, which is a third-party estimate rather than a company forecast. 25.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 1.5% and the earnings yield is 2.5%."
+      "The shares trade at 43.8x trailing earnings and 28.9x EV/EBITDA. The five-year P/E range is 38.1x to 46.5x, with a median of 39.7x. ",
+      "On the current-year consensus EPS of $6.77, the shares trade at 38.8x, which is a third-party estimate rather than a company forecast. 28.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. SharkNinja: The FCF yield is 1.4% and the earnings yield is 2.3%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "SN P/E 39.3x; EV/EBITDA 25.9x; EV/Sales 4.6x."
+        "detail": "SN P/E 43.8x; EV/EBITDA 28.9x; EV/Sales 5.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 39.2x; EV/EBITDA median 25.0x."
+        "detail": "P/E median 39.7x; EV/EBITDA median 25.8x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 1.5%; forward P/E 34.8x."
+        "detail": "FCF yield 1.4%; forward P/E 38.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $249.58, with a range of $214.00 to $300.00. That is the third-party view for SharkNinja dated Dec 1, 2026, not a Stockmonk target.",
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $249.58, with a range of $214.00 to $300.00. That is the third-party view for SharkNinja dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $7.6B of revenue and $6.77 of EPS, implying 19.4% revenue growth. The next fiscal year is $8.7B and $7.90. EPS estimates are +2.6% over 30 days and +2.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 25.9x EV/EBITDA and 1.5% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 28.9x EV/EBITDA and 1.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const SN: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "14 analysts; consensus dated Dec 1, 2026."
+        "detail": "14 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const SN: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 39.3x trailing earnings and 25.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 1.5% FCF yield and the peer multiple spread for SN."
+        "detail": "The 43.8x trailing earnings and 28.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 1.4% FCF yield and the peer multiple spread for SN."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const SN: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "SharkNinja combines 15.7% revenue growth, 15.6% operating margin and $508.7M of free cash flow. The evidence supports a profitable business at a 25.9x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "SharkNinja combines 15.7% revenue growth, 15.6% operating margin and $508.7M of free cash flow. The evidence supports a profitable business at a 28.9x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is New launches and international. For SharkNinja, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "SN: does 15.7% growth persist after the latest quarter?",
       "What happens to the 15.6% margin if cost of goods, occupancy and marketing rises?",
-      "SN: what does the 25.9x EV/EBITDA multiple require from free cash flow?"
+      "SN: what does the 28.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -1,7 +1,7 @@
 {
   "ticker": "PFE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/PFE/analysis",
   "targetMean": 30.25962,
   "targetHigh": 37,
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 63125943120,
       "revenueGrowth": 0.0087,
-      "epsAvg": 3.05086,
-      "epsGrowth": -0.0525,
+      "epsAvg": 3.04873,
+      "epsGrowth": -0.053200003,
       "analystCount": 23
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 60822368210,
       "revenueGrowth": -0.0365,
-      "epsAvg": 2.95325,
-      "epsGrowth": -0.032,
+      "epsAvg": 2.95222,
+      "epsGrowth": -0.0317,
       "analystCount": 24
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 18
   },
   "revisions": {
-    "eps7d": -0.00042592786747752687,
-    "eps30d": 0.0310582096412253,
-    "eps60d": 0.025009911235645443,
-    "eps90d": 0.024941040509033785,
+    "eps7d": -0.000698163796437834,
+    "eps30d": 0.02908633074098077,
+    "eps60d": 0.02429428642463094,
+    "eps90d": 0.024225463781067047,
     "revenue30d": null
   }
 }

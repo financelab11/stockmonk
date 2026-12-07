@@ -2,6 +2,7 @@
   "ticker": "COIN",
   "cik": "0001679788",
   "entityName": "Coinbase Global, Inc.",
+  "sharesOutstanding": 264756000,
   "quarterly": [
     {
       "period": "Q4",

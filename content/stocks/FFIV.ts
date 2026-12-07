@@ -10,45 +10,45 @@ export const FFIV: StockStory = {
     "FFIV growth: revenue +10.6% to $3.4B, with a 6.2% multi-year CAGR.",
     "FFIV profitability: operating margin 23.9%, 17.0% ROIC and 18.0% ROE.",
     "FFIV cash: $868.9M of free cash flow and $1.6B of net cash.",
-    "FFIV valuation: P/E 25.9x and EV/EBITDA 18.7x against 33.8x for peers."
+    "FFIV valuation: P/E 31.2x and EV/EBITDA 22.9x against 78.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
   "irUrl": "https://www.f5.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is F5's growth engine durable?",
-      "answer": "Revenue compounded at 6.2% from the first to the latest fiscal year, and the latest quarter grew 13.3%. The current-year consensus looks for 8.5% revenue growth and $18.22 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Software subscription mix."
+      "answer": "Revenue compounded at 6.2% from the first to the latest fiscal year, and the latest quarter grew 13.3%. The current-year consensus looks for 8.7% revenue growth and $18.16 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Software subscription mix."
     },
     {
       "question": "Can the 23.9% operating margin hold?",
-      "answer": "The operating margin is 3.6% above the 20.3% peer median. Return on invested capital was 17.0%, against a 13.0% peer median. F5: The margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is 3.6% above the 20.3% peer median. Return on invested capital was 17.0%, against a 13.1% peer median. F5: The margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 18.7x EV/EBITDA, versus a five-year median of 20.2x, the market is capitalising the current cash flow and a path to seats, usage and renewals. F5: The FCF yield is 4.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 22.9x EV/EBITDA, versus a five-year median of 20.1x, the market is capitalising the current cash flow and a path to seats, usage and renewals. F5: The FCF yield is 3.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for F5 is 6 companies in Software - Infrastructure. F5: Median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. F5 grew 10.6% and earned 23.9%, a 3.6% margin gap to that peer median.",
-      "Application-delivery installed base. F5: The industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; F5 trades at 25.9x and 18.7x. The competitive test is whether seats, usage and renewals can keep the 23.9% operating margin against that peer set."
+      "The comparison set for F5 is 6 companies in Software - Infrastructure. F5: Median peer revenue growth was 28.1%, operating margin 20.3% and return on invested capital 13.1%. F5 grew 10.6% and earned 23.9%, a 3.6% margin gap to that peer median.",
+      "Application-delivery installed base. F5: The industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 94.6x trailing earnings and 78.4x EV/EBITDA; F5 trades at 31.2x and 22.9x. The competitive test is whether seats, usage and renewals can keep the 23.9% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "FFIV grew 10.6% against a 24.4% median peer growth rate."
+        "detail": "FFIV grew 10.6% against a 28.1% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "FFIV earned 23.9% against a 20.3% median peer margin and 13.0% median peer ROIC."
+        "detail": "FFIV earned 23.9% against a 20.3% median peer margin and 13.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -59,17 +59,17 @@ export const FFIV: StockStory = {
   "pillars": [
     {
       "title": "Single Reportable is the growth engine",
-      "thesis": "Revenue compounded at 6.2% from the first to the latest fiscal year, with Single Reportable at 100.0% of revenue. The current-year consensus expects 8.5% growth, a third-party estimate that assumes Software subscription mix.",
+      "thesis": "Revenue compounded at 6.2% from the first to the latest fiscal year, with Single Reportable at 100.0% of revenue. The current-year consensus expects 8.7% growth, a third-party estimate that assumes Software subscription mix.",
       "evidence": [
         "FFIV revenue CAGR: 6.2%.",
         "FFIV latest quarter growth: +13.3%.",
-        "Current-year consensus growth: 8.5%."
+        "Current-year consensus growth: 8.7%."
       ],
       "scoreKey": "growth"
     },
     {
       "title": "23.9% operating margin is the test",
-      "thesis": "The operating margin is 23.9% against a 20.3% peer median. Return on invested capital was 17.0% versus 13.0% for peers. Application-delivery installed base.",
+      "thesis": "The operating margin is 23.9% against a 20.3% peer median. Return on invested capital was 17.0% versus 13.1% for peers. Application-delivery installed base.",
       "evidence": [
         "FFIV operating margin: 23.9%.",
         "FFIV ROIC: 17.0%.",
@@ -79,32 +79,32 @@ export const FFIV: StockStory = {
     },
     {
       "title": "25.4% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $868.9M on $3.4B of revenue, a 25.4% margin. At 18.7x EV/EBITDA versus a five-year median of 20.2x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was $868.9M on $3.4B of revenue, a 25.4% margin. At 22.9x EV/EBITDA versus a five-year median of 20.1x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "FFIV free cash flow: $868.9M.",
         "FFIV net debt / EBITDA: -1.7x.",
-        "Five-year P/E median: 32.4x."
+        "Five-year P/E median: 32.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +37.8% over the past year and +28.1% year to date, ending at $328.64. That is 38.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -49.5%.",
-      "The price is 1.0% above its 50-day average and 52.1% above its 200-day average. F5: The technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +62.7% over the past year and +54.3% year to date, ending at $395.90. That is 62.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -54.0%.",
+      "The price is 21.0% above its 50-day average and 82.5% above its 200-day average. F5: The technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FFIV 1Y +37.8%; YTD +28.1%; five-year cumulative +46.8%."
+        "detail": "FFIV 1Y +62.7%; YTD +54.3%; five-year cumulative +76.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $325.32; 200-day average $216.11."
+        "detail": "50-day average $327.26; 200-day average $216.92."
       },
       {
         "title": "Risk",
-        "detail": "FFIV maximum drawdown -49.5%; 52-week range $233.96 to $483.30; the dates differ by ticker."
+        "detail": "FFIV maximum drawdown -54.0%; 52-week range $247.60 to $483.30; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const FFIV: StockStory = {
     "paragraphs": [
       "F5 sells application delivery and security, so hardware refresh and software-subscription mix drive revenue. Revenue was $3.4B, +10.6% year over year, at a 23.9% operating margin and $868.9M of free cash flow. The latest quarter (Q4 FY26) grew 13.3%.",
       "Single Reportable at 100.0%. Americas is 53.1% of revenue. The operating margin is 23.9% against a 20.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $328.64, the equity is worth $18.7B. 25.9x trailing earnings and 18.7x EV/EBITDA compare with peer medians of 91.0x and 33.8x. F5: The 18.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $395.90, the equity is worth $22.5B. 31.2x trailing earnings and 22.9x EV/EBITDA compare with peer medians of 94.6x and 78.4x. The 22.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const FFIV: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 6.2% from the first to the latest fiscal year for F5. The latest quarter (Q4 FY26) grew 13.3%. The current-year consensus looks for 8.5% revenue growth and $18.22 of EPS.",
+      "Revenue compounded at 6.2% from the first to the latest fiscal year for F5. The latest quarter (Q4 FY26) grew 13.3%. The current-year consensus looks for 8.7% revenue growth and $18.16 of EPS.",
       "F5: Single Reportable is 100.0% of revenue and the largest source of incremental growth. Software subscription mix.",
-      "The next evidence is the reported revenue run rate of $3.4B against the 6.2% historical CAGR and the +37.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $3.4B against the 6.2% historical CAGR and the +62.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,14 +159,14 @@ export const FFIV: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 8.5%."
+        "detail": "Consensus revenue growth 8.7%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
       "Revenue moved from $2.2B in FY2019 to $3.4B in FY2026. The operating margin expanded from 23.1% to 23.9%. The latest quarter (Q4 FY26) grew 13.3% and earned 23.1%.",
-      "Net margin was 21.1%, and diluted EPS was $12.53, +6.1% year over year. F5: Stock-based compensation was 7.6% of revenue, part of the gap between operating and free cash flow. FFIV cash conversion was 0.4%, so the accounting net margin is not the only test.",
+      "Net margin was 21.1%, and diluted EPS was $12.53, +6.1% year over year. F5: Stock-based compensation was 7.6% of revenue, part of the gap between operating and free cash flow. FFIV cash conversion was 0.3%, so the accounting net margin is not the only test.",
       "The reported revenue base is $3.4B and the latest quarter grew 13.3%; the operating margin of 23.9% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const FFIV: StockStory = {
   "cash": {
     "paragraphs": [
       "F5 generated $868.9M, a 25.4% margin. Capital expenditure was $90.5M, or 2.7% of revenue. F5: Operating cash flow covered 132.9% of net income, which is the first test of earnings quality.",
-      "Net debt is -$1.6B, or -1.7x EBITDA. F5 bought back 3.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$1.6B, or -1.7x EBITDA. F5 bought back 2.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is deferred revenue and cash conversion: the 25.4% FCF margin and -$1.6B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const FFIV: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 25.9x trailing earnings and 18.7x EV/EBITDA, versus peer medians of 91.0x and 33.8x. The five-year P/E range is 24.3x to 50.6x, with a median of 32.4x. On EV/EBITDA the stock is 44.6% below the peer median.",
-      "On the current-year consensus EPS of $18.22, the shares trade at 18.0x, which is a third-party estimate rather than a company forecast. F5: 18.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.6% and the earnings yield is 3.9%."
+      "The shares trade at 31.2x trailing earnings and 22.9x EV/EBITDA, versus peer medians of 94.6x and 78.4x. The five-year P/E range is 24.3x to 50.6x, with a median of 32.3x. On EV/EBITDA the stock is 70.8% below the peer median.",
+      "On the current-year consensus EPS of $18.16, the shares trade at 21.8x, which is a third-party estimate rather than a company forecast. 22.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.9% and the earnings yield is 3.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "FFIV P/E 25.9x; EV/EBITDA 18.7x; EV/Sales 5.0x."
+        "detail": "FFIV P/E 31.2x; EV/EBITDA 22.9x; EV/Sales 6.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 32.4x; EV/EBITDA median 20.2x."
+        "detail": "P/E median 32.3x; EV/EBITDA median 20.1x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.6%; forward P/E 18.0x."
+        "detail": "FCF yield 3.9%; forward P/E 21.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "9 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $436.33, with a range of $300.00 to $540.00. That is the third-party view for F5 dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $3.7B of revenue and $18.22 of EPS, implying 8.5% revenue growth. The next fiscal year is $4B and $20.08. EPS estimates are +0.6% over 30 days and +0.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 18.7x EV/EBITDA and 4.6% FCF yield are the independent checks on it."
+      "9 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $439.67, with a range of $300.00 to $540.00. That is the third-party view for F5 dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $3.7B of revenue and $18.16 of EPS, implying 8.7% revenue growth. The next fiscal year is $4B and $19.82. EPS estimates are -0.4% over 30 days and +0.2% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 22.9x EV/EBITDA and 3.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const FFIV: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "FFIV 30-day EPS revision +0.6%; 90-day +0.6%."
+        "detail": "FFIV 30-day EPS revision -0.4%; 90-day +0.2%."
       },
       {
         "title": "Coverage",
-        "detail": "9 analysts; consensus dated Dec 1, 2026."
+        "detail": "9 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const FFIV: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 25.9x trailing earnings and 18.7x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.6% FCF yield and the peer multiple spread for FFIV."
+        "detail": "The 31.2x trailing earnings and 22.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.9% FCF yield and the peer multiple spread for FFIV."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const FFIV: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "F5 combines 10.6% revenue growth, 23.9% operating margin and $868.9M of free cash flow. The evidence supports a profitable business at a 18.7x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "F5 combines 10.6% revenue growth, 23.9% operating margin and $868.9M of free cash flow. The evidence supports a profitable business at a 22.9x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
       "The catalyst to watch is Software subscription mix. F5: The view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "FFIV: does 10.6% growth persist after the latest quarter?",
       "What happens to the 23.9% margin if R&D and sales efficiency rises?",
-      "FFIV: what does the 18.7x EV/EBITDA multiple require from free cash flow?"
+      "FFIV: what does the 22.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

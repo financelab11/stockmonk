@@ -10,15 +10,15 @@ export const AJG: StockStory = {
     "AJG growth: revenue +25.6% to $16.4B, with a 10.5% multi-year CAGR.",
     "AJG profitability: operating margin 13.1%, 4.5% ROIC and 7.1% ROE.",
     "AJG cash: $2.9B of free cash flow and $12.8B of net debt.",
-    "AJG valuation: P/E 43.8x and EV/EBITDA 24.5x against 18.1x for peers."
+    "AJG valuation: P/E 43.9x and EV/EBITDA 24.5x against 18.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/354190/000162828026008662/ajg-20251231.htm",
   "irUrl": "https://www.ajg.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const AJG: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 24.5x EV/EBITDA, versus a five-year median of 35.1x, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Arthur J. Gallagher, the FCF yield is 3.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 24.5x EV/EBITDA, versus a five-year median of 34.9x, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Arthur J. Gallagher, the FCF yield is 3.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Arthur J. Gallagher is 5 companies in Insurance Brokers. For Arthur J. Gallagher, median peer revenue growth was 7.6%, operating margin 21.4% and return on invested capital 10.3%. Arthur J. Gallagher grew 25.6% and earned 13.1%, a -8.2% margin gap to that peer median.",
-      "The moat is client relationships, specialized expertise and a decentralized operating model that keeps producers close to customers. For Arthur J. Gallagher, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 22.2x trailing earnings and 18.1x EV/EBITDA; Arthur J. Gallagher trades at 43.8x and 24.5x. For Arthur J. Gallagher, the competitive test is whether premiums, reserves and float can keep the 13.1% operating margin against that peer set."
+      "The moat is client relationships, specialized expertise and a decentralized operating model that keeps producers close to customers. For Arthur J. Gallagher, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 22.3x trailing earnings and 18.8x EV/EBITDA; Arthur J. Gallagher trades at 43.9x and 24.5x. For Arthur J. Gallagher, the competitive test is whether premiums, reserves and float can keep the 13.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const AJG: StockStory = {
     },
     {
       "title": "17.6% free-cash-flow margin funds the debate",
-      "thesis": "For Arthur J. Gallagher, free cash flow was $2.9B on $16.4B of revenue, a 17.6% margin. At 24.5x EV/EBITDA versus a five-year median of 35.1x, the market is paying for the current cash profile and reserves, float and capital.",
+      "thesis": "For Arthur J. Gallagher, free cash flow was $2.9B on $16.4B of revenue, a 17.6% margin. At 24.5x EV/EBITDA versus a five-year median of 34.9x, the market is paying for the current cash profile and reserves, float and capital.",
       "evidence": [
         "AJG free cash flow: $2.9B.",
         "AJG net debt / EBITDA: 3.6x.",
-        "Five-year P/E median: 57.5x."
+        "Five-year P/E median: 57.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +19.3% over the past year and +14.4% year to date, ending at $290.22. That is 95.8% of the 52-week range. Arthur J. Gallagher: The largest peak-to-trough drawdown in the available year was -42.5%.",
-      "The price is 9.4% above its 50-day average and 38.9% above its 200-day average. For Arthur J. Gallagher, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +19.9% over the past year and +14.6% year to date, ending at $290.77. That is 95.0% of the 52-week range. Arthur J. Gallagher: The largest peak-to-trough drawdown in the available year was -42.7%.",
+      "The price is 10.0% above its 50-day average and 39.0% above its 200-day average. For Arthur J. Gallagher, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AJG 1Y +19.3%; YTD +14.4%; five-year cumulative +88.3%."
+        "detail": "AJG 1Y +19.9%; YTD +14.6%; five-year cumulative +82.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $265.20; 200-day average $208.87."
+        "detail": "50-day average $264.32; 200-day average $209.11."
       },
       {
         "title": "Risk",
-        "detail": "AJG maximum drawdown -42.5%; 52-week range $190.75 to $294.62; the dates differ by ticker."
+        "detail": "AJG maximum drawdown -42.7%; 52-week range $190.75 to $296.00; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const AJG: StockStory = {
     "paragraphs": [
       "Arthur J. Gallagher is an insurance broker that grows by acquiring agencies and retaining clients, so organic growth and acquisition multiples matter together. Revenue was $16.4B, +25.6% year over year, at a 13.1% operating margin and $2.9B of free cash flow. The latest quarter (Q3 FY26) grew 18.2%.",
       "Brokerage at 87.4%, Risk Management at 12.5% and Corporate at 0.0%. The US is 67.4% of revenue. The operating margin is 13.1% against a 21.4% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $290.22, the equity is worth $74.4B. 43.8x trailing earnings and 24.5x EV/EBITDA compare with peer medians of 22.2x and 18.1x. The multiple assumes continued double-digit earnings growth from a mix of organic growth and acquisitions."
+      "At $290.77, the equity is worth $74.6B. 43.9x trailing earnings and 24.5x EV/EBITDA compare with peer medians of 22.3x and 18.8x. The multiple assumes continued double-digit earnings growth from a mix of organic growth and acquisitions."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const AJG: StockStory = {
     "paragraphs": [
       "Revenue compounded at 10.5% from the first to the latest fiscal year for Arthur J. Gallagher. The latest quarter (Q3 FY26) grew 18.2%. The current-year consensus looks for 20.6% revenue growth and $13.09 of EPS.",
       "Brokerage is 87.4% of revenue and the largest source of incremental growth. The next catalyst is organic growth in brokerage and the margin contribution from recent acquisitions.",
-      "The next evidence is the reported revenue run rate of $16.4B against the 10.5% historical CAGR and the +19.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $16.4B against the 10.5% historical CAGR and the +19.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,17 +207,17 @@ export const AJG: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 43.8x trailing earnings and 24.5x EV/EBITDA, versus peer medians of 22.2x and 18.1x. The five-year P/E range is 41.8x to 77.3x, with a median of 57.5x. On EV/EBITDA the stock is 35.6% above the peer median.",
+      "The shares trade at 43.9x trailing earnings and 24.5x EV/EBITDA, versus peer medians of 22.3x and 18.8x. The five-year P/E range is 41.8x to 77.3x, with a median of 57.2x. On EV/EBITDA the stock is 30.7% above the peer median.",
       "On the current-year consensus EPS of $13.09, the shares trade at 22.2x, which is a third-party estimate rather than a company forecast. The multiple assumes continued double-digit earnings growth from a mix of organic growth and acquisitions. The FCF yield is 3.9% and the earnings yield is 2.3%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "AJG P/E 43.8x; EV/EBITDA 24.5x; EV/Sales 5.3x."
+        "detail": "AJG P/E 43.9x; EV/EBITDA 24.5x; EV/Sales 5.3x."
       },
       {
         "title": "History",
-        "detail": "P/E median 57.5x; EV/EBITDA median 35.1x."
+        "detail": "P/E median 57.2x; EV/EBITDA median 34.9x."
       },
       {
         "title": "Expectations",
@@ -227,9 +227,9 @@ export const AJG: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $301.50, with a range of $253.00 to $388.00. That is the third-party view for Arthur J. Gallagher dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $16.6B of revenue and $13.09 of EPS, implying 20.6% revenue growth. The next fiscal year is $17.9B and $14.79. EPS estimates are -0.1% over 30 days and -0.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 24.5x EV/EBITDA and 3.9% FCF yield are the independent checks on it."
+      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $301.50, with a range of $253.00 to $388.00. That is the third-party view for Arthur J. Gallagher dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $16.6B of revenue and $13.09 of EPS, implying 20.6% revenue growth. The next fiscal year is $17.9B and $14.79. Arthur J. Gallagher: EPS estimates are -0.1% over 30 days and -0.7% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 24.5x EV/EBITDA and 3.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const AJG: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "18 analysts; consensus dated Dec 1, 2026."
+        "detail": "18 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const AJG: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "For Arthur J. Gallagher, the 43.8x trailing earnings and 24.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "For Arthur J. Gallagher, the 43.9x trailing earnings and 24.5x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 3.9% FCF yield and the peer multiple spread for AJG."
       },
       {

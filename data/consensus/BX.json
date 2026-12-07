@@ -1,7 +1,7 @@
 {
   "ticker": "BX",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/BX/analysis",
   "targetMean": 139.04349,
   "targetHigh": 169,
@@ -30,8 +30,8 @@
       "endDate": "2027-03-31",
       "revenueAvg": 3992100000,
       "revenueGrowth": 0.1627,
-      "epsAvg": 1.53607,
-      "epsGrowth": 0.1295,
+      "epsAvg": 1.53536,
+      "epsGrowth": 0.1289,
       "analystCount": 14
     },
     {
@@ -39,17 +39,17 @@
       "endDate": "2026-12-31",
       "revenueAvg": 14785285320,
       "revenueGrowth": 0.13069999,
-      "epsAvg": 5.93179,
-      "epsGrowth": 0.065,
-      "analystCount": 23
+      "epsAvg": 5.95214,
+      "epsGrowth": 0.0686,
+      "analystCount": 24
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
       "revenueAvg": 18391530320,
       "revenueGrowth": 0.2439,
-      "epsAvg": 7.36091,
-      "epsGrowth": 0.2409,
+      "epsAvg": 7.36011,
+      "epsGrowth": 0.2365,
       "analystCount": 25
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 18
   },
   "revisions": {
-    "eps7d": 0.0019052412714446465,
-    "eps30d": 0.003288032677361885,
-    "eps60d": -0.014079614393750384,
-    "eps90d": -0.014469469402945356,
+    "eps7d": 0.0034306676399535885,
+    "eps30d": 0.005342445160974263,
+    "eps60d": -0.006481421205581039,
+    "eps90d": -0.011088441703439922,
     "revenue30d": null
   }
 }

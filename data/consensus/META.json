@@ -1,7 +1,7 @@
 {
   "ticker": "META",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/META/analysis",
   "targetMean": 844.2607,
   "targetHigh": 1050,
@@ -21,7 +21,7 @@
       "endDate": "2026-12-31",
       "revenueAvg": 75180017350,
       "revenueGrowth": 0.2552,
-      "epsAvg": 8.32406,
+      "epsAvg": 8.32381,
       "epsGrowth": -0.0626,
       "analystCount": 40
     },
@@ -30,8 +30,8 @@
       "endDate": "2027-03-31",
       "revenueAvg": 68604480850,
       "revenueGrowth": 0.2183,
-      "epsAvg": 7.64423,
-      "epsGrowth": -0.2678,
+      "epsAvg": 7.6459,
+      "epsGrowth": -0.2676,
       "analystCount": 30
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 313291307170,
       "revenueGrowth": 0.2195,
-      "epsAvg": 33.78787,
-      "epsGrowth": 0.1649,
+      "epsAvg": 33.79662,
+      "epsGrowth": 0.16520001,
       "analystCount": 56
     }
   ],
@@ -91,7 +91,7 @@
     "endDate": "2026-12-31",
     "revenueAvg": 75180017350,
     "revenueGrowth": 0.2552,
-    "epsAvg": 8.32406,
+    "epsAvg": 8.32381,
     "epsGrowth": -0.0626,
     "analystCount": 40
   },

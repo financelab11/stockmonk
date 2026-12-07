@@ -1,12 +1,12 @@
 {
   "ticker": "FLS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/FLS/analysis",
-  "targetMean": 91.2,
+  "targetMean": 91.9,
   "targetHigh": 100,
   "targetLow": 75,
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "analystCount": 10,
   "distribution": {
     "strongBuy": 1,
@@ -28,11 +28,11 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 1194375430,
-      "revenueGrowth": 0.118,
-      "epsAvg": 0.92288,
-      "epsGrowth": 0.0857,
-      "analystCount": 6
+      "revenueAvg": 1193457530,
+      "revenueGrowth": 0.1172,
+      "epsAvg": 0.9239,
+      "epsGrowth": 0.086899996,
+      "analystCount": 7
     },
     {
       "period": "Current fiscal year",
@@ -46,7 +46,7 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 5184277380,
+      "revenueAvg": 5184192870,
       "revenueGrowth": 0.070300005,
       "epsAvg": 4.64798,
       "epsGrowth": 0.1184,
@@ -96,10 +96,10 @@
     "analystCount": 10
   },
   "revisions": {
-    "eps7d": 0.012856415168376323,
-    "eps30d": 0.010587954924590637,
-    "eps60d": 0.010408587510181366,
-    "eps90d": 0.010388934678327022,
+    "eps7d": 0,
+    "eps30d": 0,
+    "eps60d": 0.010587954924590637,
+    "eps90d": 0.00951515696243721,
     "revenue30d": null
   }
 }

@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 371.6400146484375,
-    "prevClose": 359.79998779296875,
-    "changePct": 0.0329072464068052,
-    "asOf": "2026-11-30",
+    "close": 376.2099914550781,
+    "prevClose": 375.7799987792969,
+    "changePct": 0.001144267063649007,
+    "asOf": "2026-12-04",
     "high52": 493.9800109863281,
     "low52": 161.92999267578125,
-    "marketCap": 101190990527.70996,
+    "marketCap": 102435314232.16919,
     "sharesOutstanding": 272282280,
-    "dividendYield": 0.012200001,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0.012200001
   },
   "ttm": {
     "period": "TTM",
@@ -1403,21 +1399,21 @@
     "interestCover": 12.902654867256636,
     "freeCashFlowTtm": 20842000000,
     "ebitdaTtm": 25181000000,
-    "pe": 6.9162046700642446,
-    "evEbitda": 4.789483758695443,
-    "evSales": 0.6899541792203087,
-    "pfcf": 4.855147803843679,
-    "fcfYield": 0.20596695309838542,
-    "return1y": 0.9221107847589158,
-    "returnYtd": 1.2829285576030367,
-    "return5y": 5.779397293660526
+    "pe": 7.001251741656017,
+    "evEbitda": 4.838898940954259,
+    "evSales": 0.6970727358819747,
+    "pfcf": 4.914850505333902,
+    "fcfYield": 0.20346498818524342,
+    "return1y": 1.0070406346127987,
+    "returnYtd": 1.3110012358622187,
+    "return5y": 5.64987015985388
   },
   "factorChips": [
     {
       "key": "growth",
       "label": "Growth: Strong",
       "tone": "positive",
-      "detail": "94th percentile revenue/EPS growth in the covered universe."
+      "detail": "95th percentile revenue/EPS growth in the covered universe."
     },
     {
       "key": "profitability",
@@ -1441,12 +1437,12 @@
       "key": "valuation",
       "label": "Valuation: Above peers",
       "tone": "info",
-      "detail": "90th percentile cheapness on EV/EBITDA within the covered universe."
+      "detail": "88th percentile cheapness on EV/EBITDA within the covered universe."
     }
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -1562,21 +1558,21 @@
       "pe": 3.709391355600456,
       "evEbitda": 9.328223993409102,
       "evSales": 0.5435002412476542,
-      "pfcf": 59.76385236340247
+      "pfcf": 59.763852363402464
     },
     {
       "date": "2023-05-01",
-      "pe": 3.3489540185934614,
+      "pe": 3.348954018593462,
       "evEbitda": 8.7707186425744,
       "evSales": 0.5110177137172681,
-      "pfcf": 53.956666836153886
+      "pfcf": 53.95666683615389
     },
     {
       "date": "2023-06-01",
-      "pe": 2.748306596032064,
+      "pe": 2.7483065960320645,
       "evEbitda": 6.125775533378788,
       "evSales": 0.3791136416647937,
-      "pfcf": 15.66422975042331
+      "pfcf": 15.664229750423312
     },
     {
       "date": "2023-07-03",
@@ -1776,10 +1772,10 @@
     },
     {
       "date": "2025-11-03",
-      "pe": 6.570563327181601,
+      "pe": 6.5705633271816,
       "evEbitda": 4.62990469555075,
       "evSales": 0.49179431267048407,
-      "pfcf": 4.454638180074219
+      "pfcf": 4.454638180074218
     },
     {
       "date": "2025-12-01",
@@ -1846,10 +1842,10 @@
     },
     {
       "date": "2026-09-01",
-      "pe": 12.380255781647598,
-      "evEbitda": 7.644224190855982,
-      "evSales": 0.8458064231835183,
-      "pfcf": 7.889700976089813
+      "pe": 12.3802557816476,
+      "evEbitda": 7.644224190855983,
+      "evSales": 0.8458064231835184,
+      "pfcf": 7.889700976089815
     },
     {
       "date": "2026-10-01",
@@ -1864,6 +1860,13 @@
       "evEbitda": 8.406476994377622,
       "evSales": 0.9301470051982973,
       "pfcf": 8.865923537067644
+    },
+    {
+      "date": "2026-12-01",
+      "pe": 7.069177970903563,
+      "evEbitda": 4.8783663433656335,
+      "evSales": 0.7027582545325516,
+      "pfcf": 4.962534444501009
     }
   ],
   "sources": [
@@ -1875,8 +1878,8 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/MPC",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:16.580Z"
+  "updatedAt": "2026-12-07T07:20:48.399Z"
 }

@@ -10,15 +10,15 @@ export const QGEN: StockStory = {
     "QGEN growth: revenue +5.7% to $2.1B, with a 4.8% multi-year CAGR.",
     "QGEN profitability: operating margin 22.3%, 7.8% ROIC and 11.2% ROE.",
     "QGEN cash: $453.3M of free cash flow and $555.5M of net debt.",
-    "QGEN valuation: P/E 23.9x and EV/EBITDA 16.3x against 28.9x for peers."
+    "QGEN valuation: P/E 23.9x and EV/EBITDA 16.2x against 29.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1015820/000101582026000018/qgen-20251231.htm",
   "irUrl": "https://www.qiagen.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const QGEN: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 16.3x EV/EBITDA, the market is capitalising the current cash flow and a path to patients, price and patent life. Qiagen N.V: The FCF yield is 4.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 16.2x EV/EBITDA, the market is capitalising the current cash flow and a path to patients, price and patent life. Qiagen N.V: The FCF yield is 4.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Qiagen N.V is 6 companies in Diagnostics & Research. Median peer revenue growth was 7.1%, operating margin 19.1% and return on invested capital 9.1%. Qiagen N.V grew 5.7% and earned 22.3%, a 3.2% margin gap to that peer median.",
-      "Sample-preparation and diagnostic tools. For Qiagen N.V, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 36.0x trailing earnings and 28.9x EV/EBITDA; Qiagen N.V trades at 23.9x and 16.3x. The competitive test is whether patients, price and patent life can keep the 22.3% operating margin against that peer set."
+      "Sample-preparation and diagnostic tools. For Qiagen N.V, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 36.3x trailing earnings and 29.1x EV/EBITDA; Qiagen N.V trades at 23.9x and 16.2x. The competitive test is whether patients, price and patent life can keep the 22.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const QGEN: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +5.0% over the past year and +10.0% year to date, ending at $49.26. That is 66.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -40.7%.",
-      "The price is 10.4% above its 50-day average and 5.1% above its 200-day average. For Qiagen N.V, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +5.4% over the past year and +9.9% year to date, ending at $49.20. That is 65.9% of the 52-week range. Qiagen N.V: The largest peak-to-trough drawdown in the available year was -42.4%.",
+      "The price is 10.1% above its 50-day average and 5.0% above its 200-day average. For Qiagen N.V, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "QGEN 1Y +5.0%; YTD +10.0%; five-year cumulative -7.9%."
+        "detail": "QGEN 1Y +5.4%; YTD +9.9%; five-year cumulative -6.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $44.61; 200-day average $46.85."
+        "detail": "50-day average $44.69; 200-day average $46.87."
       },
       {
         "title": "Risk",
-        "detail": "QGEN maximum drawdown -40.7%; 52-week range $32.53 to $57.82; the dates differ by ticker."
+        "detail": "QGEN maximum drawdown -42.4%; 52-week range $32.53 to $57.82; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const QGEN: StockStory = {
     "paragraphs": [
       "Qiagen sells sample-preparation and diagnostic tools, a life-sciences supplier where consumable volumes and instrument placements drive revenue. Revenue was $2.1B, +5.7% year over year, at a 22.3% operating margin and $453.3M of free cash flow.",
       "Qiagen N.V reports a single consolidated revenue line. Total Americas is 52.0% of revenue. The operating margin is 22.3% against a 19.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $49.26, the equity is worth $10.2B. 23.9x trailing earnings and 16.3x EV/EBITDA compare with peer medians of 36.0x and 28.9x. The 16.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $49.20, the equity is worth $10.2B. 23.9x trailing earnings and 16.2x EV/EBITDA compare with peer medians of 36.3x and 29.1x. Qiagen N.V: The 16.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const QGEN: StockStory = {
     "paragraphs": [
       "Revenue compounded at 4.8% from the first to the latest fiscal year for Qiagen N.V. No quarterly statement is available for QGEN. The current-year consensus looks for 2.2% revenue growth and $2.49 of EPS.",
       "Qiagen N.V reports one consolidated revenue line. Consumables and QIAstat.",
-      "The next evidence is the reported revenue run rate of $2.1B against the 4.8% historical CAGR and the +5.0% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2.1B against the 4.8% historical CAGR and the +5.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,13 +207,13 @@ export const QGEN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 23.9x trailing earnings and 16.3x EV/EBITDA, versus peer medians of 36.0x and 28.9x. For Qiagen N.V, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 43.7% below the peer median.",
-      "On the current-year consensus EPS of $2.49, the shares trade at 19.7x, which is a third-party estimate rather than a company forecast. 16.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.5% and the earnings yield is 4.2%."
+      "The shares trade at 23.9x trailing earnings and 16.2x EV/EBITDA, versus peer medians of 36.3x and 29.1x. For Qiagen N.V, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 44.2% below the peer median.",
+      "On the current-year consensus EPS of $2.49, the shares trade at 19.7x, which is a third-party estimate rather than a company forecast. Qiagen N.V: 16.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Qiagen N.V: The FCF yield is 4.5% and the earnings yield is 4.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "QGEN P/E 23.9x; EV/EBITDA 16.3x; EV/Sales 5.1x."
+        "detail": "QGEN P/E 23.9x; EV/EBITDA 16.2x; EV/Sales 5.1x."
       },
       {
         "title": "History",
@@ -227,9 +227,9 @@ export const QGEN: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $49.77, with a range of $40.00 to $53.00. That is the third-party view for Qiagen N.V dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $2.1B of revenue and $2.49 of EPS, implying 2.2% revenue growth. The next fiscal year is $2.2B and $2.67. Qiagen N.V: EPS estimates are +2.4% over 30 days and +2.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 16.3x EV/EBITDA and 4.5% FCF yield are the independent checks on it."
+      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $49.77, with a range of $40.00 to $53.00. That is the third-party view for Qiagen N.V dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $2.1B of revenue and $2.49 of EPS, implying 2.2% revenue growth. The next fiscal year is $2.2B and $2.67. EPS estimates are +2.4% over 30 days and +2.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 16.2x EV/EBITDA and 4.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const QGEN: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "11 analysts; consensus dated Dec 1, 2026."
+        "detail": "11 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const QGEN: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 23.9x trailing earnings and 16.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 23.9x trailing earnings and 16.2x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 4.5% FCF yield and the peer multiple spread for QGEN."
       },
       {
@@ -297,13 +297,13 @@ export const QGEN: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Qiagen N.V combines 5.7% revenue growth, 22.3% operating margin and $453.3M of free cash flow. The evidence supports a profitable business at a 16.3x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Qiagen N.V combines 5.7% revenue growth, 22.3% operating margin and $453.3M of free cash flow. The evidence supports a profitable business at a 16.2x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is Consumables and QIAstat. For Qiagen N.V, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "QGEN: does 5.7% growth persist after the latest quarter?",
       "What happens to the 22.3% margin if R&D, manufacturing and commercial spend rises?",
-      "QGEN: what does the 16.3x EV/EBITDA multiple require from free cash flow?"
+      "QGEN: what does the 16.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

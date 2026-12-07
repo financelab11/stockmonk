@@ -155,11 +155,11 @@ export const EVR: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Evercore is 6 companies in Capital Markets. For Evercore, median peer revenue growth was 19.8%, operating margin 43.7% and return on invested capital 6.3%. Evercore grew 36.8% and earned 21.3%, a -22.4% margin gap to that peer median.",
-      "Evercore's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For Evercore, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 15.2x trailing earnings and 18.8x EV/EBITDA; Evercore trades at 14.8x and 8.2x. For Evercore, the competitive test is whether assets under management and fee rate can keep the 21.3% operating margin against that peer set."
+      "Evercore's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For Evercore, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 14.6x trailing earnings and 19.0x EV/EBITDA; Evercore trades at 14.9x and 8.3x. For Evercore, the competitive test is whether assets under management and fee rate can keep the 21.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -179,7 +179,7 @@ export const EVR: StockStory = {
   "pillars": [
     {
       "title": "Investment Banking & Equities is the growth engine",
-      "thesis": "Revenue compounded at 9.3% from the first to the latest fiscal year, with Investment Banking & Equities at 95.1% of revenue. The current-year consensus expects 26.2% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 9.3% from the first to the latest fiscal year, with Investment Banking & Equities at 95.1% of revenue. Evercore gets paid when a deal closes, and deals arrive in waves: The current-year consensus expects 26.2% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "EVR revenue CAGR: 9.3%.",
         "EVR latest quarter growth: +12.5%.",
@@ -199,32 +199,32 @@ export const EVR: StockStory = {
     },
     {
       "title": "35.4% free-cash-flow margin funds the debate",
-      "thesis": "For Evercore, free cash flow was $1.7B on $4.9B of revenue, a 35.4% margin. At 8.2x EV/EBITDA versus a five-year median of 11.3x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "thesis": "For Evercore, free cash flow was $1.7B on $4.9B of revenue, a 35.4% margin. At 8.3x EV/EBITDA versus a five-year median of 11.3x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
       "evidence": [
         "EVR free cash flow: $1.7B.",
         "EVR net debt / EBITDA: -2.1x.",
-        "Five-year P/E median: 18.6x."
+        "Five-year P/E median: 18.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -5.5% over the past year and -14.7% year to date, ending at $296.25. That is 35.5% of the 52-week range. Evercore gets paid when a deal closes, and deals arrive in waves: The largest peak-to-trough drawdown in the available year was -61.8%.",
-      "The price is -2.5% below its 50-day average and 62.3% above its 200-day average. For Evercore, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -8.3% over the past year and -14.3% year to date, ending at $297.68. That is 36.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -68.0%.",
+      "The price is -2.0% below its 50-day average and 63.1% above its 200-day average. For Evercore, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "EVR 1Y -5.5%; YTD -14.7%; five-year cumulative +138.6%."
+        "detail": "EVR 1Y -8.3%; YTD -14.3%; five-year cumulative +139.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $303.93; 200-day average $182.53."
+        "detail": "50-day average $303.62; 200-day average $182.57."
       },
       {
         "title": "Risk",
-        "detail": "EVR maximum drawdown -61.8%; 52-week range $245.47 to $388.71; the dates differ by ticker."
+        "detail": "EVR maximum drawdown -68.0%; 52-week range $245.47 to $388.71; the dates differ by ticker."
       }
     ]
   },
@@ -239,12 +239,12 @@ export const EVR: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 8.2x EV/EBITDA, versus a five-year median of 11.3x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For Evercore, the FCF yield is 15.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 8.3x EV/EBITDA, versus a five-year median of 11.3x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For Evercore, the FCF yield is 15.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -2,6 +2,7 @@
   "ticker": "BKR",
   "cik": "0001701605",
   "entityName": "Baker Hughes Company",
+  "sharesOutstanding": 993078473,
   "quarterly": [
     {
       "period": "Q4",

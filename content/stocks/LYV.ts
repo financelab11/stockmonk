@@ -10,15 +10,15 @@ export const LYV: StockStory = {
     "LYV growth: revenue +13.5% to $27.9B, with a 12.9% multi-year CAGR.",
     "LYV profitability: operating margin 3.2%, 5.4% ROIC and 33.1% ROE.",
     "LYV cash: $893M of free cash flow and $1.5B of net debt.",
-    "LYV valuation: P/E 286.7x and EV/EBITDA 27.9x against 12.7x for peers."
+    "LYV valuation: P/E 299.0x and EV/EBITDA 29.0x against 12.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1335258/000133525826000009/lyv-20251231.htm",
   "irUrl": "https://www.livenationentertainment.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,26 +29,26 @@ export const LYV: StockStory = {
     },
     {
       "question": "Can the 3.2% operating margin hold?",
-      "answer": "The operating margin is -21.6% below the 24.9% peer median. Return on invested capital was 5.4%, against a 20.6% peer median. For Live Nation Entertainment, the margin test is gross margin and operating leverage, not the absolute growth rate."
+      "answer": "The operating margin is -22.1% below the 25.3% peer median. Return on invested capital was 5.4%, against a 19.4% peer median. For Live Nation Entertainment, the margin test is gross margin and operating leverage, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 27.9x EV/EBITDA, versus a five-year median of 20.3x, the market is capitalising the current cash flow and a path to volume, price and mix. Live Nation Entertainment: The FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 29.0x EV/EBITDA, versus a five-year median of 20.5x, the market is capitalising the current cash flow and a path to volume, price and mix. Live Nation Entertainment: The FCF yield is 2.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Live Nation Entertainment is 2 companies in Entertainment. Median peer revenue growth was 9.6%, operating margin 24.9% and return on invested capital 20.6%. Live Nation Entertainment grew 13.5% and earned 3.2%, a -21.6% margin gap to that peer median.",
-      "Concert promotion and ticketing scale. For Live Nation Entertainment, the industry frame is end-market demand, competition and input costs. Peers trade at 21.3x trailing earnings and 12.7x EV/EBITDA; Live Nation Entertainment trades at 286.7x and 27.9x. The competitive test is whether volume, price and mix can keep the 3.2% operating margin against that peer set."
+      "The comparison set for Live Nation Entertainment is 2 companies in Entertainment. Median peer revenue growth was 11.5%, operating margin 25.3% and return on invested capital 19.4%. Live Nation Entertainment grew 13.5% and earned 3.2%, a -22.1% margin gap to that peer median.",
+      "Concert promotion and ticketing scale. For Live Nation Entertainment, the industry frame is end-market demand, competition and input costs. Peers trade at 19.3x trailing earnings and 12.8x EV/EBITDA; Live Nation Entertainment trades at 299.0x and 29.0x. The competitive test is whether volume, price and mix can keep the 3.2% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "LYV grew 13.5% against a 9.6% median peer growth rate."
+        "detail": "LYV grew 13.5% against a 11.5% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "LYV earned 3.2% against a 24.9% median peer margin and 20.6% median peer ROIC."
+        "detail": "LYV earned 3.2% against a 25.3% median peer margin and 19.4% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,50 +69,50 @@ export const LYV: StockStory = {
     },
     {
       "title": "3.2% operating margin is the test",
-      "thesis": "The operating margin is 3.2% against a 24.9% peer median. Return on invested capital was 5.4% versus 20.6% for peers. Concert promotion and ticketing scale.",
+      "thesis": "The operating margin is 3.2% against a 25.3% peer median. Return on invested capital was 5.4% versus 19.4% for peers. Concert promotion and ticketing scale.",
       "evidence": [
         "LYV operating margin: 3.2%.",
         "LYV ROIC: 5.4%.",
-        "LYV peer median operating margin: 24.9%."
+        "LYV peer median operating margin: 25.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "3.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $893M on $27.9B of revenue, a 3.2% margin. At 27.9x EV/EBITDA versus a five-year median of 20.3x, the market is paying for the current cash profile and working capital and capital expenditure.",
+      "thesis": "Free cash flow was $893M on $27.9B of revenue, a 3.2% margin. At 29.0x EV/EBITDA versus a five-year median of 20.5x, the market is paying for the current cash profile and working capital and capital expenditure.",
       "evidence": [
         "LYV free cash flow: $893M.",
         "LYV net debt / EBITDA: 0.9x.",
-        "Five-year P/E median: 52.1x."
+        "Five-year P/E median: 52.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +40.2% over the past year and +26.5% year to date, ending at $183.79. That is 91.0% of the 52-week range. Live Nation Entertainment: The largest peak-to-trough drawdown in the available year was -53.6%.",
-      "The price is 15.9% above its 50-day average and 73.9% above its 200-day average. For Live Nation Entertainment, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +37.2% over the past year and +31.9% year to date, ending at $191.65. That is 97.8% of the 52-week range. Live Nation Entertainment: The largest peak-to-trough drawdown in the available year was -60.5%.",
+      "The price is 20.6% above its 50-day average and 81.0% above its 200-day average. For Live Nation Entertainment, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "LYV 1Y +40.2%; YTD +26.5%; five-year cumulative +78.7%."
+        "detail": "LYV 1Y +37.2%; YTD +31.9%; five-year cumulative +78.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $158.58; 200-day average $105.71."
+        "detail": "50-day average $158.93; 200-day average $105.89."
       },
       {
         "title": "Risk",
-        "detail": "LYV maximum drawdown -53.6%; 52-week range $128.50 to $189.25; the dates differ by ticker."
+        "detail": "LYV maximum drawdown -60.5%; 52-week range $135.05 to $192.93; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "Live Nation runs concerts, ticketing and sponsorship, a scale business where event attendance, ticket pricing and venue economics drive profit. Revenue was $27.9B, +13.5% year over year, at a 3.2% operating margin and $893M of free cash flow. The latest quarter (Q3 FY26) grew 18.9%.",
-      "Concerts at 82.8%, Ticketing at 12.2% and Sponsorship & Advertising at 5.3%. Total Domestic Operations is 56.9% of revenue. The operating margin is 3.2% against a 24.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $183.79, the equity is worth $43.3B. 286.7x trailing earnings and 27.9x EV/EBITDA compare with peer medians of 21.3x and 12.7x. The 27.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "Concerts at 82.8%, Ticketing at 12.2% and Sponsorship & Advertising at 5.3%. Total Domestic Operations is 56.9% of revenue. The operating margin is 3.2% against a 25.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $191.65, the equity is worth $45.2B. 299.0x trailing earnings and 29.0x EV/EBITDA compare with peer medians of 19.3x and 12.8x. Live Nation Entertainment: The 29.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const LYV: StockStory = {
     "paragraphs": [
       "Revenue compounded at 12.9% from the first to the latest fiscal year for Live Nation Entertainment. The latest quarter (Q3 FY26) grew 18.9%. The current-year consensus looks for 13.1% revenue growth and -$0.44 of EPS.",
       "Concerts is 82.8% of revenue and the largest source of incremental growth. Ticket pricing and venue growth.",
-      "The next evidence is the reported revenue run rate of $27.9B against the 12.9% historical CAGR and the +40.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $27.9B against the 12.9% historical CAGR and the +37.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const LYV: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $10.8B in FY2018 to $25.2B in FY2025. The operating margin expanded from 2.5% to 5.0%. The latest quarter (Q3 FY26) grew 18.9% and earned 8.8%.",
-      "Net margin was 0.5%, and diluted EPS was -$0.17, -112.3% year over year. Live Nation Entertainment: Stock-based compensation was 0.6% of revenue, part of the gap between operating and free cash flow. LYV cash conversion was -12.1%, so the accounting net margin is not the only test.",
+      "Net margin was 0.5%, and diluted EPS was -$0.17, -112.3% year over year. Live Nation Entertainment: Stock-based compensation was 0.6% of revenue, part of the gap between operating and free cash flow. LYV cash conversion was -11.6%, so the accounting net margin is not the only test.",
       "The reported revenue base is $27.9B and the latest quarter grew 18.9%; the operating margin of 3.2% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const LYV: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 286.7x trailing earnings and 27.9x EV/EBITDA, versus peer medians of 21.3x and 12.7x. The five-year P/E range is 28.5x to 90.8x, with a median of 52.1x. On EV/EBITDA the stock is 120.5% above the peer median.",
-      "For Live Nation Entertainment, no positive current-year EPS estimate is available for a forward multiple. 27.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.1% and the earnings yield is 0.3%."
+      "The shares trade at 299.0x trailing earnings and 29.0x EV/EBITDA, versus peer medians of 19.3x and 12.8x. The five-year P/E range is 28.5x to 295.0x, with a median of 52.2x. On EV/EBITDA the stock is 126.8% above the peer median.",
+      "For Live Nation Entertainment, no positive current-year EPS estimate is available for a forward multiple. Live Nation Entertainment: 29.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.0% and the earnings yield is 0.3%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "LYV P/E 286.7x; EV/EBITDA 27.9x; EV/Sales 1.6x."
+        "detail": "LYV P/E 299.0x; EV/EBITDA 29.0x; EV/Sales 1.7x."
       },
       {
         "title": "History",
-        "detail": "P/E median 52.1x; EV/EBITDA median 20.3x."
+        "detail": "P/E median 52.2x; EV/EBITDA median 20.5x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.1%; forward P/E not available."
+        "detail": "FCF yield 2.0%; forward P/E not available."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $203.96, with a range of $145.00 to $221.00. That is the third-party view for Live Nation Entertainment dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $28.5B of revenue and -$0.44 of EPS, implying 13.1% revenue growth. The next fiscal year is $31.1B and $1.89. EPS estimates are -4.2% over 30 days and -1.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 27.9x EV/EBITDA and 2.1% FCF yield are the independent checks on it."
+      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $203.96, with a range of $145.00 to $221.00. That is the third-party view for Live Nation Entertainment dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $28.5B of revenue and -$0.44 of EPS, implying 13.1% revenue growth. The next fiscal year is $31.1B and $1.88. EPS estimates are -4.0% over 30 days and -1.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 29.0x EV/EBITDA and 2.0% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const LYV: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "LYV 30-day EPS revision -4.2%; 90-day -1.5%."
+        "detail": "LYV 30-day EPS revision -4.0%; 90-day -1.1%."
       },
       {
         "title": "Coverage",
-        "detail": "24 analysts; consensus dated Dec 1, 2026."
+        "detail": "24 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const LYV: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 286.7x trailing earnings and 27.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.1% FCF yield and the peer multiple spread for LYV."
+        "detail": "The 299.0x trailing earnings and 29.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.0% FCF yield and the peer multiple spread for LYV."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const LYV: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Live Nation Entertainment combines 13.5% revenue growth, 3.2% operating margin and $893M of free cash flow. The evidence supports a profitable business at a 27.9x EV/EBITDA multiple; the debate is whether gross margin and operating leverage can hold through the next cycle.",
+      "Live Nation Entertainment combines 13.5% revenue growth, 3.2% operating margin and $893M of free cash flow. The evidence supports a profitable business at a 29.0x EV/EBITDA multiple; the debate is whether gross margin and operating leverage can hold through the next cycle.",
       "The catalyst to watch is Ticket pricing and venue growth. For Live Nation Entertainment, the view would improve if the working capital and capital expenditure test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "LYV: does 13.5% growth persist after the latest quarter?",
       "What happens to the 3.2% margin if input costs and operating expenses rises?",
-      "LYV: what does the 27.9x EV/EBITDA multiple require from free cash flow?"
+      "LYV: what does the 29.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

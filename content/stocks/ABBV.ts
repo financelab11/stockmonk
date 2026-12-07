@@ -161,11 +161,11 @@ export const ABBV: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for AbbVie is 6 companies in Drug Manufacturers - General. For AbbVie, median peer revenue growth was 5.7%, operating margin 6.9% and return on invested capital 2.5%. AbbVie grew 10.7% and earned 32.2%, a 25.3% margin gap to that peer median.",
-      "AbbVie's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For AbbVie, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 45.0x trailing earnings and 33.6x EV/EBITDA; AbbVie trades at 49.8x and 26.2x. For AbbVie, the competitive test is whether patients, price and patent life can keep the 32.2% operating margin against that peer set."
+      "AbbVie's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For AbbVie, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 46.0x trailing earnings and 35.5x EV/EBITDA; AbbVie trades at 49.5x and 26.0x. For AbbVie, the competitive test is whether patients, price and patent life can keep the 32.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,32 +205,32 @@ export const ABBV: StockStory = {
     },
     {
       "title": "28.6% free-cash-flow margin funds the debate",
-      "thesis": "For AbbVie, free cash flow was $18.9B on $66B of revenue, a 28.6% margin. At 26.2x EV/EBITDA versus a five-year median of 23.4x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "For AbbVie, free cash flow was $18.9B on $66B of revenue, a 28.6% margin. At 26.0x EV/EBITDA versus a five-year median of 23.5x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "ABBV free cash flow: $18.9B.",
         "ABBV net debt / EBITDA: 2.8x.",
-        "Five-year P/E median: 45.6x."
+        "Five-year P/E median: 46.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +33.2% over the past year and +30.7% year to date, ending at $291.10. That is 89.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -20.4%.",
-      "The price is 22.2% above its 50-day average and 57.5% above its 200-day average. For AbbVie, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +30.4% over the past year and +30.0% year to date, ending at $289.55. That is 88.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -22.1%.",
+      "The price is 20.9% above its 50-day average and 56.3% above its 200-day average. For AbbVie, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ABBV 1Y +33.2%; YTD +30.7%; five-year cumulative +199.9%."
+        "detail": "ABBV 1Y +30.4%; YTD +30.0%; five-year cumulative +185.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $238.26; 200-day average $184.88."
+        "detail": "50-day average $239.58; 200-day average $185.27."
       },
       {
         "title": "Risk",
-        "detail": "ABBV maximum drawdown -20.4%; 52-week range $190.75 to $302.98; the dates differ by ticker."
+        "detail": "ABBV maximum drawdown -22.1%; 52-week range $190.75 to $302.98; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const ABBV: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 26.2x EV/EBITDA, versus a five-year median of 23.4x, the market is capitalising the current cash flow and a path to patients, price and patent life. For AbbVie, the FCF yield is 3.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 26.0x EV/EBITDA, versus a five-year median of 23.5x, the market is capitalising the current cash flow and a path to patients, price and patent life. For AbbVie, the FCF yield is 3.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

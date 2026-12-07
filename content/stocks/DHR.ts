@@ -10,15 +10,15 @@ export const DHR: StockStory = {
     "DHR growth: revenue +5.5% to $25.6B, with a 5.4% multi-year CAGR.",
     "DHR profitability: operating margin 20.4%, 5.7% ROIC and 8.1% ROE.",
     "DHR cash: $5.7B of free cash flow and $22.9B of net debt.",
-    "DHR valuation: P/E 37.2x and EV/EBITDA 30.6x against 22.0x for peers."
+    "DHR valuation: P/E 37.8x and EV/EBITDA 31.0x against 22.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm",
   "irUrl": "https://www.danaher.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const DHR: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 30.6x EV/EBITDA, versus a five-year median of 26.0x, the market is capitalising the current cash flow and a path to patients, price and patent life. Danaher: The FCF yield is 3.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 31.0x EV/EBITDA, versus a five-year median of 26.1x, the market is capitalising the current cash flow and a path to patients, price and patent life. Danaher: The FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Danaher is 6 companies in Diagnostics & Research. Median peer revenue growth was 7.1%, operating margin 19.5% and return on invested capital 9.1%. Danaher grew 5.5% and earned 20.4%, a 0.9% margin gap to that peer median.",
-      "Life-science and diagnostics tools. For Danaher, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 33.0x trailing earnings and 22.0x EV/EBITDA; Danaher trades at 37.2x and 30.6x. The competitive test is whether patients, price and patent life can keep the 20.4% operating margin against that peer set."
+      "Life-science and diagnostics tools. For Danaher, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 33.2x trailing earnings and 22.0x EV/EBITDA; Danaher trades at 37.8x and 31.0x. The competitive test is whether patients, price and patent life can keep the 20.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const DHR: StockStory = {
     },
     {
       "title": "22.4% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $5.7B on $25.6B of revenue, a 22.4% margin. At 30.6x EV/EBITDA versus a five-year median of 26.0x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $5.7B on $25.6B of revenue, a 22.4% margin. At 31.0x EV/EBITDA versus a five-year median of 26.1x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "DHR free cash flow: $5.7B.",
         "DHR net debt / EBITDA: 3.8x.",
-        "Five-year P/E median: 28.8x."
+        "Five-year P/E median: 29.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +2.9% over the past year and -0.0% year to date, ending at $228.98. That is 83.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -42.9%.",
-      "The price is 12.0% above its 50-day average and 3.3% above its 200-day average. For Danaher, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +3.2% over the past year and +1.6% year to date, ending at $232.60. That is 87.5% of the 52-week range. Danaher: The largest peak-to-trough drawdown in the available year was -43.6%.",
+      "The price is 13.3% above its 50-day average and 4.8% above its 200-day average. For Danaher, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DHR 1Y +2.9%; YTD -0.0%; five-year cumulative -17.1%."
+        "detail": "DHR 1Y +3.2%; YTD +1.6%; five-year cumulative -12.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $204.52; 200-day average $221.76."
+        "detail": "50-day average $205.22; 200-day average $221.89."
       },
       {
         "title": "Risk",
-        "detail": "DHR maximum drawdown -42.9%; 52-week range $160.93 to $242.80; the dates differ by ticker."
+        "detail": "DHR maximum drawdown -43.6%; 52-week range $160.93 to $242.80; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const DHR: StockStory = {
     "paragraphs": [
       "Danaher sells life-science and diagnostics tools, a portfolio where bioprocessing demand and post-Covid normalisation drive growth. Revenue was $25.6B, +5.5% year over year, at a 20.4% operating margin and $5.7B of free cash flow. The latest quarter (Q3 FY26) grew 8.3%.",
       "Diagnostics at 40.5%, Life Sciences at 29.9% and Biotechnology at 29.7%. All Other Countries is 48.7% of revenue. The operating margin is 20.4% against a 19.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $228.98, the equity is worth $161.1B. 37.2x trailing earnings and 30.6x EV/EBITDA compare with peer medians of 33.0x and 22.0x. Danaher: The 30.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $232.60, the equity is worth $163.6B. 37.8x trailing earnings and 31.0x EV/EBITDA compare with peer medians of 33.2x and 22.0x. The 31.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const DHR: StockStory = {
     "paragraphs": [
       "Revenue compounded at 5.4% from the first to the latest fiscal year for Danaher. The latest quarter (Q3 FY26) grew 8.3%. The current-year consensus looks for 6.9% revenue growth and $8.59 of EPS.",
       "Diagnostics is 40.5% of revenue and the largest source of incremental growth. Bioprocessing recovery and margin.",
-      "The next evidence is the reported revenue run rate of $25.6B against the 5.4% historical CAGR and the +2.9% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $25.6B against the 5.4% historical CAGR and the +3.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const DHR: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 37.2x trailing earnings and 30.6x EV/EBITDA, versus peer medians of 33.0x and 22.0x. The five-year P/E range is 22.3x to 40.9x, with a median of 28.8x. On EV/EBITDA the stock is 39.3% above the peer median.",
-      "On the current-year consensus EPS of $8.59, the shares trade at 26.7x, which is a third-party estimate rather than a company forecast. Danaher: 30.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.6% and the earnings yield is 2.7%."
+      "The shares trade at 37.8x trailing earnings and 31.0x EV/EBITDA, versus peer medians of 33.2x and 22.0x. The five-year P/E range is 22.3x to 40.9x, with a median of 29.1x. On EV/EBITDA the stock is 41.3% above the peer median.",
+      "On the current-year consensus EPS of $8.59, the shares trade at 27.1x, which is a third-party estimate rather than a company forecast. 31.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.5% and the earnings yield is 2.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "DHR P/E 37.2x; EV/EBITDA 30.6x; EV/Sales 7.2x."
+        "detail": "DHR P/E 37.8x; EV/EBITDA 31.0x; EV/Sales 7.3x."
       },
       {
         "title": "History",
-        "detail": "P/E median 28.8x; EV/EBITDA median 26.0x."
+        "detail": "P/E median 29.1x; EV/EBITDA median 26.1x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.6%; forward P/E 26.7x."
+        "detail": "FCF yield 3.5%; forward P/E 27.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $259.86, with a range of $220.00 to $310.00. That is the third-party view for Danaher dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $26.3B of revenue and $8.59 of EPS, implying 6.9% revenue growth. The next fiscal year is $28.3B and $9.32. EPS estimates are +0.1% over 30 days and +1.0% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 30.6x EV/EBITDA and 3.6% FCF yield are the independent checks on it."
+      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $259.86, with a range of $220.00 to $310.00. That is the third-party view for Danaher dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $26.3B of revenue and $8.59 of EPS, implying 6.9% revenue growth. The next fiscal year is $28.3B and $9.32. Danaher: EPS estimates are +0.0% over 30 days and +1.0% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 31.0x EV/EBITDA and 3.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const DHR: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "DHR 30-day EPS revision +0.1%; 90-day +1.0%."
+        "detail": "DHR 30-day EPS revision +0.0%; 90-day +1.0%."
       },
       {
         "title": "Coverage",
-        "detail": "21 analysts; consensus dated Dec 1, 2026."
+        "detail": "21 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const DHR: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 37.2x trailing earnings and 30.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.6% FCF yield and the peer multiple spread for DHR."
+        "detail": "The 37.8x trailing earnings and 31.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.5% FCF yield and the peer multiple spread for DHR."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const DHR: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Danaher combines 5.5% revenue growth, 20.4% operating margin and $5.7B of free cash flow. The evidence supports a profitable business at a 30.6x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Danaher combines 5.5% revenue growth, 20.4% operating margin and $5.7B of free cash flow. The evidence supports a profitable business at a 31.0x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is Bioprocessing recovery and margin. For Danaher, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "DHR: does 5.5% growth persist after the latest quarter?",
       "What happens to the 20.4% margin if R&D, manufacturing and commercial spend rises?",
-      "DHR: what does the 30.6x EV/EBITDA multiple require from free cash flow?"
+      "DHR: what does the 31.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -10,15 +10,15 @@ export const IRDM: StockStory = {
     "IRDM growth: revenue +3.6% to $903M, with a 7.6% multi-year CAGR.",
     "IRDM profitability: operating margin 19.0%, 4.7% ROIC and 28.3% ROE.",
     "IRDM cash: $277.6M of free cash flow and $2B of net debt.",
-    "IRDM valuation: P/E 29.2x and EV/EBITDA 17.2x against 5.2x for peers."
+    "IRDM valuation: P/E 29.7x and EV/EBITDA 17.4x against 5.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000009/irdm-20251231.htm",
   "irUrl": "https://www.iridium.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const IRDM: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.2x EV/EBITDA, versus a five-year median of 11.5x, the market is capitalising the current cash flow and a path to volume, price and mix. Iridium Communications: The FCF yield is 5.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.4x EV/EBITDA, versus a five-year median of 11.6x, the market is capitalising the current cash flow and a path to volume, price and mix. Iridium Communications: The FCF yield is 5.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Iridium Communications is 2 companies in Telecom Services. Median peer revenue growth was 4.5%, operating margin 17.7% and return on invested capital 15.7%. Iridium Communications grew 3.6% and earned 19.0%, a 1.3% margin gap to that peer median.",
-      "Satellite network and spectrum. For Iridium Communications, the industry frame is end-market demand, competition and input costs. Peers trade at 11.9x trailing earnings and 5.2x EV/EBITDA; Iridium Communications trades at 29.2x and 17.2x. The competitive test is whether volume, price and mix can keep the 19.0% operating margin against that peer set."
+      "Satellite network and spectrum. For Iridium Communications, the industry frame is end-market demand, competition and input costs. Peers trade at 11.7x trailing earnings and 5.1x EV/EBITDA; Iridium Communications trades at 29.7x and 17.4x. The competitive test is whether volume, price and mix can keep the 19.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const IRDM: StockStory = {
     },
     {
       "title": "30.7% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $277.6M on $903M of revenue, a 30.7% margin. At 17.2x EV/EBITDA versus a five-year median of 11.5x, the market is paying for the current cash profile and working capital and capital expenditure.",
+      "thesis": "Free cash flow was $277.6M on $903M of revenue, a 30.7% margin. At 17.4x EV/EBITDA versus a five-year median of 11.6x, the market is paying for the current cash profile and working capital and capital expenditure.",
       "evidence": [
         "IRDM free cash flow: $277.6M.",
         "IRDM net debt / EBITDA: 5.1x.",
-        "Five-year P/E median: 110.2x."
+        "Five-year P/E median: 93.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +179.2% over the past year and +156.4% year to date, ending at $44.97. That is 70.2% of the 52-week range. Iridium Communications: The largest peak-to-trough drawdown in the available year was -75.0%.",
-      "The price is 38.8% above its 50-day average and 19.1% above its 200-day average. For Iridium Communications, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +166.1% over the past year and +160.7% year to date, ending at $45.72. That is 72.0% of the 52-week range. Iridium Communications: The largest peak-to-trough drawdown in the available year was -74.9%.",
+      "The price is 39.0% above its 50-day average and 20.6% above its 200-day average. For Iridium Communications, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "IRDM 1Y +179.2%; YTD +156.4%; five-year cumulative +29.1%."
+        "detail": "IRDM 1Y +166.1%; YTD +160.7%; five-year cumulative +23.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $32.39; 200-day average $37.77."
+        "detail": "50-day average $32.89; 200-day average $37.91."
       },
       {
         "title": "Risk",
-        "detail": "IRDM maximum drawdown -75.0%; 52-week range $16.14 to $57.18; the dates differ by ticker."
+        "detail": "IRDM maximum drawdown -74.9%; 52-week range $16.30 to $57.18; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const IRDM: StockStory = {
     "paragraphs": [
       "Iridium operates a satellite-communications network, a subscription business where subscriber growth, ARPU and constellation capex determine cash flow. Revenue was $903M, +3.6% year over year, at a 19.0% operating margin and $277.6M of free cash flow. The latest quarter (Q3 FY26) grew 8.3%.",
       "Iridium Communications reports a single consolidated revenue line. The US is 55.0% of revenue. The operating margin is 19.0% against a 17.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $44.97, the equity is worth $4.8B. 29.2x trailing earnings and 17.2x EV/EBITDA compare with peer medians of 11.9x and 5.2x. Iridium Communications: The 17.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $45.72, the equity is worth $4.8B. 29.7x trailing earnings and 17.4x EV/EBITDA compare with peer medians of 11.7x and 5.1x. Iridium Communications: The 17.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const IRDM: StockStory = {
     "paragraphs": [
       "Revenue compounded at 7.6% from the first to the latest fiscal year for Iridium Communications. The latest quarter (Q3 FY26) grew 8.3%. The current-year consensus looks for 6.7% revenue growth and $1.49 of EPS.",
       "Iridium Communications reports one consolidated revenue line. IoT and government contracts.",
-      "The next evidence is the reported revenue run rate of $903M against the 7.6% historical CAGR and the +179.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $903M against the 7.6% historical CAGR and the +166.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const IRDM: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $523M in FY2018 to $871.7M in FY2025. The operating margin expanded from 8.0% to 27.1%. The latest quarter (Q3 FY26) grew 8.3% and earned 12.9%.",
-      "Net margin was 18.1%, and diluted EPS was $1.51, +33.6% year over year. Stock-based compensation was 5.9% of revenue, part of the gap between operating and free cash flow. IRDM cash conversion was 3.9%, so the accounting net margin is not the only test.",
+      "Net margin was 18.1%, and diluted EPS was $1.51, +33.6% year over year. Stock-based compensation was 5.9% of revenue, part of the gap between operating and free cash flow. IRDM cash conversion was 3.8%, so the accounting net margin is not the only test.",
       "The reported revenue base is $903M and the latest quarter grew 8.3%; the operating margin of 19.0% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const IRDM: StockStory = {
   "cash": {
     "paragraphs": [
       "Iridium Communications generated $277.6M, a 30.7% margin. Capital expenditure was $100.3M, or 11.5% of revenue. Operating cash flow covered 349.8% of net income, which is the first test of earnings quality.",
-      "Net debt is $2B, or 5.1x EBITDA. Interest cover was 2.0x. Iridium Communications bought back 3.9% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $2B, or 5.1x EBITDA. Interest cover was 2.0x. Iridium Communications bought back 3.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capital expenditure: the 30.7% FCF margin and $2B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const IRDM: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 29.2x trailing earnings and 17.2x EV/EBITDA, versus peer medians of 11.9x and 5.2x. The five-year P/E range is 22.0x to 814.5x, with a median of 110.2x. On EV/EBITDA the stock is 230.4% above the peer median.",
-      "On the current-year consensus EPS of $1.49, the shares trade at 30.2x, which is a third-party estimate rather than a company forecast. Iridium Communications: 17.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.8% and the earnings yield is 3.4%."
+      "The shares trade at 29.7x trailing earnings and 17.4x EV/EBITDA, versus peer medians of 11.7x and 5.1x. The five-year P/E range is 22.0x to 814.5x, with a median of 93.4x. On EV/EBITDA the stock is 239.0% above the peer median.",
+      "On the current-year consensus EPS of $1.49, the shares trade at 30.7x, which is a third-party estimate rather than a company forecast. Iridium Communications: 17.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.7% and the earnings yield is 3.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "IRDM P/E 29.2x; EV/EBITDA 17.2x; EV/Sales 7.5x."
+        "detail": "IRDM P/E 29.7x; EV/EBITDA 17.4x; EV/Sales 7.6x."
       },
       {
         "title": "History",
-        "detail": "P/E median 110.2x; EV/EBITDA median 11.5x."
+        "detail": "P/E median 93.4x; EV/EBITDA median 11.6x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 5.8%; forward P/E 30.2x."
+        "detail": "FCF yield 5.7%; forward P/E 30.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "3 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $51.33, with a range of $46.00 to $54.00. That is the third-party view for Iridium Communications dated Dec 1, 2026, not a Stockmonk target.",
+      "3 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $51.33, with a range of $46.00 to $54.00. That is the third-party view for Iridium Communications dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $930.4M of revenue and $1.49 of EPS, implying 6.7% revenue growth. The next fiscal year is $996.4M and $1.43. EPS estimates are +38.0% over 30 days and +38.0% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 17.2x EV/EBITDA and 5.8% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 17.4x EV/EBITDA and 5.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const IRDM: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "3 analysts; consensus dated Dec 1, 2026."
+        "detail": "3 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const IRDM: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 29.2x trailing earnings and 17.2x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 5.8% FCF yield and the peer multiple spread for IRDM."
+        "detail": "The 29.7x trailing earnings and 17.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.7% FCF yield and the peer multiple spread for IRDM."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const IRDM: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Iridium Communications combines 3.6% revenue growth, 19.0% operating margin and $277.6M of free cash flow. The evidence supports a profitable business at a 17.2x EV/EBITDA multiple; the debate is whether gross margin and operating leverage can hold through the next cycle.",
+      "Iridium Communications combines 3.6% revenue growth, 19.0% operating margin and $277.6M of free cash flow. The evidence supports a profitable business at a 17.4x EV/EBITDA multiple; the debate is whether gross margin and operating leverage can hold through the next cycle.",
       "The catalyst to watch is IoT and government contracts. For Iridium Communications, the view would improve if the working capital and capital expenditure test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "IRDM: does 3.6% growth persist after the latest quarter?",
       "What happens to the 19.0% margin if input costs and operating expenses rises?",
-      "IRDM: what does the 17.2x EV/EBITDA multiple require from free cash flow?"
+      "IRDM: what does the 17.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

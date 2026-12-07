@@ -1,7 +1,7 @@
 {
   "ticker": "FLNC",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/FLNC/analysis",
   "targetMean": 6.4625,
   "targetHigh": 11,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 537211070,
-      "revenueGrowth": 0.1304,
+      "revenueAvg": 547068480,
+      "revenueGrowth": 0.1512,
       "epsAvg": -0.27228,
       "epsGrowth": 0.0511,
       "analystCount": 4
@@ -28,8 +28,8 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 605422950,
-      "revenueGrowth": 0.3023,
+      "revenueAvg": 608137700,
+      "revenueGrowth": 0.3081,
       "epsAvg": -0.24065,
       "epsGrowth": -0.97300005,
       "analystCount": 4
@@ -37,20 +37,20 @@
     {
       "period": "Current fiscal year",
       "endDate": "2027-09-30",
-      "revenueAvg": 2983129760,
-      "revenueGrowth": 0.27809998,
-      "epsAvg": -0.64732,
-      "epsGrowth": 0.5037,
-      "analystCount": 5
+      "revenueAvg": 2991648270,
+      "revenueGrowth": 0.28170002,
+      "epsAvg": -0.62943,
+      "epsGrowth": 0.5174,
+      "analystCount": 6
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-09-30",
-      "revenueAvg": 3709285120,
-      "revenueGrowth": 0.24340001,
-      "epsAvg": -0.09005,
-      "epsGrowth": 0.8609,
-      "analystCount": 6
+      "revenueAvg": 3728326700,
+      "revenueGrowth": 0.24620001,
+      "epsAvg": -0.0229,
+      "epsGrowth": 0.9636,
+      "analystCount": 7
     }
   ],
   "history": [
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 537211070,
-    "revenueGrowth": 0.1304,
+    "revenueAvg": 547068480,
+    "revenueGrowth": 0.1512,
     "epsAvg": -0.27228,
     "epsGrowth": 0.0511,
     "analystCount": 4
   },
   "revisions": {
-    "eps7d": -0.30395698924731185,
-    "eps30d": 0.22013835221382405,
-    "eps60d": 1.430427273409927,
-    "eps90d": -3.680192116594899,
+    "eps7d": -0.024139534883720892,
+    "eps30d": 0.18641735622867728,
+    "eps60d": 1.3632574904257715,
+    "eps90d": -5.5740135164595594,
     "revenue30d": null
   }
 }

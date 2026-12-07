@@ -2,6 +2,7 @@
   "ticker": "HAL",
   "cik": "0000045012",
   "entityName": "HALLIBURTON COMPANY",
+  "sharesOutstanding": 827126342,
   "quarterly": [
     {
       "period": "Q4",

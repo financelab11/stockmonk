@@ -2,6 +2,7 @@
   "ticker": "ENPH",
   "cik": "0001463101",
   "entityName": "Enphase Energy, Inc.",
+  "sharesOutstanding": 132314277,
   "quarterly": [
     {
       "period": "Q4",

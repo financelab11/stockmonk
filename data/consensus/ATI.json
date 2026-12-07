@@ -1,7 +1,7 @@
 {
   "ticker": "ATI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ATI/analysis",
   "targetMean": 251.7,
   "targetHigh": 275,
@@ -96,10 +96,10 @@
     "analystCount": 9
   },
   "revisions": {
-    "eps7d": -0.0013709025457985247,
-    "eps30d": 0.021677980649188466,
+    "eps7d": 0,
+    "eps30d": 0.0017788046815079284,
     "eps60d": 0.023570819946373778,
-    "eps90d": 0.02089733194030763,
+    "eps90d": 0.023570819946373778,
     "revenue30d": null
   }
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "DDOG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/DDOG/analysis",
   "targetMean": 268.23645,
   "targetHigh": 330,
@@ -9,9 +9,9 @@
   "recommendationKey": "strong_buy",
   "analystCount": 48,
   "distribution": {
-    "strongBuy": 11,
+    "strongBuy": 10,
     "buy": 35,
-    "hold": 2,
+    "hold": 3,
     "sell": 1,
     "strongSell": 0
   },
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0.0017455065985994,
-    "eps30d": 0.08520250330318935,
-    "eps60d": 0.0854171942263866,
+    "eps30d": 0.08500935407446097,
+    "eps60d": 0.08529695684512051,
     "eps90d": 0.08546873268862476,
     "revenue30d": null
   }

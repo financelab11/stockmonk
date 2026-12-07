@@ -1,12 +1,12 @@
 {
   "ticker": "ROP",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ROP/analysis",
   "targetMean": 469.17786,
   "targetHigh": 550,
   "targetLow": 335,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 14,
   "distribution": {
     "strongBuy": 0,

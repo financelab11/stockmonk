@@ -10,15 +10,15 @@ export const ITW: StockStory = {
     "ITW growth: revenue +4.8% to $16.6B, with a 1.2% multi-year CAGR.",
     "ITW profitability: operating margin 26.6%, 27.2% ROIC and 102.7% ROE.",
     "ITW cash: $2.9B of free cash flow and $8.9B of net debt.",
-    "ITW valuation: P/E 25.1x and EV/EBITDA 18.9x against 36.1x for peers."
+    "ITW valuation: P/E 25.4x and EV/EBITDA 19.1x against 38.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/49826/000004982626000008/itw-20251231.htm",
   "irUrl": "https://www.itw.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,17 +29,17 @@ export const ITW: StockStory = {
     },
     {
       "question": "Can the 26.6% operating margin hold?",
-      "answer": "The operating margin is 20.8% above the 5.8% peer median. Return on invested capital was 27.2%, against a 6.3% peer median. For Illinois Tool Works, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is 20.8% above the 5.8% peer median. Return on invested capital was 27.2%, against a 11.1% peer median. For Illinois Tool Works, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 18.9x EV/EBITDA, versus a five-year median of 18.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Illinois Tool Works: The FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 19.1x EV/EBITDA, versus a five-year median of 18.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Illinois Tool Works: The FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Illinois Tool Works is 6 companies in Specialty Industrial Machinery. Illinois Tool Works: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 6.3%. Illinois Tool Works grew 4.8% and earned 26.6%, a 20.8% margin gap to that peer median.",
-      "Decentralised industrial franchises and the 80/20 model. For Illinois Tool Works, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.5x trailing earnings and 36.1x EV/EBITDA; Illinois Tool Works trades at 25.1x and 18.9x. The competitive test is whether backlog, price and utilisation can keep the 26.6% operating margin against that peer set."
+      "The comparison set for Illinois Tool Works is 6 companies in Specialty Industrial Machinery. Illinois Tool Works: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 11.1%. Illinois Tool Works grew 4.8% and earned 26.6%, a 20.8% margin gap to that peer median.",
+      "Decentralised industrial franchises and the 80/20 model. For Illinois Tool Works, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.2x trailing earnings and 38.4x EV/EBITDA; Illinois Tool Works trades at 25.4x and 19.1x. The competitive test is whether backlog, price and utilisation can keep the 26.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const ITW: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "ITW earned 26.6% against a 5.8% median peer margin and 6.3% median peer ROIC."
+        "detail": "ITW earned 26.6% against a 5.8% median peer margin and 11.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,7 +69,7 @@ export const ITW: StockStory = {
     },
     {
       "title": "26.6% operating margin is the test",
-      "thesis": "The operating margin is 26.6% against a 5.8% peer median. Return on invested capital was 27.2% versus 6.3% for peers. Decentralised industrial franchises and the 80/20 model.",
+      "thesis": "The operating margin is 26.6% against a 5.8% peer median. Return on invested capital was 27.2% versus 11.1% for peers. Decentralised industrial franchises and the 80/20 model.",
       "evidence": [
         "ITW operating margin: 26.6%.",
         "ITW ROIC: 27.2%.",
@@ -79,32 +79,32 @@ export const ITW: StockStory = {
     },
     {
       "title": "17.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $2.9B on $16.6B of revenue, a 17.2% margin. At 18.9x EV/EBITDA versus a five-year median of 18.2x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $2.9B on $16.6B of revenue, a 17.2% margin. At 19.1x EV/EBITDA versus a five-year median of 18.2x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "ITW free cash flow: $2.9B.",
         "ITW net debt / EBITDA: 1.9x.",
-        "Five-year P/E median: 23.1x."
+        "Five-year P/E median: 23.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +18.1% over the past year and +16.4% year to date, ending at $284.95. That is 70.2% of the 52-week range. Illinois Tool Works: The largest peak-to-trough drawdown in the available year was -27.4%.",
-      "The price is 8.8% above its 50-day average and 21.5% above its 200-day average. For Illinois Tool Works, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +18.5% over the past year and +17.7% year to date, ending at $288.23. That is 75.6% of the 52-week range. Illinois Tool Works: The largest peak-to-trough drawdown in the available year was -27.3%.",
+      "The price is 9.6% above its 50-day average and 22.6% above its 200-day average. For Illinois Tool Works, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ITW 1Y +18.1%; YTD +16.4%; five-year cumulative +39.0%."
+        "detail": "ITW 1Y +18.5%; YTD +17.7%; five-year cumulative +35.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $262.01; 200-day average $234.57."
+        "detail": "50-day average $262.98; 200-day average $235.09."
       },
       {
         "title": "Risk",
-        "detail": "ITW maximum drawdown -27.4%; 52-week range $242.05 to $303.16; the dates differ by ticker."
+        "detail": "ITW maximum drawdown -27.3%; 52-week range $242.05 to $303.16; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const ITW: StockStory = {
     "paragraphs": [
       "Illinois Tool Works runs a decentralized portfolio of industrial franchises, so segment margins, pricing and the 80/20 operating model drive returns. Revenue was $16.6B, +4.8% year over year, at a 26.6% operating margin and $2.9B of free cash flow. The latest quarter (Q3 FY26) grew 4.4%.",
       "Automotive OEM at 20.5%, Testand Measurementand Electronics at 17.6% and Food Equipment at 16.8%. North America is 52.9% of revenue. The operating margin is 26.6% against a 5.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $284.95, the equity is worth $81B. 25.1x trailing earnings and 18.9x EV/EBITDA compare with peer medians of 31.5x and 36.1x. Illinois Tool Works: The 18.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $288.23, the equity is worth $81.9B. 25.4x trailing earnings and 19.1x EV/EBITDA compare with peer medians of 32.2x and 38.4x. The 19.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ITW: StockStory = {
     "paragraphs": [
       "Revenue compounded at 1.2% from the first to the latest fiscal year for Illinois Tool Works. The latest quarter (Q3 FY26) grew 4.4%. The current-year consensus looks for 4.9% revenue growth and $11.48 of EPS.",
       "Automotive OEM is 20.5% of revenue and the largest source of incremental growth. Margin and acquisitions.",
-      "The next evidence is the reported revenue run rate of $16.6B against the 1.2% historical CAGR and the +18.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $16.6B against the 1.2% historical CAGR and the +18.5% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const ITW: StockStory = {
   "cash": {
     "paragraphs": [
       "Illinois Tool Works generated $2.9B, a 17.2% margin. Capital expenditure was $419M, or 2.6% of revenue. Operating cash flow covered 102.0% of net income, which is the first test of earnings quality.",
-      "Net debt is $8.9B, or 1.9x EBITDA. Interest cover was 14.3x. Illinois Tool Works bought back 1.9% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $8.9B, or 1.9x EBITDA. Interest cover was 14.3x. Illinois Tool Works bought back 1.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capex: the 17.2% FCF margin and $8.9B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const ITW: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 25.1x trailing earnings and 18.9x EV/EBITDA, versus peer medians of 31.5x and 36.1x. The five-year P/E range is 19.2x to 27.1x, with a median of 23.1x. On EV/EBITDA the stock is 47.6% below the peer median.",
-      "On the current-year consensus EPS of $11.48, the shares trade at 24.8x, which is a third-party estimate rather than a company forecast. Illinois Tool Works: 18.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.5% and the earnings yield is 4.0%."
+      "The shares trade at 25.4x trailing earnings and 19.1x EV/EBITDA, versus peer medians of 32.2x and 38.4x. The five-year P/E range is 19.2x to 27.1x, with a median of 23.2x. On EV/EBITDA the stock is 50.3% below the peer median.",
+      "On the current-year consensus EPS of $11.48, the shares trade at 25.1x, which is a third-party estimate rather than a company forecast. 19.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.5% and the earnings yield is 3.9%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ITW P/E 25.1x; EV/EBITDA 18.9x; EV/Sales 5.4x."
+        "detail": "ITW P/E 25.4x; EV/EBITDA 19.1x; EV/Sales 5.5x."
       },
       {
         "title": "History",
-        "detail": "P/E median 23.1x; EV/EBITDA median 18.2x."
+        "detail": "P/E median 23.2x; EV/EBITDA median 18.2x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.5%; forward P/E 24.8x."
+        "detail": "FCF yield 3.5%; forward P/E 25.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $294.48, with a range of $253.00 to $324.00. That is the third-party view for Illinois Tool Works dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $16.8B of revenue and $11.48 of EPS, implying 4.9% revenue growth. The next fiscal year is $17.5B and $12.35. EPS estimates are +0.4% over 30 days and +0.3% over 90 days.",
-      "Illinois Tool Works: The consensus is a third-party input dated Dec 1, 2026; the reported 18.9x EV/EBITDA and 3.5% FCF yield are the independent checks on it."
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $292.76, with a range of $253.00 to $324.00. That is the third-party view for Illinois Tool Works dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $16.8B of revenue and $11.48 of EPS, implying 4.9% revenue growth. The next fiscal year is $17.5B and $12.35. Illinois Tool Works: EPS estimates are -0.0% over 30 days and +0.3% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 19.1x EV/EBITDA and 3.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const ITW: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "ITW 30-day EPS revision +0.4%; 90-day +0.3%."
+        "detail": "ITW 30-day EPS revision -0.0%; 90-day +0.3%."
       },
       {
         "title": "Coverage",
-        "detail": "14 analysts; consensus dated Dec 1, 2026."
+        "detail": "14 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const ITW: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 25.1x trailing earnings and 18.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 25.4x trailing earnings and 19.1x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 3.5% FCF yield and the peer multiple spread for ITW."
       },
       {
@@ -297,13 +297,13 @@ export const ITW: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Illinois Tool Works combines 4.8% revenue growth, 26.6% operating margin and $2.9B of free cash flow. The evidence supports a profitable business at a 18.9x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Illinois Tool Works combines 4.8% revenue growth, 26.6% operating margin and $2.9B of free cash flow. The evidence supports a profitable business at a 19.1x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Margin and acquisitions. For Illinois Tool Works, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "ITW: does 4.8% growth persist after the latest quarter?",
       "What happens to the 26.6% margin if materials, labour and capacity rises?",
-      "ITW: what does the 18.9x EV/EBITDA multiple require from free cash flow?"
+      "ITW: what does the 19.1x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

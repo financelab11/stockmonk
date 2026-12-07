@@ -2,6 +2,7 @@
   "ticker": "AAPL",
   "cik": "0000320193",
   "entityName": "Apple Inc.",
+  "sharesOutstanding": 14532182000,
   "quarterly": [
     {
       "period": "Q1",

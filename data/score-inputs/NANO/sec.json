@@ -130,22 +130,8 @@
   ],
   "annual": [],
   "filings": {
-    "latest10Q": {
-      "form": "10-Q",
-      "filed": "2026-11-13",
-      "reportDate": "2026-09-30",
-      "accession": "0001104659-26-127077",
-      "url": "https://www.sec.gov/Archives/edgar/data/2101833/000110465926127077/tmb-20260930x10q.htm",
-      "items": ""
-    },
     "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 10-Q (2026-11-13)",
-      "url": "https://www.sec.gov/Archives/edgar/data/2101833/000110465926127077/tmb-20260930x10q.htm",
-      "date": "2026-11-13"
-    }
-  ]
+  "sources": []
 }

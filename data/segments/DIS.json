@@ -1,45 +1,45 @@
 {
   "ticker": "DIS",
-  "asOf": "2025-09-27",
+  "asOf": "2026-10-03",
   "source": {
     "name": "WALT DISNEY CO/ Form 10-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448925000155/dis-20250927.htm",
-    "date": "2025-11-13"
+    "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm",
+    "date": "2026-11-17"
   },
   "segmentLabel": "Reportable segment",
   "segments": [
     {
       "name": "Entertainment",
-      "revenue": 42466000000,
-      "share": 0.44973259200423615
+      "revenue": 46562000000,
+      "share": 0.45495583522238725
     },
     {
       "name": "Experiences",
-      "revenue": 36156000000,
-      "share": 0.38290706910246225
+      "revenue": 39566000000,
+      "share": 0.3865981396075979
     },
     {
       "name": "Sports",
-      "revenue": 17672000000,
-      "share": 0.18715382578766215
+      "revenue": 18632000000,
+      "share": 0.18205268506214337
     }
   ],
   "geographyLabel": "Geography",
   "geography": [
     {
       "name": "Americas",
-      "revenue": 76430000000,
-      "share": 0.8094254699496956
+      "revenue": 82071000000,
+      "share": 0.8019131556319863
     },
     {
       "name": "Europe",
-      "revenue": 11090000000,
-      "share": 0.11744770982261053
+      "revenue": 12488000000,
+      "share": 0.12201985460798874
     },
     {
       "name": "Asia Pacific",
-      "revenue": 6905000000,
-      "share": 0.07312682022769394
+      "revenue": 7785000000,
+      "share": 0.07606698976002502
     }
   ]
 }

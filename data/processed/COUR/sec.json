@@ -2,6 +2,7 @@
   "ticker": "COUR",
   "cik": "0001651562",
   "entityName": "COURSERA, INC.",
+  "sharesOutstanding": 253300000,
   "quarterly": [
     {
       "period": "Q4",

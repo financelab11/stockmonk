@@ -2,6 +2,7 @@
   "ticker": "LMT",
   "cik": "0000936468",
   "entityName": "LOCKHEED MARTIN CORPORATION",
+  "sharesOutstanding": 231004640,
   "quarterly": [
     {
       "period": "Q4",

@@ -10,22 +10,22 @@ export const BKR: StockStory = {
     "BKR growth: revenue +3.7% to $28.7B, with a 2.8% multi-year CAGR.",
     "BKR profitability: operating margin 11.2%, 7.5% ROIC and 14.4% ROE.",
     "BKR cash: $3.2B of free cash flow and $15B of net debt.",
-    "BKR valuation: P/E 16.4x and EV/EBITDA 13.2x against 8.0x for peers."
+    "BKR valuation: P/E 16.8x and EV/EBITDA 13.4x against 7.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000007/bkr-20251231.htm",
   "irUrl": "https://www.bakerhughes.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Baker Hughes's growth engine durable?",
-      "answer": "Revenue compounded at 2.8% from the first to the latest fiscal year, and the latest quarter grew 14.5%. The current-year consensus looks for 6.9% revenue growth and $2.49 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is LNG orders and international service growth."
+      "answer": "Revenue compounded at 2.8% from the first to the latest fiscal year, and the latest quarter grew 14.5%. The current-year consensus looks for 6.9% revenue growth and $2.52 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is LNG orders and international service growth."
     },
     {
       "question": "Can the 11.2% operating margin hold?",
@@ -33,13 +33,13 @@ export const BKR: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 13.2x EV/EBITDA, versus a five-year median of 14.7x, the market is capitalising the current cash flow and a path to production, realised price and differentials. Baker Hughes: The FCF yield is 6.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 13.4x EV/EBITDA, versus a five-year median of 14.6x, the market is capitalising the current cash flow and a path to production, realised price and differentials. The FCF yield is 6.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Baker Hughes is 1 company in Oil & Gas Equipment & Services. Median peer revenue growth was 1.5%, operating margin 12.6% and return on invested capital 13.1%. Baker Hughes grew 3.7% and earned 11.2%, a -1.4% margin gap to that peer median.",
-      "Oilfield-service technology and LNG equipment. For Baker Hughes, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 13.4x trailing earnings and 8.0x EV/EBITDA; Baker Hughes trades at 16.4x and 13.2x. The competitive test is whether production, realised price and differentials can keep the 11.2% operating margin against that peer set."
+      "Oilfield-service technology and LNG equipment. For Baker Hughes, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 13.0x trailing earnings and 7.8x EV/EBITDA; Baker Hughes trades at 16.8x and 13.4x. The competitive test is whether production, realised price and differentials can keep the 11.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const BKR: StockStory = {
     },
     {
       "title": "11.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $3.2B on $28.7B of revenue, a 11.2% margin. At 13.2x EV/EBITDA versus a five-year median of 14.7x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "thesis": "Free cash flow was $3.2B on $28.7B of revenue, a 11.2% margin. At 13.4x EV/EBITDA versus a five-year median of 14.6x, the market is paying for the current cash profile and reinvestment and distributions.",
       "evidence": [
         "BKR free cash flow: $3.2B.",
         "BKR net debt / EBITDA: 3.2x.",
-        "Five-year P/E median: 21.3x."
+        "Five-year P/E median: 21.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -3.0% over the past year and +3.2% year to date, ending at $47.89. That is 13.9% of the 52-week range. Baker Hughes: The largest peak-to-trough drawdown in the available year was -68.4%.",
-      "The price is -7.8% below its 50-day average and 39.5% above its 200-day average. For Baker Hughes, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -1.8% over the past year and +5.4% year to date, ending at $48.91. That is 17.8% of the 52-week range. Baker Hughes: The largest peak-to-trough drawdown in the available year was -72.0%.",
+      "The price is -5.8% below its 50-day average and 42.2% above its 200-day average. For Baker Hughes, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "BKR 1Y -3.0%; YTD +3.2%; five-year cumulative +128.8%."
+        "detail": "BKR 1Y -1.8%; YTD +5.4%; five-year cumulative +124.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $51.95; 200-day average $34.34."
+        "detail": "50-day average $51.95; 200-day average $34.41."
       },
       {
         "title": "Risk",
-        "detail": "BKR maximum drawdown -68.4%; 52-week range $44.26 to $70.41; the dates differ by ticker."
+        "detail": "BKR maximum drawdown -72.0%; 52-week range $44.26 to $70.41; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const BKR: StockStory = {
     "paragraphs": [
       "Baker Hughes sells oilfield equipment and industrial technology, so energy capex, LNG orders and service utilisation drive the cycle. Revenue was $28.7B, +3.7% year over year, at a 11.2% operating margin and $3.2B of free cash flow. The latest quarter (Q3 FY26) grew 14.5%.",
       "Oilfield Services & Equipment at 51.6% and Industrial & Energy Technology at 48.4%. Non-US is 72.2% of revenue. The operating margin is 11.2% against a 12.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $47.89, the equity is worth $47.6B. 16.4x trailing earnings and 13.2x EV/EBITDA compare with peer medians of 13.4x and 8.0x. Baker Hughes: The 13.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $48.91, the equity is worth $48.6B. 16.8x trailing earnings and 13.4x EV/EBITDA compare with peer medians of 13.0x and 7.8x. Baker Hughes: The 13.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const BKR: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 2.8% from the first to the latest fiscal year for Baker Hughes. The latest quarter (Q3 FY26) grew 14.5%. The current-year consensus looks for 6.9% revenue growth and $2.49 of EPS.",
+      "Revenue compounded at 2.8% from the first to the latest fiscal year for Baker Hughes. The latest quarter (Q3 FY26) grew 14.5%. The current-year consensus looks for 6.9% revenue growth and $2.52 of EPS.",
       "Oilfield Services & Equipment is 51.6% of revenue and the largest source of incremental growth. LNG orders and international service growth.",
-      "The next evidence is the reported revenue run rate of $28.7B against the 2.8% historical CAGR and the -3.0% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $28.7B against the 2.8% historical CAGR and the -1.8% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const BKR: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 16.4x trailing earnings and 13.2x EV/EBITDA, versus peer medians of 13.4x and 8.0x. The five-year P/E range is 15.6x to 274.0x, with a median of 21.3x. On EV/EBITDA the stock is 65.1% above the peer median.",
-      "On the current-year consensus EPS of $2.49, the shares trade at 19.2x, which is a third-party estimate rather than a company forecast. Baker Hughes: 13.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Baker Hughes: The FCF yield is 6.8% and the earnings yield is 6.1%."
+      "The shares trade at 16.8x trailing earnings and 13.4x EV/EBITDA, versus peer medians of 13.0x and 7.8x. The five-year P/E range is 15.6x to 274.0x, with a median of 21.2x. On EV/EBITDA the stock is 71.2% above the peer median.",
+      "On the current-year consensus EPS of $2.52, the shares trade at 19.4x, which is a third-party estimate rather than a company forecast. Baker Hughes: 13.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 6.6% and the earnings yield is 6.0%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "BKR P/E 16.4x; EV/EBITDA 13.2x; EV/Sales 2.2x."
+        "detail": "BKR P/E 16.8x; EV/EBITDA 13.4x; EV/Sales 2.2x."
       },
       {
         "title": "History",
-        "detail": "P/E median 21.3x; EV/EBITDA median 14.7x."
+        "detail": "P/E median 21.2x; EV/EBITDA median 14.6x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 6.8%; forward P/E 19.2x."
+        "detail": "FCF yield 6.6%; forward P/E 19.4x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $69.29, with a range of $51.00 to $85.00. That is the third-party view for Baker Hughes dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $29.6B of revenue and $2.49 of EPS, implying 6.9% revenue growth. The next fiscal year is $32.9B and $2.79. EPS estimates are -2.5% over 30 days and -4.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 13.2x EV/EBITDA and 6.8% FCF yield are the independent checks on it."
+      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $69.29, with a range of $51.00 to $85.00. That is the third-party view for Baker Hughes dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $29.6B of revenue and $2.52 of EPS, implying 6.9% revenue growth. The next fiscal year is $32.8B and $2.83. EPS estimates are -2.1% over 30 days and -3.2% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 13.4x EV/EBITDA and 6.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const BKR: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "BKR 30-day EPS revision -2.5%; 90-day -4.3%."
+        "detail": "BKR 30-day EPS revision -2.1%; 90-day -3.2%."
       },
       {
         "title": "Coverage",
-        "detail": "24 analysts; consensus dated Dec 1, 2026."
+        "detail": "24 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const BKR: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 16.4x trailing earnings and 13.2x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 6.8% FCF yield and the peer multiple spread for BKR."
+        "detail": "The 16.8x trailing earnings and 13.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 6.6% FCF yield and the peer multiple spread for BKR."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const BKR: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Baker Hughes combines 3.7% revenue growth, 11.2% operating margin and $3.2B of free cash flow. Baker Hughes: The evidence supports a profitable business at a 13.2x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
+      "Baker Hughes combines 3.7% revenue growth, 11.2% operating margin and $3.2B of free cash flow. The evidence supports a profitable business at a 13.4x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
       "The catalyst to watch is LNG orders and international service growth. For Baker Hughes, the view would improve if the reinvestment and distributions test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "BKR: does 3.7% growth persist after the latest quarter?",
       "What happens to the 11.2% margin if lifting costs, royalties and maintenance rises?",
-      "BKR: what does the 13.2x EV/EBITDA multiple require from free cash flow?"
+      "BKR: what does the 13.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

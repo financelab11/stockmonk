@@ -15,10 +15,10 @@ export const GFL: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1780232/000110465921028535/gfl-20201231x20f.htm",
   "irUrl": "https://gflenv.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -90,21 +90,21 @@ export const GFL: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -4.5% over the past year and -0.6% year to date, ending at $42.57. That is 69.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -34.5%.",
-      "The price is 4.9% above its 50-day average and -3.1% below its 200-day average. For GFL Environmental, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -3.7% over the past year and +0.4% year to date, ending at $42.98. That is 72.7% of the 52-week range. GFL Environmental: The largest peak-to-trough drawdown in the available year was -33.0%.",
+      "The price is 6.1% above its 50-day average and -2.0% below its 200-day average. For GFL Environmental, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GFL 1Y -4.5%; YTD -0.6%; five-year cumulative +16.7%."
+        "detail": "GFL 1Y -3.7%; YTD +0.4%; five-year cumulative +15.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $40.58; 200-day average $43.92."
+        "detail": "50-day average $40.51; 200-day average $43.84."
       },
       {
         "title": "Risk",
-        "detail": "GFL maximum drawdown -34.5%; 52-week range $33.33 to $46.60; the dates differ by ticker."
+        "detail": "GFL maximum drawdown -33.0%; 52-week range $33.33 to $46.60; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const GFL: StockStory = {
     "paragraphs": [
       "GFL provides waste management, so volume, pricing and acquisition integration drive margins. Revenue was $4.8B, +12.9% year over year, at an unavailable operating margin.",
       "GFL Environmental reports a single consolidated revenue line. The operating margin is not meaningful against a 18.4% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $42.57, the equity is worth $18.3B. 6.6x trailing earnings compare with peer medians of 31.7x and 15.5x. For GFL Environmental, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $42.98, the equity is worth $18.5B. 6.6x trailing earnings compare with peer medians of 31.7x and 15.5x. For GFL Environmental, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const GFL: StockStory = {
     "paragraphs": [
       "Revenue compounded at 11.1% from the first to the latest fiscal year for GFL Environmental. No quarterly statement is available for GFL. The current-year consensus looks for 22.0% revenue growth and $0.81 of EPS.",
       "GFL Environmental reports one consolidated revenue line. Pricing and acquisitions.",
-      "The next evidence is the reported revenue run rate of $4.8B against the 11.1% historical CAGR and the -4.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $4.8B against the 11.1% historical CAGR and the -3.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const GFL: StockStory = {
   "cash": {
     "paragraphs": [
       "GFL Environmental generated no disclosed free cash flow. GFL Environmental: Capital expenditure was not disclosed in the current extract, or 0.0% of revenue. Operating cash flow covered 34.5% of net income, which is the first test of earnings quality.",
-      "Net debt is $5.4B. GFL Environmental bought back 11.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $5.4B. GFL Environmental bought back 11.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capex: the not available FCF margin and $5.4B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -208,7 +208,7 @@ export const GFL: StockStory = {
   "valuation": {
     "paragraphs": [
       "The shares trade at 6.6x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 31.7x and 15.5x. For GFL Environmental, there is not enough multiple history for a five-year range. ",
-      "On the current-year consensus EPS of $0.81, the shares trade at 52.6x, which is a third-party estimate rather than a company forecast. For GFL Environmental, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. GFL Environmental: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+      "On the current-year consensus EPS of $0.81, the shares trade at 53.1x, which is a third-party estimate rather than a company forecast. For GFL Environmental, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. GFL Environmental: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
     ],
     "bullets": [
       {
@@ -221,20 +221,20 @@ export const GFL: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield not meaningful; forward P/E 52.6x."
+        "detail": "FCF yield not meaningful; forward P/E 53.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $51.21, with a range of $39.92 to $65.34. That is the third-party view for GFL Environmental dated Dec 1, 2026, not a Stockmonk target.",
+      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $51.29, with a range of $39.98 to $65.44. That is the third-party view for GFL Environmental dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $8.1B of revenue and $0.81 of EPS, implying 22.0% revenue growth. The next fiscal year is $9.8B and $1.30. EPS estimates are -4.7% over 30 days and -1.7% over 90 days.",
-      "GFL Environmental: The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and not available FCF yield are the independent checks on it."
+      "GFL Environmental: The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and not available FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "GFL target range $39.92 to $65.34."
+        "detail": "GFL target range $39.98 to $65.44."
       },
       {
         "title": "Revisions",
@@ -242,7 +242,7 @@ export const GFL: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "13 analysts; consensus dated Dec 1, 2026."
+        "detail": "13 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 102.29000091552734,
-    "prevClose": 99.18000030517578,
-    "changePct": 0.0313571345108099,
-    "asOf": "2026-11-30",
-    "high52": 215.99000549316406,
-    "low52": 87.5199966430664,
-    "marketCap": 4779524740.088234,
+    "close": 99.20999908447266,
+    "prevClose": 104.5999984741211,
+    "changePct": -0.0515296316278816,
+    "asOf": "2026-12-04",
+    "high52": 215.99,
+    "low52": 87.52,
+    "marketCap": 4635611136,
     "sharesOutstanding": 46725239,
-    "dividendYield": 0,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0
   },
   "ttm": null,
   "quarterly": [],
@@ -378,14 +374,14 @@
     "interestCover": null,
     "freeCashFlowTtm": 127475000,
     "ebitdaTtm": 139982000,
-    "pe": 94.22981625504187,
-    "evEbitda": 34.71665457050359,
-    "evSales": 9.796373792691854,
-    "pfcf": 37.493820279178145,
-    "fcfYield": 0.026671061859101643,
-    "return1y": -0.029506646729867136,
-    "returnYtd": -0.11437228644565067,
-    "return5y": 1.2691326166864245
+    "pe": 91.39251480619849,
+    "evEbitda": 33.68856807303796,
+    "evSales": 9.506267509555064,
+    "pfcf": 36.36486476564032,
+    "fcfYield": 0.027499071052365338,
+    "return1y": -0.16214850083465226,
+    "returnYtd": -0.14103896896560475,
+    "return5y": 1.3478699381844095
   },
   "factorChips": [
     {
@@ -404,7 +400,7 @@
       "key": "cash",
       "label": "Cash generation: High",
       "tone": "positive",
-      "detail": "83rd percentile free-cash-flow margin."
+      "detail": "82nd percentile free-cash-flow margin."
     },
     {
       "key": "balance",
@@ -421,7 +417,7 @@
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -839,6 +835,13 @@
       "evEbitda": null,
       "evSales": null,
       "pfcf": null
+    },
+    {
+      "date": "2026-12-01",
+      "pe": null,
+      "evEbitda": null,
+      "evSales": null,
+      "pfcf": null
     }
   ],
   "sources": [
@@ -850,8 +853,8 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/CAMT",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     }
   ],
-  "updatedAt": "2026-12-01T14:40:51.774Z"
+  "updatedAt": "2026-12-07T07:49:50.645Z"
 }

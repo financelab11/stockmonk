@@ -1,12 +1,12 @@
 {
   "ticker": "IONQ",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/IONQ/analysis",
   "targetMean": 54.275,
   "targetHigh": 70,
   "targetLow": 40,
-  "recommendationKey": "none",
+  "recommendationKey": "strong_buy",
   "analystCount": 14,
   "distribution": {
     "strongBuy": 1,

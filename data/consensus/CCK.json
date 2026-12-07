@@ -1,12 +1,12 @@
 {
   "ticker": "CCK",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CCK/analysis",
   "targetMean": 136.15385,
   "targetHigh": 155,
   "targetLow": 118,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 13,
   "distribution": {
     "strongBuy": 2,

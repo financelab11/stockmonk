@@ -10,15 +10,15 @@ export const LHX: StockStory = {
     "LHX growth: revenue +5.3% to $39.6B, with a 21.0% multi-year CAGR.",
     "LHX profitability: operating margin 10.6%, 12.9% ROIC and 10.1% ROE.",
     "LHX cash: $3.6B of free cash flow and $6.2B of net debt.",
-    "LHX valuation: P/E 24.4x and EV/EBITDA 10.5x against 24.4x for peers."
+    "LHX valuation: P/E 24.6x and EV/EBITDA 10.6x against 25.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000015/hrs-20260102.htm",
   "irUrl": "https://www.l3harris.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const LHX: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 10.5x EV/EBITDA, versus a five-year median of 19.9x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. L3Harris Technologies: The FCF yield is 7.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 10.6x EV/EBITDA, versus a five-year median of 19.4x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. L3Harris Technologies: The FCF yield is 7.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for L3Harris Technologies is 6 companies in Aerospace & Defense. L3Harris Technologies: Median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. L3Harris Technologies grew 5.3% and earned 10.6%, a -1.1% margin gap to that peer median.",
-      "Defense electronics and mission systems. The industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.8x trailing earnings and 24.4x EV/EBITDA; L3Harris Technologies trades at 24.4x and 10.5x. L3Harris Technologies: The competitive test is whether backlog, price and utilisation can keep the 10.6% operating margin against that peer set."
+      "Defense electronics and mission systems. L3Harris Technologies: The industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 35.7x trailing earnings and 25.1x EV/EBITDA; L3Harris Technologies trades at 24.6x and 10.6x. L3Harris Technologies: The competitive test is whether backlog, price and utilisation can keep the 10.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const LHX: StockStory = {
     },
     {
       "title": "9.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $3.6B on $39.6B of revenue, a 9.2% margin. At 10.5x EV/EBITDA versus a five-year median of 19.9x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $3.6B on $39.6B of revenue, a 9.2% margin. At 10.6x EV/EBITDA versus a five-year median of 19.4x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "LHX free cash flow: $3.6B.",
         "LHX net debt / EBITDA: 1.2x.",
@@ -90,21 +90,21 @@ export const LHX: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -0.6% over the past year and -11.1% year to date, ending at $267.41. That is 23.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -37.9%.",
-      "The price is -6.0% below its 50-day average and 16.8% above its 200-day average. L3Harris Technologies: The technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -2.5% over the past year and -10.2% year to date, ending at $270.15. That is 25.7% of the 52-week range. L3Harris Technologies: The largest peak-to-trough drawdown in the available year was -37.1%.",
+      "The price is -6.1% below its 50-day average and 17.7% above its 200-day average. L3Harris Technologies: The technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "LHX 1Y -0.6%; YTD -11.1%; five-year cumulative +41.8%."
+        "detail": "LHX 1Y -2.5%; YTD -10.2%; five-year cumulative +38.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $284.56; 200-day average $228.92."
+        "detail": "50-day average $287.60; 200-day average $229.54."
       },
       {
         "title": "Risk",
-        "detail": "LHX maximum drawdown -37.9%; 52-week range $232.34 to $379.23; the dates differ by ticker."
+        "detail": "LHX maximum drawdown -37.1%; 52-week range $232.34 to $379.23; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const LHX: StockStory = {
     "paragraphs": [
       "L3Harris sells defense electronics and mission systems, a backlog business where program execution and defense budgets drive revenue. Revenue was $39.6B, +5.3% year over year, at a 10.6% operating margin and $3.6B of free cash flow. The latest quarter (Q3 FY27) grew 7.1%.",
       "L3Harris Technologies reports a single consolidated revenue line. L3Harris Technologies: The operating margin is 10.6% against a 11.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $267.41, the equity is worth $49.8B. 24.4x trailing earnings and 10.5x EV/EBITDA compare with peer medians of 34.8x and 24.4x. The 10.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $270.15, the equity is worth $50.3B. 24.6x trailing earnings and 10.6x EV/EBITDA compare with peer medians of 35.7x and 25.1x. L3Harris Technologies: The 10.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const LHX: StockStory = {
     "paragraphs": [
       "Revenue compounded at 21.0% from the first to the latest fiscal year for L3Harris Technologies. The latest quarter (Q3 FY27) grew 7.1%. The current-year consensus looks for 8.2% revenue growth and $12.33 of EPS.",
       "L3Harris Technologies reports one consolidated revenue line. Backlog and margin.",
-      "The next evidence is the reported revenue run rate of $39.6B against the 21.0% historical CAGR and the -0.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $39.6B against the 21.0% historical CAGR and the -2.5% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const LHX: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 24.4x trailing earnings and 10.5x EV/EBITDA, versus peer medians of 34.8x and 24.4x. The five-year P/E range is 16.4x to 57.8x, with a median of 32.9x. On EV/EBITDA the stock is 57.1% below the peer median.",
-      "On the current-year consensus EPS of $12.33, the shares trade at 21.7x, which is a third-party estimate rather than a company forecast. 10.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.3% and the earnings yield is 4.1%."
+      "The shares trade at 24.6x trailing earnings and 10.6x EV/EBITDA, versus peer medians of 35.7x and 25.1x. The five-year P/E range is 16.4x to 57.8x, with a median of 32.9x. On EV/EBITDA the stock is 58.0% below the peer median.",
+      "On the current-year consensus EPS of $12.33, the shares trade at 21.9x, which is a third-party estimate rather than a company forecast. L3Harris Technologies: 10.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.2% and the earnings yield is 4.1%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "LHX P/E 24.4x; EV/EBITDA 10.5x; EV/Sales 1.4x."
+        "detail": "LHX P/E 24.6x; EV/EBITDA 10.6x; EV/Sales 1.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 32.9x; EV/EBITDA median 19.9x."
+        "detail": "P/E median 32.9x; EV/EBITDA median 19.4x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 7.3%; forward P/E 21.7x."
+        "detail": "FCF yield 7.2%; forward P/E 21.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $332.86, with a range of $252.00 to $402.00. That is the third-party view for L3Harris Technologies dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $23.7B of revenue and $12.33 of EPS, implying 8.2% revenue growth. The next fiscal year is $25.3B and $13.66. EPS estimates are +0.6% over 30 days and +2.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 10.5x EV/EBITDA and 7.3% FCF yield are the independent checks on it."
+      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $330.43, with a range of $252.00 to $402.00. That is the third-party view for L3Harris Technologies dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $23.7B of revenue and $12.33 of EPS, implying 8.2% revenue growth. The next fiscal year is $25.3B and $13.65. EPS estimates are +0.2% over 30 days and +2.7% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 10.6x EV/EBITDA and 7.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const LHX: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "LHX 30-day EPS revision +0.6%; 90-day +2.7%."
+        "detail": "LHX 30-day EPS revision +0.2%; 90-day +2.7%."
       },
       {
         "title": "Coverage",
-        "detail": "22 analysts; consensus dated Dec 1, 2026."
+        "detail": "21 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const LHX: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 24.4x trailing earnings and 10.5x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 7.3% FCF yield and the peer multiple spread for LHX."
+        "detail": "The 24.6x trailing earnings and 10.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 7.2% FCF yield and the peer multiple spread for LHX."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const LHX: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "L3Harris Technologies combines 5.3% revenue growth, 10.6% operating margin and $3.6B of free cash flow. The evidence supports a profitable business at a 10.5x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "L3Harris Technologies combines 5.3% revenue growth, 10.6% operating margin and $3.6B of free cash flow. The evidence supports a profitable business at a 10.6x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "L3Harris Technologies: The catalyst to watch is Backlog and margin. (2) The view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "LHX: does 5.3% growth persist after the latest quarter?",
       "L3Harris Technologies: What happens to the 10.6% margin if materials, labour and capacity rises?",
-      "LHX: what does the 10.5x EV/EBITDA multiple require from free cash flow?"
+      "LHX: what does the 10.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

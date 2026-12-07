@@ -10,15 +10,15 @@ export const IBKR: StockStory = {
     "IBKR growth: revenue +20.8% to $2.8B, with a 14.9% multi-year CAGR.",
     "IBKR profitability: operating margin 196.7%, 81.1% ROIC and 81.4% ROE.",
     "IBKR cash: free cash flow not available and $5.9B of net cash.",
-    "IBKR valuation: P/E 7.1x and EV/EBITDA 5.3x against 18.8x for peers."
+    "IBKR valuation: P/E 6.7x and EV/EBITDA 5.0x against 19.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm",
   "irUrl": "https://www.interactivebrokers.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const IBKR: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 5.3x EV/EBITDA, versus a five-year median of 5.7x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For Interactive Brokers Group, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 5.0x EV/EBITDA, versus a five-year median of 5.5x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For Interactive Brokers Group, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Interactive Brokers Group is 6 companies in Capital Markets. Interactive Brokers Group: Median peer revenue growth was 19.8%, operating margin 43.7% and return on invested capital 6.3%. Interactive Brokers Group grew 20.8% and earned 196.7%, a 153.0% margin gap to that peer median.",
-      "Electronic brokerage scale and low-cost execution. For Interactive Brokers Group, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 15.2x trailing earnings and 18.8x EV/EBITDA; Interactive Brokers Group trades at 7.1x and 5.3x. The competitive test is whether assets under management and fee rate can keep the 196.7% operating margin against that peer set."
+      "Electronic brokerage scale and low-cost execution. For Interactive Brokers Group, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 14.6x trailing earnings and 19.0x EV/EBITDA; Interactive Brokers Group trades at 6.7x and 5.0x. The competitive test is whether assets under management and fee rate can keep the 196.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const IBKR: StockStory = {
     },
     {
       "title": "Net cash of $5.9B is the buffer",
-      "thesis": "Interactive Brokers Group: Free cash flow was not available on $2.8B of revenue, a not meaningful margin. At 5.3x EV/EBITDA versus a five-year median of 5.7x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "thesis": "Interactive Brokers Group: Free cash flow was not available on $2.8B of revenue, a not meaningful margin. At 5.0x EV/EBITDA versus a five-year median of 5.5x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
       "evidence": [
         "IBKR free cash flow: not available.",
         "IBKR net debt / EBITDA: -1.1x.",
@@ -90,21 +90,21 @@ export const IBKR: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +24.8% over the past year and +17.9% year to date, ending at $79.05. That is 46.2% of the 52-week range. Interactive Brokers Group: The largest peak-to-trough drawdown in the available year was -35.1%.",
-      "The price is 9.2% above its 50-day average and 128.3% above its 200-day average. For Interactive Brokers Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +14.1% over the past year and +12.0% year to date, ending at $75.04. That is 35.3% of the 52-week range. Interactive Brokers Group: The largest peak-to-trough drawdown in the available year was -33.0%.",
+      "The price is 3.1% above its 50-day average and 115.6% above its 200-day average. For Interactive Brokers Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "IBKR 1Y +24.8%; YTD +17.9%; five-year cumulative +332.3%."
+        "detail": "IBKR 1Y +14.1%; YTD +12.0%; five-year cumulative +307.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $72.37; 200-day average $34.62."
+        "detail": "50-day average $72.77; 200-day average $34.80."
       },
       {
         "title": "Risk",
-        "detail": "IBKR maximum drawdown -35.1%; 52-week range $62.10 to $98.75; the dates differ by ticker."
+        "detail": "IBKR maximum drawdown -33.0%; 52-week range $62.10 to $98.75; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const IBKR: StockStory = {
     "paragraphs": [
       "Interactive Brokers is an electronic brokerage, so client accounts, trading volume, net interest income and execution efficiency drive earnings. Revenue was $2.8B, +20.8% year over year, at a 196.7% operating margin. The latest quarter (Q3 FY26) grew 14.4%.",
       "Interactive Brokers Group reports a single consolidated revenue line. The US is 60.7% of revenue. The operating margin is 196.7% against a 43.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $79.05, the equity is worth $35.8B. 7.1x trailing earnings and 5.3x EV/EBITDA compare with peer medians of 15.2x and 18.8x. The 5.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $75.04, the equity is worth $34B. 6.7x trailing earnings and 5.0x EV/EBITDA compare with peer medians of 14.6x and 19.0x. The 5.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const IBKR: StockStory = {
     "paragraphs": [
       "Revenue compounded at 14.9% from the first to the latest fiscal year for Interactive Brokers Group. The latest quarter (Q3 FY26) grew 14.4%. The current-year consensus looks for 20.8% revenue growth and $2.70 of EPS.",
       "Interactive Brokers Group reports one consolidated revenue line. Account growth and net interest income.",
-      "The next evidence is the reported revenue run rate of $2.8B against the 14.9% historical CAGR and the +24.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2.8B against the 14.9% historical CAGR and the +14.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const IBKR: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 7.1x trailing earnings and 5.3x EV/EBITDA, versus peer medians of 15.2x and 18.8x. The five-year P/E range is 5.1x to 11.1x, with a median of 8.0x. On EV/EBITDA the stock is 71.7% below the peer median.",
-      "On the current-year consensus EPS of $2.70, the shares trade at 29.3x, which is a third-party estimate rather than a company forecast. 5.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Interactive Brokers Group: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+      "The shares trade at 6.7x trailing earnings and 5.0x EV/EBITDA, versus peer medians of 14.6x and 19.0x. The five-year P/E range is 5.1x to 11.1x, with a median of 8.0x. On EV/EBITDA the stock is 73.7% below the peer median.",
+      "On the current-year consensus EPS of $2.70, the shares trade at 27.8x, which is a third-party estimate rather than a company forecast. 5.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Interactive Brokers Group: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "IBKR P/E 7.1x; EV/EBITDA 5.3x; EV/Sales 10.6x."
+        "detail": "IBKR P/E 6.7x; EV/EBITDA 5.0x; EV/Sales 10.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 8.0x; EV/EBITDA median 5.7x."
+        "detail": "P/E median 8.0x; EV/EBITDA median 5.5x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield not meaningful; forward P/E 29.3x."
+        "detail": "FCF yield not meaningful; forward P/E 27.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $104.10, with a range of $75.00 to $120.00. That is the third-party view for Interactive Brokers Group dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $7.4B of revenue and $2.70 of EPS, implying 20.8% revenue growth. The next fiscal year is $8.9B and $3.32. Interactive Brokers Group: EPS estimates are -0.0% over 30 days and -0.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 5.3x EV/EBITDA and not available FCF yield are the independent checks on it."
+      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $104.04, with a range of $75.00 to $120.00. That is the third-party view for Interactive Brokers Group dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $7.4B of revenue and $2.70 of EPS, implying 20.8% revenue growth. The next fiscal year is $8.9B and $3.32. Interactive Brokers Group: EPS estimates are -0.1% over 30 days and -0.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 5.0x EV/EBITDA and not available FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const IBKR: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "IBKR 30-day EPS revision -0.0%; 90-day -0.4%."
+        "detail": "IBKR 30-day EPS revision -0.1%; 90-day -0.1%."
       },
       {
         "title": "Coverage",
-        "detail": "16 analysts; consensus dated Dec 1, 2026."
+        "detail": "16 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const IBKR: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 7.1x trailing earnings and 5.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 6.7x trailing earnings and 5.0x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for IBKR."
       },
       {
@@ -297,13 +297,13 @@ export const IBKR: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Interactive Brokers Group combines 20.8% revenue growth, 196.7% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 5.3x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
+      "Interactive Brokers Group combines 20.8% revenue growth, 196.7% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 5.0x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
       "The catalyst to watch is Account growth and net interest income. For Interactive Brokers Group, the view would improve if the fee-related earnings and balance-sheet investments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "IBKR: does 20.8% growth persist after the latest quarter?",
       "What happens to the 196.7% margin if compensation and fund expenses rises?",
-      "IBKR: what does the 5.3x EV/EBITDA multiple require from free cash flow?"
+      "IBKR: what does the 5.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

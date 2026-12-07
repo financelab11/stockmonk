@@ -2,6 +2,7 @@
   "ticker": "EL",
   "cik": "0001001250",
   "entityName": "Estee Lauder Companies Inc",
+  "sharesOutstanding": 366100000,
   "quarterly": [
     {
       "period": "Q2",

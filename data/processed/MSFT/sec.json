@@ -2,6 +2,7 @@
   "ticker": "MSFT",
   "cik": "0000789019",
   "entityName": "MICROSOFT CORP",
+  "sharesOutstanding": 7426194552,
   "quarterly": [
     {
       "period": "Q2",

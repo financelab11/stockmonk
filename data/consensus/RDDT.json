@@ -1,7 +1,7 @@
 {
   "ticker": "RDDT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/RDDT/analysis",
   "targetMean": 146.73793,
   "targetHigh": 272,

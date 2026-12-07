@@ -171,29 +171,8 @@
   ],
   "annual": [],
   "filings": {
-    "latest10Q": {
-      "form": "10-Q",
-      "filed": "2026-11-06",
-      "reportDate": "2026-09-26",
-      "accession": "0001628280-26-071778",
-      "url": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026071778/lymi-20260926.htm",
-      "items": ""
-    },
-    "latest8K": {
-      "form": "8-K",
-      "filed": "2026-11-05",
-      "reportDate": "2026-11-05",
-      "accession": "0001628280-26-071092",
-      "url": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026071092/lymi-20261105.htm",
-      "items": "2.02,9.01"
-    },
+    "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 10-Q (2026-11-06)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1787117/000162828026071778/lymi-20260926.htm",
-      "date": "2026-11-06"
-    }
-  ]
+  "sources": []
 }

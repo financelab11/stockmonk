@@ -10,15 +10,15 @@ export const FNF: StockStory = {
     "FNF growth: revenue +10.2% to $2.3B, with a -0.8% multi-year CAGR.",
     "FNF profitability: operating margin 112.2%, 11.6% ROIC and 14.2% ROE.",
     "FNF cash: free cash flow not available and $270M of net debt.",
-    "FNF valuation: P/E 11.4x and EV/EBITDA 3.6x against no peer multiple for peers."
+    "FNF valuation: P/E 11.2x and EV/EBITDA 3.5x against no peer multiple for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1331875/000133187526000026/fnf-20251231.htm",
   "irUrl": "https://www.fnf.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,7 +33,7 @@ export const FNF: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 3.6x EV/EBITDA, versus a five-year median of 5.0x, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Fidelity National Financial, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 3.5x EV/EBITDA, versus a five-year median of 5.0x, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Fidelity National Financial, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
@@ -79,32 +79,32 @@ export const FNF: StockStory = {
     },
     {
       "title": "Fidelity National Financial: Book value and returns are the valuation anchors",
-      "thesis": "Free cash flow was not available on $2.3B of revenue, a not meaningful margin. At 3.6x EV/EBITDA versus a five-year median of 5.0x, the market is paying for the current cash profile and reserves, float and capital.",
+      "thesis": "Free cash flow was not available on $2.3B of revenue, a not meaningful margin. At 3.5x EV/EBITDA versus a five-year median of 5.0x, the market is paying for the current cash profile and reserves, float and capital.",
       "evidence": [
         "FNF free cash flow: not available.",
         "FNF net debt / EBITDA: 0.1x.",
-        "Five-year P/E median: 12.0x."
+        "Five-year P/E median: 11.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -18.8% over the past year and -15.0% year to date, ending at $44.63. That is 32.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -50.4%.",
-      "The price is -13.2% below its 50-day average and 1.2% above its 200-day average. For Fidelity National Financial, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -19.1% over the past year and -16.9% year to date, ending at $43.62. That is 28.0% of the 52-week range. Fidelity National Financial: The largest peak-to-trough drawdown in the available year was -56.6%.",
+      "The price is -14.7% below its 50-day average and -1.0% below its 200-day average. For Fidelity National Financial, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FNF 1Y -18.8%; YTD -15.0%; five-year cumulative +19.8%."
+        "detail": "FNF 1Y -19.1%; YTD -16.9%; five-year cumulative +14.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $51.39; 200-day average $44.08."
+        "detail": "50-day average $51.15; 200-day average $44.07."
       },
       {
         "title": "Risk",
-        "detail": "FNF maximum drawdown -50.4%; 52-week range $37.88 to $58.41; the dates differ by ticker."
+        "detail": "FNF maximum drawdown -56.6%; 52-week range $37.88 to $58.41; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const FNF: StockStory = {
     "paragraphs": [
       "Fidelity National Financial sells title insurance, so mortgage volumes, claims and investment income drive earnings. Revenue was $2.3B, +10.2% year over year, at a 112.2% operating margin. The latest quarter (Q3 FY26) grew 9.0%.",
       "Corporate / other at 77.3%, Corporate & Other at 16.2% and Corporate & Reconciling Items at 6.4%. For Fidelity National Financial, the competitive comparison is limited by the available peer set.",
-      "At $44.63, the equity is worth $12B. 11.4x trailing earnings and 3.6x EV/EBITDA. The 3.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $43.62, the equity is worth $11.7B. 11.2x trailing earnings and 3.5x EV/EBITDA. The 3.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const FNF: StockStory = {
     "paragraphs": [
       "Revenue compounded at -0.8% from the first to the latest fiscal year for Fidelity National Financial. The latest quarter (Q3 FY26) grew 9.0%. The current-year consensus looks for 0.3% revenue growth and $4.88 of EPS.",
       "Corporate / other is 77.3% of revenue and the largest source of incremental growth. Mortgage recovery and investment income.",
-      "The next evidence is the reported revenue run rate of $2.3B against the -0.8% historical CAGR and the -18.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2.3B against the -0.8% historical CAGR and the -19.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const FNF: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $2.2B in FY2018 to $2.1B in FY2025. The operating margin expanded from 33.8% to 66.6%. The latest quarter (Q3 FY26) grew 9.0% and earned 206.5%.",
-      "Net margin was 46.4%, and diluted EPS was $3.92, -8.8% year over year. Stock-based compensation was 4.2% of revenue, part of the gap between operating and free cash flow. ",
+      "Net margin was 46.4%, and diluted EPS was $3.92, -8.8% year over year. Fidelity National Financial: Stock-based compensation was 4.2% of revenue, part of the gap between operating and free cash flow. ",
       "The reported revenue base is $2.3B and the latest quarter grew 9.0%; the operating margin of 112.2% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const FNF: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 11.4x trailing earnings and 3.6x EV/EBITDA. The five-year P/E range is 2.9x to 27.6x, with a median of 12.0x. ",
-      "On the current-year consensus EPS of $4.88, the shares trade at 9.1x, which is a third-party estimate rather than a company forecast. 3.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Fidelity National Financial: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+      "The shares trade at 11.2x trailing earnings and 3.5x EV/EBITDA. The five-year P/E range is 2.9x to 27.6x, with a median of 11.9x. ",
+      "On the current-year consensus EPS of $4.88, the shares trade at 8.9x, which is a third-party estimate rather than a company forecast. 3.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Fidelity National Financial: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "FNF P/E 11.4x; EV/EBITDA 3.6x; EV/Sales 5.4x."
+        "detail": "FNF P/E 11.2x; EV/EBITDA 3.5x; EV/Sales 5.3x."
       },
       {
         "title": "History",
-        "detail": "P/E median 12.0x; EV/EBITDA median 5.0x."
+        "detail": "P/E median 11.9x; EV/EBITDA median 5.0x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield not meaningful; forward P/E 9.1x."
+        "detail": "FCF yield not meaningful; forward P/E 8.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "4 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $54.75, with a range of $49.00 to $59.00. That is the third-party view for Fidelity National Financial dated Dec 1, 2026, not a Stockmonk target.",
+      "4 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $54.75, with a range of $49.00 to $59.00. That is the third-party view for Fidelity National Financial dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $14.5B of revenue and $4.88 of EPS, implying 0.3% revenue growth. The next fiscal year is $14.6B and $5.31. EPS estimates are -3.7% over 30 days and -5.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 3.6x EV/EBITDA and not available FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 3.5x EV/EBITDA and not available FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const FNF: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "4 analysts; consensus dated Dec 1, 2026."
+        "detail": "4 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const FNF: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 11.4x trailing earnings and 3.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 11.2x trailing earnings and 3.5x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for FNF."
       },
       {
@@ -297,13 +297,13 @@ export const FNF: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Fidelity National Financial combines 10.2% revenue growth, 112.2% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 3.6x EV/EBITDA multiple; the debate is whether underwriting margin and reserve development can hold through the next cycle.",
+      "Fidelity National Financial combines 10.2% revenue growth, 112.2% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 3.5x EV/EBITDA multiple; the debate is whether underwriting margin and reserve development can hold through the next cycle.",
       "The catalyst to watch is Mortgage recovery and investment income. For Fidelity National Financial, the view would improve if the reserves, float and capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "FNF: does 10.2% growth persist after the latest quarter?",
       "What happens to the 112.2% margin if claims, reserves and acquisition expenses rises?",
-      "FNF: what does the 3.6x EV/EBITDA multiple require from free cash flow?"
+      "FNF: what does the 3.5x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

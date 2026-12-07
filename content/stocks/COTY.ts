@@ -10,22 +10,22 @@ export const COTY: StockStory = {
     "COTY growth: revenue -0.2% to $5.8B, with a -1.1% multi-year CAGR.",
     "COTY profitability: operating margin -1.7%, -1.3% ROIC and -18.1% ROE.",
     "COTY cash: $421.6M of free cash flow and $2.5B of net debt.",
-    "COTY valuation: P/E not meaningful and EV/EBITDA 17.0x against 20.0x for peers."
+    "COTY valuation: P/E not meaningful and EV/EBITDA 17.1x against 20.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1024305/000102430526000048/coty-20260630.htm",
   "irUrl": "https://www.coty.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Coty's growth engine durable?",
-      "answer": "Revenue compounded at -1.1% from the first to the latest fiscal year, and the latest quarter fell 1.4%. The current-year consensus looks for -1.4% revenue growth and $0.36 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Prestige growth and margin expansion."
+      "answer": "Revenue compounded at -1.1% from the first to the latest fiscal year, and the latest quarter fell 1.4%. The current-year consensus looks for -1.5% revenue growth and $0.36 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Prestige growth and margin expansion."
     },
     {
       "question": "Can the -1.7% operating margin hold?",
@@ -33,13 +33,13 @@ export const COTY: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.0x EV/EBITDA, versus a five-year median of 13.8x, the market is capitalising the current cash flow and a path to traffic, basket and price. The FCF yield is 10.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.1x EV/EBITDA, versus a five-year median of 14.0x, the market is capitalising the current cash flow and a path to traffic, basket and price. Coty: The FCF yield is 10.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Coty is 6 companies in Household & Personal Products. Median peer revenue growth was 4.7%, operating margin 13.3% and return on invested capital 12.5%. Coty grew -0.2% and earned -1.7%, a -15.0% margin gap to that peer median.",
-      "Prestige beauty brands and licences. For Coty, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 36.1x trailing earnings and 20.0x EV/EBITDA; Coty trades at not available and 17.0x. The competitive test is whether traffic, basket and price can keep the -1.7% operating margin against that peer set."
+      "Prestige beauty brands and licences. For Coty, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 36.6x trailing earnings and 20.4x EV/EBITDA; Coty trades at not available and 17.1x. The competitive test is whether traffic, basket and price can keep the -1.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -59,11 +59,11 @@ export const COTY: StockStory = {
   "pillars": [
     {
       "title": "Prestige is the growth engine",
-      "thesis": "Revenue compounded at -1.1% from the first to the latest fiscal year, with Prestige at 65.5% of revenue. The current-year consensus expects -1.4% growth, a third-party estimate that assumes Prestige growth and margin expansion.",
+      "thesis": "Revenue compounded at -1.1% from the first to the latest fiscal year, with Prestige at 65.5% of revenue. The current-year consensus expects -1.5% growth, a third-party estimate that assumes Prestige growth and margin expansion.",
       "evidence": [
         "COTY revenue CAGR: -1.1%.",
         "COTY latest quarter growth: -1.4%.",
-        "Current-year consensus growth: -1.4%."
+        "Current-year consensus growth: -1.5%."
       ],
       "scoreKey": "growth"
     },
@@ -79,7 +79,7 @@ export const COTY: StockStory = {
     },
     {
       "title": "7.3% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $421.6M on $5.8B of revenue, a 7.3% margin. At 17.0x EV/EBITDA versus a five-year median of 13.8x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $421.6M on $5.8B of revenue, a 7.3% margin. At 17.1x EV/EBITDA versus a five-year median of 14.0x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "COTY free cash flow: $421.6M.",
         "COTY net debt / EBITDA: 6.7x.",
@@ -90,21 +90,21 @@ export const COTY: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +31.7% over the past year and +41.5% year to date, ending at $4.40. That is 98.5% of the 52-week range. Coty: The largest peak-to-trough drawdown in the available year was -85.4%.",
-      "The price is 55.7% above its 50-day average and -39.6% below its 200-day average. For Coty, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +31.9% over the past year and +43.7% year to date, ending at $4.47. That is 94.0% of the 52-week range. Coty: The largest peak-to-trough drawdown in the available year was -85.8%.",
+      "The price is 56.1% above its 50-day average and -38.8% below its 200-day average. For Coty, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "COTY 1Y +31.7%; YTD +41.5%; five-year cumulative -52.7%."
+        "detail": "COTY 1Y +31.9%; YTD +43.7%; five-year cumulative -54.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $2.83; 200-day average $7.28."
+        "detail": "50-day average $2.86; 200-day average $7.31."
       },
       {
         "title": "Risk",
-        "detail": "COTY maximum drawdown -85.4%; 52-week range $1.82 to $4.44; the dates differ by ticker."
+        "detail": "COTY maximum drawdown -85.8%; 52-week range $1.82 to $4.64; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const COTY: StockStory = {
     "paragraphs": [
       "Coty sells prestige and consumer beauty brands, a brand portfolio where pricing, innovation and channel mix determine margins. Revenue was $5.8B, -0.2% year over year, at a -1.7% operating margin and $421.6M of free cash flow. The latest quarter (Q1 FY27) fell 1.4%.",
       "Prestige at 65.5% and Consumer Beauty at 34.5%. The US is 24.6% of revenue. The operating margin is -1.7% against a 13.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $4.40, the equity is worth $3.9B. Trailing earnings are not meaningful and 17.0x EV/EBITDA compare with peer medians of 36.1x and 20.0x. The 17.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $4.47, the equity is worth $3.9B. Trailing earnings are not meaningful and 17.1x EV/EBITDA compare with peer medians of 36.6x and 20.4x. The 17.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const COTY: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at -1.1% from the first to the latest fiscal year for Coty. The latest quarter (Q1 FY27) fell 1.4%. The current-year consensus looks for -1.4% revenue growth and $0.36 of EPS.",
+      "Revenue compounded at -1.1% from the first to the latest fiscal year for Coty. The latest quarter (Q1 FY27) fell 1.4%. The current-year consensus looks for -1.5% revenue growth and $0.36 of EPS.",
       "Prestige is 65.5% of revenue and the largest source of incremental growth. Prestige growth and margin expansion.",
-      "The next evidence is the reported revenue run rate of $5.8B against the -1.1% historical CAGR and the +31.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $5.8B against the -1.1% historical CAGR and the +31.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,14 +159,14 @@ export const COTY: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth -1.4%."
+        "detail": "Consensus revenue growth -1.5%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
       "Revenue moved from $6.3B in FY2019 to $5.8B in FY2026. The operating margin expanded from -58.7% to -1.4%. The latest quarter (Q1 FY27) fell 1.4% and earned 11.0%.",
-      "Net margin was -9.7%, and diluted EPS was -$0.65, +41.3% year over year. Coty: Stock-based compensation was 0.8% of revenue, part of the gap between operating and free cash flow. COTY cash conversion was -16.7%, so the accounting net margin is not the only test.",
+      "Net margin was -9.7%, and diluted EPS was -$0.65, +41.3% year over year. Coty: Stock-based compensation was 0.8% of revenue, part of the gap between operating and free cash flow. COTY cash conversion was -16.5%, so the accounting net margin is not the only test.",
       "The reported revenue base is $5.8B and the latest quarter fell 1.4%; the operating margin of -1.7% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const COTY: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and 17.0x EV/EBITDA, versus peer medians of 36.1x and 20.0x. The five-year P/E range is 8.4x to 42.9x, with a median of 16.1x. On EV/EBITDA the stock is 15.4% below the peer median.",
-      "On the current-year consensus EPS of $0.36, the shares trade at 12.4x, which is a third-party estimate rather than a company forecast. 17.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 10.9% and the earnings yield is not meaningful."
+      "The shares trade at no meaningful trailing P/E and 17.1x EV/EBITDA, versus peer medians of 36.6x and 20.4x. The five-year P/E range is 8.4x to 42.9x, with a median of 16.1x. On EV/EBITDA the stock is 16.3% below the peer median.",
+      "On the current-year consensus EPS of $0.36, the shares trade at 12.5x, which is a third-party estimate rather than a company forecast. 17.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 10.7% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "COTY P/E not meaningful; EV/EBITDA 17.0x; EV/Sales 1.1x."
+        "detail": "COTY P/E not meaningful; EV/EBITDA 17.1x; EV/Sales 1.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 16.1x; EV/EBITDA median 13.8x."
+        "detail": "P/E median 16.1x; EV/EBITDA median 14.0x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 10.9%; forward P/E 12.4x."
+        "detail": "FCF yield 10.7%; forward P/E 12.5x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $3.41, with a range of $1.50 to $4.50. That is the third-party view for Coty dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $5.7B of revenue and $0.36 of EPS, implying -1.4% revenue growth. The next fiscal year is $5.3B and $0.27. EPS estimates are +8.6% over 30 days and +3.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 17.0x EV/EBITDA and 10.9% FCF yield are the independent checks on it."
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $3.41, with a range of $1.50 to $4.50. That is the third-party view for Coty dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $5.7B of revenue and $0.36 of EPS, implying -1.5% revenue growth. The next fiscal year is $5.2B and $0.27. EPS estimates are +8.9% over 30 days and +8.4% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 17.1x EV/EBITDA and 10.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const COTY: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "COTY 30-day EPS revision +8.6%; 90-day +3.5%."
+        "detail": "COTY 30-day EPS revision +8.9%; 90-day +8.4%."
       },
       {
         "title": "Coverage",
-        "detail": "14 analysts; consensus dated Dec 1, 2026."
+        "detail": "14 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const COTY: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The not available trailing earnings and 17.0x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 10.9% FCF yield and the peer multiple spread for COTY."
+        "detail": "The not available trailing earnings and 17.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 10.7% FCF yield and the peer multiple spread for COTY."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const COTY: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Coty combines -0.2% revenue growth, -1.7% operating margin and $421.6M of free cash flow. The evidence supports a pre-profit business at a 17.0x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "Coty combines -0.2% revenue growth, -1.7% operating margin and $421.6M of free cash flow. The evidence supports a pre-profit business at a 17.1x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is Prestige growth and margin expansion. For Coty, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "COTY: does -0.2% growth persist after the latest quarter?",
       "What happens to the -1.7% margin if cost of goods, occupancy and marketing rises?",
-      "COTY: what does the 17.0x EV/EBITDA multiple require from free cash flow?"
+      "COTY: what does the 17.1x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

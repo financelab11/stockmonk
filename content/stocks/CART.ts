@@ -10,15 +10,15 @@ export const CART: StockStory = {
     "CART growth: revenue +14.2% to $4.1B, with a 19.5% multi-year CAGR.",
     "CART profitability: operating margin 14.4%, 11.6% ROIC and 18.8% ROE.",
     "CART cash: $1.2B of free cash flow and $935M of net cash.",
-    "CART valuation: P/E 27.9x and EV/EBITDA 17.5x against 15.6x for peers."
+    "CART valuation: P/E 27.5x and EV/EBITDA 17.2x against 17.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1579091/000157909126000018/cart-20251231.htm",
   "irUrl": "https://www.instacart.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const CART: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.5x EV/EBITDA, versus a five-year median of 18.9x, the market is capitalising the current cash flow and a path to users, engagement and take rate. Maplebear: The FCF yield is 9.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.2x EV/EBITDA, versus a five-year median of 18.4x, the market is capitalising the current cash flow and a path to users, engagement and take rate. Maplebear: The FCF yield is 9.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Maplebear is 6 companies in Internet Retail. Median peer revenue growth was 11.7%, operating margin 5.1% and return on invested capital 9.1%. Maplebear grew 14.2% and earned 14.4%, a 9.3% margin gap to that peer median.",
-      "Grocery-delivery network and advertiser base. For Maplebear, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 20.8x trailing earnings and 15.6x EV/EBITDA; Maplebear trades at 27.9x and 17.5x. The competitive test is whether users, engagement and take rate can keep the 14.4% operating margin against that peer set."
+      "Grocery-delivery network and advertiser base. For Maplebear, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 22.6x trailing earnings and 17.0x EV/EBITDA; Maplebear trades at 27.5x and 17.2x. The competitive test is whether users, engagement and take rate can keep the 14.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,28 +79,28 @@ export const CART: StockStory = {
     },
     {
       "title": "29.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.2B on $4.1B of revenue, a 29.2% margin. At 17.5x EV/EBITDA versus a five-year median of 18.9x, the market is paying for the current cash profile and working capital and capital intensity.",
+      "thesis": "Free cash flow was $1.2B on $4.1B of revenue, a 29.2% margin. At 17.2x EV/EBITDA versus a five-year median of 18.4x, the market is paying for the current cash profile and working capital and capital intensity.",
       "evidence": [
         "CART free cash flow: $1.2B.",
         "CART net debt / EBITDA: -1.3x.",
-        "Five-year P/E median: 25.6x."
+        "Five-year P/E median: 25.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +33.3% over the past year and +29.9% year to date, ending at $57.02. That is 83.0% of the 52-week range. Maplebear: The largest peak-to-trough drawdown in the available year was -36.4%.",
-      "The price is 10.2% above its 50-day average and 28.4% above its 200-day average. For Maplebear, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +30.4% over the past year and +28.1% year to date, ending at $56.23. That is 80.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -36.4%.",
+      "The price is 8.2% above its 50-day average and 26.1% above its 200-day average. For Maplebear, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CART 1Y +33.3%; YTD +29.9%; five-year cumulative +69.2%."
+        "detail": "CART 1Y +30.4%; YTD +28.1%; five-year cumulative +66.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $51.75; 200-day average $44.40."
+        "detail": "50-day average $51.99; 200-day average $44.59."
       },
       {
         "title": "Risk",
@@ -112,7 +112,7 @@ export const CART: StockStory = {
     "paragraphs": [
       "Instacart is a grocery-delivery platform earning fees on order volume, so take rate, advertising and basket size drive profitability. Revenue was $4.1B, +14.2% year over year, at a 14.4% operating margin and $1.2B of free cash flow. The latest quarter (Q3 FY26) grew 16.6%.",
       "Maplebear reports a single consolidated revenue line. The US is 96.2% of revenue. The operating margin is 14.4% against a 5.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $57.02, the equity is worth $13.5B. 27.9x trailing earnings and 17.5x EV/EBITDA compare with peer medians of 20.8x and 15.6x. Maplebear: The 17.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $56.23, the equity is worth $13.3B. 27.5x trailing earnings and 17.2x EV/EBITDA compare with peer medians of 22.6x and 17.0x. Maplebear: The 17.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const CART: StockStory = {
     "paragraphs": [
       "Revenue compounded at 19.5% from the first to the latest fiscal year for Maplebear. The latest quarter (Q3 FY26) grew 16.6%. The current-year consensus looks for 14.8% revenue growth and $2.27 of EPS.",
       "Maplebear reports one consolidated revenue line. Advertising growth and order density.",
-      "The next evidence is the reported revenue run rate of $4.1B against the 19.5% historical CAGR and the +33.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $4.1B against the 19.5% historical CAGR and the +30.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const CART: StockStory = {
   "cash": {
     "paragraphs": [
       "Maplebear generated $1.2B, a 29.2% margin. Capital expenditure was $61M, or 1.6% of revenue. Operating cash flow covered 217.2% of net income, which is the first test of earnings quality.",
-      "Net debt is -$935M, or -1.3x EBITDA. Maplebear bought back 10.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$935M, or -1.3x EBITDA. Maplebear bought back 10.4% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capital intensity: the 29.2% FCF margin and -$935M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const CART: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 27.9x trailing earnings and 17.5x EV/EBITDA, versus peer medians of 20.8x and 15.6x. The five-year P/E range is 21.9x to 33.4x, with a median of 25.6x. On EV/EBITDA the stock is 12.0% above the peer median.",
-      "On the current-year consensus EPS of $2.27, the shares trade at 25.1x, which is a third-party estimate rather than a company forecast. Maplebear: 17.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 9.0% and the earnings yield is 3.6%."
+      "The shares trade at 27.5x trailing earnings and 17.2x EV/EBITDA, versus peer medians of 22.6x and 17.0x. The five-year P/E range is 21.9x to 33.4x, with a median of 25.8x. On EV/EBITDA the stock is 1.4% above the peer median.",
+      "On the current-year consensus EPS of $2.27, the shares trade at 24.7x, which is a third-party estimate rather than a company forecast. Maplebear: 17.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 9.1% and the earnings yield is 3.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CART P/E 27.9x; EV/EBITDA 17.5x; EV/Sales 3.0x."
+        "detail": "CART P/E 27.5x; EV/EBITDA 17.2x; EV/Sales 3.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 25.6x; EV/EBITDA median 18.9x."
+        "detail": "P/E median 25.8x; EV/EBITDA median 18.4x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 9.0%; forward P/E 25.1x."
+        "detail": "FCF yield 9.1%; forward P/E 24.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $62.29, with a range of $49.00 to $65.00. That is the third-party view for Maplebear dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $4.3B of revenue and $2.27 of EPS, implying 14.8% revenue growth. The next fiscal year is $4.7B and $2.92. EPS estimates are -1.6% over 30 days and -2.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 17.5x EV/EBITDA and 9.0% FCF yield are the independent checks on it."
+      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $62.57, with a range of $49.00 to $65.00. That is the third-party view for Maplebear dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $4.3B of revenue and $2.27 of EPS, implying 14.8% revenue growth. The next fiscal year is $4.7B and $2.92. EPS estimates are -0.2% over 30 days and -2.2% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 17.2x EV/EBITDA and 9.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const CART: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "CART 30-day EPS revision -1.6%; 90-day -2.3%."
+        "detail": "CART 30-day EPS revision -0.2%; 90-day -2.2%."
       },
       {
         "title": "Coverage",
-        "detail": "21 analysts; consensus dated Dec 1, 2026."
+        "detail": "21 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const CART: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 27.9x trailing earnings and 17.5x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 9.0% FCF yield and the peer multiple spread for CART."
+        "detail": "The 27.5x trailing earnings and 17.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 9.1% FCF yield and the peer multiple spread for CART."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const CART: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Maplebear combines 14.2% revenue growth, 14.4% operating margin and $1.2B of free cash flow. The evidence supports a profitable business at a 17.5x EV/EBITDA multiple; the debate is whether take rate and contribution margin can hold through the next cycle.",
+      "Maplebear combines 14.2% revenue growth, 14.4% operating margin and $1.2B of free cash flow. Maplebear: The evidence supports a profitable business at a 17.2x EV/EBITDA multiple; the debate is whether take rate and contribution margin can hold through the next cycle.",
       "The catalyst to watch is Advertising growth and order density. For Maplebear, the view would improve if the working capital and capital intensity test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "CART: does 14.2% growth persist after the latest quarter?",
       "What happens to the 14.4% margin if fulfilment, content and customer acquisition rises?",
-      "CART: what does the 17.5x EV/EBITDA multiple require from free cash flow?"
+      "CART: what does the 17.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

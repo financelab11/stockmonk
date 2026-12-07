@@ -1,12 +1,12 @@
 {
   "ticker": "IDR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/IDR/analysis",
   "targetMean": 40,
   "targetHigh": 40,
   "targetLow": 40,
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "none",
   "analystCount": 1,
   "distribution": {
     "strongBuy": 0,

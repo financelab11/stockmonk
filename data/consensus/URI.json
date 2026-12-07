@@ -1,12 +1,12 @@
 {
   "ticker": "URI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/URI/analysis",
   "targetMean": 1298.0476,
   "targetHigh": 1652,
   "targetLow": 950,
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "analystCount": 21,
   "distribution": {
     "strongBuy": 4,
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 19974518180,
-      "revenueGrowth": 0.1042,
+      "revenueAvg": 19999568180,
+      "revenueGrowth": 0.10560001,
       "epsAvg": 62.06434,
       "epsGrowth": 0.1873,
       "analystCount": 19

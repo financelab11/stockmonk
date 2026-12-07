@@ -2,6 +2,7 @@
   "ticker": "EPAM",
   "cik": "0001352010",
   "entityName": "EPAM SYSTEMS, INC.",
+  "sharesOutstanding": 51023335,
   "quarterly": [
     {
       "period": "Q4",

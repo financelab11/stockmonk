@@ -10,15 +10,15 @@ export const EHC: StockStory = {
     "EHC growth: revenue +9.4% to $6.3B, with a 4.8% multi-year CAGR.",
     "EHC profitability: operating margin 16.8%, 16.2% ROIC and 24.0% ROE.",
     "EHC cash: $457.2M of free cash flow and $2.5B of net debt.",
-    "EHC valuation: P/E 20.8x and EV/EBITDA 11.1x against 9.5x for peers."
+    "EHC valuation: P/E 20.9x and EV/EBITDA 11.2x against 9.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/785161/000078516126000081/ehc-20251231.htm",
   "irUrl": "https://www.encompasshealth.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const EHC: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 11.1x EV/EBITDA, versus a five-year median of 13.8x, the market is capitalising the current cash flow and a path to patients, price and patent life. Encompass Health: The FCF yield is 3.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 11.2x EV/EBITDA, versus a five-year median of 13.8x, the market is capitalising the current cash flow and a path to patients, price and patent life. Encompass Health: The FCF yield is 3.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Encompass Health is 3 companies in Medical Care Facilities. Encompass Health: Median peer revenue growth was 5.8%, operating margin 12.5% and return on invested capital 15.4%. Encompass Health grew 9.4% and earned 16.8%, a 4.3% margin gap to that peer median.",
-      "Inpatient rehabilitation hospitals. For Encompass Health, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 13.2x trailing earnings and 9.5x EV/EBITDA; Encompass Health trades at 20.8x and 11.1x. The competitive test is whether patients, price and patent life can keep the 16.8% operating margin against that peer set."
+      "Inpatient rehabilitation hospitals. For Encompass Health, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 12.9x trailing earnings and 9.4x EV/EBITDA; Encompass Health trades at 20.9x and 11.2x. The competitive test is whether patients, price and patent life can keep the 16.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const EHC: StockStory = {
     },
     {
       "title": "7.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $457.2M on $6.3B of revenue, a 7.2% margin. At 11.1x EV/EBITDA versus a five-year median of 13.8x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $457.2M on $6.3B of revenue, a 7.2% margin. At 11.2x EV/EBITDA versus a five-year median of 13.8x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "EHC free cash flow: $457.2M.",
         "EHC net debt / EBITDA: 1.7x.",
-        "Five-year P/E median: 25.0x."
+        "Five-year P/E median: 24.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +20.0% over the past year and +29.1% year to date, ending at $136.61. That is 85.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -37.6%.",
-      "The price is 19.5% above its 50-day average and 75.3% above its 200-day average. For Encompass Health, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +22.4% over the past year and +29.8% year to date, ending at $137.28. That is 87.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -38.3%.",
+      "The price is 19.3% above its 50-day average and 75.4% above its 200-day average. For Encompass Health, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "EHC 1Y +20.0%; YTD +29.1%; five-year cumulative +218.5%."
+        "detail": "EHC 1Y +22.4%; YTD +29.8%; five-year cumulative +197.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $114.31; 200-day average $77.93."
+        "detail": "50-day average $115.10; 200-day average $78.26."
       },
       {
         "title": "Risk",
-        "detail": "EHC maximum drawdown -37.6%; 52-week range $92.77 to $143.90; the dates differ by ticker."
+        "detail": "EHC maximum drawdown -38.3%; 52-week range $92.77 to $143.90; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const EHC: StockStory = {
     "paragraphs": [
       "Encompass operates inpatient rehabilitation hospitals, so admissions, acuity and labor costs drive margins. Revenue was $6.3B, +9.4% year over year, at a 16.8% operating margin and $457.2M of free cash flow. The latest quarter (Q3 FY26) grew 8.9%.",
       "Inpatient Rehabilitation at 100.0%. The operating margin is 16.8% against a 12.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $136.61, the equity is worth $13.4B. 20.8x trailing earnings and 11.1x EV/EBITDA compare with peer medians of 13.2x and 9.5x. Encompass Health: The 11.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $137.28, the equity is worth $13.5B. 20.9x trailing earnings and 11.2x EV/EBITDA compare with peer medians of 12.9x and 9.4x. Encompass Health: The 11.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const EHC: StockStory = {
     "paragraphs": [
       "Revenue compounded at 4.8% from the first to the latest fiscal year for Encompass Health. The latest quarter (Q3 FY26) grew 8.9%. The current-year consensus looks for 9.1% revenue growth and $6.28 of EPS.",
       "Inpatient Rehabilitation is 100.0% of revenue and the largest source of incremental growth. Admissions and margin.",
-      "The next evidence is the reported revenue run rate of $6.3B against the 4.8% historical CAGR and the +20.0% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $6.3B against the 4.8% historical CAGR and the +22.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const EHC: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 20.8x trailing earnings and 11.1x EV/EBITDA, versus peer medians of 13.2x and 9.5x. The five-year P/E range is 12.7x to 34.0x, with a median of 25.0x. On EV/EBITDA the stock is 17.1% above the peer median.",
-      "On the current-year consensus EPS of $6.28, the shares trade at 21.8x, which is a third-party estimate rather than a company forecast. Encompass Health: 11.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.4% and the earnings yield is 4.8%."
+      "The shares trade at 20.9x trailing earnings and 11.2x EV/EBITDA, versus peer medians of 12.9x and 9.4x. The five-year P/E range is 12.7x to 34.0x, with a median of 24.9x. Encompass Health: On EV/EBITDA the stock is 19.5% above the peer median.",
+      "On the current-year consensus EPS of $6.28, the shares trade at 21.9x, which is a third-party estimate rather than a company forecast. Encompass Health: 11.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.4% and the earnings yield is 4.8%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "EHC P/E 20.8x; EV/EBITDA 11.1x; EV/Sales 2.5x."
+        "detail": "EHC P/E 20.9x; EV/EBITDA 11.2x; EV/Sales 2.5x."
       },
       {
         "title": "History",
-        "detail": "P/E median 25.0x; EV/EBITDA median 13.8x."
+        "detail": "P/E median 24.9x; EV/EBITDA median 13.8x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.4%; forward P/E 21.8x."
+        "detail": "FCF yield 3.4%; forward P/E 21.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $156.08, with a range of $142.00 to $177.00. That is the third-party view for Encompass Health dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $6.5B of revenue and $6.28 of EPS, implying 9.1% revenue growth. The next fiscal year is $7B and $6.89. EPS estimates are +2.7% over 30 days and +2.9% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 11.1x EV/EBITDA and 3.4% FCF yield are the independent checks on it."
+      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $156.08, with a range of $142.00 to $177.00. That is the third-party view for Encompass Health dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $6.5B of revenue and $6.28 of EPS, implying 9.1% revenue growth. The next fiscal year is $7B and $6.89. EPS estimates are +0.0% over 30 days and +2.7% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 11.2x EV/EBITDA and 3.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const EHC: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "EHC 30-day EPS revision +2.7%; 90-day +2.9%."
+        "detail": "EHC 30-day EPS revision +0.0%; 90-day +2.7%."
       },
       {
         "title": "Coverage",
-        "detail": "12 analysts; consensus dated Dec 1, 2026."
+        "detail": "12 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const EHC: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 20.8x trailing earnings and 11.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 20.9x trailing earnings and 11.2x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 3.4% FCF yield and the peer multiple spread for EHC."
       },
       {
@@ -297,13 +297,13 @@ export const EHC: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Encompass Health combines 9.4% revenue growth, 16.8% operating margin and $457.2M of free cash flow. Encompass Health: The evidence supports a profitable business at a 11.1x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Encompass Health combines 9.4% revenue growth, 16.8% operating margin and $457.2M of free cash flow. The evidence supports a profitable business at a 11.2x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is Admissions and margin. For Encompass Health, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "EHC: does 9.4% growth persist after the latest quarter?",
       "What happens to the 16.8% margin if R&D, manufacturing and commercial spend rises?",
-      "EHC: what does the 11.1x EV/EBITDA multiple require from free cash flow?"
+      "EHC: what does the 11.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

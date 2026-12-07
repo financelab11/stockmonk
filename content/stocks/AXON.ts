@@ -160,11 +160,11 @@ export const AXON: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Axon Enterprise is 6 companies in Aerospace & Defense. For Axon Enterprise, median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. Axon Enterprise grew 33.6% and earned 2.0%, a -9.8% margin gap to that peer median.",
-      "Axon Enterprise's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Axon Enterprise, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.0x trailing earnings and 18.5x EV/EBITDA; Axon Enterprise trades at 115.4x and 162.7x. For Axon Enterprise, the competitive test is whether backlog, price and utilisation can keep the 2.0% operating margin against that peer set."
+      "Axon Enterprise's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Axon Enterprise, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 33.1x trailing earnings and 19.1x EV/EBITDA; Axon Enterprise trades at 115.7x and 163.0x. For Axon Enterprise, the competitive test is whether backlog, price and utilisation can keep the 2.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -204,32 +204,32 @@ export const AXON: StockStory = {
     },
     {
       "title": "2.4% free-cash-flow margin funds the debate",
-      "thesis": "For Axon Enterprise, free cash flow was $80.9M on $3.4B of revenue, a 2.4% margin. At 162.7x EV/EBITDA versus a five-year median of 385.5x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For Axon Enterprise, free cash flow was $80.9M on $3.4B of revenue, a 2.4% margin. At 163.0x EV/EBITDA versus a five-year median of 376.3x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "AXON free cash flow: $80.9M.",
         "AXON net debt / EBITDA: 6.4x.",
-        "Five-year P/E median: 233.7x."
+        "Five-year P/E median: 233.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -31.3% over the past year and -35.0% year to date, ending at $366.46. That is 20.5% of the 52-week range. Axon sells a device once and a subscription for years: The largest peak-to-trough drawdown in the available year was -62.8%.",
-      "The price is -35.5% below its 50-day average and 20.4% above its 200-day average. For Axon Enterprise, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -33.3% over the past year and -34.8% year to date, ending at $367.14. That is 20.6% of the 52-week range. Axon sells a device once and a subscription for years: The largest peak-to-trough drawdown in the available year was -65.1%.",
+      "The price is -35.2% below its 50-day average and 20.6% above its 200-day average. For Axon Enterprise, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AXON 1Y -31.3%; YTD -35.0%; five-year cumulative +122.4%."
+        "detail": "AXON 1Y -33.3%; YTD -34.8%; five-year cumulative +147.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $568.20; 200-day average $304.38."
+        "detail": "50-day average $566.47; 200-day average $304.42."
       },
       {
         "title": "Risk",
-        "detail": "AXON maximum drawdown -62.8%; 52-week range $289.69 to $665.07; the dates differ by ticker."
+        "detail": "AXON maximum drawdown -65.1%; 52-week range $289.69 to $665.07; the dates differ by ticker."
       }
     ]
   },
@@ -244,12 +244,12 @@ export const AXON: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 162.7x EV/EBITDA, versus a five-year median of 385.5x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Axon Enterprise, the FCF yield is 0.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 163.0x EV/EBITDA, versus a five-year median of 376.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Axon Enterprise, the FCF yield is 0.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

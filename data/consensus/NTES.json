@@ -1,11 +1,11 @@
 {
   "ticker": "NTES",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/NTES/analysis",
-  "targetMean": 152.6858,
-  "targetHigh": 186.73521,
-  "targetLow": 111.18332,
+  "targetMean": 152.6331,
+  "targetHigh": 186.67076,
+  "targetLow": 111.14494,
   "recommendationKey": "strong_buy",
   "analystCount": 33,
   "distribution": {

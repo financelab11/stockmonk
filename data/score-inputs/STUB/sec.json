@@ -582,42 +582,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "10-K",
-      "filed": "2026-03-05",
-      "reportDate": "2025-12-31",
-      "accession": "0001628280-26-014844",
-      "url": "https://www.sec.gov/Archives/edgar/data/1337634/000162828026014844/stub-20251231.htm",
-      "items": ""
-    },
-    "latest10Q": {
-      "form": "10-Q",
-      "filed": "2026-11-12",
-      "reportDate": "2026-09-30",
-      "accession": "0001628280-26-072878",
-      "url": "https://www.sec.gov/Archives/edgar/data/1337634/000162828026072878/stub-20260930.htm",
-      "items": ""
-    },
-    "latest8K": {
-      "form": "8-K",
-      "filed": "2026-11-10",
-      "reportDate": "2026-11-10",
-      "accession": "0001628280-26-072769",
-      "url": "https://www.sec.gov/Archives/edgar/data/1337634/000162828026072769/stub-20261110.htm",
-      "items": "2.02,5.02,7.01,9.01"
-    },
+    "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 10-K (2026-03-05)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1337634/000162828026014844/stub-20251231.htm",
-      "date": "2026-03-05"
-    },
-    {
-      "name": "SEC 10-Q (2026-11-12)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1337634/000162828026072878/stub-20260930.htm",
-      "date": "2026-11-12"
-    }
-  ]
+  "sources": []
 }

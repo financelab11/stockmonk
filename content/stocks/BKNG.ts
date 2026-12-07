@@ -160,11 +160,11 @@ export const BKNG: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Booking Holdings is 4 companies in Travel Services. For Booking Holdings, median peer revenue growth was 11.3%, operating margin 19.9% and return on invested capital 18.6%. Booking Holdings grew 8.0% and earned 32.8%, a 12.9% margin gap to that peer median.",
-      "Booking Holdings's position depends on users, engagement and take rate and the cost advantage implied by fulfilment, content and customer acquisition. For Booking Holdings, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 16.1x trailing earnings and 11.9x EV/EBITDA; Booking Holdings trades at 15.5x and 11.8x. For Booking Holdings, the competitive test is whether users, engagement and take rate can keep the 32.8% operating margin against that peer set."
+      "Booking Holdings's position depends on users, engagement and take rate and the cost advantage implied by fulfilment, content and customer acquisition. For Booking Holdings, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 17.0x trailing earnings and 12.1x EV/EBITDA; Booking Holdings trades at 15.6x and 11.8x. For Booking Holdings, the competitive test is whether users, engagement and take rate can keep the 32.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -184,11 +184,11 @@ export const BKNG: StockStory = {
   "pillars": [
     {
       "title": "9.2% revenue CAGR is the base",
-      "thesis": "Revenue compounded at 9.2% from the first to the latest fiscal year. The current-year consensus expects 5.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 9.2% from the first to the latest fiscal year. Booking Holdings earns a commission on other people's holidays: The current-year consensus expects 5.8% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "BKNG revenue CAGR: 9.2%.",
         "BKNG latest quarter growth: -1.3%.",
-        "Current-year consensus growth: 5.9%."
+        "Current-year consensus growth: 5.8%."
       ],
       "scoreKey": "growth"
     },
@@ -204,39 +204,39 @@ export const BKNG: StockStory = {
     },
     {
       "title": "32.8% free-cash-flow margin funds the debate",
-      "thesis": "For Booking Holdings, free cash flow was $9.2B on $28.1B of revenue, a 32.8% margin. At 11.8x EV/EBITDA versus a five-year median of 19.8x, the market is paying for the current cash profile and working capital and capital intensity.",
+      "thesis": "For Booking Holdings, free cash flow was $9.2B on $28.1B of revenue, a 32.8% margin. At 11.8x EV/EBITDA versus a five-year median of 19.6x, the market is paying for the current cash profile and working capital and capital intensity.",
       "evidence": [
         "BKNG free cash flow: $9.2B.",
         "BKNG net debt / EBITDA: 0.4x.",
-        "Five-year P/E median: 30.2x."
+        "Five-year P/E median: 29.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -22.7% over the past year and -29.1% year to date, ending at $149.90. That is 8.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -38.2%.",
-      "The price is -22.3% below its 50-day average and 15.4% above its 200-day average. For Booking Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -24.5% over the past year and -28.8% year to date, ending at $150.50. That is 9.0% of the 52-week range. Booking Holdings earns a commission on other people's holidays: The largest peak-to-trough drawdown in the available year was -40.6%.",
+      "The price is -21.2% below its 50-day average and 16.1% above its 200-day average. For Booking Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "BKNG 1Y -22.7%; YTD -29.1%; five-year cumulative +85.6%."
+        "detail": "BKNG 1Y -24.5%; YTD -28.8%; five-year cumulative +72.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $192.97; 200-day average $129.95."
+        "detail": "50-day average $191.09; 200-day average $129.63."
       },
       {
         "title": "Risk",
-        "detail": "BKNG maximum drawdown -38.2%; 52-week range $143.55 to $220.81; the dates differ by ticker."
+        "detail": "BKNG maximum drawdown -40.6%; 52-week range $143.55 to $220.81; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is Booking Holdings's growth engine durable?",
-      "answer": "Revenue compounded at 9.2% from the first to the latest fiscal year, and the latest quarter fell 1.3%. The current-year consensus looks for 5.9% revenue growth and $10.42 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Booking Holdings can keep growing users, engagement and take rate after the latest reported period."
+      "answer": "Revenue compounded at 9.2% from the first to the latest fiscal year, and the latest quarter fell 1.3%. The current-year consensus looks for 5.8% revenue growth and $10.41 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Booking Holdings can keep growing users, engagement and take rate after the latest reported period."
     },
     {
       "question": "Can the 32.8% operating margin hold?",
@@ -244,12 +244,12 @@ export const BKNG: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 11.8x EV/EBITDA, versus a five-year median of 19.8x, the market is capitalising the current cash flow and a path to users, engagement and take rate. For Booking Holdings, the FCF yield is 8.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 11.8x EV/EBITDA, versus a five-year median of 19.6x, the market is capitalising the current cash flow and a path to users, engagement and take rate. For Booking Holdings, the FCF yield is 8.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

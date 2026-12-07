@@ -1,9 +1,9 @@
 {
   "ticker": "MRNA",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/MRNA/analysis",
-  "targetMean": 163.73685,
+  "targetMean": 166.36842,
   "targetHigh": 305,
   "targetLow": 45,
   "recommendationKey": "hold",
@@ -11,8 +11,8 @@
   "distribution": {
     "strongBuy": 1,
     "buy": 3,
-    "hold": 16,
-    "sell": 2,
+    "hold": 15,
+    "sell": 3,
     "strongSell": 1
   },
   "estimates": [
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 2414431660,
-      "revenueGrowth": 0.24200001,
-      "epsAvg": -7.29196,
-      "epsGrowth": -0.0044,
+      "revenueAvg": 2412661570,
+      "revenueGrowth": 0.24110001,
+      "epsAvg": -7.24458,
+      "epsGrowth": 0.0021,
       "analystCount": 19
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 2687552680,
-      "revenueGrowth": 0.11310001,
-      "epsAvg": -4.44656,
-      "epsGrowth": 0.39020002,
+      "revenueAvg": 2695619520,
+      "revenueGrowth": 0.1173,
+      "epsAvg": -4.33037,
+      "epsGrowth": 0.4023,
       "analystCount": 20
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 14
   },
   "revisions": {
-    "eps7d": -0.009595781930592517,
-    "eps30d": -0.14155881154922867,
-    "eps60d": -0.13018023928524558,
-    "eps90d": -0.14649431032101445,
+    "eps7d": -0.006497567183583075,
+    "eps30d": -0.14705425261373273,
+    "eps60d": -0.13623481467615572,
+    "eps90d": -0.13819737792206088,
     "revenue30d": null
   }
 }

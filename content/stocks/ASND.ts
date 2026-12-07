@@ -10,15 +10,15 @@ export const ASND: StockStory = {
     "ASND growth: revenue +124.1% to $837.5M, with a 83.4% multi-year CAGR.",
     "ASND profitability: operating margin -18.0%, -15.6% ROIC and 135.6% ROE.",
     "ASND cash: free cash flow not available and $233.3M of net debt.",
-    "ASND valuation: P/E not meaningful and EV/EBITDA not meaningful against 21.5x for peers."
+    "ASND valuation: P/E not meaningful and EV/EBITDA not meaningful against 22.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1612042/000119312526046590/asnd-20251231.htm",
   "irUrl": "https://ascendispharma.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const ASND: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Ascendis Pharma A/S is 6 companies in Biotechnology. Ascendis Pharma A/S: Median peer revenue growth was 61.0%, operating margin -10.7% and return on invested capital -23.7%. Ascendis Pharma A/S grew 124.1% and earned -18.0%, a -7.3% margin gap to that peer median.",
-      "TransCon platform creates long-acting versions of validated drugs. For Ascendis Pharma A/S, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 26.7x trailing earnings and 21.5x EV/EBITDA; Ascendis Pharma A/S trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -18.0% operating margin against that peer set."
+      "TransCon platform creates long-acting versions of validated drugs. For Ascendis Pharma A/S, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 28.4x trailing earnings and 22.9x EV/EBITDA; Ascendis Pharma A/S trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -18.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const ASND: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +31.6% over the past year and +30.1% year to date, ending at $277.41. That is 94.9% of the 52-week range. Ascendis Pharma A/S: The largest peak-to-trough drawdown in the available year was -49.9%.",
-      "The price is 16.9% above its 50-day average and 72.9% above its 200-day average. For Ascendis Pharma A/S, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +34.9% over the past year and +31.9% year to date, ending at $281.35. That is 95.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -49.0%.",
+      "The price is 17.8% above its 50-day average and 74.5% above its 200-day average. For Ascendis Pharma A/S, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ASND 1Y +31.6%; YTD +30.1%; five-year cumulative +95.9%."
+        "detail": "ASND 1Y +34.9%; YTD +31.9%; five-year cumulative +105.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $237.36; 200-day average $160.44."
+        "detail": "50-day average $238.82; 200-day average $161.21."
       },
       {
         "title": "Risk",
-        "detail": "ASND maximum drawdown -49.9%; 52-week range $188.08 to $282.24; the dates differ by ticker."
+        "detail": "ASND maximum drawdown -49.0%; 52-week range $188.08 to $286.15; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const ASND: StockStory = {
     "paragraphs": [
       "Ascendis uses its TransCon platform to make long-acting versions of existing drugs, so label expansion and launch execution are the value drivers. Revenue was $837.5M, +124.1% year over year, at a -18.0% operating margin. The latest quarter (Q4 FY25) grew 74.3%.",
       "Ascendis Pharma A/S reports a single consolidated revenue line. The operating margin is -18.0% against a -10.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $277.41, the equity is worth $18.2B. For Ascendis Pharma A/S, there is no meaningful earnings multiple on the current data. For Ascendis Pharma A/S, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $281.35, the equity is worth $18.5B. For Ascendis Pharma A/S, there is no meaningful earnings multiple on the current data. For Ascendis Pharma A/S, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ASND: StockStory = {
     "paragraphs": [
       "Revenue compounded at 83.4% from the first to the latest fiscal year for Ascendis Pharma A/S. The latest quarter (Q4 FY25) grew 74.3%. The current-year consensus looks for 91.5% revenue growth and $12.57 of EPS.",
       "Ascendis Pharma A/S reports one consolidated revenue line. TransCon launch metrics and new indications.",
-      "The next evidence is the reported revenue run rate of $837.5M against the 83.4% historical CAGR and the +31.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $837.5M against the 83.4% historical CAGR and the +34.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,13 +207,13 @@ export const ASND: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Ascendis Pharma A/S: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 26.7x and 21.5x. For Ascendis Pharma A/S, there is not enough multiple history for a five-year range. ",
-      "On the current-year consensus EPS of $12.57, the shares trade at 22.1x, which is a third-party estimate rather than a company forecast. For Ascendis Pharma A/S, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Ascendis Pharma A/S: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+      "Ascendis Pharma A/S: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 28.4x and 22.9x. For Ascendis Pharma A/S, there is not enough multiple history for a five-year range. ",
+      "On the current-year consensus EPS of $12.57, the shares trade at 22.4x, which is a third-party estimate rather than a company forecast. For Ascendis Pharma A/S, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Ascendis Pharma A/S: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ASND P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 22.0x."
+        "detail": "ASND P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 22.3x."
       },
       {
         "title": "History",
@@ -221,20 +221,20 @@ export const ASND: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield not meaningful; forward P/E 22.1x."
+        "detail": "FCF yield not meaningful; forward P/E 22.4x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $312.55, with a range of $269.79 to $351.27. That is the third-party view for Ascendis Pharma A/S dated Dec 1, 2026, not a Stockmonk target.",
+      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $310.92, with a range of $268.39 to $349.44. That is the third-party view for Ascendis Pharma A/S dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $1.4B of revenue and $12.57 of EPS, implying 91.5% revenue growth. The next fiscal year is $2B and $11.36. EPS estimates are +24.7% over 30 days and +10.9% over 90 days.",
-      "Ascendis Pharma A/S: The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and not available FCF yield are the independent checks on it."
+      "Ascendis Pharma A/S: The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and not available FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "ASND target range $269.79 to $351.27."
+        "detail": "ASND target range $268.39 to $349.44."
       },
       {
         "title": "Revisions",
@@ -242,7 +242,7 @@ export const ASND: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "21 analysts; consensus dated Dec 1, 2026."
+        "detail": "21 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

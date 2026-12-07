@@ -1,7 +1,7 @@
 {
   "ticker": "BKNG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/BKNG/analysis",
   "targetMean": 215.05882,
   "targetHigh": 267,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 6491611780,
-      "revenueGrowth": 0.0225,
+      "revenueAvg": 6491172610,
+      "revenueGrowth": 0.0224,
       "epsAvg": 2.12241,
       "epsGrowth": 0.087299995,
       "analystCount": 22
@@ -28,28 +28,28 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 5827194970,
-      "revenueGrowth": 0.053400002,
-      "epsAvg": 1.33111,
-      "epsGrowth": 0.1676,
+      "revenueAvg": 5819997070,
+      "revenueGrowth": 0.0521,
+      "epsAvg": 1.33861,
+      "epsGrowth": 0.1742,
       "analystCount": 16
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 28495206830,
-      "revenueGrowth": 0.0586,
-      "epsAvg": 10.41507,
-      "epsGrowth": 0.1417,
-      "analystCount": 29
+      "revenueAvg": 28484890840,
+      "revenueGrowth": 0.0582,
+      "epsAvg": 10.41346,
+      "epsGrowth": 0.1415,
+      "analystCount": 28
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 31504983100,
-      "revenueGrowth": 0.10560001,
-      "epsAvg": 12.23486,
-      "epsGrowth": 0.17469999,
+      "revenueAvg": 31498542540,
+      "revenueGrowth": 0.1058,
+      "epsAvg": 12.24797,
+      "epsGrowth": 0.1762,
       "analystCount": 29
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 6491611780,
-    "revenueGrowth": 0.0225,
+    "revenueAvg": 6491172610,
+    "revenueGrowth": 0.0224,
     "epsAvg": 2.12241,
     "epsGrowth": 0.087299995,
     "analystCount": 22
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": -0.00427351653047825,
-    "eps60d": -0.0029533061712131436,
-    "eps90d": -0.0032138123106812966,
+    "eps7d": -0.0001545836945886503,
+    "eps30d": 0.0008265368299045228,
+    "eps60d": -0.003393652166922445,
+    "eps90d": -0.003367899202289304,
     "revenue30d": null
   }
 }

@@ -1,49 +1,9 @@
 {
   "ticker": "GWRE",
   "cik": "0001528396",
-  "entityName": "GUIDEWIRE SOFTWARE, INC.",
+  "entityName": "Guidewire Software, Inc.",
+  "sharesOutstanding": 82631323,
   "quarterly": [
-    {
-      "period": "Q1",
-      "fyear": 2021,
-      "reportDate": "2020-10-31",
-      "publishDate": "2022-06-08",
-      "ttm": false,
-      "restated": true,
-      "revenue": 169802000,
-      "grossProfit": 78835000,
-      "operatingIncome": -31604000,
-      "netIncome": -20190000,
-      "epsDiluted": -0.24,
-      "epsBasic": -0.24,
-      "interestExpense": 4620000,
-      "pretaxIncome": -30867000,
-      "incomeTax": -10677000,
-      "rnd": 52615000,
-      "sga": null,
-      "cashAndInvestments": 1150212000,
-      "totalDebt": 333543000,
-      "totalEquity": 1659861000,
-      "totalAssets": 2338957000,
-      "inventory": null,
-      "receivables": 78295000,
-      "cfo": -15707000,
-      "capex": 1907000,
-      "freeCashFlow": -17614000,
-      "da": 10537000,
-      "sbc": 28084000,
-      "dividendsPaid": null,
-      "buybacks": 5000000,
-      "ebitda": -21067000,
-      "grossMargin": 0.4642760391514823,
-      "operatingMargin": -0.1861226605104769,
-      "netMargin": -0.11890319313082295,
-      "fcfMargin": -0.1037325826550924,
-      "roic": -0.012524887077581865,
-      "netDebt": -816669000,
-      "netDebtToEbitda": null,
-      "roe": -0.012163669126511196
-    },
     {
       "period": "Q2",
       "fyear": 2021,
@@ -827,7 +787,7 @@
       "period": "Q1",
       "fyear": 2026,
       "reportDate": "2025-10-31",
-      "publishDate": "2026-06-05",
+      "publishDate": "2026-12-04",
       "ttm": false,
       "restated": true,
       "revenue": 332639000,
@@ -986,6 +946,47 @@
       "netDebt": -1215285000,
       "netDebtToEbitda": -17.451463281541688,
       "roe": 0.026300864464470167
+    },
+    {
+      "period": "Q1",
+      "fyear": 2027,
+      "reportDate": "2026-10-31",
+      "publishDate": "2026-12-04",
+      "ttm": false,
+      "restated": true,
+      "revenue": 381369000,
+      "grossProfit": 248182000,
+      "operatingIncome": 31695000,
+      "netIncome": 35234000,
+      "epsDiluted": 0.42,
+      "epsBasic": 0.43,
+      "interestExpense": 3290000,
+      "pretaxIncome": 34668000,
+      "incomeTax": -565000,
+      "rnd": 88101000,
+      "sga": null,
+      "cashAndInvestments": 1128656000,
+      "totalDebt": 0,
+      "totalEquity": 1275255000,
+      "totalAssets": 2472719000,
+      "inventory": null,
+      "receivables": 97758000,
+      "cfo": -76244000,
+      "capex": 1310000,
+      "freeCashFlow": -77554000,
+      "da": 7043000,
+      "sbc": 46045000,
+      "dividendsPaid": null,
+      "buybacks": null,
+      "ebitda": 38738000,
+      "grossMargin": 0.6507660559720376,
+      "operatingMargin": 0.08310848548256414,
+      "netMargin": 0.09238821194171525,
+      "fcfMargin": -0.2033568538606966,
+      "roic": 0.02485385275885999,
+      "netDebt": -1128656000,
+      "netDebtToEbitda": -29.135629098043264,
+      "roe": 0.027628984007120144
     }
   ],
   "annual": [
@@ -1329,21 +1330,21 @@
     },
     "latest10Q": {
       "form": "10-Q",
-      "filed": "2026-06-05",
-      "reportDate": "2026-04-30",
-      "accession": "0001528396-26-000027",
-      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000027/gwre-20260430.htm",
+      "filed": "2026-12-04",
+      "reportDate": "2026-10-31",
+      "accession": "0001528396-26-000081",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000081/gwre-20261031.htm",
       "items": ""
     },
     "latest8K": {
       "form": "8-K",
-      "filed": "2026-06-04",
-      "reportDate": "2026-06-04",
-      "accession": "0001528396-26-000026",
-      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000026/gwre-20260604.htm",
+      "filed": "2026-12-03",
+      "reportDate": "2026-12-03",
+      "accession": "0001528396-26-000080",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/gwre-20261203.htm",
       "items": "2.02,9.01"
     },
-    "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000026/gwreex991earningsrelease43.htm"
+    "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/gwreex991earningsrelease10.htm"
   },
   "sources": [
     {
@@ -1352,14 +1353,14 @@
       "date": "2026-09-11"
     },
     {
-      "name": "SEC 10-Q (2026-06-05)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000027/gwre-20260430.htm",
-      "date": "2026-06-05"
+      "name": "SEC 10-Q (2026-12-04)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000081/gwre-20261031.htm",
+      "date": "2026-12-04"
     },
     {
       "name": "SEC 8-K earnings release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000026/gwreex991earningsrelease43.htm",
-      "date": "2026-06-04"
+      "url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/gwreex991earningsrelease10.htm",
+      "date": "2026-12-03"
     }
   ]
 }

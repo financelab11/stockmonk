@@ -2,6 +2,7 @@
   "ticker": "DOV",
   "cik": "0000029905",
   "entityName": "DOVER Corp",
+  "sharesOutstanding": 133007687,
   "quarterly": [
     {
       "period": "Q4",

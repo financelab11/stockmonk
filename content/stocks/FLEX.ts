@@ -10,15 +10,15 @@ export const FLEX: StockStory = {
     "FLEX growth: revenue +17.5% to $31B, with a 0.9% multi-year CAGR.",
     "FLEX profitability: operating margin 5.1%, 11.2% ROIC and 17.9% ROE.",
     "FLEX cash: $783M of free cash flow and $2.1B of net debt.",
-    "FLEX valuation: P/E 26.8x and EV/EBITDA 14.2x against 18.6x for peers."
+    "FLEX valuation: P/E 26.4x and EV/EBITDA 13.9x against 18.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000012/flex-20260331.htm",
   "irUrl": "https://www.flex.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const FLEX: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.2x EV/EBITDA, versus a five-year median of 12.5x, the market is capitalising the current cash flow and a path to design wins and content per system. Flex: The FCF yield is 2.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 13.9x EV/EBITDA, versus a five-year median of 12.5x, the market is capitalising the current cash flow and a path to design wins and content per system. Flex: The FCF yield is 2.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Flex is 5 companies in Electronic Components. Median peer revenue growth was 43.0%, operating margin 10.0% and return on invested capital 18.4%. Flex grew 17.5% and earned 5.1%, a -5.0% margin gap to that peer median.",
-      "Electronics manufacturing scale. For Flex, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 24.3x trailing earnings and 18.6x EV/EBITDA; Flex trades at 26.8x and 14.2x. The competitive test is whether design wins and content per system can keep the 5.1% operating margin against that peer set."
+      "Electronics manufacturing scale. For Flex, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 24.3x trailing earnings and 18.4x EV/EBITDA; Flex trades at 26.4x and 13.9x. The competitive test is whether design wins and content per system can keep the 5.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const FLEX: StockStory = {
     },
     {
       "title": "2.5% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $783M on $31B of revenue, a 2.5% margin. At 14.2x EV/EBITDA versus a five-year median of 12.5x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "Free cash flow was $783M on $31B of revenue, a 2.5% margin. At 13.9x EV/EBITDA versus a five-year median of 12.5x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "FLEX free cash flow: $783M.",
         "FLEX net debt / EBITDA: 1.0x.",
@@ -90,21 +90,21 @@ export const FLEX: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +33.1% over the past year and +18.2% year to date, ending at $75.27. That is 18.0% of the 52-week range. Flex: The largest peak-to-trough drawdown in the available year was -54.7%.",
-      "The price is -3.5% below its 50-day average and 125.0% above its 200-day average. For Flex, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +20.9% over the past year and +16.2% year to date, ending at $73.98. That is 16.8% of the 52-week range. Flex: The largest peak-to-trough drawdown in the available year was -60.8%.",
+      "The price is -5.8% below its 50-day average and 120.0% above its 200-day average. For Flex, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FLEX 1Y +33.1%; YTD +18.2%; five-year cumulative +499.5%."
+        "detail": "FLEX 1Y +20.9%; YTD +16.2%; five-year cumulative +478.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $77.99; 200-day average $33.45."
+        "detail": "50-day average $78.53; 200-day average $33.62."
       },
       {
         "title": "Risk",
-        "detail": "FLEX maximum drawdown -54.7%; 52-week range $55.16 to $166.86; the dates differ by ticker."
+        "detail": "FLEX maximum drawdown -60.8%; 52-week range $55.16 to $166.86; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const FLEX: StockStory = {
     "paragraphs": [
       "Flex provides electronics manufacturing, so program ramps, data-center power and margin mix drive revenue. Revenue was $31B, +17.5% year over year, at a 5.1% operating margin and $783M of free cash flow. The latest quarter (Q2 FY27) grew 24.8%.",
       "Integrated Technology Solutions ITS at 39.8%, Regulated Manufacturing Solutions RMS at 36.5% and Cloud Power Infrastructure CPI at 23.7%. Americas is 49.5% of revenue. The operating margin is 5.1% against a 10.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $75.27, the equity is worth $27.8B. 26.8x trailing earnings and 14.2x EV/EBITDA compare with peer medians of 24.3x and 18.6x. The 14.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $73.98, the equity is worth $27.3B. 26.4x trailing earnings and 13.9x EV/EBITDA compare with peer medians of 24.3x and 18.4x. The 13.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const FLEX: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "The mix is Integrated Technology Solutions ITS at 39.8%, Regulated Manufacturing Solutions RMS at 36.5% and Cloud Power Infrastructure CPI at 23.7%. At FLEX, unit volumes, content per device and utilisation drive the top line while materials, fabrication and design spending decide how much reaches the operating line. Gross margin was 9.5%, leaving 5.1% at the operating line.",
-      "Electronics manufacturing scale. Flex: Return on invested capital was 11.2%; the spread over the cost of capital is the capital-allocation test."
+      "Electronics manufacturing scale. Return on invested capital was 11.2%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
       "Revenue compounded at 0.9% from the first to the latest fiscal year for Flex. The latest quarter (Q2 FY27) grew 24.8%. The current-year consensus looks for 27.1% revenue growth and $5.04 of EPS.",
       "Integrated Technology Solutions ITS is 39.8% of revenue and the largest source of incremental growth. AI and data-centre power.",
-      "The next evidence is the reported revenue run rate of $31B against the 0.9% historical CAGR and the +33.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $31B against the 0.9% historical CAGR and the +20.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const FLEX: StockStory = {
   "cash": {
     "paragraphs": [
       "Flex generated $783M, a 2.5% margin. Capital expenditure was $633M, or 2.3% of revenue. Operating cash flow covered 191.5% of net income, which is the first test of earnings quality.",
-      "Net debt is $2.1B, or 1.0x EBITDA. Interest cover was 6.9x. Flex bought back 3.4% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $2.1B, or 1.0x EBITDA. Interest cover was 6.9x. Flex bought back 3.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is inventory, receivables and capex: the 2.5% FCF margin and $2.1B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,13 +207,13 @@ export const FLEX: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 26.8x trailing earnings and 14.2x EV/EBITDA, versus peer medians of 24.3x and 18.6x. The five-year P/E range is 5.9x to 58.2x, with a median of 16.0x. On EV/EBITDA the stock is 23.8% below the peer median.",
-      "On the current-year consensus EPS of $5.04, the shares trade at 14.9x, which is a third-party estimate rather than a company forecast. 14.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.8% and the earnings yield is 3.7%."
+      "The shares trade at 26.4x trailing earnings and 13.9x EV/EBITDA, versus peer medians of 24.3x and 18.4x. The five-year P/E range is 5.9x to 58.2x, with a median of 16.0x. On EV/EBITDA the stock is 24.3% below the peer median.",
+      "On the current-year consensus EPS of $5.04, the shares trade at 14.7x, which is a third-party estimate rather than a company forecast. 13.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.9% and the earnings yield is 3.8%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "FLEX P/E 26.8x; EV/EBITDA 14.2x; EV/Sales 1.0x."
+        "detail": "FLEX P/E 26.4x; EV/EBITDA 13.9x; EV/Sales 1.0x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const FLEX: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.8%; forward P/E 14.9x."
+        "detail": "FCF yield 2.9%; forward P/E 14.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $144.82, with a range of $84.00 to $180.00. That is the third-party view for Flex dated Dec 1, 2026, not a Stockmonk target.",
+      "11 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $144.82, with a range of $84.00 to $180.00. That is the third-party view for Flex dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $35.5B of revenue and $5.04 of EPS, implying 27.1% revenue growth. The next fiscal year is $46.6B and $7.91. EPS estimates are +9.0% over 30 days and +6.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 14.2x EV/EBITDA and 2.8% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 13.9x EV/EBITDA and 2.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const FLEX: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "11 analysts; consensus dated Dec 1, 2026."
+        "detail": "11 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const FLEX: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 26.8x trailing earnings and 14.2x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.8% FCF yield and the peer multiple spread for FLEX."
+        "detail": "The 26.4x trailing earnings and 13.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.9% FCF yield and the peer multiple spread for FLEX."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const FLEX: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Flex combines 17.5% revenue growth, 5.1% operating margin and $783M of free cash flow. The evidence supports a profitable business at a 14.2x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
+      "Flex combines 17.5% revenue growth, 5.1% operating margin and $783M of free cash flow. The evidence supports a profitable business at a 13.9x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
       "The catalyst to watch is AI and data-centre power. For Flex, the view would improve if the inventory, receivables and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "FLEX: does 17.5% growth persist after the latest quarter?",
       "What happens to the 5.1% margin if materials, fabrication and design spending rises?",
-      "FLEX: what does the 14.2x EV/EBITDA multiple require from free cash flow?"
+      "FLEX: what does the 13.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

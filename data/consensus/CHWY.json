@@ -1,7 +1,7 @@
 {
   "ticker": "CHWY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CHWY/analysis",
   "targetMean": 28.34783,
   "targetHigh": 36,
@@ -21,8 +21,8 @@
       "endDate": "2026-10-31",
       "revenueAvg": 3342428390,
       "revenueGrowth": 0.0725,
-      "epsAvg": 0.38293,
-      "epsGrowth": 0.1967,
+      "epsAvg": 0.38356,
+      "epsGrowth": 0.19860001,
       "analystCount": 16
     },
     {
@@ -30,25 +30,25 @@
       "endDate": "2027-01-31",
       "revenueAvg": 3492428450,
       "revenueGrowth": 0.0698,
-      "epsAvg": 0.35491,
-      "epsGrowth": 0.3145,
+      "epsAvg": 0.35479,
+      "epsGrowth": 0.314,
       "analystCount": 17
     },
     {
       "period": "Current fiscal year",
       "endDate": "2027-01-31",
-      "revenueAvg": 13524918890,
+      "revenueAvg": 13524917260,
       "revenueGrowth": 0.0733,
-      "epsAvg": 1.54026,
-      "epsGrowth": 0.21280001,
+      "epsAvg": 1.54104,
+      "epsGrowth": 0.2134,
       "analystCount": 19
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-01-31",
-      "revenueAvg": 14439186740,
+      "revenueAvg": 14439174280,
       "revenueGrowth": 0.067600004,
-      "epsAvg": 1.86375,
+      "epsAvg": 1.86466,
       "epsGrowth": 0.21,
       "analystCount": 19
     }
@@ -91,15 +91,15 @@
     "endDate": "2026-10-31",
     "revenueAvg": 3342428390,
     "revenueGrowth": 0.0725,
-    "epsAvg": 0.38293,
-    "epsGrowth": 0.1967,
+    "epsAvg": 0.38356,
+    "epsGrowth": 0.19860001,
     "analystCount": 16
   },
   "revisions": {
-    "eps7d": -0.00021420364925117674,
-    "eps30d": -0.0016787114755161259,
-    "eps60d": -0.0014003967790873206,
-    "eps90d": 0.007094238954891141,
+    "eps7d": 0.0002920958853427358,
+    "eps30d": -0.0011731535794148318,
+    "eps60d": -0.0008946979421946555,
+    "eps90d": 0.01091577013907119,
     "revenue30d": null
   }
 }

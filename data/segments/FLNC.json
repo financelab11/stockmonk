@@ -1,16 +1,16 @@
 {
   "ticker": "FLNC",
-  "asOf": "2025-09-30",
+  "asOf": "2026-09-30",
   "source": {
     "name": "Fluence Energy, Inc. Form 10-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894125000081/flnc-20250930.htm",
-    "date": "2025-11-25"
+    "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894126000057/flnc-20260930.htm",
+    "date": "2026-11-23"
   },
   "segmentLabel": "Reportable segment",
   "segments": [
     {
       "name": "Corporate / other",
-      "revenue": 2262830000,
+      "revenue": 2334064000,
       "share": 1
     }
   ],
@@ -18,18 +18,18 @@
   "geography": [
     {
       "name": "Americas",
-      "revenue": 1305941000,
-      "share": 0.5771273140271254
-    },
-    {
-      "name": "EMEA",
-      "revenue": 608316000,
-      "share": 0.2688297397506662
+      "revenue": 1385510000,
+      "share": 0.5936041171107562
     },
     {
       "name": "Asia Pacific",
-      "revenue": 348573000,
-      "share": 0.15404294622220846
+      "revenue": 565258000,
+      "share": 0.24217759238821215
+    },
+    {
+      "name": "EMEA",
+      "revenue": 383296000,
+      "share": 0.16421829050103168
     }
   ]
 }

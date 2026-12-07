@@ -10,15 +10,15 @@ export const NVS: StockStory = {
     "NVS growth: revenue not available to $0, with a not available multi-year CAGR.",
     "NVS profitability: operating margin unavailable, 27.2% ROIC and 26.8% ROE.",
     "NVS cash: $17.8B of free cash flow and $4.8B of net cash.",
-    "NVS valuation: P/E 25.2x and EV/EBITDA not meaningful against 29.9x for peers."
+    "NVS valuation: P/E 26.2x and EV/EBITDA not meaningful against 30.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/nvs-20251231.htm",
   "irUrl": "https://www.novartis.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const NVS: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Novartis AG is 6 companies in Drug Manufacturers - General. Novartis AG: Median peer revenue growth was 6.3%, operating margin 12.5% and return on invested capital 7.7%. ",
-      "Innovative-medicines portfolio. For Novartis AG, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 47.4x trailing earnings and 29.9x EV/EBITDA; Novartis AG trades at 25.2x and not available. For Novartis AG, the competitive test is whether patients, price and patent life can keep the not available operating margin against that peer set."
+      "Innovative-medicines portfolio. For Novartis AG, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 47.7x trailing earnings and 30.8x EV/EBITDA; Novartis AG trades at 26.2x and not available. For Novartis AG, the competitive test is whether patients, price and patent life can keep the not available operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -83,28 +83,28 @@ export const NVS: StockStory = {
       "evidence": [
         "NVS free cash flow: $17.8B.",
         "NVS net debt / EBITDA: not available.",
-        "Five-year P/E median: 13.6x."
+        "Five-year P/E median: 13.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +20.3% over the past year and +12.0% year to date, ending at $150.60. That is 52.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -24.3%.",
-      "The price is 8.5% above its 50-day average and 43.8% above its 200-day average. For Novartis AG, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +21.7% over the past year and +16.3% year to date, ending at $156.41. That is 65.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -23.7%.",
+      "The price is 12.4% above its 50-day average and 49.1% above its 200-day average. For Novartis AG, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "NVS 1Y +20.3%; YTD +12.0%; five-year cumulative +127.5%."
+        "detail": "NVS 1Y +21.7%; YTD +16.3%; five-year cumulative +134.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $138.74; 200-day average $104.75."
+        "detail": "50-day average $139.10; 200-day average $104.89."
       },
       {
         "title": "Risk",
-        "detail": "NVS maximum drawdown -24.3%; 52-week range $128.91 to $170.46; the dates differ by ticker."
+        "detail": "NVS maximum drawdown -23.7%; 52-week range $129.98 to $170.46; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const NVS: StockStory = {
     "paragraphs": [
       "Novartis is a global pharma focused on innovative medicines, so patent timing, launch execution and pipeline readouts drive the out-year. Revenue was $0, with no comparable prior-year growth in the dataset, at an unavailable operating margin and $17.8B of free cash flow. The latest quarter (Q2 FY25) was flat.",
       "Novartis AG reports a single consolidated revenue line. The operating margin is not meaningful against a 12.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $150.60, the equity is worth $284.4B. 25.2x trailing earnings compare with peer medians of 47.4x and 29.9x. For Novartis AG, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $156.41, the equity is worth $295.4B. 26.2x trailing earnings compare with peer medians of 47.7x and 30.8x. For Novartis AG, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const NVS: StockStory = {
     "paragraphs": [
       "Revenue compounded at not available from the first to the latest fiscal year for Novartis AG. The latest quarter (Q2 FY25) was flat. The current-year consensus looks for 1.9% revenue growth and $9.11 of EPS.",
       "Novartis AG reports one consolidated revenue line. Launch execution and pipeline data.",
-      "The next evidence is the reported revenue run rate of $0 against the not available historical CAGR and the +20.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $0 against the not available historical CAGR and the +21.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const NVS: StockStory = {
   "cash": {
     "paragraphs": [
       "Novartis AG generated $17.8B. Capital expenditure was $1.5B. Operating cash flow covered 137.1% of net income, which is the first test of earnings quality.",
-      "Net debt is -$4.8B. Interest cover was 14.6x. Novartis AG bought back 3.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$4.8B. Interest cover was 14.6x. Novartis AG bought back 3.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is cash runway and milestone payments: the not available FCF margin and -$4.8B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const NVS: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 25.2x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 47.4x and 29.9x. The five-year P/E range is 6.5x to 27.1x, with a median of 13.6x. ",
-      "On the current-year consensus EPS of $9.11, the shares trade at 16.5x, which is a third-party estimate rather than a company forecast. For Novartis AG, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 6.3% and the earnings yield is 4.0%."
+      "The shares trade at 26.2x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 47.7x and 30.8x. The five-year P/E range is 6.5x to 27.1x, with a median of 13.7x. ",
+      "On the current-year consensus EPS of $9.11, the shares trade at 17.2x, which is a third-party estimate rather than a company forecast. For Novartis AG, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 6.0% and the earnings yield is 3.8%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "NVS P/E 25.2x; EV/EBITDA not meaningful; EV/Sales not meaningful."
+        "detail": "NVS P/E 26.2x; EV/EBITDA not meaningful; EV/Sales not meaningful."
       },
       {
         "title": "History",
-        "detail": "P/E median 13.6x; EV/EBITDA median not available."
+        "detail": "P/E median 13.7x; EV/EBITDA median not available."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 6.3%; forward P/E 16.5x."
+        "detail": "FCF yield 6.0%; forward P/E 17.2x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "10 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $157.10, with a range of $130.00 to $185.00. That is the third-party view for Novartis AG dated Dec 1, 2026, not a Stockmonk target.",
+      "10 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $157.10, with a range of $130.00 to $185.00. That is the third-party view for Novartis AG dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $57.8B of revenue and $9.11 of EPS, implying 1.9% revenue growth. The next fiscal year is $61.6B and $9.96. EPS estimates are -0.2% over 30 days and +3.4% over 90 days.",
-      "Novartis AG: The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 6.3% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and 6.0% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const NVS: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "10 analysts; consensus dated Dec 1, 2026."
+        "detail": "10 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const NVS: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 25.2x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 6.3% FCF yield and the peer multiple spread for NVS."
+        "detail": "The 26.2x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 6.0% FCF yield and the peer multiple spread for NVS."
       },
       {
         "title": "Margin and cost pressure",

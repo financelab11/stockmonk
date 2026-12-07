@@ -1,7 +1,7 @@
 {
   "ticker": "DT",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/DT/analysis",
   "targetMean": 61.37143,
   "targetHigh": 75,
@@ -97,7 +97,7 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": -0.012420219155759304,
+    "eps30d": -0.004239318759907018,
     "eps60d": -0.0054596522233091305,
     "eps90d": -0.042942176870748305,
     "revenue30d": null

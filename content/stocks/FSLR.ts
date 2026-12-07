@@ -10,15 +10,15 @@ export const FSLR: StockStory = {
     "FSLR growth: revenue -0.7% to $5B, with a 12.8% multi-year CAGR.",
     "FSLR profitability: operating margin 37.7%, 16.4% ROIC and 17.1% ROE.",
     "FSLR cash: $232.8M of free cash flow and $1.4B of net cash.",
-    "FSLR valuation: P/E 8.5x and EV/EBITDA 5.8x against 16.1x for peers."
+    "FSLR valuation: P/E 8.6x and EV/EBITDA 5.9x against 16.2x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000021/fslr-20251231.htm",
   "irUrl": "https://www.firstsolar.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const FSLR: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 5.8x EV/EBITDA, versus a five-year median of 26.7x, the market is capitalising the current cash flow and a path to rate base and allowed returns. First Solar: The FCF yield is 1.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 5.9x EV/EBITDA, versus a five-year median of 25.7x, the market is capitalising the current cash flow and a path to rate base and allowed returns. First Solar: The FCF yield is 1.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for First Solar is 3 companies in Solar. First Solar: Median peer revenue growth was -15.9%, operating margin 4.2% and return on invested capital 2.8%. First Solar grew -0.7% and earned 37.7%, a 33.5% margin gap to that peer median.",
-      "Thin-film module technology and capacity. For First Solar, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 25.0x trailing earnings and 16.1x EV/EBITDA; First Solar trades at 8.5x and 5.8x. The competitive test is whether rate base and allowed returns can keep the 37.7% operating margin against that peer set."
+      "Thin-film module technology and capacity. For First Solar, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 25.1x trailing earnings and 16.2x EV/EBITDA; First Solar trades at 8.6x and 5.9x. The competitive test is whether rate base and allowed returns can keep the 37.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const FSLR: StockStory = {
     },
     {
       "title": "4.6% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $232.8M on $5B of revenue, a 4.6% margin. At 5.8x EV/EBITDA versus a five-year median of 26.7x, the market is paying for the current cash profile and capital programme and financing.",
+      "thesis": "Free cash flow was $232.8M on $5B of revenue, a 4.6% margin. At 5.9x EV/EBITDA versus a five-year median of 25.7x, the market is paying for the current cash profile and capital programme and financing.",
       "evidence": [
         "FSLR free cash flow: $232.8M.",
         "FSLR net debt / EBITDA: -0.6x.",
-        "Five-year P/E median: 46.4x."
+        "Five-year P/E median: 44.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -43.9% over the past year and -46.1% year to date, ending at $147.97. That is 6.1% of the 52-week range. First Solar: The largest peak-to-trough drawdown in the available year was -54.1%.",
-      "The price is -28.4% below its 50-day average and -1.4% below its 200-day average. For First Solar, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -41.8% over the past year and -45.4% year to date, ending at $149.66. That is 7.0% of the 52-week range. First Solar: The largest peak-to-trough drawdown in the available year was -57.3%.",
+      "The price is -27.1% below its 50-day average and -0.7% below its 200-day average. For First Solar, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FSLR 1Y -43.9%; YTD -46.1%; five-year cumulative +45.6%."
+        "detail": "FSLR 1Y -41.8%; YTD -45.4%; five-year cumulative +51.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $206.54; 200-day average $150.06."
+        "detail": "50-day average $205.32; 200-day average $150.70."
       },
       {
         "title": "Risk",
-        "detail": "FSLR maximum drawdown -54.1%; 52-week range $136.71 to $320.95; the dates differ by ticker."
+        "detail": "FSLR maximum drawdown -57.3%; 52-week range $136.71 to $320.95; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const FSLR: StockStory = {
     "paragraphs": [
       "First Solar makes thin-film solar modules, so bookings, manufacturing capacity and policy credits drive margins. Revenue was $5B, -0.7% year over year, at a 37.7% operating margin and $232.8M of free cash flow. The latest quarter (Q3 FY26) fell 22.8%.",
       "First Solar reports a single consolidated revenue line. The US is 95.7% of revenue. The operating margin is 37.7% against a 4.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $147.97, the equity is worth $15.9B. 8.5x trailing earnings and 5.8x EV/EBITDA compare with peer medians of 25.0x and 16.1x. First Solar: The 5.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $149.66, the equity is worth $16.1B. 8.6x trailing earnings and 5.9x EV/EBITDA compare with peer medians of 25.1x and 16.2x. The 5.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const FSLR: StockStory = {
     "paragraphs": [
       "Revenue compounded at 12.8% from the first to the latest fiscal year for First Solar. The latest quarter (Q3 FY26) fell 22.8%. The current-year consensus looks for -8.2% revenue growth and $17.59 of EPS.",
       "First Solar reports one consolidated revenue line. Bookings and capacity.",
-      "The next evidence is the reported revenue run rate of $5B against the 12.8% historical CAGR and the -43.9% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $5B against the 12.8% historical CAGR and the -41.8% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const FSLR: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 8.5x trailing earnings and 5.8x EV/EBITDA, versus peer medians of 25.0x and 16.1x. The five-year P/E range is 10.5x to 4932.2x, with a median of 46.4x. On EV/EBITDA the stock is 63.7% below the peer median.",
-      "On the current-year consensus EPS of $17.59, the shares trade at 8.4x, which is a third-party estimate rather than a company forecast. First Solar: 5.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 1.5% and the earnings yield is 11.7%."
+      "The shares trade at 8.6x trailing earnings and 5.9x EV/EBITDA, versus peer medians of 25.1x and 16.2x. The five-year P/E range is 9.0x to 4932.2x, with a median of 44.0x. On EV/EBITDA the stock is 63.4% below the peer median.",
+      "On the current-year consensus EPS of $17.59, the shares trade at 8.5x, which is a third-party estimate rather than a company forecast. 5.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 1.4% and the earnings yield is 11.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "FSLR P/E 8.5x; EV/EBITDA 5.8x; EV/Sales 2.9x."
+        "detail": "FSLR P/E 8.6x; EV/EBITDA 5.9x; EV/Sales 2.9x."
       },
       {
         "title": "History",
-        "detail": "P/E median 46.4x; EV/EBITDA median 26.7x."
+        "detail": "P/E median 44.0x; EV/EBITDA median 25.7x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 1.5%; forward P/E 8.4x."
+        "detail": "FCF yield 1.4%; forward P/E 8.5x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "30 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $250.67, with a range of $169.00 to $328.00. That is the third-party view for First Solar dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $4.8B of revenue and $17.59 of EPS, implying -8.2% revenue growth. The next fiscal year is $5.8B and $23.09. EPS estimates are -0.2% over 30 days and +0.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 5.8x EV/EBITDA and 1.5% FCF yield are the independent checks on it."
+      "30 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $250.67, with a range of $169.00 to $328.00. That is the third-party view for First Solar dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $4.8B of revenue and $17.59 of EPS, implying -8.2% revenue growth. The next fiscal year is $5.7B and $23.06. First Solar: EPS estimates are -0.1% over 30 days and +0.7% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 5.9x EV/EBITDA and 1.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const FSLR: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "FSLR 30-day EPS revision -0.2%; 90-day +0.6%."
+        "detail": "FSLR 30-day EPS revision -0.1%; 90-day +0.7%."
       },
       {
         "title": "Coverage",
-        "detail": "30 analysts; consensus dated Dec 1, 2026."
+        "detail": "30 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const FSLR: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 8.5x trailing earnings and 5.8x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 1.5% FCF yield and the peer multiple spread for FSLR."
+        "detail": "The 8.6x trailing earnings and 5.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 1.4% FCF yield and the peer multiple spread for FSLR."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const FSLR: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "First Solar combines -0.7% revenue growth, 37.7% operating margin and $232.8M of free cash flow. The evidence supports a profitable business at a 5.8x EV/EBITDA multiple; the debate is whether allowed return and cost recovery can hold through the next cycle.",
+      "First Solar combines -0.7% revenue growth, 37.7% operating margin and $232.8M of free cash flow. The evidence supports a profitable business at a 5.9x EV/EBITDA multiple; the debate is whether allowed return and cost recovery can hold through the next cycle.",
       "The catalyst to watch is Bookings and capacity. For First Solar, the view would improve if the capital programme and financing test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "FSLR: does -0.7% growth persist after the latest quarter?",
       "What happens to the 37.7% margin if fuel, operations and financing rises?",
-      "FSLR: what does the 5.8x EV/EBITDA multiple require from free cash flow?"
+      "FSLR: what does the 5.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

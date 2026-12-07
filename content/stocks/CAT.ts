@@ -163,11 +163,11 @@ export const CAT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Caterpillar is 1 company in Farm & Heavy Construction Machinery. For Caterpillar, median peer revenue growth was 8.0%, operating margin 13.4% and return on invested capital 10.7%. Caterpillar grew 20.3% and earned 18.8%, a 5.4% margin gap to that peer median.",
-      "Caterpillar's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Caterpillar, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 36.5x trailing earnings and 21.2x EV/EBITDA; Caterpillar trades at 22.1x and 14.9x. For Caterpillar, the competitive test is whether backlog, price and utilisation can keep the 18.8% operating margin against that peer set."
+      "Caterpillar's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Caterpillar, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 37.1x trailing earnings and 21.5x EV/EBITDA; Caterpillar trades at 22.7x and 15.3x. For Caterpillar, the competitive test is whether backlog, price and utilisation can keep the 18.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -207,7 +207,7 @@ export const CAT: StockStory = {
     },
     {
       "title": "14.5% free-cash-flow margin funds the debate",
-      "thesis": "For Caterpillar, free cash flow was $11.3B on $77.8B of revenue, a 14.5% margin. At 14.9x EV/EBITDA versus a five-year median of 12.6x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For Caterpillar, free cash flow was $11.3B on $77.8B of revenue, a 14.5% margin. At 15.3x EV/EBITDA versus a five-year median of 12.6x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "CAT free cash flow: $11.3B.",
         "CAT net debt / EBITDA: -0.5x.",
@@ -218,21 +218,21 @@ export const CAT: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +1.6% over the past year and -3.6% year to date, ending at $572.28. That is 11.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -46.0%.",
-      "The price is -9.0% below its 50-day average and 69.0% above its 200-day average. For Caterpillar, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -1.3% over the past year and -1.2% year to date, ending at $586.44. That is 13.9% of the 52-week range. Caterpillar's margins come from the dealer network, not the iron: The largest peak-to-trough drawdown in the available year was -44.8%.",
+      "The price is -7.3% below its 50-day average and 72.3% above its 200-day average. For Caterpillar, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CAT 1Y +1.6%; YTD -3.6%; five-year cumulative +224.7%."
+        "detail": "CAT 1Y -1.3%; YTD -1.2%; five-year cumulative +216.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $628.74; 200-day average $338.63."
+        "detail": "50-day average $632.80; 200-day average $340.34."
       },
       {
         "title": "Risk",
-        "detail": "CAT maximum drawdown -46.0%; 52-week range $508.11 to $1,073.46; the dates differ by ticker."
+        "detail": "CAT maximum drawdown -44.8%; 52-week range $508.11 to $1,073.46; the dates differ by ticker."
       }
     ]
   },
@@ -247,12 +247,12 @@ export const CAT: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.9x EV/EBITDA, versus a five-year median of 12.6x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Caterpillar, the FCF yield is 4.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 15.3x EV/EBITDA, versus a five-year median of 12.6x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Caterpillar, the FCF yield is 4.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -160,20 +160,20 @@ export const AVGO: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Broadcom is 6 companies in Semiconductors. For Broadcom, median peer revenue growth was 37.8%, operating margin 27.8% and return on invested capital 14.2%. Broadcom grew 48.7% and earned 48.0%, a 20.2% margin gap to that peer median.",
-      "Broadcom's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Broadcom, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 19.1x trailing earnings and 20.9x EV/EBITDA; Broadcom trades at 40.5x and 36.5x. For Broadcom, the competitive test is whether design wins and content per system can keep the 48.0% operating margin against that peer set."
+      "The comparison set for Broadcom is 6 companies in Semiconductors. For Broadcom, median peer revenue growth was 39.8%, operating margin 29.3% and return on invested capital 14.7%. Broadcom grew 48.7% and earned 48.0%, a 18.7% margin gap to that peer median.",
+      "Broadcom's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Broadcom, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 17.4x trailing earnings and 20.3x EV/EBITDA; Broadcom trades at 39.6x and 35.8x. For Broadcom, the competitive test is whether design wins and content per system can keep the 48.0% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "AVGO grew 48.7% against a 37.8% median peer growth rate."
+        "detail": "AVGO grew 48.7% against a 39.8% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "AVGO earned 48.0% against a 27.8% median peer margin and 14.2% median peer ROIC."
+        "detail": "AVGO earned 48.0% against a 29.3% median peer margin and 14.7% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -194,42 +194,42 @@ export const AVGO: StockStory = {
     },
     {
       "title": "48.0% operating margin is the test",
-      "thesis": "The operating margin is 48.0% against a 27.8% peer median. Return on invested capital was 24.8% versus 14.2% for peers. For Broadcom, the margin test is utilisation, mix and pricing.",
+      "thesis": "The operating margin is 48.0% against a 29.3% peer median. Return on invested capital was 24.8% versus 14.7% for peers. For Broadcom, the margin test is utilisation, mix and pricing.",
       "evidence": [
         "AVGO operating margin: 48.0%.",
         "AVGO ROIC: 24.8%.",
-        "AVGO peer median operating margin: 27.8%."
+        "AVGO peer median operating margin: 29.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "44.2% free-cash-flow margin funds the debate",
-      "thesis": "For Broadcom, free cash flow was $39.4B on $89.1B of revenue, a 44.2% margin. At 36.5x EV/EBITDA versus a five-year median of 55.7x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "For Broadcom, free cash flow was $39.4B on $89.1B of revenue, a 44.2% margin. At 35.8x EV/EBITDA versus a five-year median of 55.4x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "AVGO free cash flow: $39.4B.",
         "AVGO net debt / EBITDA: 0.9x.",
-        "Five-year P/E median: 66.4x."
+        "Five-year P/E median: 66.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -15.4% over the past year and -6.2% year to date, ending at $324.30. That is 21.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -38.7%.",
-      "The price is -7.9% below its 50-day average and 100.5% above its 200-day average. For Broadcom, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -16.1% over the past year and -8.3% year to date, ending at $317.18. That is 18.1% of the 52-week range. Broadcom pairs custom AI silicon with a sticky software franchise: The largest peak-to-trough drawdown in the available year was -48.2%.",
+      "The price is -9.9% below its 50-day average and 94.8% above its 200-day average. For Broadcom, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AVGO 1Y -15.4%; YTD -6.2%; five-year cumulative +538.6%."
+        "detail": "AVGO 1Y -16.1%; YTD -8.3%; five-year cumulative +513.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $352.00; 200-day average $161.78."
+        "detail": "50-day average $352.06; 200-day average $162.83."
       },
       {
         "title": "Risk",
-        "detail": "AVGO maximum drawdown -38.7%; 52-week range $278.00 to $495.00; the dates differ by ticker."
+        "detail": "AVGO maximum drawdown -48.2%; 52-week range $278.00 to $495.00; the dates differ by ticker."
       }
     ]
   },
@@ -240,16 +240,16 @@ export const AVGO: StockStory = {
     },
     {
       "question": "Can the 48.0% operating margin hold?",
-      "answer": "The operating margin is 20.2% above the 27.8% peer median. Return on invested capital was 24.8%, against a 14.2% peer median. For Broadcom, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+      "answer": "The operating margin is 18.7% above the 29.3% peer median. Return on invested capital was 24.8%, against a 14.7% peer median. For Broadcom, the margin test is utilisation, mix and pricing, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 36.5x EV/EBITDA, versus a five-year median of 55.7x, the market is capitalising the current cash flow and a path to design wins and content per system. For Broadcom, the FCF yield is 2.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 35.8x EV/EBITDA, versus a five-year median of 55.4x, the market is capitalising the current cash flow and a path to design wins and content per system. For Broadcom, the FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

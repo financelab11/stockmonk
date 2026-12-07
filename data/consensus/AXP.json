@@ -1,9 +1,9 @@
 {
   "ticker": "AXP",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AXP/analysis",
-  "targetMean": 363.70667,
+  "targetMean": 364.33167,
   "targetHigh": 425,
   "targetLow": 329,
   "recommendationKey": "buy",
@@ -37,20 +37,20 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 79377153160,
+      "revenueAvg": 79377169450,
       "revenueGrowth": 0.099,
-      "epsAvg": 18.36018,
-      "epsGrowth": 0.19379999,
-      "analystCount": 23
+      "epsAvg": 18.3706,
+      "epsGrowth": 0.19440001,
+      "analystCount": 24
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 86573575640,
+      "revenueAvg": 86573562450,
       "revenueGrowth": 0.0907,
-      "epsAvg": 20.17559,
-      "epsGrowth": 0.098900005,
-      "analystCount": 24
+      "epsAvg": 20.15616,
+      "epsGrowth": 0.097200006,
+      "analystCount": 25
     }
   ],
   "history": [
@@ -96,10 +96,10 @@
     "analystCount": 19
   },
   "revisions": {
-    "eps7d": -0.0016796195109909373,
-    "eps30d": -0.0006972191243778125,
-    "eps60d": 0.038443526420097296,
-    "eps90d": 0.038935949887110244,
+    "eps7d": -0.0011130401874387408,
+    "eps30d": -0.00041951626672964704,
+    "eps60d": 0.03955558045427732,
+    "eps90d": 0.03952557986883276,
     "revenue30d": null
   }
 }

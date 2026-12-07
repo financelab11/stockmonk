@@ -1,9 +1,9 @@
 {
   "ticker": "ETN",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ETN/analysis",
-  "targetMean": 465.66666,
+  "targetMean": 461.2963,
   "targetHigh": 556,
   "targetLow": 333,
   "recommendationKey": "buy",
@@ -19,38 +19,38 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 8815409840,
-      "revenueGrowth": 0.2495,
-      "epsAvg": 4.15155,
-      "epsGrowth": 0.2467,
-      "analystCount": 22
+      "revenueAvg": 8783840350,
+      "revenueGrowth": 0.2451,
+      "epsAvg": 4.14061,
+      "epsGrowth": 0.24340001,
+      "analystCount": 23
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 8875506890,
-      "revenueGrowth": 0.1912,
-      "epsAvg": 3.56983,
-      "epsGrowth": 0.27040002,
+      "revenueAvg": 8881062440,
+      "revenueGrowth": 0.1919,
+      "epsAvg": 3.57438,
+      "epsGrowth": 0.272,
       "analystCount": 11
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 33752618260,
-      "revenueGrowth": 0.2297,
-      "epsAvg": 13.79172,
-      "epsGrowth": 0.1426,
-      "analystCount": 26
+      "revenueAvg": 33635042410,
+      "revenueGrowth": 0.22540002,
+      "epsAvg": 13.77166,
+      "epsGrowth": 0.141,
+      "analystCount": 27
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 37830623110,
-      "revenueGrowth": 0.120799996,
-      "epsAvg": 16.49259,
-      "epsGrowth": 0.1958,
-      "analystCount": 21
+      "revenueAvg": 37807795640,
+      "revenueGrowth": 0.1241,
+      "epsAvg": 16.48722,
+      "epsGrowth": 0.1972,
+      "analystCount": 20
     }
   ],
   "history": [
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 8815409840,
-    "revenueGrowth": 0.2495,
-    "epsAvg": 4.15155,
-    "epsGrowth": 0.2467,
-    "analystCount": 22
+    "revenueAvg": 8783840350,
+    "revenueGrowth": 0.2451,
+    "epsAvg": 4.14061,
+    "epsGrowth": 0.24340001,
+    "analystCount": 23
   },
   "revisions": {
-    "eps7d": 0.0002850348025318361,
-    "eps30d": 0.01390993279916719,
-    "eps60d": 0.017543989086560074,
-    "eps90d": 0.02045917155560284,
+    "eps7d": -0.001454495885937268,
+    "eps30d": 0.0073593469411641355,
+    "eps60d": 0.01459230756196428,
+    "eps90d": 0.016313668767434786,
     "revenue30d": null
   }
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "CEG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CEG/analysis",
   "targetMean": 337.8626,
   "targetHigh": 399,
@@ -21,18 +21,18 @@
       "endDate": "2026-12-31",
       "revenueAvg": 8429565409,
       "revenueGrowth": 0.38779998,
-      "epsAvg": 2.77,
-      "epsGrowth": null,
-      "analystCount": 5
+      "epsAvg": 2.56775,
+      "epsGrowth": 0.1164,
+      "analystCount": 10
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
       "revenueAvg": 9796569060,
       "revenueGrowth": -0.1192,
-      "epsAvg": 2.98,
-      "epsGrowth": null,
-      "analystCount": 4
+      "epsAvg": 3.05585,
+      "epsGrowth": 0.1153,
+      "analystCount": 9
     },
     {
       "period": "Current fiscal year",
@@ -55,18 +55,10 @@
   ],
   "history": [
     {
-      "quarter": "2025-09-30",
-      "endDate": "2025-09-30",
-      "epsActual": 3.04,
-      "epsEstimate": 3.12019,
-      "revenueActual": null,
-      "revenueEstimate": null
-    },
-    {
       "quarter": "2025-12-31",
       "endDate": "2025-12-31",
-      "epsActual": 1.38,
-      "epsEstimate": 2.42592,
+      "epsActual": 2.3,
+      "epsEstimate": 2.24578,
       "revenueActual": null,
       "revenueEstimate": null
     },
@@ -99,13 +91,13 @@
     "endDate": "2026-12-31",
     "revenueAvg": 8429565409,
     "revenueGrowth": 0.38779998,
-    "epsAvg": 2.77,
-    "epsGrowth": null,
-    "analystCount": 5
+    "epsAvg": 2.56775,
+    "epsGrowth": 0.1164,
+    "analystCount": 10
   },
   "revisions": {
-    "eps7d": 0.002346035454739326,
-    "eps30d": 0.03255213030033732,
+    "eps7d": 0.001548996968800509,
+    "eps30d": 0.03204449586538494,
     "eps60d": 0.03708192671881427,
     "eps90d": 0.03708192671881427,
     "revenue30d": null

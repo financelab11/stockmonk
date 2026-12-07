@@ -10,22 +10,22 @@ export const HEI: StockStory = {
     "HEI growth: revenue +20.7% to $5.2B, with a 14.1% multi-year CAGR.",
     "HEI profitability: operating margin 24.0%, 13.6% ROIC and 17.1% ROE.",
     "HEI cash: $1B of free cash flow and $2.3B of net debt.",
-    "HEI valuation: P/E 22.3x and EV/EBITDA 14.5x against 24.4x for peers."
+    "HEI valuation: P/E 23.9x and EV/EBITDA 15.4x against 25.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/46619/000004661925000082/hei-20251031.htm",
   "irUrl": "https://www.heico.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is HEICO's growth engine durable?",
-      "answer": "Revenue compounded at 14.1% from the first to the latest fiscal year, and the latest quarter grew 23.1%. The current-year consensus looks for 20.5% revenue growth and $6.36 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Aftermarket growth and acquisitions."
+      "answer": "Revenue compounded at 14.1% from the first to the latest fiscal year, and the latest quarter grew 23.1%. The current-year consensus looks for 20.6% revenue growth and $6.36 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Aftermarket growth and acquisitions."
     },
     {
       "question": "Can the 24.0% operating margin hold?",
@@ -33,13 +33,13 @@ export const HEI: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.5x EV/EBITDA, versus a five-year median of 19.9x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. HEICO: The FCF yield is 5.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 15.4x EV/EBITDA, versus a five-year median of 19.9x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. HEICO: The FCF yield is 5.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for HEICO is 6 companies in Aerospace & Defense. HEICO: Median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. HEICO grew 20.7% and earned 24.0%, a 12.3% margin gap to that peer median.",
-      "PMA parts and aerospace aftermarket. For HEICO, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.8x trailing earnings and 24.4x EV/EBITDA; HEICO trades at 22.3x and 14.5x. The competitive test is whether backlog, price and utilisation can keep the 24.0% operating margin against that peer set."
+      "PMA parts and aerospace aftermarket. For HEICO, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 35.7x trailing earnings and 25.1x EV/EBITDA; HEICO trades at 23.9x and 15.4x. The competitive test is whether backlog, price and utilisation can keep the 24.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -59,11 +59,11 @@ export const HEI: StockStory = {
   "pillars": [
     {
       "title": "Flight Support Group is the growth engine",
-      "thesis": "Revenue compounded at 14.1% from the first to the latest fiscal year, with Flight Support Group at 69.5% of revenue. The current-year consensus expects 20.5% growth, a third-party estimate that assumes Aftermarket growth and acquisitions.",
+      "thesis": "Revenue compounded at 14.1% from the first to the latest fiscal year, with Flight Support Group at 69.5% of revenue. The current-year consensus expects 20.6% growth, a third-party estimate that assumes Aftermarket growth and acquisitions.",
       "evidence": [
         "HEI revenue CAGR: 14.1%.",
         "HEI latest quarter growth: +23.1%.",
-        "Current-year consensus growth: 20.5%."
+        "Current-year consensus growth: 20.6%."
       ],
       "scoreKey": "growth"
     },
@@ -79,32 +79,32 @@ export const HEI: StockStory = {
     },
     {
       "title": "19.9% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1B on $5.2B of revenue, a 19.9% margin. At 14.5x EV/EBITDA versus a five-year median of 19.9x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $1B on $5.2B of revenue, a 19.9% margin. At 15.4x EV/EBITDA versus a five-year median of 19.9x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "HEI free cash flow: $1B.",
         "HEI net debt / EBITDA: 1.6x.",
-        "Five-year P/E median: 33.5x."
+        "Five-year P/E median: 32.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +10.6% over the past year and +4.0% year to date, ending at $342.19. That is 71.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -48.1%.",
-      "The price is 8.7% above its 50-day average and 70.0% above its 200-day average. For HEICO, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +16.2% over the past year and +11.4% year to date, ending at $366.52. That is 91.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -57.4%.",
+      "The price is 16.2% above its 50-day average and 81.7% above its 200-day average. For HEICO, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "HEI 1Y +10.6%; YTD +4.0%; five-year cumulative +157.9%."
+        "detail": "HEI 1Y +16.2%; YTD +11.4%; five-year cumulative +159.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $314.89; 200-day average $201.30."
+        "detail": "50-day average $315.53; 200-day average $201.69."
       },
       {
         "title": "Risk",
-        "detail": "HEI maximum drawdown -48.1%; 52-week range $256.11 to $376.86; the dates differ by ticker."
+        "detail": "HEI maximum drawdown -57.4%; 52-week range $256.11 to $376.86; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const HEI: StockStory = {
     "paragraphs": [
       "HEICO sells aftermarket aerospace parts and electronic technologies, a niche business where PMA approvals, flight hours and acquisitions drive growth. Revenue was $5.2B, +20.7% year over year, at a 24.0% operating margin and $1B of free cash flow. The latest quarter (Q3 FY26) grew 23.1%.",
       "Flight Support Group at 69.5% and Electronic Technologies Group at 31.5%. North America is 61.9% of revenue. The operating margin is 24.0% against a 11.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $342.19, the equity is worth $18.9B. 22.3x trailing earnings and 14.5x EV/EBITDA compare with peer medians of 34.8x and 24.4x. The 14.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $366.52, the equity is worth $20.2B. 23.9x trailing earnings and 15.4x EV/EBITDA compare with peer medians of 35.7x and 25.1x. HEICO: The 15.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const HEI: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 14.1% from the first to the latest fiscal year for HEICO. The latest quarter (Q3 FY26) grew 23.1%. The current-year consensus looks for 20.5% revenue growth and $6.36 of EPS.",
+      "Revenue compounded at 14.1% from the first to the latest fiscal year for HEICO. The latest quarter (Q3 FY26) grew 23.1%. The current-year consensus looks for 20.6% revenue growth and $6.36 of EPS.",
       "Flight Support Group is 69.5% of revenue and the largest source of incremental growth. Aftermarket growth and acquisitions.",
-      "The next evidence is the reported revenue run rate of $5.2B against the 14.1% historical CAGR and the +10.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $5.2B against the 14.1% historical CAGR and the +16.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,14 +159,14 @@ export const HEI: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 20.5%."
+        "detail": "Consensus revenue growth 20.6%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
       "Revenue moved from $1.8B in FY2018 to $4.5B in FY2025. The operating margin expanded from 21.2% to 22.7%. The latest quarter (Q3 FY26) grew 23.1% and earned 25.1%.",
-      "Net margin was 16.4%, and diluted EPS was $6.01, +31.2% year over year. HEI cash conversion was 0.9%, so the accounting net margin is not the only test.",
+      "Net margin was 16.4%, and diluted EPS was $6.01, +31.2% year over year. HEI cash conversion was 0.8%, so the accounting net margin is not the only test.",
       "The reported revenue base is $5.2B and the latest quarter grew 23.1%; the operating margin of 24.0% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const HEI: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 22.3x trailing earnings and 14.5x EV/EBITDA, versus peer medians of 34.8x and 24.4x. The five-year P/E range is 20.0x to 40.3x, with a median of 33.5x. On EV/EBITDA the stock is 40.5% below the peer median.",
-      "On the current-year consensus EPS of $6.36, the shares trade at 53.8x, which is a third-party estimate rather than a company forecast. 14.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.5% and the earnings yield is 4.5%."
+      "The shares trade at 23.9x trailing earnings and 15.4x EV/EBITDA, versus peer medians of 35.7x and 25.1x. The five-year P/E range is 20.0x to 40.3x, with a median of 32.8x. HEICO: On EV/EBITDA the stock is 38.6% below the peer median.",
+      "On the current-year consensus EPS of $6.36, the shares trade at 57.6x, which is a third-party estimate rather than a company forecast. HEICO: 15.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.1% and the earnings yield is 4.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "HEI P/E 22.3x; EV/EBITDA 14.5x; EV/Sales 4.1x."
+        "detail": "HEI P/E 23.9x; EV/EBITDA 15.4x; EV/Sales 4.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 33.5x; EV/EBITDA median 19.9x."
+        "detail": "P/E median 32.8x; EV/EBITDA median 19.9x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 5.5%; forward P/E 53.8x."
+        "detail": "FCF yield 5.1%; forward P/E 57.6x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $390.70, with a range of $294.00 to $491.00. That is the third-party view for HEICO dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $5.4B of revenue and $6.36 of EPS, implying 20.5% revenue growth. The next fiscal year is $6B and $7.23. EPS estimates are +0.3% over 30 days and +4.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 14.5x EV/EBITDA and 5.5% FCF yield are the independent checks on it."
+      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $389.58, with a range of $294.00 to $491.00. That is the third-party view for HEICO dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $5.4B of revenue and $6.36 of EPS, implying 20.6% revenue growth. The next fiscal year is $6B and $7.23. EPS estimates are +0.3% over 30 days and +4.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 15.4x EV/EBITDA and 5.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const HEI: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "20 analysts; consensus dated Dec 1, 2026."
+        "detail": "19 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const HEI: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 22.3x trailing earnings and 14.5x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 5.5% FCF yield and the peer multiple spread for HEI."
+        "detail": "The 23.9x trailing earnings and 15.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.1% FCF yield and the peer multiple spread for HEI."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const HEI: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "HEICO combines 20.7% revenue growth, 24.0% operating margin and $1B of free cash flow. The evidence supports a profitable business at a 14.5x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "HEICO combines 20.7% revenue growth, 24.0% operating margin and $1B of free cash flow. HEICO: The evidence supports a profitable business at a 15.4x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Aftermarket growth and acquisitions. For HEICO, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "HEI: does 20.7% growth persist after the latest quarter?",
       "What happens to the 24.0% margin if materials, labour and capacity rises?",
-      "HEI: what does the 14.5x EV/EBITDA multiple require from free cash flow?"
+      "HEI: what does the 15.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

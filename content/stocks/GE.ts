@@ -159,11 +159,11 @@ export const GE: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for GE Aerospace is 6 companies in Aerospace & Defense. For GE Aerospace, median peer revenue growth was 19.8%, operating margin 11.0% and return on invested capital 12.9%. GE Aerospace grew 22.2% and earned 20.3%, a 9.3% margin gap to that peer median.",
-      "GE Aerospace's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For GE Aerospace, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.0x trailing earnings and 18.5x EV/EBITDA; GE Aerospace trades at 37.7x and 30.6x. For GE Aerospace, the competitive test is whether backlog, price and utilisation can keep the 20.3% operating margin against that peer set."
+      "GE Aerospace's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For GE Aerospace, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 33.1x trailing earnings and 19.1x EV/EBITDA; GE Aerospace trades at 38.2x and 31.1x. For GE Aerospace, the competitive test is whether backlog, price and utilisation can keep the 20.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -203,32 +203,32 @@ export const GE: StockStory = {
     },
     {
       "title": "15.3% free-cash-flow margin funds the debate",
-      "thesis": "For GE Aerospace, free cash flow was $8B on $52.6B of revenue, a 15.3% margin. At 30.6x EV/EBITDA versus a five-year median of 31.8x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For GE Aerospace, free cash flow was $8B on $52.6B of revenue, a 15.3% margin. At 31.1x EV/EBITDA versus a five-year median of 31.6x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "GE free cash flow: $8B.",
         "GE net debt / EBITDA: 1.0x.",
-        "Five-year P/E median: 40.1x."
+        "Five-year P/E median: 39.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +15.6% over the past year and +3.9% year to date, ending at $331.70. That is 52.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -57.0%.",
-      "The price is 11.3% above its 50-day average and 138.8% above its 200-day average. For GE Aerospace, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +16.0% over the past year and +5.5% year to date, ending at $336.82. That is 56.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -54.6%.",
+      "The price is 12.0% above its 50-day average and 140.6% above its 200-day average. For GE Aerospace, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GE 1Y +15.6%; YTD +3.9%; five-year cumulative +486.8%."
+        "detail": "GE 1Y +16.0%; YTD +5.5%; five-year cumulative +477.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $297.90; 200-day average $138.89."
+        "detail": "50-day average $300.76; 200-day average $139.98."
       },
       {
         "title": "Risk",
-        "detail": "GE maximum drawdown -57.0%; 52-week range $268.91 to $388.84; the dates differ by ticker."
+        "detail": "GE maximum drawdown -54.6%; 52-week range $268.91 to $388.84; the dates differ by ticker."
       }
     ]
   },
@@ -243,12 +243,12 @@ export const GE: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 30.6x EV/EBITDA, versus a five-year median of 31.8x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For GE Aerospace, the FCF yield is 2.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 31.1x EV/EBITDA, versus a five-year median of 31.6x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For GE Aerospace, the FCF yield is 2.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

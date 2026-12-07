@@ -2,6 +2,7 @@
   "ticker": "AEP",
   "cik": "0000004904",
   "entityName": "American Electric Power Company, Inc.",
+  "sharesOutstanding": 544104955,
   "quarterly": [
     {
       "period": "Q2",

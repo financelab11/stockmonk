@@ -1,11 +1,11 @@
 {
   "ticker": "ONON",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ONON/analysis",
-  "targetMean": 43.64239,
-  "targetHigh": 64.00932,
-  "targetLow": 19.746212,
+  "targetMean": 43.25948,
+  "targetHigh": 63.431698,
+  "targetLow": 19.906712,
   "recommendationKey": "buy",
   "analystCount": 31,
   "distribution": {
@@ -19,20 +19,20 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 932739440,
-      "revenueGrowth": 0.1741,
-      "epsAvg": 0.29,
-      "epsGrowth": null,
-      "analystCount": 6
+      "revenueAvg": 901411580,
+      "revenueGrowth": 0.21190001,
+      "epsAvg": 0.29259,
+      "epsGrowth": 0.17040001,
+      "analystCount": 16
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
       "revenueAvg": 992807500,
       "revenueGrowth": 0.1934,
-      "epsAvg": 0.43,
-      "epsGrowth": null,
-      "analystCount": 5
+      "epsAvg": 0.42246,
+      "epsGrowth": 0.1418,
+      "analystCount": 13
     },
     {
       "period": "Current fiscal year",
@@ -55,18 +55,10 @@
   ],
   "history": [
     {
-      "quarter": "2025-09-30",
-      "endDate": "2025-09-30",
-      "epsActual": 0.43,
-      "epsEstimate": 0.26871,
-      "revenueActual": null,
-      "revenueEstimate": null
-    },
-    {
       "quarter": "2025-12-31",
       "endDate": "2025-12-31",
-      "epsActual": 0.21,
-      "epsEstimate": 0.15719,
+      "epsActual": 0.25,
+      "epsEstimate": 0.21221,
       "revenueActual": null,
       "revenueEstimate": null
     },
@@ -81,8 +73,8 @@
     {
       "quarter": "2026-06-30",
       "endDate": "2026-06-30",
-      "epsActual": 0.31,
-      "epsEstimate": 0.29359,
+      "epsActual": 0.35,
+      "epsEstimate": 0.33877,
       "revenueActual": null,
       "revenueEstimate": null
     },
@@ -97,11 +89,11 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 932739440,
-    "revenueGrowth": 0.1741,
-    "epsAvg": 0.29,
-    "epsGrowth": null,
-    "analystCount": 6
+    "revenueAvg": 901411580,
+    "revenueGrowth": 0.21190001,
+    "epsAvg": 0.29259,
+    "epsGrowth": 0.17040001,
+    "analystCount": 16
   },
   "revisions": {
     "eps7d": 0.00004658374759602957,

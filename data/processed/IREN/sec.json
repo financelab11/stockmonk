@@ -2,6 +2,7 @@
   "ticker": "IREN",
   "cik": "0001878848",
   "entityName": "IREN Limited",
+  "sharesOutstanding": 357378674,
   "quarterly": [
     {
       "period": "Q1",

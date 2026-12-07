@@ -15,10 +15,10 @@ export const JNPR: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1043604/000104360425000025/jnpr-20241231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001043604",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,7 +33,7 @@ export const JNPR: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 25.4x EV/EBITDA, versus a five-year median of 25.4x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Juniper Networks: The FCF yield is 5.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 25.4x EV/EBITDA, versus a five-year median of 25.4x, the market is capitalising the current cash flow and a path to seats, usage and renewals. The FCF yield is 5.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
@@ -108,7 +108,7 @@ export const JNPR: StockStory = {
     "paragraphs": [
       "Juniper is an archived networking company, and the useful question is what its enterprise and service-provider franchise was worth to Hewlett Packard Enterprise. Revenue was $5.2B, -2.6% year over year, at a 7.6% operating margin and $674.6M of free cash flow. The latest quarter (Q1 FY25) grew 11.4%.",
       "Juniper Networks reports a single consolidated revenue line. Americas is 61.3% of revenue. The operating margin is 7.6% against a -10.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $40.00, the equity is worth $13.4B. 37.9x trailing earnings and 25.4x EV/EBITDA compare with peer medians of 698.8x and 156.1x. Juniper Networks: The 25.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $40.00, the equity is worth $13.4B. 37.9x trailing earnings and 25.4x EV/EBITDA compare with peer medians of 698.8x and 156.1x. The 25.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -204,7 +204,7 @@ export const JNPR: StockStory = {
   "valuation": {
     "paragraphs": [
       "The shares trade at 37.9x trailing earnings and 25.4x EV/EBITDA, versus peer medians of 698.8x and 156.1x. The five-year P/E range is 37.9x to 37.9x, with a median of 37.9x. On EV/EBITDA the stock is 83.7% below the peer median.",
-      "For Juniper Networks, no positive current-year EPS estimate is available for a forward multiple. Juniper Networks: 25.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.0% and the earnings yield is 2.6%."
+      "For Juniper Networks, no positive current-year EPS estimate is available for a forward multiple. 25.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.0% and the earnings yield is 2.6%."
     ],
     "bullets": [
       {
@@ -293,7 +293,7 @@ export const JNPR: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Juniper Networks combines -2.6% revenue growth, 7.6% operating margin and $674.6M of free cash flow. Juniper Networks: The evidence supports a profitable business at a 25.4x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "Juniper Networks combines -2.6% revenue growth, 7.6% operating margin and $674.6M of free cash flow. The evidence supports a profitable business at a 25.4x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
       "For Juniper Networks, the next evidence is the next filing. For Juniper Networks, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [

@@ -10,15 +10,15 @@ export const JBL: StockStory = {
     "JBL growth: revenue +20.6% to $36B, with a 5.2% multi-year CAGR.",
     "JBL profitability: operating margin 4.7%, 25.2% ROIC and 64.6% ROE.",
     "JBL cash: $1.4B of free cash flow and $1.6B of net debt.",
-    "JBL valuation: P/E 24.3x and EV/EBITDA 11.3x against 18.6x for peers."
+    "JBL valuation: P/E 24.3x and EV/EBITDA 11.3x against 18.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/898293/000162828026067038/jbl-20260831.htm",
   "irUrl": "https://www.jabil.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const JBL: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Jabil is 5 companies in Electronic Components. Median peer revenue growth was 43.0%, operating margin 10.0% and return on invested capital 16.4%. Jabil grew 20.6% and earned 4.7%, a -5.3% margin gap to that peer median.",
-      "Electronics manufacturing scale and programme ramps. For Jabil, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 26.8x trailing earnings and 18.6x EV/EBITDA; Jabil trades at 24.3x and 11.3x. The competitive test is whether design wins and content per system can keep the 4.7% operating margin against that peer set."
+      "Electronics manufacturing scale and programme ramps. For Jabil, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 26.4x trailing earnings and 18.4x EV/EBITDA; Jabil trades at 24.3x and 11.3x. The competitive test is whether design wins and content per system can keep the 4.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const JBL: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +17.2% over the past year and +2.4% year to date, ending at $245.94. That is 17.6% of the 52-week range. Jabil: The largest peak-to-trough drawdown in the available year was -49.1%.",
-      "The price is -3.4% below its 50-day average and 97.9% above its 200-day average. For Jabil, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +12.4% over the past year and +2.3% year to date, ending at $245.68. That is 17.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -56.7%.",
+      "The price is -4.2% below its 50-day average and 96.6% above its 200-day average. For Jabil, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "JBL 1Y +17.2%; YTD +2.4%; five-year cumulative +328.1%."
+        "detail": "JBL 1Y +12.4%; YTD +2.3%; five-year cumulative +317.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $254.65; 200-day average $124.30."
+        "detail": "50-day average $256.33; 200-day average $124.98."
       },
       {
         "title": "Risk",
-        "detail": "JBL maximum drawdown -49.1%; 52-week range $206.76 to $428.93; the dates differ by ticker."
+        "detail": "JBL maximum drawdown -56.7%; 52-week range $206.76 to $428.93; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const JBL: StockStory = {
     "paragraphs": [
       "Jabil provides electronics manufacturing and supply-chain services, a scale business where program ramps, mix and capital efficiency drive margins. Revenue was $36B, +20.6% year over year, at a 4.7% operating margin and $1.4B of free cash flow. The latest quarter (Q4 FY26) grew 28.6%.",
       "Intelligent Infrastructure at 49.7%, Regulated Industries at 35.3% and Connected Living & Digital Commerce at 15.0%. Non-US is 73.1% of revenue. The operating margin is 4.7% against a 10.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $245.94, the equity is worth $25.3B. 24.3x trailing earnings and 11.3x EV/EBITDA compare with peer medians of 26.8x and 18.6x. Jabil: The 11.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $245.68, the equity is worth $25.3B. 24.3x trailing earnings and 11.3x EV/EBITDA compare with peer medians of 26.4x and 18.4x. Jabil: The 11.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const JBL: StockStory = {
     "paragraphs": [
       "Revenue compounded at 5.2% from the first to the latest fiscal year for Jabil. The latest quarter (Q4 FY26) grew 28.6%. The current-year consensus looks for 24.6% revenue growth and $17.69 of EPS.",
       "Intelligent Infrastructure is 49.7% of revenue and the largest source of incremental growth. AI and data-centre programmes.",
-      "The next evidence is the reported revenue run rate of $36B against the 5.2% historical CAGR and the +17.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $36B against the 5.2% historical CAGR and the +12.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,13 +207,13 @@ export const JBL: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 24.3x trailing earnings and 11.3x EV/EBITDA, versus peer medians of 26.8x and 18.6x. The five-year P/E range is 9.7x to 63.2x, with a median of 15.0x. On EV/EBITDA the stock is 39.2% below the peer median.",
+      "The shares trade at 24.3x trailing earnings and 11.3x EV/EBITDA, versus peer medians of 26.4x and 18.4x. The five-year P/E range is 9.7x to 63.2x, with a median of 15.0x. Jabil: On EV/EBITDA the stock is 38.6% below the peer median.",
       "On the current-year consensus EPS of $17.69, the shares trade at 13.9x, which is a third-party estimate rather than a company forecast. Jabil: 11.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.4% and the earnings yield is 4.1%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "JBL P/E 24.3x; EV/EBITDA 11.3x; EV/Sales 0.8x."
+        "detail": "JBL P/E 24.3x; EV/EBITDA 11.3x; EV/Sales 0.7x."
       },
       {
         "title": "History",
@@ -227,9 +227,9 @@ export const JBL: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "9 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $406.11, with a range of $270.00 to $475.00. That is the third-party view for Jabil dated Dec 1, 2026, not a Stockmonk target.",
+      "9 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $406.11, with a range of $270.00 to $475.00. That is the third-party view for Jabil dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $44.8B of revenue and $17.69 of EPS, implying 24.6% revenue growth. The next fiscal year is $52.1B and $22.17. EPS estimates are +0.0% over 30 days and +5.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 11.3x EV/EBITDA and 5.4% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 11.3x EV/EBITDA and 5.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const JBL: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "9 analysts; consensus dated Dec 1, 2026."
+        "detail": "9 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

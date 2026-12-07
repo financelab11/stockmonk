@@ -10,15 +10,15 @@ export const KYMR: StockStory = {
     "KYMR growth: revenue +133.8% to $102.2M, with a 54.0% multi-year CAGR.",
     "KYMR profitability: operating margin -396.0%, -19.8% ROIC and -21.6% ROE.",
     "KYMR cash: -$288.9M of free cash flow and $1.6B of net cash.",
-    "KYMR valuation: P/E not meaningful and EV/EBITDA not meaningful against 21.5x for peers."
+    "KYMR valuation: P/E not meaningful and EV/EBITDA not meaningful against 22.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526073395/kymr-20251231.htm",
   "irUrl": "https://www.kymeratx.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const KYMR: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Kymera Therapeutics is 6 companies in Biotechnology. Kymera Therapeutics: Median peer revenue growth was 61.0%, operating margin -10.7% and return on invested capital -23.7%. Kymera Therapeutics grew 133.8% and earned -396.0%, a -385.3% margin gap to that peer median.",
-      "Protein-degradation platform. For Kymera Therapeutics, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 26.7x trailing earnings and 21.5x EV/EBITDA; Kymera Therapeutics trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -396.0% operating margin against that peer set."
+      "Protein-degradation platform. For Kymera Therapeutics, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 28.4x trailing earnings and 22.9x EV/EBITDA; Kymera Therapeutics trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -396.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const KYMR: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +158.7% over the past year and +137.8% year to date, ending at $173.00. That is 94.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -59.8%.",
-      "The price is 53.6% above its 50-day average and 149.7% above its 200-day average. For Kymera Therapeutics, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +160.2% over the past year and +136.9% year to date, ending at $172.34. That is 91.5% of the 52-week range. Kymera Therapeutics: The largest peak-to-trough drawdown in the available year was -57.9%.",
+      "The price is 48.3% above its 50-day average and 145.0% above its 200-day average. For Kymera Therapeutics, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "KYMR 1Y +158.7%; YTD +137.8%; five-year cumulative +222.3%."
+        "detail": "KYMR 1Y +160.2%; YTD +136.9%; five-year cumulative +227.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $112.66; 200-day average $69.27."
+        "detail": "50-day average $116.24; 200-day average $70.34."
       },
       {
         "title": "Risk",
-        "detail": "KYMR maximum drawdown -59.8%; 52-week range $63.69 to $180.00; the dates differ by ticker."
+        "detail": "KYMR maximum drawdown -57.9%; 52-week range $66.21 to $182.26; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const KYMR: StockStory = {
     "paragraphs": [
       "Kymera is a clinical-stage protein-degradation biotech, so the value sits in pipeline readouts and the cash needed to reach them. Revenue was $102.2M, +133.8% year over year, at a -396.0% operating margin and $288.9M of cash burn. The latest quarter (Q3 FY26) was flat.",
       "Kymera Therapeutics reports a single consolidated revenue line. The operating margin is -396.0% against a -10.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $173.00, the equity is worth $17.1B. For Kymera Therapeutics, there is no meaningful earnings multiple on the current data. For Kymera Therapeutics, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $172.34, the equity is worth $17B. For Kymera Therapeutics, there is no meaningful earnings multiple on the current data. For Kymera Therapeutics, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const KYMR: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "For Kymera Therapeutics, the mix is one consolidated revenue line. At KYMR, launch uptake, price and patient access drive the top line while R&D, manufacturing and commercial spend decide how much reaches the operating line. Gross margin was 0.0%, leaving -396.0% at the operating line.",
-      "Protein-degradation platform. Return on invested capital was -19.8%; the spread over the cost of capital is the capital-allocation test."
+      "Protein-degradation platform. Kymera Therapeutics: Return on invested capital was -19.8%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
       "Revenue compounded at 54.0% from the first to the latest fiscal year for Kymera Therapeutics. The latest quarter (Q3 FY26) was flat. The current-year consensus looks for 154.8% revenue growth and -$3.91 of EPS.",
       "Kymera Therapeutics reports one consolidated revenue line. Pipeline readouts.",
-      "The next evidence is the reported revenue run rate of $102.2M against the 54.0% historical CAGR and the +158.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $102.2M against the 54.0% historical CAGR and the +160.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,13 +207,13 @@ export const KYMR: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Kymera Therapeutics: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 26.7x and 21.5x. For Kymera Therapeutics, there is not enough multiple history for a five-year range. ",
+      "Kymera Therapeutics: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 28.4x and 22.9x. For Kymera Therapeutics, there is not enough multiple history for a five-year range. ",
       "For Kymera Therapeutics, no positive current-year EPS estimate is available for a forward multiple. For Kymera Therapeutics, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -1.7% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "KYMR P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 151.0x."
+        "detail": "KYMR P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 150.4x."
       },
       {
         "title": "History",
@@ -227,9 +227,9 @@ export const KYMR: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $188.05, with a range of $134.00 to $251.00. That is the third-party view for Kymera Therapeutics dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $99.9M of revenue and -$3.91 of EPS, implying 154.8% revenue growth. The next fiscal year is $40.6M and -$5.04. EPS estimates are +1.4% over 30 days and +3.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and -1.7% FCF yield are the independent checks on it."
+      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $189.18, with a range of $134.00 to $251.00. That is the third-party view for Kymera Therapeutics dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $99.9M of revenue and -$3.91 of EPS, implying 154.8% revenue growth. The next fiscal year is $40.6M and -$5.04. EPS estimates are -0.3% over 30 days and +3.4% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and -1.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const KYMR: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "KYMR 30-day EPS revision +1.4%; 90-day +3.4%."
+        "detail": "KYMR 30-day EPS revision -0.3%; 90-day +3.4%."
       },
       {
         "title": "Coverage",
-        "detail": "22 analysts; consensus dated Dec 1, 2026."
+        "detail": "22 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

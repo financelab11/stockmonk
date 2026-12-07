@@ -1,7 +1,7 @@
 {
   "ticker": "RKLB",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/RKLB/analysis",
   "targetMean": 90.31818,
   "targetHigh": 127,
@@ -21,18 +21,18 @@
       "endDate": "2026-12-31",
       "revenueAvg": 282666610,
       "revenueGrowth": 0.5734,
-      "epsAvg": -0.04,
-      "epsGrowth": null,
-      "analystCount": 2
+      "epsAvg": -0.02908,
+      "epsGrowth": 0.6769,
+      "analystCount": 13
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
       "revenueAvg": 284375500,
       "revenueGrowth": 0.41939998,
-      "epsAvg": -0.01,
-      "epsGrowth": null,
-      "analystCount": 1
+      "epsAvg": -0.03944,
+      "epsGrowth": 0.4366,
+      "analystCount": 9
     },
     {
       "period": "Current fiscal year",
@@ -71,6 +71,14 @@
       "revenueEstimate": null
     },
     {
+      "quarter": "2026-06-30",
+      "endDate": "2026-06-30",
+      "epsActual": -0.08,
+      "epsEstimate": -0.07667,
+      "revenueActual": null,
+      "revenueEstimate": null
+    },
+    {
       "quarter": "2026-09-30",
       "endDate": "2026-09-30",
       "epsActual": -0.12,
@@ -83,9 +91,9 @@
     "endDate": "2026-12-31",
     "revenueAvg": 282666610,
     "revenueGrowth": 0.5734,
-    "epsAvg": -0.04,
-    "epsGrowth": null,
-    "analystCount": 2
+    "epsAvg": -0.02908,
+    "epsGrowth": 0.6769,
+    "analystCount": 13
   },
   "revisions": {
     "eps7d": 0,

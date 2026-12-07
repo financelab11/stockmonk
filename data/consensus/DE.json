@@ -1,7 +1,7 @@
 {
   "ticker": "DE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/DE/analysis",
   "targetMean": 701.36,
   "targetHigh": 853.28,
@@ -11,9 +11,9 @@
   "distribution": {
     "strongBuy": 5,
     "buy": 11,
-    "hold": 9,
+    "hold": 8,
     "sell": 0,
-    "strongSell": 0
+    "strongSell": 1
   },
   "estimates": [
     {
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2027-10-31",
-      "revenueAvg": 44026912860,
+      "revenueAvg": 44026927140,
       "revenueGrowth": 0.066199996,
       "epsAvg": 19.56954,
       "epsGrowth": 0.09020001,
@@ -96,10 +96,10 @@
     "analystCount": 16
   },
   "revisions": {
-    "eps7d": -0.14549053358536934,
+    "eps7d": 0.0016676084713280748,
     "eps30d": -0.14503246506434042,
     "eps60d": -0.14272609871191233,
-    "eps90d": -0.12837622963305428,
+    "eps90d": -0.13674318233850602,
     "revenue30d": null
   }
 }

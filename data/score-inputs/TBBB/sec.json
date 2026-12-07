@@ -212,22 +212,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "20-F",
-      "filed": "2026-04-02",
-      "reportDate": "2025-12-31",
-      "accession": "0001193125-26-140232",
-      "url": "https://www.sec.gov/Archives/edgar/data/1978954/000119312526140232/tbbb-20251231.htm",
-      "items": ""
-    },
     "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 20-F (2026-04-02)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1978954/000119312526140232/tbbb-20251231.htm",
-      "date": "2026-04-02"
-    }
-  ]
+  "sources": []
 }

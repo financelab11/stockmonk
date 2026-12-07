@@ -1,7 +1,7 @@
 {
   "ticker": "AMKR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AMKR/analysis",
   "targetMean": 64.6,
   "targetHigh": 92,
@@ -28,11 +28,11 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 1900180140,
-      "revenueGrowth": 0.1279,
-      "epsAvg": 0.54714,
-      "epsGrowth": 0.65800005,
-      "analystCount": 7
+      "revenueAvg": 1900011550,
+      "revenueGrowth": 0.1278,
+      "epsAvg": 0.54125,
+      "epsGrowth": 0.64019996,
+      "analystCount": 8
     },
     {
       "period": "Current fiscal year",
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 8586022750,
-      "revenueGrowth": 0.14050001,
+      "revenueAvg": 8587477300,
+      "revenueGrowth": 0.1407,
       "epsAvg": 2.76472,
       "epsGrowth": 0.1042,
       "analystCount": 9
@@ -97,9 +97,9 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": -0.020452393806382974,
+    "eps30d": 0,
     "eps60d": -0.020452393806382974,
-    "eps90d": -0.02024541797749302,
+    "eps90d": -0.020452393806382974,
     "revenue30d": null
   }
 }

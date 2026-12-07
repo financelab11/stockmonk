@@ -2,6 +2,7 @@
   "ticker": "PYPL",
   "cik": "0001633917",
   "entityName": "PayPal Holdings, Inc.",
+  "sharesOutstanding": 830658298,
   "quarterly": [
     {
       "period": "Q4",

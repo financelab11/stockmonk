@@ -1,12 +1,12 @@
 {
   "ticker": "ONTO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ONTO/analysis",
   "targetMean": 329,
   "targetHigh": 450,
   "targetLow": 240,
-  "recommendationKey": "strong_buy",
+  "recommendationKey": "none",
   "analystCount": 12,
   "distribution": {
     "strongBuy": 3,
@@ -19,20 +19,20 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 392041370,
-      "revenueGrowth": 0.7968,
-      "epsAvg": 2.65,
-      "epsGrowth": null,
-      "analystCount": 5
+      "revenueAvg": 441806170,
+      "revenueGrowth": 0.65550005,
+      "epsAvg": 2.69841,
+      "epsGrowth": 1.1416,
+      "analystCount": 12
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
       "revenueAvg": 464943510,
       "revenueGrowth": 0.5926,
-      "epsAvg": 2.65,
-      "epsGrowth": null,
-      "analystCount": 6
+      "epsAvg": 2.8631,
+      "epsGrowth": 1.0163,
+      "analystCount": 12
     },
     {
       "period": "Current fiscal year",
@@ -71,6 +71,14 @@
       "revenueEstimate": null
     },
     {
+      "quarter": "2026-06-30",
+      "endDate": "2026-06-30",
+      "epsActual": 1.93,
+      "epsEstimate": 1.69079,
+      "revenueActual": null,
+      "revenueEstimate": null
+    },
+    {
       "quarter": "2026-09-30",
       "endDate": "2026-09-30",
       "epsActual": 2.44,
@@ -81,11 +89,11 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 392041370,
-    "revenueGrowth": 0.7968,
-    "epsAvg": 2.65,
-    "epsGrowth": null,
-    "analystCount": 5
+    "revenueAvg": 441806170,
+    "revenueGrowth": 0.65550005,
+    "epsAvg": 2.69841,
+    "epsGrowth": 1.1416,
+    "analystCount": 12
   },
   "revisions": {
     "eps7d": 0.04536621454993828,

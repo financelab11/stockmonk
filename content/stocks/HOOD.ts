@@ -166,11 +166,11 @@ export const HOOD: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Robinhood Markets is 6 companies in Capital Markets. For Robinhood Markets, median peer revenue growth was 27.8%, operating margin 36.6% and return on invested capital 6.3%. Robinhood Markets grew 20.9% and earned 47.3%, a 10.7% margin gap to that peer median.",
-      "Robinhood Markets's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For Robinhood Markets, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 14.8x trailing earnings and 16.9x EV/EBITDA; Robinhood Markets trades at 27.7x and 20.7x. For Robinhood Markets, the competitive test is whether assets under management and fee rate can keep the 47.3% operating margin against that peer set."
+      "Robinhood Markets's position depends on assets under management and fee rate and the cost advantage implied by compensation and fund expenses. For Robinhood Markets, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 14.6x trailing earnings and 16.8x EV/EBITDA; Robinhood Markets trades at 31.3x and 23.6x. For Robinhood Markets, the competitive test is whether assets under management and fee rate can keep the 47.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -210,32 +210,32 @@ export const HOOD: StockStory = {
     },
     {
       "title": "Net cash of $3.2B is the buffer",
-      "thesis": "For Robinhood Markets, free cash flow was not available on $5.1B of revenue, a not meaningful margin. At 20.7x EV/EBITDA versus a five-year median of 37.8x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "thesis": "For Robinhood Markets, free cash flow was not available on $5.1B of revenue, a not meaningful margin. At 23.6x EV/EBITDA versus a five-year median of 41.9x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
       "evidence": [
         "HOOD free cash flow: not available.",
         "HOOD net debt / EBITDA: -1.3x.",
-        "Five-year P/E median: 44.8x."
+        "Five-year P/E median: 49.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -43.8% over the past year and -39.8% year to date, ending at $69.31. That is 10.3% of the 52-week range. Robinhood's revenue rises and falls with whatever retail traders are doing: The largest peak-to-trough drawdown in the available year was -56.9%.",
-      "The price is -30.5% below its 50-day average and -24.9% below its 200-day average. For Robinhood Markets, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -49.6% over the past year and -40.1% year to date, ending at $69.06. That is 9.9% of the 52-week range. Robinhood's revenue rises and falls with whatever retail traders are doing: The largest peak-to-trough drawdown in the available year was -58.2%.",
+      "The price is -29.6% below its 50-day average and -25.3% below its 200-day average. For Robinhood Markets, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "HOOD 1Y -43.8%; YTD -39.8%; five-year cumulative +189.6%."
+        "detail": "HOOD 1Y -49.6%; YTD -40.1%; five-year cumulative +215.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $99.71; 200-day average $92.35."
+        "detail": "50-day average $98.07; 200-day average $92.50."
       },
       {
         "title": "Risk",
-        "detail": "HOOD maximum drawdown -56.9%; 52-week range $61.26 to $139.75; the dates differ by ticker."
+        "detail": "HOOD maximum drawdown -58.2%; 52-week range $61.26 to $139.75; the dates differ by ticker."
       }
     ]
   },
@@ -250,12 +250,12 @@ export const HOOD: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 20.7x EV/EBITDA, versus a five-year median of 37.8x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For Robinhood Markets, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 23.6x EV/EBITDA, versus a five-year median of 41.9x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For Robinhood Markets, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

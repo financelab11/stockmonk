@@ -1,17 +1,17 @@
 {
   "ticker": "GEV",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/GEV/analysis",
-  "targetMean": 1148.464,
+  "targetMean": 1126.7972,
   "targetHigh": 1400,
-  "targetLow": 783.86,
-  "recommendationKey": "strong_buy",
+  "targetLow": 590,
+  "recommendationKey": "buy",
   "analystCount": 33,
   "distribution": {
     "strongBuy": 7,
-    "buy": 25,
-    "hold": 5,
+    "buy": 24,
+    "hold": 6,
     "sell": 0,
     "strongSell": 0
   },
@@ -37,20 +37,20 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 47091568280,
+      "revenueAvg": 47091566490,
       "revenueGrowth": 0.237,
-      "epsAvg": 31.79654,
-      "epsGrowth": 0.7974,
-      "analystCount": 22
+      "epsAvg": 31.78313,
+      "epsGrowth": 0.7967,
+      "analystCount": 21
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 53664476440,
-      "revenueGrowth": 0.1396,
-      "epsAvg": 26.23496,
-      "epsGrowth": -0.1749,
-      "analystCount": 25
+      "revenueAvg": 53668434250,
+      "revenueGrowth": 0.1397,
+      "epsAvg": 26.16497,
+      "epsGrowth": -0.1768,
+      "analystCount": 24
     }
   ],
   "history": [
@@ -96,10 +96,10 @@
     "analystCount": 14
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": 0.04515872856739489,
-    "eps60d": 0.03416094726441177,
-    "eps90d": 0.03546023074388005,
+    "eps7d": -0.0004217440010768625,
+    "eps30d": 0.001641610234016877,
+    "eps60d": 0.04019475712306142,
+    "eps90d": 0.035023531603210145,
     "revenue30d": null
   }
 }

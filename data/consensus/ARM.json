@@ -1,7 +1,7 @@
 {
   "ticker": "ARM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ARM/analysis",
   "targetMean": 267.41953,
   "targetHigh": 500,
@@ -39,18 +39,18 @@
       "endDate": "2027-03-31",
       "revenueAvg": 6114313720,
       "revenueGrowth": 0.24270001,
-      "epsAvg": 2.26802,
-      "epsGrowth": 0.2814,
-      "analystCount": 37
+      "epsAvg": 2.26702,
+      "epsGrowth": 0.28079998,
+      "analystCount": 38
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-03-31",
       "revenueAvg": 8394623149,
       "revenueGrowth": 0.3729,
-      "epsAvg": 3.0949,
-      "epsGrowth": 0.3646,
-      "analystCount": 40
+      "epsAvg": 3.09429,
+      "epsGrowth": 0.36490002,
+      "analystCount": 41
     }
   ],
   "history": [
@@ -96,10 +96,10 @@
     "analystCount": 31
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": 0.017300230998676724,
-    "eps60d": 0.01788463178303279,
-    "eps90d": 0.017674535476952302,
+    "eps7d": -0.00044091321946004847,
+    "eps30d": 0.015430647191353453,
+    "eps60d": 0.017435832992994227,
+    "eps90d": 0.017225829321152464,
     "revenue30d": null
   }
 }

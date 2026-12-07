@@ -10,15 +10,15 @@ export const GPN: StockStory = {
     "GPN growth: revenue +48.5% to $11.5B, with a 12.6% multi-year CAGR.",
     "GPN profitability: operating margin 6.8%, 1.4% ROIC and -5.6% ROE.",
     "GPN cash: -$169M of free cash flow and $17B of net debt.",
-    "GPN valuation: P/E not meaningful and EV/EBITDA 11.2x against 21.8x for peers."
+    "GPN valuation: P/E not meaningful and EV/EBITDA 11.2x against 20.7x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1123360/000112336026000008/gpn-20251231.htm",
   "irUrl": "https://www.globalpayments.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const GPN: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 11.2x EV/EBITDA, versus a five-year median of 12.4x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Global Payments: The FCF yield is -0.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 11.2x EV/EBITDA, versus a five-year median of 12.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Global Payments: The FCF yield is -0.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Global Payments is 2 companies in Specialty Business Services. Median peer revenue growth was 5.0%, operating margin 29.4% and return on invested capital 21.3%. Global Payments grew 48.5% and earned 6.8%, a -22.6% margin gap to that peer median.",
-      "Merchant-acquiring scale and payment software. For Global Payments, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.7x trailing earnings and 21.8x EV/EBITDA; Global Payments trades at not available and 11.2x. The competitive test is whether backlog, price and utilisation can keep the 6.8% operating margin against that peer set."
+      "Merchant-acquiring scale and payment software. For Global Payments, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 30.3x trailing earnings and 20.7x EV/EBITDA; Global Payments trades at not available and 11.2x. The competitive test is whether backlog, price and utilisation can keep the 6.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const GPN: StockStory = {
     },
     {
       "title": "-1.5% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was -$169M on $11.5B of revenue, a -1.5% margin. At 11.2x EV/EBITDA versus a five-year median of 12.4x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was -$169M on $11.5B of revenue, a -1.5% margin. At 11.2x EV/EBITDA versus a five-year median of 12.3x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "GPN free cash flow: -$169M.",
         "GPN net debt / EBITDA: 4.5x.",
@@ -90,21 +90,21 @@ export const GPN: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +26.1% over the past year and +26.9% year to date, ending at $94.88. That is 80.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -70.2%.",
-      "The price is 19.2% above its 50-day average and -22.6% below its 200-day average. For Global Payments, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +20.1% over the past year and +26.5% year to date, ending at $94.57. That is 80.0% of the 52-week range. Global Payments: The largest peak-to-trough drawdown in the available year was -71.1%.",
+      "The price is 18.3% above its 50-day average and -22.8% below its 200-day average. For Global Payments, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GPN 1Y +26.1%; YTD +26.9%; five-year cumulative -15.4%."
+        "detail": "GPN 1Y +20.1%; YTD +26.5%; five-year cumulative -21.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $79.57; 200-day average $122.58."
+        "detail": "50-day average $79.94; 200-day average $122.48."
       },
       {
         "title": "Risk",
-        "detail": "GPN maximum drawdown -70.2%; 52-week range $61.16 to $102.91; the dates differ by ticker."
+        "detail": "GPN maximum drawdown -71.1%; 52-week range $61.16 to $102.91; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const GPN: StockStory = {
     "paragraphs": [
       "Global Payments sells merchant acquiring and payment software, so volume growth, take rate and the integration of acquisitions determine returns. Revenue was $11.5B, +48.5% year over year, at a 6.8% operating margin and $169M of cash burn. The latest quarter (Q3 FY26) grew 63.7%.",
       "Merchant Solutions at 100.0%. Americas is 79.7% of revenue. The operating margin is 6.8% against a 29.4% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $94.88, the equity is worth $25.1B. Trailing earnings are not meaningful and 11.2x EV/EBITDA compare with peer medians of 31.7x and 21.8x. Global Payments: The 11.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $94.57, the equity is worth $25B. Trailing earnings are not meaningful and 11.2x EV/EBITDA compare with peer medians of 30.3x and 20.7x. Global Payments: The 11.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const GPN: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "The mix is Merchant Solutions at 100.0%. At GPN, orders, backlog conversion and pricing drive the top line while materials, labour and capacity decide how much reaches the operating line. Gross margin was 61.5%, leaving 6.8% at the operating line.",
-      "Merchant-acquiring scale and payment software. Global Payments: Return on invested capital was 1.4%; the spread over the cost of capital is the capital-allocation test."
+      "Merchant-acquiring scale and payment software. Return on invested capital was 1.4%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
       "Revenue compounded at 12.6% from the first to the latest fiscal year for Global Payments. The latest quarter (Q3 FY26) grew 63.7%. The current-year consensus looks for 32.6% revenue growth and $13.65 of EPS.",
       "Merchant Solutions is 100.0% of revenue and the largest source of incremental growth. Worldpay integration and margin.",
-      "The next evidence is the reported revenue run rate of $11.5B against the 12.6% historical CAGR and the +26.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $11.5B against the 12.6% historical CAGR and the +20.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const GPN: StockStory = {
   "cash": {
     "paragraphs": [
       "Global Payments generated -$169M, a -1.5% margin. Capital expenditure was $617.8M, or 8.0% of revenue. Operating cash flow covered 189.7% of net income, which is the first test of earnings quality.",
-      "Net debt is $17B, or 4.5x EBITDA. Interest cover was 0.8x. Global Payments bought back 4.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $17B, or 4.5x EBITDA. Interest cover was 0.8x. Global Payments bought back 4.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capex: the -1.5% FCF margin and $17B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,8 +207,8 @@ export const GPN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and 11.2x EV/EBITDA, versus peer medians of 31.7x and 21.8x. The five-year P/E range is 11.7x to 473.7x, with a median of 28.6x. On EV/EBITDA the stock is 48.6% below the peer median.",
-      "On the current-year consensus EPS of $13.65, the shares trade at 7.0x, which is a third-party estimate rather than a company forecast. Global Payments: 11.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Global Payments: The FCF yield is -0.7% and the earnings yield is not meaningful."
+      "The shares trade at no meaningful trailing P/E and 11.2x EV/EBITDA, versus peer medians of 30.3x and 20.7x. The five-year P/E range is 11.7x to 473.7x, with a median of 28.6x. On EV/EBITDA the stock is 46.0% below the peer median.",
+      "On the current-year consensus EPS of $13.65, the shares trade at 6.9x, which is a third-party estimate rather than a company forecast. Global Payments: 11.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Global Payments: The FCF yield is -0.7% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
@@ -217,19 +217,19 @@ export const GPN: StockStory = {
       },
       {
         "title": "History",
-        "detail": "P/E median 28.6x; EV/EBITDA median 12.4x."
+        "detail": "P/E median 28.6x; EV/EBITDA median 12.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield -0.7%; forward P/E 7.0x."
+        "detail": "FCF yield -0.7%; forward P/E 6.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "34 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $109.62, with a range of $70.00 to $194.00. That is the third-party view for Global Payments dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $12.3B of revenue and $13.65 of EPS, implying 32.6% revenue growth. The next fiscal year is $13B and $16.20. Global Payments: EPS estimates are +0.0% over 30 days and -0.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 11.2x EV/EBITDA and -0.7% FCF yield are the independent checks on it."
+      "34 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $109.62, with a range of $70.00 to $194.00. That is the third-party view for Global Payments dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $12.3B of revenue and $13.65 of EPS, implying 32.6% revenue growth. The next fiscal year is $13B and $16.21. Global Payments: EPS estimates are +0.1% over 30 days and -0.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 11.2x EV/EBITDA and -0.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const GPN: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "GPN 30-day EPS revision +0.0%; 90-day -0.1%."
+        "detail": "GPN 30-day EPS revision +0.1%; 90-day -0.1%."
       },
       {
         "title": "Coverage",
-        "detail": "34 analysts; consensus dated Dec 1, 2026."
+        "detail": "34 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

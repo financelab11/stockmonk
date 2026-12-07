@@ -10,15 +10,15 @@ export const DVA: StockStory = {
     "DVA growth: revenue +6.4% to $14.2B, with a 2.6% multi-year CAGR.",
     "DVA profitability: operating margin 15.0%, 16.6% ROIC and -155.7% ROE.",
     "DVA cash: $1.3B of free cash flow and $10.1B of net debt.",
-    "DVA valuation: P/E 11.3x and EV/EBITDA 7.3x against 11.5x for peers."
+    "DVA valuation: P/E 11.3x and EV/EBITDA 7.3x against 11.3x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/927066/000092706626000012/dva-20251231.htm",
   "irUrl": "https://www.davita.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const DVA: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for DaVita is 3 companies in Medical Care Facilities. DaVita: Median peer revenue growth was 5.8%, operating margin 12.5% and return on invested capital 15.4%. DaVita grew 6.4% and earned 15.0%, a 2.5% margin gap to that peer median.",
-      "Dialysis network. For DaVita, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 18.0x trailing earnings and 11.5x EV/EBITDA; DaVita trades at 11.3x and 7.3x. The competitive test is whether patients, price and patent life can keep the 15.0% operating margin against that peer set."
+      "Dialysis network. For DaVita, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 17.7x trailing earnings and 11.3x EV/EBITDA; DaVita trades at 11.3x and 7.3x. The competitive test is whether patients, price and patent life can keep the 15.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -83,28 +83,28 @@ export const DVA: StockStory = {
       "evidence": [
         "DVA free cash flow: $1.3B.",
         "DVA net debt / EBITDA: 3.6x.",
-        "Five-year P/E median: 11.2x."
+        "Five-year P/E median: 11.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +38.6% over the past year and +44.4% year to date, ending at $165.31. That is 43.9% of the 52-week range. DaVita: The largest peak-to-trough drawdown in the available year was -50.7%.",
-      "The price is 5.8% above its 50-day average and 36.5% above its 200-day average. For DaVita, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +41.1% over the past year and +44.5% year to date, ending at $165.51. That is 44.0% of the 52-week range. DaVita: The largest peak-to-trough drawdown in the available year was -48.4%.",
+      "The price is 6.1% above its 50-day average and 36.1% above its 200-day average. For DaVita, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DVA 1Y +38.6%; YTD +44.4%; five-year cumulative +74.5%."
+        "detail": "DVA 1Y +41.1%; YTD +44.5%; five-year cumulative +62.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $156.25; 200-day average $121.14."
+        "detail": "50-day average $156.00; 200-day average $121.61."
       },
       {
         "title": "Risk",
-        "detail": "DVA maximum drawdown -50.7%; 52-week range $101.00 to $247.49; the dates differ by ticker."
+        "detail": "DVA maximum drawdown -48.4%; 52-week range $101.00 to $247.49; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const DVA: StockStory = {
     "paragraphs": [
       "DaVita runs kidney-dialysis centers, so treatment volumes, reimbursement and labor costs drive margins. Revenue was $14.2B, +6.4% year over year, at a 15.0% operating margin and $1.3B of free cash flow. The latest quarter (Q3 FY26) grew 4.6%.",
       "US Dialysis & Related Lab Services at 86.0% and Other Bets at 14.0%. The operating margin is 15.0% against a 12.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $165.31, the equity is worth $10.4B. 11.3x trailing earnings and 7.3x EV/EBITDA compare with peer medians of 18.0x and 11.5x. The 7.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $165.51, the equity is worth $10.4B. 11.3x trailing earnings and 7.3x EV/EBITDA compare with peer medians of 17.7x and 11.3x. DaVita: The 7.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const DVA: StockStory = {
     "paragraphs": [
       "Revenue compounded at 2.6% from the first to the latest fiscal year for DaVita. The latest quarter (Q3 FY26) grew 4.6%. The current-year consensus looks for 4.4% revenue growth and $14.76 of EPS.",
       "US Dialysis & Related Lab Services is 86.0% of revenue and the largest source of incremental growth. Volume and margin.",
-      "The next evidence is the reported revenue run rate of $14.2B against the 2.6% historical CAGR and the +38.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $14.2B against the 2.6% historical CAGR and the +41.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,8 +207,8 @@ export const DVA: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 11.3x trailing earnings and 7.3x EV/EBITDA, versus peer medians of 18.0x and 11.5x. The five-year P/E range is 5.0x to 17.2x, with a median of 11.2x. On EV/EBITDA the stock is 36.7% below the peer median.",
-      "On the current-year consensus EPS of $14.76, the shares trade at 11.2x, which is a third-party estimate rather than a company forecast. 7.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 12.4% and the earnings yield is 8.8%."
+      "The shares trade at 11.3x trailing earnings and 7.3x EV/EBITDA, versus peer medians of 17.7x and 11.3x. The five-year P/E range is 5.0x to 17.2x, with a median of 11.1x. On EV/EBITDA the stock is 35.9% below the peer median.",
+      "On the current-year consensus EPS of $14.76, the shares trade at 11.2x, which is a third-party estimate rather than a company forecast. DaVita: 7.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 12.4% and the earnings yield is 8.8%."
     ],
     "bullets": [
       {
@@ -217,7 +217,7 @@ export const DVA: StockStory = {
       },
       {
         "title": "History",
-        "detail": "P/E median 11.2x; EV/EBITDA median 7.1x."
+        "detail": "P/E median 11.1x; EV/EBITDA median 7.1x."
       },
       {
         "title": "Expectations",
@@ -227,9 +227,9 @@ export const DVA: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "7 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $222.29, with a range of $165.00 to $287.00. That is the third-party view for DaVita dated Dec 1, 2026, not a Stockmonk target.",
+      "7 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $222.29, with a range of $165.00 to $287.00. That is the third-party view for DaVita dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $14.2B of revenue and $14.76 of EPS, implying 4.4% revenue growth. The next fiscal year is $14.8B and $16.92. DaVita: EPS estimates are -0.4% over 30 days and -0.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 7.3x EV/EBITDA and 12.4% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 7.3x EV/EBITDA and 12.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const DVA: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "7 analysts; consensus dated Dec 1, 2026."
+        "detail": "7 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

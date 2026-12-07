@@ -10,15 +10,15 @@ export const GWW: StockStory = {
     "GWW growth: revenue +9.1% to $19.4B, with a 6.9% multi-year CAGR.",
     "GWW profitability: operating margin 15.8%, 32.0% ROIC and 51.1% ROE.",
     "GWW cash: $1.7B of free cash flow and $2.1B of net debt.",
-    "GWW valuation: P/E 30.2x and EV/EBITDA 20.4x against 23.9x for peers."
+    "GWW valuation: P/E 31.2x and EV/EBITDA 21.0x against 24.6x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/277135/000027713526000011/gww-20251231.htm",
   "irUrl": "https://www.grainger.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const GWW: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 20.4x EV/EBITDA, versus a five-year median of 18.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For W.W. Grainger, the FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 21.0x EV/EBITDA, versus a five-year median of 18.5x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For W.W. Grainger, the FCF yield is 2.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for W.W. Grainger is 2 companies in Industrial Distribution. For W.W. Grainger, median peer revenue growth was 11.0%, operating margin 15.8% and return on invested capital 27.5%. W.W. Grainger grew 9.1% and earned 15.8%, a -0.0% margin gap to that peer median.",
-      "Distribution scale and product availability. For W.W. Grainger, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.0x trailing earnings and 23.9x EV/EBITDA; W.W. Grainger trades at 30.2x and 20.4x. For W.W. Grainger, the competitive test is whether backlog, price and utilisation can keep the 15.8% operating margin against that peer set."
+      "Distribution scale and product availability. For W.W. Grainger, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 35.0x trailing earnings and 24.6x EV/EBITDA; W.W. Grainger trades at 31.2x and 21.0x. For W.W. Grainger, the competitive test is whether backlog, price and utilisation can keep the 15.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const GWW: StockStory = {
     },
     {
       "title": "8.9% free-cash-flow margin funds the debate",
-      "thesis": "For W.W. Grainger, free cash flow was $1.7B on $19.4B of revenue, a 8.9% margin. At 20.4x EV/EBITDA versus a five-year median of 18.3x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For W.W. Grainger, free cash flow was $1.7B on $19.4B of revenue, a 8.9% margin. At 21.0x EV/EBITDA versus a five-year median of 18.5x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "GWW free cash flow: $1.7B.",
         "GWW net debt / EBITDA: 0.6x.",
@@ -90,21 +90,21 @@ export const GWW: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +52.8% over the past year and +43.8% year to date, ending at $1,432.43. That is 84.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -34.4%.",
-      "The price is 25.4% above its 50-day average and 88.5% above its 200-day average. For W.W. Grainger, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +54.0% over the past year and +48.6% year to date, ending at $1,480.64. That is 92.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -36.1%.",
+      "The price is 29.4% above its 50-day average and 94.5% above its 200-day average. For W.W. Grainger, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GWW 1Y +52.8%; YTD +43.8%; five-year cumulative +214.9%."
+        "detail": "GWW 1Y +54.0%; YTD +48.6%; five-year cumulative +210.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $1,142.22; 200-day average $759.74."
+        "detail": "50-day average $1,144.44; 200-day average $761.39."
       },
       {
         "title": "Risk",
-        "detail": "GWW maximum drawdown -34.4%; 52-week range $941.32 to $1,521.41; the dates differ by ticker."
+        "detail": "GWW maximum drawdown -36.1%; 52-week range $957.79 to $1,521.41; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const GWW: StockStory = {
     "paragraphs": [
       "Grainger distributes maintenance, repair and operating supplies, a scale distribution business where pricing, availability and customer penetration drive margins. Revenue was $19.4B, +9.1% year over year, at a 15.8% operating margin and $1.7B of free cash flow. The latest quarter (Q3 FY26) grew 11.3%.",
       "High Touch Solutions NA at 78.0%, Endless Assortment at 20.2% and Corporate / other at 1.8%. The US is 80.5% of revenue. The operating margin is 15.8% against a 15.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $1,432.43, the equity is worth $67.1B. 30.2x trailing earnings and 20.4x EV/EBITDA compare with peer medians of 34.0x and 23.9x. For W.W. Grainger, the 20.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $1,480.64, the equity is worth $69.3B. 31.2x trailing earnings and 21.0x EV/EBITDA compare with peer medians of 35.0x and 24.6x. For W.W. Grainger, the 21.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const GWW: StockStory = {
     "paragraphs": [
       "Revenue compounded at 6.9% from the first to the latest fiscal year for W.W. Grainger. The latest quarter (Q3 FY26) grew 11.3%. The current-year consensus looks for 10.9% revenue growth and $47.71 of EPS.",
       "High Touch Solutions NA is 78.0% of revenue and the largest source of incremental growth. Volume growth and margin.",
-      "The next evidence is the reported revenue run rate of $19.4B against the 6.9% historical CAGR and the +52.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $19.4B against the 6.9% historical CAGR and the +54.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const GWW: StockStory = {
   "cash": {
     "paragraphs": [
       "W.W. Grainger generated $1.7B, a 8.9% margin. Capital expenditure was $684M, or 3.8% of revenue. Operating cash flow covered 118.1% of net income, which is the first test of earnings quality.",
-      "Net debt is $2.1B, or 0.6x EBITDA. Interest cover was 49.4x. W.W. Grainger bought back 1.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $2.1B, or 0.6x EBITDA. Interest cover was 49.4x. W.W. Grainger bought back 1.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capex: the 8.9% FCF margin and $2.1B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,34 +207,34 @@ export const GWW: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 30.2x trailing earnings and 20.4x EV/EBITDA, versus peer medians of 34.0x and 23.9x. The five-year P/E range is 22.5x to 36.3x, with a median of 28.2x. On EV/EBITDA the stock is 14.8% below the peer median.",
-      "On the current-year consensus EPS of $47.71, the shares trade at 30.0x, which is a third-party estimate rather than a company forecast. For W.W. Grainger, 20.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.6% and the earnings yield is 3.3%."
+      "The shares trade at 31.2x trailing earnings and 21.0x EV/EBITDA, versus peer medians of 35.0x and 24.6x. The five-year P/E range is 22.5x to 36.3x, with a median of 28.2x. On EV/EBITDA the stock is 14.6% below the peer median.",
+      "On the current-year consensus EPS of $47.71, the shares trade at 31.0x, which is a third-party estimate rather than a company forecast. For W.W. Grainger, 21.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.5% and the earnings yield is 3.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "GWW P/E 30.2x; EV/EBITDA 20.4x; EV/Sales 3.6x."
+        "detail": "GWW P/E 31.2x; EV/EBITDA 21.0x; EV/Sales 3.7x."
       },
       {
         "title": "History",
-        "detail": "P/E median 28.2x; EV/EBITDA median 18.3x."
+        "detail": "P/E median 28.2x; EV/EBITDA median 18.5x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.6%; forward P/E 30.0x."
+        "detail": "FCF yield 2.5%; forward P/E 31.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $1,452.00, with a range of $1,180.00 to $1,645.00. That is the third-party view for W.W. Grainger dated Dec 1, 2026, not a Stockmonk target.",
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $1,473.43, with a range of $1,180.00 to $1,800.00. That is the third-party view for W.W. Grainger dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $19.9B of revenue and $47.71 of EPS, implying 10.9% revenue growth. The next fiscal year is $21.4B and $52.14. EPS estimates are +2.7% over 30 days and +2.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 20.4x EV/EBITDA and 2.6% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 21.0x EV/EBITDA and 2.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "GWW target range $1,180.00 to $1,645.00."
+        "detail": "GWW target range $1,180.00 to $1,800.00."
       },
       {
         "title": "Revisions",
@@ -242,7 +242,7 @@ export const GWW: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "14 analysts; consensus dated Dec 1, 2026."
+        "detail": "14 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const GWW: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "For W.W. Grainger, the 30.2x trailing earnings and 20.4x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.6% FCF yield and the peer multiple spread for GWW."
+        "detail": "For W.W. Grainger, the 31.2x trailing earnings and 21.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.5% FCF yield and the peer multiple spread for GWW."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const GWW: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "W.W. Grainger combines 9.1% revenue growth, 15.8% operating margin and $1.7B of free cash flow. The evidence supports a profitable business at a 20.4x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "W.W. Grainger combines 9.1% revenue growth, 15.8% operating margin and $1.7B of free cash flow. The evidence supports a profitable business at a 21.0x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "W.W. Grainger: The catalyst to watch is Volume growth and margin. (2) For W.W. Grainger, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "GWW: does 9.1% growth persist after the latest quarter?",
       "What happens to the 15.8% margin if materials, labour and capacity rises?",
-      "GWW: what does the 20.4x EV/EBITDA multiple require from free cash flow?"
+      "GWW: what does the 21.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

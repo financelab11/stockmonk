@@ -143,7 +143,7 @@ export const UNP: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "No direct peer set is available for Railroads. For Union Pacific, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
@@ -187,7 +187,7 @@ export const UNP: StockStory = {
     },
     {
       "title": "25.4% free-cash-flow margin funds the debate",
-      "thesis": "For Union Pacific, free cash flow was $6.7B on $26.4B of revenue, a 25.4% margin. At 15.6x EV/EBITDA versus a five-year median of 14.0x, the market is paying for the current cash profile and capex and leverage.",
+      "thesis": "For Union Pacific, free cash flow was $6.7B on $26.4B of revenue, a 25.4% margin. At 15.8x EV/EBITDA versus a five-year median of 14.0x, the market is paying for the current cash profile and capex and leverage.",
       "evidence": [
         "UNP free cash flow: $6.7B.",
         "UNP net debt / EBITDA: 2.0x.",
@@ -198,21 +198,21 @@ export const UNP: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +32.0% over the past year and +30.9% year to date, ending at $299.06. That is 82.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -28.6%.",
-      "The price is 19.0% above its 50-day average and 31.7% above its 200-day average. For Union Pacific, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +30.7% over the past year and +32.9% year to date, ending at $302.24. That is 85.7% of the 52-week range. Union Pacific is a fixed-cost network that earns more with every carload: The largest peak-to-trough drawdown in the available year was -37.4%.",
+      "The price is 20.2% above its 50-day average and 33.2% above its 200-day average. For Union Pacific, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "UNP 1Y +32.0%; YTD +30.9%; five-year cumulative +43.5%."
+        "detail": "UNP 1Y +30.7%; YTD +32.9%; five-year cumulative +38.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $251.40; 200-day average $227.03."
+        "detail": "50-day average $251.48; 200-day average $226.97."
       },
       {
         "title": "Risk",
-        "detail": "UNP maximum drawdown -28.6%; 52-week range $219.98 to $315.99; the dates differ by ticker."
+        "detail": "UNP maximum drawdown -37.4%; 52-week range $219.98 to $315.99; the dates differ by ticker."
       }
     ]
   },
@@ -227,12 +227,12 @@ export const UNP: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 15.6x EV/EBITDA, versus a five-year median of 14.0x, the market is capitalising the current cash flow and a path to traffic, yield and fuel. For Union Pacific, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 15.8x EV/EBITDA, versus a five-year median of 14.0x, the market is capitalising the current cash flow and a path to traffic, yield and fuel. For Union Pacific, the FCF yield is 3.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

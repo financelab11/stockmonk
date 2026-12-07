@@ -2,6 +2,7 @@
   "ticker": "HCA",
   "cik": "0000860730",
   "entityName": "HCA Healthcare, Inc.",
+  "sharesOutstanding": 208892500,
   "quarterly": [
     {
       "period": "Q4",

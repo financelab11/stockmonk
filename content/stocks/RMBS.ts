@@ -163,11 +163,11 @@ export const RMBS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Rambus is 6 companies in Semiconductors. For Rambus, median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. Rambus grew 17.3% and earned 36.3%, a -5.5% margin gap to that peer median.",
-      "Rambus's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Rambus, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Rambus trades at 30.7x and 24.5x. For Rambus, the competitive test is whether design wins and content per system can keep the 36.3% operating margin against that peer set."
+      "The comparison set for Rambus is 6 companies in Semiconductors. For Rambus, median peer revenue growth was 45.3%, operating margin 43.3% and return on invested capital 18.0%. Rambus grew 17.3% and earned 36.3%, a -7.0% margin gap to that peer median.",
+      "Rambus's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Rambus, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 33.8x trailing earnings and 25.4x EV/EBITDA; Rambus trades at 31.3x and 25.0x. For Rambus, the competitive test is whether design wins and content per system can keep the 36.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -176,7 +176,7 @@ export const RMBS: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "RMBS earned 36.3% against a 41.8% median peer margin and 17.5% median peer ROIC."
+        "detail": "RMBS earned 36.3% against a 43.3% median peer margin and 18.0% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -197,38 +197,38 @@ export const RMBS: StockStory = {
     },
     {
       "title": "36.3% operating margin is the test",
-      "thesis": "The operating margin is 36.3% against a 41.8% peer median. Return on invested capital was 17.2% versus 17.5% for peers. For Rambus, the margin test is utilisation, mix and pricing.",
+      "thesis": "The operating margin is 36.3% against a 43.3% peer median. Return on invested capital was 17.2% versus 18.0% for peers. For Rambus, the margin test is utilisation, mix and pricing.",
       "evidence": [
         "RMBS operating margin: 36.3%.",
         "RMBS ROIC: 17.2%.",
-        "RMBS peer median operating margin: 41.8%."
+        "RMBS peer median operating margin: 43.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "39.3% free-cash-flow margin funds the debate",
-      "thesis": "For Rambus, free cash flow was $312.9M on $796.1M of revenue, a 39.3% margin. At 24.5x EV/EBITDA versus a five-year median of 44.4x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "For Rambus, free cash flow was $312.9M on $796.1M of revenue, a 39.3% margin. At 25.0x EV/EBITDA versus a five-year median of 43.3x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "RMBS free cash flow: $312.9M.",
         "RMBS net debt / EBITDA: -2.6x.",
-        "Five-year P/E median: 33.8x."
+        "Five-year P/E median: 33.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -19.2% over the past year and -23.3% year to date, ending at $76.15. That is 12.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -51.9%.",
-      "The price is -17.9% below its 50-day average and 49.9% above its 200-day average. For Rambus, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -21.4% over the past year and -21.8% year to date, ending at $77.62. That is 13.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -51.9%.",
+      "The price is -16.0% below its 50-day average and 52.7% above its 200-day average. For Rambus, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "RMBS 1Y -19.2%; YTD -23.3%; five-year cumulative +179.6%."
+        "detail": "RMBS 1Y -21.4%; YTD -21.8%; five-year cumulative +187.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $92.74; 200-day average $50.80."
+        "detail": "50-day average $92.36; 200-day average $50.83."
       },
       {
         "title": "Risk",
@@ -243,16 +243,16 @@ export const RMBS: StockStory = {
     },
     {
       "question": "Can the 36.3% operating margin hold?",
-      "answer": "The operating margin is -5.5% below the 41.8% peer median. Return on invested capital was 17.2%, against a 17.5% peer median. For Rambus, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+      "answer": "The operating margin is -7.0% below the 43.3% peer median. Return on invested capital was 17.2%, against a 18.0% peer median. For Rambus, the margin test is utilisation, mix and pricing, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 24.5x EV/EBITDA, versus a five-year median of 44.4x, the market is capitalising the current cash flow and a path to design wins and content per system. For Rambus, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 25.0x EV/EBITDA, versus a five-year median of 43.3x, the market is capitalising the current cash flow and a path to design wins and content per system. For Rambus, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

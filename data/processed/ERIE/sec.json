@@ -2,6 +2,7 @@
   "ticker": "ERIE",
   "cik": "0000922621",
   "entityName": "ERIE INDEMNITY COMPANY",
+  "sharesOutstanding": 2542,
   "quarterly": [
     {
       "period": "Q4",

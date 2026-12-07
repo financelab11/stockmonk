@@ -10,15 +10,15 @@ export const ACHC: StockStory = {
     "ACHC growth: revenue +4.5% to $3.4B, with a 8.2% multi-year CAGR.",
     "ACHC profitability: operating margin -31.7%, -19.5% ROIC and -55.8% ROE.",
     "ACHC cash: -$23.9M of free cash flow and $2.2B of net debt.",
-    "ACHC valuation: P/E not meaningful and EV/EBITDA not meaningful against 11.1x for peers."
+    "ACHC valuation: P/E not meaningful and EV/EBITDA not meaningful against 11.2x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1520697/000119312526078266/achc-20251231.htm",
   "irUrl": "https://www.acadiahealthcare.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const ACHC: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Acadia Healthcare Company is 3 companies in Medical Care Facilities. Acadia Healthcare Company: Median peer revenue growth was 6.4%, operating margin 15.0% and return on invested capital 16.2%. Acadia Healthcare Company grew 4.5% and earned -31.7%, a -46.6% margin gap to that peer median.",
-      "The moat is local facility density and referral relationships; behavioral health is hard to replicate because licensure, staffing and community trust take years. For Acadia Healthcare Company, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 15.1x trailing earnings and 11.1x EV/EBITDA; Acadia Healthcare Company trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -31.7% operating margin against that peer set."
+      "The moat is local facility density and referral relationships; behavioral health is hard to replicate because licensure, staffing and community trust take years. For Acadia Healthcare Company, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 14.5x trailing earnings and 11.2x EV/EBITDA; Acadia Healthcare Company trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -31.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const ACHC: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +109.3% over the past year and +146.7% year to date, ending at $35.25. That is 84.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -86.5%.",
-      "The price is 46.1% above its 50-day average and -32.3% below its 200-day average. For Acadia Healthcare Company, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +161.3% over the past year and +167.7% year to date, ending at $38.26. That is 94.9% of the 52-week range. Acadia Healthcare Company: The largest peak-to-trough drawdown in the available year was -84.3%.",
+      "The price is 58.0% above its 50-day average and -26.6% below its 200-day average. For Acadia Healthcare Company, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ACHC 1Y +109.3%; YTD +146.7%; five-year cumulative -34.4%."
+        "detail": "ACHC 1Y +161.3%; YTD +167.7%; five-year cumulative -32.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $24.12; 200-day average $52.05."
+        "detail": "50-day average $24.22; 200-day average $52.15."
       },
       {
         "title": "Risk",
-        "detail": "ACHC maximum drawdown -86.5%; 52-week range $11.43 to $39.70; the dates differ by ticker."
+        "detail": "ACHC maximum drawdown -84.3%; 52-week range $11.43 to $39.70; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const ACHC: StockStory = {
     "paragraphs": [
       "Acadia is a behavioral-health operator whose growth comes from beds, acquisitions and payer mix rather than from a single blockbuster product. Revenue was $3.4B, +4.5% year over year, at a -31.7% operating margin and $23.9M of cash burn. The latest quarter (Q3 FY26) grew 5.1%.",
       "United States Facilities at 100.0%. The operating margin is -31.7% against a 15.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $35.25, the equity is worth $3.3B. For Acadia Healthcare Company, there is no meaningful earnings multiple on the current data. The EBITDA multiple assumes the acquisition pipeline keeps adding beds at similar returns while leverage comes down."
+      "At $38.26, the equity is worth $3.6B. For Acadia Healthcare Company, there is no meaningful earnings multiple on the current data. The EBITDA multiple assumes the acquisition pipeline keeps adding beds at similar returns while leverage comes down."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ACHC: StockStory = {
     "paragraphs": [
       "Revenue compounded at 8.2% from the first to the latest fiscal year for Acadia Healthcare Company. The latest quarter (Q3 FY26) grew 5.1%. The current-year consensus looks for 4.2% revenue growth and $1.74 of EPS.",
       "United States Facilities is 100.0% of revenue and the largest source of incremental growth. The next catalyst is occupancy and rate improvement at acquired facilities, plus evidence that labor cost per patient is stabilizing.",
-      "The next evidence is the reported revenue run rate of $3.4B against the 8.2% historical CAGR and the +109.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $3.4B against the 8.2% historical CAGR and the +161.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const ACHC: StockStory = {
   "cash": {
     "paragraphs": [
       "Acadia Healthcare Company generated -$23.9M, a -0.7% margin. Capital expenditure was $571.8M, or 17.3% of revenue. Operating cash flow covered -12.0% of net income, which is the first test of earnings quality.",
-      "Net debt is $2.2B. Interest cover was -7.1x. Acadia Healthcare Company bought back 1.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $2.2B. Interest cover was -7.1x. Acadia Healthcare Company bought back 1.4% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is cash runway and milestone payments: the -0.7% FCF margin and $2.2B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,13 +207,13 @@ export const ACHC: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 15.1x and 11.1x. The five-year P/E range is 8.4x to 296.1x, with a median of 22.5x. ",
-      "On the current-year consensus EPS of $1.74, the shares trade at 20.2x, which is a third-party estimate rather than a company forecast. The EBITDA multiple assumes the acquisition pipeline keeps adding beds at similar returns while leverage comes down. Acadia Healthcare Company: The FCF yield is -0.7% and the earnings yield is not meaningful."
+      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 14.5x and 11.2x. The five-year P/E range is 8.4x to 296.1x, with a median of 22.5x. ",
+      "On the current-year consensus EPS of $1.74, the shares trade at 22.0x, which is a third-party estimate rather than a company forecast. The EBITDA multiple assumes the acquisition pipeline keeps adding beds at similar returns while leverage comes down. Acadia Healthcare Company: The FCF yield is -0.7% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ACHC P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 1.6x."
+        "detail": "ACHC P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 1.7x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const ACHC: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield -0.7%; forward P/E 20.2x."
+        "detail": "FCF yield -0.7%; forward P/E 22.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $39.07, with a range of $19.00 to $46.00. That is the third-party view for Acadia Healthcare Company dated Dec 1, 2026, not a Stockmonk target.",
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $39.07, with a range of $19.00 to $46.00. That is the third-party view for Acadia Healthcare Company dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $3.5B of revenue and $1.74 of EPS, implying 4.2% revenue growth. The next fiscal year is $3.7B and $2.03. EPS estimates are +12.2% over 30 days and +12.2% over 90 days.",
-      "Acadia Healthcare Company: The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and -0.7% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and -0.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const ACHC: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "14 analysts; consensus dated Dec 1, 2026."
+        "detail": "14 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

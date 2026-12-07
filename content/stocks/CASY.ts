@@ -10,22 +10,22 @@ export const CASY: StockStory = {
     "CASY growth: revenue +13.8% to $18.7B, with a 9.4% multi-year CAGR.",
     "CASY profitability: operating margin 4.2%, 8.6% ROIC and 18.9% ROE.",
     "CASY cash: $648.9M of free cash flow and $1.9B of net debt.",
-    "CASY valuation: P/E 32.9x and EV/EBITDA 24.1x against 8.0x for peers."
+    "CASY valuation: P/E 34.6x and EV/EBITDA 25.2x against 7.7x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000046/casy-20260430.htm",
   "irUrl": "https://www.caseys.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Casey's General Stores's growth engine durable?",
-      "answer": "Revenue compounded at 9.4% from the first to the latest fiscal year, and the latest quarter grew 24.3%. The current-year consensus looks for 20.4% revenue growth and $21.32 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Food margin and store growth."
+      "answer": "Revenue compounded at 9.4% from the first to the latest fiscal year, and the latest quarter grew 24.3%. The current-year consensus looks for 20.4% revenue growth and $21.33 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Food margin and store growth."
     },
     {
       "question": "Can the 4.2% operating margin hold?",
@@ -33,13 +33,13 @@ export const CASY: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 24.1x EV/EBITDA, versus a five-year median of 21.0x, the market is capitalising the current cash flow and a path to traffic, basket and price. Casey's General Stores: The FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 25.2x EV/EBITDA, versus a five-year median of 21.0x, the market is capitalising the current cash flow and a path to traffic, basket and price. The FCF yield is 2.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Casey's General Stores is 2 companies in Specialty Retail. Median peer revenue growth was 39.6%, operating margin 10.1% and return on invested capital 19.3%. Casey's General Stores grew 13.8% and earned 4.2%, a -5.9% margin gap to that peer median.",
-      "Convenience-store density and prepared food. For Casey's General Stores, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 15.5x trailing earnings and 8.0x EV/EBITDA; Casey's General Stores trades at 32.9x and 24.1x. Casey's General Stores: The competitive test is whether traffic, basket and price can keep the 4.2% operating margin against that peer set."
+      "Convenience-store density and prepared food. For Casey's General Stores, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 14.9x trailing earnings and 7.7x EV/EBITDA; Casey's General Stores trades at 34.6x and 25.2x. Casey's General Stores: The competitive test is whether traffic, basket and price can keep the 4.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const CASY: StockStory = {
     },
     {
       "title": "3.5% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $648.9M on $18.7B of revenue, a 3.5% margin. At 24.1x EV/EBITDA versus a five-year median of 21.0x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $648.9M on $18.7B of revenue, a 3.5% margin. At 25.2x EV/EBITDA versus a five-year median of 21.0x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "CASY free cash flow: $648.9M.",
         "CASY net debt / EBITDA: 1.7x.",
@@ -90,21 +90,21 @@ export const CASY: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +21.1% over the past year and +23.9% year to date, ending at $687.07. That is 39.5% of the 52-week range. Casey's General Stores: The largest peak-to-trough drawdown in the available year was -34.8%.",
-      "The price is 7.9% above its 50-day average and 100.1% above its 200-day average. For Casey's General Stores, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +28.7% over the past year and +30.3% year to date, ending at $722.52. That is 48.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -30.9%.",
+      "The price is 13.6% above its 50-day average and 110.1% above its 200-day average. For Casey's General Stores, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CASY 1Y +21.1%; YTD +23.9%; five-year cumulative +270.2%."
+        "detail": "CASY 1Y +28.7%; YTD +30.3%; five-year cumulative +267.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $636.60; 200-day average $343.41."
+        "detail": "50-day average $635.80; 200-day average $343.95."
       },
       {
         "title": "Risk",
-        "detail": "CASY maximum drawdown -34.8%; 52-week range $529.84 to $927.85; the dates differ by ticker."
+        "detail": "CASY maximum drawdown -30.9%; 52-week range $529.84 to $927.85; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CASY: StockStory = {
     "paragraphs": [
       "Casey's is a convenience-store chain with a fuel and prepared-food mix, so traffic, cigarette volumes and food margins drive earnings. Revenue was $18.7B, +13.8% year over year, at a 4.2% operating margin and $648.9M of free cash flow. The latest quarter (Q1 FY27) grew 24.3%.",
       "Casey's General Stores reports a single consolidated revenue line. The operating margin is 4.2% against a 10.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $687.07, the equity is worth $25.4B. 32.9x trailing earnings and 24.1x EV/EBITDA compare with peer medians of 15.5x and 8.0x. The 24.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $722.52, the equity is worth $26.7B. 34.6x trailing earnings and 25.2x EV/EBITDA compare with peer medians of 14.9x and 7.7x. The 25.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const CASY: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 9.4% from the first to the latest fiscal year for Casey's General Stores. The latest quarter (Q1 FY27) grew 24.3%. The current-year consensus looks for 20.4% revenue growth and $21.32 of EPS.",
+      "Revenue compounded at 9.4% from the first to the latest fiscal year for Casey's General Stores. The latest quarter (Q1 FY27) grew 24.3%. The current-year consensus looks for 20.4% revenue growth and $21.33 of EPS.",
       "Casey's General Stores reports one consolidated revenue line. Food margin and store growth.",
-      "The next evidence is the reported revenue run rate of $18.7B against the 9.4% historical CAGR and the +21.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $18.7B against the 9.4% historical CAGR and the +28.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,13 +207,13 @@ export const CASY: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 32.9x trailing earnings and 24.1x EV/EBITDA, versus peer medians of 15.5x and 8.0x. The five-year P/E range is 24.7x to 53.8x, with a median of 32.0x. On EV/EBITDA the stock is 202.2% above the peer median.",
-      "On the current-year consensus EPS of $21.32, the shares trade at 32.2x, which is a third-party estimate rather than a company forecast. 24.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.6% and the earnings yield is 3.0%."
+      "The shares trade at 34.6x trailing earnings and 25.2x EV/EBITDA, versus peer medians of 14.9x and 7.7x. The five-year P/E range is 24.7x to 53.8x, with a median of 32.0x. On EV/EBITDA the stock is 228.7% above the peer median.",
+      "On the current-year consensus EPS of $21.33, the shares trade at 33.9x, which is a third-party estimate rather than a company forecast. 25.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.4% and the earnings yield is 2.9%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CASY P/E 32.9x; EV/EBITDA 24.1x; EV/Sales 1.5x."
+        "detail": "CASY P/E 34.6x; EV/EBITDA 25.2x; EV/Sales 1.5x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const CASY: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.6%; forward P/E 32.2x."
+        "detail": "FCF yield 2.4%; forward P/E 33.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $788.67, with a range of $709.00 to $933.00. That is the third-party view for Casey's General Stores dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $21.1B of revenue and $21.32 of EPS, implying 20.4% revenue growth. The next fiscal year is $21.3B and $23.52. EPS estimates are +0.1% over 30 days and -0.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 24.1x EV/EBITDA and 2.6% FCF yield are the independent checks on it."
+      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $788.19, with a range of $709.00 to $933.00. That is the third-party view for Casey's General Stores dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $21.1B of revenue and $21.33 of EPS, implying 20.4% revenue growth. The next fiscal year is $21.3B and $23.53. Casey's General Stores: EPS estimates are +0.1% over 30 days and -0.4% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 25.2x EV/EBITDA and 2.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const CASY: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "21 analysts; consensus dated Dec 1, 2026."
+        "detail": "21 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const CASY: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 32.9x trailing earnings and 24.1x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.6% FCF yield and the peer multiple spread for CASY."
+        "detail": "The 34.6x trailing earnings and 25.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.4% FCF yield and the peer multiple spread for CASY."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const CASY: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Casey's General Stores combines 13.8% revenue growth, 4.2% operating margin and $648.9M of free cash flow. The evidence supports a profitable business at a 24.1x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "Casey's General Stores combines 13.8% revenue growth, 4.2% operating margin and $648.9M of free cash flow. The evidence supports a profitable business at a 25.2x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is Food margin and store growth. For Casey's General Stores, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "CASY: does 13.8% growth persist after the latest quarter?",
       "Casey's General Stores: What happens to the 4.2% margin if cost of goods, occupancy and marketing rises?",
-      "CASY: what does the 24.1x EV/EBITDA multiple require from free cash flow?"
+      "CASY: what does the 25.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

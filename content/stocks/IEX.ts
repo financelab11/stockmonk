@@ -10,15 +10,15 @@ export const IEX: StockStory = {
     "IEX growth: revenue +6.9% to $3.7B, with a 4.8% multi-year CAGR.",
     "IEX profitability: operating margin 20.9%, 10.1% ROIC and 13.3% ROE.",
     "IEX cash: $667.1M of free cash flow and $1.2B of net debt.",
-    "IEX valuation: P/E 31.8x and EV/EBITDA 21.5x against 36.1x for peers."
+    "IEX valuation: P/E 32.4x and EV/EBITDA 22.0x against 38.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/832101/000083210126000003/iex-20251231.htm",
   "irUrl": "https://www.idexcorp.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,17 +29,17 @@ export const IEX: StockStory = {
     },
     {
       "question": "Can the 20.9% operating margin hold?",
-      "answer": "The operating margin is 15.1% above the 5.8% peer median. Return on invested capital was 10.1%, against a 6.3% peer median. For IDEX, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is 15.1% above the 5.8% peer median. Return on invested capital was 10.1%, against a 11.1% peer median. For IDEX, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 21.5x EV/EBITDA, versus a five-year median of 19.8x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. IDEX: The FCF yield is 3.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 22.0x EV/EBITDA, versus a five-year median of 19.9x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. IDEX: The FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for IDEX is 6 companies in Specialty Industrial Machinery. IDEX: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 6.3%. IDEX grew 6.9% and earned 20.9%, a 15.1% margin gap to that peer median.",
-      "Niche flow and safety products. For IDEX, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.5x trailing earnings and 36.1x EV/EBITDA; IDEX trades at 31.8x and 21.5x. The competitive test is whether backlog, price and utilisation can keep the 20.9% operating margin against that peer set."
+      "The comparison set for IDEX is 6 companies in Specialty Industrial Machinery. IDEX: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 11.1%. IDEX grew 6.9% and earned 20.9%, a 15.1% margin gap to that peer median.",
+      "Niche flow and safety products. For IDEX, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.2x trailing earnings and 38.4x EV/EBITDA; IDEX trades at 32.4x and 22.0x. The competitive test is whether backlog, price and utilisation can keep the 20.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const IEX: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "IEX earned 20.9% against a 5.8% median peer margin and 6.3% median peer ROIC."
+        "detail": "IEX earned 20.9% against a 5.8% median peer margin and 11.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,7 +69,7 @@ export const IEX: StockStory = {
     },
     {
       "title": "20.9% operating margin is the test",
-      "thesis": "The operating margin is 20.9% against a 5.8% peer median. Return on invested capital was 10.1% versus 6.3% for peers. Niche flow and safety products.",
+      "thesis": "The operating margin is 20.9% against a 5.8% peer median. Return on invested capital was 10.1% versus 11.1% for peers. Niche flow and safety products.",
       "evidence": [
         "IEX operating margin: 20.9%.",
         "IEX ROIC: 10.1%.",
@@ -79,32 +79,32 @@ export const IEX: StockStory = {
     },
     {
       "title": "18.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $667.1M on $3.7B of revenue, a 18.2% margin. At 21.5x EV/EBITDA versus a five-year median of 19.8x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $667.1M on $3.7B of revenue, a 18.2% margin. At 22.0x EV/EBITDA versus a five-year median of 19.9x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "IEX free cash flow: $667.1M.",
         "IEX net debt / EBITDA: 1.4x.",
-        "Five-year P/E median: 25.4x."
+        "Five-year P/E median: 25.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +34.5% over the past year and +31.2% year to date, ending at $231.66. That is 83.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -34.9%.",
-      "The price is 17.9% above its 50-day average and 13.9% above its 200-day average. For IDEX, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +33.9% over the past year and +33.9% year to date, ending at $236.56. That is 89.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -35.2%.",
+      "The price is 19.7% above its 50-day average and 16.0% above its 200-day average. For IDEX, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "IEX 1Y +34.5%; YTD +31.2%; five-year cumulative +11.8%."
+        "detail": "IEX 1Y +33.9%; YTD +33.9%; five-year cumulative +7.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $196.53; 200-day average $203.39."
+        "detail": "50-day average $197.59; 200-day average $203.87."
       },
       {
         "title": "Risk",
-        "detail": "IEX maximum drawdown -34.9%; 52-week range $172.38 to $243.80; the dates differ by ticker."
+        "detail": "IEX maximum drawdown -35.2%; 52-week range $173.03 to $243.80; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const IEX: StockStory = {
     "paragraphs": [
       "IDEX makes niche flow, health and safety products, a diversified industrial where pricing, aftermarket mix and acquisitions drive margins. Revenue was $3.7B, +6.9% year over year, at a 20.9% operating margin and $667.1M of free cash flow. The latest quarter (Q3 FY26) grew 8.3%.",
       "Health & Science Technologies at 43.1%, Fluid & Metering Technologies at 35.4% and Fire & Safety Diversified Products at 21.5%. The US is 50.9% of revenue. The operating margin is 20.9% against a 5.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $231.66, the equity is worth $17B. 31.8x trailing earnings and 21.5x EV/EBITDA compare with peer medians of 31.5x and 36.1x. The 21.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $236.56, the equity is worth $17.4B. 32.4x trailing earnings and 22.0x EV/EBITDA compare with peer medians of 32.2x and 38.4x. IDEX: The 22.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const IEX: StockStory = {
     "paragraphs": [
       "Revenue compounded at 4.8% from the first to the latest fiscal year for IDEX. The latest quarter (Q3 FY26) grew 8.3%. The current-year consensus looks for 7.7% revenue growth and $8.95 of EPS.",
       "Health & Science Technologies is 43.1% of revenue and the largest source of incremental growth. Aftermarket and margin.",
-      "The next evidence is the reported revenue run rate of $3.7B against the 4.8% historical CAGR and the +34.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $3.7B against the 4.8% historical CAGR and the +33.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const IEX: StockStory = {
   "cash": {
     "paragraphs": [
       "IDEX generated $667.1M, a 18.2% margin. Capital expenditure was $63.6M, or 1.8% of revenue. Operating cash flow covered 140.8% of net income, which is the first test of earnings quality.",
-      "Net debt is $1.2B, or 1.4x EBITDA. IDEX bought back 1.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $1.2B, or 1.4x EBITDA. IDEX bought back 1.4% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capex: the 18.2% FCF margin and $1.2B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const IEX: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 31.8x trailing earnings and 21.5x EV/EBITDA, versus peer medians of 31.5x and 36.1x. The five-year P/E range is 18.8x to 37.1x, with a median of 25.4x. On EV/EBITDA the stock is 40.3% below the peer median.",
-      "On the current-year consensus EPS of $8.95, the shares trade at 25.9x, which is a third-party estimate rather than a company forecast. 21.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.9% and the earnings yield is 3.1%."
+      "The shares trade at 32.4x trailing earnings and 22.0x EV/EBITDA, versus peer medians of 32.2x and 38.4x. The five-year P/E range is 18.8x to 37.1x, with a median of 25.8x. On EV/EBITDA the stock is 42.8% below the peer median.",
+      "On the current-year consensus EPS of $8.95, the shares trade at 26.4x, which is a third-party estimate rather than a company forecast. IDEX: 22.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.8% and the earnings yield is 3.1%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "IEX P/E 31.8x; EV/EBITDA 21.5x; EV/Sales 5.0x."
+        "detail": "IEX P/E 32.4x; EV/EBITDA 22.0x; EV/Sales 5.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 25.4x; EV/EBITDA median 19.8x."
+        "detail": "P/E median 25.8x; EV/EBITDA median 19.9x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.9%; forward P/E 25.9x."
+        "detail": "FCF yield 3.8%; forward P/E 26.4x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $262.93, with a range of $228.00 to $283.00. That is the third-party view for IDEX dated Dec 1, 2026, not a Stockmonk target.",
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $262.93, with a range of $228.00 to $283.00. That is the third-party view for IDEX dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $3.7B of revenue and $8.95 of EPS, implying 7.7% revenue growth. The next fiscal year is $4B and $9.83. EPS estimates are +1.4% over 30 days and +1.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 21.5x EV/EBITDA and 3.9% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 22.0x EV/EBITDA and 3.8% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const IEX: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "14 analysts; consensus dated Dec 1, 2026."
+        "detail": "14 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const IEX: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 31.8x trailing earnings and 21.5x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.9% FCF yield and the peer multiple spread for IEX."
+        "detail": "The 32.4x trailing earnings and 22.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.8% FCF yield and the peer multiple spread for IEX."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const IEX: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "IDEX combines 6.9% revenue growth, 20.9% operating margin and $667.1M of free cash flow. The evidence supports a profitable business at a 21.5x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "IDEX combines 6.9% revenue growth, 20.9% operating margin and $667.1M of free cash flow. The evidence supports a profitable business at a 22.0x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "IDEX: The catalyst to watch is Aftermarket and margin. (2) For IDEX, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "IEX: does 6.9% growth persist after the latest quarter?",
       "What happens to the 20.9% margin if materials, labour and capacity rises?",
-      "IEX: what does the 21.5x EV/EBITDA multiple require from free cash flow?"
+      "IEX: what does the 22.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

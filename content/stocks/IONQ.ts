@@ -168,11 +168,11 @@ export const IONQ: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for IonQ is 6 companies in Computer Hardware. For IonQ, median peer revenue growth was 34.0%, operating margin 5.4% and return on invested capital 19.5%. IonQ grew 376.5% and earned -333.9%, a -339.3% margin gap to that peer median.",
-      "IonQ's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For IonQ, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 29.9x trailing earnings and 24.4x EV/EBITDA; IonQ trades at 47.6x and not available. For IonQ, the competitive test is whether unit volumes and product mix can keep the -333.9% operating margin against that peer set."
+      "The comparison set for IonQ is 6 companies in Computer Hardware. For IonQ, median peer revenue growth was 34.0%, operating margin 5.2% and return on invested capital 18.9%. IonQ grew 376.5% and earned -333.9%, a -339.1% margin gap to that peer median.",
+      "IonQ's position depends on unit volumes and product mix and the cost advantage implied by component costs, manufacturing and channel spending. For IonQ, the industry frame is product refresh cycles, component supply and enterprise demand. Peers trade at 36.0x trailing earnings and 29.4x EV/EBITDA; IonQ trades at 56.2x and not available. For IonQ, the competitive test is whether unit volumes and product mix can keep the -333.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -181,7 +181,7 @@ export const IONQ: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "IONQ earned -333.9% against a 5.4% median peer margin and 19.5% median peer ROIC."
+        "detail": "IONQ earned -333.9% against a 5.2% median peer margin and 18.9% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -202,11 +202,11 @@ export const IONQ: StockStory = {
     },
     {
       "title": "-333.9% operating margin is the test",
-      "thesis": "The operating margin is -333.9% against a 5.4% peer median. Return on invested capital was -25.1% versus 19.5% for peers. For IonQ, the margin test is gross margin and operating leverage.",
+      "thesis": "The operating margin is -333.9% against a 5.2% peer median. Return on invested capital was -25.1% versus 18.9% for peers. For IonQ, the margin test is gross margin and operating leverage.",
       "evidence": [
         "IONQ operating margin: -333.9%.",
         "IONQ ROIC: -25.1%.",
-        "IONQ peer median operating margin: 5.4%."
+        "IONQ peer median operating margin: 5.2%."
       ],
       "scoreKey": "quality"
     },
@@ -216,28 +216,28 @@ export const IONQ: StockStory = {
       "evidence": [
         "IONQ free cash flow: -$688.5M.",
         "IONQ net debt / EBITDA: not available.",
-        "Five-year P/E median: 26.0x."
+        "Five-year P/E median: 27.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -44.3% over the past year and -43.9% year to date, ending at $26.26. That is 11.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -72.1%.",
-      "The price is -33.9% below its 50-day average and -37.1% below its 200-day average. For IonQ, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -43.4% over the past year and -33.7% year to date, ending at $30.99. That is 20.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -72.7%.",
+      "The price is -19.7% below its 50-day average and -25.6% below its 200-day average. For IonQ, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "IONQ 1Y -44.3%; YTD -43.9%; five-year cumulative +26.6%."
+        "detail": "IONQ 1Y -43.4%; YTD -33.7%; five-year cumulative +64.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $39.73; 200-day average $41.72."
+        "detail": "50-day average $38.58; 200-day average $41.63."
       },
       {
         "title": "Risk",
-        "detail": "IONQ maximum drawdown -72.1%; 52-week range $20.28 to $73.65; the dates differ by ticker."
+        "detail": "IONQ maximum drawdown -72.7%; 52-week range $20.28 to $73.65; the dates differ by ticker."
       }
     ]
   },
@@ -248,7 +248,7 @@ export const IONQ: StockStory = {
     },
     {
       "question": "Can the -333.9% operating margin hold?",
-      "answer": "The operating margin is -339.3% below the 5.4% peer median. Return on invested capital was -25.1%, against a 19.5% peer median. For IonQ, the margin test is gross margin and operating leverage, not the absolute growth rate."
+      "answer": "The operating margin is -339.1% below the 5.2% peer median. Return on invested capital was -25.1%, against a 18.9% peer median. For IonQ, the margin test is gross margin and operating leverage, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
@@ -257,7 +257,7 @@ export const IONQ: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

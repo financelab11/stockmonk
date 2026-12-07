@@ -161,16 +161,16 @@ export const AMAT: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Applied Materials is 6 companies in Semiconductor Equipment & Materials. For Applied Materials, median peer revenue growth was 15.8%, operating margin 22.1% and return on invested capital 13.2%. Applied Materials grew 7.8% and earned 29.6%, a 7.6% margin gap to that peer median.",
-      "Applied Materials's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Applied Materials, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 36.2x trailing earnings and 28.6x EV/EBITDA; Applied Materials trades at 28.4x and 27.1x. For Applied Materials, the competitive test is whether design wins and content per system can keep the 29.6% operating margin against that peer set."
+      "The comparison set for Applied Materials is 6 companies in Semiconductor Equipment & Materials. For Applied Materials, median peer revenue growth was 22.4%, operating margin 22.1% and return on invested capital 13.2%. Applied Materials grew 7.8% and earned 29.6%, a 7.6% margin gap to that peer median.",
+      "Applied Materials's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Applied Materials, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 36.0x trailing earnings and 28.5x EV/EBITDA; Applied Materials trades at 27.5x and 26.2x. For Applied Materials, the competitive test is whether design wins and content per system can keep the 29.6% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "AMAT grew 7.8% against a 15.8% median peer growth rate."
+        "detail": "AMAT grew 7.8% against a 22.4% median peer growth rate."
       },
       {
         "title": "Peer profitability",
@@ -205,7 +205,7 @@ export const AMAT: StockStory = {
     },
     {
       "title": "18.2% free-cash-flow margin funds the debate",
-      "thesis": "For Applied Materials, free cash flow was $5.6B on $30.8B of revenue, a 18.2% margin. At 27.1x EV/EBITDA versus a five-year median of 17.5x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "For Applied Materials, free cash flow was $5.6B on $30.8B of revenue, a 18.2% margin. At 26.2x EV/EBITDA versus a five-year median of 17.6x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "AMAT free cash flow: $5.6B.",
         "AMAT net debt / EBITDA: -0.2x.",
@@ -216,21 +216,21 @@ export const AMAT: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +30.8% over the past year and +24.0% year to date, ending at $331.63. That is 17.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -53.3%.",
-      "The price is 1.8% above its 50-day average and 84.3% above its 200-day average. For Applied Materials, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +20.0% over the past year and +20.2% year to date, ending at $321.60. That is 15.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -54.3%.",
+      "The price is -1.5% below its 50-day average and 78.0% above its 200-day average. For Applied Materials, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AMAT 1Y +30.8%; YTD +24.0%; five-year cumulative +127.9%."
+        "detail": "AMAT 1Y +20.0%; YTD +20.2%; five-year cumulative +127.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $325.67; 200-day average $179.94."
+        "detail": "50-day average $326.62; 200-day average $180.68."
       },
       {
         "title": "Risk",
-        "detail": "AMAT maximum drawdown -53.3%; 52-week range $246.92 to $739.67; the dates differ by ticker."
+        "detail": "AMAT maximum drawdown -54.3%; 52-week range $246.92 to $739.67; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const AMAT: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 27.1x EV/EBITDA, versus a five-year median of 17.5x, the market is capitalising the current cash flow and a path to design wins and content per system. For Applied Materials, the FCF yield is 2.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 26.2x EV/EBITDA, versus a five-year median of 17.6x, the market is capitalising the current cash flow and a path to design wins and content per system. For Applied Materials, the FCF yield is 2.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

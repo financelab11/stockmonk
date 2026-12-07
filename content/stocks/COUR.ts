@@ -15,10 +15,10 @@ export const COUR: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1651562/000165156226000015/cour-20251231.htm",
   "irUrl": "https://www.coursera.org",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -90,21 +90,21 @@ export const COUR: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -54.0% over the past year and -47.5% year to date, ending at $3.72. That is 5.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -72.9%.",
-      "The price is -27.9% below its 50-day average and -49.1% below its 200-day average. For Coursera, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -53.4% over the past year and -44.9% year to date, ending at $3.90. That is 9.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -72.1%.",
+      "The price is -23.6% below its 50-day average and -46.5% below its 200-day average. For Coursera, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "COUR 1Y -54.0%; YTD -47.5%; five-year cumulative -87.0%."
+        "detail": "COUR 1Y -53.4%; YTD -44.9%; five-year cumulative -85.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $5.16; 200-day average $7.31."
+        "detail": "50-day average $5.10; 200-day average $7.29."
       },
       {
         "title": "Risk",
-        "detail": "COUR maximum drawdown -72.9%; 52-week range $3.39 to $8.89; the dates differ by ticker."
+        "detail": "COUR maximum drawdown -72.1%; 52-week range $3.40 to $8.89; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const COUR: StockStory = {
     "paragraphs": [
       "Coursera is an online learning platform, so learner growth, enterprise contracts and content costs drive the path to profit. Revenue was $1.1B, +44.3% year over year, at a -16.0% operating margin and $14.9M of free cash flow. The latest quarter (Q3 FY26) grew 94.0%.",
       "Consumer at 66.3% and Enterprise at 33.7%. The US is 50.8% of revenue. For Coursera, the competitive comparison is limited by the available peer set.",
-      "At $3.72, the equity is worth $942.3M. For Coursera, there is no meaningful earnings multiple on the current data. For Coursera, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $3.90, the equity is worth $987.9M. For Coursera, there is no meaningful earnings multiple on the current data. For Coursera, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const COUR: StockStory = {
     "paragraphs": [
       "Revenue compounded at 26.6% from the first to the latest fiscal year for Coursera. The latest quarter (Q3 FY26) grew 94.0%. The current-year consensus looks for 62.8% revenue growth and $0.63 of EPS.",
       "Consumer is 66.3% of revenue and the largest source of incremental growth. Enterprise contracts and AI credentials.",
-      "The next evidence is the reported revenue run rate of $1.1B against the 26.6% historical CAGR and the -54.0% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $1.1B against the 26.6% historical CAGR and the -53.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const COUR: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $184.4M in FY2019 to $757.5M in FY2025. The operating margin expanded from -26.2% to -10.2%. The latest quarter (Q3 FY26) grew 94.0% and earned -7.7%.",
-      "Net margin was -14.4%, and diluted EPS was -$0.72, +148.3% year over year. Stock-based compensation was 12.6% of revenue, part of the gap between operating and free cash flow. COUR cash conversion was -2.2%, so the accounting net margin is not the only test.",
+      "Net margin was -14.4%, and diluted EPS was -$0.72, +148.3% year over year. Stock-based compensation was 12.6% of revenue, part of the gap between operating and free cash flow. COUR cash conversion was -2.1%, so the accounting net margin is not the only test.",
       "The reported revenue base is $1.1B and the latest quarter grew 94.0%; the operating margin of -16.0% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -208,7 +208,7 @@ export const COUR: StockStory = {
   "valuation": {
     "paragraphs": [
       "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA. For Coursera, there is not enough multiple history for a five-year range. ",
-      "On the current-year consensus EPS of $0.63, the shares trade at 5.9x, which is a third-party estimate rather than a company forecast. For Coursera, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 1.6% and the earnings yield is not meaningful."
+      "On the current-year consensus EPS of $0.63, the shares trade at 6.2x, which is a third-party estimate rather than a company forecast. For Coursera, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Coursera: The FCF yield is 1.5% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
@@ -221,15 +221,15 @@ export const COUR: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 1.6%; forward P/E 5.9x."
+        "detail": "FCF yield 1.5%; forward P/E 6.2x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "8 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $5.56, with a range of $4.50 to $7.00. That is the third-party view for Coursera dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $1.2B of revenue and $0.63 of EPS, implying 62.8% revenue growth. The next fiscal year is $1.4B and $0.56. EPS estimates are -0.4% over 30 days and -0.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 1.6% FCF yield are the independent checks on it."
+      "7 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $5.50, with a range of $4.50 to $7.00. That is the third-party view for Coursera dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $1.2B of revenue and $0.63 of EPS, implying 62.8% revenue growth. The next fiscal year is $1.4B and $0.55. EPS estimates are -0.4% over 30 days and -0.8% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and 1.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const COUR: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "COUR 30-day EPS revision -0.4%; 90-day -0.4%."
+        "detail": "COUR 30-day EPS revision -0.4%; 90-day -0.8%."
       },
       {
         "title": "Coverage",
-        "detail": "8 analysts; consensus dated Dec 1, 2026."
+        "detail": "7 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -259,7 +259,7 @@ export const COUR: StockStory = {
         "title": "Multiple compression",
         "severity": "Medium",
         "detail": "For Coursera, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 1.6% FCF yield and the peer multiple spread for COUR."
+        "watch": "Forward estimates, the 1.5% FCF yield and the peer multiple spread for COUR."
       },
       {
         "title": "Margin and cost pressure",

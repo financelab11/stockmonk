@@ -165,11 +165,11 @@ export const BSX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Boston Scientific is 6 companies in Medical Devices. For Boston Scientific, median peer revenue growth was 13.5%, operating margin 13.0% and return on invested capital 8.8%. Boston Scientific grew 8.9% and earned 18.7%, a 5.7% margin gap to that peer median.",
-      "Boston Scientific's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Boston Scientific, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 28.7x trailing earnings and 25.7x EV/EBITDA; Boston Scientific trades at 18.6x and 14.2x. For Boston Scientific, the competitive test is whether patients, price and patent life can keep the 18.7% operating margin against that peer set."
+      "Boston Scientific's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Boston Scientific, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 28.4x trailing earnings and 25.8x EV/EBITDA; Boston Scientific trades at 18.7x and 14.3x. For Boston Scientific, the competitive test is whether patients, price and patent life can keep the 18.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -209,32 +209,32 @@ export const BSX: StockStory = {
     },
     {
       "title": "15.8% free-cash-flow margin funds the debate",
-      "thesis": "For Boston Scientific, free cash flow was $3.3B on $21.1B of revenue, a 15.8% margin. At 14.2x EV/EBITDA versus a five-year median of 38.7x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "For Boston Scientific, free cash flow was $3.3B on $21.1B of revenue, a 15.8% margin. At 14.3x EV/EBITDA versus a five-year median of 38.3x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "BSX free cash flow: $3.3B.",
         "BSX net debt / EBITDA: 2.1x.",
-        "Five-year P/E median: 83.3x."
+        "Five-year P/E median: 82.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -55.6% over the past year and -52.7% year to date, ending at $44.80. That is 8.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -59.9%.",
-      "The price is -41.5% below its 50-day average and -23.6% below its 200-day average. For Boston Scientific, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -54.0% over the past year and -52.5% year to date, ending at $44.97. That is 8.8% of the 52-week range. Boston Scientific is priced for a slowdown it is already reporting: The largest peak-to-trough drawdown in the available year was -60.7%.",
+      "The price is -40.8% below its 50-day average and -23.4% below its 200-day average. For Boston Scientific, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "BSX 1Y -55.6%; YTD -52.7%; five-year cumulative +17.5%."
+        "detail": "BSX 1Y -54.0%; YTD -52.5%; five-year cumulative +10.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $76.54; 200-day average $58.65."
+        "detail": "50-day average $75.91; 200-day average $58.69."
       },
       {
         "title": "Risk",
-        "detail": "BSX maximum drawdown -59.9%; 52-week range $39.57 to $101.91; the dates differ by ticker."
+        "detail": "BSX maximum drawdown -60.7%; 52-week range $39.57 to $100.90; the dates differ by ticker."
       }
     ]
   },
@@ -249,12 +249,12 @@ export const BSX: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.2x EV/EBITDA, versus a five-year median of 38.7x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Boston Scientific, the FCF yield is 5.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 14.3x EV/EBITDA, versus a five-year median of 38.3x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Boston Scientific, the FCF yield is 5.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

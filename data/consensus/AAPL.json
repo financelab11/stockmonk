@@ -1,7 +1,7 @@
 {
   "ticker": "AAPL",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AAPL/analysis",
   "targetMean": 347.35843,
   "targetHigh": 425,
@@ -97,9 +97,9 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": -0.016111479207208013,
-    "eps60d": -0.01790170518220413,
-    "eps90d": -0.012913491332384175,
+    "eps30d": -0.01429616775731224,
+    "eps60d": -0.0173275349088291,
+    "eps90d": -0.013076725020357172,
     "revenue30d": null
   }
 }

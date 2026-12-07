@@ -1,16 +1,16 @@
 {
   "ticker": "KTOS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/KTOS/analysis",
-  "targetMean": 72.34615,
+  "targetMean": 71.08,
   "targetHigh": 120,
   "targetLow": 46,
   "recommendationKey": "strong_buy",
-  "analystCount": 26,
+  "analystCount": 25,
   "distribution": {
     "strongBuy": 6,
-    "buy": 19,
+    "buy": 18,
     "hold": 1,
     "sell": 0,
     "strongSell": 0

@@ -160,7 +160,7 @@ export const AAPL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "No direct peer set is available for Consumer Electronics. For Apple, there is no direct peer set in the current data, so the competitive read relies on the company's own history and the industry economics.",
@@ -204,32 +204,32 @@ export const AAPL: StockStory = {
     },
     {
       "title": "28.4% free-cash-flow margin funds the debate",
-      "thesis": "For Apple, free cash flow was $136.1B on $478.8B of revenue, a 28.4% margin. At 29.7x EV/EBITDA versus a five-year median of 23.1x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For Apple, free cash flow was $136.1B on $478.8B of revenue, a 28.4% margin. At 29.0x EV/EBITDA versus a five-year median of 23.2x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "AAPL free cash flow: $136.1B.",
         "AAPL net debt / EBITDA: -0.3x.",
-        "Five-year P/E median: 30.4x."
+        "Five-year P/E median: 30.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +25.5% over the past year and +31.1% year to date, ending at $354.00. That is 94.2% of the 52-week range. Apple turns a hardware installed base into a recurring services business: The largest peak-to-trough drawdown in the available year was -33.2%.",
-      "The price is 31.4% above its 50-day average and 87.7% above its 200-day average. For Apple, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +23.6% over the past year and +28.1% year to date, ending at $345.87. That is 87.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -35.1%.",
+      "The price is 27.4% above its 50-day average and 82.6% above its 200-day average. For Apple, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AAPL 1Y +25.5%; YTD +31.1%; five-year cumulative +120.1%."
+        "detail": "AAPL 1Y +23.6%; YTD +28.1%; five-year cumulative +114.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $269.51; 200-day average $188.61."
+        "detail": "50-day average $271.40; 200-day average $189.40."
       },
       {
         "title": "Risk",
-        "detail": "AAPL maximum drawdown -33.2%; 52-week range $243.42 to $360.83; the dates differ by ticker."
+        "detail": "AAPL maximum drawdown -35.1%; 52-week range $243.42 to $360.83; the dates differ by ticker."
       }
     ]
   },
@@ -244,12 +244,12 @@ export const AAPL: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 29.7x EV/EBITDA, versus a five-year median of 23.1x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Apple, the FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 29.0x EV/EBITDA, versus a five-year median of 23.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Apple, the FCF yield is 2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

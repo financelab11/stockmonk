@@ -1,7 +1,7 @@
 {
   "ticker": "ALAB",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ALAB/analysis",
   "targetMean": 338.86795,
   "targetHigh": 465,
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 2027700030,
+      "revenueAvg": 2027722760,
       "revenueGrowth": 1.3785001,
       "epsAvg": 4.381,
       "epsGrowth": 1.381,
@@ -46,7 +46,7 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 3436970150,
+      "revenueAvg": 3436987540,
       "revenueGrowth": 0.695,
       "epsAvg": 7.23736,
       "epsGrowth": 0.65199995,
@@ -97,7 +97,7 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.10556771065973192,
+    "eps30d": 0.10529436251939517,
     "eps60d": 0.0847254513086777,
     "eps90d": 0.0847254513086777,
     "revenue30d": null

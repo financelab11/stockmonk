@@ -2,6 +2,7 @@
   "ticker": "LUNR",
   "cik": "0001844452",
   "entityName": "INTUITIVE MACHINES, INC.",
+  "sharesOutstanding": 84172557,
   "quarterly": [
     {
       "period": "Q?",
@@ -663,7 +664,7 @@
       "period": "Q3",
       "fyear": 2025,
       "reportDate": "2025-09-30",
-      "publishDate": "2025-11-13",
+      "publishDate": "2026-11-13",
       "ttm": false,
       "restated": true,
       "revenue": 50987000,
@@ -675,7 +676,7 @@
       "interestExpense": 1344000,
       "pretaxIncome": -9955000,
       "incomeTax": 5000,
-      "rnd": null,
+      "rnd": 3957000,
       "sga": null,
       "cashAndInvestments": 621975000,
       "totalDebt": 334827000,
@@ -822,6 +823,47 @@
       "netDebt": -31002000,
       "netDebtToEbitda": null,
       "roe": null
+    },
+    {
+      "period": "Q3",
+      "fyear": 2026,
+      "reportDate": "2026-09-30",
+      "publishDate": "2026-11-13",
+      "ttm": false,
+      "restated": true,
+      "revenue": 269256000,
+      "grossProfit": null,
+      "operatingIncome": -34249000,
+      "netIncome": -4016000,
+      "epsDiluted": -0.02,
+      "epsBasic": -0.02,
+      "interestExpense": 4532000,
+      "pretaxIncome": -3354000,
+      "incomeTax": 0,
+      "rnd": 7458000,
+      "sga": null,
+      "cashAndInvestments": 463810000,
+      "totalDebt": 336860000,
+      "totalEquity": 234820000,
+      "totalAssets": 2235401000,
+      "inventory": 70622000,
+      "receivables": 113528000,
+      "cfo": 66172000,
+      "capex": 32700000,
+      "freeCashFlow": 33472000,
+      "da": 13180000,
+      "sbc": 10610000,
+      "dividendsPaid": null,
+      "buybacks": 0,
+      "ebitda": -21069000,
+      "grossMargin": null,
+      "operatingMargin": -0.12719865109783998,
+      "netMargin": -0.014915173663725228,
+      "fcfMargin": 0.12431292153192501,
+      "roic": -0.04732841799608172,
+      "netDebt": -126950000,
+      "netDebtToEbitda": null,
+      "roe": -0.01710246145984158
     }
   ],
   "annual": [
@@ -1001,18 +1043,18 @@
     },
     "latest10Q": {
       "form": "10-Q",
-      "filed": "2026-08-13",
-      "reportDate": "2026-06-30",
-      "accession": "0001628280-26-056821",
-      "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/lunr-20260630.htm",
+      "filed": "2026-11-13",
+      "reportDate": "2026-09-30",
+      "accession": "0001628280-26-073512",
+      "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/lunr-20260930.htm",
       "items": ""
     },
     "latest8K": {
       "form": "8-K",
-      "filed": "2026-08-13",
-      "reportDate": "2026-08-13",
-      "accession": "0001628280-26-056476",
-      "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260813.htm",
+      "filed": "2026-11-12",
+      "reportDate": "2026-11-12",
+      "accession": "0001628280-26-073106",
+      "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20261112.htm",
       "items": "2.02,9.01"
     },
     "earningsReleaseUrl": null
@@ -1024,9 +1066,9 @@
       "date": "2026-03-19"
     },
     {
-      "name": "SEC 10-Q (2026-08-13)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/lunr-20260630.htm",
-      "date": "2026-08-13"
+      "name": "SEC 10-Q (2026-11-13)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/lunr-20260930.htm",
+      "date": "2026-11-13"
     }
   ]
 }

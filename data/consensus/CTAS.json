@@ -1,7 +1,7 @@
 {
   "ticker": "CTAS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CTAS/analysis",
   "targetMean": 218.4375,
   "targetHigh": 250,
@@ -21,18 +21,18 @@
       "endDate": "2026-11-30",
       "revenueAvg": 3028590620,
       "revenueGrowth": 0.081599995,
-      "epsAvg": 1.36287,
-      "epsGrowth": 0.1263,
-      "analystCount": 14
+      "epsAvg": 1.36335,
+      "epsGrowth": 0.1267,
+      "analystCount": 15
     },
     {
       "period": "Following quarter",
       "endDate": "2027-02-28",
       "revenueAvg": 3028538720,
       "revenueGrowth": 0.065799996,
-      "epsAvg": 1.34413,
-      "epsGrowth": 0.084,
-      "analystCount": 14
+      "epsAvg": 1.34385,
+      "epsGrowth": 0.0838,
+      "analystCount": 15
     },
     {
       "period": "Current fiscal year",
@@ -91,15 +91,15 @@
     "endDate": "2026-11-30",
     "revenueAvg": 3028590620,
     "revenueGrowth": 0.081599995,
-    "epsAvg": 1.36287,
-    "epsGrowth": 0.1263,
-    "analystCount": 14
+    "epsAvg": 1.36335,
+    "epsGrowth": 0.1267,
+    "analystCount": 15
   },
   "revisions": {
     "eps7d": 0,
     "eps30d": 0,
-    "eps60d": 0.008587167854828381,
-    "eps90d": 0.009360760958084358,
+    "eps60d": 0,
+    "eps90d": 0.00887735591368477,
     "revenue30d": null
   }
 }

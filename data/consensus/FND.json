@@ -1,12 +1,12 @@
 {
   "ticker": "FND",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/FND/analysis",
   "targetMean": 50,
   "targetHigh": 65,
   "targetLow": 34,
-  "recommendationKey": "none",
+  "recommendationKey": "hold",
   "analystCount": 22,
   "distribution": {
     "strongBuy": 1,
@@ -21,17 +21,17 @@
       "endDate": "2026-12-31",
       "revenueAvg": 1201944930,
       "revenueGrowth": 0.064,
-      "epsAvg": 0.3526,
-      "epsGrowth": -0.020599999,
+      "epsAvg": 0.35305,
+      "epsGrowth": -0.019299999,
       "analystCount": 22
     },
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 1186300620,
-      "revenueGrowth": 0.0295,
-      "epsAvg": 0.36505,
-      "epsGrowth": -0.0134000005,
+      "revenueAvg": 1186462160,
+      "revenueGrowth": 0.0297,
+      "epsAvg": 0.36446,
+      "epsGrowth": -0.015,
       "analystCount": 17
     },
     {
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 4918066560,
-      "revenueGrowth": 0.0207,
-      "epsAvg": 1.88142,
-      "epsGrowth": -0.0155,
+      "revenueAvg": 4918484740,
+      "revenueGrowth": 0.0208,
+      "epsAvg": 1.87687,
+      "epsGrowth": -0.0179,
       "analystCount": 22
     }
   ],
@@ -91,13 +91,13 @@
     "endDate": "2026-12-31",
     "revenueAvg": 1201944930,
     "revenueGrowth": 0.064,
-    "epsAvg": 0.3526,
-    "epsGrowth": -0.020599999,
+    "epsAvg": 0.35305,
+    "epsGrowth": -0.019299999,
     "analystCount": 22
   },
   "revisions": {
-    "eps7d": -0.02453652660378136,
-    "eps30d": -0.032722579338968494,
+    "eps7d": 0,
+    "eps30d": 0,
     "eps60d": -0.032722579338968494,
     "eps90d": -0.032722579338968494,
     "revenue30d": null

@@ -1,11 +1,11 @@
 {
   "ticker": "MCO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/MCO/analysis",
-  "targetMean": 555.7727,
+  "targetMean": 557.13635,
   "targetHigh": 600,
-  "targetLow": 480,
+  "targetLow": 505,
   "recommendationKey": "buy",
   "analystCount": 22,
   "distribution": {
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 1926146030,
       "revenueGrowth": 0.0197,
-      "epsAvg": 3.58025,
-      "epsGrowth": -0.0164,
+      "epsAvg": 3.58252,
+      "epsGrowth": -0.015800001,
       "analystCount": 22
     },
     {
@@ -30,26 +30,26 @@
       "endDate": "2027-03-31",
       "revenueAvg": 2194267870,
       "revenueGrowth": 0.0554,
-      "epsAvg": 4.69025,
-      "epsGrowth": 0.0832,
+      "epsAvg": 4.69125,
+      "epsGrowth": 0.0834,
       "analystCount": 20
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 8217928580,
+      "revenueAvg": 8218020909,
       "revenueGrowth": 0.0648,
-      "epsAvg": 16.75837,
-      "epsGrowth": 0.121700004,
+      "epsAvg": 16.7593,
+      "epsGrowth": 0.121800005,
       "analystCount": 25
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 8763925680,
+      "revenueAvg": 8763485190,
       "revenueGrowth": 0.0664,
-      "epsAvg": 18.57248,
-      "epsGrowth": 0.1083,
+      "epsAvg": 18.60623,
+      "epsGrowth": 0.1102,
       "analystCount": 25
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 1926146030,
     "revenueGrowth": 0.0197,
-    "epsAvg": 3.58025,
-    "epsGrowth": -0.0164,
+    "epsAvg": 3.58252,
+    "epsGrowth": -0.015800001,
     "analystCount": 22
   },
   "revisions": {
-    "eps7d": -0.00028634202242172613,
-    "eps30d": -0.0018921819591737332,
-    "eps60d": -0.012037105270139237,
-    "eps90d": -0.012619199825600669,
+    "eps7d": -0.00003997620520801437,
+    "eps30d": -0.001836792307866486,
+    "eps60d": -0.01146943891469443,
+    "eps90d": -0.012248977876635703,
     "revenue30d": null
   }
 }

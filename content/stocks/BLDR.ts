@@ -10,15 +10,15 @@ export const BLDR: StockStory = {
     "BLDR growth: revenue -8.3% to $14.4B, with a 10.1% multi-year CAGR.",
     "BLDR profitability: operating margin 2.1%, 3.5% ROIC and 1.0% ROE.",
     "BLDR cash: $251.3M of free cash flow and $4.6B of net debt.",
-    "BLDR valuation: P/E 160.8x and EV/EBITDA 12.3x against 23.1x for peers."
+    "BLDR valuation: P/E 156.8x and EV/EBITDA 12.1x against 22.2x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1316835/000119312526054643/bldr-20251231.htm",
   "irUrl": "https://www.bldr.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,17 +29,17 @@ export const BLDR: StockStory = {
     },
     {
       "question": "Can the 2.1% operating margin hold?",
-      "answer": "The operating margin is -10.1% below the 12.2% peer median. Return on invested capital was 3.5%, against a 12.4% peer median. For Builders FirstSource, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is -10.5% below the 12.7% peer median. Return on invested capital was 3.5%, against a 13.6% peer median. For Builders FirstSource, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 12.3x EV/EBITDA, versus a five-year median of 6.1x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Builders FirstSource: The FCF yield is 3.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 12.1x EV/EBITDA, versus a five-year median of 6.1x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Builders FirstSource: The FCF yield is 4.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Builders FirstSource is 4 companies in Building Products & Equipment. Builders FirstSource: Median peer revenue growth was 9.6%, operating margin 12.2% and return on invested capital 12.4%. Builders FirstSource grew -8.3% and earned 2.1%, a -10.1% margin gap to that peer median.",
-      "Local distribution density and builder relationships. For Builders FirstSource, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 29.4x trailing earnings and 23.1x EV/EBITDA; Builders FirstSource trades at 160.8x and 12.3x. The competitive test is whether backlog, price and utilisation can keep the 2.1% operating margin against that peer set."
+      "The comparison set for Builders FirstSource is 4 companies in Building Products & Equipment. Builders FirstSource: Median peer revenue growth was 9.6%, operating margin 12.7% and return on invested capital 13.6%. Builders FirstSource grew -8.3% and earned 2.1%, a -10.5% margin gap to that peer median.",
+      "Local distribution density and builder relationships. For Builders FirstSource, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 30.4x trailing earnings and 22.2x EV/EBITDA; Builders FirstSource trades at 156.8x and 12.1x. The competitive test is whether backlog, price and utilisation can keep the 2.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const BLDR: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "BLDR earned 2.1% against a 12.2% median peer margin and 12.4% median peer ROIC."
+        "detail": "BLDR earned 2.1% against a 12.7% median peer margin and 13.6% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,17 +69,17 @@ export const BLDR: StockStory = {
     },
     {
       "title": "2.1% operating margin is the test",
-      "thesis": "The operating margin is 2.1% against a 12.2% peer median. Return on invested capital was 3.5% versus 12.4% for peers. Local distribution density and builder relationships.",
+      "thesis": "The operating margin is 2.1% against a 12.7% peer median. Return on invested capital was 3.5% versus 13.6% for peers. Local distribution density and builder relationships.",
       "evidence": [
         "BLDR operating margin: 2.1%.",
         "BLDR ROIC: 3.5%.",
-        "BLDR peer median operating margin: 12.2%."
+        "BLDR peer median operating margin: 12.7%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "1.7% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $251.3M on $14.4B of revenue, a 1.7% margin. At 12.3x EV/EBITDA versus a five-year median of 6.1x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $251.3M on $14.4B of revenue, a 1.7% margin. At 12.1x EV/EBITDA versus a five-year median of 6.1x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "BLDR free cash flow: $251.3M.",
         "BLDR net debt / EBITDA: 5.0x.",
@@ -90,29 +90,29 @@ export const BLDR: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -46.4% over the past year and -42.1% year to date, ending at $60.63. That is 13.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -74.8%.",
-      "The price is -38.0% below its 50-day average and -35.1% below its 200-day average. For Builders FirstSource, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -46.7% over the past year and -43.5% year to date, ending at $59.12. That is 11.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -73.5%.",
+      "The price is -38.9% below its 50-day average and -36.9% below its 200-day average. For Builders FirstSource, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "BLDR 1Y -46.4%; YTD -42.1%; five-year cumulative -13.7%."
+        "detail": "BLDR 1Y -46.7%; YTD -43.5%; five-year cumulative -19.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $97.83; 200-day average $93.45."
+        "detail": "50-day average $96.81; 200-day average $93.76."
       },
       {
         "title": "Risk",
-        "detail": "BLDR maximum drawdown -74.8%; 52-week range $49.67 to $131.50; the dates differ by ticker."
+        "detail": "BLDR maximum drawdown -73.5%; 52-week range $49.67 to $131.50; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "Builders FirstSource sells building materials to homebuilders, a cyclical distribution business tied to housing starts and repair-and-remodel demand. Revenue was $14.4B, -8.3% year over year, at a 2.1% operating margin and $251.3M of free cash flow. The latest quarter (Q3 FY26) fell 2.2%.",
-      "Builders FirstSource reports a single consolidated revenue line. The operating margin is 2.1% against a 12.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $60.63, the equity is worth $6.5B. 160.8x trailing earnings and 12.3x EV/EBITDA compare with peer medians of 29.4x and 23.1x. Builders FirstSource: The 12.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "Builders FirstSource reports a single consolidated revenue line. The operating margin is 2.1% against a 12.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $59.12, the equity is worth $6.4B. 156.8x trailing earnings and 12.1x EV/EBITDA compare with peer medians of 30.4x and 22.2x. The 12.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const BLDR: StockStory = {
     "paragraphs": [
       "Revenue compounded at 10.1% from the first to the latest fiscal year for Builders FirstSource. The latest quarter (Q3 FY26) fell 2.2%. The current-year consensus looks for -5.3% revenue growth and $3.65 of EPS.",
       "Builders FirstSource reports one consolidated revenue line. Housing recovery and margin normalisation.",
-      "The next evidence is the reported revenue run rate of $14.4B against the 10.1% historical CAGR and the -46.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $14.4B against the 10.1% historical CAGR and the -46.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const BLDR: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $7.7B in FY2018 to $15.2B in FY2025. The operating margin expanded from 4.8% to 5.2%. The latest quarter (Q3 FY26) fell 2.2% and earned 2.6%.",
-      "Net margin was 0.3%, and diluted EPS was $0.38, -92.8% year over year. Builders FirstSource: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. BLDR cash conversion was 10.1%, so the accounting net margin is not the only test.",
+      "Net margin was 0.3%, and diluted EPS was $0.38, -92.8% year over year. Builders FirstSource: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. BLDR cash conversion was 10.4%, so the accounting net margin is not the only test.",
       "The reported revenue base is $14.4B and the latest quarter fell 2.2%; the operating margin of 2.1% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const BLDR: StockStory = {
   "cash": {
     "paragraphs": [
       "Builders FirstSource generated $251.3M, a 1.7% margin. Capital expenditure was $362.6M, or 2.4% of revenue. Operating cash flow covered 279.4% of net income, which is the first test of earnings quality.",
-      "Net debt is $4.6B, or 5.0x EBITDA. Builders FirstSource bought back 6.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $4.6B, or 5.0x EBITDA. Builders FirstSource bought back 6.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capex: the 1.7% FCF margin and $4.6B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,13 +207,13 @@ export const BLDR: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 160.8x trailing earnings and 12.3x EV/EBITDA, versus peer medians of 29.4x and 23.1x. The five-year P/E range is 4.2x to 179.9x, with a median of 8.6x. On EV/EBITDA the stock is 47.0% below the peer median.",
-      "On the current-year consensus EPS of $3.65, the shares trade at 16.6x, which is a third-party estimate rather than a company forecast. Builders FirstSource: 12.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.9% and the earnings yield is 0.6%."
+      "The shares trade at 156.8x trailing earnings and 12.1x EV/EBITDA, versus peer medians of 30.4x and 22.2x. The five-year P/E range is 4.2x to 179.9x, with a median of 8.6x. On EV/EBITDA the stock is 45.6% below the peer median.",
+      "On the current-year consensus EPS of $3.65, the shares trade at 16.2x, which is a third-party estimate rather than a company forecast. 12.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.0% and the earnings yield is 0.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "BLDR P/E 160.8x; EV/EBITDA 12.3x; EV/Sales 0.8x."
+        "detail": "BLDR P/E 156.8x; EV/EBITDA 12.1x; EV/Sales 0.8x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const BLDR: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.9%; forward P/E 16.6x."
+        "detail": "FCF yield 4.0%; forward P/E 16.2x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $67.50, with a range of $50.00 to $83.00. That is the third-party view for Builders FirstSource dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $14.4B of revenue and $3.65 of EPS, implying -5.3% revenue growth. The next fiscal year is $14.1B and $2.37. EPS estimates are +20.4% over 30 days and +15.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 12.3x EV/EBITDA and 3.9% FCF yield are the independent checks on it."
+      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $67.50, with a range of $50.00 to $83.00. That is the third-party view for Builders FirstSource dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $14.4B of revenue and $3.65 of EPS, implying -5.3% revenue growth. The next fiscal year is $14.1B and $2.37. EPS estimates are -0.6% over 30 days and +15.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 12.1x EV/EBITDA and 4.0% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const BLDR: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "BLDR 30-day EPS revision +20.4%; 90-day +15.5%."
+        "detail": "BLDR 30-day EPS revision -0.6%; 90-day +15.5%."
       },
       {
         "title": "Coverage",
-        "detail": "22 analysts; consensus dated Dec 1, 2026."
+        "detail": "22 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const BLDR: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 160.8x trailing earnings and 12.3x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.9% FCF yield and the peer multiple spread for BLDR."
+        "detail": "The 156.8x trailing earnings and 12.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.0% FCF yield and the peer multiple spread for BLDR."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const BLDR: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Builders FirstSource combines -8.3% revenue growth, 2.1% operating margin and $251.3M of free cash flow. The evidence supports a profitable business at a 12.3x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Builders FirstSource combines -8.3% revenue growth, 2.1% operating margin and $251.3M of free cash flow. The evidence supports a profitable business at a 12.1x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Housing recovery and margin normalisation. For Builders FirstSource, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "BLDR: does -8.3% growth persist after the latest quarter?",
       "What happens to the 2.1% margin if materials, labour and capacity rises?",
-      "BLDR: what does the 12.3x EV/EBITDA multiple require from free cash flow?"
+      "BLDR: what does the 12.1x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -160,20 +160,20 @@ export const NFLX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Netflix is 2 companies in Entertainment. For Netflix, median peer revenue growth was 9.0%, operating margin 10.8% and return on invested capital 8.7%. Netflix grew 14.7% and earned 31.3%, a 20.5% margin gap to that peer median.",
-      "Netflix's position depends on volume, price and mix and the cost advantage implied by input costs and operating expenses. For Netflix, the industry frame is end-market demand, competition and input costs. Peers trade at 156.1x trailing earnings and 18.5x EV/EBITDA; Netflix trades at 17.1x and 16.3x. For Netflix, the competitive test is whether volume, price and mix can keep the 31.3% operating margin against that peer set."
+      "The comparison set for Netflix is 2 companies in Entertainment. For Netflix, median peer revenue growth was 10.9%, operating margin 11.3% and return on invested capital 7.4%. Netflix grew 14.7% and earned 31.3%, a 20.0% margin gap to that peer median.",
+      "Netflix's position depends on volume, price and mix and the cost advantage implied by input costs and operating expenses. For Netflix, the industry frame is end-market demand, competition and input costs. Peers trade at 160.7x trailing earnings and 19.7x EV/EBITDA; Netflix trades at 16.1x and 15.4x. For Netflix, the competitive test is whether volume, price and mix can keep the 31.3% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "NFLX grew 14.7% against a 9.0% median peer growth rate."
+        "detail": "NFLX grew 14.7% against a 10.9% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "NFLX earned 31.3% against a 10.8% median peer margin and 8.7% median peer ROIC."
+        "detail": "NFLX earned 31.3% against a 11.3% median peer margin and 7.4% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -194,42 +194,42 @@ export const NFLX: StockStory = {
     },
     {
       "title": "31.3% operating margin is the test",
-      "thesis": "The operating margin is 31.3% against a 10.8% peer median. Return on invested capital was 29.2% versus 8.7% for peers. For Netflix, the margin test is gross margin and operating leverage.",
+      "thesis": "The operating margin is 31.3% against a 11.3% peer median. Return on invested capital was 29.2% versus 7.4% for peers. For Netflix, the margin test is gross margin and operating leverage.",
       "evidence": [
         "NFLX operating margin: 31.3%.",
         "NFLX ROIC: 29.2%.",
-        "NFLX peer median operating margin: 10.8%."
+        "NFLX peer median operating margin: 11.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "22.9% free-cash-flow margin funds the debate",
-      "thesis": "For Netflix, free cash flow was $11.4B on $49.7B of revenue, a 22.9% margin. At 16.3x EV/EBITDA versus a five-year median of 36.5x, the market is paying for the current cash profile and working capital and capital expenditure.",
+      "thesis": "For Netflix, free cash flow was $11.4B on $49.7B of revenue, a 22.9% margin. At 15.4x EV/EBITDA versus a five-year median of 36.5x, the market is paying for the current cash profile and working capital and capital expenditure.",
       "evidence": [
         "NFLX free cash flow: $11.4B.",
         "NFLX net debt / EBITDA: 0.4x.",
-        "Five-year P/E median: 45.0x."
+        "Five-year P/E median: 44.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -43.6% over the past year and -32.3% year to date, ending at $61.58. That is 9.4% of the 52-week range. Netflix has finished buying growth and started keeping the cash: The largest peak-to-trough drawdown in the available year was -75.3%.",
-      "The price is -35.4% below its 50-day average and 0.6% above its 200-day average. For Netflix, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -43.8% over the past year and -36.3% year to date, ending at $57.98. That is 2.7% of the 52-week range. Netflix has finished buying growth and started keeping the cash: The largest peak-to-trough drawdown in the available year was -73.6%.",
+      "The price is -38.9% below its 50-day average and -5.5% below its 200-day average. For Netflix, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "NFLX 1Y -43.6%; YTD -32.3%; five-year cumulative -0.3%."
+        "detail": "NFLX 1Y -43.8%; YTD -36.3%; five-year cumulative -5.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $95.26; 200-day average $61.24."
+        "detail": "50-day average $94.96; 200-day average $61.36."
       },
       {
         "title": "Risk",
-        "detail": "NFLX maximum drawdown -75.3%; 52-week range $56.56 to $109.73; the dates differ by ticker."
+        "detail": "NFLX maximum drawdown -73.6%; 52-week range $56.56 to $108.95; the dates differ by ticker."
       }
     ]
   },
@@ -240,16 +240,16 @@ export const NFLX: StockStory = {
     },
     {
       "question": "Can the 31.3% operating margin hold?",
-      "answer": "The operating margin is 20.5% above the 10.8% peer median. Return on invested capital was 29.2%, against a 8.7% peer median. For Netflix, the margin test is gross margin and operating leverage, not the absolute growth rate."
+      "answer": "The operating margin is 20.0% above the 11.3% peer median. Return on invested capital was 29.2%, against a 7.4% peer median. For Netflix, the margin test is gross margin and operating leverage, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 16.3x EV/EBITDA, versus a five-year median of 36.5x, the market is capitalising the current cash flow and a path to volume, price and mix. For Netflix, the FCF yield is 4.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 15.4x EV/EBITDA, versus a five-year median of 36.5x, the market is capitalising the current cash flow and a path to volume, price and mix. For Netflix, the FCF yield is 4.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -10,22 +10,22 @@ export const JD: StockStory = {
     "JD growth: revenue +17.8% to $187.1B, with a 15.8% multi-year CAGR.",
     "JD profitability: operating margin 0.2%, 0.9% ROIC and 10.3% ROE.",
     "JD cash: $1.6B of free cash flow and $30.8B of net cash.",
-    "JD valuation: P/E 10.9x and EV/EBITDA 2.9x against 15.6x for peers."
+    "JD valuation: P/E 10.3x and EV/EBITDA 1.8x against 17.2x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1549802/000119312526157870/d53690d20f.htm",
   "irUrl": "https://www.jd.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is JD.com's growth engine durable?",
-      "answer": "JD.com: Revenue compounded at 15.8% from the first to the latest fiscal year. The current-year consensus looks for 4.0% revenue growth and $20.55 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Margin and category mix."
+      "answer": "JD.com: Revenue compounded at 15.8% from the first to the latest fiscal year. The current-year consensus looks for 4.0% revenue growth and $20.54 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Margin and category mix."
     },
     {
       "question": "Can the 0.2% operating margin hold?",
@@ -33,13 +33,13 @@ export const JD: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 2.9x EV/EBITDA, the market is capitalising the current cash flow and a path to users, engagement and take rate. JD.com: The FCF yield is 4.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 1.8x EV/EBITDA, the market is capitalising the current cash flow and a path to users, engagement and take rate. JD.com: The FCF yield is 4.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for JD.com is 6 companies in Internet Retail. JD.com: Median peer revenue growth was 11.2%, operating margin 5.1% and return on invested capital 9.1%. JD.com grew 17.8% and earned 0.2%, a -4.9% margin gap to that peer median.",
-      "Direct retail and logistics network. For JD.com, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 20.8x trailing earnings and 15.6x EV/EBITDA; JD.com trades at 10.9x and 2.9x. The competitive test is whether users, engagement and take rate can keep the 0.2% operating margin against that peer set."
+      "Direct retail and logistics network. For JD.com, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 27.5x trailing earnings and 17.2x EV/EBITDA; JD.com trades at 10.3x and 1.8x. The competitive test is whether users, engagement and take rate can keep the 0.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const JD: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -7.8% over the past year and -6.7% year to date, ending at $26.60. That is 21.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -75.1%.",
-      "The price is -6.9% below its 50-day average and -21.6% below its 200-day average. For JD.com, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -12.5% over the past year and -11.8% year to date, ending at $25.14. That is 6.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -75.3%.",
+      "The price is -12.1% below its 50-day average and -25.5% below its 200-day average. For JD.com, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "JD 1Y -7.8%; YTD -6.7%; five-year cumulative -64.4%."
+        "detail": "JD 1Y -12.5%; YTD -11.8%; five-year cumulative -61.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $28.59; 200-day average $33.92."
+        "detail": "50-day average $28.59; 200-day average $33.73."
       },
       {
         "title": "Risk",
-        "detail": "JD maximum drawdown -75.1%; 52-week range $24.51 to $34.30; the dates differ by ticker."
+        "detail": "JD maximum drawdown -75.3%; 52-week range $24.51 to $34.30; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const JD: StockStory = {
     "paragraphs": [
       "JD.com is a Chinese direct-retail and logistics platform, so active customers, category mix and fulfillment efficiency drive the thin margin. Revenue was $187.1B, +17.8% year over year, at a 0.2% operating margin and $1.6B of free cash flow.",
       "Jd Logistics at 116.0% and New Business at 26.3%. The operating margin is 0.2% against a 5.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $26.60, the equity is worth $35.9B. 10.9x trailing earnings and 2.9x EV/EBITDA compare with peer medians of 20.8x and 15.6x. The 2.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $25.14, the equity is worth $34B. 10.3x trailing earnings and 1.8x EV/EBITDA compare with peer medians of 27.5x and 17.2x. The 1.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const JD: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "The mix is Jd Logistics at 116.0% and New Business at 26.3%. At JD, user growth, transaction volume and monetisation drive the top line while fulfilment, content and customer acquisition decide how much reaches the operating line. Gross margin was 16.0%, leaving 0.2% at the operating line.",
-      "Direct retail and logistics network. Return on invested capital was 0.9%; the spread over the cost of capital is the capital-allocation test."
+      "Direct retail and logistics network. JD.com: Return on invested capital was 0.9%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 15.8% from the first to the latest fiscal year for JD.com. No quarterly statement is available for JD. The current-year consensus looks for 4.0% revenue growth and $20.55 of EPS.",
+      "Revenue compounded at 15.8% from the first to the latest fiscal year for JD.com. No quarterly statement is available for JD. The current-year consensus looks for 4.0% revenue growth and $20.54 of EPS.",
       "Jd Logistics is 116.0% of revenue and the largest source of incremental growth. Margin and category mix.",
-      "The next evidence is the reported revenue run rate of $187.1B against the 15.8% historical CAGR and the -7.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $187.1B against the 15.8% historical CAGR and the -12.5% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const JD: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $67.2B in FY2018 to $187.1B in FY2025. The operating margin expanded from -0.6% to 0.2%. No quarterly statement is available for JD in the current extract.",
-      "Net margin was 1.8%, and diluted EPS was $0.92, -49.9% year over year. JD.com: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. JD cash conversion was 4.8%, so the accounting net margin is not the only test.",
+      "Net margin was 1.8%, and diluted EPS was $0.92, -49.9% year over year. JD.com: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. JD cash conversion was 5.1%, so the accounting net margin is not the only test.",
       "The reported revenue base is $187.1B and the latest quarter is not available; the operating margin of 0.2% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const JD: StockStory = {
   "cash": {
     "paragraphs": [
       "JD.com generated $1.6B, a 0.9% margin. JD.com: Capital expenditure was $1.1B, or 0.6% of revenue. Operating cash flow covered 82.1% of net income, which is the first test of earnings quality.",
-      "Net debt is -$30.8B, or -17.2x EBITDA. JD.com bought back 8.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$30.8B, or -17.2x EBITDA. JD.com bought back 9.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capital intensity: the 0.9% FCF margin and -$30.8B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,13 +207,13 @@ export const JD: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 10.9x trailing earnings and 2.9x EV/EBITDA, versus peer medians of 20.8x and 15.6x. For JD.com, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 81.6% below the peer median.",
-      "On the current-year consensus EPS of $20.55, the shares trade at 1.3x, which is a third-party estimate rather than a company forecast. 2.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.4% and the earnings yield is 9.2%."
+      "The shares trade at 10.3x trailing earnings and 1.8x EV/EBITDA, versus peer medians of 27.5x and 17.2x. For JD.com, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 89.7% below the peer median.",
+      "On the current-year consensus EPS of $20.54, the shares trade at 1.2x, which is a third-party estimate rather than a company forecast. 1.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.7% and the earnings yield is 9.7%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "JD P/E 10.9x; EV/EBITDA 2.9x; EV/Sales 0.0x."
+        "detail": "JD P/E 10.3x; EV/EBITDA 1.8x; EV/Sales 0.0x."
       },
       {
         "title": "History",
@@ -221,28 +221,28 @@ export const JD: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.4%; forward P/E 1.3x."
+        "detail": "FCF yield 4.7%; forward P/E 1.2x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "35 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $36.79, with a range of $23.02 to $49.02. That is the third-party view for JD.com dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $1.36T of revenue and $20.55 of EPS, implying 4.0% revenue growth. The next fiscal year is $1.56T and $28.28. EPS estimates are -4.7% over 30 days and -8.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 2.9x EV/EBITDA and 4.4% FCF yield are the independent checks on it."
+      "35 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $36.78, with a range of $23.01 to $49.00. That is the third-party view for JD.com dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $1.36T of revenue and $20.54 of EPS, implying 4.0% revenue growth. The next fiscal year is $1.56T and $28.15. EPS estimates are -4.7% over 30 days and -8.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 1.8x EV/EBITDA and 4.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "JD target range $23.02 to $49.02."
+        "detail": "JD target range $23.01 to $49.00."
       },
       {
         "title": "Revisions",
-        "detail": "JD 30-day EPS revision -4.7%; 90-day -8.8%."
+        "detail": "JD 30-day EPS revision -4.7%; 90-day -8.1%."
       },
       {
         "title": "Coverage",
-        "detail": "35 analysts; consensus dated Dec 1, 2026."
+        "detail": "35 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const JD: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 10.9x trailing earnings and 2.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.4% FCF yield and the peer multiple spread for JD."
+        "detail": "The 10.3x trailing earnings and 1.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.7% FCF yield and the peer multiple spread for JD."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const JD: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "JD.com combines 17.8% revenue growth, 0.2% operating margin and $1.6B of free cash flow. The evidence supports a profitable business at a 2.9x EV/EBITDA multiple; the debate is whether take rate and contribution margin can hold through the next cycle.",
+      "JD.com combines 17.8% revenue growth, 0.2% operating margin and $1.6B of free cash flow. The evidence supports a profitable business at a 1.8x EV/EBITDA multiple; the debate is whether take rate and contribution margin can hold through the next cycle.",
       "The catalyst to watch is Margin and category mix. For JD.com, the view would improve if the working capital and capital intensity test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "JD: does 17.8% growth persist after the latest quarter?",
       "What happens to the 0.2% margin if fulfilment, content and customer acquisition rises?",
-      "JD: what does the 2.9x EV/EBITDA multiple require from free cash flow?"
+      "JD: what does the 1.8x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

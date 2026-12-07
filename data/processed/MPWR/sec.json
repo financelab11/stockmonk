@@ -2,6 +2,7 @@
   "ticker": "MPWR",
   "cik": "0001280452",
   "entityName": "Monolithic Power Systems, Inc.",
+  "sharesOutstanding": 48768000,
   "quarterly": [
     {
       "period": "Q4",

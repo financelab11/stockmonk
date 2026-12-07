@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 1316.1300048828125,
-    "prevClose": 1325.8199462890625,
-    "changePct": -0.007308640538537636,
-    "asOf": "2026-11-30",
-    "high52": 1999.9599609375,
-    "low52": 1010.010009765625,
-    "marketCap": 507259854660.38257,
+    "close": 1323.3499755859375,
+    "prevClose": 1368.219970703125,
+    "changePct": -0.032794430777186245,
+    "asOf": "2026-12-04",
+    "high52": 1999.96,
+    "low52": 1010.01,
+    "marketCap": 510042537984,
     "sharesOutstanding": 385417742,
-    "dividendYield": 0.0069999998,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0.0069999998
   },
   "ttm": null,
   "quarterly": [],
@@ -378,14 +374,14 @@
     "interestCover": null,
     "freeCashFlowTtm": 13021756019.675732,
     "ebitdaTtm": 14481239612.567425,
-    "pe": 44.93621066210843,
-    "evEbitda": 34.16783259403639,
-    "evSales": 12.893539494738308,
-    "pfcf": 38.954796411015415,
-    "fcfYield": 0.02567077977892411,
-    "return1y": 0.21710419668486236,
-    "returnYtd": 0.13784154151634653,
-    "return5y": 0.7135930083954118
+    "pe": 45.18271793621497,
+    "evEbitda": 34.35999040635534,
+    "evSales": 12.966051976633027,
+    "pfcf": 39.16849134735217,
+    "fcfYield": 0.025530725478595716,
+    "return1y": 0.1994283264414234,
+    "returnYtd": 0.14408334411540547,
+    "return5y": 0.8314447815804098
   },
   "factorChips": [
     {
@@ -416,12 +412,12 @@
       "key": "valuation",
       "label": "Valuation: Below peers",
       "tone": "info",
-      "detail": "10th percentile cheapness on EV/EBITDA within the covered universe."
+      "detail": "11th percentile cheapness on EV/EBITDA within the covered universe."
     }
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -839,6 +835,13 @@
       "evEbitda": null,
       "evSales": null,
       "pfcf": null
+    },
+    {
+      "date": "2026-12-01",
+      "pe": null,
+      "evEbitda": null,
+      "evSales": null,
+      "pfcf": null
     }
   ],
   "sources": [
@@ -850,8 +853,8 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/ASML",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:00.232Z"
+  "updatedAt": "2026-12-07T07:52:24.890Z"
 }

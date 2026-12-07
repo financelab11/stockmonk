@@ -1,17 +1,17 @@
 {
   "ticker": "DXCM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/DXCM/analysis",
-  "targetMean": 99.15385,
-  "targetHigh": 120,
-  "targetLow": 79,
+  "targetMean": 97.15385,
+  "targetHigh": 115,
+  "targetLow": 78,
   "recommendationKey": "strong_buy",
   "analystCount": 26,
   "distribution": {
     "strongBuy": 4,
-    "buy": 22,
-    "hold": 3,
+    "buy": 19,
+    "hold": 5,
     "sell": 0,
     "strongSell": 0
   },
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 1384297730,
       "revenueGrowth": 0.099,
-      "epsAvg": 0.717,
-      "epsGrowth": 0.0544,
+      "epsAvg": 0.71616,
+      "epsGrowth": 0.053200003,
       "analystCount": 21
     },
     {
@@ -39,17 +39,17 @@
       "endDate": "2026-12-31",
       "revenueAvg": 5228376550,
       "revenueGrowth": 0.12149999,
-      "epsAvg": 2.70066,
-      "epsGrowth": 0.2922,
+      "epsAvg": 2.69997,
+      "epsGrowth": 0.2919,
       "analystCount": 25
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 5773355800,
-      "revenueGrowth": 0.1042,
-      "epsAvg": 3.14043,
-      "epsGrowth": 0.16280001,
+      "revenueAvg": 5773866310,
+      "revenueGrowth": 0.1043,
+      "epsAvg": 3.14055,
+      "epsGrowth": 0.16319999,
       "analystCount": 25
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 1384297730,
     "revenueGrowth": 0.099,
-    "epsAvg": 0.717,
-    "epsGrowth": 0.0544,
+    "epsAvg": 0.71616,
+    "epsGrowth": 0.053200003,
     "analystCount": 21
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": 0.0003222472858999126,
-    "eps60d": 0.01303494866668431,
-    "eps90d": 0.013510166400216184,
+    "eps7d": -0.00025549310168626604,
+    "eps30d": 0.0000407428533331089,
+    "eps60d": 0.013251221544211989,
+    "eps90d": 0.013251221544211989,
     "revenue30d": null
   }
 }

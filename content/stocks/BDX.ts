@@ -10,22 +10,22 @@ export const BDX: StockStory = {
     "BDX growth: revenue +4.4% to $20.2B, with a 1.7% multi-year CAGR.",
     "BDX profitability: operating margin 11.6%, 4.5% ROIC and 4.6% ROE.",
     "BDX cash: $2.4B of free cash flow and $15.6B of net debt.",
-    "BDX valuation: P/E 51.4x and EV/EBITDA 16.1x against 28.6x for peers."
+    "BDX valuation: P/E 51.6x and EV/EBITDA 16.1x against 28.2x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/10795/000001079526000039/bdx-20260930.htm",
   "irUrl": "https://www.bd.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Becton, Dickinson's growth engine durable?",
-      "answer": "Revenue compounded at 1.7% from the first to the latest fiscal year, and the latest quarter grew 5.4%. The current-year consensus looks for 1.7% revenue growth and $13.22 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is BD Alaris remediation and biosciences recovery."
+      "answer": "Revenue compounded at 1.7% from the first to the latest fiscal year, and the latest quarter grew 5.4%. The current-year consensus looks for 1.6% revenue growth and $13.22 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is BD Alaris remediation and biosciences recovery."
     },
     {
       "question": "Can the 11.6% operating margin hold?",
@@ -33,13 +33,13 @@ export const BDX: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 16.1x EV/EBITDA, versus a five-year median of 14.0x, the market is capitalising the current cash flow and a path to patients, price and patent life. Becton, Dickinson: The FCF yield is 4.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 16.1x EV/EBITDA, versus a five-year median of 14.0x, the market is capitalising the current cash flow and a path to patients, price and patent life. Becton, Dickinson: The FCF yield is 4.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Becton, Dickinson is 2 companies in Medical Instruments & Supplies. Median peer revenue growth was 12.9%, operating margin 13.2% and return on invested capital 7.3%. Becton, Dickinson grew 4.4% and earned 11.6%, a -1.7% margin gap to that peer median.",
-      "Installed base of medical devices and hospital relationships. For Becton, Dickinson, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 50.3x trailing earnings and 28.6x EV/EBITDA; Becton, Dickinson trades at 51.4x and 16.1x. The competitive test is whether patients, price and patent life can keep the 11.6% operating margin against that peer set."
+      "Installed base of medical devices and hospital relationships. For Becton, Dickinson, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 49.4x trailing earnings and 28.2x EV/EBITDA; Becton, Dickinson trades at 51.6x and 16.1x. The competitive test is whether patients, price and patent life can keep the 11.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -59,11 +59,11 @@ export const BDX: StockStory = {
   "pillars": [
     {
       "title": "Medical Essentials is the growth engine",
-      "thesis": "Revenue compounded at 1.7% from the first to the latest fiscal year, with Medical Essentials at 34.5% of revenue. The current-year consensus expects 1.7% growth, a third-party estimate that assumes BD Alaris remediation and biosciences recovery.",
+      "thesis": "Revenue compounded at 1.7% from the first to the latest fiscal year, with Medical Essentials at 34.5% of revenue. The current-year consensus expects 1.6% growth, a third-party estimate that assumes BD Alaris remediation and biosciences recovery.",
       "evidence": [
         "BDX revenue CAGR: 1.7%.",
         "BDX latest quarter growth: +5.4%.",
-        "Current-year consensus growth: 1.7%."
+        "Current-year consensus growth: 1.6%."
       ],
       "scoreKey": "growth"
     },
@@ -90,21 +90,21 @@ export const BDX: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +47.4% over the past year and +44.2% year to date, ending at $216.79. That is 92.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -40.9%.",
-      "The price is 35.7% above its 50-day average and 18.1% above its 200-day average. For Becton, Dickinson, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +46.4% over the past year and +44.7% year to date, ending at $217.58. That is 93.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -40.8%.",
+      "The price is 36.1% above its 50-day average and 18.6% above its 200-day average. For Becton, Dickinson, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "BDX 1Y +47.4%; YTD +44.2%; five-year cumulative +27.9%."
+        "detail": "BDX 1Y +46.4%; YTD +44.7%; five-year cumulative +26.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $159.75; 200-day average $183.63."
+        "detail": "50-day average $159.83; 200-day average $183.41."
       },
       {
         "title": "Risk",
-        "detail": "BDX maximum drawdown -40.9%; 52-week range $140.11 to $222.78; the dates differ by ticker."
+        "detail": "BDX maximum drawdown -40.8%; 52-week range $140.11 to $222.78; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const BDX: StockStory = {
     "paragraphs": [
       "Becton Dickinson sells medical devices and lab equipment, a broad medtech franchise where hospital capex and procedure volumes drive growth. Revenue was $20.2B, +4.4% year over year, at a 11.6% operating margin and $2.4B of free cash flow. The latest quarter (Q4 FY26) grew 5.4%.",
       "Medical Essentials at 34.5%, Interventional at 28.6% and Connected Care at 24.4%. The US is 62.0% of revenue. The operating margin is 11.6% against a 13.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $216.79, the equity is worth $58.8B. 51.4x trailing earnings and 16.1x EV/EBITDA compare with peer medians of 50.3x and 28.6x. Becton, Dickinson: The 16.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $217.58, the equity is worth $59B. 51.6x trailing earnings and 16.1x EV/EBITDA compare with peer medians of 49.4x and 28.2x. The 16.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const BDX: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 1.7% from the first to the latest fiscal year for Becton, Dickinson. The latest quarter (Q4 FY26) grew 5.4%. The current-year consensus looks for 1.7% revenue growth and $13.22 of EPS.",
+      "Revenue compounded at 1.7% from the first to the latest fiscal year for Becton, Dickinson. The latest quarter (Q4 FY26) grew 5.4%. The current-year consensus looks for 1.6% revenue growth and $13.22 of EPS.",
       "Medical Essentials is 34.5% of revenue and the largest source of incremental growth. BD Alaris remediation and biosciences recovery.",
-      "The next evidence is the reported revenue run rate of $20.2B against the 1.7% historical CAGR and the +47.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $20.2B against the 1.7% historical CAGR and the +46.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,7 +159,7 @@ export const BDX: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 1.7%."
+        "detail": "Consensus revenue growth 1.6%."
       }
     ]
   },
@@ -207,13 +207,13 @@ export const BDX: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 51.4x trailing earnings and 16.1x EV/EBITDA, versus peer medians of 50.3x and 28.6x. The five-year P/E range is 18.4x to 67.3x, with a median of 27.2x. On EV/EBITDA the stock is 43.8% below the peer median.",
-      "On the current-year consensus EPS of $13.22, the shares trade at 16.4x, which is a third-party estimate rather than a company forecast. Becton, Dickinson: 16.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.1% and the earnings yield is 1.9%."
+      "The shares trade at 51.6x trailing earnings and 16.1x EV/EBITDA, versus peer medians of 49.4x and 28.2x. The five-year P/E range is 18.4x to 67.3x, with a median of 27.2x. On EV/EBITDA the stock is 42.9% below the peer median.",
+      "On the current-year consensus EPS of $13.22, the shares trade at 16.5x, which is a third-party estimate rather than a company forecast. 16.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.0% and the earnings yield is 1.9%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "BDX P/E 51.4x; EV/EBITDA 16.1x; EV/Sales 3.7x."
+        "detail": "BDX P/E 51.6x; EV/EBITDA 16.1x; EV/Sales 3.7x."
       },
       {
         "title": "History",
@@ -221,28 +221,28 @@ export const BDX: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.1%; forward P/E 16.4x."
+        "detail": "FCF yield 4.0%; forward P/E 16.5x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $226.14, with a range of $195.00 to $242.00. That is the third-party view for Becton, Dickinson dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $19.8B of revenue and $13.22 of EPS, implying 1.7% revenue growth. The next fiscal year is $20.6B and $14.23. EPS estimates are -0.7% over 30 days and -0.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 16.1x EV/EBITDA and 4.1% FCF yield are the independent checks on it."
+      "15 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $227.73, with a range of $195.00 to $250.00. That is the third-party view for Becton, Dickinson dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $19.8B of revenue and $13.22 of EPS, implying 1.6% revenue growth. The next fiscal year is $20.6B and $14.22. EPS estimates are -0.6% over 30 days and -0.6% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 16.1x EV/EBITDA and 4.0% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "BDX target range $195.00 to $242.00."
+        "detail": "BDX target range $195.00 to $250.00."
       },
       {
         "title": "Revisions",
-        "detail": "BDX 30-day EPS revision -0.7%; 90-day -0.6%."
+        "detail": "BDX 30-day EPS revision -0.6%; 90-day -0.6%."
       },
       {
         "title": "Coverage",
-        "detail": "14 analysts; consensus dated Dec 1, 2026."
+        "detail": "15 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const BDX: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 51.4x trailing earnings and 16.1x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.1% FCF yield and the peer multiple spread for BDX."
+        "detail": "The 51.6x trailing earnings and 16.1x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.0% FCF yield and the peer multiple spread for BDX."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,7 +297,7 @@ export const BDX: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Becton, Dickinson combines 4.4% revenue growth, 11.6% operating margin and $2.4B of free cash flow. Becton, Dickinson: The evidence supports a profitable business at a 16.1x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Becton, Dickinson combines 4.4% revenue growth, 11.6% operating margin and $2.4B of free cash flow. The evidence supports a profitable business at a 16.1x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is BD Alaris remediation and biosciences recovery. For Becton, Dickinson, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [

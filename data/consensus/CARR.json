@@ -1,16 +1,16 @@
 {
   "ticker": "CARR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CARR/analysis",
-  "targetMean": 68.70087,
+  "targetMean": 68.61391,
   "targetHigh": 88,
   "targetLow": 55,
   "recommendationKey": "buy",
   "analystCount": 23,
   "distribution": {
-    "strongBuy": 1,
-    "buy": 12,
+    "strongBuy": 2,
+    "buy": 11,
     "hold": 13,
     "sell": 0,
     "strongSell": 0
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 5916585760,
       "revenueGrowth": 0.2232,
-      "epsAvg": 0.56357,
-      "epsGrowth": 0.65760005,
+      "epsAvg": 0.55812,
+      "epsGrowth": 0.6415,
       "analystCount": 22
     },
     {
@@ -30,26 +30,26 @@
       "endDate": "2027-03-31",
       "revenueAvg": 5679446290,
       "revenueGrowth": 0.0634,
-      "epsAvg": 0.51475,
-      "epsGrowth": -0.09689999,
+      "epsAvg": 0.51642,
+      "epsGrowth": -0.094,
       "analystCount": 12
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 23813313790,
-      "revenueGrowth": 0.095,
-      "epsAvg": 2.86032,
-      "epsGrowth": 0.104399994,
+      "revenueAvg": 23827354810,
+      "revenueGrowth": 0.095699996,
+      "epsAvg": 2.86109,
+      "epsGrowth": 0.1047,
       "analystCount": 26
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 25301338030,
-      "revenueGrowth": 0.0625,
-      "epsAvg": 3.18255,
-      "epsGrowth": 0.11270001,
+      "revenueAvg": 25339336910,
+      "revenueGrowth": 0.0635,
+      "epsAvg": 3.18139,
+      "epsGrowth": 0.111999996,
       "analystCount": 26
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 5916585760,
     "revenueGrowth": 0.2232,
-    "epsAvg": 0.56357,
-    "epsGrowth": 0.65760005,
+    "epsAvg": 0.55812,
+    "epsGrowth": 0.6415,
     "analystCount": 22
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": -0.0072676537348242976,
-    "eps60d": -0.008465234301878066,
-    "eps90d": -0.007140154605000504,
+    "eps7d": 0.0002692006488782539,
+    "eps30d": -0.0006706228759243427,
+    "eps60d": -0.007031426241171701,
+    "eps90d": -0.008452666454108138,
     "revenue30d": null
   }
 }

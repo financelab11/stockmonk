@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 324.9800109863281,
-    "prevClose": 324.1700134277344,
-    "changePct": 0.0024986813247436235,
-    "asOf": "2026-11-30",
-    "high52": 339.1199951171875,
+    "close": 336.2300109863281,
+    "prevClose": 338.5899963378906,
+    "changePct": -0.0069700386221907,
+    "asOf": "2026-12-04",
+    "high52": 340.67999267578125,
     "low52": 231.38999938964844,
-    "marketCap": 18101180574.61151,
+    "marketCap": 18727798442.11151,
     "sharesOutstanding": 55699366,
-    "dividendYield": 0.0116,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0.0116
   },
   "ttm": {
     "period": "TTM",
@@ -1403,21 +1399,21 @@
     "interestCover": 8.83448595347606,
     "freeCashFlowTtm": 724013000,
     "ebitdaTtm": 877217000,
-    "pe": 32.604282904962936,
-    "evEbitda": 22.697638753708045,
-    "evSales": 6.681920928993945,
-    "pfcf": 25.00118171167025,
-    "fcfYield": 0.0399981093506957,
-    "return1y": 0.39993149515730186,
-    "returnYtd": 0.36034713877560587,
-    "return5y": 0.36985787699361405
+    "pe": 33.73296211685533,
+    "evEbitda": 23.41196356444473,
+    "evSales": 6.892209847359134,
+    "pfcf": 25.866660463432993,
+    "fcfYield": 0.038659803085662074,
+    "return1y": 0.4278594714595547,
+    "returnYtd": 0.4074389745619902,
+    "return5y": 0.3501478288644613
   },
   "factorChips": [
     {
       "key": "growth",
       "label": "Growth: Moderate",
       "tone": "neutral",
-      "detail": "62nd percentile revenue/EPS growth in the covered universe."
+      "detail": "63rd percentile revenue/EPS growth in the covered universe."
     },
     {
       "key": "profitability",
@@ -1441,12 +1437,12 @@
       "key": "valuation",
       "label": "Valuation: Below peers",
       "tone": "info",
-      "detail": "20th percentile cheapness on EV/EBITDA within the covered universe."
+      "detail": "19th percentile cheapness on EV/EBITDA within the covered universe."
     }
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -1545,10 +1541,10 @@
     },
     {
       "date": "2023-02-01",
-      "pe": 36.090933618627716,
-      "evEbitda": 22.919506994130813,
-      "evSales": 5.912426732313886,
-      "pfcf": 24.892589549661817
+      "pe": 36.09093361862771,
+      "evEbitda": 22.91950699413081,
+      "evSales": 5.912426732313885,
+      "pfcf": 24.892589549661814
     },
     {
       "date": "2023-03-01",
@@ -1832,10 +1828,10 @@
     },
     {
       "date": "2026-07-01",
-      "pe": 32.2328175708478,
+      "pe": 32.23281757084779,
       "evEbitda": 24.768415089932603,
       "evSales": 6.517769572904234,
-      "pfcf": 31.523313105433925
+      "pfcf": 31.52331310543392
     },
     {
       "date": "2026-08-03",
@@ -1853,10 +1849,10 @@
     },
     {
       "date": "2026-10-01",
-      "pe": 33.009601946382034,
-      "evEbitda": 22.95415933502028,
-      "evSales": 6.7574376054018765,
-      "pfcf": 25.31198305747063
+      "pe": 33.00960194638204,
+      "evEbitda": 22.954159335020286,
+      "evSales": 6.757437605401878,
+      "pfcf": 25.311983057470638
     },
     {
       "date": "2026-11-02",
@@ -1864,6 +1860,13 @@
       "evEbitda": 22.862725604227585,
       "evSales": 6.7305205782155175,
       "pfcf": 25.201201589424098
+    },
+    {
+      "date": "2026-12-01",
+      "pe": 33.60855450396247,
+      "evEbitda": 23.33322777876042,
+      "evSales": 6.86903094756548,
+      "pfcf": 25.771263875649854
     }
   ],
   "sources": [
@@ -1875,7 +1878,7 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/NDSN",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     },
     {
       "name": "SEC EDGAR 8-K earnings release",
@@ -1883,5 +1886,5 @@
       "date": "2026-08-19"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:13.248Z"
+  "updatedAt": "2026-12-07T07:20:45.330Z"
 }

@@ -10,15 +10,15 @@ export const BJ: StockStory = {
     "BJ growth: revenue +12.2% to $23.7B, with a 7.4% multi-year CAGR.",
     "BJ profitability: operating margin 4.0%, 24.2% ROIC and 27.5% ROE.",
     "BJ cash: $531.5M of free cash flow and $440.2M of net debt.",
-    "BJ valuation: P/E 18.8x and EV/EBITDA 10.2x against 22.7x for peers."
+    "BJ valuation: P/E 19.5x and EV/EBITDA 10.6x against 21.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000007/bj-20260131.htm",
   "irUrl": "https://www.bjs.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,26 +29,26 @@ export const BJ: StockStory = {
     },
     {
       "question": "Can the 4.0% operating margin hold?",
-      "answer": "The operating margin is -0.4% below the 4.4% peer median. Return on invested capital was 24.2%, against a 16.7% peer median. For BJ's Wholesale Club Holdings, the margin test is gross margin and markdown discipline, not the absolute growth rate."
+      "answer": "The operating margin is -0.5% below the 4.5% peer median. Return on invested capital was 24.2%, against a 16.3% peer median. For BJ's Wholesale Club Holdings, the margin test is gross margin and markdown discipline, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 10.2x EV/EBITDA, versus a five-year median of 12.0x, the market is capitalising the current cash flow and a path to traffic, basket and price. BJ's Wholesale Club Holdings: The FCF yield is 4.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 10.6x EV/EBITDA, versus a five-year median of 12.0x, the market is capitalising the current cash flow and a path to traffic, basket and price. BJ's Wholesale Club Holdings: The FCF yield is 4.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for BJ's Wholesale Club Holdings is 3 companies in Discount Stores. Median peer revenue growth was 6.1%, operating margin 4.4% and return on invested capital 16.7%. BJ's Wholesale Club Holdings grew 12.2% and earned 4.0%, a -0.4% margin gap to that peer median.",
-      "Membership model and private-label mix. For BJ's Wholesale Club Holdings, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 46.9x trailing earnings and 22.7x EV/EBITDA; BJ's Wholesale Club Holdings trades at 18.8x and 10.2x. The competitive test is whether traffic, basket and price can keep the 4.0% operating margin against that peer set."
+      "The comparison set for BJ's Wholesale Club Holdings is 3 companies in Discount Stores. Median peer revenue growth was 5.9%, operating margin 4.5% and return on invested capital 16.3%. BJ's Wholesale Club Holdings grew 12.2% and earned 4.0%, a -0.5% margin gap to that peer median.",
+      "Membership model and private-label mix. For BJ's Wholesale Club Holdings, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 48.1x trailing earnings and 21.4x EV/EBITDA; BJ's Wholesale Club Holdings trades at 19.5x and 10.6x. The competitive test is whether traffic, basket and price can keep the 4.0% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "BJ grew 12.2% against a 6.1% median peer growth rate."
+        "detail": "BJ grew 12.2% against a 5.9% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "BJ earned 4.0% against a 4.4% median peer margin and 16.7% median peer ROIC."
+        "detail": "BJ earned 4.0% against a 4.5% median peer margin and 16.3% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,17 +69,17 @@ export const BJ: StockStory = {
     },
     {
       "title": "4.0% operating margin is the test",
-      "thesis": "The operating margin is 4.0% against a 4.4% peer median. Return on invested capital was 24.2% versus 16.7% for peers. Membership model and private-label mix.",
+      "thesis": "The operating margin is 4.0% against a 4.5% peer median. Return on invested capital was 24.2% versus 16.3% for peers. Membership model and private-label mix.",
       "evidence": [
         "BJ operating margin: 4.0%.",
         "BJ ROIC: 24.2%.",
-        "BJ peer median operating margin: 4.4%."
+        "BJ peer median operating margin: 4.5%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "2.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $531.5M on $23.7B of revenue, a 2.2% margin. At 10.2x EV/EBITDA versus a five-year median of 12.0x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $531.5M on $23.7B of revenue, a 2.2% margin. At 10.6x EV/EBITDA versus a five-year median of 12.0x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "BJ free cash flow: $531.5M.",
         "BJ net debt / EBITDA: 0.3x.",
@@ -90,29 +90,29 @@ export const BJ: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +11.3% over the past year and +7.3% year to date, ending at $98.67. That is 51.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -28.1%.",
-      "The price is 3.5% above its 50-day average and 4.9% above its 200-day average. For BJ's Wholesale Club Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +12.6% over the past year and +11.4% year to date, ending at $102.41. That is 63.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -28.2%.",
+      "The price is 7.4% above its 50-day average and 8.8% above its 200-day average. For BJ's Wholesale Club Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "BJ 1Y +11.3%; YTD +7.3%; five-year cumulative +56.0%."
+        "detail": "BJ 1Y +12.6%; YTD +11.4%; five-year cumulative +50.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $95.30; 200-day average $94.05."
+        "detail": "50-day average $95.36; 200-day average $94.13."
       },
       {
         "title": "Risk",
-        "detail": "BJ maximum drawdown -28.1%; 52-week range $83.21 to $113.35; the dates differ by ticker."
+        "detail": "BJ maximum drawdown -28.2%; 52-week range $83.21 to $113.35; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "BJ's is a membership warehouse club, a low-margin retail model where membership income, traffic and private-label mix drive returns. Revenue was $23.7B, +12.2% year over year, at a 4.0% operating margin and $531.5M of free cash flow. The latest quarter (Q3 FY27) grew 17.5%.",
-      "BJ's Wholesale Club Holdings reports a single consolidated revenue line. The operating margin is 4.0% against a 4.4% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $98.67, the equity is worth $12.5B. 18.8x trailing earnings and 10.2x EV/EBITDA compare with peer medians of 46.9x and 22.7x. The 10.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "BJ's Wholesale Club Holdings reports a single consolidated revenue line. The operating margin is 4.0% against a 4.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $102.41, the equity is worth $12.9B. 19.5x trailing earnings and 10.6x EV/EBITDA compare with peer medians of 48.1x and 21.4x. BJ's Wholesale Club Holdings: The 10.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const BJ: StockStory = {
     "paragraphs": [
       "Revenue compounded at 7.4% from the first to the latest fiscal year for BJ's Wholesale Club Holdings. The latest quarter (Q3 FY27) grew 17.5%. The current-year consensus looks for 13.6% revenue growth and $4.73 of EPS.",
       "BJ's Wholesale Club Holdings reports one consolidated revenue line. Membership income and new clubs.",
-      "The next evidence is the reported revenue run rate of $23.7B against the 7.4% historical CAGR and the +11.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $23.7B against the 7.4% historical CAGR and the +12.6% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const BJ: StockStory = {
   "cash": {
     "paragraphs": [
       "BJ's Wholesale Club Holdings generated $531.5M, a 2.2% margin. Capital expenditure was $702M, or 3.3% of revenue. Operating cash flow covered 178.1% of net income, which is the first test of earnings quality.",
-      "Net debt is $440.2M, or 0.3x EBITDA. Interest cover was 20.1x. BJ's Wholesale Club Holdings bought back 2.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $440.2M, or 0.3x EBITDA. Interest cover was 20.1x. BJ's Wholesale Club Holdings bought back 2.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is inventory and working capital: the 2.2% FCF margin and $440.2M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,13 +207,13 @@ export const BJ: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 18.8x trailing earnings and 10.2x EV/EBITDA, versus peer medians of 46.9x and 22.7x. The five-year P/E range is 16.2x to 29.2x, with a median of 21.7x. On EV/EBITDA the stock is 54.9% below the peer median.",
-      "On the current-year consensus EPS of $4.73, the shares trade at 20.8x, which is a third-party estimate rather than a company forecast. 10.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.3% and the earnings yield is 5.3%."
+      "The shares trade at 19.5x trailing earnings and 10.6x EV/EBITDA, versus peer medians of 48.1x and 21.4x. The five-year P/E range is 16.2x to 29.2x, with a median of 21.7x. On EV/EBITDA the stock is 50.6% below the peer median.",
+      "On the current-year consensus EPS of $4.73, the shares trade at 21.6x, which is a third-party estimate rather than a company forecast. BJ's Wholesale Club Holdings: 10.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.1% and the earnings yield is 5.1%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "BJ P/E 18.8x; EV/EBITDA 10.2x; EV/Sales 0.5x."
+        "detail": "BJ P/E 19.5x; EV/EBITDA 10.6x; EV/Sales 0.6x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const BJ: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.3%; forward P/E 20.8x."
+        "detail": "FCF yield 4.1%; forward P/E 21.6x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $110.81, with a range of $82.00 to $130.00. That is the third-party view for BJ's Wholesale Club Holdings dated Dec 1, 2026, not a Stockmonk target.",
+      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $110.81, with a range of $82.00 to $130.00. That is the third-party view for BJ's Wholesale Club Holdings dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $24.4B of revenue and $4.73 of EPS, implying 13.6% revenue growth. The next fiscal year is $25.7B and $5.03. EPS estimates are +0.4% over 30 days and +4.0% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 10.2x EV/EBITDA and 4.3% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 10.6x EV/EBITDA and 4.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const BJ: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "21 analysts; consensus dated Dec 1, 2026."
+        "detail": "21 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const BJ: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 18.8x trailing earnings and 10.2x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.3% FCF yield and the peer multiple spread for BJ."
+        "detail": "The 19.5x trailing earnings and 10.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.1% FCF yield and the peer multiple spread for BJ."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const BJ: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "BJ's Wholesale Club Holdings combines 12.2% revenue growth, 4.0% operating margin and $531.5M of free cash flow. The evidence supports a profitable business at a 10.2x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "BJ's Wholesale Club Holdings combines 12.2% revenue growth, 4.0% operating margin and $531.5M of free cash flow. BJ's Wholesale Club Holdings: The evidence supports a profitable business at a 10.6x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is Membership income and new clubs. For BJ's Wholesale Club Holdings, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "BJ: does 12.2% growth persist after the latest quarter?",
       "What happens to the 4.0% margin if cost of goods, occupancy and marketing rises?",
-      "BJ: what does the 10.2x EV/EBITDA multiple require from free cash flow?"
+      "BJ: what does the 10.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

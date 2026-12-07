@@ -1,9 +1,9 @@
 {
   "ticker": "FITB",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/FITB/analysis",
-  "targetMean": 61.53571,
+  "targetMean": 61.4881,
   "targetHigh": 67,
   "targetLow": 55,
   "recommendationKey": "strong_buy",
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 12856171070,
-      "revenueGrowth": 0.42259997,
+      "revenueAvg": 12855546070,
+      "revenueGrowth": 0.4225,
       "epsAvg": 3.03039,
       "epsGrowth": -0.1415,
       "analystCount": 16
@@ -47,7 +47,7 @@
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
       "revenueAvg": 14072503190,
-      "revenueGrowth": 0.0946,
+      "revenueGrowth": 0.0947,
       "epsAvg": 4.88153,
       "epsGrowth": 0.6109,
       "analystCount": 15
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": -0.005956930343933964,
-    "eps60d": -0.01405843310775634,
+    "eps30d": 0,
+    "eps60d": -0.014520136323429855,
     "eps90d": -0.013888391738554495,
     "revenue30d": null
   }

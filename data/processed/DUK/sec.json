@@ -2,6 +2,7 @@
   "ticker": "DUK",
   "cik": "0001326160",
   "entityName": "Duke Energy CORP",
+  "sharesOutstanding": 779596217,
   "quarterly": [
     {
       "period": "Q2",

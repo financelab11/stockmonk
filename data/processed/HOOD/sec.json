@@ -2,6 +2,7 @@
   "ticker": "HOOD",
   "cik": "0001783879",
   "entityName": "Robinhood Markets, Inc.",
+  "sharesOutstanding": 232609957,
   "quarterly": [
     {
       "period": "Q4",

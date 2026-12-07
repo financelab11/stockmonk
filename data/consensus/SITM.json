@@ -1,11 +1,11 @@
 {
   "ticker": "SITM",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/SITM/analysis",
-  "targetMean": 699.1667,
-  "targetHigh": 900,
-  "targetLow": 425,
+  "targetMean": 233.05556,
+  "targetHigh": 300,
+  "targetLow": 141.66667,
   "recommendationKey": "strong_buy",
   "analystCount": 12,
   "distribution": {
@@ -21,7 +21,7 @@
       "endDate": "2026-12-31",
       "revenueAvg": 336579800,
       "revenueGrowth": 1.9711,
-      "epsAvg": 4.7725,
+      "epsAvg": 1.59084,
       "epsGrowth": 2.1193,
       "analystCount": 12
     },
@@ -30,7 +30,7 @@
       "endDate": "2027-03-31",
       "revenueAvg": 331148110,
       "revenueGrowth": 1.9159,
-      "epsAvg": 4.20455,
+      "epsAvg": 1.40152,
       "epsGrowth": 1.9197999,
       "analystCount": 11
     },
@@ -39,7 +39,7 @@
       "endDate": "2026-12-31",
       "revenueAvg": 906451050,
       "revenueGrowth": 1.7749001,
-      "epsAvg": 12.71942,
+      "epsAvg": 4.2398,
       "epsGrowth": 2.9748,
       "analystCount": 12
     },
@@ -48,7 +48,7 @@
       "endDate": "2027-12-31",
       "revenueAvg": 1442399160,
       "revenueGrowth": 0.5913,
-      "epsAvg": 18.14326,
+      "epsAvg": 6.04775,
       "epsGrowth": 0.4264,
       "analystCount": 12
     }
@@ -57,32 +57,32 @@
     {
       "quarter": "2025-12-31",
       "endDate": "2025-12-31",
-      "epsActual": 1.53,
-      "epsEstimate": 1.2085,
+      "epsActual": 0.51,
+      "epsEstimate": 0.40283,
       "revenueActual": null,
       "revenueEstimate": null
     },
     {
       "quarter": "2026-03-31",
       "endDate": "2026-03-31",
-      "epsActual": 1.44,
-      "epsEstimate": 1.15716,
+      "epsActual": 0.48,
+      "epsEstimate": 0.38572,
       "revenueActual": null,
       "revenueEstimate": null
     },
     {
       "quarter": "2026-06-30",
       "endDate": "2026-06-30",
-      "epsActual": 2.34,
-      "epsEstimate": 1.95425,
+      "epsActual": 0.78,
+      "epsEstimate": 0.65142,
       "revenueActual": null,
       "revenueEstimate": null
     },
     {
       "quarter": "2026-09-30",
       "endDate": "2026-09-30",
-      "epsActual": 4.01,
-      "epsEstimate": 3.55982,
+      "epsActual": 1.33667,
+      "epsEstimate": 1.18661,
       "revenueActual": null,
       "revenueEstimate": null
     }
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 336579800,
     "revenueGrowth": 1.9711,
-    "epsAvg": 4.7725,
+    "epsAvg": 1.59084,
     "epsGrowth": 2.1193,
     "analystCount": 12
   },
   "revisions": {
-    "eps7d": -0.0007840118151680731,
-    "eps30d": 0.13577202087344142,
-    "eps60d": 0.14227238152200372,
-    "eps90d": 0.14147075161917644,
+    "eps7d": -0.000784798014673127,
+    "eps30d": 0.13576820663384215,
+    "eps60d": 0.14227058541434845,
+    "eps90d": 0.14146793239175737,
     "revenue30d": null
   }
 }

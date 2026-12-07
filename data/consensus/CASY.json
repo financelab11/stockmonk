@@ -1,9 +1,9 @@
 {
   "ticker": "CASY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CASY/analysis",
-  "targetMean": 788.6667,
+  "targetMean": 788.1905,
   "targetHigh": 933,
   "targetLow": 709,
   "recommendationKey": "buy",
@@ -21,35 +21,35 @@
       "endDate": "2026-10-31",
       "revenueAvg": 5550812120,
       "revenueGrowth": 0.2318,
-      "epsAvg": 5.76718,
-      "epsGrowth": 0.0429,
+      "epsAvg": 5.73384,
+      "epsGrowth": 0.0369,
       "analystCount": 18
     },
     {
       "period": "Following quarter",
       "endDate": "2027-01-31",
-      "revenueAvg": 4949882340,
-      "revenueGrowth": 0.264,
-      "epsAvg": 4.01578,
-      "epsGrowth": 0.1507,
+      "revenueAvg": 4949732340,
+      "revenueGrowth": 0.26389998,
+      "epsAvg": 4.04633,
+      "epsGrowth": 0.1594,
       "analystCount": 18
     },
     {
       "period": "Current fiscal year",
       "endDate": "2027-04-30",
-      "revenueAvg": 21147070720,
+      "revenueAvg": 21146633300,
       "revenueGrowth": 0.2042,
-      "epsAvg": 21.32173,
-      "epsGrowth": 0.112799995,
+      "epsAvg": 21.32784,
+      "epsGrowth": 0.11310001,
       "analystCount": 18
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-04-30",
-      "revenueAvg": 21250929490,
+      "revenueAvg": 21250449060,
       "revenueGrowth": 0.0049,
-      "epsAvg": 23.51565,
-      "epsGrowth": 0.1029,
+      "epsAvg": 23.53009,
+      "epsGrowth": 0.1033,
       "analystCount": 18
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-10-31",
     "revenueAvg": 5550812120,
     "revenueGrowth": 0.2318,
-    "epsAvg": 5.76718,
-    "epsGrowth": 0.0429,
+    "epsAvg": 5.73384,
+    "epsGrowth": 0.0369,
     "analystCount": 18
   },
   "revisions": {
-    "eps7d": -0.0015088543337415938,
-    "eps30d": 0.0007556688067895667,
-    "eps60d": -0.0001552165904497027,
-    "eps90d": -0.004108420065867535,
+    "eps7d": -0.0012227246013033488,
+    "eps30d": 0.0010424474657635407,
+    "eps60d": 0.00013130104328040737,
+    "eps90d": -0.004358299254943687,
     "revenue30d": null
   }
 }

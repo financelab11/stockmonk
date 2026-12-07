@@ -10,15 +10,15 @@ export const LPLA: StockStory = {
     "LPLA growth: revenue +31.0% to $20.4B, with a 18.5% multi-year CAGR.",
     "LPLA profitability: operating margin 9.2%, 10.2% ROIC and 24.0% ROE.",
     "LPLA cash: $1B of free cash flow and $6.6B of net debt.",
-    "LPLA valuation: P/E 15.8x and EV/EBITDA 12.3x against 18.8x for peers."
+    "LPLA valuation: P/E 15.2x and EV/EBITDA 12.0x against 19.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1397911/000162828026010705/lpla-20251231.htm",
   "irUrl": "https://www.lpl.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const LPLA: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 12.3x EV/EBITDA, versus a five-year median of 18.0x, the market is capitalising the current cash flow and a path to assets under management and fee rate. LPL Financial Holdings: The FCF yield is 4.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 12.0x EV/EBITDA, versus a five-year median of 18.0x, the market is capitalising the current cash flow and a path to assets under management and fee rate. LPL Financial Holdings: The FCF yield is 4.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for LPL Financial Holdings is 6 companies in Capital Markets. LPL Financial Holdings: Median peer revenue growth was 19.8%, operating margin 43.7% and return on invested capital 6.3%. LPL Financial Holdings grew 31.0% and earned 9.2%, a -34.5% margin gap to that peer median.",
-      "Advisor network and brokerage infrastructure. For LPL Financial Holdings, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 15.2x trailing earnings and 18.8x EV/EBITDA; LPL Financial Holdings trades at 15.8x and 12.3x. The competitive test is whether assets under management and fee rate can keep the 9.2% operating margin against that peer set."
+      "Advisor network and brokerage infrastructure. For LPL Financial Holdings, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 14.6x trailing earnings and 19.0x EV/EBITDA; LPL Financial Holdings trades at 15.2x and 12.0x. The competitive test is whether assets under management and fee rate can keep the 9.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const LPLA: StockStory = {
     },
     {
       "title": "4.9% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1B on $20.4B of revenue, a 4.9% margin. At 12.3x EV/EBITDA versus a five-year median of 18.0x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "thesis": "Free cash flow was $1B on $20.4B of revenue, a 4.9% margin. At 12.0x EV/EBITDA versus a five-year median of 18.0x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
       "evidence": [
         "LPLA free cash flow: $1B.",
         "LPLA net debt / EBITDA: 2.8x.",
-        "Five-year P/E median: 25.5x."
+        "Five-year P/E median: 25.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -20.8% over the past year and -21.5% year to date, ending at $282.86. That is 16.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -33.4%.",
-      "The price is -14.3% below its 50-day average and 8.0% above its 200-day average. For LPL Financial Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -26.0% over the past year and -24.5% year to date, ending at $272.11. That is 8.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -31.8%.",
+      "The price is -17.6% below its 50-day average and 3.9% above its 200-day average. For LPL Financial Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "LPLA 1Y -20.8%; YTD -21.5%; five-year cumulative +86.9%."
+        "detail": "LPLA 1Y -26.0%; YTD -24.5%; five-year cumulative +73.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $330.11; 200-day average $261.95."
+        "detail": "50-day average $330.10; 200-day average $261.89."
       },
       {
         "title": "Risk",
-        "detail": "LPLA maximum drawdown -33.4%; 52-week range $260.15 to $400.16; the dates differ by ticker."
+        "detail": "LPLA maximum drawdown -31.8%; 52-week range $260.15 to $400.16; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const LPLA: StockStory = {
     "paragraphs": [
       "LPL provides brokerage and advisory infrastructure to independent advisors, so recruited assets, fee rates and advisor productivity drive earnings. Revenue was $20.4B, +31.0% year over year, at a 9.2% operating margin and $1B of free cash flow. The latest quarter (Q3 FY26) grew 17.4%.",
       "LPL Financial Holdings reports a single consolidated revenue line. The operating margin is 9.2% against a 43.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $282.86, the equity is worth $22B. 15.8x trailing earnings and 12.3x EV/EBITDA compare with peer medians of 15.2x and 18.8x. LPL Financial Holdings: The 12.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $272.11, the equity is worth $21.2B. 15.2x trailing earnings and 12.0x EV/EBITDA compare with peer medians of 14.6x and 19.0x. The 12.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const LPLA: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "For LPL Financial Holdings, the mix is one consolidated revenue line. At LPLA, fundraising, management fees and performance fees drive the top line while compensation and fund expenses decide how much reaches the operating line. Operating margin was 9.2%.",
-      "Advisor network and brokerage infrastructure. LPL Financial Holdings: Return on invested capital was 10.2%; the spread over the cost of capital is the capital-allocation test."
+      "Advisor network and brokerage infrastructure. Return on invested capital was 10.2%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
       "Revenue compounded at 18.5% from the first to the latest fiscal year for LPL Financial Holdings. The latest quarter (Q3 FY26) grew 17.4%. The current-year consensus looks for 22.6% revenue growth and $23.42 of EPS.",
       "LPL Financial Holdings reports one consolidated revenue line. Advisor recruiting and margin.",
-      "The next evidence is the reported revenue run rate of $20.4B against the 18.5% historical CAGR and the -20.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $20.4B against the 18.5% historical CAGR and the -26.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,34 +207,34 @@ export const LPLA: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 15.8x trailing earnings and 12.3x EV/EBITDA, versus peer medians of 15.2x and 18.8x. The five-year P/E range is 16.3x to 41.9x, with a median of 25.5x. On EV/EBITDA the stock is 34.5% below the peer median.",
-      "On the current-year consensus EPS of $23.42, the shares trade at 12.1x, which is a third-party estimate rather than a company forecast. LPL Financial Holdings: 12.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.6% and the earnings yield is 6.3%."
+      "The shares trade at 15.2x trailing earnings and 12.0x EV/EBITDA, versus peer medians of 14.6x and 19.0x. The five-year P/E range is 15.8x to 41.9x, with a median of 25.4x. On EV/EBITDA the stock is 37.2% below the peer median.",
+      "On the current-year consensus EPS of $23.42, the shares trade at 11.6x, which is a third-party estimate rather than a company forecast. 12.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.8% and the earnings yield is 6.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "LPLA P/E 15.8x; EV/EBITDA 12.3x; EV/Sales 1.4x."
+        "detail": "LPLA P/E 15.2x; EV/EBITDA 12.0x; EV/Sales 1.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 25.5x; EV/EBITDA median 18.0x."
+        "detail": "P/E median 25.4x; EV/EBITDA median 18.0x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.6%; forward P/E 12.1x."
+        "detail": "FCF yield 4.8%; forward P/E 11.6x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $399.69, with a range of $304.00 to $526.00. That is the third-party view for LPL Financial Holdings dated Dec 1, 2026, not a Stockmonk target.",
+      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $385.86, with a range of $278.77 to $526.00. That is the third-party view for LPL Financial Holdings dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $20.8B of revenue and $23.42 of EPS, implying 22.6% revenue growth. The next fiscal year is $23.5B and $29.32. EPS estimates are -1.0% over 30 days and -2.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 12.3x EV/EBITDA and 4.6% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 12.0x EV/EBITDA and 4.8% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "LPLA target range $304.00 to $526.00."
+        "detail": "LPLA target range $278.77 to $526.00."
       },
       {
         "title": "Revisions",
@@ -242,7 +242,7 @@ export const LPLA: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "16 analysts; consensus dated Dec 1, 2026."
+        "detail": "16 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const LPLA: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 15.8x trailing earnings and 12.3x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.6% FCF yield and the peer multiple spread for LPLA."
+        "detail": "The 15.2x trailing earnings and 12.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.8% FCF yield and the peer multiple spread for LPLA."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const LPLA: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "LPL Financial Holdings combines 31.0% revenue growth, 9.2% operating margin and $1B of free cash flow. The evidence supports a profitable business at a 12.3x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
+      "LPL Financial Holdings combines 31.0% revenue growth, 9.2% operating margin and $1B of free cash flow. The evidence supports a profitable business at a 12.0x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
       "The catalyst to watch is Advisor recruiting and margin. For LPL Financial Holdings, the view would improve if the fee-related earnings and balance-sheet investments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "LPLA: does 31.0% growth persist after the latest quarter?",
       "What happens to the 9.2% margin if compensation and fund expenses rises?",
-      "LPLA: what does the 12.3x EV/EBITDA multiple require from free cash flow?"
+      "LPLA: what does the 12.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

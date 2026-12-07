@@ -159,11 +159,11 @@ export const META: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Meta Platforms is 6 companies in Internet Content & Information. For Meta Platforms, median peer revenue growth was 23.0%, operating margin 8.5% and return on invested capital 9.7%. Meta Platforms grew 27.5% and earned 32.9%, a 24.4% margin gap to that peer median.",
-      "Meta Platforms's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Meta Platforms, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 35.7x trailing earnings and 24.2x EV/EBITDA; Meta Platforms trades at 18.6x and 13.5x. For Meta Platforms, the competitive test is whether seats, usage and renewals can keep the 32.9% operating margin against that peer set."
+      "Meta Platforms's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Meta Platforms, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 38.2x trailing earnings and 34.0x EV/EBITDA; Meta Platforms trades at 21.3x and 15.3x. For Meta Platforms, the competitive test is whether seats, usage and renewals can keep the 32.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -203,32 +203,32 @@ export const META: StockStory = {
     },
     {
       "title": "11.9% free-cash-flow margin funds the debate",
-      "thesis": "For Meta Platforms, free cash flow was $28.6B on $241.6B of revenue, a 11.9% margin. At 13.5x EV/EBITDA versus a five-year median of 24.1x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "For Meta Platforms, free cash flow was $28.6B on $241.6B of revenue, a 11.9% margin. At 15.3x EV/EBITDA versus a five-year median of 25.7x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "META free cash flow: $28.6B.",
         "META net debt / EBITDA: 0.0x.",
-        "Five-year P/E median: 37.4x."
+        "Five-year P/E median: 39.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -0.8% over the past year and -2.4% year to date, ending at $633.47. That is 43.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -74.5%.",
-      "The price is -1.1% below its 50-day average and 41.1% above its 200-day average. For Meta Platforms, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -5.1% over the past year and -3.6% year to date, ending at $625.70. That is 40.6% of the 52-week range. Meta's ad machine is funding an expensive bet on the next computing platform: The largest peak-to-trough drawdown in the available year was -74.7%.",
+      "The price is -2.7% below its 50-day average and 38.8% above its 200-day average. For Meta Platforms, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "META 1Y -0.8%; YTD -2.4%; five-year cumulative +105.9%."
+        "detail": "META 1Y -5.1%; YTD -3.6%; five-year cumulative +98.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $640.69; 200-day average $448.80."
+        "detail": "50-day average $643.38; 200-day average $450.81."
       },
       {
         "title": "Risk",
-        "detail": "META maximum drawdown -74.5%; 52-week range $520.26 to $779.82; the dates differ by ticker."
+        "detail": "META maximum drawdown -74.7%; 52-week range $520.26 to $779.82; the dates differ by ticker."
       }
     ]
   },
@@ -243,12 +243,12 @@ export const META: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 13.5x EV/EBITDA, versus a five-year median of 24.1x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Meta Platforms, the FCF yield is 2.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 15.3x EV/EBITDA, versus a five-year median of 25.7x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Meta Platforms, the FCF yield is 1.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -2,6 +2,7 @@
   "ticker": "AVGO",
   "cik": "0001730168",
   "entityName": "Broadcom Inc.",
+  "sharesOutstanding": 4773629865,
   "quarterly": [
     {
       "period": "Q4",

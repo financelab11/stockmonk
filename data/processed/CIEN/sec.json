@@ -2,6 +2,7 @@
   "ticker": "CIEN",
   "cik": "0000936395",
   "entityName": "Ciena Corp",
+  "sharesOutstanding": 141808525,
   "quarterly": [
     {
       "period": "Q4",

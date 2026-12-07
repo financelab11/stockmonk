@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 109.11000061035156,
-    "prevClose": 110.33000183105469,
-    "changePct": -0.011057746763851961,
-    "asOf": "2026-11-30",
+    "close": 105.36000061035156,
+    "prevClose": 104.36000061035156,
+    "changePct": 0.009582215352160528,
+    "asOf": "2026-12-04",
     "high52": 113.62999725341797,
     "low52": 87.05000305175781,
-    "marketCap": 35518069609.6449,
+    "marketCap": 34297349599.644897,
     "sharesOutstanding": 325525336,
-    "dividendYield": 0,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0
   },
   "ttm": {
     "period": "TTM",
@@ -1403,14 +1399,14 @@
     "interestCover": null,
     "freeCashFlowTtm": 5629000000,
     "ebitdaTtm": null,
-    "pe": 8.114706330739068,
+    "pe": 7.835812108669156,
     "evEbitda": null,
-    "evSales": 1.8301240605839226,
-    "pfcf": 6.30983649132082,
-    "fcfYield": 0.15848271209174752,
-    "return1y": 0.1712107806059422,
-    "returnYtd": 0.1624760270704506,
-    "return5y": 1.817189084220784
+    "evSales": 1.7651160719802375,
+    "pfcf": 6.092973814113501,
+    "fcfYield": 0.1641234691807871,
+    "return1y": 0.14038317249038013,
+    "returnYtd": 0.12252290565968416,
+    "return5y": 1.568392806545226
   },
   "factorChips": [
     {
@@ -1446,7 +1442,7 @@
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -1566,10 +1562,10 @@
     },
     {
       "date": "2023-05-01",
-      "pe": 11.015156842369853,
+      "pe": 11.015156842369855,
       "evEbitda": null,
-      "evSales": 2.070939635205859,
-      "pfcf": 7.494059413130079
+      "evSales": 2.0709396352058596,
+      "pfcf": 7.4940594131300795
     },
     {
       "date": "2023-06-01",
@@ -1864,6 +1860,13 @@
       "evEbitda": null,
       "evSales": 1.782900997280741,
       "pfcf": 7.126611993474947
+    },
+    {
+      "date": "2026-12-01",
+      "pe": 7.85514893360796,
+      "evEbitda": null,
+      "evSales": 1.7696233295559718,
+      "pfcf": 6.1080097499381845
     }
   ],
   "sources": [
@@ -1875,7 +1878,7 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/ACGL",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     },
     {
       "name": "SEC EDGAR 8-K earnings release",
@@ -1883,5 +1886,5 @@
       "date": "2026-10-27"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:23.025Z"
+  "updatedAt": "2026-12-07T07:21:00.209Z"
 }

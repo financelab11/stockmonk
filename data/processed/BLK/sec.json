@@ -2,6 +2,7 @@
   "ticker": "BLK",
   "cik": "0002012383",
   "entityName": "BlackRock, Inc.",
+  "sharesOutstanding": 154926181,
   "quarterly": [
     {
       "period": "Q3",

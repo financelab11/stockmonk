@@ -10,15 +10,15 @@ export const DGX: StockStory = {
     "DGX growth: revenue +9.1% to $11.8B, with a 5.6% multi-year CAGR.",
     "DGX profitability: operating margin 14.6%, 10.1% ROIC and 14.8% ROE.",
     "DGX cash: $1.4B of free cash flow and $4.8B of net debt.",
-    "DGX valuation: P/E 25.6x and EV/EBITDA 14.6x against 28.9x for peers."
+    "DGX valuation: P/E 26.3x and EV/EBITDA 14.9x against 29.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1022079/000102207926000015/dgx-20251231.htm",
   "irUrl": "https://www.questdiagnostics.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const DGX: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.6x EV/EBITDA, versus a five-year median of 11.5x, the market is capitalising the current cash flow and a path to patients, price and patent life. Quest Diagnostics: The FCF yield is 4.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 14.9x EV/EBITDA, versus a five-year median of 11.5x, the market is capitalising the current cash flow and a path to patients, price and patent life. Quest Diagnostics: The FCF yield is 4.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Quest Diagnostics is 6 companies in Diagnostics & Research. Median peer revenue growth was 5.9%, operating margin 20.8% and return on invested capital 7.9%. Quest Diagnostics grew 9.1% and earned 14.6%, a -6.2% margin gap to that peer median.",
-      "Lab network and test menu. For Quest Diagnostics, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 36.0x trailing earnings and 28.9x EV/EBITDA; Quest Diagnostics trades at 25.6x and 14.6x. The competitive test is whether patients, price and patent life can keep the 14.6% operating margin against that peer set."
+      "Lab network and test menu. For Quest Diagnostics, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 36.3x trailing earnings and 29.1x EV/EBITDA; Quest Diagnostics trades at 26.3x and 14.9x. The competitive test is whether patients, price and patent life can keep the 14.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const DGX: StockStory = {
     },
     {
       "title": "11.6% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.4B on $11.8B of revenue, a 11.6% margin. At 14.6x EV/EBITDA versus a five-year median of 11.5x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $1.4B on $11.8B of revenue, a 11.6% margin. At 14.9x EV/EBITDA versus a five-year median of 11.5x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "DGX free cash flow: $1.4B.",
         "DGX net debt / EBITDA: 2.1x.",
-        "Five-year P/E median: 18.7x."
+        "Five-year P/E median: 18.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +45.5% over the past year and +53.9% year to date, ending at $262.99. That is 94.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -31.5%.",
-      "The price is 32.4% above its 50-day average and 73.2% above its 200-day average. For Quest Diagnostics, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +49.3% over the past year and +58.2% year to date, ending at $270.37. That is 99.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -32.1%.",
+      "The price is 35.3% above its 50-day average and 77.2% above its 200-day average. For Quest Diagnostics, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DGX 1Y +45.5%; YTD +53.9%; five-year cumulative +91.5%."
+        "detail": "DGX 1Y +49.3%; YTD +58.2%; five-year cumulative +88.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $198.66; 200-day average $151.88."
+        "detail": "50-day average $199.77; 200-day average $152.60."
       },
       {
         "title": "Risk",
-        "detail": "DGX maximum drawdown -31.5%; 52-week range $171.18 to $268.37; the dates differ by ticker."
+        "detail": "DGX maximum drawdown -32.1%; 52-week range $171.18 to $271.38; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const DGX: StockStory = {
     "paragraphs": [
       "Quest Diagnostics runs diagnostic labs, a volume business where reimbursement, test mix and lab efficiency drive margins. Revenue was $11.8B, +9.1% year over year, at a 14.6% operating margin and $1.4B of free cash flow. The latest quarter (Q3 FY26) grew 10.0%.",
       "Diagnostic Information Services Business at 97.7% and Other Bets at 2.3%. The operating margin is 14.6% against a 20.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $262.99, the equity is worth $28.9B. 25.6x trailing earnings and 14.6x EV/EBITDA compare with peer medians of 36.0x and 28.9x. Quest Diagnostics: The 14.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $270.37, the equity is worth $29.7B. 26.3x trailing earnings and 14.9x EV/EBITDA compare with peer medians of 36.3x and 29.1x. The 14.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const DGX: StockStory = {
     "paragraphs": [
       "Revenue compounded at 5.6% from the first to the latest fiscal year for Quest Diagnostics. The latest quarter (Q3 FY26) grew 10.0%. The current-year consensus looks for 9.5% revenue growth and $11.32 of EPS.",
       "Diagnostic Information Services Business is 97.7% of revenue and the largest source of incremental growth. Margin and esoteric mix.",
-      "The next evidence is the reported revenue run rate of $11.8B against the 5.6% historical CAGR and the +45.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $11.8B against the 5.6% historical CAGR and the +49.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const DGX: StockStory = {
   "cash": {
     "paragraphs": [
       "Quest Diagnostics generated $1.4B, a 11.6% margin. Capital expenditure was $527M, or 4.8% of revenue. Operating cash flow covered 190.1% of net income, which is the first test of earnings quality.",
-      "Net debt is $4.8B, or 2.1x EBITDA. Interest cover was 6.9x. Quest Diagnostics bought back 1.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $4.8B, or 2.1x EBITDA. Interest cover was 6.9x. Quest Diagnostics bought back 1.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is cash runway and milestone payments: the 11.6% FCF margin and $4.8B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const DGX: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 25.6x trailing earnings and 14.6x EV/EBITDA, versus peer medians of 36.0x and 28.9x. The five-year P/E range is 6.5x to 25.1x, with a median of 18.7x. On EV/EBITDA the stock is 49.5% below the peer median.",
-      "On the current-year consensus EPS of $11.32, the shares trade at 23.2x, which is a third-party estimate rather than a company forecast. Quest Diagnostics: 14.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.8% and the earnings yield is 3.9%."
+      "The shares trade at 26.3x trailing earnings and 14.9x EV/EBITDA, versus peer medians of 36.3x and 29.1x. The five-year P/E range is 6.5x to 25.7x, with a median of 18.8x. On EV/EBITDA the stock is 48.6% below the peer median.",
+      "On the current-year consensus EPS of $11.32, the shares trade at 23.9x, which is a third-party estimate rather than a company forecast. 14.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.6% and the earnings yield is 3.8%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "DGX P/E 25.6x; EV/EBITDA 14.6x; EV/Sales 2.8x."
+        "detail": "DGX P/E 26.3x; EV/EBITDA 14.9x; EV/Sales 2.9x."
       },
       {
         "title": "History",
-        "detail": "P/E median 18.7x; EV/EBITDA median 11.5x."
+        "detail": "P/E median 18.8x; EV/EBITDA median 11.5x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.8%; forward P/E 23.2x."
+        "detail": "FCF yield 4.6%; forward P/E 23.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "15 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $257.53, with a range of $235.00 to $279.00. That is the third-party view for Quest Diagnostics dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $12.1B of revenue and $11.32 of EPS, implying 9.5% revenue growth. The next fiscal year is $12.6B and $11.98. Quest Diagnostics: EPS estimates are +0.2% over 30 days and +1.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 14.6x EV/EBITDA and 4.8% FCF yield are the independent checks on it."
+      "15 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $257.53, with a range of $235.00 to $279.00. That is the third-party view for Quest Diagnostics dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $12.1B of revenue and $11.32 of EPS, implying 9.5% revenue growth. The next fiscal year is $12.6B and $11.98. EPS estimates are +0.2% over 30 days and +1.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 14.9x EV/EBITDA and 4.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const DGX: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "15 analysts; consensus dated Dec 1, 2026."
+        "detail": "15 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const DGX: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 25.6x trailing earnings and 14.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.8% FCF yield and the peer multiple spread for DGX."
+        "detail": "The 26.3x trailing earnings and 14.9x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.6% FCF yield and the peer multiple spread for DGX."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const DGX: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Quest Diagnostics combines 9.1% revenue growth, 14.6% operating margin and $1.4B of free cash flow. Quest Diagnostics: The evidence supports a profitable business at a 14.6x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Quest Diagnostics combines 9.1% revenue growth, 14.6% operating margin and $1.4B of free cash flow. The evidence supports a profitable business at a 14.9x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "Quest Diagnostics: The catalyst to watch is Margin and esoteric mix. (2) For Quest Diagnostics, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "DGX: does 9.1% growth persist after the latest quarter?",
       "What happens to the 14.6% margin if R&D, manufacturing and commercial spend rises?",
-      "DGX: what does the 14.6x EV/EBITDA multiple require from free cash flow?"
+      "DGX: what does the 14.9x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

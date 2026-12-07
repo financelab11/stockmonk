@@ -10,15 +10,15 @@ export const CI: StockStory = {
     "CI growth: revenue +6.8% to $286.3B, with a 28.1% multi-year CAGR.",
     "CI profitability: operating margin 3.4%, 10.7% ROIC and 13.8% ROE.",
     "CI cash: free cash flow not available and $22.1B of net debt.",
-    "CI valuation: P/E 11.9x and EV/EBITDA 7.4x against 11.3x for peers."
+    "CI valuation: P/E 12.0x and EV/EBITDA 7.4x against 11.3x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000006/ci-20251231.htm",
   "irUrl": "https://www.thecignagroup.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const CI: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for The Cigna Group is 5 companies in Healthcare Plans. The Cigna Group: Median peer revenue growth was 3.6%, operating margin 2.7% and return on invested capital 5.9%. The Cigna Group grew 6.8% and earned 3.4%, a 0.7% margin gap to that peer median.",
-      "Evernorth pharmacy and benefits scale, plus the Cigna healthcare network. For The Cigna Group, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 18.2x trailing earnings and 11.3x EV/EBITDA; The Cigna Group trades at 11.9x and 7.4x. The competitive test is whether patients, price and patent life can keep the 3.4% operating margin against that peer set."
+      "Evernorth pharmacy and benefits scale, plus the Cigna healthcare network. For The Cigna Group, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 18.4x trailing earnings and 11.3x EV/EBITDA; The Cigna Group trades at 12.0x and 7.4x. The competitive test is whether patients, price and patent life can keep the 3.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const CI: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +1.4% over the past year and -1.2% year to date, ending at $271.29. That is 22.3% of the 52-week range. The Cigna Group: The largest peak-to-trough drawdown in the available year was -35.3%.",
-      "The price is -6.2% below its 50-day average and -0.1% below its 200-day average. For The Cigna Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +3.7% over the past year and -0.2% year to date, ending at $273.82. That is 26.5% of the 52-week range. The Cigna Group: The largest peak-to-trough drawdown in the available year was -34.1%.",
+      "The price is -5.6% below its 50-day average and 0.5% above its 200-day average. For The Cigna Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CI 1Y +1.4%; YTD -1.2%; five-year cumulative +52.9%."
+        "detail": "CI 1Y +3.7%; YTD -0.2%; five-year cumulative +44.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $289.37; 200-day average $271.67."
+        "detail": "50-day average $290.21; 200-day average $272.44."
       },
       {
         "title": "Risk",
-        "detail": "CI maximum drawdown -35.3%; 52-week range $257.85 to $318.05; the dates differ by ticker."
+        "detail": "CI maximum drawdown -34.1%; 52-week range $257.85 to $318.05; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CI: StockStory = {
     "paragraphs": [
       "Cigna is a managed-care and pharmacy-benefits company, so medical costs, client retention and Evernorth margins drive earnings. Revenue was $286.3B, +6.8% year over year, at a 3.4% operating margin. The latest quarter (Q3 FY26) grew 5.6%.",
       "Evernorth at 85.5% and Cigna Healthcare at 17.2%. The operating margin is 3.4% against a 2.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $271.29, the equity is worth $71.5B. 11.9x trailing earnings and 7.4x EV/EBITDA compare with peer medians of 18.2x and 11.3x. The 7.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $273.82, the equity is worth $72.2B. 12.0x trailing earnings and 7.4x EV/EBITDA compare with peer medians of 18.4x and 11.3x. The Cigna Group: The 7.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const CI: StockStory = {
     "paragraphs": [
       "Revenue compounded at 28.1% from the first to the latest fiscal year for The Cigna Group. The latest quarter (Q3 FY26) grew 5.6%. The current-year consensus looks for 5.0% revenue growth and $30.66 of EPS.",
       "Evernorth is 85.5% of revenue and the largest source of incremental growth. Evernorth growth and specialty-pharmacy economics.",
-      "The next evidence is the reported revenue run rate of $286.3B against the 28.1% historical CAGR and the +1.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $286.3B against the 28.1% historical CAGR and the +3.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const CI: StockStory = {
   "cash": {
     "paragraphs": [
       "The Cigna Group generated no disclosed free cash flow. The Cigna Group: Capital expenditure was not disclosed in the current extract, or 0.0% of revenue. Operating cash flow covered 161.2% of net income, which is the first test of earnings quality.",
-      "Net debt is $22.1B, or 1.7x EBITDA. Interest cover was 7.1x. The Cigna Group bought back 5.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $22.1B, or 1.7x EBITDA. Interest cover was 7.1x. The Cigna Group bought back 5.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is cash runway and milestone payments: the not available FCF margin and $22.1B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,13 +207,13 @@ export const CI: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 11.9x trailing earnings and 7.4x EV/EBITDA, versus peer medians of 18.2x and 11.3x. The five-year P/E range is 7.5x to 21.2x, with a median of 12.6x. On EV/EBITDA the stock is 34.7% below the peer median.",
-      "On the current-year consensus EPS of $30.66, the shares trade at 8.8x, which is a third-party estimate rather than a company forecast. 7.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The Cigna Group: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+      "The shares trade at 12.0x trailing earnings and 7.4x EV/EBITDA, versus peer medians of 18.4x and 11.3x. The five-year P/E range is 7.5x to 21.2x, with a median of 12.6x. On EV/EBITDA the stock is 34.0% below the peer median.",
+      "On the current-year consensus EPS of $30.66, the shares trade at 8.9x, which is a third-party estimate rather than a company forecast. The Cigna Group: 7.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The Cigna Group: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CI P/E 11.9x; EV/EBITDA 7.4x; EV/Sales 0.3x."
+        "detail": "CI P/E 12.0x; EV/EBITDA 7.4x; EV/Sales 0.3x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const CI: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield not meaningful; forward P/E 8.8x."
+        "detail": "FCF yield not meaningful; forward P/E 8.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "25 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $344.40, with a range of $304.00 to $400.00. That is the third-party view for The Cigna Group dated Dec 1, 2026, not a Stockmonk target.",
+      "25 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $344.40, with a range of $304.00 to $400.00. That is the third-party view for The Cigna Group dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $288.6B of revenue and $30.66 of EPS, implying 5.0% revenue growth. The next fiscal year is $299.6B and $33.28. The Cigna Group: EPS estimates are +0.5% over 30 days and +0.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 7.4x EV/EBITDA and not available FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 7.4x EV/EBITDA and not available FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const CI: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "25 analysts; consensus dated Dec 1, 2026."
+        "detail": "25 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const CI: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 11.9x trailing earnings and 7.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 12.0x trailing earnings and 7.4x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for CI."
       },
       {

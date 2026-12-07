@@ -1,7 +1,7 @@
 {
   "ticker": "ADI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ADI/analysis",
   "targetMean": 441.34375,
   "targetHigh": 575,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2027-01-31",
-      "revenueAvg": 4408385150,
-      "revenueGrowth": 0.39490002,
+      "revenueAvg": 4408035770,
+      "revenueGrowth": 0.3948,
       "epsAvg": 3.82368,
       "epsGrowth": 0.5543,
       "analystCount": 25
@@ -28,8 +28,8 @@
     {
       "period": "Following quarter",
       "endDate": "2027-04-30",
-      "revenueAvg": 4626430120,
-      "revenueGrowth": 0.2768,
+      "revenueAvg": 4627412200,
+      "revenueGrowth": 0.2771,
       "epsAvg": 4.13907,
       "epsGrowth": 0.3395,
       "analystCount": 25
@@ -37,20 +37,20 @@
     {
       "period": "Current fiscal year",
       "endDate": "2027-10-31",
-      "revenueAvg": 18831562130,
-      "revenueGrowth": 0.24059999,
-      "epsAvg": 16.9229,
-      "epsGrowth": 0.29680002,
+      "revenueAvg": 18835646190,
+      "revenueGrowth": 0.2409,
+      "epsAvg": 16.96096,
+      "epsGrowth": 0.2997,
       "analystCount": 31
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-10-31",
-      "revenueAvg": 20896800480,
-      "revenueGrowth": 0.1097,
-      "epsAvg": 19.85602,
-      "epsGrowth": 0.1733,
-      "analystCount": 25
+      "revenueAvg": 20932629040,
+      "revenueGrowth": 0.1113,
+      "epsAvg": 19.80261,
+      "epsGrowth": 0.1675,
+      "analystCount": 27
     }
   ],
   "history": [
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2027-01-31",
-    "revenueAvg": 4408385150,
-    "revenueGrowth": 0.39490002,
+    "revenueAvg": 4408035770,
+    "revenueGrowth": 0.3948,
     "epsAvg": 3.82368,
     "epsGrowth": 0.5543,
     "analystCount": 25
   },
   "revisions": {
-    "eps7d": 0.023975186773863122,
-    "eps30d": 0.0251587300144962,
-    "eps60d": 0.03580441341100116,
-    "eps90d": 0.031536946101068386,
+    "eps7d": 0.025357419002255632,
+    "eps30d": 0.02746433610236254,
+    "eps60d": 0.03813396189113316,
+    "eps90d": 0.03385689694688132,
     "revenue30d": null
   }
 }

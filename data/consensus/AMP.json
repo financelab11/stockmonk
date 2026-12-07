@@ -1,12 +1,12 @@
 {
   "ticker": "AMP",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AMP/analysis",
   "targetMean": 545.1818,
   "targetHigh": 638,
   "targetLow": 447,
-  "recommendationKey": "hold",
+  "recommendationKey": "none",
   "analystCount": 11,
   "distribution": {
     "strongBuy": 1,

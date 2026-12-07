@@ -1,16 +1,16 @@
 {
   "ticker": "MTSI",
-  "asOf": "2025-10-03",
+  "asOf": "2026-10-02",
   "source": {
     "name": "MACOM Technology Solutions Holdings, Inc. Form 10-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359425000054/mtsi-20251003.htm",
-    "date": "2025-11-14"
+    "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm",
+    "date": "2026-11-12"
   },
   "segmentLabel": "Reportable segment",
   "segments": [
     {
       "name": "Reportable",
-      "revenue": 967258000,
+      "revenue": 1327623000,
       "share": 1
     }
   ],
@@ -18,23 +18,23 @@
   "geography": [
     {
       "name": "United States",
-      "revenue": 422857000,
-      "share": 0.43717084790200755
+      "revenue": 505795000,
+      "share": 0.38097788302854046
     },
     {
       "name": "China",
-      "revenue": 274627000,
-      "share": 0.28392321386848185
+      "revenue": 501028000,
+      "share": 0.3773872552674969
     },
     {
       "name": "Other Countries",
-      "revenue": 158276000,
-      "share": 0.16363369442279102
+      "revenue": 166348000,
+      "share": 0.12529761837509595
     },
     {
       "name": "Asia Pacific",
-      "revenue": 111498000,
-      "share": 0.11527224380671962
+      "revenue": 154452000,
+      "share": 0.1163372433288667
     }
   ]
 }

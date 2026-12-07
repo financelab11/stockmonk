@@ -2,6 +2,7 @@
   "ticker": "C",
   "cik": "0000831001",
   "entityName": "Citigroup Inc",
+  "sharesOutstanding": 1749319009,
   "quarterly": [
     {
       "period": "Q1",

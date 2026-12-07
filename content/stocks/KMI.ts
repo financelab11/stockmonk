@@ -10,15 +10,15 @@ export const KMI: StockStory = {
     "KMI growth: revenue +13.4% to $16.7B, with a 1.9% multi-year CAGR.",
     "KMI profitability: operating margin 31.7%, 6.4% ROIC and 11.4% ROE.",
     "KMI cash: $3.1B of free cash flow and $32.2B of net debt.",
-    "KMI valuation: P/E 19.8x and EV/EBITDA 13.2x against 10.9x for peers."
+    "KMI valuation: P/E 20.5x and EV/EBITDA 13.6x against 11.3x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000011/kmi-20251231.htm",
   "irUrl": "https://www.kindermorgan.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const KMI: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 13.2x EV/EBITDA, versus a five-year median of 13.2x, the market is capitalising the current cash flow and a path to production, realised price and differentials. Kinder Morgan: The FCF yield is 4.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 13.6x EV/EBITDA, versus a five-year median of 13.3x, the market is capitalising the current cash flow and a path to production, realised price and differentials. Kinder Morgan: The FCF yield is 4.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Kinder Morgan is 3 companies in Oil & Gas Midstream. Median peer revenue growth was 27.9%, operating margin 27.5% and return on invested capital 9.9%. Kinder Morgan grew 13.4% and earned 31.7%, a 4.3% margin gap to that peer median.",
-      "Natural-gas pipeline network. For Kinder Morgan, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 20.9x trailing earnings and 10.9x EV/EBITDA; Kinder Morgan trades at 19.8x and 13.2x. The competitive test is whether production, realised price and differentials can keep the 31.7% operating margin against that peer set."
+      "Natural-gas pipeline network. For Kinder Morgan, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 21.8x trailing earnings and 11.3x EV/EBITDA; Kinder Morgan trades at 20.5x and 13.6x. The competitive test is whether production, realised price and differentials can keep the 31.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const KMI: StockStory = {
     },
     {
       "title": "18.4% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $3.1B on $16.7B of revenue, a 18.4% margin. At 13.2x EV/EBITDA versus a five-year median of 13.2x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "thesis": "Free cash flow was $3.1B on $16.7B of revenue, a 18.4% margin. At 13.6x EV/EBITDA versus a five-year median of 13.3x, the market is paying for the current cash profile and reinvestment and distributions.",
       "evidence": [
         "KMI free cash flow: $3.1B.",
         "KMI net debt / EBITDA: 4.1x.",
-        "Five-year P/E median: 20.7x."
+        "Five-year P/E median: 20.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +21.6% over the past year and +19.8% year to date, ending at $31.98. That is 67.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -26.4%.",
-      "The price is 5.3% above its 50-day average and 42.1% above its 200-day average. For Kinder Morgan, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +23.9% over the past year and +24.4% year to date, ending at $33.23. That is 81.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -29.2%.",
+      "The price is 9.2% above its 50-day average and 47.3% above its 200-day average. For Kinder Morgan, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "KMI 1Y +21.6%; YTD +19.8%; five-year cumulative +172.6%."
+        "detail": "KMI 1Y +23.9%; YTD +24.4%; five-year cumulative +174.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $30.38; 200-day average $22.50."
+        "detail": "50-day average $30.43; 200-day average $22.57."
       },
       {
         "title": "Risk",
-        "detail": "KMI maximum drawdown -26.4%; 52-week range $26.24 to $34.81; the dates differ by ticker."
+        "detail": "KMI maximum drawdown -29.2%; 52-week range $26.24 to $34.81; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const KMI: StockStory = {
     "paragraphs": [
       "Kinder Morgan owns natural-gas pipelines and terminals, a fee-based midstream business where volumes, contract rates and capex drive cash flow. Revenue was $16.7B, +13.4% year over year, at a 31.7% operating margin and $3.1B of free cash flow. The latest quarter (Q3 FY26) grew 12.4%.",
       "Natural Gas Pipelines at 72.3%, Products Pipelines at 17.7% and Co2 at 7.7%. The US is 111.3% of revenue. The operating margin is 31.7% against a 27.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $31.98, the equity is worth $71.2B. 19.8x trailing earnings and 13.2x EV/EBITDA compare with peer medians of 20.9x and 10.9x. Kinder Morgan: The 13.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $33.23, the equity is worth $74B. 20.5x trailing earnings and 13.6x EV/EBITDA compare with peer medians of 21.8x and 11.3x. The 13.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const KMI: StockStory = {
     "paragraphs": [
       "Revenue compounded at 1.9% from the first to the latest fiscal year for Kinder Morgan. The latest quarter (Q3 FY26) grew 12.4%. The current-year consensus looks for 8.4% revenue growth and $1.58 of EPS.",
       "Natural Gas Pipelines is 72.3% of revenue and the largest source of incremental growth. Gas demand and expansion projects.",
-      "The next evidence is the reported revenue run rate of $16.7B against the 1.9% historical CAGR and the +21.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $16.7B against the 1.9% historical CAGR and the +23.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const KMI: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $13.3B in FY2018 to $15.2B in FY2025. The operating margin expanded from 28.5% to 31.1%. The latest quarter (Q3 FY26) grew 12.4% and earned 27.7%.",
-      "Net margin was 21.5%, and diluted EPS was $1.62, +32.8% year over year. KMI cash conversion was 2.7%, so the accounting net margin is not the only test.",
+      "Net margin was 21.5%, and diluted EPS was $1.62, +32.8% year over year. KMI cash conversion was 2.6%, so the accounting net margin is not the only test.",
       "The reported revenue base is $16.7B and the latest quarter grew 12.4%; the operating margin of 31.7% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const KMI: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 19.8x trailing earnings and 13.2x EV/EBITDA, versus peer medians of 20.9x and 10.9x. The five-year P/E range is 13.4x to 32.2x, with a median of 20.7x. On EV/EBITDA the stock is 21.2% above the peer median.",
-      "On the current-year consensus EPS of $1.58, the shares trade at 20.2x, which is a third-party estimate rather than a company forecast. Kinder Morgan: 13.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.3% and the earnings yield is 5.1%."
+      "The shares trade at 20.5x trailing earnings and 13.6x EV/EBITDA, versus peer medians of 21.8x and 11.3x. The five-year P/E range is 13.4x to 32.2x, with a median of 20.5x. Kinder Morgan: On EV/EBITDA the stock is 20.6% above the peer median.",
+      "On the current-year consensus EPS of $1.58, the shares trade at 21.0x, which is a third-party estimate rather than a company forecast. 13.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.2% and the earnings yield is 4.9%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "KMI P/E 19.8x; EV/EBITDA 13.2x; EV/Sales 6.2x."
+        "detail": "KMI P/E 20.5x; EV/EBITDA 13.6x; EV/Sales 6.3x."
       },
       {
         "title": "History",
-        "detail": "P/E median 20.7x; EV/EBITDA median 13.2x."
+        "detail": "P/E median 20.5x; EV/EBITDA median 13.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.3%; forward P/E 20.2x."
+        "detail": "FCF yield 4.2%; forward P/E 21.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $37.36, with a range of $32.00 to $43.00. That is the third-party view for Kinder Morgan dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $18.4B of revenue and $1.58 of EPS, implying 8.4% revenue growth. The next fiscal year is $18.5B and $1.54. EPS estimates are +0.6% over 30 days and +1.9% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 13.2x EV/EBITDA and 4.3% FCF yield are the independent checks on it."
+      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $37.36, with a range of $32.00 to $43.00. That is the third-party view for Kinder Morgan dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $18.4B of revenue and $1.58 of EPS, implying 8.4% revenue growth. The next fiscal year is $18.5B and $1.54. EPS estimates are +0.4% over 30 days and +2.0% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 13.6x EV/EBITDA and 4.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const KMI: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "KMI 30-day EPS revision +0.6%; 90-day +1.9%."
+        "detail": "KMI 30-day EPS revision +0.4%; 90-day +2.0%."
       },
       {
         "title": "Coverage",
-        "detail": "22 analysts; consensus dated Dec 1, 2026."
+        "detail": "22 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const KMI: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 19.8x trailing earnings and 13.2x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.3% FCF yield and the peer multiple spread for KMI."
+        "detail": "The 20.5x trailing earnings and 13.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.2% FCF yield and the peer multiple spread for KMI."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const KMI: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Kinder Morgan combines 13.4% revenue growth, 31.7% operating margin and $3.1B of free cash flow. Kinder Morgan: The evidence supports a profitable business at a 13.2x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
+      "Kinder Morgan combines 13.4% revenue growth, 31.7% operating margin and $3.1B of free cash flow. The evidence supports a profitable business at a 13.6x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
       "The catalyst to watch is Gas demand and expansion projects. For Kinder Morgan, the view would improve if the reinvestment and distributions test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "KMI: does 13.4% growth persist after the latest quarter?",
       "What happens to the 31.7% margin if lifting costs, royalties and maintenance rises?",
-      "KMI: what does the 13.2x EV/EBITDA multiple require from free cash flow?"
+      "KMI: what does the 13.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

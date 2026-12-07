@@ -10,15 +10,15 @@ export const DIOD: StockStory = {
     "DIOD growth: revenue +24.2% to $1.8B, with a 2.9% multi-year CAGR.",
     "DIOD profitability: operating margin 7.3%, 4.6% ROIC and 5.9% ROE.",
     "DIOD cash: $123.6M of free cash flow and $181.3M of net cash.",
-    "DIOD valuation: P/E 32.9x and EV/EBITDA 14.3x against 28.0x for peers."
+    "DIOD valuation: P/E 33.3x and EV/EBITDA 14.5x against 25.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/29002/000119312526044918/diod-20251231.htm",
   "irUrl": "https://www.diodes.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,17 +29,17 @@ export const DIOD: StockStory = {
     },
     {
       "question": "Can the 7.3% operating margin hold?",
-      "answer": "The operating margin is -34.5% below the 41.8% peer median. Return on invested capital was 4.6%, against a 17.5% peer median. For Diodes, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+      "answer": "The operating margin is -36.0% below the 43.3% peer median. Return on invested capital was 4.6%, against a 18.0% peer median. For Diodes, the margin test is utilisation, mix and pricing, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 14.3x EV/EBITDA, versus a five-year median of 7.4x, the market is capitalising the current cash flow and a path to design wins and content per system. Diodes: The FCF yield is 3.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 14.5x EV/EBITDA, versus a five-year median of 7.6x, the market is capitalising the current cash flow and a path to design wins and content per system. Diodes: The FCF yield is 3.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Diodes is 6 companies in Semiconductors. Diodes: Median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. Diodes grew 24.2% and earned 7.3%, a -34.5% margin gap to that peer median.",
-      "Discrete and analog chips. For Diodes, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Diodes trades at 32.9x and 14.3x. The competitive test is whether design wins and content per system can keep the 7.3% operating margin against that peer set."
+      "The comparison set for Diodes is 6 companies in Semiconductors. Diodes: Median peer revenue growth was 45.3%, operating margin 43.3% and return on invested capital 18.0%. Diodes grew 24.2% and earned 7.3%, a -36.0% margin gap to that peer median.",
+      "Discrete and analog chips. For Diodes, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 33.8x trailing earnings and 25.4x EV/EBITDA; Diodes trades at 33.3x and 14.5x. The competitive test is whether design wins and content per system can keep the 7.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const DIOD: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "DIOD earned 7.3% against a 41.8% median peer margin and 17.5% median peer ROIC."
+        "detail": "DIOD earned 7.3% against a 43.3% median peer margin and 18.0% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,50 +69,50 @@ export const DIOD: StockStory = {
     },
     {
       "title": "7.3% operating margin is the test",
-      "thesis": "The operating margin is 7.3% against a 41.8% peer median. Return on invested capital was 4.6% versus 17.5% for peers. Discrete and analog chips.",
+      "thesis": "The operating margin is 7.3% against a 43.3% peer median. Return on invested capital was 4.6% versus 18.0% for peers. Discrete and analog chips.",
       "evidence": [
         "DIOD operating margin: 7.3%.",
         "DIOD ROIC: 4.6%.",
-        "DIOD peer median operating margin: 41.8%."
+        "DIOD peer median operating margin: 43.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "7.0% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $123.6M on $1.8B of revenue, a 7.0% margin. At 14.3x EV/EBITDA versus a five-year median of 7.4x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "Free cash flow was $123.6M on $1.8B of revenue, a 7.0% margin. At 14.5x EV/EBITDA versus a five-year median of 7.6x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "DIOD free cash flow: $123.6M.",
         "DIOD net debt / EBITDA: -0.7x.",
-        "Five-year P/E median: 13.3x."
+        "Five-year P/E median: 13.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +80.4% over the past year and +61.9% year to date, ending at $83.28. That is 47.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -67.3%.",
-      "The price is 19.4% above its 50-day average and 14.2% above its 200-day average. For Diodes, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +62.9% over the past year and +63.7% year to date, ending at $84.18. That is 45.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -69.4%.",
+      "The price is 19.3% above its 50-day average and 15.2% above its 200-day average. For Diodes, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DIOD 1Y +80.4%; YTD +61.9%; five-year cumulative -22.1%."
+        "detail": "DIOD 1Y +62.9%; YTD +63.7%; five-year cumulative -20.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $69.76; 200-day average $72.90."
+        "detail": "50-day average $70.57; 200-day average $73.10."
       },
       {
         "title": "Risk",
-        "detail": "DIOD maximum drawdown -67.3%; 52-week range $45.35 to $125.99; the dates differ by ticker."
+        "detail": "DIOD maximum drawdown -69.4%; 52-week range $49.13 to $125.99; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "Diodes sells discrete and analog chips, a cyclical component supplier where inventory and end-market demand drive margins. Revenue was $1.8B, +24.2% year over year, at a 7.3% operating margin and $123.6M of free cash flow. The latest quarter (Q3 FY26) grew 35.8%.",
-      "Diodes reports a single consolidated revenue line. Americas is 72.9% of revenue. The operating margin is 7.3% against a 41.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $83.28, the equity is worth $3.8B. 32.9x trailing earnings and 14.3x EV/EBITDA compare with peer medians of 40.5x and 28.0x. The 14.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "Diodes reports a single consolidated revenue line. Americas is 72.9% of revenue. The operating margin is 7.3% against a 43.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $84.18, the equity is worth $3.8B. 33.3x trailing earnings and 14.5x EV/EBITDA compare with peer medians of 33.8x and 25.4x. Diodes: The 14.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const DIOD: StockStory = {
     "paragraphs": [
       "Revenue compounded at 2.9% from the first to the latest fiscal year for Diodes. The latest quarter (Q3 FY26) grew 35.8%. The current-year consensus looks for 30.5% revenue growth and $3.66 of EPS.",
       "Diodes reports one consolidated revenue line. Auto and industrial demand.",
-      "The next evidence is the reported revenue run rate of $1.8B against the 2.9% historical CAGR and the +80.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $1.8B against the 2.9% historical CAGR and the +62.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const DIOD: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 32.9x trailing earnings and 14.3x EV/EBITDA, versus peer medians of 40.5x and 28.0x. The five-year P/E range is 6.1x to 166.3x, with a median of 13.3x. On EV/EBITDA the stock is 48.9% below the peer median.",
-      "On the current-year consensus EPS of $3.66, the shares trade at 22.8x, which is a third-party estimate rather than a company forecast. 14.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.2% and the earnings yield is 3.0%."
+      "The shares trade at 33.3x trailing earnings and 14.5x EV/EBITDA, versus peer medians of 33.8x and 25.4x. The five-year P/E range is 6.1x to 166.3x, with a median of 13.5x. On EV/EBITDA the stock is 43.2% below the peer median.",
+      "On the current-year consensus EPS of $3.66, the shares trade at 23.0x, which is a third-party estimate rather than a company forecast. Diodes: 14.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Diodes: The FCF yield is 3.2% and the earnings yield is 3.0%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "DIOD P/E 32.9x; EV/EBITDA 14.3x; EV/Sales 2.0x."
+        "detail": "DIOD P/E 33.3x; EV/EBITDA 14.5x; EV/Sales 2.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 13.3x; EV/EBITDA median 7.4x."
+        "detail": "P/E median 13.5x; EV/EBITDA median 7.6x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.2%; forward P/E 22.8x."
+        "detail": "FCF yield 3.2%; forward P/E 23.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "5 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $121.40, with a range of $100.00 to $192.00. That is the third-party view for Diodes dated Dec 1, 2026, not a Stockmonk target.",
+      "5 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $121.40, with a range of $100.00 to $192.00. That is the third-party view for Diodes dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $1.9B of revenue and $3.66 of EPS, implying 30.5% revenue growth. The next fiscal year is $2.4B and $6.51. EPS estimates are +13.8% over 30 days and +13.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 14.3x EV/EBITDA and 3.2% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 14.5x EV/EBITDA and 3.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const DIOD: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "5 analysts; consensus dated Dec 1, 2026."
+        "detail": "5 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const DIOD: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 32.9x trailing earnings and 14.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 33.3x trailing earnings and 14.5x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 3.2% FCF yield and the peer multiple spread for DIOD."
       },
       {
@@ -297,13 +297,13 @@ export const DIOD: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Diodes combines 24.2% revenue growth, 7.3% operating margin and $123.6M of free cash flow. The evidence supports a profitable business at a 14.3x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
+      "Diodes combines 24.2% revenue growth, 7.3% operating margin and $123.6M of free cash flow. The evidence supports a profitable business at a 14.5x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
       "The catalyst to watch is Auto and industrial demand. For Diodes, the view would improve if the inventory, receivables and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "DIOD: does 24.2% growth persist after the latest quarter?",
       "What happens to the 7.3% margin if materials, fabrication and design spending rises?",
-      "DIOD: what does the 14.3x EV/EBITDA multiple require from free cash flow?"
+      "DIOD: what does the 14.5x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

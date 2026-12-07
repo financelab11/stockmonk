@@ -161,11 +161,11 @@ export const VKTX: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Viking Therapeutics is 6 companies in Biotechnology. For Viking Therapeutics, median peer revenue growth was 43.5%, operating margin 9.1% and return on invested capital -0.4%. ",
-      "Viking Therapeutics's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Viking Therapeutics, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 33.0x trailing earnings and 27.7x EV/EBITDA; Viking Therapeutics trades at not available and not available. For Viking Therapeutics, the competitive test is whether patients, price and patent life can keep the not available operating margin against that peer set."
+      "Viking Therapeutics's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Viking Therapeutics, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 34.9x trailing earnings and 29.4x EV/EBITDA; Viking Therapeutics trades at not available and not available. For Viking Therapeutics, the competitive test is whether patients, price and patent life can keep the not available operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -216,21 +216,21 @@ export const VKTX: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -5.7% over the past year and -8.0% year to date, ending at $32.59. That is 45.5% of the 52-week range. Viking Therapeutics is a bet on one obesity molecule: The largest peak-to-trough drawdown in the available year was -77.5%.",
-      "The price is 1.6% above its 50-day average and -3.8% below its 200-day average. For Viking Therapeutics, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -10.8% over the past year and -2.8% year to date, ending at $34.42. That is 55.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -75.7%.",
+      "The price is 7.2% above its 50-day average and 2.4% above its 200-day average. For Viking Therapeutics, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "VKTX 1Y -5.7%; YTD -8.0%; five-year cumulative +549.2%."
+        "detail": "VKTX 1Y -10.8%; YTD -2.8%; five-year cumulative +592.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $32.07; 200-day average $33.89."
+        "detail": "50-day average $32.10; 200-day average $33.60."
       },
       {
         "title": "Risk",
-        "detail": "VKTX maximum drawdown -77.5%; 52-week range $23.82 to $43.10; the dates differ by ticker."
+        "detail": "VKTX maximum drawdown -75.7%; 52-week range $23.82 to $43.10; the dates differ by ticker."
       }
     ]
   },
@@ -250,7 +250,7 @@ export const VKTX: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

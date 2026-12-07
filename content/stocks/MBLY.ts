@@ -10,15 +10,15 @@ export const MBLY: StockStory = {
     "MBLY growth: revenue +3.4% to $2B, with a 14.4% multi-year CAGR.",
     "MBLY profitability: operating margin -207.0%, -39.8% ROIC and -49.0% ROE.",
     "MBLY cash: $317M of free cash flow and $1.3B of net cash.",
-    "MBLY valuation: P/E not meaningful and EV/EBITDA not meaningful against 16.7x for peers."
+    "MBLY valuation: P/E not meaningful and EV/EBITDA not meaningful against 16.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1910139/000110465926014300/mbly-20251227x10k.htm",
   "irUrl": "https://www.mobileye.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const MBLY: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Mobileye Global is 5 companies in Auto Parts. Mobileye Global: Median peer revenue growth was 7.4%, operating margin 2.7% and return on invested capital 3.2%. Mobileye Global grew 3.4% and earned -207.0%, a -209.7% margin gap to that peer median.",
-      "ADAS design wins and chip content. For Mobileye Global, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 31.8x trailing earnings and 16.7x EV/EBITDA; Mobileye Global trades at not available and not available. The competitive test is whether traffic, basket and price can keep the -207.0% operating margin against that peer set."
+      "ADAS design wins and chip content. For Mobileye Global, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 30.8x trailing earnings and 16.1x EV/EBITDA; Mobileye Global trades at not available and not available. The competitive test is whether traffic, basket and price can keep the -207.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const MBLY: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -60.4% over the past year and -59.3% year to date, ending at $4.57. That is 2.1% of the 52-week range. Mobileye Global: The largest peak-to-trough drawdown in the available year was -76.3%.",
-      "The price is -37.3% below its 50-day average and -54.1% below its 200-day average. For Mobileye Global, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -61.3% over the past year and -59.2% year to date, ending at $4.58. That is 2.2% of the 52-week range. Mobileye Global: The largest peak-to-trough drawdown in the available year was -76.5%.",
+      "The price is -35.5% below its 50-day average and -53.5% below its 200-day average. For Mobileye Global, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MBLY 1Y -60.4%; YTD -59.3%; five-year cumulative -84.2%."
+        "detail": "MBLY 1Y -61.3%; YTD -59.2%; five-year cumulative -84.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $7.29; 200-day average $9.96."
+        "detail": "50-day average $7.10; 200-day average $9.86."
       },
       {
         "title": "Risk",
-        "detail": "MBLY maximum drawdown -76.3%; 52-week range $4.36 to $14.33; the dates differ by ticker."
+        "detail": "MBLY maximum drawdown -76.5%; 52-week range $4.36 to $14.33; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const MBLY: StockStory = {
     "paragraphs": [
       "Mobileye sells ADAS and autonomous-driving chips and software, a design-win business where auto production and program ramps drive revenue. Revenue was $2B, +3.4% year over year, at a -207.0% operating margin and $317M of free cash flow. The latest quarter (Q3 FY26) fell 2.4%.",
       "Mobileye at 97.9% and Other Bets at 2.1%. China is 22.6% of revenue. The operating margin is -207.0% against a 2.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $4.57, the equity is worth $1.2B. For Mobileye Global, there is no meaningful earnings multiple on the current data. For Mobileye Global, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $4.58, the equity is worth $1.2B. For Mobileye Global, there is no meaningful earnings multiple on the current data. For Mobileye Global, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const MBLY: StockStory = {
     "paragraphs": [
       "Revenue compounded at 14.4% from the first to the latest fiscal year for Mobileye Global. The latest quarter (Q3 FY26) fell 2.4%. The current-year consensus looks for 6.2% revenue growth and $0.50 of EPS.",
       "Mobileye is 97.9% of revenue and the largest source of incremental growth. SuperVision and autonomy programmes.",
-      "The next evidence is the reported revenue run rate of $2B against the 14.4% historical CAGR and the -60.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2B against the 14.4% historical CAGR and the -61.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,8 +207,8 @@ export const MBLY: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 31.8x and 16.7x. For Mobileye Global, there is not enough multiple history for a five-year range. ",
-      "On the current-year consensus EPS of $0.50, the shares trade at 9.1x, which is a third-party estimate rather than a company forecast. For Mobileye Global, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 27.5% and the earnings yield is not meaningful."
+      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 30.8x and 16.1x. For Mobileye Global, there is not enough multiple history for a five-year range. ",
+      "On the current-year consensus EPS of $0.50, the shares trade at 9.1x, which is a third-party estimate rather than a company forecast. For Mobileye Global, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 27.4% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
@@ -221,15 +221,15 @@ export const MBLY: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 27.5%; forward P/E 9.1x."
+        "detail": "FCF yield 27.4%; forward P/E 9.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $9.24, with a range of $5.00 to $18.00. That is the third-party view for Mobileye Global dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $2B of revenue and $0.50 of EPS, implying 6.2% revenue growth. The next fiscal year is $2.2B and $0.48. Mobileye Global: EPS estimates are +0.8% over 30 days and +0.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 27.5% FCF yield are the independent checks on it."
+      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $9.11, with a range of $5.00 to $18.00. That is the third-party view for Mobileye Global dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $2B of revenue and $0.50 of EPS, implying 6.2% revenue growth. The next fiscal year is $2.2B and $0.48. Mobileye Global: EPS estimates are -0.1% over 30 days and +0.7% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and 27.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const MBLY: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "MBLY 30-day EPS revision +0.8%; 90-day +0.7%."
+        "detail": "MBLY 30-day EPS revision -0.1%; 90-day +0.7%."
       },
       {
         "title": "Coverage",
-        "detail": "24 analysts; consensus dated Dec 1, 2026."
+        "detail": "24 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -259,7 +259,7 @@ export const MBLY: StockStory = {
         "title": "Multiple compression",
         "severity": "Medium",
         "detail": "For Mobileye Global, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 27.5% FCF yield and the peer multiple spread for MBLY."
+        "watch": "Forward estimates, the 27.4% FCF yield and the peer multiple spread for MBLY."
       },
       {
         "title": "Margin and cost pressure",

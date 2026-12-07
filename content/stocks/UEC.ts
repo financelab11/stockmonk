@@ -175,11 +175,11 @@ export const UEC: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Uranium Energy is 3 companies in Uranium. For Uranium Energy, median peer revenue growth was 16.4%, operating margin -1.3% and return on invested capital -0.2%. Uranium Energy grew -44.3% and earned -357.4%, a -356.2% margin gap to that peer median.",
-      "Uranium Energy's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For Uranium Energy, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 44.7x trailing earnings and 106.8x EV/EBITDA; Uranium Energy trades at not available and not available. For Uranium Energy, the competitive test is whether production, realised price and differentials can keep the -357.4% operating margin against that peer set."
+      "Uranium Energy's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For Uranium Energy, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 44.7x trailing earnings and 102.6x EV/EBITDA; Uranium Energy trades at not available and not available. For Uranium Energy, the competitive test is whether production, realised price and differentials can keep the -357.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -230,21 +230,21 @@ export const UEC: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -47.4% over the past year and -52.9% year to date, ending at $6.18. That is 6.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -73.2%.",
-      "The price is -44.6% below its 50-day average and 6.0% above its 200-day average. For Uranium Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -57.1% over the past year and -53.6% year to date, ending at $6.08. That is 6.1% of the 52-week range. Uranium Energy's revenue arrives in batches, not quarters: The largest peak-to-trough drawdown in the available year was -71.7%.",
+      "The price is -45.0% below its 50-day average and 4.3% above its 200-day average. For Uranium Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "UEC 1Y -47.4%; YTD -52.9%; five-year cumulative +74.1%."
+        "detail": "UEC 1Y -57.1%; YTD -53.6%; five-year cumulative +85.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $11.16; 200-day average $5.83."
+        "detail": "50-day average $11.06; 200-day average $5.83."
       },
       {
         "title": "Risk",
-        "detail": "UEC maximum drawdown -73.2%; 52-week range $5.16 to $20.34; the dates differ by ticker."
+        "detail": "UEC maximum drawdown -71.7%; 52-week range $5.16 to $20.34; the dates differ by ticker."
       }
     ]
   },
@@ -264,7 +264,7 @@ export const UEC: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

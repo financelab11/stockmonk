@@ -159,11 +159,11 @@ export const PH: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Parker-Hannifin is 6 companies in Specialty Industrial Machinery. For Parker-Hannifin, median peer revenue growth was 19.4%, operating margin 5.8% and return on invested capital 6.3%. Parker-Hannifin grew 11.9% and earned 23.6%, a 17.8% margin gap to that peer median.",
-      "Parker-Hannifin's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Parker-Hannifin, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 22.0x trailing earnings and 36.1x EV/EBITDA; Parker-Hannifin trades at 31.5x and 23.7x. For Parker-Hannifin, the competitive test is whether backlog, price and utilisation can keep the 23.6% operating margin against that peer set."
+      "The comparison set for Parker-Hannifin is 6 companies in Specialty Industrial Machinery. For Parker-Hannifin, median peer revenue growth was 19.4%, operating margin 5.8% and return on invested capital 11.6%. Parker-Hannifin grew 11.9% and earned 23.6%, a 17.8% margin gap to that peer median.",
+      "Parker-Hannifin's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Parker-Hannifin, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 27.9x trailing earnings and 38.4x EV/EBITDA; Parker-Hannifin trades at 32.2x and 24.2x. For Parker-Hannifin, the competitive test is whether backlog, price and utilisation can keep the 23.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -172,7 +172,7 @@ export const PH: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "PH earned 23.6% against a 5.8% median peer margin and 6.3% median peer ROIC."
+        "detail": "PH earned 23.6% against a 5.8% median peer margin and 11.6% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -183,17 +183,17 @@ export const PH: StockStory = {
   "pillars": [
     {
       "title": "Diversified Industrial is the growth engine",
-      "thesis": "Revenue compounded at 6.0% from the first to the latest fiscal year, with Diversified Industrial at 67.2% of revenue. The current-year consensus expects 17.9% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 6.0% from the first to the latest fiscal year, with Diversified Industrial at 67.2% of revenue. Parker Hannifin turned a spread of small parts into a margin machine: The current-year consensus expects 18.0% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "PH revenue CAGR: 6.0%.",
         "PH latest quarter growth: +17.9%.",
-        "Current-year consensus growth: 17.9%."
+        "Current-year consensus growth: 18.0%."
       ],
       "scoreKey": "growth"
     },
     {
       "title": "23.6% operating margin is the test",
-      "thesis": "The operating margin is 23.6% against a 5.8% peer median. Parker Hannifin turned a spread of small parts into a margin machine: Return on invested capital was 12.7% versus 6.3% for peers. For Parker-Hannifin, the margin test is price-cost spread and factory utilisation.",
+      "thesis": "The operating margin is 23.6% against a 5.8% peer median. Return on invested capital was 12.7% versus 11.6% for peers. For Parker-Hannifin, the margin test is price-cost spread and factory utilisation.",
       "evidence": [
         "PH operating margin: 23.6%.",
         "PH ROIC: 12.7%.",
@@ -203,52 +203,52 @@ export const PH: StockStory = {
     },
     {
       "title": "17.2% free-cash-flow margin funds the debate",
-      "thesis": "For Parker-Hannifin, free cash flow was $3.9B on $22.4B of revenue, a 17.2% margin. At 23.7x EV/EBITDA versus a five-year median of 23.2x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For Parker-Hannifin, free cash flow was $3.9B on $22.4B of revenue, a 17.2% margin. At 24.2x EV/EBITDA versus a five-year median of 23.2x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "PH free cash flow: $3.9B.",
         "PH net debt / EBITDA: 3.0x.",
-        "Five-year P/E median: 34.2x."
+        "Five-year P/E median: 34.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +9.6% over the past year and +5.0% year to date, ending at $930.88. That is 40.7% of the 52-week range. Parker Hannifin turned a spread of small parts into a margin machine: The largest peak-to-trough drawdown in the available year was -40.3%.",
-      "The price is 9.6% above its 50-day average and 90.9% above its 200-day average. For Parker-Hannifin, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +9.8% over the past year and +7.3% year to date, ending at $951.10. That is 47.8% of the 52-week range. Parker Hannifin turned a spread of small parts into a margin machine: The largest peak-to-trough drawdown in the available year was -51.7%.",
+      "The price is 10.7% above its 50-day average and 93.6% above its 200-day average. For Parker-Hannifin, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "PH 1Y +9.6%; YTD +5.0%; five-year cumulative +237.9%."
+        "detail": "PH 1Y +9.8%; YTD +7.3%; five-year cumulative +224.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $849.11; 200-day average $487.51."
+        "detail": "50-day average $858.79; 200-day average $491.17."
       },
       {
         "title": "Risk",
-        "detail": "PH maximum drawdown -40.3%; 52-week range $815.01 to $1,099.94; the dates differ by ticker."
+        "detail": "PH maximum drawdown -51.7%; 52-week range $815.01 to $1,099.94; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is Parker-Hannifin's growth engine durable?",
-      "answer": "Revenue compounded at 6.0% from the first to the latest fiscal year, and the latest quarter grew 17.9%. The current-year consensus looks for 17.9% revenue growth and $37.04 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Parker-Hannifin can keep growing backlog, price and utilisation after the latest reported period."
+      "answer": "Revenue compounded at 6.0% from the first to the latest fiscal year, and the latest quarter grew 17.9%. The current-year consensus looks for 18.0% revenue growth and $37.05 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Parker-Hannifin can keep growing backlog, price and utilisation after the latest reported period."
     },
     {
       "question": "Can the 23.6% operating margin hold?",
-      "answer": "The operating margin is 17.8% above the 5.8% peer median. Parker Hannifin turned a spread of small parts into a margin machine: Return on invested capital was 12.7%, against a 6.3% peer median. For Parker-Hannifin, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is 17.8% above the 5.8% peer median. Return on invested capital was 12.7%, against a 11.6% peer median. For Parker-Hannifin, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 23.7x EV/EBITDA, versus a five-year median of 23.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Parker-Hannifin, the FCF yield is 3.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 24.2x EV/EBITDA, versus a five-year median of 23.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Parker-Hannifin, the FCF yield is 3.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

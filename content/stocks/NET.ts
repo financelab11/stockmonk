@@ -10,15 +10,15 @@ export const NET: StockStory = {
     "NET growth: revenue +35.7% to $2.7B, with a 41.3% multi-year CAGR.",
     "NET profitability: operating margin -14.1%, -5.1% ROIC and -16.3% ROE.",
     "NET cash: $359.5M of free cash flow and $686.8M of net cash.",
-    "NET valuation: P/E not meaningful and EV/EBITDA not meaningful against 33.8x for peers."
+    "NET valuation: P/E not meaningful and EV/EBITDA not meaningful against 78.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm",
   "irUrl": "https://www.cloudflare.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,7 +29,7 @@ export const NET: StockStory = {
     },
     {
       "question": "Can the -14.1% operating margin hold?",
-      "answer": "The operating margin is -34.4% below the 20.3% peer median. Return on invested capital was -5.1%, against a 13.0% peer median. For Cloudflare, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is -34.4% below the 20.3% peer median. Return on invested capital was -5.1%, against a 13.1% peer median. For Cloudflare, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
@@ -38,17 +38,17 @@ export const NET: StockStory = {
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Cloudflare is 6 companies in Software - Infrastructure. Cloudflare: Median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. Cloudflare grew 35.7% and earned -14.1%, a -34.4% margin gap to that peer median.",
-      "Edge network and security platform. For Cloudflare, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; Cloudflare trades at not available and not available. The competitive test is whether seats, usage and renewals can keep the -14.1% operating margin against that peer set."
+      "The comparison set for Cloudflare is 6 companies in Software - Infrastructure. Cloudflare: Median peer revenue growth was 28.1%, operating margin 20.3% and return on invested capital 13.1%. Cloudflare grew 35.7% and earned -14.1%, a -34.4% margin gap to that peer median.",
+      "Edge network and security platform. For Cloudflare, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 94.6x trailing earnings and 78.4x EV/EBITDA; Cloudflare trades at not available and not available. The competitive test is whether seats, usage and renewals can keep the -14.1% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "NET grew 35.7% against a 24.4% median peer growth rate."
+        "detail": "NET grew 35.7% against a 28.1% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "NET earned -14.1% against a 20.3% median peer margin and 13.0% median peer ROIC."
+        "detail": "NET earned -14.1% against a 20.3% median peer margin and 13.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,7 +69,7 @@ export const NET: StockStory = {
     },
     {
       "title": "-14.1% operating margin is the test",
-      "thesis": "The operating margin is -14.1% against a 20.3% peer median. Return on invested capital was -5.1% versus 13.0% for peers. Edge network and security platform.",
+      "thesis": "The operating margin is -14.1% against a 20.3% peer median. Return on invested capital was -5.1% versus 13.1% for peers. Edge network and security platform.",
       "evidence": [
         "NET operating margin: -14.1%.",
         "NET ROIC: -5.1%.",
@@ -79,7 +79,7 @@ export const NET: StockStory = {
     },
     {
       "title": "13.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $359.5M on $2.7B of revenue, a 13.2% margin. At not available EV/EBITDA versus a five-year median of 86094.4x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was $359.5M on $2.7B of revenue, a 13.2% margin. At not available EV/EBITDA versus a five-year median of 95202.9x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "NET free cash flow: $359.5M.",
         "NET net debt / EBITDA: not available.",
@@ -90,21 +90,21 @@ export const NET: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +68.2% over the past year and +69.2% year to date, ending at $331.75. That is 81.8% of the 52-week range. Cloudflare: The largest peak-to-trough drawdown in the available year was -43.1%.",
-      "The price is 18.0% above its 50-day average and 78.4% above its 200-day average. For Cloudflare, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +88.1% over the past year and +95.9% year to date, ending at $384.01. That is 97.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -43.1%.",
+      "The price is 34.8% above its 50-day average and 104.8% above its 200-day average. For Cloudflare, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "NET 1Y +68.2%; YTD +69.2%; five-year cumulative +102.0%."
+        "detail": "NET 1Y +88.1%; YTD +95.9%; five-year cumulative +160.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $281.09; 200-day average $185.95."
+        "detail": "50-day average $284.96; 200-day average $187.47."
       },
       {
         "title": "Risk",
-        "detail": "NET maximum drawdown -43.1%; 52-week range $158.83 to $370.35; the dates differ by ticker."
+        "detail": "NET maximum drawdown -43.1%; 52-week range $158.83 to $389.00; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const NET: StockStory = {
     "paragraphs": [
       "Cloudflare sells edge security, networking and compute, a usage-based platform where customer growth and product attach drive revenue. Revenue was $2.7B, +35.7% year over year, at a -14.1% operating margin and $359.5M of free cash flow. The latest quarter (Q3 FY26) grew 39.2%.",
       "Cloudflare reports a single consolidated revenue line. The US is 49.5% of revenue. The operating margin is -14.1% against a 20.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $331.75, the equity is worth $107.8B. For Cloudflare, there is no meaningful earnings multiple on the current data. For Cloudflare, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $384.01, the equity is worth $137.6B. For Cloudflare, there is no meaningful earnings multiple on the current data. For Cloudflare, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const NET: StockStory = {
     "paragraphs": [
       "Revenue compounded at 41.3% from the first to the latest fiscal year for Cloudflare. The latest quarter (Q3 FY26) grew 39.2%. The current-year consensus looks for 36.8% revenue growth and $1.35 of EPS.",
       "Cloudflare reports one consolidated revenue line. AI and security attach.",
-      "The next evidence is the reported revenue run rate of $2.7B against the 41.3% historical CAGR and the +68.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2.7B against the 41.3% historical CAGR and the +88.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const NET: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $192.7M in FY2018 to $2.2B in FY2025. The operating margin expanded from -44.1% to -9.6%. The latest quarter (Q3 FY26) grew 39.2% and earned -8.7%.",
-      "Net margin was -8.7%, and diluted EPS was -$0.68, +126.7% year over year. Stock-based compensation was 20.8% of revenue, part of the gap between operating and free cash flow. NET cash conversion was -0.5%, so the accounting net margin is not the only test.",
+      "Net margin was -8.7%, and diluted EPS was -$0.68, +126.7% year over year. Stock-based compensation was 20.8% of revenue, part of the gap between operating and free cash flow. NET cash conversion was -0.4%, so the accounting net margin is not the only test.",
       "The reported revenue base is $2.7B and the latest quarter grew 39.2%; the operating margin of -14.1% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const NET: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Cloudflare: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 91.0x and 33.8x. For Cloudflare, there is not enough multiple history for a five-year range. ",
-      "On the current-year consensus EPS of $1.35, the shares trade at 245.3x, which is a third-party estimate rather than a company forecast. For Cloudflare, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 0.3% and the earnings yield is not meaningful."
+      "Cloudflare: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 94.6x and 78.4x. For Cloudflare, there is not enough multiple history for a five-year range. ",
+      "On the current-year consensus EPS of $1.35, the shares trade at 284.0x, which is a third-party estimate rather than a company forecast. For Cloudflare, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 0.3% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "NET P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 39.2x."
+        "detail": "NET P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 50.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median not available; EV/EBITDA median 86094.4x."
+        "detail": "P/E median not available; EV/EBITDA median 95202.9x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 0.3%; forward P/E 245.3x."
+        "detail": "FCF yield 0.3%; forward P/E 284.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "32 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $343.25, with a range of $190.00 to $430.00. That is the third-party view for Cloudflare dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $3B of revenue and $1.35 of EPS, implying 36.8% revenue growth. The next fiscal year is $3.9B and $1.86. EPS estimates are +7.1% over 30 days and +7.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 0.3% FCF yield are the independent checks on it."
+      "32 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $346.36, with a range of $190.00 to $430.00. That is the third-party view for Cloudflare dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $3B of revenue and $1.35 of EPS, implying 36.8% revenue growth. The next fiscal year is $3.9B and $1.87. EPS estimates are +7.0% over 30 days and +7.4% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and 0.3% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const NET: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "NET 30-day EPS revision +7.1%; 90-day +7.5%."
+        "detail": "NET 30-day EPS revision +7.0%; 90-day +7.4%."
       },
       {
         "title": "Coverage",
-        "detail": "32 analysts; consensus dated Dec 1, 2026."
+        "detail": "32 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

@@ -163,11 +163,11 @@ export const LSCC: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Lattice Semiconductor is 6 companies in Semiconductors. For Lattice Semiconductor, median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. Lattice Semiconductor grew 63.4% and earned 9.1%, a -32.7% margin gap to that peer median.",
-      "Lattice Semiconductor's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Lattice Semiconductor, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; Lattice Semiconductor trades at 363.7x and 546.5x. For Lattice Semiconductor, the competitive test is whether design wins and content per system can keep the 9.1% operating margin against that peer set."
+      "The comparison set for Lattice Semiconductor is 6 companies in Semiconductors. For Lattice Semiconductor, median peer revenue growth was 45.3%, operating margin 43.3% and return on invested capital 18.0%. Lattice Semiconductor grew 63.4% and earned 9.1%, a -34.2% margin gap to that peer median.",
+      "Lattice Semiconductor's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For Lattice Semiconductor, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 33.8x trailing earnings and 25.4x EV/EBITDA; Lattice Semiconductor trades at 457.9x and 681.8x. For Lattice Semiconductor, the competitive test is whether design wins and content per system can keep the 9.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -176,7 +176,7 @@ export const LSCC: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "LSCC earned 9.1% against a 41.8% median peer margin and 17.5% median peer ROIC."
+        "detail": "LSCC earned 9.1% against a 43.3% median peer margin and 18.0% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -197,11 +197,11 @@ export const LSCC: StockStory = {
     },
     {
       "title": "9.1% operating margin is the test",
-      "thesis": "The operating margin is 9.1% against a 41.8% peer median. Return on invested capital was 2.4% versus 17.5% for peers. For Lattice Semiconductor, the margin test is utilisation, mix and pricing.",
+      "thesis": "The operating margin is 9.1% against a 43.3% peer median. Return on invested capital was 2.4% versus 18.0% for peers. For Lattice Semiconductor, the margin test is utilisation, mix and pricing.",
       "evidence": [
         "LSCC operating margin: 9.1%.",
         "LSCC ROIC: 2.4%.",
-        "LSCC peer median operating margin: 41.8%."
+        "LSCC peer median operating margin: 43.3%."
       ],
       "scoreKey": "quality"
     },
@@ -211,28 +211,28 @@ export const LSCC: StockStory = {
       "evidence": [
         "LSCC free cash flow: $242.6M.",
         "LSCC net debt / EBITDA: -4.3x.",
-        "Five-year P/E median: 71.5x."
+        "Five-year P/E median: 72.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +66.8% over the past year and +45.5% year to date, ending at $114.41. That is 51.9% of the 52-week range. Lattice sells programmable logic into sockets that outlive the product around them: The largest peak-to-trough drawdown in the available year was -56.5%.",
-      "The price is 27.3% above its 50-day average and 72.3% above its 200-day average. For Lattice Semiconductor, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +89.9% over the past year and +83.1% year to date, ending at $144.03. That is 84.9% of the 52-week range. Lattice sells programmable logic into sockets that outlive the product around them: The largest peak-to-trough drawdown in the available year was -56.6%.",
+      "The price is 57.2% above its 50-day average and 115.0% above its 200-day average. For Lattice Semiconductor, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "LSCC 1Y +66.8%; YTD +45.5%; five-year cumulative +53.5%."
+        "detail": "LSCC 1Y +89.9%; YTD +83.1%; five-year cumulative +91.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $89.90; 200-day average $66.42."
+        "detail": "50-day average $91.61; 200-day average $67.00."
       },
       {
         "title": "Risk",
-        "detail": "LSCC maximum drawdown -56.5%; 52-week range $68.52 to $157.01; the dates differ by ticker."
+        "detail": "LSCC maximum drawdown -56.6%; 52-week range $71.27 to $157.01; the dates differ by ticker."
       }
     ]
   },
@@ -243,16 +243,16 @@ export const LSCC: StockStory = {
     },
     {
       "question": "Can the 9.1% operating margin hold?",
-      "answer": "The operating margin is -32.7% below the 41.8% peer median. Return on invested capital was 2.4%, against a 17.5% peer median. For Lattice Semiconductor, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+      "answer": "The operating margin is -34.2% below the 43.3% peer median. Return on invested capital was 2.4%, against a 18.0% peer median. For Lattice Semiconductor, the margin test is utilisation, mix and pricing, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 546.5x EV/EBITDA, the market is capitalising the current cash flow and a path to design wins and content per system. For Lattice Semiconductor, the FCF yield is 1.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 681.8x EV/EBITDA, the market is capitalising the current cash flow and a path to design wins and content per system. For Lattice Semiconductor, the FCF yield is 1.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -1,16 +1,16 @@
 {
   "ticker": "MDB",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/MDB/analysis",
-  "targetMean": 445.45,
+  "targetMean": 416.475,
   "targetHigh": 560,
-  "targetLow": 335,
+  "targetLow": 300,
   "recommendationKey": "buy",
-  "analystCount": 38,
+  "analystCount": 36,
   "distribution": {
-    "strongBuy": 8,
-    "buy": 26,
+    "strongBuy": 7,
+    "buy": 27,
     "hold": 7,
     "sell": 0,
     "strongSell": 0
@@ -18,39 +18,39 @@
   "estimates": [
     {
       "period": "Next quarter",
-      "endDate": "2026-10-31",
-      "revenueAvg": 761754590,
-      "revenueGrowth": 0.2124,
-      "epsAvg": 1.60904,
-      "epsGrowth": 0.219,
-      "analystCount": 36
+      "endDate": "2027-01-31",
+      "revenueAvg": 819457730,
+      "revenueGrowth": 0.17899999,
+      "epsAvg": 0.12,
+      "epsGrowth": null,
+      "analystCount": 2
     },
     {
       "period": "Following quarter",
-      "endDate": "2027-01-31",
-      "revenueAvg": 806234260,
-      "revenueGrowth": 0.1599,
-      "epsAvg": 1.71542,
-      "epsGrowth": 0.0396,
-      "analystCount": 35
+      "endDate": "2027-04-30",
+      "revenueAvg": 827055230,
+      "revenueGrowth": 0.2028,
+      "epsAvg": 0.13,
+      "epsGrowth": null,
+      "analystCount": 8
     },
     {
       "period": "Current fiscal year",
       "endDate": "2027-01-31",
       "revenueAvg": 3027113810,
       "revenueGrowth": 0.22860001,
-      "epsAvg": 6.55462,
-      "epsGrowth": 0.3188,
-      "analystCount": 40
+      "epsAvg": 6.68347,
+      "epsGrowth": 0.3448,
+      "analystCount": 36
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-01-31",
-      "revenueAvg": 3622967340,
-      "revenueGrowth": 0.19680001,
-      "epsAvg": 7.94144,
-      "epsGrowth": 0.2116,
-      "analystCount": 40
+      "revenueAvg": 3671940240,
+      "revenueGrowth": 0.213,
+      "epsAvg": 8.19603,
+      "epsGrowth": 0.22629999,
+      "analystCount": 39
     }
   ],
   "history": [
@@ -65,8 +65,8 @@
     {
       "quarter": "2026-01-31",
       "endDate": "2026-01-31",
-      "epsActual": 1.65,
-      "epsEstimate": 1.47219,
+      "epsActual": 0.18,
+      "epsEstimate": -0.02998,
       "revenueActual": null,
       "revenueEstimate": null
     },
@@ -79,27 +79,27 @@
       "revenueEstimate": null
     },
     {
-      "quarter": "2026-07-31",
-      "endDate": "2026-07-31",
-      "epsActual": 1.9,
-      "epsEstimate": 1.60897,
+      "quarter": "2026-10-31",
+      "endDate": "2026-10-31",
+      "epsActual": 1.68,
+      "epsEstimate": 1.61044,
       "revenueActual": null,
       "revenueEstimate": null
     }
   ],
   "currentQuarter": {
-    "endDate": "2026-10-31",
-    "revenueAvg": 761754590,
-    "revenueGrowth": 0.2124,
-    "epsAvg": 1.60904,
-    "epsGrowth": 0.219,
-    "analystCount": 36
+    "endDate": "2027-01-31",
+    "revenueAvg": 819457730,
+    "revenueGrowth": 0.17899999,
+    "epsAvg": 0.12,
+    "epsGrowth": null,
+    "analystCount": 2
   },
   "revisions": {
-    "eps7d": -0.000016781774382801373,
-    "eps30d": 0.0023718824121325977,
-    "eps60d": 0.0018433151549239746,
-    "eps90d": 0.06981716572600005,
+    "eps7d": 0.01967966947797528,
+    "eps30d": 0.019531899509261708,
+    "eps60d": 0.02161239238896484,
+    "eps90d": 0.023660627447736893,
     "revenue30d": null
   }
 }

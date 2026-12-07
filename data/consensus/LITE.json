@@ -1,9 +1,9 @@
 {
   "ticker": "LITE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/LITE/analysis",
-  "targetMean": 1022.37885,
+  "targetMean": 1026.0327,
   "targetHigh": 1400,
   "targetLow": 638,
   "recommendationKey": "buy",
@@ -48,8 +48,8 @@
       "endDate": "2028-06-30",
       "revenueAvg": 10525471320,
       "revenueGrowth": 0.5843,
-      "epsAvg": 39.99998,
-      "epsGrowth": 0.5975,
+      "epsAvg": 40.09589,
+      "epsGrowth": 0.6013,
       "analystCount": 22
     }
   ],
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0.003989194811360175,
-    "eps30d": 0.14762164917079446,
-    "eps60d": 0.14965977649014217,
+    "eps30d": 0.005957558272906782,
+    "eps60d": 0.15160610385232198,
     "eps90d": 0.15694787132784405,
     "revenue30d": null
   }

@@ -161,11 +161,11 @@ export const SMR: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for NuScale Power is 6 companies in Specialty Industrial Machinery. For NuScale Power, median peer revenue growth was 19.4%, operating margin 10.9% and return on invested capital 11.1%. NuScale Power grew -95.7% and earned -9493.2%, a -9504.1% margin gap to that peer median.",
-      "NuScale Power's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For NuScale Power, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 26.8x trailing earnings and 29.9x EV/EBITDA; NuScale Power trades at not available and not available. For NuScale Power, the competitive test is whether backlog, price and utilisation can keep the -9493.2% operating margin against that peer set."
+      "The comparison set for NuScale Power is 6 companies in Specialty Industrial Machinery. For NuScale Power, median peer revenue growth was 19.4%, operating margin 10.9% and return on invested capital 13.2%. NuScale Power grew -95.7% and earned -9493.2%, a -9504.1% margin gap to that peer median.",
+      "NuScale Power's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For NuScale Power, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 30.0x trailing earnings and 31.3x EV/EBITDA; NuScale Power trades at not available and not available. For NuScale Power, the competitive test is whether backlog, price and utilisation can keep the -9493.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -174,7 +174,7 @@ export const SMR: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "SMR earned -9493.2% against a 10.9% median peer margin and 11.1% median peer ROIC."
+        "detail": "SMR earned -9493.2% against a 10.9% median peer margin and 13.2% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -195,7 +195,7 @@ export const SMR: StockStory = {
     },
     {
       "title": "-9493.2% operating margin is the test",
-      "thesis": "The operating margin is -9493.2% against a 10.9% peer median. Return on invested capital was -10.1% versus 11.1% for peers. For NuScale Power, the margin test is price-cost spread and factory utilisation.",
+      "thesis": "The operating margin is -9493.2% against a 10.9% peer median. Return on invested capital was -10.1% versus 13.2% for peers. For NuScale Power, the margin test is price-cost spread and factory utilisation.",
       "evidence": [
         "SMR operating margin: -9493.2%.",
         "SMR ROIC: -10.1%.",
@@ -216,21 +216,21 @@ export const SMR: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -79.4% over the past year and -77.2% year to date, ending at $3.72. That is 3.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -93.6%.",
-      "The price is -49.7% below its 50-day average and -81.6% below its 200-day average. For NuScale Power, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -84.4% over the past year and -78.2% year to date, ending at $3.56. That is 3.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -93.9%.",
+      "The price is -50.6% below its 50-day average and -82.3% below its 200-day average. For NuScale Power, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "SMR 1Y -79.4%; YTD -77.2%; five-year cumulative -63.0%."
+        "detail": "SMR 1Y -84.4%; YTD -78.2%; five-year cumulative -64.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $7.40; 200-day average $20.22."
+        "detail": "50-day average $7.21; 200-day average $20.10."
       },
       {
         "title": "Risk",
-        "detail": "SMR maximum drawdown -93.6%; 52-week range $2.97 to $23.35; the dates differ by ticker."
+        "detail": "SMR maximum drawdown -93.9%; 52-week range $2.97 to $22.96; the dates differ by ticker."
       }
     ]
   },
@@ -241,7 +241,7 @@ export const SMR: StockStory = {
     },
     {
       "question": "Can the -9493.2% operating margin hold?",
-      "answer": "The operating margin is -9504.1% below the 10.9% peer median. Return on invested capital was -10.1%, against a 11.1% peer median. For NuScale Power, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is -9504.1% below the 10.9% peer median. Return on invested capital was -10.1%, against a 13.2% peer median. For NuScale Power, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
@@ -250,7 +250,7 @@ export const SMR: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

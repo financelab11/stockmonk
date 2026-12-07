@@ -1,12 +1,12 @@
 {
   "ticker": "CB",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CB/analysis",
   "targetMean": 375.6087,
   "targetHigh": 425,
   "targetLow": 314,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 23,
   "distribution": {
     "strongBuy": 2,

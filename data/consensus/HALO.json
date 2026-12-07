@@ -1,12 +1,12 @@
 {
   "ticker": "HALO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/HALO/analysis",
   "targetMean": 120.11111,
   "targetHigh": 149,
   "targetLow": 81,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 9,
   "distribution": {
     "strongBuy": 1,

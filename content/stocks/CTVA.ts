@@ -10,22 +10,22 @@ export const CTVA: StockStory = {
     "CTVA growth: revenue +1.0% to $17.7B, with a 2.9% multi-year CAGR.",
     "CTVA profitability: operating margin 7.7%, 2.7% ROIC and 3.1% ROE.",
     "CTVA cash: -$149M of free cash flow and $3.5B of net debt.",
-    "CTVA valuation: P/E 7.1x and EV/EBITDA 3.4x against 13.0x for peers."
+    "CTVA valuation: P/E 7.1x and EV/EBITDA 3.4x against 13.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/ctva-20251231.htm",
   "irUrl": "https://www.corteva.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Corteva's growth engine durable?",
-      "answer": "Revenue compounded at 2.9% from the first to the latest fiscal year, and the latest quarter fell 6.1%. The current-year consensus looks for not available revenue growth and $1.15 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is New trait launches and pricing."
+      "answer": "Revenue compounded at 2.9% from the first to the latest fiscal year, and the latest quarter fell 6.1%. The current-year consensus looks for not available revenue growth and $1.12 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is New trait launches and pricing."
     },
     {
       "question": "Can the 7.7% operating margin hold?",
@@ -33,13 +33,13 @@ export const CTVA: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 3.4x EV/EBITDA, versus a five-year median of 4.3x, the market is capitalising the current cash flow and a path to volume, price and cost position. Corteva: The FCF yield is -2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 3.4x EV/EBITDA, versus a five-year median of 4.2x, the market is capitalising the current cash flow and a path to volume, price and cost position. Corteva: The FCF yield is -2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Corteva is 3 companies in Agricultural Inputs. Corteva: Median peer revenue growth was 0.0%, operating margin -5.1% and return on invested capital -2.8%. Corteva grew 1.0% and earned 7.7%, a 12.8% margin gap to that peer median.",
-      "Seed genetics and crop-protection portfolio. For Corteva, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 6.8x trailing earnings and 13.0x EV/EBITDA; Corteva trades at 7.1x and 3.4x. The competitive test is whether volume, price and cost position can keep the 7.7% operating margin against that peer set."
+      "Seed genetics and crop-protection portfolio. For Corteva, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 6.9x trailing earnings and 13.1x EV/EBITDA; Corteva trades at 7.1x and 3.4x. The competitive test is whether volume, price and cost position can keep the 7.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const CTVA: StockStory = {
     },
     {
       "title": "-0.8% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was -$149M on $17.7B of revenue, a -0.8% margin. At 3.4x EV/EBITDA versus a five-year median of 4.3x, the market is paying for the current cash profile and capex and working capital.",
+      "thesis": "Free cash flow was -$149M on $17.7B of revenue, a -0.8% margin. At 3.4x EV/EBITDA versus a five-year median of 4.2x, the market is paying for the current cash profile and capex and working capital.",
       "evidence": [
         "CTVA free cash flow: -$149M.",
         "CTVA net debt / EBITDA: 1.3x.",
-        "Five-year P/E median: 4.1x."
+        "Five-year P/E median: 4.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -18.1% over the past year and -19.6% year to date, ending at $8.12. That is 4.5% of the 52-week range. Corteva: The largest peak-to-trough drawdown in the available year was -41.6%.",
-      "The price is -32.2% below its 50-day average and -21.0% below its 200-day average. For Corteva, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -17.3% over the past year and -19.1% year to date, ending at $8.17. That is 5.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -45.4%.",
+      "The price is -31.1% below its 50-day average and -20.4% below its 200-day average. For Corteva, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CTVA 1Y -18.1%; YTD -19.6%; five-year cumulative +27.4%."
+        "detail": "CTVA 1Y -17.3%; YTD -19.1%; five-year cumulative +21.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $11.98; 200-day average $10.27."
+        "detail": "50-day average $11.87; 200-day average $10.27."
       },
       {
         "title": "Risk",
-        "detail": "CTVA maximum drawdown -41.6%; 52-week range $7.82 to $14.62; the dates differ by ticker."
+        "detail": "CTVA maximum drawdown -45.4%; 52-week range $7.82 to $14.62; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CTVA: StockStory = {
     "paragraphs": [
       "Corteva sells seeds and crop protection, an agricultural-input business where volume, pricing and trait royalties drive margins. Revenue was $17.7B, +1.0% year over year, at a 7.7% operating margin and $149M of cash burn. The latest quarter (Q3 FY26) fell 6.1%.",
       "Seed at 56.9% and Crop Protection at 43.1%. The US is 47.5% of revenue. The operating margin is 7.7% against a -5.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $8.12, the equity is worth $5.4B. 7.1x trailing earnings and 3.4x EV/EBITDA compare with peer medians of 6.8x and 13.0x. The 3.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $8.17, the equity is worth $5.5B. 7.1x trailing earnings and 3.4x EV/EBITDA compare with peer medians of 6.9x and 13.1x. The 3.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const CTVA: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 2.9% from the first to the latest fiscal year for Corteva. The latest quarter (Q3 FY26) fell 6.1%. The current-year consensus looks for not available revenue growth and $1.15 of EPS.",
+      "Revenue compounded at 2.9% from the first to the latest fiscal year for Corteva. The latest quarter (Q3 FY26) fell 6.1%. The current-year consensus looks for not available revenue growth and $1.12 of EPS.",
       "Seed is 56.9% of revenue and the largest source of incremental growth. New trait launches and pricing.",
-      "The next evidence is the reported revenue run rate of $17.7B against the 2.9% historical CAGR and the -18.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $17.7B against the 2.9% historical CAGR and the -17.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const CTVA: StockStory = {
   "cash": {
     "paragraphs": [
       "Corteva generated -$149M, a -0.8% margin. Capital expenditure was $591M, or 3.4% of revenue. Operating cash flow covered 311.3% of net income, which is the first test of earnings quality.",
-      "Net debt is $3.5B, or 1.3x EBITDA. Interest cover was 6.7x. Corteva bought back 19.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $3.5B, or 1.3x EBITDA. Interest cover was 6.7x. Corteva bought back 19.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is capex and working capital: the -0.8% FCF margin and $3.5B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,8 +207,8 @@ export const CTVA: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 7.1x trailing earnings and 3.4x EV/EBITDA, versus peer medians of 6.8x and 13.0x. The five-year P/E range is 2.8x to 11.5x, with a median of 4.1x. On EV/EBITDA the stock is 73.7% below the peer median.",
-      "On the current-year consensus EPS of $1.15, the shares trade at 7.1x, which is a third-party estimate rather than a company forecast. 3.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -2.7% and the earnings yield is 14.1%."
+      "The shares trade at 7.1x trailing earnings and 3.4x EV/EBITDA, versus peer medians of 6.9x and 13.1x. The five-year P/E range is 2.8x to 11.5x, with a median of 4.2x. On EV/EBITDA the stock is 73.9% below the peer median.",
+      "On the current-year consensus EPS of $1.12, the shares trade at 7.3x, which is a third-party estimate rather than a company forecast. 3.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -2.7% and the earnings yield is 14.0%."
     ],
     "bullets": [
       {
@@ -217,19 +217,19 @@ export const CTVA: StockStory = {
       },
       {
         "title": "History",
-        "detail": "P/E median 4.1x; EV/EBITDA median 4.3x."
+        "detail": "P/E median 4.2x; EV/EBITDA median 4.2x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield -2.7%; forward P/E 7.1x."
+        "detail": "FCF yield -2.7%; forward P/E 7.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $12.91, with a range of $10.00 to $16.00. That is the third-party view for Corteva dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $7.4B of revenue and $1.15 of EPS, implying not available revenue growth. The next fiscal year is $7.4B and $0.86. EPS estimates are +7.2% over 30 days and not available over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 3.4x EV/EBITDA and -2.7% FCF yield are the independent checks on it."
+      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $12.72, with a range of $10.00 to $16.00. That is the third-party view for Corteva dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $7.4B of revenue and $1.12 of EPS, implying not available revenue growth. The next fiscal year is $7.4B and $0.87. EPS estimates are +4.7% over 30 days and not available over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 3.4x EV/EBITDA and -2.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const CTVA: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "CTVA 30-day EPS revision +7.2%; 90-day not available."
+        "detail": "CTVA 30-day EPS revision +4.7%; 90-day not available."
       },
       {
         "title": "Coverage",
-        "detail": "17 analysts; consensus dated Dec 1, 2026."
+        "detail": "17 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

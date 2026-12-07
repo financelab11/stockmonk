@@ -10,15 +10,15 @@ export const DPZ: StockStory = {
     "DPZ growth: revenue +4.5% to $5.1B, with a 5.3% multi-year CAGR.",
     "DPZ profitability: operating margin 19.7%, not available ROIC and -15.4% ROE.",
     "DPZ cash: $635.7M of free cash flow and $3.3B of net debt.",
-    "DPZ valuation: P/E 18.9x and EV/EBITDA 13.6x against 21.1x for peers."
+    "DPZ valuation: P/E 19.3x and EV/EBITDA 13.8x against 22.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm",
   "irUrl": "https://biz.dominos.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const DPZ: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 13.6x EV/EBITDA, versus a five-year median of 22.0x, the market is capitalising the current cash flow and a path to traffic, basket and price. Domino's Pizza: The FCF yield is 5.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 13.8x EV/EBITDA, versus a five-year median of 21.9x, the market is capitalising the current cash flow and a path to traffic, basket and price. Domino's Pizza: The FCF yield is 5.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Domino's Pizza is 6 companies in Restaurants. Median peer revenue growth was 7.4%, operating margin 11.8% and return on invested capital 20.4%. Domino's Pizza grew 4.5% and earned 19.7%, a 7.9% margin gap to that peer median.",
-      "Global franchise and delivery. For Domino's Pizza, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 43.8x trailing earnings and 21.1x EV/EBITDA; Domino's Pizza trades at 18.9x and 13.6x. The competitive test is whether traffic, basket and price can keep the 19.7% operating margin against that peer set."
+      "Global franchise and delivery. For Domino's Pizza, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 42.2x trailing earnings and 22.0x EV/EBITDA; Domino's Pizza trades at 19.3x and 13.8x. The competitive test is whether traffic, basket and price can keep the 19.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const DPZ: StockStory = {
     },
     {
       "title": "12.5% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $635.7M on $5.1B of revenue, a 12.5% margin. At 13.6x EV/EBITDA versus a five-year median of 22.0x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $635.7M on $5.1B of revenue, a 12.5% margin. At 13.8x EV/EBITDA versus a five-year median of 21.9x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "DPZ free cash flow: $635.7M.",
         "DPZ net debt / EBITDA: 3.0x.",
-        "Five-year P/E median: 28.5x."
+        "Five-year P/E median: 28.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -15.7% over the past year and -16.3% year to date, ending at $349.90. That is 42.3% of the 52-week range. Domino's Pizza: The largest peak-to-trough drawdown in the available year was -48.8%.",
-      "The price is -10.6% below its 50-day average and -13.4% below its 200-day average. For Domino's Pizza, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -14.4% over the past year and -14.4% year to date, ending at $357.70. That is 47.2% of the 52-week range. Domino's Pizza: The largest peak-to-trough drawdown in the available year was -45.9%.",
+      "The price is -8.0% below its 50-day average and -11.5% below its 200-day average. For Domino's Pizza, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DPZ 1Y -15.7%; YTD -16.3%; five-year cumulative -26.3%."
+        "detail": "DPZ 1Y -14.4%; YTD -14.4%; five-year cumulative -25.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $391.23; 200-day average $403.96."
+        "detail": "50-day average $388.94; 200-day average $404.10."
       },
       {
         "title": "Risk",
-        "detail": "DPZ maximum drawdown -48.8%; 52-week range $282.00 to $442.35; the dates differ by ticker."
+        "detail": "DPZ maximum drawdown -45.9%; 52-week range $282.00 to $442.35; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const DPZ: StockStory = {
     "paragraphs": [
       "Domino's is a global pizza franchisor, so same-store sales, store growth and supply-chain margins drive earnings. Revenue was $5.1B, +4.5% year over year, at a 19.7% operating margin and $635.7M of free cash flow. The latest quarter (Q3 FY26) grew 3.4%.",
       "Supply Chain at 62.9%, US Stores at 32.6% and International Franchise at 6.9%. The operating margin is 19.7% against a 11.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $349.90, the equity is worth $11.5B. 18.9x trailing earnings and 13.6x EV/EBITDA compare with peer medians of 43.8x and 21.1x. Domino's Pizza: The 13.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $357.70, the equity is worth $11.8B. 19.3x trailing earnings and 13.8x EV/EBITDA compare with peer medians of 42.2x and 22.0x. Domino's Pizza: The 13.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const DPZ: StockStory = {
     "paragraphs": [
       "Revenue compounded at 5.3% from the first to the latest fiscal year for Domino's Pizza. The latest quarter (Q3 FY26) grew 3.4%. The current-year consensus looks for 5.0% revenue growth and $19.13 of EPS.",
       "Supply Chain is 62.9% of revenue and the largest source of incremental growth. Store growth and supply chain.",
-      "The next evidence is the reported revenue run rate of $5.1B against the 5.3% historical CAGR and the -15.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $5.1B against the 5.3% historical CAGR and the -14.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const DPZ: StockStory = {
   "cash": {
     "paragraphs": [
       "Domino's Pizza generated $635.7M, a 12.5% margin. Capital expenditure was $120.6M, or 2.4% of revenue. Operating cash flow covered 131.6% of net income, which is the first test of earnings quality.",
-      "Net debt is $3.3B, or 3.0x EBITDA. Interest cover was 5.0x. Domino's Pizza bought back 3.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $3.3B, or 3.0x EBITDA. Interest cover was 5.0x. Domino's Pizza bought back 3.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is inventory and working capital: the 12.5% FCF margin and $3.3B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const DPZ: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 18.9x trailing earnings and 13.6x EV/EBITDA, versus peer medians of 43.8x and 21.1x. The five-year P/E range is 15.5x to 41.3x, with a median of 28.5x. On EV/EBITDA the stock is 35.6% below the peer median.",
-      "On the current-year consensus EPS of $19.13, the shares trade at 18.3x, which is a third-party estimate rather than a company forecast. Domino's Pizza: 13.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.5% and the earnings yield is 5.3%."
+      "The shares trade at 19.3x trailing earnings and 13.8x EV/EBITDA, versus peer medians of 42.2x and 22.0x. The five-year P/E range is 15.5x to 41.3x, with a median of 28.4x. On EV/EBITDA the stock is 37.0% below the peer median.",
+      "On the current-year consensus EPS of $19.13, the shares trade at 18.7x, which is a third-party estimate rather than a company forecast. Domino's Pizza: 13.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.4% and the earnings yield is 5.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "DPZ P/E 18.9x; EV/EBITDA 13.6x; EV/Sales 2.9x."
+        "detail": "DPZ P/E 19.3x; EV/EBITDA 13.8x; EV/Sales 3.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 28.5x; EV/EBITDA median 22.0x."
+        "detail": "P/E median 28.4x; EV/EBITDA median 21.9x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 5.5%; forward P/E 18.3x."
+        "detail": "FCF yield 5.4%; forward P/E 18.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "28 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $357.43, with a range of $257.00 to $425.00. That is the third-party view for Domino's Pizza dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $5.2B of revenue and $19.13 of EPS, implying 5.0% revenue growth. The next fiscal year is $5.3B and $20.67. EPS estimates are +0.1% over 30 days and +0.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 13.6x EV/EBITDA and 5.5% FCF yield are the independent checks on it."
+      "28 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $357.43, with a range of $257.00 to $425.00. That is the third-party view for Domino's Pizza dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $5.2B of revenue and $19.13 of EPS, implying 5.0% revenue growth. The next fiscal year is $5.3B and $20.67. Domino's Pizza: EPS estimates are +0.1% over 30 days and +0.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 13.8x EV/EBITDA and 5.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const DPZ: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "28 analysts; consensus dated Dec 1, 2026."
+        "detail": "28 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const DPZ: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 18.9x trailing earnings and 13.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 5.5% FCF yield and the peer multiple spread for DPZ."
+        "detail": "The 19.3x trailing earnings and 13.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.4% FCF yield and the peer multiple spread for DPZ."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const DPZ: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Domino's Pizza combines 4.5% revenue growth, 19.7% operating margin and $635.7M of free cash flow. The evidence supports a profitable business at a 13.6x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "Domino's Pizza combines 4.5% revenue growth, 19.7% operating margin and $635.7M of free cash flow. The evidence supports a profitable business at a 13.8x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is Store growth and supply chain. For Domino's Pizza, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "DPZ: does 4.5% growth persist after the latest quarter?",
       "What happens to the 19.7% margin if cost of goods, occupancy and marketing rises?",
-      "DPZ: what does the 13.6x EV/EBITDA multiple require from free cash flow?"
+      "DPZ: what does the 13.8x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

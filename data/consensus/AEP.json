@@ -1,7 +1,7 @@
 {
   "ticker": "AEP",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AEP/analysis",
   "targetMean": 142.02274,
   "targetHigh": 154,
@@ -19,10 +19,10 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 5098368130,
-      "revenueGrowth": -0.040599998,
-      "epsAvg": 1.31506,
-      "epsGrowth": 0.105100006,
+      "revenueAvg": 5238534500,
+      "revenueGrowth": -0.014199999,
+      "epsAvg": 1.31406,
+      "epsGrowth": 0.1043,
       "analystCount": 10
     },
     {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 23543114620,
-      "revenueGrowth": 0.0762,
-      "epsAvg": 6.47464,
-      "epsGrowth": 0.0845,
+      "revenueAvg": 23600652120,
+      "revenueGrowth": 0.0788,
+      "epsAvg": 6.48186,
+      "epsGrowth": 0.0857,
       "analystCount": 18
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 24837001550,
-      "revenueGrowth": 0.055,
-      "epsAvg": 6.90127,
-      "epsGrowth": 0.0659,
+      "revenueAvg": 24927751550,
+      "revenueGrowth": 0.056199998,
+      "epsAvg": 6.9039,
+      "epsGrowth": 0.0651,
       "analystCount": 19
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 5098368130,
-    "revenueGrowth": -0.040599998,
-    "epsAvg": 1.31506,
-    "epsGrowth": 0.105100006,
+    "revenueAvg": 5238534500,
+    "revenueGrowth": -0.014199999,
+    "epsAvg": 1.31406,
+    "epsGrowth": 0.1043,
     "analystCount": 10
   },
   "revisions": {
-    "eps7d": 0.001714225597039265,
-    "eps30d": 0.011218511872131076,
-    "eps60d": 0.01451105682674636,
-    "eps90d": 0.015516703237757001,
+    "eps7d": 0.0011151199140029266,
+    "eps30d": 0.004559515470116793,
+    "eps60d": 0.01564235830919003,
+    "eps90d": 0.016564621156041737,
     "revenue30d": null
   }
 }

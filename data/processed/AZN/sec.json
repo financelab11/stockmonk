@@ -2,6 +2,7 @@
   "ticker": "AZN",
   "cik": "0000901832",
   "entityName": "ASTRAZENECA PLC",
+  "sharesOutstanding": null,
   "quarterly": [
     {
       "period": "Q?",

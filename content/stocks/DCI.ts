@@ -10,36 +10,36 @@ export const DCI: StockStory = {
     "DCI growth: revenue +5.3% to $3.9B, with a 4.6% multi-year CAGR.",
     "DCI profitability: operating margin 15.4%, 15.0% ROIC and 25.7% ROE.",
     "DCI cash: $426.3M of free cash flow and $1.1B of net debt.",
-    "DCI valuation: P/E 21.5x and EV/EBITDA 15.3x against 36.1x for peers."
+    "DCI valuation: P/E 22.8x and EV/EBITDA 16.2x against 38.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000085/dci-20260731.htm",
   "irUrl": "https://www.donaldson.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Donaldson Company's growth engine durable?",
-      "answer": "Revenue compounded at 4.6% from the first to the latest fiscal year, and the latest quarter grew 8.0%. The current-year consensus looks for 7.9% revenue growth and $4.33 of EPS, which is a third-party estimate rather than company guidance. Donaldson Company: The catalyst to watch is Aftermarket and margin."
+      "answer": "Revenue compounded at 4.6% from the first to the latest fiscal year, and the latest quarter grew 8.0%. The current-year consensus looks for 8.0% revenue growth and $4.38 of EPS, which is a third-party estimate rather than company guidance. Donaldson Company: The catalyst to watch is Aftermarket and margin."
     },
     {
       "question": "Can the 15.4% operating margin hold?",
-      "answer": "Donaldson Company: The operating margin is 9.6% above the 5.8% peer median. Return on invested capital was 15.0%, against a 6.3% peer median. For Donaldson Company, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "Donaldson Company: The operating margin is 9.6% above the 5.8% peer median. Return on invested capital was 15.0%, against a 11.1% peer median. For Donaldson Company, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 15.3x EV/EBITDA, versus a five-year median of 15.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Donaldson Company: The FCF yield is 4.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 16.2x EV/EBITDA, versus a five-year median of 15.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Donaldson Company: The FCF yield is 4.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Donaldson Company is 6 companies in Specialty Industrial Machinery. Donaldson Company: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 6.3%. Donaldson Company grew 5.3% and earned 15.4%, a 9.6% margin gap to that peer median.",
-      "Filtration replacement parts. For Donaldson Company, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.5x trailing earnings and 36.1x EV/EBITDA; Donaldson Company trades at 21.5x and 15.3x. Donaldson Company: The competitive test is whether backlog, price and utilisation can keep the 15.4% operating margin against that peer set."
+      "The comparison set for Donaldson Company is 6 companies in Specialty Industrial Machinery. Donaldson Company: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 11.1%. Donaldson Company grew 5.3% and earned 15.4%, a 9.6% margin gap to that peer median.",
+      "Filtration replacement parts. For Donaldson Company, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.2x trailing earnings and 38.4x EV/EBITDA; Donaldson Company trades at 22.8x and 16.2x. Donaldson Company: The competitive test is whether backlog, price and utilisation can keep the 15.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const DCI: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "DCI earned 15.4% against a 5.8% median peer margin and 6.3% median peer ROIC."
+        "detail": "DCI earned 15.4% against a 5.8% median peer margin and 11.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -59,17 +59,17 @@ export const DCI: StockStory = {
   "pillars": [
     {
       "title": "Mobile Solutions is the growth engine",
-      "thesis": "Revenue compounded at 4.6% from the first to the latest fiscal year, with Mobile Solutions at 62.3% of revenue. The current-year consensus expects 7.9% growth, a third-party estimate that assumes Aftermarket and margin.",
+      "thesis": "Revenue compounded at 4.6% from the first to the latest fiscal year, with Mobile Solutions at 62.3% of revenue. The current-year consensus expects 8.0% growth, a third-party estimate that assumes Aftermarket and margin.",
       "evidence": [
         "DCI revenue CAGR: 4.6%.",
         "DCI latest quarter growth: +8.0%.",
-        "Current-year consensus growth: 7.9%."
+        "Current-year consensus growth: 8.0%."
       ],
       "scoreKey": "growth"
     },
     {
       "title": "15.4% operating margin is the test",
-      "thesis": "Donaldson Company: The operating margin is 15.4% against a 5.8% peer median. Return on invested capital was 15.0% versus 6.3% for peers. Filtration replacement parts.",
+      "thesis": "Donaldson Company: The operating margin is 15.4% against a 5.8% peer median. Return on invested capital was 15.0% versus 11.1% for peers. Filtration replacement parts.",
       "evidence": [
         "DCI operating margin: 15.4%.",
         "DCI ROIC: 15.0%.",
@@ -79,32 +79,32 @@ export const DCI: StockStory = {
     },
     {
       "title": "11.0% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $426.3M on $3.9B of revenue, a 11.0% margin. At 15.3x EV/EBITDA versus a five-year median of 15.3x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $426.3M on $3.9B of revenue, a 11.0% margin. At 16.2x EV/EBITDA versus a five-year median of 15.3x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "DCI free cash flow: $426.3M.",
         "DCI net debt / EBITDA: 1.5x.",
-        "Five-year P/E median: 23.1x."
+        "Five-year P/E median: 23.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -3.1% over the past year and -5.4% year to date, ending at $84.27. That is 14.0% of the 52-week range. Donaldson Company: The largest peak-to-trough drawdown in the available year was -37.2%.",
-      "The price is 0.1% above its 50-day average and 26.9% above its 200-day average. For Donaldson Company, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -3.8% over the past year and +0.4% year to date, ending at $89.37. That is 29.4% of the 52-week range. Donaldson Company: The largest peak-to-trough drawdown in the available year was -39.5%.",
+      "The price is 5.6% above its 50-day average and 34.3% above its 200-day average. For Donaldson Company, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DCI 1Y -3.1%; YTD -5.4%; five-year cumulative +64.4%."
+        "detail": "DCI 1Y -3.8%; YTD +0.4%; five-year cumulative +66.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $84.21; 200-day average $66.39."
+        "detail": "50-day average $84.60; 200-day average $66.55."
       },
       {
         "title": "Risk",
-        "detail": "DCI maximum drawdown -37.2%; 52-week range $79.61 to $112.84; the dates differ by ticker."
+        "detail": "DCI maximum drawdown -39.5%; 52-week range $79.61 to $112.84; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const DCI: StockStory = {
     "paragraphs": [
       "Donaldson makes filtration systems and replacement parts, a replacement-driven industrial where production and aftermarket mix drive margins. Revenue was $3.9B, +5.3% year over year, at a 15.4% operating margin and $426.3M of free cash flow. The latest quarter (Q4 FY26) grew 8.0%.",
       "Mobile Solutions at 62.3%, Industrial Solutions at 29.2% and Life Sciences at 8.6%. United States & Canada is 42.5% of revenue. The operating margin is 15.4% against a 5.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $84.27, the equity is worth $9.8B. 21.5x trailing earnings and 15.3x EV/EBITDA compare with peer medians of 31.5x and 36.1x. The 15.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $89.37, the equity is worth $10.4B. 22.8x trailing earnings and 16.2x EV/EBITDA compare with peer medians of 32.2x and 38.4x. Donaldson Company: The 16.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const DCI: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 4.6% from the first to the latest fiscal year for Donaldson Company. The latest quarter (Q4 FY26) grew 8.0%. The current-year consensus looks for 7.9% revenue growth and $4.33 of EPS.",
+      "Revenue compounded at 4.6% from the first to the latest fiscal year for Donaldson Company. The latest quarter (Q4 FY26) grew 8.0%. The current-year consensus looks for 8.0% revenue growth and $4.38 of EPS.",
       "Mobile Solutions is 62.3% of revenue and the largest source of incremental growth. Aftermarket and margin.",
-      "The next evidence is the reported revenue run rate of $3.9B against the 4.6% historical CAGR and the -3.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $3.9B against the 4.6% historical CAGR and the -3.8% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,7 +159,7 @@ export const DCI: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 7.9%."
+        "detail": "Consensus revenue growth 8.0%."
       }
     ]
   },
@@ -207,42 +207,42 @@ export const DCI: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 21.5x trailing earnings and 15.3x EV/EBITDA, versus peer medians of 31.5x and 36.1x. The five-year P/E range is 20.1x to 29.0x, with a median of 23.1x. On EV/EBITDA the stock is 57.4% below the peer median.",
-      "On the current-year consensus EPS of $4.33, the shares trade at 19.5x, which is a third-party estimate rather than a company forecast. 15.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.4% and the earnings yield is 4.6%."
+      "The shares trade at 22.8x trailing earnings and 16.2x EV/EBITDA, versus peer medians of 32.2x and 38.4x. The five-year P/E range is 20.1x to 29.0x, with a median of 23.0x. On EV/EBITDA the stock is 57.8% below the peer median.",
+      "On the current-year consensus EPS of $4.38, the shares trade at 20.4x, which is a third-party estimate rather than a company forecast. Donaldson Company: 16.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.1% and the earnings yield is 4.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "DCI P/E 21.5x; EV/EBITDA 15.3x; EV/Sales 2.8x."
+        "detail": "DCI P/E 22.8x; EV/EBITDA 16.2x; EV/Sales 2.9x."
       },
       {
         "title": "History",
-        "detail": "P/E median 23.1x; EV/EBITDA median 15.3x."
+        "detail": "P/E median 23.0x; EV/EBITDA median 15.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.4%; forward P/E 19.5x."
+        "detail": "FCF yield 4.1%; forward P/E 20.4x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "5 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $100.40, with a range of $79.00 to $123.00. That is the third-party view for Donaldson Company dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $4.2B of revenue and $4.33 of EPS, implying 7.9% revenue growth. The next fiscal year is $4.4B and $4.86. Donaldson Company: EPS estimates are +0.0% over 30 days and -1.0% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 15.3x EV/EBITDA and 4.4% FCF yield are the independent checks on it."
+      "5 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $102.00, with a range of $83.00 to $123.00. That is the third-party view for Donaldson Company dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $4.2B of revenue and $4.38 of EPS, implying 8.0% revenue growth. The next fiscal year is $4.4B and $4.88. EPS estimates are +1.1% over 30 days and +1.0% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 16.2x EV/EBITDA and 4.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "DCI target range $79.00 to $123.00."
+        "detail": "DCI target range $83.00 to $123.00."
       },
       {
         "title": "Revisions",
-        "detail": "DCI 30-day EPS revision +0.0%; 90-day -1.0%."
+        "detail": "DCI 30-day EPS revision +1.1%; 90-day +1.0%."
       },
       {
         "title": "Coverage",
-        "detail": "5 analysts; consensus dated Dec 1, 2026."
+        "detail": "5 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const DCI: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 21.5x trailing earnings and 15.3x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.4% FCF yield and the peer multiple spread for DCI."
+        "detail": "The 22.8x trailing earnings and 16.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.1% FCF yield and the peer multiple spread for DCI."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const DCI: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Donaldson Company combines 5.3% revenue growth, 15.4% operating margin and $426.3M of free cash flow. The evidence supports a profitable business at a 15.3x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Donaldson Company combines 5.3% revenue growth, 15.4% operating margin and $426.3M of free cash flow. The evidence supports a profitable business at a 16.2x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "Donaldson Company: The catalyst to watch is Aftermarket and margin. (2) For Donaldson Company, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "DCI: does 5.3% growth persist after the latest quarter?",
       "Donaldson Company: What happens to the 15.4% margin if materials, labour and capacity rises?",
-      "DCI: what does the 15.3x EV/EBITDA multiple require from free cash flow?"
+      "DCI: what does the 16.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

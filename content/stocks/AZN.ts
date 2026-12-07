@@ -10,15 +10,15 @@ export const AZN: StockStory = {
     "AZN growth: revenue +70.9% to $49.6B, with a 15.0% multi-year CAGR.",
     "AZN profitability: operating margin 18.7%, 10.1% ROIC and 14.6% ROE.",
     "AZN cash: $11.8B of free cash flow and $24.1B of net debt.",
-    "AZN valuation: P/E 43.1x and EV/EBITDA not meaningful against 29.9x for peers."
+    "AZN valuation: P/E 44.7x and EV/EBITDA not meaningful against 30.8x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/901832/000110465926019130/azn-20251231x20f.htm",
   "irUrl": "https://www.astrazeneca.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const AZN: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for AstraZeneca is 6 companies in Drug Manufacturers - General. AstraZeneca: Median peer revenue growth was 6.3%, operating margin 12.5% and return on invested capital 7.7%. AstraZeneca grew 70.9% and earned 18.7%, a 6.2% margin gap to that peer median.",
-      "Oncology, respiratory and rare-disease franchises with global scale. For AstraZeneca, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 47.4x trailing earnings and 29.9x EV/EBITDA; AstraZeneca trades at 43.1x and not available. The competitive test is whether patients, price and patent life can keep the 18.7% operating margin against that peer set."
+      "Oncology, respiratory and rare-disease franchises with global scale. For AstraZeneca, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 47.7x trailing earnings and 30.8x EV/EBITDA; AstraZeneca trades at 44.7x and not available. The competitive test is whether patients, price and patent life can keep the 18.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -59,7 +59,7 @@ export const AZN: StockStory = {
   "pillars": [
     {
       "title": "15.0% revenue CAGR is the base",
-      "thesis": "Revenue compounded at 15.0% from the first to the latest fiscal year. The current-year consensus expects 8.0% growth, a third-party estimate that assumes Oncology launches and pipeline data.",
+      "thesis": "AstraZeneca: Revenue compounded at 15.0% from the first to the latest fiscal year. The current-year consensus expects 8.0% growth, a third-party estimate that assumes Oncology launches and pipeline data.",
       "evidence": [
         "AZN revenue CAGR: 15.0%.",
         "AZN latest quarter growth: +11.7%.",
@@ -83,28 +83,28 @@ export const AZN: StockStory = {
       "evidence": [
         "AZN free cash flow: $11.8B.",
         "AZN net debt / EBITDA: not available.",
-        "Five-year P/E median: 209.4x."
+        "Five-year P/E median: 209.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +1.7% over the past year and +0.5% year to date, ending at $182.13. That is 48.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -26.2%.",
-      "The price is 7.2% above its 50-day average and 32.1% above its 200-day average. For AstraZeneca, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +6.1% over the past year and +4.3% year to date, ending at $189.13. That is 60.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -26.8%.",
+      "The price is 11.1% above its 50-day average and 36.9% above its 200-day average. For AstraZeneca, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AZN 1Y +1.7%; YTD +0.5%; five-year cumulative +82.9%."
+        "detail": "AZN 1Y +6.1%; YTD +4.3%; five-year cumulative +88.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $169.88; 200-day average $137.86."
+        "detail": "50-day average $170.28; 200-day average $138.20."
       },
       {
         "title": "Risk",
-        "detail": "AZN maximum drawdown -26.2%; 52-week range $153.41 to $212.71; the dates differ by ticker."
+        "detail": "AZN maximum drawdown -26.8%; 52-week range $153.41 to $212.71; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const AZN: StockStory = {
     "paragraphs": [
       "AstraZeneca is a global pharma with oncology, respiratory and rare-disease franchises, so patent timing and pipeline readouts matter more than the quarter. Revenue was $49.6B, +70.9% year over year, at a 18.7% operating margin and $11.8B of free cash flow. The latest quarter (Q2 FY25) grew 11.7%.",
       "AstraZeneca reports a single consolidated revenue line. The operating margin is 18.7% against a 12.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $182.13, the equity is worth $282.5B. 43.1x trailing earnings compare with peer medians of 47.4x and 29.9x. For AstraZeneca, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $189.13, the equity is worth $293.3B. 44.7x trailing earnings compare with peer medians of 47.7x and 30.8x. For AstraZeneca, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const AZN: StockStory = {
     "paragraphs": [
       "Revenue compounded at 15.0% from the first to the latest fiscal year for AstraZeneca. The latest quarter (Q2 FY25) grew 11.7%. The current-year consensus looks for 8.0% revenue growth and $10.14 of EPS.",
       "AstraZeneca reports one consolidated revenue line. Oncology launches and pipeline data.",
-      "The next evidence is the reported revenue run rate of $49.6B against the 15.0% historical CAGR and the +1.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $49.6B against the 15.0% historical CAGR and the +6.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const AZN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 43.1x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 47.4x and 29.9x. The five-year P/E range is 34.4x to 390.6x, with a median of 209.4x. ",
-      "On the current-year consensus EPS of $10.14, the shares trade at 18.0x, which is a third-party estimate rather than a company forecast. For AstraZeneca, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.2% and the earnings yield is 2.3%."
+      "The shares trade at 44.7x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 47.7x and 30.8x. The five-year P/E range is 34.4x to 390.6x, with a median of 209.5x. ",
+      "On the current-year consensus EPS of $10.14, the shares trade at 18.7x, which is a third-party estimate rather than a company forecast. For AstraZeneca, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.0% and the earnings yield is 2.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "AZN P/E 43.1x; EV/EBITDA not meaningful; EV/Sales 6.2x."
+        "detail": "AZN P/E 44.7x; EV/EBITDA not meaningful; EV/Sales 6.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 209.4x; EV/EBITDA median not available."
+        "detail": "P/E median 209.5x; EV/EBITDA median not available."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.2%; forward P/E 18.0x."
+        "detail": "FCF yield 4.0%; forward P/E 18.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $209.34, with a range of $158.00 to $240.00. That is the third-party view for AstraZeneca dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $63.4B of revenue and $10.14 of EPS, implying 8.0% revenue growth. The next fiscal year is $67.4B and $11.26. EPS estimates are -0.2% over 30 days and +0.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 4.2% FCF yield are the independent checks on it."
+      "12 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $209.34, with a range of $158.00 to $240.00. That is the third-party view for AstraZeneca dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $63.4B of revenue and $10.14 of EPS, implying 8.0% revenue growth. The next fiscal year is $67.4B and $11.26. AstraZeneca: EPS estimates are -0.2% over 30 days and +0.8% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and 4.0% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const AZN: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "12 analysts; consensus dated Dec 1, 2026."
+        "detail": "12 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const AZN: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 43.1x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.2% FCF yield and the peer multiple spread for AZN."
+        "detail": "The 44.7x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.0% FCF yield and the peer multiple spread for AZN."
       },
       {
         "title": "Margin and cost pressure",

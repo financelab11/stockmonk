@@ -10,15 +10,15 @@ export const J: StockStory = {
     "J growth: revenue +31.1% to $15.8B, with a 3.1% multi-year CAGR.",
     "J profitability: operating margin 4.9%, 6.4% ROIC and 11.4% ROE.",
     "J cash: $528.5M of free cash flow and $2.3B of net debt.",
-    "J valuation: P/E 44.0x and EV/EBITDA 22.2x against 11.4x for peers."
+    "J valuation: P/E 47.3x and EV/EBITDA 23.6x against 13.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/52988/000162828026075495/jec-20261002.htm",
   "irUrl": "https://www.jacobs.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,26 +29,26 @@ export const J: StockStory = {
     },
     {
       "question": "Can the 4.9% operating margin hold?",
-      "answer": "The operating margin is -3.7% below the 8.6% peer median. Return on invested capital was 6.4%, against a 10.4% peer median. For Jacobs Solutions, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is -3.3% below the 8.2% peer median. Return on invested capital was 6.4%, against a 10.4% peer median. For Jacobs Solutions, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 22.2x EV/EBITDA, versus a five-year median of 19.7x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Jacobs Solutions: The FCF yield is 3.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 23.6x EV/EBITDA, versus a five-year median of 20.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Jacobs Solutions: The FCF yield is 2.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Jacobs Solutions is 5 companies in Engineering & Construction. Median peer revenue growth was 41.9%, operating margin 8.6% and return on invested capital 10.4%. Jacobs Solutions grew 31.1% and earned 4.9%, a -3.7% margin gap to that peer median.",
-      "Infrastructure and advanced-facilities engineering. For Jacobs Solutions, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 24.7x trailing earnings and 11.4x EV/EBITDA; Jacobs Solutions trades at 44.0x and 22.2x. The competitive test is whether backlog, price and utilisation can keep the 4.9% operating margin against that peer set."
+      "The comparison set for Jacobs Solutions is 5 companies in Engineering & Construction. Median peer revenue growth was 44.7%, operating margin 8.2% and return on invested capital 10.4%. Jacobs Solutions grew 31.1% and earned 4.9%, a -3.3% margin gap to that peer median.",
+      "Infrastructure and advanced-facilities engineering. For Jacobs Solutions, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 25.4x trailing earnings and 13.0x EV/EBITDA; Jacobs Solutions trades at 47.3x and 23.6x. The competitive test is whether backlog, price and utilisation can keep the 4.9% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "J grew 31.1% against a 41.9% median peer growth rate."
+        "detail": "J grew 31.1% against a 44.7% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "J earned 4.9% against a 8.6% median peer margin and 10.4% median peer ROIC."
+        "detail": "J earned 4.9% against a 8.2% median peer margin and 10.4% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,50 +69,50 @@ export const J: StockStory = {
     },
     {
       "title": "4.9% operating margin is the test",
-      "thesis": "The operating margin is 4.9% against a 8.6% peer median. Return on invested capital was 6.4% versus 10.4% for peers. Infrastructure and advanced-facilities engineering.",
+      "thesis": "The operating margin is 4.9% against a 8.2% peer median. Return on invested capital was 6.4% versus 10.4% for peers. Infrastructure and advanced-facilities engineering.",
       "evidence": [
         "J operating margin: 4.9%.",
         "J ROIC: 6.4%.",
-        "J peer median operating margin: 8.6%."
+        "J peer median operating margin: 8.2%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "3.3% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $528.5M on $15.8B of revenue, a 3.3% margin. At 22.2x EV/EBITDA versus a five-year median of 19.7x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $528.5M on $15.8B of revenue, a 3.3% margin. At 23.6x EV/EBITDA versus a five-year median of 20.2x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "J free cash flow: $528.5M.",
         "J net debt / EBITDA: 2.7x.",
-        "Five-year P/E median: 26.1x."
+        "Five-year P/E median: 26.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +10.1% over the past year and +7.8% year to date, ending at $144.66. That is 69.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -30.9%.",
-      "The price is 5.2% above its 50-day average and 27.5% above its 200-day average. For Jacobs Solutions, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +11.4% over the past year and +15.8% year to date, ending at $155.44. That is 88.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -28.9%.",
+      "The price is 13.1% above its 50-day average and 36.7% above its 200-day average. For Jacobs Solutions, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "J 1Y +10.1%; YTD +7.8%; five-year cumulative +31.4%."
+        "detail": "J 1Y +11.4%; YTD +15.8%; five-year cumulative +38.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $137.46; 200-day average $113.50."
+        "detail": "50-day average $137.38; 200-day average $113.70."
       },
       {
         "title": "Risk",
-        "detail": "J maximum drawdown -30.9%; 52-week range $105.68 to $162.00; the dates differ by ticker."
+        "detail": "J maximum drawdown -28.9%; 52-week range $105.68 to $162.00; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "Jacobs is an infrastructure and advanced-facilities consultant, a backlog business tied to government, water and data-center spending. Revenue was $15.8B, +31.1% year over year, at a 4.9% operating margin and $528.5M of free cash flow. The latest quarter (Q4 FY26) grew 49.4%.",
-      "Infrastructure Advanced Facilities at 91.1% and PA Consulting at 8.9%. The US is 67.7% of revenue. The operating margin is 4.9% against a 8.6% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $144.66, the equity is worth $16.8B. 44.0x trailing earnings and 22.2x EV/EBITDA compare with peer medians of 24.7x and 11.4x. Jacobs Solutions: The 22.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "Infrastructure Advanced Facilities at 91.1% and PA Consulting at 8.9%. The US is 67.7% of revenue. The operating margin is 4.9% against a 8.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $155.44, the equity is worth $18.1B. 47.3x trailing earnings and 23.6x EV/EBITDA compare with peer medians of 25.4x and 13.0x. The 23.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const J: StockStory = {
     "paragraphs": [
       "Revenue compounded at 3.1% from the first to the latest fiscal year for Jacobs Solutions. The latest quarter (Q4 FY26) grew 49.4%. The current-year consensus looks for 9.7% revenue growth and $8.27 of EPS.",
       "Infrastructure Advanced Facilities is 91.1% of revenue and the largest source of incremental growth. Backlog and data-centre work.",
-      "The next evidence is the reported revenue run rate of $15.8B against the 3.1% historical CAGR and the +10.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $15.8B against the 3.1% historical CAGR and the +11.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const J: StockStory = {
   "cash": {
     "paragraphs": [
       "Jacobs Solutions generated $528.5M, a 3.3% margin. Capital expenditure was $94.1M, or 0.6% of revenue. Operating cash flow covered 163.1% of net income, which is the first test of earnings quality.",
-      "Net debt is $2.3B, or 2.7x EBITDA. Interest cover was 4.2x. Jacobs Solutions bought back 4.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $2.3B, or 2.7x EBITDA. Interest cover was 4.2x. Jacobs Solutions bought back 4.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capex: the 3.3% FCF margin and $2.3B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const J: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 44.0x trailing earnings and 22.2x EV/EBITDA, versus peer medians of 24.7x and 11.4x. The five-year P/E range is 19.1x to 239.5x, with a median of 26.1x. On EV/EBITDA the stock is 95.2% above the peer median.",
-      "On the current-year consensus EPS of $8.27, the shares trade at 17.5x, which is a third-party estimate rather than a company forecast. Jacobs Solutions: 22.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.1% and the earnings yield is 2.3%."
+      "The shares trade at 47.3x trailing earnings and 23.6x EV/EBITDA, versus peer medians of 25.4x and 13.0x. The five-year P/E range is 19.1x to 239.5x, with a median of 26.2x. On EV/EBITDA the stock is 82.1% above the peer median.",
+      "On the current-year consensus EPS of $8.27, the shares trade at 18.8x, which is a third-party estimate rather than a company forecast. 23.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.9% and the earnings yield is 2.1%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "J P/E 44.0x; EV/EBITDA 22.2x; EV/Sales 1.2x."
+        "detail": "J P/E 47.3x; EV/EBITDA 23.6x; EV/Sales 1.3x."
       },
       {
         "title": "History",
-        "detail": "P/E median 26.1x; EV/EBITDA median 19.7x."
+        "detail": "P/E median 26.2x; EV/EBITDA median 20.2x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.1%; forward P/E 17.5x."
+        "detail": "FCF yield 2.9%; forward P/E 18.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "15 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $172.53, with a range of $144.00 to $205.00. That is the third-party view for Jacobs Solutions dated Dec 1, 2026, not a Stockmonk target.",
+      "15 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $172.53, with a range of $144.00 to $205.00. That is the third-party view for Jacobs Solutions dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $17.3B of revenue and $8.27 of EPS, implying 9.7% revenue growth. The next fiscal year is $18.1B and $9.42. EPS estimates are +0.8% over 30 days and +0.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 22.2x EV/EBITDA and 3.1% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 23.6x EV/EBITDA and 2.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const J: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "15 analysts; consensus dated Dec 1, 2026."
+        "detail": "15 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const J: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 44.0x trailing earnings and 22.2x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.1% FCF yield and the peer multiple spread for J."
+        "detail": "The 47.3x trailing earnings and 23.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.9% FCF yield and the peer multiple spread for J."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const J: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Jacobs Solutions combines 31.1% revenue growth, 4.9% operating margin and $528.5M of free cash flow. Jacobs Solutions: The evidence supports a profitable business at a 22.2x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Jacobs Solutions combines 31.1% revenue growth, 4.9% operating margin and $528.5M of free cash flow. The evidence supports a profitable business at a 23.6x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Backlog and data-centre work. For Jacobs Solutions, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "J: does 31.1% growth persist after the latest quarter?",
       "What happens to the 4.9% margin if materials, labour and capacity rises?",
-      "J: what does the 22.2x EV/EBITDA multiple require from free cash flow?"
+      "J: what does the 23.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

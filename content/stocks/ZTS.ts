@@ -161,11 +161,11 @@ export const ZTS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Zoetis is 4 companies in Drug Manufacturers - Specialty & Generic. For Zoetis, median peer revenue growth was 48.1%, operating margin 18.9% and return on invested capital 15.5%. Zoetis grew 0.9% and earned 33.1%, a 14.2% margin gap to that peer median.",
-      "Zoetis's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Zoetis, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 37.7x trailing earnings and 33.4x EV/EBITDA; Zoetis trades at 13.2x and 11.2x. For Zoetis, the competitive test is whether patients, price and patent life can keep the 33.1% operating margin against that peer set."
+      "Zoetis's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Zoetis, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 41.7x trailing earnings and 44.9x EV/EBITDA; Zoetis trades at 13.2x and 11.2x. For Zoetis, the competitive test is whether patients, price and patent life can keep the 33.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,32 +205,32 @@ export const ZTS: StockStory = {
     },
     {
       "title": "23.5% free-cash-flow margin funds the debate",
-      "thesis": "For Zoetis, free cash flow was $2.2B on $9.5B of revenue, a 23.5% margin. At 11.2x EV/EBITDA versus a five-year median of 21.1x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "For Zoetis, free cash flow was $2.2B on $9.5B of revenue, a 23.5% margin. At 11.2x EV/EBITDA versus a five-year median of 20.7x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "ZTS free cash flow: $2.2B.",
         "ZTS net debt / EBITDA: 2.1x.",
-        "Five-year P/E median: 28.8x."
+        "Five-year P/E median: 28.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -34.6% over the past year and -33.9% year to date, ending at $81.35. That is 19.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -72.0%.",
-      "The price is -19.4% below its 50-day average and -46.6% below its 200-day average. For Zoetis, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -30.8% over the past year and -33.8% year to date, ending at $81.50. That is 20.0% of the 52-week range. Zoetis earns 33% margins and is priced like a declining business: The largest peak-to-trough drawdown in the available year was -71.7%.",
+      "The price is -18.5% below its 50-day average and -46.3% below its 200-day average. For Zoetis, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ZTS 1Y -34.6%; YTD -33.9%; five-year cumulative -60.6%."
+        "detail": "ZTS 1Y -30.8%; YTD -33.8%; five-year cumulative -61.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $100.94; 200-day average $152.25."
+        "detail": "50-day average $100.05; 200-day average $151.89."
       },
       {
         "title": "Risk",
-        "detail": "ZTS maximum drawdown -72.0%; 52-week range $68.77 to $132.49; the dates differ by ticker."
+        "detail": "ZTS maximum drawdown -71.7%; 52-week range $68.77 to $132.49; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const ZTS: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 11.2x EV/EBITDA, versus a five-year median of 21.1x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Zoetis, the FCF yield is 6.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 11.2x EV/EBITDA, versus a five-year median of 20.7x, the market is capitalising the current cash flow and a path to patients, price and patent life. For Zoetis, the FCF yield is 6.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

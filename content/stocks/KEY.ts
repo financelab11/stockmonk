@@ -10,15 +10,15 @@ export const KEY: StockStory = {
     "KEY growth: revenue +10.3% to $1.9B, with a -17.0% multi-year CAGR.",
     "KEY profitability: operating margin 142.1%, 6.1% ROIC and 11.9% ROE.",
     "KEY cash: $1.5B of free cash flow and $2.1B of net debt.",
-    "KEY valuation: P/E 10.1x and EV/EBITDA 5.9x against 9.6x for peers."
+    "KEY valuation: P/E 9.6x and EV/EBITDA 5.6x against 9.3x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/91576/000162828026010546/key-20251231.htm",
   "irUrl": "https://www.key.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const KEY: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 5.9x EV/EBITDA, versus a five-year median of 9.1x, the market is capitalising the current cash flow and a path to spreads, fees and credit costs. KeyCorp: The FCF yield is 7.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 5.6x EV/EBITDA, versus a five-year median of 9.0x, the market is capitalising the current cash flow and a path to spreads, fees and credit costs. KeyCorp: The FCF yield is 7.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for KeyCorp is 5 companies in Banks - Regional. Median peer revenue growth was 19.6%, operating margin 95.2% and return on invested capital 5.1%. KeyCorp grew 10.3% and earned 142.1%, a 46.9% margin gap to that peer median.",
-      "Regional banking relationships. For KeyCorp, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 12.1x trailing earnings and 9.6x EV/EBITDA; KeyCorp trades at 10.1x and 5.9x. The competitive test is whether spreads, fees and credit costs can keep the 142.1% operating margin against that peer set."
+      "Regional banking relationships. For KeyCorp, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 11.6x trailing earnings and 9.3x EV/EBITDA; KeyCorp trades at 9.6x and 5.6x. The competitive test is whether spreads, fees and credit costs can keep the 142.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const KEY: StockStory = {
     },
     {
       "title": "80.0% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.5B on $1.9B of revenue, a 80.0% margin. At 5.9x EV/EBITDA versus a five-year median of 9.1x, the market is paying for the current cash profile and deposits, capital and book value.",
+      "thesis": "Free cash flow was $1.5B on $1.9B of revenue, a 80.0% margin. At 5.6x EV/EBITDA versus a five-year median of 9.0x, the market is paying for the current cash profile and deposits, capital and book value.",
       "evidence": [
         "KEY free cash flow: $1.5B.",
         "KEY net debt / EBITDA: 0.5x.",
-        "Five-year P/E median: 11.4x."
+        "Five-year P/E median: 11.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +13.7% over the past year and -0.2% year to date, ending at $20.34. That is 35.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -66.1%.",
-      "The price is 2.8% above its 50-day average and 16.9% above its 200-day average. For KeyCorp, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +3.6% over the past year and -5.7% year to date, ending at $19.22. That is 9.2% of the 52-week range. KeyCorp: The largest peak-to-trough drawdown in the available year was -65.4%.",
+      "The price is -2.7% below its 50-day average and 10.5% above its 200-day average. For KeyCorp, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "KEY 1Y +13.7%; YTD -0.2%; five-year cumulative +16.6%."
+        "detail": "KEY 1Y +3.6%; YTD -5.7%; five-year cumulative +5.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $19.78; 200-day average $17.40."
+        "detail": "50-day average $19.76; 200-day average $17.40."
       },
       {
         "title": "Risk",
-        "detail": "KEY maximum drawdown -66.1%; 52-week range $18.26 to $24.07; the dates differ by ticker."
+        "detail": "KEY maximum drawdown -65.4%; 52-week range $18.73 to $24.07; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const KEY: StockStory = {
     "paragraphs": [
       "KeyCorp is a regional bank, so net interest margin, credit quality and fee income drive earnings through the rate cycle. Revenue was $1.9B, +10.3% year over year, at a 142.1% operating margin and $1.5B of free cash flow. The latest quarter (Q3 FY26) grew 16.9%.",
       "Commercial Bank at 53.7% and Consumer Bank at 46.3%. The operating margin is 142.1% against a 95.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $20.34, the equity is worth $21.5B. 10.1x trailing earnings and 5.9x EV/EBITDA compare with peer medians of 12.1x and 9.6x. The 5.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $19.22, the equity is worth $20.3B. 9.6x trailing earnings and 5.6x EV/EBITDA compare with peer medians of 11.6x and 9.3x. KeyCorp: The 5.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const KEY: StockStory = {
     "paragraphs": [
       "Revenue compounded at -17.0% from the first to the latest fiscal year for KeyCorp. The latest quarter (Q3 FY26) grew 16.9%. The current-year consensus looks for 7.8% revenue growth and $1.89 of EPS.",
       "Commercial Bank is 53.7% of revenue and the largest source of incremental growth. Deposit growth and capital returns.",
-      "The next evidence is the reported revenue run rate of $1.9B against the -17.0% historical CAGR and the +13.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $1.9B against the -17.0% historical CAGR and the +3.6% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const KEY: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $6.5B in FY2018 to $1.7B in FY2025. The operating margin expanded from 34.1% to 131.7%. The latest quarter (Q3 FY26) grew 16.9% and earned 145.8%.",
-      "Net margin was 111.9%, and diluted EPS was $1.82, +127.5% year over year. KeyCorp: Stock-based compensation was 7.5% of revenue, part of the gap between operating and free cash flow. KEY cash conversion was 3.9%, so the accounting net margin is not the only test.",
+      "Net margin was 111.9%, and diluted EPS was $1.82, +127.5% year over year. KeyCorp: Stock-based compensation was 7.5% of revenue, part of the gap between operating and free cash flow. KEY cash conversion was 4.1%, so the accounting net margin is not the only test.",
       "The reported revenue base is $1.9B and the latest quarter grew 16.9%; the operating margin of 142.1% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const KEY: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 10.1x trailing earnings and 5.9x EV/EBITDA, versus peer medians of 12.1x and 9.6x. The five-year P/E range is 3.5x to 174.2x, with a median of 11.4x. KeyCorp: On EV/EBITDA the stock is 38.5% below the peer median.",
-      "On the current-year consensus EPS of $1.89, the shares trade at 10.8x, which is a third-party estimate rather than a company forecast. 5.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.1% and the earnings yield is 9.9%."
+      "The shares trade at 9.6x trailing earnings and 5.6x EV/EBITDA, versus peer medians of 11.6x and 9.3x. The five-year P/E range is 3.5x to 174.2x, with a median of 11.1x. On EV/EBITDA the stock is 39.6% below the peer median.",
+      "On the current-year consensus EPS of $1.89, the shares trade at 10.2x, which is a third-party estimate rather than a company forecast. KeyCorp: 5.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.5% and the earnings yield is 10.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "KEY P/E 10.1x; EV/EBITDA 5.9x; EV/Sales 12.5x."
+        "detail": "KEY P/E 9.6x; EV/EBITDA 5.6x; EV/Sales 11.8x."
       },
       {
         "title": "History",
-        "detail": "P/E median 11.4x; EV/EBITDA median 9.1x."
+        "detail": "P/E median 11.1x; EV/EBITDA median 9.0x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 7.1%; forward P/E 10.8x."
+        "detail": "FCF yield 7.5%; forward P/E 10.2x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $25.15, with a range of $22.00 to $43.00. That is the third-party view for KeyCorp dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $8.1B of revenue and $1.89 of EPS, implying 7.8% revenue growth. The next fiscal year is $8.7B and $2.18. EPS estimates are +0.3% over 30 days and +3.2% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 5.9x EV/EBITDA and 7.1% FCF yield are the independent checks on it."
+      "20 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $25.10, with a range of $22.00 to $43.00. That is the third-party view for KeyCorp dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $8.1B of revenue and $1.89 of EPS, implying 7.8% revenue growth. The next fiscal year is $8.7B and $2.18. EPS estimates are +0.0% over 30 days and +3.2% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 5.6x EV/EBITDA and 7.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const KEY: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "KEY 30-day EPS revision +0.3%; 90-day +3.2%."
+        "detail": "KEY 30-day EPS revision +0.0%; 90-day +3.2%."
       },
       {
         "title": "Coverage",
-        "detail": "20 analysts; consensus dated Dec 1, 2026."
+        "detail": "20 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const KEY: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 10.1x trailing earnings and 5.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 7.1% FCF yield and the peer multiple spread for KEY."
+        "detail": "The 9.6x trailing earnings and 5.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 7.5% FCF yield and the peer multiple spread for KEY."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const KEY: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "KeyCorp combines 10.3% revenue growth, 142.1% operating margin and $1.5B of free cash flow. The evidence supports a profitable business at a 5.9x EV/EBITDA multiple; the debate is whether net interest margin and credit costs can hold through the next cycle.",
+      "KeyCorp combines 10.3% revenue growth, 142.1% operating margin and $1.5B of free cash flow. The evidence supports a profitable business at a 5.6x EV/EBITDA multiple; the debate is whether net interest margin and credit costs can hold through the next cycle.",
       "KeyCorp: The catalyst to watch is Deposit growth and capital returns. (2) For KeyCorp, the view would improve if the deposits, capital and book value test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "KEY: does 10.3% growth persist after the latest quarter?",
       "What happens to the 142.1% margin if funding costs, credit losses and compensation rises?",
-      "KEY: what does the 5.9x EV/EBITDA multiple require from free cash flow?"
+      "KEY: what does the 5.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

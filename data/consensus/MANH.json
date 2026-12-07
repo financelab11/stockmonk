@@ -1,7 +1,7 @@
 {
   "ticker": "MANH",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/MANH/analysis",
   "targetMean": 284.36365,
   "targetHigh": 310,
@@ -37,7 +37,7 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 1177728560,
+      "revenueAvg": 1177709740,
       "revenueGrowth": 0.089099996,
       "epsAvg": 5.5802,
       "epsGrowth": 0.1028,
@@ -46,7 +46,7 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 1274036330,
+      "revenueAvg": 1274049690,
       "revenueGrowth": 0.08180001,
       "epsAvg": 6.17372,
       "epsGrowth": 0.106400006,
@@ -96,10 +96,10 @@
     "analystCount": 11
   },
   "revisions": {
-    "eps7d": 0.0013710036320828678,
-    "eps30d": 0.015017352900517311,
-    "eps60d": 0.015017352900517311,
-    "eps90d": 0.015185392042177615,
+    "eps7d": 0,
+    "eps30d": 0.0013710036320828678,
+    "eps60d": 0.015353486831810148,
+    "eps90d": 0.01417983417481783,
     "revenue30d": null
   }
 }

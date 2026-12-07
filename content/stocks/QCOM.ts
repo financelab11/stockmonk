@@ -161,11 +161,11 @@ export const QCOM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for QUALCOMM is 6 companies in Semiconductors. For QUALCOMM, median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. QUALCOMM grew -2.6% and earned 20.1%, a -21.7% margin gap to that peer median.",
-      "QUALCOMM's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For QUALCOMM, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; QUALCOMM trades at 13.4x and 18.7x. For QUALCOMM, the competitive test is whether design wins and content per system can keep the 20.1% operating margin against that peer set."
+      "The comparison set for QUALCOMM is 6 companies in Semiconductors. For QUALCOMM, median peer revenue growth was 45.3%, operating margin 43.3% and return on invested capital 18.0%. QUALCOMM grew -2.6% and earned 20.1%, a -23.2% margin gap to that peer median.",
+      "QUALCOMM's position depends on design wins and content per system and the cost advantage implied by materials, fabrication and design spending. For QUALCOMM, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 33.8x trailing earnings and 25.4x EV/EBITDA; QUALCOMM trades at 12.7x and 17.8x. For QUALCOMM, the competitive test is whether design wins and content per system can keep the 20.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -174,7 +174,7 @@ export const QCOM: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "QCOM earned 20.1% against a 41.8% median peer margin and 17.5% median peer ROIC."
+        "detail": "QCOM earned 20.1% against a 43.3% median peer margin and 18.0% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -195,42 +195,42 @@ export const QCOM: StockStory = {
     },
     {
       "title": "20.1% operating margin is the test",
-      "thesis": "The operating margin is 20.1% against a 41.8% peer median. Return on invested capital was 18.2% versus 17.5% for peers. For QUALCOMM, the margin test is utilisation, mix and pricing.",
+      "thesis": "The operating margin is 20.1% against a 43.3% peer median. Return on invested capital was 18.2% versus 18.0% for peers. For QUALCOMM, the margin test is utilisation, mix and pricing.",
       "evidence": [
         "QCOM operating margin: 20.1%.",
         "QCOM ROIC: 18.2%.",
-        "QCOM peer median operating margin: 41.8%."
+        "QCOM peer median operating margin: 43.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "20.1% free-cash-flow margin funds the debate",
-      "thesis": "For QUALCOMM, free cash flow was $8.7B on $43.1B of revenue, a 20.1% margin. At 18.7x EV/EBITDA versus a five-year median of 13.9x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "For QUALCOMM, free cash flow was $8.7B on $43.1B of revenue, a 20.1% margin. At 17.8x EV/EBITDA versus a five-year median of 13.9x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "QCOM free cash flow: $8.7B.",
         "QCOM net debt / EBITDA: 0.9x.",
-        "Five-year P/E median: 14.8x."
+        "Five-year P/E median: 14.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +3.7% over the past year and +0.2% year to date, ending at $170.73. That is 35.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -44.4%.",
-      "The price is 4.1% above its 50-day average and 17.3% above its 200-day average. For QUALCOMM, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -5.1% over the past year and -4.4% year to date, ending at $161.97. That is 29.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -44.9%.",
+      "The price is -2.6% below its 50-day average and 10.9% above its 200-day average. For QUALCOMM, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "QCOM 1Y +3.7%; YTD +0.2%; five-year cumulative +8.0%."
+        "detail": "QCOM 1Y -5.1%; YTD -4.4%; five-year cumulative +3.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $164.05; 200-day average $145.59."
+        "detail": "50-day average $166.26; 200-day average $146.11."
       },
       {
         "title": "Risk",
-        "detail": "QCOM maximum drawdown -44.4%; 52-week range $121.99 to $259.92; the dates differ by ticker."
+        "detail": "QCOM maximum drawdown -44.9%; 52-week range $121.99 to $259.92; the dates differ by ticker."
       }
     ]
   },
@@ -241,16 +241,16 @@ export const QCOM: StockStory = {
     },
     {
       "question": "Can the 20.1% operating margin hold?",
-      "answer": "The operating margin is -21.7% below the 41.8% peer median. Return on invested capital was 18.2%, against a 17.5% peer median. For QUALCOMM, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+      "answer": "The operating margin is -23.2% below the 43.3% peer median. Return on invested capital was 18.2%, against a 18.0% peer median. For QUALCOMM, the margin test is utilisation, mix and pricing, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 18.7x EV/EBITDA, versus a five-year median of 13.9x, the market is capitalising the current cash flow and a path to design wins and content per system. For QUALCOMM, the FCF yield is 4.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.8x EV/EBITDA, versus a five-year median of 13.9x, the market is capitalising the current cash flow and a path to design wins and content per system. For QUALCOMM, the FCF yield is 5.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

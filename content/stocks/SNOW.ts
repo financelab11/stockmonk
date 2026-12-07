@@ -147,20 +147,20 @@ export const SNOW: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Snowflake is 6 companies in Software - Application. For Snowflake, median peer revenue growth was 15.8%, operating margin 28.2% and return on invested capital 15.5%. Snowflake grew 32.0% and earned -22.8%, a -50.9% margin gap to that peer median.",
-      "Snowflake's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Snowflake, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 17.3x trailing earnings and 15.2x EV/EBITDA; Snowflake trades at not available and not available. For Snowflake, the competitive test is whether seats, usage and renewals can keep the -22.8% operating margin against that peer set."
+      "The comparison set for Snowflake is 6 companies in Software - Application. For Snowflake, median peer revenue growth was 15.2%, operating margin 28.6% and return on invested capital 15.8%. Snowflake grew 35.8% and earned -19.0%, a -47.6% margin gap to that peer median.",
+      "Snowflake's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Snowflake, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 15.9x trailing earnings and 14.0x EV/EBITDA; Snowflake trades at not available and not available. For Snowflake, the competitive test is whether seats, usage and renewals can keep the -19.0% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "SNOW grew 32.0% against a 15.8% median peer growth rate."
+        "detail": "SNOW grew 35.8% against a 15.2% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "SNOW earned -22.8% against a 28.2% median peer margin and 15.5% median peer ROIC."
+        "detail": "SNOW earned -19.0% against a 28.6% median peer margin and 15.8% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -171,27 +171,27 @@ export const SNOW: StockStory = {
   "pillars": [
     {
       "title": "74.1% revenue CAGR is the base",
-      "thesis": "Revenue compounded at 74.1% from the first to the latest fiscal year. The current-year consensus expects 35.0% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 74.1% from the first to the latest fiscal year. The current-year consensus expects 37.9% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "SNOW revenue CAGR: 74.1%.",
-        "SNOW latest quarter growth: +35.1%.",
-        "Current-year consensus growth: 35.0%."
+        "SNOW latest quarter growth: +43.1%.",
+        "Current-year consensus growth: 37.9%."
       ],
       "scoreKey": "growth"
     },
     {
-      "title": "-22.8% operating margin is the test",
-      "thesis": "The operating margin is -22.8% against a 28.2% peer median. Return on invested capital was -22.0% versus 15.5% for peers. For Snowflake, the margin test is retention and sales efficiency.",
+      "title": "-19.0% operating margin is the test",
+      "thesis": "The operating margin is -19.0% against a 28.6% peer median. Return on invested capital was -13.2% versus 15.8% for peers. For Snowflake, the margin test is retention and sales efficiency.",
       "evidence": [
-        "SNOW operating margin: -22.8%.",
-        "SNOW ROIC: -22.0%.",
-        "SNOW peer median operating margin: 28.2%."
+        "SNOW operating margin: -19.0%.",
+        "SNOW ROIC: -13.2%.",
+        "SNOW peer median operating margin: 28.6%."
       ],
       "scoreKey": "quality"
     },
     {
-      "title": "22.0% free-cash-flow margin funds the debate",
-      "thesis": "For Snowflake, free cash flow was $1.2B on $5.4B of revenue, a 22.0% margin. For Snowflake, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "title": "20.9% free-cash-flow margin funds the debate",
+      "thesis": "For Snowflake, free cash flow was $1.2B on $6B of revenue, a 20.9% margin. For Snowflake, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
       "evidence": [
         "SNOW free cash flow: $1.2B.",
         "SNOW net debt / EBITDA: not available.",
@@ -202,32 +202,32 @@ export const SNOW: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +15.6% over the past year and +34.4% year to date, ending at $291.21. That is 64.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -55.4%.",
-      "The price is -1.9% below its 50-day average and 34.4% above its 200-day average. For Snowflake, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +24.9% over the past year and +35.3% year to date, ending at $293.19. That is 65.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -51.2%.",
+      "The price is -1.7% below its 50-day average and 34.6% above its 200-day average. For Snowflake, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "SNOW 1Y +15.6%; YTD +34.4%; five-year cumulative -6.4%."
+        "detail": "SNOW 1Y +24.9%; YTD +35.3%; five-year cumulative -14.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $296.80; 200-day average $216.74."
+        "detail": "50-day average $298.21; 200-day average $217.86."
       },
       {
         "title": "Risk",
-        "detail": "SNOW maximum drawdown -55.4%; 52-week range $118.30 to $384.56; the dates differ by ticker."
+        "detail": "SNOW maximum drawdown -51.2%; 52-week range $118.30 to $384.56; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is Snowflake's growth engine durable?",
-      "answer": "Revenue compounded at 74.1% from the first to the latest fiscal year, and the latest quarter grew 35.1%. The current-year consensus looks for 35.0% revenue growth and $2.23 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Snowflake can keep growing seats, usage and renewals after the latest reported period."
+      "answer": "Revenue compounded at 74.1% from the first to the latest fiscal year, and the latest quarter grew 43.1%. The current-year consensus looks for 37.9% revenue growth and $2.23 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether Snowflake can keep growing seats, usage and renewals after the latest reported period."
     },
     {
-      "question": "Can the -22.8% operating margin hold?",
-      "answer": "The operating margin is -50.9% below the 28.2% peer median. Return on invested capital was -22.0%, against a 15.5% peer median. For Snowflake, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "question": "Can the -19.0% operating margin hold?",
+      "answer": "The operating margin is -47.6% below the 28.6% peer median. Return on invested capital was -13.2%, against a 15.8% peer median. For Snowflake, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
@@ -236,7 +236,7 @@ export const SNOW: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

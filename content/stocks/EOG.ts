@@ -158,11 +158,11 @@ export const EOG: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for EOG Resources is 6 companies in Oil & Gas E&P. For EOG Resources, median peer revenue growth was 23.2%, operating margin 29.1% and return on invested capital 9.8%. EOG Resources grew 31.7% and earned 35.8%, a 6.8% margin gap to that peer median.",
-      "EOG Resources's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For EOG Resources, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 14.0x trailing earnings and 6.2x EV/EBITDA; EOG Resources trades at 9.6x and 5.2x. For EOG Resources, the competitive test is whether production, realised price and differentials can keep the 35.8% operating margin against that peer set."
+      "EOG Resources's position depends on production, realised price and differentials and the cost advantage implied by lifting costs, royalties and maintenance. For EOG Resources, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 13.9x trailing earnings and 6.2x EV/EBITDA; EOG Resources trades at 9.5x and 5.1x. For EOG Resources, the competitive test is whether production, realised price and differentials can keep the 35.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -202,7 +202,7 @@ export const EOG: StockStory = {
     },
     {
       "title": "26.6% free-cash-flow margin funds the debate",
-      "thesis": "For EOG Resources, free cash flow was $7.9B on $29.7B of revenue, a 26.6% margin. At 5.2x EV/EBITDA versus a five-year median of 4.7x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "thesis": "For EOG Resources, free cash flow was $7.9B on $29.7B of revenue, a 26.6% margin. At 5.1x EV/EBITDA versus a five-year median of 4.7x, the market is paying for the current cash profile and reinvestment and distributions.",
       "evidence": [
         "EOG free cash flow: $7.9B.",
         "EOG net debt / EBITDA: 0.1x.",
@@ -213,28 +213,28 @@ export const EOG: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +42.5% over the past year and +45.7% year to date, ending at $151.52. That is 77.6% of the 52-week range. EOG shows how fast shale operating leverage works both ways: The largest peak-to-trough drawdown in the available year was -75.0%.",
-      "The price is 19.5% above its 50-day average and 40.5% above its 200-day average. For EOG Resources, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +37.9% over the past year and +44.2% year to date, ending at $149.91. That is 75.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -77.5%.",
+      "The price is 18.2% above its 50-day average and 38.5% above its 200-day average. For EOG Resources, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "EOG 1Y +42.5%; YTD +45.7%; five-year cumulative +125.3%."
+        "detail": "EOG 1Y +37.9%; YTD +44.2%; five-year cumulative +117.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $126.82; 200-day average $107.84."
+        "detail": "50-day average $126.81; 200-day average $108.24."
       },
       {
         "title": "Risk",
-        "detail": "EOG maximum drawdown -75.0%; 52-week range $101.59 to $165.93; the dates differ by ticker."
+        "detail": "EOG maximum drawdown -77.5%; 52-week range $101.59 to $165.93; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is EOG Resources's growth engine durable?",
-      "answer": "Revenue compounded at 3.9% from the first to the latest fiscal year, and the latest quarter grew 46.2%. The current-year consensus looks for 43.6% revenue growth and $18.84 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether EOG Resources can keep growing production, realised price and differentials after the latest reported period."
+      "answer": "Revenue compounded at 3.9% from the first to the latest fiscal year, and the latest quarter grew 46.2%. The current-year consensus looks for 43.6% revenue growth and $18.81 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether EOG Resources can keep growing production, realised price and differentials after the latest reported period."
     },
     {
       "question": "Can the 35.8% operating margin hold?",
@@ -242,12 +242,12 @@ export const EOG: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 5.2x EV/EBITDA, versus a five-year median of 4.7x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For EOG Resources, the FCF yield is 10.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 5.1x EV/EBITDA, versus a five-year median of 4.7x, the market is capitalising the current cash flow and a path to production, realised price and differentials. For EOG Resources, the FCF yield is 10.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

@@ -1,13 +1,13 @@
 {
   "ticker": "SNPS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/SNPS/analysis",
-  "targetMean": 591.4865,
+  "targetMean": 592.596,
   "targetHigh": 700,
   "targetLow": 475,
   "recommendationKey": "strong_buy",
-  "analystCount": 26,
+  "analystCount": 25,
   "distribution": {
     "strongBuy": 5,
     "buy": 20,
@@ -39,17 +39,17 @@
       "endDate": "2026-10-31",
       "revenueAvg": 9722154820,
       "revenueGrowth": 0.3782,
-      "epsAvg": 15.13869,
+      "epsAvg": 15.13874,
       "epsGrowth": 0.1726,
-      "analystCount": 23
+      "analystCount": 24
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-10-31",
       "revenueAvg": 11040186550,
       "revenueGrowth": 0.1356,
-      "epsAvg": 18.70713,
-      "epsGrowth": 0.2357,
+      "epsAvg": 18.77365,
+      "epsGrowth": 0.2401,
       "analystCount": 23
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": -0.00008586531430987421,
-    "eps60d": 0.00000858734252129345,
-    "eps90d": -0.00021199453172981997,
+    "eps7d": 0.000003302795684501092,
+    "eps30d": -0.00008190235390004297,
+    "eps60d": 0.000011890166567996019,
+    "eps90d": -0.00020869243622001488,
     "revenue30d": null
   }
 }

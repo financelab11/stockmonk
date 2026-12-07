@@ -1,9 +1,9 @@
 {
   "ticker": "DUK",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/DUK/analysis",
-  "targetMean": 134.65788,
+  "targetMean": 135.02632,
   "targetHigh": 145,
   "targetLow": 121,
   "recommendationKey": "buy",
@@ -19,10 +19,10 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 8074258990,
-      "revenueGrowth": 0.0172,
-      "epsAvg": 1.42977,
-      "epsGrowth": -0.0468,
+      "revenueAvg": 8086946490,
+      "revenueGrowth": 0.0188,
+      "epsAvg": 1.42614,
+      "epsGrowth": -0.049200002,
       "analystCount": 11
     },
     {
@@ -37,19 +37,19 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 33861122620,
-      "revenueGrowth": 0.0504,
-      "epsAvg": 6.75752,
-      "epsGrowth": 0.0709,
-      "analystCount": 18
+      "revenueAvg": 33877253879,
+      "revenueGrowth": 0.0509,
+      "epsAvg": 6.75923,
+      "epsGrowth": 0.0712,
+      "analystCount": 19
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
       "revenueAvg": 35465965600,
-      "revenueGrowth": 0.047399998,
-      "epsAvg": 7.1684,
-      "epsGrowth": 0.0608,
+      "revenueGrowth": 0.0469,
+      "epsAvg": 7.17613,
+      "epsGrowth": 0.0617,
       "analystCount": 22
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 8074258990,
-    "revenueGrowth": 0.0172,
-    "epsAvg": 1.42977,
-    "epsGrowth": -0.0468,
+    "revenueAvg": 8086946490,
+    "revenueGrowth": 0.0188,
+    "epsAvg": 1.42614,
+    "epsGrowth": -0.049200002,
     "analystCount": 11
   },
   "revisions": {
-    "eps7d": 0.001569602767480971,
-    "eps30d": 0.006339585551642379,
-    "eps60d": 0.007391240828033663,
-    "eps90d": 0.007316156960485598,
+    "eps7d": 0.00025305141531206665,
+    "eps30d": 0.005175159827673026,
+    "eps60d": 0.007646162607298113,
+    "eps90d": 0.007571059739671204,
     "revenue30d": null
   }
 }

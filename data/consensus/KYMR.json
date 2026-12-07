@@ -1,9 +1,9 @@
 {
   "ticker": "KYMR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/KYMR/analysis",
-  "targetMean": 188.04546,
+  "targetMean": 189.18182,
   "targetHigh": 251,
   "targetLow": 134,
   "recommendationKey": "strong_buy",
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 1345000,
       "revenueGrowth": -0.53139997,
-      "epsAvg": -1.26712,
-      "epsGrowth": -0.29299998,
+      "epsAvg": -1.26808,
+      "epsGrowth": -0.294,
       "analystCount": 21
     },
     {
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 99894050,
       "revenueGrowth": 1.5475999,
-      "epsAvg": -3.91284,
-      "epsGrowth": -0.060399998,
+      "epsAvg": -3.91427,
+      "epsGrowth": -0.0608,
       "analystCount": 21
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 40571120,
       "revenueGrowth": -0.59389997,
-      "epsAvg": -5.04387,
-      "epsGrowth": -0.2891,
+      "epsAvg": -5.0434,
+      "epsGrowth": -0.2885,
       "analystCount": 21
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 1345000,
     "revenueGrowth": -0.53139997,
-    "epsAvg": -1.26712,
-    "epsGrowth": -0.29299998,
+    "epsAvg": -1.26808,
+    "epsGrowth": -0.294,
     "analystCount": 21
   },
   "revisions": {
-    "eps7d": -0.003511917343880011,
-    "eps30d": 0.013720633802087212,
-    "eps60d": 0.019324451761812744,
-    "eps90d": 0.03386829992654561,
+    "eps7d": -0.0021134157285037647,
+    "eps30d": -0.0031477373727597513,
+    "eps60d": 0.019696977591138642,
+    "eps90d": 0.03424614100077683,
     "revenue30d": null
   }
 }

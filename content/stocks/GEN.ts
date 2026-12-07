@@ -10,15 +10,15 @@ export const GEN: StockStory = {
     "GEN growth: revenue +16.9% to $5.2B, with a 10.7% multi-year CAGR.",
     "GEN profitability: operating margin 41.8%, 14.4% ROIC and 44.0% ROE.",
     "GEN cash: $1.8B of free cash flow and $7.5B of net debt.",
-    "GEN valuation: P/E 14.8x and EV/EBITDA 9.5x against 33.8x for peers."
+    "GEN valuation: P/E 15.9x and EV/EBITDA 10.0x against 78.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/849399/000084939926000017/gen-20260403.htm",
   "irUrl": "https://www.gendigital.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,26 +29,26 @@ export const GEN: StockStory = {
     },
     {
       "question": "Can the 41.8% operating margin hold?",
-      "answer": "The operating margin is 21.5% above the 20.3% peer median. Return on invested capital was 14.4%, against a 13.0% peer median. For Gen Digital, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is 21.5% above the 20.3% peer median. Return on invested capital was 14.4%, against a 13.1% peer median. For Gen Digital, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 9.5x EV/EBITDA, versus a five-year median of 14.5x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Gen Digital: The FCF yield is 9.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 10.0x EV/EBITDA, versus a five-year median of 14.4x, the market is capitalising the current cash flow and a path to seats, usage and renewals. The FCF yield is 9.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Gen Digital is 6 companies in Software - Infrastructure. Gen Digital: Median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. Gen Digital grew 16.9% and earned 41.8%, a 21.5% margin gap to that peer median.",
-      "Consumer cyber-safety brands. For Gen Digital, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; Gen Digital trades at 14.8x and 9.5x. The competitive test is whether seats, usage and renewals can keep the 41.8% operating margin against that peer set."
+      "The comparison set for Gen Digital is 6 companies in Software - Infrastructure. Gen Digital: Median peer revenue growth was 28.1%, operating margin 20.3% and return on invested capital 13.1%. Gen Digital grew 16.9% and earned 41.8%, a 21.5% margin gap to that peer median.",
+      "Consumer cyber-safety brands. For Gen Digital, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 94.6x trailing earnings and 78.4x EV/EBITDA; Gen Digital trades at 15.9x and 10.0x. The competitive test is whether seats, usage and renewals can keep the 41.8% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "GEN grew 16.9% against a 24.4% median peer growth rate."
+        "detail": "GEN grew 16.9% against a 28.1% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "GEN earned 41.8% against a 20.3% median peer margin and 13.0% median peer ROIC."
+        "detail": "GEN earned 41.8% against a 20.3% median peer margin and 13.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,7 +69,7 @@ export const GEN: StockStory = {
     },
     {
       "title": "41.8% operating margin is the test",
-      "thesis": "The operating margin is 41.8% against a 20.3% peer median. Return on invested capital was 14.4% versus 13.0% for peers. Consumer cyber-safety brands.",
+      "thesis": "The operating margin is 41.8% against a 20.3% peer median. Return on invested capital was 14.4% versus 13.1% for peers. Consumer cyber-safety brands.",
       "evidence": [
         "GEN operating margin: 41.8%.",
         "GEN ROIC: 14.4%.",
@@ -79,7 +79,7 @@ export const GEN: StockStory = {
     },
     {
       "title": "33.7% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.8B on $5.2B of revenue, a 33.7% margin. At 9.5x EV/EBITDA versus a five-year median of 14.5x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was $1.8B on $5.2B of revenue, a 33.7% margin. At 10.0x EV/EBITDA versus a five-year median of 14.4x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "GEN free cash flow: $1.8B.",
         "GEN net debt / EBITDA: 2.8x.",
@@ -90,21 +90,21 @@ export const GEN: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +16.4% over the past year and +17.3% year to date, ending at $30.00. That is 88.1% of the 52-week range. Gen Digital: The largest peak-to-trough drawdown in the available year was -45.5%.",
-      "The price is 13.7% above its 50-day average and 25.6% above its 200-day average. For Gen Digital, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +21.6% over the past year and +26.2% year to date, ending at $32.27. That is 98.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -47.6%.",
+      "The price is 22.1% above its 50-day average and 35.3% above its 200-day average. For Gen Digital, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GEN 1Y +16.4%; YTD +17.3%; five-year cumulative +39.6%."
+        "detail": "GEN 1Y +21.6%; YTD +26.2%; five-year cumulative +47.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $26.38; 200-day average $23.88."
+        "detail": "50-day average $26.43; 200-day average $23.85."
       },
       {
         "title": "Risk",
-        "detail": "GEN maximum drawdown -45.5%; 52-week range $17.78 to $31.65; the dates differ by ticker."
+        "detail": "GEN maximum drawdown -47.6%; 52-week range $17.78 to $32.46; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const GEN: StockStory = {
     "paragraphs": [
       "Gen Digital sells consumer cyber-safety software, so subscriptions, bundling and retention drive revenue. Revenue was $5.2B, +16.9% year over year, at a 41.8% operating margin and $1.8B of free cash flow. The latest quarter (Q2 FY27) grew 12.2%.",
       "Cyber Safety Platform at 66.8% and Trust Based Solutions at 33.2%. Americas is 70.7% of revenue. The operating margin is 41.8% against a 20.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $30.00, the equity is worth $17.8B. 14.8x trailing earnings and 9.5x EV/EBITDA compare with peer medians of 91.0x and 33.8x. Gen Digital: The 9.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $32.27, the equity is worth $19.1B. 15.9x trailing earnings and 10.0x EV/EBITDA compare with peer medians of 94.6x and 78.4x. Gen Digital: The 10.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const GEN: StockStory = {
     "paragraphs": [
       "Revenue compounded at 10.7% from the first to the latest fiscal year for Gen Digital. The latest quarter (Q2 FY27) grew 12.2%. The current-year consensus looks for 9.7% revenue growth and $2.96 of EPS.",
       "Cyber Safety Platform is 66.8% of revenue and the largest source of incremental growth. Bundling and retention.",
-      "The next evidence is the reported revenue run rate of $5.2B against the 10.7% historical CAGR and the +16.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $5.2B against the 10.7% historical CAGR and the +21.6% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const GEN: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $2.5B in FY2019 to $5B in FY2026. The operating margin expanded from 6.4% to 42.4%. The latest quarter (Q2 FY27) grew 12.2% and earned 37.0%.",
-      "Net margin was 23.1%, and diluted EPS was $1.98, +115.2% year over year. Stock-based compensation was 4.7% of revenue, part of the gap between operating and free cash flow. GEN cash conversion was 5.0%, so the accounting net margin is not the only test.",
+      "Net margin was 23.1%, and diluted EPS was $1.98, +115.2% year over year. Stock-based compensation was 4.7% of revenue, part of the gap between operating and free cash flow. GEN cash conversion was 4.7%, so the accounting net margin is not the only test.",
       "The reported revenue base is $5.2B and the latest quarter grew 12.2%; the operating margin of 41.8% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const GEN: StockStory = {
   "cash": {
     "paragraphs": [
       "Gen Digital generated $1.8B, a 33.7% margin. Capital expenditure was $22M, or 0.4% of revenue. Operating cash flow covered 158.8% of net income, which is the first test of earnings quality.",
-      "Net debt is $7.5B, or 2.8x EBITDA. Interest cover was 4.3x. Gen Digital bought back 3.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $7.5B, or 2.8x EBITDA. Interest cover was 4.3x. Gen Digital bought back 3.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is deferred revenue and cash conversion: the 33.7% FCF margin and $7.5B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const GEN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 14.8x trailing earnings and 9.5x EV/EBITDA, versus peer medians of 91.0x and 33.8x. The five-year P/E range is 10.1x to 31.1x, with a median of 16.8x. On EV/EBITDA the stock is 72.0% below the peer median.",
-      "On the current-year consensus EPS of $2.96, the shares trade at 10.1x, which is a third-party estimate rather than a company forecast. Gen Digital: 9.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 9.9% and the earnings yield is 6.8%."
+      "The shares trade at 15.9x trailing earnings and 10.0x EV/EBITDA, versus peer medians of 94.6x and 78.4x. The five-year P/E range is 10.1x to 31.1x, with a median of 16.8x. On EV/EBITDA the stock is 87.3% below the peer median.",
+      "On the current-year consensus EPS of $2.96, the shares trade at 10.9x, which is a third-party estimate rather than a company forecast. Gen Digital: 10.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 9.2% and the earnings yield is 6.3%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "GEN P/E 14.8x; EV/EBITDA 9.5x; EV/Sales 4.8x."
+        "detail": "GEN P/E 15.9x; EV/EBITDA 10.0x; EV/Sales 5.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 16.8x; EV/EBITDA median 14.5x."
+        "detail": "P/E median 16.8x; EV/EBITDA median 14.4x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 9.9%; forward P/E 10.1x."
+        "detail": "FCF yield 9.2%; forward P/E 10.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "10 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $32.28, with a range of $25.00 to $46.00. That is the third-party view for Gen Digital dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $5.5B of revenue and $2.96 of EPS, implying 9.7% revenue growth. The next fiscal year is $5.9B and $3.34. EPS estimates are +0.4% over 30 days and +1.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 9.5x EV/EBITDA and 9.9% FCF yield are the independent checks on it."
+      "10 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $32.28, with a range of $25.00 to $46.00. That is the third-party view for Gen Digital dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $5.5B of revenue and $2.96 of EPS, implying 9.7% revenue growth. The next fiscal year is $5.9B and $3.34. EPS estimates are +0.1% over 30 days and +1.2% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 10.0x EV/EBITDA and 9.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const GEN: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "GEN 30-day EPS revision +0.4%; 90-day +1.3%."
+        "detail": "GEN 30-day EPS revision +0.1%; 90-day +1.2%."
       },
       {
         "title": "Coverage",
-        "detail": "10 analysts; consensus dated Dec 1, 2026."
+        "detail": "10 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const GEN: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 14.8x trailing earnings and 9.5x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 9.9% FCF yield and the peer multiple spread for GEN."
+        "detail": "The 15.9x trailing earnings and 10.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 9.2% FCF yield and the peer multiple spread for GEN."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const GEN: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Gen Digital combines 16.9% revenue growth, 41.8% operating margin and $1.8B of free cash flow. The evidence supports a profitable business at a 9.5x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "Gen Digital combines 16.9% revenue growth, 41.8% operating margin and $1.8B of free cash flow. Gen Digital: The evidence supports a profitable business at a 10.0x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
       "The catalyst to watch is Bundling and retention. For Gen Digital, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "GEN: does 16.9% growth persist after the latest quarter?",
       "What happens to the 41.8% margin if R&D and sales efficiency rises?",
-      "GEN: what does the 9.5x EV/EBITDA multiple require from free cash flow?"
+      "GEN: what does the 10.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

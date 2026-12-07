@@ -161,11 +161,11 @@ export const PG: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for The Procter & Gamble is 6 companies in Household & Personal Products. For The Procter & Gamble, median peer revenue growth was 3.7%, operating margin 10.3% and return on invested capital 8.7%. The Procter & Gamble grew 3.5% and earned 22.6%, a 12.2% margin gap to that peer median.",
-      "The Procter & Gamble's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For The Procter & Gamble, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 38.2x trailing earnings and 19.8x EV/EBITDA; The Procter & Gamble trades at 25.0x and 18.4x. For The Procter & Gamble, the competitive test is whether traffic, basket and price can keep the 22.6% operating margin against that peer set."
+      "The Procter & Gamble's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For The Procter & Gamble, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 38.4x trailing earnings and 20.1x EV/EBITDA; The Procter & Gamble trades at 25.4x and 18.7x. For The Procter & Gamble, the competitive test is whether traffic, basket and price can keep the 22.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,39 +205,39 @@ export const PG: StockStory = {
     },
     {
       "title": "17.4% free-cash-flow margin funds the debate",
-      "thesis": "For The Procter & Gamble, free cash flow was $15.3B on $87.9B of revenue, a 17.4% margin. At 18.4x EV/EBITDA versus a five-year median of 17.2x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For The Procter & Gamble, free cash flow was $15.3B on $87.9B of revenue, a 17.4% margin. At 18.7x EV/EBITDA versus a five-year median of 17.2x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "PG free cash flow: $15.3B.",
         "PG net debt / EBITDA: 1.0x.",
-        "Five-year P/E median: 22.2x."
+        "Five-year P/E median: 22.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +20.7% over the past year and +25.5% year to date, ending at $172.96. That is 95.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -21.8%.",
-      "The price is 13.2% above its 50-day average and 15.9% above its 200-day average. For The Procter & Gamble, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +24.5% over the past year and +27.6% year to date, ending at $175.88. That is 94.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -24.0%.",
+      "The price is 15.1% above its 50-day average and 17.9% above its 200-day average. For The Procter & Gamble, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "PG 1Y +20.7%; YTD +25.5%; five-year cumulative +34.4%."
+        "detail": "PG 1Y +24.5%; YTD +27.6%; five-year cumulative +31.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $152.85; 200-day average $149.18."
+        "detail": "50-day average $152.84; 200-day average $149.20."
       },
       {
         "title": "Risk",
-        "detail": "PG maximum drawdown -21.8%; 52-week range $137.62 to $174.56; the dates differ by ticker."
+        "detail": "PG maximum drawdown -24.0%; 52-week range $137.62 to $178.24; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is The Procter & Gamble's growth engine durable?",
-      "answer": "Revenue compounded at 3.7% from the first to the latest fiscal year, and the latest quarter grew 4.0%. The current-year consensus looks for 3.2% revenue growth and $6.98 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Procter & Gamble can keep growing traffic, basket and price after the latest reported period."
+      "answer": "Revenue compounded at 3.7% from the first to the latest fiscal year, and the latest quarter grew 4.0%. The current-year consensus looks for 3.2% revenue growth and $7.00 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether The Procter & Gamble can keep growing traffic, basket and price after the latest reported period."
     },
     {
       "question": "Can the 22.6% operating margin hold?",
@@ -245,12 +245,12 @@ export const PG: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 18.4x EV/EBITDA, versus a five-year median of 17.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. For The Procter & Gamble, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.7x EV/EBITDA, versus a five-year median of 17.2x, the market is capitalising the current cash flow and a path to traffic, basket and price. For The Procter & Gamble, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

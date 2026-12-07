@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 544.0999755859375,
-    "prevClose": 542.5700073242188,
-    "changePct": 0.0028198541037387503,
-    "asOf": "2026-11-30",
+    "close": 555.989990234375,
+    "prevClose": 561.1400146484375,
+    "changePct": -0.00917778857258833,
+    "asOf": "2026-12-04",
     "high52": 710.969970703125,
     "low52": 464.9200134277344,
-    "marketCap": 38695565952.20886,
+    "marketCap": 39541165780.633545,
     "sharesOutstanding": 71118485,
-    "dividendYield": 0.0062,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0.0062
   },
   "ttm": {
     "period": "TTM",
@@ -1403,14 +1399,14 @@
     "interestCover": 4.221864951768489,
     "freeCashFlowTtm": 875000000,
     "ebitdaTtm": 2087000000,
-    "pe": 16.831477143196548,
-    "evEbitda": 24.618383302447945,
-    "evSales": 7.12403854023972,
-    "pfcf": 44.22350394538156,
-    "fcfYield": 0.022612409935564008,
-    "return1y": -0.11185423246744475,
-    "returnYtd": -0.13871808078386838,
-    "return5y": 0.39624594603505336
+    "pe": 17.19928916078014,
+    "evEbitda": 25.02355811242623,
+    "evSales": 7.2412875458449175,
+    "pfcf": 45.18990374929548,
+    "fcfYield": 0.02212883668767695,
+    "return1y": -0.09762332821619302,
+    "returnYtd": -0.11989680694557037,
+    "return5y": 0.37815730195647457
   },
   "factorChips": [
     {
@@ -1423,7 +1419,7 @@
       "key": "profitability",
       "label": "Profitability: Average",
       "tone": "neutral",
-      "detail": "57th percentile profitability metrics in the covered universe."
+      "detail": "56th percentile profitability metrics in the covered universe."
     },
     {
       "key": "cash",
@@ -1441,12 +1437,12 @@
       "key": "valuation",
       "label": "Valuation: Below peers",
       "tone": "info",
-      "detail": "18th percentile cheapness on EV/EBITDA within the covered universe."
+      "detail": "17th percentile cheapness on EV/EBITDA within the covered universe."
     }
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -1552,9 +1548,9 @@
     },
     {
       "date": "2023-03-01",
-      "pe": 34.13027870603551,
-      "evEbitda": 19.36646611468019,
-      "evSales": 5.416470629578607,
+      "pe": 34.130278706035504,
+      "evEbitda": 19.366466114680186,
+      "evSales": 5.4164706295786065,
       "pfcf": 34.7259621517566
     },
     {
@@ -1601,9 +1597,9 @@
     },
     {
       "date": "2023-10-02",
-      "pe": 32.66856371198508,
-      "evEbitda": 19.417165727358345,
-      "evSales": 5.619834680013885,
+      "pe": 32.66856371198507,
+      "evEbitda": 19.41716572735834,
+      "evSales": 5.619834680013884,
       "pfcf": 64.04631716215091
     },
     {
@@ -1671,10 +1667,10 @@
     },
     {
       "date": "2024-08-01",
-      "pe": 51.06445837844738,
-      "evEbitda": 27.894593195079576,
-      "evSales": 7.597998977832364,
-      "pfcf": 172.112478742445
+      "pe": 51.064458378447384,
+      "evEbitda": 27.894593195079583,
+      "evSales": 7.597998977832365,
+      "pfcf": 172.11247874244503
     },
     {
       "date": "2024-09-03",
@@ -1762,10 +1758,10 @@
     },
     {
       "date": "2025-09-02",
-      "pe": 40.74670603783551,
-      "evEbitda": 23.651991256578018,
-      "evSales": 7.115385073170488,
-      "pfcf": 56.87738272348177
+      "pe": 40.7467060378355,
+      "evEbitda": 23.65199125657801,
+      "evSales": 7.115385073170486,
+      "pfcf": 56.87738272348176
     },
     {
       "date": "2025-10-01",
@@ -1864,6 +1860,13 @@
       "evEbitda": 22.74939369800839,
       "evSales": 6.991947877115721,
       "pfcf": 59.77632831529777
+    },
+    {
+      "date": "2026-12-01",
+      "pe": 16.70557526668089,
+      "evEbitda": 24.479692160085943,
+      "evSales": 7.083904262077006,
+      "pfcf": 43.89270575782785
     }
   ],
   "sources": [
@@ -1875,7 +1878,7 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/MLM",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     },
     {
       "name": "SEC EDGAR 8-K earnings release",
@@ -1883,5 +1886,5 @@
       "date": "2026-11-04"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:19.517Z"
+  "updatedAt": "2026-12-07T07:20:51.412Z"
 }

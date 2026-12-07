@@ -10,15 +10,15 @@ export const ALLY: StockStory = {
     "ALLY growth: revenue -2.0% to $1.2B, with a -19.8% multi-year CAGR.",
     "ALLY profitability: operating margin 153.8%, 3.7% ROIC and 9.9% ROE.",
     "ALLY cash: free cash flow not available and $17.2B of net debt.",
-    "ALLY valuation: P/E 7.7x and EV/EBITDA 8.4x against 25.7x for peers."
+    "ALLY valuation: P/E 7.4x and EV/EBITDA 8.3x against 27.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/40729/000004072926000005/ally-20251231.htm",
   "irUrl": "https://www.ally.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const ALLY: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 8.4x EV/EBITDA, versus a five-year median of 7.4x, the market is capitalising the current cash flow and a path to payment volume and take rate. For Ally Financial, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 8.3x EV/EBITDA, versus a five-year median of 7.4x, the market is capitalising the current cash flow and a path to payment volume and take rate. For Ally Financial, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Ally Financial is 6 companies in Credit Services. Median peer revenue growth was 15.0%, operating margin 47.1% and return on invested capital 8.8%. Ally Financial grew -2.0% and earned 153.8%, a 106.7% margin gap to that peer median.",
-      "The moat is a low-cost digital deposit franchise and dealer relationships in auto lending. For Ally Financial, the industry frame is consumer spending, digital payments and credit conditions. Peers trade at 25.1x trailing earnings and 25.7x EV/EBITDA; Ally Financial trades at 7.7x and 8.4x. The competitive test is whether payment volume and take rate can keep the 153.8% operating margin against that peer set."
+      "The moat is a low-cost digital deposit franchise and dealer relationships in auto lending. For Ally Financial, the industry frame is consumer spending, digital payments and credit conditions. Peers trade at 24.3x trailing earnings and 27.0x EV/EBITDA; Ally Financial trades at 7.4x and 8.3x. The competitive test is whether payment volume and take rate can keep the 153.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const ALLY: StockStory = {
     },
     {
       "title": "Ally Financial: Book value and returns are the valuation anchors",
-      "thesis": "Free cash flow was not available on $1.2B of revenue, a not meaningful margin. At 8.4x EV/EBITDA versus a five-year median of 7.4x, the market is paying for the current cash profile and settlement balances and credit losses.",
+      "thesis": "Free cash flow was not available on $1.2B of revenue, a not meaningful margin. At 8.3x EV/EBITDA versus a five-year median of 7.4x, the market is paying for the current cash profile and settlement balances and credit losses.",
       "evidence": [
         "ALLY free cash flow: not available.",
         "ALLY net debt / EBITDA: 5.1x.",
-        "Five-year P/E median: 5.6x."
+        "Five-year P/E median: 5.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -4.6% over the past year and -13.6% year to date, ending at $38.38. That is 21.6% of the 52-week range. Ally Financial: The largest peak-to-trough drawdown in the available year was -57.8%.",
-      "The price is -8.0% below its 50-day average and 7.9% above its 200-day average. For Ally Financial, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -10.4% over the past year and -17.0% year to date, ending at $36.87. That is 8.4% of the 52-week range. Ally Financial: The largest peak-to-trough drawdown in the available year was -57.0%.",
+      "The price is -11.7% below its 50-day average and 3.4% above its 200-day average. For Ally Financial, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ALLY 1Y -4.6%; YTD -13.6%; five-year cumulative +1.3%."
+        "detail": "ALLY 1Y -10.4%; YTD -17.0%; five-year cumulative -7.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $41.72; 200-day average $35.57."
+        "detail": "50-day average $41.73; 200-day average $35.64."
       },
       {
         "title": "Risk",
-        "detail": "ALLY maximum drawdown -57.8%; 52-week range $35.92 to $47.29; the dates differ by ticker."
+        "detail": "ALLY maximum drawdown -57.0%; 52-week range $35.92 to $47.29; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const ALLY: StockStory = {
     "paragraphs": [
       "Ally is a digital bank with a large auto-finance book, so deposits, credit losses and used-car values drive the earnings. Revenue was $1.2B, -2.0% year over year, at a 153.8% operating margin. The latest quarter (Q3 FY26) grew 1.0%.",
       "Insurance Operations at 78.9%, Automotive Finance Operations at 11.1% and Corporate / other at 10.0%. The operating margin is 153.8% against a 47.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $38.38, the equity is worth $11.5B. 7.7x trailing earnings and 8.4x EV/EBITDA compare with peer medians of 25.1x and 25.7x. The shares trade below book because the market is pricing credit risk; the debate is whether losses are peaking."
+      "At $36.87, the equity is worth $11.1B. 7.4x trailing earnings and 8.3x EV/EBITDA compare with peer medians of 24.3x and 27.0x. The shares trade below book because the market is pricing credit risk; the debate is whether losses are peaking."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ALLY: StockStory = {
     "paragraphs": [
       "Revenue compounded at -19.8% from the first to the latest fiscal year for Ally Financial. The latest quarter (Q3 FY26) grew 1.0%. The current-year consensus looks for 14.5% revenue growth and $5.00 of EPS.",
       "Insurance Operations is 78.9% of revenue and the largest source of incremental growth. The next catalyst is deposit growth, credit normalization and the trajectory of the auto book.",
-      "The next evidence is the reported revenue run rate of $1.2B against the -19.8% historical CAGR and the -4.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $1.2B against the -19.8% historical CAGR and the -10.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const ALLY: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 7.7x trailing earnings and 8.4x EV/EBITDA, versus peer medians of 25.1x and 25.7x. The five-year P/E range is 2.2x to 27.1x, with a median of 5.6x. On EV/EBITDA the stock is 67.2% below the peer median.",
-      "On the current-year consensus EPS of $5.00, the shares trade at 7.7x, which is a third-party estimate rather than a company forecast. The shares trade below book because the market is pricing credit risk; the debate is whether losses are peaking. Ally Financial: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+      "The shares trade at 7.4x trailing earnings and 8.3x EV/EBITDA, versus peer medians of 24.3x and 27.0x. The five-year P/E range is 2.2x to 27.1x, with a median of 5.7x. On EV/EBITDA the stock is 69.2% below the peer median.",
+      "On the current-year consensus EPS of $5.00, the shares trade at 7.4x, which is a third-party estimate rather than a company forecast. The shares trade below book because the market is pricing credit risk; the debate is whether losses are peaking. Ally Financial: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ALLY P/E 7.7x; EV/EBITDA 8.4x; EV/Sales 23.4x."
+        "detail": "ALLY P/E 7.4x; EV/EBITDA 8.3x; EV/Sales 23.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 5.6x; EV/EBITDA median 7.4x."
+        "detail": "P/E median 5.7x; EV/EBITDA median 7.4x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield not meaningful; forward P/E 7.7x."
+        "detail": "FCF yield not meaningful; forward P/E 7.4x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $47.34, with a range of $40.00 to $56.00. That is the third-party view for Ally Financial dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $9.1B of revenue and $5.00 of EPS, implying 14.5% revenue growth. The next fiscal year is $9.5B and $6.01. EPS estimates are -1.0% over 30 days and -4.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 8.4x EV/EBITDA and not available FCF yield are the independent checks on it."
+      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $47.34, with a range of $40.00 to $56.00. That is the third-party view for Ally Financial dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $9.1B of revenue and $5.00 of EPS, implying 14.5% revenue growth. The next fiscal year is $9.5B and $5.99. EPS estimates are -1.0% over 30 days and -4.7% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 8.3x EV/EBITDA and not available FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const ALLY: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "18 analysts; consensus dated Dec 1, 2026."
+        "detail": "18 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const ALLY: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 7.7x trailing earnings and 8.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 7.4x trailing earnings and 8.3x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for ALLY."
       },
       {
@@ -297,13 +297,13 @@ export const ALLY: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Ally Financial combines -2.0% revenue growth, 153.8% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 8.4x EV/EBITDA multiple; the debate is whether take rate and credit normalisation can hold through the next cycle.",
+      "Ally Financial combines -2.0% revenue growth, 153.8% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 8.3x EV/EBITDA multiple; the debate is whether take rate and credit normalisation can hold through the next cycle.",
       "The catalyst to watch is deposit growth, credit normalization and the trajectory of the auto book. The shares trade below book because the market is pricing credit risk; the debate is whether losses are peaking. For Ally Financial, the view would improve if the settlement balances and credit losses test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "ALLY: does -2.0% growth persist after the latest quarter?",
       "What happens to the 153.8% margin if processing, credit losses and sales rises?",
-      "ALLY: what does the 8.4x EV/EBITDA multiple require from free cash flow?"
+      "ALLY: what does the 8.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

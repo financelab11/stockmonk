@@ -10,22 +10,22 @@ export const HUBB: StockStory = {
     "HUBB growth: revenue +16.0% to $6.6B, with a 3.9% multi-year CAGR.",
     "HUBB profitability: operating margin 20.2%, 11.3% ROIC and 22.1% ROE.",
     "HUBB cash: $928M of free cash flow and $4.7B of net debt.",
-    "HUBB valuation: P/E 25.5x and EV/EBITDA 17.2x against 22.7x for peers."
+    "HUBB valuation: P/E 25.7x and EV/EBITDA 17.4x against 20.6x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/48898/000162828026007500/hubb-20251231.htm",
   "irUrl": "https://www.hubbell.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Hubbell's growth engine durable?",
-      "answer": "Revenue compounded at 3.9% from the first to the latest fiscal year, and the latest quarter grew 24.6%. The current-year consensus looks for 18.4% revenue growth and $20.59 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Grid investment and pricing."
+      "answer": "Revenue compounded at 3.9% from the first to the latest fiscal year, and the latest quarter grew 24.6%. The current-year consensus looks for 18.4% revenue growth and $20.58 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Grid investment and pricing."
     },
     {
       "question": "Can the 20.2% operating margin hold?",
@@ -33,13 +33,13 @@ export const HUBB: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.2x EV/EBITDA, versus a five-year median of 20.6x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Hubbell: The FCF yield is 4.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.4x EV/EBITDA, versus a five-year median of 20.5x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Hubbell: The FCF yield is 4.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Hubbell is 6 companies in Electrical Equipment & Parts. Median peer revenue growth was 33.5%, operating margin 16.9% and return on invested capital 12.2%. Hubbell grew 16.0% and earned 20.2%, a 3.3% margin gap to that peer median.",
-      "Utility and electrical specification. For Hubbell, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.4x trailing earnings and 22.7x EV/EBITDA; Hubbell trades at 25.5x and 17.2x. Hubbell: The competitive test is whether backlog, price and utilisation can keep the 20.2% operating margin against that peer set."
+      "Utility and electrical specification. For Hubbell, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.1x trailing earnings and 20.6x EV/EBITDA; Hubbell trades at 25.7x and 17.4x. Hubbell: The competitive test is whether backlog, price and utilisation can keep the 20.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const HUBB: StockStory = {
     },
     {
       "title": "14.1% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $928M on $6.6B of revenue, a 14.1% margin. At 17.2x EV/EBITDA versus a five-year median of 20.6x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $928M on $6.6B of revenue, a 14.1% margin. At 17.4x EV/EBITDA versus a five-year median of 20.5x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "HUBB free cash flow: $928M.",
         "HUBB net debt / EBITDA: 2.9x.",
-        "Five-year P/E median: 31.3x."
+        "Five-year P/E median: 31.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +3.3% over the past year and -4.5% year to date, ending at $438.21. That is 22.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -33.7%.",
-      "The price is -3.0% below its 50-day average and 44.3% above its 200-day average. For Hubbell, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +2.1% over the past year and -3.5% year to date, ending at $442.85. That is 25.2% of the 52-week range. Hubbell: The largest peak-to-trough drawdown in the available year was -35.4%.",
+      "The price is -2.3% below its 50-day average and 45.0% above its 200-day average. For Hubbell, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "HUBB 1Y +3.3%; YTD -4.5%; five-year cumulative +140.1%."
+        "detail": "HUBB 1Y +2.1%; YTD -3.5%; five-year cumulative +132.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $451.70; 200-day average $303.74."
+        "detail": "50-day average $453.28; 200-day average $305.34."
       },
       {
         "title": "Risk",
-        "detail": "HUBB maximum drawdown -33.7%; 52-week range $401.54 to $565.50; the dates differ by ticker."
+        "detail": "HUBB maximum drawdown -35.4%; 52-week range $401.54 to $565.50; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const HUBB: StockStory = {
     "paragraphs": [
       "Hubbell sells electrical and utility equipment, a grid-infrastructure business tied to utility capex, electrification and replacement demand. Revenue was $6.6B, +16.0% year over year, at a 20.2% operating margin and $928M of free cash flow. The latest quarter (Q3 FY26) grew 24.6%.",
       "Utility Solutions at 62.8% and Electrical at 37.2%. The US is 92.6% of revenue. The operating margin is 20.2% against a 16.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $438.21, the equity is worth $23.2B. 25.5x trailing earnings and 17.2x EV/EBITDA compare with peer medians of 31.4x and 22.7x. Hubbell: The 17.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $442.85, the equity is worth $23.4B. 25.7x trailing earnings and 17.4x EV/EBITDA compare with peer medians of 31.1x and 20.6x. Hubbell: The 17.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const HUBB: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 3.9% from the first to the latest fiscal year for Hubbell. The latest quarter (Q3 FY26) grew 24.6%. The current-year consensus looks for 18.4% revenue growth and $20.59 of EPS.",
+      "Revenue compounded at 3.9% from the first to the latest fiscal year for Hubbell. The latest quarter (Q3 FY26) grew 24.6%. The current-year consensus looks for 18.4% revenue growth and $20.58 of EPS.",
       "Utility Solutions is 62.8% of revenue and the largest source of incremental growth. Grid investment and pricing.",
-      "The next evidence is the reported revenue run rate of $6.6B against the 3.9% historical CAGR and the +3.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $6.6B against the 3.9% historical CAGR and the +2.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const HUBB: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 25.5x trailing earnings and 17.2x EV/EBITDA, versus peer medians of 31.4x and 22.7x. The five-year P/E range is 24.9x to 38.2x, with a median of 31.3x. On EV/EBITDA the stock is 24.1% below the peer median.",
-      "On the current-year consensus EPS of $20.59, the shares trade at 21.3x, which is a third-party estimate rather than a company forecast. Hubbell: 17.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.0% and the earnings yield is 3.9%."
+      "The shares trade at 25.7x trailing earnings and 17.4x EV/EBITDA, versus peer medians of 31.1x and 20.6x. The five-year P/E range is 24.9x to 38.2x, with a median of 31.2x. On EV/EBITDA the stock is 15.6% below the peer median.",
+      "On the current-year consensus EPS of $20.58, the shares trade at 21.5x, which is a third-party estimate rather than a company forecast. Hubbell: 17.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.0% and the earnings yield is 3.9%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "HUBB P/E 25.5x; EV/EBITDA 17.2x; EV/Sales 4.2x."
+        "detail": "HUBB P/E 25.7x; EV/EBITDA 17.4x; EV/Sales 4.3x."
       },
       {
         "title": "History",
-        "detail": "P/E median 31.3x; EV/EBITDA median 20.6x."
+        "detail": "P/E median 31.2x; EV/EBITDA median 20.5x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.0%; forward P/E 21.3x."
+        "detail": "FCF yield 4.0%; forward P/E 21.5x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $533.62, with a range of $470.00 to $600.00. That is the third-party view for Hubbell dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $6.9B of revenue and $20.59 of EPS, implying 18.4% revenue growth. The next fiscal year is $7.7B and $23.07. Hubbell: EPS estimates are +0.4% over 30 days and +0.6% over 90 days.",
-      "Hubbell: The consensus is a third-party input dated Dec 1, 2026; the reported 17.2x EV/EBITDA and 4.0% FCF yield are the independent checks on it."
+      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $526.62, with a range of $470.00 to $600.00. That is the third-party view for Hubbell dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $6.9B of revenue and $20.58 of EPS, implying 18.4% revenue growth. The next fiscal year is $7.7B and $23.02. Hubbell: EPS estimates are -0.0% over 30 days and +0.6% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 17.4x EV/EBITDA and 4.0% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const HUBB: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "HUBB 30-day EPS revision +0.4%; 90-day +0.6%."
+        "detail": "HUBB 30-day EPS revision -0.0%; 90-day +0.6%."
       },
       {
         "title": "Coverage",
-        "detail": "13 analysts; consensus dated Dec 1, 2026."
+        "detail": "13 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const HUBB: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 25.5x trailing earnings and 17.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 25.7x trailing earnings and 17.4x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 4.0% FCF yield and the peer multiple spread for HUBB."
       },
       {
@@ -297,13 +297,13 @@ export const HUBB: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Hubbell combines 16.0% revenue growth, 20.2% operating margin and $928M of free cash flow. Hubbell: The evidence supports a profitable business at a 17.2x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Hubbell combines 16.0% revenue growth, 20.2% operating margin and $928M of free cash flow. The evidence supports a profitable business at a 17.4x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Grid investment and pricing. For Hubbell, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "HUBB: does 16.0% growth persist after the latest quarter?",
       "Hubbell: What happens to the 20.2% margin if materials, labour and capacity rises?",
-      "HUBB: what does the 17.2x EV/EBITDA multiple require from free cash flow?"
+      "HUBB: what does the 17.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

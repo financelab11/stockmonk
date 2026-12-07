@@ -1,9 +1,9 @@
 {
   "ticker": "ITW",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ITW/analysis",
-  "targetMean": 294.47787,
+  "targetMean": 292.76358,
   "targetHigh": 324,
   "targetLow": 253,
   "recommendationKey": "hold",
@@ -96,9 +96,9 @@
     "analystCount": 12
   },
   "revisions": {
-    "eps7d": 0.00020031388314567522,
-    "eps30d": 0.003627618137916011,
-    "eps60d": 0.003119166847912025,
+    "eps7d": 0,
+    "eps30d": -0.0001767321272018174,
+    "eps60d": 0.0024300742639074002,
     "eps90d": 0.003119166847912025,
     "revenue30d": null
   }

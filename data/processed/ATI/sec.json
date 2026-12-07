@@ -2,6 +2,7 @@
   "ticker": "ATI",
   "cik": "0001018963",
   "entityName": "ATI Inc.",
+  "sharesOutstanding": 135822697,
   "quarterly": [
     {
       "period": "Q4",

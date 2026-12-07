@@ -10,22 +10,22 @@ export const AEP: StockStory = {
     "AEP growth: revenue +8.2% to $22.2B, with a 4.3% multi-year CAGR.",
     "AEP profitability: operating margin 24.3%, 6.4% ROIC and 11.9% ROE.",
     "AEP cash: $2.6B of free cash flow and $50.6B of net debt.",
-    "AEP valuation: P/E 18.2x and EV/EBITDA 13.9x against 13.2x for peers."
+    "AEP valuation: P/E 18.6x and EV/EBITDA 14.0x against 13.3x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000013/aep-20251231.htm",
   "irUrl": "https://www.aep.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is American Electric Power Company's growth engine durable?",
-      "answer": "Revenue compounded at 4.3% from the first to the latest fiscal year, and the latest quarter grew 5.2%. The current-year consensus looks for 7.6% revenue growth and $6.47 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is data-center load growth and the outcome of pending rate cases."
+      "answer": "Revenue compounded at 4.3% from the first to the latest fiscal year, and the latest quarter grew 5.2%. The current-year consensus looks for 7.9% revenue growth and $6.48 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is data-center load growth and the outcome of pending rate cases."
     },
     {
       "question": "Can the 24.3% operating margin hold?",
@@ -33,13 +33,13 @@ export const AEP: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 13.9x EV/EBITDA, the market is capitalising the current cash flow and a path to rate base and allowed returns. American Electric Power Company: The FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 14.0x EV/EBITDA, the market is capitalising the current cash flow and a path to rate base and allowed returns. American Electric Power Company: The FCF yield is 3.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for American Electric Power Company is 3 companies in Utilities - Regulated Electric. Median peer revenue growth was 8.3%, operating margin 27.7% and return on invested capital 5.4%. American Electric Power Company grew 8.2% and earned 24.3%, a -3.4% margin gap to that peer median.",
-      "The moat is a regulated service territory with a captive customer base and a long pipeline of transmission and distribution investment. For American Electric Power Company, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 21.8x trailing earnings and 13.2x EV/EBITDA; American Electric Power Company trades at 18.2x and 13.9x. The competitive test is whether rate base and allowed returns can keep the 24.3% operating margin against that peer set."
+      "The moat is a regulated service territory with a captive customer base and a long pipeline of transmission and distribution investment. For American Electric Power Company, the industry frame is rate cases, power demand and the cost of capital. Peers trade at 22.4x trailing earnings and 13.3x EV/EBITDA; American Electric Power Company trades at 18.6x and 14.0x. The competitive test is whether rate base and allowed returns can keep the 24.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -59,11 +59,11 @@ export const AEP: StockStory = {
   "pillars": [
     {
       "title": "Vertically Integrated Utilities is the growth engine",
-      "thesis": "Revenue compounded at 4.3% from the first to the latest fiscal year, with Vertically Integrated Utilities at 59.0% of revenue. The current-year consensus expects 7.6% growth, a third-party estimate that assumes data-center load growth and the outcome of pending rate cases.",
+      "thesis": "Revenue compounded at 4.3% from the first to the latest fiscal year, with Vertically Integrated Utilities at 59.0% of revenue. The current-year consensus expects 7.9% growth, a third-party estimate that assumes data-center load growth and the outcome of pending rate cases.",
       "evidence": [
         "AEP revenue CAGR: 4.3%.",
         "AEP latest quarter growth: +5.2%.",
-        "Current-year consensus growth: 7.6%."
+        "Current-year consensus growth: 7.9%."
       ],
       "scoreKey": "growth"
     },
@@ -83,28 +83,28 @@ export const AEP: StockStory = {
       "evidence": [
         "AEP free cash flow: $2.6B.",
         "AEP net debt / EBITDA: 5.6x.",
-        "Five-year P/E median: 18.3x."
+        "Five-year P/E median: 18.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +8.6% over the past year and +13.1% year to date, ending at $127.02. That is 51.6% of the 52-week range. American Electric Power Company: The largest peak-to-trough drawdown in the available year was -32.2%.",
-      "The price is 6.0% above its 50-day average and 31.6% above its 200-day average. For American Electric Power Company, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +13.2% over the past year and +15.4% year to date, ending at $129.68. That is 61.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -29.4%.",
+      "The price is 7.8% above its 50-day average and 34.1% above its 200-day average. For American Electric Power Company, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AEP 1Y +8.6%; YTD +13.1%; five-year cumulative +89.1%."
+        "detail": "AEP 1Y +13.2%; YTD +15.4%; five-year cumulative +85.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $119.85; 200-day average $96.48."
+        "detail": "50-day average $120.34; 200-day average $96.67."
       },
       {
         "title": "Risk",
-        "detail": "AEP maximum drawdown -32.2%; 52-week range $112.54 to $140.58; the dates differ by ticker."
+        "detail": "AEP maximum drawdown -29.4%; 52-week range $112.54 to $140.58; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const AEP: StockStory = {
     "paragraphs": [
       "American Electric Power is a regulated utility whose earnings depend on rate-base growth, allowed returns and the cost of financing its grid. Revenue was $22.2B, +8.2% year over year, at a 24.3% operating margin and $2.6B of free cash flow. The latest quarter (Q1 FY26) grew 5.2%.",
       "Vertically Integrated Utilities at 59.0%, Transmission & Distribution Companies at 28.1% and Generation & Marketing at 12.4%. The operating margin is 24.3% against a 27.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $127.02, the equity is worth $69.2B. 18.2x trailing earnings and 13.9x EV/EBITDA compare with peer medians of 21.8x and 13.2x. The multiple is a bond-proxy utility multiple; it assumes rate-base growth and constructive regulation."
+      "At $129.68, the equity is worth $70.6B. 18.6x trailing earnings and 14.0x EV/EBITDA compare with peer medians of 22.4x and 13.3x. The multiple is a bond-proxy utility multiple; it assumes rate-base growth and constructive regulation."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const AEP: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 4.3% from the first to the latest fiscal year for American Electric Power Company. The latest quarter (Q1 FY26) grew 5.2%. The current-year consensus looks for 7.6% revenue growth and $6.47 of EPS.",
+      "Revenue compounded at 4.3% from the first to the latest fiscal year for American Electric Power Company. The latest quarter (Q1 FY26) grew 5.2%. The current-year consensus looks for 7.9% revenue growth and $6.48 of EPS.",
       "Vertically Integrated Utilities is 59.0% of revenue and the largest source of incremental growth. The next catalyst is data-center load growth and the outcome of pending rate cases.",
-      "The next evidence is the reported revenue run rate of $22.2B against the 4.3% historical CAGR and the +8.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $22.2B against the 4.3% historical CAGR and the +13.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,14 +159,14 @@ export const AEP: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 7.6%."
+        "detail": "Consensus revenue growth 7.9%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
       "Revenue moved from $16.2B in FY2018 to $21.7B in FY2025. The operating margin expanded from 16.6% to 24.5%. The latest quarter (Q1 FY26) grew 5.2% and earned 23.0%.",
-      "Net margin was 17.1%, and diluted EPS was $6.77, +30.7% year over year. American Electric Power Company: Stock-based compensation was 0.2% of revenue, part of the gap between operating and free cash flow. AEP cash conversion was 0.6%, so the accounting net margin is not the only test.",
+      "Net margin was 17.1%, and diluted EPS was $6.77, +30.7% year over year. American Electric Power Company: Stock-based compensation was 0.2% of revenue, part of the gap between operating and free cash flow. AEP cash conversion was 0.5%, so the accounting net margin is not the only test.",
       "The reported revenue base is $22.2B and the latest quarter grew 5.2%; the operating margin of 24.3% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const AEP: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 18.2x trailing earnings and 13.9x EV/EBITDA, versus peer medians of 21.8x and 13.2x. The five-year P/E range is 14.6x to 26.2x, with a median of 18.3x. On EV/EBITDA the stock is 5.2% above the peer median.",
-      "On the current-year consensus EPS of $6.47, the shares trade at 19.6x, which is a third-party estimate rather than a company forecast. The multiple is a bond-proxy utility multiple; it assumes rate-base growth and constructive regulation. The FCF yield is 3.8% and the earnings yield is 5.5%."
+      "The shares trade at 18.6x trailing earnings and 14.0x EV/EBITDA, versus peer medians of 22.4x and 13.3x. The five-year P/E range is 14.6x to 26.2x, with a median of 18.4x. On EV/EBITDA the stock is 5.5% above the peer median.",
+      "On the current-year consensus EPS of $6.48, the shares trade at 20.0x, which is a third-party estimate rather than a company forecast. The multiple is a bond-proxy utility multiple; it assumes rate-base growth and constructive regulation. The FCF yield is 3.7% and the earnings yield is 5.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "AEP P/E 18.2x; EV/EBITDA 13.9x; EV/Sales 5.4x."
+        "detail": "AEP P/E 18.6x; EV/EBITDA 14.0x; EV/Sales 5.5x."
       },
       {
         "title": "History",
-        "detail": "P/E median 18.3x; EV/EBITDA median not available."
+        "detail": "P/E median 18.4x; EV/EBITDA median not available."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.8%; forward P/E 19.6x."
+        "detail": "FCF yield 3.7%; forward P/E 20.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $142.02, with a range of $126.00 to $154.00. That is the third-party view for American Electric Power Company dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $23.5B of revenue and $6.47 of EPS, implying 7.6% revenue growth. The next fiscal year is $24.8B and $6.90. EPS estimates are +1.1% over 30 days and +1.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 13.9x EV/EBITDA and 3.8% FCF yield are the independent checks on it."
+      "22 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $142.02, with a range of $126.00 to $154.00. That is the third-party view for American Electric Power Company dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $23.6B of revenue and $6.48 of EPS, implying 7.9% revenue growth. The next fiscal year is $24.9B and $6.90. EPS estimates are +0.5% over 30 days and +1.7% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 14.0x EV/EBITDA and 3.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const AEP: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "AEP 30-day EPS revision +1.1%; 90-day +1.6%."
+        "detail": "AEP 30-day EPS revision +0.5%; 90-day +1.7%."
       },
       {
         "title": "Coverage",
-        "detail": "22 analysts; consensus dated Dec 1, 2026."
+        "detail": "22 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const AEP: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 18.2x trailing earnings and 13.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.8% FCF yield and the peer multiple spread for AEP."
+        "detail": "The 18.6x trailing earnings and 14.0x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.7% FCF yield and the peer multiple spread for AEP."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const AEP: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "American Electric Power Company combines 8.2% revenue growth, 24.3% operating margin and $2.6B of free cash flow. The evidence supports a profitable business at a 13.9x EV/EBITDA multiple; the debate is whether allowed return and cost recovery can hold through the next cycle.",
+      "American Electric Power Company combines 8.2% revenue growth, 24.3% operating margin and $2.6B of free cash flow. The evidence supports a profitable business at a 14.0x EV/EBITDA multiple; the debate is whether allowed return and cost recovery can hold through the next cycle.",
       "The catalyst to watch is data-center load growth and the outcome of pending rate cases. The multiple is a bond-proxy utility multiple; it assumes rate-base growth and constructive regulation. For American Electric Power Company, the view would improve if the capital programme and financing test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "AEP: does 8.2% growth persist after the latest quarter?",
       "What happens to the 24.3% margin if fuel, operations and financing rises?",
-      "AEP: what does the 13.9x EV/EBITDA multiple require from free cash flow?"
+      "AEP: what does the 14.0x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

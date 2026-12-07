@@ -160,11 +160,11 @@ export const TMUS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for T-Mobile US is 2 companies in Telecom Services. For T-Mobile US, median peer revenue growth was 1.7%, operating margin 16.9% and return on invested capital 6.3%. T-Mobile US grew 9.3% and earned 20.7%, a 3.8% margin gap to that peer median.",
-      "T-Mobile US's position depends on volume, price and mix and the cost advantage implied by input costs and operating expenses. For T-Mobile US, the industry frame is end-market demand, competition and input costs. Peers trade at 18.6x trailing earnings and 11.1x EV/EBITDA; T-Mobile US trades at 15.9x and 5.3x. For T-Mobile US, the competitive test is whether volume, price and mix can keep the 20.7% operating margin against that peer set."
+      "T-Mobile US's position depends on volume, price and mix and the cost advantage implied by input costs and operating expenses. For T-Mobile US, the industry frame is end-market demand, competition and input costs. Peers trade at 18.7x trailing earnings and 11.2x EV/EBITDA; T-Mobile US trades at 15.8x and 5.3x. For T-Mobile US, the competitive test is whether volume, price and mix can keep the 20.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -204,39 +204,39 @@ export const TMUS: StockStory = {
     },
     {
       "title": "19.9% free-cash-flow margin funds the debate",
-      "thesis": "For T-Mobile US, free cash flow was $18.7B on $93.8B of revenue, a 19.9% margin. At 5.3x EV/EBITDA versus a five-year median of 9.5x, the market is paying for the current cash profile and working capital and capital expenditure.",
+      "thesis": "For T-Mobile US, free cash flow was $18.7B on $93.8B of revenue, a 19.9% margin. At 5.3x EV/EBITDA versus a five-year median of 9.3x, the market is paying for the current cash profile and working capital and capital expenditure.",
       "evidence": [
         "TMUS free cash flow: $18.7B.",
         "TMUS net debt / EBITDA: 0.0x.",
-        "Five-year P/E median: 35.3x."
+        "Five-year P/E median: 34.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -16.3% over the past year and -13.3% year to date, ending at $169.10. That is 31.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -44.7%.",
-      "The price is -17.7% below its 50-day average and 3.4% above its 200-day average. For T-Mobile US, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -17.3% over the past year and -13.8% year to date, ending at $168.17. That is 30.1% of the 52-week range. T-Mobile sells monthly connectivity and has learned to keep the cash: The largest peak-to-trough drawdown in the available year was -45.6%.",
+      "The price is -17.6% below its 50-day average and 2.6% above its 200-day average. For T-Mobile US, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "TMUS 1Y -16.3%; YTD -13.3%; five-year cumulative +67.8%."
+        "detail": "TMUS 1Y -17.3%; YTD -13.8%; five-year cumulative +54.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $205.53; 200-day average $163.61."
+        "detail": "50-day average $204.15; 200-day average $163.88."
       },
       {
         "title": "Risk",
-        "detail": "TMUS maximum drawdown -44.7%; 52-week range $143.75 to $224.75; the dates differ by ticker."
+        "detail": "TMUS maximum drawdown -45.6%; 52-week range $143.75 to $224.75; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is T-Mobile US's growth engine durable?",
-      "answer": "Revenue compounded at 10.7% from the first to the latest fiscal year, and the latest quarter grew 7.4%. The current-year consensus looks for 7.4% revenue growth and $11.20 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether T-Mobile US can keep growing volume, price and mix after the latest reported period."
+      "answer": "Revenue compounded at 10.7% from the first to the latest fiscal year, and the latest quarter grew 7.4%. The current-year consensus looks for 7.4% revenue growth and $11.22 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether T-Mobile US can keep growing volume, price and mix after the latest reported period."
     },
     {
       "question": "Can the 20.7% operating margin hold?",
@@ -244,12 +244,12 @@ export const TMUS: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 5.3x EV/EBITDA, versus a five-year median of 9.5x, the market is capitalising the current cash flow and a path to volume, price and mix. For T-Mobile US, the FCF yield is 10.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 5.3x EV/EBITDA, versus a five-year median of 9.3x, the market is capitalising the current cash flow and a path to volume, price and mix. For T-Mobile US, the FCF yield is 10.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

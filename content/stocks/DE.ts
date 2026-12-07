@@ -158,11 +158,11 @@ export const DE: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-25",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Deere is 1 company in Farm & Heavy Construction Machinery. For Deere, median peer revenue growth was 20.3%, operating margin 18.8% and return on invested capital 52.6%. Deere grew 8.0% and earned 13.4%, a -5.4% margin gap to that peer median.",
-      "Deere's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Deere, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 22.1x trailing earnings and 14.9x EV/EBITDA; Deere trades at 36.5x and 21.2x. For Deere, the competitive test is whether backlog, price and utilisation can keep the 13.4% operating margin against that peer set."
+      "Deere's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Deere, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 22.7x trailing earnings and 15.3x EV/EBITDA; Deere trades at 37.1x and 21.5x. For Deere, the competitive test is whether backlog, price and utilisation can keep the 13.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -202,7 +202,7 @@ export const DE: StockStory = {
     },
     {
       "title": "12.5% free-cash-flow margin funds the debate",
-      "thesis": "For Deere, free cash flow was $6B on $48B of revenue, a 12.5% margin. At 21.2x EV/EBITDA versus a five-year median of 10.1x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For Deere, free cash flow was $6B on $48B of revenue, a 12.5% margin. At 21.5x EV/EBITDA versus a five-year median of 10.3x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "DE free cash flow: $6B.",
         "DE net debt / EBITDA: 0.9x.",
@@ -213,21 +213,21 @@ export const DE: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +42.4% over the past year and +42.3% year to date, ending at $658.96. That is 76.5% of the 52-week range. Deere's multiple is doing the heavy lifting while volumes fall: The largest peak-to-trough drawdown in the available year was -32.2%.",
-      "The price is 19.8% above its 50-day average and 63.3% above its 200-day average. For Deere, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +40.3% over the past year and +44.7% year to date, ending at $670.16. That is 80.8% of the 52-week range. Deere's multiple is doing the heavy lifting while volumes fall: The largest peak-to-trough drawdown in the available year was -36.2%.",
+      "The price is 20.8% above its 50-day average and 65.0% above its 200-day average. For Deere, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DE 1Y +42.4%; YTD +42.3%; five-year cumulative +105.9%."
+        "detail": "DE 1Y +40.3%; YTD +44.7%; five-year cumulative +101.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $550.27; 200-day average $403.42."
+        "detail": "50-day average $554.78; 200-day average $406.26."
       },
       {
         "title": "Risk",
-        "detail": "DE maximum drawdown -32.2%; 52-week range $455.91 to $721.22; the dates differ by ticker."
+        "detail": "DE maximum drawdown -36.2%; 52-week range $455.91 to $721.22; the dates differ by ticker."
       }
     ]
   },
@@ -242,12 +242,12 @@ export const DE: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 21.2x EV/EBITDA, versus a five-year median of 10.1x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Deere, the FCF yield is 3.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 21.5x EV/EBITDA, versus a five-year median of 10.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Deere, the FCF yield is 3.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

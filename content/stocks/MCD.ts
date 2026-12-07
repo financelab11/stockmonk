@@ -146,11 +146,11 @@ export const MCD: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for McDonald's is 6 companies in Restaurants. For McDonald's, median peer revenue growth was 7.4%, operating margin 11.8% and return on invested capital 14.7%. McDonald's grew 5.8% and earned 46.9%, a 35.1% margin gap to that peer median.",
-      "McDonald's's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For McDonald's, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 43.8x trailing earnings and 21.1x EV/EBITDA; McDonald's trades at 21.8x and 17.4x. For McDonald's, the competitive test is whether traffic, basket and price can keep the 46.9% operating margin against that peer set."
+      "McDonald's's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For McDonald's, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 42.2x trailing earnings and 22.0x EV/EBITDA; McDonald's trades at 22.3x and 17.7x. For McDonald's, the competitive test is whether traffic, basket and price can keep the 46.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -170,11 +170,11 @@ export const MCD: StockStory = {
   "pillars": [
     {
       "title": "International Operated Markets is the growth engine",
-      "thesis": "Revenue compounded at 3.4% from the first to the latest fiscal year, with International Operated Markets at 50.7% of revenue. The current-year consensus expects 3.6% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "Revenue compounded at 3.4% from the first to the latest fiscal year, with International Operated Markets at 50.7% of revenue. The current-year consensus expects 3.7% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "MCD revenue CAGR: 3.4%.",
         "MCD latest quarter growth: +1.1%.",
-        "Current-year consensus growth: 3.6%."
+        "Current-year consensus growth: 3.7%."
       ],
       "scoreKey": "growth"
     },
@@ -190,39 +190,39 @@ export const MCD: StockStory = {
     },
     {
       "title": "27.0% free-cash-flow margin funds the debate",
-      "thesis": "For McDonald's, free cash flow was $7.5B on $27.8B of revenue, a 27.0% margin. At 17.4x EV/EBITDA versus a five-year median of 20.4x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For McDonald's, free cash flow was $7.5B on $27.8B of revenue, a 27.0% margin. At 17.7x EV/EBITDA versus a five-year median of 20.3x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "MCD free cash flow: $7.5B.",
         "MCD net debt / EBITDA: 2.9x.",
-        "Five-year P/E median: 25.6x."
+        "Five-year P/E median: 25.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -6.5% over the past year and -6.4% year to date, ending at $278.42. That is 43.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -30.7%.",
-      "The price is -5.2% below its 50-day average and 5.1% above its 200-day average. For McDonald's, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -5.3% over the past year and -3.6% year to date, ending at $284.64. That is 49.3% of the 52-week range. McDonald's collects rent and royalties from restaurants it does not run: The largest peak-to-trough drawdown in the available year was -37.4%.",
+      "The price is -3.0% below its 50-day average and 7.4% above its 200-day average. For McDonald's, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MCD 1Y -6.5%; YTD -6.4%; five-year cumulative +27.4%."
+        "detail": "MCD 1Y -5.3%; YTD -3.6%; five-year cumulative +25.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $293.59; 200-day average $264.89."
+        "detail": "50-day average $293.39; 200-day average $264.96."
       },
       {
         "title": "Risk",
-        "detail": "MCD maximum drawdown -30.7%; 52-week range $229.20 to $341.75; the dates differ by ticker."
+        "detail": "MCD maximum drawdown -37.4%; 52-week range $229.20 to $341.75; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is McDonald's's growth engine durable?",
-      "answer": "Revenue compounded at 3.4% from the first to the latest fiscal year, and the latest quarter grew 1.1%. The current-year consensus looks for 3.6% revenue growth and $12.94 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether McDonald's can keep growing traffic, basket and price after the latest reported period."
+      "answer": "Revenue compounded at 3.4% from the first to the latest fiscal year, and the latest quarter grew 1.1%. The current-year consensus looks for 3.7% revenue growth and $12.94 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether McDonald's can keep growing traffic, basket and price after the latest reported period."
     },
     {
       "question": "Can the 46.9% operating margin hold?",
@@ -230,12 +230,12 @@ export const MCD: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.4x EV/EBITDA, versus a five-year median of 20.4x, the market is capitalising the current cash flow and a path to traffic, basket and price. For McDonald's, the FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.7x EV/EBITDA, versus a five-year median of 20.3x, the market is capitalising the current cash flow and a path to traffic, basket and price. For McDonald's, the FCF yield is 3.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

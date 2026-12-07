@@ -15,17 +15,17 @@ export const AES: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000063/aes-20251231.htm",
   "irUrl": "https://www.aes.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is The AES's growth engine durable?",
-      "answer": "Revenue compounded at 1.9% from the first to the latest fiscal year, and the latest quarter grew 15.5%. The current-year consensus looks for 7.9% revenue growth and $2.30 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is renewable project completions and the repricing of legacy contracts."
+      "answer": "Revenue compounded at 1.9% from the first to the latest fiscal year, and the latest quarter grew 15.5%. The current-year consensus looks for 17.2% revenue growth and $2.30 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is renewable project completions and the repricing of legacy contracts."
     },
     {
       "question": "Can the 6.8% operating margin hold?",
@@ -33,7 +33,7 @@ export const AES: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 3.3x EV/EBITDA, versus a five-year median of 4.9x, the market is capitalising the current cash flow and a path to rate base and allowed returns. The FCF yield is -14.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 3.3x EV/EBITDA, versus a five-year median of 4.8x, the market is capitalising the current cash flow and a path to rate base and allowed returns. The FCF yield is -14.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
@@ -59,11 +59,11 @@ export const AES: StockStory = {
   "pillars": [
     {
       "title": "Energy Infrastructure is the growth engine",
-      "thesis": "Revenue compounded at 1.9% from the first to the latest fiscal year, with Energy Infrastructure at 44.2% of revenue. The current-year consensus expects 7.9% growth, a third-party estimate that assumes renewable project completions and the repricing of legacy contracts.",
+      "thesis": "Revenue compounded at 1.9% from the first to the latest fiscal year, with Energy Infrastructure at 44.2% of revenue. The current-year consensus expects 17.2% growth, a third-party estimate that assumes renewable project completions and the repricing of legacy contracts.",
       "evidence": [
         "AES revenue CAGR: 1.9%.",
         "AES latest quarter growth: +15.5%.",
-        "Current-year consensus growth: 7.9%."
+        "Current-year consensus growth: 17.2%."
       ],
       "scoreKey": "growth"
     },
@@ -79,32 +79,32 @@ export const AES: StockStory = {
     },
     {
       "title": "-11.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was -$1.5B on $13.6B of revenue, a -11.2% margin. At 3.3x EV/EBITDA versus a five-year median of 4.9x, the market is paying for the current cash profile and capital programme and financing.",
+      "thesis": "Free cash flow was -$1.5B on $13.6B of revenue, a -11.2% margin. At 3.3x EV/EBITDA versus a five-year median of 4.8x, the market is paying for the current cash profile and capital programme and financing.",
       "evidence": [
         "AES free cash flow: -$1.5B.",
         "AES net debt / EBITDA: -0.8x.",
-        "Five-year P/E median: 10.6x."
+        "Five-year P/E median: 10.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +12.7% over the past year and +6.4% year to date, ending at $15.03. That is 38.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -65.1%.",
-      "The price is 8.9% above its 50-day average and -20.1% below its 200-day average. For The AES, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +13.2% over the past year and +6.4% year to date, ending at $15.04. That is 39.2% of the 52-week range. The AES: The largest peak-to-trough drawdown in the available year was -65.0%.",
+      "The price is 9.1% above its 50-day average and -20.0% below its 200-day average. For The AES, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AES 1Y +12.7%; YTD +6.4%; five-year cumulative -21.6%."
+        "detail": "AES 1Y +13.2%; YTD +6.4%; five-year cumulative -24.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $13.80; 200-day average $18.82."
+        "detail": "50-day average $13.78; 200-day average $18.80."
       },
       {
         "title": "Risk",
-        "detail": "AES maximum drawdown -65.1%; 52-week range $13.36 to $17.65; the dates differ by ticker."
+        "detail": "AES maximum drawdown -65.0%; 52-week range $13.36 to $17.65; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const AES: StockStory = {
     "paragraphs": [
       "AES owns and operates power generation and utilities across markets, so its returns depend on contracts, project execution and leverage. Revenue was $13.6B, +12.2% year over year, at a 6.8% operating margin and $1.5B of cash burn. The latest quarter (Q3 FY26) grew 15.5%.",
       "Energy Infrastructure at 44.2%, Utilities at 33.7% and Renewables at 23.8%. Total Non Us is 58.7% of revenue. For The AES, the competitive comparison is limited by the available peer set.",
-      "At $15.03, the equity is worth $10.7B. 6.0x trailing earnings and 3.3x EV/EBITDA. The shares trade at a discount to regulated utilities because the portfolio is more complex and more levered."
+      "At $15.04, the equity is worth $10.7B. 6.0x trailing earnings and 3.3x EV/EBITDA. The shares trade at a discount to regulated utilities because the portfolio is more complex and more levered."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const AES: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 1.9% from the first to the latest fiscal year for The AES. The latest quarter (Q3 FY26) grew 15.5%. The current-year consensus looks for 7.9% revenue growth and $2.30 of EPS.",
+      "Revenue compounded at 1.9% from the first to the latest fiscal year for The AES. The latest quarter (Q3 FY26) grew 15.5%. The current-year consensus looks for 17.2% revenue growth and $2.30 of EPS.",
       "Energy Infrastructure is 44.2% of revenue and the largest source of incremental growth. The next catalyst is renewable project completions and the repricing of legacy contracts.",
-      "The next evidence is the reported revenue run rate of $13.6B against the 1.9% historical CAGR and the +12.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $13.6B against the 1.9% historical CAGR and the +13.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,7 +159,7 @@ export const AES: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 7.9%."
+        "detail": "Consensus revenue growth 17.2%."
       }
     ]
   },
@@ -207,8 +207,8 @@ export const AES: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 6.0x trailing earnings and 3.3x EV/EBITDA. The five-year P/E range is 6.2x to 32.5x, with a median of 10.6x. ",
-      "On the current-year consensus EPS of $2.30, the shares trade at 6.5x, which is a third-party estimate rather than a company forecast. The shares trade at a discount to regulated utilities because the portfolio is more complex and more levered. The FCF yield is -14.1% and the earnings yield is 16.7%."
+      "The shares trade at 6.0x trailing earnings and 3.3x EV/EBITDA. The five-year P/E range is 6.0x to 32.5x, with a median of 10.4x. ",
+      "On the current-year consensus EPS of $2.30, the shares trade at 6.5x, which is a third-party estimate rather than a company forecast. The shares trade at a discount to regulated utilities because the portfolio is more complex and more levered. The FCF yield is -14.1% and the earnings yield is 16.6%."
     ],
     "bullets": [
       {
@@ -217,7 +217,7 @@ export const AES: StockStory = {
       },
       {
         "title": "History",
-        "detail": "P/E median 10.6x; EV/EBITDA median 4.9x."
+        "detail": "P/E median 10.4x; EV/EBITDA median 4.8x."
       },
       {
         "title": "Expectations",
@@ -227,9 +227,9 @@ export const AES: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "8 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $15.00, with a range of $15.00 to $15.00. That is the third-party view for The AES dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $13.2B of revenue and $2.30 of EPS, implying 7.9% revenue growth. The next fiscal year is $13.4B and $2.38. EPS estimates are -0.1% over 30 days and not available over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 3.3x EV/EBITDA and -14.1% FCF yield are the independent checks on it."
+      "8 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $15.00, with a range of $15.00 to $15.00. That is the third-party view for The AES dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $14.3B of revenue and $2.30 of EPS, implying 17.2% revenue growth. The next fiscal year is $13.4B and $2.38. EPS estimates are -0.9% over 30 days and not available over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 3.3x EV/EBITDA and -14.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const AES: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "AES 30-day EPS revision -0.1%; 90-day not available."
+        "detail": "AES 30-day EPS revision -0.9%; 90-day not available."
       },
       {
         "title": "Coverage",
-        "detail": "8 analysts; consensus dated Dec 1, 2026."
+        "detail": "8 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

@@ -10,22 +10,22 @@ export const LNG: StockStory = {
     "LNG growth: revenue +27.9% to $23.7B, with a 13.8% multi-year CAGR.",
     "LNG profitability: operating margin 27.5%, 17.3% ROIC and 46.3% ROE.",
     "LNG cash: $3.8B of free cash flow and $23.8B of net debt.",
-    "LNG valuation: P/E 20.9x and EV/EBITDA 10.9x against 13.2x for peers."
+    "LNG valuation: P/E 21.8x and EV/EBITDA 11.2x against 13.6x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000005/lng-20251231.htm",
   "irUrl": "https://www.cheniere.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Cheniere Energy's growth engine durable?",
-      "answer": "Revenue compounded at 13.8% from the first to the latest fiscal year, and the latest quarter grew 42.0%. The current-year consensus looks for 19.8% revenue growth and $22.57 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Expansion and utilization."
+      "answer": "Revenue compounded at 13.8% from the first to the latest fiscal year, and the latest quarter grew 42.0%. The current-year consensus looks for 20.4% revenue growth and $24.87 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Expansion and utilization."
     },
     {
       "question": "Can the 27.5% operating margin hold?",
@@ -33,13 +33,13 @@ export const LNG: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 10.9x EV/EBITDA, versus a five-year median of 7.6x, the market is capitalising the current cash flow and a path to production, realised price and differentials. Cheniere Energy: The FCF yield is 6.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 11.2x EV/EBITDA, versus a five-year median of 7.6x, the market is capitalising the current cash flow and a path to production, realised price and differentials. Cheniere Energy: The FCF yield is 5.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Cheniere Energy is 3 companies in Oil & Gas Midstream. Cheniere Energy: Median peer revenue growth was 13.4%, operating margin 30.2% and return on invested capital 8.5%. Cheniere Energy grew 27.9% and earned 27.5%, a -2.7% margin gap to that peer median.",
-      "LNG liquefaction terminals and contracts. For Cheniere Energy, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 19.8x trailing earnings and 13.2x EV/EBITDA; Cheniere Energy trades at 20.9x and 10.9x. The competitive test is whether production, realised price and differentials can keep the 27.5% operating margin against that peer set."
+      "LNG liquefaction terminals and contracts. For Cheniere Energy, the industry frame is commodity prices, OPEC supply and global demand. Peers trade at 20.5x trailing earnings and 13.6x EV/EBITDA; Cheniere Energy trades at 21.8x and 11.2x. The competitive test is whether production, realised price and differentials can keep the 27.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -59,11 +59,11 @@ export const LNG: StockStory = {
   "pillars": [
     {
       "title": "13.8% revenue CAGR is the base",
-      "thesis": "Cheniere Energy: Revenue compounded at 13.8% from the first to the latest fiscal year. The current-year consensus expects 19.8% growth, a third-party estimate that assumes Expansion and utilization.",
+      "thesis": "Cheniere Energy: Revenue compounded at 13.8% from the first to the latest fiscal year. The current-year consensus expects 20.4% growth, a third-party estimate that assumes Expansion and utilization.",
       "evidence": [
         "LNG revenue CAGR: 13.8%.",
         "LNG latest quarter growth: +42.0%.",
-        "Current-year consensus growth: 19.8%."
+        "Current-year consensus growth: 20.4%."
       ],
       "scoreKey": "growth"
     },
@@ -79,7 +79,7 @@ export const LNG: StockStory = {
     },
     {
       "title": "16.0% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $3.8B on $23.7B of revenue, a 16.0% margin. At 10.9x EV/EBITDA versus a five-year median of 7.6x, the market is paying for the current cash profile and reinvestment and distributions.",
+      "thesis": "Free cash flow was $3.8B on $23.7B of revenue, a 16.0% margin. At 11.2x EV/EBITDA versus a five-year median of 7.6x, the market is paying for the current cash profile and reinvestment and distributions.",
       "evidence": [
         "LNG free cash flow: $3.8B.",
         "LNG net debt / EBITDA: 3.0x.",
@@ -90,21 +90,21 @@ export const LNG: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +49.1% over the past year and +58.8% year to date, ending at $311.16. That is 86.5% of the 52-week range. Cheniere Energy: The largest peak-to-trough drawdown in the available year was -51.7%.",
-      "The price is 27.1% above its 50-day average and 94.9% above its 200-day average. For Cheniere Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +57.6% over the past year and +65.7% year to date, ending at $324.61. That is 95.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -57.1%.",
+      "The price is 32.0% above its 50-day average and 102.5% above its 200-day average. For Cheniere Energy, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "LNG 1Y +49.1%; YTD +58.8%; five-year cumulative +221.1%."
+        "detail": "LNG 1Y +57.6%; YTD +65.7%; five-year cumulative +223.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $244.85; 200-day average $159.62."
+        "detail": "50-day average $246.01; 200-day average $160.32."
       },
       {
         "title": "Risk",
-        "detail": "LNG maximum drawdown -51.7%; 52-week range $186.20 to $330.73; the dates differ by ticker."
+        "detail": "LNG maximum drawdown -57.1%; 52-week range $186.20 to $330.73; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const LNG: StockStory = {
     "paragraphs": [
       "Cheniere owns LNG liquefaction terminals and sells contracted cargoes, so utilization, contract prices and expansion capex drive cash flow. Revenue was $23.7B, +27.9% year over year, at a 27.5% operating margin and $3.8B of free cash flow. The latest quarter (Q3 FY26) grew 42.0%.",
       "Cheniere Energy reports a single consolidated revenue line. Other Countries is 62.0% of revenue. The operating margin is 27.5% against a 30.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $311.16, the equity is worth $63.5B. 20.9x trailing earnings and 10.9x EV/EBITDA compare with peer medians of 19.8x and 13.2x. Cheniere Energy: The 10.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $324.61, the equity is worth $66.3B. 21.8x trailing earnings and 11.2x EV/EBITDA compare with peer medians of 20.5x and 13.6x. Cheniere Energy: The 11.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const LNG: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 13.8% from the first to the latest fiscal year for Cheniere Energy. The latest quarter (Q3 FY26) grew 42.0%. The current-year consensus looks for 19.8% revenue growth and $22.57 of EPS.",
+      "Revenue compounded at 13.8% from the first to the latest fiscal year for Cheniere Energy. The latest quarter (Q3 FY26) grew 42.0%. The current-year consensus looks for 20.4% revenue growth and $24.87 of EPS.",
       "Cheniere Energy reports one consolidated revenue line. Expansion and utilization.",
-      "The next evidence is the reported revenue run rate of $23.7B against the 13.8% historical CAGR and the +49.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $23.7B against the 13.8% historical CAGR and the +57.6% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,7 +159,7 @@ export const LNG: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 19.8%."
+        "detail": "Consensus revenue growth 20.4%."
       }
     ]
   },
@@ -187,7 +187,7 @@ export const LNG: StockStory = {
   "cash": {
     "paragraphs": [
       "Cheniere Energy generated $3.8B, a 16.0% margin. Capital expenditure was $3.1B, or 15.8% of revenue. Operating cash flow covered 103.9% of net income, which is the first test of earnings quality.",
-      "Net debt is $23.8B, or 3.0x EBITDA. Interest cover was 6.1x. Cheniere Energy bought back 4.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $23.8B, or 3.0x EBITDA. Interest cover was 6.1x. Cheniere Energy bought back 4.1% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is reinvestment and distributions: the 16.0% FCF margin and $23.8B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,13 +207,13 @@ export const LNG: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 20.9x trailing earnings and 10.9x EV/EBITDA, versus peer medians of 19.8x and 13.2x. The five-year P/E range is 3.2x to 403.6x, with a median of 10.1x. On EV/EBITDA the stock is 17.7% below the peer median.",
-      "On the current-year consensus EPS of $22.57, the shares trade at 13.8x, which is a third-party estimate rather than a company forecast. Cheniere Energy: 10.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 6.0% and the earnings yield is 4.8%."
+      "The shares trade at 21.8x trailing earnings and 11.2x EV/EBITDA, versus peer medians of 20.5x and 13.6x. The five-year P/E range is 3.2x to 403.6x, with a median of 10.1x. On EV/EBITDA the stock is 17.3% below the peer median.",
+      "On the current-year consensus EPS of $24.87, the shares trade at 13.1x, which is a third-party estimate rather than a company forecast. Cheniere Energy: 11.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.7% and the earnings yield is 4.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "LNG P/E 20.9x; EV/EBITDA 10.9x; EV/Sales 3.7x."
+        "detail": "LNG P/E 21.8x; EV/EBITDA 11.2x; EV/Sales 3.8x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const LNG: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 6.0%; forward P/E 13.8x."
+        "detail": "FCF yield 5.7%; forward P/E 13.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $340.80, with a range of $275.00 to $377.00. That is the third-party view for Cheniere Energy dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $23.9B of revenue and $22.57 of EPS, implying 19.8% revenue growth. The next fiscal year is $23.9B and $23.01. EPS estimates are -2.6% over 30 days and +3.8% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 10.9x EV/EBITDA and 6.0% FCF yield are the independent checks on it."
+      "20 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $340.80, with a range of $275.00 to $377.00. That is the third-party view for Cheniere Energy dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $24.1B of revenue and $24.87 of EPS, implying 20.4% revenue growth. The next fiscal year is $23.9B and $23.01. EPS estimates are +18.3% over 30 days and +9.0% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 11.2x EV/EBITDA and 5.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const LNG: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "LNG 30-day EPS revision -2.6%; 90-day +3.8%."
+        "detail": "LNG 30-day EPS revision +18.3%; 90-day +9.0%."
       },
       {
         "title": "Coverage",
-        "detail": "20 analysts; consensus dated Dec 1, 2026."
+        "detail": "20 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const LNG: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 20.9x trailing earnings and 10.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 6.0% FCF yield and the peer multiple spread for LNG."
+        "detail": "The 21.8x trailing earnings and 11.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.7% FCF yield and the peer multiple spread for LNG."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const LNG: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Cheniere Energy combines 27.9% revenue growth, 27.5% operating margin and $3.8B of free cash flow. Cheniere Energy: The evidence supports a profitable business at a 10.9x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
+      "Cheniere Energy combines 27.9% revenue growth, 27.5% operating margin and $3.8B of free cash flow. The evidence supports a profitable business at a 11.2x EV/EBITDA multiple; the debate is whether realised price and cash cost can hold through the next cycle.",
       "The catalyst to watch is Expansion and utilization. For Cheniere Energy, the view would improve if the reinvestment and distributions test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "LNG: does 27.9% growth persist after the latest quarter?",
       "What happens to the 27.5% margin if lifting costs, royalties and maintenance rises?",
-      "LNG: what does the 10.9x EV/EBITDA multiple require from free cash flow?"
+      "LNG: what does the 11.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

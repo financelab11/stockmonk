@@ -161,11 +161,11 @@ export const PGR: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for The Progressive is 5 companies in Insurance - Property & Casualty. For The Progressive, median peer revenue growth was 9.4%, operating margin 22.8% and return on invested capital 17.0%. The Progressive grew 7.7% and earned 16.0%, a -6.7% margin gap to that peer median.",
-      "The Progressive's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For The Progressive, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 14.8x trailing earnings and 12.0x EV/EBITDA; The Progressive trades at 11.5x and 9.3x. For The Progressive, the competitive test is whether premiums, reserves and float can keep the 16.0% operating margin against that peer set."
+      "The Progressive's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For The Progressive, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 14.4x trailing earnings and 12.0x EV/EBITDA; The Progressive trades at 11.4x and 9.2x. For The Progressive, the competitive test is whether premiums, reserves and float can keep the 16.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,32 +205,32 @@ export const PGR: StockStory = {
     },
     {
       "title": "16.6% free-cash-flow margin funds the debate",
-      "thesis": "For The Progressive, free cash flow was $15.2B on $91.7B of revenue, a 16.6% margin. At 9.3x EV/EBITDA versus a five-year median of 28.8x, the market is paying for the current cash profile and reserves, float and capital.",
+      "thesis": "For The Progressive, free cash flow was $15.2B on $91.7B of revenue, a 16.6% margin. At 9.2x EV/EBITDA versus a five-year median of 27.6x, the market is paying for the current cash profile and reserves, float and capital.",
       "evidence": [
         "PGR free cash flow: $15.2B.",
         "PGR net debt / EBITDA: 0.4x.",
-        "Five-year P/E median: 36.9x."
+        "Five-year P/E median: 35.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +8.3% over the past year and +9.4% year to date, ending at $231.66. That is 81.9% of the 52-week range. Progressive's growth came from repricing auto risk, and that cycle is maturing: The largest peak-to-trough drawdown in the available year was -32.6%.",
-      "The price is 1.8% above its 50-day average and 42.6% above its 200-day average. For The Progressive, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +7.5% over the past year and +8.2% year to date, ending at $229.16. That is 77.1% of the 52-week range. Progressive's growth came from repricing auto risk, and that cycle is maturing: The largest peak-to-trough drawdown in the available year was -31.4%.",
+      "The price is 0.5% above its 50-day average and 40.6% above its 200-day average. For The Progressive, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "PGR 1Y +8.3%; YTD +9.4%; five-year cumulative +177.9%."
+        "detail": "PGR 1Y +7.5%; YTD +8.2%; five-year cumulative +164.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $227.61; 200-day average $162.47."
+        "detail": "50-day average $228.07; 200-day average $162.95."
       },
       {
         "title": "Risk",
-        "detail": "PGR maximum drawdown -32.6%; 52-week range $189.20 to $241.02; the dates differ by ticker."
+        "detail": "PGR maximum drawdown -31.4%; 52-week range $189.20 to $241.02; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const PGR: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 9.3x EV/EBITDA, versus a five-year median of 28.8x, the market is capitalising the current cash flow and a path to premiums, reserves and float. For The Progressive, the FCF yield is 11.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 9.2x EV/EBITDA, versus a five-year median of 27.6x, the market is capitalising the current cash flow and a path to premiums, reserves and float. For The Progressive, the FCF yield is 11.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

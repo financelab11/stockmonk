@@ -10,15 +10,15 @@ export const CCK: StockStory = {
     "CCK growth: revenue +13.4% to $13.8B, with a 1.5% multi-year CAGR.",
     "CCK profitability: operating margin 12.0%, 14.0% ROIC and 29.2% ROE.",
     "CCK cash: $1B of free cash flow and $5.2B of net debt.",
-    "CCK valuation: P/E 15.6x and EV/EBITDA 9.5x against 16.1x for peers."
+    "CCK valuation: P/E 15.8x and EV/EBITDA 9.6x against 16.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1219601/000162828026012904/cck-20251231.htm",
   "irUrl": "https://www.crowncork.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const CCK: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 9.5x EV/EBITDA, versus a five-year median of 9.5x, the market is capitalising the current cash flow and a path to traffic, basket and price. The FCF yield is 7.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 9.6x EV/EBITDA, versus a five-year median of 9.5x, the market is capitalising the current cash flow and a path to traffic, basket and price. Crown Holdings: The FCF yield is 7.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Crown Holdings is 2 companies in Packaging & Containers. Median peer revenue growth was 13.0%, operating margin 7.3% and return on invested capital 7.8%. Crown Holdings grew 13.4% and earned 12.0%, a 4.7% margin gap to that peer median.",
-      "Metal packaging scale and customer contracts. For Crown Holdings, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 26.2x trailing earnings and 16.1x EV/EBITDA; Crown Holdings trades at 15.6x and 9.5x. The competitive test is whether traffic, basket and price can keep the 12.0% operating margin against that peer set."
+      "Metal packaging scale and customer contracts. For Crown Holdings, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 26.3x trailing earnings and 16.1x EV/EBITDA; Crown Holdings trades at 15.8x and 9.6x. The competitive test is whether traffic, basket and price can keep the 12.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const CCK: StockStory = {
     },
     {
       "title": "7.3% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1B on $13.8B of revenue, a 7.3% margin. At 9.5x EV/EBITDA versus a five-year median of 9.5x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $1B on $13.8B of revenue, a 7.3% margin. At 9.6x EV/EBITDA versus a five-year median of 9.5x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "CCK free cash flow: $1B.",
         "CCK net debt / EBITDA: 2.7x.",
-        "Five-year P/E median: 17.1x."
+        "Five-year P/E median: 16.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +28.5% over the past year and +20.2% year to date, ending at $123.64. That is 92.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -46.1%.",
-      "The price is 18.5% above its 50-day average and 32.0% above its 200-day average. For Crown Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +28.9% over the past year and +21.8% year to date, ending at $125.33. That is 97.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -43.4%.",
+      "The price is 19.7% above its 50-day average and 33.2% above its 200-day average. For Crown Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CCK 1Y +28.5%; YTD +20.2%; five-year cumulative +23.9%."
+        "detail": "CCK 1Y +28.9%; YTD +21.8%; five-year cumulative +22.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $104.30; 200-day average $93.70."
+        "detail": "50-day average $104.72; 200-day average $94.10."
       },
       {
         "title": "Risk",
-        "detail": "CCK maximum drawdown -46.1%; 52-week range $91.31 to $126.36; the dates differ by ticker."
+        "detail": "CCK maximum drawdown -43.4%; 52-week range $91.31 to $126.36; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CCK: StockStory = {
     "paragraphs": [
       "Crown makes metal packaging for food and beverages, a volume business where capacity utilisation and metal costs determine margins. Revenue was $13.8B, +13.4% year over year, at a 12.0% operating margin and $1B of free cash flow. The latest quarter (Q3 FY26) grew 15.9%.",
       "Other Bets at 10.5%. The US is 38.9% of revenue. The operating margin is 12.0% against a 7.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $123.64, the equity is worth $13.4B. 15.6x trailing earnings and 9.5x EV/EBITDA compare with peer medians of 26.2x and 16.1x. Crown Holdings: The 9.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $125.33, the equity is worth $13.5B. 15.8x trailing earnings and 9.6x EV/EBITDA compare with peer medians of 26.3x and 16.1x. The 9.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const CCK: StockStory = {
     "paragraphs": [
       "Revenue compounded at 1.5% from the first to the latest fiscal year for Crown Holdings. The latest quarter (Q3 FY26) grew 15.9%. The current-year consensus looks for 13.3% revenue growth and $8.41 of EPS.",
       "Other Bets is 10.5% of revenue and the largest source of incremental growth. Capacity utilization and beverage demand.",
-      "The next evidence is the reported revenue run rate of $13.8B against the 1.5% historical CAGR and the +28.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $13.8B against the 1.5% historical CAGR and the +28.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const CCK: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $11.2B in FY2018 to $12.4B in FY2025. The operating margin expanded from 9.8% to 12.6%. The latest quarter (Q3 FY26) grew 15.9% and earned 11.9%.",
-      "Net margin was 6.2%, and diluted EPS was $7.19, -10.8% year over year. Crown Holdings: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. CCK cash conversion was 1.1%, so the accounting net margin is not the only test.",
+      "Net margin was 6.2%, and diluted EPS was $7.19, -10.8% year over year. Crown Holdings: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. CCK cash conversion was 1.0%, so the accounting net margin is not the only test.",
       "The reported revenue base is $13.8B and the latest quarter grew 15.9%; the operating margin of 12.0% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const CCK: StockStory = {
   "cash": {
     "paragraphs": [
       "Crown Holdings generated $1B, a 7.3% margin. Capital expenditure was $413M, or 3.3% of revenue. Operating cash flow covered 207.3% of net income, which is the first test of earnings quality.",
-      "Net debt is $5.2B, or 2.7x EBITDA. Interest cover was 4.2x. Crown Holdings bought back 3.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $5.2B, or 2.7x EBITDA. Interest cover was 4.2x. Crown Holdings bought back 3.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is inventory and working capital: the 7.3% FCF margin and $5.2B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const CCK: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 15.6x trailing earnings and 9.5x EV/EBITDA, versus peer medians of 26.2x and 16.1x. The five-year P/E range is 10.5x to 40.5x, with a median of 17.1x. On EV/EBITDA the stock is 41.4% below the peer median.",
-      "On the current-year consensus EPS of $8.41, the shares trade at 14.7x, which is a third-party estimate rather than a company forecast. Crown Holdings: 9.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.6% and the earnings yield is 6.4%."
+      "The shares trade at 15.8x trailing earnings and 9.6x EV/EBITDA, versus peer medians of 26.3x and 16.1x. The five-year P/E range is 10.5x to 40.5x, with a median of 16.9x. On EV/EBITDA the stock is 40.8% below the peer median.",
+      "On the current-year consensus EPS of $8.41, the shares trade at 14.9x, which is a third-party estimate rather than a company forecast. 9.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 7.5% and the earnings yield is 6.3%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CCK P/E 15.6x; EV/EBITDA 9.5x; EV/Sales 1.4x."
+        "detail": "CCK P/E 15.8x; EV/EBITDA 9.6x; EV/Sales 1.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 17.1x; EV/EBITDA median 9.5x."
+        "detail": "P/E median 16.9x; EV/EBITDA median 9.5x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 7.6%; forward P/E 14.7x."
+        "detail": "FCF yield 7.5%; forward P/E 14.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $136.15, with a range of $118.00 to $155.00. That is the third-party view for Crown Holdings dated Dec 1, 2026, not a Stockmonk target.",
+      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $136.15, with a range of $118.00 to $155.00. That is the third-party view for Crown Holdings dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $14B of revenue and $8.41 of EPS, implying 13.3% revenue growth. The next fiscal year is $14.3B and $9.09. EPS estimates are +0.2% over 30 days and +0.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 9.5x EV/EBITDA and 7.6% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 9.6x EV/EBITDA and 7.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const CCK: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "13 analysts; consensus dated Dec 1, 2026."
+        "detail": "13 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const CCK: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 15.6x trailing earnings and 9.5x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 7.6% FCF yield and the peer multiple spread for CCK."
+        "detail": "The 15.8x trailing earnings and 9.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 7.5% FCF yield and the peer multiple spread for CCK."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const CCK: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Crown Holdings combines 13.4% revenue growth, 12.0% operating margin and $1B of free cash flow. The evidence supports a profitable business at a 9.5x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "Crown Holdings combines 13.4% revenue growth, 12.0% operating margin and $1B of free cash flow. The evidence supports a profitable business at a 9.6x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "Crown Holdings: The catalyst to watch is Capacity utilization and beverage demand. (2) For Crown Holdings, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "CCK: does 13.4% growth persist after the latest quarter?",
       "What happens to the 12.0% margin if cost of goods, occupancy and marketing rises?",
-      "CCK: what does the 9.5x EV/EBITDA multiple require from free cash flow?"
+      "CCK: what does the 9.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

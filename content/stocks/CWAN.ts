@@ -10,15 +10,15 @@ export const CWAN: StockStory = {
     "CWAN growth: revenue +73.5% to $825.7M, with a 27.8% multi-year CAGR.",
     "CWAN profitability: operating margin -0.7%, -0.2% ROIC and -2.4% ROE.",
     "CWAN cash: $152.5M of free cash flow and $732.9M of net debt.",
-    "CWAN valuation: P/E not meaningful and EV/EBITDA 75.1x against 9.1x for peers."
+    "CWAN valuation: P/E not meaningful and EV/EBITDA 75.1x against 8.5x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1866368/000186636826000011/cwan-20251231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001866368",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const CWAN: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Clearwater Analytics is 1 company in Payments. Median peer revenue growth was -1.7%, operating margin -10.9% and return on invested capital -3.7%. Clearwater Analytics grew 73.5% and earned -0.7%, a 10.2% margin gap to that peer median.",
-      "Clearwater Analytics's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Clearwater Analytics, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at not available trailing earnings and 9.1x EV/EBITDA; Clearwater Analytics trades at not available and 75.1x. The competitive test is whether seats, usage and renewals can keep the -0.7% operating margin against that peer set."
+      "Clearwater Analytics's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Clearwater Analytics, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at not available trailing earnings and 8.5x EV/EBITDA; Clearwater Analytics trades at not available and 75.1x. The competitive test is whether seats, usage and renewals can keep the -0.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -108,7 +108,7 @@ export const CWAN: StockStory = {
     "paragraphs": [
       "Clearwater is an archived investment-accounting platform, and the useful question is what its recurring data franchise was worth to Permira and Warburg Pincus. Revenue was $825.7M, +73.5% year over year, at a -0.7% operating margin and $152.5M of free cash flow. The latest quarter (Q1 FY26) grew 74.4%.",
       "Clearwater Analytics reports a single consolidated revenue line. The US is 74.6% of revenue. The operating margin is -0.7% against a -10.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $24.55, the equity is worth $7.2B. Trailing earnings are not meaningful and 75.1x EV/EBITDA compare with peer medians of not available and 9.1x. The 75.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $24.55, the equity is worth $7.2B. Trailing earnings are not meaningful and 75.1x EV/EBITDA compare with peer medians of not available and 8.5x. The 75.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -203,7 +203,7 @@ export const CWAN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and 75.1x EV/EBITDA, versus peer medians of no meaningful P/E and 9.1x. For Clearwater Analytics, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 722.6% above the peer median.",
+      "The shares trade at no meaningful trailing P/E and 75.1x EV/EBITDA, versus peer medians of no meaningful P/E and 8.5x. For Clearwater Analytics, there is not enough multiple history for a five-year range. On EV/EBITDA the stock is 781.8% above the peer median.",
       "On the current-year consensus EPS of $0.70, the shares trade at 34.9x, which is a third-party estimate rather than a company forecast. 75.1x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Clearwater Analytics: The FCF yield is 2.1% and the earnings yield is not meaningful."
     ],
     "bullets": [

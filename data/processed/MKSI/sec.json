@@ -2,6 +2,7 @@
   "ticker": "MKSI",
   "cik": "0001049502",
   "entityName": "MKS INC.",
+  "sharesOutstanding": 67620475,
   "quarterly": [
     {
       "period": "Q4",

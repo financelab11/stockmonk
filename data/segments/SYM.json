@@ -1,16 +1,16 @@
 {
   "ticker": "SYM",
-  "asOf": "2025-09-27",
+  "asOf": "2026-09-26",
   "source": {
     "name": "SYMBOTIC INC. Form 10-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724025000278/sym-20250927.htm",
-    "date": "2025-11-24"
+    "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm",
+    "date": "2026-11-23"
   },
   "segmentLabel": "Reportable segment",
   "segments": [
     {
       "name": "Corporate / other",
-      "revenue": 2246922000,
+      "revenue": 2804909000,
       "share": 1
     }
   ],
@@ -18,13 +18,13 @@
   "geography": [
     {
       "name": "United States",
-      "revenue": 2199063000,
-      "share": 0.9787001952003674
+      "revenue": 2576399000,
+      "share": 0.9185321163716897
     },
     {
       "name": "Non-US",
-      "revenue": 47859000,
-      "share": 0.021299804799632564
+      "revenue": 228510000,
+      "share": 0.08146788362831023
     }
   ]
 }

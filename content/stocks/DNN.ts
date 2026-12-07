@@ -15,10 +15,10 @@ export const DNN: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1063259/000094523405000896/o17695e20vf.txt",
   "irUrl": "https://denisonmines.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -88,21 +88,21 @@ export const DNN: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -21.0% over the past year and -34.3% year to date, ending at $1.99. That is 12.9% of the 52-week range. Denison Mines: The largest peak-to-trough drawdown in the available year was -64.2%.",
-      "The price is -27.2% below its 50-day average and 19.3% above its 200-day average. For Denison Mines, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -30.3% over the past year and -34.7% year to date, ending at $1.98. That is 12.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -69.7%.",
+      "The price is -28.2% below its 50-day average and 18.2% above its 200-day average. For Denison Mines, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DNN 1Y -21.0%; YTD -34.3%; five-year cumulative +34.5%."
+        "detail": "DNN 1Y -30.3%; YTD -34.7%; five-year cumulative +38.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $2.74; 200-day average $1.67."
+        "detail": "50-day average $2.76; 200-day average $1.68."
       },
       {
         "title": "Risk",
-        "detail": "DNN maximum drawdown -64.2%; 52-week range $1.63 to $4.43; the dates differ by ticker."
+        "detail": "DNN maximum drawdown -69.7%; 52-week range $1.63 to $4.43; the dates differ by ticker."
       }
     ]
   },
@@ -223,22 +223,22 @@ export const DNN: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "3 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $4.25, with a range of $3.47 to $5.65. That is the third-party view for Denison Mines dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $14.3M of revenue and -$0.06 of EPS, implying 190.2% revenue growth. The next fiscal year is $28.4M and -$0.06. EPS estimates are -47.7% over 30 days and -40.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and -4.8% FCF yield are the independent checks on it."
+      "3 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $4.26, with a range of $3.48 to $5.66. That is the third-party view for Denison Mines dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $14.3M of revenue and -$0.07 of EPS, implying 190.2% revenue growth. The next fiscal year is $28.4M and -$0.06. EPS estimates are -40.0% over 30 days and -32.0% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and -4.8% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "DNN target range $3.47 to $5.65."
+        "detail": "DNN target range $3.48 to $5.66."
       },
       {
         "title": "Revisions",
-        "detail": "DNN 30-day EPS revision -47.7%; 90-day -40.7%."
+        "detail": "DNN 30-day EPS revision -40.0%; 90-day -32.0%."
       },
       {
         "title": "Coverage",
-        "detail": "3 analysts; consensus dated Dec 1, 2026."
+        "detail": "3 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

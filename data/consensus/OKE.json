@@ -1,12 +1,12 @@
 {
   "ticker": "OKE",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/OKE/analysis",
   "targetMean": 102.42857,
   "targetHigh": 115,
   "targetLow": 93,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 21,
   "distribution": {
     "strongBuy": 3,

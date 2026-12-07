@@ -2,48 +2,8 @@
   "ticker": "DOCU",
   "cik": "0001261333",
   "entityName": "DOCUSIGN, INC.",
+  "sharesOutstanding": 185272124,
   "quarterly": [
-    {
-      "period": "Q3",
-      "fyear": 2021,
-      "reportDate": "2020-10-31",
-      "publishDate": "2021-12-06",
-      "ttm": false,
-      "restated": true,
-      "revenue": 382923000,
-      "grossProfit": 285092000,
-      "operatingIncome": -48470000,
-      "netIncome": -58491000,
-      "epsDiluted": -0.31,
-      "epsBasic": -0.31,
-      "interestExpense": 7769000,
-      "pretaxIncome": -56550000,
-      "incomeTax": 1941000,
-      "rnd": 73362000,
-      "sga": null,
-      "cashAndInvestments": 675356000,
-      "totalDebt": 486149000,
-      "totalEquity": 426032000,
-      "totalAssets": 2051119000,
-      "inventory": null,
-      "receivables": 261085000,
-      "cfo": 57443000,
-      "capex": 19393000,
-      "freeCashFlow": 38050000,
-      "da": 19479000,
-      "sbc": 80920000,
-      "dividendsPaid": null,
-      "buybacks": null,
-      "ebitda": -28991000,
-      "grossMargin": 0.7445152158527955,
-      "operatingMargin": -0.1265789727960974,
-      "netMargin": -0.1527487249394787,
-      "fcfMargin": 0.09936723571057367,
-      "roic": -0.04197774345223152,
-      "netDebt": -189207000,
-      "netDebtToEbitda": null,
-      "roe": -0.13729250384947608
-    },
     {
       "period": "Q4",
       "fyear": 2021,
@@ -827,7 +787,7 @@
       "period": "Q3",
       "fyear": 2026,
       "reportDate": "2025-10-31",
-      "publishDate": "2025-12-05",
+      "publishDate": "2026-12-04",
       "ttm": false,
       "restated": true,
       "revenue": 818350000,
@@ -986,6 +946,47 @@
       "netDebt": -528161000,
       "netDebtToEbitda": -3.488352586075941,
       "roe": 0.0452220515327142
+    },
+    {
+      "period": "Q3",
+      "fyear": 2027,
+      "reportDate": "2026-10-31",
+      "publishDate": "2026-12-04",
+      "ttm": false,
+      "restated": true,
+      "revenue": 896906000,
+      "grossProfit": 722696000,
+      "operatingIncome": 139541000,
+      "netIncome": 110618000,
+      "epsDiluted": 0.57,
+      "epsBasic": 0.59,
+      "interestExpense": 571000,
+      "pretaxIncome": 147056000,
+      "incomeTax": 36438000,
+      "rnd": 159976000,
+      "sga": null,
+      "cashAndInvestments": 517484000,
+      "totalDebt": 0,
+      "totalEquity": 1672974000,
+      "totalAssets": 3974278000,
+      "inventory": null,
+      "receivables": 361031000,
+      "cfo": 381569000,
+      "capex": 50869000,
+      "freeCashFlow": 330700000,
+      "da": 35263000,
+      "sbc": 149677000,
+      "dividendsPaid": null,
+      "buybacks": 274730000,
+      "ebitda": 174804000,
+      "grossMargin": 0.8057655986246051,
+      "operatingMargin": 0.15558040641940182,
+      "netMargin": 0.12333287992275668,
+      "fcfMargin": 0.36871199434500385,
+      "roic": 0.06274161488949394,
+      "netDebt": -517484000,
+      "netDebtToEbitda": -2.9603670396558432,
+      "roe": 0.06612057330239442
     }
   ],
   "annual": [
@@ -1329,21 +1330,21 @@
     },
     "latest10Q": {
       "form": "10-Q",
-      "filed": "2026-09-04",
-      "reportDate": "2026-07-31",
-      "accession": "0001261333-26-000099",
-      "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000099/docu-20260731.htm",
+      "filed": "2026-12-04",
+      "reportDate": "2026-10-31",
+      "accession": "0001261333-26-000112",
+      "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
       "items": ""
     },
     "latest8K": {
       "form": "8-K",
-      "filed": "2026-09-03",
-      "reportDate": "2026-09-03",
-      "accession": "0001261333-26-000088",
-      "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/docu-20260903.htm",
+      "filed": "2026-12-03",
+      "reportDate": "2026-12-03",
+      "accession": "0001261333-26-000108",
+      "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/docu-20261203.htm",
       "items": "2.02,9.01"
     },
-    "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm"
+    "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm"
   },
   "sources": [
     {
@@ -1352,14 +1353,14 @@
       "date": "2026-03-18"
     },
     {
-      "name": "SEC 10-Q (2026-09-04)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000099/docu-20260731.htm",
-      "date": "2026-09-04"
+      "name": "SEC 10-Q (2026-12-04)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000112/docu-20261031.htm",
+      "date": "2026-12-04"
     },
     {
       "name": "SEC 8-K earnings release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000088/q227ex-991er.htm",
-      "date": "2026-09-03"
+      "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/q327ex-991er.htm",
+      "date": "2026-12-03"
     }
   ]
 }

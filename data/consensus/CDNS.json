@@ -1,17 +1,17 @@
 {
   "ticker": "CDNS",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CDNS/analysis",
-  "targetMean": 411.89,
+  "targetMean": 411.9325,
   "targetHigh": 470,
   "targetLow": 300,
   "recommendationKey": "strong_buy",
-  "analystCount": 25,
+  "analystCount": 24,
   "distribution": {
-    "strongBuy": 5,
+    "strongBuy": 4,
     "buy": 19,
-    "hold": 1,
+    "hold": 2,
     "sell": 0,
     "strongSell": 0
   },
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 6410093680,
-      "revenueGrowth": 0.21020001,
+      "revenueAvg": 6413636940,
+      "revenueGrowth": 0.21090001,
       "epsAvg": 4.84863,
       "epsGrowth": 0.1942,
       "analystCount": 13
@@ -47,9 +47,9 @@
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
       "revenueAvg": 7336711850,
-      "revenueGrowth": 0.1446,
-      "epsAvg": 9.84527,
-      "epsGrowth": 0.1689,
+      "revenueGrowth": 0.1439,
+      "epsAvg": 9.84807,
+      "epsGrowth": 0.1693,
       "analystCount": 25
     }
   ],
@@ -97,8 +97,8 @@
   },
   "revisions": {
     "eps7d": 0,
-    "eps30d": 0.00781956387536109,
-    "eps60d": 0.008937340813370831,
+    "eps30d": 0,
+    "eps60d": 0.008452596615217578,
     "eps90d": 0.008937340813370831,
     "revenue30d": null
   }

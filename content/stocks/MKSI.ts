@@ -10,15 +10,15 @@ export const MKSI: StockStory = {
     "MKSI growth: revenue +24.6% to $4.8B, with a 9.6% multi-year CAGR.",
     "MKSI profitability: operating margin 18.2%, 10.7% ROIC and 18.3% ROE.",
     "MKSI cash: $552M of free cash flow and $3.3B of net debt.",
-    "MKSI valuation: P/E 22.3x and EV/EBITDA 13.8x against 39.8x for peers."
+    "MKSI valuation: P/E 23.5x and EV/EBITDA 14.3x against 40.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm",
   "irUrl": "https://www.mks.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const MKSI: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 13.8x EV/EBITDA, versus a five-year median of 15.5x, the market is capitalising the current cash flow and a path to volume, price and mix. MKS: The FCF yield is 4.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 14.3x EV/EBITDA, versus a five-year median of 15.0x, the market is capitalising the current cash flow and a path to volume, price and mix. MKS: The FCF yield is 3.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for MKS is 1 company in Scientific & Technical Instruments. Median peer revenue growth was 30.8%, operating margin 12.5% and return on invested capital 6.2%. MKS grew 24.6% and earned 18.2%, a 5.7% margin gap to that peer median.",
-      "Vacuum and photonics for semiconductors. For MKS, the industry frame is end-market demand, competition and input costs. Peers trade at 49.8x trailing earnings and 39.8x EV/EBITDA; MKS trades at 22.3x and 13.8x. The competitive test is whether volume, price and mix can keep the 18.2% operating margin against that peer set."
+      "Vacuum and photonics for semiconductors. For MKS, the industry frame is end-market demand, competition and input costs. Peers trade at 50.1x trailing earnings and 40.1x EV/EBITDA; MKS trades at 23.5x and 14.3x. The competitive test is whether volume, price and mix can keep the 18.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const MKSI: StockStory = {
     },
     {
       "title": "11.6% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $552M on $4.8B of revenue, a 11.6% margin. At 13.8x EV/EBITDA versus a five-year median of 15.5x, the market is paying for the current cash profile and working capital and capital expenditure.",
+      "thesis": "Free cash flow was $552M on $4.8B of revenue, a 11.6% margin. At 14.3x EV/EBITDA versus a five-year median of 15.0x, the market is paying for the current cash profile and working capital and capital expenditure.",
       "evidence": [
         "MKSI free cash flow: $552M.",
         "MKSI net debt / EBITDA: 2.7x.",
-        "Five-year P/E median: 18.7x."
+        "Five-year P/E median: 19.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +27.8% over the past year and +18.3% year to date, ending at $198.45. That is 17.1% of the 52-week range. MKS: The largest peak-to-trough drawdown in the available year was -66.3%.",
-      "The price is 0.4% above its 50-day average and 42.6% above its 200-day average. For MKS, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +28.3% over the past year and +24.5% year to date, ending at $208.82. That is 20.6% of the 52-week range. MKS: The largest peak-to-trough drawdown in the available year was -66.2%.",
+      "The price is 4.2% above its 50-day average and 49.5% above its 200-day average. For MKS, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MKSI 1Y +27.8%; YTD +18.3%; five-year cumulative +33.0%."
+        "detail": "MKSI 1Y +28.3%; YTD +24.5%; five-year cumulative +39.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $197.74; 200-day average $139.16."
+        "detail": "50-day average $200.47; 200-day average $139.66."
       },
       {
         "title": "Risk",
-        "detail": "MKSI maximum drawdown -66.3%; 52-week range $146.90 to $447.62; the dates differ by ticker."
+        "detail": "MKSI maximum drawdown -66.2%; 52-week range $146.90 to $447.62; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const MKSI: StockStory = {
     "paragraphs": [
       "MKS sells vacuum, photonics and materials solutions to semiconductor and industrial customers, a cyclical equipment supplier where fab capex drives orders. Revenue was $4.8B, +24.6% year over year, at a 18.2% operating margin and $552M of free cash flow. The latest quarter (Q3 FY26) grew 43.0%.",
       "Vacuum Solutions Division at 40.2%, Materials Solutions Division at 33.7% and Photonics Solutions Division at 26.2%. Other Countries is 26.3% of revenue. The operating margin is 18.2% against a 12.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $198.45, the equity is worth $13.4B. 22.3x trailing earnings and 13.8x EV/EBITDA compare with peer medians of 49.8x and 39.8x. The 13.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $208.82, the equity is worth $14.1B. 23.5x trailing earnings and 14.3x EV/EBITDA compare with peer medians of 50.1x and 40.1x. The 14.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const MKSI: StockStory = {
     "paragraphs": [
       "Revenue compounded at 9.6% from the first to the latest fiscal year for MKS. The latest quarter (Q3 FY26) grew 43.0%. The current-year consensus looks for 33.2% revenue growth and $14.83 of EPS.",
       "Vacuum Solutions Division is 40.2% of revenue and the largest source of incremental growth. Semiconductor capex recovery.",
-      "The next evidence is the reported revenue run rate of $4.8B against the 9.6% historical CAGR and the +27.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $4.8B against the 9.6% historical CAGR and the +28.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const MKSI: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 22.3x trailing earnings and 13.8x EV/EBITDA, versus peer medians of 49.8x and 39.8x. The five-year P/E range is 8.4x to 113.2x, with a median of 18.7x. On EV/EBITDA the stock is 65.5% below the peer median.",
-      "On the current-year consensus EPS of $14.83, the shares trade at 13.4x, which is a third-party estimate rather than a company forecast. 13.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.1% and the earnings yield is 4.5%."
+      "The shares trade at 23.5x trailing earnings and 14.3x EV/EBITDA, versus peer medians of 50.1x and 40.1x. The five-year P/E range is 8.4x to 113.2x, with a median of 19.6x. On EV/EBITDA the stock is 64.3% below the peer median.",
+      "On the current-year consensus EPS of $14.83, the shares trade at 14.1x, which is a third-party estimate rather than a company forecast. 14.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.9% and the earnings yield is 4.3%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "MKSI P/E 22.3x; EV/EBITDA 13.8x; EV/Sales 3.5x."
+        "detail": "MKSI P/E 23.5x; EV/EBITDA 14.3x; EV/Sales 3.6x."
       },
       {
         "title": "History",
-        "detail": "P/E median 18.7x; EV/EBITDA median 15.5x."
+        "detail": "P/E median 19.6x; EV/EBITDA median 15.0x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.1%; forward P/E 13.4x."
+        "detail": "FCF yield 3.9%; forward P/E 14.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $332.71, with a range of $195.00 to $499.00. That is the third-party view for MKS dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $5.2B of revenue and $14.83 of EPS, implying 33.2% revenue growth. The next fiscal year is $6.4B and $19.71. EPS estimates are +12.7% over 30 days and +12.9% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 13.8x EV/EBITDA and 4.1% FCF yield are the independent checks on it."
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $337.71, with a range of $195.00 to $499.00. That is the third-party view for MKS dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $5.2B of revenue and $14.83 of EPS, implying 33.2% revenue growth. The next fiscal year is $6.4B and $19.81. EPS estimates are +12.7% over 30 days and +12.9% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 14.3x EV/EBITDA and 3.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const MKSI: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "14 analysts; consensus dated Dec 1, 2026."
+        "detail": "14 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const MKSI: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 22.3x trailing earnings and 13.8x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.1% FCF yield and the peer multiple spread for MKSI."
+        "detail": "The 23.5x trailing earnings and 14.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.9% FCF yield and the peer multiple spread for MKSI."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const MKSI: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "MKS combines 24.6% revenue growth, 18.2% operating margin and $552M of free cash flow. The evidence supports a profitable business at a 13.8x EV/EBITDA multiple; the debate is whether gross margin and operating leverage can hold through the next cycle.",
+      "MKS combines 24.6% revenue growth, 18.2% operating margin and $552M of free cash flow. The evidence supports a profitable business at a 14.3x EV/EBITDA multiple; the debate is whether gross margin and operating leverage can hold through the next cycle.",
       "The catalyst to watch is Semiconductor capex recovery. For MKS, the view would improve if the working capital and capital expenditure test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "MKSI: does 24.6% growth persist after the latest quarter?",
       "What happens to the 18.2% margin if input costs and operating expenses rises?",
-      "MKSI: what does the 13.8x EV/EBITDA multiple require from free cash flow?"
+      "MKSI: what does the 14.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

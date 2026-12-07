@@ -1,7 +1,8 @@
 {
   "ticker": "FORM",
   "cik": "0001039399",
-  "entityName": "FormFactor, Inc.",
+  "entityName": "FORMFACTOR INC",
+  "sharesOutstanding": 78403115,
   "quarterly": [
     {
       "period": "Q4",

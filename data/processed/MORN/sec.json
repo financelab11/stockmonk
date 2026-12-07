@@ -2,6 +2,7 @@
   "ticker": "MORN",
   "cik": "0001289419",
   "entityName": "MORNINGSTAR, INC.",
+  "sharesOutstanding": 37104311,
   "quarterly": [
     {
       "period": "Q4",

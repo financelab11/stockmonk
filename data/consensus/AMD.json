@@ -1,7 +1,7 @@
 {
   "ticker": "AMD",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AMD/analysis",
   "targetMean": 646.82446,
   "targetHigh": 1250,
@@ -9,9 +9,9 @@
   "recommendationKey": "strong_buy",
   "analystCount": 49,
   "distribution": {
-    "strongBuy": 6,
+    "strongBuy": 5,
     "buy": 42,
-    "hold": 6,
+    "hold": 7,
     "sell": 0,
     "strongSell": 0
   },
@@ -28,11 +28,11 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 19071029180,
-      "revenueGrowth": 0.86,
-      "epsAvg": 3.30209,
-      "epsGrowth": 1.4103,
-      "analystCount": 35
+      "revenueAvg": 19095846480,
+      "revenueGrowth": 0.8625,
+      "epsAvg": 3.30481,
+      "epsGrowth": 1.4123,
+      "analystCount": 36
     },
     {
       "period": "Current fiscal year",
@@ -46,7 +46,7 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 95766146830,
+      "revenueAvg": 95767106830,
       "revenueGrowth": 0.83339995,
       "epsAvg": 17.60615,
       "epsGrowth": 1.1771,
@@ -96,9 +96,9 @@
     "analystCount": 38
   },
   "revisions": {
-    "eps7d": 0.0003018165895221081,
-    "eps30d": 0.06656590315888322,
-    "eps60d": 0.06425411063646091,
+    "eps7d": 0,
+    "eps30d": 0.000048228946518902305,
+    "eps60d": 0.06264725554429851,
     "eps90d": 0.06919443059865382,
     "revenue30d": null
   }

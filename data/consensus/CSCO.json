@@ -1,12 +1,12 @@
 {
   "ticker": "CSCO",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CSCO/analysis",
   "targetMean": 129.04167,
   "targetHigh": 160,
   "targetLow": 109,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 24,
   "distribution": {
     "strongBuy": 4,
@@ -98,8 +98,8 @@
   "revisions": {
     "eps7d": 0,
     "eps30d": 0.06488086440401108,
-    "eps60d": 0.0639373567015118,
-    "eps90d": 0.06414412313432849,
+    "eps60d": 0.06420616873651697,
+    "eps90d": 0.0643613144006765,
     "revenue30d": null
   }
 }

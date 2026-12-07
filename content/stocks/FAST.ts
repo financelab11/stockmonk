@@ -10,22 +10,22 @@ export const FAST: StockStory = {
     "FAST growth: revenue +13.5% to $9.1B, with a 7.4% multi-year CAGR.",
     "FAST profitability: operating margin 20.5%, 33.3% ROIC and 34.2% ROE.",
     "FAST cash: $1.2B of free cash flow and $111.9M of net cash.",
-    "FAST valuation: P/E 42.8x and EV/EBITDA 29.8x against 19.2x for peers."
+    "FAST valuation: P/E 44.0x and EV/EBITDA 30.6x against 19.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/815556/000081555626000009/fast-20251231.htm",
   "irUrl": "https://www.fastenal.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Fastenal's growth engine durable?",
-      "answer": "Revenue compounded at 7.4% from the first to the latest fiscal year, and the latest quarter grew 15.5%. The current-year consensus looks for 13.8% revenue growth and $1.27 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Onsite penetration and pricing."
+      "answer": "Revenue compounded at 7.4% from the first to the latest fiscal year, and the latest quarter grew 15.5%. The current-year consensus looks for 13.9% revenue growth and $1.27 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Onsite penetration and pricing."
     },
     {
       "question": "Can the 20.5% operating margin hold?",
@@ -33,13 +33,13 @@ export const FAST: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 29.8x EV/EBITDA, versus a five-year median of 25.0x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Fastenal: The FCF yield is 1.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 30.6x EV/EBITDA, versus a five-year median of 25.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Fastenal: The FCF yield is 1.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Fastenal is 2 companies in Industrial Distribution. Median peer revenue growth was 8.8%, operating margin 13.5% and return on invested capital 26.8%. Fastenal grew 13.5% and earned 20.5%, a 7.1% margin gap to that peer median.",
-      "Distribution density and onsite programmes. For Fastenal, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 27.7x trailing earnings and 19.2x EV/EBITDA; Fastenal trades at 42.8x and 29.8x. The competitive test is whether backlog, price and utilisation can keep the 20.5% operating margin against that peer set."
+      "Distribution density and onsite programmes. For Fastenal, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 28.6x trailing earnings and 19.9x EV/EBITDA; Fastenal trades at 44.0x and 30.6x. The competitive test is whether backlog, price and utilisation can keep the 20.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -59,11 +59,11 @@ export const FAST: StockStory = {
   "pillars": [
     {
       "title": "Other Bets is the growth engine",
-      "thesis": "Revenue compounded at 7.4% from the first to the latest fiscal year, with Other Bets at 16.8% of revenue. The current-year consensus expects 13.8% growth, a third-party estimate that assumes Onsite penetration and pricing.",
+      "thesis": "Revenue compounded at 7.4% from the first to the latest fiscal year, with Other Bets at 16.8% of revenue. The current-year consensus expects 13.9% growth, a third-party estimate that assumes Onsite penetration and pricing.",
       "evidence": [
         "FAST revenue CAGR: 7.4%.",
         "FAST latest quarter growth: +15.5%.",
-        "Current-year consensus growth: 13.8%."
+        "Current-year consensus growth: 13.9%."
       ],
       "scoreKey": "growth"
     },
@@ -79,32 +79,32 @@ export const FAST: StockStory = {
     },
     {
       "title": "13.0% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.2B on $9.1B of revenue, a 13.0% margin. At 29.8x EV/EBITDA versus a five-year median of 25.0x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $1.2B on $9.1B of revenue, a 13.0% margin. At 30.6x EV/EBITDA versus a five-year median of 25.3x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "FAST free cash flow: $1.2B.",
         "FAST net debt / EBITDA: -0.1x.",
-        "Five-year P/E median: 36.7x."
+        "Five-year P/E median: 37.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +34.5% over the past year and +33.5% year to date, ending at $52.86. That is 79.3% of the 52-week range. Fastenal: The largest peak-to-trough drawdown in the available year was -27.8%.",
-      "The price is 15.6% above its 50-day average and 61.7% above its 200-day average. For Fastenal, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +32.9% over the past year and +37.2% year to date, ending at $54.33. That is 88.2% of the 52-week range. Fastenal: The largest peak-to-trough drawdown in the available year was -26.6%.",
+      "The price is 18.4% above its 50-day average and 65.6% above its 200-day average. For Fastenal, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FAST 1Y +34.5%; YTD +33.5%; five-year cumulative +104.0%."
+        "detail": "FAST 1Y +32.9%; YTD +37.2%; five-year cumulative +97.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $45.73; 200-day average $32.69."
+        "detail": "50-day average $45.89; 200-day average $32.81."
       },
       {
         "title": "Risk",
-        "detail": "FAST maximum drawdown -27.8%; 52-week range $39.81 to $56.27; the dates differ by ticker."
+        "detail": "FAST maximum drawdown -26.6%; 52-week range $39.86 to $56.27; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const FAST: StockStory = {
     "paragraphs": [
       "Fastenal distributes industrial fasteners and supplies, so industrial demand, onsite penetration and pricing drive margins. Revenue was $9.1B, +13.5% year over year, at a 20.5% operating margin and $1.2B of free cash flow. The latest quarter (Q3 FY26) grew 15.5%.",
       "Other Bets at 16.8%. The US is 83.2% of revenue. The operating margin is 20.5% against a 13.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $52.86, the equity is worth $60.6B. 42.8x trailing earnings and 29.8x EV/EBITDA compare with peer medians of 27.7x and 19.2x. The 29.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $54.33, the equity is worth $62.3B. 44.0x trailing earnings and 30.6x EV/EBITDA compare with peer medians of 28.6x and 19.9x. The 30.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const FAST: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 7.4% from the first to the latest fiscal year for Fastenal. The latest quarter (Q3 FY26) grew 15.5%. The current-year consensus looks for 13.8% revenue growth and $1.27 of EPS.",
+      "Revenue compounded at 7.4% from the first to the latest fiscal year for Fastenal. The latest quarter (Q3 FY26) grew 15.5%. The current-year consensus looks for 13.9% revenue growth and $1.27 of EPS.",
       "Other Bets is 16.8% of revenue and the largest source of incremental growth. Onsite penetration and pricing.",
-      "The next evidence is the reported revenue run rate of $9.1B against the 7.4% historical CAGR and the +34.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $9.1B against the 7.4% historical CAGR and the +32.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,14 +159,14 @@ export const FAST: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 13.8%."
+        "detail": "Consensus revenue growth 13.9%."
       }
     ]
   },
   "performance": {
     "paragraphs": [
       "Revenue moved from $5B in FY2018 to $8.2B in FY2025. The operating margin expanded from 20.1% to 20.2%. The latest quarter (Q3 FY26) grew 15.5% and earned 21.5%.",
-      "Net margin was 15.6%, and diluted EPS was $1.23, +15.0% year over year. Fastenal: Stock-based compensation was 0.1% of revenue, part of the gap between operating and free cash flow. FAST cash conversion was 1.6%, so the accounting net margin is not the only test.",
+      "Net margin was 15.6%, and diluted EPS was $1.23, +15.0% year over year. Fastenal: Stock-based compensation was 0.1% of revenue, part of the gap between operating and free cash flow. FAST cash conversion was 1.5%, so the accounting net margin is not the only test.",
       "The reported revenue base is $9.1B and the latest quarter grew 15.5%; the operating margin of 20.5% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const FAST: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 42.8x trailing earnings and 29.8x EV/EBITDA, versus peer medians of 27.7x and 19.2x. The five-year P/E range is 28.0x to 46.4x, with a median of 36.7x. On EV/EBITDA the stock is 54.8% above the peer median.",
-      "On the current-year consensus EPS of $1.27, the shares trade at 41.5x, which is a third-party estimate rather than a company forecast. 29.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 1.9% and the earnings yield is 2.3%."
+      "The shares trade at 44.0x trailing earnings and 30.6x EV/EBITDA, versus peer medians of 28.6x and 19.9x. The five-year P/E range is 28.0x to 46.4x, with a median of 37.3x. On EV/EBITDA the stock is 54.0% above the peer median.",
+      "On the current-year consensus EPS of $1.27, the shares trade at 42.6x, which is a third-party estimate rather than a company forecast. 30.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 1.9% and the earnings yield is 2.3%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "FAST P/E 42.8x; EV/EBITDA 29.8x; EV/Sales 6.7x."
+        "detail": "FAST P/E 44.0x; EV/EBITDA 30.6x; EV/Sales 6.9x."
       },
       {
         "title": "History",
-        "detail": "P/E median 36.7x; EV/EBITDA median 25.0x."
+        "detail": "P/E median 37.3x; EV/EBITDA median 25.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 1.9%; forward P/E 41.5x."
+        "detail": "FCF yield 1.9%; forward P/E 42.6x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $50.76, with a range of $39.90 to $60.00. That is the third-party view for Fastenal dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $9.3B of revenue and $1.27 of EPS, implying 13.8% revenue growth. The next fiscal year is $10.2B and $1.41. Fastenal: EPS estimates are +0.2% over 30 days and +1.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 29.8x EV/EBITDA and 1.9% FCF yield are the independent checks on it."
+      "13 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $50.45, with a range of $39.90 to $60.00. That is the third-party view for Fastenal dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $9.3B of revenue and $1.27 of EPS, implying 13.9% revenue growth. The next fiscal year is $10.2B and $1.41. Fastenal: EPS estimates are +0.1% over 30 days and +1.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 30.6x EV/EBITDA and 1.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const FAST: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "FAST 30-day EPS revision +0.2%; 90-day +1.1%."
+        "detail": "FAST 30-day EPS revision +0.1%; 90-day +1.1%."
       },
       {
         "title": "Coverage",
-        "detail": "13 analysts; consensus dated Dec 1, 2026."
+        "detail": "13 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const FAST: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 42.8x trailing earnings and 29.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 44.0x trailing earnings and 30.6x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 1.9% FCF yield and the peer multiple spread for FAST."
       },
       {
@@ -297,13 +297,13 @@ export const FAST: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Fastenal combines 13.5% revenue growth, 20.5% operating margin and $1.2B of free cash flow. The evidence supports a profitable business at a 29.8x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Fastenal combines 13.5% revenue growth, 20.5% operating margin and $1.2B of free cash flow. The evidence supports a profitable business at a 30.6x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Onsite penetration and pricing. For Fastenal, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "FAST: does 13.5% growth persist after the latest quarter?",
       "What happens to the 20.5% margin if materials, labour and capacity rises?",
-      "FAST: what does the 29.8x EV/EBITDA multiple require from free cash flow?"
+      "FAST: what does the 30.6x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

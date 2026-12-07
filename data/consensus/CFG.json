@@ -1,7 +1,7 @@
 {
   "ticker": "CFG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/CFG/analysis",
   "targetMean": 76.5,
   "targetHigh": 87,
@@ -28,17 +28,17 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 2394424800,
-      "revenueGrowth": 0.104399994,
-      "epsAvg": 1.42582,
-      "epsGrowth": 0.2618,
-      "analystCount": 10
+      "revenueAvg": 2393354000,
+      "revenueGrowth": 0.1039,
+      "epsAvg": 1.42529,
+      "epsGrowth": 0.2613,
+      "analystCount": 11
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 9161025460,
-      "revenueGrowth": 0.1108,
+      "revenueAvg": 9163800410,
+      "revenueGrowth": 0.1112,
       "epsAvg": 5.29797,
       "epsGrowth": 0.3725,
       "analystCount": 17
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 9975098800,
-      "revenueGrowth": 0.0889,
+      "revenueAvg": 9975865600,
+      "revenueGrowth": 0.088599995,
       "epsAvg": 6.49837,
       "epsGrowth": 0.22659999,
       "analystCount": 17
@@ -96,9 +96,9 @@
     "analystCount": 16
   },
   "revisions": {
-    "eps7d": 0.000024538302402454804,
-    "eps30d": -0.0004697705482165082,
-    "eps60d": 0.0004173149840629442,
+    "eps7d": 0,
+    "eps30d": 0.000024538302402454804,
+    "eps60d": 0.0016770338999072543,
     "eps90d": -0.0009711264312328716,
     "revenue30d": null
   }

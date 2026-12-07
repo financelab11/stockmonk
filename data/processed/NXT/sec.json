@@ -2,6 +2,7 @@
   "ticker": "NXT",
   "cik": "0001852131",
   "entityName": "Nextpower Inc.",
+  "sharesOutstanding": 150575535,
   "quarterly": [
     {
       "period": "Q3",

@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 49.2599983215332,
-    "prevClose": 49.310001373291016,
-    "changePct": -0.0010140549658328446,
-    "asOf": "2026-11-30",
+    "close": 49.20000076293945,
+    "prevClose": 49.15999984741211,
+    "changePct": 0.0008136882760680919,
+    "asOf": "2026-12-04",
     "high52": 57.81999969482422,
     "low52": 32.529998779296875,
-    "marketCap": 10172018277.862446,
+    "marketCap": 10159628990.744343,
     "sharesOutstanding": 206496521,
-    "dividendYield": 0.0070999996,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0.0070999996
   },
   "ttm": null,
   "quarterly": [],
@@ -378,14 +374,14 @@
     "interestCover": null,
     "freeCashFlowTtm": 453277000,
     "ebitdaTtm": 659597000,
-    "pe": 23.94092044309557,
-    "evEbitda": 16.263761475359114,
-    "evSales": 5.132791105575862,
-    "pfcf": 22.44106424517998,
-    "fcfYield": 0.04456116648811723,
-    "return1y": 0.04994408873665912,
-    "returnYtd": 0.09989726909203367,
-    "return5y": -0.07924297951287029
+    "pe": 23.911760946018507,
+    "evEbitda": 16.244978359125863,
+    "evSales": 5.1268632141662955,
+    "pfcf": 22.413731538869925,
+    "fcfYield": 0.04461550716201801,
+    "return1y": 0.054456540356565775,
+    "returnYtd": 0.09855761921184669,
+    "return5y": -0.0660651001355339
   },
   "factorChips": [
     {
@@ -421,7 +417,7 @@
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -839,6 +835,13 @@
       "evEbitda": null,
       "evSales": null,
       "pfcf": null
+    },
+    {
+      "date": "2026-12-01",
+      "pe": null,
+      "evEbitda": null,
+      "evSales": null,
+      "pfcf": null
     }
   ],
   "sources": [
@@ -850,8 +853,8 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/QGEN",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:09.829Z"
+  "updatedAt": "2026-12-07T07:20:38.654Z"
 }

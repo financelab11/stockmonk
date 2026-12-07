@@ -15,10 +15,10 @@ export const DFS: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1393612/000139361225000009/dfs-20241231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001393612",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,7 +33,7 @@ export const DFS: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 7.9x EV/EBITDA, the market is capitalising the current cash flow and a path to premiums, reserves and float. Discover Financial Services: The FCF yield is 16.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 7.9x EV/EBITDA, the market is capitalising the current cash flow and a path to premiums, reserves and float. The FCF yield is 16.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
@@ -108,7 +108,7 @@ export const DFS: StockStory = {
     "paragraphs": [
       "Discover is an archived card issuer and network, and the useful question is what its closed-loop network was worth to Capital One. Revenue was $7B, +21.1% year over year, at a 91.9% operating margin and $8.5B of free cash flow. The latest quarter (Q1 FY25) grew 3.4%.",
       "Digital Banking at 74.5% and Payment Services at 25.5%. For Discover Financial Services, the competitive comparison is limited by the available peer set.",
-      "At $201.01, the equity is worth $50.6B. 10.5x trailing earnings and 7.9x EV/EBITDA. The 7.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $201.01, the equity is worth $50.6B. 10.5x trailing earnings and 7.9x EV/EBITDA. Discover Financial Services: The 7.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -204,7 +204,7 @@ export const DFS: StockStory = {
   "valuation": {
     "paragraphs": [
       "The shares trade at 10.5x trailing earnings and 7.9x EV/EBITDA. The five-year P/E range is 10.5x to 10.5x, with a median of 10.5x. ",
-      "For Discover Financial Services, no positive current-year EPS estimate is available for a forward multiple. 7.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Discover Financial Services: The FCF yield is 16.7% and the earnings yield is 9.5%."
+      "For Discover Financial Services, no positive current-year EPS estimate is available for a forward multiple. Discover Financial Services: 7.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 16.7% and the earnings yield is 9.5%."
     ],
     "bullets": [
       {

@@ -10,15 +10,15 @@ export const FMC: StockStory = {
     "FMC growth: revenue -22.0% to $2.8B, with a -3.0% multi-year CAGR.",
     "FMC profitability: operating margin -97.0%, -49.3% ROIC and 21934.0% ROE.",
     "FMC cash: $370.1M of free cash flow and $3.7B of net debt.",
-    "FMC valuation: P/E not meaningful and EV/EBITDA not meaningful against 4.2x for peers."
+    "FMC valuation: P/E not meaningful and EV/EBITDA not meaningful against 4.3x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/37785/000003778526000041/fmc-20251231.htm",
   "irUrl": "https://www.fmc.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -39,7 +39,7 @@ export const FMC: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for FMC is 3 companies in Agricultural Inputs. FMC: Median peer revenue growth was 1.0%, operating margin 7.7% and return on invested capital 2.7%. FMC grew -22.0% and earned -97.0%, a -104.7% margin gap to that peer median.",
-      "Crop-protection portfolio. For FMC, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 6.9x trailing earnings and 4.2x EV/EBITDA; FMC trades at not available and not available. The competitive test is whether volume, price and cost position can keep the -97.0% operating margin against that peer set."
+      "Crop-protection portfolio. For FMC, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 7.0x trailing earnings and 4.3x EV/EBITDA; FMC trades at not available and not available. The competitive test is whether volume, price and cost position can keep the -97.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -90,21 +90,21 @@ export const FMC: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -67.6% over the past year and -68.9% year to date, ending at $4.37. That is 3.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -96.8%.",
-      "The price is -79.2% below its 50-day average and -94.2% below its 200-day average. For FMC, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -68.3% over the past year and -70.8% year to date, ending at $4.10. That is 1.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -97.0%.",
+      "The price is -80.2% below its 50-day average and -94.6% below its 200-day average. For FMC, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "FMC 1Y -67.6%; YTD -68.9%; five-year cumulative -94.9%."
+        "detail": "FMC 1Y -68.3%; YTD -70.8%; five-year cumulative -95.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $20.99; 200-day average $75.47."
+        "detail": "50-day average $20.74; 200-day average $75.26."
       },
       {
         "title": "Risk",
-        "detail": "FMC maximum drawdown -96.8%; 52-week range $3.89 to $18.29; the dates differ by ticker."
+        "detail": "FMC maximum drawdown -97.0%; 52-week range $3.89 to $18.29; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const FMC: StockStory = {
     "paragraphs": [
       "FMC sells crop-protection chemicals, so volume, pricing and channel inventory drive margins. Revenue was $2.8B, -22.0% year over year, at a -97.0% operating margin and $370.1M of free cash flow. The latest quarter (Q3 FY26) fell 80.5%.",
       "FMC reports a single consolidated revenue line. Latin America is 39.0% of revenue. The operating margin is -97.0% against a 7.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $4.37, the equity is worth $679.8M. For FMC, there is no meaningful earnings multiple on the current data. For FMC, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $4.10, the equity is worth $637.8M. For FMC, there is no meaningful earnings multiple on the current data. For FMC, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const FMC: StockStory = {
     "paragraphs": [
       "Revenue compounded at -3.0% from the first to the latest fiscal year for FMC. The latest quarter (Q3 FY26) fell 80.5%. The current-year consensus looks for -20.2% revenue growth and -$3.63 of EPS.",
       "FMC reports one consolidated revenue line. Volume recovery and new products.",
-      "The next evidence is the reported revenue run rate of $2.8B against the -3.0% historical CAGR and the -67.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2.8B against the -3.0% historical CAGR and the -68.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const FMC: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $4.3B in FY2018 to $3.5B in FY2025. The operating margin contracted from 17.3% to -47.0%. The latest quarter (Q3 FY26) fell 80.5% and earned -1050.2%.",
-      "Net margin was -151.2%, and diluted EPS was -$33.02, +678.8% year over year. FMC: Stock-based compensation was 0.7% of revenue, part of the gap between operating and free cash flow. FMC cash conversion was -1.6%, so the accounting net margin is not the only test.",
+      "Net margin was -151.2%, and diluted EPS was -$33.02, +678.8% year over year. FMC: Stock-based compensation was 0.7% of revenue, part of the gap between operating and free cash flow. FMC cash conversion was -1.8%, so the accounting net margin is not the only test.",
       "The reported revenue base is $2.8B and the latest quarter fell 80.5%; the operating margin of -97.0% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,8 +207,8 @@ export const FMC: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 6.9x and 4.2x. The five-year P/E range is 4.2x to 29.0x, with a median of 12.8x. ",
-      "For FMC, no positive current-year EPS estimate is available for a forward multiple. For FMC, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 54.4% and the earnings yield is not meaningful."
+      "The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 7.0x and 4.3x. The five-year P/E range is 4.2x to 29.0x, with a median of 12.8x. ",
+      "For FMC, no positive current-year EPS estimate is available for a forward multiple. For FMC, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 58.0% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
@@ -221,15 +221,15 @@ export const FMC: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 54.4%; forward P/E not available."
+        "detail": "FCF yield 58.0%; forward P/E not available."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $7.55, with a range of $4.00 to $18.00. That is the third-party view for FMC dated Dec 1, 2026, not a Stockmonk target.",
+      "14 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $7.55, with a range of $4.00 to $18.00. That is the third-party view for FMC dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $2.8B of revenue and -$3.63 of EPS, implying -20.2% revenue growth. The next fiscal year is $3.4B and $0.86. EPS estimates are -649.5% over 30 days and -381.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and 54.4% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and 58.0% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const FMC: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "14 analysts; consensus dated Dec 1, 2026."
+        "detail": "14 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -259,7 +259,7 @@ export const FMC: StockStory = {
         "title": "Multiple compression",
         "severity": "Medium",
         "detail": "For FMC, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 54.4% FCF yield and the peer multiple spread for FMC."
+        "watch": "Forward estimates, the 58.0% FCF yield and the peer multiple spread for FMC."
       },
       {
         "title": "Margin and cost pressure",

@@ -1,125 +1,125 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-04",
   "quotes": [
     {
       "ticker": "SPY",
       "label": "S&P 500 ETF",
-      "price": 728.3200073242188,
-      "change": 0.016213192297017676
+      "price": 728.0800170898438,
+      "change": -0.015016607180825314
     },
     {
       "ticker": "QQQ",
       "label": "Nasdaq 100 ETF",
-      "price": 650.989990234375,
-      "change": 0.02691148510986907
+      "price": 654.4099731445312,
+      "change": -0.026407404054366812
     },
     {
       "ticker": "DIA",
       "label": "Dow Jones ETF",
-      "price": 507.6000061035156,
-      "change": 0.012627959440179248
+      "price": 507.55999755859375,
+      "change": -0.008148854548704176
     },
     {
       "ticker": "IWM",
       "label": "Russell 2000 ETF",
-      "price": 273.7900085449219,
-      "change": 0.018298856388158757
+      "price": 275.79998779296875,
+      "change": -0.0032886548740944654
     },
     {
       "ticker": "NVDA",
       "label": "NVIDIA",
-      "price": 152.55,
-      "change": 0.0137
+      "price": 138.81,
+      "change": -0.0781
     },
     {
       "ticker": "MSFT",
       "label": "Microsoft",
-      "price": 487.2,
-      "change": -0.0115
+      "price": 450,
+      "change": -0.0366
     },
     {
       "ticker": "AAPL",
       "label": "Apple",
-      "price": 354,
-      "change": -0.0127
+      "price": 345.87,
+      "change": -0.0028
     },
     {
       "ticker": "AMZN",
       "label": "Amazon",
-      "price": 258.74,
-      "change": 0.0182
+      "price": 254.52,
+      "change": -0.0165
     },
     {
       "ticker": "GOOGL",
       "label": "Alphabet",
-      "price": 295.16,
-      "change": 0.0735
+      "price": 285.39,
+      "change": -0.0217
     },
     {
       "ticker": "META",
       "label": "Meta Platforms",
-      "price": 633.47,
-      "change": 0.0072
+      "price": 625.7,
+      "change": -0.0029
     },
     {
       "ticker": "AVGO",
       "label": "Broadcom",
-      "price": 324.3,
-      "change": 0.0383
+      "price": 317.18,
+      "change": -0.0782
     },
     {
       "ticker": "TSLA",
       "label": "Tesla",
-      "price": 413.73,
-      "change": 0.0343
+      "price": 410.65,
+      "change": -0.0332
     },
     {
       "ticker": "JPM",
       "label": "JPMorgan Chase",
-      "price": 322.31,
-      "change": -0.002
+      "price": 317.85,
+      "change": -0.0095
     },
     {
       "ticker": "LLY",
       "label": "Eli Lilly",
-      "price": 1394.3199,
-      "change": 0.0014
+      "price": 1424.0699,
+      "change": 0.0238
     },
     {
       "ticker": "XOM",
       "label": "Exxon Mobil",
-      "price": 161.5,
-      "change": 0.0082
+      "price": 162.3,
+      "change": 0.0058
     },
     {
       "ticker": "WMT",
       "label": "Walmart",
-      "price": 130.03,
-      "change": -0.0233
+      "price": 126.76,
+      "change": 0.0057
     },
     {
       "ticker": "V",
       "label": "Visa",
-      "price": 428.75,
-      "change": -0.0019
+      "price": 430.97,
+      "change": 0.0015
     },
     {
       "ticker": "UNH",
       "label": "UnitedHealth",
-      "price": 355.13,
-      "change": 0.0106
+      "price": 362.16,
+      "change": -0.0022
     },
     {
       "ticker": "COST",
       "label": "Costco",
-      "price": 1079.73,
-      "change": -0.0165
+      "price": 1105.04,
+      "change": 0.0089
     },
     {
       "ticker": "NFLX",
       "label": "Netflix",
-      "price": 61.58,
-      "change": 0.0107
+      "price": 57.98,
+      "change": -0.0301
     }
   ]
 }

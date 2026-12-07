@@ -7,7 +7,7 @@
   "employees": 2100,
   "isin": null,
   "cik": "0001493594",
-  "latest10KUrl": "https://www.sec.gov/Archives/edgar/data/1493594/000149359425000054/mtsi-20251003.htm",
+  "latest10KUrl": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm",
   "market": "US",
   "hq": "Lowell, MA, United States",
   "founded": null,
@@ -15,103 +15,58 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 223.85000610351562,
-    "prevClose": 209.5500030517578,
-    "changePct": 0.06824148338583313,
-    "asOf": "2026-11-30",
-    "high52": 418.8999938964844,
-    "low52": 162.94000244140625,
-    "marketCap": 17188896222.374084,
+    "close": 226.35000610351562,
+    "prevClose": 247.85000610351562,
+    "changePct": -0.08674601359912992,
+    "asOf": "2026-12-04",
+    "high52": 418.9,
+    "low52": 162.94,
+    "marketCap": 17380864000,
     "sharesOutstanding": 76787562,
-    "dividendYield": 0,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "dividendYield": 0
   },
   "ttm": {
     "period": "TTM",
     "fyear": 2026,
-    "reportDate": "2026-07-03",
-    "publishDate": "2026-08-06",
+    "reportDate": "2026-10-02",
+    "publishDate": "2026-11-12",
     "ttm": true,
     "restated": true,
-    "revenue": 1163974000,
-    "grossProfit": 658065000,
-    "operatingIncome": 210838000,
-    "netIncome": 240926000,
-    "epsDiluted": 3.1399999999999997,
-    "epsBasic": 3.21,
+    "revenue": 1327623000,
+    "grossProfit": 770396000,
+    "operatingIncome": 305467000,
+    "netIncome": 335251000,
+    "epsDiluted": 4.3100000000000005,
+    "epsBasic": 4.43,
     "interestExpense": -4849000,
-    "pretaxIncome": 286264000,
-    "incomeTax": 45338000,
-    "rnd": 272627000,
-    "sga": 174600000,
-    "cashAndInvestments": 1083905000,
-    "totalDebt": 340465000,
-    "totalEquity": 1540775000,
-    "totalAssets": 2146769000,
-    "inventory": 281518000,
-    "receivables": 179147000,
-    "cfo": 271186000,
-    "capex": 67108000,
-    "freeCashFlow": 204078000,
-    "da": 64318000,
-    "sbc": 83642000,
+    "pretaxIncome": 389886000,
+    "incomeTax": 54635000,
+    "rnd": 285830000,
+    "sga": 179099000,
+    "cashAndInvestments": 792407000,
+    "totalDebt": 340743000,
+    "totalEquity": 1696667000,
+    "totalAssets": 2322851000,
+    "inventory": 284311000,
+    "receivables": 209523000,
+    "cfo": 357086000,
+    "capex": 64420000,
+    "freeCashFlow": 292666000,
+    "da": 62612000,
+    "sbc": 87797000,
     "dividendsPaid": null,
-    "buybacks": 48367000,
-    "ebitda": 275156000,
-    "grossMargin": 0.5653605664731343,
-    "operatingMargin": 0.18113634840640772,
-    "netMargin": 0.20698572304879662,
-    "fcfMargin": 0.17532865854391935,
-    "roic": 0.09432387157488105,
-    "netDebt": -743440000,
-    "netDebtToEbitda": -2.7018854758755033,
-    "roe": 0.15636676347941783
+    "buybacks": 47916000,
+    "ebitda": 368079000,
+    "grossMargin": 0.5802822036075,
+    "operatingMargin": 0.23008564931460213,
+    "netMargin": 0.2525197288688129,
+    "fcfMargin": 0.22044360484866563,
+    "roic": 0.12891940943386407,
+    "netDebt": -451664000,
+    "netDebtToEbitda": -1.2270844030765136,
+    "roe": 0.19759387080670515
   },
   "quarterly": [
-    {
-      "period": "Q4",
-      "fyear": 2020,
-      "reportDate": "2020-10-02",
-      "publishDate": "2022-11-14",
-      "ttm": false,
-      "restated": true,
-      "revenue": 147249000,
-      "grossProfit": 77716000,
-      "operatingIncome": 12685000,
-      "netIncome": 17492000,
-      "epsDiluted": 0.27,
-      "epsBasic": 0.27,
-      "interestExpense": 5238000,
-      "pretaxIncome": 17292000,
-      "incomeTax": -200000,
-      "rnd": 35397000,
-      "sga": 29989000,
-      "cashAndInvestments": 333152000,
-      "totalDebt": 659057000,
-      "totalEquity": 300146000,
-      "totalAssets": 1146428000,
-      "inventory": 91584000,
-      "receivables": 45884000,
-      "cfo": 74403000,
-      "capex": 4915000,
-      "freeCashFlow": 69488000,
-      "da": 19075000,
-      "sbc": 8753000,
-      "dividendsPaid": null,
-      "buybacks": 151000,
-      "ebitda": 31760000,
-      "grossMargin": 0.5277862667997746,
-      "operatingMargin": 0.08614659522305754,
-      "netMargin": 0.11879197821377395,
-      "fcfMargin": 0.47190812840834234,
-      "roic": 0.013224520774017597,
-      "netDebt": 325905000,
-      "netDebtToEbitda": 10.261492443324936,
-      "roe": 0.05827830455844822
-    },
     {
       "period": "Q1",
       "fyear": 2021,
@@ -731,7 +686,7 @@
       "period": "Q4",
       "fyear": 2024,
       "reportDate": "2024-09-27",
-      "publishDate": "2025-11-14",
+      "publishDate": "2026-11-12",
       "ttm": false,
       "restated": true,
       "revenue": 200710000,
@@ -895,7 +850,7 @@
       "period": "Q4",
       "fyear": 2025,
       "reportDate": "2025-10-03",
-      "publishDate": "2025-11-14",
+      "publishDate": "2026-11-12",
       "ttm": false,
       "restated": true,
       "revenue": 261170000,
@@ -1054,50 +1009,50 @@
       "netDebt": -743440000,
       "netDebtToEbitda": -8.014056722757015,
       "roe": 0.06536191202479272
+    },
+    {
+      "period": "Q4",
+      "fyear": 2026,
+      "reportDate": "2026-10-02",
+      "publishDate": "2026-11-12",
+      "ttm": false,
+      "restated": true,
+      "revenue": 424819000,
+      "grossProfit": 254632000,
+      "operatingIncome": 134224000,
+      "netIncome": 139445000,
+      "epsDiluted": 1.79,
+      "epsBasic": 1.84,
+      "interestExpense": null,
+      "pretaxIncome": 159524000,
+      "incomeTax": 20079000,
+      "rnd": 76083000,
+      "sga": 44325000,
+      "cashAndInvestments": 792407000,
+      "totalDebt": 340743000,
+      "totalEquity": 1696667000,
+      "totalAssets": 2322851000,
+      "inventory": 284311000,
+      "receivables": 209523000,
+      "cfo": 155536000,
+      "capex": 17531000,
+      "freeCashFlow": 138005000,
+      "da": 15943000,
+      "sbc": 21924000,
+      "dividendsPaid": null,
+      "buybacks": null,
+      "ebitda": 150167000,
+      "grossMargin": 0.5993893870095264,
+      "operatingMargin": 0.31595573644304986,
+      "netMargin": 0.3282456763939466,
+      "fcfMargin": 0.32485599749540395,
+      "roic": 0.05758755756589961,
+      "netDebt": -451664000,
+      "netDebtToEbitda": -3.0077447108885442,
+      "roe": 0.08218760664290636
     }
   ],
   "annual": [
-    {
-      "period": "FY",
-      "fyear": 2018,
-      "reportDate": "2018-09-28",
-      "publishDate": "2020-11-18",
-      "ttm": false,
-      "restated": true,
-      "revenue": 570398000,
-      "grossProfit": 245706000,
-      "operatingIncome": -106520000,
-      "netIncome": -139977000,
-      "epsDiluted": -2.57,
-      "epsBasic": -2.16,
-      "interestExpense": 31338000,
-      "pretaxIncome": -155235000,
-      "incomeTax": -21473000,
-      "rnd": 177713000,
-      "sga": 161673000,
-      "cashAndInvestments": 192897000,
-      "totalDebt": 665257000,
-      "totalEquity": 668675000,
-      "totalAssets": 1482495000,
-      "inventory": 122837000,
-      "receivables": 97375000,
-      "cfo": 36293000,
-      "capex": 53044000,
-      "freeCashFlow": -16751000,
-      "da": 112383000,
-      "sbc": 31937000,
-      "dividendsPaid": null,
-      "buybacks": 6828000,
-      "ebitda": 5863000,
-      "grossMargin": 0.43076237995224387,
-      "operatingMargin": -0.18674679784992235,
-      "netMargin": -0.24540233310775986,
-      "fcfMargin": -0.029367213770034258,
-      "roic": -0.06308477493605372,
-      "netDebt": 472360000,
-      "netDebtToEbitda": 80.5662630052874,
-      "roe": -0.2093348786779826
-    },
     {
       "period": "FY",
       "fyear": 2019,
@@ -1134,7 +1089,7 @@
       "operatingMargin": -0.7611965387786467,
       "netMargin": -0.768044538010198,
       "fcfMargin": -0.034546174966180246,
-      "roic": -0.2601722868330314,
+      "roic": -0.30786959314709345,
       "netDebt": 485412000,
       "netDebtToEbitda": null,
       "roe": -1.222691592119683
@@ -1307,7 +1262,7 @@
       "period": "FY",
       "fyear": 2024,
       "reportDate": "2024-09-27",
-      "publishDate": "2025-11-14",
+      "publishDate": "2026-11-12",
       "ttm": false,
       "restated": true,
       "revenue": 729578000,
@@ -1316,7 +1271,7 @@
       "netIncome": 76859000,
       "epsDiluted": 1.04,
       "epsBasic": 1.07,
-      "interestExpense": 5136000,
+      "interestExpense": 2268000,
       "pretaxIncome": 91526000,
       "incomeTax": 14667000,
       "rnd": 182158000,
@@ -1348,7 +1303,7 @@
       "period": "FY",
       "fyear": 2025,
       "reportDate": "2025-10-03",
-      "publishDate": "2025-11-14",
+      "publishDate": "2026-11-12",
       "ttm": false,
       "restated": true,
       "revenue": 967258000,
@@ -1357,7 +1312,7 @@
       "netIncome": -54210000,
       "epsDiluted": -0.73,
       "epsBasic": -0.73,
-      "interestExpense": 5516000,
+      "interestExpense": 2009000,
       "pretaxIncome": -29025000,
       "incomeTax": 25185000,
       "rnd": 244466000,
@@ -1384,69 +1339,110 @@
       "netDebt": -747987000,
       "netDebtToEbitda": -3.8766448817550936,
       "roe": -0.040848620483085234
+    },
+    {
+      "period": "FY",
+      "fyear": 2026,
+      "reportDate": "2026-10-02",
+      "publishDate": "2026-11-12",
+      "ttm": false,
+      "restated": true,
+      "revenue": 1327623000,
+      "grossProfit": 770396000,
+      "operatingIncome": 305467000,
+      "netIncome": 335251000,
+      "epsDiluted": 4.31,
+      "epsBasic": 4.43,
+      "interestExpense": 1497000,
+      "pretaxIncome": 389886000,
+      "incomeTax": 54635000,
+      "rnd": 285830000,
+      "sga": 179099000,
+      "cashAndInvestments": 792407000,
+      "totalDebt": 340743000,
+      "totalEquity": 1696667000,
+      "totalAssets": 2322851000,
+      "inventory": 284311000,
+      "receivables": 209523000,
+      "cfo": 357086000,
+      "capex": 64420000,
+      "freeCashFlow": 292666000,
+      "da": 62612000,
+      "sbc": 87797000,
+      "dividendsPaid": null,
+      "buybacks": 56937000,
+      "ebitda": 368079000,
+      "grossMargin": 0.5802822036075,
+      "operatingMargin": 0.23008564931460213,
+      "netMargin": 0.2525197288688129,
+      "fcfMargin": 0.22044360484866563,
+      "roic": 0.13591523384614657,
+      "netDebt": -451664000,
+      "netDebtToEbitda": -1.2270844030765136,
+      "roe": 0.19759387080670515
     }
   ],
   "metrics": {
-    "revenueTtm": 1163974000,
-    "revenueGrowthTtm": 0.2836089184140238,
-    "revenueGrowthLatestQ": 0.357657718413672,
-    "epsTtm": 3.1399999999999997,
-    "epsGrowthTtm": -4.10891089108911,
-    "grossMargin": 0.5653605664731343,
-    "operatingMargin": 0.18113634840640772,
-    "netMargin": 0.20698572304879662,
-    "fcfMargin": 0.17532865854391935,
-    "roic": 0.09432387157488105,
-    "roe": 0.15636676347941783,
-    "netDebt": -743440000,
-    "netDebtToEbitda": -2.7018854758755033,
-    "interestCover": 43.480717673747165,
-    "freeCashFlowTtm": 204078000,
-    "ebitdaTtm": 275156000,
-    "pe": 71.34512764240507,
-    "evEbitda": 59.767754373424836,
-    "evSales": 14.128714406313271,
-    "pfcf": 84.22709073184804,
-    "fcfYield": 0.011872664617892102,
-    "return1y": 0.2950535041893916,
-    "returnYtd": 0.2794352852855342,
-    "return5y": 2.043094256837207
+    "revenueTtm": 1327623000,
+    "revenueGrowthTtm": 0.37256347324085204,
+    "revenueGrowthLatestQ": 0.6265995328713099,
+    "epsTtm": 4.3100000000000005,
+    "epsGrowthTtm": -6.525641025641026,
+    "grossMargin": 0.5802822036075,
+    "operatingMargin": 0.23008564931460213,
+    "netMargin": 0.2525197288688129,
+    "fcfMargin": 0.22044360484866563,
+    "roic": 0.12891940943386407,
+    "roe": 0.19759387080670515,
+    "netDebt": -451664000,
+    "netDebtToEbitda": -1.2270844030765136,
+    "interestCover": 62.99587543823469,
+    "freeCashFlowTtm": 292666000,
+    "ebitdaTtm": 368079000,
+    "pe": 51.84433156053226,
+    "evEbitda": 45.99338728914174,
+    "evSales": 12.751511536030936,
+    "pfcf": 59.38805327574778,
+    "fcfYield": 0.016838403430347305,
+    "return1y": 0.21003960792106224,
+    "returnYtd": 0.2937242650755758,
+    "return5y": 2.080429991327119
   },
   "factorChips": [
     {
       "key": "growth",
       "label": "Growth: Slow",
       "tone": "caution",
-      "detail": "4th percentile revenue/EPS growth in the covered universe."
+      "detail": "2nd percentile revenue/EPS growth in the covered universe."
     },
     {
       "key": "profitability",
-      "label": "Profitability: Average",
-      "tone": "neutral",
-      "detail": "66th percentile profitability metrics in the covered universe."
+      "label": "Profitability: High",
+      "tone": "positive",
+      "detail": "75th percentile profitability metrics in the covered universe."
     },
     {
       "key": "cash",
       "label": "Cash generation: High",
       "tone": "positive",
-      "detail": "71st percentile free-cash-flow margin."
+      "detail": "78th percentile free-cash-flow margin."
     },
     {
       "key": "balance",
       "label": "Balance sheet: Net cash",
       "tone": "positive",
-      "detail": "Net cash of $743.4M."
+      "detail": "Net cash of $451.7M."
     },
     {
       "key": "valuation",
       "label": "Valuation: Below peers",
       "tone": "info",
-      "detail": "6th percentile cheapness on EV/EBITDA within the covered universe."
+      "detail": "7th percentile cheapness on EV/EBITDA within the covered universe."
     }
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -1531,351 +1527,358 @@
     },
     {
       "date": "2022-12-01",
-      "pe": 136.9060346810173,
-      "evEbitda": 38.953684998144595,
-      "evSales": 9.061691713828814,
-      "pfcf": 31.970649749832354
+      "pe": null,
+      "evEbitda": null,
+      "evSales": null,
+      "pfcf": null
     },
     {
       "date": "2023-01-03",
-      "pe": 123.32559914718009,
-      "evEbitda": 35.217198737611035,
-      "evSales": 8.192482893468817,
-      "pfcf": 28.799311474539458
+      "pe": null,
+      "evEbitda": null,
+      "evSales": null,
+      "pfcf": null
     },
     {
       "date": "2023-02-01",
-      "pe": 137.26657789349915,
-      "evEbitda": 39.052883934468134,
-      "evSales": 9.084768097471247,
-      "pfcf": 32.05484472920484
+      "pe": null,
+      "evEbitda": null,
+      "evSales": null,
+      "pfcf": null
     },
     {
       "date": "2023-03-01",
-      "pe": 33.10111437306853,
-      "evEbitda": 35.36249079620105,
-      "evSales": 8.66967546617652,
-      "pfcf": 42.731843255546146
+      "pe": 33.1011122260328,
+      "evEbitda": 35.36248850886315,
+      "evSales": 8.669674905399356,
+      "pfcf": 42.73184048383298
     },
     {
       "date": "2023-04-03",
-      "pe": 33.71186990143156,
-      "evEbitda": 36.013157315875546,
-      "evSales": 8.829196683015985,
-      "pfcf": 43.52029736048412
+      "pe": 33.711867714780425,
+      "evEbitda": 36.0131549863335,
+      "evSales": 8.829196111891806,
+      "pfcf": 43.5202945376295
     },
     {
       "date": "2023-05-01",
-      "pe": 28.09963782461251,
-      "evEbitda": 30.03418317082477,
-      "evSales": 7.363356345100108,
-      "pfcf": 36.275193201226536
+      "pe": 28.099636001987275,
+      "evEbitda": 30.034181229096593,
+      "evSales": 7.36335586905465,
+      "pfcf": 36.27519084831071
     },
     {
       "date": "2023-06-01",
-      "pe": 23.706871513334363,
-      "evEbitda": 28.10716066334376,
-      "evSales": 7.430826236405972,
-      "pfcf": 36.939211891039484
+      "pe": 23.70686997563688,
+      "evEbitda": 28.10715882761898,
+      "evSales": 7.430825751086519,
+      "pfcf": 36.93920949505345
     },
     {
       "date": "2023-07-03",
-      "pe": 25.241097400407277,
-      "evEbitda": 29.938741003906284,
-      "evSales": 7.915050004567912,
-      "pfcf": 39.32978861051204
+      "pe": 25.241095763195386,
+      "evEbitda": 29.93873904937981,
+      "evSales": 7.915049487840279,
+      "pfcf": 39.32978605946616
     },
     {
       "date": "2023-08-01",
-      "pe": 26.918672157150443,
-      "evEbitda": 31.941453231723568,
-      "evSales": 8.444516738852602,
-      "pfcf": 41.94372648787134
+      "pe": 26.91867041112611,
+      "evEbitda": 31.941451147295275,
+      "evSales": 8.444516187782197,
+      "pfcf": 41.943723767277746
     },
     {
       "date": "2023-09-01",
-      "pe": 29.600519257333776,
-      "evEbitda": 35.209322222277926,
-      "evSales": 9.734419815566795,
-      "pfcf": 46.43431522067992
+      "pe": 29.600517337356944,
+      "evEbitda": 35.209319917322276,
+      "evSales": 9.73441917830926,
+      "pfcf": 46.43431220881352
     },
     {
       "date": "2023-10-02",
-      "pe": 29.109074842522496,
-      "evEbitda": 34.61933719639258,
-      "evSales": 9.57130500493201,
-      "pfcf": 45.66338668823076
+      "pe": 29.109072954422196,
+      "evEbitda": 34.61933492970509,
+      "evSales": 9.571304378254581,
+      "pfcf": 45.663383726369055
     },
     {
       "date": "2023-11-01",
-      "pe": 25.145483803692578,
-      "evEbitda": 29.86099771553593,
-      "evSales": 8.255753576840702,
-      "pfcf": 39.44570401506983
+      "pe": 25.145482172682467,
+      "evEbitda": 29.86099575748836,
+      "evSales": 8.255753035493813,
+      "pfcf": 39.44570145650533
     },
     {
       "date": "2023-12-01",
-      "pe": 30.119339565114036,
-      "evEbitda": 35.698420714675,
-      "evSales": 9.965380608006676,
-      "pfcf": 48.96065001623294
+      "pe": 30.119337611484994,
+      "evEbitda": 35.698418378281666,
+      "evSales": 9.965379955791583,
+      "pfcf": 48.96064684050103
     },
     {
       "date": "2024-01-02",
-      "pe": 31.836714934810804,
-      "evEbitda": 37.75227243512389,
-      "evSales": 10.538722893097422,
-      "pfcf": 51.75233853385279
+      "pe": 31.836712869787743,
+      "evEbitda": 37.752269965511694,
+      "evSales": 10.53872220369366,
+      "pfcf": 51.75233517704375
     },
     {
       "date": "2024-02-01",
-      "pe": 28.04068333252706,
-      "evEbitda": 33.211834772402014,
-      "evSales": 9.325632863380905,
-      "pfcf": 50.88171997335851
+      "pe": 28.040681513725787,
+      "evEbitda": 33.21183257091523,
+      "evSales": 9.325632245220008,
+      "pfcf": 50.88171667302035
     },
     {
       "date": "2024-03-01",
-      "pe": 30.92349490129272,
-      "evEbitda": 36.701205312037914,
-      "evSales": 10.305421809096782,
-      "pfcf": 56.112776907257896
+      "pe": 30.923492895503795,
+      "evEbitda": 36.70120288422027,
+      "evSales": 10.30542112738389,
+      "pfcf": 56.112773267617975
     },
     {
       "date": "2024-04-01",
-      "pe": 32.571770039469094,
-      "evEbitda": 38.69628635399083,
-      "evSales": 10.865625527363044,
-      "pfcf": 59.10368383435313
+      "pe": 32.57176792676819,
+      "evEbitda": 38.69628379676636,
+      "evSales": 10.865624809313688,
+      "pfcf": 59.10368000071418
     },
     {
       "date": "2024-05-01",
-      "pe": 33.07225819440222,
-      "evEbitda": 39.30207989325019,
-      "evSales": 11.035727786899617,
-      "pfcf": 60.01185350508829
+      "pe": 33.07225604923818,
+      "evEbitda": 39.302077296732165,
+      "evSales": 11.035727057816928,
+      "pfcf": 60.01184961254278
     },
     {
       "date": "2024-06-03",
-      "pe": 66.85934616450297,
-      "evEbitda": 39.35712795343401,
-      "evSales": 11.243878753870494,
-      "pfcf": 62.970805085431465
+      "pe": 66.85934182780893,
+      "evEbitda": 39.357125366453396,
+      "evSales": 11.243878014799888,
+      "pfcf": 62.97080100095965
     },
     {
       "date": "2024-07-01",
-      "pe": 72.38886943422862,
-      "evEbitda": 42.655670436739,
-      "evSales": 12.186234400112108,
-      "pfcf": 68.17873115722603
+      "pe": 72.38886473887344,
+      "evEbitda": 42.65566763580521,
+      "evSales": 12.18623359991754,
+      "pfcf": 68.17872673495279
     },
     {
       "date": "2024-08-01",
-      "pe": 77.01090639655922,
-      "evEbitda": 41.86007931085908,
-      "evSales": 11.25253758512127,
-      "pfcf": 58.21975538851961
+      "pe": 77.0109014014051,
+      "evEbitda": 41.860076556306716,
+      "evSales": 11.252536844661517,
+      "pfcf": 58.21975161221487
     },
     {
       "date": "2024-09-03",
-      "pe": 75.71257880732699,
-      "evEbitda": 41.14412315742782,
-      "evSales": 11.060079193775266,
-      "pfcf": 57.23822798939989
+      "pe": 75.71257389638622,
+      "evEbitda": 41.14412044931448,
+      "evSales": 11.06007846579893,
+      "pfcf": 57.2382242767599
     },
     {
       "date": "2024-10-01",
-      "pe": 82.69108738841196,
-      "evEbitda": 44.992386262854986,
-      "evSales": 12.094542719505409,
-      "pfcf": 62.5139360881375
+      "pe": 82.69108202482455,
+      "evEbitda": 44.992383305131966,
+      "evSales": 12.094541924430722,
+      "pfcf": 62.51393203329955
     },
     {
       "date": "2024-11-01",
-      "pe": 87.05748710730086,
-      "evEbitda": 47.40021520603232,
-      "evSales": 12.741798676199622,
-      "pfcf": 65.81490650203165
+      "pe": 87.05748146049595,
+      "evEbitda": 47.40021209213043,
+      "evSales": 12.741797839142011,
+      "pfcf": 65.81490223308305
     },
     {
       "date": "2024-12-02",
-      "pe": 34.30174856059595,
-      "evEbitda": 57.3423003986744,
-      "evSales": 15.384790578069161,
-      "pfcf": 70.09499682689264
+      "pe": 34.301746335683546,
+      "evEbitda": 57.34229664016728,
+      "evSales": 15.384789569671442,
+      "pfcf": 70.09499228032477
     },
     {
       "date": "2025-01-02",
-      "pe": 32.430060357208205,
-      "evEbitda": 54.18048897148597,
-      "evSales": 14.536484766888895,
-      "pfcf": 66.27023616066505
+      "pe": 32.430058253699016,
+      "evEbitda": 54.18048541806324,
+      "evSales": 14.536483813514787,
+      "pfcf": 66.27023186218243
     },
     {
       "date": "2025-02-03",
-      "pe": 33.15919270474919,
-      "evEbitda": 55.41219999269937,
-      "evSales": 14.866949641550708,
-      "pfcf": 67.76020479876476
+      "pe": 33.15919055394632,
+      "evEbitda": 55.41219635938424,
+      "evSales": 14.866948666741672,
+      "pfcf": 67.76020040363838
     },
     {
       "date": "2025-03-03",
-      "pe": 105.05955537808678,
-      "evEbitda": 53.30112962458762,
-      "evSales": 12.651025312938042,
-      "pfcf": 66.3519565852422
+      "pe": 105.05954856361471,
+      "evEbitda": 53.30112613411359,
+      "evSales": 12.651024484473888,
+      "pfcf": 66.35195228145895
     },
     {
       "date": "2025-04-01",
-      "pe": 97.68475510102853,
-      "evEbitda": 49.52364715454755,
-      "evSales": 11.754439693003793,
-      "pfcf": 61.69428955012865
+      "pe": 97.68474876490771,
+      "evEbitda": 49.52364390909216,
+      "evSales": 11.754438922694822,
+      "pfcf": 61.69428554845539
     },
     {
       "date": "2025-05-01",
-      "pe": 102.39884159259309,
-      "evEbitda": 51.93827242101524,
-      "evSales": 12.327551099506726,
-      "pfcf": 64.67154241496048
+      "pe": 102.39883495070274,
+      "evEbitda": 51.93826901894015,
+      "evSales": 12.327550292024062,
+      "pfcf": 64.67153822017384
     },
     {
       "date": "2025-06-02",
-      "pe": 145.92396040550528,
-      "evEbitda": 68.27555375124619,
-      "evSales": 14.218013984007666,
-      "pfcf": 85.96016463273567
+      "pe": 145.92395094044755,
+      "evEbitda": 68.27554924188613,
+      "evSales": 14.218013044957875,
+      "pfcf": 85.96015905710631
     },
     {
       "date": "2025-07-01",
-      "pe": 162.0093319792866,
-      "evEbitda": 75.9389758218468,
-      "evSales": 15.813880090961996,
-      "pfcf": 95.43565573658597
+      "pe": 162.00932147088434,
+      "evEbitda": 75.93897081541462,
+      "evSales": 15.813879048399633,
+      "pfcf": 95.43564954634837
     },
     {
       "date": "2025-08-01",
-      "pe": 160.7474949895624,
-      "evEbitda": 75.33780914116443,
-      "evSales": 15.688690388307913,
-      "pfcf": 94.6923390456536
+      "pe": 160.74748456300662,
+      "evEbitda": 75.3378041737257,
+      "evSales": 15.688689353865724,
+      "pfcf": 94.6923329036297
     },
     {
       "date": "2025-09-02",
-      "pe": 169.70235479168002,
-      "evEbitda": 78.21316544172763,
-      "evSales": 14.537656644528326,
-      "pfcf": 80.12014613521639
+      "pe": 169.70234378428566,
+      "evEbitda": 78.21316025765299,
+      "evSales": 14.537655680952733,
+      "pfcf": 80.12014093838782
     },
     {
       "date": "2025-10-01",
-      "pe": 163.88805118638683,
-      "evEbitda": 75.4748440071351,
-      "evSales": 14.028678692112914,
-      "pfcf": 77.3750878530113
+      "pe": 163.88804055612533,
+      "evEbitda": 75.47483900067604,
+      "evSales": 14.02867776155113,
+      "pfcf": 77.3750828342353
     },
     {
       "date": "2025-11-03",
-      "pe": 194.48757334563786,
-      "evEbitda": 89.88608447636078,
-      "evSales": 16.707328310500056,
-      "pfcf": 91.82178300981404
+      "pe": 194.48756073060127,
+      "evEbitda": 89.88607853514625,
+      "evSales": 16.707327206193174,
+      "pfcf": 91.82177705398286
     },
     {
       "date": "2025-12-01",
-      "pe": 121.2642007105706,
-      "evEbitda": 72.45557737357811,
-      "evSales": 15.02488430946987,
-      "pfcf": 82.35236433811556
+      "pe": 184.61269489485645,
+      "evEbitda": 104.54520684616688,
+      "evSales": 19.223433586309618,
+      "pfcf": 104.01499717458468
     },
     {
       "date": "2026-01-02",
-      "pe": 122.74448725079708,
-      "evEbitda": 73.39287267261842,
-      "evSales": 15.2192482762254,
-      "pfcf": 83.35764945747654
+      "pe": 186.86628404818,
+      "evEbitda": 105.84245011204354,
+      "evSales": 19.46196647097416,
+      "pfcf": 105.2847206329261
     },
     {
       "date": "2026-02-02",
-      "pe": 160.3479574177991,
-      "evEbitda": 97.20282760860094,
-      "evSales": 20.156643453995162,
-      "pfcf": 108.89473837097702
+      "pe": 244.11383051490435,
+      "evEbitda": 138.79610274761643,
+      "evSales": 25.521377246241844,
+      "pfcf": 137.53929222335546
     },
     {
       "date": "2026-03-02",
       "pe": null,
-      "evEbitda": 98.13923120876629,
-      "evSales": 20.09009213360009,
-      "pfcf": 100.33384682372777
+      "evEbitda": 117.685513375943,
+      "evSales": 22.192724913833985,
+      "pfcf": 136.05164232402646
     },
     {
       "date": "2026-04-01",
       "pe": null,
-      "evEbitda": 86.63715647538517,
-      "evSales": 17.735501229687046,
-      "pfcf": 89.0097099410076
+      "evEbitda": 103.89258310139455,
+      "evSales": 19.591702081389773,
+      "pfcf": 120.69623166681431
     },
     {
       "date": "2026-05-01",
       "pe": null,
-      "evEbitda": 108.24591158723389,
-      "evSales": 22.159031715329007,
-      "pfcf": 110.28417619374272
+      "evEbitda": 129.80513014062842,
+      "evSales": 24.478200102785625,
+      "pfcf": 149.5441844253364
     },
     {
       "date": "2026-06-01",
-      "pe": 158.05236215193804,
-      "evEbitda": 113.81930508878463,
-      "evSales": 24.974247195717684,
-      "pfcf": 154.87615923996898
+      "pe": null,
+      "evEbitda": 126.77886097864749,
+      "evSales": 26.03389145220602,
+      "pfcf": 145.0351044733805
     },
     {
       "date": "2026-07-01",
-      "pe": 156.64066020687946,
-      "evEbitda": 112.77369277009475,
-      "evSales": 24.744818800442566,
-      "pfcf": 153.49282670216047
+      "pe": null,
+      "evEbitda": 125.61419441412608,
+      "evSales": 25.794728529580684,
+      "pfcf": 143.73967088226453
     },
     {
       "date": "2026-08-03",
-      "pe": 114.4102714439627,
-      "evEbitda": 81.49470015544887,
-      "evSales": 17.881578043684794,
-      "pfcf": 112.1110951939415
+      "pe": null,
+      "evEbitda": 90.773750954321,
+      "evSales": 18.640284041141467,
+      "pfcf": 104.98739434056273
     },
     {
       "date": "2026-09-01",
-      "pe": 83.50742497488247,
-      "evEbitda": 70.41703567975452,
-      "evSales": 16.64613631361056,
-      "pfcf": 98.58539318054143
+      "pe": 86.59339142856949,
+      "evEbitda": 71.65080935630704,
+      "evSales": 16.777170124171743,
+      "pfcf": 97.56469555514849
     },
     {
       "date": "2026-10-01",
-      "pe": 96.13504852527028,
-      "evEbitda": 81.47375561862822,
-      "evSales": 19.25987410457559,
-      "pfcf": 113.49304041101573
+      "pe": 99.68766118051369,
+      "evEbitda": 82.90125360989487,
+      "evSales": 19.411482547306132,
+      "pfcf": 112.31799740404605
     },
     {
       "date": "2026-11-02",
-      "pe": 70.81286354628018,
-      "evEbitda": 59.30170507912275,
-      "evSales": 14.018543337523948,
-      "pfcf": 83.59872187472975
+      "pe": 73.42971014955008,
+      "evEbitda": 60.34072752607616,
+      "evSales": 14.128893451671264,
+      "pfcf": 82.73318780167334
+    },
+    {
+      "date": "2026-12-01",
+      "pe": 54.54248109014716,
+      "evEbitda": 48.450895943405975,
+      "evSales": 13.432847523696807,
+      "pfcf": 62.478802894606574
     }
   ],
   "sources": [
     {
       "name": "SEC EDGAR 10-K",
-      "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359425000054/mtsi-20251003.htm",
-      "date": "2025-11-14"
+      "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000044/mtsi-20261002.htm",
+      "date": "2026-11-12"
     },
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/MTSI",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     },
     {
       "name": "SEC EDGAR 8-K earnings release",
@@ -1883,5 +1886,5 @@
       "date": "2026-11-05"
     }
   ],
-  "updatedAt": "2026-12-01T14:40:52.399Z"
+  "updatedAt": "2026-12-07T07:49:58.832Z"
 }

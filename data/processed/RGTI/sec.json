@@ -2,6 +2,7 @@
   "ticker": "RGTI",
   "cik": "0001838359",
   "entityName": "RIGETTI COMPUTING, INC.",
+  "sharesOutstanding": 342783018,
   "quarterly": [
     {
       "period": "Q?",
@@ -745,7 +746,7 @@
       "period": "Q3",
       "fyear": 2025,
       "reportDate": "2025-09-30",
-      "publishDate": "2025-11-10",
+      "publishDate": "2026-11-10",
       "ttm": false,
       "restated": true,
       "revenue": 1947000,
@@ -904,6 +905,47 @@
       "netDebt": -27763000,
       "netDebtToEbitda": null,
       "roe": -0.09788364710829608
+    },
+    {
+      "period": "Q3",
+      "fyear": 2026,
+      "reportDate": "2026-09-30",
+      "publishDate": "2026-11-10",
+      "ttm": false,
+      "restated": true,
+      "revenue": 1411000,
+      "grossProfit": 857000,
+      "operatingIncome": -33186000,
+      "netIncome": -3137000,
+      "epsDiluted": -0.08,
+      "epsBasic": -0.01,
+      "interestExpense": null,
+      "pretaxIncome": -3137000,
+      "incomeTax": null,
+      "rnd": 25495000,
+      "sga": 8548000,
+      "cashAndInvestments": 45799000,
+      "totalDebt": 0,
+      "totalEquity": 541966000,
+      "totalAssets": 623944000,
+      "inventory": null,
+      "receivables": 3891000,
+      "cfo": -17068000,
+      "capex": 26194000,
+      "freeCashFlow": -43262000,
+      "da": 3747000,
+      "sbc": 7960000,
+      "dividendsPaid": null,
+      "buybacks": null,
+      "ebitda": -29439000,
+      "grossMargin": 0.6073706591070163,
+      "operatingMargin": -23.519489723600284,
+      "netMargin": -2.2232459248759744,
+      "fcfMargin": -30.660524450744152,
+      "roic": -0.04837377252447571,
+      "netDebt": -45799000,
+      "netDebtToEbitda": null,
+      "roe": -0.0057881859747659446
     }
   ],
   "annual": [
@@ -1124,21 +1166,21 @@
     },
     "latest10Q": {
       "form": "10-Q",
-      "filed": "2026-08-06",
-      "reportDate": "2026-06-30",
-      "accession": "0001104659-26-091993",
-      "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926091993/rgti-20260630x10q.htm",
+      "filed": "2026-11-10",
+      "reportDate": "2026-09-30",
+      "accession": "0001104659-26-125161",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926125161/rgti-20260930x10q.htm",
       "items": ""
     },
     "latest8K": {
       "form": "8-K",
-      "filed": "2026-08-06",
-      "reportDate": "2026-08-06",
-      "accession": "0001104659-26-091979",
-      "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926091979/rgti-20260806x8k.htm",
+      "filed": "2026-11-10",
+      "reportDate": "2026-11-10",
+      "accession": "0001104659-26-125152",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926125152/rgti-20261110x8k.htm",
       "items": "2.02,9.01"
     },
-    "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926091979/rgti-20260806xex99d1.htm"
+    "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926125152/rgti-ex99d1.htm"
   },
   "sources": [
     {
@@ -1147,14 +1189,14 @@
       "date": "2026-03-04"
     },
     {
-      "name": "SEC 10-Q (2026-08-06)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926091993/rgti-20260630x10q.htm",
-      "date": "2026-08-06"
+      "name": "SEC 10-Q (2026-11-10)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926125161/rgti-20260930x10q.htm",
+      "date": "2026-11-10"
     },
     {
       "name": "SEC 8-K earnings release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926091979/rgti-20260806xex99d1.htm",
-      "date": "2026-08-06"
+      "url": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926125152/rgti-ex99d1.htm",
+      "date": "2026-11-10"
     }
   ]
 }

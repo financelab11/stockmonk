@@ -1,16 +1,16 @@
 {
   "ticker": "POWL",
-  "asOf": "2025-09-30",
+  "asOf": "2026-09-30",
   "source": {
     "name": "Powell Industries, Inc. Form 10-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/80420/000008042025000152/powl-20250930.htm",
-    "date": "2025-11-19"
+    "url": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000143/powl-20260930.htm",
+    "date": "2026-11-17"
   },
   "segmentLabel": "Reportable segment",
   "segments": [
     {
       "name": "Reportable",
-      "revenue": 1104318000,
+      "revenue": 1256246000,
       "share": 1
     }
   ],
@@ -18,33 +18,33 @@
   "geography": [
     {
       "name": "United States",
-      "revenue": 880222000,
-      "share": 0.7970729445685029
+      "revenue": 1026211000,
+      "share": 0.8168869791426202
     },
     {
       "name": "CA",
-      "revenue": 157191000,
-      "share": 0.14234215144550755
+      "revenue": 113593000,
+      "share": 0.09042257646989522
     },
     {
       "name": "Middle East & Africa",
-      "revenue": 27440000,
-      "share": 0.02484791518385103
+      "revenue": 51261000,
+      "share": 0.04080490604547198
     },
     {
       "name": "Europe",
-      "revenue": 25072000,
-      "share": 0.022703605302095954
+      "revenue": 33907000,
+      "share": 0.02699073270681061
     },
     {
       "name": "Asia Pacific",
-      "revenue": 9283000,
-      "share": 0.008406093172437649
+      "revenue": 29196000,
+      "share": 0.02324067101507189
     },
     {
       "name": "Mexico Central America & South America",
-      "revenue": 5110000,
-      "share": 0.004627290327604911
+      "revenue": 2078000,
+      "share": 0.0016541346201301337
     }
   ]
 }

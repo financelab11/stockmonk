@@ -10,15 +10,15 @@ export const HAPN: StockStory = {
     "HAPN growth: revenue +10.0% to $1B, with a 5.3% multi-year CAGR.",
     "HAPN profitability: operating margin 25.8%, 13.2% ROIC and 13.2% ROE.",
     "HAPN cash: -$2.9B of free cash flow and $793.1M of net cash.",
-    "HAPN valuation: P/E 8.3x and EV/EBITDA not meaningful against 9.5x for peers."
+    "HAPN valuation: P/E 7.9x and EV/EBITDA not meaningful against 9.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1409970/000140997026000018/lc-20251231.htm",
   "irUrl": "https://www.happen.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,7 +29,7 @@ export const HAPN: StockStory = {
     },
     {
       "question": "Can the 25.8% operating margin hold?",
-      "answer": "The operating margin is -127.2% below the 153.0% peer median. Return on invested capital was 13.2%, against a 5.1% peer median. For Happen, the margin test is net interest margin and credit costs, not the absolute growth rate."
+      "answer": "The operating margin is -127.2% below the 153.0% peer median. Happen: Return on invested capital was 13.2%, against a 5.1% peer median. For Happen, the margin test is net interest margin and credit costs, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
@@ -39,7 +39,7 @@ export const HAPN: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Happen is 5 companies in Banks - Regional. Median peer revenue growth was 19.6%, operating margin 153.0% and return on invested capital 5.1%. Happen grew 10.0% and earned 25.8%, a -127.2% margin gap to that peer median.",
-      "Digital bank and loan marketplace. For Happen, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 12.1x trailing earnings and 9.5x EV/EBITDA; Happen trades at 8.3x and not available. The competitive test is whether spreads, fees and credit costs can keep the 25.8% operating margin against that peer set."
+      "Digital bank and loan marketplace. For Happen, the industry frame is interest rates, credit conditions and capital-markets activity. Peers trade at 11.6x trailing earnings and 9.1x EV/EBITDA; Happen trades at 7.9x and not available. The competitive test is whether spreads, fees and credit costs can keep the 25.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -69,7 +69,7 @@ export const HAPN: StockStory = {
     },
     {
       "title": "25.8% operating margin is the test",
-      "thesis": "The operating margin is 25.8% against a 153.0% peer median. Return on invested capital was 13.2% versus 5.1% for peers. Digital bank and loan marketplace.",
+      "thesis": "The operating margin is 25.8% against a 153.0% peer median. Happen: Return on invested capital was 13.2% versus 5.1% for peers. Digital bank and loan marketplace.",
       "evidence": [
         "HAPN operating margin: 25.8%.",
         "HAPN ROIC: 13.2%.",
@@ -83,28 +83,28 @@ export const HAPN: StockStory = {
       "evidence": [
         "HAPN free cash flow: -$2.9B.",
         "HAPN net debt / EBITDA: not available.",
-        "Five-year P/E median: 19.5x."
+        "Five-year P/E median: 18.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -15.8% over the past year and -21.1% year to date, ending at $15.09. That is 23.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -87.0%.",
-      "The price is -12.2% below its 50-day average and 23.3% above its 200-day average. For Happen, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -25.8% over the past year and -24.2% year to date, ending at $14.50. That is 16.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -86.3%.",
+      "The price is -15.4% below its 50-day average and 18.4% above its 200-day average. For Happen, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "HAPN 1Y -15.8%; YTD -21.1%; five-year cumulative -51.0%."
+        "detail": "HAPN 1Y -25.8%; YTD -24.2%; five-year cumulative -50.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $17.19; 200-day average $12.24."
+        "detail": "50-day average $17.14; 200-day average $12.25."
       },
       {
         "title": "Risk",
-        "detail": "HAPN maximum drawdown -87.0%; 52-week range $13.05 to $21.67; the dates differ by ticker."
+        "detail": "HAPN maximum drawdown -86.3%; 52-week range $13.05 to $21.67; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const HAPN: StockStory = {
     "paragraphs": [
       "Happen is the renamed LendingClub bank, a digital lender where credit quality, funding costs and the loan marketplace determine earnings. Revenue was $1B, +10.0% year over year, at a 25.8% operating margin and $2.9B of cash burn. The latest quarter (Q3 FY26) fell 1.2%.",
       "Lending Club Bank at 98.2% and Lending Club Corporation at 3.8%. The operating margin is 25.8% against a 153.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $15.09, the equity is worth $1.7B. 8.3x trailing earnings compare with peer medians of 12.1x and 9.5x. For Happen, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $14.50, the equity is worth $1.7B. 7.9x trailing earnings compare with peer medians of 11.6x and 9.1x. For Happen, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const HAPN: StockStory = {
     "paragraphs": [
       "Revenue compounded at 5.3% from the first to the latest fiscal year for Happen. The latest quarter (Q3 FY26) fell 1.2%. The current-year consensus looks for 4.1% revenue growth and $1.89 of EPS.",
       "Lending Club Bank is 98.2% of revenue and the largest source of incremental growth. Deposit growth and credit normalisation.",
-      "The next evidence is the reported revenue run rate of $1B against the 5.3% historical CAGR and the -15.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $1B against the 5.3% historical CAGR and the -25.8% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const HAPN: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $694.8M in FY2018 to $998.8M in FY2025. The operating margin expanded from -18.5% to 17.7%. The latest quarter (Q3 FY26) fell 1.2% and earned 29.2%.",
-      "Net margin was 20.2%, and diluted EPS was $1.79, +103.4% year over year. Happen: Stock-based compensation was 3.4% of revenue, part of the gap between operating and free cash flow. HAPN cash conversion was -92.4%, so the accounting net margin is not the only test.",
+      "Net margin was 20.2%, and diluted EPS was $1.79, +103.4% year over year. Happen: Stock-based compensation was 3.4% of revenue, part of the gap between operating and free cash flow. HAPN cash conversion was -96.1%, so the accounting net margin is not the only test.",
       "The reported revenue base is $1B and the latest quarter fell 1.2%; the operating margin of 25.8% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const HAPN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 8.3x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 12.1x and 9.5x. The five-year P/E range is 2.3x to 47.2x, with a median of 19.5x. ",
-      "On the current-year consensus EPS of $1.89, the shares trade at 8.0x, which is a third-party estimate rather than a company forecast. For Happen, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -165.4% and the earnings yield is 12.1%."
+      "The shares trade at 7.9x trailing earnings and no meaningful EV/EBITDA, versus peer medians of 11.6x and 9.1x. The five-year P/E range is 2.3x to 47.2x, with a median of 18.5x. ",
+      "On the current-year consensus EPS of $1.89, the shares trade at 7.7x, which is a third-party estimate rather than a company forecast. For Happen, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -172.1% and the earnings yield is 12.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "HAPN P/E 8.3x; EV/EBITDA not meaningful; EV/Sales 0.9x."
+        "detail": "HAPN P/E 7.9x; EV/EBITDA not meaningful; EV/Sales 0.8x."
       },
       {
         "title": "History",
-        "detail": "P/E median 19.5x; EV/EBITDA median 7.3x."
+        "detail": "P/E median 18.5x; EV/EBITDA median 7.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield -165.4%; forward P/E 8.0x."
+        "detail": "FCF yield -172.1%; forward P/E 7.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "7 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $23.21, with a range of $19.50 to $29.00. That is the third-party view for Happen dated Dec 1, 2026, not a Stockmonk target.",
+      "7 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $23.21, with a range of $19.50 to $29.00. That is the third-party view for Happen dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $1B of revenue and $1.89 of EPS, implying 4.1% revenue growth. The next fiscal year is $1.2B and $2.39. EPS estimates are +2.5% over 30 days and +2.0% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and -165.4% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and -172.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const HAPN: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "7 analysts; consensus dated Dec 1, 2026."
+        "detail": "7 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const HAPN: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 8.3x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the -165.4% FCF yield and the peer multiple spread for HAPN."
+        "detail": "The 7.9x trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the -172.1% FCF yield and the peer multiple spread for HAPN."
       },
       {
         "title": "Margin and cost pressure",

@@ -230,6 +230,15 @@ three workers with a 300 ms delay so the 3,700-name refresh finishes inside the
 maintenance window. `/api/health/data` fails when the completion marker is more
 than 36 hours old, which catches a missed daily run before prices age out.
 
+For workstation or catch-up runs, consensus supports `CONSENSUS_SKIP_FRESH=1`
+(resume names already stored with today's date), `CONSENSUS_YAHOO_ONLY_SCORE=1`
+(skip the Nasdaq cross-check outside the research universe) and
+`CONSENSUS_META_ONLY=1` (rebuild `_meta.json` from the stored files).
+`INGEST_TICKERS` and `EDGAR_TICKERS` partition fundamentals and SEC rebuilds
+into parallel chunks; run `pnpm chips:rebuild` after a partitioned fundamentals
+pass so percentile chips cover the whole universe. Never hand-edit a partitioned
+subset into `public/data` — rebuild through the normal scripts.
+
 `SKIP_PRICES=1` skips the price upsert when syncing Supabase. Known source gaps:
 PSTG and ACLX have no current Yahoo history (delisted) and CRNX last traded
 2026-08-31; those dates are last-traded, not failed refreshes. SPOT, MNDY, NBIS

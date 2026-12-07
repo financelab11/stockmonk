@@ -2,6 +2,7 @@
   "ticker": "MRK",
   "cik": "0000310158",
   "entityName": "Merck & Co., Inc.",
+  "sharesOutstanding": 2465245688,
   "quarterly": [
     {
       "period": "Q4",

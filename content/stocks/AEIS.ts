@@ -163,11 +163,11 @@ export const AEIS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Advanced Energy Industries is 6 companies in Electrical Equipment & Parts. For Advanced Energy Industries, median peer revenue growth was 25.6%, operating margin 18.7% and return on invested capital 12.2%. Advanced Energy Industries grew 31.7% and earned 16.0%, a -2.7% margin gap to that peer median.",
-      "Advanced Energy Industries's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Advanced Energy Industries, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.4x trailing earnings and 22.7x EV/EBITDA; Advanced Energy Industries trades at 30.6x and 20.3x. For Advanced Energy Industries, the competitive test is whether backlog, price and utilisation can keep the 16.0% operating margin against that peer set."
+      "The comparison set for Advanced Energy Industries is 6 companies in Electrical Equipment & Parts. For Advanced Energy Industries, median peer revenue growth was 25.6%, operating margin 19.0% and return on invested capital 12.2%. Advanced Energy Industries grew 31.7% and earned 16.0%, a -3.0% margin gap to that peer median.",
+      "Advanced Energy Industries's position depends on backlog, price and utilisation and the cost advantage implied by materials, labour and capacity. For Advanced Energy Industries, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 27.9x trailing earnings and 19.3x EV/EBITDA; Advanced Energy Industries trades at 31.1x and 20.6x. For Advanced Energy Industries, the competitive test is whether backlog, price and utilisation can keep the 16.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -176,7 +176,7 @@ export const AEIS: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "AEIS earned 16.0% against a 18.7% median peer margin and 12.2% median peer ROIC."
+        "detail": "AEIS earned 16.0% against a 19.0% median peer margin and 12.2% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -197,42 +197,42 @@ export const AEIS: StockStory = {
     },
     {
       "title": "16.0% operating margin is the test",
-      "thesis": "The operating margin is 16.0% against a 18.7% peer median. Return on invested capital was 10.7% versus 12.2% for peers. For Advanced Energy Industries, the margin test is price-cost spread and factory utilisation.",
+      "thesis": "The operating margin is 16.0% against a 19.0% peer median. Return on invested capital was 10.7% versus 12.2% for peers. For Advanced Energy Industries, the margin test is price-cost spread and factory utilisation.",
       "evidence": [
         "AEIS operating margin: 16.0%.",
         "AEIS ROIC: 10.7%.",
-        "AEIS peer median operating margin: 18.7%."
+        "AEIS peer median operating margin: 19.0%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "3.1% free-cash-flow margin funds the debate",
-      "thesis": "For Advanced Energy Industries, free cash flow was $69.9M on $2.3B of revenue, a 3.1% margin. At 20.3x EV/EBITDA versus a five-year median of 19.2x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "For Advanced Energy Industries, free cash flow was $69.9M on $2.3B of revenue, a 3.1% margin. At 20.6x EV/EBITDA versus a five-year median of 19.3x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "AEIS free cash flow: $69.9M.",
         "AEIS net debt / EBITDA: -0.4x.",
-        "Five-year P/E median: 30.4x."
+        "Five-year P/E median: 31.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +5.4% over the past year and -1.4% year to date, ending at $218.61. That is 18.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -45.6%.",
-      "The price is -6.0% below its 50-day average and 70.0% above its 200-day average. For Advanced Energy Industries, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +3.4% over the past year and -0.0% year to date, ending at $221.64. That is 19.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -52.5%.",
+      "The price is -6.2% below its 50-day average and 71.4% above its 200-day average. For Advanced Energy Industries, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AEIS 1Y +5.4%; YTD -1.4%; five-year cumulative +150.9%."
+        "detail": "AEIS 1Y +3.4%; YTD -0.0%; five-year cumulative +153.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $232.66; 200-day average $128.61."
+        "detail": "50-day average $236.23; 200-day average $129.34."
       },
       {
         "title": "Risk",
-        "detail": "AEIS maximum drawdown -45.6%; 52-week range $178.37 to $397.44; the dates differ by ticker."
+        "detail": "AEIS maximum drawdown -52.5%; 52-week range $178.37 to $397.44; the dates differ by ticker."
       }
     ]
   },
@@ -243,16 +243,16 @@ export const AEIS: StockStory = {
     },
     {
       "question": "Can the 16.0% operating margin hold?",
-      "answer": "The operating margin is -2.7% below the 18.7% peer median. Return on invested capital was 10.7%, against a 12.2% peer median. For Advanced Energy Industries, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is -3.0% below the 19.0% peer median. Return on invested capital was 10.7%, against a 12.2% peer median. For Advanced Energy Industries, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 20.3x EV/EBITDA, versus a five-year median of 19.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Advanced Energy Industries, the FCF yield is 0.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 20.6x EV/EBITDA, versus a five-year median of 19.3x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. For Advanced Energy Industries, the FCF yield is 0.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

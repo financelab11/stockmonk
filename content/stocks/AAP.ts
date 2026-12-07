@@ -10,15 +10,15 @@ export const AAP: StockStory = {
     "AAP growth: revenue -3.7% to $8B, with a -1.3% multi-year CAGR.",
     "AAP profitability: operating margin 2.7%, 3.2% ROIC and 3.3% ROE.",
     "AAP cash: -$108M of free cash flow and $303M of net debt.",
-    "AAP valuation: P/E 35.6x and EV/EBITDA 10.0x against 19.4x for peers."
+    "AAP valuation: P/E 34.6x and EV/EBITDA 9.8x against 18.7x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1158449/000119312526051305/aap-20260103.htm",
   "irUrl": "https://www.AdvanceAutoParts.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const AAP: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 10.0x EV/EBITDA, versus a five-year median of 14.6x, the market is capitalising the current cash flow and a path to traffic, basket and price. Advance Auto Parts: The FCF yield is -4.0%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 9.8x EV/EBITDA, versus a five-year median of 14.6x, the market is capitalising the current cash flow and a path to traffic, basket and price. Advance Auto Parts: The FCF yield is -4.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Advance Auto Parts is 5 companies in Auto Parts. Median peer revenue growth was 7.4%, operating margin -0.0% and return on invested capital -0.1%. Advance Auto Parts grew -3.7% and earned 2.7%, a 2.7% margin gap to that peer median.",
-      "The moat is local convenience and same-day availability, not brand pricing power; scale in distribution and private-label parts is what protects the gross margin. For Advance Auto Parts, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 28.0x trailing earnings and 19.4x EV/EBITDA; Advance Auto Parts trades at 35.6x and 10.0x. The competitive test is whether traffic, basket and price can keep the 2.7% operating margin against that peer set."
+      "The moat is local convenience and same-day availability, not brand pricing power; scale in distribution and private-label parts is what protects the gross margin. For Advance Auto Parts, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 27.0x trailing earnings and 18.7x EV/EBITDA; Advance Auto Parts trades at 34.6x and 9.8x. The competitive test is whether traffic, basket and price can keep the 2.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const AAP: StockStory = {
     },
     {
       "title": "-1.3% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was -$108M on $8B of revenue, a -1.3% margin. At 10.0x EV/EBITDA versus a five-year median of 14.6x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was -$108M on $8B of revenue, a -1.3% margin. At 9.8x EV/EBITDA versus a five-year median of 14.6x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "AAP free cash flow: -$108M.",
         "AAP net debt / EBITDA: 1.0x.",
-        "Five-year P/E median: 11.6x."
+        "Five-year P/E median: 11.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -14.7% over the past year and +15.9% year to date, ending at $44.16. That is 23.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -86.7%.",
-      "The price is -12.0% below its 50-day average and -60.3% below its 200-day average. For Advance Auto Parts, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -16.4% over the past year and +12.8% year to date, ending at $42.98. That is 18.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -87.2%.",
+      "The price is -15.8% below its 50-day average and -61.5% below its 200-day average. For Advance Auto Parts, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "AAP 1Y -14.7%; YTD +15.9%; five-year cumulative -77.1%."
+        "detail": "AAP 1Y -16.4%; YTD +12.8%; five-year cumulative -78.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $50.18; 200-day average $111.35."
+        "detail": "50-day average $51.05; 200-day average $111.76."
       },
       {
         "title": "Risk",
-        "detail": "AAP maximum drawdown -86.7%; 52-week range $37.89 to $65.20; the dates differ by ticker."
+        "detail": "AAP maximum drawdown -87.2%; 52-week range $37.89 to $65.20; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const AAP: StockStory = {
     "paragraphs": [
       "Advance Auto is a turnaround story in a mature aftermarket, where the question is whether a smaller, better-run store base can earn a normal margin again. Revenue was $8B, -3.7% year over year, at a 2.7% operating margin and $108M of cash burn. The latest quarter (Q3 FY27) fell 1.2%.",
       "Advance Auto Parts reports a single consolidated revenue line. The US is 96.6% of revenue. The operating margin is 2.7% against a -0.0% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $44.16, the equity is worth $2.7B. 35.6x trailing earnings and 10.0x EV/EBITDA compare with peer medians of 28.0x and 19.4x. The multiple looks low against trailing earnings because the earnings base is depressed; the real question is what mid-cycle margin the chain can earn."
+      "At $42.98, the equity is worth $2.6B. 34.6x trailing earnings and 9.8x EV/EBITDA compare with peer medians of 27.0x and 18.7x. The multiple looks low against trailing earnings because the earnings base is depressed; the real question is what mid-cycle margin the chain can earn."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const AAP: StockStory = {
     "paragraphs": [
       "Revenue compounded at -1.3% from the first to the latest fiscal year for Advance Auto Parts. The latest quarter (Q3 FY27) fell 1.2%. The current-year consensus looks for -1.3% revenue growth and $2.89 of EPS.",
       "Advance Auto Parts reports one consolidated revenue line. The next catalyst is evidence that store closures, distribution changes and SG&A cuts are lifting operating margin without losing professional customers.",
-      "The next evidence is the reported revenue run rate of $8B against the -1.3% historical CAGR and the -14.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $8B against the -1.3% historical CAGR and the -16.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const AAP: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $9.6B in FY2018 to $8.6B in FY2026. The operating margin contracted from 6.3% to -0.5%. The latest quarter (Q3 FY27) fell 1.2% and earned 2.3%.",
-      "Net margin was 0.9%, and diluted EPS was $1.23, -120.4% year over year. Advance Auto Parts: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. AAP cash conversion was -3.3%, so the accounting net margin is not the only test.",
+      "Net margin was 0.9%, and diluted EPS was $1.23, -120.4% year over year. Advance Auto Parts: Stock-based compensation was 0.4% of revenue, part of the gap between operating and free cash flow. AAP cash conversion was -3.4%, so the accounting net margin is not the only test.",
       "The reported revenue base is $8B and the latest quarter fell 1.2%; the operating margin of 2.7% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const AAP: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 35.6x trailing earnings and 10.0x EV/EBITDA, versus peer medians of 28.0x and 19.4x. The five-year P/E range is 4.8x to 56.3x, with a median of 11.6x. On EV/EBITDA the stock is 48.4% below the peer median.",
-      "On the current-year consensus EPS of $2.89, the shares trade at 15.3x, which is a third-party estimate rather than a company forecast. The multiple looks low against trailing earnings because the earnings base is depressed; the real question is what mid-cycle margin the chain can earn. The FCF yield is -4.0% and the earnings yield is 2.8%."
+      "The shares trade at 34.6x trailing earnings and 9.8x EV/EBITDA, versus peer medians of 27.0x and 18.7x. The five-year P/E range is 4.8x to 56.3x, with a median of 11.9x. On EV/EBITDA the stock is 47.9% below the peer median.",
+      "On the current-year consensus EPS of $2.89, the shares trade at 14.9x, which is a third-party estimate rather than a company forecast. The multiple looks low against trailing earnings because the earnings base is depressed; the real question is what mid-cycle margin the chain can earn. The FCF yield is -4.2% and the earnings yield is 2.9%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "AAP P/E 35.6x; EV/EBITDA 10.0x; EV/Sales 0.4x."
+        "detail": "AAP P/E 34.6x; EV/EBITDA 9.8x; EV/Sales 0.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 11.6x; EV/EBITDA median 14.6x."
+        "detail": "P/E median 11.9x; EV/EBITDA median 14.6x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield -4.0%; forward P/E 15.3x."
+        "detail": "FCF yield -4.2%; forward P/E 14.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $48.48, with a range of $32.00 to $70.00. That is the third-party view for Advance Auto Parts dated Dec 1, 2026, not a Stockmonk target.",
+      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $48.48, with a range of $32.00 to $70.00. That is the third-party view for Advance Auto Parts dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $8.5B of revenue and $2.89 of EPS, implying -1.3% revenue growth. The next fiscal year is $8.7B and $3.45. EPS estimates are -2.4% over 30 days and -3.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 10.0x EV/EBITDA and -4.0% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 9.8x EV/EBITDA and -4.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const AAP: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "21 analysts; consensus dated Dec 1, 2026."
+        "detail": "21 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const AAP: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 35.6x trailing earnings and 10.0x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the -4.0% FCF yield and the peer multiple spread for AAP."
+        "detail": "The 34.6x trailing earnings and 9.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the -4.2% FCF yield and the peer multiple spread for AAP."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const AAP: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Advance Auto Parts combines -3.7% revenue growth, 2.7% operating margin and -$108M of free cash flow. The evidence supports a profitable business at a 10.0x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "Advance Auto Parts combines -3.7% revenue growth, 2.7% operating margin and -$108M of free cash flow. The evidence supports a profitable business at a 9.8x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is evidence that store closures, distribution changes and SG&A cuts are lifting operating margin without losing professional customers. The multiple looks low against trailing earnings because the earnings base is depressed; the real question is what mid-cycle margin the chain can earn. For Advance Auto Parts, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "AAP: does -3.7% growth persist after the latest quarter?",
       "What happens to the 2.7% margin if cost of goods, occupancy and marketing rises?",
-      "AAP: what does the 10.0x EV/EBITDA multiple require from free cash flow?"
+      "AAP: what does the 9.8x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

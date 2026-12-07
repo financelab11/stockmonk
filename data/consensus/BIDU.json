@@ -1,11 +1,11 @@
 {
   "ticker": "BIDU",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/BIDU/analysis",
-  "targetMean": 117.30972,
-  "targetHigh": 208.07654,
-  "targetLow": 70.069336,
+  "targetMean": 117.26923,
+  "targetHigh": 208.00473,
+  "targetLow": 70.04516,
   "recommendationKey": "buy",
   "analystCount": 31,
   "distribution": {

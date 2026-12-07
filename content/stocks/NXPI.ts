@@ -10,15 +10,15 @@ export const NXPI: StockStory = {
     "NXPI growth: revenue +14.6% to $13.8B, with a 3.9% multi-year CAGR.",
     "NXPI profitability: operating margin 33.0%, 15.2% ROIC and 26.9% ROE.",
     "NXPI cash: $3.5B of free cash flow and $8B of net debt.",
-    "NXPI valuation: P/E 20.0x and EV/EBITDA 13.7x against 28.0x for peers."
+    "NXPI valuation: P/E 20.8x and EV/EBITDA 14.2x against 25.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1413447/000141344726000008/nxpi-20251231.htm",
   "irUrl": "https://www.nxp.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,17 +29,17 @@ export const NXPI: StockStory = {
     },
     {
       "question": "Can the 33.0% operating margin hold?",
-      "answer": "The operating margin is -8.8% below the 41.8% peer median. Return on invested capital was 15.2%, against a 17.5% peer median. For NXP Semiconductors N.V, the margin test is utilisation, mix and pricing, not the absolute growth rate."
+      "answer": "The operating margin is -10.4% below the 43.3% peer median. Return on invested capital was 15.2%, against a 18.0% peer median. For NXP Semiconductors N.V, the margin test is utilisation, mix and pricing, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 13.7x EV/EBITDA, versus a five-year median of 13.7x, the market is capitalising the current cash flow and a path to design wins and content per system. NXP Semiconductors N.V: The FCF yield is 5.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 14.2x EV/EBITDA, versus a five-year median of 13.7x, the market is capitalising the current cash flow and a path to design wins and content per system. NXP Semiconductors N.V: The FCF yield is 5.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for NXP Semiconductors N.V is 6 companies in Semiconductors. NXP Semiconductors N.V: Median peer revenue growth was 45.3%, operating margin 41.8% and return on invested capital 17.5%. NXP Semiconductors N.V grew 14.6% and earned 33.0%, a -8.8% margin gap to that peer median.",
-      "Auto and industrial chip content. For NXP Semiconductors N.V, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 40.5x trailing earnings and 28.0x EV/EBITDA; NXP Semiconductors N.V trades at 20.0x and 13.7x. The competitive test is whether design wins and content per system can keep the 33.0% operating margin against that peer set."
+      "The comparison set for NXP Semiconductors N.V is 6 companies in Semiconductors. NXP Semiconductors N.V: Median peer revenue growth was 45.3%, operating margin 43.3% and return on invested capital 18.0%. NXP Semiconductors N.V grew 14.6% and earned 33.0%, a -10.4% margin gap to that peer median.",
+      "Auto and industrial chip content. For NXP Semiconductors N.V, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 33.8x trailing earnings and 25.4x EV/EBITDA; NXP Semiconductors N.V trades at 20.8x and 14.2x. The competitive test is whether design wins and content per system can keep the 33.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const NXPI: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "NXPI earned 33.0% against a 41.8% median peer margin and 17.5% median peer ROIC."
+        "detail": "NXPI earned 33.0% against a 43.3% median peer margin and 18.0% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,50 +69,50 @@ export const NXPI: StockStory = {
     },
     {
       "title": "33.0% operating margin is the test",
-      "thesis": "The operating margin is 33.0% against a 41.8% peer median. Return on invested capital was 15.2% versus 17.5% for peers. Auto and industrial chip content.",
+      "thesis": "The operating margin is 33.0% against a 43.3% peer median. Return on invested capital was 15.2% versus 18.0% for peers. Auto and industrial chip content.",
       "evidence": [
         "NXPI operating margin: 33.0%.",
         "NXPI ROIC: 15.2%.",
-        "NXPI peer median operating margin: 41.8%."
+        "NXPI peer median operating margin: 43.3%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "25.4% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $3.5B on $13.8B of revenue, a 25.4% margin. At 13.7x EV/EBITDA versus a five-year median of 13.7x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "Free cash flow was $3.5B on $13.8B of revenue, a 25.4% margin. At 14.2x EV/EBITDA versus a five-year median of 13.7x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "NXPI free cash flow: $3.5B.",
         "NXPI net debt / EBITDA: 1.5x.",
-        "Five-year P/E median: 21.6x."
+        "Five-year P/E median: 21.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +31.5% over the past year and +18.0% year to date, ending at $257.75. That is 47.1% of the 52-week range. NXP Semiconductors N.V: The largest peak-to-trough drawdown in the available year was -43.1%.",
-      "The price is 7.6% above its 50-day average and 21.0% above its 200-day average. For NXP Semiconductors N.V, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +20.9% over the past year and +23.0% year to date, ending at $268.60. That is 54.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -43.5%.",
+      "The price is 12.7% above its 50-day average and 26.3% above its 200-day average. For NXP Semiconductors N.V, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "NXPI 1Y +31.5%; YTD +18.0%; five-year cumulative +26.7%."
+        "detail": "NXPI 1Y +20.9%; YTD +23.0%; five-year cumulative +31.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $239.56; 200-day average $212.95."
+        "detail": "50-day average $238.39; 200-day average $212.66."
       },
       {
         "title": "Risk",
-        "detail": "NXPI maximum drawdown -43.1%; 52-week range $184.68 to $339.95; the dates differ by ticker."
+        "detail": "NXPI maximum drawdown -43.5%; 52-week range $184.68 to $339.95; the dates differ by ticker."
       }
     ]
   },
   "bigPicture": {
     "paragraphs": [
       "NXP sells automotive and industrial semiconductors, a content-growth business tied to vehicle electrification, connectivity and factory automation. Revenue was $13.8B, +14.6% year over year, at a 33.0% operating margin and $3.5B of free cash flow. The latest quarter (Q3 FY26) grew 19.3%.",
-      "NXP Semiconductors N.V reports a single consolidated revenue line. The US is 26.3% of revenue. The operating margin is 33.0% against a 41.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $257.75, the equity is worth $65B. 20.0x trailing earnings and 13.7x EV/EBITDA compare with peer medians of 40.5x and 28.0x. NXP Semiconductors N.V: The 13.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "NXP Semiconductors N.V reports a single consolidated revenue line. The US is 26.3% of revenue. The operating margin is 33.0% against a 43.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
+      "At $268.60, the equity is worth $67.7B. 20.8x trailing earnings and 14.2x EV/EBITDA compare with peer medians of 33.8x and 25.4x. The 14.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const NXPI: StockStory = {
     "paragraphs": [
       "Revenue compounded at 3.9% from the first to the latest fiscal year for NXP Semiconductors N.V. The latest quarter (Q3 FY26) grew 19.3%. The current-year consensus looks for 16.8% revenue growth and $15.20 of EPS.",
       "NXP Semiconductors N.V reports one consolidated revenue line. Electrification and connectivity content.",
-      "The next evidence is the reported revenue run rate of $13.8B against the 3.9% historical CAGR and the +31.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $13.8B against the 3.9% historical CAGR and the +20.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const NXPI: StockStory = {
   "cash": {
     "paragraphs": [
       "NXP Semiconductors N.V generated $3.5B, a 25.4% margin. Capital expenditure was $397M, or 3.2% of revenue. Operating cash flow covered 139.5% of net income, which is the first test of earnings quality.",
-      "Net debt is $8B, or 1.5x EBITDA. Interest cover was 9.9x. NXP Semiconductors N.V bought back 1.4% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $8B, or 1.5x EBITDA. Interest cover was 9.9x. NXP Semiconductors N.V bought back 1.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is inventory, receivables and capex: the 25.4% FCF margin and $8B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const NXPI: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 20.0x trailing earnings and 13.7x EV/EBITDA, versus peer medians of 40.5x and 28.0x. The five-year P/E range is 15.7x to 33.4x, with a median of 21.6x. On EV/EBITDA the stock is 50.9% below the peer median.",
-      "On the current-year consensus EPS of $15.20, the shares trade at 17.0x, which is a third-party estimate rather than a company forecast. NXP Semiconductors N.V: 13.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.4% and the earnings yield is 5.0%."
+      "The shares trade at 20.8x trailing earnings and 14.2x EV/EBITDA, versus peer medians of 33.8x and 25.4x. The five-year P/E range is 15.7x to 33.4x, with a median of 21.4x. On EV/EBITDA the stock is 44.0% below the peer median.",
+      "On the current-year consensus EPS of $15.20, the shares trade at 17.7x, which is a third-party estimate rather than a company forecast. 14.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.2% and the earnings yield is 4.8%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "NXPI P/E 20.0x; EV/EBITDA 13.7x; EV/Sales 5.3x."
+        "detail": "NXPI P/E 20.8x; EV/EBITDA 14.2x; EV/Sales 5.5x."
       },
       {
         "title": "History",
-        "detail": "P/E median 21.6x; EV/EBITDA median 13.7x."
+        "detail": "P/E median 21.4x; EV/EBITDA median 13.7x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 5.4%; forward P/E 17.0x."
+        "detail": "FCF yield 5.2%; forward P/E 17.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "29 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $302.21, with a range of $175.00 to $400.00. That is the third-party view for NXP Semiconductors N.V dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $14.3B of revenue and $15.20 of EPS, implying 16.8% revenue growth. The next fiscal year is $16.1B and $18.36. EPS estimates are +0.6% over 30 days and +0.9% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 13.7x EV/EBITDA and 5.4% FCF yield are the independent checks on it."
+      "28 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $300.89, with a range of $175.00 to $400.00. That is the third-party view for NXP Semiconductors N.V dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $14.3B of revenue and $15.20 of EPS, implying 16.8% revenue growth. The next fiscal year is $16.1B and $18.36. EPS estimates are +0.2% over 30 days and +0.9% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 14.2x EV/EBITDA and 5.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const NXPI: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "NXPI 30-day EPS revision +0.6%; 90-day +0.9%."
+        "detail": "NXPI 30-day EPS revision +0.2%; 90-day +0.9%."
       },
       {
         "title": "Coverage",
-        "detail": "29 analysts; consensus dated Dec 1, 2026."
+        "detail": "28 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const NXPI: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 20.0x trailing earnings and 13.7x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 5.4% FCF yield and the peer multiple spread for NXPI."
+        "detail": "The 20.8x trailing earnings and 14.2x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 5.2% FCF yield and the peer multiple spread for NXPI."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const NXPI: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "NXP Semiconductors N.V combines 14.6% revenue growth, 33.0% operating margin and $3.5B of free cash flow. The evidence supports a profitable business at a 13.7x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
+      "NXP Semiconductors N.V combines 14.6% revenue growth, 33.0% operating margin and $3.5B of free cash flow. The evidence supports a profitable business at a 14.2x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
       "The catalyst to watch is Electrification and connectivity content. For NXP Semiconductors N.V, the view would improve if the inventory, receivables and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "NXPI: does 14.6% growth persist after the latest quarter?",
       "What happens to the 33.0% margin if materials, fabrication and design spending rises?",
-      "NXPI: what does the 13.7x EV/EBITDA multiple require from free cash flow?"
+      "NXPI: what does the 14.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

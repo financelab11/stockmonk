@@ -2,6 +2,7 @@
   "ticker": "SITM",
   "cik": "0001451809",
   "entityName": "SiTime Corporation",
+  "sharesOutstanding": 30209731,
   "quarterly": [
     {
       "period": "Q4",

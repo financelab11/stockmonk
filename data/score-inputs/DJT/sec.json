@@ -1156,42 +1156,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "10-K",
-      "filed": "2026-02-27",
-      "reportDate": "2025-12-31",
-      "accession": "0001140361-26-007174",
-      "url": "https://www.sec.gov/Archives/edgar/data/1849635/000114036126007174/ef20062365_10k.htm",
-      "items": ""
-    },
-    "latest10Q": {
-      "form": "10-Q",
-      "filed": "2026-11-09",
-      "reportDate": "2026-09-30",
-      "accession": "0001437749-26-035884",
-      "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035884/djt20260930_10q.htm",
-      "items": ""
-    },
-    "latest8K": {
-      "form": "8-K",
-      "filed": "2026-11-09",
-      "reportDate": "2026-11-09",
-      "accession": "0001437749-26-035886",
-      "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035886/djt20260819_8k.htm",
-      "items": "2.02,9.01"
-    },
+    "latest8K": null,
     "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 10-K (2026-02-27)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1849635/000114036126007174/ef20062365_10k.htm",
-      "date": "2026-02-27"
-    },
-    {
-      "name": "SEC 10-Q (2026-11-09)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035884/djt20260930_10q.htm",
-      "date": "2026-11-09"
-    }
-  ]
+  "sources": []
 }

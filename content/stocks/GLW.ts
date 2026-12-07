@@ -10,15 +10,15 @@ export const GLW: StockStory = {
     "GLW growth: revenue +18.8% to $17.7B, with a 4.8% multi-year CAGR.",
     "GLW profitability: operating margin 16.5%, 11.1% ROIC and 16.4% ROE.",
     "GLW cash: $2.5B of free cash flow and $5.7B of net debt.",
-    "GLW valuation: P/E 41.8x and EV/EBITDA 23.0x against 14.6x for peers."
+    "GLW valuation: P/E 43.5x and EV/EBITDA 23.8x against 13.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/24741/000002474126000124/glw-20251231.htm",
   "irUrl": "https://www.corning.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const GLW: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 23.0x EV/EBITDA, versus a five-year median of 20.0x, the market is capitalising the current cash flow and a path to design wins and content per system. Corning: The FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 23.8x EV/EBITDA, versus a five-year median of 20.2x, the market is capitalising the current cash flow and a path to design wins and content per system. Corning: The FCF yield is 2.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Corning is 5 companies in Electronic Components. Median peer revenue growth was 43.0%, operating margin 8.3% and return on invested capital 18.4%. Corning grew 18.8% and earned 16.5%, a 8.2% margin gap to that peer median.",
-      "Optical fibre and display glass. For Corning, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 24.3x trailing earnings and 14.6x EV/EBITDA; Corning trades at 41.8x and 23.0x. The competitive test is whether design wins and content per system can keep the 16.5% operating margin against that peer set."
+      "Optical fibre and display glass. For Corning, the industry frame is semiconductor capital spending, inventory and end-market demand. Peers trade at 24.3x trailing earnings and 13.9x EV/EBITDA; Corning trades at 43.5x and 23.8x. The competitive test is whether design wins and content per system can keep the 16.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const GLW: StockStory = {
     },
     {
       "title": "13.9% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $2.5B on $17.7B of revenue, a 13.9% margin. At 23.0x EV/EBITDA versus a five-year median of 20.0x, the market is paying for the current cash profile and inventory, receivables and capex.",
+      "thesis": "Free cash flow was $2.5B on $17.7B of revenue, a 13.9% margin. At 23.8x EV/EBITDA versus a five-year median of 20.2x, the market is paying for the current cash profile and inventory, receivables and capex.",
       "evidence": [
         "GLW free cash flow: $2.5B.",
         "GLW net debt / EBITDA: 1.3x.",
-        "Five-year P/E median: 47.3x."
+        "Five-year P/E median: 46.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +32.0% over the past year and +20.7% year to date, ending at $108.60. That is 14.2% of the 52-week range. Corning: The largest peak-to-trough drawdown in the available year was -52.4%.",
-      "The price is -2.6% below its 50-day average and 97.7% above its 200-day average. For Corning, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +33.2% over the past year and +25.5% year to date, ending at $112.93. That is 15.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -50.9%.",
+      "The price is -0.1% below its 50-day average and 103.7% above its 200-day average. For Corning, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "GLW 1Y +32.0%; YTD +20.7%; five-year cumulative +232.7%."
+        "detail": "GLW 1Y +33.2%; YTD +25.5%; five-year cumulative +238.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $111.49; 200-day average $54.94."
+        "detail": "50-day average $113.07; 200-day average $55.45."
       },
       {
         "title": "Risk",
-        "detail": "GLW maximum drawdown -52.4%; 52-week range $81.67 to $271.78; the dates differ by ticker."
+        "detail": "GLW maximum drawdown -50.9%; 52-week range $83.14 to $271.78; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const GLW: StockStory = {
     "paragraphs": [
       "Corning makes optical fiber, display glass and specialty materials, so AI data-center demand and display pricing drive margins. Revenue was $17.7B, +18.8% year over year, at a 16.5% operating margin and $2.5B of free cash flow. The latest quarter (Q3 FY26) grew 18.4%.",
       "Corning reports a single consolidated revenue line. The operating margin is 16.5% against a 8.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $108.60, the equity is worth $93.5B. 41.8x trailing earnings and 23.0x EV/EBITDA compare with peer medians of 24.3x and 14.6x. The 23.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $112.93, the equity is worth $97.3B. 43.5x trailing earnings and 23.8x EV/EBITDA compare with peer medians of 24.3x and 13.9x. Corning: The 23.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const GLW: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "For Corning, the mix is one consolidated revenue line. At GLW, unit volumes, content per device and utilisation drive the top line while materials, fabrication and design spending decide how much reaches the operating line. Gross margin was 36.5%, leaving 16.5% at the operating line.",
-      "Optical fibre and display glass. Return on invested capital was 11.1%; the spread over the cost of capital is the capital-allocation test."
+      "Optical fibre and display glass. Corning: Return on invested capital was 11.1%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
       "Revenue compounded at 4.8% from the first to the latest fiscal year for Corning. The latest quarter (Q3 FY26) grew 18.4%. The current-year consensus looks for 18.5% revenue growth and $3.38 of EPS.",
       "Corning reports one consolidated revenue line. AI data-centre fibre.",
-      "The next evidence is the reported revenue run rate of $17.7B against the 4.8% historical CAGR and the +32.0% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $17.7B against the 4.8% historical CAGR and the +33.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const GLW: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $11.3B in FY2018 to $15.6B in FY2025. The operating margin expanded from 14.0% to 14.6%. The latest quarter (Q3 FY26) grew 18.4% and earned 18.8%.",
-      "Net margin was 12.6%, and diluted EPS was $2.47, +57.3% year over year. Corning: Stock-based compensation was 1.8% of revenue, part of the gap between operating and free cash flow. GLW cash conversion was 1.1%, so the accounting net margin is not the only test.",
+      "Net margin was 12.6%, and diluted EPS was $2.47, +57.3% year over year. Corning: Stock-based compensation was 1.8% of revenue, part of the gap between operating and free cash flow. GLW cash conversion was 1.0%, so the accounting net margin is not the only test.",
       "The reported revenue base is $17.7B and the latest quarter grew 18.4%; the operating margin of 16.5% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const GLW: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 41.8x trailing earnings and 23.0x EV/EBITDA, versus peer medians of 24.3x and 14.6x. The five-year P/E range is 12.2x to 239.4x, with a median of 47.3x. On EV/EBITDA the stock is 57.7% above the peer median.",
-      "On the current-year consensus EPS of $3.38, the shares trade at 32.2x, which is a third-party estimate rather than a company forecast. 23.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Corning: The FCF yield is 2.6% and the earnings yield is 2.4%."
+      "The shares trade at 43.5x trailing earnings and 23.8x EV/EBITDA, versus peer medians of 24.3x and 13.9x. The five-year P/E range is 12.2x to 239.4x, with a median of 46.9x. On EV/EBITDA the stock is 71.0% above the peer median.",
+      "On the current-year consensus EPS of $3.38, the shares trade at 33.4x, which is a third-party estimate rather than a company forecast. Corning: 23.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.5% and the earnings yield is 2.3%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "GLW P/E 41.8x; EV/EBITDA 23.0x; EV/Sales 5.6x."
+        "detail": "GLW P/E 43.5x; EV/EBITDA 23.8x; EV/Sales 5.8x."
       },
       {
         "title": "History",
-        "detail": "P/E median 47.3x; EV/EBITDA median 20.0x."
+        "detail": "P/E median 46.9x; EV/EBITDA median 20.2x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.6%; forward P/E 32.2x."
+        "detail": "FCF yield 2.5%; forward P/E 33.4x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $171.89, with a range of $120.00 to $220.00. That is the third-party view for Corning dated Dec 1, 2026, not a Stockmonk target.",
+      "18 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $171.89, with a range of $120.00 to $220.00. That is the third-party view for Corning dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $19.4B of revenue and $3.38 of EPS, implying 18.5% revenue growth. The next fiscal year is $23.6B and $4.55. EPS estimates are +0.1% over 30 days and +3.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 23.0x EV/EBITDA and 2.6% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 23.8x EV/EBITDA and 2.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const GLW: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "18 analysts; consensus dated Dec 1, 2026."
+        "detail": "18 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const GLW: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 41.8x trailing earnings and 23.0x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.6% FCF yield and the peer multiple spread for GLW."
+        "detail": "The 43.5x trailing earnings and 23.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.5% FCF yield and the peer multiple spread for GLW."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const GLW: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Corning combines 18.8% revenue growth, 16.5% operating margin and $2.5B of free cash flow. The evidence supports a profitable business at a 23.0x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
+      "Corning combines 18.8% revenue growth, 16.5% operating margin and $2.5B of free cash flow. The evidence supports a profitable business at a 23.8x EV/EBITDA multiple; the debate is whether utilisation, mix and pricing can hold through the next cycle.",
       "The catalyst to watch is AI data-centre fibre. For Corning, the view would improve if the inventory, receivables and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "GLW: does 18.8% growth persist after the latest quarter?",
       "What happens to the 16.5% margin if materials, fabrication and design spending rises?",
-      "GLW: what does the 23.0x EV/EBITDA multiple require from free cash flow?"
+      "GLW: what does the 23.8x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

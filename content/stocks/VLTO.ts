@@ -10,15 +10,15 @@ export const VLTO: StockStory = {
     "VLTO growth: revenue +6.4% to $5.8B, with a 4.0% multi-year CAGR.",
     "VLTO profitability: operating margin 21.8%, 16.9% ROIC and 31.0% ROE.",
     "VLTO cash: $1.1B of free cash flow and $1.4B of net debt.",
-    "VLTO valuation: P/E 28.9x and EV/EBITDA 22.2x against no peer multiple for peers."
+    "VLTO valuation: P/E 29.2x and EV/EBITDA 22.4x against no peer multiple for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000011/vlto-20251231.htm",
   "irUrl": "https://www.veralto.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,7 +33,7 @@ export const VLTO: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 22.2x EV/EBITDA, versus a five-year median of 20.9x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Veralto: The FCF yield is 3.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 22.4x EV/EBITDA, versus a five-year median of 21.2x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Veralto: The FCF yield is 3.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
@@ -79,32 +79,32 @@ export const VLTO: StockStory = {
     },
     {
       "title": "18.8% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.1B on $5.8B of revenue, a 18.8% margin. At 22.2x EV/EBITDA versus a five-year median of 20.9x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $1.1B on $5.8B of revenue, a 18.8% margin. At 22.4x EV/EBITDA versus a five-year median of 21.2x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "VLTO free cash flow: $1.1B.",
         "VLTO net debt / EBITDA: 1.0x.",
-        "Five-year P/E median: 28.3x."
+        "Five-year P/E median: 28.4x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +18.6% over the past year and +21.4% year to date, ending at $119.09. That is 95.2% of the 52-week range. Veralto: The largest peak-to-trough drawdown in the available year was -25.1%.",
-      "The price is 14.3% above its 50-day average and 23.9% above its 200-day average. For Veralto, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +17.6% over the past year and +22.7% year to date, ending at $120.33. That is 96.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -25.1%.",
+      "The price is 14.2% above its 50-day average and 24.8% above its 200-day average. For Veralto, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "VLTO 1Y +18.6%; YTD +21.4%; five-year cumulative +55.2%."
+        "detail": "VLTO 1Y +17.6%; YTD +22.7%; five-year cumulative +56.8%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $104.17; 200-day average $96.09."
+        "detail": "50-day average $105.38; 200-day average $96.38."
       },
       {
         "title": "Risk",
-        "detail": "VLTO maximum drawdown -25.1%; 52-week range $80.03 to $121.04; the dates differ by ticker."
+        "detail": "VLTO maximum drawdown -25.1%; 52-week range $80.03 to $122.00; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const VLTO: StockStory = {
     "paragraphs": [
       "Veralto sells water-quality and product-integrity solutions, a recurring-revenue industrial where consumables, service and pricing drive margins. Revenue was $5.8B, +6.4% year over year, at a 21.8% operating margin and $1.1B of free cash flow. The latest quarter (Q3 FY26) grew 7.5%.",
       "Water Quality at 60.3% and Product & Quality Innovation at 39.7%. North America is 48.0% of revenue. For Veralto, the competitive comparison is limited by the available peer set.",
-      "At $119.09, the equity is worth $29B. 28.9x trailing earnings and 22.2x EV/EBITDA. Veralto: The 22.2x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $120.33, the equity is worth $29.3B. 29.2x trailing earnings and 22.4x EV/EBITDA. Veralto: The 22.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const VLTO: StockStory = {
     "paragraphs": [
       "Revenue compounded at 4.0% from the first to the latest fiscal year for Veralto. The latest quarter (Q3 FY26) grew 7.5%. The current-year consensus looks for 8.0% revenue growth and $4.51 of EPS.",
       "Water Quality is 60.3% of revenue and the largest source of incremental growth. Recurring revenue and margin.",
-      "The next evidence is the reported revenue run rate of $5.8B against the 4.0% historical CAGR and the +18.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $5.8B against the 4.0% historical CAGR and the +17.6% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,42 +207,42 @@ export const VLTO: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 28.9x trailing earnings and 22.2x EV/EBITDA. The five-year P/E range is 21.1x to 32.0x, with a median of 28.3x. ",
-      "On the current-year consensus EPS of $4.51, the shares trade at 26.4x, which is a third-party estimate rather than a company forecast. Veralto: 22.2x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.8% and the earnings yield is 3.5%."
+      "The shares trade at 29.2x trailing earnings and 22.4x EV/EBITDA. The five-year P/E range is 21.1x to 32.0x, with a median of 28.4x. ",
+      "On the current-year consensus EPS of $4.51, the shares trade at 26.7x, which is a third-party estimate rather than a company forecast. Veralto: 22.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.7% and the earnings yield is 3.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "VLTO P/E 28.9x; EV/EBITDA 22.2x; EV/Sales 5.2x."
+        "detail": "VLTO P/E 29.2x; EV/EBITDA 22.4x; EV/Sales 5.3x."
       },
       {
         "title": "History",
-        "detail": "P/E median 28.3x; EV/EBITDA median 20.9x."
+        "detail": "P/E median 28.4x; EV/EBITDA median 21.2x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.8%; forward P/E 26.4x."
+        "detail": "FCF yield 3.7%; forward P/E 26.7x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $124.81, with a range of $100.00 to $136.00. That is the third-party view for Veralto dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $5.9B of revenue and $4.51 of EPS, implying 8.0% revenue growth. The next fiscal year is $6.3B and $4.86. Veralto: EPS estimates are +2.4% over 30 days and +2.5% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 22.2x EV/EBITDA and 3.8% FCF yield are the independent checks on it."
+      "16 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $125.13, with a range of $100.00 to $140.00. That is the third-party view for Veralto dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $5.9B of revenue and $4.51 of EPS, implying 8.0% revenue growth. The next fiscal year is $6.3B and $4.86. EPS estimates are +0.0% over 30 days and +2.5% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 22.4x EV/EBITDA and 3.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "VLTO target range $100.00 to $136.00."
+        "detail": "VLTO target range $100.00 to $140.00."
       },
       {
         "title": "Revisions",
-        "detail": "VLTO 30-day EPS revision +2.4%; 90-day +2.5%."
+        "detail": "VLTO 30-day EPS revision +0.0%; 90-day +2.5%."
       },
       {
         "title": "Coverage",
-        "detail": "16 analysts; consensus dated Dec 1, 2026."
+        "detail": "16 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const VLTO: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 28.9x trailing earnings and 22.2x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.8% FCF yield and the peer multiple spread for VLTO."
+        "detail": "The 29.2x trailing earnings and 22.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.7% FCF yield and the peer multiple spread for VLTO."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const VLTO: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Veralto combines 6.4% revenue growth, 21.8% operating margin and $1.1B of free cash flow. Veralto: The evidence supports a profitable business at a 22.2x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Veralto combines 6.4% revenue growth, 21.8% operating margin and $1.1B of free cash flow. Veralto: The evidence supports a profitable business at a 22.4x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Recurring revenue and margin. For Veralto, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "VLTO: does 6.4% growth persist after the latest quarter?",
       "What happens to the 21.8% margin if materials, labour and capacity rises?",
-      "VLTO: what does the 22.2x EV/EBITDA multiple require from free cash flow?"
+      "VLTO: what does the 22.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

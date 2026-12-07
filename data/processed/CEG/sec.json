@@ -2,6 +2,7 @@
   "ticker": "CEG",
   "cik": "0001868275",
   "entityName": "CONSTELLATION ENERGY CORPORATION",
+  "sharesOutstanding": 354307379,
   "quarterly": [
     {
       "period": "Q1",
@@ -1165,18 +1166,18 @@
     },
     "latest10Q": {
       "form": "10-Q",
-      "filed": "2026-08-06",
-      "reportDate": "2026-06-30",
-      "accession": "0001868275-26-000104",
-      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000104/ceg-20260630.htm",
+      "filed": "2026-11-09",
+      "reportDate": "2026-09-30",
+      "accession": "0001868275-26-000119",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm",
       "items": ""
     },
     "latest8K": {
       "form": "8-K",
-      "filed": "2026-08-06",
-      "reportDate": "2026-08-06",
-      "accession": "0001868275-26-000097",
-      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000097/ceg-20260806.htm",
+      "filed": "2026-11-09",
+      "reportDate": "2026-11-09",
+      "accession": "0001868275-26-000116",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109.htm",
       "items": "2.02,7.01,9.01"
     },
     "earningsReleaseUrl": null
@@ -1188,9 +1189,9 @@
       "date": "2026-02-24"
     },
     {
-      "name": "SEC 10-Q (2026-08-06)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000104/ceg-20260630.htm",
-      "date": "2026-08-06"
+      "name": "SEC 10-Q (2026-11-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm",
+      "date": "2026-11-09"
     }
   ]
 }

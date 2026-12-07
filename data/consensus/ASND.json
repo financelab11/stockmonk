@@ -1,12 +1,12 @@
 {
   "ticker": "ASND",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ASND/analysis",
-  "targetMean": 312.54562,
-  "targetHigh": 351.27066,
-  "targetLow": 269.79312,
-  "recommendationKey": "strong_buy",
+  "targetMean": 310.9206,
+  "targetHigh": 349.4443,
+  "targetLow": 268.39038,
+  "recommendationKey": "none",
   "analystCount": 21,
   "distribution": {
     "strongBuy": 5,

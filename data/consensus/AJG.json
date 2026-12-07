@@ -1,12 +1,12 @@
 {
   "ticker": "AJG",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AJG/analysis",
   "targetMean": 301.5,
   "targetHigh": 388,
   "targetLow": 253,
-  "recommendationKey": "buy",
+  "recommendationKey": "none",
   "analystCount": 18,
   "distribution": {
     "strongBuy": 4,

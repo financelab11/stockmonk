@@ -15,10 +15,10 @@ export const ALTR: StockStory = {
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1701732/000095017025024197/altr-20241231.htm",
   "irUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001701732",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -135,7 +135,7 @@ export const ALTR: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "The mix is Software at 95.7%, Client Engineering Services at 3.8% and Other Bets at 0.5%. At ALTR, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 81.3%, leaving 2.7% at the operating line.",
-      "The moat was simulation software embedded in engineering workflows, where switching costs are high and design data is sticky. Return on invested capital was 1.0%; the spread over the cost of capital is the capital-allocation test."
+      "The moat was simulation software embedded in engineering workflows, where switching costs are high and design data is sticky. Altair Engineering: Return on invested capital was 1.0%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {

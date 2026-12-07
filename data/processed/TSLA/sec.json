@@ -2,6 +2,7 @@
   "ticker": "TSLA",
   "cik": "0001318605",
   "entityName": "Tesla, Inc.",
+  "sharesOutstanding": 3952757946,
   "quarterly": [
     {
       "period": "Q4",

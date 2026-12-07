@@ -10,15 +10,15 @@ export const APO: StockStory = {
     "APO growth: revenue +12.2% to $30.8B, with a 68.6% multi-year CAGR.",
     "APO profitability: operating margin 9.9%, 5.0% ROIC and -5.8% ROE.",
     "APO cash: free cash flow not available and $8.1B of net cash.",
-    "APO valuation: P/E not meaningful and EV/EBITDA 13.5x against 15.3x for peers."
+    "APO valuation: P/E not meaningful and EV/EBITDA 13.2x against 15.2x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1858681/000185868126000013/apo-20251231.htm",
   "irUrl": "https://www.apollo.com/institutional/homepage",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const APO: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 13.5x EV/EBITDA, versus a five-year median of 10.2x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For Apollo Global Management, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 13.2x EV/EBITDA, versus a five-year median of 10.3x, the market is capitalising the current cash flow and a path to assets under management and fee rate. For Apollo Global Management, the FCF yield is not meaningful; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Apollo Global Management is 6 companies in Asset Management. Median peer revenue growth was 14.3%, operating margin 27.8% and return on invested capital 20.8%. Apollo Global Management grew 12.2% and earned 9.9%, a -17.9% margin gap to that peer median.",
-      "The moat is origination capability in credit and a permanent-capital base through Athene that few peers can match. For Apollo Global Management, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 25.9x trailing earnings and 15.3x EV/EBITDA; Apollo Global Management trades at not available and 13.5x. The competitive test is whether assets under management and fee rate can keep the 9.9% operating margin against that peer set."
+      "The moat is origination capability in credit and a permanent-capital base through Athene that few peers can match. For Apollo Global Management, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 25.7x trailing earnings and 15.2x EV/EBITDA; Apollo Global Management trades at not available and 13.2x. The competitive test is whether assets under management and fee rate can keep the 9.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const APO: StockStory = {
     },
     {
       "title": "Net cash of $8.1B is the buffer",
-      "thesis": "Free cash flow was not available on $30.8B of revenue, a not meaningful margin. At 13.5x EV/EBITDA versus a five-year median of 10.2x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "thesis": "Free cash flow was not available on $30.8B of revenue, a not meaningful margin. At 13.2x EV/EBITDA versus a five-year median of 10.3x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
       "evidence": [
         "APO free cash flow: not available.",
         "APO net debt / EBITDA: -1.7x.",
@@ -90,21 +90,21 @@ export const APO: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -4.3% over the past year and -14.2% year to date, ending at $123.58. That is 44.7% of the 52-week range. Apollo Global Management: The largest peak-to-trough drawdown in the available year was -39.8%.",
-      "The price is -2.8% below its 50-day average and 20.9% above its 200-day average. For Apollo Global Management, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -10.3% over the past year and -16.4% year to date, ending at $120.51. That is 39.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -40.9%.",
+      "The price is -4.8% below its 50-day average and 17.8% above its 200-day average. For Apollo Global Management, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "APO 1Y -4.3%; YTD -14.2%; five-year cumulative +92.3%."
+        "detail": "APO 1Y -10.3%; YTD -16.4%; five-year cumulative +88.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $127.12; 200-day average $102.23."
+        "detail": "50-day average $126.65; 200-day average $102.26."
       },
       {
         "title": "Risk",
-        "detail": "APO maximum drawdown -39.8%; 52-week range $99.56 to $153.29; the dates differ by ticker."
+        "detail": "APO maximum drawdown -40.9%; 52-week range $99.56 to $153.29; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const APO: StockStory = {
     "paragraphs": [
       "Apollo is an alternative-asset manager with a large retirement-services balance sheet, so fee growth and spread income are both part of the story. Revenue was $30.8B, +12.2% year over year, at a 9.9% operating margin. The latest quarter (Q3 FY26) fell 51.8%.",
       "Retirement Services at 84.4% and Asset Management at 15.6%. The operating margin is 9.9% against a 27.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $123.58, the equity is worth $73B. Trailing earnings are not meaningful and 13.5x EV/EBITDA compare with peer medians of 25.9x and 15.3x. The multiple is a sum of fee-related earnings and spread income; credit quality is the swing factor."
+      "At $120.51, the equity is worth $71.2B. Trailing earnings are not meaningful and 13.2x EV/EBITDA compare with peer medians of 25.7x and 15.2x. The multiple is a sum of fee-related earnings and spread income; credit quality is the swing factor."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const APO: StockStory = {
     "paragraphs": [
       "Revenue compounded at 68.6% from the first to the latest fiscal year for Apollo Global Management. The latest quarter (Q3 FY26) fell 51.8%. The current-year consensus looks for 21.0% revenue growth and $8.56 of EPS.",
       "Retirement Services is 84.4% of revenue and the largest source of incremental growth. The next catalyst is net inflows, spread income and the deployment of dry powder.",
-      "The next evidence is the reported revenue run rate of $30.8B against the 68.6% historical CAGR and the -4.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $30.8B against the 68.6% historical CAGR and the -10.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const APO: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at no meaningful trailing P/E and 13.5x EV/EBITDA, versus peer medians of 25.9x and 15.3x. The five-year P/E range is 16.2x to 107.3x, with a median of 24.8x. On EV/EBITDA the stock is 11.8% below the peer median.",
-      "On the current-year consensus EPS of $8.56, the shares trade at 14.4x, which is a third-party estimate rather than a company forecast. The multiple is a sum of fee-related earnings and spread income; credit quality is the swing factor. Apollo Global Management: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
+      "The shares trade at no meaningful trailing P/E and 13.2x EV/EBITDA, versus peer medians of 25.7x and 15.2x. The five-year P/E range is 16.2x to 107.3x, with a median of 24.8x. On EV/EBITDA the stock is 13.5% below the peer median.",
+      "On the current-year consensus EPS of $8.56, the shares trade at 14.1x, which is a third-party estimate rather than a company forecast. The multiple is a sum of fee-related earnings and spread income; credit quality is the swing factor. Apollo Global Management: Free cash flow is not meaningful for this business, so the earnings and book-value measures carry more weight."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "APO P/E not meaningful; EV/EBITDA 13.5x; EV/Sales 2.1x."
+        "detail": "APO P/E not meaningful; EV/EBITDA 13.2x; EV/Sales 2.0x."
       },
       {
         "title": "History",
-        "detail": "P/E median 24.8x; EV/EBITDA median 10.2x."
+        "detail": "P/E median 24.8x; EV/EBITDA median 10.3x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield not meaningful; forward P/E 14.4x."
+        "detail": "FCF yield not meaningful; forward P/E 14.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $146.76, with a range of $124.00 to $173.00. That is the third-party view for Apollo Global Management dated Dec 1, 2026, not a Stockmonk target.",
+      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $146.76, with a range of $124.00 to $173.00. That is the third-party view for Apollo Global Management dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $5.4B of revenue and $8.56 of EPS, implying 21.0% revenue growth. The next fiscal year is $6.3B and $10.59. EPS estimates are -1.1% over 30 days and -2.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 13.5x EV/EBITDA and not available FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 13.2x EV/EBITDA and not available FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const APO: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "21 analysts; consensus dated Dec 1, 2026."
+        "detail": "21 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const APO: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The not available trailing earnings and 13.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The not available trailing earnings and 13.2x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the not available FCF yield and the peer multiple spread for APO."
       },
       {
@@ -297,13 +297,13 @@ export const APO: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Apollo Global Management combines 12.2% revenue growth, 9.9% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 13.5x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
+      "Apollo Global Management combines 12.2% revenue growth, 9.9% operating margin and free cash flow that is not available. The evidence supports a profitable business at a 13.2x EV/EBITDA multiple; the debate is whether fee rate and compensation ratio can hold through the next cycle.",
       "The catalyst to watch is net inflows, spread income and the deployment of dry powder. The multiple is a sum of fee-related earnings and spread income; credit quality is the swing factor. For Apollo Global Management, the view would improve if the fee-related earnings and balance-sheet investments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "APO: does 12.2% growth persist after the latest quarter?",
       "What happens to the 9.9% margin if compensation and fund expenses rises?",
-      "APO: what does the 13.5x EV/EBITDA multiple require from free cash flow?"
+      "APO: what does the 13.2x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

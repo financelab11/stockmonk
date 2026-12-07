@@ -160,11 +160,11 @@ export const CB: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Chubb is 5 companies in Insurance - Property & Casualty. For Chubb, median peer revenue growth was 9.4%, operating margin 22.8% and return on invested capital 17.9%. Chubb grew 5.7% and earned 22.3%, a -0.5% margin gap to that peer median.",
-      "Chubb's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For Chubb, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 14.8x trailing earnings and 9.5x EV/EBITDA; Chubb trades at 12.8x and not available. For Chubb, the competitive test is whether premiums, reserves and float can keep the 22.3% operating margin against that peer set."
+      "Chubb's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For Chubb, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 14.4x trailing earnings and 9.4x EV/EBITDA; Chubb trades at 12.8x and not available. For Chubb, the competitive test is whether premiums, reserves and float can keep the 22.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -215,21 +215,21 @@ export const CB: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +29.5% over the past year and +22.8% year to date, ending at $377.24. That is 92.5% of the 52-week range. Chubb gets paid to underwrite risk, then earns a return on the float: The largest peak-to-trough drawdown in the available year was -40.0%.",
-      "The price is 20.3% above its 50-day average and 63.9% above its 200-day average. For Chubb, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +29.2% over the past year and +22.8% year to date, ending at $377.29. That is 92.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -42.0%.",
+      "The price is 19.7% above its 50-day average and 63.4% above its 200-day average. For Chubb, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CB 1Y +29.5%; YTD +22.8%; five-year cumulative +130.1%."
+        "detail": "CB 1Y +29.2%; YTD +22.8%; five-year cumulative +114.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $313.47; 200-day average $230.19."
+        "detail": "50-day average $315.25; 200-day average $230.88."
       },
       {
         "title": "Risk",
-        "detail": "CB maximum drawdown -40.0%; 52-week range $291.03 to $384.26; the dates differ by ticker."
+        "detail": "CB maximum drawdown -42.0%; 52-week range $293.37 to $384.26; the dates differ by ticker."
       }
     ]
   },
@@ -249,7 +249,7 @@ export const CB: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

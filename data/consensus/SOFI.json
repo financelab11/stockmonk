@@ -1,9 +1,9 @@
 {
   "ticker": "SOFI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/SOFI/analysis",
-  "targetMean": 20.60455,
+  "targetMean": 20.51364,
   "targetHigh": 30,
   "targetLow": 12,
   "recommendationKey": "hold",
@@ -37,20 +37,20 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 5058172550,
+      "revenueAvg": 5058162200,
       "revenueGrowth": 0.4084,
-      "epsAvg": 0.61722,
-      "epsGrowth": 0.6486,
-      "analystCount": 8
+      "epsAvg": 0.61109,
+      "epsGrowth": 0.6322,
+      "analystCount": 9
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 6423850460,
+      "revenueAvg": 6423867230,
       "revenueGrowth": 0.27,
-      "epsAvg": 0.90104,
-      "epsGrowth": 0.4598,
-      "analystCount": 9
+      "epsAvg": 0.89754,
+      "epsGrowth": 0.4688,
+      "analystCount": 10
     }
   ],
   "history": [
@@ -96,10 +96,10 @@
     "analystCount": 8
   },
   "revisions": {
-    "eps7d": 0.012765817799947454,
-    "eps30d": 0.013930413641291883,
-    "eps60d": 0.0378329297820823,
-    "eps90d": 0.02775788860211459,
+    "eps7d": 0.0027074035179837086,
+    "eps30d": 0.0038604330255940233,
+    "eps60d": 0.027525558245897308,
+    "eps90d": 0.017550578636250203,
     "revenue30d": null
   }
 }

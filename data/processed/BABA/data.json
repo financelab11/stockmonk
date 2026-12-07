@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 88.02999877929688,
-    "prevClose": 89.68000030517578,
-    "changePct": -0.018398768067172666,
-    "asOf": "2026-11-30",
-    "high52": 181.10000610351562,
-    "low52": 80.95999908447266,
-    "marketCap": 218996183943.37198,
-    "sharesOutstanding": 2487744939,
-    "dividendYield": 0.0117,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "close": 85.37999725341797,
+    "prevClose": 87.26000213623047,
+    "changePct": -0.021544864047532752,
+    "asOf": "2026-12-04",
+    "high52": 181.1,
+    "low52": 80.96,
+    "marketCap": 212555218944,
+    "sharesOutstanding": 2489520139,
+    "dividendYield": 0.0123000005
   },
   "ttm": null,
   "quarterly": [],
@@ -378,14 +374,14 @@
     "interestCover": null,
     "freeCashFlowTtm": 10927881845.757364,
     "ebitdaTtm": 12345595342.889427,
-    "pe": 14.574517634573615,
-    "evEbitda": 15.025018866691928,
-    "evSales": 1.249254575010257,
-    "pfcf": 20.04013101847317,
-    "fcfYield": 0.049899873363013006,
-    "return1y": -0.45915947328287354,
-    "returnYtd": -0.42957196743069026,
-    "return5y": -0.2363114926891
+    "pe": 14.145861955389304,
+    "evEbitda": 14.503297165916944,
+    "evSales": 1.2058760456814097,
+    "pfcf": 19.45072448111455,
+    "fcfYield": 0.0514119667352719,
+    "return1y": -0.45271769908128745,
+    "returnYtd": -0.44674378587524854,
+    "return5y": -0.26595303183840446
   },
   "factorChips": [
     {
@@ -416,12 +412,12 @@
       "key": "valuation",
       "label": "Valuation: In line",
       "tone": "info",
-      "detail": "37th percentile cheapness on EV/EBITDA within the covered universe."
+      "detail": "40th percentile cheapness on EV/EBITDA within the covered universe."
     }
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -839,6 +835,13 @@
       "evEbitda": null,
       "evSales": null,
       "pfcf": null
+    },
+    {
+      "date": "2026-12-01",
+      "pe": null,
+      "evEbitda": null,
+      "evSales": null,
+      "pfcf": null
     }
   ],
   "sources": [
@@ -850,8 +853,8 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/BABA",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:01.128Z"
+  "updatedAt": "2026-12-07T07:52:37.705Z"
 }

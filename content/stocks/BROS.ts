@@ -157,11 +157,11 @@ export const BROS: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Dutch Bros is 6 companies in Restaurants. For Dutch Bros, median peer revenue growth was 6.3%, operating margin 16.9% and return on invested capital 26.1%. Dutch Bros grew 30.7% and earned 9.5%, a -7.4% margin gap to that peer median.",
-      "Dutch Bros's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Dutch Bros, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 35.9x trailing earnings and 21.1x EV/EBITDA; Dutch Bros trades at 49.9x and 15.2x. For Dutch Bros, the competitive test is whether traffic, basket and price can keep the 9.5% operating margin against that peer set."
+      "Dutch Bros's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Dutch Bros, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 36.1x trailing earnings and 22.0x EV/EBITDA; Dutch Bros trades at 47.8x and 14.5x. For Dutch Bros, the competitive test is whether traffic, basket and price can keep the 9.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -201,32 +201,32 @@ export const BROS: StockStory = {
     },
     {
       "title": "4.5% free-cash-flow margin funds the debate",
-      "thesis": "For Dutch Bros, free cash flow was $90.9M on $2B of revenue, a 4.5% margin. At 15.2x EV/EBITDA versus a five-year median of 55.8x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For Dutch Bros, free cash flow was $90.9M on $2B of revenue, a 4.5% margin. At 14.5x EV/EBITDA versus a five-year median of 55.7x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "BROS free cash flow: $90.9M.",
         "BROS net debt / EBITDA: 0.0x.",
-        "Five-year P/E median: 256.5x."
+        "Five-year P/E median: 239.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -37.8% over the past year and -40.6% year to date, ending at $36.94. That is 10.4% of the 52-week range. Dutch Bros is a drive-through coffee build-out that just turned cash-positive: The largest peak-to-trough drawdown in the available year was -60.3%.",
-      "The price is -23.8% below its 50-day average and -34.9% below its 200-day average. For Dutch Bros, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -41.9% over the past year and -43.1% year to date, ending at $35.36. That is 6.6% of the 52-week range. Dutch Bros is a drive-through coffee build-out that just turned cash-positive: The largest peak-to-trough drawdown in the available year was -61.4%.",
+      "The price is -24.8% below its 50-day average and -37.5% below its 200-day average. For Dutch Bros, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "BROS 1Y -37.8%; YTD -40.6%; five-year cumulative -23.1%."
+        "detail": "BROS 1Y -41.9%; YTD -43.1%; five-year cumulative -23.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $48.50; 200-day average $56.78."
+        "detail": "50-day average $47.04; 200-day average $56.58."
       },
       {
         "title": "Risk",
-        "detail": "BROS maximum drawdown -60.3%; 52-week range $32.63 to $74.02; the dates differ by ticker."
+        "detail": "BROS maximum drawdown -61.4%; 52-week range $32.63 to $74.02; the dates differ by ticker."
       }
     ]
   },
@@ -241,12 +241,12 @@ export const BROS: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 15.2x EV/EBITDA, versus a five-year median of 55.8x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Dutch Bros, the FCF yield is 1.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 14.5x EV/EBITDA, versus a five-year median of 55.7x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Dutch Bros, the FCF yield is 1.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

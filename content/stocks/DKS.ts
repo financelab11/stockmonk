@@ -10,15 +10,15 @@ export const DKS: StockStory = {
     "DKS growth: revenue +53.5% to $21.1B, with a 10.7% multi-year CAGR.",
     "DKS profitability: operating margin 5.5%, 14.6% ROIC and 14.7% ROE.",
     "DKS cash: $239.4M of free cash flow and $913.7M of net cash.",
-    "DKS valuation: P/E 11.7x and EV/EBITDA 5.0x against 17.5x for peers."
+    "DKS valuation: P/E 11.1x and EV/EBITDA 4.8x against 17.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1089063/000108906326000007/dks-20260131.htm",
   "irUrl": "https://www.dickssportinggoods.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const DKS: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 5.0x EV/EBITDA, versus a five-year median of 5.9x, the market is capitalising the current cash flow and a path to traffic, basket and price. DICK'S Sporting Goods: The FCF yield is 2.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 4.8x EV/EBITDA, versus a five-year median of 5.8x, the market is capitalising the current cash flow and a path to traffic, basket and price. DICK'S Sporting Goods: The FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for DICK'S Sporting Goods is 2 companies in Specialty Retail. Median peer revenue growth was 19.7%, operating margin 9.5% and return on invested capital 16.3%. DICK'S Sporting Goods grew 53.5% and earned 5.5%, a -4.0% margin gap to that peer median.",
-      "Sporting-goods scale and partnerships. For DICK'S Sporting Goods, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 26.0x trailing earnings and 17.5x EV/EBITDA; DICK'S Sporting Goods trades at 11.7x and 5.0x. The competitive test is whether traffic, basket and price can keep the 5.5% operating margin against that peer set."
+      "Sporting-goods scale and partnerships. For DICK'S Sporting Goods, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 26.7x trailing earnings and 17.9x EV/EBITDA; DICK'S Sporting Goods trades at 11.1x and 4.8x. The competitive test is whether traffic, basket and price can keep the 5.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const DKS: StockStory = {
     },
     {
       "title": "1.1% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $239.4M on $21.1B of revenue, a 1.1% margin. At 5.0x EV/EBITDA versus a five-year median of 5.9x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "Free cash flow was $239.4M on $21.1B of revenue, a 1.1% margin. At 4.8x EV/EBITDA versus a five-year median of 5.8x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "DKS free cash flow: $239.4M.",
         "DKS net debt / EBITDA: -0.5x.",
-        "Five-year P/E median: 11.5x."
+        "Five-year P/E median: 11.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -25.7% over the past year and -23.2% year to date, ending at $150.55. That is 24.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -59.5%.",
-      "The price is -23.2% below its 50-day average and 5.9% above its 200-day average. For DICK'S Sporting Goods, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -35.2% over the past year and -27.3% year to date, ending at $142.54. That is 18.0% of the 52-week range. DICK'S Sporting Goods: The largest peak-to-trough drawdown in the available year was -65.4%.",
+      "The price is -27.6% below its 50-day average and -0.3% below its 200-day average. For DICK'S Sporting Goods, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DKS 1Y -25.7%; YTD -23.2%; five-year cumulative +48.0%."
+        "detail": "DKS 1Y -35.2%; YTD -27.3%; five-year cumulative +50.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $195.97; 200-day average $142.19."
+        "detail": "50-day average $196.78; 200-day average $142.98."
       },
       {
         "title": "Risk",
-        "detail": "DKS maximum drawdown -59.5%; 52-week range $120.15 to $244.38; the dates differ by ticker."
+        "detail": "DKS maximum drawdown -65.4%; 52-week range $120.15 to $244.38; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const DKS: StockStory = {
     "paragraphs": [
       "Dick's is a sporting-goods retailer, so comparable sales, Foot Locker integration and inventory turns drive margins. Revenue was $21.1B, +53.5% year over year, at a 5.5% operating margin and $239.4M of free cash flow. The latest quarter (Q2 FY27) grew 53.2%.",
       "DICKS at 82.0% and Foot Locker at 18.0%. The US is 82.0% of revenue. The operating margin is 5.5% against a 9.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $150.55, the equity is worth $9.8B. 11.7x trailing earnings and 5.0x EV/EBITDA compare with peer medians of 26.0x and 17.5x. The 5.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $142.54, the equity is worth $9.3B. 11.1x trailing earnings and 4.8x EV/EBITDA compare with peer medians of 26.7x and 17.9x. DICK'S Sporting Goods: The 4.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const DKS: StockStory = {
     "paragraphs": [
       "Revenue compounded at 10.7% from the first to the latest fiscal year for DICK'S Sporting Goods. The latest quarter (Q2 FY27) grew 53.2%. The current-year consensus looks for 28.6% revenue growth and $11.92 of EPS.",
       "DICKS is 82.0% of revenue and the largest source of incremental growth. Comparable sales and margin.",
-      "The next evidence is the reported revenue run rate of $21.1B against the 10.7% historical CAGR and the -25.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $21.1B against the 10.7% historical CAGR and the -35.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const DKS: StockStory = {
   "cash": {
     "paragraphs": [
       "DICK'S Sporting Goods generated $239.4M, a 1.1% margin. Capital expenditure was $1.1B, or 6.6% of revenue. Operating cash flow covered 181.0% of net income, which is the first test of earnings quality.",
-      "Net debt is -$913.7M, or -0.5x EBITDA. Interest cover was 16.4x. DICK'S Sporting Goods bought back 3.5% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$913.7M, or -0.5x EBITDA. Interest cover was 16.4x. DICK'S Sporting Goods bought back 3.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is inventory and working capital: the 1.1% FCF margin and -$913.7M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const DKS: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 11.7x trailing earnings and 5.0x EV/EBITDA, versus peer medians of 26.0x and 17.5x. The five-year P/E range is 4.6x to 20.3x, with a median of 11.5x. On EV/EBITDA the stock is 71.1% below the peer median.",
-      "On the current-year consensus EPS of $11.92, the shares trade at 12.6x, which is a third-party estimate rather than a company forecast. 5.0x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.4% and the earnings yield is 8.5%."
+      "The shares trade at 11.1x trailing earnings and 4.8x EV/EBITDA, versus peer medians of 26.7x and 17.9x. The five-year P/E range is 4.6x to 20.3x, with a median of 11.7x. On EV/EBITDA the stock is 73.5% below the peer median.",
+      "On the current-year consensus EPS of $11.92, the shares trade at 12.0x, which is a third-party estimate rather than a company forecast. DICK'S Sporting Goods: 4.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.6% and the earnings yield is 9.0%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "DKS P/E 11.7x; EV/EBITDA 5.0x; EV/Sales 0.4x."
+        "detail": "DKS P/E 11.1x; EV/EBITDA 4.8x; EV/Sales 0.4x."
       },
       {
         "title": "History",
-        "detail": "P/E median 11.5x; EV/EBITDA median 5.9x."
+        "detail": "P/E median 11.7x; EV/EBITDA median 5.8x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.4%; forward P/E 12.6x."
+        "detail": "FCF yield 2.6%; forward P/E 12.0x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $167.90, with a range of $99.00 to $210.00. That is the third-party view for DICK'S Sporting Goods dated Dec 1, 2026, not a Stockmonk target.",
+      "24 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $167.90, with a range of $99.00 to $210.00. That is the third-party view for DICK'S Sporting Goods dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $22.1B of revenue and $11.92 of EPS, implying 28.6% revenue growth. The next fiscal year is $22.6B and $12.84. DICK'S Sporting Goods: EPS estimates are +4.1% over 30 days and +4.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 5.0x EV/EBITDA and 2.4% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 4.8x EV/EBITDA and 2.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const DKS: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "24 analysts; consensus dated Dec 1, 2026."
+        "detail": "24 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const DKS: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 11.7x trailing earnings and 5.0x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.4% FCF yield and the peer multiple spread for DKS."
+        "detail": "The 11.1x trailing earnings and 4.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.6% FCF yield and the peer multiple spread for DKS."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const DKS: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "DICK'S Sporting Goods combines 53.5% revenue growth, 5.5% operating margin and $239.4M of free cash flow. The evidence supports a profitable business at a 5.0x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
+      "DICK'S Sporting Goods combines 53.5% revenue growth, 5.5% operating margin and $239.4M of free cash flow. The evidence supports a profitable business at a 4.8x EV/EBITDA multiple; the debate is whether gross margin and markdown discipline can hold through the next cycle.",
       "The catalyst to watch is Comparable sales and margin. For DICK'S Sporting Goods, the view would improve if the inventory and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "DKS: does 53.5% growth persist after the latest quarter?",
       "What happens to the 5.5% margin if cost of goods, occupancy and marketing rises?",
-      "DKS: what does the 5.0x EV/EBITDA multiple require from free cash flow?"
+      "DKS: what does the 4.8x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

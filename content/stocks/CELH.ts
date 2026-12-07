@@ -157,11 +157,11 @@ export const CELH: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Celsius Holdings is 2 companies in Beverages - Non-Alcoholic. For Celsius Holdings, median peer revenue growth was 6.7%, operating margin 22.7% and return on invested capital 16.7%. Celsius Holdings grew 49.1% and earned 13.0%, a -9.7% margin gap to that peer median.",
-      "Celsius Holdings's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Celsius Holdings, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 23.0x trailing earnings and 19.6x EV/EBITDA; Celsius Holdings trades at 25.4x and 17.8x. For Celsius Holdings, the competitive test is whether traffic, basket and price can keep the 13.0% operating margin against that peer set."
+      "Celsius Holdings's position depends on traffic, basket and price and the cost advantage implied by cost of goods, occupancy and marketing. For Celsius Holdings, the industry frame is consumer spending, channel shift and promotional intensity. Peers trade at 22.7x trailing earnings and 19.4x EV/EBITDA; Celsius Holdings trades at 26.7x and 18.7x. For Celsius Holdings, the competitive test is whether traffic, basket and price can keep the 13.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -201,32 +201,32 @@ export const CELH: StockStory = {
     },
     {
       "title": "8.5% free-cash-flow margin funds the debate",
-      "thesis": "For Celsius Holdings, free cash flow was $269M on $3.2B of revenue, a 8.5% margin. At 17.8x EV/EBITDA versus a five-year median of 69.4x, the market is paying for the current cash profile and inventory and working capital.",
+      "thesis": "For Celsius Holdings, free cash flow was $269M on $3.2B of revenue, a 8.5% margin. At 18.7x EV/EBITDA versus a five-year median of 68.5x, the market is paying for the current cash profile and inventory and working capital.",
       "evidence": [
         "CELH free cash flow: $269M.",
         "CELH net debt / EBITDA: -0.1x.",
-        "Five-year P/E median: 76.9x."
+        "Five-year P/E median: 75.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -24.5% over the past year and -32.6% year to date, ending at $32.16. That is 24.1% of the 52-week range. The largest peak-to-trough drawdown in the available year was -76.4%.",
-      "The price is -20.8% below its 50-day average and -5.6% below its 200-day average. For Celsius Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -20.7% over the past year and -29.1% year to date, ending at $33.84. That is 28.8% of the 52-week range. The largest peak-to-trough drawdown in the available year was -76.9%.",
+      "The price is -16.0% below its 50-day average and -0.9% below its 200-day average. For Celsius Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CELH 1Y -24.5%; YTD -32.6%; five-year cumulative +53.4%."
+        "detail": "CELH 1Y -20.7%; YTD -29.1%; five-year cumulative +56.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $40.60; 200-day average $34.08."
+        "detail": "50-day average $40.31; 200-day average $34.14."
       },
       {
         "title": "Risk",
-        "detail": "CELH maximum drawdown -76.4%; 52-week range $23.56 to $59.31; the dates differ by ticker."
+        "detail": "CELH maximum drawdown -76.9%; 52-week range $23.56 to $59.31; the dates differ by ticker."
       }
     ]
   },
@@ -241,12 +241,12 @@ export const CELH: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.8x EV/EBITDA, versus a five-year median of 69.4x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Celsius Holdings, the FCF yield is 3.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.7x EV/EBITDA, versus a five-year median of 68.5x, the market is capitalising the current cash flow and a path to traffic, basket and price. For Celsius Holdings, the FCF yield is 3.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

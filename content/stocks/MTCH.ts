@@ -10,15 +10,15 @@ export const MTCH: StockStory = {
     "MTCH growth: revenue +0.5% to $3.5B, with a 10.5% multi-year CAGR.",
     "MTCH profitability: operating margin 29.7%, 24.4% ROIC and -517.2% ROE.",
     "MTCH cash: $1.1B of free cash flow and $2.8B of net debt.",
-    "MTCH valuation: P/E 13.3x and EV/EBITDA 11.4x against 12.7x for peers."
+    "MTCH valuation: P/E 13.2x and EV/EBITDA 11.3x against 17.6x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/891103/000089110326000025/mtch-20251231.htm",
   "irUrl": "https://mtch.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const MTCH: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 11.4x EV/EBITDA, versus a five-year median of 12.2x, the market is capitalising the current cash flow and a path to seats, usage and renewals. The FCF yield is 11.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 11.3x EV/EBITDA, versus a five-year median of 12.2x, the market is capitalising the current cash flow and a path to seats, usage and renewals. Match Group: The FCF yield is 11.9%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Match Group is 6 companies in Internet Content & Information. Match Group: Median peer revenue growth was 25.7%, operating margin 21.1% and return on invested capital 18.6%. Match Group grew 0.5% and earned 29.7%, a 8.6% margin gap to that peer median.",
-      "Dating-app portfolio and network effects. For Match Group, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 33.9x trailing earnings and 12.7x EV/EBITDA; Match Group trades at 13.3x and 11.4x. The competitive test is whether seats, usage and renewals can keep the 29.7% operating margin against that peer set."
+      "Dating-app portfolio and network effects. For Match Group, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 35.6x trailing earnings and 17.6x EV/EBITDA; Match Group trades at 13.2x and 11.3x. The competitive test is whether seats, usage and renewals can keep the 29.7% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,7 +79,7 @@ export const MTCH: StockStory = {
     },
     {
       "title": "32.7% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.1B on $3.5B of revenue, a 32.7% margin. At 11.4x EV/EBITDA versus a five-year median of 12.2x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was $1.1B on $3.5B of revenue, a 32.7% margin. At 11.3x EV/EBITDA versus a five-year median of 12.2x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "MTCH free cash flow: $1.1B.",
         "MTCH net debt / EBITDA: 2.6x.",
@@ -90,21 +90,21 @@ export const MTCH: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +27.6% over the past year and +35.7% year to date, ending at $42.12. That is 74.5% of the 52-week range. Match Group: The largest peak-to-trough drawdown in the available year was -82.4%.",
-      "The price is 19.9% above its 50-day average and -37.0% below its 200-day average. For Match Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +26.7% over the past year and +35.2% year to date, ending at $41.96. That is 73.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -84.5%.",
+      "The price is 20.3% above its 50-day average and -36.9% below its 200-day average. For Match Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MTCH 1Y +27.6%; YTD +35.7%; five-year cumulative -65.4%."
+        "detail": "MTCH 1Y +26.7%; YTD +35.2%; five-year cumulative -66.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $35.13; 200-day average $66.83."
+        "detail": "50-day average $34.89; 200-day average $66.48."
       },
       {
         "title": "Risk",
-        "detail": "MTCH maximum drawdown -82.4%; 52-week range $28.81 to $46.67; the dates differ by ticker."
+        "detail": "MTCH maximum drawdown -84.5%; 52-week range $28.81 to $46.67; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const MTCH: StockStory = {
     "paragraphs": [
       "Match Group owns dating apps, a consumer-subscription business where paying users, ARPU and product innovation determine growth. Revenue was $3.5B, +0.5% year over year, at a 29.7% operating margin and $1.1B of free cash flow. The latest quarter (Q3 FY26) fell 2.5%.",
       "Tinder at 55.2%, Hinge at 19.8% and Evergreen & Emerging at 17.4%. Non-US is 56.1% of revenue. The operating margin is 29.7% against a 21.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $42.12, the equity is worth $9.6B. 13.3x trailing earnings and 11.4x EV/EBITDA compare with peer medians of 33.9x and 12.7x. The 11.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $41.96, the equity is worth $9.5B. 13.2x trailing earnings and 11.3x EV/EBITDA compare with peer medians of 35.6x and 17.6x. Match Group: The 11.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -139,14 +139,14 @@ export const MTCH: StockStory = {
   "howItMakesMoney": {
     "paragraphs": [
       "The mix is Tinder at 55.2%, Hinge at 19.8% and Evergreen & Emerging at 17.4%. At MTCH, subscription renewals and expansion drive the top line while R&D and sales efficiency decide how much reaches the operating line. Gross margin was 75.8%, leaving 29.7% at the operating line.",
-      "Dating-app portfolio and network effects. Return on invested capital was 24.4%; the spread over the cost of capital is the capital-allocation test."
+      "Dating-app portfolio and network effects. Match Group: Return on invested capital was 24.4%; the spread over the cost of capital is the capital-allocation test."
     ]
   },
   "growth": {
     "paragraphs": [
       "Revenue compounded at 10.5% from the first to the latest fiscal year for Match Group. The latest quarter (Q3 FY26) fell 2.5%. The current-year consensus looks for -0.3% revenue growth and $3.85 of EPS.",
       "Tinder is 55.2% of revenue and the largest source of incremental growth. Product innovation and international.",
-      "The next evidence is the reported revenue run rate of $3.5B against the 10.5% historical CAGR and the +27.6% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $3.5B against the 10.5% historical CAGR and the +26.7% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const MTCH: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $1.7B in FY2018 to $3.5B in FY2025. The operating margin contracted from 31.8% to 25.0%. The latest quarter (Q3 FY26) fell 2.5% and earned 30.1%.",
-      "Net margin was 20.7%, and diluted EPS was $2.94, +37.4% year over year. Match Group: Stock-based compensation was 7.4% of revenue, part of the gap between operating and free cash flow. MTCH cash conversion was 4.0%, so the accounting net margin is not the only test.",
+      "Net margin was 20.7%, and diluted EPS was $2.94, +37.4% year over year. Match Group: Stock-based compensation was 7.4% of revenue, part of the gap between operating and free cash flow. MTCH cash conversion was 4.1%, so the accounting net margin is not the only test.",
       "The reported revenue base is $3.5B and the latest quarter fell 2.5%; the operating margin of 29.7% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const MTCH: StockStory = {
   "cash": {
     "paragraphs": [
       "Match Group generated $1.1B, a 32.7% margin. Capital expenditure was $56.8M, or 1.6% of revenue. Operating cash flow covered 176.1% of net income, which is the first test of earnings quality.",
-      "Net debt is $2.8B, or 2.6x EBITDA. Interest cover was 6.1x. Match Group bought back 8.2% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $2.8B, or 2.6x EBITDA. Interest cover was 6.1x. Match Group bought back 8.3% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is deferred revenue and cash conversion: the 32.7% FCF margin and $2.8B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,13 +207,13 @@ export const MTCH: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 13.3x trailing earnings and 11.4x EV/EBITDA, versus peer medians of 33.9x and 12.7x. The five-year P/E range is 10.9x to 72.4x, with a median of 14.1x. On EV/EBITDA the stock is 10.4% below the peer median.",
-      "On the current-year consensus EPS of $3.85, the shares trade at 10.9x, which is a third-party estimate rather than a company forecast. 11.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 11.9% and the earnings yield is 7.5%."
+      "The shares trade at 13.2x trailing earnings and 11.3x EV/EBITDA, versus peer medians of 35.6x and 17.6x. The five-year P/E range is 10.9x to 72.4x, with a median of 14.1x. On EV/EBITDA the stock is 35.7% below the peer median.",
+      "On the current-year consensus EPS of $3.85, the shares trade at 10.9x, which is a third-party estimate rather than a company forecast. Match Group: 11.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 11.9% and the earnings yield is 7.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "MTCH P/E 13.3x; EV/EBITDA 11.4x; EV/Sales 3.6x."
+        "detail": "MTCH P/E 13.2x; EV/EBITDA 11.3x; EV/Sales 3.5x."
       },
       {
         "title": "History",
@@ -227,9 +227,9 @@ export const MTCH: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $45.00, with a range of $36.00 to $52.00. That is the third-party view for Match Group dated Dec 1, 2026, not a Stockmonk target.",
+      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $45.00, with a range of $36.00 to $52.00. That is the third-party view for Match Group dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $3.5B of revenue and $3.85 of EPS, implying -0.3% revenue growth. The next fiscal year is $3.6B and $4.01. EPS estimates are -2.5% over 30 days and -4.0% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 11.4x EV/EBITDA and 11.9% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 11.3x EV/EBITDA and 11.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const MTCH: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "17 analysts; consensus dated Dec 1, 2026."
+        "detail": "17 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const MTCH: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 13.3x trailing earnings and 11.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 13.2x trailing earnings and 11.3x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 11.9% FCF yield and the peer multiple spread for MTCH."
       },
       {
@@ -297,13 +297,13 @@ export const MTCH: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Match Group combines 0.5% revenue growth, 29.7% operating margin and $1.1B of free cash flow. The evidence supports a profitable business at a 11.4x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "Match Group combines 0.5% revenue growth, 29.7% operating margin and $1.1B of free cash flow. The evidence supports a profitable business at a 11.3x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
       "The catalyst to watch is Product innovation and international. For Match Group, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "MTCH: does 0.5% growth persist after the latest quarter?",
       "What happens to the 29.7% margin if R&D and sales efficiency rises?",
-      "MTCH: what does the 11.4x EV/EBITDA multiple require from free cash flow?"
+      "MTCH: what does the 11.3x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

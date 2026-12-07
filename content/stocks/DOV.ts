@@ -10,15 +10,15 @@ export const DOV: StockStory = {
     "DOV growth: revenue +8.2% to $8.6B, with a 2.1% multi-year CAGR.",
     "DOV profitability: operating margin 17.0%, 10.0% ROIC and 15.3% ROE.",
     "DOV cash: $1.2B of free cash flow and $2.3B of net debt.",
-    "DOV valuation: P/E 23.4x and EV/EBITDA 15.9x against 36.1x for peers."
+    "DOV valuation: P/E 24.1x and EV/EBITDA 16.4x against 38.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/29905/000002990526000009/dov-20251231.htm",
   "irUrl": "https://www.dovercorporation.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,17 +29,17 @@ export const DOV: StockStory = {
     },
     {
       "question": "Can the 17.0% operating margin hold?",
-      "answer": "The operating margin is 11.3% above the 5.8% peer median. Return on invested capital was 10.0%, against a 6.3% peer median. For Dover, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
+      "answer": "The operating margin is 11.3% above the 5.8% peer median. Return on invested capital was 10.0%, against a 11.1% peer median. For Dover, the margin test is price-cost spread and factory utilisation, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 15.9x EV/EBITDA, versus a five-year median of 16.4x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Dover: The FCF yield is 4.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 16.4x EV/EBITDA, versus a five-year median of 16.4x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Dover: The FCF yield is 4.2%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for Dover is 6 companies in Specialty Industrial Machinery. Dover: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 6.3%. Dover grew 8.2% and earned 17.0%, a 11.3% margin gap to that peer median.",
-      "Diversified industrial niches. For Dover, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 31.5x trailing earnings and 36.1x EV/EBITDA; Dover trades at 23.4x and 15.9x. The competitive test is whether backlog, price and utilisation can keep the 17.0% operating margin against that peer set."
+      "The comparison set for Dover is 6 companies in Specialty Industrial Machinery. Dover: Median peer revenue growth was 18.5%, operating margin 5.8% and return on invested capital 11.1%. Dover grew 8.2% and earned 17.0%, a 11.3% margin gap to that peer median.",
+      "Diversified industrial niches. For Dover, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 32.2x trailing earnings and 38.4x EV/EBITDA; Dover trades at 24.1x and 16.4x. The competitive test is whether backlog, price and utilisation can keep the 17.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -48,7 +48,7 @@ export const DOV: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "DOV earned 17.0% against a 5.8% median peer margin and 6.3% median peer ROIC."
+        "detail": "DOV earned 17.0% against a 5.8% median peer margin and 11.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,7 +69,7 @@ export const DOV: StockStory = {
     },
     {
       "title": "17.0% operating margin is the test",
-      "thesis": "The operating margin is 17.0% against a 5.8% peer median. Return on invested capital was 10.0% versus 6.3% for peers. Diversified industrial niches.",
+      "thesis": "The operating margin is 17.0% against a 5.8% peer median. Return on invested capital was 10.0% versus 11.1% for peers. Diversified industrial niches.",
       "evidence": [
         "DOV operating margin: 17.0%.",
         "DOV ROIC: 10.0%.",
@@ -79,32 +79,32 @@ export const DOV: StockStory = {
     },
     {
       "title": "13.9% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.2B on $8.6B of revenue, a 13.9% margin. At 15.9x EV/EBITDA versus a five-year median of 16.4x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $1.2B on $8.6B of revenue, a 13.9% margin. At 16.4x EV/EBITDA versus a five-year median of 16.4x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "DOV free cash flow: $1.2B.",
         "DOV net debt / EBITDA: 1.2x.",
-        "Five-year P/E median: 18.6x."
+        "Five-year P/E median: 18.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +11.7% over the past year and +5.5% year to date, ending at $205.09. That is 40.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -37.7%.",
-      "The price is 4.8% above its 50-day average and 28.0% above its 200-day average. For Dover, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +11.6% over the past year and +8.7% year to date, ending at $211.12. That is 50.7% of the 52-week range. Dover: The largest peak-to-trough drawdown in the available year was -41.6%.",
+      "The price is 7.6% above its 50-day average and 31.5% above its 200-day average. For Dover, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DOV 1Y +11.7%; YTD +5.5%; five-year cumulative +33.6%."
+        "detail": "DOV 1Y +11.6%; YTD +8.7%; five-year cumulative +31.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $195.69; 200-day average $160.28."
+        "detail": "50-day average $196.26; 200-day average $160.56."
       },
       {
         "title": "Risk",
-        "detail": "DOV maximum drawdown -37.7%; 52-week range $183.19 to $237.54; the dates differ by ticker."
+        "detail": "DOV maximum drawdown -41.6%; 52-week range $184.00 to $237.54; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const DOV: StockStory = {
     "paragraphs": [
       "Dover sells industrial equipment and clean-energy fueling, a diversified industrial where segment mix and acquisitions drive margins. Revenue was $8.6B, +8.2% year over year, at a 17.0% operating margin and $1.2B of free cash flow. The latest quarter (Q3 FY26) grew 7.5%.",
       "Pumps Process Solutions at 26.6%, Clean Energy Fueling at 26.3% and Climate Sustainability Technologies at 19.3%. The US is 54.4% of revenue. The operating margin is 17.0% against a 5.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $205.09, the equity is worth $27.3B. 23.4x trailing earnings and 15.9x EV/EBITDA compare with peer medians of 31.5x and 36.1x. The 15.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $211.12, the equity is worth $28.1B. 24.1x trailing earnings and 16.4x EV/EBITDA compare with peer medians of 32.2x and 38.4x. The 16.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const DOV: StockStory = {
     "paragraphs": [
       "Revenue compounded at 2.1% from the first to the latest fiscal year for Dover. The latest quarter (Q3 FY26) grew 7.5%. The current-year consensus looks for 7.6% revenue growth and $10.69 of EPS.",
       "Pumps Process Solutions is 26.6% of revenue and the largest source of incremental growth. Segment margin and acquisitions.",
-      "The next evidence is the reported revenue run rate of $8.6B against the 2.1% historical CAGR and the +11.7% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $8.6B against the 2.1% historical CAGR and the +11.6% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const DOV: StockStory = {
   "cash": {
     "paragraphs": [
       "Dover generated $1.2B, a 13.9% margin. Capital expenditure was $220.3M, or 2.7% of revenue. Operating cash flow covered 122.3% of net income, which is the first test of earnings quality.",
-      "Net debt is $2.3B, or 1.2x EBITDA. Interest cover was 12.7x. Dover bought back 2.0% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $2.3B, or 1.2x EBITDA. Interest cover was 12.7x. Dover bought back 1.9% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capex: the 13.9% FCF margin and $2.3B of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const DOV: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 23.4x trailing earnings and 15.9x EV/EBITDA, versus peer medians of 31.5x and 36.1x. The five-year P/E range is 11.7x to 25.5x, with a median of 18.6x. On EV/EBITDA the stock is 55.8% below the peer median.",
-      "On the current-year consensus EPS of $10.69, the shares trade at 19.2x, which is a third-party estimate rather than a company forecast. 15.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.4% and the earnings yield is 4.3%."
+      "The shares trade at 24.1x trailing earnings and 16.4x EV/EBITDA, versus peer medians of 32.2x and 38.4x. The five-year P/E range is 11.7x to 25.5x, with a median of 18.8x. On EV/EBITDA the stock is 57.4% below the peer median.",
+      "On the current-year consensus EPS of $10.69, the shares trade at 19.8x, which is a third-party estimate rather than a company forecast. 16.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.2% and the earnings yield is 4.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "DOV P/E 23.4x; EV/EBITDA 15.9x; EV/Sales 3.4x."
+        "detail": "DOV P/E 24.1x; EV/EBITDA 16.4x; EV/Sales 3.5x."
       },
       {
         "title": "History",
-        "detail": "P/E median 18.6x; EV/EBITDA median 16.4x."
+        "detail": "P/E median 18.8x; EV/EBITDA median 16.4x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 4.4%; forward P/E 19.2x."
+        "detail": "FCF yield 4.2%; forward P/E 19.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $238.00, with a range of $178.00 to $284.00. That is the third-party view for Dover dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $8.7B of revenue and $10.69 of EPS, implying 7.6% revenue growth. The next fiscal year is $9.2B and $11.81. EPS estimates are +0.3% over 30 days and +0.1% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 15.9x EV/EBITDA and 4.4% FCF yield are the independent checks on it."
+      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $238.11, with a range of $178.00 to $284.00. That is the third-party view for Dover dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $8.7B of revenue and $10.69 of EPS, implying 7.6% revenue growth. The next fiscal year is $9.2B and $11.81. Dover: EPS estimates are +0.0% over 30 days and +0.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 16.4x EV/EBITDA and 4.2% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const DOV: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "DOV 30-day EPS revision +0.3%; 90-day +0.1%."
+        "detail": "DOV 30-day EPS revision +0.0%; 90-day +0.1%."
       },
       {
         "title": "Coverage",
-        "detail": "19 analysts; consensus dated Dec 1, 2026."
+        "detail": "19 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const DOV: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 23.4x trailing earnings and 15.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 4.4% FCF yield and the peer multiple spread for DOV."
+        "detail": "The 24.1x trailing earnings and 16.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.2% FCF yield and the peer multiple spread for DOV."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const DOV: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Dover combines 8.2% revenue growth, 17.0% operating margin and $1.2B of free cash flow. The evidence supports a profitable business at a 15.9x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Dover combines 8.2% revenue growth, 17.0% operating margin and $1.2B of free cash flow. The evidence supports a profitable business at a 16.4x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Segment margin and acquisitions. For Dover, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "DOV: does 8.2% growth persist after the latest quarter?",
       "What happens to the 17.0% margin if materials, labour and capacity rises?",
-      "DOV: what does the 15.9x EV/EBITDA multiple require from free cash flow?"
+      "DOV: what does the 16.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

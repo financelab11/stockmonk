@@ -1,7 +1,7 @@
 {
   "ticker": "AVY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/AVY/analysis",
   "targetMean": 203.3,
   "targetHigh": 230,
@@ -39,8 +39,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 9382532280,
       "revenueGrowth": 0.059499998,
-      "epsAvg": 10.1909,
-      "epsGrowth": 0.069299996,
+      "epsAvg": 10.18636,
+      "epsGrowth": 0.0689,
       "analystCount": 11
     },
     {
@@ -48,8 +48,8 @@
       "endDate": "2027-12-31",
       "revenueAvg": 9641653790,
       "revenueGrowth": 0.0276,
-      "epsAvg": 11.07837,
-      "epsGrowth": 0.0871,
+      "epsAvg": 11.06928,
+      "epsGrowth": 0.0867,
       "analystCount": 11
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 10
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": 0.0017093412204833847,
-    "eps60d": 0.0010874444858115506,
-    "eps90d": 0.0025647256274821117,
+    "eps7d": -0.0004454954910751985,
+    "eps30d": -0.00044843797376681316,
+    "eps60d": 0.0006974966746109423,
+    "eps90d": 0.0021180875627040407,
     "revenue30d": null
   }
 }

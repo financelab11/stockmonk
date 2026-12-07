@@ -1197,47 +1197,8 @@
     }
   ],
   "filings": {
-    "latest10K": {
-      "form": "10-K",
-      "filed": "2026-02-18",
-      "reportDate": "2025-12-31",
-      "accession": "0001860742-26-000007",
-      "url": "https://www.sec.gov/Archives/edgar/data/1860742/000186074226000007/blco-20251231.htm",
-      "items": ""
-    },
-    "latest10Q": {
-      "form": "10-Q",
-      "filed": "2026-10-28",
-      "reportDate": "2026-09-30",
-      "accession": "0001860742-26-000111",
-      "url": "https://www.sec.gov/Archives/edgar/data/1860742/000186074226000111/blco-20260930.htm",
-      "items": ""
-    },
-    "latest8K": {
-      "form": "8-K",
-      "filed": "2026-10-28",
-      "reportDate": "2026-10-28",
-      "accession": "0001860742-26-000108",
-      "url": "https://www.sec.gov/Archives/edgar/data/1860742/000186074226000108/blco-20261028.htm",
-      "items": "2.02,9.01"
-    },
-    "earningsReleaseUrl": "https://www.sec.gov/Archives/edgar/data/1860742/000186074226000108/ex991q3-2026.htm"
+    "latest8K": null,
+    "earningsReleaseUrl": null
   },
-  "sources": [
-    {
-      "name": "SEC 10-K (2026-02-18)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1860742/000186074226000007/blco-20251231.htm",
-      "date": "2026-02-18"
-    },
-    {
-      "name": "SEC 10-Q (2026-10-28)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1860742/000186074226000111/blco-20260930.htm",
-      "date": "2026-10-28"
-    },
-    {
-      "name": "SEC 8-K earnings release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1860742/000186074226000108/ex991q3-2026.htm",
-      "date": "2026-10-28"
-    }
-  ]
+  "sources": []
 }

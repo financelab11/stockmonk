@@ -157,11 +157,11 @@ export const USAR: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for USA Rare Earth is 1 company in Other Industrial Metals & Mining. For USA Rare Earth, median peer revenue growth was 71.6%, operating margin -20.5% and return on invested capital -2.2%. ",
-      "USA Rare Earth's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For USA Rare Earth, the industry frame is commodity cycles, construction activity and global supply. Peers trade at not available trailing earnings and 134.2x EV/EBITDA; USA Rare Earth trades at not available and not available. For USA Rare Earth, the competitive test is whether volume, price and cost position can keep the -1084.9% operating margin against that peer set."
+      "USA Rare Earth's position depends on volume, price and cost position and the cost advantage implied by energy, feedstock and maintenance. For USA Rare Earth, the industry frame is commodity cycles, construction activity and global supply. Peers trade at not available trailing earnings and 143.9x EV/EBITDA; USA Rare Earth trades at not available and not available. For USA Rare Earth, the competitive test is whether volume, price and cost position can keep the -1550.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -170,7 +170,7 @@ export const USAR: StockStory = {
       },
       {
         "title": "Peer profitability",
-        "detail": "USAR earned -1084.9% against a -20.5% median peer margin and -2.2% median peer ROIC."
+        "detail": "USAR earned -1550.1% against a -20.5% median peer margin and -2.2% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -181,29 +181,29 @@ export const USAR: StockStory = {
   "pillars": [
     {
       "title": "not available revenue CAGR is the base",
-      "thesis": "USA Rare Earth has $11.5M of revenue and a $3.1B value: Revenue compounded at not available from the first to the latest fiscal year. The current-year consensus expects 2924.5% growth, a third-party estimate that assumes the current demand pattern persists.",
+      "thesis": "USA Rare Earth has $11.5M of revenue and a $3.1B value: Revenue compounded at not available from the first to the latest fiscal year. The current-year consensus expects 2977.3% growth, a third-party estimate that assumes the current demand pattern persists.",
       "evidence": [
         "USAR revenue CAGR: not available.",
         "USAR latest quarter growth: not available.",
-        "Current-year consensus growth: 2924.5%."
+        "Current-year consensus growth: 2977.3%."
       ],
       "scoreKey": "growth"
     },
     {
-      "title": "-1084.9% operating margin is the test",
-      "thesis": "The operating margin is -1084.9% against a -20.5% peer median. Return on invested capital was -3.9% versus -2.2% for peers. For USA Rare Earth, the margin test is price-cost spread.",
+      "title": "-1550.1% operating margin is the test",
+      "thesis": "The operating margin is -1550.1% against a -20.5% peer median. Return on invested capital was -3.6% versus -2.2% for peers. For USA Rare Earth, the margin test is price-cost spread.",
       "evidence": [
-        "USAR operating margin: -1084.9%.",
-        "USAR ROIC: -3.9%.",
+        "USAR operating margin: -1550.1%.",
+        "USAR ROIC: -3.6%.",
         "USAR peer median operating margin: -20.5%."
       ],
       "scoreKey": "quality"
     },
     {
-      "title": "-2131.4% free-cash-flow margin funds the debate",
-      "thesis": "For USA Rare Earth, free cash flow was -$245.5M on $11.5M of revenue, a -2131.4% margin. For USA Rare Earth, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
+      "title": "-2864.2% free-cash-flow margin funds the debate",
+      "thesis": "For USA Rare Earth, free cash flow was -$463M on $16.2M of revenue, a -2864.2% margin. For USA Rare Earth, there is no meaningful EV/EBITDA history, so the cash conversion and balance sheet are the valuation tests.",
       "evidence": [
-        "USAR free cash flow: -$245.5M.",
+        "USAR free cash flow: -$463M.",
         "USAR net debt / EBITDA: not available.",
         "Five-year P/E history: not available."
       ],
@@ -212,32 +212,32 @@ export const USAR: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -46.4% over the past year and -52.3% year to date, ending at $6.75. That is 2.8% of the 52-week range. USA Rare Earth has $11.5M of revenue and a $3.1B value: The largest peak-to-trough drawdown in the available year was -83.0%.",
-      "The price is -45.7% below its 50-day average and -61.8% below its 200-day average. For USA Rare Earth, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -57.0% over the past year and -46.9% year to date, ending at $7.51. That is 5.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -83.8%.",
+      "The price is -36.0% below its 50-day average and -56.8% below its 200-day average. For USA Rare Earth, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "USAR 1Y -46.4%; YTD -52.3%; five-year cumulative -33.0%."
+        "detail": "USAR 1Y -57.0%; YTD -46.9%; five-year cumulative -25.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $12.43; 200-day average $17.66."
+        "detail": "50-day average $11.74; 200-day average $17.38."
       },
       {
         "title": "Risk",
-        "detail": "USAR maximum drawdown -83.0%; 52-week range $6.01 to $32.80; the dates differ by ticker."
+        "detail": "USAR maximum drawdown -83.8%; 52-week range $6.01 to $32.80; the dates differ by ticker."
       }
     ]
   },
   "executiveQuestions": [
     {
       "question": "Is USA Rare Earth's growth engine durable?",
-      "answer": "USA Rare Earth has $11.5M of revenue and a $3.1B value: Revenue compounded at not available from the first to the latest fiscal year, and the latest quarter was flat. The current-year consensus looks for 2924.5% revenue growth and -$0.94 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether USA Rare Earth can keep growing volume, price and cost position after the latest reported period."
+      "answer": "USA Rare Earth has $11.5M of revenue and a $3.1B value: Revenue compounded at not available from the first to the latest fiscal year, and the latest quarter was flat. The current-year consensus looks for 2977.3% revenue growth and -$0.94 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is whether USA Rare Earth can keep growing volume, price and cost position after the latest reported period."
     },
     {
-      "question": "Can the -1084.9% operating margin hold?",
-      "answer": "The operating margin is -1064.4% below the -20.5% peer median. Return on invested capital was -3.9%, against a -2.2% peer median. For USA Rare Earth, the margin test is price-cost spread, not the absolute growth rate."
+      "question": "Can the -1550.1% operating margin hold?",
+      "answer": "The operating margin is -1529.6% below the -20.5% peer median. Return on invested capital was -3.6%, against a -2.2% peer median. For USA Rare Earth, the margin test is price-cost spread, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
@@ -246,7 +246,7 @@ export const USAR: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

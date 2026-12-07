@@ -10,15 +10,15 @@ export const NTES: StockStory = {
     "NTES growth: revenue +11.6% to $16.1B, with a 11.7% multi-year CAGR.",
     "NTES profitability: operating margin 31.8%, 20.8% ROIC and 21.7% ROE.",
     "NTES cash: $7.1B of free cash flow and $10B of net cash.",
-    "NTES valuation: P/E 13.6x and EV/EBITDA 10.6x against no peer multiple for peers."
+    "NTES valuation: P/E 13.4x and EV/EBITDA 10.4x against no peer multiple for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/ntes-20251231x20f.htm",
   "irUrl": "https://ir.netease.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,7 +33,7 @@ export const NTES: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 10.6x EV/EBITDA, the market is capitalising the current cash flow and a path to volume, price and mix. The FCF yield is 10.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 10.4x EV/EBITDA, the market is capitalising the current cash flow and a path to volume, price and mix. NetEase: The FCF yield is 10.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
@@ -90,21 +90,21 @@ export const NTES: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -25.4% over the past year and -27.0% year to date, ending at $105.61. That is 13.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -55.3%.",
-      "The price is -16.6% below its 50-day average and 3.4% above its 200-day average. For NetEase, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -23.1% over the past year and -27.5% year to date, ending at $104.29. That is 10.9% of the 52-week range. NetEase: The largest peak-to-trough drawdown in the available year was -54.9%.",
+      "The price is -17.1% below its 50-day average and 2.3% above its 200-day average. For NetEase, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "NTES 1Y -25.4%; YTD -27.0%; five-year cumulative +5.1%."
+        "detail": "NTES 1Y -23.1%; YTD -27.5%; five-year cumulative +12.2%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $126.59; 200-day average $102.17."
+        "detail": "50-day average $125.74; 200-day average $101.94."
       },
       {
         "title": "Risk",
-        "detail": "NTES maximum drawdown -55.3%; 52-week range $98.83 to $149.11; the dates differ by ticker."
+        "detail": "NTES maximum drawdown -54.9%; 52-week range $98.83 to $149.11; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const NTES: StockStory = {
     "paragraphs": [
       "NetEase is a Chinese gaming and music company, so game launches, licensing and in-game monetisation drive the earnings. Revenue was $16.1B, +11.6% year over year, at a 31.8% operating margin and $7.1B of free cash flow.",
       "Netease Cloud Music at 48.2%, Innovative Businesses & Others at 42.3% and Corporate / other at 9.5%. For NetEase, the competitive comparison is limited by the available peer set.",
-      "At $105.61, the equity is worth $67.6B. 13.6x trailing earnings and 10.6x EV/EBITDA. The 10.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $104.29, the equity is worth $66.8B. 13.4x trailing earnings and 10.4x EV/EBITDA. NetEase: The 10.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const NTES: StockStory = {
     "paragraphs": [
       "Revenue compounded at 11.7% from the first to the latest fiscal year for NetEase. No quarterly statement is available for NTES. The current-year consensus looks for 3.2% revenue growth and $58.53 of EPS.",
       "Netease Cloud Music is 48.2% of revenue and the largest source of incremental growth. New game launches and licensing.",
-      "The next evidence is the reported revenue run rate of $16.1B against the 11.7% historical CAGR and the -25.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $16.1B against the 11.7% historical CAGR and the -23.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const NTES: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $7.4B in FY2018 to $16.1B in FY2025. The operating margin expanded from 19.5% to 31.8%. No quarterly statement is available for NTES in the current extract.",
-      "Net margin was 30.9%, and diluted EPS was $1.50, +19.0% year over year. NetEase: Stock-based compensation was 3.2% of revenue, part of the gap between operating and free cash flow. NTES cash conversion was 7.0%, so the accounting net margin is not the only test.",
+      "Net margin was 30.9%, and diluted EPS was $1.50, +19.0% year over year. NetEase: Stock-based compensation was 3.2% of revenue, part of the gap between operating and free cash flow. NTES cash conversion was 7.1%, so the accounting net margin is not the only test.",
       "The reported revenue base is $16.1B and the latest quarter is not available; the operating margin of 31.8% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,13 +207,13 @@ export const NTES: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 13.6x trailing earnings and 10.6x EV/EBITDA. For NetEase, there is not enough multiple history for a five-year range. ",
-      "On the current-year consensus EPS of $58.53, the shares trade at 1.8x, which is a third-party estimate rather than a company forecast. 10.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 10.5% and the earnings yield is 7.4%."
+      "The shares trade at 13.4x trailing earnings and 10.4x EV/EBITDA. For NetEase, there is not enough multiple history for a five-year range. ",
+      "On the current-year consensus EPS of $58.53, the shares trade at 1.8x, which is a third-party estimate rather than a company forecast. NetEase: 10.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 10.6% and the earnings yield is 7.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "NTES P/E 13.6x; EV/EBITDA 10.6x; EV/Sales 3.6x."
+        "detail": "NTES P/E 13.4x; EV/EBITDA 10.4x; EV/Sales 3.5x."
       },
       {
         "title": "History",
@@ -221,20 +221,20 @@ export const NTES: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 10.5%; forward P/E 1.8x."
+        "detail": "FCF yield 10.6%; forward P/E 1.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "33 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $152.69, with a range of $111.18 to $186.74. That is the third-party view for NetEase dated Dec 1, 2026, not a Stockmonk target.",
+      "33 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $152.63, with a range of $111.14 to $186.67. That is the third-party view for NetEase dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $116.2B of revenue and $58.53 of EPS, implying 3.2% revenue growth. The next fiscal year is $124.7B and $68.47. EPS estimates are -4.7% over 30 days and -5.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 10.6x EV/EBITDA and 10.5% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 10.4x EV/EBITDA and 10.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "NTES target range $111.18 to $186.74."
+        "detail": "NTES target range $111.14 to $186.67."
       },
       {
         "title": "Revisions",
@@ -242,7 +242,7 @@ export const NTES: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "33 analysts; consensus dated Dec 1, 2026."
+        "detail": "33 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const NTES: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 13.6x trailing earnings and 10.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 10.5% FCF yield and the peer multiple spread for NTES."
+        "detail": "The 13.4x trailing earnings and 10.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 10.6% FCF yield and the peer multiple spread for NTES."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const NTES: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "NetEase combines 11.6% revenue growth, 31.8% operating margin and $7.1B of free cash flow. The evidence supports a profitable business at a 10.6x EV/EBITDA multiple; the debate is whether gross margin and operating leverage can hold through the next cycle.",
+      "NetEase combines 11.6% revenue growth, 31.8% operating margin and $7.1B of free cash flow. The evidence supports a profitable business at a 10.4x EV/EBITDA multiple; the debate is whether gross margin and operating leverage can hold through the next cycle.",
       "The catalyst to watch is New game launches and licensing. For NetEase, the view would improve if the working capital and capital expenditure test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "NTES: does 11.6% growth persist after the latest quarter?",
       "What happens to the 31.8% margin if input costs and operating expenses rises?",
-      "NTES: what does the 10.6x EV/EBITDA multiple require from free cash flow?"
+      "NTES: what does the 10.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

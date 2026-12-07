@@ -10,22 +10,22 @@ export const CW: StockStory = {
     "CW growth: revenue +10.7% to $3.7B, with a 5.5% multi-year CAGR.",
     "CW profitability: operating margin 18.9%, 15.0% ROIC and 21.7% ROE.",
     "CW cash: $589.7M of free cash flow and $876M of net debt.",
-    "CW valuation: P/E 30.2x and EV/EBITDA 21.4x against 24.4x for peers."
+    "CW valuation: P/E 30.8x and EV/EBITDA 21.8x against 25.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/26324/000162828026007587/cw-20251231.htm",
   "irUrl": "https://www.curtisswright.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Curtiss-Wright's growth engine durable?",
-      "answer": "Revenue compounded at 5.5% from the first to the latest fiscal year, and the latest quarter grew 9.6%. The current-year consensus looks for 9.5% revenue growth and $15.54 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Backlog conversion and nuclear."
+      "answer": "Revenue compounded at 5.5% from the first to the latest fiscal year, and the latest quarter grew 9.6%. The current-year consensus looks for 9.5% revenue growth and $15.55 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Backlog conversion and nuclear."
     },
     {
       "question": "Can the 18.9% operating margin hold?",
@@ -33,13 +33,13 @@ export const CW: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 21.4x EV/EBITDA, versus a five-year median of 24.6x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Curtiss-Wright: The FCF yield is 3.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 21.8x EV/EBITDA, versus a five-year median of 24.5x, the market is capitalising the current cash flow and a path to backlog, price and utilisation. Curtiss-Wright: The FCF yield is 3.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Curtiss-Wright is 6 companies in Aerospace & Defense. Curtiss-Wright: Median peer revenue growth was 19.8%, operating margin 11.8% and return on invested capital 18.9%. Curtiss-Wright grew 10.7% and earned 18.9%, a 7.2% margin gap to that peer median.",
-      "Defense and nuclear engineering niches. For Curtiss-Wright, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 34.8x trailing earnings and 24.4x EV/EBITDA; Curtiss-Wright trades at 30.2x and 21.4x. The competitive test is whether backlog, price and utilisation can keep the 18.9% operating margin against that peer set."
+      "Defense and nuclear engineering niches. For Curtiss-Wright, the industry frame is industrial production, infrastructure spending and capex cycles. Peers trade at 35.7x trailing earnings and 25.1x EV/EBITDA; Curtiss-Wright trades at 30.8x and 21.8x. The competitive test is whether backlog, price and utilisation can keep the 18.9% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const CW: StockStory = {
     },
     {
       "title": "15.8% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $589.7M on $3.7B of revenue, a 15.8% margin. At 21.4x EV/EBITDA versus a five-year median of 24.6x, the market is paying for the current cash profile and working capital and capex.",
+      "thesis": "Free cash flow was $589.7M on $3.7B of revenue, a 15.8% margin. At 21.8x EV/EBITDA versus a five-year median of 24.5x, the market is paying for the current cash profile and working capital and capex.",
       "evidence": [
         "CW free cash flow: $589.7M.",
         "CW net debt / EBITDA: 1.1x.",
-        "Five-year P/E median: 40.4x."
+        "Five-year P/E median: 39.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -15.2% over the past year and -19.1% year to date, ending at $462.29. That is 7.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -43.4%.",
-      "The price is -19.4% below its 50-day average and 65.5% above its 200-day average. For Curtiss-Wright, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -14.1% over the past year and -17.5% year to date, ending at $471.38. That is 10.3% of the 52-week range. Curtiss-Wright: The largest peak-to-trough drawdown in the available year was -45.8%.",
+      "The price is -18.5% below its 50-day average and 68.0% above its 200-day average. For Curtiss-Wright, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CW 1Y -15.2%; YTD -19.1%; five-year cumulative +279.0%."
+        "detail": "CW 1Y -14.1%; YTD -17.5%; five-year cumulative +262.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $573.84; 200-day average $279.37."
+        "detail": "50-day average $578.19; 200-day average $280.63."
       },
       {
         "title": "Risk",
-        "detail": "CW maximum drawdown -43.4%; 52-week range $432.70 to $808.16; the dates differ by ticker."
+        "detail": "CW maximum drawdown -45.8%; 52-week range $432.70 to $808.16; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CW: StockStory = {
     "paragraphs": [
       "Curtiss-Wright sells engineered products to aerospace, defense and nuclear markets, so backlog and programme execution drive returns. Revenue was $3.7B, +10.7% year over year, at a 18.9% operating margin and $589.7M of free cash flow. The latest quarter (Q3 FY26) grew 9.6%.",
       "Naval Power at 43.0%, Defense Electronics at 29.2% and Aerospace Industrial at 27.9%. The US is 72.8% of revenue. The operating margin is 18.9% against a 11.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $462.29, the equity is worth $16.8B. 30.2x trailing earnings and 21.4x EV/EBITDA compare with peer medians of 34.8x and 24.4x. Curtiss-Wright: The 21.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $471.38, the equity is worth $17.1B. 30.8x trailing earnings and 21.8x EV/EBITDA compare with peer medians of 35.7x and 25.1x. Curtiss-Wright: The 21.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const CW: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 5.5% from the first to the latest fiscal year for Curtiss-Wright. The latest quarter (Q3 FY26) grew 9.6%. The current-year consensus looks for 9.5% revenue growth and $15.54 of EPS.",
+      "Revenue compounded at 5.5% from the first to the latest fiscal year for Curtiss-Wright. The latest quarter (Q3 FY26) grew 9.6%. The current-year consensus looks for 9.5% revenue growth and $15.55 of EPS.",
       "Naval Power is 43.0% of revenue and the largest source of incremental growth. Backlog conversion and nuclear.",
-      "The next evidence is the reported revenue run rate of $3.7B against the 5.5% historical CAGR and the -15.2% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $3.7B against the 5.5% historical CAGR and the -14.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const CW: StockStory = {
   "cash": {
     "paragraphs": [
       "Curtiss-Wright generated $589.7M, a 15.8% margin. Capital expenditure was $89.7M, or 2.6% of revenue. Curtiss-Wright: Operating cash flow covered 132.9% of net income, which is the first test of earnings quality.",
-      "Net debt is $876M, or 1.1x EBITDA. Interest cover was 16.8x. Curtiss-Wright bought back 2.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is $876M, or 1.1x EBITDA. Interest cover was 16.8x. Curtiss-Wright bought back 2.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is working capital and capex: the 15.8% FCF margin and $876M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const CW: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 30.2x trailing earnings and 21.4x EV/EBITDA, versus peer medians of 34.8x and 24.4x. The five-year P/E range is 25.2x to 62.6x, with a median of 40.4x. On EV/EBITDA the stock is 12.2% below the peer median.",
-      "On the current-year consensus EPS of $15.54, the shares trade at 29.7x, which is a third-party estimate rather than a company forecast. Curtiss-Wright: 21.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.5% and the earnings yield is 3.3%."
+      "The shares trade at 30.8x trailing earnings and 21.8x EV/EBITDA, versus peer medians of 35.7x and 25.1x. The five-year P/E range is 25.2x to 62.6x, with a median of 39.7x. On EV/EBITDA the stock is 13.2% below the peer median.",
+      "On the current-year consensus EPS of $15.55, the shares trade at 30.3x, which is a third-party estimate rather than a company forecast. Curtiss-Wright: 21.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.4% and the earnings yield is 3.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CW P/E 30.2x; EV/EBITDA 21.4x; EV/Sales 4.7x."
+        "detail": "CW P/E 30.8x; EV/EBITDA 21.8x; EV/Sales 4.8x."
       },
       {
         "title": "History",
-        "detail": "P/E median 40.4x; EV/EBITDA median 24.6x."
+        "detail": "P/E median 39.7x; EV/EBITDA median 24.5x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.5%; forward P/E 29.7x."
+        "detail": "FCF yield 3.4%; forward P/E 30.3x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "8 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $616.25, with a range of $472.00 to $870.00. That is the third-party view for Curtiss-Wright dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $3.8B of revenue and $15.54 of EPS, implying 9.5% revenue growth. The next fiscal year is $4.2B and $17.50. EPS estimates are +1.3% over 30 days and +1.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 21.4x EV/EBITDA and 3.5% FCF yield are the independent checks on it."
+      "8 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $616.25, with a range of $472.00 to $870.00. That is the third-party view for Curtiss-Wright dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $3.8B of revenue and $15.55 of EPS, implying 9.5% revenue growth. The next fiscal year is $4.2B and $17.52. EPS estimates are +1.3% over 30 days and +1.8% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 21.8x EV/EBITDA and 3.4% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const CW: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "CW 30-day EPS revision +1.3%; 90-day +1.6%."
+        "detail": "CW 30-day EPS revision +1.3%; 90-day +1.8%."
       },
       {
         "title": "Coverage",
-        "detail": "8 analysts; consensus dated Dec 1, 2026."
+        "detail": "8 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const CW: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 30.2x trailing earnings and 21.4x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.5% FCF yield and the peer multiple spread for CW."
+        "detail": "The 30.8x trailing earnings and 21.8x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 3.4% FCF yield and the peer multiple spread for CW."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const CW: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Curtiss-Wright combines 10.7% revenue growth, 18.9% operating margin and $589.7M of free cash flow. The evidence supports a profitable business at a 21.4x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
+      "Curtiss-Wright combines 10.7% revenue growth, 18.9% operating margin and $589.7M of free cash flow. The evidence supports a profitable business at a 21.8x EV/EBITDA multiple; the debate is whether price-cost spread and factory utilisation can hold through the next cycle.",
       "The catalyst to watch is Backlog conversion and nuclear. For Curtiss-Wright, the view would improve if the working capital and capex test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "CW: does 10.7% growth persist after the latest quarter?",
       "What happens to the 18.9% margin if materials, labour and capacity rises?",
-      "CW: what does the 21.4x EV/EBITDA multiple require from free cash flow?"
+      "CW: what does the 21.8x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

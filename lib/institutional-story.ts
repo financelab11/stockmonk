@@ -1922,6 +1922,7 @@ export function generateInstitutionalStory(
     });
     return {
       ...resolvedBase,
+      narrativeUpdatedAt: new Date().toISOString().slice(0, 10),
       researchMeta: metaFor("curated-v2"),
       executiveQuestions: questionsFor(bundle, note, lens),
       industry: industryBlock(bundle, note, lens),

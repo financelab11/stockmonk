@@ -10,15 +10,15 @@ export const EPAM: StockStory = {
     "EPAM growth: revenue +6.6% to $5.6B, with a 16.8% multi-year CAGR.",
     "EPAM profitability: operating margin 10.5%, 12.0% ROIC and 11.8% ROE.",
     "EPAM cash: $470.4M of free cash flow and $940.2M of net cash.",
-    "EPAM valuation: P/E 19.7x and EV/EBITDA 10.3x against 17.7x for peers."
+    "EPAM valuation: P/E 19.9x and EV/EBITDA 10.4x against 17.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1352010/000135201026000015/epam-20251231.htm",
   "irUrl": "https://www.epam.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const EPAM: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 10.3x EV/EBITDA, versus a five-year median of 12.8x, the market is capitalising the current cash flow and a path to seats, usage and renewals. EPAM Systems: The FCF yield is 5.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 10.4x EV/EBITDA, versus a five-year median of 12.8x, the market is capitalising the current cash flow and a path to seats, usage and renewals. EPAM Systems: The FCF yield is 5.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for EPAM Systems is 6 companies in Information Technology Services. Median peer revenue growth was 7.3%, operating margin 15.7% and return on invested capital 7.5%. EPAM Systems grew 6.6% and earned 10.5%, a -5.2% margin gap to that peer median.",
-      "Digital-engineering talent and client relationships. For EPAM Systems, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 20.7x trailing earnings and 17.7x EV/EBITDA; EPAM Systems trades at 19.7x and 10.3x. The competitive test is whether seats, usage and renewals can keep the 10.5% operating margin against that peer set."
+      "Digital-engineering talent and client relationships. For EPAM Systems, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 22.9x trailing earnings and 17.4x EV/EBITDA; EPAM Systems trades at 19.9x and 10.4x. The competitive test is whether seats, usage and renewals can keep the 10.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const EPAM: StockStory = {
     },
     {
       "title": "8.3% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $470.4M on $5.6B of revenue, a 8.3% margin. At 10.3x EV/EBITDA versus a five-year median of 12.8x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was $470.4M on $5.6B of revenue, a 8.3% margin. At 10.4x EV/EBITDA versus a five-year median of 12.8x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "EPAM free cash flow: $470.4M.",
         "EPAM net debt / EBITDA: -1.3x.",
-        "Five-year P/E median: 23.7x."
+        "Five-year P/E median: 23.5x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -13.8% over the past year and -18.2% year to date, ending at $164.06. That is 60.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -89.4%.",
-      "The price is 17.4% above its 50-day average and -31.0% below its 200-day average. For EPAM Systems, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -17.9% over the past year and -17.4% year to date, ending at $165.52. That is 61.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -88.5%.",
+      "The price is 17.2% above its 50-day average and -30.1% below its 200-day average. For EPAM Systems, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "EPAM 1Y -13.8%; YTD -18.2%; five-year cumulative -72.4%."
+        "detail": "EPAM 1Y -17.9%; YTD -17.4%; five-year cumulative -71.1%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $139.78; 200-day average $237.93."
+        "detail": "50-day average $141.19; 200-day average $236.66."
       },
       {
         "title": "Risk",
-        "detail": "EPAM maximum drawdown -89.4%; 52-week range $73.06 to $222.53; the dates differ by ticker."
+        "detail": "EPAM maximum drawdown -88.5%; 52-week range $73.06 to $222.53; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const EPAM: StockStory = {
     "paragraphs": [
       "EPAM provides digital-engineering services, so client spending, headcount and utilisation drive margins. Revenue was $5.6B, +6.6% year over year, at a 10.5% operating margin and $470.4M of free cash flow. The latest quarter (Q3 FY26) grew 2.3%.",
       "Americas at 58.0% and Europe at 42.0%. North America is 58.0% of revenue. The operating margin is 10.5% against a 15.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $164.06, the equity is worth $8.4B. 19.7x trailing earnings and 10.3x EV/EBITDA compare with peer medians of 20.7x and 17.7x. The 10.3x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $165.52, the equity is worth $8.4B. 19.9x trailing earnings and 10.4x EV/EBITDA compare with peer medians of 22.9x and 17.4x. EPAM Systems: The 10.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const EPAM: StockStory = {
     "paragraphs": [
       "Revenue compounded at 16.8% from the first to the latest fiscal year for EPAM Systems. The latest quarter (Q3 FY26) grew 2.3%. The current-year consensus looks for 3.7% revenue growth and $13.28 of EPS.",
       "Americas is 58.0% of revenue and the largest source of incremental growth. AI engineering and headcount.",
-      "The next evidence is the reported revenue run rate of $5.6B against the 16.8% historical CAGR and the -13.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $5.6B against the 16.8% historical CAGR and the -17.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const EPAM: StockStory = {
   "cash": {
     "paragraphs": [
       "EPAM Systems generated $470.4M, a 8.3% margin. Capital expenditure was $42.2M, or 0.8% of revenue. Operating cash flow covered 173.4% of net income, which is the first test of earnings quality.",
-      "Net debt is -$940.2M, or -1.3x EBITDA. EPAM Systems bought back 7.9% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$940.2M, or -1.3x EBITDA. EPAM Systems bought back 7.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is deferred revenue and cash conversion: the 8.3% FCF margin and -$940.2M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const EPAM: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 19.7x trailing earnings and 10.3x EV/EBITDA, versus peer medians of 20.7x and 17.7x. The five-year P/E range is 9.7x to 39.1x, with a median of 23.7x. EPAM Systems: On EV/EBITDA the stock is 41.9% below the peer median.",
-      "On the current-year consensus EPS of $13.28, the shares trade at 12.4x, which is a third-party estimate rather than a company forecast. 10.3x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.6% and the earnings yield is 5.1%."
+      "The shares trade at 19.9x trailing earnings and 10.4x EV/EBITDA, versus peer medians of 22.9x and 17.4x. The five-year P/E range is 9.7x to 39.1x, with a median of 23.5x. EPAM Systems: On EV/EBITDA the stock is 40.3% below the peer median.",
+      "On the current-year consensus EPS of $13.28, the shares trade at 12.5x, which is a third-party estimate rather than a company forecast. EPAM Systems: 10.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 5.6% and the earnings yield is 5.0%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "EPAM P/E 19.7x; EV/EBITDA 10.3x; EV/Sales 1.3x."
+        "detail": "EPAM P/E 19.9x; EV/EBITDA 10.4x; EV/Sales 1.3x."
       },
       {
         "title": "History",
-        "detail": "P/E median 23.7x; EV/EBITDA median 12.8x."
+        "detail": "P/E median 23.5x; EV/EBITDA median 12.8x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 5.6%; forward P/E 12.4x."
+        "detail": "FCF yield 5.6%; forward P/E 12.5x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $174.12, with a range of $138.00 to $215.00. That is the third-party view for EPAM Systems dated Dec 1, 2026, not a Stockmonk target.",
+      "17 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $175.06, with a range of $138.00 to $215.00. That is the third-party view for EPAM Systems dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $5.7B of revenue and $13.28 of EPS, implying 3.7% revenue growth. The next fiscal year is $5.8B and $14.32. EPS estimates are +1.0% over 30 days and +1.0% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 10.3x EV/EBITDA and 5.6% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 10.4x EV/EBITDA and 5.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const EPAM: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "17 analysts; consensus dated Dec 1, 2026."
+        "detail": "17 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const EPAM: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 19.7x trailing earnings and 10.3x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 19.9x trailing earnings and 10.4x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 5.6% FCF yield and the peer multiple spread for EPAM."
       },
       {
@@ -297,13 +297,13 @@ export const EPAM: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "EPAM Systems combines 6.6% revenue growth, 10.5% operating margin and $470.4M of free cash flow. The evidence supports a profitable business at a 10.3x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "EPAM Systems combines 6.6% revenue growth, 10.5% operating margin and $470.4M of free cash flow. The evidence supports a profitable business at a 10.4x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
       "The catalyst to watch is AI engineering and headcount. For EPAM Systems, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "EPAM: does 6.6% growth persist after the latest quarter?",
       "What happens to the 10.5% margin if R&D and sales efficiency rises?",
-      "EPAM: what does the 10.3x EV/EBITDA multiple require from free cash flow?"
+      "EPAM: what does the 10.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -1,7 +1,8 @@
 {
   "ticker": "IBM",
   "cik": "0000051143",
-  "entityName": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+  "entityName": "INTERNATIONAL BUSINESS MACHINES CORP",
+  "sharesOutstanding": 945120805,
   "quarterly": [
     {
       "period": "Q4",

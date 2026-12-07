@@ -2,6 +2,7 @@
   "ticker": "OSCR",
   "cik": "0001568651",
   "entityName": "Oscar Health, Inc.",
+  "sharesOutstanding": 339281000,
   "quarterly": [
     {
       "period": "Q4",

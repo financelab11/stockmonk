@@ -1,7 +1,7 @@
 {
   "ticker": "APH",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/APH/analysis",
   "targetMean": 105.78947,
   "targetHigh": 130,
@@ -97,9 +97,9 @@
   },
   "revisions": {
     "eps7d": 0.00039153162940630537,
-    "eps30d": 0.00014458409151818508,
+    "eps30d": 0.00039153162940630537,
     "eps60d": 0.06162058161863504,
-    "eps90d": 0.0657254943221528,
+    "eps90d": 0.06559736092638091,
     "revenue30d": null
   }
 }

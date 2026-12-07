@@ -1,9 +1,9 @@
 {
   "ticker": "SPGI",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/SPGI/analysis",
-  "targetMean": 530.3333,
+  "targetMean": 530.6667,
   "targetHigh": 572,
   "targetLow": 500,
   "recommendationKey": "strong_buy",
@@ -30,26 +30,26 @@
       "endDate": "2027-03-31",
       "revenueAvg": 3949581950,
       "revenueGrowth": -0.0531,
-      "epsAvg": 5.08087,
-      "epsGrowth": 0.0223,
+      "epsAvg": 5.07035,
+      "epsGrowth": 0.0202,
       "analystCount": 19
     },
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 14713156270,
-      "revenueGrowth": -0.040599998,
-      "epsAvg": 17.93252,
-      "epsGrowth": 0.0057,
-      "analystCount": 20
+      "revenueAvg": 14689594360,
+      "revenueGrowth": -0.0421,
+      "epsAvg": 17.93826,
+      "epsGrowth": 0.0061000003,
+      "analystCount": 19
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 15688175590,
-      "revenueGrowth": 0.066300005,
-      "epsAvg": 20.13056,
-      "epsGrowth": 0.122600004,
+      "revenueAvg": 15686675130,
+      "revenueGrowth": 0.0679,
+      "epsAvg": 20.12306,
+      "epsGrowth": 0.121800005,
       "analystCount": 24
     }
   ],
@@ -96,10 +96,10 @@
     "analystCount": 21
   },
   "revisions": {
-    "eps7d": -0.0007789819742011206,
-    "eps30d": -0.00041973127165195745,
-    "eps60d": 0.003334092395594901,
-    "eps90d": 0.0032094835567813007,
+    "eps7d": -0.0004591424511743991,
+    "eps30d": -0.00009977675647498963,
+    "eps60d": 0.003751844447018371,
+    "eps90d": 0.0035305997432188985,
     "revenue30d": null
   }
 }

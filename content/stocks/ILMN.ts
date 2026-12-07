@@ -10,15 +10,15 @@ export const ILMN: StockStory = {
     "ILMN growth: revenue +5.8% to $4.5B, with a 3.9% multi-year CAGR.",
     "ILMN profitability: operating margin 21.2%, 16.5% ROIC and 28.5% ROE.",
     "ILMN cash: $1.1B of free cash flow and $452M of net debt.",
-    "ILMN valuation: P/E 36.0x and EV/EBITDA 27.7x against 23.2x for peers."
+    "ILMN valuation: P/E 35.6x and EV/EBITDA 27.4x against 23.7x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1110803/000111080326000024/ilmn-20251228.htm",
   "irUrl": "https://www.illumina.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const ILMN: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 27.7x EV/EBITDA, versus a five-year median of 186.2x, the market is capitalising the current cash flow and a path to patients, price and patent life. The FCF yield is 3.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 27.4x EV/EBITDA, versus a five-year median of 185.6x, the market is capitalising the current cash flow and a path to patients, price and patent life. Illumina: The FCF yield is 3.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Illumina is 6 companies in Diagnostics & Research. Median peer revenue growth was 7.1%, operating margin 19.1% and return on invested capital 7.9%. Illumina grew 5.8% and earned 21.2%, a 2.0% margin gap to that peer median.",
-      "Sequencing installed base and consumables. For Illumina, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 33.0x trailing earnings and 23.2x EV/EBITDA; Illumina trades at 36.0x and 27.7x. The competitive test is whether patients, price and patent life can keep the 21.2% operating margin against that peer set."
+      "Sequencing installed base and consumables. For Illumina, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 33.9x trailing earnings and 23.7x EV/EBITDA; Illumina trades at 35.6x and 27.4x. The competitive test is whether patients, price and patent life can keep the 21.2% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,28 +79,28 @@ export const ILMN: StockStory = {
     },
     {
       "title": "23.3% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.1B on $4.5B of revenue, a 23.3% margin. At 27.7x EV/EBITDA versus a five-year median of 186.2x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $1.1B on $4.5B of revenue, a 23.3% margin. At 27.4x EV/EBITDA versus a five-year median of 185.6x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "ILMN free cash flow: $1.1B.",
         "ILMN net debt / EBITDA: 0.4x.",
-        "Five-year P/E median: 31.5x."
+        "Five-year P/E median: 32.2x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +65.5% over the past year and +58.5% year to date, ending at $212.99. That is 51.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -85.0%.",
-      "The price is 47.5% above its 50-day average and -3.9% below its 200-day average. For Illumina, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +64.6% over the past year and +56.9% year to date, ending at $210.75. That is 49.9% of the 52-week range. The largest peak-to-trough drawdown in the available year was -85.0%.",
+      "The price is 45.9% above its 50-day average and -4.4% below its 200-day average. For Illumina, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ILMN 1Y +65.5%; YTD +58.5%; five-year cumulative -38.8%."
+        "detail": "ILMN 1Y +64.6%; YTD +56.9%; five-year cumulative -38.4%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $144.38; 200-day average $221.72."
+        "detail": "50-day average $144.40; 200-day average $220.42."
       },
       {
         "title": "Risk",
@@ -112,7 +112,7 @@ export const ILMN: StockStory = {
     "paragraphs": [
       "Illumina sells gene-sequencing instruments and consumables, a platform business where installed-base growth and consumable pull-through drive revenue. Revenue was $4.5B, +5.8% year over year, at a 21.2% operating margin and $1.1B of free cash flow. The latest quarter (Q3 FY26) grew 4.2%.",
       "Sequencing at 91.8% and Microarray at 8.2%. Americas is 55.4% of revenue. The operating margin is 21.2% against a 19.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $212.99, the equity is worth $32.2B. 36.0x trailing earnings and 27.7x EV/EBITDA compare with peer medians of 33.0x and 23.2x. The 27.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $210.75, the equity is worth $31.9B. 35.6x trailing earnings and 27.4x EV/EBITDA compare with peer medians of 33.9x and 23.7x. Illumina: The 27.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const ILMN: StockStory = {
     "paragraphs": [
       "Revenue compounded at 3.9% from the first to the latest fiscal year for Illumina. The latest quarter (Q3 FY26) grew 4.2%. The current-year consensus looks for 6.6% revenue growth and $5.48 of EPS.",
       "Sequencing is 91.8% of revenue and the largest source of incremental growth. NovaSeq X adoption and consumables.",
-      "The next evidence is the reported revenue run rate of $4.5B against the 3.9% historical CAGR and the +65.5% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $4.5B against the 3.9% historical CAGR and the +64.6% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const ILMN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 36.0x trailing earnings and 27.7x EV/EBITDA, versus peer medians of 33.0x and 23.2x. The five-year P/E range is 17.3x to 38.3x, with a median of 31.5x. On EV/EBITDA the stock is 19.4% above the peer median.",
-      "On the current-year consensus EPS of $5.48, the shares trade at 38.9x, which is a third-party estimate rather than a company forecast. 27.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.3% and the earnings yield is 2.8%."
+      "The shares trade at 35.6x trailing earnings and 27.4x EV/EBITDA, versus peer medians of 33.9x and 23.7x. The five-year P/E range is 17.3x to 38.3x, with a median of 32.2x. On EV/EBITDA the stock is 15.7% above the peer median.",
+      "On the current-year consensus EPS of $5.48, the shares trade at 38.5x, which is a third-party estimate rather than a company forecast. Illumina: 27.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Illumina: The FCF yield is 3.3% and the earnings yield is 2.8%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "ILMN P/E 36.0x; EV/EBITDA 27.7x; EV/Sales 7.2x."
+        "detail": "ILMN P/E 35.6x; EV/EBITDA 27.4x; EV/Sales 7.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 31.5x; EV/EBITDA median 186.2x."
+        "detail": "P/E median 32.2x; EV/EBITDA median 185.6x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.3%; forward P/E 38.9x."
+        "detail": "FCF yield 3.3%; forward P/E 38.5x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $257.45, with a range of $165.00 to $365.00. That is the third-party view for Illumina dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $4.6B of revenue and $5.48 of EPS, implying 6.6% revenue growth. The next fiscal year is $5B and $6.18. EPS estimates are +2.3% over 30 days and +2.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 27.7x EV/EBITDA and 3.3% FCF yield are the independent checks on it."
+      "20 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $256.95, with a range of $165.00 to $365.00. That is the third-party view for Illumina dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $4.6B of revenue and $5.48 of EPS, implying 6.6% revenue growth. The next fiscal year is $5B and $6.18. EPS estimates are +0.1% over 30 days and +2.4% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 27.4x EV/EBITDA and 3.3% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const ILMN: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "ILMN 30-day EPS revision +2.3%; 90-day +2.3%."
+        "detail": "ILMN 30-day EPS revision +0.1%; 90-day +2.4%."
       },
       {
         "title": "Coverage",
-        "detail": "20 analysts; consensus dated Dec 1, 2026."
+        "detail": "20 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const ILMN: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 36.0x trailing earnings and 27.7x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 35.6x trailing earnings and 27.4x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 3.3% FCF yield and the peer multiple spread for ILMN."
       },
       {
@@ -297,13 +297,13 @@ export const ILMN: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Illumina combines 5.8% revenue growth, 21.2% operating margin and $1.1B of free cash flow. The evidence supports a profitable business at a 27.7x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "Illumina combines 5.8% revenue growth, 21.2% operating margin and $1.1B of free cash flow. The evidence supports a profitable business at a 27.4x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is NovaSeq X adoption and consumables. For Illumina, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "ILMN: does 5.8% growth persist after the latest quarter?",
       "What happens to the 21.2% margin if R&D, manufacturing and commercial spend rises?",
-      "ILMN: what does the 27.7x EV/EBITDA multiple require from free cash flow?"
+      "ILMN: what does the 27.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

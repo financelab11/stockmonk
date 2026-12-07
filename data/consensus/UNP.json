@@ -1,7 +1,7 @@
 {
   "ticker": "UNP",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/UNP/analysis",
   "targetMean": 329.95834,
   "targetHigh": 375,
@@ -96,10 +96,10 @@
     "analystCount": 21
   },
   "revisions": {
-    "eps7d": -0.00006302355106568847,
-    "eps30d": 0.008492910449189983,
-    "eps60d": 0.00890781745831104,
-    "eps90d": 0.008764840747547131,
+    "eps7d": 0,
+    "eps30d": 0.00009492997964710703,
+    "eps60d": 0.009087175274668846,
+    "eps90d": 0.00890781745831104,
     "revenue30d": null
   }
 }

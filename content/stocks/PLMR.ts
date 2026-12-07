@@ -170,11 +170,11 @@ export const PLMR: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Palomar Holdings is 5 companies in Insurance - Property & Casualty. For Palomar Holdings, median peer revenue growth was 8.3%, operating margin 22.3% and return on invested capital 17.9%. Palomar Holdings grew 58.4% and earned 22.8%, a 0.5% margin gap to that peer median.",
-      "Palomar Holdings's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For Palomar Holdings, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 12.8x trailing earnings and 9.4x EV/EBITDA; Palomar Holdings trades at 19.9x and 17.3x. For Palomar Holdings, the competitive test is whether premiums, reserves and float can keep the 22.8% operating margin against that peer set."
+      "Palomar Holdings's position depends on premiums, reserves and float and the cost advantage implied by claims, reserves and acquisition expenses. For Palomar Holdings, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 12.8x trailing earnings and 9.3x EV/EBITDA; Palomar Holdings trades at 20.6x and 17.9x. For Palomar Holdings, the competitive test is whether premiums, reserves and float can keep the 22.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -218,28 +218,28 @@ export const PLMR: StockStory = {
       "evidence": [
         "PLMR free cash flow: $451.7M.",
         "PLMR net debt / EBITDA: -0.4x.",
-        "Five-year P/E median: 42.9x."
+        "Five-year P/E median: 42.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +34.8% over the past year and +25.2% year to date, ending at $163.96. That is 92.2% of the 52-week range. Palomar insures the earthquake cover most carriers will not write: The largest peak-to-trough drawdown in the available year was -39.1%.",
-      "The price is 24.8% above its 50-day average and 35.5% above its 200-day average. For Palomar Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +42.3% over the past year and +29.5% year to date, ending at $169.69. That is 95.3% of the 52-week range. Palomar insures the earthquake cover most carriers will not write: The largest peak-to-trough drawdown in the available year was -41.0%.",
+      "The price is 28.3% above its 50-day average and 39.7% above its 200-day average. For Palomar Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "PLMR 1Y +34.8%; YTD +25.2%; five-year cumulative +131.1%."
+        "detail": "PLMR 1Y +42.3%; YTD +29.5%; five-year cumulative +154.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $131.38; 200-day average $121.01."
+        "detail": "50-day average $132.23; 200-day average $121.44."
       },
       {
         "title": "Risk",
-        "detail": "PLMR maximum drawdown -39.1%; 52-week range $100.81 to $169.32; the dates differ by ticker."
+        "detail": "PLMR maximum drawdown -41.0%; 52-week range $100.81 to $173.11; the dates differ by ticker."
       }
     ]
   },
@@ -254,12 +254,12 @@ export const PLMR: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 17.3x EV/EBITDA, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Palomar Holdings, the FCF yield is 10.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.9x EV/EBITDA, the market is capitalising the current cash flow and a path to premiums, reserves and float. For Palomar Holdings, the FCF yield is 10.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

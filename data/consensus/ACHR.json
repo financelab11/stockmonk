@@ -1,12 +1,12 @@
 {
   "ticker": "ACHR",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ACHR/analysis",
   "targetMean": 9.98333,
   "targetHigh": 18,
   "targetLow": 6.35,
-  "recommendationKey": "none",
+  "recommendationKey": "buy",
   "analystCount": 9,
   "distribution": {
     "strongBuy": 3,
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 5640140,
       "revenueGrowth": 17.8005,
-      "epsAvg": -0.33,
-      "epsGrowth": null,
+      "epsAvg": -0.23249,
+      "epsGrowth": -0.6884,
       "analystCount": 2
     },
     {
@@ -30,9 +30,9 @@
       "endDate": "2027-03-31",
       "revenueAvg": 8070670,
       "revenueGrowth": 4.0442,
-      "epsAvg": -0.35,
-      "epsGrowth": null,
-      "analystCount": 1
+      "epsAvg": -0.32725,
+      "epsGrowth": -0.16870001,
+      "analystCount": 4
     },
     {
       "period": "Current fiscal year",
@@ -55,10 +55,10 @@
   ],
   "history": [
     {
-      "quarter": "2025-09-30",
-      "endDate": "2025-09-30",
-      "epsActual": -0.1155,
-      "epsEstimate": -0.20018,
+      "quarter": "2025-12-31",
+      "endDate": "2025-12-31",
+      "epsActual": -0.1377,
+      "epsEstimate": -0.1681,
       "revenueActual": null,
       "revenueEstimate": null
     },
@@ -67,6 +67,14 @@
       "endDate": "2026-03-31",
       "epsActual": -0.187,
       "epsEstimate": -0.24437,
+      "revenueActual": null,
+      "revenueEstimate": null
+    },
+    {
+      "quarter": "2026-06-30",
+      "endDate": "2026-06-30",
+      "epsActual": -0.219,
+      "epsEstimate": -0.2506,
       "revenueActual": null,
       "revenueEstimate": null
     },
@@ -83,8 +91,8 @@
     "endDate": "2026-12-31",
     "revenueAvg": 5640140,
     "revenueGrowth": 17.8005,
-    "epsAvg": -0.33,
-    "epsGrowth": null,
+    "epsAvg": -0.23249,
+    "epsGrowth": -0.6884,
     "analystCount": 2
   },
   "revisions": {

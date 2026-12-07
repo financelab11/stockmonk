@@ -161,11 +161,11 @@ export const RCL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Royal Caribbean Cruises is 4 companies in Travel Services. For Royal Caribbean Cruises, median peer revenue growth was 10.5%, operating margin 19.9% and return on invested capital 27.4%. Royal Caribbean Cruises grew 9.7% and earned 27.6%, a 7.7% margin gap to that peer median.",
-      "Royal Caribbean Cruises's position depends on users, engagement and take rate and the cost advantage implied by fulfilment, content and customer acquisition. For Royal Caribbean Cruises, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 14.4x trailing earnings and 10.1x EV/EBITDA; Royal Caribbean Cruises trades at 18.9x and 15.3x. For Royal Caribbean Cruises, the competitive test is whether users, engagement and take rate can keep the 27.6% operating margin against that peer set."
+      "Royal Caribbean Cruises's position depends on users, engagement and take rate and the cost advantage implied by fulfilment, content and customer acquisition. For Royal Caribbean Cruises, the industry frame is online penetration, advertising budgets and platform competition. Peers trade at 15.1x trailing earnings and 10.2x EV/EBITDA; Royal Caribbean Cruises trades at 19.4x and 15.7x. For Royal Caribbean Cruises, the competitive test is whether users, engagement and take rate can keep the 27.6% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -205,32 +205,32 @@ export const RCL: StockStory = {
     },
     {
       "title": "7.9% free-cash-flow margin funds the debate",
-      "thesis": "For Royal Caribbean Cruises, free cash flow was $1.5B on $19.1B of revenue, a 7.9% margin. At 15.3x EV/EBITDA versus a five-year median of 19.3x, the market is paying for the current cash profile and working capital and capital intensity.",
+      "thesis": "For Royal Caribbean Cruises, free cash flow was $1.5B on $19.1B of revenue, a 7.9% margin. At 15.7x EV/EBITDA versus a five-year median of 19.2x, the market is paying for the current cash profile and working capital and capital intensity.",
       "evidence": [
         "RCL free cash flow: $1.5B.",
         "RCL net debt / EBITDA: 3.3x.",
-        "Five-year P/E median: 27.4x."
+        "Five-year P/E median: 26.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +22.8% over the past year and +15.2% year to date, ending at $320.93. That is 73.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -75.8%.",
-      "The price is 10.8% above its 50-day average and 119.7% above its 200-day average. For Royal Caribbean Cruises, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +29.7% over the past year and +18.3% year to date, ending at $329.62. That is 80.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -83.3%.",
+      "The price is 13.6% above its 50-day average and 124.6% above its 200-day average. For Royal Caribbean Cruises, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "RCL 1Y +22.8%; YTD +15.2%; five-year cumulative +416.5%."
+        "detail": "RCL 1Y +29.7%; YTD +18.3%; five-year cumulative +371.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $289.73; 200-day average $146.06."
+        "detail": "50-day average $290.09; 200-day average $146.77."
       },
       {
         "title": "Risk",
-        "detail": "RCL maximum drawdown -75.8%; 52-week range $222.22 to $356.39; the dates differ by ticker."
+        "detail": "RCL maximum drawdown -83.3%; 52-week range $222.22 to $356.39; the dates differ by ticker."
       }
     ]
   },
@@ -245,12 +245,12 @@ export const RCL: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 15.3x EV/EBITDA, versus a five-year median of 19.3x, the market is capitalising the current cash flow and a path to users, engagement and take rate. For Royal Caribbean Cruises, the FCF yield is 1.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 15.7x EV/EBITDA, versus a five-year median of 19.2x, the market is capitalising the current cash flow and a path to users, engagement and take rate. For Royal Caribbean Cruises, the FCF yield is 1.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

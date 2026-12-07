@@ -10,22 +10,22 @@ export const MRNA: StockStory = {
     "MRNA growth: revenue +13.1% to $2.5B, with a 46.4% multi-year CAGR.",
     "MRNA profitability: operating margin -116.0%, -31.2% ROIC and -40.8% ROE.",
     "MRNA cash: -$2B of free cash flow and $7.4B of net cash.",
-    "MRNA valuation: P/E not meaningful and EV/EBITDA not meaningful against 21.5x for peers."
+    "MRNA valuation: P/E not meaningful and EV/EBITDA not meaningful against 22.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231.htm",
   "irUrl": "https://www.modernatx.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is Moderna's growth engine durable?",
-      "answer": "Revenue compounded at 46.4% from the first to the latest fiscal year, and the latest quarter grew 29.2%. The current-year consensus looks for 24.2% revenue growth and -$7.29 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Respiratory vaccines and oncology."
+      "answer": "Revenue compounded at 46.4% from the first to the latest fiscal year, and the latest quarter grew 29.2%. The current-year consensus looks for 24.1% revenue growth and -$7.24 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Respiratory vaccines and oncology."
     },
     {
       "question": "Can the -116.0% operating margin hold?",
@@ -39,7 +39,7 @@ export const MRNA: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for Moderna is 6 companies in Biotechnology. Moderna: Median peer revenue growth was 61.0%, operating margin -10.7% and return on invested capital -23.7%. Moderna grew 13.1% and earned -116.0%, a -105.3% margin gap to that peer median.",
-      "mRNA platform. For Moderna, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 26.7x trailing earnings and 21.5x EV/EBITDA; Moderna trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -116.0% operating margin against that peer set."
+      "mRNA platform. For Moderna, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 28.4x trailing earnings and 22.9x EV/EBITDA; Moderna trades at not available and not available. The competitive test is whether patients, price and patent life can keep the -116.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -59,11 +59,11 @@ export const MRNA: StockStory = {
   "pillars": [
     {
       "title": "46.4% revenue CAGR is the base",
-      "thesis": "Revenue compounded at 46.4% from the first to the latest fiscal year. The current-year consensus expects 24.2% growth, a third-party estimate that assumes Respiratory vaccines and oncology.",
+      "thesis": "Revenue compounded at 46.4% from the first to the latest fiscal year. The current-year consensus expects 24.1% growth, a third-party estimate that assumes Respiratory vaccines and oncology.",
       "evidence": [
         "MRNA revenue CAGR: 46.4%.",
         "MRNA latest quarter growth: +29.2%.",
-        "Current-year consensus growth: 24.2%."
+        "Current-year consensus growth: 24.1%."
       ],
       "scoreKey": "growth"
     },
@@ -90,21 +90,21 @@ export const MRNA: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +909.1% over the past year and +690.0% year to date, ending at $243.80. That is 85.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -85.5%.",
-      "The price is 107.8% above its 50-day average and 250.0% above its 200-day average. For Moderna, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +893.9% over the past year and +720.9% year to date, ending at $253.34. That is 89.3% of the 52-week range. The largest peak-to-trough drawdown in the available year was -85.7%.",
+      "The price is 110.7% above its 50-day average and 261.1% above its 200-day average. For Moderna, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MRNA 1Y +909.1%; YTD +690.0%; five-year cumulative -21.5%."
+        "detail": "MRNA 1Y +893.9%; YTD +720.9%; five-year cumulative -4.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $117.30; 200-day average $69.66."
+        "detail": "50-day average $120.21; 200-day average $70.15."
       },
       {
         "title": "Risk",
-        "detail": "MRNA maximum drawdown -85.5%; 52-week range $23.92 to $280.80; the dates differ by ticker."
+        "detail": "MRNA maximum drawdown -85.7%; 52-week range $24.70 to $280.80; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const MRNA: StockStory = {
     "paragraphs": [
       "Moderna is an mRNA platform company whose post-Covid value depends on respiratory vaccines, oncology and the cash runway to commercialise them. Revenue was $2.5B, +13.1% year over year, at a -116.0% operating margin and $2B of cash burn. The latest quarter (Q3 FY26) grew 29.2%.",
       "Moderna reports a single consolidated revenue line. The US is 61.7% of revenue. The operating margin is -116.0% against a -10.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $243.80, the equity is worth $98.6B. For Moderna, there is no meaningful earnings multiple on the current data. For Moderna, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $253.34, the equity is worth $102.5B. For Moderna, there is no meaningful earnings multiple on the current data. For Moderna, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const MRNA: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 46.4% from the first to the latest fiscal year for Moderna. The latest quarter (Q3 FY26) grew 29.2%. The current-year consensus looks for 24.2% revenue growth and -$7.29 of EPS.",
+      "Revenue compounded at 46.4% from the first to the latest fiscal year for Moderna. The latest quarter (Q3 FY26) grew 29.2%. The current-year consensus looks for 24.1% revenue growth and -$7.24 of EPS.",
       "Moderna reports one consolidated revenue line. Respiratory vaccines and oncology.",
-      "The next evidence is the reported revenue run rate of $2.5B against the 46.4% historical CAGR and the +909.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2.5B against the 46.4% historical CAGR and the +893.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,7 +159,7 @@ export const MRNA: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 24.2%."
+        "detail": "Consensus revenue growth 24.1%."
       }
     ]
   },
@@ -207,13 +207,13 @@ export const MRNA: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "Moderna: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 26.7x and 21.5x. The five-year P/E range is 2.6x to 19.7x, with a median of 4.5x. ",
-      "For Moderna, no positive current-year EPS estimate is available for a forward multiple. For Moderna, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. Moderna: The FCF yield is -2.0% and the earnings yield is not meaningful."
+      "Moderna: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 28.4x and 22.9x. The five-year P/E range is 2.6x to 19.7x, with a median of 4.5x. ",
+      "For Moderna, no positive current-year EPS estimate is available for a forward multiple. For Moderna, no meaningful EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -1.9% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "MRNA P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 36.1x."
+        "detail": "MRNA P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 37.7x."
       },
       {
         "title": "History",
@@ -221,15 +221,15 @@ export const MRNA: StockStory = {
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield -2.0%; forward P/E not available."
+        "detail": "FCF yield -1.9%; forward P/E not available."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $163.74, with a range of $45.00 to $305.00. That is the third-party view for Moderna dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $2.4B of revenue and -$7.29 of EPS, implying 24.2% revenue growth. The next fiscal year is $2.7B and -$4.45. EPS estimates are -14.2% over 30 days and -14.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and -2.0% FCF yield are the independent checks on it."
+      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $166.37, with a range of $45.00 to $305.00. That is the third-party view for Moderna dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $2.4B of revenue and -$7.24 of EPS, implying 24.1% revenue growth. The next fiscal year is $2.7B and -$4.33. EPS estimates are -14.7% over 30 days and -13.8% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and -1.9% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -238,11 +238,11 @@ export const MRNA: StockStory = {
       },
       {
         "title": "Revisions",
-        "detail": "MRNA 30-day EPS revision -14.2%; 90-day -14.6%."
+        "detail": "MRNA 30-day EPS revision -14.7%; 90-day -13.8%."
       },
       {
         "title": "Coverage",
-        "detail": "19 analysts; consensus dated Dec 1, 2026."
+        "detail": "19 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -259,7 +259,7 @@ export const MRNA: StockStory = {
         "title": "Multiple compression",
         "severity": "Medium",
         "detail": "For Moderna, the not available trailing earnings and not available EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the -2.0% FCF yield and the peer multiple spread for MRNA."
+        "watch": "Forward estimates, the -1.9% FCF yield and the peer multiple spread for MRNA."
       },
       {
         "title": "Margin and cost pressure",

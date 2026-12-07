@@ -2,6 +2,7 @@
   "ticker": "FITB",
   "cik": "0000035527",
   "entityName": "Fifth Third Bancorp",
+  "sharesOutstanding": 903645765,
   "quarterly": [
     {
       "period": "Q4",

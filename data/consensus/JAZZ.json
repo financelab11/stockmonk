@@ -1,10 +1,10 @@
 {
   "ticker": "JAZZ",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/JAZZ/analysis",
-  "targetMean": 297.5,
-  "targetHigh": 330,
+  "targetMean": 297.72726,
+  "targetHigh": 333,
   "targetLow": 220,
   "recommendationKey": "strong_buy",
   "analystCount": 22,
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 1284435650,
-      "revenueGrowth": 0.0722,
+      "revenueAvg": 1292893030,
+      "revenueGrowth": 0.0793,
       "epsAvg": 6.64487,
       "epsGrowth": 0.0007,
       "analystCount": 18
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 4808748260,
-      "revenueGrowth": 0.1268,
+      "revenueAvg": 4814725410,
+      "revenueGrowth": 0.1282,
       "epsAvg": 14.90444,
       "epsGrowth": 0.7786,
       "analystCount": 20
@@ -46,10 +46,10 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 5065570230,
-      "revenueGrowth": 0.053400002,
-      "epsAvg": 26.7428,
-      "epsGrowth": 0.7943,
+      "revenueAvg": 5066013080,
+      "revenueGrowth": 0.052199997,
+      "epsAvg": 26.7373,
+      "epsGrowth": 0.7939,
       "analystCount": 20
     }
   ],
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 1284435650,
-    "revenueGrowth": 0.0722,
+    "revenueAvg": 1292893030,
+    "revenueGrowth": 0.0793,
     "epsAvg": 6.64487,
     "epsGrowth": 0.0007,
     "analystCount": 18
   },
   "revisions": {
-    "eps7d": -0.0025517698762662633,
-    "eps30d": -0.0681457686101189,
-    "eps60d": -0.38918056959771286,
-    "eps90d": -0.4049919478273506,
+    "eps7d": 0,
+    "eps30d": -0.0025517698762662633,
+    "eps60d": -0.16545357524610393,
+    "eps90d": -0.38900879606228944,
     "revenue30d": null
   }
 }

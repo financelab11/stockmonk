@@ -15,19 +15,15 @@
   "currency": "USD",
   "isResearch": true,
   "latestPrice": {
-    "close": 51.029998779296875,
-    "prevClose": 50.95000076293945,
-    "changePct": 0.0015701278735920088,
-    "asOf": "2026-11-30",
-    "high52": 61.70000076293945,
-    "low52": 45.83000183105469,
-    "marketCap": 102849713988.69272,
-    "sharesOutstanding": 2015475533,
-    "dividendYield": 0.036,
-    "pe": null,
-    "evEbitda": null,
-    "evSales": null,
-    "pfcf": null
+    "close": 51.880001068115234,
+    "prevClose": 51.349998474121094,
+    "changePct": 0.010321375068029326,
+    "asOf": "2026-12-04",
+    "high52": 61.7,
+    "low52": 45.83,
+    "marketCap": 104562917376,
+    "sharesOutstanding": 2015476398,
+    "dividendYield": 0.0354
   },
   "ttm": null,
   "quarterly": [],
@@ -378,14 +374,14 @@
     "interestCover": null,
     "freeCashFlowTtm": 8609579309.463501,
     "ebitdaTtm": 13798490474.700928,
-    "pe": 12.143510901141697,
-    "evEbitda": 8.851604534187013,
-    "evSales": 2.776304529258277,
-    "pfcf": 11.945962780741457,
-    "fcfYield": 0.08371028927129576,
-    "return1y": 0.11997184248536286,
-    "returnYtd": 0.0649097666795655,
-    "return5y": 0.5050420430900888
+    "pe": 12.345789577501712,
+    "evEbitda": 8.975763288396278,
+    "evSales": 2.815246905222649,
+    "pfcf": 12.144950829486667,
+    "fcfYield": 0.08233874422711575,
+    "return1y": 0.10627585608880641,
+    "returnYtd": 0.08264779063932126,
+    "return5y": 0.5158218561174028
   },
   "factorChips": [
     {
@@ -414,14 +410,14 @@
     },
     {
       "key": "valuation",
-      "label": "Valuation: Above peers",
+      "label": "Valuation: In line",
       "tone": "info",
-      "detail": "68th percentile cheapness on EV/EBITDA within the covered universe."
+      "detail": "66th percentile cheapness on EV/EBITDA within the covered universe."
     }
   ],
   "multipleHistory": [
     {
-      "date": "2021-12-01",
+      "date": "2021-12-06",
       "pe": null,
       "evEbitda": null,
       "evSales": null,
@@ -839,6 +835,13 @@
       "evEbitda": null,
       "evSales": null,
       "pfcf": null
+    },
+    {
+      "date": "2026-12-01",
+      "pe": null,
+      "evEbitda": null,
+      "evSales": null,
+      "pfcf": null
     }
   ],
   "sources": [
@@ -850,8 +853,8 @@
     {
       "name": "Yahoo Finance price history and profile",
       "url": "https://finance.yahoo.com/quote/GSK",
-      "date": "2026-11-30"
+      "date": "2026-12-04"
     }
   ],
-  "updatedAt": "2026-12-01T14:41:06.219Z"
+  "updatedAt": "2026-12-07T07:53:34.155Z"
 }

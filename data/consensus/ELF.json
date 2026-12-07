@@ -1,9 +1,9 @@
 {
   "ticker": "ELF",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/ELF/analysis",
-  "targetMean": 131,
+  "targetMean": 131.0625,
   "targetHigh": 140,
   "targetLow": 110,
   "recommendationKey": "buy",
@@ -21,8 +21,8 @@
       "endDate": "2026-12-31",
       "revenueAvg": 548699460,
       "revenueGrowth": 0.120900005,
-      "epsAvg": 0.77179,
-      "epsGrowth": -0.37759998,
+      "epsAvg": 0.77215,
+      "epsGrowth": -0.3773,
       "analystCount": 19
     },
     {
@@ -30,8 +30,8 @@
       "endDate": "2027-03-31",
       "revenueAvg": 481330560,
       "revenueGrowth": 0.0713,
-      "epsAvg": 0.18458,
-      "epsGrowth": -0.4232,
+      "epsAvg": 0.18427,
+      "epsGrowth": -0.42419997,
       "analystCount": 19
     },
     {
@@ -39,17 +39,17 @@
       "endDate": "2027-03-31",
       "revenueAvg": 2030946890,
       "revenueGrowth": 0.24110001,
-      "epsAvg": 3.90174,
+      "epsAvg": 3.90178,
       "epsGrowth": 0.2466,
       "analystCount": 19
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-03-31",
-      "revenueAvg": 2215765050,
+      "revenueAvg": 2215765090,
       "revenueGrowth": 0.091000006,
-      "epsAvg": 4.19346,
-      "epsGrowth": 0.0748,
+      "epsAvg": 4.19538,
+      "epsGrowth": 0.0752,
       "analystCount": 18
     }
   ],
@@ -91,15 +91,15 @@
     "endDate": "2026-12-31",
     "revenueAvg": 548699460,
     "revenueGrowth": 0.120900005,
-    "epsAvg": 0.77179,
-    "epsGrowth": -0.37759998,
+    "epsAvg": 0.77215,
+    "epsGrowth": -0.3773,
     "analystCount": 19
   },
   "revisions": {
-    "eps7d": 0,
-    "eps30d": 0.07099448272075981,
-    "eps60d": 0.07769476170089362,
-    "eps90d": 0.08127566884488124,
+    "eps7d": 0.000010251836360053446,
+    "eps30d": 0.06709805165680272,
+    "eps60d": 0.07661149020592517,
+    "eps90d": 0.08132271349152242,
     "revenue30d": null
   }
 }

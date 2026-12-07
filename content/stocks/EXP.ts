@@ -10,15 +10,15 @@ export const EXP: StockStory = {
     "EXP growth: revenue +1.6% to $2.3B, with a 8.4% multi-year CAGR.",
     "EXP profitability: operating margin 23.5%, 14.2% ROIC and 24.6% ROE.",
     "EXP cash: $155.5M of free cash flow and $241.2M of net cash.",
-    "EXP valuation: P/E 15.0x and EV/EBITDA 7.6x against 16.9x for peers."
+    "EXP valuation: P/E 15.1x and EV/EBITDA 7.7x against 17.1x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/918646/000119312526230979/exp-20260331.htm",
   "irUrl": "https://www.eaglematerials.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const EXP: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 7.6x EV/EBITDA, versus a five-year median of 8.6x, the market is capitalising the current cash flow and a path to volume, price and cost position. Eagle Materials: The FCF yield is 2.8%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 7.7x EV/EBITDA, versus a five-year median of 8.6x, the market is capitalising the current cash flow and a path to volume, price and cost position. Eagle Materials: The FCF yield is 2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Eagle Materials is 2 companies in Building Materials. Median peer revenue growth was 15.3%, operating margin 13.2% and return on invested capital 4.7%. Eagle Materials grew 1.6% and earned 23.5%, a 10.3% margin gap to that peer median.",
-      "Cement and wallboard capacity. For Eagle Materials, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 19.7x trailing earnings and 16.9x EV/EBITDA; Eagle Materials trades at 15.0x and 7.6x. The competitive test is whether volume, price and cost position can keep the 23.5% operating margin against that peer set."
+      "Cement and wallboard capacity. For Eagle Materials, the industry frame is commodity cycles, construction activity and global supply. Peers trade at 19.9x trailing earnings and 17.1x EV/EBITDA; Eagle Materials trades at 15.1x and 7.7x. The competitive test is whether volume, price and cost position can keep the 23.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const EXP: StockStory = {
     },
     {
       "title": "6.6% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $155.5M on $2.3B of revenue, a 6.6% margin. At 7.6x EV/EBITDA versus a five-year median of 8.6x, the market is paying for the current cash profile and capex and working capital.",
+      "thesis": "Free cash flow was $155.5M on $2.3B of revenue, a 6.6% margin. At 7.7x EV/EBITDA versus a five-year median of 8.6x, the market is paying for the current cash profile and capex and working capital.",
       "evidence": [
         "EXP free cash flow: $155.5M.",
         "EXP net debt / EBITDA: 2.1x.",
-        "Five-year P/E median: 14.8x."
+        "Five-year P/E median: 14.9x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -15.8% over the past year and -12.0% year to date, ending at $185.33. That is 29.6% of the 52-week range. Eagle Materials: The largest peak-to-trough drawdown in the available year was -53.2%.",
-      "The price is -11.9% below its 50-day average and 6.9% above its 200-day average. For Eagle Materials, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -15.0% over the past year and -10.9% year to date, ending at $187.72. That is 32.4% of the 52-week range. Eagle Materials: The largest peak-to-trough drawdown in the available year was -53.6%.",
+      "The price is -10.4% below its 50-day average and 8.1% above its 200-day average. For Eagle Materials, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "EXP 1Y -15.8%; YTD -12.0%; five-year cumulative +24.9%."
+        "detail": "EXP 1Y -15.0%; YTD -10.9%; five-year cumulative +22.5%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $210.38; 200-day average $173.37."
+        "detail": "50-day average $209.43; 200-day average $173.73."
       },
       {
         "title": "Risk",
-        "detail": "EXP maximum drawdown -53.2%; 52-week range $160.02 to $245.53; the dates differ by ticker."
+        "detail": "EXP maximum drawdown -53.6%; 52-week range $160.02 to $245.53; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const EXP: StockStory = {
     "paragraphs": [
       "Eagle Materials makes cement and wallboard, so construction demand, pricing and capacity drive margins. Revenue was $2.3B, +1.6% year over year, at a 23.5% operating margin and $155.5M of free cash flow. The latest quarter (Q2 FY27) grew 2.2%.",
       "Cement at 56.3%, Gypsum Wallboard at 33.1% and Recycled Paperboard at 8.6%. The operating margin is 23.5% against a 13.2% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $185.33, the equity is worth $5.6B. 15.0x trailing earnings and 7.6x EV/EBITDA compare with peer medians of 19.7x and 16.9x. Eagle Materials: The 7.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $187.72, the equity is worth $5.7B. 15.1x trailing earnings and 7.7x EV/EBITDA compare with peer medians of 19.9x and 17.1x. The 7.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const EXP: StockStory = {
     "paragraphs": [
       "Revenue compounded at 8.4% from the first to the latest fiscal year for Eagle Materials. The latest quarter (Q2 FY27) grew 2.2%. The current-year consensus looks for 1.1% revenue growth and $11.20 of EPS.",
       "Cement is 56.3% of revenue and the largest source of incremental growth. Infrastructure spending and pricing.",
-      "The next evidence is the reported revenue run rate of $2.3B against the 8.4% historical CAGR and the -15.8% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $2.3B against the 8.4% historical CAGR and the -15.0% one-year share-price move."
     ],
     "bullets": [
       {
@@ -187,7 +187,7 @@ export const EXP: StockStory = {
   "cash": {
     "paragraphs": [
       "Eagle Materials generated $155.5M, a 6.6% margin. Capital expenditure was $416.7M, or 18.1% of revenue. Operating cash flow covered 144.9% of net income, which is the first test of earnings quality.",
-      "Net debt is -$241.2M, or 2.1x EBITDA. Eagle Materials bought back 6.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$241.2M, or 2.1x EBITDA. Eagle Materials bought back 6.7% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is capex and working capital: the 6.6% FCF margin and -$241.2M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,34 +207,34 @@ export const EXP: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 15.0x trailing earnings and 7.6x EV/EBITDA, versus peer medians of 19.7x and 16.9x. The five-year P/E range is 11.2x to 19.7x, with a median of 14.8x. On EV/EBITDA the stock is 54.8% below the peer median.",
-      "On the current-year consensus EPS of $11.20, the shares trade at 16.5x, which is a third-party estimate rather than a company forecast. Eagle Materials: 7.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.8% and the earnings yield is 6.7%."
+      "The shares trade at 15.1x trailing earnings and 7.7x EV/EBITDA, versus peer medians of 19.9x and 17.1x. The five-year P/E range is 11.2x to 19.7x, with a median of 14.9x. On EV/EBITDA the stock is 54.7% below the peer median.",
+      "On the current-year consensus EPS of $11.20, the shares trade at 16.8x, which is a third-party estimate rather than a company forecast. 7.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.7% and the earnings yield is 6.6%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "EXP P/E 15.0x; EV/EBITDA 7.6x; EV/Sales 2.3x."
+        "detail": "EXP P/E 15.1x; EV/EBITDA 7.7x; EV/Sales 2.3x."
       },
       {
         "title": "History",
-        "detail": "P/E median 14.8x; EV/EBITDA median 8.6x."
+        "detail": "P/E median 14.9x; EV/EBITDA median 8.6x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.8%; forward P/E 16.5x."
+        "detail": "FCF yield 2.7%; forward P/E 16.8x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "10 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $194.10, with a range of $165.00 to $225.00. That is the third-party view for Eagle Materials dated Dec 1, 2026, not a Stockmonk target.",
+      "10 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $191.90, with a range of $148.00 to $225.00. That is the third-party view for Eagle Materials dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $2.3B of revenue and $11.20 of EPS, implying 1.1% revenue growth. The next fiscal year is $2.4B and $11.70. EPS estimates are -7.6% over 30 days and -11.7% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 7.6x EV/EBITDA and 2.8% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 7.7x EV/EBITDA and 2.7% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "EXP target range $165.00 to $225.00."
+        "detail": "EXP target range $148.00 to $225.00."
       },
       {
         "title": "Revisions",
@@ -242,7 +242,7 @@ export const EXP: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "10 analysts; consensus dated Dec 1, 2026."
+        "detail": "10 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const EXP: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 15.0x trailing earnings and 7.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.8% FCF yield and the peer multiple spread for EXP."
+        "detail": "The 15.1x trailing earnings and 7.7x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.7% FCF yield and the peer multiple spread for EXP."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const EXP: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Eagle Materials combines 1.6% revenue growth, 23.5% operating margin and $155.5M of free cash flow. The evidence supports a profitable business at a 7.6x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
+      "Eagle Materials combines 1.6% revenue growth, 23.5% operating margin and $155.5M of free cash flow. The evidence supports a profitable business at a 7.7x EV/EBITDA multiple; the debate is whether price-cost spread can hold through the next cycle.",
       "Eagle Materials: The catalyst to watch is Infrastructure spending and pricing. (2) For Eagle Materials, the view would improve if the capex and working capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "EXP: does 1.6% growth persist after the latest quarter?",
       "What happens to the 23.5% margin if energy, feedstock and maintenance rises?",
-      "EXP: what does the 7.6x EV/EBITDA multiple require from free cash flow?"
+      "EXP: what does the 7.7x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

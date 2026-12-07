@@ -161,11 +161,11 @@ export const INSM: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-25",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
       "The comparison set for Insmed is 6 companies in Biotechnology. For Insmed, median peer revenue growth was 26.0%, operating margin 28.8% and return on invested capital -0.4%. Insmed grew 240.0% and earned -37.1%, a -65.9% margin gap to that peer median.",
-      "Insmed's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Insmed, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 33.0x trailing earnings and 27.7x EV/EBITDA; Insmed trades at not available and not available. For Insmed, the competitive test is whether patients, price and patent life can keep the -37.1% operating margin against that peer set."
+      "Insmed's position depends on patients, price and patent life and the cost advantage implied by R&D, manufacturing and commercial spend. For Insmed, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 34.9x trailing earnings and 29.4x EV/EBITDA; Insmed trades at not available and not available. For Insmed, the competitive test is whether patients, price and patent life can keep the -37.1% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -216,21 +216,21 @@ export const INSM: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -19.3% over the past year and -3.7% year to date, ending at $170.55. That is 65.5% of the 52-week range. The largest peak-to-trough drawdown in the available year was -61.4%.",
-      "The price is 32.7% above its 50-day average and 197.2% above its 200-day average. For Insmed, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -16.8% over the past year and -3.7% year to date, ending at $170.50. That is 68.9% of the 52-week range. Insmed is spending a launch-sized budget to become a two-drug company: The largest peak-to-trough drawdown in the available year was -60.0%.",
+      "The price is 31.0% above its 50-day average and 193.8% above its 200-day average. For Insmed, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "INSM 1Y -19.3%; YTD -3.7%; five-year cumulative +539.0%."
+        "detail": "INSM 1Y -16.8%; YTD -3.7%; five-year cumulative +536.0%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $128.48; 200-day average $57.38."
+        "detail": "50-day average $130.16; 200-day average $58.04."
       },
       {
         "title": "Risk",
-        "detail": "INSM maximum drawdown -61.4%; 52-week range $90.39 to $212.75; the dates differ by ticker."
+        "detail": "INSM maximum drawdown -60.0%; 52-week range $90.39 to $206.69; the dates differ by ticker."
       }
     ]
   },
@@ -250,7 +250,7 @@ export const INSM: StockStory = {
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

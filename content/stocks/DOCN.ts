@@ -10,15 +10,15 @@ export const DOCN: StockStory = {
     "DOCN growth: revenue +27.6% to $1.1B, with a 23.4% multi-year CAGR.",
     "DOCN profitability: operating margin 12.5%, 5.3% ROIC and 2.4% ROE.",
     "DOCN cash: $244.1M of free cash flow and $204.5M of net cash.",
-    "DOCN valuation: P/E 265.0x and EV/EBITDA 25.4x against 33.8x for peers."
+    "DOCN valuation: P/E 278.6x and EV/EBITDA 26.7x against 78.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1582961/000158296126000019/docn-20251231.htm",
   "irUrl": "https://www.digitalocean.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -29,26 +29,26 @@ export const DOCN: StockStory = {
     },
     {
       "question": "Can the 12.5% operating margin hold?",
-      "answer": "The operating margin is -7.8% below the 20.3% peer median. Return on invested capital was 5.3%, against a 13.0% peer median. For DigitalOcean Holdings, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is -7.8% below the 20.3% peer median. Return on invested capital was 5.3%, against a 13.1% peer median. For DigitalOcean Holdings, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 25.4x EV/EBITDA, versus a five-year median of 52.4x, the market is capitalising the current cash flow and a path to seats, usage and renewals. DigitalOcean Holdings: The FCF yield is 2.7%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 26.7x EV/EBITDA, versus a five-year median of 52.2x, the market is capitalising the current cash flow and a path to seats, usage and renewals. DigitalOcean Holdings: The FCF yield is 2.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
-      "The comparison set for DigitalOcean Holdings is 6 companies in Software - Infrastructure. DigitalOcean Holdings: Median peer revenue growth was 24.4%, operating margin 20.3% and return on invested capital 13.0%. DigitalOcean Holdings grew 27.6% and earned 12.5%, a -7.8% margin gap to that peer median.",
-      "Developer cloud platform. For DigitalOcean Holdings, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 91.0x trailing earnings and 33.8x EV/EBITDA; DigitalOcean Holdings trades at 265.0x and 25.4x. The competitive test is whether seats, usage and renewals can keep the 12.5% operating margin against that peer set."
+      "The comparison set for DigitalOcean Holdings is 6 companies in Software - Infrastructure. DigitalOcean Holdings: Median peer revenue growth was 28.1%, operating margin 20.3% and return on invested capital 13.1%. DigitalOcean Holdings grew 27.6% and earned 12.5%, a -7.8% margin gap to that peer median.",
+      "Developer cloud platform. For DigitalOcean Holdings, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 94.6x trailing earnings and 78.4x EV/EBITDA; DigitalOcean Holdings trades at 278.6x and 26.7x. The competitive test is whether seats, usage and renewals can keep the 12.5% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "DOCN grew 27.6% against a 24.4% median peer growth rate."
+        "detail": "DOCN grew 27.6% against a 28.1% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "DOCN earned 12.5% against a 20.3% median peer margin and 13.0% median peer ROIC."
+        "detail": "DOCN earned 12.5% against a 20.3% median peer margin and 13.1% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -69,7 +69,7 @@ export const DOCN: StockStory = {
     },
     {
       "title": "12.5% operating margin is the test",
-      "thesis": "The operating margin is 12.5% against a 20.3% peer median. Return on invested capital was 5.3% versus 13.0% for peers. Developer cloud platform.",
+      "thesis": "The operating margin is 12.5% against a 20.3% peer median. Return on invested capital was 5.3% versus 13.1% for peers. Developer cloud platform.",
       "evidence": [
         "DOCN operating margin: 12.5%.",
         "DOCN ROIC: 5.3%.",
@@ -79,32 +79,32 @@ export const DOCN: StockStory = {
     },
     {
       "title": "22.1% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $244.1M on $1.1B of revenue, a 22.1% margin. At 25.4x EV/EBITDA versus a five-year median of 52.4x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "Free cash flow was $244.1M on $1.1B of revenue, a 22.1% margin. At 26.7x EV/EBITDA versus a five-year median of 52.2x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "DOCN free cash flow: $244.1M.",
         "DOCN net debt / EBITDA: -0.6x.",
-        "Five-year P/E median: 110.3x."
+        "Five-year P/E median: 112.8x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +73.4% over the past year and +57.1% year to date, ending at $76.93. That is 23.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -62.5%.",
-      "The price is -35.4% below its 50-day average and 10.0% above its 200-day average. For DigitalOcean Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +74.9% over the past year and +65.2% year to date, ending at $80.88. That is 25.8% of the 52-week range. DigitalOcean Holdings: The largest peak-to-trough drawdown in the available year was -60.0%.",
+      "The price is -30.6% below its 50-day average and 15.1% above its 200-day average. For DigitalOcean Holdings, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DOCN 1Y +73.4%; YTD +57.1%; five-year cumulative -12.0%."
+        "detail": "DOCN 1Y +74.9%; YTD +65.2%; five-year cumulative -5.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $119.14; 200-day average $69.96."
+        "detail": "50-day average $116.46; 200-day average $70.25."
       },
       {
         "title": "Risk",
-        "detail": "DOCN maximum drawdown -62.5%; 52-week range $42.77 to $187.50; the dates differ by ticker."
+        "detail": "DOCN maximum drawdown -60.0%; 52-week range $43.81 to $187.50; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const DOCN: StockStory = {
     "paragraphs": [
       "DigitalOcean sells cloud infrastructure to developers, so customer growth, AI inference demand and net retention drive revenue. Revenue was $1.1B, +27.6% year over year, at a 12.5% operating margin and $244.1M of free cash flow. The latest quarter (Q3 FY26) grew 39.9%.",
       "DigitalOcean Holdings reports a single consolidated revenue line. North America is 38.4% of revenue. The operating margin is 12.5% against a 20.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $76.93, the equity is worth $9.1B. 265.0x trailing earnings and 25.4x EV/EBITDA compare with peer medians of 91.0x and 33.8x. DigitalOcean Holdings: The 25.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $80.88, the equity is worth $9.5B. 278.6x trailing earnings and 26.7x EV/EBITDA compare with peer medians of 94.6x and 78.4x. The 26.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const DOCN: StockStory = {
     "paragraphs": [
       "Revenue compounded at 23.4% from the first to the latest fiscal year for DigitalOcean Holdings. The latest quarter (Q3 FY26) grew 39.9%. The current-year consensus looks for 34.3% revenue growth and $1.63 of EPS.",
       "DigitalOcean Holdings reports one consolidated revenue line. AI inference demand.",
-      "The next evidence is the reported revenue run rate of $1.1B against the 23.4% historical CAGR and the +73.4% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $1.1B against the 23.4% historical CAGR and the +74.9% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const DOCN: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $254.8M in FY2019 to $901.4M in FY2025. The operating margin expanded from -11.7% to 17.4%. The latest quarter (Q3 FY26) grew 39.9% and earned 10.3%.",
-      "Net margin was 3.1%, and diluted EPS was $0.28, -88.7% year over year. Stock-based compensation was 8.9% of revenue, part of the gap between operating and free cash flow. DOCN cash conversion was 9.6%, so the accounting net margin is not the only test.",
+      "Net margin was 3.1%, and diluted EPS was $0.28, -88.7% year over year. Stock-based compensation was 8.9% of revenue, part of the gap between operating and free cash flow. DOCN cash conversion was 9.1%, so the accounting net margin is not the only test.",
       "The reported revenue base is $1.1B and the latest quarter grew 39.9%; the operating margin of 12.5% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -207,29 +207,29 @@ export const DOCN: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 265.0x trailing earnings and 25.4x EV/EBITDA, versus peer medians of 91.0x and 33.8x. The five-year P/E range is 61.3x to 209.1x, with a median of 110.3x. On EV/EBITDA the stock is 25.0% below the peer median.",
-      "On the current-year consensus EPS of $1.63, the shares trade at 47.1x, which is a third-party estimate rather than a company forecast. DigitalOcean Holdings: 25.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.7% and the earnings yield is 0.4%."
+      "The shares trade at 278.6x trailing earnings and 26.7x EV/EBITDA, versus peer medians of 94.6x and 78.4x. The five-year P/E range is 61.3x to 288.3x, with a median of 112.8x. On EV/EBITDA the stock is 66.0% below the peer median.",
+      "On the current-year consensus EPS of $1.63, the shares trade at 49.6x, which is a third-party estimate rather than a company forecast. 26.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 2.6% and the earnings yield is 0.4%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "DOCN P/E 265.0x; EV/EBITDA 25.4x; EV/Sales 8.0x."
+        "detail": "DOCN P/E 278.6x; EV/EBITDA 26.7x; EV/Sales 8.5x."
       },
       {
         "title": "History",
-        "detail": "P/E median 110.3x; EV/EBITDA median 52.4x."
+        "detail": "P/E median 112.8x; EV/EBITDA median 52.2x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 2.7%; forward P/E 47.1x."
+        "detail": "FCF yield 2.6%; forward P/E 49.6x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "15 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $159.93, with a range of $100.00 to $220.00. That is the third-party view for DigitalOcean Holdings dated Dec 1, 2026, not a Stockmonk target.",
+      "15 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $159.93, with a range of $100.00 to $220.00. That is the third-party view for DigitalOcean Holdings dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $1.2B of revenue and $1.63 of EPS, implying 34.3% revenue growth. The next fiscal year is $2B and $1.97. EPS estimates are +12.4% over 30 days and +12.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 25.4x EV/EBITDA and 2.7% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 26.7x EV/EBITDA and 2.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const DOCN: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "15 analysts; consensus dated Dec 1, 2026."
+        "detail": "15 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const DOCN: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 265.0x trailing earnings and 25.4x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 2.7% FCF yield and the peer multiple spread for DOCN."
+        "detail": "The 278.6x trailing earnings and 26.7x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 2.6% FCF yield and the peer multiple spread for DOCN."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const DOCN: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "DigitalOcean Holdings combines 27.6% revenue growth, 12.5% operating margin and $244.1M of free cash flow. DigitalOcean Holdings: The evidence supports a profitable business at a 25.4x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
+      "DigitalOcean Holdings combines 27.6% revenue growth, 12.5% operating margin and $244.1M of free cash flow. The evidence supports a profitable business at a 26.7x EV/EBITDA multiple; the debate is whether retention and sales efficiency can hold through the next cycle.",
       "The catalyst to watch is AI inference demand. For DigitalOcean Holdings, the view would improve if the deferred revenue and cash conversion test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "DOCN: does 27.6% growth persist after the latest quarter?",
       "What happens to the 12.5% margin if R&D and sales efficiency rises?",
-      "DOCN: what does the 25.4x EV/EBITDA multiple require from free cash flow?"
+      "DOCN: what does the 26.7x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

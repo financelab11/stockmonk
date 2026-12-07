@@ -10,22 +10,22 @@ export const BBIO: StockStory = {
     "BBIO growth: revenue +167.3% to $945.5M, with a 52.1% multi-year CAGR.",
     "BBIO profitability: operating margin -38.5%, -29.7% ROIC and 34.5% ROE.",
     "BBIO cash: -$369.8M of free cash flow and $1.1B of net debt.",
-    "BBIO valuation: P/E not meaningful and EV/EBITDA not meaningful against 21.5x for peers."
+    "BBIO valuation: P/E not meaningful and EV/EBITDA not meaningful against 22.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000009/bbio-20251231.htm",
   "irUrl": "https://bridgebio.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
   "executiveQuestions": [
     {
       "question": "Is BridgeBio Pharma's growth engine durable?",
-      "answer": "Revenue compounded at 52.1% from the first to the latest fiscal year, and the latest quarter grew 192.6%. The current-year consensus looks for 118.7% revenue growth and -$2.45 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Attruby prescription growth and label expansion."
+      "answer": "Revenue compounded at 52.1% from the first to the latest fiscal year, and the latest quarter grew 192.6%. The current-year consensus looks for 118.6% revenue growth and -$2.45 of EPS, which is a third-party estimate rather than company guidance. The catalyst to watch is Attruby prescription growth and label expansion."
     },
     {
       "question": "Can the -38.5% operating margin hold?",
@@ -39,7 +39,7 @@ export const BBIO: StockStory = {
   "industry": {
     "paragraphs": [
       "The comparison set for BridgeBio Pharma is 6 companies in Biotechnology. For BridgeBio Pharma, median peer revenue growth was 61.0%, operating margin -10.7% and return on invested capital -23.7%. BridgeBio Pharma grew 167.3% and earned -38.5%, a -27.8% margin gap to that peer median.",
-      "The rare-disease franchise and clinical data create a specialised commercial position; the moat depends on label breadth and payer access. For BridgeBio Pharma, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 26.7x trailing earnings and 21.5x EV/EBITDA; BridgeBio Pharma trades at not available and not available. For BridgeBio Pharma, the competitive test is whether patients, price and patent life can keep the -38.5% operating margin against that peer set."
+      "The rare-disease franchise and clinical data create a specialised commercial position; the moat depends on label breadth and payer access. For BridgeBio Pharma, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 28.4x trailing earnings and 22.9x EV/EBITDA; BridgeBio Pharma trades at not available and not available. For BridgeBio Pharma, the competitive test is whether patients, price and patent life can keep the -38.5% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -59,11 +59,11 @@ export const BBIO: StockStory = {
   "pillars": [
     {
       "title": "52.1% revenue CAGR is the base",
-      "thesis": "Revenue compounded at 52.1% from the first to the latest fiscal year. The current-year consensus expects 118.7% growth, a third-party estimate that assumes Attruby prescription growth and label expansion.",
+      "thesis": "Revenue compounded at 52.1% from the first to the latest fiscal year. The current-year consensus expects 118.6% growth, a third-party estimate that assumes Attruby prescription growth and label expansion.",
       "evidence": [
         "BBIO revenue CAGR: 52.1%.",
         "BBIO latest quarter growth: +192.6%.",
-        "Current-year consensus growth: 118.7%."
+        "Current-year consensus growth: 118.6%."
       ],
       "scoreKey": "growth"
     },
@@ -90,21 +90,21 @@ export const BBIO: StockStory = {
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +24.1% over the past year and +13.9% year to date, ending at $89.11. That is 86.1% of the 52-week range. BridgeBio: The largest peak-to-trough drawdown in the available year was -46.5%.",
-      "The price is 20.5% above its 50-day average and 72.1% above its 200-day average. For BridgeBio Pharma, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +21.4% over the past year and +16.0% year to date, ending at $90.75. That is 91.4% of the 52-week range. The largest peak-to-trough drawdown in the available year was -49.1%.",
+      "The price is 22.8% above its 50-day average and 74.6% above its 200-day average. For BridgeBio Pharma, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "BBIO 1Y +24.1%; YTD +13.9%; five-year cumulative +125.3%."
+        "detail": "BBIO 1Y +21.4%; YTD +16.0%; five-year cumulative +130.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $73.97; 200-day average $51.77."
+        "detail": "50-day average $73.88; 200-day average $51.96."
       },
       {
         "title": "Risk",
-        "detail": "BBIO maximum drawdown -46.5%; 52-week range $62.50 to $93.42; the dates differ by ticker."
+        "detail": "BBIO maximum drawdown -49.1%; 52-week range $62.50 to $93.42; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const BBIO: StockStory = {
     "paragraphs": [
       "BridgeBio is a commercial-stage rare-disease company whose value depends on the Attruby launch, label expansion and the cash needed to commercialise it. Revenue was $945.5M, +167.3% year over year, at a -38.5% operating margin and $369.8M of cash burn. The latest quarter (Q3 FY26) grew 192.6%.",
       "BridgeBio Pharma reports a single consolidated revenue line. The operating margin is -38.5% against a -10.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $89.11, the equity is worth $17.4B. For BridgeBio Pharma, there is no meaningful earnings multiple on the current data. The equity is a launch-and-pipeline option; the debate is commercial execution and cash runway."
+      "At $90.75, the equity is worth $17.7B. For BridgeBio Pharma, there is no meaningful earnings multiple on the current data. The equity is a launch-and-pipeline option; the debate is commercial execution and cash runway."
     ],
     "quote": ""
   },
@@ -144,9 +144,9 @@ export const BBIO: StockStory = {
   },
   "growth": {
     "paragraphs": [
-      "Revenue compounded at 52.1% from the first to the latest fiscal year for BridgeBio Pharma. The latest quarter (Q3 FY26) grew 192.6%. The current-year consensus looks for 118.7% revenue growth and -$2.45 of EPS.",
+      "Revenue compounded at 52.1% from the first to the latest fiscal year for BridgeBio Pharma. The latest quarter (Q3 FY26) grew 192.6%. The current-year consensus looks for 118.6% revenue growth and -$2.45 of EPS.",
       "BridgeBio Pharma reports one consolidated revenue line. The next catalyst is Attruby prescription growth and label expansion.",
-      "The next evidence is the reported revenue run rate of $945.5M against the 52.1% historical CAGR and the +24.1% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $945.5M against the 52.1% historical CAGR and the +21.4% one-year share-price move."
     ],
     "bullets": [
       {
@@ -159,7 +159,7 @@ export const BBIO: StockStory = {
       },
       {
         "title": "Forward",
-        "detail": "Consensus revenue growth 118.7%."
+        "detail": "Consensus revenue growth 118.6%."
       }
     ]
   },
@@ -207,13 +207,13 @@ export const BBIO: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "BridgeBio: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 26.7x and 21.5x. For BridgeBio Pharma, there is not enough multiple history for a five-year range. ",
+      "BridgeBio: The shares trade at no meaningful trailing P/E and no meaningful EV/EBITDA, versus peer medians of 28.4x and 22.9x. For BridgeBio Pharma, there is not enough multiple history for a five-year range. ",
       "For BridgeBio Pharma, no positive current-year EPS estimate is available for a forward multiple. The equity is a launch-and-pipeline option; the debate is commercial execution and cash runway. BridgeBio: The FCF yield is -2.1% and the earnings yield is not meaningful."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "BBIO P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 19.5x."
+        "detail": "BBIO P/E not meaningful; EV/EBITDA not meaningful; EV/Sales 19.9x."
       },
       {
         "title": "History",
@@ -227,9 +227,9 @@ export const BBIO: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "20 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $109.25, with a range of $80.00 to $156.00. That is the third-party view for BridgeBio Pharma dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $1.1B of revenue and -$2.45 of EPS, implying 118.7% revenue growth. The next fiscal year is $1.7B and -$0.24. EPS estimates are -2.2% over 30 days and -8.9% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported not available EV/EBITDA and -2.1% FCF yield are the independent checks on it."
+      "20 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $109.60, with a range of $80.00 to $156.00. That is the third-party view for BridgeBio Pharma dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $1.1B of revenue and -$2.45 of EPS, implying 118.6% revenue growth. The next fiscal year is $1.7B and -$0.24. EPS estimates are -2.2% over 30 days and -8.9% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported not available EV/EBITDA and -2.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const BBIO: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "20 analysts; consensus dated Dec 1, 2026."
+        "detail": "20 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },

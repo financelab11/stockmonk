@@ -10,15 +10,15 @@ export const CINF: StockStory = {
     "CINF growth: revenue +9.9% to $13.3B, with a 12.9% multi-year CAGR.",
     "CINF profitability: operating margin 24.8%, 15.7% ROIC and 16.5% ROE.",
     "CINF cash: $3.1B of free cash flow and $589M of net cash.",
-    "CINF valuation: P/E 10.9x and EV/EBITDA 9.5x against 11.9x for peers."
+    "CINF valuation: P/E 10.9x and EV/EBITDA 9.4x against 11.9x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/20286/000002028626000008/cinf-20251231.htm",
   "irUrl": "https://www.cinfin.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const CINF: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 9.5x EV/EBITDA, versus a five-year median of 8.6x, the market is capitalising the current cash flow and a path to premiums, reserves and float. Cincinnati Financial: The FCF yield is 10.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 9.4x EV/EBITDA, versus a five-year median of 8.6x, the market is capitalising the current cash flow and a path to premiums, reserves and float. Cincinnati Financial: The FCF yield is 10.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Cincinnati Financial is 5 companies in Insurance - Property & Casualty. Median peer revenue growth was 8.3%, operating margin 22.3% and return on invested capital 17.9%. Cincinnati Financial grew 9.9% and earned 24.8%, a 2.5% margin gap to that peer median.",
-      "Agency relationships and conservative underwriting. For Cincinnati Financial, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 14.8x trailing earnings and 11.9x EV/EBITDA; Cincinnati Financial trades at 10.9x and 9.5x. The competitive test is whether premiums, reserves and float can keep the 24.8% operating margin against that peer set."
+      "Agency relationships and conservative underwriting. For Cincinnati Financial, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 14.4x trailing earnings and 11.9x EV/EBITDA; Cincinnati Financial trades at 10.9x and 9.4x. The competitive test is whether premiums, reserves and float can keep the 24.8% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const CINF: StockStory = {
     },
     {
       "title": "23.2% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $3.1B on $13.3B of revenue, a 23.2% margin. At 9.5x EV/EBITDA versus a five-year median of 8.6x, the market is paying for the current cash profile and reserves, float and capital.",
+      "thesis": "Free cash flow was $3.1B on $13.3B of revenue, a 23.2% margin. At 9.4x EV/EBITDA versus a five-year median of 8.6x, the market is paying for the current cash profile and reserves, float and capital.",
       "evidence": [
         "CINF free cash flow: $3.1B.",
         "CINF net debt / EBITDA: -0.3x.",
-        "Five-year P/E median: 13.7x."
+        "Five-year P/E median: 13.6x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +16.9% over the past year and +19.6% year to date, ending at $189.89. That is 86.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -56.2%.",
-      "The price is 17.3% above its 50-day average and 54.5% above its 200-day average. For Cincinnati Financial, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +18.3% over the past year and +18.8% year to date, ending at $188.60. That is 83.2% of the 52-week range. The largest peak-to-trough drawdown in the available year was -54.5%.",
+      "The price is 15.7% above its 50-day average and 53.1% above its 200-day average. For Cincinnati Financial, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CINF 1Y +16.9%; YTD +19.6%; five-year cumulative +90.5%."
+        "detail": "CINF 1Y +18.3%; YTD +18.8%; five-year cumulative +83.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $161.95; 200-day average $122.94."
+        "detail": "50-day average $162.97; 200-day average $123.22."
       },
       {
         "title": "Risk",
-        "detail": "CINF maximum drawdown -56.2%; 52-week range $153.40 to $195.72; the dates differ by ticker."
+        "detail": "CINF maximum drawdown -54.5%; 52-week range $153.40 to $195.72; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CINF: StockStory = {
     "paragraphs": [
       "Cincinnati Financial is a property-casualty insurer, so underwriting discipline, reserve development and investment income drive returns. Revenue was $13.3B, +9.9% year over year, at a 24.8% operating margin and $3.1B of free cash flow. The latest quarter (Q3 FY26) fell 18.2%.",
       "Commercial Lines Insurance at 38.5%, Personal Lines Insurance at 25.4% and Investment Segment Of CINF at 20.6%. The operating margin is 24.8% against a 22.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $189.89, the equity is worth $29.2B. 10.9x trailing earnings and 9.5x EV/EBITDA compare with peer medians of 14.8x and 11.9x. Cincinnati Financial: The 9.5x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $188.60, the equity is worth $29B. 10.9x trailing earnings and 9.4x EV/EBITDA compare with peer medians of 14.4x and 11.9x. The 9.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const CINF: StockStory = {
     "paragraphs": [
       "Revenue compounded at 12.9% from the first to the latest fiscal year for Cincinnati Financial. The latest quarter (Q3 FY26) fell 18.2%. The current-year consensus looks for 4.7% revenue growth and $9.46 of EPS.",
       "Commercial Lines Insurance is 38.5% of revenue and the largest source of incremental growth. Commercial-lines pricing and investment income.",
-      "The next evidence is the reported revenue run rate of $13.3B against the 12.9% historical CAGR and the +16.9% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $13.3B against the 12.9% historical CAGR and the +18.3% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,29 +207,29 @@ export const CINF: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 10.9x trailing earnings and 9.5x EV/EBITDA, versus peer medians of 14.8x and 11.9x. The five-year P/E range is 6.3x to 94.7x, with a median of 13.7x. On EV/EBITDA the stock is 20.4% below the peer median.",
-      "On the current-year consensus EPS of $9.46, the shares trade at 20.1x, which is a third-party estimate rather than a company forecast. Cincinnati Financial: 9.5x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 10.6% and the earnings yield is 9.1%."
+      "The shares trade at 10.9x trailing earnings and 9.4x EV/EBITDA, versus peer medians of 14.4x and 11.9x. The five-year P/E range is 6.3x to 94.7x, with a median of 13.6x. On EV/EBITDA the stock is 20.9% below the peer median.",
+      "On the current-year consensus EPS of $9.46, the shares trade at 19.9x, which is a third-party estimate rather than a company forecast. 9.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 10.6% and the earnings yield is 9.2%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CINF P/E 10.9x; EV/EBITDA 9.5x; EV/Sales 2.2x."
+        "detail": "CINF P/E 10.9x; EV/EBITDA 9.4x; EV/Sales 2.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 13.7x; EV/EBITDA median 8.6x."
+        "detail": "P/E median 13.6x; EV/EBITDA median 8.6x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 10.6%; forward P/E 20.1x."
+        "detail": "FCF yield 10.6%; forward P/E 19.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "6 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $192.83, with a range of $179.00 to $204.00. That is the third-party view for Cincinnati Financial dated Dec 1, 2026, not a Stockmonk target.",
+      "6 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $192.83, with a range of $179.00 to $204.00. That is the third-party view for Cincinnati Financial dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $13.2B of revenue and $9.46 of EPS, implying 4.7% revenue growth. The next fiscal year is $12.4B and $9.23. EPS estimates are +9.8% over 30 days and +12.0% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 9.5x EV/EBITDA and 10.6% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 9.4x EV/EBITDA and 10.6% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const CINF: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "6 analysts; consensus dated Dec 1, 2026."
+        "detail": "6 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const CINF: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 10.9x trailing earnings and 9.5x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 10.9x trailing earnings and 9.4x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 10.6% FCF yield and the peer multiple spread for CINF."
       },
       {
@@ -297,13 +297,13 @@ export const CINF: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Cincinnati Financial combines 9.9% revenue growth, 24.8% operating margin and $3.1B of free cash flow. The evidence supports a profitable business at a 9.5x EV/EBITDA multiple; the debate is whether underwriting margin and reserve development can hold through the next cycle.",
+      "Cincinnati Financial combines 9.9% revenue growth, 24.8% operating margin and $3.1B of free cash flow. The evidence supports a profitable business at a 9.4x EV/EBITDA multiple; the debate is whether underwriting margin and reserve development can hold through the next cycle.",
       "The catalyst to watch is Commercial-lines pricing and investment income. For Cincinnati Financial, the view would improve if the reserves, float and capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "CINF: does 9.9% growth persist after the latest quarter?",
       "What happens to the 24.8% margin if claims, reserves and acquisition expenses rises?",
-      "CINF: what does the 9.5x EV/EBITDA multiple require from free cash flow?"
+      "CINF: what does the 9.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

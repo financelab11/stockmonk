@@ -2,6 +2,7 @@
   "ticker": "MELI",
   "cik": "0001099590",
   "entityName": "MercadoLibre, Inc.",
+  "sharesOutstanding": 50696802,
   "quarterly": [
     {
       "period": "Q4",

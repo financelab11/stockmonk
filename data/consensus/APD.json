@@ -1,7 +1,7 @@
 {
   "ticker": "APD",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/APD/analysis",
   "targetMean": 346.9524,
   "targetHigh": 375,
@@ -37,18 +37,18 @@
     {
       "period": "Current fiscal year",
       "endDate": "2027-09-30",
-      "revenueAvg": 13547727800,
+      "revenueAvg": 13547727870,
       "revenueGrowth": 0.0429,
-      "epsAvg": 14.37271,
+      "epsAvg": 14.37276,
       "epsGrowth": 0.0686,
       "analystCount": 23
     },
     {
       "period": "Next fiscal year",
       "endDate": "2028-09-30",
-      "revenueAvg": 14501022710,
+      "revenueAvg": 14501044790,
       "revenueGrowth": 0.0704,
-      "epsAvg": 15.53916,
+      "epsAvg": 15.53917,
       "epsGrowth": 0.081199996,
       "analystCount": 22
     }
@@ -96,10 +96,10 @@
     "analystCount": 17
   },
   "revisions": {
-    "eps7d": -0.0000034788029578125546,
-    "eps30d": -0.0049163234956092206,
-    "eps60d": -0.004443487018645276,
-    "eps90d": -0.004335209060573164,
+    "eps7d": 0.000003478815060020679,
+    "eps30d": -0.004912861783529565,
+    "eps60d": -0.004440023661654968,
+    "eps90d": -0.004331745326903724,
     "revenue30d": null
   }
 }

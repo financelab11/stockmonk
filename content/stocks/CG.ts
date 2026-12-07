@@ -10,15 +10,15 @@ export const CG: StockStory = {
     "CG growth: revenue -7.6% to $3.6B, with a 10.2% multi-year CAGR.",
     "CG profitability: operating margin 13.3%, 5.3% ROIC and 5.4% ROE.",
     "CG cash: -$2.2B of free cash flow and $1.6B of net cash.",
-    "CG valuation: P/E 40.3x and EV/EBITDA 18.6x against 13.8x for peers."
+    "CG valuation: P/E 40.2x and EV/EBITDA 18.6x against 13.6x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1527166/000152716626000009/cg-20251231.htm",
   "irUrl": "https://www.carlyle.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const CG: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 18.6x EV/EBITDA, versus a five-year median of 11.0x, the market is capitalising the current cash flow and a path to assets under management and fee rate. The FCF yield is -15.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.6x EV/EBITDA, versus a five-year median of 11.4x, the market is capitalising the current cash flow and a path to assets under management and fee rate. The FCF yield is -15.5%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for The Carlyle Group is 6 companies in Asset Management. Median peer revenue growth was 16.0%, operating margin 27.8% and return on invested capital 20.8%. The Carlyle Group grew -7.6% and earned 13.3%, a -14.5% margin gap to that peer median.",
-      "Global private-equity and credit platform. For The Carlyle Group, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 25.7x trailing earnings and 13.8x EV/EBITDA; The Carlyle Group trades at 40.3x and 18.6x. The competitive test is whether assets under management and fee rate can keep the 13.3% operating margin against that peer set."
+      "Global private-equity and credit platform. For The Carlyle Group, the industry frame is asset flows, fundraising and capital-markets exits. Peers trade at 25.6x trailing earnings and 13.6x EV/EBITDA; The Carlyle Group trades at 40.2x and 18.6x. The competitive test is whether assets under management and fee rate can keep the 13.3% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const CG: StockStory = {
     },
     {
       "title": "-61.1% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was -$2.2B on $3.6B of revenue, a -61.1% margin. At 18.6x EV/EBITDA versus a five-year median of 11.0x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
+      "thesis": "Free cash flow was -$2.2B on $3.6B of revenue, a -61.1% margin. At 18.6x EV/EBITDA versus a five-year median of 11.4x, the market is paying for the current cash profile and fee-related earnings and balance-sheet investments.",
       "evidence": [
         "CG free cash flow: -$2.2B.",
         "CG net debt / EBITDA: -2.3x.",
-        "Five-year P/E median: 20.8x."
+        "Five-year P/E median: 21.0x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -23.0% over the past year and -31.6% year to date, ending at $40.42. That is 15.7% of the 52-week range. The Carlyle Group: The largest peak-to-trough drawdown in the available year was -56.9%.",
-      "The price is -19.0% below its 50-day average and -5.3% below its 200-day average. For The Carlyle Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -26.2% over the past year and -31.8% year to date, ending at $40.32. That is 15.4% of the 52-week range. The Carlyle Group: The largest peak-to-trough drawdown in the available year was -57.0%.",
+      "The price is -18.7% below its 50-day average and -5.3% below its 200-day average. For The Carlyle Group, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "CG 1Y -23.0%; YTD -31.6%; five-year cumulative -11.1%."
+        "detail": "CG 1Y -26.2%; YTD -31.8%; five-year cumulative -11.6%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $49.88; 200-day average $42.66."
+        "detail": "50-day average $49.57; 200-day average $42.57."
       },
       {
         "title": "Risk",
-        "detail": "CG maximum drawdown -56.9%; 52-week range $35.41 to $67.30; the dates differ by ticker."
+        "detail": "CG maximum drawdown -57.0%; 52-week range $35.41 to $67.30; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const CG: StockStory = {
     "paragraphs": [
       "Carlyle is an alternative manager with private equity, credit and real-asset funds, so fundraising and carry realisations drive earnings. Revenue was $3.6B, -7.6% year over year, at a 13.3% operating margin and $2.2B of cash burn. The latest quarter (Q3 FY26) grew 0.4%.",
       "Global Segments at 55.3%, Global Private Equity at 25.4% and Global Credit at 19.0%. Americas is 68.7% of revenue. The operating margin is 13.3% against a 27.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $40.42, the equity is worth $14.3B. 40.3x trailing earnings and 18.6x EV/EBITDA compare with peer medians of 25.7x and 13.8x. The Carlyle Group: The 18.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $40.32, the equity is worth $14.3B. 40.2x trailing earnings and 18.6x EV/EBITDA compare with peer medians of 25.6x and 13.6x. The 18.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const CG: StockStory = {
     "paragraphs": [
       "Revenue compounded at 10.2% from the first to the latest fiscal year for The Carlyle Group. The latest quarter (Q3 FY26) grew 0.4%. The current-year consensus looks for -5.4% revenue growth and $3.63 of EPS.",
       "Global Segments is 55.3% of revenue and the largest source of incremental growth. Credit fundraising and realisations.",
-      "The next evidence is the reported revenue run rate of $3.6B against the 10.2% historical CAGR and the -23.0% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $3.6B against the 10.2% historical CAGR and the -26.2% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,42 +207,42 @@ export const CG: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 40.3x trailing earnings and 18.6x EV/EBITDA, versus peer medians of 25.7x and 13.8x. The five-year P/E range is 3.1x to 133.5x, with a median of 20.8x. On EV/EBITDA the stock is 35.3% above the peer median.",
-      "On the current-year consensus EPS of $3.63, the shares trade at 11.1x, which is a third-party estimate rather than a company forecast. The Carlyle Group: 18.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -15.4% and the earnings yield is 2.5%."
+      "The shares trade at 40.2x trailing earnings and 18.6x EV/EBITDA, versus peer medians of 25.6x and 13.6x. The five-year P/E range is 3.1x to 133.5x, with a median of 21.0x. On EV/EBITDA the stock is 36.7% above the peer median.",
+      "On the current-year consensus EPS of $3.63, the shares trade at 11.1x, which is a third-party estimate rather than a company forecast. 18.6x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is -15.5% and the earnings yield is 2.5%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "CG P/E 40.3x; EV/EBITDA 18.6x; EV/Sales 3.5x."
+        "detail": "CG P/E 40.2x; EV/EBITDA 18.6x; EV/Sales 3.5x."
       },
       {
         "title": "History",
-        "detail": "P/E median 20.8x; EV/EBITDA median 11.0x."
+        "detail": "P/E median 21.0x; EV/EBITDA median 11.4x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield -15.4%; forward P/E 11.1x."
+        "detail": "FCF yield -15.5%; forward P/E 11.1x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $49.32, with a range of $40.00 to $73.00. That is the third-party view for The Carlyle Group dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $3.7B of revenue and $3.63 of EPS, implying -5.4% revenue growth. The next fiscal year is $4.6B and $4.84. EPS estimates are +2.5% over 30 days and -0.6% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 18.6x EV/EBITDA and -15.4% FCF yield are the independent checks on it."
+      "19 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $49.26, with a range of $39.00 to $73.00. That is the third-party view for The Carlyle Group dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $3.7B of revenue and $3.63 of EPS, implying -5.4% revenue growth. The next fiscal year is $4.6B and $4.84. EPS estimates are +3.6% over 30 days and -1.1% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 18.6x EV/EBITDA and -15.5% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "CG target range $40.00 to $73.00."
+        "detail": "CG target range $39.00 to $73.00."
       },
       {
         "title": "Revisions",
-        "detail": "CG 30-day EPS revision +2.5%; 90-day -0.6%."
+        "detail": "CG 30-day EPS revision +3.6%; 90-day -1.1%."
       },
       {
         "title": "Coverage",
-        "detail": "19 analysts; consensus dated Dec 1, 2026."
+        "detail": "19 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const CG: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 40.3x trailing earnings and 18.6x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the -15.4% FCF yield and the peer multiple spread for CG."
+        "detail": "The 40.2x trailing earnings and 18.6x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the -15.5% FCF yield and the peer multiple spread for CG."
       },
       {
         "title": "Margin and cost pressure",

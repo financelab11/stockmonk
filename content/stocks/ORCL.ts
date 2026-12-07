@@ -159,20 +159,20 @@ export const ORCL: StockStory = {
     ]
   },
   "narrativeSource": "curated",
-  "narrativeUpdatedAt": "2026-11-24",
+  "narrativeUpdatedAt": "2026-12-07",
   "industry": {
     "paragraphs": [
-      "The comparison set for Oracle is 6 companies in Software - Infrastructure. For Oracle, median peer revenue growth was 35.4%, operating margin 7.3% and return on invested capital 1.5%. Oracle grew 21.6% and earned 32.1%, a 24.8% margin gap to that peer median.",
-      "Oracle's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Oracle, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 105.9x trailing earnings and 33.8x EV/EBITDA; Oracle trades at 18.2x and 9.7x. For Oracle, the competitive test is whether seats, usage and renewals can keep the 32.1% operating margin against that peer set."
+      "The comparison set for Oracle is 6 companies in Software - Infrastructure. For Oracle, median peer revenue growth was 38.3%, operating margin 6.2% and return on invested capital 1.6%. Oracle grew 21.6% and earned 32.1%, a 25.9% margin gap to that peer median.",
+      "Oracle's position depends on seats, usage and renewals and the cost advantage implied by R&D and sales efficiency. For Oracle, the industry frame is software budgets, cloud migration and platform consolidation. Peers trade at 116.8x trailing earnings and 78.4x EV/EBITDA; Oracle trades at 16.1x and 8.5x. For Oracle, the competitive test is whether seats, usage and renewals can keep the 32.1% operating margin against that peer set."
     ],
     "bullets": [
       {
         "title": "Peer growth",
-        "detail": "ORCL grew 21.6% against a 35.4% median peer growth rate."
+        "detail": "ORCL grew 21.6% against a 38.3% median peer growth rate."
       },
       {
         "title": "Peer profitability",
-        "detail": "ORCL earned 32.1% against a 7.3% median peer margin and 1.5% median peer ROIC."
+        "detail": "ORCL earned 32.1% against a 6.2% median peer margin and 1.6% median peer ROIC."
       },
       {
         "title": "Positioning",
@@ -193,42 +193,42 @@ export const ORCL: StockStory = {
     },
     {
       "title": "32.1% operating margin is the test",
-      "thesis": "The operating margin is 32.1% against a 7.3% peer median. Return on invested capital was 24.5% versus 1.5% for peers. For Oracle, the margin test is retention and sales efficiency.",
+      "thesis": "The operating margin is 32.1% against a 6.2% peer median. Return on invested capital was 24.5% versus 1.6% for peers. For Oracle, the margin test is retention and sales efficiency.",
       "evidence": [
         "ORCL operating margin: 32.1%.",
         "ORCL ROIC: 24.5%.",
-        "ORCL peer median operating margin: 7.3%."
+        "ORCL peer median operating margin: 6.2%."
       ],
       "scoreKey": "quality"
     },
     {
       "title": "-40.0% free-cash-flow margin funds the debate",
-      "thesis": "For Oracle, free cash flow was -$28.7B on $71.8B of revenue, a -40.0% margin. At 9.7x EV/EBITDA versus a five-year median of 27.0x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
+      "thesis": "For Oracle, free cash flow was -$28.7B on $71.8B of revenue, a -40.0% margin. At 8.5x EV/EBITDA versus a five-year median of 27.0x, the market is paying for the current cash profile and deferred revenue and cash conversion.",
       "evidence": [
         "ORCL free cash flow: -$28.7B.",
         "ORCL net debt / EBITDA: -0.9x.",
-        "Five-year P/E median: 48.4x."
+        "Five-year P/E median: 48.3x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned -44.3% over the past year and -42.8% year to date, ending at $110.44. That is 7.4% of the 52-week range. Oracle is trading a software multiple for a data-center balance sheet: The largest peak-to-trough drawdown in the available year was -63.4%.",
-      "The price is -39.9% below its 50-day average and -6.9% below its 200-day average. For Oracle, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned -53.9% over the past year and -49.5% year to date, ending at $97.52. That is 0.6% of the 52-week range. The largest peak-to-trough drawdown in the available year was -70.3%.",
+      "The price is -46.9% below its 50-day average and -17.8% below its 200-day average. For Oracle, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "ORCL 1Y -44.3%; YTD -42.8%; five-year cumulative +31.7%."
+        "detail": "ORCL 1Y -53.9%; YTD -49.5%; five-year cumulative +17.3%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $183.75; 200-day average $118.58."
+        "detail": "50-day average $183.74; 200-day average $118.65."
       },
       {
         "title": "Risk",
-        "detail": "ORCL maximum drawdown -63.4%; 52-week range $99.34 to $250.25; the dates differ by ticker."
+        "detail": "ORCL maximum drawdown -70.3%; 52-week range $96.66 to $250.25; the dates differ by ticker."
       }
     ]
   },
@@ -239,16 +239,16 @@ export const ORCL: StockStory = {
     },
     {
       "question": "Can the 32.1% operating margin hold?",
-      "answer": "The operating margin is 24.8% above the 7.3% peer median. Return on invested capital was 24.5%, against a 1.5% peer median. For Oracle, the margin test is retention and sales efficiency, not the absolute growth rate."
+      "answer": "The operating margin is 25.9% above the 6.2% peer median. Return on invested capital was 24.5%, against a 1.6% peer median. For Oracle, the margin test is retention and sales efficiency, not the absolute growth rate."
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 9.7x EV/EBITDA, versus a five-year median of 27.0x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Oracle, the FCF yield is -8.3%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 8.5x EV/EBITDA, versus a five-year median of 27.0x, the market is capitalising the current cash flow and a path to seats, usage and renewals. For Oracle, the FCF yield is -9.4%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "curated-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   }

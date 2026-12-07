@@ -2,6 +2,7 @@
   "ticker": "JPM",
   "cik": "0000019617",
   "entityName": "JPMORGAN CHASE & CO",
+  "sharesOutstanding": 2655609509,
   "quarterly": [
     {
       "period": "Q4",

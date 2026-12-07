@@ -1,9 +1,9 @@
 {
   "ticker": "FLYW",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/FLYW/analysis",
-  "targetMean": 23.39286,
+  "targetMean": 23.89286,
   "targetHigh": 26,
   "targetLow": 21.5,
   "recommendationKey": "buy",
@@ -19,8 +19,8 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 179802340,
-      "revenueGrowth": 0.1775,
+      "revenueAvg": 179940810,
+      "revenueGrowth": 0.1784,
       "epsAvg": 0.21287,
       "epsGrowth": 0.5227,
       "analystCount": 7
@@ -28,8 +28,8 @@
     {
       "period": "Following quarter",
       "endDate": "2027-03-31",
-      "revenueAvg": 207038900,
-      "revenueGrowth": 0.1252,
+      "revenueAvg": 206978900,
+      "revenueGrowth": 0.1249,
       "epsAvg": 0.27804,
       "epsGrowth": 0.3342,
       "analystCount": 6
@@ -37,8 +37,8 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 774804850,
-      "revenueGrowth": 0.2847,
+      "revenueAvg": 774575940,
+      "revenueGrowth": 0.2843,
       "epsAvg": 1.33551,
       "epsGrowth": 1.8542999,
       "analystCount": 7
@@ -46,8 +46,8 @@
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 890325960,
-      "revenueGrowth": 0.1491,
+      "revenueAvg": 891375960,
+      "revenueGrowth": 0.1508,
       "epsAvg": 1.33695,
       "epsGrowth": 0.0011,
       "analystCount": 7
@@ -89,8 +89,8 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 179802340,
-    "revenueGrowth": 0.1775,
+    "revenueAvg": 179940810,
+    "revenueGrowth": 0.1784,
     "epsAvg": 0.21287,
     "epsGrowth": 0.5227,
     "analystCount": 7

@@ -1,9 +1,9 @@
 {
   "ticker": "LLY",
   "provider": "Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq)",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-07",
   "sourceUrl": "https://finance.yahoo.com/quote/LLY/analysis",
-  "targetMean": 1482.6472,
+  "targetMean": 1491.9231,
   "targetHigh": 1720,
   "targetLow": 940,
   "recommendationKey": "buy",
@@ -19,11 +19,11 @@
     {
       "period": "Next quarter",
       "endDate": "2026-12-31",
-      "revenueAvg": 24725153700,
-      "revenueGrowth": 0.2816,
-      "epsAvg": 11.26245,
-      "epsGrowth": 0.4937,
-      "analystCount": 17
+      "revenueAvg": 24790420370,
+      "revenueGrowth": 0.285,
+      "epsAvg": 11.25731,
+      "epsGrowth": 0.493,
+      "analystCount": 18
     },
     {
       "period": "Following quarter",
@@ -37,18 +37,18 @@
     {
       "period": "Current fiscal year",
       "endDate": "2026-12-31",
-      "revenueAvg": 91693018850,
-      "revenueGrowth": 0.4068,
-      "epsAvg": 35.48204,
-      "epsGrowth": 0.4656,
-      "analystCount": 26
+      "revenueAvg": 91799134240,
+      "revenueGrowth": 0.4084,
+      "epsAvg": 35.48566,
+      "epsGrowth": 0.4657,
+      "analystCount": 27
     },
     {
       "period": "Next fiscal year",
       "endDate": "2027-12-31",
-      "revenueAvg": 106825233730,
-      "revenueGrowth": 0.165,
-      "epsAvg": 51.07757,
+      "revenueAvg": 106922819940,
+      "revenueGrowth": 0.16469999,
+      "epsAvg": 51.08293,
       "epsGrowth": 0.4395,
       "analystCount": 28
     }
@@ -89,17 +89,17 @@
   ],
   "currentQuarter": {
     "endDate": "2026-12-31",
-    "revenueAvg": 24725153700,
-    "revenueGrowth": 0.2816,
-    "epsAvg": 11.26245,
-    "epsGrowth": 0.4937,
-    "analystCount": 17
+    "revenueAvg": 24790420370,
+    "revenueGrowth": 0.285,
+    "epsAvg": 11.25731,
+    "epsGrowth": 0.493,
+    "analystCount": 18
   },
   "revisions": {
-    "eps7d": 0.000032693664869576367,
-    "eps30d": 0.008379756490858314,
-    "eps60d": -0.03926520469000083,
-    "eps90d": -0.03348267001677696,
+    "eps7d": 0.00013472044661821947,
+    "eps30d": 0.0037751540215318347,
+    "eps60d": -0.039629531498942994,
+    "eps90d": -0.033384062587932806,
     "revenue30d": null
   }
 }

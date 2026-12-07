@@ -10,15 +10,15 @@ export const DXCM: StockStory = {
     "DXCM growth: revenue +13.0% to $5.1B, with a 24.0% multi-year CAGR.",
     "DXCM profitability: operating margin 24.0%, 37.9% ROIC and 39.1% ROE.",
     "DXCM cash: $1.1B of free cash flow and $961.4M of net cash.",
-    "DXCM valuation: P/E 31.1x and EV/EBITDA 19.9x against 22.5x for peers."
+    "DXCM valuation: P/E 27.3x and EV/EBITDA 17.4x against 22.0x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1093557/000109355726000027/dxcm-20251231.htm",
   "irUrl": "https://www.dexcom.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const DXCM: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 19.9x EV/EBITDA, versus a five-year median of 39.8x, the market is capitalising the current cash flow and a path to patients, price and patent life. DexCom: The FCF yield is 3.6%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 17.4x EV/EBITDA, versus a five-year median of 38.7x, the market is capitalising the current cash flow and a path to patients, price and patent life. DexCom: The FCF yield is 4.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for DexCom is 6 companies in Medical Devices. DexCom: Median peer revenue growth was 9.4%, operating margin 16.1% and return on invested capital 9.3%. DexCom grew 13.0% and earned 24.0%, a 7.9% margin gap to that peer median.",
-      "CGM technology and installed base. For DexCom, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.7x trailing earnings and 22.5x EV/EBITDA; DexCom trades at 31.1x and 19.9x. DexCom: The competitive test is whether patients, price and patent life can keep the 24.0% operating margin against that peer set."
+      "CGM technology and installed base. For DexCom, the industry frame is clinical readouts, regulatory approval and payer access. Peers trade at 22.6x trailing earnings and 22.0x EV/EBITDA; DexCom trades at 27.3x and 17.4x. DexCom: The competitive test is whether patients, price and patent life can keep the 24.0% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const DXCM: StockStory = {
     },
     {
       "title": "21.5% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $1.1B on $5.1B of revenue, a 21.5% margin. At 19.9x EV/EBITDA versus a five-year median of 39.8x, the market is paying for the current cash profile and cash runway and milestone payments.",
+      "thesis": "Free cash flow was $1.1B on $5.1B of revenue, a 21.5% margin. At 17.4x EV/EBITDA versus a five-year median of 38.7x, the market is paying for the current cash profile and cash runway and milestone payments.",
       "evidence": [
         "DXCM free cash flow: $1.1B.",
         "DXCM net debt / EBITDA: -0.6x.",
-        "Five-year P/E median: 73.9x."
+        "Five-year P/E median: 73.1x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +29.9% over the past year and +24.0% year to date, ending at $82.51. That is 71.9% of the 52-week range. DexCom: The largest peak-to-trough drawdown in the available year was -63.8%.",
-      "The price is 9.6% above its 50-day average and -14.4% below its 200-day average. For DexCom, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +11.1% over the past year and +9.0% year to date, ending at $72.52. That is 44.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -65.7%.",
+      "The price is -2.2% below its 50-day average and -24.5% below its 200-day average. For DexCom, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "DXCM 1Y +29.9%; YTD +24.0%; five-year cumulative -39.8%."
+        "detail": "DXCM 1Y +11.1%; YTD +9.0%; five-year cumulative -44.7%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $75.28; 200-day average $96.34."
+        "detail": "50-day average $74.18; 200-day average $96.11."
       },
       {
         "title": "Risk",
-        "detail": "DXCM maximum drawdown -63.8%; 52-week range $56.72 to $92.59; the dates differ by ticker."
+        "detail": "DXCM maximum drawdown -65.7%; 52-week range $56.72 to $92.59; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const DXCM: StockStory = {
     "paragraphs": [
       "DexCom sells continuous glucose monitors, so CGM adoption, reimbursement and competition drive growth. Revenue was $5.1B, +13.0% year over year, at a 24.0% operating margin and $1.1B of free cash flow. The latest quarter (Q3 FY26) grew 11.2%.",
       "DexCom reports a single consolidated revenue line. The US is 71.5% of revenue. The operating margin is 24.0% against a 16.1% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $82.51, the equity is worth $30.8B. 31.1x trailing earnings and 19.9x EV/EBITDA compare with peer medians of 22.7x and 22.5x. The 19.9x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $72.52, the equity is worth $27B. 27.3x trailing earnings and 17.4x EV/EBITDA compare with peer medians of 22.6x and 22.0x. DexCom: The 17.4x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const DXCM: StockStory = {
     "paragraphs": [
       "Revenue compounded at 24.0% from the first to the latest fiscal year for DexCom. The latest quarter (Q3 FY26) grew 11.2%. The current-year consensus looks for 12.1% revenue growth and $2.70 of EPS.",
       "DexCom reports one consolidated revenue line. CGM adoption and new markets.",
-      "The next evidence is the reported revenue run rate of $5.1B against the 24.0% historical CAGR and the +29.9% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $5.1B against the 24.0% historical CAGR and the +11.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -166,7 +166,7 @@ export const DXCM: StockStory = {
   "performance": {
     "paragraphs": [
       "Revenue moved from $1B in FY2018 to $4.7B in FY2025. The operating margin expanded from -18.1% to 19.6%. The latest quarter (Q3 FY26) grew 11.2% and earned 24.3%.",
-      "Net margin was 19.4%, and diluted EPS was $2.54, +41.1% year over year. DexCom: Stock-based compensation was 3.4% of revenue, part of the gap between operating and free cash flow. DXCM cash conversion was 1.4%, so the accounting net margin is not the only test.",
+      "Net margin was 19.4%, and diluted EPS was $2.54, +41.1% year over year. DexCom: Stock-based compensation was 3.4% of revenue, part of the gap between operating and free cash flow. DXCM cash conversion was 1.6%, so the accounting net margin is not the only test.",
       "The reported revenue base is $5.1B and the latest quarter grew 11.2%; the operating margin of 24.0% is the bridge from that growth to earnings."
     ],
     "bullets": [
@@ -187,7 +187,7 @@ export const DXCM: StockStory = {
   "cash": {
     "paragraphs": [
       "DexCom generated $1.1B, a 21.5% margin. Capital expenditure was $363.5M, or 7.8% of revenue. Operating cash flow covered 172.3% of net income, which is the first test of earnings quality.",
-      "Net debt is -$961.4M, or -0.6x EBITDA. Interest cover was 128.8x. DexCom bought back 1.6% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
+      "Net debt is -$961.4M, or -0.6x EBITDA. Interest cover was 128.8x. DexCom bought back 1.8% of its current market capitalisation last year; capital return supports the shareholder yield but does not replace operating cash flow.",
       "The cash test is cash runway and milestone payments: the 21.5% FCF margin and -$961.4M of net debt set the room for reinvestment, distributions or dilution."
     ],
     "bullets": [
@@ -207,42 +207,42 @@ export const DXCM: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 31.1x trailing earnings and 19.9x EV/EBITDA, versus peer medians of 22.7x and 22.5x. The five-year P/E range is 31.6x to 210.8x, with a median of 73.9x. On EV/EBITDA the stock is 11.6% below the peer median.",
-      "On the current-year consensus EPS of $2.70, the shares trade at 30.6x, which is a third-party estimate rather than a company forecast. 19.9x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 3.6% and the earnings yield is 3.2%."
+      "The shares trade at 27.3x trailing earnings and 17.4x EV/EBITDA, versus peer medians of 22.6x and 22.0x. The five-year P/E range is 31.6x to 210.8x, with a median of 73.1x. On EV/EBITDA the stock is 20.8% below the peer median.",
+      "On the current-year consensus EPS of $2.70, the shares trade at 26.9x, which is a third-party estimate rather than a company forecast. DexCom: 17.4x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.1% and the earnings yield is 3.7%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "DXCM P/E 31.1x; EV/EBITDA 19.9x; EV/Sales 5.8x."
+        "detail": "DXCM P/E 27.3x; EV/EBITDA 17.4x; EV/Sales 5.1x."
       },
       {
         "title": "History",
-        "detail": "P/E median 73.9x; EV/EBITDA median 39.8x."
+        "detail": "P/E median 73.1x; EV/EBITDA median 38.7x."
       },
       {
         "title": "Expectations",
-        "detail": "FCF yield 3.6%; forward P/E 30.6x."
+        "detail": "FCF yield 4.1%; forward P/E 26.9x."
       }
     ]
   },
   "analysts": {
     "paragraphs": [
-      "26 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $99.15, with a range of $79.00 to $120.00. That is the third-party view for DexCom dated Dec 1, 2026, not a Stockmonk target.",
-      "The current fiscal-year consensus is $5.2B of revenue and $2.70 of EPS, implying 12.1% revenue growth. The next fiscal year is $5.8B and $3.14. EPS estimates are +0.0% over 30 days and +1.4% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 19.9x EV/EBITDA and 3.6% FCF yield are the independent checks on it."
+      "26 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $97.15, with a range of $78.00 to $115.00. That is the third-party view for DexCom dated Dec 7, 2026, not a Stockmonk target.",
+      "The current fiscal-year consensus is $5.2B of revenue and $2.70 of EPS, implying 12.1% revenue growth. The next fiscal year is $5.8B and $3.14. EPS estimates are +0.0% over 30 days and +1.3% over 90 days.",
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 17.4x EV/EBITDA and 4.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
         "title": "Target dispersion",
-        "detail": "DXCM target range $79.00 to $120.00."
+        "detail": "DXCM target range $78.00 to $115.00."
       },
       {
         "title": "Revisions",
-        "detail": "DXCM 30-day EPS revision +0.0%; 90-day +1.4%."
+        "detail": "DXCM 30-day EPS revision +0.0%; 90-day +1.3%."
       },
       {
         "title": "Coverage",
-        "detail": "26 analysts; consensus dated Dec 1, 2026."
+        "detail": "26 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,8 +258,8 @@ export const DXCM: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 31.1x trailing earnings and 19.9x EV/EBITDA would compress if growth or the margin path slowed.",
-        "watch": "Forward estimates, the 3.6% FCF yield and the peer multiple spread for DXCM."
+        "detail": "The 27.3x trailing earnings and 17.4x EV/EBITDA would compress if growth or the margin path slowed.",
+        "watch": "Forward estimates, the 4.1% FCF yield and the peer multiple spread for DXCM."
       },
       {
         "title": "Margin and cost pressure",
@@ -297,13 +297,13 @@ export const DXCM: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "DexCom combines 13.0% revenue growth, 24.0% operating margin and $1.1B of free cash flow. The evidence supports a profitable business at a 19.9x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
+      "DexCom combines 13.0% revenue growth, 24.0% operating margin and $1.1B of free cash flow. The evidence supports a profitable business at a 17.4x EV/EBITDA multiple; the debate is whether launch curve versus R&D and SG&A can hold through the next cycle.",
       "The catalyst to watch is CGM adoption and new markets. For DexCom, the view would improve if the cash runway and milestone payments test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "DXCM: does 13.0% growth persist after the latest quarter?",
       "DexCom: What happens to the 24.0% margin if R&D, manufacturing and commercial spend rises?",
-      "DXCM: what does the 19.9x EV/EBITDA multiple require from free cash flow?"
+      "DXCM: what does the 17.4x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

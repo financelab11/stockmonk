@@ -2,6 +2,7 @@
   "ticker": "FIVN",
   "cik": "0001288847",
   "entityName": "Five9, Inc.",
+  "sharesOutstanding": 75300376,
   "quarterly": [
     {
       "period": "Q4",

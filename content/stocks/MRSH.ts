@@ -10,15 +10,15 @@ export const MRSH: StockStory = {
     "MRSH growth: revenue +7.6% to $28.5B, with a 8.8% multi-year CAGR.",
     "MRSH profitability: operating margin 21.4%, 13.2% ROIC and 27.1% ROE.",
     "MRSH cash: $4.2B of free cash flow and $18.7B of net debt.",
-    "MRSH valuation: P/E 25.3x and EV/EBITDA 18.7x against 18.1x for peers."
+    "MRSH valuation: P/E 25.3x and EV/EBITDA 18.8x against 19.4x for peers."
   ],
   "filingUrl": "https://www.sec.gov/Archives/edgar/data/62709/000006270926000022/mrsh-20251231.htm",
   "irUrl": "https://www.marsh.com",
   "narrativeSource": "auto-curated",
-  "narrativeUpdatedAt": "2026-12-06",
+  "narrativeUpdatedAt": "2026-12-07",
   "researchMeta": {
     "version": "institutional-v2.1",
-    "generatedAt": "2026-12-06",
+    "generatedAt": "2026-12-07",
     "model": "institutional-v2",
     "source": "SEC XBRL statements, Yahoo Finance market and consensus snapshots, Stockmonk scoring data"
   },
@@ -33,13 +33,13 @@ export const MRSH: StockStory = {
     },
     {
       "question": "What does the market multiple require?",
-      "answer": "At 18.7x EV/EBITDA, versus a five-year median of 18.6x, the market is capitalising the current cash flow and a path to premiums, reserves and float. Marsh & McLennan Companies: The FCF yield is 4.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
+      "answer": "At 18.8x EV/EBITDA, versus a five-year median of 18.6x, the market is capitalising the current cash flow and a path to premiums, reserves and float. Marsh & McLennan Companies: The FCF yield is 4.1%; a lower multiple would require faster cash conversion or a slower reinvestment cycle."
     }
   ],
   "industry": {
     "paragraphs": [
       "The comparison set for Marsh & McLennan Companies is 5 companies in Insurance Brokers. Median peer revenue growth was 10.1%, operating margin 17.9% and return on invested capital 9.5%. Marsh & McLennan Companies grew 7.6% and earned 21.4%, a 3.5% margin gap to that peer median.",
-      "Global brokerage and consulting scale. For Marsh & McLennan Companies, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 22.2x trailing earnings and 18.1x EV/EBITDA; Marsh & McLennan Companies trades at 25.3x and 18.7x. The competitive test is whether premiums, reserves and float can keep the 21.4% operating margin against that peer set."
+      "Global brokerage and consulting scale. For Marsh & McLennan Companies, the industry frame is pricing cycles, catastrophe activity and reserve adequacy. Peers trade at 22.3x trailing earnings and 19.4x EV/EBITDA; Marsh & McLennan Companies trades at 25.3x and 18.8x. The competitive test is whether premiums, reserves and float can keep the 21.4% operating margin against that peer set."
     ],
     "bullets": [
       {
@@ -79,32 +79,32 @@ export const MRSH: StockStory = {
     },
     {
       "title": "14.6% free-cash-flow margin funds the debate",
-      "thesis": "Free cash flow was $4.2B on $28.5B of revenue, a 14.6% margin. At 18.7x EV/EBITDA versus a five-year median of 18.6x, the market is paying for the current cash profile and reserves, float and capital.",
+      "thesis": "Free cash flow was $4.2B on $28.5B of revenue, a 14.6% margin. At 18.8x EV/EBITDA versus a five-year median of 18.6x, the market is paying for the current cash profile and reserves, float and capital.",
       "evidence": [
         "MRSH free cash flow: $4.2B.",
         "MRSH net debt / EBITDA: 2.9x.",
-        "Five-year P/E median: 24.6x."
+        "Five-year P/E median: 24.7x."
       ],
       "scoreKey": "valuation"
     }
   ],
   "technical": {
     "paragraphs": [
-      "The shares returned +19.3% over the past year and +20.3% year to date, ending at $214.75. That is 93.0% of the 52-week range. The largest peak-to-trough drawdown in the available year was -33.1%.",
-      "The price is 11.9% above its 50-day average and 23.8% above its 200-day average. For Marsh & McLennan Companies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
+      "The shares returned +20.1% over the past year and +20.6% year to date, ending at $215.28. That is 92.7% of the 52-week range. The largest peak-to-trough drawdown in the available year was -33.7%.",
+      "The price is 12.3% above its 50-day average and 24.1% above its 200-day average. For Marsh & McLennan Companies, the technical evidence is a timing and risk input; the moving-average, relative-strength and drawdown inputs are scored separately below."
     ],
     "bullets": [
       {
         "title": "Returns",
-        "detail": "MRSH 1Y +19.3%; YTD +20.3%; five-year cumulative +42.1%."
+        "detail": "MRSH 1Y +20.1%; YTD +20.6%; five-year cumulative +36.9%."
       },
       {
         "title": "Trend",
-        "detail": "50-day average $191.98; 200-day average $173.41."
+        "detail": "50-day average $191.72; 200-day average $173.51."
       },
       {
         "title": "Risk",
-        "detail": "MRSH maximum drawdown -33.1%; 52-week range $156.60 to $219.10; the dates differ by ticker."
+        "detail": "MRSH maximum drawdown -33.7%; 52-week range $156.60 to $219.90; the dates differ by ticker."
       }
     ]
   },
@@ -112,7 +112,7 @@ export const MRSH: StockStory = {
     "paragraphs": [
       "Marsh McLennan is an insurance broker and consulting group, so organic fee growth, retention and the risk/consulting mix drive earnings. Revenue was $28.5B, +7.6% year over year, at a 21.4% operating margin and $4.2B of free cash flow. The latest quarter (Q3 FY26) grew 8.1%.",
       "Riskand Insurance Services at 64.0% and Consulting at 36.3%. The US is 49.5% of revenue. The operating margin is 21.4% against a 17.9% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
-      "At $214.75, the equity is worth $102.1B. 25.3x trailing earnings and 18.7x EV/EBITDA compare with peer medians of 22.2x and 18.1x. Marsh & McLennan Companies: The 18.7x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
+      "At $215.28, the equity is worth $102.4B. 25.3x trailing earnings and 18.8x EV/EBITDA compare with peer medians of 22.3x and 19.4x. The 18.8x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],
     "quote": ""
   },
@@ -146,7 +146,7 @@ export const MRSH: StockStory = {
     "paragraphs": [
       "Revenue compounded at 8.8% from the first to the latest fiscal year for Marsh & McLennan Companies. The latest quarter (Q3 FY26) grew 8.1%. The current-year consensus looks for 6.6% revenue growth and $10.49 of EPS.",
       "Riskand Insurance Services is 64.0% of revenue and the largest source of incremental growth. Organic growth and margin.",
-      "The next evidence is the reported revenue run rate of $28.5B against the 8.8% historical CAGR and the +19.3% one-year share-price move."
+      "The next evidence is the reported revenue run rate of $28.5B against the 8.8% historical CAGR and the +20.1% one-year share-price move."
     ],
     "bullets": [
       {
@@ -207,17 +207,17 @@ export const MRSH: StockStory = {
   },
   "valuation": {
     "paragraphs": [
-      "The shares trade at 25.3x trailing earnings and 18.7x EV/EBITDA, versus peer medians of 22.2x and 18.1x. The five-year P/E range is 18.4x to 32.4x, with a median of 24.6x. On EV/EBITDA the stock is 3.7% above the peer median.",
-      "On the current-year consensus EPS of $10.49, the shares trade at 20.5x, which is a third-party estimate rather than a company forecast. Marsh & McLennan Companies: 18.7x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.1% and the earnings yield is 4.0%."
+      "The shares trade at 25.3x trailing earnings and 18.8x EV/EBITDA, versus peer medians of 22.3x and 19.4x. The five-year P/E range is 18.4x to 32.4x, with a median of 24.7x. On EV/EBITDA the stock is 3.3% below the peer median.",
+      "On the current-year consensus EPS of $10.49, the shares trade at 20.5x, which is a third-party estimate rather than a company forecast. 18.8x EV/EBITDA is a claim on the next cycle; the work is testing the cash flow and margin assumptions behind it. The FCF yield is 4.1% and the earnings yield is 3.9%."
     ],
     "bullets": [
       {
         "title": "Current",
-        "detail": "MRSH P/E 25.3x; EV/EBITDA 18.7x; EV/Sales 4.2x."
+        "detail": "MRSH P/E 25.3x; EV/EBITDA 18.8x; EV/Sales 4.3x."
       },
       {
         "title": "History",
-        "detail": "P/E median 24.6x; EV/EBITDA median 18.6x."
+        "detail": "P/E median 24.7x; EV/EBITDA median 18.6x."
       },
       {
         "title": "Expectations",
@@ -227,9 +227,9 @@ export const MRSH: StockStory = {
   },
   "analysts": {
     "paragraphs": [
-      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $210.48, with a range of $180.00 to $235.00. That is the third-party view for Marsh & McLennan Companies dated Dec 1, 2026, not a Stockmonk target.",
+      "21 analysts in the Yahoo Finance analyst consensus (estimates cross-checked with Nasdaq) consensus carry a mean target of $210.48, with a range of $180.00 to $235.00. That is the third-party view for Marsh & McLennan Companies dated Dec 7, 2026, not a Stockmonk target.",
       "The current fiscal-year consensus is $28.7B of revenue and $10.49 of EPS, implying 6.6% revenue growth. The next fiscal year is $30.2B and $11.47. Marsh & McLennan Companies: EPS estimates are +0.0% over 30 days and +0.3% over 90 days.",
-      "The consensus is a third-party input dated Dec 1, 2026; the reported 18.7x EV/EBITDA and 4.1% FCF yield are the independent checks on it."
+      "The consensus is a third-party input dated Dec 7, 2026; the reported 18.8x EV/EBITDA and 4.1% FCF yield are the independent checks on it."
     ],
     "bullets": [
       {
@@ -242,7 +242,7 @@ export const MRSH: StockStory = {
       },
       {
         "title": "Coverage",
-        "detail": "21 analysts; consensus dated Dec 1, 2026."
+        "detail": "21 analysts; consensus dated Dec 7, 2026."
       }
     ]
   },
@@ -258,7 +258,7 @@ export const MRSH: StockStory = {
       {
         "title": "Multiple compression",
         "severity": "Medium",
-        "detail": "The 25.3x trailing earnings and 18.7x EV/EBITDA would compress if growth or the margin path slowed.",
+        "detail": "The 25.3x trailing earnings and 18.8x EV/EBITDA would compress if growth or the margin path slowed.",
         "watch": "Forward estimates, the 4.1% FCF yield and the peer multiple spread for MRSH."
       },
       {
@@ -297,13 +297,13 @@ export const MRSH: StockStory = {
   },
   "bottomLine": {
     "paragraphs": [
-      "Marsh & McLennan Companies combines 7.6% revenue growth, 21.4% operating margin and $4.2B of free cash flow. The evidence supports a profitable business at a 18.7x EV/EBITDA multiple; the debate is whether underwriting margin and reserve development can hold through the next cycle.",
+      "Marsh & McLennan Companies combines 7.6% revenue growth, 21.4% operating margin and $4.2B of free cash flow. The evidence supports a profitable business at a 18.8x EV/EBITDA multiple; the debate is whether underwriting margin and reserve development can hold through the next cycle.",
       "The catalyst to watch is Organic growth and margin. For Marsh & McLennan Companies, the view would improve if the reserves, float and capital test improves without a revenue slowdown; it would weaken if the margin or cash conversion falls before the multiple adjusts."
     ],
     "questions": [
       "MRSH: does 7.6% growth persist after the latest quarter?",
       "What happens to the 21.4% margin if claims, reserves and acquisition expenses rises?",
-      "MRSH: what does the 18.7x EV/EBITDA multiple require from free cash flow?"
+      "MRSH: what does the 18.8x EV/EBITDA multiple require from free cash flow?"
     ]
   }
 };

@@ -702,7 +702,7 @@ function main() {
     coverageThreshold: COVERAGE_THRESHOLD,
     splits,
     selectionRule:
-      "Positive expectancy and profit factor > 1 in train and validation, at least 30 closed trades, success rate above 40%, highest validation expectancy; adopt only if the cycle-bootstrap 5th percentile of the improvement over baseline is positive and the one-time OOS pass is positive with profit factor > 1.",
+      "Positive expectancy and profit factor > 1 in train and validation, at least 30 closed trades, highest validation expectancy; adopt only if the cycle-bootstrap 5th percentile of the improvement over baseline is positive and the one-time OOS pass is positive with profit factor > 1.",
     profiles: results,
     selection: {
       selectedId: selected.id,

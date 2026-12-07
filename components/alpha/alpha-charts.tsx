@@ -50,7 +50,7 @@ export function AlphaEquityChart({
   return (
     <ChartFrame
       title={`Cumulative return · ${range}`}
-      description="Equal-weight basket of active reconstructed recommendations, gross of transaction costs. Benchmark: SPY price return."
+      description="Net equal-weight overlapping-cohort portfolio after 20 bps round-trip costs. Benchmark: SPY price return."
       height={320}
       eager
     >

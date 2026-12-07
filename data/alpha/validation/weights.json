@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:04:29.914Z",
+  "generatedAt": "2026-12-07T22:22:50.772Z",
   "dataDate": "2026-12-04",
   "picksPerCycle": 5,
   "coverageThreshold": 0.7,
@@ -17,7 +17,7 @@
       "end": "2026-12-04"
     }
   },
-  "selectionRule": "Positive expectancy and profit factor > 1 in train and validation, at least 30 closed trades, success rate above 40%, highest validation expectancy; adopt only if the cycle-bootstrap 5th percentile of the improvement over baseline is positive and the one-time OOS pass is positive with profit factor > 1.",
+  "selectionRule": "Positive expectancy and profit factor > 1 in train and validation, at least 30 closed trades, highest validation expectancy; adopt only if the cycle-bootstrap 5th percentile of the improvement over baseline is positive and the one-time OOS pass is positive with profit factor > 1.",
   "profiles": [
     {
       "id": "baseline",

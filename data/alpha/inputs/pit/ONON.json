@@ -1,0 +1,9 @@
+{
+  "ticker": "ONON",
+  "cik": "0001858985",
+  "currency": "CHF",
+  "pit": false,
+  "reason": "Reporting currency CHF requires FX conversion; not reconstructed",
+  "annual": [],
+  "quarterly": []
+}

@@ -18,4 +18,8 @@ export type V2Input = {
   peerInputs: PeerInput[];
   groupName: string;
   exchange: string | null;
+  /** Historical simulation: do not apply current archived-company exclusions. */
+  historical?: boolean;
+  /** Optional Alpha weight profile; defaults to the live methodology weights. */
+  weights?: Record<"growth" | "quality" | "valuation" | "technical", number>;
 };

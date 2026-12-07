@@ -155,6 +155,20 @@ type FlowResult = {
   >;
 };
 
+/**
+ * Maps a period end to the latest filing date allowed for a point-in-time
+ * reconstruction. Facts filed after the cutoff are invisible.
+ */
+export type FactCutoffs = Record<string, string>;
+
+function factAllowed(fact: SecFact, cutoffs?: FactCutoffs): boolean {
+  if (!cutoffs) return true;
+  const cutoff = cutoffs[fact.end];
+  if (!cutoff) return true;
+  if (!fact.filed) return true;
+  return fact.filed <= cutoff;
+}
+
 function factDays(fact: SecFact): number | null {
   if (!fact.start) return null;
   return (
@@ -228,6 +242,7 @@ export function extractFlowSeries(
   tags: string[],
   unit = "USD",
   namespace = "us-gaap",
+  cutoffs?: FactCutoffs,
 ): FlowResult {
   const quarterly = new Map<
     string,
@@ -242,7 +257,12 @@ export function extractFlowSeries(
     const units = facts.facts[namespace]?.[tag]?.units?.[unit];
     if (!units?.length) continue;
     const all = latestByKey(
-      units.filter((f) => typeof f.val === "number" && f.start),
+      units.filter(
+        (f) =>
+          typeof f.val === "number" &&
+          f.start &&
+          factAllowed(f, cutoffs),
+      ),
     );
 
     const three = new Map<string, SecFact>();
@@ -359,6 +379,7 @@ export function extractInstantSeries(
   tags: string[],
   unit = "USD",
   namespace = "us-gaap",
+  cutoffs?: FactCutoffs,
 ): Map<string, InstantPoint> {
   const out = new Map<string, InstantPoint>();
   for (const tag of tags) {
@@ -366,6 +387,7 @@ export function extractInstantSeries(
     if (!units?.length) continue;
     for (const fact of units) {
       if (fact.start || typeof fact.val !== "number") continue;
+      if (!factAllowed(fact, cutoffs)) continue;
       const prev = out.get(fact.end);
       if (!prev || (fact.filed ?? "") > (prev.filed ?? "")) {
         out.set(fact.end, {
@@ -388,7 +410,12 @@ export function extractInstantAt(
   facts: CompanyFacts,
   tags: string[],
   end: string,
-  options: { unit?: string; namespace?: string; toleranceDays?: number } = {},
+  options: {
+    unit?: string;
+    namespace?: string;
+    toleranceDays?: number;
+    cutoffs?: FactCutoffs;
+  } = {},
 ): InstantPoint | null {
   const tolerance = options.toleranceDays ?? 12;
   const target = new Date(end).getTime();
@@ -398,6 +425,7 @@ export function extractInstantAt(
       [tag],
       options.unit ?? "USD",
       options.namespace ?? "us-gaap",
+      options.cutoffs,
     );
     let best: InstantPoint | null = null;
     let bestDiff = Number.POSITIVE_INFINITY;

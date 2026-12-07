@@ -4,6 +4,7 @@ import { gunzipSync } from "node:zlib";
 import { describe, expect, it } from "vitest";
 import {
   ALPHA_MAX_HOLDING_DAYS,
+  alphaRecommendationId,
   buildTradePlan,
   outcomeFromNet,
   passesEligibility,
@@ -11,11 +12,21 @@ import {
   type AlphaCompany,
   type TradePlan,
 } from "@/lib/alpha/engine";
-import { buildPerformance } from "@/lib/alpha/performance";
+import {
+  alphaPortfolio,
+  buildPerformance,
+  type AlphaCohortTrade,
+} from "@/lib/alpha/performance";
 import type {
   AlphaPerformanceRange,
   AlphaRecommendation,
 } from "@/lib/alpha/types";
+import {
+  ALPHA_WEIGHT_PROFILES,
+  BASELINE_WEIGHTS,
+  resolveWeights,
+  weightsSum,
+} from "@/lib/alpha/weights";
 import type { PricePoint, TickerData } from "@/lib/schemas";
 
 function price(
@@ -40,6 +51,7 @@ function companyWith(points: PricePoint[]): AlphaCompany {
     splits: [],
     filings: [],
     financialAvailability: {},
+    historical: true,
   };
 }
 
@@ -188,6 +200,41 @@ function recommendation(args: {
   } as unknown as AlphaRecommendation;
 }
 
+describe("Alpha weight profiles", () => {
+  it("keeps the baseline and sums every validation profile to 100%", () => {
+    expect(weightsSum(BASELINE_WEIGHTS)).toBeCloseTo(1, 10);
+    expect(ALPHA_WEIGHT_PROFILES).toHaveLength(9);
+    expect(
+      ALPHA_WEIGHT_PROFILES.map((profile) => profile.technical),
+    ).toEqual([30, 35, 40, 45, 50, 55, 60, 65, 70]);
+    for (const profile of ALPHA_WEIGHT_PROFILES) {
+      expect(weightsSum(profile.weights)).toBeCloseTo(1, 10);
+    }
+  });
+
+  it("resolves profile ids and four-part custom weights", () => {
+    const env = (value: string) => ({ ...process.env, ALPHA_WEIGHTS: value });
+    expect(resolveWeights(env("technical-50"))).toEqual({
+      id: "technical-50",
+      weights: ALPHA_WEIGHT_PROFILES.find(
+        (profile) => profile.id === "technical-50",
+      )!.weights,
+    });
+    const custom = resolveWeights(env("25,35,25,15"));
+    expect(custom.id).toBe("custom");
+    expect(custom.weights).toEqual(BASELINE_WEIGHTS);
+    expect(() => resolveWeights(env("25,35,25,10"))).toThrow();
+  });
+});
+
+describe("Alpha archive identity", () => {
+  it("versions corrected recommendations alongside the original archive", () => {
+    expect(alphaRecommendationId("2026-01-02", "TEST")).toBe(
+      "alpha-pit-20260102-test",
+    );
+  });
+});
+
 describe("Alpha performance", () => {
   it("computes success rate and profit factor from closed records", () => {
     const dates = [
@@ -237,6 +284,60 @@ describe("Alpha performance", () => {
     expect(fiveYear.successRate).toBe(0.5);
     expect(fiveYear.profitFactor).toBeCloseTo(2, 5);
   });
+
+  it("builds a net overlapping-cohort portfolio with risk metrics", () => {
+    const dates = [
+      "2026-01-02",
+      "2026-01-05",
+      "2026-01-06",
+      "2026-01-07",
+      "2026-01-08",
+    ];
+    const prices = new Map([
+      [
+        "TEST",
+        dates.map((d, index) =>
+          price(d, 100 + index, 100 + index, 100 + index, 100 + index),
+        ),
+      ],
+    ]);
+    const benchmark = dates.map((d, index) =>
+      price(d, 100 + index, 100 + index, 100 + index, 100 + index),
+    );
+    const trades: AlphaCohortTrade[] = [
+      {
+        id: "one",
+        cycleId: "cycle-one",
+        ticker: "TEST",
+        entryDate: "2026-01-02",
+        entryPrice: 100,
+        exitDate: "2026-01-06",
+        exitPrice: 104,
+      },
+      {
+        id: "two",
+        cycleId: "cycle-two",
+        ticker: "TEST",
+        entryDate: "2026-01-05",
+        entryPrice: 102,
+        exitDate: "2026-01-08",
+        exitPrice: 105,
+      },
+    ];
+    const result = alphaPortfolio({
+      trades,
+      prices,
+      benchmark,
+      start: "2026-01-02",
+      dataDate: "2026-01-08",
+    });
+    expect(result.portfolioReturn).toBeGreaterThan(0);
+    expect(result.maxDrawdown).not.toBeNull();
+    expect(result.turnover).toBeGreaterThan(0);
+    expect(result.costDrag).toBeGreaterThan(0);
+    expect(result.averageExposure).toBeGreaterThan(0);
+    expect(result.equityCurve.at(-1)?.strategy).toBeGreaterThan(100);
+  });
 });
 
 describe("Alpha archive integrity", () => {
@@ -247,12 +348,21 @@ describe("Alpha archive integrity", () => {
     cycles: Array<{ picks: number }>;
     recommendations: Array<{
       id: string;
+      ticker: string;
       status: string;
       snapshotHash: string;
       reportPath: string;
+      recommendationDate: string;
+      entryDate: string;
+      entryPrice: number;
+      rawEntryPrice: number;
+      cumulativeSplitFactor: number;
+      weightProfile: string;
     }>;
     latestCycleDate: string;
     dataDate: string;
+    weightProfile: string;
+    weights: Record<string, number>;
     tracks: { reconstructed: number; paper: number };
   };
   const reports = fs.readdirSync(
@@ -267,13 +377,16 @@ describe("Alpha archive integrity", () => {
   });
 
   it("has an immutable report and snapshot hash for every recommendation", () => {
-    expect(reports.length).toBe(index.recommendations.length);
+    expect(reports.length).toBeGreaterThanOrEqual(index.recommendations.length);
     expect(index.recommendations.every((rec) => rec.snapshotHash.length === 64)).toBe(
       true,
     );
     expect(index.recommendations.every((rec) => rec.reportPath.startsWith("/alpha/reports/"))).toBe(
       true,
     );
+    for (const rec of index.recommendations) {
+      expect(reports).toContain(`${rec.id}.json.gz`);
+    }
   });
 
   it("keeps reconstructed and paper tracks separate", () => {
@@ -284,8 +397,59 @@ describe("Alpha archive integrity", () => {
     );
   });
 
+  it("records the corrected weight profile and executable next-open entry", () => {
+    expect(index.weightProfile).toBe("baseline");
+    expect(index.weights.technical).toBeCloseTo(0.15, 10);
+    const samples = [
+      index.recommendations[0],
+      index.recommendations[Math.floor(index.recommendations.length / 2)],
+      index.recommendations.at(-1)!,
+    ];
+    for (const rec of samples) {
+      expect(rec.id.startsWith("alpha-pit-")).toBe(true);
+      expect(rec.weightProfile).toBe(index.weightProfile);
+      expect(rec.rawEntryPrice).toBeGreaterThan(0);
+      expect(rec.cumulativeSplitFactor).toBeGreaterThan(0);
+      expect(rec.entryDate > rec.recommendationDate).toBe(true);
+      const prices = JSON.parse(
+        fs.readFileSync(
+          path.join(root, "data", "processed", rec.ticker, "prices.json"),
+          "utf8",
+        ),
+      ) as PricePoint[];
+      const entry = prices.find((point) => point.d === rec.entryDate);
+      expect(entry).toBeDefined();
+      expect(rec.entryPrice).toBeCloseTo(entry!.o, 6);
+    }
+  });
+
+  it("publishes validation and preserves the original baseline", () => {
+    const validation = JSON.parse(
+      fs.readFileSync(
+        path.join(root, "data", "alpha", "validation", "weights.json"),
+        "utf8",
+      ),
+    ) as {
+      profiles: Array<{ id: string; validation: { closed: number } }>;
+      selection: { selectedId: string };
+      outOfSample: { evaluatedOnce: boolean };
+    };
+    expect(validation.profiles.length).toBeGreaterThanOrEqual(10);
+    expect(validation.selection.selectedId).toBe("baseline");
+    expect(validation.outOfSample.evaluatedOnce).toBe(true);
+    const original = JSON.parse(
+      fs.readFileSync(
+        path.join(root, "data", "alpha", "validation", "original-baseline.json"),
+        "utf8",
+      ),
+    ) as { performance: { ranges: { "5Y": { closed: number } } } };
+    expect(original.performance.ranges["5Y"].closed).toBeGreaterThan(600);
+  });
+
   it("ships immutable point-in-time reports with no later price data", () => {
-    const files = reports.filter((file) => file.endsWith(".json.gz"));
+    const files = reports.filter(
+      (file) => file.endsWith(".json.gz") && file.startsWith("alpha-pit-"),
+    );
     expect(files.length).toBe(index.recommendations.length);
     const sample = [files[0], files[Math.floor(files.length / 2)], files.at(-1)!];
     for (const file of sample) {
@@ -300,6 +464,7 @@ describe("Alpha archive integrity", () => {
         recommendationId: string;
         sections: Array<{ key: string }>;
         snapshot: {
+          composite: { weightProfile: string };
           technical: {
             asOf: string;
             priceSeries: Array<{ date: string }>;
@@ -309,6 +474,7 @@ describe("Alpha archive integrity", () => {
       expect(report.immutable).toBe(true);
       expect(report.contentHash).toHaveLength(64);
       expect(report.recommendationId).toBe(file.replace(".json.gz", ""));
+      expect(report.snapshot.composite.weightProfile).toBe(index.weightProfile);
       expect(report.snapshot.technical.asOf).toBe(report.dataAsOf);
       expect(report.snapshot.technical.priceSeries.length).toBeGreaterThan(0);
       expect(

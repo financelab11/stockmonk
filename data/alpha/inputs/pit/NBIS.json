@@ -1,0 +1,9 @@
+{
+  "ticker": "NBIS",
+  "cik": "0001513845",
+  "currency": "RUB",
+  "pit": false,
+  "reason": "Reporting currency RUB requires FX conversion; not reconstructed",
+  "annual": [],
+  "quarterly": []
+}

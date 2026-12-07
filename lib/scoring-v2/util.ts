@@ -146,9 +146,13 @@ export function componentScore(args: {
 export function compositeScore(
   scores: Record<ScoreKey, ComponentScore>,
   asOf: string | null,
-  options: { forceIncomplete?: boolean } = {},
+  options: {
+    forceIncomplete?: boolean;
+    weights?: Record<ScoreKey, number>;
+  } = {},
 ): CompositeScore {
-  const keys = Object.keys(COMPOSITE_WEIGHTS) as ScoreKey[];
+  const weights = options.weights ?? COMPOSITE_WEIGHTS;
+  const keys = Object.keys(weights) as ScoreKey[];
   const qualifying = keys.filter(
     (key) =>
       scores[key].score != null && scores[key].coverage >= COVERAGE_THRESHOLD,
@@ -157,22 +161,22 @@ export function compositeScore(
     !options.forceIncomplete && qualifying.length >= MINIMUM_COMPOSITE_FACTORS;
   const factors = included ? qualifying : [];
   const includedWeight = factors.reduce(
-    (sum, key) => sum + COMPOSITE_WEIGHTS[key],
+    (sum, key) => sum + weights[key],
     0,
   );
   const weighted = factors.reduce(
-    (sum, key) => sum + (scores[key].score ?? 0) * COMPOSITE_WEIGHTS[key],
+    (sum, key) => sum + (scores[key].score ?? 0) * weights[key],
     0,
   );
   const includedCoverage =
     includedWeight > 0
       ? factors.reduce(
-          (sum, key) => sum + scores[key].coverage * COMPOSITE_WEIGHTS[key],
+          (sum, key) => sum + scores[key].coverage * weights[key],
           0,
         ) / includedWeight
       : 0;
   const coverage = keys.reduce(
-    (sum, key) => sum + scores[key].coverage * COMPOSITE_WEIGHTS[key],
+    (sum, key) => sum + scores[key].coverage * weights[key],
     0,
   );
   const score =
@@ -183,7 +187,7 @@ export function compositeScore(
       {
         score: scores[key].score,
         coverage: scores[key].coverage,
-        weight: COMPOSITE_WEIGHTS[key],
+        weight: weights[key],
         included: factors.includes(key),
       },
     ]),

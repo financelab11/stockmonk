@@ -1,0 +1,9 @@
+{
+  "ticker": "ASX",
+  "cik": "0001122411",
+  "currency": "TWD",
+  "pit": false,
+  "reason": "Reporting currency TWD requires FX conversion; not reconstructed",
+  "annual": [],
+  "quarterly": []
+}

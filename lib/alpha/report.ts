@@ -317,6 +317,15 @@ export function buildAlphaReport(args: {
   const growthScoreText = growth?.included
     ? `Growth ${growth.score?.toFixed(1)}`
     : `Growth ${growth?.score?.toFixed(1) ?? "N/A"} (provisional; excluded from this composite because point-in-time consensus inputs are unavailable or coverage is below the existing 70% threshold)`;
+  const splitNote =
+    recommendation.cumulativeSplitFactor !== 1
+      ? ` The prices shown are split-adjusted to the current basis; the original traded entry was ${formatCurrency(
+          recommendation.rawEntryPrice,
+          2,
+        )} (split factor ${recommendation.cumulativeSplitFactor.toFixed(
+          4,
+        )}).`
+      : "";
   const overview = [
     `${recommendation.name} (${recommendation.ticker}) was selected on ${formatDate(
       recommendation.recommendationDate,
@@ -327,7 +336,7 @@ export function buildAlphaReport(args: {
     )}. ${growthScoreText}.`,
     `Entry is modelled at the ${formatDate(
       recommendation.entryDate,
-    )} close of ${formatCurrency(
+    )} opening price of ${formatCurrency(
       recommendation.entryPrice,
       2,
     )}. Target ${formatCurrency(
@@ -338,7 +347,7 @@ export function buildAlphaReport(args: {
       2,
     )}, maximum holding ${ALPHA_MAX_HOLDING_DAYS} calendar days, risk/reward ${formatMultiple(
       recommendation.riskReward,
-    )}. The recommendation is ${recommendation.status.toUpperCase()} and labelled ${
+    )}.${splitNote} The recommendation is ${recommendation.status.toUpperCase()} and labelled ${
       recommendation.archiveLabel
     }.`,
   ];
@@ -532,7 +541,7 @@ export function buildAlphaReport(args: {
         )} versus SPY`,
   ];
   const thesis = [
-    `The recommendation is a pure output of the existing StockMonk scoring engine. ${recommendation.ticker} ranked in the top ${recommendation.selectionRank} of the eligible universe after liquidity and data-completeness filters. The composite uses the existing weights: growth 25%, quality 35%, valuation 25% and technical 15%, with the existing 70% coverage rule and at least two included factors. No additional factor, Alpha Score or bespoke ranking rule was introduced.`,
+    `The recommendation is a pure output of the existing StockMonk scoring engine. ${recommendation.ticker} ranked in the top ${recommendation.selectionRank} of the eligible universe after liquidity and data-completeness filters. The composite uses the existing weights: growth ${(recommendation.weights.growth * 100).toFixed(0)}%, quality ${(recommendation.weights.quality * 100).toFixed(0)}%, valuation ${(recommendation.weights.valuation * 100).toFixed(0)}% and technical ${(recommendation.weights.technical * 100).toFixed(0)}%, with the existing 70% coverage rule and at least two included factors. No additional factor, Alpha Score or bespoke ranking rule was introduced; the weight profile is ${recommendation.weightProfile}.`,
     `The strongest available evidence at the recommendation date was: ${
       thesisSignals.slice(0, 6).join(" · ") || "limited to the factors shown above"
     }. ${includedFactors.length < 4 ? `The composite included ${includedFactors.length} factors; growth is shown separately as a provisional factor where coverage is below the existing 70% threshold.` : "All four factors met the existing coverage threshold."}`,
@@ -706,12 +715,8 @@ export function buildAlphaReport(args: {
       status: recommendation.compositeStatus,
       classification: recommendation.compositeClassification,
       factors: includedFactors.map((factor) => factor.key),
-      weights: {
-        growth: 0.25,
-        quality: 0.35,
-        valuation: 0.25,
-        technical: 0.15,
-      },
+      weightProfile: recommendation.weightProfile,
+      weights: recommendation.weights,
       formula: snapshot.record.composite.formula,
       minimumFactors: snapshot.record.composite.minimumFactors,
     },
@@ -722,8 +727,16 @@ export function buildAlphaReport(args: {
       title: "Investment overview",
       paragraphs: overview,
       metrics: [
-        { label: "Recommendation date", value: formatDate(recommendation.recommendationDate) },
-        { label: "Entry price", value: formatCurrency(recommendation.entryPrice, 2) },
+        { label: "Signal date", value: formatDate(recommendation.recommendationDate) },
+        { label: "Entry date", value: formatDate(recommendation.entryDate) },
+        {
+          label: "Entry price (split-adjusted)",
+          value: formatCurrency(recommendation.entryPrice, 2),
+        },
+        {
+          label: "Original traded entry",
+          value: formatCurrency(recommendation.rawEntryPrice, 2),
+        },
         { label: "Target price", value: formatCurrency(recommendation.targetPrice, 2) },
         { label: "Stop-loss", value: formatCurrency(recommendation.stopLoss, 2) },
         { label: "Composite score", value: recommendation.composite?.toFixed(1) ?? "N/A" },
@@ -811,7 +824,7 @@ export function buildAlphaReport(args: {
         )} P/FCF, with a free-cash-flow yield of ${formatPercent(
           metrics.fcfYield,
         )}. No analyst target, forecast or post-recommendation news is used.`,
-        `Execution assumptions: entry at the recommendation-date close; ${ALPHA_COST_BPS} basis points round-trip cost; stop assumed first when target and stop are both touched in one daily candle; maximum holding ${ALPHA_MAX_HOLDING_DAYS} calendar days; price return basis excluding dividends.`,
+        `Execution assumptions: entry at the next session's opening price after the signal; ${ALPHA_COST_BPS} basis points round-trip cost; stop assumed first when target and stop are both touched in one daily candle; maximum holding ${ALPHA_MAX_HOLDING_DAYS} calendar days; price return basis excluding dividends.`,
       ],
       metrics: [
         { label: "Entry", value: formatCurrency(recommendation.entryPrice, 2) },

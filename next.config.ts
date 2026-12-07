@@ -38,6 +38,7 @@ const nextConfig: NextConfig = {
       "./data/alpha/index.json",
       "./public/data/stocks.json",
     ],
+    "/alpha/validation": ["./data/alpha/validation/weights.json"],
     "/alpha/reports/[ticker]/[recommendationId]": [
       "./data/alpha/reports/**",
       "./public/data/stocks.json",

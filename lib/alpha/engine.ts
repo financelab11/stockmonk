@@ -3,12 +3,12 @@ import type {
   Consensus,
   FinancialRow,
   PricePoint,
+  RangePricePoint,
   SegmentMix,
   TickerData,
 } from "@/lib/schemas";
 import {
   buildMultipleHistoryFromStatements,
-  buildRangeFiles,
   computeMetrics,
 } from "@/lib/metrics";
 import { scoreCompany } from "@/lib/scoring-v2";
@@ -34,6 +34,24 @@ export const ALPHA_MIN_PRICE = 5;
 export const ALPHA_MIN_DOLLAR_VOLUME = 5_000_000;
 export const ALPHA_MIN_MARKET_CAP = 250_000_000;
 export const ALPHA_MIN_HISTORY_SESSIONS = 200;
+/**
+ * Version prefix for the corrected point-in-time archive. Existing published
+ * report IDs stay immutable, so corrected records are inserted alongside them
+ * rather than overwriting the original archive.
+ */
+export const ALPHA_ARCHIVE_TAG = "pit";
+export const ALPHA_CYCLE_PREFIX = `alpha-cycle-${ALPHA_ARCHIVE_TAG}`;
+export const ALPHA_RECOMMENDATION_PREFIX = `alpha-${ALPHA_ARCHIVE_TAG}`;
+
+export function alphaRecommendationId(
+  cycleDate: string,
+  ticker: string,
+): string {
+  return `${ALPHA_RECOMMENDATION_PREFIX}-${cycleDate.replace(
+    /-/g,
+    "",
+  )}-${ticker.toLowerCase()}`;
+}
 
 export type SplitEvent = {
   date: string;
@@ -50,6 +68,7 @@ export type AlphaCompany = {
   splits: SplitEvent[];
   filings: AlphaFilingRef[];
   financialAvailability: Record<string, string>;
+  historical: true;
 };
 
 export type AlphaFilingRef = {
@@ -301,8 +320,16 @@ export function buildSnapshotBase(
   };
 }
 
-function rangeMax(points: PricePoint[], ticker: string) {
-  return buildRangeFiles(points, ticker).MAX ?? [];
+/** Daily range points for the existing indicators; no chart downsampling. */
+function dailyRange(points: PricePoint[]): RangePricePoint[] {
+  return points.map((point) => ({
+    t: Math.floor(new Date(`${point.d}T00:00:00Z`).getTime() / 1000),
+    o: point.o,
+    h: point.h,
+    l: point.l,
+    c: point.c,
+    v: point.v,
+  }));
 }
 
 export function buildPointInTimeUniverse(
@@ -311,6 +338,7 @@ export function buildPointInTimeUniverse(
   benchmark: PricePoint[],
   sectorPrices: Map<string, PricePoint[]>,
   sectorFor: (ticker: string) => string,
+  weights?: Record<AlphaFactorKey, number>,
 ): PointInTimeSnapshot[] {
   const bases = companies
     .map((company) => ({ company, base: buildSnapshotBase(company, asOf) }))
@@ -319,9 +347,8 @@ export function buildPointInTimeUniverse(
         entry.base != null,
     );
   if (!bases.length) return [];
-  const benchmarkSlice = rangeMax(
+  const benchmarkSlice = dailyRange(
     benchmark.filter((point) => point.d <= asOf),
-    "SPY",
   );
   const peerInputs: PeerInput[] = bases.map(({ base }) => ({
     ticker: base.ticker,
@@ -329,7 +356,7 @@ export function buildPointInTimeUniverse(
     consensus: base.consensus,
   }));
   const peerByTicker = new Map(peerInputs.map((peer) => [peer.ticker, peer]));
-  const sectorCache = new Map<string, ReturnType<typeof rangeMax>>();
+  const sectorCache = new Map<string, RangePricePoint[]>();
   return bases.flatMap(({ company, base }) => {
     const subject = peerByTicker.get(base.ticker);
     if (!subject) return [];
@@ -337,25 +364,27 @@ export function buildPointInTimeUniverse(
     let sectorMax = sectorCache.get(etf);
     if (!sectorMax) {
       const slice = sectorPrices.get(etf) ?? [];
-      sectorMax = rangeMax(
+      sectorMax = dailyRange(
         slice.filter((point) => point.d <= asOf),
-        etf,
       );
       sectorCache.set(etf, sectorMax);
     }
     const peerContext = buildPeerContext(subject, peerInputs);
+    const daily = dailyRange(base.pricePoints);
     const record = scoreCompany({
       data: base.data,
       consensus: base.consensus,
       segments: company.segments,
-      prices: buildRangeFiles(base.pricePoints, base.ticker)["1Y"] ?? [],
-      pricesMax: rangeMax(base.pricePoints, base.ticker),
+      prices: daily.slice(-252),
+      pricesMax: daily,
       benchmark: benchmarkSlice,
       sectorBenchmark: sectorMax.length ? sectorMax : benchmarkSlice,
       peerContext,
       peerInputs,
       groupName: base.data.sector,
       exchange: base.data.market ?? null,
+      historical: true,
+      weights,
     });
     return [
       {
@@ -470,7 +499,10 @@ export type TradePlan = {
   atrPct: number;
 };
 
-export function buildTradePlan(snapshot: PointInTimeSnapshot): TradePlan {
+export function buildTradePlan(
+  snapshot: PointInTimeSnapshot,
+  entryPriceOverride?: number,
+): TradePlan {
   const points = snapshot.pricePoints.slice(-15);
   const ranges = points.slice(1).map((point) => point.h - point.l);
   const trueRanges = points.slice(1).map((point, index) => {
@@ -489,7 +521,7 @@ export function buildTradePlan(snapshot: PointInTimeSnapshot): TradePlan {
         : null;
   const latest = snapshot.latestPoint ??
     snapshot.pricePoints[snapshot.pricePoints.length - 1];
-  const entryPrice = latest.c;
+  const entryPrice = entryPriceOverride ?? latest.c;
   const atrPct =
     atr != null && entryPrice > 0 ? Math.min(0.2, atr / entryPrice) : 0.02;
   const targetPct = Math.max(0.08, Math.min(0.2, 2.5 * atrPct));
@@ -521,7 +553,7 @@ export type SimulatedExit = {
 };
 
 export function simulateExit(
-  company: AlphaCompany,
+  company: Pick<AlphaCompany, "prices">,
   plan: TradePlan,
   entryDate: string,
   dataDate: string,
@@ -533,7 +565,7 @@ export function simulateExit(
     .toISOString()
     .slice(0, 10);
   const forward = company.prices.filter(
-    (point) => point.d > entryDate && point.d <= deadline,
+    (point) => point.d >= entryDate && point.d <= deadline,
   );
   if (!forward.length) return null;
   const cost = ALPHA_COST_BPS / 2 / 10_000;
@@ -599,30 +631,23 @@ export function outcomeFromNet(netReturn: number | null): "WIN" | "LOSS" | "BREA
   return "BREAKEVEN";
 }
 
-export function buildRecommendation(args: {
-  cycleId: string;
+/**
+ * Simulates the executable trade for one candidate: next-session open entry,
+ * ATR target/stop, 60-day maximum hold, 10 bps per side.
+ */
+export function buildCandidateTrade(args: {
   cycleDate: string;
   dataDate: string;
-  track: AlphaTrack;
   snapshot: PointInTimeSnapshot;
   company: AlphaCompany;
-  rank: number;
-  eligibleCount: number;
-  createdAt: string;
-}): AlphaRecommendation {
-  const {
-    cycleId,
-    cycleDate,
-    dataDate,
-    track,
-    snapshot,
-    company,
-    rank,
-    eligibleCount,
-    createdAt,
-  } = args;
-  const plan = buildTradePlan(snapshot);
-  const exit = simulateExit(company, plan, cycleDate, dataDate);
+}) {
+  const { cycleDate, dataDate, snapshot, company } = args;
+  const entryPoint =
+    company.prices.find((point) => point.d > cycleDate) ?? null;
+  const entryDate = entryPoint?.d ?? cycleDate;
+  const entryPrice = entryPoint?.o ?? snapshot.latestPoint.c;
+  const plan = buildTradePlan(snapshot, entryPrice);
+  const exit = simulateExit(company, plan, entryDate, dataDate);
   const active = exit == null;
   const lastPrice =
     company.prices.filter((point) => point.d <= dataDate).at(-1)?.c ??
@@ -638,15 +663,72 @@ export function buildRecommendation(args: {
         0,
         Math.round(
           (new Date(`${dataDate}T00:00:00Z`).getTime() -
-            new Date(`${cycleDate}T00:00:00Z`).getTime()) /
+            new Date(`${entryDate}T00:00:00Z`).getTime()) /
             86_400_000,
         ),
       )
     : exit.holdingDays;
+  const cumulativeSplitFactor = company.splits
+    .filter((split) => split.date > cycleDate)
+    .reduce((product, split) => product * split.ratio, 1);
+  return {
+    entryDate,
+    entryPrice,
+    plan,
+    exit,
+    active,
+    netReturn,
+    grossReturn,
+    holdingDays,
+    cumulativeSplitFactor,
+    outcome: active ? ("PENDING" as const) : outcomeFromNet(netReturn),
+  };
+}
+
+export function buildRecommendation(args: {
+  cycleId: string;
+  cycleDate: string;
+  dataDate: string;
+  track: AlphaTrack;
+  snapshot: PointInTimeSnapshot;
+  company: AlphaCompany;
+  rank: number;
+  eligibleCount: number;
+  createdAt: string;
+  weightProfile: string;
+  weights: Record<AlphaFactorKey, number>;
+}): AlphaRecommendation {
+  const {
+    cycleId,
+    cycleDate,
+    dataDate,
+    track,
+    snapshot,
+    company,
+    rank,
+    eligibleCount,
+    createdAt,
+    weightProfile,
+    weights,
+  } = args;
+  const {
+    entryDate,
+    plan,
+    exit,
+    active,
+    netReturn,
+    grossReturn,
+    holdingDays,
+    cumulativeSplitFactor,
+  } = buildCandidateTrade({ cycleDate, dataDate, snapshot, company });
   const factors = factorSnapshots(snapshot.record);
   const included = new Set(snapshot.record.composite.factors);
+  const recommendationId = alphaRecommendationId(
+    cycleDate,
+    snapshot.ticker,
+  );
   const summary: AlphaRecommendationSummary = {
-    id: `alpha-${cycleDate.replace(/-/g, "")}-${snapshot.ticker.toLowerCase()}`,
+    id: recommendationId,
     cycleId,
     ticker: snapshot.ticker,
     name: snapshot.data.name,
@@ -656,18 +738,23 @@ export function buildRecommendation(args: {
     track,
     status: active ? "active" : "closed",
     recommendationDate: cycleDate,
-    entryDate: cycleDate,
+    entryDate,
     entryPrice: plan.entryPrice,
     targetPrice: plan.targetPrice,
     stopLoss: plan.stopLoss,
+    rawEntryPrice: plan.entryPrice * cumulativeSplitFactor,
+    rawTargetPrice: plan.targetPrice * cumulativeSplitFactor,
+    rawStopLoss: plan.stopLoss * cumulativeSplitFactor,
+    rawExitPrice: exit?.exitPrice != null ? exit.exitPrice * cumulativeSplitFactor : null,
+    cumulativeSplitFactor,
     maxHoldingDays: ALPHA_MAX_HOLDING_DAYS,
     exitDate: exit?.exitDate ?? null,
     exitPrice: exit?.exitPrice ?? null,
     exitReason: exit?.exitReason ?? null,
-    holdingDays: active ? holdingDays : exit.holdingDays,
+    holdingDays,
     grossReturn,
     netReturn,
-    annualizedReturn: active ? null : exit.annualizedReturn,
+    annualizedReturn: exit?.annualizedReturn ?? null,
     outcome: active ? "PENDING" : outcomeFromNet(netReturn),
     riskReward: plan.riskReward,
     targetPct: plan.targetPct,
@@ -677,6 +764,8 @@ export function buildRecommendation(args: {
     compositeCoverage: snapshot.record.composite.coverage,
     compositeStatus: snapshot.record.composite.status,
     compositeClassification: snapshot.record.composite.classification,
+    weightProfile,
+    weights,
     factors: Object.fromEntries(
       (Object.keys(snapshot.record.scores) as AlphaFactorKey[]).map((key) => [
         key,
@@ -692,10 +781,7 @@ export function buildRecommendation(args: {
     dollarVolume: dollarVolumeAt(snapshot),
     selectionRank: rank,
     eligibleCount,
-    reportPath: `/alpha/reports/${snapshot.ticker}/${`alpha-${cycleDate.replace(
-      /-/g,
-      "",
-    )}-${snapshot.ticker.toLowerCase()}`}`,
+    reportPath: `/alpha/reports/${snapshot.ticker}/${recommendationId}`,
     archiveLabel:
       track === "paper"
         ? "PAPER RECOMMENDATION"

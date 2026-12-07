@@ -1,0 +1,9 @@
+{
+  "ticker": "GFL",
+  "cik": "0001780232",
+  "currency": "CAD",
+  "pit": false,
+  "reason": "Reporting currency CAD requires FX conversion; not reconstructed",
+  "annual": [],
+  "quarterly": []
+}

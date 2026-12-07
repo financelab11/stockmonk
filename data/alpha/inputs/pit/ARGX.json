@@ -1,0 +1,10 @@
+{
+  "ticker": "ARGX",
+  "cik": "0001697862",
+  "currency": "USD",
+  "pit": true,
+  "source": "SEC XBRL companyfacts; each period uses the latest fact filed on or before its original availability date",
+  "sharesOutstanding": 61883306,
+  "annual": [],
+  "quarterly": []
+}

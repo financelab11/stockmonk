@@ -13,6 +13,8 @@
     "alpha:splits": "tsx scripts/fetch-alpha-splits.ts",
     "alpha:benchmarks": "tsx scripts/fetch-alpha-benchmarks.ts",
     "alpha:availability": "tsx scripts/build-alpha-availability.ts",
+    "alpha:pit": "tsx scripts/build-alpha-pit.ts",
+    "alpha:validate": "tsx scripts/validate-alpha-weights.ts",
     "alpha:build": "tsx scripts/build-alpha.ts",
     "alpha:performance": "tsx scripts/rebuild-alpha-performance.ts",
     "alpha:migrate": "tsx scripts/apply-alpha-migration.ts",

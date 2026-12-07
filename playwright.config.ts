@@ -28,14 +28,16 @@ export default defineConfig({
       ],
     },
   },
-  webServer: {
-    command: "pnpm build && pnpm start",
-    url: "http://127.0.0.1:3000",
-    reuseExistingServer: !process.env.CI,
-    timeout: 600_000,
-    stdout: "pipe",
-    stderr: "pipe",
-  },
+  webServer: process.env.PLAYWRIGHT_NO_WEBSERVER
+    ? undefined
+    : {
+        command: "pnpm build && pnpm start",
+        url: "http://127.0.0.1:3000",
+        reuseExistingServer: !process.env.CI,
+        timeout: 1_200_000,
+        stdout: "pipe",
+        stderr: "pipe",
+      },
   projects: [
     {
       name: "mobile-chromium",

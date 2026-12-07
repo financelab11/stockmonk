@@ -1,0 +1,9 @@
+{
+  "ticker": "JD",
+  "cik": "0001549802",
+  "currency": "CNY",
+  "pit": false,
+  "reason": "Reporting currency CNY requires FX conversion; not reconstructed",
+  "annual": [],
+  "quarterly": []
+}

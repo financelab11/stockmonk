@@ -1,0 +1,9 @@
+{
+  "ticker": "ASML",
+  "cik": "0000937966",
+  "currency": "EUR",
+  "pit": false,
+  "reason": "Reporting currency EUR requires FX conversion; not reconstructed",
+  "annual": [],
+  "quarterly": []
+}

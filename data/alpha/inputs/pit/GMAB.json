@@ -1,0 +1,9 @@
+{
+  "ticker": "GMAB",
+  "cik": "0001434265",
+  "currency": "DKK",
+  "pit": false,
+  "reason": "Reporting currency DKK requires FX conversion; not reconstructed",
+  "annual": [],
+  "quarterly": []
+}

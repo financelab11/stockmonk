@@ -10,37 +10,6 @@ function closeByDate(points: PricePoint[]): Map<string, number> {
   return new Map(points.map((point) => [point.d, point.c]));
 }
 
-function pctChange(current: number, previous: number): number | null {
-  if (!Number.isFinite(current) || !Number.isFinite(previous) || previous === 0) {
-    return null;
-  }
-  return current / previous - 1;
-}
-
-function returnsByDay(
-  rec: AlphaRecommendation,
-  prices: Map<string, number>,
-  dates: string[],
-  dataDate: string,
-): Map<string, number> {
-  const out = new Map<string, number>();
-  const relevant = dates.filter(
-    (date) =>
-      date > rec.entryDate &&
-      date <= (rec.exitDate ?? dataDate),
-  );
-  for (const date of relevant) {
-    const index = dates.indexOf(date);
-    const previous = index > 0 ? dates[index - 1] : null;
-    const currentClose = prices.get(date);
-    const previousClose = previous ? prices.get(previous) : null;
-    if (currentClose == null || previousClose == null) continue;
-    const value = pctChange(currentClose, previousClose);
-    if (value != null) out.set(date, value);
-  }
-  return out;
-}
-
 function drawdown(curve: Array<{ strategy: number }>): number {
   let peak = -Infinity;
   let max = 0;
@@ -49,6 +18,257 @@ function drawdown(curve: Array<{ strategy: number }>): number {
     if (peak > 0) max = Math.min(max, point.strategy / peak - 1);
   }
   return max;
+}
+
+export type AlphaCohortTrade = {
+  id: string;
+  cycleId: string;
+  ticker: string;
+  entryDate: string;
+  entryPrice: number;
+  exitDate: string | null;
+  exitPrice: number | null;
+};
+
+type CohortCurve = {
+  curve: Array<{ date: string; strategy: number; benchmark: number }>;
+  entryNotional: number;
+  exitNotional: number;
+  costs: number;
+  exposureSum: number;
+  days: number;
+};
+
+/**
+ * Equal-weight overlapping cohort portfolio.
+ *
+ * Each cycle receives at most 20% of current equity, split equally across its
+ * picks. Positions are held to their recorded exit and are marked at the daily
+ * close. Entry and exit costs are charged at 10 bps per side. This is a
+ * trade-ledger portfolio, not a daily-rebalanced index.
+ */
+function cohortCurve(
+  recommendations: AlphaCohortTrade[],
+  prices: Map<string, PricePoint[]>,
+  benchmark: Map<string, number>,
+  dates: string[],
+  costBps = 20,
+): CohortCurve {
+  const cost = costBps / 2 / 10_000;
+  const closeMaps = new Map<string, Map<string, number>>();
+  for (const rec of recommendations) {
+    if (!closeMaps.has(rec.ticker)) {
+      closeMaps.set(rec.ticker, closeByDate(prices.get(rec.ticker) ?? []));
+    }
+  }
+  const pending = [...recommendations].sort((a, b) =>
+    a.entryDate.localeCompare(b.entryDate),
+  );
+  let nextEntry = 0;
+  let cash = 100;
+  let strategy = 100;
+  const positions = new Map<
+    string,
+    { rec: AlphaCohortTrade; units: number; lastClose: number }
+  >();
+  let benchmarkValue = 100;
+  let benchmarkStart: number | null = null;
+  let entryNotional = 0;
+  let exitNotional = 0;
+  let costs = 0;
+  let exposureSum = 0;
+  const curve: Array<{ date: string; strategy: number; benchmark: number }> = [];
+  for (const date of dates) {
+    const positionsValue = [...positions.values()].reduce(
+      (sum, position) => sum + position.units * position.lastClose,
+      0,
+    );
+    const equityAtOpen = cash + positionsValue;
+    const todays: AlphaCohortTrade[] = [];
+    while (
+      nextEntry < pending.length &&
+      pending[nextEntry].entryDate <= date
+    ) {
+      todays.push(pending[nextEntry]);
+      nextEntry += 1;
+    }
+    if (todays.length) {
+      const budget = Math.min(cash, 0.2 * equityAtOpen);
+      if (budget > 0) {
+        const allocation = budget / todays.length;
+        for (const rec of todays) {
+          if (!(rec.entryPrice > 0)) continue;
+          const units = allocation / (1 + cost) / rec.entryPrice;
+          cash -= allocation;
+          entryNotional += allocation;
+          costs += allocation - units * rec.entryPrice;
+          positions.set(rec.id, {
+            rec,
+            units,
+            lastClose: rec.entryPrice,
+          });
+        }
+      }
+    }
+    for (const [id, position] of positions) {
+      const { rec } = position;
+      if (
+        rec.exitDate != null &&
+        rec.exitDate <= date &&
+        rec.exitPrice != null
+      ) {
+        const proceeds = position.units * rec.exitPrice * (1 - cost);
+        cash += proceeds;
+        exitNotional += position.units * rec.exitPrice;
+        costs += position.units * rec.exitPrice * cost;
+        positions.delete(id);
+      }
+    }
+    for (const [id, position] of positions) {
+      const close = closeMaps.get(position.rec.ticker)?.get(date);
+      if (close != null && close > 0) position.lastClose = close;
+      if (!Number.isFinite(position.lastClose)) positions.delete(id);
+    }
+    const invested = [...positions.values()].reduce(
+      (sum, position) => sum + position.units * position.lastClose,
+      0,
+    );
+    strategy = cash + invested;
+    exposureSum += strategy > 0 ? invested / strategy : 0;
+    const spy = benchmark.get(date);
+    if (spy != null && benchmarkStart == null) benchmarkStart = spy;
+    if (spy != null && benchmarkStart != null && benchmarkStart > 0) {
+      benchmarkValue = (100 * spy) / benchmarkStart;
+    }
+    curve.push({ date, strategy, benchmark: benchmarkValue });
+  }
+  return {
+    curve,
+    entryNotional,
+    exitNotional,
+    costs,
+    exposureSum,
+    days: dates.length,
+  };
+}
+
+function annualizedSharpe(
+  curve: Array<{ strategy: number }>,
+): { sharpe: number | null; volatility: number | null } {
+  const returns: number[] = [];
+  for (let index = 1; index < curve.length; index += 1) {
+    const previous = curve[index - 1].strategy;
+    const current = curve[index].strategy;
+    if (previous > 0 && current > 0) returns.push(current / previous - 1);
+  }
+  if (returns.length < 20) return { sharpe: null, volatility: null };
+  const mean = returns.reduce((sum, value) => sum + value, 0) / returns.length;
+  const variance =
+    returns.reduce((sum, value) => sum + (value - mean) ** 2, 0) /
+    (returns.length - 1);
+  const dailyVol = Math.sqrt(variance);
+  if (!Number.isFinite(dailyVol) || dailyVol === 0) {
+    return { sharpe: null, volatility: null };
+  }
+  return {
+    sharpe: (mean / dailyVol) * Math.sqrt(252),
+    volatility: dailyVol * Math.sqrt(252),
+  };
+}
+
+export type AlphaPortfolioMetrics = {
+  equityCurve: Array<{ date: string; strategy: number; benchmark: number }>;
+  monthly: Array<{ period: string; strategy: number; benchmark: number }>;
+  quarterly: Array<{ period: string; strategy: number; benchmark: number }>;
+  benchmarkReturn: number | null;
+  portfolioReturn: number | null;
+  maxDrawdown: number | null;
+  cagr: number | null;
+  sharpe: number | null;
+  volatility: number | null;
+  turnover: number | null;
+  costDrag: number | null;
+  averageExposure: number | null;
+};
+
+/**
+ * Evaluates a trade ledger as an overlapping-cohort portfolio and returns the
+ * net curve plus risk metrics. Shared by the archive and weight validation so
+ * both use the same accounting.
+ */
+export function alphaPortfolio(args: {
+  trades: AlphaCohortTrade[];
+  prices: Map<string, PricePoint[]>;
+  benchmark: PricePoint[];
+  start: string;
+  dataDate: string;
+  costBps?: number;
+}): AlphaPortfolioMetrics {
+  const benchmarkByDate = closeByDate(args.benchmark);
+  const dates = args.benchmark
+    .map((point) => point.d)
+    .filter((date) => date >= args.start && date <= args.dataDate);
+  const cohortTrades = args.trades.filter(
+    (trade) =>
+      trade.entryDate >= args.start && trade.entryDate <= args.dataDate,
+  );
+  const cohort = cohortCurve(
+    cohortTrades,
+    args.prices,
+    benchmarkByDate,
+    dates,
+    args.costBps,
+  );
+  const curve = cohort.curve;
+  const benchmarkReturn = curve.length
+    ? curve[curve.length - 1].benchmark / 100 - 1
+    : null;
+  const portfolioReturn = curve.length
+    ? curve[curve.length - 1].strategy / 100 - 1
+    : null;
+  const spanDays =
+    curve.length > 1
+      ? (new Date(`${curve[curve.length - 1].date}T00:00:00Z`).getTime() -
+          new Date(`${curve[0].date}T00:00:00Z`).getTime()) /
+        86_400_000
+      : 0;
+  const years = spanDays / 365;
+  const cagr =
+    portfolioReturn != null && portfolioReturn > -1 && years > 0
+      ? (1 + portfolioReturn) ** (1 / years) - 1
+      : null;
+  const { sharpe, volatility } = annualizedSharpe(curve);
+  const averageEquity =
+    curve.length > 0
+      ? curve.reduce((sum, point) => sum + point.strategy, 0) / curve.length
+      : 0;
+  const turnover =
+    averageEquity > 0 && years > 0
+      ? (cohort.entryNotional + cohort.exitNotional) /
+        2 /
+        averageEquity /
+        years
+      : null;
+  const costDrag =
+    averageEquity > 0 && years > 0
+      ? cohort.costs / averageEquity / years
+      : null;
+  return {
+    equityCurve: curve.filter(
+      (_, index) => index % 5 === 0 || index === curve.length - 1,
+    ),
+    monthly: groupReturns(curve, "month"),
+    quarterly: groupReturns(curve, "quarter"),
+    benchmarkReturn,
+    portfolioReturn,
+    maxDrawdown: curve.length ? drawdown(curve) : null,
+    cagr,
+    sharpe,
+    volatility,
+    turnover,
+    costDrag,
+    averageExposure: cohort.days > 0 ? cohort.exposureSum / cohort.days : null,
+  };
 }
 
 function median(values: number[]): number | null {
@@ -121,9 +341,6 @@ export function buildPerformance(args: {
   );
   const paper = args.recommendations.filter((rec) => rec.track === "paper");
   const benchmarkByDate = closeByDate(args.benchmark);
-  const allDates = args.benchmark
-    .map((point) => point.d)
-    .filter((date) => date <= args.dataDate);
   const ranges: AlphaPerformanceRange[] = ["1Y", "3Y", "5Y"];
   const result = {} as Record<AlphaPerformanceRange, AlphaPerformance>;
   for (const range of ranges) {
@@ -133,7 +350,6 @@ export function buildPerformance(args: {
     )
       .toISOString()
       .slice(0, 10);
-    const dates = allDates.filter((date) => date >= start);
     const closed = reconstructed.filter(
       (rec) =>
         rec.status === "closed" &&
@@ -162,44 +378,13 @@ export function buildPerformance(args: {
       : null;
     const averageLoss = losses.length ? -grossLoss / losses.length : null;
     const successRate = closed.length ? wins.length / closed.length : null;
-    const daily = new Map<string, { sum: number; count: number }>();
-    for (const rec of reconstructed) {
-      const tickerPrices = args.prices.get(rec.ticker);
-      if (!tickerPrices) continue;
-      const closes = closeByDate(tickerPrices);
-      const recDates = allDates.filter((date) => date >= start);
-      const recReturns = returnsByDay(rec, closes, recDates, args.dataDate);
-      for (const [date, value] of recReturns) {
-        const current = daily.get(date) ?? { sum: 0, count: 0 };
-        current.sum += value;
-        current.count += 1;
-        daily.set(date, current);
-      }
-    }
-    let strategy = 100;
-    let benchmark = 100;
-    let previousBenchmark: number | null = null;
-    const curve: Array<{ date: string; strategy: number; benchmark: number }> = [];
-    for (const date of dates) {
-      const day = daily.get(date);
-      if (day && day.count > 0) {
-        strategy *= 1 + day.sum / day.count;
-      }
-      const spy = benchmarkByDate.get(date) ?? null;
-      if (spy != null && previousBenchmark != null && previousBenchmark !== 0) {
-        benchmark *= spy / previousBenchmark;
-      }
-      if (spy != null) previousBenchmark = spy;
-      curve.push({ date, strategy, benchmark });
-    }
-    const monthly = groupReturns(curve, "month");
-    const quarterly = groupReturns(curve, "quarter");
-    const displayCurve = curve.filter(
-      (_, index) => index % 5 === 0 || index === curve.length - 1,
-    );
-    const benchmarkReturn = curve.length
-      ? curve[curve.length - 1].benchmark / 100 - 1
-      : null;
+    const portfolio = alphaPortfolio({
+      trades: reconstructed,
+      prices: args.prices,
+      benchmark: args.benchmark,
+      start,
+      dataDate: args.dataDate,
+    });
     const benchmarkByRec = closed.map((rec) => {
       const entry = benchmarkByDate.get(rec.entryDate) ?? null;
       const exit = rec.exitDate
@@ -265,17 +450,23 @@ export function buildPerformance(args: {
         : null,
       profitFactor:
         grossLoss > 0 ? grossProfit / grossLoss : grossProfit > 0 ? null : null,
-      expectancy:
-        successRate != null && averageWin != null && averageLoss != null
-          ? successRate * averageWin + (1 - successRate) * averageLoss
-          : null,
-      maxDrawdown: curve.length ? drawdown(curve) : null,
-      benchmarkReturn,
+      expectancy: net.length
+        ? net.reduce((sum, value) => sum + value, 0) / net.length
+        : null,
+      maxDrawdown: portfolio.maxDrawdown,
+      portfolioReturn: portfolio.portfolioReturn,
+      cagr: portfolio.cagr,
+      sharpe: portfolio.sharpe,
+      volatility: portfolio.volatility,
+      turnover: portfolio.turnover,
+      costDrag: portfolio.costDrag,
+      averageExposure: portfolio.averageExposure,
+      benchmarkReturn: portfolio.benchmarkReturn,
       averageBenchmarkReturn,
       averageExcessReturn: averageExcess,
-      equityCurve: displayCurve,
-      monthly,
-      quarterly,
+      equityCurve: portfolio.equityCurve,
+      monthly: portfolio.monthly,
+      quarterly: portfolio.quarterly,
       distribution: DISTRIBUTION_BUCKETS.map((bucket) => ({
         bucket: bucket.label,
         count: net.filter(

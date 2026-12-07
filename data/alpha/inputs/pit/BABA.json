@@ -1,0 +1,9 @@
+{
+  "ticker": "BABA",
+  "cik": "0001577552",
+  "currency": "CNY",
+  "pit": false,
+  "reason": "Reporting currency CNY requires FX conversion; not reconstructed",
+  "annual": [],
+  "quarterly": []
+}

@@ -1,0 +1,9 @@
+{
+  "ticker": "CCJ",
+  "cik": "0001009001",
+  "currency": "CAD",
+  "pit": false,
+  "reason": "Reporting currency CAD requires FX conversion; not reconstructed",
+  "annual": [],
+  "quarterly": []
+}

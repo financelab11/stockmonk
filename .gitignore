@@ -66,6 +66,9 @@ next-env.d.ts
 # Earnings press releases (regenerate with pnpm ingest:earnings)
 /data/earnings/
 
+# Alpha point-in-time candidate cache (regenerate with ALPHA_CANDIDATE_CACHE=1)
+/data/alpha/inputs/candidates/
+
 # Performance measurement artefacts
 /.chrome-test/
 /.perf/

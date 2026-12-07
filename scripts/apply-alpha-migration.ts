@@ -27,15 +27,16 @@ async function main() {
   });
   await client.connect();
   try {
-    const file = path.join(
-      process.cwd(),
-      "supabase",
-      "migrations",
-      "202612070001_alpha.sql",
-    );
-    const sql = fs.readFileSync(file, "utf8");
-    await client.query(sql);
-    console.log("[alpha:migrate] applied 202612070001_alpha.sql");
+    const dir = path.join(process.cwd(), "supabase", "migrations");
+    const files = fs
+      .readdirSync(dir)
+      .filter((file) => file.startsWith("2026") && file.includes("alpha"))
+      .sort();
+    for (const file of files) {
+      const sql = fs.readFileSync(path.join(dir, file), "utf8");
+      await client.query(sql);
+      console.log(`[alpha:migrate] applied ${file}`);
+    }
   } finally {
     await client.end().catch(() => undefined);
   }

@@ -27,6 +27,7 @@ const staticRoutes: Array<{
   { path: "/discover", changeFrequency: "daily", priority: "0.9" },
   { path: "/discover/all-stocks", changeFrequency: "daily", priority: "0.8" },
   { path: "/alpha", changeFrequency: "daily", priority: "0.9" },
+  { path: "/alpha/validation", changeFrequency: "monthly", priority: "0.5" },
   { path: "/screener", changeFrequency: "daily", priority: "0.9" },
   { path: "/framework", changeFrequency: "monthly", priority: "0.7" },
   { path: "/framework/scores", changeFrequency: "monthly", priority: "0.7" },

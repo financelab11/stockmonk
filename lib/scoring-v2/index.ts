@@ -15,9 +15,10 @@ export function scoreCompany(input: V2Input): V2ScoreRecord {
     valuation: valuationScore(input),
     technical: technicalScore(input),
   };
-  const archived = isArchivedTicker(input.data.ticker)
-    ? getArchivedCompany(input.data.ticker)
-    : undefined;
+  const archived =
+    !input.historical && isArchivedTicker(input.data.ticker)
+      ? getArchivedCompany(input.data.ticker)
+      : undefined;
   if (archived) {
     scores.technical = {
       ...scores.technical,
@@ -52,6 +53,7 @@ export function scoreCompany(input: V2Input): V2ScoreRecord {
     scores,
     composite: compositeScore(scores, asOf, {
       forceIncomplete: Boolean(archived),
+      weights: input.weights,
     }),
     methodologyVersion: METHODOLOGY_VERSION,
     generatedAt: new Date().toISOString(),

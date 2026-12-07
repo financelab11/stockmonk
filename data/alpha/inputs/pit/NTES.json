@@ -1,0 +1,9 @@
+{
+  "ticker": "NTES",
+  "cik": "0001110646",
+  "currency": "CNY",
+  "pit": false,
+  "reason": "Reporting currency CNY requires FX conversion; not reconstructed",
+  "annual": [],
+  "quarterly": []
+}

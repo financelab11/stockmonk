@@ -107,7 +107,8 @@ function FactorScorecard({ report }: { report: AlphaReport }) {
         <div>
           <p className="text-[12.5px] font-semibold text-ink">Existing four-factor scorecard</p>
           <p className="mt-0.5 text-[11.5px] text-muted">
-            Methodology {report.snapshot.composite.formula}
+            Profile {report.snapshot.composite.weightProfile ?? "baseline"} ·
+            methodology {report.snapshot.composite.formula}
           </p>
         </div>
         <div className="text-right">

@@ -47,15 +47,22 @@ function eligibleForm(form: string | undefined): boolean {
   return /^(10-K|10-Q|20-F|6-K)/.test(form);
 }
 
-function cikFor(ticker: string): string | null {
+const HISTORY_CIKS: Record<string, string[]> = {
+  XOM: ["0000034088"],
+};
+
+function cikFor(ticker: string): string[] {
+  const out: string[] = [];
   try {
     const sec = JSON.parse(
       fs.readFileSync(path.join(ROOT, "data", "processed", ticker, "sec.json"), "utf8"),
     ) as { cik?: string };
-    return sec.cik ? sec.cik.padStart(10, "0") : null;
+    if (sec.cik) out.push(sec.cik.padStart(10, "0"));
   } catch {
-    return null;
+    // no current CIK
   }
+  out.push(...(HISTORY_CIKS[ticker] ?? []));
+  return [...new Set(out)];
 }
 
 function main() {
@@ -68,34 +75,38 @@ function main() {
   let parsed = 0;
   let missing = 0;
   for (const ticker of RESEARCH_TICKERS) {
-    const cik = cikFor(ticker);
-    if (!cik) {
-      missing += 1;
-      continue;
-    }
-    const file = path.join(SEC, `companyfacts-${cik}.json`);
-    if (!fs.existsSync(file)) {
-      missing += 1;
-      continue;
-    }
-    let facts: CompanyFacts;
-    try {
-      facts = JSON.parse(fs.readFileSync(file, "utf8")) as CompanyFacts;
-    } catch {
+    const ciks = cikFor(ticker);
+    if (!ciks.length) {
       missing += 1;
       continue;
     }
     const dates: Record<string, string> = {};
-    for (const namespace of Object.values(facts.facts ?? {})) {
-      for (const tag of Object.values(namespace)) {
-        for (const units of Object.values(tag.units ?? {})) {
-          for (const fact of units) {
-            if (!fact.end || !fact.filed || !eligibleForm(fact.form)) continue;
-            const current = dates[fact.end];
-            if (!current || fact.filed < current) dates[fact.end] = fact.filed;
+    let loaded = false;
+    for (const cik of ciks) {
+      const file = path.join(SEC, `companyfacts-${cik}.json`);
+      if (!fs.existsSync(file)) continue;
+      let facts: CompanyFacts;
+      try {
+        facts = JSON.parse(fs.readFileSync(file, "utf8")) as CompanyFacts;
+      } catch {
+        continue;
+      }
+      loaded = true;
+      for (const namespace of Object.values(facts.facts ?? {})) {
+        for (const tag of Object.values(namespace)) {
+          for (const units of Object.values(tag.units ?? {})) {
+            for (const fact of units) {
+              if (!fact.end || !fact.filed || !eligibleForm(fact.form)) continue;
+              const current = dates[fact.end];
+              if (!current || fact.filed < current) dates[fact.end] = fact.filed;
+            }
           }
         }
       }
+    }
+    if (!loaded) {
+      missing += 1;
+      continue;
     }
     cache.tickers[ticker] = dates;
     parsed += 1;

@@ -8,6 +8,7 @@ import type {
   AlphaIndex,
   AlphaRecommendation,
   AlphaReport,
+  AlphaWeightValidation,
 } from "./types";
 
 const ROOT = process.cwd();
@@ -42,9 +43,16 @@ function loadAlphaIndex(): AlphaIndex | null {
 
 export const getAlphaIndex = cache(loadAlphaIndex);
 
+export const getAlphaValidation = cache(
+  (): AlphaWeightValidation | null =>
+    readJson<AlphaWeightValidation>(
+      path.join(ALPHA, "validation", "weights.json"),
+    ),
+);
+
 export const getAlphaRecommendation = cache(
   (id: string): AlphaRecommendation | null => {
-    if (!/^alpha-\d{8}-[a-z0-9.-]+$/.test(id)) return null;
+    if (!/^alpha-(?:pit-)?\d{8}-[a-z0-9.-]+$/.test(id)) return null;
     return readJson<AlphaRecommendation>(
       path.join(RECOMMENDATIONS, `${id}.json`),
     );
@@ -53,7 +61,7 @@ export const getAlphaRecommendation = cache(
 
 export const getAlphaReport = cache(
   (ticker: string, id: string): AlphaReport | null => {
-    if (!/^alpha-\d{8}-[a-z0-9.-]+$/.test(id)) return null;
+    if (!/^alpha-(?:pit-)?\d{8}-[a-z0-9.-]+$/.test(id)) return null;
     const file = path.join(REPORTS, `${id}.json.gz`);
     try {
       const report = JSON.parse(

@@ -1,0 +1,9 @@
+{
+  "ticker": "MPWR",
+  "cik": "0001280452",
+  "currency": "AFN",
+  "pit": false,
+  "reason": "Reporting currency AFN requires FX conversion; not reconstructed",
+  "annual": [],
+  "quarterly": []
+}

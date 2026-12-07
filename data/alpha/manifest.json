@@ -1,19 +1,26 @@
 {
-  "version": "alpha-2026.12.07",
-  "generatedAt": "2026-12-07T15:48:16.435Z",
+  "version": "alpha-2026.12.08-pit",
+  "generatedAt": "2026-12-07T20:29:06.582Z",
   "dataDate": "2026-12-04",
   "latestCycleDate": "2026-11-30",
   "cycles": 131,
   "recommendations": 655,
-  "active": 6,
-  "closed": 649,
+  "active": 5,
+  "closed": 650,
   "reconstructed": 650,
   "paper": 5,
   "methodologyVersion": "stockmonk-4factor-2.1.0",
   "backtestVersion": "alpha-backtest-v1.0.0",
-  "contentHash": "de678a153975955527ed26fcdf8bb8fde85011b271739b28116e5f85f0254da3",
+  "weightProfile": "baseline",
+  "weights": {
+    "growth": 0.25,
+    "quality": 0.35,
+    "valuation": 0.25,
+    "technical": 0.15
+  },
+  "contentHash": "a8ece683495df639db6b4667e0b69fec233ac91a6ff7dd086a1ad9d16563fae1",
   "source": {
-    "financials": "SEC XBRL company facts, point-in-time by publish date",
+    "financials": "SEC XBRL company facts, each period versioned by original filing availability",
     "prices": "Yahoo Finance split-adjusted daily OHLC, price return basis",
     "benchmark": "SPY and sector ETF daily split-adjusted closes",
     "splits": "Yahoo Finance split events"

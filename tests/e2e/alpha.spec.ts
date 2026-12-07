@@ -248,6 +248,22 @@ test.describe("Alpha recommendations", () => {
     expect(cardWidth).toBeLessThanOrEqual(390);
   });
 
+  test("validation page shows the baseline retention and one-time OOS", async ({
+    page,
+  }) => {
+    await page.goto("/alpha/validation", { waitUntil: "networkidle" });
+
+    await expect(
+      page.getByRole("heading", { level: 1, name: "Alpha weight validation" }),
+    ).toBeVisible();
+    await expect(page.getByText("Current production profile")).toBeVisible();
+    await expect(page.getByText("One-time out-of-sample check")).toBeVisible();
+    await expect(page.getByText("Walk-forward selection")).toBeVisible();
+    await expect(page.getByText("Train and validation comparison")).toBeVisible();
+    await expect(page.getByText("baseline", { exact: true }).first()).toBeVisible();
+    await expect(page.getByText("Technical 50%").first()).toBeVisible();
+  });
+
   test("desktop navigation exposes Alpha", async ({ page }) => {
     const width = page.viewportSize()?.width ?? 1280;
     test.skip(width < 1024, "the desktop header nav only renders from 1024px");

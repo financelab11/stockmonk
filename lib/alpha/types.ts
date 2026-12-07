@@ -47,6 +47,8 @@ export type AlphaCycle = {
   status: "open" | "closed";
   methodologyVersion: string;
   backtestVersion: string;
+  weightProfile: string;
+  weights: Record<AlphaFactorKey, number>;
   createdAt: string;
 };
 
@@ -65,6 +67,11 @@ export type AlphaRecommendationSummary = {
   entryPrice: number;
   targetPrice: number;
   stopLoss: number;
+  rawEntryPrice: number;
+  rawTargetPrice: number;
+  rawStopLoss: number;
+  rawExitPrice: number | null;
+  cumulativeSplitFactor: number;
   maxHoldingDays: number;
   exitDate: string | null;
   exitPrice: number | null;
@@ -82,6 +89,8 @@ export type AlphaRecommendationSummary = {
   compositeCoverage: number;
   compositeStatus: "complete" | "incomplete";
   compositeClassification: string;
+  weightProfile: string;
+  weights: Record<AlphaFactorKey, number>;
   factors: Record<
     AlphaFactorKey,
     { score: number | null; coverage: number; included: boolean; status: string }
@@ -245,6 +254,7 @@ export type AlphaReportSnapshot = {
     status: "complete" | "incomplete";
     classification: string;
     factors: AlphaFactorKey[];
+    weightProfile: string;
     weights: Record<AlphaFactorKey, number>;
     formula: string;
     minimumFactors: number;
@@ -304,6 +314,16 @@ export type AlphaPerformance = {
   profitFactor: number | null;
   expectancy: number | null;
   maxDrawdown: number | null;
+  /** Net equal-weight overlapping-cohort portfolio over the range. */
+  portfolioReturn: number | null;
+  cagr: number | null;
+  sharpe: number | null;
+  volatility: number | null;
+  /** Annualized two-way traded notional divided by average equity. */
+  turnover: number | null;
+  /** Annualized commission/slippage drag as a fraction of average equity. */
+  costDrag: number | null;
+  averageExposure: number | null;
   benchmarkReturn: number | null;
   averageBenchmarkReturn: number | null;
   averageExcessReturn: number | null;
@@ -326,6 +346,97 @@ export type AlphaPerformanceDataset = {
   };
 };
 
+export type AlphaTradeStats = {
+  trades: number;
+  closed: number;
+  active: number;
+  winning: number;
+  losing: number;
+  breakeven: number;
+  successRate: number | null;
+  averageReturn: number | null;
+  averageGrossReturn: number | null;
+  profitFactor: number | null;
+  expectancy: number | null;
+  averageHoldingDays: number | null;
+};
+
+export type AlphaPortfolioSummary = {
+  benchmarkReturn: number | null;
+  portfolioReturn: number | null;
+  maxDrawdown: number | null;
+  cagr: number | null;
+  sharpe: number | null;
+  volatility: number | null;
+  turnover: number | null;
+  costDrag: number | null;
+  averageExposure: number | null;
+};
+
+export type AlphaBootstrapResult = {
+  iterations: number;
+  meanDifference: number;
+  p05: number;
+  p50: number;
+  p95: number;
+  probabilityPositive: number;
+};
+
+export type AlphaWeightEvaluation = {
+  id: string;
+  label: string;
+  weights: Record<AlphaFactorKey, number>;
+  stats: AlphaTradeStats;
+  portfolio: AlphaPortfolioSummary;
+};
+
+export type AlphaWeightValidation = {
+  generatedAt: string;
+  dataDate: string;
+  picksPerCycle: number;
+  coverageThreshold: number;
+  splits: Record<"train" | "validation" | "outOfSample", { start: string; end: string }>;
+  selectionRule: string;
+  profiles: Array<{
+    id: string;
+    label: string;
+    weights: Record<AlphaFactorKey, number>;
+    train: AlphaTradeStats;
+    validation: AlphaTradeStats;
+    trainPortfolio: AlphaPortfolioSummary;
+    validationPortfolio: AlphaPortfolioSummary;
+    bootstrapVsBaseline: AlphaBootstrapResult | null;
+  }>;
+  selection: {
+    selectedId: string;
+    selectedLabel: string;
+    reason: string;
+    baselineId: string;
+  };
+  outOfSample: {
+    evaluatedOnce: true;
+    selected: AlphaWeightEvaluation;
+    baseline: AlphaWeightEvaluation;
+  };
+  walkForward: {
+    start: string;
+    windows: Array<{
+      start: string;
+      end: string;
+      selectedId: string;
+      selectedLabel: string;
+      stats: AlphaTradeStats;
+    }>;
+    aggregate: AlphaTradeStats;
+    portfolio: AlphaPortfolioSummary;
+  };
+  recommendation: {
+    adopt: boolean;
+    profileId: string;
+    reason: string;
+  };
+};
+
 export type AlphaIndex = {
   generatedAt: string;
   latestCycleDate: string;
@@ -337,6 +448,8 @@ export type AlphaIndex = {
   dataDate: string;
   methodologyVersion: string;
   backtestVersion: string;
+  weightProfile: string;
+  weights: Record<AlphaFactorKey, number>;
   performance: AlphaPerformanceDataset;
 };
 
@@ -353,6 +466,8 @@ export type AlphaManifest = {
   paper: number;
   methodologyVersion: string;
   backtestVersion: string;
+  weightProfile: string;
+  weights: Record<AlphaFactorKey, number>;
   contentHash: string;
   source: {
     financials: string;

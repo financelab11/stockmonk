@@ -126,10 +126,14 @@ function SegmentTable({
   );
 }
 
-function metricValue(value: number | null, kind: "percent" | "days" | "multiple" = "percent"): string {
+function metricValue(
+  value: number | null,
+  kind: "percent" | "days" | "multiple" | "number" = "percent",
+): string {
   if (value == null) return "—";
   if (kind === "days") return `${value.toFixed(1)}d`;
   if (kind === "multiple") return formatMultiple(value);
+  if (kind === "number") return value.toFixed(2);
   return formatPercent(value);
 }
 
@@ -476,7 +480,37 @@ export default async function AlphaPage({
               detail={performance.worst ? `${performance.worst.ticker} · ${performance.worst.name}` : undefined}
               tone="text-danger"
             />
-            <Metric label="Maximum drawdown" value={metricValue(performance.maxDrawdown)} tone="text-danger" />
+            <Metric
+              label="Net portfolio return"
+              value={signed(performance.portfolioReturn)}
+              detail={`SPY over selected range ${signed(performance.benchmarkReturn)}`}
+            />
+            <Metric
+              label="Net portfolio CAGR"
+              value={signed(performance.cagr)}
+              detail="Overlapping-cohort portfolio, after costs"
+            />
+            <Metric
+              label="Sharpe ratio"
+              value={metricValue(performance.sharpe, "number")}
+              detail="Annualised daily net returns, 0% cash rate"
+            />
+            <Metric
+              label="Maximum drawdown"
+              value={metricValue(performance.maxDrawdown)}
+              detail="Daily marks on the net cohort portfolio"
+              tone="text-danger"
+            />
+            <Metric
+              label="Annual turnover"
+              value={metricValue(performance.turnover, "multiple")}
+              detail={`Net cost drag ${metricValue(performance.costDrag)}`}
+            />
+            <Metric
+              label="Average exposure"
+              value={metricValue(performance.averageExposure)}
+              detail="Invested share of cohort equity"
+            />
             <Metric
               label="Benchmark comparison"
               value={signed(performance.averageExcessReturn)}
@@ -516,8 +550,10 @@ export default async function AlphaPage({
                   </span>
                 </div>
                 <p className="mt-3 border-t border-line pt-2 text-[11.5px] leading-relaxed text-faint">
-                  Equal-weight active basket, gross of transaction costs. Per-trade
-                  metrics are net of 20 bps round-trip costs. Dividends are excluded.
+                  Net equal-weight overlapping-cohort portfolio: each cycle
+                  receives at most 20% of equity, entries are next-session opens,
+                  and all figures include 20 bps round-trip costs. Dividends are
+                  excluded.
                 </p>
               </div>
               <div className="card p-4">
@@ -756,9 +792,16 @@ export default async function AlphaPage({
             <div className="card p-4">
               <p className="text-[13px] font-semibold text-ink">The score is unchanged</p>
               <p className="mt-1.5 text-[13px] leading-relaxed text-muted">
-                Alpha uses the existing growth (25%), quality (35%), valuation (25%)
-                and technical (15%) factors, the 70% coverage rule and the existing
+                Alpha uses the existing growth ({Math.round(
+                  index.weights.growth * 100,
+                )}
+                %), quality ({Math.round(index.weights.quality * 100)}%),
+                valuation ({Math.round(index.weights.valuation * 100)}%) and
+                technical ({Math.round(index.weights.technical * 100)}%)
+                factors, the 70% coverage rule and the existing
                 composite. It ranks eligible names by that composite only.
+                Walk-forward validation retained these weights; the comparison
+                is published separately.
               </p>
             </div>
             <div className="card p-4">
@@ -772,11 +815,30 @@ export default async function AlphaPage({
             <div className="card p-4">
               <p className="text-[13px] font-semibold text-ink">Transparent trade rules</p>
               <p className="mt-1.5 text-[13px] leading-relaxed text-muted">
-                Entry at the recommendation close. Target and stop are ATR-scaled
-                (8–20% up, 4–12% down), maximum holding 60 days, 20 bps round-trip
-                cost, stop assumed first when both levels are touched in one candle.
+                Entry at the next session&apos;s opening price. Target and stop are
+                ATR-scaled (8–20% up, 4–12% down), maximum holding 60 days, 20 bps
+                round-trip cost, stop assumed first when both levels are touched in
+                one candle.
               </p>
             </div>
+          </div>
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border border-line bg-surface px-4 py-3">
+            <div>
+              <p className="text-[13px] font-semibold text-ink">
+                Weight validation
+              </p>
+              <p className="mt-0.5 text-[12px] text-muted">
+                The production profile is {index.weightProfile ?? "baseline"}. Chronological
+                train, validation, walk-forward and one-time OOS results are
+                published separately.
+              </p>
+            </div>
+            <a
+              href="/alpha/validation"
+              className="btn btn-quiet shrink-0"
+            >
+              View validation
+            </a>
           </div>
           <div className="mt-4 border border-line bg-paper-deep p-4">
             <p className="flex items-center gap-2 text-[13px] font-semibold text-ink">
@@ -786,18 +848,26 @@ export default async function AlphaPage({
             <ul className="mt-2 grid gap-1.5 text-[12.5px] leading-relaxed text-muted lg:grid-cols-2">
               <li>
                 The historical universe is the current 500-name research coverage plus
-                the 15 archived names with price history. It is not a
-                survivorship-bias-free historical membership file.
+                the archived names with price history. Delisted price history is not
+                available from the current feed, so this is not a survivorship-bias-free
+                historical membership file.
               </li>
               <li>
                 Point-in-time consensus estimates are not archived before the current
-                provider history. When the growth factor&apos;s coverage falls below
-                the existing 70% rule, the composite excludes it exactly as the live
-                methodology does.
+                provider history. The growth factor is excluded from most historical
+                composites by the existing 70% coverage rule, and the effective
+                weights are disclosed on every report.
+              </li>
+              <li>
+                Seventeen non-USD reporters are excluded from the historical archive
+                because point-in-time FX conversion is not reconstructed. The live
+                score still covers them.
               </li>
               <li>
                 Market capitalisation uses reported diluted shares with split
                 adjustments; issuance and buyback drift is not fully reconstructed.
+                Split-affected trades show the adjusted series and the original traded
+                price.
               </li>
               <li>
                 Returns are price returns, exclude dividends and assume fills at the

@@ -1,0 +1,9 @@
+{
+  "ticker": "GSK",
+  "cik": "0001131399",
+  "currency": "GBP",
+  "pit": false,
+  "reason": "Reporting currency GBP requires FX conversion; not reconstructed",
+  "annual": [],
+  "quarterly": []
+}

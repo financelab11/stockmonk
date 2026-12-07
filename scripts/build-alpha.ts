@@ -20,7 +20,9 @@ import { sectorEtf } from "../config/sector-etfs";
 import { RESEARCH_TICKERS } from "../config/universe";
 import {
   ALPHA_BACKTEST_VERSION,
+  ALPHA_CYCLE_PREFIX,
   ALPHA_METHODOLOGY_VERSION,
+  buildCandidateTrade,
   buildPointInTimeUniverse,
   buildRecommendation,
   dollarVolumeAt,
@@ -33,8 +35,10 @@ import {
 } from "../lib/alpha/engine";
 import { buildPerformance } from "../lib/alpha/performance";
 import { buildAlphaReport } from "../lib/alpha/report";
+import { resolveWeights } from "../lib/alpha/weights";
 import type {
   AlphaCycle,
+  AlphaFactorKey,
   AlphaIndex,
   AlphaManifest,
   AlphaPerformanceRange,
@@ -46,6 +50,7 @@ import {
   consensusSchema,
   segmentMixSchema,
   tickerDataSchema,
+  type FinancialRow,
   type PricePoint,
 } from "../lib/schemas";
 
@@ -59,6 +64,8 @@ const INPUTS = path.join(ALPHA, "inputs");
 const RECOMMENDATIONS = path.join(ALPHA, "recommendations");
 const REPORTS = path.join(ALPHA, "reports");
 const AUDIT = path.join(ALPHA, "audit-log.json");
+const CANDIDATES = path.join(INPUTS, "candidates");
+const CANDIDATE_CACHE = process.env.ALPHA_CANDIDATE_CACHE === "1";
 const DRY = process.argv.includes("--dry");
 const PICKS = Math.max(
   1,
@@ -180,6 +187,7 @@ function loadCompanies(): AlphaCompany[] {
   const availability = readJson<{
     tickers: Record<string, Record<string, string>>;
   }>(path.join(INPUTS, "financial-availability.json"));
+  const pitDir = path.join(INPUTS, "pit");
   const companies: AlphaCompany[] = [];
   for (const ticker of RESEARCH_TICKERS) {
     const data = readJson<unknown>(path.join(PROCESSED, ticker, "data.json"));
@@ -195,6 +203,25 @@ function loadCompanies(): AlphaCompany[] {
       console.warn(`[alpha] ${ticker}: missing price history`);
       continue;
     }
+    const pit = readJson<{
+      pit: boolean;
+      annual: FinancialRow[];
+      quarterly: FinancialRow[];
+      sharesOutstanding?: number | null;
+      reason?: string;
+    }>(path.join(pitDir, `${ticker}.json`));
+    if (!pit) {
+      console.warn(
+        `[alpha] ${ticker}: point-in-time statements missing; run pnpm alpha:pit`,
+      );
+      continue;
+    }
+    if (!pit.pit) {
+      console.warn(
+        `[alpha] ${ticker}: point-in-time statements unavailable (${pit.reason ?? "unknown"})`,
+      );
+      continue;
+    }
     const rawConsensus = readJson<unknown>(
       path.join(CONSENSUS, `${ticker}.json`),
     );
@@ -207,15 +234,38 @@ function loadCompanies(): AlphaCompany[] {
     const segmentsParsed = rawSegments
       ? segmentMixSchema.safeParse(rawSegments)
       : null;
+    const annual = pit?.annual?.length ? pit.annual : parsed.data.annual;
+    const quarterly = pit?.quarterly?.length
+      ? pit.quarterly
+      : parsed.data.quarterly;
+    const availabilityForTicker = { ...(availability?.tickers[ticker] ?? {}) };
+    for (const row of [...annual, ...quarterly]) {
+      if (row.ttm) continue;
+      const published = row.publishDate ?? row.reportDate;
+      const existing = availabilityForTicker[row.reportDate];
+      if (!existing || published < existing) {
+        availabilityForTicker[row.reportDate] = published;
+      }
+    }
     companies.push({
       ticker,
-      data: parsed.data,
+      data: {
+        ...parsed.data,
+        annual,
+        quarterly,
+        latestPrice: {
+          ...parsed.data.latestPrice,
+          sharesOutstanding:
+            pit?.sharesOutstanding ?? parsed.data.latestPrice.sharesOutstanding,
+        },
+      },
       prices: [...prices].sort((a, b) => a.d.localeCompare(b.d)),
       consensus: consensusParsed?.success ? consensusParsed.data : null,
       segments: segmentsParsed?.success ? segmentsParsed.data : null,
       splits: splits.tickers[ticker] ?? [],
       filings: [],
-      financialAvailability: availability?.tickers[ticker] ?? {},
+      financialAvailability: availabilityForTicker,
+      historical: true,
     });
   }
   return companies;
@@ -255,6 +305,11 @@ function toSummary(rec: AlphaRecommendation): AlphaRecommendationSummary {
     entryPrice: rec.entryPrice,
     targetPrice: rec.targetPrice,
     stopLoss: rec.stopLoss,
+    rawEntryPrice: rec.rawEntryPrice,
+    rawTargetPrice: rec.rawTargetPrice,
+    rawStopLoss: rec.rawStopLoss,
+    rawExitPrice: rec.rawExitPrice,
+    cumulativeSplitFactor: rec.cumulativeSplitFactor,
     maxHoldingDays: rec.maxHoldingDays,
     exitDate: rec.exitDate,
     exitPrice: rec.exitPrice,
@@ -272,6 +327,8 @@ function toSummary(rec: AlphaRecommendation): AlphaRecommendationSummary {
     compositeCoverage: rec.compositeCoverage,
     compositeStatus: rec.compositeStatus,
     compositeClassification: rec.compositeClassification,
+    weightProfile: rec.weightProfile,
+    weights: rec.weights,
     factors: rec.factors,
     marketCap: rec.marketCap,
     dollarVolume: rec.dollarVolume,
@@ -332,6 +389,7 @@ function updateActiveRecommendation(
     status: "closed",
     exitDate: exit.exitDate,
     exitPrice: exit.exitPrice,
+    rawExitPrice: exit.exitPrice * rec.cumulativeSplitFactor,
     exitReason: exit.exitReason,
     holdingDays: exit.holdingDays,
     grossReturn: exit.grossReturn,
@@ -343,6 +401,7 @@ function updateActiveRecommendation(
 }
 
 function main() {
+  const { id: weightProfile, weights } = resolveWeights();
   const benchmarks = readJson<BenchmarkCache>(
     path.join(INPUTS, "benchmarks.json"),
   );
@@ -373,6 +432,17 @@ function main() {
   const existingCycles = new Map(
     (existingIndex?.cycles ?? []).map((cycle) => [cycle.id, cycle]),
   );
+  if (CANDIDATE_CACHE) {
+    // Remove pre-version cache files so a versioned rebuild cannot load two
+    // copies of the same cycle.
+    for (const file of fs.existsSync(CANDIDATES)
+      ? fs.readdirSync(CANDIDATES)
+      : []) {
+      if (/^alpha-cycle-\d{4}-\d{2}-\d{2}\.json$/.test(file)) {
+        fs.unlinkSync(path.join(CANDIDATES, file));
+      }
+    }
+  }
   const cycles: AlphaCycle[] = [];
   const recommendations: AlphaRecommendation[] = [];
   const audit: Array<{
@@ -386,7 +456,7 @@ function main() {
 
   for (let cycleIndex = 0; cycleIndex < dates.length; cycleIndex += 1) {
     const date = dates[cycleIndex];
-    const cycleId = `alpha-cycle-${date}`;
+    const cycleId = `${ALPHA_CYCLE_PREFIX}-${date}`;
     const existingCycle = existingCycles.get(cycleId);
     const track: AlphaTrack = existingCycle
       ? existingCycle.track
@@ -400,6 +470,7 @@ function main() {
       spy,
       sectorPrices,
       sectorFor,
+      weights,
     );
     const candidates = universe
       .filter((snapshot) => passesEligibility(snapshot.record))
@@ -423,11 +494,79 @@ function main() {
     console.log(
       `[alpha] ${cycleId}: ${universe.length} scored, ${candidates.length} eligible, ${selected.length} selected`,
     );
+    if (CANDIDATE_CACHE) {
+      const records = candidates.flatMap((item) => {
+        const company = companyByTicker.get(item.snapshot.ticker);
+        if (!company) return [];
+        const record = item.snapshot.record;
+        const trade = buildCandidateTrade({
+          cycleDate: date,
+          dataDate,
+          snapshot: item.snapshot,
+          company,
+        });
+        const factors = Object.fromEntries(
+          (Object.keys(record.scores) as AlphaFactorKey[]).map((key) => [
+            key,
+            {
+              score: record.scores[key].score,
+              coverage: record.scores[key].coverage,
+              status: record.scores[key].status,
+            },
+          ]),
+        );
+        return [
+          {
+            ticker: item.snapshot.ticker,
+            name: item.snapshot.data.name,
+            sector: item.snapshot.sector,
+            industry: item.snapshot.industry,
+            exchange: item.snapshot.data.market ?? null,
+            marketCap: record.marketCap,
+            price: record.price,
+            dollarVolume: item.dollar,
+            factors,
+            composite: record.composite.score,
+            compositeCoverage: record.composite.coverage,
+            compositeStatus: record.composite.status,
+            compositeClassification: record.composite.classification,
+            selectedFactors: record.composite.factors,
+            trade: {
+              entryDate: trade.entryDate,
+              entryPrice: trade.entryPrice,
+              targetPrice: trade.plan.targetPrice,
+              stopLoss: trade.plan.stopLoss,
+              targetPct: trade.plan.targetPct,
+              stopPct: trade.plan.stopPct,
+              riskReward: trade.plan.riskReward,
+              atrPct: trade.plan.atrPct,
+              exitDate: trade.exit?.exitDate ?? null,
+              exitPrice: trade.exit?.exitPrice ?? null,
+              exitReason: trade.exit?.exitReason ?? null,
+              holdingDays: trade.holdingDays,
+              grossReturn: trade.grossReturn,
+              netReturn: trade.netReturn,
+              annualizedReturn: trade.exit?.annualizedReturn ?? null,
+              outcome: trade.outcome,
+              active: trade.active,
+            },
+          },
+        ];
+      });
+      writeJson(path.join(CANDIDATES, `${cycleId}.json`), {
+        cycleId,
+        cycleDate: date,
+        entryDate: tradingDates.find((day) => day > date) ?? date,
+        generatedAt,
+        weightProfile,
+        candidates: records,
+      });
+    }
     const cycle: AlphaCycle = {
       id: cycleId,
       scheduledDate: addDays(START_DATE, cycleIndex * FORTNIGHT_DAYS),
       recommendationDate: date,
-      entryDate: date,
+      entryDate: tradingDates.find((day) => day > date) ?? date,
       track,
       picks: selected.length,
       eligible: candidates.length,
@@ -435,6 +574,8 @@ function main() {
       status: "open",
       methodologyVersion: ALPHA_METHODOLOGY_VERSION,
       backtestVersion: ALPHA_BACKTEST_VERSION,
+      weightProfile,
+      weights,
       createdAt: existingCycle?.createdAt ?? generatedAt,
     };
     const cycleRecs: AlphaRecommendation[] = [];
@@ -452,6 +593,8 @@ function main() {
         rank: index + 1,
         eligibleCount: candidates.length,
         createdAt: generatedAt,
+        weightProfile,
+        weights,
       });
       const existing = readJson<AlphaRecommendation>(
         path.join(RECOMMENDATIONS, `${fresh.id}.json`),
@@ -485,7 +628,10 @@ function main() {
       const reportFile = path.join(REPORTS, `${rec.id}.json.gz`);
       if (fs.existsSync(reportFile)) continue;
       const segments =
-        company.segments && company.segments.asOf <= rec.recommendationDate
+        company.segments &&
+        company.segments.asOf <= rec.recommendationDate &&
+        (company.segments.source?.date ?? company.segments.asOf) <=
+          rec.recommendationDate
           ? {
               asOf: company.segments.asOf,
               label: company.segments.segmentLabel,
@@ -557,6 +703,8 @@ function main() {
     dataDate,
     methodologyVersion: ALPHA_METHODOLOGY_VERSION,
     backtestVersion: ALPHA_BACKTEST_VERSION,
+    weightProfile,
+    weights,
     performance,
   };
   const contentHash = crypto
@@ -564,7 +712,7 @@ function main() {
     .update(JSON.stringify(summaries))
     .digest("hex");
   const manifest: AlphaManifest = {
-    version: "alpha-2026.12.07",
+    version: "alpha-2026.12.08-pit",
     generatedAt,
     dataDate,
     latestCycleDate: latestCycle,
@@ -576,9 +724,12 @@ function main() {
     paper: index.tracks.paper,
     methodologyVersion: ALPHA_METHODOLOGY_VERSION,
     backtestVersion: ALPHA_BACKTEST_VERSION,
+    weightProfile,
+    weights,
     contentHash,
     source: {
-      financials: "SEC XBRL company facts, point-in-time by publish date",
+      financials:
+        "SEC XBRL company facts, each period versioned by original filing availability",
       prices: "Yahoo Finance split-adjusted daily OHLC, price return basis",
       benchmark: "SPY and sector ETF daily split-adjusted closes",
       splits: "Yahoo Finance split events",

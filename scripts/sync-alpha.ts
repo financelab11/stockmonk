@@ -62,6 +62,12 @@ function sourceId(id: string, index: number): string {
   return `${id}-src-${String(index + 1).padStart(2, "0")}`;
 }
 
+function archiveVersion(id: string): string {
+  return id.includes("-pit-") || id.includes("-cycle-pit-")
+    ? "pit"
+    : "original";
+}
+
 async function transaction<T>(
   client: Client,
   label: string,
@@ -155,6 +161,13 @@ function performanceRows(
     ["profit_factor", performance.profitFactor, "multiple"],
     ["expectancy", performance.expectancy, "ratio"],
     ["max_drawdown", performance.maxDrawdown, "ratio"],
+    ["portfolio_return", performance.portfolioReturn, "ratio"],
+    ["cagr", performance.cagr, "ratio"],
+    ["sharpe", performance.sharpe, "multiple"],
+    ["volatility", performance.volatility, "ratio"],
+    ["turnover", performance.turnover, "multiple"],
+    ["cost_drag", performance.costDrag, "ratio"],
+    ["average_exposure", performance.averageExposure, "ratio"],
     ["benchmark_return", performance.benchmarkReturn, "ratio"],
     ["average_benchmark_return", performance.averageBenchmarkReturn, "ratio"],
     ["average_excess_return", performance.averageExcessReturn, "ratio"],
@@ -188,6 +201,11 @@ function recommendationRow(rec: AlphaRecommendation): Json {
     entry_price: rec.entryPrice,
     target_price: rec.targetPrice,
     stop_loss: rec.stopLoss,
+    raw_entry_price: rec.rawEntryPrice,
+    raw_target_price: rec.rawTargetPrice,
+    raw_stop_loss: rec.rawStopLoss,
+    raw_exit_price: rec.rawExitPrice,
+    cumulative_split_factor: rec.cumulativeSplitFactor,
     max_holding_days: rec.maxHoldingDays,
     exit_date: rec.exitDate,
     exit_price: rec.exitPrice,
@@ -205,6 +223,8 @@ function recommendationRow(rec: AlphaRecommendation): Json {
     composite_coverage: rec.compositeCoverage,
     composite_status: rec.compositeStatus,
     composite_classification: rec.compositeClassification,
+    weight_profile: rec.weightProfile,
+    weights: rec.weights,
     growth_score: rec.factors.growth.score,
     quality_score: rec.factors.quality.score,
     valuation_score: rec.factors.valuation.score,
@@ -225,6 +245,7 @@ function recommendationRow(rec: AlphaRecommendation): Json {
     financial_data_as_of: rec.financialDataAsOf,
     methodology_version: rec.methodologyVersion,
     backtest_version: rec.backtestVersion,
+    archive_version: archiveVersion(rec.id),
     created_at: rec.createdAt,
     updated_at: rec.updatedAt,
   };
@@ -425,6 +446,9 @@ async function syncAlpha() {
           status: cycle.status,
           methodology_version: cycle.methodologyVersion,
           backtest_version: cycle.backtestVersion,
+          weight_profile: cycle.weightProfile,
+          weights: cycle.weights,
+          archive_version: archiveVersion(cycle.id),
           created_at: cycle.createdAt,
         })),
         "id",
@@ -496,7 +520,7 @@ async function syncAlpha() {
         execution_type: "entry",
         execution_date: rec.entryDate,
         price: rec.entryPrice,
-        reason: "recommendation-date close",
+        reason: "next-session open",
         cost_bps: 20,
       });
       if (rec.exitDate && rec.exitPrice != null) {

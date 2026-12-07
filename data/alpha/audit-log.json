@@ -9168,5 +9168,4835 @@
     "entity": "alpha_report",
     "id": "alpha-20261130-deck",
     "detail": "c518cc9051cbe1d7c2708754671fe3f872e3368ba14d842b1bc9cbc3bc3083f9"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20211206-regn",
+    "detail": "REGN selected at rank 1 on 2021-12-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20211206-regn",
+    "detail": "d87994480af78362d0c860808bf3bcd76706ebdeceaf7125edffaf92dc879103"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20211206-evr",
+    "detail": "EVR selected at rank 2 on 2021-12-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20211206-evr",
+    "detail": "8bb1cf52bb58aaf7c2a9064f810b1417a20460f4a134fd9a4dfd98091373523a"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20211206-crox",
+    "detail": "CROX selected at rank 3 on 2021-12-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20211206-crox",
+    "detail": "4124ba9784bfe16ff1855a03d9f334351ec616f8a9b3ae6e2740bbd6694aec85"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20211206-gild",
+    "detail": "GILD selected at rank 4 on 2021-12-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20211206-gild",
+    "detail": "ddd991f1c9a79c07cdcf855a3b95fc29a50e6ec2ea847a56c91c952ec9923386"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20211206-dgx",
+    "detail": "DGX selected at rank 5 on 2021-12-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20211206-dgx",
+    "detail": "6b336db95b63f44fdc399a12125f393260fc52929f287dc1a82264ed9a09f2d2"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20211220-regn",
+    "detail": "REGN selected at rank 1 on 2021-12-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20211220-regn",
+    "detail": "1713ce428c5b3e109dedc586bf151065919de12a790d11e8cb3c84db0349153a"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20211220-evr",
+    "detail": "EVR selected at rank 2 on 2021-12-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20211220-evr",
+    "detail": "6f8e71f780de089b803925c083a1ec368708e1d0169491443caa1545e5f711c8"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20211220-gild",
+    "detail": "GILD selected at rank 3 on 2021-12-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20211220-gild",
+    "detail": "2ff9d73819693d1fddce2e756812f5f708400ca9f1b0e522b25e7965cc74a43c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20211220-nue",
+    "detail": "NUE selected at rank 4 on 2021-12-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20211220-nue",
+    "detail": "aed74957da3ddb75c1af0d5216bb7035ef6daeebd3bb20d1b065e82995aaf7aa"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20211220-crox",
+    "detail": "CROX selected at rank 5 on 2021-12-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20211220-crox",
+    "detail": "d9ad7a4794eb5f88b62623c0a0f2ffce55cc421fe1922d466f9c66f4ec4c8b24"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220103-regn",
+    "detail": "REGN selected at rank 1 on 2022-01-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220103-regn",
+    "detail": "f6e3071ee66cecbc8e76829910b9b475e314ea69a05945c32a86f89864e8227b"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220103-evr",
+    "detail": "EVR selected at rank 2 on 2022-01-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220103-evr",
+    "detail": "06ffd6c877a52edccd9904168655c3c4bb607944534bca5d967b24be5180834d"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220103-nue",
+    "detail": "NUE selected at rank 3 on 2022-01-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220103-nue",
+    "detail": "1caac68601ea86b7bfa5bf7b192f071d37d34a3ec610258c2af0687ce5863a26"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220103-gild",
+    "detail": "GILD selected at rank 4 on 2022-01-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220103-gild",
+    "detail": "b0d7f177b341f17aca906315299fe3fd7804f8fe6c4feaa4f8f31132a35cb243"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220103-crox",
+    "detail": "CROX selected at rank 5 on 2022-01-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220103-crox",
+    "detail": "06611d4f9c94f4c20ca6b1934defdd291154378525ffa1954042e8e8cb2e5691"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220118-regn",
+    "detail": "REGN selected at rank 1 on 2022-01-18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220118-regn",
+    "detail": "0827e7ffc086429560fdfb7255abedd43490c97db17ca2842e5637b281ebc19e"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220118-evr",
+    "detail": "EVR selected at rank 2 on 2022-01-18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220118-evr",
+    "detail": "cd7861a5d945a80f99d09192ca44669d160065c70b5b595433f4e3997fee0602"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220118-crox",
+    "detail": "CROX selected at rank 3 on 2022-01-18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220118-crox",
+    "detail": "ac766ee7ce25d80ae765226f92f48adf9f1c9b940bd1d3ab5599313ba13f8df3"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220118-gild",
+    "detail": "GILD selected at rank 4 on 2022-01-18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220118-gild",
+    "detail": "f9ef494ef208137e07ad33f798c27c6d8ca1045bfb54f1a0521c638488d2ca0b"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220118-cg",
+    "detail": "CG selected at rank 5 on 2022-01-18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220118-cg",
+    "detail": "8c624d57c85b049854f9219b0c891459bc649e2879a64dacdf0b3906bffac5f1"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220131-regn",
+    "detail": "REGN selected at rank 1 on 2022-01-31"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220131-regn",
+    "detail": "6f98fe69d29ce9059aa3688795a51e72a8df959cdc344c456b7a001c27411aaa"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220131-evr",
+    "detail": "EVR selected at rank 2 on 2022-01-31"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220131-evr",
+    "detail": "3cca3ef3342d25378253485b24f1b24152b34c620fae6165ce5f84c92df89cab"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220131-klac",
+    "detail": "KLAC selected at rank 3 on 2022-01-31"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220131-klac",
+    "detail": "4dd8b87d5deb38ebf105fefc724ec18c839d3ca6091bea22cb2b252efb10bffa"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220131-crox",
+    "detail": "CROX selected at rank 4 on 2022-01-31"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220131-crox",
+    "detail": "64ac643cc13912b2a94bc97966e69a1cfd50e352a730bdee62613589d2a3a549"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220131-gild",
+    "detail": "GILD selected at rank 5 on 2022-01-31"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220131-gild",
+    "detail": "97ca5da04e400c1eb08ae38c9e0e5a8779d5f0a47aa5b230454fc7f1cbc3186c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220214-regn",
+    "detail": "REGN selected at rank 1 on 2022-02-14"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220214-regn",
+    "detail": "92581a0967a78a9efd790fc588ee5c59bbe6b270bc5e4989ad2895df7a1a81c4"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220214-cg",
+    "detail": "CG selected at rank 2 on 2022-02-14"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220214-cg",
+    "detail": "97068a375fa4c4c62f01b172ff9e35219fe081b5db7c9037154cf1971b4319b1"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220214-meta",
+    "detail": "META selected at rank 3 on 2022-02-14"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220214-meta",
+    "detail": "93a2d9e921e8d9593be61f7e435a80e045437c712a9d53bf47b8437481275811"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220214-evr",
+    "detail": "EVR selected at rank 4 on 2022-02-14"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220214-evr",
+    "detail": "96f4d3cd63f55982dd797a6c77e4a66172fdc987a4cac669156b2beb6dfa4ccc"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220214-crox",
+    "detail": "CROX selected at rank 5 on 2022-02-14"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220214-crox",
+    "detail": "689e49fb11618d2758b1247280e90001265a380080279aa2d5db7f3ef9d9061c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220228-nue",
+    "detail": "NUE selected at rank 1 on 2022-02-28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220228-nue",
+    "detail": "6e219d444f9a129e09d26a5e32d3dd248b656db383aa81ebdd2af24227aad985"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220228-regn",
+    "detail": "REGN selected at rank 2 on 2022-02-28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220228-regn",
+    "detail": "dfd321f96fe2a513542795572dad2681eccd326f56b85f5dc5478566f4205119"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220228-mli",
+    "detail": "MLI selected at rank 3 on 2022-02-28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220228-mli",
+    "detail": "7b766449aca492d5624108c912244651295f3ba60cba4b8506384b07d06e172b"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220228-fcx",
+    "detail": "FCX selected at rank 4 on 2022-02-28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220228-fcx",
+    "detail": "51aa359186c6a7a3a44b5be6073d6963f572f7753ebe86524c5d2ad362a342c2"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220228-evr",
+    "detail": "EVR selected at rank 5 on 2022-02-28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220228-evr",
+    "detail": "9e33a1ed71f8b3223a93f7b6697fd6eed78697501d216a689e016f3cfdac3d09"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220314-regn",
+    "detail": "REGN selected at rank 1 on 2022-03-14"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220314-regn",
+    "detail": "03e66904db9a87eb3f0c703771ab2fffe476531e27a703872707a98684921030"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220314-nue",
+    "detail": "NUE selected at rank 2 on 2022-03-14"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220314-nue",
+    "detail": "3df69b0233905fe3c83300601f5d299d33d923e40f642d8882528f4f2154b62d"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220314-meta",
+    "detail": "META selected at rank 3 on 2022-03-14"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220314-meta",
+    "detail": "8054657240c6c7a3d1d69d3a0f4d980be1ad1825464c89d0862a59d06226bea3"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220314-fcx",
+    "detail": "FCX selected at rank 4 on 2022-03-14"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220314-fcx",
+    "detail": "e44698cf10ac026155b6227149bf8ac1b416d18d9e2377945dbd8c2769f5a819"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220314-mli",
+    "detail": "MLI selected at rank 5 on 2022-03-14"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220314-mli",
+    "detail": "c74cd76295a4c05708b17237a4a87cbc893be0a8227434ea9a521a3f1b1310b9"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220328-regn",
+    "detail": "REGN selected at rank 1 on 2022-03-28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220328-regn",
+    "detail": "059711ca03eaace77c76a547c77dc21a7e30464b287b575499200242ecf49cc9"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220328-nue",
+    "detail": "NUE selected at rank 2 on 2022-03-28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220328-nue",
+    "detail": "ced11f98414e71bbd26ad8b7d72c810bd4ff2ac1a24da616643a91b708c72162"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220328-mli",
+    "detail": "MLI selected at rank 3 on 2022-03-28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220328-mli",
+    "detail": "7304b0c14cc742e595b674e41cebaf2d22e3e7e24563b57c6c65580c7cee04a9"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220328-meta",
+    "detail": "META selected at rank 4 on 2022-03-28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220328-meta",
+    "detail": "5e54f8da0b39dc9e66031ecf3f1ec8f9be0e46e63ea25496decf1d72666c3f4c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220328-evr",
+    "detail": "EVR selected at rank 5 on 2022-03-28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220328-evr",
+    "detail": "47f013ffe5eea00ae112c543f880518363b1106c46a8ad9ce66074e954274391"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220411-regn",
+    "detail": "REGN selected at rank 1 on 2022-04-11"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220411-regn",
+    "detail": "29ba068dd1b111040305a23fe4d7817403ee672f6bbf30c98239cb07c791881c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220411-nue",
+    "detail": "NUE selected at rank 2 on 2022-04-11"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220411-nue",
+    "detail": "123d271b65dae87919d96941668ce4462ac83a76afc05e07da8b60c9f5c315f2"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220411-meta",
+    "detail": "META selected at rank 3 on 2022-04-11"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220411-meta",
+    "detail": "10a20635c03176604df117c5eb8f57147f4a73c533d6285e8eff0351a4dc2627"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220411-mli",
+    "detail": "MLI selected at rank 4 on 2022-04-11"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220411-mli",
+    "detail": "a05456e51e5d25007a8ae7b7256ac66eb27bb2d500914d17d4cb45a41be5f721"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220411-evr",
+    "detail": "EVR selected at rank 5 on 2022-04-11"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220411-evr",
+    "detail": "91b3cf943edffa453f3d7ba4d2a24d692a1d10be4ea44724f6e4505e014ce46d"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220425-regn",
+    "detail": "REGN selected at rank 1 on 2022-04-25"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220425-regn",
+    "detail": "bd425dbc863e5a9bd7ecc9667c63ef34d0c66fd25d8d59140a3672ea19111364"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220425-nue",
+    "detail": "NUE selected at rank 2 on 2022-04-25"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220425-nue",
+    "detail": "9518f97791ea05021b27c98064e7f3b335839b7b29be91ec1fb181b51c909477"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220425-mli",
+    "detail": "MLI selected at rank 3 on 2022-04-25"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220425-mli",
+    "detail": "f94065bde7bdc4d522276c100e7bb719a8e4f2a30088b4bb7ec639f8372cc81f"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220425-evr",
+    "detail": "EVR selected at rank 4 on 2022-04-25"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220425-evr",
+    "detail": "3df40429279469136ac125f28f4cd83b1061d619b26286c7c7aca0b98398b734"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220425-meta",
+    "detail": "META selected at rank 5 on 2022-04-25"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220425-meta",
+    "detail": "3d92053771ff41237014b5361c0370849bbbe549ba4cffb611b63e4257b74bc1"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220509-regn",
+    "detail": "REGN selected at rank 1 on 2022-05-09"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220509-regn",
+    "detail": "13c289e37c707a7251e8319995b0d53e52403b04f699637f741f6bf9bcea0c65"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220509-nue",
+    "detail": "NUE selected at rank 2 on 2022-05-09"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220509-nue",
+    "detail": "b10944bf5255828081d79b03928abda2aedd463a5acdbf496c9e79db70ff1029"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220509-cf",
+    "detail": "CF selected at rank 3 on 2022-05-09"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220509-cf",
+    "detail": "36c25896c350273a7cbf8b96d7b66ab370eef8d120917b92e1f9c20a581d471a"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220509-mli",
+    "detail": "MLI selected at rank 4 on 2022-05-09"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220509-mli",
+    "detail": "5c3a916cf50ba24d98e28c3686e8e62ca03693e61730e2a6bb6a5ddee8d2ab6c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220509-nrg",
+    "detail": "NRG selected at rank 5 on 2022-05-09"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220509-nrg",
+    "detail": "27d9d23d5db32bd2918f4f8cd38a23ff8cb8fbb629ba41cd096f4e80cc573816"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220523-regn",
+    "detail": "REGN selected at rank 1 on 2022-05-23"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220523-regn",
+    "detail": "446fd4169de8eff391e346a44c04677c96cbfa624e960082efe5979adf29bc54"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220523-nue",
+    "detail": "NUE selected at rank 2 on 2022-05-23"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220523-nue",
+    "detail": "37a58a9b5bba6c9cbc6bfcab5fd8e06638cf2e71249113f3f73c0173f05bba95"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220523-cf",
+    "detail": "CF selected at rank 3 on 2022-05-23"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220523-cf",
+    "detail": "9ea119aeaa3e9fa13094b3a907f8d4f81596e39f66946e149a463790f15b22c7"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220523-nrg",
+    "detail": "NRG selected at rank 4 on 2022-05-23"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220523-nrg",
+    "detail": "2fcfb1d2832ab04efb33c078e45fa53c82bbdfbb9d4789065f25d0b6aca38d6a"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220523-meta",
+    "detail": "META selected at rank 5 on 2022-05-23"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220523-meta",
+    "detail": "062384a8ef8f41c7d1c234bd7b14054f86309d1a87e873b2fc66f0888a1adcc8"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220606-nue",
+    "detail": "NUE selected at rank 1 on 2022-06-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220606-nue",
+    "detail": "9673f096d6983341acdad3e3037046e4ac6f5cefe469d1cbf32823c32199ce27"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220606-regn",
+    "detail": "REGN selected at rank 2 on 2022-06-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220606-regn",
+    "detail": "3162cf45530bcbcfbed866c0c570fde69dc63037320a3a6852030b6afcaaf673"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220606-mli",
+    "detail": "MLI selected at rank 3 on 2022-06-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220606-mli",
+    "detail": "44b9d1c1dcac56da711054ad67af1612e23dd18e040e02903387c2009a755537"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220606-fcx",
+    "detail": "FCX selected at rank 4 on 2022-06-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220606-fcx",
+    "detail": "dbca89a01a9c9449551f8061d1b62ac646802106be2a53f1c61d190b0e7c9607"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220606-cf",
+    "detail": "CF selected at rank 5 on 2022-06-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220606-cf",
+    "detail": "fd5283d329374c2fe5057f073aed5c6dca11ff49883398830528e4048b0923fa"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220621-regn",
+    "detail": "REGN selected at rank 1 on 2022-06-21"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220621-regn",
+    "detail": "9c52423eb645e246d28ddc108b26fcb1035e54f077038493ed6e737c43132d30"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220621-nue",
+    "detail": "NUE selected at rank 2 on 2022-06-21"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220621-nue",
+    "detail": "53698f41ae2af1e1f19188854ef81920c196bc7ed82043a4edb7772e4473f29f"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220621-cf",
+    "detail": "CF selected at rank 3 on 2022-06-21"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220621-cf",
+    "detail": "e64f2ed9d41a23d80f42b48a04f3bbb8cc28e54242d18399dd59c05fd4a91dce"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220621-meta",
+    "detail": "META selected at rank 4 on 2022-06-21"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220621-meta",
+    "detail": "d0d0d67e6efe04419b8ee3d81058468b4f8ef81667bb647a4b8eb986a2fa5eb3"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220621-mli",
+    "detail": "MLI selected at rank 5 on 2022-06-21"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220621-mli",
+    "detail": "adf5a6346e93f686a0d03f254b342be01ab0c2863ea96242551b6b32587d18b0"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220705-regn",
+    "detail": "REGN selected at rank 1 on 2022-07-05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220705-regn",
+    "detail": "0b38fcf6baf897820a16afc8d2718b8708055da68fe67c1b05184cd487f45e03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220705-nue",
+    "detail": "NUE selected at rank 2 on 2022-07-05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220705-nue",
+    "detail": "43064aad0c09a337d85305166dec58c842cec3c117ac4f0275f23a5325cbdc6e"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220705-cf",
+    "detail": "CF selected at rank 3 on 2022-07-05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220705-cf",
+    "detail": "145381752b83098f9f8c212fac3776eeab576b8bcaa401fbe8327a58aa9a869a"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220705-meta",
+    "detail": "META selected at rank 4 on 2022-07-05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220705-meta",
+    "detail": "6bcb5f494af3e348b009f5b8b0c9bfc26d6c6369b8136651413a686e895bfc1b"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220705-mli",
+    "detail": "MLI selected at rank 5 on 2022-07-05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220705-mli",
+    "detail": "b8b70893d429b7b5dea2b239ac2c51feaa469967d679483ed2edf21390e532ff"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220718-regn",
+    "detail": "REGN selected at rank 1 on 2022-07-18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220718-regn",
+    "detail": "8cf7d20587294b7aec6f863d42574e5c0a2765b471f640ed056046ae87b87064"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220718-nue",
+    "detail": "NUE selected at rank 2 on 2022-07-18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220718-nue",
+    "detail": "824b3c4299dc7efcc520f76f77b2d22d55e6fcf06dea7c0445f499d020b50cd0"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220718-meta",
+    "detail": "META selected at rank 3 on 2022-07-18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220718-meta",
+    "detail": "d0f56283b3d77e266401e80dd43c68c8663f5ceb1cac4a5a1c29a18420ea31b4"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220718-cf",
+    "detail": "CF selected at rank 4 on 2022-07-18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220718-cf",
+    "detail": "2b191c2e00da51ba9e3ba5bf2c7262c8e52fc67482343dc9649455641142fc02"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220718-mli",
+    "detail": "MLI selected at rank 5 on 2022-07-18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220718-mli",
+    "detail": "5085bae241e103fc4506064f7da47f5963308ddbda2e94e24929fd65875cd53c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220801-nue",
+    "detail": "NUE selected at rank 1 on 2022-08-01"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220801-nue",
+    "detail": "a81e79dcbd2ac889dd7cef2a81c66dc1ab582a5d6cdaee16995c5bc81165366c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220801-bldr",
+    "detail": "BLDR selected at rank 2 on 2022-08-01"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220801-bldr",
+    "detail": "025209f7014b7d305fe61bac4c8f32fe939d335f40075527878d0d44ce51f144"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220801-mli",
+    "detail": "MLI selected at rank 3 on 2022-08-01"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220801-mli",
+    "detail": "58ea3b980e00b7acd1143b2eacfa9dfd3550efeaf69ed56ca46a8529d3ea700f"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220801-regn",
+    "detail": "REGN selected at rank 4 on 2022-08-01"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220801-regn",
+    "detail": "73d2662d866ac4ebbc1ec75424cf4cd257c53b33504f7df104a0fed7894f983b"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220801-cf",
+    "detail": "CF selected at rank 5 on 2022-08-01"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220801-cf",
+    "detail": "71ce4dfdfaebb44e3f50280e4f8b01c716bf13eea659c4bf7e918f9a08197f61"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220815-nue",
+    "detail": "NUE selected at rank 1 on 2022-08-15"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220815-nue",
+    "detail": "5191ccef327143e95f5b93906f7e053aa388f552af69bb90aaf4e8b81af48453"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220815-cf",
+    "detail": "CF selected at rank 2 on 2022-08-15"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220815-cf",
+    "detail": "51e0caacb53ec6341a9bde65f16c553763c51842de5a2997c1addc61166cf978"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220815-mli",
+    "detail": "MLI selected at rank 3 on 2022-08-15"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220815-mli",
+    "detail": "8c1d83f41afd644c515658c2302bfe2bc92c785ea624d11fdb7103951211402c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220815-regn",
+    "detail": "REGN selected at rank 4 on 2022-08-15"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220815-regn",
+    "detail": "d4c3779e8decdfad1af5916eb368142ae259c9ff31c16644a2176931a79e4525"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220815-meta",
+    "detail": "META selected at rank 5 on 2022-08-15"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220815-meta",
+    "detail": "46f3e1e069fb6fd0cf8e811f6725650d1a752696ea613e7533fe7d4b1e0c1837"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220829-cf",
+    "detail": "CF selected at rank 1 on 2022-08-29"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220829-cf",
+    "detail": "122cf3b74218baf8910ec7ebcb416646c4022d0c77e789a2cf8a5f8a21224372"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220829-nue",
+    "detail": "NUE selected at rank 2 on 2022-08-29"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220829-nue",
+    "detail": "ffc58418c1276db85cbe680e62c2e76428c9f6bbbf9fafecba07ee98ae2577dd"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220829-mos",
+    "detail": "MOS selected at rank 3 on 2022-08-29"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220829-mos",
+    "detail": "9ad5da2a35e5d18ed00c17e4918b1a09f7e51f383016da59861e40c098c79dc6"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220829-mli",
+    "detail": "MLI selected at rank 4 on 2022-08-29"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220829-mli",
+    "detail": "225e4124efafa98e5159a4c72850de920762ecba27577e9d83fec720d2b0a34d"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220829-meta",
+    "detail": "META selected at rank 5 on 2022-08-29"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220829-meta",
+    "detail": "136ebc82d19fb86be6c2389eda7bc63cdc73232672a25ae5bd0055ef87dc2092"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220912-nue",
+    "detail": "NUE selected at rank 1 on 2022-09-12"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220912-nue",
+    "detail": "020ec4e88f73538f3a41e51f613d3a4f5ff5e0a3c40c0c4375c9d88b5f6fd714"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220912-cf",
+    "detail": "CF selected at rank 2 on 2022-09-12"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220912-cf",
+    "detail": "ae416af2b9a9672ba414f8c242c567caf9fb2d2d8212382de6e4e10c5d7c750d"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220912-regn",
+    "detail": "REGN selected at rank 3 on 2022-09-12"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220912-regn",
+    "detail": "650407fb219b045bbc5f77c85e5fc0b8963a81ab4414924d4b55bfeb4ce52251"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220912-meta",
+    "detail": "META selected at rank 4 on 2022-09-12"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220912-meta",
+    "detail": "322c26a7fdb29a5b57a1418fb4551e9f72277fb636e008f3bdda68ab2546c0f0"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220912-evr",
+    "detail": "EVR selected at rank 5 on 2022-09-12"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220912-evr",
+    "detail": "28cbfee6ccead10bca709326ebfd88316406d8206a8b1a8cbecd72aab02904af"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220926-cf",
+    "detail": "CF selected at rank 1 on 2022-09-26"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220926-cf",
+    "detail": "dabe3af2553a68b95f1d6e7f9868c506e22cf255c2c24ddafc1345f8dccfaeeb"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220926-regn",
+    "detail": "REGN selected at rank 2 on 2022-09-26"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220926-regn",
+    "detail": "3a0578e1b857d308420c916cdfc0cfc6481bea74d560cd0aa3ca3b2d653e6d08"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220926-nue",
+    "detail": "NUE selected at rank 3 on 2022-09-26"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220926-nue",
+    "detail": "ec0d9fe73938edf5d789ed8994619cc9fb126ddc2e5864c76b21eef3851ec92e"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220926-meta",
+    "detail": "META selected at rank 4 on 2022-09-26"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220926-meta",
+    "detail": "651dc74b7afd5b0b8d9c9c50d905f80903a4f38d6699c864186dbbe133758469"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20220926-mli",
+    "detail": "MLI selected at rank 5 on 2022-09-26"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20220926-mli",
+    "detail": "33160d9d2ee0100620195297b7019d58cea8d0e2dea212e86028a14d59d9d270"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221010-cf",
+    "detail": "CF selected at rank 1 on 2022-10-10"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221010-cf",
+    "detail": "d076d33f436259e36953e91ec8640dae115e94ba1db5f127ef5b238c1e78ef43"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221010-nue",
+    "detail": "NUE selected at rank 2 on 2022-10-10"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221010-nue",
+    "detail": "fb1e7feb6261c65654524b7257f894007e96b532774721feb062eb4fea09e088"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221010-regn",
+    "detail": "REGN selected at rank 3 on 2022-10-10"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221010-regn",
+    "detail": "b657a2e6f4eef9b85070e8d76fdc15d78737c1128deda9a608177b9b16b0e97a"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221010-mrk",
+    "detail": "MRK selected at rank 4 on 2022-10-10"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221010-mrk",
+    "detail": "e4b62a9fcbab7adfce78dc4542cee08c983f0e55fc705c08e32c27e97b7cc188"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221010-meta",
+    "detail": "META selected at rank 5 on 2022-10-10"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221010-meta",
+    "detail": "939a638dc44193462fd604c7bb8961e57b5c690699508dc6f9a83e2d4e2c45a3"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221024-nue",
+    "detail": "NUE selected at rank 1 on 2022-10-24"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221024-nue",
+    "detail": "4d294f8757b9860d2a1320b40b6c5de4f166aee15eaebc872cd87d7051a13625"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221024-cf",
+    "detail": "CF selected at rank 2 on 2022-10-24"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221024-cf",
+    "detail": "84ead372f3661f7f9758c2c3c8b7ae982705379b2729b7132b8c7cabb070625a"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221024-mli",
+    "detail": "MLI selected at rank 3 on 2022-10-24"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221024-mli",
+    "detail": "be1add9be73774d96023a9b6939c73f42d063c2f6b52c71738583367b009add7"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221024-regn",
+    "detail": "REGN selected at rank 4 on 2022-10-24"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221024-regn",
+    "detail": "2e473c218d9f5181eb8e08431b05c565c106545013fc06af4c908b25b55ff5a4"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221024-evr",
+    "detail": "EVR selected at rank 5 on 2022-10-24"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221024-evr",
+    "detail": "1c3597eb5a32a155f7ab21d71ca1660b4ce08e608df2a40e7bd0cc6b97c1b436"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221107-cf",
+    "detail": "CF selected at rank 1 on 2022-11-07"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221107-cf",
+    "detail": "e94cf6a4925fe06dd7e6b5934e08f4c61ef9673b1f870cbad434d5be93724074"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221107-nue",
+    "detail": "NUE selected at rank 2 on 2022-11-07"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221107-nue",
+    "detail": "e6a059e57ab5d993bd15c0f1b6b80fa5554810d22fbbb4eaeedcaaf79b247e24"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221107-mli",
+    "detail": "MLI selected at rank 3 on 2022-11-07"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221107-mli",
+    "detail": "cba30f6b1307263403704870202485d8cab677355e01023191c898f5a28a24e7"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221107-klac",
+    "detail": "KLAC selected at rank 4 on 2022-11-07"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221107-klac",
+    "detail": "59d9568b00089079a30edf0a60597d815632084fa555ba717b24aebf1de8a3cd"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221107-xom",
+    "detail": "XOM selected at rank 5 on 2022-11-07"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221107-xom",
+    "detail": "97332e9681a6724fce9c873fc46e61738181a15ee68e8c3861598c6f1eadaf27"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221121-nue",
+    "detail": "NUE selected at rank 1 on 2022-11-21"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221121-nue",
+    "detail": "e6c560248e1172e047fca6014d06c55112fc3cbb83bda521e27a040f797de9ec"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221121-cf",
+    "detail": "CF selected at rank 2 on 2022-11-21"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221121-cf",
+    "detail": "c723907453bd08aa3633fa51ce0feae49926236ad748bc6600f5073b9c09e682"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221121-mli",
+    "detail": "MLI selected at rank 3 on 2022-11-21"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221121-mli",
+    "detail": "f4c7749b2e80b2a52402dd64b814c96d4416a4586aba49aec63d17bfa5cb0ce7"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221121-klac",
+    "detail": "KLAC selected at rank 4 on 2022-11-21"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221121-klac",
+    "detail": "16006ff459e45f1efa2521154b365ae3e7b43cd66730a6a2136c8e018e6af2d2"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221121-xom",
+    "detail": "XOM selected at rank 5 on 2022-11-21"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221121-xom",
+    "detail": "dd3616933e0a58fcff95283b769b413d4812a63a7cb0a0e38627f41a869876cc"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221205-nue",
+    "detail": "NUE selected at rank 1 on 2022-12-05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221205-nue",
+    "detail": "e24528d43dde0998cb4813d4b78b7c2a24d56ab87b3e83ef10dee24982c3ad1f"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221205-cf",
+    "detail": "CF selected at rank 2 on 2022-12-05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221205-cf",
+    "detail": "c3678c176c8d7958673805b8069598ca7a95e4fb190ed6edb0619eeab42d2b3d"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221205-mli",
+    "detail": "MLI selected at rank 3 on 2022-12-05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221205-mli",
+    "detail": "039a5234fb13de1e7c0e79d7a793b9e2f3d5796ec7dd2449fb073dc7ca48b536"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221205-klac",
+    "detail": "KLAC selected at rank 4 on 2022-12-05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221205-klac",
+    "detail": "0745db5d30c695186a73b67a37f4396cc20e4072219927014d82e053c0fc71eb"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221205-meta",
+    "detail": "META selected at rank 5 on 2022-12-05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221205-meta",
+    "detail": "6d5b5c5a7a12bedae00b9d73f14d4895c6f7951846b038707a36a0b8efec6f97"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221219-nue",
+    "detail": "NUE selected at rank 1 on 2022-12-19"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221219-nue",
+    "detail": "58d24028c25ecde5c26b666feba4f979adab0e3fc858b0510f4c18a76a909950"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221219-cf",
+    "detail": "CF selected at rank 2 on 2022-12-19"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221219-cf",
+    "detail": "0ea9b8762572018122b3ec5a564bb82f97298107f72cc2c484f3f2e01686a814"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221219-bldr",
+    "detail": "BLDR selected at rank 3 on 2022-12-19"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221219-bldr",
+    "detail": "abe894478b151be22049d806ee1a91686d030ff2483f75dedbeefe3bf38a9790"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221219-mli",
+    "detail": "MLI selected at rank 4 on 2022-12-19"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221219-mli",
+    "detail": "a969eae61aaa5216bdd0b398219e0c33378e54f2b7824691ddd14bc88ae4ab45"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20221219-evr",
+    "detail": "EVR selected at rank 5 on 2022-12-19"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20221219-evr",
+    "detail": "9c770b3ab1ad3fd73cd6d6083aa0a64bb083b88f41bea3d71d6d7a39de70c7fc"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230103-nue",
+    "detail": "NUE selected at rank 1 on 2023-01-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230103-nue",
+    "detail": "f5c411e78186b09e440c8e81b5cfdcb9fb268cb9ea09e5e39a41268fc0b02075"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230103-evr",
+    "detail": "EVR selected at rank 2 on 2023-01-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230103-evr",
+    "detail": "9f8cecbadb9bcb43f9a43ff03c97ea6aac7a78b99bda1e1341cb3b7ecd5e3cbc"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230103-bldr",
+    "detail": "BLDR selected at rank 3 on 2023-01-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230103-bldr",
+    "detail": "d55d18f08507c8cbee32515e7e66a250ed660aa249bd2ba92c3b8b1dc83bfce3"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230103-meta",
+    "detail": "META selected at rank 4 on 2023-01-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230103-meta",
+    "detail": "580afaea70d40842ebdb816e43c883b4dfc2a65ef4cee3936073031550090433"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230103-klac",
+    "detail": "KLAC selected at rank 5 on 2023-01-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230103-klac",
+    "detail": "045d2717ead7dd988f67e8113d66b16a03abe2270f5bcbc29db8586fe3f5db98"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230117-nue",
+    "detail": "NUE selected at rank 1 on 2023-01-17"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230117-nue",
+    "detail": "15dfe8dc82f18a0bf8ecf92fd839584710a5f453ff9d517138565f34dd699835"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230117-evr",
+    "detail": "EVR selected at rank 2 on 2023-01-17"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230117-evr",
+    "detail": "367c0bf659c3f0c9d9ab1be7af9104077d3844860adb70bae7637f3b4dbc7701"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230117-bldr",
+    "detail": "BLDR selected at rank 3 on 2023-01-17"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230117-bldr",
+    "detail": "77285fad3e33eaad8cb9164fa45e4b0a25b8ab63a48572a44a5c21ac8f63eb8a"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230117-mli",
+    "detail": "MLI selected at rank 4 on 2023-01-17"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230117-mli",
+    "detail": "d06457629de947f779e441c0a01e10a99487ab5a343931727bc950f79fb4a52f"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230117-cf",
+    "detail": "CF selected at rank 5 on 2023-01-17"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230117-cf",
+    "detail": "da3eb3170724238c7633cf392a43932952b0840155d02a879e3ad24bbfc3d2b3"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230130-nue",
+    "detail": "NUE selected at rank 1 on 2023-01-30"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230130-nue",
+    "detail": "333024527035453ab2958d17763cc4b7e84c965908704df57e69bfcff745e20c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230130-evr",
+    "detail": "EVR selected at rank 2 on 2023-01-30"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230130-evr",
+    "detail": "b55084bcef0539fbee06e32319e4196d23b08e97acd858a32f48ccd0a60dd6ca"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230130-bldr",
+    "detail": "BLDR selected at rank 3 on 2023-01-30"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230130-bldr",
+    "detail": "f3a18cc685d25063d8f55647a59b317dca52c653e93547cfa6cefb622b8a8b38"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230130-meta",
+    "detail": "META selected at rank 4 on 2023-01-30"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230130-meta",
+    "detail": "ce0694ae1821987a8f12cdefb282c5c4f21d027f229cf85010f7f4b00147afa0"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230130-klac",
+    "detail": "KLAC selected at rank 5 on 2023-01-30"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230130-klac",
+    "detail": "4b26549d702cd63e5b1174b4b240974940c63548ad9623e92761926ae963cac7"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230213-nue",
+    "detail": "NUE selected at rank 1 on 2023-02-13"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230213-nue",
+    "detail": "516060a6070119ff4e8e02d3f55a2a09dbe8da4a8cc4fe8d8f5fdc42570d5e0d"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230213-bldr",
+    "detail": "BLDR selected at rank 2 on 2023-02-13"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230213-bldr",
+    "detail": "51e65046912f7ec06ba59cb62e94f4b604d9fa5599bc2263f188837df5610e22"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230213-evr",
+    "detail": "EVR selected at rank 3 on 2023-02-13"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230213-evr",
+    "detail": "298f3fc35eff7f55182211f674648a86b7d3ac571fe7052ce030424ce2541f32"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230213-klac",
+    "detail": "KLAC selected at rank 4 on 2023-02-13"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230213-klac",
+    "detail": "aac3b7ac46eec536aa01b778725f285e91313c284aaa0d678a068cc40bbaf503"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230213-crus",
+    "detail": "CRUS selected at rank 5 on 2023-02-13"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230213-crus",
+    "detail": "33a727064b1e4d00c9062f2299df3e543ab07173884159ba6afe9989da11be15"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230227-nue",
+    "detail": "NUE selected at rank 1 on 2023-02-27"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230227-nue",
+    "detail": "3b1be8c6b8af4b22b8cd3bee7d81df692567fcd6151d905ce62aa61e1615bd7e"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230227-mos",
+    "detail": "MOS selected at rank 2 on 2023-02-27"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230227-mos",
+    "detail": "af85259d6cc593da2e0e518dac836f421e61215ef9c9a3f3f181b8bd9ceea9d8"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230227-cf",
+    "detail": "CF selected at rank 3 on 2023-02-27"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230227-cf",
+    "detail": "2e13412e5b88289204600641adc8be35e749afb23d92aa69545c40722284d265"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230227-xom",
+    "detail": "XOM selected at rank 4 on 2023-02-27"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230227-xom",
+    "detail": "ffdde9888a4c43d174e5a19ec7f13a736d2f832e98b89efcff2b23cd1a028dc7"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230227-bldr",
+    "detail": "BLDR selected at rank 5 on 2023-02-27"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230227-bldr",
+    "detail": "2a112e0fcd2bdc0053e04c10408cfe2a132616ec96dc8ccf8fdb69785ac6457d"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230313-bldr",
+    "detail": "BLDR selected at rank 1 on 2023-03-13"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230313-bldr",
+    "detail": "3ba677ab89875ceecc55fd3dbe8755f88a949a538195a2c2bf961edc08c47c09"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230313-xom",
+    "detail": "XOM selected at rank 2 on 2023-03-13"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230313-xom",
+    "detail": "29751afda057b05e2d9839ded5aafa340240f5cdac92b08acc4c05769314e8b3"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230313-nue",
+    "detail": "NUE selected at rank 3 on 2023-03-13"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230313-nue",
+    "detail": "4a44071123b37b4fb6db3cb78cef3486472a0d9b281e80b0895b16e8313dc163"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230313-mli",
+    "detail": "MLI selected at rank 4 on 2023-03-13"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230313-mli",
+    "detail": "7de1f44bf111613ca64b4acd0fa70a1971cbeab99a240da3ce37acb82a4b9a06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230313-cop",
+    "detail": "COP selected at rank 5 on 2023-03-13"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230313-cop",
+    "detail": "d2b8ac600b398ee25e97eb4be87f6f6e3a4294765ddcfbec6ed091adf3cc04ca"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230327-bldr",
+    "detail": "BLDR selected at rank 1 on 2023-03-27"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230327-bldr",
+    "detail": "c2f5fb86f1d726eac1217c6f249d08cc30f08e7f90a13f9629cc154ecb946875"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230327-xom",
+    "detail": "XOM selected at rank 2 on 2023-03-27"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230327-xom",
+    "detail": "6cf1d2bfdd9d0d329d697a947208c19bf66f477566d6ed62c161d0cf267082f0"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230327-nue",
+    "detail": "NUE selected at rank 3 on 2023-03-27"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230327-nue",
+    "detail": "546bc8e3178a74a9fb78c4766e4e41d8fb7f73f02e1c71779f0938d53f1dbdef"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230327-mpc",
+    "detail": "MPC selected at rank 4 on 2023-03-27"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230327-mpc",
+    "detail": "d0d6599cd02a4aea55c63b55eee715aabc50da68f20c1d5fd91a12c01f8aade5"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230327-cf",
+    "detail": "CF selected at rank 5 on 2023-03-27"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230327-cf",
+    "detail": "1ed2b7262bcb3fb983af5fceab7f13e250a3d1f01d5af4e3d5578b689b9378c8"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230410-bldr",
+    "detail": "BLDR selected at rank 1 on 2023-04-10"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230410-bldr",
+    "detail": "1821c0acb6a0d89cca4a2897766abb69419db9461c85aff2d90c20f1b06fe619"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230410-xom",
+    "detail": "XOM selected at rank 2 on 2023-04-10"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230410-xom",
+    "detail": "fa13d46a7362032a9820ec10c1475f845ef3de6ef7ccdc77335c08eb2c2cb8b6"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230410-nue",
+    "detail": "NUE selected at rank 3 on 2023-04-10"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230410-nue",
+    "detail": "44269867a9a025f70a25c23f1c86bea2bdf431d3e70e761372fa7d845a5cc1cd"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230410-cf",
+    "detail": "CF selected at rank 4 on 2023-04-10"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230410-cf",
+    "detail": "ae9c59b294ed03f7910c98a9529254ad5128f7eeeb803bb5047857061d8d66ad"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230410-cop",
+    "detail": "COP selected at rank 5 on 2023-04-10"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230410-cop",
+    "detail": "a91d24e5160fde8a7978494222ee94155ff64fc8cc0364d8991d95b5ed043486"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230424-bldr",
+    "detail": "BLDR selected at rank 1 on 2023-04-24"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230424-bldr",
+    "detail": "75312c5602fa902631c3d00ffbf07c8500141a1ee50e9c271518dba880de387c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230424-xom",
+    "detail": "XOM selected at rank 2 on 2023-04-24"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230424-xom",
+    "detail": "5b83459e857dabe11f4a31e3c6d93be462b4e89d11bc42b7df70e9c181ce99cf"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230424-nue",
+    "detail": "NUE selected at rank 3 on 2023-04-24"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230424-nue",
+    "detail": "74738c80a19687ae8f9ba8c89dd57a8ad0a91e3037c8484ca73b5d1bd7ac484c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230424-cf",
+    "detail": "CF selected at rank 4 on 2023-04-24"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230424-cf",
+    "detail": "b3db29239ab21eab783c599e2c79290b0f8776f114ac530ebab78fbc4f443962"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230424-cop",
+    "detail": "COP selected at rank 5 on 2023-04-24"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230424-cop",
+    "detail": "f294e8cd2695c23eee9358a37e03d8da0f7b8ebeef8ae2c2f6d3746585dbe691"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230508-bldr",
+    "detail": "BLDR selected at rank 1 on 2023-05-08"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230508-bldr",
+    "detail": "cc9ff5add71d24cb234296e895f99c5656d95fb892ab42815a5d0ee2592cccde"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230508-mli",
+    "detail": "MLI selected at rank 2 on 2023-05-08"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230508-mli",
+    "detail": "29ad870aced2b974085c95b37eed2cb1e2b4c67571cdd234129e9204650076ae"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230508-xom",
+    "detail": "XOM selected at rank 3 on 2023-05-08"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230508-xom",
+    "detail": "b852b775ac1eee51c97c0030c19648569bba079b6e17bd3c30eb87208910ac18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230508-nue",
+    "detail": "NUE selected at rank 4 on 2023-05-08"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230508-nue",
+    "detail": "a0dc5d2cbb21bee26bac6a7e83a80f362595c95c1fc1e4dd3d0db838cbc98b77"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230508-klac",
+    "detail": "KLAC selected at rank 5 on 2023-05-08"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230508-klac",
+    "detail": "cf67237b5758759f774607c53c835102fa1533bd4311d11811257199726dfad4"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230522-bldr",
+    "detail": "BLDR selected at rank 1 on 2023-05-22"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230522-bldr",
+    "detail": "1ec8d258c6f5e7a1f3f65742aab42606581a6c3d9d4e00a88861f3445d4942d6"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230522-mli",
+    "detail": "MLI selected at rank 2 on 2023-05-22"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230522-mli",
+    "detail": "57fece14ff6c9fa1497b641d3fca3f0f08541ba6d3099035228969d3bf67892a"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230522-xom",
+    "detail": "XOM selected at rank 3 on 2023-05-22"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230522-xom",
+    "detail": "de0edfb7cd7d55c6e59fa154fa02321c659beb899ca12f22b608fcee01d24cb3"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230522-bkng",
+    "detail": "BKNG selected at rank 4 on 2023-05-22"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230522-bkng",
+    "detail": "f680e53a311444b71b3b39d2569bcd648837982723aa6afc967b0f220be2636d"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230522-cf",
+    "detail": "CF selected at rank 5 on 2023-05-22"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230522-cf",
+    "detail": "5c13b1de269e56d19e7fc488dbd4a494bf8d4d956a106b05523f3adb626a0f9b"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230605-bldr",
+    "detail": "BLDR selected at rank 1 on 2023-06-05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230605-bldr",
+    "detail": "29f57e5ae720bfddbb117a5f60b7976e2e3631935d96c67f9fa60449f6a7a06e"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230605-mli",
+    "detail": "MLI selected at rank 2 on 2023-06-05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230605-mli",
+    "detail": "7a55b14c765eb57874c9cabb0431cccc5b06c57933fa04a781c2faf3d41ad760"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230605-cf",
+    "detail": "CF selected at rank 3 on 2023-06-05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230605-cf",
+    "detail": "0bccda0431455f30e79f3fa4963bf771d3a9af62f4ec4a0ea426576cd58f6cc3"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230605-xom",
+    "detail": "XOM selected at rank 4 on 2023-06-05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230605-xom",
+    "detail": "6e6c1d687ba16a8e212d7a0ac81b4db1374702543bea3711e0c2e558cc1a0e39"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230605-nue",
+    "detail": "NUE selected at rank 5 on 2023-06-05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230605-nue",
+    "detail": "cf2e44d85df1f11dd415a81c43f9912f22668d5429e45f1b47f2399581da4787"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230620-cf",
+    "detail": "CF selected at rank 1 on 2023-06-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230620-cf",
+    "detail": "efed7787f8a96cb42ab99acd2469ce32deb939445ac9328c079c61418e757b18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230620-bldr",
+    "detail": "BLDR selected at rank 2 on 2023-06-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230620-bldr",
+    "detail": "1790fb0409f18a898c252bd152e250dda67cef34a33a3876da4e1e616aa40a7b"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230620-nue",
+    "detail": "NUE selected at rank 3 on 2023-06-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230620-nue",
+    "detail": "628e5ae36e3d94a463cd151b75e1482adfd9fdc66fc07d34a831a74e1ddc0ae5"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230620-xom",
+    "detail": "XOM selected at rank 4 on 2023-06-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230620-xom",
+    "detail": "20ee073960e0dfcea4af966f410a6586d2fc707346ad8ffe1d217cc13af8dcbd"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230620-mli",
+    "detail": "MLI selected at rank 5 on 2023-06-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230620-mli",
+    "detail": "36f42fa21867e6b5dbcf621b6525e5b14799d6f9c9972a16478f2a11cdad8ed9"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230703-nue",
+    "detail": "NUE selected at rank 1 on 2023-07-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230703-nue",
+    "detail": "3eecf0cbef91487d647e0bfd3f67045e21bb4a6c1382089a5509bc6c5aec5ae2"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230703-bldr",
+    "detail": "BLDR selected at rank 2 on 2023-07-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230703-bldr",
+    "detail": "3c91ef1fa5298f44577512370f66ce2eb0abbe1efa8ccf147f7a13aadbb689b6"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230703-cf",
+    "detail": "CF selected at rank 3 on 2023-07-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230703-cf",
+    "detail": "ebad9e328624bcb3f3a444a5818c47bdf5135575c0274d236331fca48718f6d5"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230703-mli",
+    "detail": "MLI selected at rank 4 on 2023-07-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230703-mli",
+    "detail": "8dca1582b14ffb58b8164a96c9e5d60b96c1febbc50a31c1d87275611bd79ed8"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230703-mpc",
+    "detail": "MPC selected at rank 5 on 2023-07-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230703-mpc",
+    "detail": "2ebfe06acbf31d04d02bcd7dee0bb7f25249ee12de5b1309eeaf0d0e61ca4b3c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230717-bldr",
+    "detail": "BLDR selected at rank 1 on 2023-07-17"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230717-bldr",
+    "detail": "860a97270ccd714a027c929d132b33ff150d29910b802ca8ff1bd6719d1bf48e"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230717-mli",
+    "detail": "MLI selected at rank 2 on 2023-07-17"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230717-mli",
+    "detail": "c319ee4644f6ab4b5ae52df616c596e8ff03e558b1d2e0ddec13a897e14a0baf"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230717-nue",
+    "detail": "NUE selected at rank 3 on 2023-07-17"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230717-nue",
+    "detail": "c058b7db64069e64ab6d0f7185b8fa071c2fceb58e47493b9e77b0183fedf416"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230717-cf",
+    "detail": "CF selected at rank 4 on 2023-07-17"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230717-cf",
+    "detail": "4c78532dbc2c0fed4481391c28fe251cc080c6cd9bcf46c39489759c25a537bf"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230717-xom",
+    "detail": "XOM selected at rank 5 on 2023-07-17"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230717-xom",
+    "detail": "ce51f3a04edf2b231a21a95f6f73e69978a95fcb68fc7beaf4d08312ef67fe1d"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230731-xom",
+    "detail": "XOM selected at rank 1 on 2023-07-31"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230731-xom",
+    "detail": "068c126b5a105b4a4bc9800893340ac7060e06cdf10f41a0615358fb315a1f50"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230731-cf",
+    "detail": "CF selected at rank 2 on 2023-07-31"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230731-cf",
+    "detail": "7de4c2db9ee08320977fcdaf00d7c3b4fa0ae09b76e923731febf9377d1518fa"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230731-bldr",
+    "detail": "BLDR selected at rank 3 on 2023-07-31"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230731-bldr",
+    "detail": "467f393a94b6b7627ece3c71570e59ec08191a3ba372a0611224868bc27c52ef"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230731-mpc",
+    "detail": "MPC selected at rank 4 on 2023-07-31"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230731-mpc",
+    "detail": "af4c3e0950c210ce324f89f411d882cce399599002d854dc5c2897c7d4ae3346"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230731-nue",
+    "detail": "NUE selected at rank 5 on 2023-07-31"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230731-nue",
+    "detail": "f30d9633d1ab3dfdc068c69b1b53c8f8ce59e1ff75d9474a0b6764bc3c5d4682"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230814-cop",
+    "detail": "COP selected at rank 1 on 2023-08-14"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230814-cop",
+    "detail": "2a19c8dd7222594a06a1b6b0976662effc3de9e3f70e5deb0fe10f9aa210d62e"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230814-nue",
+    "detail": "NUE selected at rank 2 on 2023-08-14"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230814-nue",
+    "detail": "439c66207dc9023d2362d5e8bdc3f5caabeb9d059bd612d20816f1ca8af692e8"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230814-bldr",
+    "detail": "BLDR selected at rank 3 on 2023-08-14"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230814-bldr",
+    "detail": "f815e7798e6e55bfe371b90bafcf708afdac02e9bb9a7fe436690dfbeae398da"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230814-cf",
+    "detail": "CF selected at rank 4 on 2023-08-14"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230814-cf",
+    "detail": "9d0c552c11533ede8ccc70d10eb937050258c11e31866b399aacbe75444170a2"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230814-cat",
+    "detail": "CAT selected at rank 5 on 2023-08-14"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230814-cat",
+    "detail": "d0ecca6afcaca53f0ba9bf61ae1a5392f194c30b367f2ff671aa404e57cf74bd"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230828-cop",
+    "detail": "COP selected at rank 1 on 2023-08-28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230828-cop",
+    "detail": "7bd9191efb548f8e3a5bf73eabe55d57a2aea77f806eda5764193e79756eaa27"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230828-cat",
+    "detail": "CAT selected at rank 2 on 2023-08-28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230828-cat",
+    "detail": "0dc25ffa64c11544d33789d268dbe3b3fb60f209f452c68087a16ca65224bb3a"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230828-nue",
+    "detail": "NUE selected at rank 3 on 2023-08-28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230828-nue",
+    "detail": "330193d9ceee33cc8d30e17fae5ba3ebc7ba68c9d23d3be34d1ab0aa6e2def5f"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230828-cf",
+    "detail": "CF selected at rank 4 on 2023-08-28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230828-cf",
+    "detail": "9ed31ce8c8d36fef9ffc8f2ad32a14efca2d2f2155ab15fb17c6febae927dca2"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230828-eog",
+    "detail": "EOG selected at rank 5 on 2023-08-28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230828-eog",
+    "detail": "aada3507ecc430ef4ea5dc424f8bdb084ce829ce835abe70cf0c52c008d0e818"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230911-cf",
+    "detail": "CF selected at rank 1 on 2023-09-11"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230911-cf",
+    "detail": "d8f21691b55c01f1e4b1ed829ee82bfeeb04618072771c23f1cfaa996a65713c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230911-cop",
+    "detail": "COP selected at rank 2 on 2023-09-11"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230911-cop",
+    "detail": "ed43632ecd490aacbf64267ebff8ce6339bb65c2100eb89af25329ec65d05fab"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230911-eog",
+    "detail": "EOG selected at rank 3 on 2023-09-11"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230911-eog",
+    "detail": "a44e9382b0cb19a2ca2766869c8f13ba2c15ea4cca46d50f82ad7ceb8ce81143"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230911-bldr",
+    "detail": "BLDR selected at rank 4 on 2023-09-11"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230911-bldr",
+    "detail": "2624c9039c2a07d62a67fe8bb41ec8c26098639796111e6f85b1a3283990ee09"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230911-cat",
+    "detail": "CAT selected at rank 5 on 2023-09-11"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230911-cat",
+    "detail": "1b8d1b909a8d72a6e9f300730e166abedd287a111ba36c3d49d88996bea926ac"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230925-cf",
+    "detail": "CF selected at rank 1 on 2023-09-25"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230925-cf",
+    "detail": "2e64437e2f13c7777913d5bf0f96fd7c115f3566903a8b1c63241be9fdc154f2"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230925-cop",
+    "detail": "COP selected at rank 2 on 2023-09-25"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230925-cop",
+    "detail": "e3d2ea925b05461df11e2b630a95291e905ead61df53958b3ab0f9e285256118"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230925-eog",
+    "detail": "EOG selected at rank 3 on 2023-09-25"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230925-eog",
+    "detail": "a3a8239bc24b18f3970dd38744f22597fff585903029daa94509d097e624a31f"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230925-lng",
+    "detail": "LNG selected at rank 4 on 2023-09-25"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230925-lng",
+    "detail": "e08634be2f8941e5a3aa3ab9a08c6828a765a63fed232e631b01b23084a5cfb8"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20230925-xom",
+    "detail": "XOM selected at rank 5 on 2023-09-25"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20230925-xom",
+    "detail": "be5f1956db3b83b318a810f1d39e29f49d7c9af46e218a0f1f9022429448f9c0"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231009-cf",
+    "detail": "CF selected at rank 1 on 2023-10-09"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231009-cf",
+    "detail": "34c2d88ae2a8d66acdd26c14c09cb2e72f570254cd3c8d46e6bd3fd018bc8eb2"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231009-cop",
+    "detail": "COP selected at rank 2 on 2023-10-09"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231009-cop",
+    "detail": "06170b544265664d3bd110689272c6d3edb0af6824b7642f81e8937d76a99f07"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231009-lng",
+    "detail": "LNG selected at rank 3 on 2023-10-09"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231009-lng",
+    "detail": "06bdf0d2d1262d7083c02530855b49a1b43d70269792dbd7ec8c499bf3eea32a"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231009-cat",
+    "detail": "CAT selected at rank 4 on 2023-10-09"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231009-cat",
+    "detail": "b2cb2a64bd7ab3f84355a08b14e84419c67aad92e2a7d533f867df6eba389b61"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231009-eog",
+    "detail": "EOG selected at rank 5 on 2023-10-09"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231009-eog",
+    "detail": "b7d49ccdcdbf3e996c11d0ed4af57e76faccadfe5f214047b74e59445d3179c5"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231023-cop",
+    "detail": "COP selected at rank 1 on 2023-10-23"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231023-cop",
+    "detail": "2bce8bfddef6190c3ee942b1345119add805b36ec949f63bfcbe63e514a204e4"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231023-cf",
+    "detail": "CF selected at rank 2 on 2023-10-23"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231023-cf",
+    "detail": "0fc833f9ba05d9e92a7ca2ea4bef8a275c10432c8e8f7c158e5769c8fcfc2087"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231023-eog",
+    "detail": "EOG selected at rank 3 on 2023-10-23"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231023-eog",
+    "detail": "69c1016f84d0f131f484289df19273d2635e844be8ce960de10440b3b852c0f3"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231023-cat",
+    "detail": "CAT selected at rank 4 on 2023-10-23"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231023-cat",
+    "detail": "7da4f57a12be283d7f36c6d8f51e019e92ece97dd7fbbd652cc7a04d60ebabde"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231023-lng",
+    "detail": "LNG selected at rank 5 on 2023-10-23"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231023-lng",
+    "detail": "6304747c10619740ac34b7ca79ab930c162db7ada6c54e3655aed03ea48e03df"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231106-lng",
+    "detail": "LNG selected at rank 1 on 2023-11-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231106-lng",
+    "detail": "6b431bc9524d5d124307234874847db7c12b726de60eea212f3910efda4e1c61"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231106-cop",
+    "detail": "COP selected at rank 2 on 2023-11-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231106-cop",
+    "detail": "64313ae4e6cd5fbf82457acf5e35dba570eb046e241728911f1035de8528b2ba"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231106-cf",
+    "detail": "CF selected at rank 3 on 2023-11-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231106-cf",
+    "detail": "36e31736e394ec56fdd03021568f252b0e7b442cf9482b07760e763569aa6b28"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231106-cat",
+    "detail": "CAT selected at rank 4 on 2023-11-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231106-cat",
+    "detail": "afa197ad90871b06b6177f5ff1dad82aeacc3db821704e852fa9eaa38083d3c7"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231106-bldr",
+    "detail": "BLDR selected at rank 5 on 2023-11-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231106-bldr",
+    "detail": "df097b13b97fb2fe0ff41f09f4fff2318124b67cba32ab137ceed0e7ca4525e4"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231120-lng",
+    "detail": "LNG selected at rank 1 on 2023-11-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231120-lng",
+    "detail": "d74c67d734c3f6504d2d8402645bd880eb9a2232a06f97c7c8005b564bbade8b"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231120-cat",
+    "detail": "CAT selected at rank 2 on 2023-11-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231120-cat",
+    "detail": "72bd9304e861e44f830bd29239559c7d2826ea5fe1082a9bfdcff1f7775d03b8"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231120-cf",
+    "detail": "CF selected at rank 3 on 2023-11-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231120-cf",
+    "detail": "004003394afe2bfd3acbfb1513aaa702f36229f0509e8498a9b289620d641501"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231120-bldr",
+    "detail": "BLDR selected at rank 4 on 2023-11-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231120-bldr",
+    "detail": "39e308038a073c6faf9eb0601042ea0321d9d790100f38339cdbb2e49df1ce56"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231120-nue",
+    "detail": "NUE selected at rank 5 on 2023-11-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231120-nue",
+    "detail": "59019e170184402903a968af10dd3fdac23e2eec432e759e960b41af11d49e89"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231204-lng",
+    "detail": "LNG selected at rank 1 on 2023-12-04"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231204-lng",
+    "detail": "5fe0f83b29590db117ef467af223cc4bf7cffc8837f5943be049777bfa9a2aa4"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231204-cat",
+    "detail": "CAT selected at rank 2 on 2023-12-04"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231204-cat",
+    "detail": "5f162481f9bef1ec9008f651a043c30588e801a78e0842c0f874752e99422130"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231204-cf",
+    "detail": "CF selected at rank 3 on 2023-12-04"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231204-cf",
+    "detail": "3300f4c75ea5ae9f4a23ee03bd062716e111de70f7d1ee0904bdac52ac9891d4"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231204-mli",
+    "detail": "MLI selected at rank 4 on 2023-12-04"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231204-mli",
+    "detail": "5985f78315eabca7f23b58d8065065d672007ba7c46ed9899b24ebc57cfa0018"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231204-bldr",
+    "detail": "BLDR selected at rank 5 on 2023-12-04"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231204-bldr",
+    "detail": "f975a683e083696c6e767ac0c10a18b877b8462e1ab967a909584b430e167edf"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231218-cat",
+    "detail": "CAT selected at rank 1 on 2023-12-18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231218-cat",
+    "detail": "d73e9f51045f404728ee38e4bc3f9485d5ff7e6027ffc5bae9f80af0133a0b7a"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231218-lng",
+    "detail": "LNG selected at rank 2 on 2023-12-18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231218-lng",
+    "detail": "1920dbfe3cc46bae16ddd3d479b592ec73c42c48e6a355e07b99f429eb444d47"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231218-nue",
+    "detail": "NUE selected at rank 3 on 2023-12-18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231218-nue",
+    "detail": "122514c5eabab1dbb8cf1cb4ab88145151a96dbbcf714d316fb0c25ec2076268"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231218-cf",
+    "detail": "CF selected at rank 4 on 2023-12-18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231218-cf",
+    "detail": "1fe7931f2c103d1db418aa4a932c444c77c710b3edbc053e507992e60de7f2cd"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20231218-cop",
+    "detail": "COP selected at rank 5 on 2023-12-18"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20231218-cop",
+    "detail": "e5b5b12df90e85b46ace7830a5eca3bfa495a1fa71b25d2839ef52af007e52b4"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240102-cf",
+    "detail": "CF selected at rank 1 on 2024-01-02"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240102-cf",
+    "detail": "a5a7c43884a55cd8f4115af7a5e77c2c5b31ab558445e40a5e78ce278884a00e"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240102-cop",
+    "detail": "COP selected at rank 2 on 2024-01-02"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240102-cop",
+    "detail": "3d81f408fc26d0e89f85fafef8b122abbe5cdf8c778698eb3b7e87388e59d37a"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240102-cat",
+    "detail": "CAT selected at rank 3 on 2024-01-02"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240102-cat",
+    "detail": "5b9370769ac465af33541926d4e5845d85a3ed83cebb3096180f4b7c970d7f56"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240102-de",
+    "detail": "DE selected at rank 4 on 2024-01-02"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240102-de",
+    "detail": "24e0647f7e65785b8068c58c58ede9a3a87a97b300b53da1d669cc46d34cf183"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240102-nue",
+    "detail": "NUE selected at rank 5 on 2024-01-02"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240102-nue",
+    "detail": "fe01f46b8a4fb87e93757e893c02a27f9d114f08d2e72cb11fc659939ecc2102"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240116-cat",
+    "detail": "CAT selected at rank 1 on 2024-01-16"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240116-cat",
+    "detail": "474a45cc99b9342efaf924319816fe1b7412b7574c84ebd3920637d68a122a05"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240116-cf",
+    "detail": "CF selected at rank 2 on 2024-01-16"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240116-cf",
+    "detail": "25192f6f41e242fda35725b715e3c1a55bf456a81289c2d76a96586c2f507c4c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240116-cop",
+    "detail": "COP selected at rank 3 on 2024-01-16"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240116-cop",
+    "detail": "75305df25e9388921b50d388b855dd7196a8add9136e615fdcb54cfcb2b67c79"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240116-nue",
+    "detail": "NUE selected at rank 4 on 2024-01-16"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240116-nue",
+    "detail": "7fed4adc1bba0d8c4091a4ea4309c53037dbcefc4efcae994b7caff9f53ca600"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240116-lng",
+    "detail": "LNG selected at rank 5 on 2024-01-16"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240116-lng",
+    "detail": "b51f42df76adf3af3ad97cf9c6bc1c6c8393453c68924afbef0852a92aa73fdd"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240129-cf",
+    "detail": "CF selected at rank 1 on 2024-01-29"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240129-cf",
+    "detail": "a70600e3eb1c7f44b3502cb53d17fb4bfda6f312f741d28bc20897885d952a40"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240129-cat",
+    "detail": "CAT selected at rank 2 on 2024-01-29"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240129-cat",
+    "detail": "9e5064cf5607d8571717bdf70dc74eadaa886077f5fffc15599fbe450b4296ec"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240129-nue",
+    "detail": "NUE selected at rank 3 on 2024-01-29"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240129-nue",
+    "detail": "c7d4ea0e78ac501db33deacafad9b1b1e44ec52e12d356ab40a95ef831ef9fae"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240129-mli",
+    "detail": "MLI selected at rank 4 on 2024-01-29"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240129-mli",
+    "detail": "9442832bdf17f5a13d20005ea8963c5b24fea27ef8548acaccdf9ca527e8fc1f"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240129-lng",
+    "detail": "LNG selected at rank 5 on 2024-01-29"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240129-lng",
+    "detail": "bb3cd74af03cd60643888b79a11787c39c1b4845b48245f824ad75cd8db733a8"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240212-cf",
+    "detail": "CF selected at rank 1 on 2024-02-12"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240212-cf",
+    "detail": "e3a00f7b56e1dea953236c5e4c4b3b25ce2dff666629bed8eef6c932760e86df"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240212-mli",
+    "detail": "MLI selected at rank 2 on 2024-02-12"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240212-mli",
+    "detail": "4f9239642dceea54616e34a3c78f954af147cd942e9ee60354f6720f27a149ba"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240212-bldr",
+    "detail": "BLDR selected at rank 3 on 2024-02-12"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240212-bldr",
+    "detail": "0dc310e63064187f8b87adb3ea44081f00c43e36a40ad7adc36e05681151c9e5"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240212-cat",
+    "detail": "CAT selected at rank 4 on 2024-02-12"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240212-cat",
+    "detail": "179a9f6594ad66c0f55ea64b93a7a8f239d8f088e191e59cc021a1f33900baed"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240212-nue",
+    "detail": "NUE selected at rank 5 on 2024-02-12"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240212-nue",
+    "detail": "4e894cffc594fe4cc1a9765912a52a5a1f514e2036023eba95c903cb86d0639c"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240226-cat",
+    "detail": "CAT selected at rank 1 on 2024-02-26"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240226-cat",
+    "detail": "34794c8b393102433e6e6c121192faecb2c5643a90a2af3762d9ba4665aaac30"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240226-nue",
+    "detail": "NUE selected at rank 2 on 2024-02-26"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240226-nue",
+    "detail": "cc628f9baa246a5e40cdd2354be65107a08289d86ff4c327cdc4efe4a41972d6"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240226-mli",
+    "detail": "MLI selected at rank 3 on 2024-02-26"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240226-mli",
+    "detail": "22b1110bd68f2d019e782cfb5d896fa277ef57a3da9fb3afdfa6151f0ca9e9c9"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240226-crox",
+    "detail": "CROX selected at rank 4 on 2024-02-26"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240226-crox",
+    "detail": "de88bf931aeb0e31bc21b6e530a20fdec92268c024bf8207f967d459b25981dc"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240226-lng",
+    "detail": "LNG selected at rank 5 on 2024-02-26"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240226-lng",
+    "detail": "4d99b83b70fac012722bf9042d7ae41f6c7f6a9f4b14af3aa58c354712a2089f"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240311-cat",
+    "detail": "CAT selected at rank 1 on 2024-03-11"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240311-cat",
+    "detail": "6845820cdb982cabc94bfce99f99fae9d0868cf1e3e8b185ab3b94212399de27"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240311-crox",
+    "detail": "CROX selected at rank 2 on 2024-03-11"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240311-crox",
+    "detail": "3d81e9cd6ce6f8cd65aa01f3aa423c64fcf408cca5898481c1909aa8613dfb04"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240311-lng",
+    "detail": "LNG selected at rank 3 on 2024-03-11"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240311-lng",
+    "detail": "cb2c0ad163667d2e671b2020e15fb34f2ca28646d9f807db4b319dd48c3dbff2"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240311-bmy",
+    "detail": "BMY selected at rank 4 on 2024-03-11"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240311-bmy",
+    "detail": "d0c3b174ad01bc4ae532d909f79eb44d5da63d1062e295ce645a0febe79d038f"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240311-eog",
+    "detail": "EOG selected at rank 5 on 2024-03-11"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240311-eog",
+    "detail": "da2383a9365db044d7a70f22847ff0a416beae8d2d161ecbbcdeb36f8ed8ccf1"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240325-cat",
+    "detail": "CAT selected at rank 1 on 2024-03-25"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240325-cat",
+    "detail": "4cf4d9de39e5eed71750d00c28f3d1e523e6c82f0cc791cd28f0ab7edde3b9b3"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240325-lng",
+    "detail": "LNG selected at rank 2 on 2024-03-25"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240325-lng",
+    "detail": "94717c927b7dfc70596359d0482f257f29db5bada47fbe116dea04d194f4b9ec"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240325-de",
+    "detail": "DE selected at rank 3 on 2024-03-25"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240325-de",
+    "detail": "749a52c280281bc2581d6bc0e5bfd962c75cfc405f74ea4041930aaa31523a8d"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240325-crox",
+    "detail": "CROX selected at rank 4 on 2024-03-25"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240325-crox",
+    "detail": "c2d204a0e2dc6b12bd7a36b1ef23e5c6962541f8325dbf1a59675ca9f779be53"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240325-eog",
+    "detail": "EOG selected at rank 5 on 2024-03-25"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240325-eog",
+    "detail": "b0a34758e21e9b4e26c52d33ac0db76bfcd40bcb5b552a8247c0728a3da052f9"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240408-cat",
+    "detail": "CAT selected at rank 1 on 2024-04-08"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240408-cat",
+    "detail": "3907f61c0c43b7376b9065c99388939ad3b12ae6d7fdc0f209aea9f21edb190f"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240408-lng",
+    "detail": "LNG selected at rank 2 on 2024-04-08"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240408-lng",
+    "detail": "734fd1b39195e09029d7a15a18aad56e95115ffd22ed44a33b782006869d1166"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240408-crox",
+    "detail": "CROX selected at rank 3 on 2024-04-08"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240408-crox",
+    "detail": "6a3ef9ed2950cb4c89c79a727095cbd6e53e63faf2bf0196ff450183d134fbf2"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240408-de",
+    "detail": "DE selected at rank 4 on 2024-04-08"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240408-de",
+    "detail": "e37b3c43ee07ea8f807769f35828c6847ea35afa890d4281eaca600020bfe3b3"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240408-dal",
+    "detail": "DAL selected at rank 5 on 2024-04-08"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240408-dal",
+    "detail": "193e161d310b177533bf2887bf225a9e3633584141b81514eae1e06a7315c23d"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240422-lng",
+    "detail": "LNG selected at rank 1 on 2024-04-22"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240422-lng",
+    "detail": "49c5df9f90b37c2cff69754af146ceef8a2cf5c4f9f8257512c195469d4dfbc0"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240422-cat",
+    "detail": "CAT selected at rank 2 on 2024-04-22"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240422-cat",
+    "detail": "0c9e4e8ae5018fa09ca6a9746a913828c4b96415a161e5b21d2f10c1ddcbf506"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240422-dal",
+    "detail": "DAL selected at rank 3 on 2024-04-22"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240422-dal",
+    "detail": "77ce3dd673b5310ce0da2a2053637810cebc08beef3a4b37aa6130b795293d4e"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240422-de",
+    "detail": "DE selected at rank 4 on 2024-04-22"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240422-de",
+    "detail": "3509055fae6b4e7ce668a639c8d3683d8e070f09393f3e5459aca27d0c35e114"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240422-crox",
+    "detail": "CROX selected at rank 5 on 2024-04-22"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240422-crox",
+    "detail": "c57fe6c58f68ee75500f00b78c0a88b703c6cdeb064a63abfd4cda1afb02dfcf"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240506-cat",
+    "detail": "CAT selected at rank 1 on 2024-05-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240506-cat",
+    "detail": "67519754726ffe5f3e8188f1aedfbdcca690c8cbe359407231b154232b7ba513"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240506-dal",
+    "detail": "DAL selected at rank 2 on 2024-05-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240506-dal",
+    "detail": "5221862939d097659ce36aa51ffdee040e90322e7a9f535a3cbe1f01688c5220"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240506-crox",
+    "detail": "CROX selected at rank 3 on 2024-05-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240506-crox",
+    "detail": "5c31f85c2685f5aeadfe985d41996bb00c05a0c9c1767373b94fda9a153fa459"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240506-de",
+    "detail": "DE selected at rank 4 on 2024-05-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240506-de",
+    "detail": "ba69bce46b4ae93ccd80c7dbf8d5d24251feaad83ad8dd0a220a80aee021d4c0"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240506-amp",
+    "detail": "AMP selected at rank 5 on 2024-05-06"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240506-amp",
+    "detail": "09e07e93e5bc157836cda4a4de89d8c32e0058318f14e50bd51ea684b9a290af"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240520-cat",
+    "detail": "CAT selected at rank 1 on 2024-05-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240520-cat",
+    "detail": "2b88bfd44309fa83afbce32e1c7c290655cd85c22a7b013534d0e72d6df01c90"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240520-pypl",
+    "detail": "PYPL selected at rank 2 on 2024-05-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240520-pypl",
+    "detail": "f30bb1eddf6ca89cb1ff2b69ecb5750e42dae6f87f47c3e95f8fc9fd084cddf5"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240520-dal",
+    "detail": "DAL selected at rank 3 on 2024-05-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240520-dal",
+    "detail": "7b621e5d407abe40feb060e28efca50482ee01996100bc9ca14b0494f000b7bf"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240520-crox",
+    "detail": "CROX selected at rank 4 on 2024-05-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240520-crox",
+    "detail": "d67d33ee4a4ebba61a2681758728850608d3cb2a536d7a81ebe0b613b52cce77"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240520-de",
+    "detail": "DE selected at rank 5 on 2024-05-20"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240520-de",
+    "detail": "e8e8914249b8841cc913aae1fad96e43110255219bd6aa724749d646a43e6f2b"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240603-cat",
+    "detail": "CAT selected at rank 1 on 2024-06-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240603-cat",
+    "detail": "b03a4921ef99b8db008d46363a4ae7891f26b7ad0a50a3d49e814945f75f258e"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240603-pypl",
+    "detail": "PYPL selected at rank 2 on 2024-06-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240603-pypl",
+    "detail": "990df12a03e94013239edc49dbb3c7732030bd3ba102faab16615bf69277bff5"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240603-crox",
+    "detail": "CROX selected at rank 3 on 2024-06-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240603-crox",
+    "detail": "3a8d0e39e25eb861362cdcc539ff450bb4c020826aaa63f028ca526864c20c2e"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240603-tmus",
+    "detail": "TMUS selected at rank 4 on 2024-06-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240603-tmus",
+    "detail": "53c3b83d1bba1b275499c8c239d69df68e10f6db60fd86d5e9f9c0dee2b9a288"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240603-de",
+    "detail": "DE selected at rank 5 on 2024-06-03"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240603-de",
+    "detail": "387651b96e43bf8d52eb9ab77ebbefe85b0529695009a629f1f4bfcd6633f545"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240617-cat",
+    "detail": "CAT selected at rank 1 on 2024-06-17"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240617-cat",
+    "detail": "f9488230a6b1a677749f2dca7e1711b59c326e432c997a2d8441f291693b4111"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240617-pypl",
+    "detail": "PYPL selected at rank 2 on 2024-06-17"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240617-pypl",
+    "detail": "f1e75f987ea501a77cebc2f620de900e672fb4dfcd7b8568df78ec8f6ba3c5af"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240617-tmus",
+    "detail": "TMUS selected at rank 3 on 2024-06-17"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240617-tmus",
+    "detail": "28c97c3615d02285129aa8642cc64e6181cf2e42f8fcda6f7d2b73517cb37ece"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240617-crox",
+    "detail": "CROX selected at rank 4 on 2024-06-17"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240617-crox",
+    "detail": "cecc45f220fcc90588da6bc95dddd47aaa0a7b9f3c39fc96f858575e269923ff"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240617-de",
+    "detail": "DE selected at rank 5 on 2024-06-17"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240617-de",
+    "detail": "8da7376bd0834f8104ea127a43796fc34e6dcfbc817ab7547acb81dbebf2a8bf"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240701-cat",
+    "detail": "CAT selected at rank 1 on 2024-07-01"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240701-cat",
+    "detail": "86a82a01e9f3b8e396dbbe781bf57f613f26546c9aaa66e3d3a3d56b8d62cf72"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240701-pypl",
+    "detail": "PYPL selected at rank 2 on 2024-07-01"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240701-pypl",
+    "detail": "11adad71ed8c68629674f5eaff15ae40d6c80817a7f3d1cd67843a6ea8ddf8c7"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240701-de",
+    "detail": "DE selected at rank 3 on 2024-07-01"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240701-de",
+    "detail": "d34027feb29156d587df9937dccfa5744c6c55ed9372b3c2e0f86faeacb6ab10"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240701-tmus",
+    "detail": "TMUS selected at rank 4 on 2024-07-01"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240701-tmus",
+    "detail": "985324eba73536d45abb799e2aeed2e9765c352b6cd2d34b09c68ac74692e657"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240701-lulu",
+    "detail": "LULU selected at rank 5 on 2024-07-01"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240701-lulu",
+    "detail": "cdf2af5f19bb5878a83b3e04ffc774269da59522c6d55e56c94532979740ae3d"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240715-cat",
+    "detail": "CAT selected at rank 1 on 2024-07-15"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240715-cat",
+    "detail": "4010f846f05b252569b5b0aa9c305e6b7532ed56482604a3620325905a46e7d9"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240715-pypl",
+    "detail": "PYPL selected at rank 2 on 2024-07-15"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240715-pypl",
+    "detail": "8f6346fb4cf9cca2964e78770405839f587a0d14d7314b8f3d78434b829fa576"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240715-tmus",
+    "detail": "TMUS selected at rank 3 on 2024-07-15"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240715-tmus",
+    "detail": "92853372c187571a0ae06a852900f0197cc6e1cd1be7069031e2166344081dda"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240715-lulu",
+    "detail": "LULU selected at rank 4 on 2024-07-15"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240715-lulu",
+    "detail": "59682d1b32d0662bdf96124a074a9d4ff7e21e49ea4d6aaeb248485aa3113cf4"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "recommendation-created",
+    "entity": "alpha_recommendation",
+    "id": "alpha-pit-20240715-lng",
+    "detail": "LNG selected at rank 5 on 2024-07-15"
+  },
+  {
+    "at": "2026-12-07T20:14:08.397Z",
+    "action": "report-generated",
+    "entity": "alpha_report",
+    "id": "alpha-pit-20240715-lng",
+    "detail": "c12da445eb43befa88a9c1a4bd7ba222558c96f9636a7b108f3d39328afa199c"
   }
 ]

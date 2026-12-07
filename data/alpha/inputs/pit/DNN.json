@@ -1,0 +1,9 @@
+{
+  "ticker": "DNN",
+  "cik": "0001063259",
+  "currency": "CAD",
+  "pit": false,
+  "reason": "Reporting currency CAD requires FX conversion; not reconstructed",
+  "annual": [],
+  "quarterly": []
+}

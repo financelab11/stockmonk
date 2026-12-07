@@ -248,24 +248,32 @@ periods.
 ## Alpha
 
 Alpha (`/alpha`) is the short-horizon recommendation layer. It reuses
-`scoreCompany` from `lib/scoring-v2` exactly: growth 25%, quality 35%, valuation
-25%, technical 15%, the existing 70% coverage rule and minimum two factors. Do not
-add an Alpha Score, extra factors, weights or a separate ranking model.
+`scoreCompany` from `lib/scoring-v2` exactly: baseline growth 25%, quality 35%,
+valuation 25%, technical 15%, the existing 70% coverage rule and minimum two
+factors. Do not add an Alpha Score, extra factors or a separate ranking model.
+Weights are configurable only through `lib/alpha/weights.ts` / `ALPHA_WEIGHTS`,
+and the active profile is stored on every record.
 
 - Cycles are every 14 days, moved to the next trading session.
-- Historical data is point-in-time: periods are filtered by their earliest SEC
-  filing date, prices stop at the recommendation date and reports are write-once.
+- Historical data is point-in-time: per-period XBRL facts are cut off at their
+  original filing availability (`data/alpha/inputs/pit/`), technical inputs use
+  every daily session, prices stop at the recommendation date and reports are
+  write-once. Entry is the next session's open.
 - Only the quality, valuation and technical factors must be included for Alpha
   eligibility. Growth is stored and displayed but may be excluded by the existing
   coverage rule when point-in-time consensus is unavailable.
 - Tracks are separate: `reconstructed` historical simulations and `paper` current
   recommendations. Reconstructed reports carry the
   **RECONSTRUCTED HISTORICAL SIMULATION – NOT ORIGINALLY PUBLISHED** label.
+- Corrected records use `alpha-pit-` IDs so the previously published archive and
+  its immutable reports remain untouched.
 - Reports live at `/alpha/reports/[ticker]/[recommendation-id]` and are separate
-  from Discover reports at `/stocks/[ticker]`.
-- Rebuild with `pnpm alpha:build`; migrate with `pnpm alpha:migrate`; sync with
-  `pnpm alpha:sync`; recompute performance with `pnpm alpha:performance`. Detail
-  and limitations are in `docs/alpha.md`.
+  from Discover reports at `/stocks/[ticker]`. Weight validation lives at
+  `/alpha/validation`.
+- Rebuild with `pnpm alpha:build`; validate weights with `pnpm alpha:validate`
+  (after `ALPHA_CANDIDATE_CACHE=1 pnpm alpha:build --dry`); migrate with
+  `pnpm alpha:migrate`; sync with `pnpm alpha:sync`; recompute performance with
+  `pnpm alpha:performance`. Detail and limitations are in `docs/alpha.md`.
 
 ## Screening data
 

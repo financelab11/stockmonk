@@ -1,0 +1,9 @@
+{
+  "ticker": "BNTX",
+  "cik": "0001776985",
+  "currency": "EUR",
+  "pit": false,
+  "reason": "Reporting currency EUR requires FX conversion; not reconstructed",
+  "annual": [],
+  "quarterly": []
+}

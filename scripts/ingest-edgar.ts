@@ -11,6 +11,7 @@
  */
 import fs from "node:fs/promises";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import {
   isResearchTicker,
   SCORE_TICKERS,
@@ -29,6 +30,7 @@ import {
   getTickerCikMap,
   mergeCompanyFacts,
   type CompanyFacts,
+  type FactCutoffs,
   type InstantPoint,
   type Submissions,
 } from "../lib/edgar";
@@ -49,7 +51,7 @@ const TICKER_FILTER = new Set(
  * Delisted names keep their SEC history but disappear from the current ticker
  * map. The CIKs are fixed because these companies no longer trade.
  */
-const CIK_OVERRIDES: Record<string, number> = {
+export const CIK_OVERRIDES: Record<string, number> = {
   ACLX: 1786205,
   CRNX: 1658247,
   PSTG: 1474432,
@@ -62,11 +64,11 @@ const CIK_OVERRIDES: Record<string, number> = {
  * Predecessor CIKs for companies whose current filer has a short XBRL record
  * after a holding-company reorganisation.
  */
-const HISTORY_CIKS: Record<string, number[]> = {
+export const HISTORY_CIKS: Record<string, number[]> = {
   XOM: [34088],
 };
 
-type TagSet = {
+export type TagSet = {
   revenue: string[];
   grossProfit: string[];
   cost: string[];
@@ -99,7 +101,7 @@ type TagSet = {
   sharesDiluted: string[];
 };
 
-const US_GAAP_TAGS: TagSet = {
+export const US_GAAP_TAGS: TagSet = {
   revenue: [
     "RevenueFromContractWithCustomerExcludingAssessedTax",
     "Revenues",
@@ -244,7 +246,7 @@ const US_GAAP_TAGS: TagSet = {
 };
 
 /** IFRS taxonomy used by foreign private issuers filing 20-F. */
-const IFRS_TAGS: TagSet = {
+export const IFRS_TAGS: TagSet = {
   revenue: ["Revenue", "RevenueFromContractsWithCustomers"],
   grossProfit: ["GrossProfit"],
   cost: [
@@ -324,16 +326,23 @@ type FlowPoint = {
 
 type FlowSeries = Map<string, FlowPoint>;
 
-function mergeSeries(
+export function mergeSeries(
   facts: CompanyFacts,
   tagGroups: string[][],
   unit = "USD",
   namespace = "us-gaap",
+  cutoffs?: FactCutoffs,
 ): FlowSeries {
   const out: FlowSeries = new Map();
   for (const tags of tagGroups) {
     for (const tag of tags) {
-      const series = extractFlowSeries(facts, [tag], unit, namespace).quarterly;
+      const series = extractFlowSeries(
+        facts,
+        [tag],
+        unit,
+        namespace,
+        cutoffs,
+      ).quarterly;
       for (const [end, item] of series) {
         const prev = out.get(end);
         if (!prev || (item.filed ?? "") > (prev.filed ?? ""))
@@ -344,15 +353,22 @@ function mergeSeries(
   return out;
 }
 
-function mergeAnnual(
+export function mergeAnnual(
   facts: CompanyFacts,
   tags: string[],
   unit = "USD",
   namespace = "us-gaap",
+  cutoffs?: FactCutoffs,
 ) {
   const out: FlowSeries = new Map();
   for (const tag of tags) {
-    const series = extractFlowSeries(facts, [tag], unit, namespace).annual;
+    const series = extractFlowSeries(
+      facts,
+      [tag],
+      unit,
+      namespace,
+      cutoffs,
+    ).annual;
     for (const [end, item] of series) {
       const prev = out.get(end);
       if (!prev || (item.filed ?? "") > (prev.filed ?? "")) out.set(end, item);
@@ -446,14 +462,15 @@ type BalanceSheet = {
   receivables: number | null;
 };
 
-function balanceSheetAt(
+export function balanceSheetAt(
   facts: CompanyFacts,
   end: string,
   tags: TagSet,
   namespace: string,
+  cutoffs?: FactCutoffs,
 ): BalanceSheet {
   const instant = (tagList: string[]) =>
-    extractInstantAt(facts, tagList, end, { namespace });
+    extractInstantAt(facts, tagList, end, { namespace, cutoffs });
 
   const cash = instant(tags.cash);
   const currentInvestments = instant(tags.currentInvestments);
@@ -543,7 +560,7 @@ type RowInput = {
   sheet: BalanceSheet;
 };
 
-function finalizeRow(input: RowInput): FinancialRow {
+export function finalizeRow(input: RowInput): FinancialRow {
   const {
     revenue,
     grossProfit,
@@ -631,7 +648,7 @@ function finalizeRow(input: RowInput): FinancialRow {
   };
 }
 
-type SeriesSet = {
+export type SeriesSet = {
   revenue: FlowSeries;
   grossProfit: FlowSeries;
   operatingIncome: FlowSeries;
@@ -652,12 +669,13 @@ type SeriesSet = {
   sharesDiluted: FlowSeries;
 };
 
-function assembleRows(
+export function assembleRows(
   facts: CompanyFacts,
   series: SeriesSet,
   kind: "quarterly" | "annual",
   tags: TagSet,
   namespace: string,
+  cutoffs?: FactCutoffs,
 ): FinancialRow[] {
   const anchors = [
     ...series.revenue.keys(),
@@ -706,7 +724,7 @@ function assembleRows(
     const sga = valueNear(series.sga, end);
     const dividendsPaid = valueNear(series.dividendsPaid, end);
     const buybacks = valueNear(series.buybacks, end);
-    const sheet = balanceSheetAt(facts, end, tags, namespace);
+    const sheet = balanceSheetAt(facts, end, tags, namespace, cutoffs);
 
     rows.push(
       finalizeRow({
@@ -761,7 +779,7 @@ function assembleRows(
  * facts inherit the *new* filing's year. Re-derive the fiscal year from the
  * company's own annual period-end dates instead.
  */
-function normalizeFiscalPeriods(
+export function normalizeFiscalPeriods(
   quarters: FinancialRow[],
   annual: FinancialRow[],
 ): FinancialRow[] {
@@ -792,16 +810,17 @@ function normalizeFiscalPeriods(
   });
 }
 
-function seriesFor(
+export function seriesFor(
   facts: CompanyFacts,
   annual: boolean,
   tags: TagSet,
   namespace: string,
+  cutoffs?: FactCutoffs,
 ): SeriesSet {
   const merge = (tagList: string[], unit = "USD") =>
     annual
-      ? mergeAnnual(facts, tagList, unit, namespace)
-      : mergeSeries(facts, [tagList], unit, namespace);
+      ? mergeAnnual(facts, tagList, unit, namespace, cutoffs)
+      : mergeSeries(facts, [tagList], unit, namespace, cutoffs);
   const revenue = merge(tags.revenue);
   const directGross = merge(tags.grossProfit);
   const cost = merge(tags.cost);
@@ -844,11 +863,14 @@ function seriesFor(
   };
 }
 
-function sortRows(rows: FinancialRow[]): FinancialRow[] {
+export function sortRows(rows: FinancialRow[]): FinancialRow[] {
   return [...rows].sort((a, b) => a.reportDate.localeCompare(b.reportDate));
 }
 
-function latestSharesOutstanding(facts: CompanyFacts): number | null {
+export function latestSharesOutstanding(
+  facts: CompanyFacts,
+  cutoffs?: FactCutoffs,
+): number | null {
   const candidates = [
     facts.facts["dei"]?.EntityCommonStockSharesOutstanding?.units,
     facts.facts["us-gaap"]?.CommonStockSharesOutstanding?.units,
@@ -860,7 +882,15 @@ function latestSharesOutstanding(facts: CompanyFacts): number | null {
     if (!units) continue;
     const points = Object.values(units)
       .flat()
-      .filter((point) => typeof point.val === "number" && point.val > 0)
+      .filter(
+        (point) =>
+          typeof point.val === "number" &&
+          point.val > 0 &&
+          (!cutoffs ||
+            !point.filed ||
+            !cutoffs[point.end] ||
+            point.filed <= cutoffs[point.end]),
+      )
       .sort((a, b) => {
         const end = String(b.end ?? "").localeCompare(String(a.end ?? ""));
         if (end !== 0) return end;
@@ -871,7 +901,7 @@ function latestSharesOutstanding(facts: CompanyFacts): number | null {
   return null;
 }
 
-function hasUsGaapRevenue(facts: CompanyFacts): boolean {
+export function hasUsGaapRevenue(facts: CompanyFacts): boolean {
   const hasRevenue = US_GAAP_TAGS.revenue.some((tag) => {
     const units = facts.facts["us-gaap"]?.[tag]?.units;
     return units && Object.values(units).some((points) => points.length > 0);
@@ -885,7 +915,7 @@ function hasUsGaapRevenue(facts: CompanyFacts): boolean {
   });
 }
 
-function reportingCurrency(facts: CompanyFacts, namespace: string): string {
+export function reportingCurrency(facts: CompanyFacts, namespace: string): string {
   const tags = [
     "Revenue",
     "Revenues",
@@ -950,7 +980,7 @@ function rateForDate(rates: Map<string, number>, date: string): number | null {
  * Annual ROIC uses NOPAT divided by average invested capital (the average of
  * this year's and last year's debt plus equity), matching the methodology page.
  */
-function applyAverageAnnualRoic(rows: FinancialRow[]): FinancialRow[] {
+export function applyAverageAnnualRoic(rows: FinancialRow[]): FinancialRow[] {
   return rows.map((row, index) => {
     const previous = rows[index - 1];
     const capital =
@@ -1235,7 +1265,13 @@ async function main() {
   if (failures > 0) process.exitCode = 1;
 }
 
-main().catch((error) => {
-  console.error(error);
-  process.exit(1);
-});
+const isMain =
+  process.argv[1] != null &&
+  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isMain) {
+  main().catch((error) => {
+    console.error(error);
+    process.exit(1);
+  });
+}

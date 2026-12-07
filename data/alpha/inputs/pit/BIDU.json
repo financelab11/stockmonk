@@ -1,0 +1,9 @@
+{
+  "ticker": "BIDU",
+  "cik": "0001329099",
+  "currency": "CNY",
+  "pit": false,
+  "reason": "Reporting currency CNY requires FX conversion; not reconstructed",
+  "annual": [],
+  "quarterly": []
+}

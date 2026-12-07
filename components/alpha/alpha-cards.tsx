@@ -193,6 +193,13 @@ export function LiveRecommendationCard({
               ATR at entry {formatPercent(rec.atrPct)}. Marked to market; costs are
               applied when a position closes.
             </p>
+            {rec.cumulativeSplitFactor !== 1 && (
+              <p className="mt-1 text-faint">
+                Entry shown split-adjusted from the original traded price of{" "}
+                {formatCurrency(rec.rawEntryPrice, 2)} (factor{" "}
+                {rec.cumulativeSplitFactor.toFixed(4)}).
+              </p>
+            )}
           </div>
           <a
             href={rec.reportPath}
@@ -241,6 +248,11 @@ export function HistoricalRecommendationCard({
         <div>
           <p className="text-[11px] text-faint">Entry</p>
           <p className="tabular text-[13.5px] font-semibold text-ink">{formatCurrency(rec.entryPrice, 2)}</p>
+          {rec.cumulativeSplitFactor !== 1 && (
+            <p className="text-[10.5px] text-faint">
+              orig. {formatCurrency(rec.rawEntryPrice, 2)}
+            </p>
+          )}
         </div>
         <div>
           <p className="text-[11px] text-faint">Target</p>

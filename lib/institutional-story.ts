@@ -833,7 +833,7 @@ function executiveSummary(
   const name = displayName(data.name);
   const angle = note?.angle
     ? ensurePeriod(note.angle)
-    : `${name} competes in ${data.industry || data.sector}, where ${lens.unit} decide the revenue base and ${lens.cost} decide the margin.`;
+    : `${shortName(data.name)} competes in ${data.industry || data.sector}, where ${lens.unit} decide the revenue base and ${lens.cost} decide the margin.`;
   const peerMargin = peerMedian(peers, "operatingMargin");
   const peerPe = peerMedian(peers, "pe");
   const peerEv = peerMedian(peers, "evEbitda");

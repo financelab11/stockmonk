@@ -110,7 +110,7 @@ export const ONTO: StockStory = {
   },
   "bigPicture": {
     "paragraphs": [
-      "Onto Innovation Inc. competes in Semiconductor Equipment & Materials, where design wins and content per system decide the revenue base and materials, fabrication and design spending decide the margin. Revenue was $1.3B, +30.9% year over year, at a 15.7% operating margin and $247.6M of free cash flow. The latest quarter (Q3 FY27) grew 87.8%.",
+      "Onto Innovation competes in Semiconductor Equipment & Materials, where design wins and content per system decide the revenue base and materials, fabrication and design spending decide the margin. Revenue was $1.3B, +30.9% year over year, at a 15.7% operating margin and $247.6M of free cash flow. The latest quarter (Q3 FY27) grew 87.8%.",
       "Single Reportable at 100.0%. Taiwan is 31.7% of revenue. The operating margin is 15.7% against a 27.7% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
       "At $188.83, the equity is worth $9.3B. 61.3x trailing earnings and 41.6x EV/EBITDA compare with peer medians of 32.5x and 26.7x. The 41.6x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],

@@ -110,7 +110,7 @@ export const MTSI: StockStory = {
   },
   "bigPicture": {
     "paragraphs": [
-      "MACOM Technology Solutions Holdings, Inc. MACOM Technology Solutions Holdings: competes in Semiconductors, where design wins and content per system decide the revenue base and materials, fabrication and design spending decide the margin. Revenue was $1.3B, +37.3% year over year, at a 23.0% operating margin and $292.7M of free cash flow. The latest quarter (Q4 FY26) grew 62.7%.",
+      "MACOM Technology Solutions Holdings competes in Semiconductors, where design wins and content per system decide the revenue base and materials, fabrication and design spending decide the margin. Revenue was $1.3B, +37.3% year over year, at a 23.0% operating margin and $292.7M of free cash flow. The latest quarter (Q4 FY26) grew 62.7%.",
       "MACOM Technology Solutions Holdings reports a single consolidated revenue line. The US is 38.1% of revenue. The operating margin is 23.0% against a 43.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
       "At $226.35, the equity is worth $17.4B. 51.8x trailing earnings and 46.0x EV/EBITDA compare with peer medians of 33.8x and 25.4x. The 46.0x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],

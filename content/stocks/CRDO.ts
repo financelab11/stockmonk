@@ -110,7 +110,7 @@ export const CRDO: StockStory = {
   },
   "bigPicture": {
     "paragraphs": [
-      "Credo Technology Group Holding Ltd. Credo Technology Group Holding: competes in Semiconductors, where design wins and content per system decide the revenue base and materials, fabrication and design spending decide the margin. Revenue was $1.9B, +134.0% year over year, at a 30.6% operating margin and $521.9M of free cash flow. The latest quarter (Q2 FY27) grew 101.5%.",
+      "Credo Technology Group Holding competes in Semiconductors, where design wins and content per system decide the revenue base and materials, fabrication and design spending decide the margin. Revenue was $1.9B, +134.0% year over year, at a 30.6% operating margin and $521.9M of free cash flow. The latest quarter (Q2 FY27) grew 101.5%.",
       "Credo Technology Group Holding reports a single consolidated revenue line. The US is 57.5% of revenue. The operating margin is 30.6% against a 43.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
       "At $102.25, the equity is worth $19.3B. 31.6x trailing earnings and 30.1x EV/EBITDA compare with peer medians of 33.8x and 25.4x. The 30.1x EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],

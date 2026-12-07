@@ -110,7 +110,7 @@ export const ASTS: StockStory = {
   },
   "bigPicture": {
     "paragraphs": [
-      "AST SpaceMobile, Inc. competes in Communication Equipment, where unit volumes and product mix decide the revenue base and component costs, manufacturing and channel spending decide the margin. Revenue was $142.9M, +671.0% year over year, at a -572.4% operating margin and $1.8B of cash burn. The latest quarter (Q3 FY26) grew 187.1%.",
+      "AST SpaceMobile competes in Communication Equipment, where unit volumes and product mix decide the revenue base and component costs, manufacturing and channel spending decide the margin. Revenue was $142.9M, +671.0% year over year, at a -572.4% operating margin and $1.8B of cash burn. The latest quarter (Q3 FY26) grew 187.1%.",
       "AST SpaceMobile reports a single consolidated revenue line. The operating margin is -572.4% against a 23.5% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
       "At $27.94, the equity is worth $11.2B. For AST SpaceMobile, there is no meaningful earnings multiple on the current data. For AST SpaceMobile, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],

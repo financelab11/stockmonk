@@ -110,7 +110,7 @@ export const RBRK: StockStory = {
   },
   "bigPicture": {
     "paragraphs": [
-      "Rubrik, Inc. competes in Software - Infrastructure, where seats, usage and renewals decide the revenue base and R&D and sales efficiency decide the margin. Revenue was $1.7B, +38.2% year over year, at a -16.0% operating margin and $324.7M of free cash flow. The latest quarter (Q3 FY27) grew 31.8%.",
+      "Rubrik competes in Software - Infrastructure, where seats, usage and renewals decide the revenue base and R&D and sales efficiency decide the margin. Revenue was $1.7B, +38.2% year over year, at a -16.0% operating margin and $324.7M of free cash flow. The latest quarter (Q3 FY27) grew 31.8%.",
       "Rubrik reports a single consolidated revenue line. Americas is 72.3% of revenue. The operating margin is -16.0% against a 20.3% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
       "At $122.65, the equity is worth $25.7B. For Rubrik, there is no meaningful earnings multiple on the current data. For Rubrik, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],

@@ -110,7 +110,7 @@ export const LUNR: StockStory = {
   },
   "bigPicture": {
     "paragraphs": [
-      "Intuitive Machines, Inc. competes in Aerospace & Defense, where backlog, price and utilisation decide the revenue base and materials, labour and capacity decide the margin. Revenue was $699.6M, +220.2% year over year, at a -22.0% operating margin and $135.3M of cash burn. The latest quarter (Q3 FY26) grew 428.1%.",
+      "Intuitive Machines competes in Aerospace & Defense, where backlog, price and utilisation decide the revenue base and materials, labour and capacity decide the margin. Revenue was $699.6M, +220.2% year over year, at a -22.0% operating margin and $135.3M of cash burn. The latest quarter (Q3 FY26) grew 428.1%.",
       "Intuitive Machines reports a single consolidated revenue line. The operating margin is -22.0% against a 11.8% peer median, so the debate is whether that gap reflects a durable advantage or a cyclical peak.",
       "At $10.47, the equity is worth $1.9B. For Intuitive Machines, there is no meaningful earnings multiple on the current data. For Intuitive Machines, the not available EV/EBITDA multiple is a claim on the next cycle, not a verdict on the last one."
     ],

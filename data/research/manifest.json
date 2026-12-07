@@ -1,10 +1,10 @@
 {
   "version": "2026.12.07-institutional-v2.1",
   "engine": "institutional-v2.1",
-  "generatedAt": "2026-12-07T08:24:54.711Z",
+  "generatedAt": "2026-12-07T09:29:32.853Z",
   "stories": 500,
   "averageWords": 2061,
-  "contentHash": "5af5538b4b00903909f78e29715494e4889e0196dc502bec9525efc6f77c892b",
+  "contentHash": "beec1ed50cfd72abe518539a3328cb9568852126b62e2970dd8e15dc381a32e4",
   "duplicateSentences": 0,
   "duplicateTitles": 0,
   "structuralIssues": 0,

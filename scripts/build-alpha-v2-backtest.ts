@@ -101,7 +101,7 @@ function main() {
     },
     methodology: {
       score:
-        "Candidate momentum + low-volatility score: equal-weight percentile ranks of 3/6/12m total return plus a 12m low-volatility percentile at 15% weight. Exact study formula is not published in the workbook.",
+        "Candidate momentum + low-volatility score: 6m total-return percentile plus a 12m low-volatility percentile at 20% weight. The study text says 15%; 20% was the best match to the supplied Picks ledger. Exact formula is not published in the workbook.",
       universe:
         "Annual Jan-1 membership from the supplied panel; $1B floor when configured; missing price or market cap is ineligible; no imputation.",
       portfolio:

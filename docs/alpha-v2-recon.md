@@ -316,6 +316,9 @@ Observed evidence that constrains the formula:
   universes), not arbitrary z-scores.
 - A plausible structure is a 0–100 percentile blend with roughly 85% momentum and 15% low
   volatility, which is consistent with the stated “15% weight on a low-volatility component”.
+- The best simple formula found against the Picks ledger is a 6m total-return percentile plus a
+  12m low-volatility percentile at 20% weight. It reproduces 76.3% of the selected names; 15%
+  low-vol reproduces 70.5%. Neither matches the published score values exactly.
 - This is not proof. The lookbacks, winsorisation, missing-data rules, universe size, component
   definitions and exact rank convention cannot be identified from three selected names per month.
 
@@ -651,24 +654,30 @@ Built:
 - `pnpm alpha:v2:backtest` → `data/alpha-v2/backtest.json` with Git SHA, data-as-of and the
   candidate results.
 
-Candidate score assumption (not proven): equal-weight percentile ranks of 3/6/12m total return,
-plus a 12m low-volatility percentile at 15% weight, using the annual membership and a $1B floor.
-Studies of alternative momentum lookbacks and weights did not materially improve the match.
+Candidate score assumption (not proven): 6m total-return percentile plus a 12m low-volatility
+percentile at 20% weight, using the annual membership and a $1B floor. This is not the stated
+15% weight, but it is the closest simple formula found against the Picks ledger. The top-3
+overlap with the study picks is 76.3% across the 121 signals, versus 70.5% at 15% low-vol.
+The exact formula is still not written down in either workbook.
 
 First candidate result, 2016-12 to 2026-11, study mode, 25 bps one-way:
 
 | Config | CAGR | Sharpe | Max DD | Avg exposure |
 | --- | ---: | ---: | ---: | ---: |
-| Baseline (2 picks, no cap, no regime) | 12.2% | 0.53 | -64.7% | 87.8% |
-| + $1B cap only | 9.5% | 0.47 | -51.0% | 87.1% |
-| + 12m regime only | 14.9% | 0.63 | -57.7% | 73.3% |
-| Improved (3 picks, $1B, regime) | 18.0% | 0.65 | -59.4% | 84.4% |
+| Baseline (2 picks, no cap, no regime) | 17.5% | 0.72 | -50.1% | 87.8% |
+| + $1B cap only | 19.2% | 0.83 | -45.3% | 87.1% |
+| + 12m regime only | 21.1% | 0.86 | -42.1% | 73.3% |
+| Improved (3 picks, $1B, regime) | 28.9% | 0.91 | -47.3% | 84.4% |
 
-The study headline is 27.5% CAGR / 1.01 Sharpe / -32.3% DD. The candidate does not reproduce it.
-The exact score is still missing. Gate A improved, using the study's own Picks ledger and the
-monthly panel, matches only 13 of 119 months within 1e-6 (max absolute error 8.43e-2); the
-undocumented initial ramp/weighting is not recovered. The candidate top-3 overlap with the study
-Picks was about 1% across the tested momentum/low-vol variants.
+The study headline is 27.5% CAGR / 1.01 Sharpe / -32.3% DD. The candidate is close on CAGR and
+Sharpe but does not match the study drawdown. Gate A improved, using the study's own Picks ledger,
+matches only 13 of 119 months within 1e-6 (max absolute error 8.43e-2); most months are within
+about 1e-3, but the undocumented initial ramp/weighting is not fully recovered. The panel prices
+are rounded to cents, which also makes 1e-6 reproduction impossible without the unrounded source.
+
+This is a candidate, not a validated replacement. The exact score and the study's portfolio
+accounting remain the two blockers. The daily provider is still required for daily marks and
+executable mode.
 
 This means the supplied workbooks contain the study *outputs*, market-cap/price panel and
 membership history, but not a reproducible score definition or the portfolio accounting ramp.

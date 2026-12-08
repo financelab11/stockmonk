@@ -70,7 +70,10 @@ export function reproduceStudyImproved(
           index === entryIndex
             ? pick.entryPrice
             : seriesValue(list, index - 1, "price");
-        const current = seriesValue(list, index, "price");
+        const current =
+          index === exitIndex
+            ? pick.exitPrice
+            : seriesValue(list, index, "price");
         if (previous == null || current == null || previous <= 0) continue;
         let ret = current / previous - 1;
         if (index === entryIndex) ret -= cost;

@@ -7,9 +7,9 @@ import {
 } from "./data";
 
 export const DEFAULT_SCORE_CONFIG: ScoreConfig = {
-  momentumMonths: [3, 6, 12],
+  momentumMonths: [6],
   volatilityMonths: 12,
-  lowVolWeight: 0.15,
+  lowVolWeight: 0.2,
   minMomentumHistory: 13,
 };
 

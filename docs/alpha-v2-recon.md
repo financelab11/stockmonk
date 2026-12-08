@@ -658,7 +658,11 @@ Candidate score assumption (not proven): 6m total-return percentile plus a 12m l
 percentile at 20% weight, using the annual membership and a $1B floor. This is not the stated
 15% weight, but it is the closest simple formula found against the Picks ledger. The top-3
 overlap with the study picks is 76.3% across the 121 signals, versus 70.5% at 15% low-vol.
-The exact formula is still not written down in either workbook.
+The exact formula is still not written down in either workbook. A regression of the 363 observed
+scores on cross-sectional percentiles gives intercept 15.41 and coefficients 0.008 (1m), 0.041
+(3m), 0.573 (6m), 0.040 (12m), 0.170 (12m low-vol) and 0.006 (market-cap rank), with MAE 0.74
+score points and RMSE 0.92. This is strong evidence for a 6m-dominated percentile score with
+roughly 15-20% low-vol, but it is fitted on selected names only and is not the original formula.
 
 First candidate result, 2016-12 to 2026-11, study mode, 25 bps one-way:
 
@@ -671,9 +675,12 @@ First candidate result, 2016-12 to 2026-11, study mode, 25 bps one-way:
 
 The study headline is 27.5% CAGR / 1.01 Sharpe / -32.3% DD. The candidate is close on CAGR and
 Sharpe but does not match the study drawdown. Gate A improved, using the study's own Picks ledger,
-matches only 13 of 119 months within 1e-6 (max absolute error 8.43e-2); most months are within
-about 1e-3, but the undocumented initial ramp/weighting is not fully recovered. The panel prices
-are rounded to cents, which also makes 1e-6 reproduction impossible without the unrounded source.
+matches only 13 of 119 months within 1e-6 (max absolute error 8.43e-2). The first two months are
+the largest errors: 2017-01 engine 4.37% vs study 12.81% (difference -8.43pp), and 2017-02 engine
+-1.85% vs study -2.73% (difference +0.88pp). From 2017-03 onward most months are within 1e-4 to
+1e-3, consistent with the workbook's prices being rounded to cents and an undocumented initial
+book/ramp. A 1e-6 test is not achievable from the rounded panel without the original unrounded
+prices and engine.
 
 This is a candidate, not a validated replacement. The exact score and the study's portfolio
 accounting remain the two blockers. The daily provider is still required for daily marks and

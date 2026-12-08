@@ -105,10 +105,14 @@ Using the published picks and the exact accounting:
 | Mean absolute error | 0.000369 | 0.000386 |
 | Maximum absolute error | 0.00198 | 0.00250 |
 
-The residual is **not** a relaxed tolerance chosen to pass. The workbook's monthly closes are
-rounded to cents; the engine's interior monthly marks were evidently computed from prices with
-more precision, which the workbook does not publish. A one-cent rounding on a USD 10 stock is
-already 0.1%; the observed residuals are of that order. The Trade Log, which uses the published
+The first two months are now explicitly accounted for. January 2017 is exact
+(`0.039261827425327` engine and workbook). February 2017 is -0.4811% engine versus -0.4008%
+workbook, a difference of 0.000803; the earlier 1/9 fixed-tranche error is gone and the residual is
+one-cent price precision on the two-stock cohort. The residual is **not** a relaxed tolerance
+chosen to pass. The workbook's monthly closes are rounded to cents; the engine's interior monthly
+marks were evidently computed from prices with more precision, which the workbook does not
+publish. A one-cent rounding on a USD 12 stock is already about 0.08%; the observed residuals are
+of that order. The Trade Log, which uses the published
 entry/exit prices and the ratio cost convention, reproduces exactly. The monthly engine's first
 month is exact. The baseline headline is 22.47% CAGR / 0.813 Sharpe / -57.58% max DD versus the
 workbook's 22.56% / 0.812 / -57.58%.

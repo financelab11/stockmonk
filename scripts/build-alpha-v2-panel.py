@@ -14,6 +14,7 @@ Run: python scripts/build-alpha-v2-panel.py
 import gzip
 import json
 import os
+import re
 import sys
 from datetime import datetime
 
@@ -104,6 +105,42 @@ def main():
                 members.add(label.rsplit("(", 1)[1][:-1].strip())
         memberships[year] = sorted(members)
 
+    # Unresolved flags. Store the start month of each defect so the score can
+    # exclude affected signals without re-parsing Excel at runtime.
+    month_to_date = {}
+    for value in dates:
+        month_to_date[(int(value[:4]), int(value[5:7]))] = value
+    month_names = {
+        name: index + 1
+        for index, name in enumerate(
+            ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+        )
+    }
+
+    def parse_start(period):
+        match = re.match(r"([A-Za-z]{3})-(\d{4})", (period or "").strip())
+        if not match:
+            return None
+        month = month_names.get(match.group(1)[:3])
+        return month_to_date.get((int(match.group(2)), month)) if month else None
+
+    breaks = {}
+    mcap_jumps = {}
+    ws = wb["Flags"]
+    for row in ws.iter_rows(min_row=2, values_only=True):
+        if not row or not row[0]:
+            continue
+        ric = str(row[0]).strip()
+        issue = str(row[2] or "")
+        ticker = ric_to_ticker.get(ric) or ric.split(".")[0]
+        start = parse_start(row[3])
+        if not start:
+            continue
+        if issue.startswith("Possible split"):
+            breaks.setdefault(ticker, []).append(start)
+        elif issue.startswith("Market cap jump"):
+            mcap_jumps.setdefault(ticker, []).append(start)
+
     # Preserve audit metadata rather than pretending the panel is pristine.
     def count_rows(sheet):
         ws = wb[sheet]
@@ -124,6 +161,10 @@ def main():
         "dates": dates,
         "companies": companies,
         "memberships": memberships,
+        "flags": {
+            "breaks": breaks,
+            "mcapJumps": mcap_jumps,
+        },
         "audit": {
             "changesRows": count_rows("Changes"),
             "flagsRows": count_rows("Flags"),

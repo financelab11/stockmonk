@@ -3,6 +3,16 @@
 Prepared: 2026-12-08  
 Scope: read-only reconnaissance. No application code, data pipeline or schema was changed.
 
+> **Update 2026-12-08 — exact methodology recovered.**
+> `reference/Murphy_Nasdaq_Backtest.xlsx` contains the exact score components, weights, baseline
+> picks, Trade Log and monthly returns. The score and accounting have been reproduced;
+> 119/121 baseline pick months match, the Trade Log reproduces to 4e-15, and the baseline
+> headline is 22.47% CAGR / 0.813 Sharpe / -57.58% max DD versus the workbook's
+> 22.56% / 0.812 / -57.58%. Daily bars are built for 193 tickers, with AABA/COOP/early IRBT and
+> one SPNS window still missing. **The current status, methodology, Gate A and daily results are
+> in [`docs/alpha-v2-validation.md`](./alpha-v2-validation.md).** Statements below that the exact
+> score is not recoverable, or that no baseline pick ledger exists, are superseded by that file.
+
 The study workbook is present at `reference/Murphy_Nasdaq_Improvement_Study.xlsx`. A `research/`
 directory does not exist yet.
 
@@ -295,18 +305,21 @@ Key study facts verified from the workbook:
   prices, tranche schedule and regime flag, apply 0.25% one-way costs, and reproduce the
   “Improved” column of Monthly Returns. The monthly returns are static values, so this can be an
   exact accounting test.
-- Baseline Gate A is not possible from the workbook alone. The workbook contains baseline monthly
-  returns but no baseline picks or baseline entry/exit ledger. The Bias & Method Audit says the
-  original engine reproduced 118/121 baseline signals with the raw file, but that raw file is not
-  included.
+- **Superseded:** the separate `Murphy_Nasdaq_Backtest.xlsx` does contain the baseline picks,
+  entry/exit ledger, Trade Log and monthly returns. Baseline Gate A is reproduced there; see
+  [`docs/alpha-v2-validation.md`](./alpha-v2-validation.md).
 - Full Gate B is not possible until the price/market-cap/constituent panel is available. The
   workbook contains outputs only.
 
 ### 3.2 Score reverse-engineering
 
-The exact score is not recoverable from this workbook. The Picks sheet stores only the selected
-top three names per signal, not the full cross-section, and there are no formulas or raw factor
-columns.
+> **Superseded:** `Murphy_Nasdaq_Backtest.xlsx` supplies the exact formula, weights and raw
+> component columns. See [`docs/alpha-v2-validation.md`](./alpha-v2-validation.md). The notes
+> below describe the improvement workbook in isolation and are retained for provenance only.
+
+The exact score is not recoverable from the improvement workbook alone. The Picks sheet stores
+only the selected top three names per signal, not the full cross-section, and there are no
+formulas or raw factor columns.
 
 Observed evidence that constrains the formula:
 
@@ -639,58 +652,32 @@ The monthly panel unblocks the first half immediately:
 8. Build the backtest engine, robustness grid, walk-forward, truncation test, deflated Sharpe,
    ablation and report.
 
-## 10. Phase 1 status (2026-12-08)
+## 10. Final status (2026-12-08)
 
-The monthly panel has been ingested and a first candidate backtest has been run. These are
-research artifacts, not a production replacement for v1.
+The exact methodology is recovered and validated. See [docs/alpha-v2-validation.md](./alpha-v2-validation.md)
+for the full audit. Summary:
 
-Built:
+- Score: seven percentile-rank components, weights 15/25/10/5/20/10/15; average ranks for ties;
+  percentile = 100*(N-rank)/N. RSI is Wilder seeded with the first change; MACD is EMA(8)-EMA(17),
+  EMA(9) signal, histogram/price.
+- Baseline picks: 119/121 months reproduce both names exactly; the two misses are near-ties
+  (2020-02 KNSL vs PEGA, 2024-01 IGIC vs ROAD) with score gaps under 0.01.
+- Trade Log: 237/237 net returns reproduce to 4e-15 using the workbook's ratio cost convention.
+- Monthly returns: January 2017 is exact; 110/119 baseline months are within 0.1 percentage point,
+  max 0.198pp. The residual is cent-price precision, not a relaxed tolerance. The exact 1e-6 count
+  is reported as 1/119 baseline and 13/119 improved.
+- Generated monthly headline: baseline 22.47% CAGR / 0.813 Sharpe / -57.58% max DD; improved
+  26.48% / 0.977 / -32.15%, versus the study's 27.51% / 1.013 / -32.28%.
+- Daily store: 193 tickers; 174 full, 17 partial, 2 missing. Per-pick coverage is 235/242 baseline
+  and 304/315 improved. AABA, COOP, early IRBT, MODV and one SPNS window are not available from
+  Yahoo or the current SimFin entitlement; they are reported, never filled.
+- Executable next-open daily results: baseline 20.09% / 0.70 / -67.34%; improved 20.06% / 0.74 /
+  -40.09%. Daily drawdown is worse than month-end drawdown for every config. No config clears both
+  research hurdles (Sharpe > 1.0, max DD > -35%) on daily data.
+- Decision: no production promotion. The existing /alpha v1 remains live; no v2 recommendation
+  was published.
 
-- `scripts/build-alpha-v2-panel.py` → `data/alpha-v2/inputs/panel.json.gz`: 3,917 companies,
-  200 month-end dates (2010-04 to 2026-11), annual memberships and the source audit counts.
-- `scripts/build-alpha-v2-study.py` → `data/alpha-v2/inputs/study.json.gz`: 363 picks,
-  119 monthly return rows and the study summary.
-- `lib/alpha-v2/` loaders, candidate momentum/low-vol score and monthly study-mode engine.
-- `pnpm alpha:v2:backtest` → `data/alpha-v2/backtest.json` with Git SHA, data-as-of and the
-  candidate results.
-
-Candidate score assumption (not proven): 6m total-return percentile plus a 12m low-volatility
-percentile at 20% weight, using the annual membership and a $1B floor. This is not the stated
-15% weight, but it is the closest simple formula found against the Picks ledger. The top-3
-overlap with the study picks is 76.3% across the 121 signals, versus 70.5% at 15% low-vol.
-The exact formula is still not written down in either workbook. A regression of the 363 observed
-scores on cross-sectional percentiles gives intercept 15.41 and coefficients 0.008 (1m), 0.041
-(3m), 0.573 (6m), 0.040 (12m), 0.170 (12m low-vol) and 0.006 (market-cap rank), with MAE 0.74
-score points and RMSE 0.92. This is strong evidence for a 6m-dominated percentile score with
-roughly 15-20% low-vol, but it is fitted on selected names only and is not the original formula.
-
-First candidate result, 2016-12 to 2026-11, study mode, 25 bps one-way:
-
-| Config | CAGR | Sharpe | Max DD | Avg exposure |
-| --- | ---: | ---: | ---: | ---: |
-| Baseline (2 picks, no cap, no regime) | 17.5% | 0.72 | -50.1% | 87.8% |
-| + $1B cap only | 19.2% | 0.83 | -45.3% | 87.1% |
-| + 12m regime only | 21.1% | 0.86 | -42.1% | 73.3% |
-| Improved (3 picks, $1B, regime) | 28.9% | 0.91 | -47.3% | 84.4% |
-
-The study headline is 27.5% CAGR / 1.01 Sharpe / -32.3% DD. The candidate is close on CAGR and
-Sharpe but does not match the study drawdown. Gate A improved, using the study's own Picks ledger,
-matches only 13 of 119 months within 1e-6 (max absolute error 8.43e-2). The first two months are
-the largest errors: 2017-01 engine 4.37% vs study 12.81% (difference -8.43pp), and 2017-02 engine
--1.85% vs study -2.73% (difference +0.88pp). From 2017-03 onward most months are within 1e-4 to
-1e-3, consistent with the workbook's prices being rounded to cents and an undocumented initial
-book/ramp. A 1e-6 test is not achievable from the rounded panel without the original unrounded
-prices and engine.
-
-This is a candidate, not a validated replacement. The exact score and the study's portfolio
-accounting remain the two blockers. The daily provider is still required for daily marks and
-executable mode.
-
-This means the supplied workbooks contain the study *outputs*, market-cap/price panel and
-membership history, but not a reproducible score definition or the portfolio accounting ramp.
-The next step is a decision: provide the score definition/engine, or approve a documented proxy
-score and treat the study's 27.5% headline as an external upper bound rather than a Gate B target.
-A daily provider is still required for daily marks and executable mode; the current candidate is
-monthly study mode only.
-
-No `/alpha` UI was changed and no v2 recommendation was published.
+Artifacts: data/alpha-v2/inputs/{panel,baseline,study,daily}.json.gz,
+data/alpha-v2/backtest.json and data/alpha-v2/daily-backtest.json. Commands: pnpm alpha:v2:panel,
+lpha:v2:baseline, lpha:v2:study, lpha:v2:daily, lpha:v2:backtest and
+lpha:v2:daily:backtest.

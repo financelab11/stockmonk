@@ -10,6 +10,12 @@ the editorial reference for section structure, thesis architecture, chart
 design, financial presentation, valuation writing and risk analysis. Stockmonk
 adapts those principles without ratings or price targets.
 
+The Alpha v2 strategy reference is `Murphy_Nasdaq_Improvement_Study.xlsx`.
+Its eight worksheets contain the 126-config grid, train/validation/OOS split,
+walk-forward, monthly returns, sensitivity checks, improved picks and bias
+audit. The workbook is an input to the research pipeline and is not served by
+the app; assumptions and limits are documented in `docs/alpha-v2-recon.md`.
+
 The screenshots were studied for information architecture, section order,
 spacing, card anatomy, article density and responsive behaviour. No third-party
 copy, images, testimonials, performance claims or analyst bios were copied into

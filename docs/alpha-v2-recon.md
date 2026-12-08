@@ -636,5 +636,45 @@ The monthly panel unblocks the first half immediately:
 8. Build the backtest engine, robustness grid, walk-forward, truncation test, deflated Sharpe,
    ablation and report.
 
-No application code has been changed in Phase 0. The monthly panel is now the starting point for
-Phase 1.
+## 10. Phase 1 status (2026-12-08)
+
+The monthly panel has been ingested and a first candidate backtest has been run. These are
+research artifacts, not a production replacement for v1.
+
+Built:
+
+- `scripts/build-alpha-v2-panel.py` → `data/alpha-v2/inputs/panel.json.gz`: 3,917 companies,
+  200 month-end dates (2010-04 to 2026-11), annual memberships and the source audit counts.
+- `scripts/build-alpha-v2-study.py` → `data/alpha-v2/inputs/study.json.gz`: 363 picks,
+  119 monthly return rows and the study summary.
+- `lib/alpha-v2/` loaders, candidate momentum/low-vol score and monthly study-mode engine.
+- `pnpm alpha:v2:backtest` → `data/alpha-v2/backtest.json` with Git SHA, data-as-of and the
+  candidate results.
+
+Candidate score assumption (not proven): equal-weight percentile ranks of 3/6/12m total return,
+plus a 12m low-volatility percentile at 15% weight, using the annual membership and a $1B floor.
+Studies of alternative momentum lookbacks and weights did not materially improve the match.
+
+First candidate result, 2016-12 to 2026-11, study mode, 25 bps one-way:
+
+| Config | CAGR | Sharpe | Max DD | Avg exposure |
+| --- | ---: | ---: | ---: | ---: |
+| Baseline (2 picks, no cap, no regime) | 12.2% | 0.53 | -64.7% | 87.8% |
+| + $1B cap only | 9.5% | 0.47 | -51.0% | 87.1% |
+| + 12m regime only | 14.9% | 0.63 | -57.7% | 73.3% |
+| Improved (3 picks, $1B, regime) | 18.0% | 0.65 | -59.4% | 84.4% |
+
+The study headline is 27.5% CAGR / 1.01 Sharpe / -32.3% DD. The candidate does not reproduce it.
+The exact score is still missing. Gate A improved, using the study's own Picks ledger and the
+monthly panel, matches only 13 of 119 months within 1e-6 (max absolute error 8.43e-2); the
+undocumented initial ramp/weighting is not recovered. The candidate top-3 overlap with the study
+Picks was about 1% across the tested momentum/low-vol variants.
+
+This means the supplied workbooks contain the study *outputs*, market-cap/price panel and
+membership history, but not a reproducible score definition or the portfolio accounting ramp.
+The next step is a decision: provide the score definition/engine, or approve a documented proxy
+score and treat the study's 27.5% headline as an external upper bound rather than a Gate B target.
+A daily provider is still required for daily marks and executable mode; the current candidate is
+monthly study mode only.
+
+No `/alpha` UI was changed and no v2 recommendation was published.

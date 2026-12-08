@@ -13,8 +13,11 @@ adapts those principles without ratings or price targets.
 The Alpha v2 strategy reference is `Murphy_Nasdaq_Improvement_Study.xlsx`.
 Its eight worksheets contain the 126-config grid, train/validation/OOS split,
 walk-forward, monthly returns, sensitivity checks, improved picks and bias
-audit. The workbook is an input to the research pipeline and is not served by
-the app; assumptions and limits are documented in `docs/alpha-v2-recon.md`.
+audit. The monthly research panel behind the study is
+`Backtest-nasdaq.xlsx`: 3,917 companies, 200 month-end price and market-cap
+columns, annual 2005-2026 constituents, split/gap changes and unresolved flags.
+Both workbooks are inputs to the research pipeline and are not served by the
+app; assumptions and limits are documented in `docs/alpha-v2-recon.md`.
 
 The screenshots were studied for information architecture, section order,
 spacing, card anatomy, article density and responsive behaviour. No third-party

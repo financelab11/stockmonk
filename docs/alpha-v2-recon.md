@@ -18,11 +18,17 @@ few parameters. The v2 study requires:
 - 2016-11 onward price and market-cap history for a broad US universe, including names outside
   the current 500-name research library and names that have since delisted.
 
-The blocking finding is data coverage. The current feed has deep history for only 500 research
-names, about two years for the remaining 3,196 scored names, and only a single final bar for the
-15 archived companies. Of the 174 unique tickers selected by the study’s improved config, 49
-have 10+ years in the current repo, 108 have only the two-year score-input history, one has a
-single bar, and 16 are absent entirely.
+The monthly study panel is now available at `reference/Backtest-nasdaq.xlsx`. It contains 3,917
+US-listed companies, 200 month-end observations from Apr-2010 to Nov-2026, annual Jan-1
+constituent snapshots from 2005 to 2026, split adjustments and an audit/flags sheet. That removes
+the main study-panel blocker for monthly signal generation and Gate B.
+
+Daily OHLCV is still not in that workbook. It is month-end close and market cap only. The daily
+risk engine and executable mode need a separate daily provider, and the current feed is partial:
+500 research names have long history, 3,196 score-only names have about two years, and the 15
+archived names have only a final bar. Of the 174 unique study picks, Yahoo currently returns full
+10-year daily history for 143, partial history for 24, and no usable history for 7 (AABA, COOP,
+CSGS, DVAX, MASI, MGIC, SPNS).
 
 The existing SimFin key is not sufficient for the study window either. A read-only probe returned
 daily data starting **2019-12-09** (7 years), and the API began returning `429 quota exhausted`
@@ -32,13 +38,13 @@ after a handful of requests. It does show some post-2019 delisted names (IRBT, F
 Therefore Phase 1 cannot meet the stated 2015-12 backfill or the full Gate B 2016-2026 replication
 with the currently available data entitlement. This needs a data decision before implementation.
 
-There is a second, separate blocker in the workbook. The `Picks (improved)` sheet is an output
-table: 363 rows, 121 signals, 174 tickers, with signal close, entry/exit price, rank, score and
-market cap. The workbook does **not** contain the raw cross-section, the score formula, the
-baseline picks, the annual membership snapshots, or the constructed Nasdaq proxy series. The exact
-score definition is therefore not recoverable from this file alone. Gate A can be attempted for
-the improved book because it has entry/exit prices; baseline Gate A cannot be reproduced from the
-workbook because no baseline picks are supplied. This is documented in section 3.
+The `Picks (improved)` sheet is an output table: 363 rows, 121 signals, 174 tickers, with signal
+close, entry/exit price, rank, score and market cap. Even with the panel, the exact score formula
+is not written down anywhere in the study workbook. The monthly cross-section now makes candidate
+formulas testable, but the workbook still does not contain the score formula, baseline picks or a
+Nasdaq proxy series. Gate A can be attempted for the improved book because it has entry/exit
+prices; baseline Gate A can be generated from the panel and compared to the study’s baseline
+monthly returns, but not from a supplied baseline pick ledger. This is documented in section 3.
 
 The current product guardrail also needs an explicit decision: `CLAUDE.md` says Alpha must not add
 a new score or factors, while v2 explicitly requires a momentum/low-volatility score. v2 is a new
@@ -319,6 +325,52 @@ documented tolerance). If it does not, the exact study score must be declared un
 than invented. The workbook’s score denominators should be used as a diagnostic, not as a
 substitute for the missing cross-section.
 
+### 3.3 Backtest-nasdaq.xlsx panel
+
+`reference/Backtest-nasdaq.xlsx` (11.1 MB) is the monthly research panel behind the study:
+
+| Sheet | Shape | Contents |
+| --- | ---: | --- |
+| Market Cap | 3,920 × 202 | 3,917 companies × 200 month-end market caps, CM0 = Nov-2026 back to CM-199 = Apr-2010 |
+| Price | 3,920 × 202 | Same companies/dates, split-adjusted month-end close (USD) |
+| Constituents_2014_2026 | 6,153 × 8 | Label → ticker → Refinitiv RIC mapping, alternate RICs, source and notes |
+| Constituents | 3,681 × 22 | Annual Jan-1 membership snapshots, 2005-2026 |
+| Audit Summary | 23 × 2 | Data audit and fixes applied |
+| Changes | 1,392 × 5 | Every adjusted cell: split fixes, market-cap blips, gap fills |
+| Flags | 1,677 × 5 | Known unresolved missing prices, basis breaks and market-cap jumps |
+
+Audit facts from the workbook:
+
+- 3,917 unique identifiers, no duplicates, no blank names; all data cells numeric or blank.
+- 473 split events found; 28,263 earlier price cells divided by the split ratio.
+- 49 market-cap blips replaced; 194 price gaps filled; 2 market-cap gaps filled; 29,511 stale
+  prices blanked (673 runs of six or more identical months).
+- Still flagged: 950 price-missing cases, 287 possible split/basis breaks, 149 market-cap-missing
+  cases, 290 market-cap jumps with flat price.
+- The audit explicitly says fills/replacements are reconstructions from market cap = price ×
+  shares, and that split detection assumes market cap is correct.
+
+This is a monthly panel, not daily OHLCV. It includes the annual membership history and delisted
+identifiers needed for the study universe, but it has no intra-month prices, volume or daily
+returns. A separate daily provider is still required for true daily drawdown, daily Sharpe and
+the executable next-open mode.
+
+The panel makes the following possible immediately:
+
+- reconstruct the annual universe and monthly market caps;
+- test momentum/low-vol candidate scores against the 121 signal dates and 363 observations;
+- run the study-mode (next month-end close) portfolio and reproduce improved monthly returns;
+- run a baseline config and compare to the study’s baseline monthly returns;
+- run the full declared 126-config grid, walk-forward and plateau tests on monthly data.
+
+It does not make the following possible by itself:
+
+- true daily mark-to-market or daily drawdown;
+- next-session-open executable entries;
+- 60-day median dollar volume (no volume);
+- daily technical indicators;
+- an exact daily price path for names whose daily history is missing.
+
 ## 4. Data gap analysis
 
 The study requires 2016-11 to 2026-11 for a broad universe. Current coverage:
@@ -327,16 +379,20 @@ The study requires 2016-11 to 2026-11 for a broad universe. Current coverage:
 | --- | --- | --- |
 | 500 research names | 2006-11 onward for active names; 15 archived names have one final bar | Enough for a large-cap v1-style archive, not the study universe |
 | 3,196 score-only names | 2024-12 onward, median 501 bars | Cannot backtest 2016-2023 |
-| 174 study picks | 49 with 10+ years; 108 with ~2 years; 1 with one bar; 16 absent | Cannot reproduce the study’s 2016-2026 book |
-| QQQ / ^NDX | Not in `benchmarks.json` | Cannot compute the study’s Nasdaq proxy or QQQ comparison |
-| Delisted names | No usable history; 15 archived names have one bar | Survivorship bias remains |
-| Annual membership | Not stored; current universe is a point-in-time-blind list | Cannot construct the study’s annual universe |
+| 174 study picks | Monthly panel covers all 174; daily Yahoo covers 143 full, 24 partial and 7 missing | Monthly study replication is possible; true daily risk is not |
+| QQQ / ^NDX | Not in `benchmarks.json` | Must add a proxy; the study uses a constructed Nasdaq proxy, not QQQ directly |
+| Delisted names | Monthly panel includes delisted identifiers and annual membership; daily history is partial | Sample is survivorship-aware monthly; daily risk is not |
+| Annual membership | 2005-2026 Jan-1 snapshots in the panel | Monthly universe can be reconstructed |
 
-The absent study tickers are a mix of genuinely delisted/renamed companies and names outside the
-current coverage list: AABA, COOP, CSGS, DVAX, ENLT, ESLT, FORTY, FOXA, FWONK, IMOS, IRBT, LOGI,
-LPRO, MGIC, OMAB, SPNS. Note that FOXA and LOGI are not necessarily delisted; they are simply not in
-the current 500/3,196 files. That distinction matters: absence from the repo is not proof of
-delisting, and the v2 universe needs its own security master.
+The seven study picks with no usable Yahoo daily history are AABA, COOP, CSGS, DVAX, MASI, MGIC and
+SPNS. AABA (2017) and the early IRBT period (2016-2017) are pre-2019; COOP/DVAX/MGIC/SPNS are
+post-2019 and may be recoverable from SimFin or another daily source. AABA, IRBT and SPNS are the
+main daily-risk gaps. Missing daily history must not be replaced by synthetic daily prices.
+
+The panel is monthly and includes many flagged basis breaks. For the study replication, use the
+panel values as supplied (the workbook already applied its split/stale/gap fixes). For production
+and robustness, mark unresolved flags as ineligible or carry them as a documented data-quality
+haircut; do not silently interpolate them into a clean series.
 
 Current SimFin probe (read-only, using the existing env key; key not printed):
 
@@ -398,7 +454,12 @@ because Phase 0 is recon-only and the provider choice is unresolved.
 
 ### 5.2 Recommendation
 
-**SimFin+ bulk, 10-year or 20-year entitlement**, is the best fit because:
+The monthly panel solves the historical signal/universe problem: use `Backtest-nasdaq.xlsx` as the
+study panel for score construction, Gate A/B, the 126-config grid and walk-forward. It is already
+in the repo, covers delisted identifiers and has annual membership.
+
+A **daily provider is still required** for the daily engine and the live product. The best fit is
+**SimFin+ bulk, 10-year or 20-year entitlement**, because:
 
 - A SimFin key already exists in `.env.local` and `.env.example`.
 - The price endpoint already returns split-adjusted OHLC, adjusted close, volume and common shares
@@ -406,13 +467,13 @@ because Phase 0 is recon-only and the provider choice is unresolved.
 - Bulk CSV avoids the per-request quota that the probe exhausted.
 - The provider has some delisted coverage after its start date.
 
-But the current key/plan is **not sufficient**: it starts 2019-12-09 and has a very small request
-quota. The study starts 2016-11. Before Phase 1, one of these must happen:
+But the current key/plan is **not sufficient** for 2016-2019 daily history: it starts 2019-12-09
+and has a very small request quota. For daily Phase 1, one of these must happen:
 
 1. Upgrade SimFin to at least 10 years of bulk history and a workable quota; or
 2. Provide a Polygon/EODHD key with 2016+ history and delisted coverage; or
-3. Explicitly narrow the v2 evidence window to 2020-2026 and accept that Gate B cannot reproduce
-   the study’s 2016-2019 train period.
+3. Use the monthly panel for all historical risk and run the daily engine only from the date the
+   daily source covers, clearly labelled as a shorter-window daily overlay.
 
 I recommend option 1 if the licence permits internal research and derived public artifacts. If it
 does not, Polygon or EODHD is the fallback; Alpaca is not suitable because its history and
@@ -512,9 +573,11 @@ read-only. Do not overwrite v1 snapshots.
 
 ### Gate B — own-data replication
 
-- **Blocked** by 2016-2019 history, broad-universe coverage, delisted names, QQQ/NDX proxy and
-  point-in-time market cap. It can be run on a shorter window only after an explicit scope
-  decision; it cannot be presented as the study’s 2016-2026 Gate B.
+- **Monthly Gate B is unblocked** by `Backtest-nasdaq.xlsx`: 2016-2026 monthly prices, market caps,
+  annual membership and delisted identifiers.
+- **Daily Gate B is still partial**: the panel has no daily bars; Yahoo covers 143 study picks
+  fully, 24 partially and 7 not at all. The daily overlay can be built on the covered window and
+  must state its coverage. It cannot be presented as a full daily 2016-2026 replication.
 
 ### Other blockers
 
@@ -533,11 +596,11 @@ read-only. Do not overwrite v1 snapshots.
 
 ## 8. Decisions required before Phase 1
 
-1. **Price provider**: upgrade SimFin to at least 10 years of bulk history and a workable quota,
-   supply a Polygon/EODHD key, or explicitly narrow the study window to 2020-2026.
-2. **Study panel**: provide the original raw price/market-cap/constituent file and baseline picks
-   if exact score and baseline Gate A matter; otherwise accept a documented “improved-only,
-   best-effort score” reproduction.
+1. **Daily provider**: upgrade SimFin to at least 10 years of bulk history and a workable quota,
+   supply a Polygon/EODHD key, or accept a shorter daily overlay on top of the monthly panel.
+2. **Score evidence**: accept that the exact score formula is not written in the workbook and
+   must be inferred/tested against the Picks ledger; or provide the original score definition/raw
+   factor columns.
 3. **Product contract**: approve v2 as a new strategy with a momentum/low-vol score, or require v2
    to stay on the 4-factor composite. The study’s ablation only makes sense if v2 is allowed to use
    the study score.
@@ -548,20 +611,30 @@ read-only. Do not overwrite v1 snapshots.
 6. **Licensing**: confirm that the provider licence permits derived public artifacts and the
    attribution/disclaimer wording.
 
-Until items 1 and 2 are resolved, a full faithful v2 build would either fabricate coverage or
-silently change the study. I will not do either.
+The monthly study panel is sufficient to start Phase 1 and the monthly backtest now. A full daily
+risk engine still needs item 1; I will not fabricate intra-month prices or silently treat monthly
+marks as daily marks.
 
-## 9. Phase 1 plan once unblocked
+## 9. Phase 1 plan
 
-1. Add `PriceProvider` and the chosen adapter, with a contract test for known delisted names.
-2. Create the SQLite schema and `alpha-v2:backfill` from 2015-12.
-3. Validate bars: monotonic dates, positive OHLC, no duplicate dates, split-jump review, stale
-   ticker report, universe membership.
-4. Build point-in-time market cap from signal price × reported diluted shares using the filing
-   acceptance timestamp; mark missing as ineligible.
-5. Add 60-day median dollar-volume filter (default $5M) and $1B cap floor.
-6. Add the after-close incremental job and an idempotent upsert log.
-7. Only then start the backtest engine and Gate A.
+The monthly panel unblocks the first half immediately:
 
-No code has been changed in Phase 0. The next action is a provider/study-panel decision, not a
-build.
+1. Parse `Backtest-nasdaq.xlsx` into a compact, versioned research store: monthly price, market
+   cap, identifier map, annual membership, changes and flags.
+2. Build the monthly universe: annual Jan-1 membership, $1B cap floor, required history, missing
+   data ineligible; never impute.
+3. Build and test candidate momentum/low-vol scores against the 121 signals and 363 observed
+   picks; document exact matches, mismatches and assumptions.
+4. Implement Gate A improved (Picks ledger) and Gate B monthly (panel) with 1e-6 tolerance where
+   the study provides monthly returns.
+5. Add the daily provider adapter and daily overlay for the covered subset; label coverage
+   explicitly. Do not fabricate intra-month prices.
+6. Add point-in-time market cap from reported diluted shares and acceptance timestamps for the
+   live path; the study panel's market cap is the historical benchmark.
+7. Add 60-day median dollar-volume and $1B cap filters for the production path; the study panel
+   only supports the cap floor.
+8. Build the backtest engine, robustness grid, walk-forward, truncation test, deflated Sharpe,
+   ablation and report.
+
+No application code has been changed in Phase 0. The monthly panel is now the starting point for
+Phase 1.
